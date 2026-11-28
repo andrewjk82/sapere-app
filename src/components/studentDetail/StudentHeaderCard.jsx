@@ -18,6 +18,9 @@ export default function StudentHeaderCard({
   sendingReport,
   onSendParentReport,
   sendingParentReport,
+  onSendParentGreeting,
+  sendingGreeting,
+  greetingSent,
   onExportDailyPdf,
   exportingDailyPdf,
   onEditProfile,
@@ -69,6 +72,10 @@ export default function StudentHeaderCard({
             <div className="sd-menu" role="menu">
               <button type="button" role="menuitem" onClick={onSendReport} disabled={sendingReport}>
                 {sendingReport ? "Sending…" : "Weekly Report"}<small>email the student this week’s report</small>
+              </button>
+              <button type="button" role="menuitem" onClick={onSendParentGreeting} disabled={sendingGreeting || greetingSent}>
+                {sendingGreeting ? "Sending…" : greetingSent ? "Parent welcome · sent ✓" : "Parent welcome email"}
+                <small>one time only, to the parent email set in Edit</small>
               </button>
               {["en", "ko"].map((lang) => (
                 <button key={lang} type="button" role="menuitem" onClick={() => onSendParentReport?.(lang)} disabled={sendingParentReport}>

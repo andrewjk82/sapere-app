@@ -203,6 +203,8 @@ const StudentDetail = ({ studentId, onBack }) => {
   const [sendingReport, setSendingReport] = useState(false);
   const [sendingParentReport, setSendingParentReport] = useState(false);
   // Parent contact lives in parent_contacts/{uid} (admin-only in firestore.rules), never on the student's own doc.
+  const [greetingSent, setGreetingSent] = useState(false);
+  const [sendingGreeting, setSendingGreeting] = useState(false);
   const [parentContact, setParentContact] = useState({ parentEmail: "", parentExtraEmails: [], parentLang: "en" });
   const [exportingDailyPdf, setExportingDailyPdf] = useState(false);
   const [dailyStats, setDailyStats] = useState([]);
@@ -478,6 +480,7 @@ const StudentDetail = ({ studentId, onBack }) => {
       const d = snap.exists() ? snap.data() : {};
       const contact = { parentEmail: d.parentEmail || "", parentExtraEmails: Array.isArray(d.parentExtraEmails) ? d.parentExtraEmails : [], parentLang: d.parentLang === "ko" ? "ko" : "en" };
       setParentContact(contact);
+      setGreetingSent(Boolean(d.greetingSentAt));
       setEditForm((f) => ({ ...f, ...contact }));
     }).catch(() => {});
     return () => { cancelled = true; };
@@ -790,6 +793,43 @@ const StudentDetail = ({ studentId, onBack }) => {
       showToast(e.message, "error");
     } finally {
       setSendingParentReport(false);
+    }
+  };
+
+  // One-time welcome email to the parents, in the saved parent language. The server refuses a second send.
+  const handleSendParentGreeting = async () => {
+    const uid = challengeResultsUid;
+    if (!uid) {
+      showToast("Parent emails are only available for registered students (this profile has no linked account).", "warning", 7000);
+      return;
+    }
+    const emails = [parentContact.parentEmail, ...(parentContact.parentExtraEmails || [])].map((e) => (e || "").trim()).filter(Boolean);
+    if (!emails.length) {
+      showToast("No parent email saved. Add it in Edit profile first.", "warning", 7000);
+      return;
+    }
+    const lang = parentContact.parentLang === "ko" ? "ko" : "en";
+    if (!window.confirm(`Send the welcome email (${lang === "ko" ? "한국어" : "English"}) to ${emails.join(", ")}?\nIt can only be sent once.`)) return;
+    try {
+      setSendingGreeting(true);
+      const idToken = await auth.currentUser?.getIdToken();
+      const response = await fetch("/api/send-parent-report", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${idToken}` },
+        body: JSON.stringify({ studentId: uid, lang, type: "greeting" }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Failed to send welcome email");
+      if (data.success || data.alreadySent) setGreetingSent(true);
+      if (data.success) {
+        showToast(`Welcome email sent to ${data.email}.${data.failed?.length ? ` Not sent: ${data.failed.join(", ")}` : ""}`, data.failed?.length ? "warning" : "success", data.failed?.length ? 9000 : 3000);
+      } else {
+        showToast(`Welcome email not sent: ${data.emailError || "unknown error"}`, "error", 7000);
+      }
+    } catch (e) {
+      showToast(e.message, "error");
+    } finally {
+      setSendingGreeting(false);
     }
   };
 
@@ -2000,6 +2040,9 @@ const StudentDetail = ({ studentId, onBack }) => {
         sendingReport={sendingReport}
         onSendParentReport={handleSendParentReport}
         sendingParentReport={sendingParentReport}
+        onSendParentGreeting={handleSendParentGreeting}
+        sendingGreeting={sendingGreeting}
+        greetingSent={greetingSent}
         onExportDailyPdf={handleExportDailyPdf}
         exportingDailyPdf={exportingDailyPdf}
         onEditProfile={() => setIsEditModalOpen(true)}

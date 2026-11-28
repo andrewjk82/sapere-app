@@ -2,10 +2,12 @@ import admin from 'firebase-admin';
 import nodemailer from 'nodemailer';
 import { getWeekRangeSydney, gatherStudentWeek } from './_lib/weeklyReport.js';
 import { buildParentReport } from './_lib/parentWeeklyReport.js';
+import { buildParentGreeting } from './_lib/parentGreeting.js';
 
 /**
  * Parent weekly report — triggered by the teacher from a student's profile.
- * POST { studentId, lang?: 'en' | 'ko', preview?: boolean }
+ * POST { studentId, lang?: 'en' | 'ko', preview?: boolean, type?: 'greeting' }
+ *   - type: 'greeting' → the one-time welcome email instead; refused once parent_contacts/{id}.greetingSentAt is set.
  *   - sends this week's report to the parent emails saved on the student (parent_contacts/{id}.parentEmail + parentExtraEmails),
  *     in `lang` (default: parent_contacts/{id}.parentLang, else 'en').
  *   - preview: true → returns { subject, html } and sends nothing.
@@ -24,6 +26,30 @@ async function verifyAdmin(req) {
   } catch {
     return false;
   }
+}
+
+// One message per address, so recipients never see each other's email.
+async function sendToParents(recipients, { subject, html }, invalid) {
+  const sent = [];
+  const failed = invalid.map((e) => `${e} (not a valid address)`);
+  let transporter;
+  try {
+    transporter = nodemailer.createTransport({
+      host: 'smtp.gmail.com', port: 465, secure: true,
+      auth: { user: process.env.GMAIL_USER, pass: process.env.GMAIL_PASS },
+    });
+  } catch (e) {
+    return { sent, failed: [...failed, e.message] };
+  }
+  for (const to of recipients) {
+    try {
+      await transporter.sendMail({ from: `"Secret Study" <${process.env.GMAIL_USER}>`, to, subject, html });
+      sent.push(to);
+    } catch (e) {
+      failed.push(`${to} (${e.message})`);
+    }
+  }
+  return { sent, failed };
 }
 
 export default async function handler(req, res) {
@@ -62,6 +88,26 @@ export default async function handler(req, res) {
     }
 
     const name = `${student.firstName || ''} ${student.lastName || ''}`.trim() || student.name || student.displayName || 'Student';
+
+    if (body.type === 'greeting') {
+      const greeting = buildParentGreeting({ lang, name, replyTo: process.env.GMAIL_USER || '' });
+      if (preview) return res.status(200).json({ success: true, preview: true, ...greeting, lang });
+      const contactRef = db.collection('parent_contacts').doc(studentId);
+      // Claim before sending so a double click cannot send twice.
+      const claimed = await db.runTransaction(async (tx) => {
+        if ((await tx.get(contactRef)).data()?.greetingSentAt) return false;
+        tx.set(contactRef, { greetingSentAt: admin.firestore.FieldValue.serverTimestamp() }, { merge: true });
+        return true;
+      });
+      if (!claimed) return res.status(200).json({ success: false, alreadySent: true, emailError: 'Welcome email was already sent.' });
+      const { sent, failed } = await sendToParents(recipients, greeting, invalid);
+      if (sent.length === 0) {
+        await contactRef.update({ greetingSentAt: admin.firestore.FieldValue.delete() });
+        return res.status(200).json({ success: false, emailError: failed.join(', ') });
+      }
+      return res.status(200).json({ success: true, lang, email: sent.join(', '), failed });
+    }
+
     // Sent on a Monday (the week has just started) → report the week that just ended.
     let week = getWeekRangeSydney(new Date());
     if (week.dow === 1) week = getWeekRangeSydney(new Date(Date.now() - 24 * 3600 * 1000));
@@ -91,21 +137,7 @@ export default async function handler(req, res) {
     });
     if (preview) return res.status(200).json({ success: true, preview: true, subject, html, lang });
 
-    const transporter = nodemailer.createTransport({
-      host: 'smtp.gmail.com', port: 465, secure: true,
-      auth: { user: process.env.GMAIL_USER, pass: process.env.GMAIL_PASS },
-    });
-    // One message per address, so recipients never see each other's email.
-    const sent = [];
-    const failed = [...invalid.map((e) => `${e} (not a valid address)`)];
-    for (const to of recipients) {
-      try {
-        await transporter.sendMail({ from: `"Secret Study" <${process.env.GMAIL_USER}>`, to, subject, html });
-        sent.push(to);
-      } catch (e) {
-        failed.push(`${to} (${e.message})`);
-      }
-    }
+    const { sent, failed } = await sendToParents(recipients, { subject, html }, invalid);
     if (sent.length === 0) return res.status(200).json({ success: false, emailError: failed.join(', ') });
     return res.status(200).json({ success: true, lang, email: sent.join(', '), failed });
   } catch (error) {
