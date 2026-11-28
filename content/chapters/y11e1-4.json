@@ -1691,108 +1691,121 @@
           ]
         },
         {
-          "id": "y11a-4b-q16a",
-          "type": "short",
+          "id": "y11a-4b-q16",
+          "type": "multipart",
           "difficulty": "hard",
-          "stem": "A business-owner leases a shop in a shopping centre. There is only one type of product sold. It is found that the number \\(n\\) of items sold each week varies directly with the difference between 100 dollars and the price \\(p\\) dollars. That is, when \\(p = 100\\) there are no items sold. When the price is 80 dollars there are 160 items sold. Find \\(n\\) as a function of \\(p\\).",
-          "answer": "8(100-p)",
-          "hint": "Set up the variation equation n = k(100 - p) and solve for the constant k.",
-          "solution": "n = 8(100-p)",
-          "steps": [
+          "stem": "A business owner leases a shop in a shopping centre and sells only one type of product. The number \\(n\\) of items sold each week varies directly with the difference between \\(\\$100\\) and the price \\(\\$p\\) (so when \\(p = 100\\) no items are sold). When the price is \\(\\$80\\), \\(160\\) items are sold.",
+          "parts": [
             {
-              "explain": "Set up the direct variation equation with a constant \\(k\\).",
-              "work": "n = k(100 - p)"
+              "id": "y11a-4b-q16a",
+              "type": "mc",
+              "stem": "Find \\(n\\) as a function of \\(p\\).",
+              "options": [
+                "\\(n = 8(100 - p)\\)",
+                "\\(n = 2p\\)",
+                "\\(n = 8(p - 100)\\)",
+                "\\(n = 160(100 - p)\\)"
+              ],
+              "answer": 0,
+              "steps": [
+                {
+                  "explain": "n varies directly with the difference between 100 and the price.",
+                  "work": "\\(n = k(100 - p)\\)"
+                },
+                {
+                  "explain": "When the price is \\(\\$80\\) there are 160 items sold.",
+                  "work": "\\(160 = k(100 - 80) \\implies k = 8\\)"
+                },
+                {
+                  "explain": "Write the function.",
+                  "work": "\\(n = 8(100 - p)\\)"
+                }
+              ],
+              "xp": 3
             },
             {
-              "explain": "Substitute the given values \\(p = 80\\) and \\(n = 160\\) to solve for the constant \\(k\\).",
-              "work": "160 = k(100 - 80) \\implies 160 = 20k \\implies k = 8"
+              "id": "y11a-4b-q16b",
+              "type": "mc",
+              "stem": "The turnover \\(T\\) is the number of items sold times the price. Find \\(T\\) as a function of \\(p\\).",
+              "options": [
+                "\\(T = 8(100 - p)\\)",
+                "\\(T = 8p(100 - p)\\)",
+                "\\(T = 8p(p - 100)\\)",
+                "\\(T = 100 - 8p^2\\)"
+              ],
+              "answer": 1,
+              "steps": [
+                {
+                  "explain": "Turnover is number sold times price.",
+                  "work": "\\(T = n \\times p\\)"
+                },
+                {
+                  "explain": "Substitute the expression for n.",
+                  "work": "\\(T = 8p(100 - p)\\)"
+                }
+              ],
+              "xp": 3
             },
             {
-              "explain": "Substitute the constant \\(k\\) back to write the final formula.",
-              "work": "n = 8(100-p)"
+              "id": "y11a-4b-q16c",
+              "type": "mc",
+              "stem": "To stay in business, the turnover must be at least \\(\\$15\\,000\\) per week. What prices may be charged?",
+              "options": [
+                "\\(p \\le 25 \\text{ or } p \\ge 75\\)",
+                "\\(40 \\le p \\le 60\\)",
+                "\\(25 \\le p \\le 75\\)",
+                "\\(0 \\le p \\le 25\\)"
+              ],
+              "answer": 2,
+              "steps": [
+                {
+                  "explain": "The turnover must be at least 15 000.",
+                  "work": "\\(8p(100 - p) \\ge 15000\\)"
+                },
+                {
+                  "explain": "Divide by 8 and rearrange.",
+                  "work": "\\(p^2 - 100p + 1875 \\le 0\\)"
+                },
+                {
+                  "explain": "Factorise. The parabola is concave up, so the inequality holds between the roots.",
+                  "work": "\\((p - 25)(p - 75) \\le 0 \\implies 25 \\le p \\le 75\\)"
+                }
+              ],
+              "xp": 3
+            },
+            {
+              "id": "y11a-4b-q16d",
+              "type": "mc",
+              "stem": "Under the lease, extra rent must be paid if the turnover is greater than \\(\\$19\\,200\\). What prices can be charged so that the owner stays in business (turnover at least \\(\\$15\\,000\\)) without paying extra rent?",
+              "options": [
+                "\\(40 \\le p \\le 60\\)",
+                "\\(25 \\le p \\le 75\\)",
+                "\\(p \\le 40 \\text{ or } p \\ge 60\\)",
+                "\\(25 \\le p \\le 40 \\text{ or } 60 \\le p \\le 75\\)"
+              ],
+              "answer": 3,
+              "steps": [
+                {
+                  "explain": "No extra rent means the turnover is at most 19 200.",
+                  "work": "\\(8p(100 - p) \\le 19200 \\implies p^2 - 100p + 2400 \\ge 0\\)"
+                },
+                {
+                  "explain": "Factorise. The inequality holds outside the roots.",
+                  "work": "\\((p - 40)(p - 60) \\ge 0 \\implies p \\le 40 \\text{ or } p \\ge 60\\)"
+                },
+                {
+                  "explain": "To stay in business we also need the result of the turnover-at-least-15 000 condition.",
+                  "work": "\\(25 \\le p \\le 75\\)"
+                },
+                {
+                  "explain": "Take the prices that satisfy both conditions.",
+                  "work": "\\(25 \\le p \\le 40 \\text{ or } 60 \\le p \\le 75\\)"
+                }
+              ],
+              "xp": 3
             }
           ],
-          "xp": 3
-        },
-        {
-          "id": "y11a-4b-q16b",
-          "type": "short",
-          "difficulty": "hard",
-          "stem": "The turnover \\(T\\) for the product is the number sold times the price. Find \\(T\\) as a function of \\(p\\).",
-          "answer": "8p(100-p)",
-          "hint": "Turnover is product of quantity n and unit price p.",
-          "solution": "T = 8p(100-p)",
-          "steps": [
-            {
-              "explain": "State the algebraic definition of turnover \\(T\\).",
-              "work": "T = n \\times p"
-            },
-            {
-              "explain": "Substitute the expression for \\(n\\) from part a into the turnover formula.",
-              "work": "T = 8(100 - p) \\times p"
-            },
-            {
-              "explain": "Rearrange to write down the final expression.",
-              "work": "T = 8p(100-p)"
-            }
-          ],
-          "xp": 3
-        },
-        {
-          "id": "y11a-4b-q16c",
-          "type": "short",
-          "difficulty": "hard",
-          "stem": "In order to stay in business, the turnover must be at least 15 000 dollars. What price may be charged for the product in order to stay in business?",
-          "answer": "25 <= p <= 75",
-          "hint": "Set the turnover expression greater than or equal to 15000.",
-          "solution": "25 <= p <= 75",
-          "steps": [
-            {
-              "explain": "Set up the inequality stating that the turnover \\(T\\) is at least 15000 dollars.",
-              "work": "8p(100 - p) \\ge 15000"
-            },
-            {
-              "explain": "Divide both sides by 8 and expand the expression.",
-              "work": "p(100 - p) \\ge 1875 \\implies 100p - p^2 \\ge 1875"
-            },
-            {
-              "explain": "Rearrange the expression into standard form.",
-              "work": "p^2 - 100p + 1875 \\le 0"
-            },
-            {
-              "explain": "Factorise the quadratic to find the roots and solve the inequality.",
-              "work": "(p-25)(p-75) \\le 0 \\implies 25 \\le p \\le 75"
-            }
-          ],
-          "xp": 3
-        },
-        {
-          "id": "y11a-4b-q16d",
-          "type": "short",
-          "difficulty": "hard",
-          "stem": "Because of the business-owner's lease agreement, if turnover is greater than 19 200 dollars then extra rent must be paid. What prices can be charged without paying extra rent but still staying in business?",
-          "answer": "25 <= p <= 40 or 60 <= p <= 75",
-          "hint": "Find where turnover is less than or equal to 19200 but at least 15000.",
-          "solution": "25 <= p <= 40 or 60 <= p <= 75",
-          "steps": [
-            {
-              "explain": "Identify the price condition for paying extra rent by solving \\(T > 19200\\). Divide by 8 and rearrange.",
-              "work": "8p(100-p) > 19200 \\implies p(100-p) > 2400 \\implies p^2 - 100p + 2400 < 0"
-            },
-            {
-              "explain": "Factorise the quadratic to find the boundary roots.",
-              "work": "(p-40)(p-60) < 0 \\implies 40 < p < 60"
-            },
-            {
-              "explain": "State the prices that do not trigger extra rent (which are outside this interval).",
-              "work": "p \\le 40 \\quad \\mathrm{or} \\quad p \\ge 60"
-            },
-            {
-              "explain": "Combine this with the staying in business price condition \\(25 \\le p \\le 75\\) from part c.",
-              "work": "25 \\le p \\le 40 \\quad \\mathrm{or} \\quad 60 \\le p \\le 75"
-            }
-          ],
-          "xp": 3
+          "timeLimit": 300
         },
         {
           "id": "barker2023-y11e1-q3",

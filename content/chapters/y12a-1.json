@@ -21163,35 +21163,34 @@
           "id": "y12a-1d-hard-c3-q7",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "In an urban planning survey for urban planning, the daily volume of the municipal water reservoir supply is modelled as an AP starting at \\(140\\) kilolitres on Day 1, with a constant daily increase of \\(14\\) kilolitres. On which day will the daily volume first equal or exceed \\(600\\) kilolitres?",
+          "stem": "The daily volume of water supplied by a town reservoir is modelled by an arithmetic progression. It is \\(140\\) kilolitres on Day 1 and increases by \\(14\\) kilolitres each day. On which day will the daily volume first equal or exceed \\(600\\) kilolitres?",
           "options": [
             "Day \\(34\\)",
             "Day \\(33\\)",
             "Day \\(35\\)",
-            "\\(Day \\(341\\)"
+            "Day \\(43\\)"
           ],
           "answer": 0,
           "hint": "Set up the inequality \\(T_n \\ge 600\\) where \\(T_n = a + (n - 1)d\\), and solve for the integer \\(n\\).",
-          "solution": "Day \\(34\\)",
           "steps": [
             {
-              "explain": "Write the formula for the general term of an AP using the starting value \\(a = 140\\) and common difference \\(d = 14\\).",
+              "explain": "Write the general term with first term 140 and common difference 14.",
               "work": "\\(T_n = 140 + (n - 1) \\times 14\\)"
             },
             {
-              "explain": "Set up the inequality to find when the term first meets or exceeds the target threshold of \\(600\\) kilolitres.",
-              "work": "\\(140 + (n - 1) \\times 14 \\ge 600\\)"
+              "explain": "We need the term to be at least 600.",
+              "work": "\\(140 + 14(n - 1) \\ge 600\\)"
             },
             {
-              "explain": "Subtract the first term from both sides of the inequality.",
-              "work": "\\((n - 1) \\times 14 \\ge 460\\)"
+              "explain": "Subtract 140 from both sides.",
+              "work": "\\(14(n - 1) \\ge 460\\)"
             },
             {
-              "explain": "Divide by the common difference \\(14\\) and add 1 to solve for \\(n\\).",
-              "work": "\\(n - 1 \\ge \\frac{460}{14} \\approx 32.857142857142854 \\Rightarrow n \\ge 33.86\\)"
+              "explain": "Divide by 14 and add 1.",
+              "work": "\\(n \\ge \\dfrac{230}{7} + 1 = \\dfrac{237}{7} = 33\\dfrac{6}{7}\\)"
             },
             {
-              "explain": "Since \\(n\\) must be an integer representing a specific day, we round up to the next integer.",
+              "explain": "n is a whole number of days, so round up. Check: Day 33 gives 588 and Day 34 gives 602.",
               "work": "\\(n = 34\\)"
             }
           ],
