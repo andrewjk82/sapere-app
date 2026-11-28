@@ -97,7 +97,7 @@ ${T} bgcolor="#e9e9e6" style="background:#e9e9e6;"><tr><td class="outer" align="
 ${T} bgcolor="#ffffff" style="max-width:600px;background:#ffffff;"><tr><td class="sheet" style="padding:46px 52px 40px;color:${INK};font-size:15px;line-height:1.85;text-align:left;">
 ${T}><tr><td valign="middle"><img src="${LOGO}" width="96" height="96" alt="Secret Study logo" style="display:block;margin:-24px 0 -24px -16px;border:0;"></td><td align="right" valign="middle" style="font-family:Georgia,serif;font-style:italic;font-size:22px;">Secret Study</td></tr></table>
 <div style="border-top:2px solid ${INK};margin:12px 0 36px;font-size:0;line-height:0;">&nbsp;</div>
-<div class="title" style="font-family:${SERIF};font-size:29px;line-height:1.5;margin-bottom:28px;">${L.title(n)}</div>
+<div class="title" style="font-family:${SERIF};font-size:29px;line-height:1.5;margin-bottom:28px;text-align:center;">${L.title(n)}</div>
 ${p(L.hello)}${p(L.intro(n), 0)}
 ${head(L.flowHead)}${loop}${T} style="font-size:14px;line-height:1.65;">${points}</table>
 ${head(L.studyHead)}${p(L.study(n), 0)}
