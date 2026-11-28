@@ -1,4 +1,5 @@
 import { packReport } from '../utils/packReport';
+import { syncSpecialWeekly } from '../services/specialWeeklyService';
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -1593,6 +1594,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       // manual click) permanently blocks every later click from doing
       // anything, which looks like "Finish button doesn't respond".
       isFinishingRef.current = false;
+      // Any special-test result still waiting on this device goes to the teacher too (writes only if there is one).
+      if (!isAdmin && user?.uid) syncSpecialWeekly({ uid: user.uid }).catch(() => {});
     }
   };
   // A finished extra round goes on the device only. Everything is sent in one batch when the student stops (see

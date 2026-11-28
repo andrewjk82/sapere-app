@@ -23,7 +23,7 @@ export default function SpecialWeeklyPanel({ student, limit = 8 }) {
       <div style={{ paddingTop: 16 }}>
         <div style={{ fontWeight: 800, color: C.ink, fontSize: '0.85rem' }}>Weekly results</div>
         <div style={{ marginTop: 6, color: C.muted, fontWeight: 500, fontSize: '0.84rem', lineHeight: 1.5 }}>
-          Nothing yet. The student&apos;s device sends one summary per week, the first time the app is opened after the week has ended.
+          Nothing yet. Results arrive when the student submits a test; if that fails, the next time they open the app on that device.
         </div>
       </div>
     );

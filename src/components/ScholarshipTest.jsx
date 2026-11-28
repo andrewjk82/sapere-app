@@ -1,4 +1,4 @@
-import { syncSpecialNow } from '../services/specialWeeklyService';
+import { syncSpecialWeekly } from '../services/specialWeeklyService';
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, CheckCircle2, ChevronLeft, ChevronRight, Clock, Lightbulb, Play, XCircle } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
@@ -235,7 +235,7 @@ const ScholarshipTest = ({ topic, chapter, profile, onBack, size: sizeProp = TES
     };
     save(applyFinishedTest({ ...s, current: null, attempts: [...s.attempts, attempt] }, attempt));
     // This week's missed questions reach the teacher straight away (one write per finished test).
-    if (uid !== 'anon') syncSpecialNow({ uid }).catch(() => {});
+    if (uid !== 'anon') syncSpecialWeekly({ uid }).catch(() => {});
     setConfirming(false);
     setReviewId(attempt.id);
     setReviewIdx(null);

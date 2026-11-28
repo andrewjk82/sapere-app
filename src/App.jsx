@@ -1136,16 +1136,22 @@ function App() {
     })();
   }, [isAdmin, profileLoaded, user?.uid, profile?.calcAutoMode, profile?.firstName, profile?.displayName]);
 
-  // Weekly OC / Selective / Scholarship summary for the teacher: the first time the app opens after a week has ended,
-  // last week's totals go to the student's own profile in one write (utils/specialWeekly). No read, and nothing at all
-  // on the other days — `profile` is the copy the app already holds.
-  const specialWeeklyRanRef = useRef(false);
+  // OC / Selective / Scholarship results that did not reach the teacher yet (utils/specialWeekly): checked when the app
+  // is opened and when it comes back to the front. Writes only if something is unsent; `profile` is already in memory.
+  const specialKeysRef = useRef([]);
+  useEffect(() => { specialKeysRef.current = Object.keys(profile?.specialWeekly || {}); }, [profile]);
+  const specialOn = !isAdmin && profileLoaded && profile?.scholarshipEnabled === true;
   useEffect(() => {
-    if (isAdmin || !profileLoaded || !user?.uid || profile?.scholarshipEnabled !== true || specialWeeklyRanRef.current) return;
-    specialWeeklyRanRef.current = true;
-    syncSpecialWeekly({ uid: user.uid, existingKeys: Object.keys(profile.specialWeekly || {}) })
-      .catch((err) => console.warn('Weekly special-test summary not sent (non-critical):', err?.code || err));
-  }, [isAdmin, profileLoaded, user?.uid, profile]);
+    if (!specialOn || !user?.uid) return undefined;
+    const run = () => {
+      if (document.visibilityState === 'hidden') return;
+      syncSpecialWeekly({ uid: user.uid, existingKeys: specialKeysRef.current })
+        .catch((err) => console.warn('Special-test summary not sent (non-critical):', err?.code || err));
+    };
+    run();
+    document.addEventListener('visibilitychange', run);
+    return () => document.removeEventListener('visibilitychange', run);
+  }, [specialOn, user?.uid]);
 
   const dismissCelebration = useCallback(() => {
     if (user?.uid && !medalCelebrationPreview) {
