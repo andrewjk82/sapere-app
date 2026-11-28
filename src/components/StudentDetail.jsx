@@ -833,6 +833,32 @@ const StudentDetail = ({ studentId, onBack }) => {
     }
   };
 
+  // Both language versions of the welcome email to the teacher's own address; does not count as the one-time send.
+  const handleTestParentGreeting = async () => {
+    const uid = challengeResultsUid;
+    if (!uid) {
+      showToast("Pick a registered student for the test (this profile has no linked account).", "warning", 7000);
+      return;
+    }
+    try {
+      setSendingGreeting(true);
+      const idToken = await auth.currentUser?.getIdToken();
+      const response = await fetch("/api/send-parent-report", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${idToken}` },
+        body: JSON.stringify({ studentId: uid, type: "greeting", test: true }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Failed to send test email");
+      if (data.success) showToast(`Test welcome emails (한국어 + English) sent to ${data.email}.`, "success", 5000);
+      else showToast(`Test not sent: ${data.emailError || "unknown error"}`, "error", 7000);
+    } catch (e) {
+      showToast(e.message, "error");
+    } finally {
+      setSendingGreeting(false);
+    }
+  };
+
   // Print-friendly PDF of a student's Daily Challenge — for students who
   // struggle doing it online. Pulls the SAME question set fetchOrCreateDailyAssignment
   // would hand the student (creating today's assignment if it doesn't exist
@@ -2041,6 +2067,7 @@ const StudentDetail = ({ studentId, onBack }) => {
         onSendParentReport={handleSendParentReport}
         sendingParentReport={sendingParentReport}
         onSendParentGreeting={handleSendParentGreeting}
+        onTestParentGreeting={handleTestParentGreeting}
         sendingGreeting={sendingGreeting}
         greetingSent={greetingSent}
         onExportDailyPdf={handleExportDailyPdf}

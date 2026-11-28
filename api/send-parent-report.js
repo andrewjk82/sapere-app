@@ -7,6 +7,7 @@ import { buildParentGreeting } from './_lib/parentGreeting.js';
 /**
  * Parent weekly report — triggered by the teacher from a student's profile.
  * POST { studentId, lang?: 'en' | 'ko', preview?: boolean, type?: 'greeting' }
+ *   - type: 'greeting' + test: true → both languages to the teacher's own address only; nothing is recorded.
  *   - type: 'greeting' → the one-time welcome email instead; refused once parent_contacts/{id}.greetingSentAt is set.
  *   - sends this week's report to the parent emails saved on the student (parent_contacts/{id}.parentEmail + parentExtraEmails),
  *     in `lang` (default: parent_contacts/{id}.parentLang, else 'en').
@@ -83,11 +84,23 @@ export default async function handler(req, res) {
     const recipients = [...new Set(saved)].filter((e) => EMAIL_RE.test(e)).slice(0, 5);
     const invalid = [...new Set(saved)].filter((e) => !EMAIL_RE.test(e));
     const lang = (body.lang || contact.parentLang) === 'ko' ? 'ko' : 'en';
-    if (!preview && recipients.length === 0) {
+    const isTest = body.type === 'greeting' && body.test === true;
+    if (!preview && !isTest && recipients.length === 0) {
       return res.status(200).json({ success: false, emailError: 'No valid parent email saved for this student (add it in Edit profile).' });
     }
 
     const name = `${student.firstName || ''} ${student.lastName || ''}`.trim() || student.name || student.displayName || 'Student';
+
+    if (isTest) {
+      const results = [];
+      for (const l of ['ko', 'en']) {
+        const g = buildParentGreeting({ lang: l, name, replyTo: process.env.GMAIL_USER || '' });
+        results.push(await sendToParents([ADMIN_EMAIL], { subject: `[TEST] ${g.subject}`, html: g.html }, []));
+      }
+      const failed = results.flatMap((r) => r.failed);
+      if (failed.length) return res.status(200).json({ success: false, emailError: failed.join(', ') });
+      return res.status(200).json({ success: true, test: true, email: ADMIN_EMAIL });
+    }
 
     if (body.type === 'greeting') {
       const greeting = buildParentGreeting({ lang, name, replyTo: process.env.GMAIL_USER || '' });
