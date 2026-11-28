@@ -28,7 +28,14 @@ const STR = {
       ['Daily practice', 'Revises the previous year, so earlier skills stay strong.'],
     ],
     studyHead: 'Online self-study room',
-    study: (n) => `Every evening from 7:30 to 10:30 PM I open a Zoom study room. ${n} can drop in to do homework or revision. The link is emailed before it starts.`,
+    study: (n) => `Every evening from 7:30 to 10:30 PM I open a Zoom study room. ${n} can drop in to do homework or revision. Joining is entirely voluntary: students come when they choose. The link is emailed before it starts.`,
+    groupHead: 'Group classes',
+    group: [
+      ['Length', '2 hours per class'],
+      ['Timed practice', '4 different sections of 25–40 questions each, completed within a time limit'],
+      ['Monthly test', 'One test every month'],
+    ],
+    groupAsk: (n) => `If you would like ${n} to join a group class, please get in touch with me.`,
     mailHead: 'What you will receive every week',
     mailIntro: (n) => `Each week I will email you a report on ${n}'s learning. You do not need to log in to anything.`,
     mail: [
@@ -58,7 +65,14 @@ const STR = {
       ['매일 연습', '이전 학년 과정을 복습해 기초를 유지합니다.'],
     ],
     studyHead: '온라인 자습',
-    study: (n) => `매일 저녁 7:30부터 10:30까지 Zoom 자습실을 엽니다. ${n} 학생은 들어와서 숙제나 복습을 할 수 있고, 접속 링크는 시작 전에 이메일로 안내됩니다.`,
+    study: (n) => `매일 저녁 7:30부터 10:30까지 Zoom 자습실을 엽니다. ${n} 학생은 들어와서 숙제나 복습을 할 수 있고, 참여는 의무가 아니라 학생의 자율에 맡깁니다. 접속 링크는 시작 전에 이메일로 안내됩니다.`,
+    groupHead: '그룹 수업',
+    group: [
+      ['수업 시간', '한 번에 2시간'],
+      ['시간 제한 연습', '4가지 다른 섹션을 섹션마다 25~40문제씩, 정해진 시간 안에 풉니다.'],
+      ['월간 시험', '한 달에 한 번 시험을 봅니다.'],
+    ],
+    groupAsk: () => '그룹 수업을 원하시면 저에게 연락해 주세요.',
     mailHead: '매주 이메일로 받아 보시는 내용',
     mailIntro: (n) => `${n}의 학습 리포트를 매주 이메일로 보내 드립니다. 따로 로그인하실 필요는 없습니다.`,
     mail: [
@@ -86,6 +100,7 @@ export function buildParentGreeting({ lang = 'en', name, replyTo = '' }) {
   const head = (t) => `<div style="margin:38px 0 16px;padding-bottom:8px;border-bottom:1px solid ${INK};font-family:${SERIF};font-size:19px;">${t}</div>`;
 
   const points = L.points.map(([k, v]) => `<tr><td class="when" width="118" valign="top" style="width:118px;padding:5px 10px 5px 0;font-weight:800;color:${BLUE};">${k}</td><td valign="top" style="padding:5px 0;">${v}</td></tr>`).join('');
+  const group = L.group.map(([k, v]) => `<tr><td class="when" width="118" valign="top" style="width:118px;padding:11px 10px 11px 0;border-bottom:1px solid ${RULE};font-weight:800;">${k}</td><td valign="top" style="padding:11px 0;border-bottom:1px solid ${RULE};">${v}</td></tr>`).join('');
   const loop = `<img src="${LOOP}/loop-${lang === 'ko' ? 'ko' : 'en'}.png" width="480" alt="${esc(L.loopAlt)}" style="display:block;width:100%;max-width:480px;height:auto;margin:0 auto 14px;border:0;">`;
   const mail = L.mail.map(([k, v]) => `<tr><td class="when" width="118" valign="top" style="width:118px;padding:11px 10px 11px 0;border-bottom:1px solid ${RULE};font-weight:800;">${k}</td><td valign="top" style="padding:11px 0;border-bottom:1px solid ${RULE};">${v}</td></tr>`).join('');
   const mailLink = replyTo ? `<a href="mailto:${esc(replyTo)}" style="color:${BLUE};">${esc(replyTo)}</a>` : L.reply;
@@ -101,6 +116,7 @@ ${T}><tr><td valign="middle"><img src="${LOGO}" width="96" height="96" alt="Secr
 ${p(L.hello)}${p(L.intro(n), 0)}
 ${head(L.flowHead)}${loop}${T} style="font-size:14px;line-height:1.65;">${points}</table>
 ${head(L.studyHead)}${p(L.study(n), 0)}
+${head(L.groupHead)}${T} style="font-size:14px;line-height:1.65;">${group}</table><p style="margin:14px 0 0;">${L.groupAsk(n)} <a href="tel:+61413197099" style="color:${BLUE};white-space:nowrap;">${PHONE}</a></p>
 ${head(L.mailHead)}${p(L.mailIntro(n), 8)}${T} style="font-size:14px;line-height:1.65;">${mail}</table>
 ${head(L.contactHead)}${p(L.contact(n), 14)}
 ${T} style="background:#f4f5f8;"><tr><td style="padding:14px 18px;line-height:2;"><b>${L.phone}</b>&nbsp;&nbsp;<a href="tel:+61413197099" style="color:${BLUE};">${PHONE}</a><br><b>${L.email}</b>&nbsp;&nbsp;${mailLink}</td></tr></table>
