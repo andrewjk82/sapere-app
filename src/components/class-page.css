@@ -402,3 +402,10 @@
 .cls-col-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid #f0e8dd; font-size: 0.82rem; }
 .cls-col .cls-col-add { justify-self: start; border: 0; border-radius: 999px; padding: 9px 16px; background: #f1ecfc; color: #5a3fb0; font-weight: 800; }
 .cls-lasttime { margin-top: 10px; }
+
+/* Papers editor: whether it is saved must be obvious. */
+.cls-paper-status { font-weight: 700; }
+.cls--clay .cls-card--today .cls-papers .cls-link { color: #fff; }
+.cls--clay .cls-card--today .cls-save:not(:disabled) { background: #fff; color: #5a3fb0; }
+.cls--clay .cls-card--today .cls-save:disabled { background: rgba(255,255,255,0.3); color: #fff; box-shadow: none; }
+.cls--clay .cls-card--today .cls-save.is-saved:disabled { background: #2f8f5b; color: #fff; }

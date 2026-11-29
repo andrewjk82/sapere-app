@@ -182,8 +182,20 @@ function PapersEditor({ unit }) {
   const update = (i, field, value) => setRows((list) => list.map((r, j) => (j === i ? { ...r, [field]: value } : r)));
   const save = async () => {
     setState('saving');
-    try { await writeToUnit(unit, { papersCovered: clean }); setState('saved'); } catch { setState('error'); }
+    try {
+      // Offline the server never answers: after 8 s say the truth (kept on this device, sent later).
+      const write = writeToUnit(unit, { papersCovered: clean });
+      const queued = await Promise.race([write.then(() => false), new Promise((r) => { window.setTimeout(() => r(true), 8000); })]);
+      setState(queued ? 'queued' : 'saved');
+      if (queued) write.then(() => setState('saved'), () => setState('error'));
+    } catch { setState('error'); }
   };
+  const done = !dirty && clean.length > 0 && state !== 'saving' && state !== 'error';
+  const count = `${clean.length} ${clean.length === 1 ? 'paper' : 'papers'}`;
+  const status = state === 'saving' ? 'Saving…'
+    : state === 'error' ? 'Not saved — try again'
+      : done ? (state === 'queued' ? `${count} saved on this device, will sync when online` : `${count} saved`)
+        : dirty ? 'Not saved yet' : '';
 
   return (
     <div className="cls-papers">
@@ -196,8 +208,10 @@ function PapersEditor({ unit }) {
       ))}
       <div className="cls-paper-actions">
         <button type="button" className="cls-link" onClick={() => setRows((list) => [...list, { title: '', detail: '' }])}>+ Add paper</button>
-        <span className="cls-muted">{state === 'saving' ? 'Saving…' : state === 'error' ? 'Not saved — try again' : !dirty && clean.length ? 'Saved' : ''}</span>
-        <button type="button" className="cls-save" disabled={!dirty || state === 'saving'} onClick={save}>Save</button>
+        <span className="cls-muted cls-paper-status" role="status">{status}</span>
+        <button type="button" className={`cls-save${done ? ' is-saved' : ''}`} disabled={(!dirty && state !== 'error') || state === 'saving'} onClick={save}>
+          {state === 'saving' ? 'Saving…' : done ? '✓ Saved' : 'Save'}
+        </button>
       </div>
     </div>
   );
