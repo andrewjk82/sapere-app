@@ -16,8 +16,10 @@ import ClassHomeworkModal from './ClassHomeworkModal';
 import ClassProgressCard from './ClassProgressCard';
 import { courseTopics } from '../utils/topicProgress';
 import HomeworkRedo from './homework/HomeworkRedo';
+import HomeworkSubmissionViewer from './homework/HomeworkSubmissionViewer';
 import { useAuth } from '../context/AuthContext';
 import { useAdminFeed } from '../context/AdminFeedContext';
+import { useToast } from '../context/ToastContext';
 import { mistakesForLesson, MISTAKES_REVIEWED_FIELD } from '../utils/lessonMistakes';
 import '../utils/clayStyle';
 import './class-page.css';
@@ -28,7 +30,9 @@ import './class-page.css';
 //   class (saved on each member's session as `papersCovered`) and what the group did last time.
 // - Notes: a notepad on every lesson, autosaved to class_notes/{lesson key} — admin-only by rules, because students
 //   can read their own session docs (private notes must not live there).
-// - Month calendar (one student): pick a day to see/change its lessons, or add one on an empty day, in a modal.
+// - A group is one of two types (`groupType` on its session docs): 'paper' (default, problem-solving class) or 'lesson'
+//   (taught class: laid out like a one-student lesson, shared topics/homework, one card per student below).
+// - Month calendar (one student or a lesson group): pick a day to see/change its lessons, or add one on an empty day, in a modal.
 // Reads: a live listener on the next 8 days of sessions, one getDocs for the lesson's history, the live
 // admin_daily_summary for today and the earlier days of this week (cached for the tab).
 
@@ -479,7 +483,33 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
       window.alert('Could not save. Try again.');
     }
   };
-  const shared = { openReports, pendingGrading, onOpenReports, lessonNav, openLesson, mistakes, onCheckMistake: setMistakeReview, onAssignHomework: () => setHwOpen(true), unit, sessions, patchSessions, isNow, today, weekFor, findStudent, onSelectStudent, offline: todaySummary.status === 'offline' };
+  const groupType = unit.isGroup && unit.sessions.some((s) => s.groupType === 'lesson') ? 'lesson' : 'paper';
+  // The type belongs to the group, so it goes on every lesson of the series (all of them are in the loaded history).
+  const setGroupType = async (type) => {
+    if (type === groupType || !sessions || !historyFresh) return;
+    const ids = [...new Set([...sessions, ...unit.sessions].map((s) => s.id))];
+    try {
+      const commits = [];
+      for (let i = 0; i < ids.length; i += 400) {
+        const batch = writeBatch(db);
+        ids.slice(i, i + 400).forEach((id) => batch.update(doc(db, 'sessions', id), { groupType: type }));
+        commits.push(batch.commit());
+      }
+      // The live listeners show the change at once; nothing to patch by hand.
+      await Promise.all(commits);
+    } catch (err) {
+      console.error(err);
+      window.alert('Could not save the group type. Try again.');
+    }
+  };
+  const typeSwitch = unit.isGroup && (
+    <div className="cls-type" role="group" aria-label="Group type">
+      {[['paper', 'Problem solving'], ['lesson', 'Lesson']].map(([key, label]) => (
+        <button key={key} type="button" className={groupType === key ? 'is-on' : ''} aria-pressed={groupType === key} disabled={!sessions || !historyFresh} onClick={() => setGroupType(key)}>{label}</button>
+      ))}
+    </div>
+  );
+  const shared = { typeSwitch, historyFresh, openReports, pendingGrading, onOpenReports, lessonNav, openLesson, mistakes, onCheckMistake: setMistakeReview, onAssignHomework: () => setHwOpen(true), unit, sessions, patchSessions, isNow, today, weekFor, findStudent, onSelectStudent, offline: todaySummary.status === 'offline' };
 
   return (
     <div className="cls cls--clay">
@@ -504,11 +534,13 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
 
       {padOpen && <NotePad key={`pad:${unit.key}`} unit={unit} onClose={() => setPadOpen(false)} />}
 
-      {unit.isGroup && (
+      {unit.isGroup && groupType === 'paper' && (
         <ExamMistakesButton students={unit.sessions.map((x) => ({ id: findStudent(sessionStudentId(x))?.id, name: firstName(x.studentName) }))} />
       )}
 
-      {unit.isGroup ? <GroupView key={`view:${unit.key}`} {...shared} /> : <SoloView key={`view:${unit.key}`} {...shared} />}
+      {!unit.isGroup ? <SoloView key={`view:${unit.key}`} {...shared} />
+        : groupType === 'lesson' ? <LessonGroupView key={`view:${unit.key}`} {...shared} />
+          : <GroupView key={`view:${unit.key}`} {...shared} />}
 
       {hwOpen && (
         <ClassHomeworkModal
@@ -685,7 +717,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
   );
 }
 
-function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
+function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
   const members = unit.sessions.map((s) => {
     const id = sessionStudentId(s);
     const student = findStudent(id);
@@ -711,6 +743,7 @@ function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHo
           <h1>Group · {members.length} students</h1>
           <p>{[years.join(', '), unit.subject].filter(Boolean).join(' · ')}</p>
         </div>
+        {typeSwitch}
         <LessonTime unit={unit} isNow={isNow} />
       </section>
 
@@ -772,5 +805,215 @@ function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHo
         </aside>
       </div>
     </>
+  );
+}
+
+const groupMembers = (unit, findStudent) => unit.sessions.map((s) => {
+  const id = sessionStudentId(s);
+  const student = findStudent(id);
+  return { id, session: s, student, name: student?.name || s.studentName || 'Student' };
+}).sort((a, b) => a.name.localeCompare(b.name));
+
+// A taught group: the one-student layout for what the group shares (calendar, last / today / next lesson, topics and
+// homework go to everyone), then one card per student for what is personal. All from the group's loaded history.
+function LessonGroupView({ typeSwitch, openReports, pendingGrading, onOpenReports, lessonNav, openLesson, onCheckMistake, mistakes, onAssignHomework, unit, sessions, patchSessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
+  const members = groupMembers(unit, findStudent);
+  const lesson = unit.sessions[0];
+  // One entry per group lesson.
+  const units = useMemo(() => toUnits(sessions || []), [sessions]);
+  const past = units.filter((u) => (u.date || '') < unit.date && u.sessions.some((s) => s.attendance !== 'cancelled'));
+  const lastUnit = past[past.length - 1] || null;
+  const nextUnit = units.find((u) => (u.date || '') > unit.date && u.sessions.some((s) => s.attendance !== 'cancelled')) || null;
+  const lastTopics = lastUnit?.sessions.find((s) => (s.learnedTopics || []).length)?.learnedTopics || [];
+  const lastNotes = lastUnit?.sessions.find((s) => s.notes)?.notes || '';
+  // The calendar lists a group lesson once.
+  const calendarLessons = units.map((u) => u.sessions.find((s) => s.attendance !== 'cancelled') || u.sessions[0]);
+  const currentId = units.find((u) => u.key === unit.key)?.sessions.find((s) => s.attendance !== 'cancelled')?.id || lesson.id;
+
+  const lead = findStudent(sessionStudentId(lesson));
+  const suggested = (() => {
+    const { topics } = courseTopics(lead || {}, sessions || []);
+    if (!topics.length || !sessions) return null;
+    const at = new Map(topics.map((t, i) => [t.id, i]));
+    let index = -1;
+    sessions.forEach((s) => (s.learnedTopics || []).forEach((t) => { const i = at.get(t?.id); if (i !== undefined && i > index) index = i; }));
+    return index >= 0 ? topics[index + 1] || null : null;
+  })();
+  const years = [...new Set(members.map((m) => m.student?.year || m.student?.level).filter(Boolean))];
+
+  return (
+    <>
+      <section className="cls-student">
+        <div className="cls-student-main">
+          <h1>Group · {members.length} students</h1>
+          <p>{[years.join(', '), unit.subject, members.map((m) => firstName(m.name)).join(', ')].filter(Boolean).join(' · ')}</p>
+        </div>
+        {typeSwitch}
+        <LessonTime unit={unit} isNow={isNow} />
+      </section>
+
+      {lessonNav}
+
+      <ClassMonthCalendar
+        studentId={sessionStudentId(lesson)}
+        student={lead}
+        studentName={`Group · ${members.length} students`}
+        group={{ groupId: unit.groupId, members }}
+        lessons={calendarLessons}
+        loading={!sessions}
+        currentId={currentId}
+        defaultDate={unit.date}
+        defaultSubject={unit.subject}
+        onChange={patchSessions}
+      >
+        <HomeworkCard
+          title={`Group · ${members.length} students`}
+          sessions={sessions}
+          openList={(sessions || []).filter(homeworkOpen).sort((a, b) => (b.date || '').localeCompare(a.date || ''))}
+          mistakes={mistakes}
+          onAssign={onAssignHomework}
+          onCheck={onCheckMistake}
+          showWho
+        />
+      </ClassMonthCalendar>
+
+      <div className="cls-flow3">
+        <article className="cls-card">
+          <h3>Last lesson{lastUnit ? <small>{shortDate(lastUnit.date)} · {relative(lastUnit.date)}</small> : null}</h3>
+          {!sessions ? <p className="cls-muted">Loading…</p> : !lastUnit ? <p className="cls-muted">No earlier lesson recorded.</p> : (
+            <>
+              {lastTopics.length > 0
+                ? <ul className="cls-topics">{lastTopics.map((t) => <li key={t.id || topicText(t)}>{topicText(t)}</li>)}</ul>
+                : <p className="cls-muted">No topics recorded.</p>}
+              {lastNotes && <p className="cls-note">{lastNotes}</p>}
+              <LastNote lessonKey={lastUnit.key} />
+            </>
+          )}
+        </article>
+
+        <article
+          className="cls-card cls-card--today cls-card--link"
+          role="button"
+          tabIndex={0}
+          onClick={openLesson}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLesson(); } }}
+          aria-label="Open lesson"
+        >
+          <h3>{unit.date === today ? 'Today' : shortDate(unit.date)}<span className="cls-open-pill">Open lesson</span></h3>
+          {(lesson.learnedTopics || []).length > 0 ? (
+            <ul className="cls-topics">{lesson.learnedTopics.map((t) => <li key={t.id || topicText(t)}>{topicText(t)}</li>)}</ul>
+          ) : suggested ? (
+            <p className="cls-plan"><span>Next in course</span>{topicText(suggested)}<em>{suggested.chapterTitle}</em></p>
+          ) : <p className="cls-muted">No topic planned yet.</p>}
+          {lesson.notes && <p className="cls-note">{lesson.notes}</p>}
+        </article>
+
+        <article className="cls-card cls-card--quiet">
+          <h3>Next lesson</h3>
+          {!sessions ? <p className="cls-muted">Loading…</p> : nextUnit
+            ? <p>{shortDate(nextUnit.date)} · {nextUnit.startTime} <span className="cls-muted">({relative(nextUnit.date)})</span></p>
+            : <p className="cls-muted">Not scheduled.</p>}
+        </article>
+      </div>
+
+      <h2 className="cls-members-title">Students</h2>
+      <div className="cls-members">
+        {members.map((m) => (
+          <MemberCard
+            key={m.id}
+            member={m}
+            unit={unit}
+            sessions={sessions}
+            patchSessions={patchSessions}
+            week={weekFor(m.id, m.student?.calculationEnabled !== false)}
+            mistakes={mistakes.filter((x) => x.studentId === m.id)}
+            onCheckMistake={onCheckMistake}
+            reports={(openReports || []).filter((r) => r.studentId === m.id).length}
+            reviews={(pendingGrading || []).filter((g) => g.userId === m.id).length}
+            onOpenReports={onOpenReports}
+            onSelectStudent={onSelectStudent}
+          />
+        ))}
+      </div>
+      {offline && <p className="cls-muted">Offline — showing saved data.</p>}
+    </>
+  );
+}
+
+// One student of a taught group: progress, homework check, mistakes, Daily Practice, reports and a private note.
+function MemberCard({ member, unit, sessions, patchSessions, week, mistakes, onCheckMistake, reports, reviews, onOpenReports, onSelectStudent }) {
+  const { id, student, session, name } = member;
+  const { showToast } = useToast();
+  const [viewId, setViewId] = useState(null);
+  const [noteOpen, setNoteOpen] = useState(false);
+  const noteUnit = useMemo(() => ({ ...unit, key: session.id, sessions: [session] }), [unit, session]);
+  const note = useLessonNote(session.id);
+  const mine = useMemo(() => (sessions ? sessions.filter((s) => sessionStudentId(s) === id) : null), [sessions, id]);
+  const open = (mine || []).filter(homeworkOpen).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const go = (tab) => onOpenReports && onOpenReports({ id, name: firstName(name) }, tab);
+
+  const patchOne = (sessionId, fields) => patchSessions((list) => list.map((x) => (x.id === sessionId ? { ...x, ...fields } : x)));
+  // Paper homework (nothing submitted online): the same fields the student page's "Mark as completed" writes.
+  const markDone = async (s) => {
+    const fields = { isHomeworkCompleted: true, homeworkCompletedAt: new Date().toISOString() };
+    patchOne(s.id, fields);
+    try {
+      await updateDoc(doc(db, 'sessions', s.id), fields);
+      showToast(`${firstName(name)}: homework marked as completed.`, 'success');
+    } catch (err) {
+      console.error(err);
+      patchOne(s.id, { isHomeworkCompleted: false, homeworkCompletedAt: null });
+      showToast('Could not save. Try again.', 'error');
+    }
+  };
+
+  return (
+    <section className="cls-member" aria-label={name}>
+      <header className="cls-member-head">
+        <button type="button" className="cls-roster-name" onClick={() => onSelectStudent && student && onSelectStudent(student.id)}>
+          {name}
+          <span className="cls-muted">{[student?.year || student?.level, student?.school].filter(Boolean).join(' · ')}</span>
+        </button>
+        <button type="button" className="cls-link" onClick={() => setNoteOpen((v) => !v)}>{note.exists ? 'Note ●' : '+ Note'}</button>
+      </header>
+      {noteOpen && <NotePad key={`pad:${session.id}`} unit={noteUnit} onClose={() => setNoteOpen(false)} />}
+
+      <p className="cls-modal-label">Homework to check</p>
+      {!mine ? <p className="cls-muted">Loading…</p> : open.length === 0 ? <p className="cls-muted">Nothing outstanding.</p> : (
+        <ul className="cls-hw">
+          {open.map((s) => (
+            <li key={s.id}>
+              <span className={`cls-hw-state${s.homeworkStatus === 'submitted' ? ' is-in' : ''}`}>{s.homeworkStatus === 'submitted' ? 'Submitted' : 'Not in'}</span>
+              <span className="cls-hw-text">{String(s.homework).split('\n')[0]}</span>
+              <span className="cls-muted">{shortDate(s.date)}</span>
+              {s.homeworkStatus === 'submitted'
+                ? <button type="button" className="cls-link" onClick={() => setViewId(s.id)}>Check</button>
+                : <button type="button" className="cls-link" onClick={() => markDone(s)}>Mark done</button>}
+            </li>
+          ))}
+        </ul>
+      )}
+      {mistakes.length > 0 && <div className="cls-hw-actions"><MistakeButtons mistakes={mistakes} onCheck={onCheckMistake} /></div>}
+
+      <ClassProgressCard student={student} sessions={mine} />
+
+      <p className="cls-modal-label">Daily Practice · {week.filter((d) => d.state === 'done').length}/{week.filter((d) => !d.future).length} this week</p>
+      <WeekDots week={week} small />
+      <div className="cls-member-acts">
+        {reports > 0 && <button type="button" className="cls-link" onClick={() => go('reports')}>{reports} {reports === 1 ? 'report' : 'reports'}</button>}
+        {reviews > 0 && <button type="button" className="cls-link" onClick={() => go('grading')}>{reviews} to review</button>}
+        <ExamMistakesButton students={[{ id: student?.id, name: firstName(name) }]} />
+      </div>
+
+      {viewId && createPortal(
+        <HomeworkSubmissionViewer
+          sessionId={viewId}
+          mode="teacher"
+          onClose={() => setViewId(null)}
+          onChecked={(sid) => patchOne(sid, { homeworkStatus: 'checked', isHomeworkCompleted: true })}
+        />,
+        document.body,
+      )}
+    </section>
   );
 }

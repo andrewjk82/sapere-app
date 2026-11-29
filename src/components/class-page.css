@@ -361,3 +361,17 @@
 
 .cls-hw-sum .cls-link { padding: 0; font-size: 0.95rem; }
 .cls-top > .cls-pad-btn.cls-makeup-btn:not(.cls-style-btn) { margin-left: 0 !important; }
+
+/* Group type switch and the per-student cards of a taught group. */
+.cls-type { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: #f1f0f8; }
+.cls-type button { border: 0; background: transparent; border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 0.82rem; font-weight: 800; color: #6b6a85; cursor: pointer; }
+.cls-type button.is-on { background: #8a70d4; color: #fff; }
+.cls-type button:disabled { cursor: default; opacity: 0.6; }
+.cls-members-title { margin: 20px 0 10px; font-size: 1.15rem; }
+.cls-members { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 14px; align-items: start; }
+.cls-member { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 16px; border-radius: 20px; background: #fff; border: 1px solid #ebe9f6; }
+.cls-member-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.cls-member p { margin: 0; }
+.cls-member .cls-hw li { display: flex; flex-wrap: wrap; }
+.cls-member .cls-hw-text { flex: 1; min-width: 120px; }
+.cls-member-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }

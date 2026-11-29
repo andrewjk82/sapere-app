@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { addDoc, collection, doc, getDocs, query, where, writeBatch } from 'firebase/firestore';
+import { collection, doc, getDocs, query, where, writeBatch } from 'firebase/firestore';
 import { db } from '../firebase/config';
 import { addMakeupFromSession } from '../services/makeupService';
 import { TIME_OPTIONS } from '../constants/timeOptions';
@@ -24,7 +24,9 @@ const notify = (student, studentId, subject, text) => {
   } catch { /* best effort */ }
 };
 
-export default function ClassMonthCalendar({ studentId, student, studentName, lessons, loading = false, currentId, defaultDate, defaultSubject, onChange, children }) {
+// `group` ({ groupId, members: [{ id, student, name }] }): a taught group — `lessons` has one doc per group lesson,
+// move / cancel / add apply to every member.
+export default function ClassMonthCalendar({ group = null, studentId, student, studentName, lessons, loading = false, currentId, defaultDate, defaultSubject, onChange, children }) {
   const [month, setMonth] = useState(() => { const d = new Date(`${defaultDate}T12:00:00`); d.setDate(1); return d; });
   const [selected, setSelected] = useState(defaultDate);
   const [editing, setEditing] = useState('');
@@ -60,6 +62,9 @@ export default function ClassMonthCalendar({ studentId, student, studentName, le
     const latest = [...(lessons || [])].filter((x) => x.startTime && x.date).sort((x, y) => y.date.localeCompare(x.date))[0];
     return { startTime: latest?.startTime || '4:00 PM', endTime: latest?.endTime || '5:30 PM' };
   }, [lessons]);
+  const notifyAll = (subject, text) => (group
+    ? group.members.forEach((m) => notify(m.student, m.id, subject, text))
+    : notify(student, studentId, subject, text));
   const closeModal = () => { setModalDay(''); setEditing(''); setAdding(false); setError(''); setConfirmCancel(''); };
   // A day with lessons opens them; an empty day opens the new-lesson form for that day.
   const pickDay = (k) => {
@@ -99,7 +104,7 @@ export default function ClassMonthCalendar({ studentId, student, studentName, le
       await batch.commit();
       const ids = new Set(docs.map((x) => x.id));
       onChange((list) => list.map((x) => (ids.has(x.id) ? { ...x, ...fields } : x)));
-      notify(student, studentId, 'Your schedule has been updated',
+      notifyAll('Your schedule has been updated',
         `Your ${s.subject || 'lesson'} session has moved to ${form.date} at ${form.startTime}.`);
       setSelected(form.date);
       { const d = new Date(`${form.date}T12:00:00`); setMonth(new Date(d.getFullYear(), d.getMonth(), 1)); }
@@ -127,7 +132,7 @@ export default function ClassMonthCalendar({ studentId, student, studentName, le
       await batch.commit();
       const ids = new Set(docs.map((x) => x.id));
       onChange((list) => list.map((x) => (ids.has(x.id) ? { ...x, ...fields } : x)));
-      notify(student, studentId, 'Your lesson has been cancelled',
+      notifyAll('Your lesson has been cancelled',
         `Your ${s.subject || 'lesson'} session on ${s.date} at ${s.startTime} has been cancelled.`);
       setConfirmCancel('');
       if (dayLessons.length <= 1) closeModal();
@@ -140,17 +145,28 @@ export default function ClassMonthCalendar({ studentId, student, studentName, le
     if (!form.date) { setError('Pick a date.'); return; }
     setBusy(true); setError('');
     try {
-      const data = {
-        subject: defaultSubject || 'Maths', studentId, studentName, studentEmail: String(student?.email || '').toLowerCase(),
-        groupStudentNames: [studentName], groupId: `series_${Date.now()}`,
+      const base = {
+        subject: defaultSubject || 'Maths',
         date: form.date, startTime: form.startTime, endTime: form.endTime,
         notes: '', homework: '', recurring: false, isHomeworkCompleted: false, reminderSent: false,
         createdAt: new Date().toISOString(),
       };
-      const ref = await addDoc(collection(db, 'sessions'), data);
-      onChange((list) => [...list, { id: ref.id, ...data }]);
-      notify(student, studentId, 'Your schedule has been updated',
-        `Your ${data.subject} session has been scheduled for ${data.date} at ${data.startTime}.`);
+      // A group lesson is one doc per student, kept in the same group.
+      const people = group ? group.members : [{ id: studentId, student, name: studentName }];
+      const shared = group
+        ? { ...base, groupStudentNames: people.map((m) => m.name), groupId: group.groupId, groupType: 'lesson' }
+        : { ...base, groupStudentNames: [studentName], groupId: `series_${Date.now()}` };
+      const batch = writeBatch(db);
+      const added = people.map((m) => {
+        const data = { ...shared, studentId: m.id, studentName: m.name, studentEmail: String(m.student?.email || '').toLowerCase() };
+        const ref = doc(collection(db, 'sessions'));
+        batch.set(ref, data);
+        return { id: ref.id, ...data };
+      });
+      await batch.commit();
+      onChange((list) => [...list, ...added]);
+      notifyAll('Your schedule has been updated',
+        `Your ${base.subject} session has been scheduled for ${base.date} at ${base.startTime}.`);
       setSelected(form.date);
       closeModal();
     } catch {
@@ -231,7 +247,7 @@ export default function ClassMonthCalendar({ studentId, student, studentName, le
                 <div className="cls-cal-lesson-row">
                   <span>
                     <strong>{s.startTime}{s.endTime ? `–${s.endTime}` : ''}</strong>
-                    <span className="cls-muted"> · {s.subject || 'Lesson'}{s.groupId && (s.groupStudentNames || []).length > 1 ? ' · group' : ''}</span>
+                    <span className="cls-muted"> · {s.subject || 'Lesson'}{s.groupId && (group || (s.groupStudentNames || []).length > 1) ? ' · group' : ''}</span>
                     {s.id === currentId && <em className="cls-cal-cur">showing now</em>}
                   </span>
                   {editing !== s.id && confirmCancel !== s.id && (
@@ -239,14 +255,14 @@ export default function ClassMonthCalendar({ studentId, student, studentName, le
                       <button type="button" className="cls-link" onClick={() => startMove(s)}>Change</button>
                       {' · '}
                       <button type="button" className="cls-link" onClick={() => { setError(''); setConfirmCancel(s.id); }}>Cancel lesson</button>
-                      {' · '}
-                      <button type="button" className="cls-link" disabled={madeUp[s.id]} onClick={() => markMakeup(s)}>{madeUp[s.id] ? 'Added to Make-up ✓' : 'Make-up'}</button>
+                      {!group && ' · '}
+                      {!group && <button type="button" className="cls-link" disabled={madeUp[s.id]} onClick={() => markMakeup(s)}>{madeUp[s.id] ? 'Added to Make-up ✓' : 'Make-up'}</button>}
                     </span>
                   )}
                 </div>
                 {confirmCancel === s.id && (
                   <div className="cls-edit-actions">
-                    <span className="cls-muted">Cancel this lesson{s.groupId && (s.groupStudentNames || []).length > 1 ? ' for the whole group' : ''}? The student is notified.</span>
+                    <span className="cls-muted">Cancel this lesson{s.groupId && (group || (s.groupStudentNames || []).length > 1) ? ' for the whole group' : ''}? The student is notified.</span>
                     <button type="button" className="cls-link" disabled={busy} onClick={() => setConfirmCancel('')}>Keep</button>
                     <button type="button" className="cls-save" disabled={busy} onClick={() => cancelLesson(s)}>{busy ? 'Cancelling…' : 'Yes, cancel'}</button>
                   </div>
