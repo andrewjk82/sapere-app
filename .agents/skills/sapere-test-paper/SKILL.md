@@ -20,7 +20,7 @@ python3 tools/test-paper/build.py tools/test-paper/papers/<slug>.py             
 ```
 (`npm ci` first if `node_modules/katex` is missing. Playwright/Chromium is pre-installed.)
 Each spec also needs a `<slug>_sol.py` with `SOLUTIONS` (detailed steps + short final answer for every
-item) and `KEY_IDEAS` (see `y9_comprehensive_sol.py`). Send the 4 PDFs with SendUserFile. Commit the
+item) and `KEY_IDEAS` (see `y9_comprehensive_sol.py`). Send the 2 PDFs (Test A, Test B) with SendUserFile. Commit the
 spec files (not `out/`, which is gitignored).
 
 ## Paper structure (since 2026-11-29) — `<slug>_<code>.pdf`
@@ -28,7 +28,7 @@ spec files (not `out/`, which is gitignored).
 3. **Detailed worked solutions** (every item: question restated, numbered steps, boxed answer) →
 4. **Last page = one-page quick summary** ("Quick answers": MC letter grid, short final answers for
    every written part, "Key ideas to remember" box). `pdf.cjs` fails if the summary exceeds one page.
-Also written: `<slug>_<code>_Student.pdf` = questions only, for printing/handing out.
+The teacher prints the question pages themselves — do NOT make a separate student/questions-only PDF.
 
 ## Defaults (use unless the user says otherwise)
 - **Two papers**: Test A = real questions from the question bank (`content/chapters/<year>-*.json`,

@@ -294,8 +294,7 @@ if __name__ == '__main__':
         base = f"{spec.SLUG}_{P['code']}"
         label = f"{YEAR} Test {P['code']}"
         open(f'{out}/{base}.html', 'w').write(paper_html(P, full=True))             # questions + solutions + summary
-        open(f'{out}/{base}_Student.html', 'w').write(paper_html(P, full=False))    # questions only, for printing
-        jobs += [f'{base}|{label}', f'{base}_Student|{label}']
+        jobs += [f'{base}|{label}']
         n_mc, n_sa, tot = totals(P)
         print(f"Test {P['code']}: {n_mc} MC + {n_sa} written parts = {n_mc + n_sa} items, {tot} marks")
     r = subprocess.run(['node', os.path.join(HERE, 'pdf.cjs'), out] + jobs)
