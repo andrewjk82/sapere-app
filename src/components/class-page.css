@@ -387,3 +387,6 @@
 .cls-score-form .cls-score-title { flex: 1 1 180px; }
 .cls-score-list { list-style: none; margin: 12px 0 0; padding: 0; }
 .cls-score-list li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid #f1f0f8; font-size: 0.86rem; }
+/* One row however many students; scrolls sideways when the screen is too narrow. */
+.cls-members--row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(160px, 1fr); overflow-x: auto; padding-bottom: 4px; align-items: stretch; }
+.cls-members--row .cls-score-card { align-content: start; }

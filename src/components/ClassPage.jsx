@@ -807,7 +807,7 @@ function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake
       </div>
 
       <h2 className="cls-members-title">Test scores</h2>
-      <div className="cls-members">
+      <div className="cls-members cls-members--row">
         {members.map((m) => <ScoreCard key={m.id} student={{ id: m.id, name: m.name }} />)}
       </div>
     </>
