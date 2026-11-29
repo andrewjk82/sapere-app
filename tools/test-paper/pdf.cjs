@@ -15,6 +15,8 @@ const { chromium } = require('playwright');
     await p.pdf({ path: dir + '/' + f + '.pdf', format: 'A4', printBackground: true,
       margin: { top: '16mm', bottom: '16mm', left: '15mm', right: '15mm' }, displayHeaderFooter: true, headerTemplate: '<span></span>',
       footerTemplate: '<div style="font-family:Arial;font-size:8px;width:100%;padding:0 15mm;display:flex;justify-content:space-between;color:#8b5cf6"><span style="font-weight:700;letter-spacing:.15em">SECRET STUDY</span><span style="color:#64748b">' + label + '</span><span style="color:#64748b"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>' });
+    const sumH = await p.$eval('.summary', e => e.getBoundingClientRect().height).catch(() => 0);
+    if (sumH > 985) errs.push('summary page overflows one page (' + Math.round(sumH) + 'px)');
     if (errs.length || bad.length) { failed = true; console.error(f, 'ERRORS', errs, bad); } else console.log('ok', f + '.pdf');
     await p.close();
   }

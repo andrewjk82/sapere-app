@@ -1,6 +1,7 @@
 """Year 9 comprehensive test (2026-11). Test A = real bank questions (wording tidied), Test B = harder.
 Example spec for tools/test-paper/build.py — copy this file for a new paper."""
 from figs import *
+from y9_comprehensive_sol import SOLUTIONS, KEY_IDEAS
 
 YEAR = 'Year 9'
 SLUG = 'Y9_Comprehensive'

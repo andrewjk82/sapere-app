@@ -233,7 +233,7 @@ When the user asks for a test paper for any year ("Y8 시험지 만들어줘"), 
 `.agents/skills/sapere-test-paper/SKILL.md` and build with `tools/test-paper/build.py`. Standing
 format, never needs to be repeated: two papers (A = real bank questions, B = a little harder) + answer
 keys, 60 min, 10 MC + 40 written parts, cover page with the Secret Study logo, questions from page 2,
-ruled working space. Only content students have learned, natural wording, every answer re-computed.
+ruled working space; each paper = questions → detailed worked solutions → one-page quick summary last; no separate student copy (teacher prints the question pages). Only content students have learned, natural wording, every answer re-computed.
 
 ## Question DNA reasoning-blueprint authoring
 
