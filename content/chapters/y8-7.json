@@ -6142,6 +6142,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sf-q1",
+          "type": "mc",
+          "stem": "In the country of Dystopia, a GST of \\(30\\%\\) is applied to the cost of all goods and services. Including GST, the price of a particular item is \\(\\$185\\). What is the price of the item with GST removed?",
+          "options": [
+            "\\(\\$240.50\\)",
+            "\\(\\$142.31\\)",
+            "\\(\\$129.50\\)",
+            "\\(\\$155.00\\)"
+          ],
+          "answer": 1,
+          "hint": "The \\(\\$185\\) price represents \\(100\\% + 30\\% = 130\\% = 1.3\\) of the pre-GST price. Divide \\(\\$185\\) by \\(1.3\\) — do NOT subtract \\(30\\%\\) of \\(\\$185\\)!",
+          "keyPoints": [
+            {
+              "text": "GST of \\(30\\%\\)",
+              "note": "The \\(\\$185\\) price represents \\(100\\% + 30\\% = 130\\% = 1.3\\) of the pre-GST price. Divide \\(\\$185\\) by \\(1.3\\) — do NOT subtract \\(30\\%\\) of \\(\\$185\\)!"
+            },
+            {
+              "text": "\\$185",
+              "note": "Key step: Divide both sides by \\(1.3\\)."
+            },
+            {
+              "text": "GST removed",
+              "note": "Key step: Evaluate the quotient."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relate the GST-inclusive price to the original price \\(P\\)",
+              "work": "\\(100\\% + 30\\% = 130\\% = 1.3\\), so \\(1.3P = \\$185\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(1.3\\)",
+              "work": "\\(P = \\frac{185}{1.3}\\)."
+            },
+            {
+              "explain": "Evaluate the quotient",
+              "work": "\\(\\frac{185}{1.3} = 142.30769\\ldots\\)."
+            },
+            {
+              "explain": "Round to the nearest cent",
+              "work": "The price with GST removed is \\(\\$142.31\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8557,6 +8604,53 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 204\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"204\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"12\" y=\"12\" width=\"136\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.2\"/><rect x=\"148\" y=\"12\" width=\"280\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"20\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\">Taxable income</text><text x=\"156\" y=\"28\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\">Tax on this income</text><rect x=\"12\" y=\"36\" width=\"136\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><rect x=\"148\" y=\"36\" width=\"280\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"20\" y=\"52\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">0–$18 200</text><text x=\"156\" y=\"52\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">Nil</text><rect x=\"12\" y=\"60\" width=\"136\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><rect x=\"148\" y=\"60\" width=\"280\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"20\" y=\"76\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$18 201–$37 000</text><text x=\"156\" y=\"76\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">19c for each dollar over $18 200</text><rect x=\"12\" y=\"84\" width=\"136\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><rect x=\"148\" y=\"84\" width=\"280\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"20\" y=\"100\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$37 001–$80 000</text><text x=\"156\" y=\"100\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$3 572 plus 32.5c for each $1 over $37 000</text><rect x=\"12\" y=\"108\" width=\"136\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><rect x=\"148\" y=\"108\" width=\"280\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"20\" y=\"124\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$80 001–$180 000</text><text x=\"156\" y=\"124\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$17 547 plus 37c for each $1 over $80 000</text><rect x=\"12\" y=\"132\" width=\"136\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><rect x=\"148\" y=\"132\" width=\"280\" height=\"24\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"20\" y=\"148\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$180 001 and over</text><text x=\"156\" y=\"148\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">$54 547 plus 45c for each $1 over $180 000</text><rect x=\"12\" y=\"156\" width=\"416\" height=\"36\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"20\" y=\"171\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">Plus Medicare levy of 1.5% for incomes less than $50 000 and</text><text x=\"20\" y=\"185\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#0f172a\">2.5% of taxable incomes over $50 000</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs18-y8-yr-sf-q2",
+          "type": "mc",
+          "stem": "Find how much \\(\\$120{,}000\\) will amount to when it is invested for \\(12\\) years at \\(5\\%\\text{ p.a.}\\) compounded annually (to the nearest cent).",
+          "options": [
+            "\\(\\$214{,}200.00\\)",
+            "\\(\\$226{,}277.90\\)",
+            "\\(\\$215{,}502.76\\)",
+            "\\(\\$192{,}000.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 120{,}000\\), \\(r = 0.05\\), and \\(n = 12\\).",
+          "keyPoints": [
+            {
+              "text": "\\$120{,}000",
+              "note": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 120{,}000\\), \\(r = 0.05\\), and \\(n = 12\\)."
+            },
+            {
+              "text": "12\\) years",
+              "note": "Key step: Substitute \\(P = 120{,}000\\), \\(r = 0.05\\), \\(n = 12\\)."
+            },
+            {
+              "text": "5\\%\\text{ p.a.}\\) compounded annually",
+              "note": "Key step: Evaluate \\((1.05)^{12}\\) and multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound interest formula",
+              "work": "\\(A = P(1 + r)^n\\)."
+            },
+            {
+              "explain": "Substitute \\(P = 120{,}000\\), \\(r = 0.05\\), \\(n = 12\\)",
+              "work": "\\(A = 120{,}000(1.05)^{12}\\)."
+            },
+            {
+              "explain": "Evaluate \\((1.05)^{12}\\) and multiply",
+              "work": "\\(120{,}000 \\times 1.795856326 = 215{,}502.7591\\ldots\\)."
+            },
+            {
+              "explain": "Round to the nearest cent",
+              "work": "The investment grows to \\(\\$215{,}502.76\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -4246,6 +4246,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q1b",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{x + 4}{2} = \\frac{2x - 3}{3}\\).",
+          "options": [
+            "\\(x = -18\\)",
+            "\\(x = 10\\)",
+            "\\(x = 18\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Cross-multiply (or multiply both sides by \\(6\\)) to get \\(3(x + 4) = 2(2x - 3)\\), expand both sides, and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 4}{2} = \\frac{2x - 3}{3}",
+              "note": "Cross-multiply (or multiply both sides by \\(6\\)) to get \\(3(x + 4) = 2(2x - 3)\\), expand both sides, and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply to clear denominators",
+              "work": "\\(3(x + 4) = 2(2x - 3)\\)."
+            },
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(3x + 12 = 4x - 6\\)."
+            },
+            {
+              "explain": "Move \\(3x\\) to the right and \\(-6\\) to the left",
+              "work": "\\(12 + 6 = 4x - 3x \\implies 18 = x\\)."
+            },
+            {
+              "explain": "Verify by substitution",
+              "work": "LHS \\(= \\frac{22}{2} = 11\\); RHS \\(= \\frac{36 - 3}{3} = 11\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q1c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{x + 2}{2} = 4 - \\frac{x - 3}{3}\\).",
+          "options": [
+            "\\(x = \\frac{12}{5}\\)",
+            "\\(x = 4\\)",
+            "\\(x = 24\\)",
+            "\\(x = \\frac{24}{5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every term by the LCD \\(6\\), keeping brackets around \\((x - 3)\\) so \\(-2(x - 3) = -2x + 6\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 2}{2} = 4 - \\frac{x - 3}{3}",
+              "note": "Multiply every term by the LCD \\(6\\), keeping brackets around \\((x - 3)\\) so \\(-2(x - 3) = -2x + 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(6\\)",
+              "work": "\\(3(x + 2) = 24 - 2(x - 3)\\)."
+            },
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(3x + 6 = 24 - 2x + 6\\)."
+            },
+            {
+              "explain": "Simplify and collect \\(x\\)-terms",
+              "work": "\\(3x + 6 = 30 - 2x \\implies 5x = 24\\)."
+            },
+            {
+              "explain": "Divide by \\(5\\)",
+              "work": "\\(x = \\frac{24}{5}\\) (or \\(4.8\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q1d",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{9}{2x} = 4 - \\frac{3}{x}\\).",
+          "options": [
+            "\\(x = \\frac{15}{8}\\)",
+            "\\(x = \\frac{3}{4}\\)",
+            "\\(x = \\frac{8}{15}\\)",
+            "\\(x = \\frac{12}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by the common denominator \\(2x\\) to clear both fractions, giving \\(9 = 8x - 6\\), then solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{9}{2x} = 4 - \\frac{3}{x}",
+              "note": "Multiply every term by the common denominator \\(2x\\) to clear both fractions, giving \\(9 = 8x - 6\\), then solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(2x\\) (with \\(x \\ne 0\\))",
+              "work": "\\(9 = 8x - 6\\)."
+            },
+            {
+              "explain": "Add \\(6\\) to both sides",
+              "work": "\\(9 + 6 = 8x \\implies 15 = 8x\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(8\\)",
+              "work": "\\(x = \\frac{15}{8}\\)."
+            },
+            {
+              "explain": "Verify by substitution",
+              "work": "LHS \\(= \\frac{9}{15/4} = \\frac{12}{5} = 2.4\\); RHS \\(= 4 - \\frac{24}{15} = 4 - 1.6 = 2.4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4808,6 +4925,45 @@
             {
               "explain": "Divide by \\(3\\) and verify",
               "work": "\\(x = \\frac{12}{3} = 4\\). Check: LHS \\(= 2(9) = 18\\), RHS \\(= 12 - 2(-3) = 18\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q1a",
+          "type": "mc",
+          "stem": "Solve the equation \\(8(3m + 2) = 4(5m + 10)\\).",
+          "options": [
+            "\\(m = 2\\)",
+            "\\(m = 6\\)",
+            "\\(m = 4\\)",
+            "\\(m = 8\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both brackets (or divide both sides by \\(4\\) first!), collect \\(m\\)-terms on one side and constants on the other, then solve.",
+          "keyPoints": [
+            {
+              "text": "8(3m + 2) = 4(5m + 10)",
+              "note": "Expand both brackets (or divide both sides by \\(4\\) first!), collect \\(m\\)-terms on one side and constants on the other, then solve."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(24m + 16 = 20m + 40\\)."
+            },
+            {
+              "explain": "Subtract \\(20m\\) from both sides",
+              "work": "\\(4m + 16 = 40\\)."
+            },
+            {
+              "explain": "Subtract \\(16\\) from both sides",
+              "work": "\\(4m = 24\\)."
+            },
+            {
+              "explain": "Divide by \\(4\\) and check",
+              "work": "\\(m = 6\\). Check: LHS \\(= 8(20) = 160\\), RHS \\(= 4(40) = 160\\)."
             }
           ],
           "timeLimit": 60,
@@ -6354,6 +6510,162 @@
             {
               "explain": "Cancel common factors \\((x - 3)\\) and \\((x - 2)\\)",
               "work": "Cancelling leaves \\(\\frac{(x + 2)(x - 2)}{x + 3} = \\frac{(x - 2)(x + 2)}{x + 3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q3a",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{2x + 4}{2x}\\).",
+          "options": [
+            "\\(\\frac{x + 2}{x}\\)",
+            "\\(4\\)",
+            "\\(x + 2\\)",
+            "\\(\\frac{x + 4}{x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(2\\) from the numerator first (\\(2(x + 2)\\)), then cancel the common factor \\(2\\) with the denominator. Never cancel \\(2x\\) across addition!",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x + 4}{2x}",
+              "note": "Factor out \\(2\\) from the numerator first (\\(2(x + 2)\\)), then cancel the common factor \\(2\\) with the denominator. Never cancel \\(2x\\) across addition!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator",
+              "work": "\\(2x + 4 = 2(x + 2)\\)."
+            },
+            {
+              "explain": "Rewrite the fraction",
+              "work": "\\(\\frac{2(x + 2)}{2x}\\)."
+            },
+            {
+              "explain": "Cancel the common factor \\(2\\)",
+              "work": "\\(\\frac{x + 2}{x}\\)."
+            },
+            {
+              "explain": "Confirm no further cancellation is valid",
+              "work": "The \\(x\\) in \\(x + 2\\) is a term, not a factor of the numerator, so \\(\\frac{x + 2}{x}\\) is fully simplified."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q3b",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{x + 3}{2} - \\frac{x - 1}{3}\\).",
+          "options": [
+            "\\(\\frac{x + 2}{6}\\)",
+            "\\(\\frac{x + 11}{6}\\)",
+            "\\(\\frac{x + 7}{6}\\)",
+            "\\(\\frac{5x + 11}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use common denominator \\(6\\) and keep brackets around \\((x - 1)\\) so \\(-2(x - 1) = -2x + 2\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 3}{2} - \\frac{x - 1}{3}",
+              "note": "Use common denominator \\(6\\) and keep brackets around \\((x - 1)\\) so \\(-2(x - 1) = -2x + 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Put both fractions over the LCD \\(6\\)",
+              "work": "\\(\\frac{3(x + 3) - 2(x - 1)}{6}\\)."
+            },
+            {
+              "explain": "Expand both brackets carefully",
+              "work": "\\(\\frac{3x + 9 - 2x + 2}{6}\\)."
+            },
+            {
+              "explain": "Collect like terms in the numerator",
+              "work": "\\((3x - 2x) + (9 + 2) = x + 11\\)."
+            },
+            {
+              "explain": "Write the simplified fraction",
+              "work": "\\(\\frac{x + 11}{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q3c",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{5}{a} - \\frac{4}{a^2 - a}\\).",
+          "options": [
+            "\\(\\frac{1}{a(a - 1)}\\)",
+            "\\(\\frac{5a - 4}{a(a - 1)}\\)",
+            "\\(\\frac{5a - 9}{a(a - 1)}\\)",
+            "\\(\\frac{5a - 1}{a(a - 1)}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise the second denominator as \\(a(a - 1)\\) to see the LCD is \\(a(a - 1)\\), then multiply the first fraction by \\(\\frac{a - 1}{a - 1}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{5}{a} - \\frac{4}{a^2 - a}",
+              "note": "Factorise the second denominator as \\(a(a - 1)\\) to see the LCD is \\(a(a - 1)\\), then multiply the first fraction by \\(\\frac{a - 1}{a - 1}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the second denominator",
+              "work": "\\(a^2 - a = a(a - 1)\\), so the expression is \\(\\frac{5}{a} - \\frac{4}{a(a - 1)}\\)."
+            },
+            {
+              "explain": "Write over the LCD \\(a(a - 1)\\)",
+              "work": "\\(\\frac{5(a - 1) - 4}{a(a - 1)}\\)."
+            },
+            {
+              "explain": "Expand and simplify the numerator",
+              "work": "\\(5a - 5 - 4 = 5a - 9\\)."
+            },
+            {
+              "explain": "Write the final fraction",
+              "work": "\\(\\frac{5a - 9}{a(a - 1)}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q3d",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{x - 2}{x + 2} \\times \\frac{3x + 6}{x^2 + 2x - 8}\\).",
+          "options": [
+            "\\(\\frac{3}{x - 4}\\)",
+            "\\(\\frac{3(x - 2)}{x + 4}\\)",
+            "\\(\\frac{3}{x + 2}\\)",
+            "\\(\\frac{3}{x + 4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise \\(3x + 6 = 3(x + 2)\\) and \\(x^2 + 2x - 8 = (x + 4)(x - 2)\\), then cancel both \\((x - 2)\\) and \\((x + 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x - 2}{x + 2} \\times \\frac{3x + 6}{x^2 + 2x - 8}",
+              "note": "Factorise \\(3x + 6 = 3(x + 2)\\) and \\(x^2 + 2x - 8 = (x + 4)(x - 2)\\), then cancel both \\((x - 2)\\) and \\((x + 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(3x + 6\\)",
+              "work": "\\(3x + 6 = 3(x + 2)\\)."
+            },
+            {
+              "explain": "Factorise the denominator \\(x^2 + 2x - 8\\)",
+              "work": "\\(x^2 + 2x - 8 = (x + 4)(x - 2)\\)."
+            },
+            {
+              "explain": "Substitute the factored forms",
+              "work": "\\(\\frac{x - 2}{x + 2} \\times \\frac{3(x + 2)}{(x + 4)(x - 2)}\\)."
+            },
+            {
+              "explain": "Cancel common factors \\((x - 2)\\) and \\((x + 2)\\)",
+              "work": "Cancelling leaves \\(\\frac{3}{x + 4}\\)."
             }
           ],
           "timeLimit": 60,
@@ -8897,6 +9209,91 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 92\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"92\" fill=\"#ffffff\"/><line x1=\"18\" y1=\"57\" x2=\"322\" y2=\"57\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"14,57 22,53 22,61\" fill=\"#111827\"/><polygon points=\"326,57 318,53 318,61\" fill=\"#111827\"/><line x1=\"40\" y1=\"52\" x2=\"40\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−14</text><line x1=\"82\" y1=\"52\" x2=\"82\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−13</text><line x1=\"124\" y1=\"52\" x2=\"124\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"124\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−12</text><line x1=\"166\" y1=\"52\" x2=\"166\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"166\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">−11</text><line x1=\"208\" y1=\"52\" x2=\"208\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"208\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−10</text><line x1=\"250\" y1=\"52\" x2=\"250\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"250\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−9</text><line x1=\"292\" y1=\"52\" x2=\"292\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"292\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−8</text><line x1=\"160\" y1=\"32\" x2=\"26\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"3\"/><polygon points=\"20,32 30,27 30,37\" fill=\"#dc2626\"/><circle cx=\"166\" cy=\"32\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"96\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x &lt; −11</text></svg>"
               }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q2",
+          "type": "mc",
+          "stem": "Solve the inequation \\(8 - 3x \\le 14\\) and identify its number line representation.",
+          "options": [
+            "\\(x \\ge 2\\) (closed circle at \\(2\\), arrow pointing right)",
+            "\\(x \\ge -2\\) (closed circle at \\(-2\\), arrow pointing right)",
+            "\\(x \\le -2\\) (closed circle at \\(-2\\), arrow pointing left)",
+            "\\(x > -2\\) (open circle at \\(-2\\), arrow pointing right)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(8\\) from both sides, then divide by \\(-3\\) — reversing \\(\\le\\) to \\(\\ge\\)! Because \\(\\ge\\) includes \\(-2\\), use a closed (filled) circle at \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "8 - 3x \\le 14",
+              "note": "Subtract \\(8\\) from both sides, then divide by \\(-3\\) — reversing \\(\\le\\) to \\(\\ge\\)! Because \\(\\ge\\) includes \\(-2\\), use a closed (filled) circle at \\(-2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(8\\) from both sides",
+              "work": "\\(-3x \\le 14 - 8 \\implies -3x \\le 6\\)."
+            },
+            {
+              "explain": "Divide by \\(-3\\) and reverse the inequality sign",
+              "work": "Dividing by a negative number flips \\(\\le\\) to \\(\\ge\\): \\(x \\ge \\frac{6}{-3} \\implies x \\ge -2\\)."
+            },
+            {
+              "explain": "Choose the endpoint style and ray direction",
+              "work": "Since \\(\\ge\\) includes \\(-2\\), plot a closed (filled) circle at \\(-2\\) with an arrow pointing right."
+            },
+            {
+              "explain": "Graph the solution on the number line",
+              "work": "The number line shows all values \\(x \\ge -2\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 88\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"88\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"55\" x2=\"300\" y2=\"55\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"16,55 24,51 24,59\" fill=\"#111827\"/><polygon points=\"304,55 296,51 296,59\" fill=\"#111827\"/><line x1=\"46\" y1=\"50\" x2=\"46\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"46\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">−4</text><line x1=\"84\" y1=\"50\" x2=\"84\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"84\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">−3</text><line x1=\"122\" y1=\"50\" x2=\"122\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"122\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">−2</text><line x1=\"160\" y1=\"50\" x2=\"160\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"160\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">−1</text><line x1=\"198\" y1=\"50\" x2=\"198\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"198\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">0</text><line x1=\"236\" y1=\"50\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"236\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">1</text><line x1=\"274\" y1=\"50\" x2=\"274\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"274\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">2</text><line x1=\"122\" y1=\"30\" x2=\"294\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polygon points=\"300,30 290,25 290,35\" fill=\"#dc2626\"/><circle cx=\"122\" cy=\"30\" r=\"5.2\" fill=\"#dc2626\"/><text x=\"208\" y=\"19\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x ≥ −2</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q4",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(3x - 2y = 29\\) and \\(4x + 5y = 8\\).",
+          "options": [
+            "\\(x = 7,\\; y = 4\\)",
+            "\\(x = -7,\\; y = -4\\)",
+            "\\(x = 9,\\; y = -1\\)",
+            "\\(x = 7,\\; y = -4\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the first equation by \\(4\\) and the second by \\(3\\) to eliminate \\(x\\) (or multiply by \\(5\\) and \\(2\\) to eliminate \\(y\\)), then back-substitute.",
+          "keyPoints": [
+            {
+              "text": "3x - 2y = 29",
+              "note": "Multiply the first equation by \\(4\\) and the second by \\(3\\) to eliminate \\(x\\) (or multiply by \\(5\\) and \\(2\\) to eliminate \\(y\\)), then back-substitute."
+            },
+            {
+              "text": "4x + 5y = 8",
+              "note": "Key step: Subtract the scaled equations to eliminate \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale both equations to match the \\(x\\)-coefficients",
+              "work": "\\(4 \\times (1): 12x - 8y = 116\\). \\(3 \\times (2): 12x + 15y = 24\\)."
+            },
+            {
+              "explain": "Subtract the scaled equations to eliminate \\(x\\)",
+              "work": "\\((12x + 15y) - (12x - 8y) = 24 - 116 \\implies 23y = -92\\)."
+            },
+            {
+              "explain": "Solve for \\(y\\)",
+              "work": "\\(y = \\frac{-92}{23} = -4\\)."
+            },
+            {
+              "explain": "Substitute \\(y = -4\\) into \\(3x - 2y = 29\\)",
+              "work": "\\(3x - 2(-4) = 29 \\implies 3x + 8 = 29 \\implies 3x = 21 \\implies x = 7\\)."
             }
           ],
           "timeLimit": 60,

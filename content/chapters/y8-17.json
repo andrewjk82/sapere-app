@@ -2136,6 +2136,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sc-q3",
+          "type": "mc",
+          "stem": "Rearrange the formula \\(\\frac{1}{f} + \\frac{2}{g} = \\frac{5}{h}\\), leaving \\(g\\) as the subject.",
+          "options": [
+            "\\(g = \\frac{5f - h}{2hf}\\)",
+            "\\(g = \\frac{2}{\\frac{5}{h} + \\frac{1}{f}}\\)",
+            "\\(g = \\frac{2hf}{5f - h}\\)",
+            "\\(g = \\frac{2hf}{h - 5f}\\)"
+          ],
+          "answer": 2,
+          "hint": "Isolate \\(\\frac{2}{g}\\) first, combine \\(\\frac{5}{h} - \\frac{1}{f}\\) into a single fraction over \\(hf\\), then invert both sides and multiply by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{f} + \\frac{2}{g} = \\frac{5}{h}",
+              "note": "Isolate \\(\\frac{2}{g}\\) first, combine \\(\\frac{5}{h} - \\frac{1}{f}\\) into a single fraction over \\(hf\\), then invert both sides and multiply by \\(2\\)."
+            },
+            {
+              "text": "g\\) as the subject",
+              "note": "Key step: Combine the right-hand side over the common denominator \\(hf\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(\\frac{1}{f}\\) from both sides",
+              "work": "\\(\\frac{2}{g} = \\frac{5}{h} - \\frac{1}{f}\\)."
+            },
+            {
+              "explain": "Combine the right-hand side over the common denominator \\(hf\\)",
+              "work": "\\(\\frac{2}{g} = \\frac{5f - h}{hf}\\)."
+            },
+            {
+              "explain": "Take the reciprocal of both sides",
+              "work": "\\(\\frac{g}{2} = \\frac{hf}{5f - h}\\)."
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\)",
+              "work": "\\(g = \\frac{2hf}{5f - h}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3194,6 +3237,201 @@
             {
               "explain": "Verify by expanding",
               "work": "\\((a + 2b)(a - 1) = a^2 - a + 2ab - 2b = a^2 + 2ab - a - 2b\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q2a",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2 - 2x - 35\\).",
+          "options": [
+            "\\((x + 7)(x - 5)\\)",
+            "\\((x - 35)(x + 1)\\)",
+            "\\((x - 7)(x - 5)\\)",
+            "\\((x - 7)(x + 5)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two integers whose product is \\(-35\\) and whose sum is \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 2x - 35",
+              "note": "Find two integers whose product is \\(-35\\) and whose sum is \\(-2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify required product and sum",
+              "work": "Need two numbers with product \\(-35\\) and sum \\(-2\\)."
+            },
+            {
+              "explain": "Test factor pairs of \\(-35\\)",
+              "work": "\\(-7 \\times 5 = -35\\) and \\(-7 + 5 = -2\\)."
+            },
+            {
+              "explain": "Write in factorised form",
+              "work": "\\((x - 7)(x + 5)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\((x - 7)(x + 5) = x^2 + 5x - 7x - 35 = x^2 - 2x - 35\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q2b",
+          "type": "mc",
+          "stem": "Factorise fully: \\(64 - 36m^2\\).",
+          "options": [
+            "\\(4(4 - 3m)(4 + 3m)\\)",
+            "\\((8 - 6m)(8 + 6m)\\)",
+            "\\(4(16 - 9m^2)\\)",
+            "\\(4(4 - 3m)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Extract the highest common factor \\(4\\) first to get \\(4(16 - 9m^2)\\), then factorise the difference of two squares \\(4^2 - (3m)^2\\).",
+          "keyPoints": [
+            {
+              "text": "64 - 36m^2",
+              "note": "Extract the highest common factor \\(4\\) first to get \\(4(16 - 9m^2)\\), then factorise the difference of two squares \\(4^2 - (3m)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take out the HCF \\(4\\)",
+              "work": "\\(64 - 36m^2 = 4(16 - 9m^2)\\)."
+            },
+            {
+              "explain": "Express inside the bracket as a difference of two squares",
+              "work": "\\(16 - 9m^2 = 4^2 - (3m)^2\\)."
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\)",
+              "work": "\\(4(4 - 3m)(4 + 3m)\\)."
+            },
+            {
+              "explain": "Verify no further common factor exists",
+              "work": "Neither \\(4 - 3m\\) nor \\(4 + 3m\\) shares a factor, so it is fully factorised."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q2c",
+          "type": "mc",
+          "stem": "Factorise fully: \\(4x^2 + 8x - 60\\).",
+          "options": [
+            "\\(4(x + 15)(x - 1)\\)",
+            "\\(4(x + 5)(x - 3)\\)",
+            "\\(4(x - 5)(x + 3)\\)",
+            "\\((2x + 10)(2x - 6)\\)"
+          ],
+          "answer": 1,
+          "hint": "Factor out the common factor \\(4\\) first to obtain \\(4(x^2 + 2x - 15)\\), then factorise the monic quadratic inside.",
+          "keyPoints": [
+            {
+              "text": "4x^2 + 8x - 60",
+              "note": "Factor out the common factor \\(4\\) first to obtain \\(4(x^2 + 2x - 15)\\), then factorise the monic quadratic inside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Extract the common factor \\(4\\)",
+              "work": "\\(4x^2 + 8x - 60 = 4(x^2 + 2x - 15)\\)."
+            },
+            {
+              "explain": "Find two numbers with product \\(-15\\) and sum \\(+2\\)",
+              "work": "\\(+5\\) and \\(-3\\) satisfy \\(5 \\times (-3) = -15\\) and \\(5 + (-3) = 2\\)."
+            },
+            {
+              "explain": "Factorise the quadratic inside",
+              "work": "\\(4(x + 5)(x - 3)\\)."
+            },
+            {
+              "explain": "Check by expanding",
+              "work": "\\(4(x^2 + 2x - 15) = 4x^2 + 8x - 60\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q2d",
+          "type": "mc",
+          "stem": "Factorise fully: \\(a^2(a + 2b) - b(a + 2b)\\).",
+          "options": [
+            "\\((a - 2b)(a^2 - b)\\)",
+            "\\(a^2b(a + 2b)\\)",
+            "\\((a + 2b)(a^2 - b)\\)",
+            "\\((a + 2b)(a^2 + b)\\)"
+          ],
+          "answer": 2,
+          "hint": "Spot the common binomial factor \\((a + 2b)\\) in both terms and pull it out to the front.",
+          "keyPoints": [
+            {
+              "text": "a^2(a + 2b) - b(a + 2b)",
+              "note": "Spot the common binomial factor \\((a + 2b)\\) in both terms and pull it out to the front."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the common bracket",
+              "work": "Both terms share the common factor \\((a + 2b)\\)."
+            },
+            {
+              "explain": "Factor out \\((a + 2b)\\)",
+              "work": "Place the remaining multipliers \\(a^2\\) and \\(-b\\) in the second bracket."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\((a + 2b)(a^2 - b)\\)."
+            },
+            {
+              "explain": "Verify by expanding back",
+              "work": "\\((a + 2b)(a^2 - b) = a^2(a + 2b) - b(a + 2b)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q2e",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^3 - 3x^2 + 2x - 6\\).",
+          "options": [
+            "\\((x^2 - 2)(x - 3)\\)",
+            "\\((x^2 + 2)(x + 3)\\)",
+            "\\((x^2 + 3)(x - 2)\\)",
+            "\\((x^2 + 2)(x - 3)\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise by grouping in pairs: take \\(x^2\\) out of the first two terms and \\(+2\\) out of the last two terms so both pairs share \\((x - 3)\\).",
+          "keyPoints": [
+            {
+              "text": "x^3 - 3x^2 + 2x - 6",
+              "note": "Factorise by grouping in pairs: take \\(x^2\\) out of the first two terms and \\(+2\\) out of the last two terms so both pairs share \\((x - 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group into two pairs",
+              "work": "\\((x^3 - 3x^2) + (2x - 6)\\)."
+            },
+            {
+              "explain": "Factorise each pair",
+              "work": "\\(x^2(x - 3) + 2(x - 3)\\)."
+            },
+            {
+              "explain": "Extract the common factor \\((x - 3)\\)",
+              "work": "\\((x^2 + 2)(x - 3)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\((x^2 + 2)(x - 3) = x^3 - 3x^2 + 2x - 6\\)."
             }
           ],
           "timeLimit": 60,

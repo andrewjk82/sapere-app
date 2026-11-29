@@ -3223,6 +3223,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(6(a^2 + 2ab + b^2) - 3(2a^2 - 3ab + 2b^2)\\).",
+          "options": [
+            "\\(21ab\\)",
+            "\\(3ab\\)",
+            "\\(12a^2 + 21ab + 12b^2\\)",
+            "\\(21ab + 12b^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully — especially \\(-3 \\times (-3ab) = +9ab\\) — and notice that both the \\(a^2\\) and \\(b^2\\) terms cancel completely!",
+          "keyPoints": [
+            {
+              "text": "6(a^2 + 2ab + b^2) - 3(2a^2 - 3ab + 2b^2)",
+              "note": "Expand both brackets carefully — especially \\(-3 \\times (-3ab) = +9ab\\) — and notice that both the \\(a^2\\) and \\(b^2\\) terms cancel completely!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket",
+              "work": "\\(6(a^2 + 2ab + b^2) = 6a^2 + 12ab + 6b^2\\)."
+            },
+            {
+              "explain": "Expand the second bracket",
+              "work": "\\(-3(2a^2 - 3ab + 2b^2) = -6a^2 + 9ab - 6b^2\\)."
+            },
+            {
+              "explain": "Group like terms",
+              "work": "\\((6a^2 - 6a^2) + (12ab + 9ab) + (6b^2 - 6b^2)\\)."
+            },
+            {
+              "explain": "Simplify",
+              "work": "\\(0 + 21ab + 0 = 21ab\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((m - 7)(m + 1)\\).",
+          "options": [
+            "\\(m^2 - 6m + 7\\)",
+            "\\(m^2 - 6m - 7\\)",
+            "\\(m^2 + 6m - 7\\)",
+            "\\(m^2 - 8m - 7\\)"
+          ],
+          "answer": 1,
+          "hint": "Use FOIL to multiply every term in the first bracket by every term in the second bracket, then combine \\(m - 7m\\).",
+          "keyPoints": [
+            {
+              "text": "(m - 7)(m + 1)",
+              "note": "Use FOIL to multiply every term in the first bracket by every term in the second bracket, then combine \\(m - 7m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply FOIL",
+              "work": "\\(m(m) + m(1) - 7(m) - 7(1)\\)."
+            },
+            {
+              "explain": "Multiply each pair",
+              "work": "\\(m^2 + m - 7m - 7\\)."
+            },
+            {
+              "explain": "Combine the middle \\(m\\)-terms",
+              "work": "\\(m - 7m = -6m\\)."
+            },
+            {
+              "explain": "Write the simplified quadratic",
+              "work": "\\(m^2 - 6m - 7\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sa-q1c",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x + 3y)^2\\).",
+          "options": [
+            "\\(4x^2 + 6xy + 9y^2\\)",
+            "\\(2x^2 + 12xy + 3y^2\\)",
+            "\\(4x^2 + 12xy + 9y^2\\)",
+            "\\(4x^2 + 9y^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 2x\\) and \\(b = 3y\\). Remember \\((2x)^2 = 4x^2\\) and \\(2(2x)(3y) = 12xy\\).",
+          "keyPoints": [
+            {
+              "text": "(2x + 3y)^2",
+              "note": "Apply \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = 2x\\) and \\(b = 3y\\). Remember \\((2x)^2 = 4x^2\\) and \\(2(2x)(3y) = 12xy\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square formula",
+              "work": "\\((2x + 3y)^2 = (2x)^2 + 2(2x)(3y) + (3y)^2\\)."
+            },
+            {
+              "explain": "Square the first and last terms",
+              "work": "\\((2x)^2 = 4x^2\\) and \\((3y)^2 = 9y^2\\)."
+            },
+            {
+              "explain": "Calculate the middle term",
+              "work": "\\(2(2x)(3y) = 12xy\\)."
+            },
+            {
+              "explain": "Write the final expanded form",
+              "work": "\\(4x^2 + 12xy + 9y^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

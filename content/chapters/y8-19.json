@@ -3615,6 +3615,177 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sd-q1ab",
+          "type": "mc",
+          "stem": "A group of \\(18\\) students were asked how many hours they spend on their mobile phones per week: \\(21, 22, 23, 22, 24, 25, 25, 26, 28, 22, 25, 27, 27, 23, 23, 21, 23, 23\\). When displayed in a frequency distribution table and histogram for \\(21, 22, 23, 24, 25, 26, 27, 28\\) hours, what are the frequencies respectively?",
+          "options": [
+            "\\(2, 3, 5, 1, 3, 1, 2, 1\\)",
+            "\\(2, 3, 4, 1, 4, 1, 2, 1\\)",
+            "\\(2, 2, 5, 1, 3, 2, 2, 1\\)",
+            "\\(1, 3, 5, 2, 3, 1, 2, 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Tally each score from \\(21\\) to \\(28\\) carefully and check that all frequencies sum to \\(18\\) students.",
+          "keyPoints": [
+            {
+              "text": "18\\) students",
+              "note": "Tally each score from \\(21\\) to \\(28\\) carefully and check that all frequencies sum to \\(18\\) students."
+            },
+            {
+              "text": "frequency distribution table",
+              "note": "Key step: Tally the frequency of each score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort all \\(18\\) scores in ascending order",
+              "work": "\\(21, 21, 22, 22, 22, 23, 23, 23, 23, 23, 24, 25, 25, 25, 26, 27, 27, 28\\)."
+            },
+            {
+              "explain": "Tally the frequency of each score",
+              "work": "\\(21\\): 2, \\(22\\): 3, \\(23\\): 5, \\(24\\): 1, \\(25\\): 3, \\(26\\): 1, \\(27\\): 2, \\(28\\): 1."
+            },
+            {
+              "explain": "Verify the total frequency",
+              "work": "\\(2 + 3 + 5 + 1 + 3 + 1 + 2 + 1 = 18\\) students."
+            },
+            {
+              "explain": "Display as a frequency histogram",
+              "work": "Plot touching bars of heights \\(2, 3, 5, 1, 3, 1, 2, 1\\) over \\(21\\) to \\(28\\) hours.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 195\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"195\" fill=\"#ffffff\"/><text x=\"170\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">Hours Spent on Mobile Phones per Week</text><line x1=\"48\" y1=\"154\" x2=\"320\" y2=\"154\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"48\" y1=\"154\" x2=\"48\" y2=\"28\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"170\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Number of Hours</text><text x=\"16\" y=\"96\" text-anchor=\"middle\" transform=\"rotate(-90 16 96)\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">Frequency</text><line x1=\"44\" y1=\"132\" x2=\"52\" y2=\"132\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"38\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">1</text><line x1=\"44\" y1=\"110\" x2=\"52\" y2=\"110\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"38\" y=\"114\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"44\" y1=\"88\" x2=\"52\" y2=\"88\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"38\" y=\"92\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">3</text><line x1=\"44\" y1=\"66\" x2=\"52\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"38\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">4</text><line x1=\"44\" y1=\"44\" x2=\"52\" y2=\"44\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"38\" y=\"48\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">5</text><rect x=\"62\" y=\"110\" width=\"30\" height=\"44\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"77\" y=\"105\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">2</text><text x=\"77\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">21</text><rect x=\"92\" y=\"88\" width=\"30\" height=\"66\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"107\" y=\"83\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">3</text><text x=\"107\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">22</text><rect x=\"122\" y=\"44\" width=\"30\" height=\"110\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"137\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">5</text><text x=\"137\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">23</text><rect x=\"152\" y=\"132\" width=\"30\" height=\"22\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"167\" y=\"127\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">1</text><text x=\"167\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">24</text><rect x=\"182\" y=\"88\" width=\"30\" height=\"66\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"197\" y=\"83\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">3</text><text x=\"197\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">25</text><rect x=\"212\" y=\"132\" width=\"30\" height=\"22\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"227\" y=\"127\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">1</text><text x=\"227\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">26</text><rect x=\"242\" y=\"110\" width=\"30\" height=\"44\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"257\" y=\"105\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">2</text><text x=\"257\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">27</text><rect x=\"272\" y=\"132\" width=\"30\" height=\"22\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><text x=\"287\" y=\"127\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1e3a8a\">1</text><text x=\"287\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">28</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sd-q1c",
+          "type": "mc",
+          "stem": "For the mobile phone survey data (\\(21, 22, 23, 22, 24, 25, 25, 26, 28, 22, 25, 27, 27, 23, 23, 21, 23, 23\\)), what is the range?",
+          "options": [
+            "\\(5\\)",
+            "\\(7\\)",
+            "\\(8\\)",
+            "\\(6\\)"
+          ],
+          "answer": 1,
+          "hint": "Range equals the highest value minus the lowest value in the data set.",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Range equals the highest value minus the lowest value in the data set."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the maximum score",
+              "work": "The highest number of hours is \\(28\\)."
+            },
+            {
+              "explain": "Identify the minimum score",
+              "work": "The lowest number of hours is \\(21\\)."
+            },
+            {
+              "explain": "Subtract minimum from maximum",
+              "work": "\\(\\text{Range} = 28 - 21 = 7\\)."
+            },
+            {
+              "explain": "State the range",
+              "work": "The range is \\(7\\) hours."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sd-q1d",
+          "type": "mc",
+          "stem": "For the mobile phone survey data of \\(18\\) students (\\(21, 22, 23, 22, 24, 25, 25, 26, 28, 22, 25, 27, 27, 23, 23, 21, 23, 23\\)), what is the median?",
+          "options": [
+            "\\(23.5\\)",
+            "\\(23.89\\)",
+            "\\(23\\)",
+            "\\(24\\)"
+          ],
+          "answer": 2,
+          "hint": "Sort the \\(18\\) scores in order and average the 9th and 10th values.",
+          "keyPoints": [
+            {
+              "text": "18\\) students",
+              "note": "Sort the \\(18\\) scores in order and average the 9th and 10th values."
+            },
+            {
+              "text": "median",
+              "note": "Key step: Locate the two middle positions for \\(n = 18\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Order all \\(18\\) scores from smallest to largest",
+              "work": "\\(21, 21, 22, 22, 22, 23, 23, 23, 23, 23, 24, 25, 25, 25, 26, 27, 27, 28\\)."
+            },
+            {
+              "explain": "Locate the two middle positions for \\(n = 18\\)",
+              "work": "The middle scores are the 9th and 10th values."
+            },
+            {
+              "explain": "Read the 9th and 10th values",
+              "work": "Both the 9th and 10th scores are \\(23\\)."
+            },
+            {
+              "explain": "Calculate the median",
+              "work": "\\(\\text{Median} = \\frac{23 + 23}{2} = 23\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sd-q1e",
+          "type": "mc",
+          "stem": "For the mobile phone survey data of \\(18\\) students (\\(21, 22, 23, 22, 24, 25, 25, 26, 28, 22, 25, 27, 27, 23, 23, 21, 23, 23\\)), calculate the mean correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(23.88\\)",
+            "\\(24.00\\)",
+            "\\(23.50\\)",
+            "\\(23.89\\)"
+          ],
+          "answer": 3,
+          "hint": "Sum all \\(18\\) scores (or compute \\(\\sum fx\\) from the frequency table) to get \\(430\\), then divide by \\(18\\).",
+          "keyPoints": [
+            {
+              "text": "18\\) students",
+              "note": "Sum all \\(18\\) scores (or compute \\(\\sum fx\\) from the frequency table) to get \\(430\\), then divide by \\(18\\)."
+            },
+            {
+              "text": "mean",
+              "note": "Key step: Evaluate the total sum \\(\\sum fx\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each score by its frequency",
+              "work": "\\(21(2) + 22(3) + 23(5) + 24(1) + 25(3) + 26(1) + 27(2) + 28(1)\\)."
+            },
+            {
+              "explain": "Evaluate the total sum \\(\\sum fx\\)",
+              "work": "\\(42 + 66 + 115 + 24 + 75 + 26 + 54 + 28 = 430\\)."
+            },
+            {
+              "explain": "Divide by the total number of students (\\(18\\))",
+              "work": "\\(\\bar{x} = \\frac{430}{18} = 23.8888\\ldots\\)."
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places",
+              "work": "\\(\\bar{x} = 23.89\\) (2 d.p.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3838,6 +4009,53 @@
             {
               "explain": "Solve for \\(x\\)",
               "work": "\\(x = 74.8 - 64 = 10.8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-si-q1",
+          "type": "mc",
+          "stem": "A frequency distribution table has scores \\(15, 16, 17, 18, 19, 20\\) with frequencies \\(6, 9, 15, 14, 11, 5\\) respectively (total \\(\\sum f = 60\\), mean \\(= 17.5\\), median \\(= 17.5\\)). Which new frequency column changes the mode to \\(18\\) while keeping the total (\\(60\\)), mean (\\(17.5\\)), and median (\\(17.5\\)) unchanged?",
+          "options": [
+            "\\(6, 9, 15, 16, 9, 5\\)",
+            "\\(6, 9, 15, 18, 7, 5\\)",
+            "\\(6, 9, 15, 17, 5, 8\\)",
+            "\\(6, 9, 14, 15, 11, 5\\)"
+          ],
+          "answer": 2,
+          "hint": "Keep the lower half \\(15, 16, 17\\) at \\(6 + 9 + 15 = 30\\) scores so the median stays \\(17.5\\). In the upper half \\(18, 19, 20\\), shift equal frequencies symmetrically away from \\(19\\) to \\(18\\) and \\(20\\) so the sum \\(\\sum fx\\) stays \\(1050\\).",
+          "keyPoints": [
+            {
+              "text": "mode to \\(18\\)",
+              "note": "Keep the lower half \\(15, 16, 17\\) at \\(6 + 9 + 15 = 30\\) scores so the median stays \\(17.5\\). In the upper half \\(18, 19, 20\\), shift equal frequencies symmetrically away from \\(19\\) to \\(18\\) and \\(20\\) so the sum \\(\\sum fx\\) stays \\(1050\\)."
+            },
+            {
+              "text": "mean \\(= 17.5\\)",
+              "note": "Key step: Keep \\(15, 16, 17\\) unchanged so the median remains \\(17.5\\)."
+            },
+            {
+              "text": "median \\(= 17.5\\)",
+              "note": "Key step: Adjust \\(18, 19, 20\\) symmetrically to keep total \\(60\\) and sum \\(1050\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the original sum and median boundary",
+              "work": "Original \\(\\sum f = 60\\), \\(\\sum fx = 1050\\) (mean \\(= 17.5\\)). Lower half \\(15, 16, 17\\) has \\(6 + 9 + 15 = 30\\) scores, so the 30th score is \\(17\\) and 31st is \\(18\\), giving median \\(17.5\\)."
+            },
+            {
+              "explain": "Keep \\(15, 16, 17\\) unchanged so the median remains \\(17.5\\)",
+              "work": "Keeping frequencies \\(6, 9, 15\\) guarantees the 30th score is still \\(17\\) and 31st is still \\(18\\)."
+            },
+            {
+              "explain": "Adjust \\(18, 19, 20\\) symmetrically to keep total \\(60\\) and sum \\(1050\\)",
+              "work": "Add \\(3\\) to \\(18\\) (\\(14 \\to 17\\)), subtract \\(6\\) from \\(19\\) (\\(11 \\to 5\\)), and add \\(3\\) to \\(20\\) (\\(5 \\to 8\\)). Net count change: \\(+3 - 6 + 3 = 0\\)."
+            },
+            {
+              "explain": "Verify net change in \\(\\sum fx\\) and new mode",
+              "work": "Score sum change: \\(3(18) - 6(19) + 3(20) = 54 - 114 + 60 = 0\\). Mode is now \\(18\\) (frequency \\(17 > 15\\)), while mean and median remain \\(17.5\\)."
             }
           ],
           "timeLimit": 60,

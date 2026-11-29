@@ -2203,6 +2203,59 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q2a",
+          "type": "mc",
+          "stem": "A triangle is inscribed in a rectangle with dimensions \\(12\\text{ cm}\\) and \\(4\\text{ cm}\\) as shown below. Find the area of the triangle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><rect x=\"36\" y=\"36\" width=\"216\" height=\"92\" fill=\"none\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"5,3\"/><polygon points=\"36,128 90,36 252,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"36\" x2=\"90\" y2=\"128\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polyline points=\"90,117 101,117 101,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"22\" x2=\"252\" y2=\"22\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"121.0\" y=\"14.0\" width=\"46\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"144\" y=\"26.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">12 cm</text><line x1=\"272\" y1=\"36\" x2=\"272\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"255.0\" y=\"74.0\" width=\"38\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"274\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">4 cm</text><line x1=\"36\" y1=\"142\" x2=\"88\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"92\" y1=\"142\" x2=\"252\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"63\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"171\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text></svg>"
+          },
+          "options": [
+            "\\(32\\text{ cm}^2\\)",
+            "\\(24\\text{ cm}^2\\)",
+            "\\(48\\text{ cm}^2\\)",
+            "\\(16\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "The triangle's base is the full width of the rectangle (\\(12\\text{ cm}\\)) and its perpendicular height equals the rectangle's height (\\(4\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "12\\text{ cm}",
+              "note": "The triangle's base is the full width of the rectangle (\\(12\\text{ cm}\\)) and its perpendicular height equals the rectangle's height (\\(4\\text{ cm}\\))."
+            },
+            {
+              "text": "4\\text{ cm}",
+              "note": "Key step: Write the triangle area formula."
+            },
+            {
+              "text": "area of the triangle",
+              "note": "Key step: Substitute \\(b = 12\\) and \\(h = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base and perpendicular height",
+              "work": "Base \\(b = 12\\text{ cm}\\) and perpendicular height \\(h = 4\\text{ cm}\\) (highlighted red).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><rect x=\"36\" y=\"36\" width=\"216\" height=\"92\" fill=\"none\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"5,3\"/><polygon points=\"36,128 90,36 252,128\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"36\" x2=\"90\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polyline points=\"90,117 101,117 101,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"22\" x2=\"252\" y2=\"22\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"121.0\" y=\"14.0\" width=\"46\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"144\" y=\"26.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">12 cm</text><line x1=\"272\" y1=\"36\" x2=\"272\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"255.0\" y=\"74.0\" width=\"38\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"274\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">4 cm</text><line x1=\"36\" y1=\"142\" x2=\"88\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"92\" y1=\"142\" x2=\"252\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"63\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"171\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the triangle area formula",
+              "work": "\\(A = \\frac{1}{2}bh\\)."
+            },
+            {
+              "explain": "Substitute \\(b = 12\\) and \\(h = 4\\)",
+              "work": "\\(A = \\frac{1}{2} \\times 12 \\times 4 = 24\\)."
+            },
+            {
+              "explain": "State the area with units",
+              "work": "The area of the triangle is \\(24\\text{ cm}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3644,6 +3697,103 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"48,118 156,118 134,58 70,58\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"70,58 134,58 202,26 138,26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"156,118 224,86 202,26 134,58\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"102\" y1=\"58\" x2=\"102\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"102\" y=\"51\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">6 cm</text><text x=\"110\" y=\"92\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text><text x=\"102\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">8 cm</text><text x=\"200\" y=\"114\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">20 cm</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q5a",
+          "type": "mc",
+          "stem": "The solid below consists of a rectangular prism and a triangular prism. Which calculation correctly shows that the total volume of the solid is \\(V = 35(x + 5)\\text{ cm}^3\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 185\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,24 156,14 216,74 154,84\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"154,84 216,74 216,136 154,146\" fill=\"#f3f4f6\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"34,84 94,24 154,84\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"84\" width=\"120\" height=\"62\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"24\" x2=\"94\" y2=\"84\" stroke=\"#374151\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"94,74 104,74 104,84\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"86\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">8 cm</text><text x=\"94\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan> + 5) cm</text><text x=\"198\" y=\"160\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5 cm</text><text x=\"232\" y=\"112\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(V = (3 + 8) \\times 5(x + 5) = 55(x + 5)\\)",
+            "\\(V = 3 \\times 5(x + 5) + \\frac{1}{2} \\times 8(x + 5) = 19(x + 5)\\)",
+            "\\(V = 3 \\times 5(x + 5) + \\frac{1}{2} \\times 8 \\times 5(x + 5) = 15(x + 5) + 20(x + 5) = 35(x + 5)\\)",
+            "\\(V = 3 \\times 5(x + 5) + 8 \\times 5(x + 5) = 15(x + 5) + 40(x + 5) = 55(x + 5)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the volume of the bottom rectangular prism (\\(3 \\times 5 \\times (x + 5)\\)) and the top triangular prism (\\(\\frac{1}{2} \\times 8 \\times (x + 5) \\times 5\\)), then add them by factoring out \\((x + 5)\\).",
+          "keyPoints": [
+            {
+              "text": "V = 35(x + 5)",
+              "note": "Find the volume of the bottom rectangular prism (\\(3 \\times 5 \\times (x + 5)\\)) and the top triangular prism (\\(\\frac{1}{2} \\times 8 \\times (x + 5) \\times 5\\)), then add them by factoring out \\((x + 5)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the volume of the rectangular prism",
+              "work": "Blue base prism: \\(V_{\\text{rect}} = (x + 5) \\times 5 \\times 3 = 15(x + 5)\\text{ cm}^3\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 185\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,24 156,14 216,74 154,84\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"154,84 216,74 216,136 154,146\" fill=\"rgba(37,99,235,0.10)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"34,84 94,24 154,84\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"84\" width=\"120\" height=\"62\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"24\" x2=\"94\" y2=\"84\" stroke=\"#374151\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"94,74 104,74 104,84\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"86\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">8 cm</text><text x=\"94\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan> + 5) cm</text><text x=\"198\" y=\"160\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5 cm</text><text x=\"232\" y=\"112\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#2563eb\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the volume of the triangular prism",
+              "work": "Green roof prism has triangle base \\((x + 5)\\), height \\(8\\), and depth \\(5\\): \\(V_{\\text{tri}} = \\frac{1}{2}(x + 5)(8)(5) = 20(x + 5)\\text{ cm}^3\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 185\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,24 156,14 216,74 154,84\" fill=\"rgba(22,163,74,0.10)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"154,84 216,74 216,136 154,146\" fill=\"#f3f4f6\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"34,84 94,24 154,84\" fill=\"rgba(22,163,74,0.18)\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"84\" width=\"120\" height=\"62\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"24\" x2=\"94\" y2=\"84\" stroke=\"#16a34a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"94,74 104,74 104,84\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"86\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#16a34a\">8 cm</text><text x=\"94\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan> + 5) cm</text><text x=\"198\" y=\"160\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5 cm</text><text x=\"232\" y=\"112\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two volumes",
+              "work": "\\(V = 15(x + 5) + 20(x + 5)\\)."
+            },
+            {
+              "explain": "Factor out \\((x + 5)\\)",
+              "work": "\\(V = (15 + 20)(x + 5) = 35(x + 5)\\text{ cm}^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q5b",
+          "type": "mc",
+          "stem": "The composite prism below has volume \\(V = 35(x + 5)\\text{ cm}^3\\). If the volume is \\(420\\text{ cm}^3\\), find the value of \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 185\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,24 156,14 216,74 154,84\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"154,84 216,74 216,136 154,146\" fill=\"#f3f4f6\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"34,84 94,24 154,84\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"84\" width=\"120\" height=\"62\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"24\" x2=\"94\" y2=\"84\" stroke=\"#374151\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"94,74 104,74 104,84\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"86\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">8 cm</text><text x=\"94\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan> + 5) cm</text><text x=\"198\" y=\"160\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5 cm</text><text x=\"232\" y=\"112\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(x = 12\\)",
+            "\\(x = 17\\)",
+            "\\(x = 8\\)",
+            "\\(x = 7\\)"
+          ],
+          "answer": 3,
+          "hint": "Set \\(35(x + 5) = 420\\), divide both sides by \\(35\\), and then subtract \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "V = 35(x + 5)",
+              "note": "Set \\(35(x + 5) = 420\\), divide both sides by \\(35\\), and then subtract \\(5\\)."
+            },
+            {
+              "text": "420\\text{ cm}^3",
+              "note": "Key step: Divide both sides by \\(35\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(V = 420\\) into the volume formula",
+              "work": "\\(35(x + 5) = 420\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 185\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,24 156,14 216,74 154,84\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"154,84 216,74 216,136 154,146\" fill=\"rgba(37,99,235,0.10)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"34,84 94,24 154,84\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"84\" width=\"120\" height=\"62\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"24\" x2=\"94\" y2=\"84\" stroke=\"#374151\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><polyline points=\"94,74 104,74 104,84\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"86\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">8 cm</text><text x=\"94\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan> + 5) cm</text><text x=\"198\" y=\"160\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5 cm</text><text x=\"232\" y=\"112\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#2563eb\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide both sides by \\(35\\)",
+              "work": "\\(x + 5 = \\frac{420}{35} = 12\\)."
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides",
+              "work": "\\(x = 12 - 5 = 7\\)."
+            },
+            {
+              "explain": "Check the answer",
+              "work": "\\(35(7 + 5) = 35 \\times 12 = 420\\text{ cm}^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4154,6 +4304,59 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q4",
+          "type": "mc",
+          "stem": "The diagram below shows a hollow cylinder of length \\(15\\text{ cm}\\) with an outer radius of \\(7\\text{ cm}\\) and an inner radius of \\(4\\text{ cm}\\). Find the volume correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 52,36 L 184,36 A 32,48 0 0 1 184,132 L 52,132 A 32,48 0 0 1 52,36 Z\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.7\"/><ellipse cx=\"184\" cy=\"84\" rx=\"32\" ry=\"48\" fill=\"#e5e7eb\" stroke=\"#111827\" stroke-width=\"1.7\"/><ellipse cx=\"184\" cy=\"84\" rx=\"18\" ry=\"27\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"84\" x2=\"184\" y2=\"132\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><line x1=\"184\" y1=\"84\" x2=\"168\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><line x1=\"52\" y1=\"20\" x2=\"184\" y2=\"20\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"96.0\" y=\"12.0\" width=\"44\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"118\" y=\"24.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">15 cm</text><text x=\"184\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">4 cm</text><text x=\"176\" y=\"122\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">7 cm</text></svg>"
+          },
+          "options": [
+            "\\(1555.08\\text{ cm}^3\\)",
+            "\\(1555.09\\text{ cm}^3\\)",
+            "\\(2309.07\\text{ cm}^3\\)",
+            "\\(424.12\\text{ cm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the annular cross-sectional area \\(A = \\pi R^2 - \\pi r^2 = \\pi(7^2 - 4^2)\\), then multiply by the length \\(15\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "outer radius of \\(7\\text{ cm}\\)",
+              "note": "Find the annular cross-sectional area \\(A = \\pi R^2 - \\pi r^2 = \\pi(7^2 - 4^2)\\), then multiply by the length \\(15\\text{ cm}\\)."
+            },
+            {
+              "text": "inner radius of \\(4\\text{ cm}\\)",
+              "note": "Key step: Multiply cross-sectional area by length \\(h = 15\\text{ cm}\\)."
+            },
+            {
+              "text": "volume",
+              "note": "Key step: Evaluate using \\(\\pi \\approx 3.14159265\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the cross-sectional ring area",
+              "work": "\\(A = \\pi R^2 - \\pi r^2 = \\pi(7^2 - 4^2) = \\pi(49 - 16) = 33\\pi\\text{ cm}^2\\) (shaded blue).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 52,36 L 184,36 A 32,48 0 0 1 184,132 L 52,132 A 32,48 0 0 1 52,36 Z\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.7\"/><ellipse cx=\"184\" cy=\"84\" rx=\"32\" ry=\"48\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#111827\" stroke-width=\"1.7\"/><ellipse cx=\"184\" cy=\"84\" rx=\"18\" ry=\"27\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"84\" x2=\"184\" y2=\"132\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><line x1=\"184\" y1=\"84\" x2=\"168\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><line x1=\"52\" y1=\"20\" x2=\"184\" y2=\"20\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"96.0\" y=\"12.0\" width=\"44\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"118\" y=\"24.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">15 cm</text><text x=\"184\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#dc2626\">4 cm</text><text x=\"176\" y=\"122\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#2563eb\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply cross-sectional area by length \\(h = 15\\text{ cm}\\)",
+              "work": "\\(V = A \\times h = 33\\pi \\times 15 = 495\\pi\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "Evaluate using \\(\\pi \\approx 3.14159265\\)",
+              "work": "\\(495\\pi \\approx 1555.08836\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places",
+              "work": "\\(V = 1555.09\\text{ cm}^3\\) (2 d.p.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4368,6 +4571,58 @@
             "\\(216+8\\sqrt3\\text{ m}^2\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q3",
+          "type": "mc",
+          "stem": "The diagram shows a pool built in the shape of an L-shaped prism of uniform depth \\(2\\text{ m}\\), uncovered at the top. The inside of the pool is to be painted. Find the total painted surface area.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 180\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"46,104 134,104 218,56 188,56 236,28 164,28\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"46,104 134,104 134,136 46,136\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"134,104 218,56 218,88 134,136\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"218,56 236,46 236,28 188,56\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"236\" y1=\"28\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"70\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"164\" y1=\"28\" x2=\"164\" y2=\"60\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"164\" y1=\"60\" x2=\"96\" y2=\"104\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"164\" y1=\"60\" x2=\"218\" y2=\"60\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"92\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">25 m</text><text x=\"202\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">6 m</text><text x=\"244\" y=\"48\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 m</text><text x=\"90\" y=\"128\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">8 m</text><text x=\"192\" y=\"120\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">15 m</text></svg>"
+          },
+          "options": [
+            "\\(312\\text{ m}^2\\)",
+            "\\(332\\text{ m}^2\\)",
+            "\\(492\\text{ m}^2\\)",
+            "\\(292\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Painted area = inside walls + L-shaped floor (no top!). The perimeter of the L-shape is the same as the \\(25\\text{ m} \\times 8\\text{ m}\\) bounding rectangle, and the floor is \\(25 \\times 8\\) minus the \\(10 \\times 2\\) corner cutout.",
+          "keyPoints": [
+            {
+              "text": "uncovered at the top",
+              "note": "Painted area = inside walls + L-shaped floor (no top!). The perimeter of the L-shape is the same as the \\(25\\text{ m} \\times 8\\text{ m}\\) bounding rectangle, and the floor is \\(25 \\times 8\\) minus the \\(10 \\times 2\\) corner cutout."
+            },
+            {
+              "text": "painted surface area",
+              "note": "Key step: Calculate the area of all inside vertical walls."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the perimeter of the L-shaped pool",
+              "work": "Push the inner step outward to see the perimeter equals the \\(25\\text{ m} \\times 8\\text{ m}\\) rectangle: \\(P = 2(25 + 8) = 66\\text{ m}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 180\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"46,104 134,104 218,56 188,56 236,28 164,28\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"46,104 134,104 134,136 46,136\" fill=\"rgba(220,38,38,0.16)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"134,104 218,56 218,88 134,136\" fill=\"rgba(220,38,38,0.16)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"218,56 236,46 236,28 188,56\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"236\" y1=\"28\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"70\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"164\" y1=\"28\" x2=\"164\" y2=\"60\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"164\" y1=\"60\" x2=\"96\" y2=\"104\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"164\" y1=\"60\" x2=\"218\" y2=\"60\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"92\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">25 m</text><text x=\"202\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">6 m</text><text x=\"244\" y=\"48\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">2 m</text><text x=\"90\" y=\"128\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">8 m</text><text x=\"192\" y=\"120\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">15 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of all inside vertical walls",
+              "work": "Wall area \\(= \\text{Perimeter} \\times \\text{depth} = 66 \\times 2 = 132\\text{ m}^2\\)."
+            },
+            {
+              "explain": "Calculate the area of the L-shaped floor",
+              "work": "Missing corner has length \\(25 - 15 = 10\\text{ m}\\) and width \\(8 - 6 = 2\\text{ m}\\), so Floor \\(= (25 \\times 8) - (10 \\times 2) = 200 - 20 = 180\\text{ m}^2\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 180\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"46,104 134,104 218,56 188,56 236,28 164,28\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"46,104 134,104 134,136 46,136\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"134,104 218,56 218,88 134,136\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"218,56 236,46 236,28 188,56\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"236\" y1=\"28\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"218\" y1=\"70\" x2=\"236\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"164\" y1=\"28\" x2=\"164\" y2=\"60\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"164\" y1=\"60\" x2=\"96\" y2=\"104\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"164\" y1=\"60\" x2=\"218\" y2=\"60\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"92\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">25 m</text><text x=\"202\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">6 m</text><text x=\"244\" y=\"48\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 m</text><text x=\"90\" y=\"128\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">8 m</text><text x=\"192\" y=\"120\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">15 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Add walls and floor (open top)",
+              "work": "\\(\\text{Painted SA} = 132 + 180 = 312\\text{ m}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

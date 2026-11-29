@@ -2338,6 +2338,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q1",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the right-angled triangle below, correct to two decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"150\" fill=\"#ffffff\"/><line x1=\"42\" y1=\"118\" x2=\"163.9\" y2=\"20.4\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"163.9\" y1=\"20.4\" x2=\"242\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"118\" x2=\"242\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"153.7,28.5 161.9,38.7 172.0,30.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"90\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14.5\" fill=\"#111827\">x</text><text x=\"215\" y=\"68\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">5 cm</text><text x=\"142\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">8 cm</text></svg>"
+          },
+          "options": [
+            "\\(6.24\\text{ cm}\\)",
+            "\\(9.43\\text{ cm}\\)",
+            "\\(6.25\\text{ cm}\\)",
+            "\\(3.00\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(8\\text{ cm}\\) is opposite the \\(90^\\circ\\) right angle (the hypotenuse), so \\(x\\) is a shorter side: \\(x = \\sqrt{8^2 - 5^2}\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "\\(8\\text{ cm}\\) is opposite the \\(90^\\circ\\) right angle (the hypotenuse), so \\(x\\) is a shorter side: \\(x = \\sqrt{8^2 - 5^2}\\)."
+            },
+            {
+              "text": "two decimal places",
+              "note": "Key step: Set up Pythagoras' theorem."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse",
+              "work": "The side opposite the right angle is \\(8\\text{ cm}\\) (red), so \\(x\\) is a shorter side.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"150\" fill=\"#ffffff\"/><line x1=\"42\" y1=\"118\" x2=\"163.9\" y2=\"20.4\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"163.9\" y1=\"20.4\" x2=\"242\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"118\" x2=\"242\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polyline points=\"153.7,28.5 161.9,38.7 172.0,30.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"90\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14.5\" fill=\"#111827\">x</text><text x=\"215\" y=\"68\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">5 cm</text><text x=\"142\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#dc2626\">8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up Pythagoras' theorem",
+              "work": "\\(x^2 + 5^2 = 8^2 \\implies x^2 = 8^2 - 5^2\\)."
+            },
+            {
+              "explain": "Evaluate the difference of squares",
+              "work": "\\(x^2 = 64 - 25 = 39\\)."
+            },
+            {
+              "explain": "Take the square root and round to \\(2\\) d.p.",
+              "work": "\\(x = \\sqrt{39} \\approx 6.244998 \\approx 6.24\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"150\" fill=\"#ffffff\"/><line x1=\"42\" y1=\"118\" x2=\"163.9\" y2=\"20.4\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"163.9\" y1=\"20.4\" x2=\"242\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"42\" y1=\"118\" x2=\"242\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"153.7,28.5 161.9,38.7 172.0,30.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"90\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14.5\" fill=\"#16a34a\">x</text><text x=\"215\" y=\"68\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">5 cm</text><text x=\"142\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">8 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4152,6 +4204,111 @@
             {
               "explain": "Conclude Pythagoras' theorem",
               "work": "The \\(2ab\\) terms cancel cleanly, proving \\(a^2 + b^2 = c^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-sg-q2c",
+          "type": "mc",
+          "stem": "In the \\(12\\text{ cm} \\times 4\\text{ cm}\\) rectangle below, where \\(a = 3\\text{ cm}\\) and \\(b = 9\\text{ cm}\\), find the perimeter of the inscribed triangle correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><rect x=\"36\" y=\"36\" width=\"216\" height=\"92\" fill=\"none\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"5,3\"/><polygon points=\"36,128 90,36 252,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"36\" x2=\"90\" y2=\"128\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polyline points=\"90,117 101,117 101,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"22\" x2=\"252\" y2=\"22\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"121.0\" y=\"14.0\" width=\"46\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"144\" y=\"26.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">12 cm</text><line x1=\"272\" y1=\"36\" x2=\"272\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"255.0\" y=\"74.0\" width=\"38\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"274\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">4 cm</text><line x1=\"36\" y1=\"142\" x2=\"88\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"92\" y1=\"142\" x2=\"252\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"63\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"171\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text></svg>"
+          },
+          "options": [
+            "\\(24.00\\text{ cm}\\)",
+            "\\(26.84\\text{ cm}\\)",
+            "\\(28.00\\text{ cm}\\)",
+            "\\(26.85\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use Pythagoras' theorem in the left right-angled triangle (legs \\(3\\) and \\(4\\)) and in the right right-angled triangle (legs \\(9\\) and \\(4\\)), then add both slanted sides to the \\(12\\text{ cm}\\) base.",
+          "keyPoints": [
+            {
+              "text": "perimeter of the inscribed triangle",
+              "note": "Use Pythagoras' theorem in the left right-angled triangle (legs \\(3\\) and \\(4\\)) and in the right right-angled triangle (legs \\(9\\) and \\(4\\)), then add both slanted sides to the \\(12\\text{ cm}\\) base."
+            },
+            {
+              "text": "2\\) decimal places",
+              "note": "Key step: Find the right slanted side using Pythagoras."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the left slanted side using Pythagoras",
+              "work": "Legs are \\(a = 3\\text{ cm}\\) and \\(h = 4\\text{ cm}\\): \\(\\text{left side} = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5\\text{ cm}\\) (blue).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><rect x=\"36\" y=\"36\" width=\"216\" height=\"92\" fill=\"none\" stroke=\"#374151\" stroke-width=\"1.2\" stroke-dasharray=\"5,3\"/><polygon points=\"36,128 90,36 252,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"36\" x2=\"90\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polyline points=\"90,117 101,117 101,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"36\" y1=\"128\" x2=\"90\" y2=\"36\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"90\" y1=\"36\" x2=\"252\" y2=\"128\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><rect x=\"35.0\" y=\"64.5\" width=\"38\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"54\" y=\"76.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#2563eb\">5 cm</text><rect x=\"162.0\" y=\"64.5\" width=\"48\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"186\" y=\"76.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#16a34a\">√97 cm</text><line x1=\"36\" y1=\"22\" x2=\"252\" y2=\"22\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"121.0\" y=\"14.0\" width=\"46\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"144\" y=\"26.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">12 cm</text><line x1=\"272\" y1=\"36\" x2=\"272\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"255.0\" y=\"74.0\" width=\"38\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"274\" y=\"86.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">4 cm</text><line x1=\"36\" y1=\"142\" x2=\"88\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"92\" y1=\"142\" x2=\"252\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"63\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"171\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the right slanted side using Pythagoras",
+              "work": "Legs are \\(b = 9\\text{ cm}\\) and \\(h = 4\\text{ cm}\\): \\(\\text{right side} = \\sqrt{9^2 + 4^2} = \\sqrt{81 + 16} = \\sqrt{97}\\text{ cm}\\) (green)."
+            },
+            {
+              "explain": "Sum all three sides of the triangle",
+              "work": "\\(P = 12 + 5 + \\sqrt{97} = 17 + \\sqrt{97}\\)."
+            },
+            {
+              "explain": "Evaluate and round to \\(2\\) decimal places",
+              "work": "\\(17 + 9.84886\\ldots = 26.84886\\ldots \\approx 26.85\\text{ cm}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-yr-si-q3",
+          "type": "mc",
+          "stem": "A triangle is formed by cutting a cube with side length \\(6\\text{ cm}\\), as shown below. Find the area of this triangle, giving your answer in \\(\\text{cm}^2\\) correct to one decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect width=\"230\" height=\"195\" fill=\"#ffffff\"/><polygon points=\"42,168 78,26 148,62\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"62\" width=\"106\" height=\"106\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"42,62 78,26 184,26 148,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"184,26 184,132 148,168\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"95\" y=\"185\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(31.2\\text{ cm}^2\\)",
+            "\\(36.0\\text{ cm}^2\\)",
+            "\\(18.0\\text{ cm}^2\\)",
+            "\\(62.4\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Every edge of the shaded triangle is the diagonal of a \\(6\\text{ cm} \\times 6\\text{ cm}\\) square face, so it is an equilateral triangle of side \\(\\sqrt{6^2 + 6^2} = \\sqrt{72}\\text{ cm}\\). Find its height by Pythagoras and then compute \\(\\frac{1}{2}bh\\).",
+          "keyPoints": [
+            {
+              "text": "cube with side length \\(6\\text{ cm}\\)",
+              "note": "Every edge of the shaded triangle is the diagonal of a \\(6\\text{ cm} \\times 6\\text{ cm}\\) square face, so it is an equilateral triangle of side \\(\\sqrt{6^2 + 6^2} = \\sqrt{72}\\text{ cm}\\). Find its height by Pythagoras and then compute \\(\\frac{1}{2}bh\\)."
+            },
+            {
+              "text": "area of this triangle",
+              "note": "Key step: Find the perpendicular height \\(h\\) of the equilateral triangle."
+            },
+            {
+              "text": "one decimal place",
+              "note": "Key step: Calculate the area using \\(A = \\frac{1}{2}bh\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the length of each side of the shaded triangle",
+              "work": "Each red edge is a face diagonal of the \\(6\\text{ cm}\\) cube: \\(s = \\sqrt{6^2 + 6^2} = \\sqrt{72}\\text{ cm}\\). Thus the triangle is equilateral.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect width=\"230\" height=\"195\" fill=\"#ffffff\"/><polygon points=\"42,168 78,26 148,62\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"62\" width=\"106\" height=\"106\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"42,62 78,26 184,26 148,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"184,26 184,132 148,168\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"168\" x2=\"148\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"42\" y1=\"168\" x2=\"78\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"78\" y1=\"26\" x2=\"148\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><rect x=\"92.0\" y=\"120.0\" width=\"48\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"116\" y=\"132.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#dc2626\">√72 cm</text><text x=\"95\" y=\"185\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the perpendicular height \\(h\\) of the equilateral triangle",
+              "work": "Splitting the base in half gives \\(\\frac{1}{2}\\sqrt{72}\\). By Pythagoras: \\(h^2 = (\\sqrt{72})^2 - \\left(\\frac{1}{2}\\sqrt{72}\\right)^2 = 72 - 18 = 54 \\implies h = \\sqrt{54}\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect width=\"230\" height=\"195\" fill=\"#ffffff\"/><polygon points=\"42,168 78,26 148,62\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#111827\" stroke-width=\"1.6\"/><rect x=\"42\" y=\"62\" width=\"106\" height=\"106\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"42,62 78,26 184,26 148,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"184,26 184,132 148,168\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"95\" y=\"185\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area using \\(A = \\frac{1}{2}bh\\)",
+              "work": "\\(A = \\frac{1}{2} \\times \\sqrt{72} \\times \\sqrt{54} = \\frac{1}{2}\\sqrt{3888} \\approx 31.1769\\text{ cm}^2\\)."
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place",
+              "work": "\\(A = 31.2\\text{ cm}^2\\) (1 d.p.)."
             }
           ],
           "timeLimit": 60,
