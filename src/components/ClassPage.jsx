@@ -236,6 +236,33 @@ function ReportsCard({ studentId, studentName, reports, reviews, onOpen }) {
   );
 }
 
+// Every paper the group has worked through in class, newest lesson first. Built from the history already loaded.
+const PAPER_LESSONS_SHOWN = 5;
+const papersOf = (u) => u.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
+
+function PaperRecord({ lessons }) {
+  const [all, setAll] = useState(false);
+  const total = lessons.reduce((n, u) => n + papersOf(u).length, 0);
+  return (
+    <article className="cls-card">
+      <h3>Paper record{total ? <small>{total} {total === 1 ? 'paper' : 'papers'} · {lessons.length} {lessons.length === 1 ? 'lesson' : 'lessons'}</small> : null}</h3>
+      {!total ? <p className="cls-muted">Papers saved in earlier lessons will be listed here.</p> : (
+        <ul className="cls-record">
+          {(all ? lessons : lessons.slice(0, PAPER_LESSONS_SHOWN)).map((u) => (
+            <li key={u.key}>
+              <span className="cls-muted">{shortDate(u.date)}</span>
+              <PaperList papers={papersOf(u)} />
+            </li>
+          ))}
+        </ul>
+      )}
+      {lessons.length > PAPER_LESSONS_SHOWN && (
+        <button type="button" className="cls-link" onClick={() => setAll((v) => !v)}>{all ? 'Show recent only' : `Show all ${lessons.length} lessons`}</button>
+      )}
+    </article>
+  );
+}
+
 // Compact card: just whether there is homework / mistakes to go through. Tap it for the details (modal).
 function HomeworkCard({ title, sessions, openList, mistakes, onAssign, onCheck, showWho = false }) {
   const [open, setOpen] = useState(false);
@@ -666,11 +693,12 @@ function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHo
   }).sort((a, b) => a.name.localeCompare(b.name));
 
   // Earlier lessons of this group, one entry per lesson.
-  const lastUnit = useMemo(() => {
-    if (!sessions) return null;
-    const units = toUnits(sessions.filter((s) => (s.date || '') < unit.date && s.attendance !== 'cancelled'));
-    return units[units.length - 1] || null;
-  }, [sessions, unit.date]);
+  const earlier = useMemo(
+    () => (sessions ? toUnits(sessions.filter((s) => (s.date || '') < unit.date && s.attendance !== 'cancelled')) : []),
+    [sessions, unit.date],
+  );
+  const lastUnit = earlier[earlier.length - 1] || null;
+  const paperLessons = [...earlier].reverse().filter((u) => papersOf(u).length);
   const lastPapers = lastUnit?.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
   const lastTopics = lastUnit?.sessions.find((s) => (s.learnedTopics || []).length)?.learnedTopics || [];
   const years = [...new Set(members.map((m) => m.student?.year || m.student?.level).filter(Boolean))];
@@ -706,6 +734,8 @@ function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHo
             <h3>Papers covered {unit.date === today ? 'today' : `· ${shortDate(unit.date)}`}<button type="button" className="cls-open-pill" onClick={openLesson}>Open lesson</button></h3>
             <PapersEditor unit={unit} />
           </article>
+
+          {sessions && <PaperRecord key={unit.groupId} lessons={paperLessons} />}
         </div>
 
         <aside className="cls-side">
