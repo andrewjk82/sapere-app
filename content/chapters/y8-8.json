@@ -2390,6 +2390,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sd-q3b",
+          "type": "mc",
+          "stem": "In trapezium \\(PQRS\\) below (right angle at \\(S\\), \\(TS = b\\), \\(TR = c\\)), find the length of \\(RS\\) in terms of \\(b\\) and \\(c\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"52,128 52,34 208,62 208,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"52,34 118,128 208,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"52,117 63,117 63,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"208,117 197,117 197,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"42\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">P</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">Q</text><text x=\"214\" y=\"60\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">R</text><text x=\"214\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">S</text><text x=\"118\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T</text><text x=\"42\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">b</text><text x=\"164\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">b</text><text x=\"92\" y=\"76\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">c</text><text x=\"158\" y=\"88\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "\\(\\sqrt{b^2 - c^2}\\)",
+            "\\(\\sqrt{c^2 - b^2}\\)",
+            "\\(\\sqrt{c^2 + b^2}\\)",
+            "\\(c - b\\)"
+          ],
+          "answer": 1,
+          "hint": "Apply Pythagoras' theorem to right-angled \\(\\triangle TSR\\), where \\(c\\) is the hypotenuse and \\(b\\) is one leg.",
+          "keyPoints": [
+            {
+              "text": "length of \\(RS\\)",
+              "note": "Apply Pythagoras' theorem to right-angled \\(\\triangle TSR\\), where \\(c\\) is the hypotenuse and \\(b\\) is one leg."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the right-angled triangle \\(\\triangle TSR\\)",
+              "work": "Green \\(\\triangle TSR\\) has right angle at \\(S\\), hypotenuse \\(TR = c\\), and leg \\(TS = b\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"52,128 52,34 118,128\" fill=\"rgba(37,99,235,0.16)\"/><polygon points=\"208,128 118,128 208,62\" fill=\"rgba(22,163,74,0.16)\"/><polygon points=\"52,128 52,34 208,62 208,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"52,34 118,128 208,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"52,117 63,117 63,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"208,117 197,117 197,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"42\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">P</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">Q</text><text x=\"214\" y=\"60\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">R</text><text x=\"214\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">S</text><text x=\"118\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T</text><text x=\"42\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">b</text><text x=\"164\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">b</text><text x=\"92\" y=\"76\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">c</text><text x=\"158\" y=\"88\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Write Pythagoras' theorem",
+              "work": "\\(RS^2 + b^2 = c^2\\)."
+            },
+            {
+              "explain": "Rearrange for \\(RS^2\\)",
+              "work": "\\(RS^2 = c^2 - b^2\\)."
+            },
+            {
+              "explain": "Take the positive square root",
+              "work": "\\(RS = \\sqrt{c^2 - b^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

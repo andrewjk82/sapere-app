@@ -3786,6 +3786,235 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q12a",
+          "type": "mc",
+          "stem": "The stem-and-leaf plot below shows the time spent (in hours) watching TV by a group of students during one week (including one missing entry \\(\\square\\)). How many students were surveyed?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">□ 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+          },
+          "options": [
+            "\\(23\\)",
+            "\\(25\\)",
+            "\\(24\\)",
+            "\\(26\\)"
+          ],
+          "answer": 1,
+          "hint": "Count EVERY leaf in all four rows — do not forget to include the missing entry box \\(\\square\\) in the first row!",
+          "keyPoints": [
+            {
+              "text": "How many students were surveyed",
+              "note": "Count EVERY leaf in all four rows — do not forget to include the missing entry box \\(\\square\\) in the first row!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count leaves in stems \\(0\\) and \\(1\\)",
+              "work": "Stem \\(0\\) has \\(5\\) leaves (including \\(\\square\\)); stem \\(1\\) has \\(8\\) leaves.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">3 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Count leaves in stems \\(2\\) and \\(3\\)",
+              "work": "Stem \\(2\\) has \\(7\\) leaves; stem \\(3\\) has \\(5\\) leaves."
+            },
+            {
+              "explain": "Sum all four counts",
+              "work": "\\(5 + 8 + 7 + 5 = 25\\)."
+            },
+            {
+              "explain": "State the total",
+              "work": "\\(25\\) students were surveyed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q12b",
+          "type": "mc",
+          "stem": "In the stem-and-leaf plot below, one entry (\\(\\square\\)) in stem \\(0\\) is missing. What is the missing entry if the range is \\(33\\) hours?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">□ 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(1\\)",
+            "\\(3\\)",
+            "\\(2\\)"
+          ],
+          "answer": 2,
+          "hint": "The maximum value is \\(36\\) and the missing entry \\(\\square\\) is the minimum value. Solve \\(36 - \\square = 33\\).",
+          "keyPoints": [
+            {
+              "text": "missing entry",
+              "note": "The maximum value is \\(36\\) and the missing entry \\(\\square\\) is the minimum value. Solve \\(36 - \\square = 33\\)."
+            },
+            {
+              "text": "range is \\(33\\) hours",
+              "note": "Key step: Set up the range equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the maximum value",
+              "work": "The largest score is \\(36\\) (stem \\(3\\), leaf \\(6\\))."
+            },
+            {
+              "explain": "Set up the range equation",
+              "work": "\\(\\text{Range} = \\text{Max} - \\text{Min} \\implies 33 = 36 - \\square\\)."
+            },
+            {
+              "explain": "Solve for \\(\\square\\)",
+              "work": "\\(\\square = 36 - 33 = 3\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">3 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify order in stem \\(0\\)",
+              "work": "\\(3 < 5\\), so \\(3\\) fits cleanly in ascending order."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q12c",
+          "type": "mc",
+          "stem": "With the missing entry \\(\\square = 3\\) filled into the stem-and-leaf plot below, find the mean number of hours spent watching TV.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">□ 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+          },
+          "options": [
+            "\\(19.0\\text{ hours}\\)",
+            "\\(20.0\\text{ hours}\\)",
+            "\\(18.8\\text{ hours}\\)",
+            "\\(19.2\\text{ hours}\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all \\(25\\) scores row by row (\\(31 + 111 + 176 + 162 = 480\\)) and divide by \\(25\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Add all \\(25\\) scores row by row (\\(31 + 111 + 176 + 162 = 480\\)) and divide by \\(25\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum stems \\(0\\) and \\(1\\)",
+              "work": "Stem \\(0\\): \\(3+5+6+8+9 = 31\\). Stem \\(1\\): \\(10+12+12+13+15+15+15+19 = 111\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">3 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum stems \\(2\\) and \\(3\\)",
+              "work": "Stem \\(2\\): \\(22+24+25+25+25+27+28 = 176\\). Stem \\(3\\): \\(30+31+31+34+36 = 162\\)."
+            },
+            {
+              "explain": "Find the grand total",
+              "work": "\\(31 + 111 + 176 + 162 = 480\\)."
+            },
+            {
+              "explain": "Divide by \\(25\\) students",
+              "work": "\\(\\bar{x} = \\frac{480}{25} = 19.2\\text{ hours}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q12d",
+          "type": "mc",
+          "stem": "With the missing entry \\(\\square = 3\\) filled into the stem-and-leaf plot below (\\(25\\) students), what is the median?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">□ 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+          },
+          "options": [
+            "\\(19\\text{ hours}\\)",
+            "\\(15\\text{ hours}\\)",
+            "\\(22\\text{ hours}\\)",
+            "\\(19.2\\text{ hours}\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(25\\) ordered scores, the median is the \\(\\frac{25 + 1}{2} = 13\\text{th}\\) score. Count \\(5\\) leaves in stem \\(0\\) + \\(8\\) leaves in stem \\(1\\) = \\(13\\)!",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "For \\(25\\) ordered scores, the median is the \\(\\frac{25 + 1}{2} = 13\\text{th}\\) score. Count \\(5\\) leaves in stem \\(0\\) + \\(8\\) leaves in stem \\(1\\) = \\(13\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the median position for \\(n = 25\\)",
+              "work": "\\(\\frac{25 + 1}{2} = 13\\text{th}\\) score.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">3 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Count leaves from the start",
+              "work": "Stem \\(0\\) has \\(5\\) scores; stem \\(1\\) has \\(8\\) scores; \\(5 + 8 = 13\\)."
+            },
+            {
+              "explain": "Read the 13th score",
+              "work": "The 13th score is the last leaf of stem \\(1\\), which is \\(19\\)."
+            },
+            {
+              "explain": "State the median",
+              "work": "\\(19\\text{ hours}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q12e",
+          "type": "mc",
+          "stem": "From the stem-and-leaf plot below (with \\(\\square = 3\\)), find the mode.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">□ 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+          },
+          "options": [
+            "\\(12\\) and \\(31\\)",
+            "\\(15\\) and \\(25\\) (bimodal)",
+            "\\(15\\) only",
+            "\\(25\\) only"
+          ],
+          "answer": 1,
+          "hint": "Look for the leaf digit(s) that repeat the most times within the same stem row: both \\(15\\) and \\(25\\) appear \\(3\\) times!",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Look for the leaf digit(s) that repeat the most times within the same stem row: both \\(15\\) and \\(25\\) appear \\(3\\) times!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check repeated values in stem \\(1\\)",
+              "work": "\\(12\\) appears \\(2\\) times and \\(15\\) appears \\(3\\) times.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 132\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"132\" fill=\"#ffffff\"/><line x1=\"68\" y1=\"12\" x2=\"68\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"224\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"44\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Stem</text><text x=\"146\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">Leaf (hours)</text><text x=\"54\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0</text><text x=\"80\" y=\"52\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">3 5 6 8 9</text><text x=\"54\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">1</text><text x=\"80\" y=\"73\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 2 2 3 5 5 5 9</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2</text><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">2 4 5 5 5 7 8</text><text x=\"54\" y=\"115\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3</text><text x=\"80\" y=\"115\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">0 1 1 4 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Check repeated values in stems \\(2\\) and \\(3\\)",
+              "work": "\\(25\\) appears \\(3\\) times and \\(31\\) appears \\(2\\) times."
+            },
+            {
+              "explain": "Compare the highest frequencies",
+              "work": "Both \\(15\\) and \\(25\\) share the maximum frequency of \\(3\\)."
+            },
+            {
+              "explain": "State the bimodal answer",
+              "work": "The modes are \\(15\\) and \\(25\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

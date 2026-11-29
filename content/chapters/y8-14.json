@@ -982,6 +982,59 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sd-q6a",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is a right-angled triangle where \\(AC = 20\\text{ cm}\\) is the longest side, the lengths of \\(AB\\) and \\(BC\\) are integers (in centimetres), and semicircles are drawn on all three sides. Find the exact perimeter of the whole figure in terms of \\(\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 68,42 A 36,36 0 0 0 68,114\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 68,114 A 48,48 0 0 0 164,114\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 164,114 A 60,60 0 0 0 68,42\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"68,42 68,114 164,114\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"56\" y=\"38\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"54\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"170\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text></svg>"
+          },
+          "options": [
+            "\\((24\\pi + 48)\\text{ cm}\\)",
+            "\\(24\\pi\\text{ cm}\\)",
+            "\\(48\\pi\\text{ cm}\\)",
+            "\\(12\\pi\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Scale the \\(3\\text{–}4\\text{–}5\\) Pythagorean triad by \\(4\\) to get integer sides \\(12, 16, 20\\text{ cm}\\). The perimeter consists solely of the three semicircular arcs: \\(\\frac{\\pi}{2}(d_1 + d_2 + d_3)\\).",
+          "keyPoints": [
+            {
+              "text": "AC = 20\\text{ cm}",
+              "note": "Scale the \\(3\\text{–}4\\text{–}5\\) Pythagorean triad by \\(4\\) to get integer sides \\(12, 16, 20\\text{ cm}\\). The perimeter consists solely of the three semicircular arcs: \\(\\frac{\\pi}{2}(d_1 + d_2 + d_3)\\)."
+            },
+            {
+              "text": "integers",
+              "note": "Key step: Write the sum of the three semicircular arcs."
+            },
+            {
+              "text": "exact perimeter of the whole figure in terms of \\(\\pi\\)",
+              "note": "Key step: Sum the diameters."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the integer legs \\(AB\\) and \\(BC\\)",
+              "work": "Scaling the \\(3\\text{–}4\\text{–}5\\) Pythagorean triad by \\(4\\) gives \\(12^2 + 16^2 = 144 + 256 = 400 = 20^2\\), so \\(AB = 12\\text{ cm}\\) and \\(BC = 16\\text{ cm}\\)."
+            },
+            {
+              "explain": "Write the sum of the three semicircular arcs",
+              "work": "Red outer boundary: \\(P = \\frac{1}{2}\\pi d_1 + \\frac{1}{2}\\pi d_2 + \\frac{1}{2}\\pi d_3 = \\frac{\\pi}{2}(20 + 16 + 12)\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 68,42 A 36,36 0 0 0 68,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 68,114 A 48,48 0 0 0 164,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 164,114 A 60,60 0 0 0 68,42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><polygon points=\"68,42 68,114 164,114\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"56\" y=\"38\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"54\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"170\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum the diameters",
+              "work": "\\(20 + 16 + 12 = 48\\text{ cm}\\)."
+            },
+            {
+              "explain": "Simplify to exact form",
+              "work": "\\(P = \\frac{\\pi}{2}(48) = 24\\pi\\text{ cm}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2040,6 +2093,104 @@
             {
               "explain": "Evaluate and round to \\(1\\) decimal place",
               "work": "\\(A = \\frac{32\\pi}{3} \\approx 33.5103\\ldots \\approx 33.5\\text{ cm}^2\\) (1 d.p.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sb-q2",
+          "type": "mc",
+          "stem": "Anne designed a birthday cake in the shape of the number \\(8\\). She used two circular cake pans with diameters of \\(20\\text{ cm}\\), and cut out smaller circles with diameters of \\(6\\text{ cm}\\). The top of the cake is to be covered with icing. What is the exact area of the top surface to be covered?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 215\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect width=\"210\" height=\"215\" fill=\"#ffffff\"/><circle cx=\"105\" cy=\"72\" r=\"42\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"105\" cy=\"72\" r=\"13\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><circle cx=\"105\" cy=\"156\" r=\"42\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"105\" cy=\"156\" r=\"13\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"63\" y1=\"20\" x2=\"147\" y2=\"20\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"105\" y=\"14\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">20 cm</text><line x1=\"92\" y1=\"52\" x2=\"118\" y2=\"52\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"105\" y=\"48\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#111827\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(200\\pi\\text{ cm}^2\\)",
+            "\\(182\\pi\\text{ cm}^2\\)",
+            "\\(91\\pi\\text{ cm}^2\\)",
+            "\\(728\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Halve the diameters first to get radii \\(R = 10\\text{ cm}\\) and \\(r = 3\\text{ cm}\\). Find the area of one annulus (\\(\\pi R^2 - \\pi r^2\\)) and multiply by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "diameters of \\(20\\text{ cm}\\)",
+              "note": "Halve the diameters first to get radii \\(R = 10\\text{ cm}\\) and \\(r = 3\\text{ cm}\\). Find the area of one annulus (\\(\\pi R^2 - \\pi r^2\\)) and multiply by \\(2\\)."
+            },
+            {
+              "text": "diameters of \\(6\\text{ cm}\\)",
+              "note": "Key step: Find the area of one circular ring (annulus)."
+            },
+            {
+              "text": "exact area",
+              "note": "Key step: Double for the two rings of the figure-8 cake."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both diameters to radii",
+              "work": "Outer radius \\(R = \\frac{20}{2} = 10\\text{ cm}\\); inner cutout radius \\(r = \\frac{6}{2} = 3\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 215\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect width=\"210\" height=\"215\" fill=\"#ffffff\"/><circle cx=\"105\" cy=\"72\" r=\"42\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"105\" cy=\"72\" r=\"13\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><circle cx=\"105\" cy=\"156\" r=\"42\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"105\" cy=\"156\" r=\"13\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"63\" y1=\"20\" x2=\"147\" y2=\"20\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"105\" y=\"14\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">20 cm</text><line x1=\"92\" y1=\"52\" x2=\"118\" y2=\"52\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"105\" y=\"48\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of one circular ring (annulus)",
+              "work": "\\(A_{\\text{ring}} = \\pi R^2 - \\pi r^2 = \\pi(10^2 - 3^2) = \\pi(100 - 9) = 91\\pi\\text{ cm}^2\\)."
+            },
+            {
+              "explain": "Double for the two rings of the figure-8 cake",
+              "work": "\\(A_{\\text{total}} = 2 \\times 91\\pi\\)."
+            },
+            {
+              "explain": "State the exact area",
+              "work": "\\(182\\pi\\text{ cm}^2\\) (\\(\\approx 571.8\\text{ cm}^2\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sd-q6b",
+          "type": "mc",
+          "stem": "For the same figure below (\\(\\triangle ABC\\) right-angled with sides \\(12\\text{ cm}, 16\\text{ cm}, 20\\text{ cm}\\) and semicircles on all three sides), find the exact total area in terms of \\(\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 68,42 A 36,36 0 0 0 68,114\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 68,114 A 48,48 0 0 0 164,114\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 164,114 A 60,60 0 0 0 68,42\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"68,42 68,114 164,114\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"56\" y=\"38\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"54\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"170\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text></svg>"
+          },
+          "options": [
+            "\\((100\\pi + 192)\\text{ cm}^2\\)",
+            "\\((50\\pi + 96)\\text{ cm}^2\\)",
+            "\\((100\\pi + 96)\\text{ cm}^2\\)",
+            "\\((200\\pi + 96)\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the areas of the three semicircles (radii \\(6, 8, 10\\text{ cm}\\)) PLUS the area of the central right-angled triangle (\\(\\frac{1}{2} \\times 12 \\times 16\\)).",
+          "keyPoints": [
+            {
+              "text": "exact total area in terms of \\(\\pi\\)",
+              "note": "Add the areas of the three semicircles (radii \\(6, 8, 10\\text{ cm}\\)) PLUS the area of the central right-angled triangle (\\(\\frac{1}{2} \\times 12 \\times 16\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radii of the three semicircles",
+              "work": "\\(r_1 = 6\\text{ cm}\\), \\(r_2 = 8\\text{ cm}\\), \\(r_3 = 10\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 195\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"195\" fill=\"#ffffff\"/><path d=\"M 68,42 A 36,36 0 0 0 68,114\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 68,114 A 48,48 0 0 0 164,114\" fill=\"rgba(22,163,74,0.16)\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 164,114 A 60,60 0 0 0 68,42\" fill=\"rgba(217,119,6,0.16)\" stroke=\"#111827\" stroke-width=\"1.5\"/><polygon points=\"68,42 68,114 164,114\" fill=\"rgba(220,38,38,0.16)\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"56\" y=\"38\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"54\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"170\" y=\"126\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the combined area of the three semicircles",
+              "work": "\\(\\frac{\\pi}{2}(6^2 + 8^2 + 10^2) = \\frac{\\pi}{2}(36 + 64 + 100) = \\frac{\\pi}{2}(200) = 100\\pi\\text{ cm}^2\\)."
+            },
+            {
+              "explain": "Calculate the area of right-angled \\(\\triangle ABC\\)",
+              "work": "\\(\\frac{1}{2} \\times 12 \\times 16 = 96\\text{ cm}^2\\)."
+            },
+            {
+              "explain": "Add both parts for the exact total area",
+              "work": "\\(A = (100\\pi + 96)\\text{ cm}^2\\)."
             }
           ],
           "timeLimit": 60,

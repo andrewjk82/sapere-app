@@ -3790,6 +3790,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q3d",
+          "type": "mc",
+          "stem": "Simplify fully: \\((2f)^3 \\times (4f^2)^2\\).",
+          "options": [
+            "\\(64f^7\\)",
+            "\\(128f^8\\)",
+            "\\(32f^7\\)",
+            "\\(128f^7\\)"
+          ],
+          "answer": 3,
+          "hint": "Expand each power separately: \\((2f)^3 = 8f^3\\) and \\((4f^2)^2 = 16f^4\\), then multiply.",
+          "keyPoints": [
+            {
+              "text": "(2f)^3 \\times (4f^2)^2",
+              "note": "Expand each power separately: \\((2f)^3 = 8f^3\\) and \\((4f^2)^2 = 16f^4\\), then multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2f)^3\\)",
+              "work": "\\(2^3 f^3 = 8f^3\\)."
+            },
+            {
+              "explain": "Expand \\((4f^2)^2\\)",
+              "work": "\\(4^2 (f^2)^2 = 16f^4\\)."
+            },
+            {
+              "explain": "Multiply coefficients and add indices",
+              "work": "\\((8 \\times 16) f^{3+4} = 128f^7\\)."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(128f^7\\) (or \\(2^7 f^7\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q3e",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\frac{2(3e)^3 \\times (2g)^5}{(6eg)^2}\\).",
+          "options": [
+            "\\(48eg^3\\)",
+            "\\(24eg^3\\)",
+            "\\(48e^2g^3\\)",
+            "\\(16eg^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand every power: \\(2(27e^3)(32g^5) = 1728e^3g^5\\) over \\(36e^2g^2\\), then divide coefficients and subtract indices.",
+          "keyPoints": [
+            {
+              "text": "\\frac{2(3e)^3 \\times (2g)^5}{(6eg)^2}",
+              "note": "Expand every power: \\(2(27e^3)(32g^5) = 1728e^3g^5\\) over \\(36e^2g^2\\), then divide coefficients and subtract indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand all brackets",
+              "work": "\\((3e)^3 = 27e^3\\), \\((2g)^5 = 32g^5\\), and \\((6eg)^2 = 36e^2g^2\\)."
+            },
+            {
+              "explain": "Combine numerator coefficients",
+              "work": "\\(2 \\times 27 \\times 32 = 1728\\), giving \\(\\frac{1728e^3g^5}{36e^2g^2}\\)."
+            },
+            {
+              "explain": "Divide coefficients and subtract indices",
+              "work": "\\(\\frac{1728}{36} = 48\\), \\(e^{3-2} = e\\), \\(g^{5-2} = g^3\\)."
+            },
+            {
+              "explain": "State the simplified result",
+              "work": "\\(48eg^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q3f",
+          "type": "mc",
+          "stem": "Simplify fully: \\(21x^0 \\times 3x^2\\).",
+          "options": [
+            "\\(63x^3\\)",
+            "\\(63x^2\\)",
+            "\\(3x^2\\)",
+            "\\(0\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember \\(x^0 = 1\\) (for \\(x \\ne 0\\)), so \\(21x^0 = 21 \\times 1 = 21\\) — only \\(x\\) is raised to the power \\(0\\), NOT \\(21\\)!",
+          "keyPoints": [
+            {
+              "text": "21x^0 \\times 3x^2",
+              "note": "Remember \\(x^0 = 1\\) (for \\(x \\ne 0\\)), so \\(21x^0 = 21 \\times 1 = 21\\) — only \\(x\\) is raised to the power \\(0\\), NOT \\(21\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law to \\(x^0\\)",
+              "work": "\\(x^0 = 1\\), so \\(21x^0 = 21 \\times 1 = 21\\)."
+            },
+            {
+              "explain": "Multiply by \\(3x^2\\)",
+              "work": "\\(21 \\times 3x^2\\)."
+            },
+            {
+              "explain": "Evaluate \\(21 \\times 3\\)",
+              "work": "\\(21 \\times 3 = 63\\)."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(63x^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sd-q1",
+          "type": "mc",
+          "stem": "Simplify the index expression \\(\\frac{(3^{1+x})^2}{(3^x)^2 \\times 3^{-1}}\\).",
+          "options": [
+            "\\(9\\) (or \\(3^2\\))",
+            "\\(3^{2x+3}\\)",
+            "\\(27\\) (or \\(3^3\\))",
+            "\\(3\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both powers of a power to base \\(3\\) (\\(3^{2+2x}\\) over \\(3^{2x-1}\\)), then subtract the exponents and watch \\(2x\\) cancel completely!",
+          "keyPoints": [
+            {
+              "text": "\\frac{(3^{1+x})^2}{(3^x)^2 \\times 3^{-1}}",
+              "note": "Expand both powers of a power to base \\(3\\) (\\(3^{2+2x}\\) over \\(3^{2x-1}\\)), then subtract the exponents and watch \\(2x\\) cancel completely!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the numerator using \\((a^m)^n = a^{mn}\\)",
+              "work": "\\((3^{1+x})^2 = 3^{2(1+x)} = 3^{2 + 2x}\\)."
+            },
+            {
+              "explain": "Simplify the denominator",
+              "work": "\\((3^x)^2 \\times 3^{-1} = 3^{2x} \\times 3^{-1} = 3^{2x - 1}\\)."
+            },
+            {
+              "explain": "Subtract the denominator exponent from the numerator exponent",
+              "work": "\\(3^{(2 + 2x) - (2x - 1)} = 3^{2 + 2x - 2x + 1} = 3^3\\)."
+            },
+            {
+              "explain": "Evaluate \\(3^3\\)",
+              "work": "\\(3^3 = 27\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5718,6 +5874,84 @@
             {
               "explain": "State the final answer",
               "work": "\\(\\frac{1}{p^5q^4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q3g",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\sqrt{16x^4} \\times \\sqrt[3]{8x^3y^{12}}\\).",
+          "options": [
+            "\\(16x^3y^4\\)",
+            "\\(8x^3y^9\\)",
+            "\\(8x^3y^4\\)",
+            "\\(8x^5y^4\\)"
+          ],
+          "answer": 2,
+          "hint": "Take the square root of the first factor (halving exponents) and the cube root of the second factor (dividing exponents by \\(3\\)), then multiply.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16x^4} \\times \\sqrt[3]{8x^3y^{12}}",
+              "note": "Take the square root of the first factor (halving exponents) and the cube root of the second factor (dividing exponents by \\(3\\)), then multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\sqrt{16x^4}\\)",
+              "work": "\\(\\sqrt{16} = 4\\) and \\(\\sqrt{x^4} = x^2\\), giving \\(4x^2\\)."
+            },
+            {
+              "explain": "Simplify \\(\\sqrt[3]{8x^3y^{12}}\\)",
+              "work": "\\(\\sqrt[3]{8} = 2\\), \\(\\sqrt[3]{x^3} = x\\), and \\(\\sqrt[3]{y^{12}} = y^4\\), giving \\(2xy^4\\)."
+            },
+            {
+              "explain": "Multiply the two results",
+              "work": "\\(4x^2 \\times 2xy^4 = 8x^{2+1}y^4\\)."
+            },
+            {
+              "explain": "Write the final answer",
+              "work": "\\(8x^3y^4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q3h",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\left(\\frac{25x^{-2}y^2}{4x^2y^{-4}}\\right)^{-\\frac{1}{2}}\\).",
+          "options": [
+            "\\(\\frac{5y^3}{2x^2}\\)",
+            "\\(\\frac{2x}{5y^3}\\)",
+            "\\(\\frac{2x^2}{5y}\\)",
+            "\\(\\frac{2x^2}{5y^3}\\)"
+          ],
+          "answer": 3,
+          "hint": "First simplify inside the bracket to \\(\\frac{25y^6}{4x^4}\\), then flip the fraction for the negative sign and take the square root for the \\(\\frac{1}{2}\\) power.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{25x^{-2}y^2}{4x^2y^{-4}}\\right)^{-\\frac{1}{2}}",
+              "note": "First simplify inside the bracket to \\(\\frac{25y^6}{4x^4}\\), then flip the fraction for the negative sign and take the square root for the \\(\\frac{1}{2}\\) power."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify inside the bracket using positive indices",
+              "work": "\\(\\frac{25x^{-2}y^2}{4x^2y^{-4}} = \\frac{25y^{2 - (-4)}}{4x^{2 - (-2)}} = \\frac{25y^6}{4x^4}\\)."
+            },
+            {
+              "explain": "Invert the fraction to remove the negative outer index",
+              "work": "\\(\\left(\\frac{25y^6}{4x^4}\\right)^{-\\frac{1}{2}} = \\left(\\frac{4x^4}{25y^6}\\right)^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Apply the square root (power \\(\\frac{1}{2}\\))",
+              "work": "\\(\\sqrt{\\frac{4x^4}{25y^6}} = \\frac{\\sqrt{4}\\sqrt{x^4}}{\\sqrt{25}\\sqrt{y^6}}\\)"
+            },
+            {
+              "explain": "Simplify each root",
+              "work": "\\(\\frac{2x^2}{5y^3}\\)."
             }
           ],
           "timeLimit": 60,

@@ -1861,6 +1861,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q10",
+          "type": "mc",
+          "stem": "A recipe for lemonade requires \\(2\\frac{1}{2}\\) cups of sweetened water for the juice of one lemon. One lemon gives about \\(\\frac{1}{4}\\) of a cup of juice. What is the greatest number of cups of lemonade that can be made using this recipe and \\(12\\) lemons?",
+          "options": [
+            "\\(30\\) cups",
+            "\\(36\\) cups",
+            "\\(27\\) cups",
+            "\\(33\\) cups"
+          ],
+          "answer": 3,
+          "hint": "Add the sweetened water (\\(2\\frac{1}{2}\\) cups) AND the lemon juice (\\(\\frac{1}{4}\\) cup) to find how much lemonade \\(1\\) lemon makes, then multiply by \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "2\\frac{1}{2}\\) cups",
+              "note": "Add the sweetened water (\\(2\\frac{1}{2}\\) cups) AND the lemon juice (\\(\\frac{1}{4}\\) cup) to find how much lemonade \\(1\\) lemon makes, then multiply by \\(12\\)."
+            },
+            {
+              "text": "\\frac{1}{4}\\) of a cup",
+              "note": "Key step: Multiply by \\(12\\) lemons."
+            },
+            {
+              "text": "12\\) lemons",
+              "note": "Key step: Cross-check by adding ingredients separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total lemonade made per lemon",
+              "work": "\\(2\\frac{1}{2} + \\frac{1}{4} = 2\\frac{3}{4} = \\frac{11}{4}\\) cups per lemon."
+            },
+            {
+              "explain": "Multiply by \\(12\\) lemons",
+              "work": "\\(12 \\times \\frac{11}{4} = 3 \\times 11 = 33\\) cups."
+            },
+            {
+              "explain": "Cross-check by adding ingredients separately",
+              "work": "Water: \\(12 \\times 2.5 = 30\\) cups; juice: \\(12 \\times 0.25 = 3\\) cups; total \\(= 30 + 3 = 33\\) cups."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(33\\) cups of lemonade."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6545,6 +6592,53 @@
             {
               "explain": "Verify the sum",
               "work": "\\(3 + 9 = 12\\text{ cm}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q11",
+          "type": "mc",
+          "stem": "An accountant and a clerk earn salaries in the ratio \\(7 : 5\\). The clerk earns \\(\\$28{,}000\\) each year. How much more than the clerk does the accountant earn?",
+          "options": [
+            "\\(\\$11{,}200\\)",
+            "\\(\\$39{,}200\\)",
+            "\\(\\$5{,}600\\)",
+            "\\(\\$8{,}000\\)"
+          ],
+          "answer": 0,
+          "hint": "The clerk's \\(5\\) parts equal \\(\\$28{,}000\\), so \\(1\\) part is \\(\\$5{,}600\\). The accountant earns \\(7 - 5 = 2\\) parts MORE than the clerk!",
+          "keyPoints": [
+            {
+              "text": "7 : 5",
+              "note": "The clerk's \\(5\\) parts equal \\(\\$28{,}000\\), so \\(1\\) part is \\(\\$5{,}600\\). The accountant earns \\(7 - 5 = 2\\) parts MORE than the clerk!"
+            },
+            {
+              "text": "\\$28{,}000",
+              "note": "Key step: Find the difference in ratio parts."
+            },
+            {
+              "text": "How much more",
+              "note": "Key step: Calculate the salary difference."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the value of \\(1\\) ratio part",
+              "work": "Clerk has \\(5\\) parts \\(= \\$28{,}000\\), so \\(1\\) part \\(= \\$28{,}000 \\div 5 = \\$5{,}600\\)."
+            },
+            {
+              "explain": "Find the difference in ratio parts",
+              "work": "Accountant has \\(7\\) parts and clerk has \\(5\\) parts, a difference of \\(7 - 5 = 2\\) parts."
+            },
+            {
+              "explain": "Calculate the salary difference",
+              "work": "\\(2 \\times \\$5{,}600 = \\$11{,}200\\)."
+            },
+            {
+              "explain": "Verify via accountant's full salary",
+              "work": "Accountant earns \\(7 \\times \\$5{,}600 = \\$39{,}200\\); \\(\\$39{,}200 - \\$28{,}000 = \\$11{,}200\\)."
             }
           ],
           "timeLimit": 60,

@@ -4981,6 +4981,41 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q20b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Four-fifths of the members of a club are female. Three-quarters of these females are over 20 years old. What fraction of the members of the club are females over 20 years old? You must show your working.",
+          "options": [
+            "\\(\\frac35\\)",
+            "\\(\\frac{7}{20}\\)",
+            "\\(\\frac45\\)",
+            "\\(\\frac34\\)"
+          ],
+          "answer": 0,
+          "hint": "“Of these females” means take three quarters of the four fifths, so multiply fractions.",
+          "steps": [
+            {
+              "explain": "Write the fraction that are female.",
+              "work": "\\(\\frac45\\)"
+            },
+            {
+              "explain": "Take three quarters of that group by multiplying.",
+              "work": "\\(\\frac34\\times\\frac45=\\frac{3\\times4}{4\\times5}\\)"
+            },
+            {
+              "explain": "Cancel the common factor 4.",
+              "work": "\\(\\frac35\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
         }
       ]
     },
@@ -6559,6 +6594,53 @@
             "sourceMarks": 1,
             "page": 3
           }
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q9",
+          "type": "mc",
+          "stem": "When a tank is \\(\\frac{2}{5}\\) full, there are \\(12{,}000\\text{ L}\\) in it. Find the total capacity of the tank.",
+          "options": [
+            "\\(24{,}000\\text{ L}\\)",
+            "\\(60{,}000\\text{ L}\\)",
+            "\\(30{,}000\\text{ L}\\)",
+            "\\(4{,}800\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(\\frac{1}{5}\\) of the tank by dividing \\(12{,}000\\) by \\(2\\), then multiply by \\(5\\) to get the full capacity.",
+          "keyPoints": [
+            {
+              "text": "\\frac{2}{5}\\) full",
+              "note": "Find \\(\\frac{1}{5}\\) of the tank by dividing \\(12{,}000\\) by \\(2\\), then multiply by \\(5\\) to get the full capacity."
+            },
+            {
+              "text": "12{,}000\\text{ L}",
+              "note": "Key step: Find \\(\\frac{1}{5}\\) of the tank."
+            },
+            {
+              "text": "total capacity",
+              "note": "Key step: Multiply by \\(5\\) to find the full tank (\\(\\frac{5}{5}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the unitary relationship",
+              "work": "\\(\\frac{2}{5}\\) of the tank \\(= 12{,}000\\text{ L}\\)."
+            },
+            {
+              "explain": "Find \\(\\frac{1}{5}\\) of the tank",
+              "work": "\\(12{,}000 \\div 2 = 6{,}000\\text{ L}\\)."
+            },
+            {
+              "explain": "Multiply by \\(5\\) to find the full tank (\\(\\frac{5}{5}\\))",
+              "work": "\\(5 \\times 6{,}000 = 30{,}000\\text{ L}\\)."
+            },
+            {
+              "explain": "Verify",
+              "work": "\\(\\frac{2}{5} \\times 30{,}000 = 12{,}000\\text{ L}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

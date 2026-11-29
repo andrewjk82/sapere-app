@@ -3340,6 +3340,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(w(1 + 2w) - 3w(w + 4)\\).",
+          "options": [
+            "\\(-w^2 - 11w\\)",
+            "\\(-w^2 + 13w\\)",
+            "\\(5w^2 - 11w\\)",
+            "\\(-w^2 - 12w\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully (remember \\(-3w \\times 4 = -12w\\)) and combine like terms in \\(w^2\\) and \\(w\\).",
+          "keyPoints": [
+            {
+              "text": "w(1 + 2w) - 3w(w + 4)",
+              "note": "Expand both brackets carefully (remember \\(-3w \\times 4 = -12w\\)) and combine like terms in \\(w^2\\) and \\(w\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket",
+              "work": "\\(w(1 + 2w) = w + 2w^2\\)."
+            },
+            {
+              "explain": "Expand the second bracket",
+              "work": "\\(-3w(w + 4) = -3w^2 - 12w\\)."
+            },
+            {
+              "explain": "Group like terms",
+              "work": "\\((2w^2 - 3w^2) + (w - 12w)\\)."
+            },
+            {
+              "explain": "Simplify",
+              "work": "\\(-w^2 - 11w\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(h - 4)^2\\).",
+          "options": [
+            "\\(3h^2 - 12h + 48\\)",
+            "\\(3h^2 - 24h + 48\\)",
+            "\\(3h^2 - 48\\)",
+            "\\(9h^2 - 72h + 144\\)"
+          ],
+          "answer": 1,
+          "hint": "Square \\((h - 4)^2 = h^2 - 8h + 16\\) FIRST before multiplying every term by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3(h - 4)^2",
+              "note": "Square \\((h - 4)^2 = h^2 - 8h + 16\\) FIRST before multiplying every term by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the perfect square first",
+              "work": "\\((h - 4)^2 = h^2 - 8h + 16\\)."
+            },
+            {
+              "explain": "Multiply by \\(3\\)",
+              "work": "\\(3(h^2 - 8h + 16)\\)."
+            },
+            {
+              "explain": "Distribute \\(3\\) to all three terms",
+              "work": "\\(3h^2 - 24h + 48\\)."
+            },
+            {
+              "explain": "State the final expanded form",
+              "work": "\\(3h^2 - 24h + 48\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sa-q1c",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x - 3)(2x + 3)\\).",
+          "options": [
+            "\\(2x^2 - 9\\)",
+            "\\(4x^2 - 12x - 9\\)",
+            "\\(4x^2 - 9\\)",
+            "\\(4x^2 + 9\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 2x\\) and \\(b = 3\\).",
+          "keyPoints": [
+            {
+              "text": "(2x - 3)(2x + 3)",
+              "note": "Use the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = 2x\\) and \\(b = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the difference of squares pattern",
+              "work": "\\((a - b)(a + b) = a^2 - b^2\\)."
+            },
+            {
+              "explain": "Substitute \\(a = 2x\\) and \\(b = 3\\)",
+              "work": "\\((2x)^2 - 3^2\\)."
+            },
+            {
+              "explain": "Evaluate each square",
+              "work": "\\((2x)^2 = 4x^2\\) and \\(3^2 = 9\\)."
+            },
+            {
+              "explain": "State the result",
+              "work": "\\(4x^2 - 9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

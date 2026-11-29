@@ -2208,6 +2208,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q7",
+          "type": "mc",
+          "stem": "Are the lines \\(l\\) and \\(m\\) below parallel? Choose the correct conclusion and mathematical reason.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"155\" fill=\"#ffffff\"/><line x1=\"22\" y1=\"78\" x2=\"292\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"18\" x2=\"148\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"18\" x2=\"256\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"148\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">l</text><text x=\"256\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">m</text><text x=\"98\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">(5<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>−10)°</text><text x=\"116\" y=\"68\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>+94)°</text><text x=\"210\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">120°</text></svg>"
+          },
+          "options": [
+            "Yes, \\(l \\parallel m\\): vertically opposite angles give \\(5x - 10 = x + 94 \\implies x = 26\\), so \\(x + 94^\\circ = 120^\\circ\\) and alternate angles are equal",
+            "No, \\(l\\) and \\(m\\) are not parallel because \\(x + 94^\\circ \\ne 120^\\circ\\)",
+            "Yes, \\(l \\parallel m\\) because co-interior angles sum to \\(180^\\circ\\)",
+            "No, because \\(5x - 10 + x + 94 = 180 \\implies x = 16\\) gives \\(110^\\circ \\ne 120^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "First equate the vertically opposite angles \\(5x - 10 = x + 94\\) to find \\(x\\), substitute \\(x\\) into \\((x + 94)^\\circ\\), and compare with the alternate \\(120^\\circ\\) angle on line \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "lines \\(l\\) and \\(m\\)",
+              "note": "First equate the vertically opposite angles \\(5x - 10 = x + 94\\) to find \\(x\\), substitute \\(x\\) into \\((x + 94)^\\circ\\), and compare with the alternate \\(120^\\circ\\) angle on line \\(m\\)."
+            },
+            {
+              "text": "parallel",
+              "note": "Key step: Solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use vertically opposite angles on line \\(l\\)",
+              "work": "\\(5x - 10 = x + 94\\) (red and blue angles).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"155\" fill=\"#ffffff\"/><line x1=\"22\" y1=\"78\" x2=\"292\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"18\" x2=\"148\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"176\" y1=\"18\" x2=\"256\" y2=\"142\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"148\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">l</text><text x=\"256\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">m</text><text x=\"98\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#dc2626\">(5<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>−10)°</text><text x=\"116\" y=\"68\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>+94)°</text><text x=\"210\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">120°</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(4x = 104 \\implies x = 26\\)."
+            },
+            {
+              "explain": "Substitute \\(x = 26\\) into \\((x + 94)^\\circ\\)",
+              "work": "\\(26 + 94 = 120^\\circ\\)."
+            },
+            {
+              "explain": "Compare alternate angles to test parallelism",
+              "work": "Both blue alternate angles equal \\(120^\\circ\\), so \\(l \\parallel m\\) (alternate angles are equal).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"155\" fill=\"#ffffff\"/><line x1=\"22\" y1=\"78\" x2=\"292\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"18\" x2=\"148\" y2=\"142\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"176\" y1=\"18\" x2=\"256\" y2=\"142\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><text x=\"148\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">l</text><text x=\"256\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">m</text><text x=\"98\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">(5<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>−10)°</text><text x=\"116\" y=\"68\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>+94)°</text><text x=\"210\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">120°</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2974,6 +3026,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q4",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the isosceles triangle below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"65%\" height=\"auto\" style=\"max-width:260px;display:block;margin:0 auto;\"><rect width=\"200\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"100,18 42,132 158,132\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"74\" x2=\"76\" y2=\"78\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"78\" x2=\"134\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"72\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">(2<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>+1)°</text><text x=\"132\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">75°</text></svg>"
+          },
+          "options": [
+            "\\(15\\)",
+            "\\(37\\)",
+            "\\(38\\)",
+            "\\(74\\)"
+          ],
+          "answer": 1,
+          "hint": "Base angles of an isosceles triangle are equal, so set \\(2x + 1 = 75\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Base angles of an isosceles triangle are equal, so set \\(2x + 1 = 75\\) and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate the two base angles of the isosceles triangle",
+              "work": "The two marked sides are equal, so their opposite base angles are equal: \\(2x + 1 = 75\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"65%\" height=\"auto\" style=\"max-width:260px;display:block;margin:0 auto;\"><rect width=\"200\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"100,18 42,132 158,132\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"66\" y1=\"74\" x2=\"76\" y2=\"78\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"124\" y1=\"78\" x2=\"134\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"72\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#dc2626\">(2<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">x</tspan>+1)°</text><text x=\"132\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">75°</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides",
+              "work": "\\(2x = 74\\)."
+            },
+            {
+              "explain": "Divide by \\(2\\)",
+              "work": "\\(x = 37\\)."
+            },
+            {
+              "explain": "Verify",
+              "work": "\\(2(37) + 1 = 75^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3241,6 +3338,49 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "nsbhs17-y8-yr-sc-q6",
+          "type": "mc",
+          "stem": "A four-sided figure has two pairs of equal sides and exactly one axis of symmetry. Is the figure a kite, parallelogram, rectangle, or trapezium?",
+          "options": [
+            "Parallelogram",
+            "Rectangle",
+            "Trapezium",
+            "Kite"
+          ],
+          "answer": 3,
+          "hint": "Test the axes of symmetry of each shape: a parallelogram has \\(0\\), a rectangle has \\(2\\), and a kite has exactly \\(1\\) axis of symmetry with two pairs of equal adjacent sides.",
+          "keyPoints": [
+            {
+              "text": "two pairs of equal sides",
+              "note": "Test the axes of symmetry of each shape: a parallelogram has \\(0\\), a rectangle has \\(2\\), and a kite has exactly \\(1\\) axis of symmetry with two pairs of equal adjacent sides."
+            },
+            {
+              "text": "one axis of symmetry",
+              "note": "Key step: Check a rectangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check a parallelogram",
+              "work": "A general parallelogram has two pairs of equal sides, but \\(0\\) axes of symmetry."
+            },
+            {
+              "explain": "Check a rectangle",
+              "work": "A rectangle has two pairs of equal sides, but \\(2\\) axes of symmetry."
+            },
+            {
+              "explain": "Check a trapezium",
+              "work": "A general trapezium does not have two pairs of equal sides."
+            },
+            {
+              "explain": "Confirm a kite",
+              "work": "A kite has two pairs of equal adjacent sides and exactly \\(1\\) axis of symmetry (its main diagonal)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
