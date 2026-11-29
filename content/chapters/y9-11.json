@@ -7238,6 +7238,57 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-se-q3",
+          "type": "mc",
+          "stem": "To show (without drawing a picture) that the points \\(P(0, 1)\\), \\(Q(-4, 7)\\), and \\(R(10, -14)\\) are collinear, what gradients confirm they lie on the same straight line?",
+          "options": [
+            "\\(m_{PQ} = -\\frac{2}{3}\\) and \\(m_{QR} = -\\frac{2}{3}\\), with common point \\(Q\\)",
+            "\\(m_{PQ} = \\frac{3}{2}\\) and \\(m_{QR} = -\\frac{3}{2}\\), which are negatives of each other",
+            "\\(m_{PQ} = -\\frac{3}{2}\\) and \\(m_{QR} = \\frac{2}{3}\\), whose product is \\(-1\\)",
+            "\\(m_{PQ} = -\\frac{3}{2}\\) and \\(m_{QR} = -\\frac{3}{2}\\), with common point \\(Q\\)"
+          ],
+          "answer": 3,
+          "hint": "Compute \\(m_{PQ} = \\frac{7 - 1}{-4 - 0}\\) and \\(m_{QR} = \\frac{-14 - 7}{10 - (-4)}\\). Equal gradients plus a shared point \\(Q\\) prove collinearity.",
+          "keyPoints": [
+            {
+              "text": "P(0, 1)",
+              "note": "Compute \\(m_{PQ} = \\frac{7 - 1}{-4 - 0}\\) and \\(m_{QR} = \\frac{-14 - 7}{10 - (-4)}\\). Equal gradients plus a shared point \\(Q\\) prove collinearity."
+            },
+            {
+              "text": "Q(-4, 7)",
+              "note": "Key step: Calculate the gradient of \\(QR\\)."
+            },
+            {
+              "text": "R(10, -14)",
+              "note": "Key step: Compare the two gradients."
+            },
+            {
+              "text": "collinear",
+              "note": "Key step: Use the common point \\(Q\\) to conclude collinearity."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the gradient of \\(PQ\\)",
+              "work": "\\(m_{PQ} = \\frac{7 - 1}{-4 - 0} = \\frac{6}{-4} = -\\frac{3}{2}\\)."
+            },
+            {
+              "explain": "Calculate the gradient of \\(QR\\)",
+              "work": "\\(m_{QR} = \\frac{-14 - 7}{10 - (-4)} = \\frac{-21}{14} = -\\frac{3}{2}\\)."
+            },
+            {
+              "explain": "Compare the two gradients",
+              "work": "\\(m_{PQ} = m_{QR} = -\\frac{3}{2}\\), so intervals \\(PQ\\) and \\(QR\\) are parallel."
+            },
+            {
+              "explain": "Use the common point \\(Q\\) to conclude collinearity",
+              "work": "Because \\(PQ\\) and \\(QR\\) have the same gradient and share point \\(Q\\), \\(P, Q,\\) and \\(R\\) are collinear."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10908,6 +10959,49 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs16-y9-t4-se-q1",
+          "type": "mc",
+          "stem": "If the straight line \\(ax - 3y + 4 = 0\\) passes through \\((2, 1)\\), find the value of \\(a\\).",
+          "options": [
+            "\\(-\\frac{1}{2}\\)",
+            "\\(\\frac{1}{2}\\)",
+            "\\(-\\frac{7}{2}\\)",
+            "\\(-2\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\((2, 1)\\) lies on the line, substitute \\(x = 2\\) and \\(y = 1\\) into \\(ax - 3y + 4 = 0\\) and solve for \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "ax - 3y + 4 = 0",
+              "note": "Since \\((2, 1)\\) lies on the line, substitute \\(x = 2\\) and \\(y = 1\\) into \\(ax - 3y + 4 = 0\\) and solve for \\(a\\)."
+            },
+            {
+              "text": "(2, 1)",
+              "note": "Key step: Simplify the constant terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 2\\) and \\(y = 1\\) into the equation",
+              "work": "\\(a(2) - 3(1) + 4 = 0\\)."
+            },
+            {
+              "explain": "Simplify the constant terms",
+              "work": "\\(2a - 3 + 4 = 0 \\implies 2a + 1 = 0\\)."
+            },
+            {
+              "explain": "Isolate \\(2a\\)",
+              "work": "\\(2a = -1\\)."
+            },
+            {
+              "explain": "Divide by \\(2\\)",
+              "work": "\\(a = -\\frac{1}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -19126,6 +19220,104 @@
             {
               "explain": "Rearrange into general form \\(Ax + By + C = 0\\): \\(4x + 3y + 18 = 0\\).",
               "work": "\\(4x + 3y + 18 = 0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-se-q2a",
+          "type": "mc",
+          "stem": "Find the equation of the straight line that passes through \\((3, 7)\\) and is parallel to the line \\(y = 5x - 2\\).",
+          "options": [
+            "\\(y = -\\frac{1}{5}x + \\frac{38}{5}\\)",
+            "\\(y = 5x - 8\\)",
+            "\\(y = 5x + 7\\)",
+            "\\(y = 5x - 22\\)"
+          ],
+          "answer": 1,
+          "hint": "Parallel lines have the same gradient (\\(m = 5\\)). Use the point-gradient formula \\(y - y_1 = m(x - x_1)\\) with \\((3, 7)\\).",
+          "keyPoints": [
+            {
+              "text": "(3, 7)",
+              "note": "Parallel lines have the same gradient (\\(m = 5\\)). Use the point-gradient formula \\(y - y_1 = m(x - x_1)\\) with \\((3, 7)\\)."
+            },
+            {
+              "text": "parallel to the line \\(y = 5x - 2\\)",
+              "note": "Key step: Apply the point-gradient formula."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Extract the gradient of the parallel line",
+              "work": "In \\(y = 5x - 2\\), the gradient is \\(m = 5\\), so the new parallel line also has \\(m = 5\\)."
+            },
+            {
+              "explain": "Apply the point-gradient formula",
+              "work": "\\(y - 7 = 5(x - 3)\\)."
+            },
+            {
+              "explain": "Expand the right-hand side",
+              "work": "\\(y - 7 = 5x - 15\\)."
+            },
+            {
+              "explain": "Add \\(7\\) to both sides",
+              "work": "\\(y = 5x - 8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-se-q4",
+          "type": "mc",
+          "stem": "Given the points \\(A(1, -2)\\) and \\(B(-3, 4)\\), find in general form the equation of the line through the origin that is perpendicular to the interval \\(AB\\).",
+          "options": [
+            "\\(2x - 3y = 0\\)",
+            "\\(3x + 2y = 0\\)",
+            "\\(2x + 3y = 0\\)",
+            "\\(3x - 2y = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(m_{AB}\\), take its negative reciprocal \\(m_\\perp\\), write \\(y = m_\\perp x\\) (since it passes through \\((0, 0)\\)), and rearrange to \\(ax + by + c = 0\\) with integer coefficients.",
+          "keyPoints": [
+            {
+              "text": "A(1, -2)",
+              "note": "Find \\(m_{AB}\\), take its negative reciprocal \\(m_\\perp\\), write \\(y = m_\\perp x\\) (since it passes through \\((0, 0)\\)), and rearrange to \\(ax + by + c = 0\\) with integer coefficients."
+            },
+            {
+              "text": "B(-3, 4)",
+              "note": "Key step: Find the perpendicular gradient \\(m_\\perp\\)."
+            },
+            {
+              "text": "general form",
+              "note": "Key step: Write the equation through the origin \\((0, 0)\\)."
+            },
+            {
+              "text": "origin",
+              "note": "Key step: Convert to general form."
+            },
+            {
+              "text": "perpendicular",
+              "note": "Key step: Convert to general form."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient of \\(AB\\)",
+              "work": "\\(m_{AB} = \\frac{4 - (-2)}{-3 - 1} = \\frac{6}{-4} = -\\frac{3}{2}\\)."
+            },
+            {
+              "explain": "Find the perpendicular gradient \\(m_\\perp\\)",
+              "work": "Using \\(m_{AB} \\cdot m_\\perp = -1\\): \\(m_\\perp = \\frac{2}{3}\\)."
+            },
+            {
+              "explain": "Write the equation through the origin \\((0, 0)\\)",
+              "work": "Since \\(b = 0\\), the line is \\(y = \\frac{2}{3}x\\)."
+            },
+            {
+              "explain": "Convert to general form",
+              "work": "Multiply by \\(3\\): \\(3y = 2x \\implies 2x - 3y = 0\\)."
             }
           ],
           "timeLimit": 60,

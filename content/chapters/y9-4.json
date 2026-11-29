@@ -4002,6 +4002,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2a",
+          "type": "mc",
+          "stem": "Factorise fully: \\(18 - 32x^2\\).",
+          "options": [
+            "\\(2(3 - 4x)(3 + 4x)\\)",
+            "\\(2(9 - 16x^2)\\)",
+            "\\((3 - 4x)(3 + 4x)\\)",
+            "\\(2(4x - 3)(4x + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Always extract the common factor \\(2\\) first to get \\(2(9 - 16x^2)\\), then apply the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "18 - 32x^2",
+              "note": "Always extract the common factor \\(2\\) first to get \\(2(9 - 16x^2)\\), then apply the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the HCF \\(2\\)",
+              "work": "\\(18 - 32x^2 = 2(9 - 16x^2)\\)."
+            },
+            {
+              "explain": "Recognise the difference of two squares",
+              "work": "\\(9 - 16x^2 = 3^2 - (4x)^2\\)."
+            },
+            {
+              "explain": "Factorise using \\(a^2 - b^2 = (a - b)(a + b)\\)",
+              "work": "\\(2(3 - 4x)(3 + 4x)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(2(9 - 16x^2) = 18 - 32x^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -1850,6 +1850,55 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs16-y9-t4-sj-q1c",
+          "type": "mc",
+          "stem": "In the congruent \\(7 \\times 3\\) rectangles \\(ABCD\\) and \\(DEBF\\) below, \\(AT = FT = x\\). Using Pythagoras' theorem in \\(\\triangle FTB\\), which equation correctly yields \\(AT = \\frac{20}{7}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 225\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"225\" fill=\"#ffffff\"/><polygon points=\"62,66 244,66 244,144 62,144\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"62,144 118.5,197.8 244,66 187.6,12.2\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><text x=\"48\" y=\"62\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"251\" y=\"70\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"251\" y=\"154\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"47\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"187.6\" y=\"8.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">F</text><text x=\"118.5\" y=\"213.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">E</text><text x=\"126.30000000000001\" y=\"58\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">T</text><text x=\"175.7\" y=\"160\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">W</text></svg>"
+          },
+          "options": [
+            "\\(x^2 + (7 - x)^2 = 3^2 \\implies 2x^2 - 14x + 40 = 0\\)",
+            "\\(x^2 + 7^2 = (3 + x)^2 \\implies 6x = 40 \\implies x = \\frac{20}{3}\\)",
+            "\\(3^2 + (7 - x)^2 = x^2 \\implies 14x = 58 \\implies x = \\frac{29}{7}\\)",
+            "\\(x^2 + 3^2 = (7 - x)^2 \\implies 14x = 40 \\implies x = \\frac{20}{7}\\)"
+          ],
+          "answer": 3,
+          "hint": "In right-angled \\(\\triangle FTB\\) (right angle at \\(F\\)), the two legs are \\(FT = x\\) and \\(FB = 3\\), and the hypotenuse is \\(TB = AB - AT = 7 - x\\).",
+          "keyPoints": [
+            {
+              "text": "AT = FT = x",
+              "note": "In right-angled \\(\\triangle FTB\\) (right angle at \\(F\\)), the two legs are \\(FT = x\\) and \\(FB = 3\\), and the hypotenuse is \\(TB = AB - AT = 7 - x\\)."
+            },
+            {
+              "text": "AT = \\frac{20}{7}",
+              "note": "Key step: Apply Pythagoras' theorem to \\(\\triangle FTB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the three sides of right-angled \\(\\triangle FTB\\)",
+              "work": "Highlighted in red: \\(FT = x\\), \\(FB = DE = 3\\), and hypotenuse \\(TB = AB - AT = 7 - x\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 225\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"225\" fill=\"#ffffff\"/><polygon points=\"187.6,12.2 136.3,66 244,66\" fill=\"rgba(220,38,38,0.16)\"/><polygon points=\"62,66 244,66 244,144 62,144\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"62,144 118.5,197.8 244,66 187.6,12.2\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><text x=\"48\" y=\"62\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"251\" y=\"70\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"251\" y=\"154\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"47\" y=\"152\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"187.6\" y=\"8.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">F</text><text x=\"118.5\" y=\"213.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">E</text><text x=\"126.30000000000001\" y=\"58\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">T</text><text x=\"175.7\" y=\"160\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">W</text><rect x=\"157.0\" y=\"28.5\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"166\" y=\"40.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#dc2626\">x</text><rect x=\"178.0\" y=\"70.5\" width=\"28\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"192\" y=\"82.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#dc2626\">7−x</text><rect x=\"219.0\" y=\"28.5\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"228\" y=\"40.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#dc2626\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to \\(\\triangle FTB\\)",
+              "work": "\\(x^2 + 3^2 = (7 - x)^2\\)."
+            },
+            {
+              "explain": "Expand both sides and cancel \\(x^2\\)",
+              "work": "\\(x^2 + 9 = 49 - 14x + x^2 \\implies 9 = 49 - 14x \\implies 14x = 40\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(x = \\frac{40}{14} = \\frac{20}{7}\\), so \\(AT = \\frac{20}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2732,6 +2781,45 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q2a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\sqrt{54}\\).",
+          "options": [
+            "\\(2\\sqrt{27}\\)",
+            "\\(3\\sqrt{6}\\)",
+            "\\(6\\sqrt{3}\\)",
+            "\\(9\\sqrt{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the largest perfect square factor of \\(54\\) (which is \\(9\\)), split \\(\\sqrt{54} = \\sqrt{9 \\times 6}\\), and evaluate \\(\\sqrt{9}\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{54}",
+              "note": "Find the largest perfect square factor of \\(54\\) (which is \\(9\\)), split \\(\\sqrt{54} = \\sqrt{9 \\times 6}\\), and evaluate \\(\\sqrt{9}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the largest square factor of \\(54\\)",
+              "work": "\\(54 = 9 \\times 6\\), where \\(9 = 3^2\\) is the largest perfect square factor."
+            },
+            {
+              "explain": "Split the surd using \\(\\sqrt{ab} = \\sqrt{a}\\sqrt{b}\\)",
+              "work": "\\(\\sqrt{54} = \\sqrt{9} \\times \\sqrt{6}\\)."
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{9}\\)",
+              "work": "\\(\\sqrt{9} = 3\\), giving \\(3\\sqrt{6}\\)."
+            },
+            {
+              "explain": "Verify simplest form",
+              "work": "\\(6 = 2 \\times 3\\) has no square factor greater than \\(1\\), so \\(3\\sqrt{6}\\) is fully simplified."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4136,6 +4224,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q2b",
+          "type": "mc",
+          "stem": "Simplify fully: \\((\\sqrt{6} - 3)^2\\).",
+          "options": [
+            "\\(15 - 3\\sqrt{6}\\)",
+            "\\(15 + 6\\sqrt{6}\\)",
+            "\\(15 - 6\\sqrt{6}\\)",
+            "\\(6 - 9 = -3\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the perfect square expansion \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = \\sqrt{6}\\) and \\(b = 3\\). Do not forget the middle term \\(-2ab\\)!",
+          "keyPoints": [
+            {
+              "text": "(\\sqrt{6} - 3)^2",
+              "note": "Use the perfect square expansion \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = \\sqrt{6}\\) and \\(b = 3\\). Do not forget the middle term \\(-2ab\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\((a - b)^2 = a^2 - 2ab + b^2\\)",
+              "work": "\\((\\sqrt{6} - 3)^2 = (\\sqrt{6})^2 - 2(\\sqrt{6})(3) + 3^2\\)."
+            },
+            {
+              "explain": "Evaluate each term",
+              "work": "\\((\\sqrt{6})^2 = 6\\), \\(-2(\\sqrt{6})(3) = -6\\sqrt{6}\\), and \\(3^2 = 9\\)."
+            },
+            {
+              "explain": "Combine the rational terms",
+              "work": "\\(6 + 9 - 6\\sqrt{6} = 15 - 6\\sqrt{6}\\)."
+            },
+            {
+              "explain": "State the simplified answer",
+              "work": "\\(15 - 6\\sqrt{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4937,6 +5064,49 @@
             {
               "explain": "Dividing by \\(1\\) gives \\(4 - \\sqrt{6}\\).",
               "work": "\\(\\text{Answer: } 4 - \\sqrt{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q3",
+          "type": "mc",
+          "stem": "Express \\(\\frac{2}{4 - \\sqrt{5}}\\) with a rational denominator.",
+          "options": [
+            "\\(\\frac{8 - 2\\sqrt{5}}{11}\\)",
+            "\\(\\frac{8 + 2\\sqrt{5}}{21}\\)",
+            "\\(\\frac{2(4 + \\sqrt{5})}{-1}\\)",
+            "\\(\\frac{8 + 2\\sqrt{5}}{11}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply numerator and denominator by the conjugate \\(4 + \\sqrt{5}\\), then simplify the denominator using \\((a - b)(a + b) = a^2 - b^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2}{4 - \\sqrt{5}}",
+              "note": "Multiply numerator and denominator by the conjugate \\(4 + \\sqrt{5}\\), then simplify the denominator using \\((a - b)(a + b) = a^2 - b^2\\)."
+            },
+            {
+              "text": "rational denominator",
+              "note": "Key step: Multiply top and bottom by \\(4 + \\sqrt{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the conjugate of the denominator",
+              "work": "The conjugate of \\(4 - \\sqrt{5}\\) is \\(4 + \\sqrt{5}\\)."
+            },
+            {
+              "explain": "Multiply top and bottom by \\(4 + \\sqrt{5}\\)",
+              "work": "\\(\\frac{2}{4 - \\sqrt{5}} \\times \\frac{4 + \\sqrt{5}}{4 + \\sqrt{5}} = \\frac{2(4 + \\sqrt{5})}{(4 - \\sqrt{5})(4 + \\sqrt{5})}\\)."
+            },
+            {
+              "explain": "Expand numerator and apply difference of squares to denominator",
+              "work": "Numerator: \\(8 + 2\\sqrt{5}\\). Denominator: \\(4^2 - (\\sqrt{5})^2 = 16 - 5 = 11\\)."
+            },
+            {
+              "explain": "Write the rationalised fraction",
+              "work": "\\(\\frac{8 + 2\\sqrt{5}}{11}\\)."
             }
           ],
           "timeLimit": 60,

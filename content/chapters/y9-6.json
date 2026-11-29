@@ -4383,6 +4383,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q4",
+          "type": "mc",
+          "stem": "Change the subject of the formula \\(A = \\frac{mx + 1}{x + m}\\) to \\(x\\).",
+          "options": [
+            "\\(x = \\frac{Am - 1}{A - m}\\)",
+            "\\(x = \\frac{1 - Am}{A - m}\\)",
+            "\\(x = \\frac{1 + Am}{A - m}\\)",
+            "\\(x = \\frac{1 - Am}{A + m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides by \\((x + m)\\), expand \\(A(x + m)\\), group all terms containing \\(x\\) on one side, factor out \\(x\\), and divide.",
+          "keyPoints": [
+            {
+              "text": "A = \\frac{mx + 1}{x + m}",
+              "note": "Multiply both sides by \\((x + m)\\), expand \\(A(x + m)\\), group all terms containing \\(x\\) on one side, factor out \\(x\\), and divide."
+            },
+            {
+              "text": "to \\(x\\)",
+              "note": "Key step: Collect \\(x\\)-terms on the left and other terms on the right."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\((x + m)\\)",
+              "work": "\\(A(x + m) = mx + 1 \\implies Ax + Am = mx + 1\\)."
+            },
+            {
+              "explain": "Collect \\(x\\)-terms on the left and other terms on the right",
+              "work": "\\(Ax - mx = 1 - Am\\)."
+            },
+            {
+              "explain": "Factorise \\(x\\) from the left-hand side",
+              "work": "\\(x(A - m) = 1 - Am\\)."
+            },
+            {
+              "explain": "Divide by \\((A - m)\\)",
+              "work": "\\(x = \\frac{1 - Am}{A - m}\\) (equivalently \\(\\frac{Am - 1}{m - A}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -7465,6 +7465,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q6",
+          "type": "mc",
+          "stem": "Simplify \\(2x(2x^2)^2\\).",
+          "options": [
+            "\\(8x^5\\)",
+            "\\(4x^5\\)",
+            "\\(8x^4\\)",
+            "\\(16x^5\\)"
+          ],
+          "answer": 0,
+          "hint": "Square the bracket first — remember to square the coefficient \\(2^2 = 4\\) as well as \\((x^2)^2 = x^4\\) — then multiply by \\(2x\\).",
+          "keyPoints": [
+            {
+              "text": "2x(2x^2)^2",
+              "note": "Square the bracket first — remember to square the coefficient \\(2^2 = 4\\) as well as \\((x^2)^2 = x^4\\) — then multiply by \\(2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the squared bracket first",
+              "work": "\\((2x^2)^2 = 2^2 \\cdot (x^2)^2 = 4x^4\\)."
+            },
+            {
+              "explain": "Multiply by \\(2x\\)",
+              "work": "\\(2x \\times 4x^4\\)."
+            },
+            {
+              "explain": "Multiply coefficients and add indices on \\(x\\)",
+              "work": "\\((2 \\times 4) \\cdot x^{1+4} = 8x^5\\)."
+            },
+            {
+              "explain": "State the simplified result",
+              "work": "\\(8x^5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8141,6 +8180,49 @@
             {
               "explain": "Therefore, the simplified expression is \\(\\dfrac{2}{x}\\).",
               "work": "\\(\\text{Answer: } \\dfrac{2}{x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q7",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2^n \\times 4^{n+1}}{8^{n-2}}\\), expressing your answer with positive indices.",
+          "options": [
+            "\\(2^4\\) (i.e. \\(16\\))",
+            "\\(2^8\\) (i.e. \\(256\\))",
+            "\\(2^{-4}\\)",
+            "\\(2^{6n-4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(4 = 2^2\\) and \\(8 = 2^3\\) so every term has base \\(2\\), expand the powers carefully, and notice that all \\(n\\)-terms cancel out!",
+          "keyPoints": [
+            {
+              "text": "\\frac{2^n \\times 4^{n+1}}{8^{n-2}}",
+              "note": "Convert \\(4 = 2^2\\) and \\(8 = 2^3\\) so every term has base \\(2\\), expand the powers carefully, and notice that all \\(n\\)-terms cancel out!"
+            },
+            {
+              "text": "positive indices",
+              "note": "Key step: Apply the power-of-a-power law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(4\\) and \\(8\\) with base \\(2\\)",
+              "work": "\\(\\frac{2^n \\times (2^2)^{n+1}}{(2^3)^{n-2}}\\)"
+            },
+            {
+              "explain": "Apply the power-of-a-power law",
+              "work": "\\((2^2)^{n+1} = 2^{2n+2}\\) and \\((2^3)^{n-2} = 2^{3n-6}\\), giving \\(\\frac{2^n \\times 2^{2n+2}}{2^{3n-6}}\\)"
+            },
+            {
+              "explain": "Combine numerator indices",
+              "work": "\\(2^{n + (2n+2)} = 2^{3n+2}\\), so the fraction is \\(\\frac{2^{3n+2}}{2^{3n-6}}\\)"
+            },
+            {
+              "explain": "Subtract the denominator index from the numerator index",
+              "work": "\\(2^{(3n+2) - (3n-6)} = 2^{3n + 2 - 3n + 6} = 2^8 = 256\\)."
             }
           ],
           "timeLimit": 60,
@@ -8967,6 +9049,49 @@
             {
               "explain": "Divide both sides by \\(6\\): \\(x = \\dfrac{5}{12}\\).",
               "work": "\\(x = \\dfrac{5}{12}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q4",
+          "type": "mc",
+          "stem": "Write \\(\\frac{1}{\\sqrt{x}}\\) in index form.",
+          "options": [
+            "\\(x^{-\\frac{1}{2}}\\)",
+            "\\(x^{\\frac{1}{2}}\\)",
+            "\\(x^{-2}\\)",
+            "\\(-x^{\\frac{1}{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(\\sqrt{x}\\) as \\(x^{\\frac{1}{2}}\\), then use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{\\sqrt{x}}",
+              "note": "Rewrite \\(\\sqrt{x}\\) as \\(x^{\\frac{1}{2}}\\), then use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\)."
+            },
+            {
+              "text": "index form",
+              "note": "Key step: Apply the negative index law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the square root to a fractional index",
+              "work": "\\(\\sqrt{x} = x^{\\frac{1}{2}}\\), so \\(\\frac{1}{\\sqrt{x}} = \\frac{1}{x^{\\frac{1}{2}}}\\)."
+            },
+            {
+              "explain": "Apply the negative index law",
+              "work": "\\(\\frac{1}{a^n} = a^{-n}\\)."
+            },
+            {
+              "explain": "Move \\(x^{\\frac{1}{2}}\\) to the numerator",
+              "work": "\\(\\frac{1}{x^{\\frac{1}{2}}} = x^{-\\frac{1}{2}}\\)."
+            },
+            {
+              "explain": "State the final index form",
+              "work": "\\(x^{-\\frac{1}{2}}\\)."
             }
           ],
           "timeLimit": 60,
@@ -10342,6 +10467,178 @@
             {
               "explain": "Therefore, \\(xy^n = 3.52 \\times 10^{-1}\\).",
               "work": "\\(\\text{Answer: } 3.52 \\times 10^{-1}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q1",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{9.1^2}{\\sqrt{1 - 0.9^2}}\\) correct to \\(2\\) significant figures.",
+          "options": [
+            "\\(190\\)",
+            "\\(189.98\\)",
+            "\\(180\\)",
+            "\\(200\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute the numerator \\(9.1^2 = 82.81\\) and denominator \\(\\sqrt{1 - 0.81} = \\sqrt{0.19}\\), divide, and round to 2 significant figures (keeping the trailing zero as a placeholder).",
+          "keyPoints": [
+            {
+              "text": "\\frac{9.1^2}{\\sqrt{1 - 0.9^2}}",
+              "note": "Compute the numerator \\(9.1^2 = 82.81\\) and denominator \\(\\sqrt{1 - 0.81} = \\sqrt{0.19}\\), divide, and round to 2 significant figures (keeping the trailing zero as a placeholder)."
+            },
+            {
+              "text": "2\\) significant figures",
+              "note": "Key step: Evaluate the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the numerator",
+              "work": "\\(9.1^2 = 82.81\\)."
+            },
+            {
+              "explain": "Evaluate the denominator",
+              "work": "\\(\\sqrt{1 - 0.9^2} = \\sqrt{1 - 0.81} = \\sqrt{0.19} \\approx 0.4358899\\)."
+            },
+            {
+              "explain": "Divide numerator by denominator",
+              "work": "\\(\\frac{82.81}{0.4358899} \\approx 189.97917\\)."
+            },
+            {
+              "explain": "Round to \\(2\\) significant figures",
+              "work": "The first two significant digits are \\(1\\) and \\(8\\); the next digit is \\(9 \\ge 5\\), so \\(189.979\\ldots\\) rounds to \\(190\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q5a",
+          "type": "mc",
+          "stem": "Express \\(0.05307\\) correct to \\(4\\) decimal places.",
+          "options": [
+            "\\(0.05307\\)",
+            "\\(0.0531\\)",
+            "\\(0.0530\\)",
+            "\\(0.053\\)"
+          ],
+          "answer": 1,
+          "hint": "Count four digits after the decimal point (\\(0, 5, 3, 0\\)). The 5th decimal digit is \\(7 \\ge 5\\), so round the 4th decimal digit up from \\(0\\) to \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "0.05307",
+              "note": "Count four digits after the decimal point (\\(0, 5, 3, 0\\)). The 5th decimal digit is \\(7 \\ge 5\\), so round the 4th decimal digit up from \\(0\\) to \\(1\\)."
+            },
+            {
+              "text": "4\\) decimal places",
+              "note": "Key step: Inspect the 5th decimal digit."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the 4th decimal place",
+              "work": "In \\(0.05307\\), the digits after the decimal point are \\(0\\) (1st), \\(5\\) (2nd), \\(3\\) (3rd), \\(0\\) (4th)."
+            },
+            {
+              "explain": "Inspect the 5th decimal digit",
+              "work": "The 5th decimal digit is \\(7\\)."
+            },
+            {
+              "explain": "Apply the rounding rule",
+              "work": "Since \\(7 \\ge 5\\), increase the 4th decimal digit from \\(0\\) to \\(1\\)."
+            },
+            {
+              "explain": "Write the rounded number",
+              "work": "\\(0.0531\\) (4 d.p.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q5b",
+          "type": "mc",
+          "stem": "Express \\(0.05307\\) correct to \\(3\\) significant figures.",
+          "options": [
+            "\\(0.05\\)",
+            "\\(0.0530\\)",
+            "\\(0.0531\\)",
+            "\\(0.053\\)"
+          ],
+          "answer": 2,
+          "hint": "Leading zeros (\\(0.0\\)) are NOT significant. Start counting significant figures from \\(5\\): the first three are \\(5, 3, 0\\), and the next digit \\(7\\) rounds the \\(0\\) up to \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "0.05307",
+              "note": "Leading zeros (\\(0.0\\)) are NOT significant. Start counting significant figures from \\(5\\): the first three are \\(5, 3, 0\\), and the next digit \\(7\\) rounds the \\(0\\) up to \\(1\\)."
+            },
+            {
+              "text": "3\\) significant figures",
+              "note": "Key step: Identify the first \\(3\\) significant digits."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Skip leading zeros",
+              "work": "The leading zeros in \\(0.05307\\) are placeholders, not significant figures."
+            },
+            {
+              "explain": "Identify the first \\(3\\) significant digits",
+              "work": "Starting at \\(5\\), the first three significant figures are \\(5, 3,\\) and \\(0\\)."
+            },
+            {
+              "explain": "Check the 4th significant digit",
+              "work": "The next digit is \\(7 \\ge 5\\), so round the \\(0\\) up to \\(1\\)."
+            },
+            {
+              "explain": "Write the final answer",
+              "work": "\\(0.0531\\) (3 s.f.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sa-q5c",
+          "type": "mc",
+          "stem": "Express \\(0.05307\\) in scientific notation.",
+          "options": [
+            "\\(5.307 \\times 10^{2}\\)",
+            "\\(5.307 \\times 10^{-3}\\)",
+            "\\(53.07 \\times 10^{-3}\\)",
+            "\\(5.307 \\times 10^{-2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Move the decimal point to the right of the first non-zero digit (\\(5\\)) to get \\(5.307\\). Moving \\(2\\) places right on a number smaller than \\(1\\) gives exponent \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "0.05307",
+              "note": "Move the decimal point to the right of the first non-zero digit (\\(5\\)) to get \\(5.307\\). Moving \\(2\\) places right on a number smaller than \\(1\\) gives exponent \\(-2\\)."
+            },
+            {
+              "text": "scientific notation",
+              "note": "Key step: Count how many places the decimal point moved."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the coefficient between \\(1\\) and \\(10\\)",
+              "work": "Shifting the decimal point after the \\(5\\) gives \\(5.307\\)."
+            },
+            {
+              "explain": "Count how many places the decimal point moved",
+              "work": "From \\(0.05307\\) to \\(5.307\\), the decimal point moved \\(2\\) places to the right."
+            },
+            {
+              "explain": "Determine the sign of the exponent",
+              "work": "Since \\(0.05307 < 1\\), the power of \\(10\\) is negative: \\(10^{-2}\\)."
+            },
+            {
+              "explain": "Write in scientific notation",
+              "work": "\\(5.307 \\times 10^{-2}\\)."
             }
           ],
           "timeLimit": 60,

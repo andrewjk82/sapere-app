@@ -278,6 +278,49 @@
             "grade": "9"
           },
           "xp": 3
+        },
+        {
+          "id": "nsbhs16-y9-t4-se-q2b",
+          "type": "mc",
+          "stem": "What angle \\(\\theta\\) does the line \\(y = 5x - 2\\) make with the positive direction of the \\(x\\)-axis (correct to the nearest minute)?",
+          "options": [
+            "\\(78^\\circ 42'\\)",
+            "\\(63^\\circ 26'\\)",
+            "\\(78^\\circ 41'\\)",
+            "\\(11^\\circ 19'\\)"
+          ],
+          "answer": 2,
+          "hint": "The gradient of a straight line equals \\(\\tan\\theta\\), where \\(\\theta\\) is the angle of inclination with the positive \\(x\\)-axis: solve \\(\\tan\\theta = 5\\).",
+          "keyPoints": [
+            {
+              "text": "y = 5x - 2",
+              "note": "The gradient of a straight line equals \\(\\tan\\theta\\), where \\(\\theta\\) is the angle of inclination with the positive \\(x\\)-axis: solve \\(\\tan\\theta = 5\\)."
+            },
+            {
+              "text": "positive direction of the \\(x\\)-axis",
+              "note": "Key step: Use the inclination formula \\(m = \\tan\\theta\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the gradient \\(m\\) of the line",
+              "work": "From \\(y = 5x - 2\\), the gradient is \\(m = 5\\)."
+            },
+            {
+              "explain": "Use the inclination formula \\(m = \\tan\\theta\\)",
+              "work": "\\(\\tan\\theta = 5\\)."
+            },
+            {
+              "explain": "Take the inverse tangent",
+              "work": "\\(\\theta = \\tan^{-1}(5) \\approx 78.6901^\\circ = 78^\\circ 41' 24''\\)."
+            },
+            {
+              "explain": "Round to the nearest minute",
+              "work": "Since \\(24'' < 30''\\), \\(\\theta = 78^\\circ 41'\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1313,6 +1356,184 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sd-q3",
+          "type": "mc",
+          "stem": "When sketching \\(y = 4\\cos 2\\theta\\) for \\(0^\\circ \\le \\theta \\le 360^\\circ\\), what are its amplitude, period, and \\(\\theta\\)-intercepts?",
+          "options": [
+            "Amplitude \\(4\\), period \\(180^\\circ\\), intercepts at \\(45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ\\)",
+            "Amplitude \\(4\\), period \\(360^\\circ\\), intercepts at \\(90^\\circ, 270^\\circ\\)",
+            "Amplitude \\(2\\), period \\(90^\\circ\\), intercepts at \\(45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ\\)",
+            "Amplitude \\(4\\), period \\(180^\\circ\\), intercepts at \\(0^\\circ, 90^\\circ, 180^\\circ, 270^\\circ, 360^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(y = A\\cos(n\\theta)\\), the amplitude is \\(|A| = 4\\) and the period is \\(\\frac{360^\\circ}{n} = \\frac{360^\\circ}{2} = 180^\\circ\\), so two full cosine waves fit between \\(0^\\circ\\) and \\(360^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "y = 4\\cos 2\\theta",
+              "note": "For \\(y = A\\cos(n\\theta)\\), the amplitude is \\(|A| = 4\\) and the period is \\(\\frac{360^\\circ}{n} = \\frac{360^\\circ}{2} = 180^\\circ\\), so two full cosine waves fit between \\(0^\\circ\\) and \\(360^\\circ\\)."
+            },
+            {
+              "text": "0^\\circ \\le \\theta \\le 360^\\circ",
+              "note": "Key step: Calculate the period."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the amplitude",
+              "work": "In \\(y = 4\\cos 2\\theta\\), the coefficient \\(4\\) gives amplitude \\(4\\), so \\(y\\) oscillates between \\(-4\\) and \\(4\\)."
+            },
+            {
+              "explain": "Calculate the period",
+              "work": "\\(\\text{Period} = \\frac{360^\\circ}{2} = 180^\\circ\\), meaning two complete cycles occur on \\(0^\\circ \\le \\theta \\le 360^\\circ\\)."
+            },
+            {
+              "explain": "Find the \\(\\theta\\)-intercepts where \\(\\cos 2\\theta = 0\\)",
+              "work": "\\(2\\theta = 90^\\circ, 270^\\circ, 450^\\circ, 630^\\circ \\implies \\theta = 45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ\\)."
+            },
+            {
+              "explain": "Sketch the complete wave",
+              "work": "Maximums of \\(4\\) occur at \\(0^\\circ, 180^\\circ, 360^\\circ\\) and minimums of \\(-4\\) at \\(90^\\circ, 270^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"175\" fill=\"#ffffff\"/><line x1=\"28\" y1=\"88\" x2=\"322\" y2=\"88\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"46\" y1=\"18\" x2=\"46\" y2=\"160\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"326\" y=\"92\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"40\" y=\"20\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><text x=\"38\" y=\"32\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">4</text><text x=\"38\" y=\"152\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">−4</text><line x1=\"79.0\" y1=\"84.5\" x2=\"79.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><text x=\"79.0\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">45°</text><line x1=\"112.0\" y1=\"84.5\" x2=\"112.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><text x=\"112.0\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">90°</text><line x1=\"145.0\" y1=\"84.5\" x2=\"145.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><line x1=\"178.0\" y1=\"84.5\" x2=\"178.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><text x=\"178.0\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">180°</text><line x1=\"211.0\" y1=\"84.5\" x2=\"211.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><line x1=\"244.0\" y1=\"84.5\" x2=\"244.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><text x=\"244.0\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">270°</text><line x1=\"277.0\" y1=\"84.5\" x2=\"277.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><line x1=\"310.0\" y1=\"84.5\" x2=\"310.0\" y2=\"91.5\" stroke=\"#374151\" stroke-width=\"1.1\"/><text x=\"310.0\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">360°</text><path d=\"M 46.0,28.0 L 48.2,28.3 L 50.4,29.3 L 52.6,30.9 L 54.8,33.2 L 57.0,36.0 L 59.2,39.5 L 61.4,43.4 L 63.6,47.9 L 65.8,52.7 L 68.0,58.0 L 70.2,63.6 L 72.4,69.5 L 74.6,75.5 L 76.8,81.7 L 79.0,88.0 L 81.2,94.3 L 83.4,100.5 L 85.6,106.5 L 87.8,112.4 L 90.0,118.0 L 92.2,123.3 L 94.4,128.1 L 96.6,132.6 L 98.8,136.5 L 101.0,140.0 L 103.2,142.8 L 105.4,145.1 L 107.6,146.7 L 109.8,147.7 L 112.0,148.0 L 114.2,147.7 L 116.4,146.7 L 118.6,145.1 L 120.8,142.8 L 123.0,140.0 L 125.2,136.5 L 127.4,132.6 L 129.6,128.1 L 131.8,123.3 L 134.0,118.0 L 136.2,112.4 L 138.4,106.5 L 140.6,100.5 L 142.8,94.3 L 145.0,88.0 L 147.2,81.7 L 149.4,75.5 L 151.6,69.5 L 153.8,63.6 L 156.0,58.0 L 158.2,52.7 L 160.4,47.9 L 162.6,43.4 L 164.8,39.5 L 167.0,36.0 L 169.2,33.2 L 171.4,30.9 L 173.6,29.3 L 175.8,28.3 L 178.0,28.0 L 180.2,28.3 L 182.4,29.3 L 184.6,30.9 L 186.8,33.2 L 189.0,36.0 L 191.2,39.5 L 193.4,43.4 L 195.6,47.9 L 197.8,52.7 L 200.0,58.0 L 202.2,63.6 L 204.4,69.5 L 206.6,75.5 L 208.8,81.7 L 211.0,88.0 L 213.2,94.3 L 215.4,100.5 L 217.6,106.5 L 219.8,112.4 L 222.0,118.0 L 224.2,123.3 L 226.4,128.1 L 228.6,132.6 L 230.8,136.5 L 233.0,140.0 L 235.2,142.8 L 237.4,145.1 L 239.6,146.7 L 241.8,147.7 L 244.0,148.0 L 246.2,147.7 L 248.4,146.7 L 250.6,145.1 L 252.8,142.8 L 255.0,140.0 L 257.2,136.5 L 259.4,132.6 L 261.6,128.1 L 263.8,123.3 L 266.0,118.0 L 268.2,112.4 L 270.4,106.5 L 272.6,100.5 L 274.8,94.3 L 277.0,88.0 L 279.2,81.7 L 281.4,75.5 L 283.6,69.5 L 285.8,63.6 L 288.0,58.0 L 290.2,52.7 L 292.4,47.9 L 294.6,43.4 L 296.8,39.5 L 299.0,36.0 L 301.2,33.2 L 303.4,30.9 L 305.6,29.3 L 307.8,28.3 L 310.0,28.0 \" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/><circle cx=\"79.0\" cy=\"88\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"145.0\" cy=\"88\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"211.0\" cy=\"88\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"277.0\" cy=\"88\" r=\"3.5\" fill=\"#dc2626\"/></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sd-q4",
+          "type": "mc",
+          "stem": "In which quadrant does \\(\\theta\\) lie if \\(\\tan\\theta < 0\\) and \\(\\cos\\theta > 0\\)?",
+          "options": [
+            "Quadrant 1",
+            "Quadrant 4",
+            "Quadrant 2",
+            "Quadrant 3"
+          ],
+          "answer": 1,
+          "hint": "Use ASTC (\"All Stations To Central\"): \\(\\cos\\theta > 0\\) in Quadrants 1 and 4, while \\(\\tan\\theta < 0\\) in Quadrants 2 and 4.",
+          "keyPoints": [
+            {
+              "text": "\\tan\\theta < 0",
+              "note": "Use ASTC (\"All Stations To Central\"): \\(\\cos\\theta > 0\\) in Quadrants 1 and 4, while \\(\\tan\\theta < 0\\) in Quadrants 2 and 4."
+            },
+            {
+              "text": "\\cos\\theta > 0",
+              "note": "Key step: Find where \\(\\tan\\theta < 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find where \\(\\cos\\theta > 0\\)",
+              "work": "By ASTC, cosine is positive in Quadrant 1 and Quadrant 4."
+            },
+            {
+              "explain": "Find where \\(\\tan\\theta < 0\\)",
+              "work": "Tangent is positive in Quadrants 1 and 3, so it is negative in Quadrant 2 and Quadrant 4."
+            },
+            {
+              "explain": "Find the quadrant satisfying both conditions",
+              "work": "The only quadrant appearing in both lists is Quadrant 4 (shaded green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 175\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"175\" fill=\"#ffffff\"/><rect x=\"110\" y=\"88\" width=\"84\" height=\"68\" fill=\"rgba(22,163,74,0.16)\"/><line x1=\"26\" y1=\"88\" x2=\"194\" y2=\"88\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"156\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"152\" y=\"60\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#374151\">Q1: All (+)</text><text x=\"68\" y=\"60\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#374151\">Q2: Sin (+)</text><text x=\"68\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#374151\">Q3: Tan (+)</text><text x=\"152\" y=\"122\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#15803d\">Q4: Cos (+)</text><text x=\"152\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#15803d\">tan &lt; 0, cos &gt; 0</text></svg>"
+              }
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(\\theta\\) lies in Quadrant 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sd-q5a",
+          "type": "mc",
+          "stem": "Give the exact value of \\(\\sin 60^\\circ\\).",
+          "options": [
+            "\\(\\frac{1}{\\sqrt{2}}\\)",
+            "\\(\\sqrt{3}\\)",
+            "\\(\\frac{\\sqrt{3}}{2}\\)",
+            "\\(\\frac{1}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the \\(30^\\circ\\)–\\(60^\\circ\\)–\\(90^\\circ\\) special triangle with sides \\(1, \\sqrt{3}, 2\\): the side opposite \\(60^\\circ\\) is \\(\\sqrt{3}\\) and the hypotenuse is \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "Use the \\(30^\\circ\\)–\\(60^\\circ\\)–\\(90^\\circ\\) special triangle with sides \\(1, \\sqrt{3}, 2\\): the side opposite \\(60^\\circ\\) is \\(\\sqrt{3}\\) and the hypotenuse is \\(2\\)."
+            },
+            {
+              "text": "\\sin 60^\\circ",
+              "note": "Key step: Apply the sine definition."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the \\(30^\\circ\\)–\\(60^\\circ\\)–\\(90^\\circ\\) exact triangle",
+              "work": "Splitting an equilateral triangle of side \\(2\\) in half gives sides \\(1\\) (opposite \\(30^\\circ\\)), \\(\\sqrt{3}\\) (opposite \\(60^\\circ\\)), and hypotenuse \\(2\\)."
+            },
+            {
+              "explain": "Apply the sine definition",
+              "work": "\\(\\sin 60^\\circ = \\frac{\\text{opposite}}{\\text{hypotenuse}}\\)"
+            },
+            {
+              "explain": "Substitute the exact side lengths",
+              "work": "\\(\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}\\)."
+            },
+            {
+              "explain": "Verify it is in exact form",
+              "work": "Leave as \\(\\frac{\\sqrt{3}}{2}\\) (do not convert to a decimal)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sd-q5b",
+          "type": "mc",
+          "stem": "Give the exact value of \\(\\cos 225^\\circ\\).",
+          "options": [
+            "\\(\\frac{1}{\\sqrt{2}}\\)",
+            "\\(-\\frac{\\sqrt{3}}{2}\\)",
+            "\\(-\\frac{1}{2}\\)",
+            "\\(-\\frac{1}{\\sqrt{2}}\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(225^\\circ\\) lies in Quadrant 3 (\\(180^\\circ + 45^\\circ\\)), where cosine is negative. Thus \\(\\cos 225^\\circ = -\\cos 45^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "\\(225^\\circ\\) lies in Quadrant 3 (\\(180^\\circ + 45^\\circ\\)), where cosine is negative. Thus \\(\\cos 225^\\circ = -\\cos 45^\\circ\\)."
+            },
+            {
+              "text": "\\cos 225^\\circ",
+              "note": "Key step: Find the acute reference angle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(225^\\circ\\) in its quadrant",
+              "work": "Since \\(180^\\circ < 225^\\circ < 270^\\circ\\), \\(225^\\circ\\) is in Quadrant 3."
+            },
+            {
+              "explain": "Find the acute reference angle",
+              "work": "\\(225^\\circ - 180^\\circ = 45^\\circ\\)."
+            },
+            {
+              "explain": "Determine the sign of cosine in Quadrant 3",
+              "work": "By ASTC, only tangent is positive in Quadrant 3, so cosine is negative: \\(\\cos 225^\\circ = -\\cos 45^\\circ\\)."
+            },
+            {
+              "explain": "Substitute the exact value of \\(\\cos 45^\\circ\\)",
+              "work": "\\(\\cos 225^\\circ = -\\frac{1}{\\sqrt{2}}\\) (equivalently \\(-\\frac{\\sqrt{2}}{2}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1781,6 +2002,55 @@
             {
               "explain": "Therefore, \\(\\theta = 64^\\circ 32'\\) to the nearest minute.",
               "work": "\\(\\text{Answer: } 64^\\circ 32'\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sd-q1",
+          "type": "mc",
+          "stem": "Calculate the value of \\(\\theta\\) in the right-angled triangle below, correct to the nearest minute.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"160\" fill=\"#ffffff\"/><line x1=\"46\" y1=\"134\" x2=\"93\" y2=\"52.6\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"93\" y1=\"52.6\" x2=\"234\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"86.5,63.9 97.8,70.4 104.3,59.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 58.0 113.2 A 24 24 0 0 1 70.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"75\" y=\"127\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">θ</text><text x=\"58\" y=\"88\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">5</text><text x=\"176\" y=\"84\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">9</text></svg>"
+          },
+          "options": [
+            "\\(33^\\circ 45'\\)",
+            "\\(60^\\circ 56'\\)",
+            "\\(60^\\circ 57'\\)",
+            "\\(29^\\circ 3'\\)"
+          ],
+          "answer": 2,
+          "hint": "Relative to angle \\(\\theta\\), side \\(9\\) is opposite and side \\(5\\) is adjacent (the hypotenuse is the blank bottom side). Use \\(\\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(\\theta\\)",
+              "note": "Relative to angle \\(\\theta\\), side \\(9\\) is opposite and side \\(5\\) is adjacent (the hypotenuse is the blank bottom side). Use \\(\\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}\\)."
+            },
+            {
+              "text": "nearest minute",
+              "note": "Key step: Choose the tangent ratio."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the sides relative to \\(\\theta\\)",
+              "work": "The side opposite \\(\\theta\\) is \\(9\\) (red) and the side adjacent to \\(\\theta\\) is \\(5\\) (blue).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"160\" fill=\"#ffffff\"/><line x1=\"46\" y1=\"134\" x2=\"93\" y2=\"52.6\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"93\" y1=\"52.6\" x2=\"234\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"46\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"86.5,63.9 97.8,70.4 104.3,59.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 46.0 134.0 L 58.0 113.2 A 24 24 0 0 1 70.0 134.0 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"none\"/><path d=\"M 58.0 113.2 A 24 24 0 0 1 70.0 134.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.4\"/><text x=\"75\" y=\"127\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#16a34a\">θ</text><text x=\"58\" y=\"88\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#2563eb\">5</text><text x=\"176\" y=\"84\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#dc2626\">9</text><rect x=\"29.0\" y=\"60.5\" width=\"46\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"52\" y=\"71.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#2563eb\">adj = 5</text><rect x=\"174.0\" y=\"58.5\" width=\"48\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"198\" y=\"69.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">opp = 9</text></svg>"
+              }
+            },
+            {
+              "explain": "Choose the tangent ratio",
+              "work": "\\(\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{9}{5} = 1.8\\)."
+            },
+            {
+              "explain": "Apply inverse tangent",
+              "work": "\\(\\theta = \\tan^{-1}\\left(\\frac{9}{5}\\right) \\approx 60.9454^\\circ = 60^\\circ 56' 43''\\)."
+            },
+            {
+              "explain": "Round to the nearest minute",
+              "work": "Since \\(43'' \\ge 30''\\), round up to \\(60^\\circ 57'\\)."
             }
           ],
           "timeLimit": 60,
@@ -2404,6 +2674,61 @@
             "\\(454\\text{ m}\\)"
           ],
           "answer": 2
+        },
+        {
+          "id": "nsbhs16-y9-t4-sd-q2",
+          "type": "mc",
+          "stem": "Calculate the length of \\(CD\\) in the diagram below, correct to the nearest metre.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"36,134 242,26 242,134\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"134\" x2=\"242\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"231,134 231,123 242,123\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 64.3 119.1 A 32 32 0 0 1 68.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 167.4 115.6 A 24 24 0 0 1 176.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"24\" y=\"140\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"152\" y=\"151\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"248\" y=\"148\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"248\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"74\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">43°</text><text x=\"180\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">71°</text><text x=\"252\" y=\"84\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">106 m</text></svg>"
+          },
+          "options": [
+            "\\(114\\text{ m}\\)",
+            "\\(37\\text{ m}\\)",
+            "\\(78\\text{ m}\\)",
+            "\\(77\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find \\(DB\\) in the large right-angled triangle \\(\\triangle ABD\\) using \\(\\tan 43^\\circ\\), find \\(CB\\) in \\(\\triangle ABC\\) using \\(\\tan 71^\\circ\\), and then subtract \\(CD = DB - CB\\).",
+          "keyPoints": [
+            {
+              "text": "length of \\(CD\\)",
+              "note": "Find \\(DB\\) in the large right-angled triangle \\(\\triangle ABD\\) using \\(\\tan 43^\\circ\\), find \\(CB\\) in \\(\\triangle ABC\\) using \\(\\tan 71^\\circ\\), and then subtract \\(CD = DB - CB\\)."
+            },
+            {
+              "text": "nearest metre",
+              "note": "Key step: Find \\(CB\\) in right-angled \\(\\triangle ABC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(DB\\) in right-angled \\(\\triangle ABD\\)",
+              "work": "In \\(\\triangle ABD\\) (blue): \\(\\tan 43^\\circ = \\frac{106}{DB} \\implies DB = \\frac{106}{\\tan 43^\\circ} \\approx 113.671\\text{ m}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"36,134 242,26 242,134\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"36,134 242,26 242,134\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"134\" x2=\"242\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"231,134 231,123 242,123\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 36.0 134.0 L 64.3 119.1 A 32 32 0 0 1 68.0 134.0 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 64.3 119.1 A 32 32 0 0 1 68.0 134.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 167.4 115.6 A 24 24 0 0 1 176.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"24\" y=\"140\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"152\" y=\"151\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"248\" y=\"148\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"248\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"74\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#2563eb\">43°</text><text x=\"180\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">71°</text><text x=\"252\" y=\"84\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">106 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(CB\\) in right-angled \\(\\triangle ABC\\)",
+              "work": "In \\(\\triangle ABC\\) (green): \\(\\tan 71^\\circ = \\frac{106}{CB} \\implies CB = \\frac{106}{\\tan 71^\\circ} \\approx 36.499\\text{ m}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"152,134 242,26 242,134\" fill=\"rgba(22,163,74,0.15)\"/><polygon points=\"36,134 242,26 242,134\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"134\" x2=\"242\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"231,134 231,123 242,123\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 64.3 119.1 A 32 32 0 0 1 68.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 152.0 134.0 L 167.4 115.6 A 24 24 0 0 1 176.0 134.0 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"none\"/><path d=\"M 167.4 115.6 A 24 24 0 0 1 176.0 134.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.4\"/><text x=\"24\" y=\"140\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"152\" y=\"151\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"248\" y=\"148\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"248\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"74\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">43°</text><text x=\"180\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#16a34a\">71°</text><text x=\"252\" y=\"84\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">106 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract to find \\(CD\\)",
+              "work": "\\(CD = DB - CB = \\frac{106}{\\tan 43^\\circ} - \\frac{106}{\\tan 71^\\circ} \\approx 77.172\\text{ m}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 165\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"36,134 242,26 242,134\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"134\" x2=\"242\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"134\" x2=\"152\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><polyline points=\"231,134 231,123 242,123\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 64.3 119.1 A 32 32 0 0 1 68.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 167.4 115.6 A 24 24 0 0 1 176.0 134.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"24\" y=\"140\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"152\" y=\"151\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"248\" y=\"148\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"248\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"74\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">43°</text><text x=\"180\" y=\"128\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">71°</text><text x=\"252\" y=\"84\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">106 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Round to the nearest metre",
+              "work": "\\(CD = 77\\text{ m}\\) (nearest metre)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

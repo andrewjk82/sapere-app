@@ -6931,6 +6931,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q2",
+          "type": "mc",
+          "stem": "Solve simultaneously the equations \\(2x - 3y = 5\\) and \\(5x + 2y = -16\\).",
+          "options": [
+            "\\(x = 2,\\; y = -3\\)",
+            "\\(x = -2,\\; y = 3\\)",
+            "\\(x = -3,\\; y = -2\\)",
+            "\\(x = -2,\\; y = -3\\)"
+          ],
+          "answer": 3,
+          "hint": "Eliminate \\(y\\) by multiplying the first equation by \\(2\\) and the second equation by \\(3\\) so the \\(y\\)-coefficients become \\(-6y\\) and \\(+6y\\), then add.",
+          "keyPoints": [
+            {
+              "text": "2x - 3y = 5",
+              "note": "Eliminate \\(y\\) by multiplying the first equation by \\(2\\) and the second equation by \\(3\\) so the \\(y\\)-coefficients become \\(-6y\\) and \\(+6y\\), then add."
+            },
+            {
+              "text": "5x + 2y = -16",
+              "note": "Key step: Add the two scaled equations to eliminate \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale both equations to match the \\(y\\)-coefficients",
+              "work": "\\(2 \\times (1): 4x - 6y = 10\\). \\(3 \\times (2): 15x + 6y = -48\\)."
+            },
+            {
+              "explain": "Add the two scaled equations to eliminate \\(y\\)",
+              "work": "\\((4x + 15x) + (-6y + 6y) = 10 + (-48) \\implies 19x = -38\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(x = \\frac{-38}{19} = -2\\)."
+            },
+            {
+              "explain": "Substitute \\(x = -2\\) into equation (1) to find \\(y\\)",
+              "work": "\\(2(-2) - 3y = 5 \\implies -4 - 3y = 5 \\implies -3y = 9 \\implies y = -3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -1948,6 +1948,255 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sh-q1a",
+          "type": "mc",
+          "stem": "Given the scores \\(1, 2, 2, 5, 7, 9, 10, 10, 11, 11, 11, 11\\), find the range.",
+          "options": [
+            "\\(9.5\\)",
+            "\\(7.5\\)",
+            "\\(10\\)",
+            "\\(11\\)"
+          ],
+          "answer": 2,
+          "hint": "The data is already sorted from smallest to largest: subtract the minimum value from the maximum value.",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "The data is already sorted from smallest to largest: subtract the minimum value from the maximum value."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the maximum score",
+              "work": "The highest score in the list is \\(11\\)."
+            },
+            {
+              "explain": "Identify the minimum score",
+              "work": "The lowest score in the list is \\(1\\)."
+            },
+            {
+              "explain": "Subtract minimum from maximum",
+              "work": "\\(\\text{Range} = 11 - 1 = 10\\)."
+            },
+            {
+              "explain": "State the range",
+              "work": "The range is \\(10\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sh-q1b",
+          "type": "mc",
+          "stem": "Given the scores \\(1, 2, 2, 5, 7, 9, 10, 10, 11, 11, 11, 11\\), find the median.",
+          "options": [
+            "\\(9\\)",
+            "\\(10\\)",
+            "\\(7.42\\)",
+            "\\(9.5\\)"
+          ],
+          "answer": 3,
+          "hint": "There are \\(12\\) ordered scores, so the median is the average of the 6th and 7th scores.",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "There are \\(12\\) ordered scores, so the median is the average of the 6th and 7th scores."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the number of scores",
+              "work": "There are \\(n = 12\\) scores in ascending order."
+            },
+            {
+              "explain": "Locate the two middle scores (6th and 7th)",
+              "work": "The 6th score is \\(9\\) and the 7th score is \\(10\\)."
+            },
+            {
+              "explain": "Average the two middle scores",
+              "work": "\\(\\text{Median} = \\frac{9 + 10}{2} = \\frac{19}{2} = 9.5\\)."
+            },
+            {
+              "explain": "State the median",
+              "work": "The median is \\(9.5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sh-q1c",
+          "type": "mc",
+          "stem": "Given the scores \\(1, 2, 2, 5, 7, 9, 10, 10, 11, 11, 11, 11\\), find the lower quartile (\\(Q_L\\)) and upper quartile (\\(Q_U\\)).",
+          "options": [
+            "\\(Q_L = 3.5,\\; Q_U = 11\\)",
+            "\\(Q_L = 2,\\; Q_U = 11\\)",
+            "\\(Q_L = 5,\\; Q_U = 10.5\\)",
+            "\\(Q_L = 3.5,\\; Q_U = 10.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the 12 scores into a lower half of 6 scores (\\(1, 2, 2, 5, 7, 9\\)) and an upper half of 6 scores (\\(10, 10, 11, 11, 11, 11\\)), then find the median of each half.",
+          "keyPoints": [
+            {
+              "text": "lower quartile",
+              "note": "Split the 12 scores into a lower half of 6 scores (\\(1, 2, 2, 5, 7, 9\\)) and an upper half of 6 scores (\\(10, 10, 11, 11, 11, 11\\)), then find the median of each half."
+            },
+            {
+              "text": "upper quartile",
+              "note": "Key step: Find the lower quartile \\(Q_L\\) (median of lower half)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split into lower and upper halves of 6 scores each",
+              "work": "Lower half: \\(1, 2, 2, 5, 7, 9\\). Upper half: \\(10, 10, 11, 11, 11, 11\\)."
+            },
+            {
+              "explain": "Find the lower quartile \\(Q_L\\) (median of lower half)",
+              "work": "Average the 3rd and 4th scores of the lower half: \\(Q_L = \\frac{2 + 5}{2} = 3.5\\)."
+            },
+            {
+              "explain": "Find the upper quartile \\(Q_U\\) (median of upper half)",
+              "work": "Average the 3rd and 4th scores of the upper half: \\(Q_U = \\frac{11 + 11}{2} = 11\\)."
+            },
+            {
+              "explain": "State both quartiles",
+              "work": "\\(Q_L = 3.5\\) and \\(Q_U = 11\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sh-q1d",
+          "type": "mc",
+          "stem": "Given the scores \\(1, 2, 2, 5, 7, 9, 10, 10, 11, 11, 11, 11\\), find the interquartile range (IQR).",
+          "options": [
+            "\\(6\\)",
+            "\\(7.5\\)",
+            "\\(10\\)",
+            "\\(9\\)"
+          ],
+          "answer": 1,
+          "hint": "The interquartile range is \\(\\text{IQR} = Q_U - Q_L\\).",
+          "keyPoints": [
+            {
+              "text": "interquartile range",
+              "note": "The interquartile range is \\(\\text{IQR} = Q_U - Q_L\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the lower and upper quartiles",
+              "work": "From the two halves of 6 scores, \\(Q_L = \\frac{2 + 5}{2} = 3.5\\) and \\(Q_U = \\frac{11 + 11}{2} = 11\\)."
+            },
+            {
+              "explain": "Apply the IQR formula",
+              "work": "\\(\\text{IQR} = Q_U - Q_L\\)."
+            },
+            {
+              "explain": "Subtract \\(Q_L\\) from \\(Q_U\\)",
+              "work": "\\(11 - 3.5 = 7.5\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "The interquartile range is \\(7.5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sh-q1e",
+          "type": "mc",
+          "stem": "When drawing a box-and-whisker plot for the scores \\(1, 2, 2, 5, 7, 9, 10, 10, 11, 11, 11, 11\\), which five-number summary (Min, \\(Q_L\\), Median, \\(Q_U\\), Max) is correct?",
+          "options": [
+            "\\(1,\\; 3.5,\\; 9,\\; 11,\\; 11\\)",
+            "\\(1,\\; 5,\\; 9.5,\\; 10,\\; 11\\)",
+            "\\(1,\\; 3.5,\\; 9.5,\\; 11,\\; 11\\) (no right whisker since \\(Q_U = \\text{Max} = 11\\))",
+            "\\(1,\\; 2,\\; 9.5,\\; 10.5,\\; 11\\)"
+          ],
+          "answer": 2,
+          "hint": "Combine Min \\(= 1\\), \\(Q_L = 3.5\\), Median \\(= 9.5\\), \\(Q_U = 11\\), and Max \\(= 11\\). Notice that because \\(Q_U = \\text{Max} = 11\\), the right whisker has length \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "box-and-whisker plot",
+              "note": "Combine Min \\(= 1\\), \\(Q_L = 3.5\\), Median \\(= 9.5\\), \\(Q_U = 11\\), and Max \\(= 11\\). Notice that because \\(Q_U = \\text{Max} = 11\\), the right whisker has length \\(0\\)."
+            },
+            {
+              "text": "five-number summary",
+              "note": "Key step: Identify the median."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the minimum and maximum",
+              "work": "\\(\\text{Min} = 1\\) and \\(\\text{Max} = 11\\)."
+            },
+            {
+              "explain": "Identify the median",
+              "work": "\\(\\text{Median} = \\frac{9 + 10}{2} = 9.5\\)."
+            },
+            {
+              "explain": "Identify \\(Q_L\\) and \\(Q_U\\)",
+              "work": "\\(Q_L = 3.5\\) and \\(Q_U = 11\\). Because \\(Q_U = \\text{Max} = 11\\), the upper whisker collapses onto the right edge of the box."
+            },
+            {
+              "explain": "Visualise the box-and-whisker plot",
+              "work": "The scaled plot spans from \\(1\\) to \\(11\\) with box edges at \\(3.5\\) and \\(11\\) and median line at \\(9.5\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 110\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"110\" fill=\"#ffffff\"/><line x1=\"18\" y1=\"78\" x2=\"324\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"74\" x2=\"30\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"30\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">1</text><line x1=\"58\" y1=\"74\" x2=\"58\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"58\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">2</text><line x1=\"86\" y1=\"74\" x2=\"86\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"86\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">3</text><line x1=\"114\" y1=\"74\" x2=\"114\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"114\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">4</text><line x1=\"142\" y1=\"74\" x2=\"142\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"142\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">5</text><line x1=\"170\" y1=\"74\" x2=\"170\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"170\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">6</text><line x1=\"198\" y1=\"74\" x2=\"198\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"198\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">7</text><line x1=\"226\" y1=\"74\" x2=\"226\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"226\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">8</text><line x1=\"254\" y1=\"74\" x2=\"254\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"254\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">9</text><line x1=\"282\" y1=\"74\" x2=\"282\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"282\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">10</text><line x1=\"310\" y1=\"74\" x2=\"310\" y2=\"82\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"310\" y=\"97\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">11</text><line x1=\"30\" y1=\"44\" x2=\"100\" y2=\"44\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"30\" y1=\"34\" x2=\"30\" y2=\"54\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><rect x=\"100\" y=\"28\" width=\"210\" height=\"32\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"268\" y1=\"28\" x2=\"268\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"100\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1d4ed8\">Q₁=3.5</text><text x=\"268\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">Med=9.5</text><text x=\"310\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#1d4ed8\">Q₃=11</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sh-q2",
+          "type": "mc",
+          "stem": "The mean of a set of \\(14\\) scores is \\(35\\). After a new score is added, the mean rises to \\(36\\). Find the score that was added.",
+          "options": [
+            "\\(49\\)",
+            "\\(37\\)",
+            "\\(51\\)",
+            "\\(50\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the sum of the original \\(14\\) scores (\\(14 \\times 35\\)) and the new sum of all \\(15\\) scores (\\(15 \\times 36\\)), then subtract.",
+          "keyPoints": [
+            {
+              "text": "14\\) scores is \\(35\\)",
+              "note": "Find the sum of the original \\(14\\) scores (\\(14 \\times 35\\)) and the new sum of all \\(15\\) scores (\\(15 \\times 36\\)), then subtract."
+            },
+            {
+              "text": "mean rises to \\(36\\)",
+              "note": "Key step: Set up the equation for the new mean of \\(15\\) scores."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the original total of the \\(14\\) scores",
+              "work": "\\(\\text{Original total} = 14 \\times 35 = 490\\)."
+            },
+            {
+              "explain": "Set up the equation for the new mean of \\(15\\) scores",
+              "work": "Let the added score be \\(x\\): \\(\\frac{490 + x}{15} = 36\\)."
+            },
+            {
+              "explain": "Multiply both sides by \\(15\\)",
+              "work": "\\(490 + x = 15 \\times 36 = 540\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(x = 540 - 490 = 50\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

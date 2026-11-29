@@ -4416,6 +4416,45 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q1b",
+          "type": "mc",
+          "stem": "Solve the equation \\(2(4x - 1) = 5x + 6\\).",
+          "options": [
+            "\\(x = \\frac{4}{3}\\)",
+            "\\(x = 8\\)",
+            "\\(x = \\frac{8}{3}\\)",
+            "\\(x = \\frac{7}{3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand \\(2(4x - 1) = 8x - 2\\), subtract \\(5x\\) from both sides, add \\(2\\) to both sides, and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "2(4x - 1) = 5x + 6",
+              "note": "Expand \\(2(4x - 1) = 8x - 2\\), subtract \\(5x\\) from both sides, add \\(2\\) to both sides, and divide by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket",
+              "work": "\\(8x - 2 = 5x + 6\\)."
+            },
+            {
+              "explain": "Subtract \\(5x\\) from both sides",
+              "work": "\\(3x - 2 = 6\\)."
+            },
+            {
+              "explain": "Add \\(2\\) to both sides",
+              "work": "\\(3x = 8\\)."
+            },
+            {
+              "explain": "Divide by \\(3\\)",
+              "work": "\\(x = \\frac{8}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7724,6 +7763,84 @@
             {
               "explain": "Divide both sides by \\(-7\\): \\(x = \\dfrac{3}{7}\\).",
               "work": "\\(x = \\dfrac{3}{7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q1a",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{5}{x - 2} = \\frac{2}{x}\\).",
+          "options": [
+            "\\(x = -4\\)",
+            "\\(x = -\\frac{4}{3}\\)",
+            "\\(x = \\frac{4}{3}\\)",
+            "\\(x = -\\frac{4}{7}\\)"
+          ],
+          "answer": 1,
+          "hint": "Cross-multiply to obtain \\(5x = 2(x - 2)\\), expand the right-hand side, and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{5}{x - 2} = \\frac{2}{x}",
+              "note": "Cross-multiply to obtain \\(5x = 2(x - 2)\\), expand the right-hand side, and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply to clear denominators",
+              "work": "\\(5x = 2(x - 2)\\) (with \\(x \\ne 0, 2\\))."
+            },
+            {
+              "explain": "Expand the bracket",
+              "work": "\\(5x = 2x - 4\\)."
+            },
+            {
+              "explain": "Subtract \\(2x\\) from both sides",
+              "work": "\\(3x = -4\\)."
+            },
+            {
+              "explain": "Divide by \\(3\\)",
+              "work": "\\(x = -\\frac{4}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q1c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{2x + 1}{3} = \\frac{x}{2} - 1\\).",
+          "options": [
+            "\\(x = -3\\)",
+            "\\(x = 8\\)",
+            "\\(x = -4\\)",
+            "\\(x = -8\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every single term — including the \\(-1\\) — by the lowest common denominator \\(6\\), then expand and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x + 1}{3} = \\frac{x}{2} - 1",
+              "note": "Multiply every single term — including the \\(-1\\) — by the lowest common denominator \\(6\\), then expand and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by the LCD \\(6\\)",
+              "work": "\\(2(2x + 1) = 3x - 6\\)."
+            },
+            {
+              "explain": "Expand the left-hand side",
+              "work": "\\(4x + 2 = 3x - 6\\)."
+            },
+            {
+              "explain": "Subtract \\(3x\\) and subtract \\(2\\) from both sides",
+              "work": "\\(x = -6 - 2 = -8\\)."
+            },
+            {
+              "explain": "Verify by substitution",
+              "work": "LHS \\(= \\frac{-16 + 1}{3} = -5\\); RHS \\(= \\frac{-8}{2} - 1 = -4 - 1 = -5\\)."
             }
           ],
           "timeLimit": 60,
@@ -14693,6 +14810,45 @@
             {
               "explain": "Add \\(3\\) to get the number of women \\(w = m + 3\\): \\(5 \\le w \\le 9\\).",
               "work": "\\(5 \\le w \\le 9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sf-q3",
+          "type": "mc",
+          "stem": "Solve the inequality \\(1 - 2x > 7\\).",
+          "options": [
+            "\\(x < -3\\)",
+            "\\(x > -3\\)",
+            "\\(x < -4\\)",
+            "\\(x > 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(1\\) from both sides to get \\(-2x > 6\\), then divide by \\(-2\\) and remember to REVERSE the inequality sign.",
+          "keyPoints": [
+            {
+              "text": "1 - 2x > 7",
+              "note": "Subtract \\(1\\) from both sides to get \\(-2x > 6\\), then divide by \\(-2\\) and remember to REVERSE the inequality sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(1\\) from both sides",
+              "work": "\\(-2x > 7 - 1 \\implies -2x > 6\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\) and flip the sign",
+              "work": "Dividing by a negative number reverses \\(>\\) to \\(<\\): \\(x < \\frac{6}{-2}\\)."
+            },
+            {
+              "explain": "Simplify",
+              "work": "\\(x < -3\\)."
+            },
+            {
+              "explain": "Verify with a test value \\(x = -4\\)",
+              "work": "\\(1 - 2(-4) = 9 > 7\\) (true)."
             }
           ],
           "timeLimit": 60,

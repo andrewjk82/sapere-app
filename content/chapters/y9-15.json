@@ -360,6 +360,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2d",
+          "type": "mc",
+          "stem": "Factorise fully: \\(a^3 + 64\\).",
+          "options": [
+            "\\((a + 4)(a^2 + 4a + 16)\\)",
+            "\\((a - 4)(a^2 + 4a + 16)\\)",
+            "\\((a + 4)^3\\)",
+            "\\((a + 4)(a^2 - 4a + 16)\\)"
+          ],
+          "answer": 3,
+          "hint": "Recognise \\(64 = 4^3\\) and apply the sum of two cubes identity: \\(x^3 + y^3 = (x + y)(x^2 - xy + y^2)\\).",
+          "keyPoints": [
+            {
+              "text": "a^3 + 64",
+              "note": "Recognise \\(64 = 4^3\\) and apply the sum of two cubes identity: \\(x^3 + y^3 = (x + y)(x^2 - xy + y^2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write as a sum of two cubes",
+              "work": "\\(a^3 + 64 = a^3 + 4^3\\)."
+            },
+            {
+              "explain": "Recall the sum of cubes identity",
+              "work": "\\(x^3 + y^3 = (x + y)(x^2 - xy + y^2)\\)."
+            },
+            {
+              "explain": "Substitute \\(x = a\\) and \\(y = 4\\)",
+              "work": "\\((a + 4)(a^2 - a(4) + 4^2)\\)."
+            },
+            {
+              "explain": "Simplify the quadratic factor",
+              "work": "\\((a + 4)(a^2 - 4a + 16)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1121,6 +1160,45 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2b",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2 - 15x - 100\\).",
+          "options": [
+            "\\((x - 10)(x + 10)\\)",
+            "\\((x - 20)(x + 5)\\)",
+            "\\((x + 20)(x - 5)\\)",
+            "\\((x - 25)(x + 4)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers whose product is \\(-100\\) and whose sum is \\(-15\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 15x - 100",
+              "note": "Find two integers whose product is \\(-100\\) and whose sum is \\(-15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify required product and sum",
+              "work": "Need two numbers with product \\(-100\\) and sum \\(-15\\)."
+            },
+            {
+              "explain": "Test factor pairs of \\(-100\\)",
+              "work": "\\(-20 \\times 5 = -100\\) and \\(-20 + 5 = -15\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\((x - 20)(x + 5)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(x^2 + 5x - 20x - 100 = x^2 - 15x - 100\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1609,6 +1687,45 @@
             {
               "explain": "Check by FOIL: \\(2x^2 - 8x - 3x + 12 = 2x^2 - 11x + 12\\). Exact!",
               "work": "\\(\\text{Answer: } (2x - 3)(x - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q2c",
+          "type": "mc",
+          "stem": "Factorise fully: \\(3x^2 - 11x - 4\\).",
+          "options": [
+            "\\((3x - 4)(x + 1)\\)",
+            "\\((3x + 4)(x - 1)\\)",
+            "\\((3x + 1)(x - 4)\\)",
+            "\\((3x - 1)(x + 4)\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the PSF (ac) method: find two numbers multiplying to \\(3 \\times (-4) = -12\\) and adding to \\(-11\\) (which are \\(-12\\) and \\(+1\\)), split the middle term, and factor by grouping.",
+          "keyPoints": [
+            {
+              "text": "3x^2 - 11x - 4",
+              "note": "Use the PSF (ac) method: find two numbers multiplying to \\(3 \\times (-4) = -12\\) and adding to \\(-11\\) (which are \\(-12\\) and \\(+1\\)), split the middle term, and factor by grouping."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers with product \\(ac = -12\\) and sum \\(b = -11\\)",
+              "work": "\\(-12 \\times 1 = -12\\) and \\(-12 + 1 = -11\\)."
+            },
+            {
+              "explain": "Split the middle term",
+              "work": "\\(3x^2 - 12x + x - 4\\)."
+            },
+            {
+              "explain": "Factorise by grouping in pairs",
+              "work": "\\(3x(x - 4) + 1(x - 4)\\)."
+            },
+            {
+              "explain": "Extract the common bracket \\((x - 4)\\)",
+              "work": "\\((3x + 1)(x - 4)\\)."
             }
           ],
           "timeLimit": 60,
@@ -2632,6 +2749,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q3b",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{x + 2}{x^2 - x - 2} \\div \\frac{x^2 - 4}{3x + 3}\\).",
+          "options": [
+            "\\(\\frac{1}{3(x - 2)^2}\\)",
+            "\\(\\frac{3}{(x - 2)^2}\\)",
+            "\\(\\frac{3}{x - 2}\\)",
+            "\\(\\frac{3(x + 1)}{(x - 2)^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Invert the second fraction to multiply, factorise \\(x^2 - x - 2 = (x - 2)(x + 1)\\), \\(3x + 3 = 3(x + 1)\\), and \\(x^2 - 4 = (x - 2)(x + 2)\\), then cancel common factors.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 2}{x^2 - x - 2} \\div \\frac{x^2 - 4}{3x + 3}",
+              "note": "Invert the second fraction to multiply, factorise \\(x^2 - x - 2 = (x - 2)(x + 1)\\), \\(3x + 3 = 3(x + 1)\\), and \\(x^2 - 4 = (x - 2)(x + 2)\\), then cancel common factors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Flip the second fraction to change division to multiplication",
+              "work": "\\(\\frac{x + 2}{x^2 - x - 2} \\times \\frac{3x + 3}{x^2 - 4}\\)."
+            },
+            {
+              "explain": "Factorise every polynomial",
+              "work": "\\(x^2 - x - 2 = (x - 2)(x + 1)\\), \\(3x + 3 = 3(x + 1)\\), and \\(x^2 - 4 = (x - 2)(x + 2)\\)."
+            },
+            {
+              "explain": "Substitute the factored forms",
+              "work": "\\(\\frac{x + 2}{(x - 2)(x + 1)} \\times \\frac{3(x + 1)}{(x - 2)(x + 2)}\\)."
+            },
+            {
+              "explain": "Cancel \\((x + 2)\\) and \\((x + 1)\\)",
+              "work": "Cancelling leaves \\(\\frac{3}{(x - 2)(x - 2)} = \\frac{3}{(x - 2)^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3396,6 +3552,45 @@
             {
               "explain": "Write the final simplified fraction over the LCD.",
               "work": "\\(\\dfrac{3x^2 - 13x - 26}{(x - 1)(x + 1)(x - 5)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q3a",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{x - 1}{2} - \\frac{x + 3}{3}\\).",
+          "options": [
+            "\\(\\frac{x - 9}{6}\\)",
+            "\\(\\frac{x + 3}{6}\\)",
+            "\\(\\frac{x - 3}{6}\\)",
+            "\\(\\frac{5x - 9}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the common denominator \\(6\\) and keep brackets around \\((x + 3)\\) so the minus sign distributes to BOTH \\(x\\) and \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x - 1}{2} - \\frac{x + 3}{3}",
+              "note": "Use the common denominator \\(6\\) and keep brackets around \\((x + 3)\\) so the minus sign distributes to BOTH \\(x\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both fractions over the LCD \\(6\\)",
+              "work": "\\(\\frac{3(x - 1) - 2(x + 3)}{6}\\)."
+            },
+            {
+              "explain": "Expand both brackets in the numerator",
+              "work": "\\(\\frac{3x - 3 - 2x - 6}{6}\\)."
+            },
+            {
+              "explain": "Collect like terms in the numerator",
+              "work": "\\((3x - 2x) + (-3 - 6) = x - 9\\)."
+            },
+            {
+              "explain": "Write the simplified fraction",
+              "work": "\\(\\frac{x - 9}{6}\\)."
             }
           ],
           "timeLimit": 60,

@@ -16693,6 +16693,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(15x - 3(2 - 3x)\\).",
+          "options": [
+            "\\(24x + 6\\)",
+            "\\(12x - 6\\)",
+            "\\(24x - 6\\)",
+            "\\(6x - 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Watch the double negative when distributing \\(-3\\) into \\((2 - 3x)\\): \\(-3 \\times (-3x) = +9x\\).",
+          "keyPoints": [
+            {
+              "text": "15x - 3(2 - 3x)",
+              "note": "Watch the double negative when distributing \\(-3\\) into \\((2 - 3x)\\): \\(-3 \\times (-3x) = +9x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(-3(2 - 3x)\\)",
+              "work": "\\(-3(2) - 3(-3x) = -6 + 9x\\)."
+            },
+            {
+              "explain": "Substitute back into the expression",
+              "work": "\\(15x - 6 + 9x\\)."
+            },
+            {
+              "explain": "Combine the like \\(x\\)-terms",
+              "work": "\\(15x + 9x = 24x\\)."
+            },
+            {
+              "explain": "Write the simplified expression",
+              "work": "\\(24x - 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -23268,6 +23307,45 @@
             {
               "explain": "Therefore, the expanded and simplified form is \\(4p^2 - 4p + 1\\).",
               "work": "\\(\\text{Answer: } 4p^2 - 4p + 1\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sg-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((5x - 1)^2\\).",
+          "options": [
+            "\\(25x^2 - 1\\)",
+            "\\(25x^2 - 5x + 1\\)",
+            "\\(5x^2 - 10x + 1\\)",
+            "\\(25x^2 - 10x + 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 5x\\) and \\(b = 1\\). Remember \\((5x)^2 = 25x^2\\) and \\(-2(5x)(1) = -10x\\).",
+          "keyPoints": [
+            {
+              "text": "(5x - 1)^2",
+              "note": "Use \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 5x\\) and \\(b = 1\\). Remember \\((5x)^2 = 25x^2\\) and \\(-2(5x)(1) = -10x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square rule",
+              "work": "\\((5x - 1)^2 = (5x)^2 - 2(5x)(1) + 1^2\\)."
+            },
+            {
+              "explain": "Square the first term",
+              "work": "\\((5x)^2 = 25x^2\\)."
+            },
+            {
+              "explain": "Evaluate the middle and last terms",
+              "work": "\\(-2(5x)(1) = -10x\\) and \\(1^2 = 1\\)."
+            },
+            {
+              "explain": "Write the expanded quadratic",
+              "work": "\\(25x^2 - 10x + 1\\)."
             }
           ],
           "timeLimit": 60,

@@ -3786,6 +3786,104 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sb-q1a",
+          "type": "mc",
+          "stem": "Darnell received a salary of \\(\\$75{,}400\\) plus investment income of \\(\\$8{,}200\\), while his allowable expenses amounted to \\(\\$4{,}900\\). What is Darnell's taxable income?",
+          "options": [
+            "\\(\\$88{,}500\\)",
+            "\\(\\$70{,}500\\)",
+            "\\(\\$78{,}700\\)",
+            "\\(\\$83{,}600\\)"
+          ],
+          "answer": 2,
+          "hint": "Taxable income equals total gross income (salary + investment income) minus allowable tax deductions (expenses).",
+          "keyPoints": [
+            {
+              "text": "\\$75{,}400",
+              "note": "Taxable income equals total gross income (salary + investment income) minus allowable tax deductions (expenses)."
+            },
+            {
+              "text": "\\$8{,}200",
+              "note": "Key step: Calculate total gross income."
+            },
+            {
+              "text": "\\$4{,}900",
+              "note": "Key step: Subtract allowable expenses."
+            },
+            {
+              "text": "taxable income",
+              "note": "Key step: State Darnell's taxable income."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the taxable income formula",
+              "work": "\\(\\text{Taxable Income} = \\text{Gross Income} - \\text{Allowable Deductions}\\)."
+            },
+            {
+              "explain": "Calculate total gross income",
+              "work": "\\(\\$75{,}400 + \\$8{,}200 = \\$83{,}600\\)."
+            },
+            {
+              "explain": "Subtract allowable expenses",
+              "work": "\\(\\$83{,}600 - \\$4{,}900 = \\$78{,}700\\)."
+            },
+            {
+              "explain": "State Darnell's taxable income",
+              "work": "Darnell's taxable income is \\(\\$78{,}700\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sb-q3",
+          "type": "mc",
+          "stem": "After a \\(24\\%\\) discount was given, Jada paid \\(\\$60\\) for a dinner set. What was the original price?",
+          "options": [
+            "\\(\\$74.40\\)",
+            "\\(\\$84.00\\)",
+            "\\(\\$250.00\\)",
+            "\\(\\$78.95\\)"
+          ],
+          "answer": 3,
+          "hint": "After a \\(24\\%\\) discount, Jada paid \\(100\\% - 24\\% = 76\\%\\) of the original price. Divide \\(\\$60\\) by \\(0.76\\) — do NOT add \\(24\\%\\) of \\(\\$60\\)!",
+          "keyPoints": [
+            {
+              "text": "24\\%\\) discount",
+              "note": "After a \\(24\\%\\) discount, Jada paid \\(100\\% - 24\\% = 76\\%\\) of the original price. Divide \\(\\$60\\) by \\(0.76\\) — do NOT add \\(24\\%\\) of \\(\\$60\\)!"
+            },
+            {
+              "text": "\\$60",
+              "note": "Key step: Set up the equation for the original price \\(P\\)."
+            },
+            {
+              "text": "original price",
+              "note": "Key step: Divide both sides by \\(0.76\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price paid",
+              "work": "\\(100\\% - 24\\% = 76\\% = 0.76\\)."
+            },
+            {
+              "explain": "Set up the equation for the original price \\(P\\)",
+              "work": "\\(0.76 \\times P = \\$60\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(0.76\\)",
+              "work": "\\(P = \\frac{60}{0.76} \\approx 78.94737\\)."
+            },
+            {
+              "explain": "Round to the nearest cent",
+              "work": "The original price was \\(\\$78.95\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6941,6 +7039,143 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sb-q1b",
+          "type": "mc",
+          "stem": "Using the 2015-16 Australian tax bracket \\(\\$37{,}001\\)–\\(\\$80{,}000\\): \\(\\$3{,}572\\) plus \\(32.5\\text{c}\\) for each \\(\\$1\\) over \\(\\$37{,}000\\), calculate the income tax that Darnell owes on his taxable income of \\(\\$78{,}700\\).",
+          "options": [
+            "\\(\\$25{,}577.50\\)",
+            "\\(\\$13{,}552.50\\)",
+            "\\(\\$17{,}024.50\\)",
+            "\\(\\$17{,}124.50\\)"
+          ],
+          "answer": 3,
+          "hint": "Find how much Darnell's taxable income exceeds \\(\\$37{,}000\\), multiply that excess by \\(0.325\\), and add the base tax of \\(\\$3{,}572\\).",
+          "keyPoints": [
+            {
+              "text": "\\$78{,}700",
+              "note": "Find how much Darnell's taxable income exceeds \\(\\$37{,}000\\), multiply that excess by \\(0.325\\), and add the base tax of \\(\\$3{,}572\\)."
+            },
+            {
+              "text": "income tax",
+              "note": "Key step: Find the amount over \\(\\$37{,}000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the correct tax bracket",
+              "work": "\\(\\$78{,}700\\) falls in the \\(\\$37{,}001\\)–\\(\\$80{,}000\\) bracket: \\(\\$3{,}572 + 0.325 \\times (\\text{income} - \\$37{,}000)\\)."
+            },
+            {
+              "explain": "Find the amount over \\(\\$37{,}000\\)",
+              "work": "\\(\\$78{,}700 - \\$37{,}000 = \\$41{,}700\\)."
+            },
+            {
+              "explain": "Calculate \\(32.5\\%\\) of the excess",
+              "work": "\\(0.325 \\times 41{,}700 = \\$13{,}552.50\\)."
+            },
+            {
+              "explain": "Add the base tax \\(\\$3{,}572\\)",
+              "work": "\\(\\$3{,}572 + \\$13{,}552.50 = \\$17{,}124.50\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sb-q1c",
+          "type": "mc",
+          "stem": "How much does Darnell owe for the Medicare levy (rate \\(= 2\\%\\)) on his taxable income of \\(\\$78{,}700\\)?",
+          "options": [
+            "\\(\\$1{,}574\\)",
+            "\\(\\$1{,}672\\)",
+            "\\(\\$342.49\\)",
+            "\\(\\$157.40\\)"
+          ],
+          "answer": 0,
+          "hint": "The Medicare levy is \\(2\\%\\) of taxable income (not gross income and not income tax): calculate \\(0.02 \\times \\$78{,}700\\).",
+          "keyPoints": [
+            {
+              "text": "Medicare levy",
+              "note": "The Medicare levy is \\(2\\%\\) of taxable income (not gross income and not income tax): calculate \\(0.02 \\times \\$78{,}700\\)."
+            },
+            {
+              "text": "2\\%",
+              "note": "Key step: Convert \\(2\\%\\) to a decimal."
+            },
+            {
+              "text": "\\$78{,}700",
+              "note": "Key step: Multiply by taxable income \\(\\$78{,}700\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the Medicare levy formula",
+              "work": "\\(\\text{Medicare Levy} = 2\\% \\times \\text{Taxable Income}\\)."
+            },
+            {
+              "explain": "Convert \\(2\\%\\) to a decimal",
+              "work": "\\(2\\% = 0.02\\)."
+            },
+            {
+              "explain": "Multiply by taxable income \\(\\$78{,}700\\)",
+              "work": "\\(0.02 \\times 78{,}700 = 1574\\)."
+            },
+            {
+              "explain": "State the Medicare levy owed",
+              "work": "Darnell owes \\(\\$1{,}574\\) for the Medicare levy."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sb-q1d",
+          "type": "mc",
+          "stem": "Darnell owes \\(\\$17{,}124.50\\) in income tax and \\(\\$1{,}574\\) for the Medicare levy. If Darnell's employer deducts \\(\\$710\\) a fortnight for PAYG tax (\\(26\\) fortnights per year), what is Darnell's tax refund or tax bill?",
+          "options": [
+            "Tax bill of \\(\\$1{,}812.50\\)",
+            "Tax bill of \\(\\$238.50\\)",
+            "Tax refund of \\(\\$238.50\\)",
+            "Tax refund of \\(\\$1{,}335.50\\)"
+          ],
+          "answer": 1,
+          "hint": "Add income tax + Medicare levy to get total tax payable, multiply \\(\\$710 \\times 26\\) to find total PAYG paid, and compare the two.",
+          "keyPoints": [
+            {
+              "text": "\\$17{,}124.50",
+              "note": "Add income tax + Medicare levy to get total tax payable, multiply \\(\\$710 \\times 26\\) to find total PAYG paid, and compare the two."
+            },
+            {
+              "text": "\\$1{,}574",
+              "note": "Key step: Calculate total PAYG tax already paid in the year."
+            },
+            {
+              "text": "\\$710\\) a fortnight",
+              "note": "Key step: Compare total owed vs total paid."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate total tax owed (income tax + Medicare levy)",
+              "work": "\\(\\$17{,}124.50 + \\$1{,}574 = \\$18{,}698.50\\)."
+            },
+            {
+              "explain": "Calculate total PAYG tax already paid in the year",
+              "work": "\\(26 \\times \\$710 = \\$18{,}460\\)."
+            },
+            {
+              "explain": "Compare total owed vs total paid",
+              "work": "Since \\(\\$18{,}698.50 > \\$18{,}460\\), Darnell has underpaid and owes a tax bill."
+            },
+            {
+              "explain": "Calculate the balance",
+              "work": "\\(\\$18{,}698.50 - \\$18{,}460 = \\$238.50\\) tax bill."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7810,6 +8045,53 @@
             {
               "explain": "Therefore, the compound interest earned is \\(\\$7674.70\\).",
               "work": "\\(\\text{Answer: } \\$7674.70\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y9-t4-sb-q2",
+          "type": "mc",
+          "stem": "\\(\\$28{,}000\\) is invested for \\(5\\) years at \\(3.6\\%\\) per annum, compounded monthly. What does this sum grow to, and what total interest does it earn?",
+          "options": [
+            "Grows to \\(\\$33{,}416.21\\), interest \\(\\$5{,}416.21\\)",
+            "Grows to \\(\\$34{,}128.40\\), interest \\(\\$6{,}128.40\\)",
+            "Grows to \\(\\$33{,}513.05\\), interest \\(\\$5{,}513.05\\)",
+            "Grows to \\(\\$33{,}040.00\\), interest \\(\\$5{,}040.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert to monthly compounding periods: \\(n = 5 \\times 12 = 60\\) months and \\(r = \\frac{3.6\\%}{12} = 0.3\\% = 0.003\\), then use \\(A = P(1 + r)^n\\) and \\(I = A - P\\).",
+          "keyPoints": [
+            {
+              "text": "\\$28{,}000",
+              "note": "Convert to monthly compounding periods: \\(n = 5 \\times 12 = 60\\) months and \\(r = \\frac{3.6\\%}{12} = 0.3\\% = 0.003\\), then use \\(A = P(1 + r)^n\\) and \\(I = A - P\\)."
+            },
+            {
+              "text": "5\\) years",
+              "note": "Key step: Find the monthly interest rate \\(r\\)."
+            },
+            {
+              "text": "3.6\\%\\) per annum, compounded monthly",
+              "note": "Key step: Calculate the final amount \\(A = P(1 + r)^n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of compounding periods \\(n\\)",
+              "work": "\\(n = 5 \\times 12 = 60\\) months."
+            },
+            {
+              "explain": "Find the monthly interest rate \\(r\\)",
+              "work": "\\(r = \\frac{0.036}{12} = 0.003\\) (i.e. \\(0.3\\%\\) per month)."
+            },
+            {
+              "explain": "Calculate the final amount \\(A = P(1 + r)^n\\)",
+              "work": "\\(A = 28{,}000(1.003)^{60} \\approx \\$33{,}513.05\\)."
+            },
+            {
+              "explain": "Calculate total compound interest earned",
+              "work": "\\(I = A - P = \\$33{,}513.05 - \\$28{,}000 = \\$5{,}513.05\\)."
             }
           ],
           "timeLimit": 60,
