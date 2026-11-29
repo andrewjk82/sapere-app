@@ -1039,6 +1039,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q2a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(25m \\div 5\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(\\frac{5}{m}\\)",
+            "\\(5m\\)",
+            "\\(20m\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite the division as the fraction \\(\\frac{25m}{5}\\) and divide the coefficient \\(25\\) by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "25m \\div 5",
+              "note": "Rewrite the division as the fraction \\(\\frac{25m}{5}\\) and divide the coefficient \\(25\\) by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write as a fraction",
+              "work": "\\(25m \\div 5 = \\frac{25m}{5}\\)."
+            },
+            {
+              "explain": "Divide the numerical coefficients",
+              "work": "\\(\\frac{25}{5} = 5\\)."
+            },
+            {
+              "explain": "Keep the pronumeral \\(m\\)",
+              "work": "The \\(m\\) in the numerator is unchanged."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(5m\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4927,6 +4966,84 @@
             "grade": "7",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q2b",
+          "type": "mc",
+          "stem": "Simplify fully: \\(6y^4 \\div 18y\\).",
+          "options": [
+            "\\(3y^3\\)",
+            "\\(\\frac{y^4}{3}\\)",
+            "\\(\\frac{y^3}{12}\\)",
+            "\\(\\frac{y^3}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write as \\(\\frac{6y^4}{18y}\\), cancel the common factor \\(6\\) from \\(6\\) and \\(18\\), and cancel one factor of \\(y\\) from \\(y^4\\) and \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "6y^4 \\div 18y",
+              "note": "Write as \\(\\frac{6y^4}{18y}\\), cancel the common factor \\(6\\) from \\(6\\) and \\(18\\), and cancel one factor of \\(y\\) from \\(y^4\\) and \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite as an algebraic fraction",
+              "work": "\\(\\frac{6y^4}{18y}\\)."
+            },
+            {
+              "explain": "Simplify the numerical fraction \\(\\frac{6}{18}\\)",
+              "work": "Divide top and bottom by \\(6\\): \\(\\frac{6}{18} = \\frac{1}{3}\\)."
+            },
+            {
+              "explain": "Simplify the powers of \\(y\\)",
+              "work": "\\(\\frac{y^4}{y^1} = y^{4-1} = y^3\\)."
+            },
+            {
+              "explain": "Combine the results",
+              "work": "\\(\\frac{1 \\cdot y^3}{3} = \\frac{y^3}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q2c",
+          "type": "mc",
+          "stem": "Simplify fully: \\(5xy \\div 15xy^2\\).",
+          "options": [
+            "\\(\\frac{1}{3y}\\)",
+            "\\(3y\\)",
+            "\\(\\frac{y}{3}\\)",
+            "\\(\\frac{x}{3y}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write as \\(\\frac{5xy}{15xy^2}\\), cancel \\(5\\) into \\(15\\), cancel \\(x\\) with \\(x\\), and cancel one \\(y\\) leaving a \\(y\\) in the denominator.",
+          "keyPoints": [
+            {
+              "text": "5xy \\div 15xy^2",
+              "note": "Write as \\(\\frac{5xy}{15xy^2}\\), cancel \\(5\\) into \\(15\\), cancel \\(x\\) with \\(x\\), and cancel one \\(y\\) leaving a \\(y\\) in the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write in fraction form",
+              "work": "\\(\\frac{5xy}{15xy^2}\\)."
+            },
+            {
+              "explain": "Cancel the common numerical factor \\(5\\)",
+              "work": "\\(\\frac{5}{15} = \\frac{1}{3}\\)."
+            },
+            {
+              "explain": "Cancel common pronumerals \\(x\\) and \\(y\\)",
+              "work": "\\(\\frac{x}{x} = 1\\) and \\(\\frac{y}{y^2} = \\frac{1}{y}\\)."
+            },
+            {
+              "explain": "Write the final simplified fraction",
+              "work": "\\(\\frac{1}{3y}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

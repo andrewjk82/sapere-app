@@ -41701,6 +41701,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q3c",
+          "type": "mc",
+          "stem": "Expand and simplify fully: \\(a(a - 2)4a\\).",
+          "options": [
+            "\\(4a^2 - 8a\\)",
+            "\\(4a^3 - 2\\)",
+            "\\(5a^2 - 10a\\)",
+            "\\(4a^3 - 8a^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Combine the two outside factors \\(a \\times 4a = 4a^2\\) first, then distribute \\(4a^2\\) into \\((a - 2)\\).",
+          "keyPoints": [
+            {
+              "text": "a(a - 2)4a",
+              "note": "Combine the two outside factors \\(a \\times 4a = 4a^2\\) first, then distribute \\(4a^2\\) into \\((a - 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the outside factors together",
+              "work": "Since multiplication is commutative, \\(a(a - 2)4a = 4a^2(a - 2)\\)."
+            },
+            {
+              "explain": "Distribute \\(4a^2\\) to the first term inside",
+              "work": "\\(4a^2 \\times a = 4a^3\\)."
+            },
+            {
+              "explain": "Distribute \\(4a^2\\) to the second term inside",
+              "work": "\\(4a^2 \\times (-2) = -8a^2\\)."
+            },
+            {
+              "explain": "Write the expanded expression",
+              "work": "\\(4a^3 - 8a^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -58357,6 +58396,123 @@
             "grade": "7",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q4a",
+          "type": "mc",
+          "stem": "Fully factorise: \\(6x + 24\\).",
+          "options": [
+            "\\(6(x + 4)\\)",
+            "\\(3(2x + 8)\\)",
+            "\\(2(3x + 12)\\)",
+            "\\(6(x + 24)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor (HCF) of \\(6\\) and \\(24\\), which is \\(6\\), and divide both terms by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "6x + 24",
+              "note": "Find the highest common factor (HCF) of \\(6\\) and \\(24\\), which is \\(6\\), and divide both terms by \\(6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(6x\\) and \\(24\\)",
+              "work": "The largest factor dividing both \\(6\\) and \\(24\\) is \\(6\\)."
+            },
+            {
+              "explain": "Divide each term by \\(6\\)",
+              "work": "\\(\\frac{6x}{6} = x\\) and \\(\\frac{24}{6} = 4\\)."
+            },
+            {
+              "explain": "Write in factorised form",
+              "work": "\\(6(x + 4)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(6(x + 4) = 6x + 24\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q4b",
+          "type": "mc",
+          "stem": "Fully factorise: \\(12x^3y - 4xy\\).",
+          "options": [
+            "\\(2xy(6x^2 - 2)\\)",
+            "\\(4xy(3x^2 - 1)\\)",
+            "\\(4xy(3x^2)\\)",
+            "\\(4x(3x^2y - y)\\)"
+          ],
+          "answer": 1,
+          "hint": "The HCF of \\(12x^3y\\) and \\(4xy\\) is \\(4xy\\). Remember that \\(4xy \\div 4xy = 1\\), so keep the \\(-1\\) inside the bracket!",
+          "keyPoints": [
+            {
+              "text": "12x^3y - 4xy",
+              "note": "The HCF of \\(12x^3y\\) and \\(4xy\\) is \\(4xy\\). Remember that \\(4xy \\div 4xy = 1\\), so keep the \\(-1\\) inside the bracket!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(12x^3y\\) and \\(4xy\\)",
+              "work": "HCF of \\(12\\) and \\(4\\) is \\(4\\); lowest power of \\(x\\) is \\(x\\); lowest power of \\(y\\) is \\(y\\). Thus \\(\\text{HCF} = 4xy\\)."
+            },
+            {
+              "explain": "Divide each term by \\(4xy\\)",
+              "work": "\\(\\frac{12x^3y}{4xy} = 3x^2\\) and \\(\\frac{-4xy}{4xy} = -1\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\(4xy(3x^2 - 1)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(4xy(3x^2 - 1) = 12x^3y - 4xy\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q4c",
+          "type": "mc",
+          "stem": "Fully factorise: \\(25a^2b - 10ab^2 + 15b\\).",
+          "options": [
+            "\\(5(5a^2b - 2ab^2 + 3b)\\)",
+            "\\(5b(5a^2 - 2ab + 15)\\)",
+            "\\(5b(5a^2 - 2ab + 3)\\)",
+            "\\(5ab(5a - 2b + 3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the HCF of all three terms: \\(5\\) divides \\(25, 10, 15\\), and \\(b\\) appears in all three terms (whereas \\(a\\) is not in \\(15b\\)).",
+          "keyPoints": [
+            {
+              "text": "25a^2b - 10ab^2 + 15b",
+              "note": "Find the HCF of all three terms: \\(5\\) divides \\(25, 10, 15\\), and \\(b\\) appears in all three terms (whereas \\(a\\) is not in \\(15b\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the coefficients",
+              "work": "\\(\\text{HCF}(25, 10, 15) = 5\\)."
+            },
+            {
+              "explain": "Find the common pronumerals",
+              "work": "\\(b\\) appears in all three terms (lowest power \\(b^1\\)), while \\(a\\) is absent from \\(15b\\), so \\(\\text{HCF} = 5b\\)."
+            },
+            {
+              "explain": "Divide every term by \\(5b\\)",
+              "work": "\\(\\frac{25a^2b}{5b} = 5a^2\\), \\(\\frac{-10ab^2}{5b} = -2ab\\), and \\(\\frac{15b}{5b} = 3\\)."
+            },
+            {
+              "explain": "Write the factorised expression",
+              "work": "\\(5b(5a^2 - 2ab + 3)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

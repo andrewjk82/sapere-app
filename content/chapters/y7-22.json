@@ -864,6 +864,229 @@
             "grade": "7",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q1a",
+          "type": "mc",
+          "stem": "The universal set \\(E\\) is defined to be all positive integers less than or equal to \\(10\\). If \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{\\text{all odd numbers in } E\\}\\), find \\(A \\cup B\\).",
+          "options": [
+            "\\(\\{1, 3, 5, 7, 9\\}\\)",
+            "\\(\\{1, 2, 4, 5, 6, 7, 8, 10\\}\\)",
+            "\\(\\{1, 3, 5, 6, 7, 9\\}\\)",
+            "\\(\\{3, 9\\}\\)"
+          ],
+          "answer": 2,
+          "hint": "First list \\(B = \\{1, 3, 5, 7, 9\\}\\). The union \\(A \\cup B\\) contains every element that is in \\(A\\), in \\(B\\), or in both, without repeating duplicates.",
+          "keyPoints": [
+            {
+              "text": "A = \\{3, 6, 9\\}",
+              "note": "First list \\(B = \\{1, 3, 5, 7, 9\\}\\). The union \\(A \\cup B\\) contains every element that is in \\(A\\), in \\(B\\), or in both, without repeating duplicates."
+            },
+            {
+              "text": "A \\cup B",
+              "note": "Key step: List the elements of set \\(B\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the universal set \\(E\\)",
+              "work": "\\(E = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\\)."
+            },
+            {
+              "explain": "List the elements of set \\(B\\)",
+              "work": "All odd numbers in \\(E\\): \\(B = \\{1, 3, 5, 7, 9\\}\\)."
+            },
+            {
+              "explain": "Combine all elements from \\(A\\) and \\(B\\)",
+              "work": "\\(A = \\{3, 6, 9\\}\\) and \\(B = \\{1, 3, 5, 7, 9\\}\\). Merging and removing duplicate \\(3\\) and \\(9\\) gives \\(1, 3, 5, 6, 7, 9\\)."
+            },
+            {
+              "explain": "Write in curly-brace set notation",
+              "work": "\\(A \\cup B = \\{1, 3, 5, 6, 7, 9\\}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q1b",
+          "type": "mc",
+          "stem": "The universal set \\(E\\) is all positive integers less than or equal to \\(10\\). If \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{\\text{all odd numbers in } E\\}\\), find \\(|A \\cup B|\\).",
+          "options": [
+            "\\(8\\)",
+            "\\(2\\)",
+            "\\(5\\)",
+            "\\(6\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(|A \\cup B|\\) means the number of distinct elements in the union \\(A \\cup B\\). Do not double-count \\(3\\) and \\(9\\)!",
+          "keyPoints": [
+            {
+              "text": "|A \\cup B|",
+              "note": "\\(|A \\cup B|\\) means the number of distinct elements in the union \\(A \\cup B\\). Do not double-count \\(3\\) and \\(9\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the elements of \\(A \\cup B\\)",
+              "work": "\\(A = \\{3, 6, 9\\}\\) and \\(B = \\{1, 3, 5, 7, 9\\}\\), so \\(A \\cup B = \\{1, 3, 5, 6, 7, 9\\}\\)."
+            },
+            {
+              "explain": "Count the distinct elements in \\(A \\cup B\\)",
+              "work": "Listing them: \\(1, 3, 5, 6, 7, 9\\) — there are \\(6\\) elements."
+            },
+            {
+              "explain": "Cross-check with the inclusion-exclusion formula",
+              "work": "\\(|A \\cup B| = |A| + |B| - |A \\cap B| = 3 + 5 - 2 = 6\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(|A \\cup B| = 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q1c",
+          "type": "mc",
+          "stem": "The universal set \\(E\\) is all positive integers less than or equal to \\(10\\). If \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{\\text{all odd numbers in } E\\}\\), find \\(A \\cap B\\).",
+          "options": [
+            "\\(\\{3, 9\\}\\)",
+            "\\(\\{1, 3, 5, 6, 7, 9\\}\\)",
+            "\\(\\{6\\}\\)",
+            "\\(\\{1, 5, 7\\}\\)"
+          ],
+          "answer": 0,
+          "hint": "The intersection \\(A \\cap B\\) contains only the elements that belong to BOTH \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{1, 3, 5, 7, 9\\}\\).",
+          "keyPoints": [
+            {
+              "text": "A \\cap B",
+              "note": "The intersection \\(A \\cap B\\) contains only the elements that belong to BOTH \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{1, 3, 5, 7, 9\\}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List sets \\(A\\) and \\(B\\)",
+              "work": "\\(A = \\{3, 6, 9\\}\\) and \\(B = \\{1, 3, 5, 7, 9\\}\\)."
+            },
+            {
+              "explain": "Check each element of \\(A\\) for membership in \\(B\\)",
+              "work": "\\(3\\) is odd (in \\(B\\)), \\(6\\) is even (not in \\(B\\)), \\(9\\) is odd (in \\(B\\))."
+            },
+            {
+              "explain": "Collect the common elements",
+              "work": "The elements common to both sets are \\(3\\) and \\(9\\)."
+            },
+            {
+              "explain": "Write in set notation",
+              "work": "\\(A \\cap B = \\{3, 9\\}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q1d",
+          "type": "mc",
+          "stem": "The universal set \\(E\\) is all positive integers less than or equal to \\(10\\). If \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{\\text{all odd numbers in } E\\}\\), find \\(\\overline{A \\cap B}\\).",
+          "options": [
+            "\\(\\{1, 2, 4, 5, 7, 8, 10\\}\\)",
+            "\\(\\{1, 2, 4, 5, 6, 7, 8, 10\\}\\)",
+            "\\(\\{2, 4, 8, 10\\}\\)",
+            "\\(\\{3, 9\\}\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(\\overline{A \\cap B}\\) is the complement of \\(A \\cap B = \\{3, 9\\}\\) inside \\(E = \\{1, 2, \\ldots, 10\\}\\) — take every number from \\(1\\) to \\(10\\) EXCEPT \\(3\\) and \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "\\overline{A \\cap B}",
+              "note": "\\(\\overline{A \\cap B}\\) is the complement of \\(A \\cap B = \\{3, 9\\}\\) inside \\(E = \\{1, 2, \\ldots, 10\\}\\) — take every number from \\(1\\) to \\(10\\) EXCEPT \\(3\\) and \\(9\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the intersection \\(A \\cap B\\) first",
+              "work": "From the sets \\(A = \\{3, 6, 9\\}\\) and \\(B = \\{1, 3, 5, 7, 9\\}\\), we have \\(A \\cap B = \\{3, 9\\}\\)."
+            },
+            {
+              "explain": "Recall the meaning of the complement bar",
+              "work": "\\(\\overline{A \\cap B}\\) contains all elements in \\(E = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\\) that are NOT in \\(A \\cap B\\)."
+            },
+            {
+              "explain": "Remove \\(3\\) and \\(9\\) from \\(E\\)",
+              "work": "Removing \\(3\\) and \\(9\\) leaves \\(1, 2, 4, 5, 6, 7, 8, 10\\)."
+            },
+            {
+              "explain": "Write in set notation",
+              "work": "\\(\\overline{A \\cap B} = \\{1, 2, 4, 5, 6, 7, 8, 10\\}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q2a",
+          "type": "mc",
+          "stem": "In a group of \\(100\\) students, \\(45\\) students play the piano, and \\(10\\) students play saxophone. Of these students, \\(3\\) students play both the piano and the saxophone. When the Venn diagram is completed, what are the four region counts (piano only, both, saxophone only, neither)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text></svg>"
+          },
+          "options": [
+            "\\(42, 3, 7, 45\\)",
+            "\\(48, 3, 13, 36\\)",
+            "\\(42, 3, 7, 48\\)",
+            "\\(45, 3, 10, 42\\)"
+          ],
+          "answer": 2,
+          "hint": "Always fill the overlap first (\\(3\\)), subtract \\(3\\) from \\(45\\) and from \\(10\\) to get the \"only\" regions, and subtract the union total from \\(100\\) to find \"neither\".",
+          "keyPoints": [
+            {
+              "text": "100\\) students",
+              "note": "Always fill the overlap first (\\(3\\)), subtract \\(3\\) from \\(45\\) and from \\(10\\) to get the \"only\" regions, and subtract the union total from \\(100\\) to find \"neither\"."
+            },
+            {
+              "text": "45\\) students play the piano",
+              "note": "Key step: Find the piano-only and saxophone-only regions."
+            },
+            {
+              "text": "10\\) students play saxophone",
+              "note": "Key step: Find the outside (neither) region."
+            },
+            {
+              "text": "3\\) students play both",
+              "note": "Key step: Verify the total equals \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Fill the overlap region first",
+              "work": "\\(3\\) students play both piano and saxophone, so place \\(3\\) in the middle intersection \\(P \\cap S\\) (red).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#dc2626\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the piano-only and saxophone-only regions",
+              "work": "Piano only \\(= 45 - 3 = 42\\) (blue). Saxophone only \\(= 10 - 3 = 7\\) (green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text><text x=\"92\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563eb\">42</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#dc2626\">3</text><text x=\"178\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the outside (neither) region",
+              "work": "Students playing at least one instrument \\(= 42 + 3 + 7 = 52\\). Neither \\(= 100 - 52 = 48\\) (purple).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"rgba(124,58,237,0.06)\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text><text x=\"92\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563eb\">42</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#dc2626\">3</text><text x=\"178\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\">7</text><text x=\"234\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#7c3aed\">48</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify the total equals \\(100\\)",
+              "work": "\\(42 + 3 + 7 + 48 = 100\\), so the four region counts are \\(42, 3, 7, 48\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -6295,6 +6295,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s6-q1a",
+          "type": "mc",
+          "stem": "Express \\(5^2 \\times 5^4\\) as a single power of \\(5\\).",
+          "options": [
+            "\\(5^2\\)",
+            "\\(5^6\\)",
+            "\\(5^8\\)",
+            "\\(25^6\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base \\(5\\), keep the base \\(5\\) and ADD the indices.",
+          "keyPoints": [
+            {
+              "text": "5^2 \\times 5^4",
+              "note": "When multiplying powers with the same base \\(5\\), keep the base \\(5\\) and ADD the indices."
+            },
+            {
+              "text": "power of \\(5\\)",
+              "note": "Key step: Apply the multiplication index law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that the bases are identical",
+              "work": "Both factors have base \\(5\\)."
+            },
+            {
+              "explain": "Apply the multiplication index law",
+              "work": "\\(a^m \\times a^n = a^{m+n}\\)."
+            },
+            {
+              "explain": "Add the exponents",
+              "work": "\\(5^2 \\times 5^4 = 5^{2+4} = 5^6\\)."
+            },
+            {
+              "explain": "Avoid common mistakes",
+              "work": "Keep base \\(5\\) (do not multiply \\(5 \\times 5 = 25\\)) and add exponents (do not multiply \\(2 \\times 4 = 8\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s6-q1b",
+          "type": "mc",
+          "stem": "Express \\(5^9 \\div 5^2\\) as a single power of \\(5\\).",
+          "options": [
+            "\\(1^7\\)",
+            "\\(5^{4.5}\\)",
+            "\\(5^7\\)",
+            "\\(5^{11}\\)"
+          ],
+          "answer": 2,
+          "hint": "When dividing powers with the same base \\(5\\), keep the base \\(5\\) and SUBTRACT the indices.",
+          "keyPoints": [
+            {
+              "text": "5^9 \\div 5^2",
+              "note": "When dividing powers with the same base \\(5\\), keep the base \\(5\\) and SUBTRACT the indices."
+            },
+            {
+              "text": "power of \\(5\\)",
+              "note": "Key step: Apply the division index law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that the bases are identical",
+              "work": "Both terms have base \\(5\\)."
+            },
+            {
+              "explain": "Apply the division index law",
+              "work": "\\(a^m \\div a^n = a^{m-n}\\)."
+            },
+            {
+              "explain": "Subtract the exponents",
+              "work": "\\(5^9 \\div 5^2 = 5^{9-2} = 5^7\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(5^7\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s6-q1c",
+          "type": "mc",
+          "stem": "Express \\(\\frac{125^2 \\times 25}{5^4}\\) as a single power of \\(5\\).",
+          "options": [
+            "\\(5^3\\)",
+            "\\(5^5\\)",
+            "\\(5^8\\)",
+            "\\(5^4\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert \\(125 = 5^3\\) and \\(25 = 5^2\\) so every number has base \\(5\\), then apply the power, multiplication, and division index laws.",
+          "keyPoints": [
+            {
+              "text": "\\frac{125^2 \\times 25}{5^4}",
+              "note": "Convert \\(125 = 5^3\\) and \\(25 = 5^2\\) so every number has base \\(5\\), then apply the power, multiplication, and division index laws."
+            },
+            {
+              "text": "power of \\(5\\)",
+              "note": "Key step: Apply the power-of-a-power law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(125\\) and \\(25\\) as powers of \\(5\\)",
+              "work": "\\(125 = 5^3\\) and \\(25 = 5^2\\), giving \\(\\frac{(5^3)^2 \\times 5^2}{5^4}\\)."
+            },
+            {
+              "explain": "Apply the power-of-a-power law",
+              "work": "\\((5^3)^2 = 5^{3 \\times 2} = 5^6\\), so the numerator is \\(5^6 \\times 5^2\\)."
+            },
+            {
+              "explain": "Combine the numerator powers",
+              "work": "\\(5^6 \\times 5^2 = 5^{6+2} = 5^8\\)."
+            },
+            {
+              "explain": "Divide by \\(5^4\\)",
+              "work": "\\(\\frac{5^8}{5^4} = 5^{8-4} = 5^4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11039,6 +11168,100 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s6-q2a",
+          "type": "mc",
+          "stem": "Let \\(p, q,\\) and \\(r\\) be three different prime numbers. Consider two numbers \\(N = pqr\\) and \\(M = pr^3\\). What is the highest common factor (HCF) of \\(N\\) and \\(M\\)?",
+          "options": [
+            "\\(pr\\)",
+            "\\(pqr^3\\)",
+            "\\(p\\)",
+            "\\(pr^3\\)"
+          ],
+          "answer": 0,
+          "hint": "For the HCF of two prime-factorised numbers, take only the prime factors that appear in BOTH numbers, each raised to its LOWEST power.",
+          "keyPoints": [
+            {
+              "text": "N = pqr",
+              "note": "For the HCF of two prime-factorised numbers, take only the prime factors that appear in BOTH numbers, each raised to its LOWEST power."
+            },
+            {
+              "text": "M = pr^3",
+              "note": "Key step: Identify primes common to both \\(N\\) and \\(M\\)."
+            },
+            {
+              "text": "highest common factor",
+              "note": "Key step: Take the lowest power of each common prime."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both numbers showing explicit powers of \\(p, q, r\\)",
+              "work": "\\(N = p^1 q^1 r^1\\) and \\(M = p^1 q^0 r^3\\)."
+            },
+            {
+              "explain": "Identify primes common to both \\(N\\) and \\(M\\)",
+              "work": "Both contain \\(p\\) and \\(r\\); \\(q\\) only divides \\(N\\), not \\(M\\)."
+            },
+            {
+              "explain": "Take the lowest power of each common prime",
+              "work": "For \\(p\\): \\(\\min(1, 1) = 1\\) (\\(p^1\\)). For \\(r\\): \\(\\min(1, 3) = 1\\) (\\(r^1\\))."
+            },
+            {
+              "explain": "Multiply them to obtain the HCF",
+              "work": "\\(\\text{HCF}(N, M) = p^1 r^1 = pr\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s6-q2b",
+          "type": "mc",
+          "stem": "Let \\(p, q,\\) and \\(r\\) be three different prime numbers. Consider two numbers \\(N = pqr\\) and \\(M = pr^3\\). What is the lowest common multiple (LCM) of \\(N\\) and \\(M\\)?",
+          "options": [
+            "\\(pqr\\)",
+            "\\(pqr^3\\)",
+            "\\(pr\\)",
+            "\\(p^2qr^4\\)"
+          ],
+          "answer": 1,
+          "hint": "For the LCM of two prime-factorised numbers, include EVERY prime that appears in either number, raised to its HIGHEST power.",
+          "keyPoints": [
+            {
+              "text": "N = pqr",
+              "note": "For the LCM of two prime-factorised numbers, include EVERY prime that appears in either number, raised to its HIGHEST power."
+            },
+            {
+              "text": "M = pr^3",
+              "note": "Key step: Take the highest power of every prime present."
+            },
+            {
+              "text": "lowest common multiple",
+              "note": "Key step: Multiply to form the LCM."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both numbers showing explicit powers of \\(p, q, r\\)",
+              "work": "\\(N = p^1 q^1 r^1\\) and \\(M = p^1 q^0 r^3\\)."
+            },
+            {
+              "explain": "Take the highest power of every prime present",
+              "work": "For \\(p\\): \\(\\max(1, 1) = 1\\). For \\(q\\): \\(\\max(1, 0) = 1\\). For \\(r\\): \\(\\max(1, 3) = 3\\)."
+            },
+            {
+              "explain": "Multiply to form the LCM",
+              "work": "\\(\\text{LCM}(N, M) = p^1 q^1 r^3 = pqr^3\\)."
+            },
+            {
+              "explain": "Verify with \\(\\text{HCF} \\times \\text{LCM} = N \\times M\\)",
+              "work": "\\((pr)(pqr^3) = p^2qr^4 = (pqr)(pr^3)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12124,6 +12347,49 @@
             {
               "explain": "Therefore, the answer is Yes, because the sum of its digits (2 + 5 + 6 + 2 = 15) is divisible by 3..",
               "work": "\\(\\text{Yes (digit sum } 15 \\text{ is divisible by } 3\\text{)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s7-q3",
+          "type": "mc",
+          "stem": "To prove that \\(2^{30} + (3^{20})(9^{20})\\) is divisible by \\(13\\), we examine the remainders of each term when divided by \\(13\\) (modulo \\(13\\)). Which pair of congruences proves the sum is divisible by \\(13\\)?",
+          "options": [
+            "\\(2^{30} \\equiv 4 \\pmod{13}\\) and \\((3^{20})(9^{20}) \\equiv 9 \\pmod{13}\\) because \\(2^2 = 4\\) and \\(9 \\equiv 9\\)",
+            "\\(2^{30} = (2^6)^5 \\equiv (-1)^5 = -1 \\pmod{13}\\) and \\((3^{20})(9^{20}) = 27^{20} \\equiv 1^{20} = 1 \\pmod{13}\\), so their sum is \\(\\equiv 0 \\pmod{13}\\)",
+            "\\(2^{30} \\equiv 1 \\pmod{13}\\) and \\((3^{20})(9^{20}) \\equiv 1 \\pmod{13}\\), so their sum is \\(\\equiv 2 \\pmod{13}\\)",
+            "\\(2^{30} = (2^5)^6 \\equiv 6^6 \\equiv 0 \\pmod{13}\\) and \\(27^{20} \\equiv 0 \\pmod{13}\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice two handy powers near multiples of \\(13\\): \\(2^6 = 64 = 5 \\times 13 - 1 \\equiv -1 \\pmod{13}\\) and \\(3 \\times 9 = 27 = 2 \\times 13 + 1 \\equiv 1 \\pmod{13}\\).",
+          "keyPoints": [
+            {
+              "text": "2^{30} + (3^{20})(9^{20})",
+              "note": "Notice two handy powers near multiples of \\(13\\): \\(2^6 = 64 = 5 \\times 13 - 1 \\equiv -1 \\pmod{13}\\) and \\(3 \\times 9 = 27 = 2 \\times 13 + 1 \\equiv 1 \\pmod{13}\\)."
+            },
+            {
+              "text": "divisible by \\(13\\)",
+              "note": "Key step: Reduce \\(2^{30} \\pmod{13}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(2^6 \\pmod{13}\\)",
+              "work": "\\(2^6 = 64\\). Since \\(5 \\times 13 = 65\\), we have \\(64 = 65 - 1 \\equiv -1 \\pmod{13}\\)."
+            },
+            {
+              "explain": "Reduce \\(2^{30} \\pmod{13}\\)",
+              "work": "\\(2^{30} = (2^6)^5 \\equiv (-1)^5 = -1 \\pmod{13}\\) (a remainder of \\(12\\))."
+            },
+            {
+              "explain": "Combine and reduce \\((3^{20})(9^{20}) \\pmod{13}\\)",
+              "work": "\\((3^{20})(9^{20}) = (3 \\times 9)^{20} = 27^{20}\\). Since \\(27 = 2 \\times 13 + 1 \\equiv 1 \\pmod{13}\\), we get \\(27^{20} \\equiv 1^{20} = 1 \\pmod{13}\\)."
+            },
+            {
+              "explain": "Add the two congruences",
+              "work": "\\(2^{30} + (3^{20})(9^{20}) \\equiv -1 + 1 = 0 \\pmod{13}\\), proving the sum is divisible by \\(13\\)."
             }
           ],
           "timeLimit": 60,

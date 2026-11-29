@@ -7233,6 +7233,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q1",
+          "type": "mc",
+          "stem": "Write \\(\\frac{85}{6}\\) as a recurring decimal.",
+          "options": [
+            "\\(14.1\\dot{6}\\)",
+            "\\(14.\\dot{1}\\dot{6}\\)",
+            "\\(14.16\\)",
+            "\\(14.6\\dot{1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Perform short division of \\(85\\) by \\(6\\). Once you pass the decimal point, notice which digit repeats endlessly and place a dot only over that repeating digit.",
+          "keyPoints": [
+            {
+              "text": "\\frac{85}{6}",
+              "note": "Perform short division of \\(85\\) by \\(6\\). Once you pass the decimal point, notice which digit repeats endlessly and place a dot only over that repeating digit."
+            },
+            {
+              "text": "recurring decimal",
+              "note": "Key step: Continue into the tenths place."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the whole number part by \\(6\\)",
+              "work": "\\(6\\) goes into \\(8\\) once (remainder \\(2\\)), and into \\(25\\) four times (remainder \\(1\\)), giving \\(14\\) with remainder \\(1\\)."
+            },
+            {
+              "explain": "Continue into the tenths place",
+              "work": "Bring down a \\(0\\) to make \\(10\\): \\(10 \\div 6 = 1\\) with remainder \\(4\\), giving \\(14.1\\)."
+            },
+            {
+              "explain": "Continue into the hundredths and thousandths places",
+              "work": "Bring down a \\(0\\) to make \\(40\\): \\(40 \\div 6 = 6\\) with remainder \\(4\\). Repeating gives \\(14.1666\\ldots\\)."
+            },
+            {
+              "explain": "Write using recurring decimal notation",
+              "work": "Only the digit \\(6\\) repeats, so \\(\\frac{85}{6} = 14.1\\dot{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7707,6 +7750,49 @@
             {
               "explain": "Therefore, the answer is \\(98.1\\).",
               "work": "\\(\\text{Answer: } 98.1\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q2",
+          "type": "mc",
+          "stem": "Round \\(641.9820\\) to \\(1\\) decimal place.",
+          "options": [
+            "\\(641.98\\)",
+            "\\(642.0\\)",
+            "\\(641.9\\)",
+            "\\(642\\)"
+          ],
+          "answer": 1,
+          "hint": "Look at the second decimal digit (\\(8\\)). Since \\(8 \\ge 5\\), round the tenths digit \\(9\\) up to \\(10\\), carrying \\(1\\) into the units place — and keep the trailing \\(.0\\) to show 1 decimal place.",
+          "keyPoints": [
+            {
+              "text": "641.9820",
+              "note": "Look at the second decimal digit (\\(8\\)). Since \\(8 \\ge 5\\), round the tenths digit \\(9\\) up to \\(10\\), carrying \\(1\\) into the units place — and keep the trailing \\(.0\\) to show 1 decimal place."
+            },
+            {
+              "text": "1\\) decimal place",
+              "note": "Key step: Check the next digit (hundredths)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the 1st decimal place (tenths)",
+              "work": "In \\(641.9820\\), the tenths digit is \\(9\\)."
+            },
+            {
+              "explain": "Check the next digit (hundredths)",
+              "work": "The hundredths digit is \\(8\\). Since \\(8 \\ge 5\\), we must round up."
+            },
+            {
+              "explain": "Carry the \\(1\\) into the ones column",
+              "work": "Rounding \\(9\\) tenths up gives \\(10\\) tenths \\(= 1\\) whole unit, so \\(641.9\\) rounds up to \\(642.0\\)."
+            },
+            {
+              "explain": "Keep the trailing zero for 1 d.p.",
+              "work": "Writing \\(642.0\\) (not just \\(642\\)) explicitly shows accuracy to \\(1\\) decimal place."
             }
           ],
           "timeLimit": 60,

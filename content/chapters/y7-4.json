@@ -3158,6 +3158,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q3b",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\frac{3}{5} \\div 1\\frac{1}{3}\\).",
+          "options": [
+            "\\(\\frac{4}{5}\\)",
+            "\\(\\frac{20}{9}\\)",
+            "\\(\\frac{3}{20}\\)",
+            "\\(\\frac{9}{20}\\)"
+          ],
+          "answer": 3,
+          "hint": "First convert the mixed numeral \\(1\\frac{1}{3}\\) to the improper fraction \\(\\frac{4}{3}\\), then multiply \\(\\frac{3}{5}\\) by its reciprocal \\(\\frac{3}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{5} \\div 1\\frac{1}{3}",
+              "note": "First convert the mixed numeral \\(1\\frac{1}{3}\\) to the improper fraction \\(\\frac{4}{3}\\), then multiply \\(\\frac{3}{5}\\) by its reciprocal \\(\\frac{3}{4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral to an improper fraction",
+              "work": "\\(1\\frac{1}{3} = \\frac{1 \\times 3 + 1}{3} = \\frac{4}{3}\\)."
+            },
+            {
+              "explain": "Change division to multiplication by the reciprocal",
+              "work": "\\(\\frac{3}{5} \\div \\frac{4}{3} = \\frac{3}{5} \\times \\frac{3}{4}\\)."
+            },
+            {
+              "explain": "Multiply numerators and denominators",
+              "work": "\\(\\frac{3 \\times 3}{5 \\times 4} = \\frac{9}{20}\\)."
+            },
+            {
+              "explain": "Verify simplest form",
+              "work": "\\(\\text{HCF}(9, 20) = 1\\), so the fully simplified answer is \\(\\frac{9}{20}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5820,6 +5859,45 @@
             {
               "explain": "Therefore, the answer is \\(\\dfrac{5}{12}\\).",
               "work": "\\(\\dfrac{5}{12}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q3a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\frac{4}{7} - \\frac{1}{3}\\).",
+          "options": [
+            "\\(\\frac{19}{21}\\)",
+            "\\(\\frac{3}{21}\\)",
+            "\\(\\frac{5}{21}\\)",
+            "\\(\\frac{3}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the lowest common denominator of \\(7\\) and \\(3\\) (which is \\(21\\)), convert both fractions to twenty-firsts, and then subtract the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\frac{4}{7} - \\frac{1}{3}",
+              "note": "Find the lowest common denominator of \\(7\\) and \\(3\\) (which is \\(21\\)), convert both fractions to twenty-firsts, and then subtract the numerators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCD)",
+              "work": "Since \\(7\\) and \\(3\\) have no common factor other than \\(1\\), \\(\\text{LCD} = 7 \\times 3 = 21\\)."
+            },
+            {
+              "explain": "Convert both fractions to denominator \\(21\\)",
+              "work": "\\(\\frac{4}{7} = \\frac{4 \\times 3}{7 \\times 3} = \\frac{12}{21}\\) and \\(\\frac{1}{3} = \\frac{1 \\times 7}{3 \\times 7} = \\frac{7}{21}\\)."
+            },
+            {
+              "explain": "Subtract the numerators",
+              "work": "\\(\\frac{12}{21} - \\frac{7}{21} = \\frac{12 - 7}{21} = \\frac{5}{21}\\)."
+            },
+            {
+              "explain": "Check if it can be simplified further",
+              "work": "\\(\\text{HCF}(5, 21) = 1\\), so \\(\\frac{5}{21}\\) is in simplest form."
             }
           ],
           "timeLimit": 60,

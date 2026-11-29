@@ -2995,6 +2995,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q5a",
+          "type": "mc",
+          "stem": "Evaluate \\(4t - 3s\\) using the values \\(s = -2\\) and \\(t = 3\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(-17\\)",
+            "\\(12\\)",
+            "\\(18\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute \\(t = 3\\) and \\(s = -2\\) inside brackets: \\(4(3) - 3(-2)\\). Remember that \\(-3 \\times (-2) = +6\\).",
+          "keyPoints": [
+            {
+              "text": "4t - 3s",
+              "note": "Substitute \\(t = 3\\) and \\(s = -2\\) inside brackets: \\(4(3) - 3(-2)\\). Remember that \\(-3 \\times (-2) = +6\\)."
+            },
+            {
+              "text": "s = -2",
+              "note": "Key step: Multiply each term."
+            },
+            {
+              "text": "t = 3",
+              "note": "Key step: Add the two results."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(t = 3\\) and \\(s = -2\\) with brackets",
+              "work": "\\(4(3) - 3(-2)\\)."
+            },
+            {
+              "explain": "Multiply each term",
+              "work": "\\(4(3) = 12\\) and \\(-3(-2) = +6\\)."
+            },
+            {
+              "explain": "Add the two results",
+              "work": "\\(12 + 6 = 18\\)."
+            },
+            {
+              "explain": "State the final value",
+              "work": "\\(4t - 3s = 18\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s2-q5b",
+          "type": "mc",
+          "stem": "Evaluate \\(5s^2 - 1\\) using the value \\(s = -2\\).",
+          "options": [
+            "\\(19\\)",
+            "\\(-21\\)",
+            "\\(99\\)",
+            "\\(-11\\)"
+          ],
+          "answer": 0,
+          "hint": "Square \\(s = -2\\) first before multiplying by \\(5\\): \\((-2)^2 = +4\\), not \\(-4\\), and do not multiply \\(5 \\times (-2)\\) before squaring.",
+          "keyPoints": [
+            {
+              "text": "5s^2 - 1",
+              "note": "Square \\(s = -2\\) first before multiplying by \\(5\\): \\((-2)^2 = +4\\), not \\(-4\\), and do not multiply \\(5 \\times (-2)\\) before squaring."
+            },
+            {
+              "text": "s = -2",
+              "note": "Key step: Evaluate the power first (BODMAS)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(s = -2\\) inside brackets",
+              "work": "\\(5(-2)^2 - 1\\)."
+            },
+            {
+              "explain": "Evaluate the power first (BODMAS)",
+              "work": "\\((-2)^2 = (-2) \\times (-2) = 4\\)."
+            },
+            {
+              "explain": "Multiply by \\(5\\)",
+              "work": "\\(5 \\times 4 = 20\\)."
+            },
+            {
+              "explain": "Subtract \\(1\\)",
+              "work": "\\(20 - 1 = 19\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4213,6 +4303,65 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 260\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"260\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"36\" y1=\"28\" x2=\"36\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"236\" x2=\"244\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"62\" y1=\"28\" x2=\"62\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"210\" x2=\"244\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"88\" y1=\"28\" x2=\"88\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"184\" x2=\"244\" y2=\"184\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"114\" y1=\"28\" x2=\"114\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"158\" x2=\"244\" y2=\"158\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"140\" y1=\"28\" x2=\"140\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"166\" y1=\"28\" x2=\"166\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"106\" x2=\"244\" y2=\"106\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"192\" y1=\"28\" x2=\"192\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"80\" x2=\"244\" y2=\"80\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"218\" y1=\"28\" x2=\"218\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"54\" x2=\"244\" y2=\"54\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"244\" y1=\"28\" x2=\"244\" y2=\"236\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"36\" y1=\"28\" x2=\"244\" y2=\"28\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"28.200000000000003\" y1=\"132\" x2=\"251.8\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"20.200000000000003\" x2=\"140\" y2=\"243.8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"257\" y=\"136\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">x</text><text x=\"147\" y=\"22.900000000000006\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">y</text><text x=\"36\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−4</text><text x=\"134\" y=\"239\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−4</text><text x=\"62\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−3</text><text x=\"134\" y=\"213\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−3</text><text x=\"88\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−2</text><text x=\"134\" y=\"187\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−2</text><text x=\"114\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−1</text><text x=\"134\" y=\"161\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">−1</text><text x=\"166\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">1</text><text x=\"134\" y=\"109\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">1</text><text x=\"192\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">2</text><text x=\"134\" y=\"83\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">2</text><text x=\"218\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">3</text><text x=\"134\" y=\"57\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">3</text><text x=\"244\" y=\"145\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">4</text><text x=\"134\" y=\"31\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9\" fill=\"#475569\">4</text><polygon points=\"62,28 88,54 140,80 218,80 244,132 218,106 218,210 179,210 192,158 140,158 114,210 101,210 114,158 88,106 56.8,113.8 36,93 69.8,54 51.60000000000001,41\" fill=\"#f8fafc\" fill-opacity=\"0.7\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"114\" cy=\"158\" r=\"4\" fill=\"#0f172a\"/><text x=\"100\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">D</text><circle cx=\"88\" cy=\"54\" r=\"4\" fill=\"#0f172a\"/><text x=\"98\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">F</text><circle cx=\"140\" cy=\"80\" r=\"4\" fill=\"#0f172a\"/><text x=\"150\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">G</text><circle cx=\"218\" cy=\"80\" r=\"4\" fill=\"#0f172a\"/><text x=\"228\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">A</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s1-q5",
+          "type": "mc",
+          "stem": "The points \\(A(4, 300)\\), \\(B(-8, 100)\\), and \\(C(0, -300)\\) are plotted on the Cartesian plane. Which statement correctly describes the location of all three points?",
+          "options": [
+            "\\(A\\) is in Quadrant I, \\(B\\) is in Quadrant II, and \\(C\\) lies on the negative \\(y\\)-axis",
+            "\\(A\\) is in Quadrant I, \\(B\\) is in Quadrant III, and \\(C\\) lies on the negative \\(x\\)-axis",
+            "\\(A\\) is in Quadrant II, \\(B\\) is in Quadrant IV, and \\(C\\) lies on the negative \\(y\\)-axis",
+            "\\(A\\) is in Quadrant I, \\(B\\) is in Quadrant II, and \\(C\\) lies on the negative \\(x\\)-axis"
+          ],
+          "answer": 0,
+          "hint": "In \\((x, y)\\), the first coordinate moves horizontally (right for \\(+\\), left for \\(-\\)) and the second moves vertically (up for \\(+\\), down for \\(-\\)). A point with \\(x = 0\\) lies on the \\(y\\)-axis.",
+          "keyPoints": [
+            {
+              "text": "A(4, 300)",
+              "note": "In \\((x, y)\\), the first coordinate moves horizontally (right for \\(+\\), left for \\(-\\)) and the second moves vertically (up for \\(+\\), down for \\(-\\)). A point with \\(x = 0\\) lies on the \\(y\\)-axis."
+            },
+            {
+              "text": "B(-8, 100)",
+              "note": "Key step: Plot \\(B(-8, 100)\\)."
+            },
+            {
+              "text": "C(0, -300)",
+              "note": "Key step: Plot \\(C(0, -300)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot \\(A(4, 300)\\)",
+              "work": "Move \\(4\\) units right (\\(x > 0\\)) and \\(300\\) units up (\\(y > 0\\)), placing \\(A\\) in Quadrant I.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 240\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"240\" fill=\"#ffffff\"/><line x1=\"51\" y1=\"216\" x2=\"51\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"103\" y1=\"216\" x2=\"103\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"216\" x2=\"155\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"207\" y1=\"216\" x2=\"207\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"259\" y1=\"216\" x2=\"259\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"210\" x2=\"285\" y2=\"210\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"180\" x2=\"285\" y2=\"180\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"150\" x2=\"285\" y2=\"150\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"60\" x2=\"285\" y2=\"60\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"30\" x2=\"285\" y2=\"30\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"18.5\" y1=\"120\" x2=\"291.5\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"155\" y1=\"222\" x2=\"155\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.4\"/><polygon points=\"295.4,120 286.29999999999995,116 286.29999999999995,124\" fill=\"#111827\"/><polygon points=\"155,15 151,22.5 159,22.5\" fill=\"#111827\"/><text x=\"295.4\" y=\"136\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"165\" y=\"21\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><line x1=\"51\" y1=\"116.5\" x2=\"51\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"51\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−8</text><line x1=\"103\" y1=\"116.5\" x2=\"103\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"103\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−4</text><line x1=\"207\" y1=\"116.5\" x2=\"207\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"207\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">4</text><line x1=\"259\" y1=\"116.5\" x2=\"259\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"259\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">8</text><line x1=\"151.5\" y1=\"210\" x2=\"158.5\" y2=\"210\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"214\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">−300</text><line x1=\"151.5\" y1=\"180\" x2=\"158.5\" y2=\"180\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"150\" x2=\"158.5\" y2=\"150\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"90\" x2=\"158.5\" y2=\"90\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">100</text><line x1=\"151.5\" y1=\"60\" x2=\"158.5\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"30\" x2=\"158.5\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"34\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">300</text><line x1=\"207\" y1=\"120\" x2=\"207\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"155\" y1=\"30\" x2=\"207\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"207\" cy=\"30\" r=\"4.8\" fill=\"#dc2626\"/><rect x=\"218.6\" y=\"22.0\" width=\"60\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"248.60000000000002\" y=\"33.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">A(4, 300)</text></svg>"
+              }
+            },
+            {
+              "explain": "Plot \\(B(-8, 100)\\)",
+              "work": "Move \\(8\\) units left (\\(x < 0\\)) and \\(100\\) units up (\\(y > 0\\)), placing \\(B\\) in Quadrant II.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 240\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"240\" fill=\"#ffffff\"/><line x1=\"51\" y1=\"216\" x2=\"51\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"103\" y1=\"216\" x2=\"103\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"216\" x2=\"155\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"207\" y1=\"216\" x2=\"207\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"259\" y1=\"216\" x2=\"259\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"210\" x2=\"285\" y2=\"210\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"180\" x2=\"285\" y2=\"180\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"150\" x2=\"285\" y2=\"150\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"60\" x2=\"285\" y2=\"60\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"30\" x2=\"285\" y2=\"30\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"18.5\" y1=\"120\" x2=\"291.5\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"155\" y1=\"222\" x2=\"155\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.4\"/><polygon points=\"295.4,120 286.29999999999995,116 286.29999999999995,124\" fill=\"#111827\"/><polygon points=\"155,15 151,22.5 159,22.5\" fill=\"#111827\"/><text x=\"295.4\" y=\"136\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"165\" y=\"21\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><line x1=\"51\" y1=\"116.5\" x2=\"51\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"51\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−8</text><line x1=\"103\" y1=\"116.5\" x2=\"103\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"103\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−4</text><line x1=\"207\" y1=\"116.5\" x2=\"207\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"207\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">4</text><line x1=\"259\" y1=\"116.5\" x2=\"259\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"259\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">8</text><line x1=\"151.5\" y1=\"210\" x2=\"158.5\" y2=\"210\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"214\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">−300</text><line x1=\"151.5\" y1=\"180\" x2=\"158.5\" y2=\"180\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"150\" x2=\"158.5\" y2=\"150\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"90\" x2=\"158.5\" y2=\"90\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">100</text><line x1=\"151.5\" y1=\"60\" x2=\"158.5\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"30\" x2=\"158.5\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"34\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">300</text><line x1=\"51\" y1=\"120\" x2=\"51\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"155\" y1=\"90\" x2=\"51\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"51\" cy=\"90\" r=\"4.8\" fill=\"#2563eb\"/><rect x=\"33.6\" y=\"59.5\" width=\"66\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"66.60000000000001\" y=\"71.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#2563eb\">B(−8, 100)</text></svg>"
+              }
+            },
+            {
+              "explain": "Plot \\(C(0, -300)\\)",
+              "work": "Move \\(0\\) units horizontally and \\(300\\) units down (\\(y < 0\\)), placing \\(C\\) directly on the negative \\(y\\)-axis.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 240\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"240\" fill=\"#ffffff\"/><line x1=\"51\" y1=\"216\" x2=\"51\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"103\" y1=\"216\" x2=\"103\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"216\" x2=\"155\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"207\" y1=\"216\" x2=\"207\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"259\" y1=\"216\" x2=\"259\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"210\" x2=\"285\" y2=\"210\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"180\" x2=\"285\" y2=\"180\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"150\" x2=\"285\" y2=\"150\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"60\" x2=\"285\" y2=\"60\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"30\" x2=\"285\" y2=\"30\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"18.5\" y1=\"120\" x2=\"291.5\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"155\" y1=\"222\" x2=\"155\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.4\"/><polygon points=\"295.4,120 286.29999999999995,116 286.29999999999995,124\" fill=\"#111827\"/><polygon points=\"155,15 151,22.5 159,22.5\" fill=\"#111827\"/><text x=\"295.4\" y=\"136\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"165\" y=\"21\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><line x1=\"51\" y1=\"116.5\" x2=\"51\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"51\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−8</text><line x1=\"103\" y1=\"116.5\" x2=\"103\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"103\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−4</text><line x1=\"207\" y1=\"116.5\" x2=\"207\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"207\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">4</text><line x1=\"259\" y1=\"116.5\" x2=\"259\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"259\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">8</text><line x1=\"151.5\" y1=\"210\" x2=\"158.5\" y2=\"210\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"214\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">−300</text><line x1=\"151.5\" y1=\"180\" x2=\"158.5\" y2=\"180\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"150\" x2=\"158.5\" y2=\"150\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"90\" x2=\"158.5\" y2=\"90\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">100</text><line x1=\"151.5\" y1=\"60\" x2=\"158.5\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"30\" x2=\"158.5\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"34\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">300</text><circle cx=\"155\" cy=\"210\" r=\"4.8\" fill=\"#16a34a\"/><rect x=\"184.4\" y=\"202.0\" width=\"66\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"217.4\" y=\"213.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#16a34a\">C(0, −300)</text></svg>"
+              }
+            },
+            {
+              "explain": "View all three plotted points together",
+              "work": "All three points on scaled axes confirm: \\(A\\) in Quadrant I, \\(B\\) in Quadrant II, and \\(C\\) on the negative \\(y\\)-axis.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 240\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"240\" fill=\"#ffffff\"/><line x1=\"51\" y1=\"216\" x2=\"51\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"103\" y1=\"216\" x2=\"103\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"216\" x2=\"155\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"207\" y1=\"216\" x2=\"207\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"259\" y1=\"216\" x2=\"259\" y2=\"24\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"210\" x2=\"285\" y2=\"210\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"180\" x2=\"285\" y2=\"180\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"150\" x2=\"285\" y2=\"150\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"90\" x2=\"285\" y2=\"90\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"60\" x2=\"285\" y2=\"60\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"30\" x2=\"285\" y2=\"30\" stroke=\"#e5e7eb\" stroke-width=\"0.9\"/><line x1=\"18.5\" y1=\"120\" x2=\"291.5\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"155\" y1=\"222\" x2=\"155\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.4\"/><polygon points=\"295.4,120 286.29999999999995,116 286.29999999999995,124\" fill=\"#111827\"/><polygon points=\"155,15 151,22.5 159,22.5\" fill=\"#111827\"/><text x=\"295.4\" y=\"136\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"165\" y=\"21\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><line x1=\"51\" y1=\"116.5\" x2=\"51\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"51\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−8</text><line x1=\"103\" y1=\"116.5\" x2=\"103\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"103\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">−4</text><line x1=\"207\" y1=\"116.5\" x2=\"207\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"207\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">4</text><line x1=\"259\" y1=\"116.5\" x2=\"259\" y2=\"123.5\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"259\" y=\"135\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#374151\">8</text><line x1=\"151.5\" y1=\"210\" x2=\"158.5\" y2=\"210\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"214\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">−300</text><line x1=\"151.5\" y1=\"180\" x2=\"158.5\" y2=\"180\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"150\" x2=\"158.5\" y2=\"150\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"90\" x2=\"158.5\" y2=\"90\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">100</text><line x1=\"151.5\" y1=\"60\" x2=\"158.5\" y2=\"60\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"151.5\" y1=\"30\" x2=\"158.5\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"34\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#374151\">300</text><line x1=\"207\" y1=\"120\" x2=\"207\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"155\" y1=\"30\" x2=\"207\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"207\" cy=\"30\" r=\"4.8\" fill=\"#dc2626\"/><rect x=\"218.6\" y=\"22.0\" width=\"60\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"248.60000000000002\" y=\"33.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">A(4, 300)</text><line x1=\"51\" y1=\"120\" x2=\"51\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"155\" y1=\"90\" x2=\"51\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"51\" cy=\"90\" r=\"4.8\" fill=\"#2563eb\"/><rect x=\"33.6\" y=\"59.5\" width=\"66\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"66.60000000000001\" y=\"71.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#2563eb\">B(−8, 100)</text><circle cx=\"155\" cy=\"210\" r=\"4.8\" fill=\"#16a34a\"/><rect x=\"184.4\" y=\"202.0\" width=\"66\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"217.4\" y=\"213.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#16a34a\">C(0, −300)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

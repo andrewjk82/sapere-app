@@ -1192,6 +1192,406 @@
             "sourcePaper": "Sydney Grammar School Form I Mathematics Annual Examination 2017",
             "sourceQuestion": "Q8(b)(i)"
           }
+        },
+        {
+          "id": "t3-2022-y7-pb-q7a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The spinner below is used in a game of chance. Find the probability of getting red.",
+          "options": [
+            "\\(\\frac13\\)",
+            "\\(\\frac12\\)",
+            "\\(\\frac23\\)",
+            "\\(\\frac16\\)"
+          ],
+          "answer": 0,
+          "hint": "Count the equal sectors labelled red, then divide by the total number of sectors.",
+          "steps": [
+            {
+              "explain": "There are 6 equal sectors and 2 are red.",
+              "work": "\\(\\text{favourable}=2,\\quad\\text{total}=6\\)"
+            },
+            {
+              "explain": "Simplify the probability.",
+              "work": "\\(\\frac26=\\frac13\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"50%\"><g stroke=\"#111\" stroke-width=\"1.5\"><path fill=\"#f98b71\" d=\"M120 25 170 55 120 95Z\"/><path fill=\"white\" d=\"M170 55 205 115 120 95Z\"/><path fill=\"#f98b71\" d=\"M205 115 170 170 120 95Z\"/><path fill=\"white\" d=\"M170 170 70 170 120 95Z\"/><path fill=\"white\" d=\"M70 170 35 115 120 95Z\"/><path fill=\"#62c58d\" d=\"M35 115 70 55 120 95Z\"/></g><g font-family=\"serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"120\" y=\"63\">red</text><text x=\"166\" y=\"95\">white</text><text x=\"166\" y=\"140\">red</text><text x=\"120\" y=\"153\">white</text><text x=\"74\" y=\"132\">white</text><text x=\"74\" y=\"96\">green</text></g></svg>"
+          },
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q7b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The spinner below is used in a game of chance. Find the probability of not getting red.",
+          "options": [
+            "\\(\\frac23\\)",
+            "\\(\\frac13\\)",
+            "\\(\\frac12\\)",
+            "\\(\\frac56\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the complement of the probability of red, or count the sectors that are not red.",
+          "steps": [
+            {
+              "explain": "Two of the six sectors are red.",
+              "work": "\\(P(\\text{red})=\\frac26=\\frac13\\)"
+            },
+            {
+              "explain": "Use the complement.",
+              "work": "\\(P(\\text{not red})=1-\\frac13=\\frac23\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"50%\"><g stroke=\"#111\" stroke-width=\"1.5\"><path fill=\"#f98b71\" d=\"M120 25 170 55 120 95Z\"/><path fill=\"white\" d=\"M170 55 205 115 120 95Z\"/><path fill=\"#f98b71\" d=\"M205 115 170 170 120 95Z\"/><path fill=\"white\" d=\"M170 170 70 170 120 95Z\"/><path fill=\"white\" d=\"M70 170 35 115 120 95Z\"/><path fill=\"#62c58d\" d=\"M35 115 70 55 120 95Z\"/></g><g font-family=\"serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"120\" y=\"63\">red</text><text x=\"166\" y=\"95\">white</text><text x=\"166\" y=\"140\">red</text><text x=\"120\" y=\"153\">white</text><text x=\"74\" y=\"132\">white</text><text x=\"74\" y=\"96\">green</text></g></svg>"
+          },
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q7c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The spinner below is used in a game of chance. Write the sample space of this game.",
+          "options": [
+            "\\(\\{\\text{red, green, white}\\}\\)",
+            "\\(\\{\\text{red, red, green, white, white, white}\\}\\)",
+            "\\(\\{1,2,3,4,5,6\\}\\)",
+            "\\(\\{\\text{red, not red}\\}\\)"
+          ],
+          "answer": 0,
+          "hint": "A sample space lists the distinct possible outcomes.",
+          "steps": [
+            {
+              "explain": "Read the colour labels on the spinner.",
+              "work": "\\(\\text{red, green, white}\\)"
+            },
+            {
+              "explain": "List each possible colour once.",
+              "work": "\\(S=\\{\\text{red, green, white}\\}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"50%\"><g stroke=\"#111\" stroke-width=\"1.5\"><path fill=\"#f98b71\" d=\"M120 25 170 55 120 95Z\"/><path fill=\"white\" d=\"M170 55 205 115 120 95Z\"/><path fill=\"#f98b71\" d=\"M205 115 170 170 120 95Z\"/><path fill=\"white\" d=\"M170 170 70 170 120 95Z\"/><path fill=\"white\" d=\"M70 170 35 115 120 95Z\"/><path fill=\"#62c58d\" d=\"M35 115 70 55 120 95Z\"/></g><g font-family=\"serif\" font-size=\"16\" text-anchor=\"middle\"><text x=\"120\" y=\"63\">red</text><text x=\"166\" y=\"95\">white</text><text x=\"166\" y=\"140\">red</text><text x=\"120\" y=\"153\">white</text><text x=\"74\" y=\"132\">white</text><text x=\"74\" y=\"96\">green</text></g></svg>"
+          },
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q8a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Each of the 11 letters from the word PROBABILITY is written on a card and placed face down on a table. One card is chosen at random. Find the probability of selecting a vowel.",
+          "options": [
+            "\\(\\frac4{11}\\)",
+            "\\(\\frac3{11}\\)",
+            "\\(\\frac5{11}\\)",
+            "\\(\\frac7{11}\\)"
+          ],
+          "answer": 0,
+          "hint": "Count A, E, I, O and U in the word, including repeated letters.",
+          "steps": [
+            {
+              "explain": "The vowels are O, A, I and I.",
+              "work": "\\(4\\text{ vowel cards}\\)"
+            },
+            {
+              "explain": "There are 11 cards altogether.",
+              "work": "\\(P(\\text{vowel})=\\frac4{11}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q8b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Each of the 11 letters from the word PROBABILITY is written on a card and placed face down on a table. One card is chosen at random. Find the probability of not getting a B or an I.",
+          "options": [
+            "\\(\\frac8{11}\\)",
+            "\\(\\frac3{11}\\)",
+            "\\(\\frac7{11}\\)",
+            "\\(\\frac9{11}\\)"
+          ],
+          "answer": 0,
+          "hint": "Count both Bs and both Is, then use the complement.",
+          "steps": [
+            {
+              "explain": "There is one B and two Is.",
+              "work": "\\(1+2=3\\text{ excluded cards}\\)"
+            },
+            {
+              "explain": "Subtract from all 11 cards.",
+              "work": "\\(11-3=8\\)"
+            },
+            {
+              "explain": "Write the probability.",
+              "work": "\\(\\frac8{11}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q8c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Each of the 11 letters from the word PROBABILITY is written on a card and placed face down on a table. One card is chosen at random. Find the probability of getting a G.",
+          "options": [
+            "\\(0\\)",
+            "\\(\\frac1{11}\\)",
+            "\\(\\frac{10}{11}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Check whether the letter G appears in PROBABILITY.",
+          "steps": [
+            {
+              "explain": "The word PROBABILITY has no G.",
+              "work": "\\(0\\text{ G cards}\\)"
+            },
+            {
+              "explain": "An impossible event has probability zero.",
+              "work": "\\(P(\\text{G})=0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q9a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Mia rolls a six-sided die 24 times. The frequency of rolling a six is 7. Write down the experimental probability of rolling a six.",
+          "options": [
+            "\\(\\frac7{24}\\)",
+            "\\(\\frac16\\)",
+            "\\(\\frac{17}{24}\\)",
+            "\\(\\frac7{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Experimental probability is the observed frequency divided by the total trials.",
+          "steps": [
+            {
+              "explain": "Use the recorded frequency and total rolls.",
+              "work": "\\(P(6)=\\frac{7}{24}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q9b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Mia rolls a six-sided die 24 times. The frequencies for 1, 3 and 5 are 3, 4 and 3. Find the experimental probability of rolling an odd number.",
+          "options": [
+            "\\(\\frac5{12}\\)",
+            "\\(\\frac12\\)",
+            "\\(\\frac7{24}\\)",
+            "\\(\\frac{19}{24}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the observed frequencies of 1, 3 and 5.",
+          "steps": [
+            {
+              "explain": "Count odd outcomes in the table.",
+              "work": "\\(3+4+3=10\\)"
+            },
+            {
+              "explain": "Divide by 24 rolls and simplify.",
+              "work": "\\(\\frac{10}{24}=\\frac5{12}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q9c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the theoretical probability of rolling a six on a fair six-sided die.",
+          "options": [
+            "\\(\\frac16\\)",
+            "\\(\\frac7{24}\\)",
+            "\\(\\frac56\\)",
+            "\\(\\frac12\\)"
+          ],
+          "answer": 0,
+          "hint": "A fair die has six equally likely faces.",
+          "steps": [
+            {
+              "explain": "There is one favourable face out of six.",
+              "work": "\\(P(6)=\\frac16\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "t3-2022-y7-pb-q9d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Mia rolls a six-sided die 24 times. The frequencies for 1 to 6 are 3, 5, 4, 2, 3 and 7. Which outcome has the same theoretical and experimental probability?",
+          "options": [
+            "\\(3\\)",
+            "\\(1\\)",
+            "\\(4\\)",
+            "\\(6\\)"
+          ],
+          "answer": 0,
+          "hint": "The theoretical probability is 1/6, which is 4/24 for 24 trials.",
+          "steps": [
+            {
+              "explain": "Express the theoretical probability using 24 trials.",
+              "work": "\\(\\frac16=\\frac4{24}\\)"
+            },
+            {
+              "explain": "Find the outcome with frequency 4.",
+              "work": "\\(\\text{Outcome }3\\text{ has frequency }4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Task 3-Year 7 2022, Part B",
+            "school": "Great Lakes Senior College"
+          }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q2b",
+          "type": "mc",
+          "stem": "In a group of \\(100\\) students, \\(45\\) play the piano, \\(10\\) play the saxophone, and \\(3\\) play both. What is the probability of randomly selecting a student who plays neither the piano nor the saxophone?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text></svg>"
+          },
+          "options": [
+            "\\(\\frac{9}{20}\\)",
+            "\\(\\frac{13}{25}\\)",
+            "\\(\\frac{21}{50}\\)",
+            "\\(\\frac{12}{25}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the Venn diagram to find how many students play neither (\\(48\\)), form the fraction \\(\\frac{48}{100}\\), and simplify by dividing top and bottom by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "100\\) students",
+              "note": "Use the Venn diagram to find how many students play neither (\\(48\\)), form the fraction \\(\\frac{48}{100}\\), and simplify by dividing top and bottom by \\(4\\)."
+            },
+            {
+              "text": "neither the piano nor the saxophone",
+              "note": "Key step: Find how many students play neither."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many students play at least one instrument",
+              "work": "Piano only \\(= 45 - 3 = 42\\), both \\(= 3\\), saxophone only \\(= 10 - 3 = 7\\), so \\(|P \\cup S| = 42 + 3 + 7 = 52\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text><text x=\"92\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563eb\">42</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#dc2626\">3</text><text x=\"178\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\">7</text></svg>"
+              }
+            },
+            {
+              "explain": "Find how many students play neither",
+              "work": "\\(100 - 52 = 48\\) students lie outside both circles.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"rgba(124,58,237,0.06)\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"64\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">P</text><text x=\"202\" y=\"34\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">S</text><text x=\"92\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563eb\">42</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#dc2626\">3</text><text x=\"178\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\">7</text><text x=\"234\" y=\"144\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#7c3aed\">48</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the probability as a fraction",
+              "work": "\\(P(\\text{neither}) = \\frac{48}{100}\\)."
+            },
+            {
+              "explain": "Simplify to lowest terms",
+              "work": "Divide numerator and denominator by \\(4\\): \\(\\frac{48 \\div 4}{100 \\div 4} = \\frac{12}{25}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s5-q3",
+          "type": "mc",
+          "stem": "One card is selected at random from a well-shuffled deck of \\(52\\) playing cards (\\(4\\) suits of \\(13\\) cards each: Clubs, Spades, Hearts, Diamonds). What is the probability of drawing a Queen or a Heart?",
+          "options": [
+            "\\(\\frac{4}{13}\\)",
+            "\\(\\frac{17}{52}\\)",
+            "\\(\\frac{1}{52}\\)",
+            "\\(\\frac{3}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "There are \\(13\\) Hearts and \\(4\\) Queens, but the Queen of Hearts is in BOTH sets! Subtract \\(1\\) to avoid double-counting before dividing by \\(52\\).",
+          "keyPoints": [
+            {
+              "text": "52\\) playing cards",
+              "note": "There are \\(13\\) Hearts and \\(4\\) Queens, but the Queen of Hearts is in BOTH sets! Subtract \\(1\\) to avoid double-counting before dividing by \\(52\\)."
+            },
+            {
+              "text": "Queen or a Heart",
+              "note": "Key step: Subtract the overlap (Queen of Hearts)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the Hearts and the Queens separately",
+              "work": "There are \\(13\\) Hearts and \\(4\\) Queens in a standard \\(52\\)-card deck."
+            },
+            {
+              "explain": "Subtract the overlap (Queen of Hearts)",
+              "work": "The Queen of Hearts is counted in both groups, so the number of favourable cards is \\(13 + 4 - 1 = 16\\)."
+            },
+            {
+              "explain": "Write the probability",
+              "work": "\\(P(\\text{Queen or Heart}) = \\frac{16}{52}\\)."
+            },
+            {
+              "explain": "Simplify the fraction",
+              "work": "Divide numerator and denominator by \\(4\\): \\(\\frac{16 \\div 4}{52 \\div 4} = \\frac{4}{13}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

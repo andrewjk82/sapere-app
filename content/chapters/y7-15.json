@@ -4316,6 +4316,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s3-q1b",
+          "type": "mc",
+          "stem": "Solve the equation \\(5(a + 3) - 2(5 - a) = 2\\).",
+          "options": [
+            "\\(a = -1\\)",
+            "\\(a = -\\frac{23}{7}\\)",
+            "\\(a = -\\frac{3}{7}\\)",
+            "\\(a = \\frac{3}{7}\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets carefully — note \\(-2(-a) = +2a\\) — collect like terms on the left-hand side, and solve for \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "5(a + 3) - 2(5 - a) = 2",
+              "note": "Expand both brackets carefully — note \\(-2(-a) = +2a\\) — collect like terms on the left-hand side, and solve for \\(a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(5a + 15 - 10 + 2a = 2\\)."
+            },
+            {
+              "explain": "Collect like terms on the left",
+              "work": "\\((5a + 2a) + (15 - 10) = 2 \\implies 7a + 5 = 2\\)."
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides",
+              "work": "\\(7a = 2 - 5 \\implies 7a = -3\\)."
+            },
+            {
+              "explain": "Divide by \\(7\\)",
+              "work": "\\(a = -\\frac{3}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4475,6 +4514,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s3-q1c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{3b}{5} - \\frac{b + 3}{4} = 1\\).",
+          "options": [
+            "\\(b = \\frac{5}{7}\\)",
+            "\\(b = 1\\)",
+            "\\(b = \\frac{23}{7}\\)",
+            "\\(b = 5\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every term by the LCD \\(20\\), keeping brackets around \\((b + 3)\\) so the negative sign distributes to both \\(b\\) and \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3b}{5} - \\frac{b + 3}{4} = 1",
+              "note": "Multiply every term by the LCD \\(20\\), keeping brackets around \\((b + 3)\\) so the negative sign distributes to both \\(b\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by the LCD \\(20\\)",
+              "work": "\\(4(3b) - 5(b + 3) = 20\\)."
+            },
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(12b - 5b - 15 = 20\\)."
+            },
+            {
+              "explain": "Collect like terms and add \\(15\\)",
+              "work": "\\(7b - 15 = 20 \\implies 7b = 35\\)."
+            },
+            {
+              "explain": "Divide by \\(7\\) and check",
+              "work": "\\(b = \\frac{35}{7} = 5\\). Check: \\(\\frac{15}{5} - \\frac{8}{4} = 3 - 2 = 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4609,6 +4687,45 @@
             {
               "explain": "Therefore, \\(y = \\dfrac{21}{8}\\).",
               "work": "\\(\\text{Answer: } y = \\dfrac{21}{8}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s3-q1a",
+          "type": "mc",
+          "stem": "Solve the equation \\(29x + 2 = x + 6\\).",
+          "options": [
+            "\\(x = \\frac{2}{7}\\)",
+            "\\(x = \\frac{1}{7}\\)",
+            "\\(x = 7\\)",
+            "\\(x = \\frac{4}{30}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(x\\) from both sides and subtract \\(2\\) from both sides to get \\(28x = 4\\), then divide by \\(28\\) and simplify the fraction.",
+          "keyPoints": [
+            {
+              "text": "29x + 2 = x + 6",
+              "note": "Subtract \\(x\\) from both sides and subtract \\(2\\) from both sides to get \\(28x = 4\\), then divide by \\(28\\) and simplify the fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(x\\) from both sides",
+              "work": "\\(29x - x + 2 = 6 \\implies 28x + 2 = 6\\)."
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides",
+              "work": "\\(28x = 6 - 2 \\implies 28x = 4\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(28\\)",
+              "work": "\\(x = \\frac{4}{28}\\)."
+            },
+            {
+              "explain": "Simplify the fraction",
+              "work": "Divide numerator and denominator by \\(4\\): \\(x = \\frac{1}{7}\\)."
             }
           ],
           "timeLimit": 60,

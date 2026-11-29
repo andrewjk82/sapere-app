@@ -1350,6 +1350,61 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 77.6 115.5 A 24 24 0 0 0 69.4 106.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 82.1 113.3 A 29 29 0 0 0 72.2 102.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"126\" x2=\"120.3\" y2=\"30.7\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"126\" x2=\"168.3\" y2=\"71.2\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"56\" y1=\"126\" x2=\"201.0\" y2=\"126.0\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><text x=\"44\" y=\"136\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"110.3\" y=\"26.7\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"164.3\" y=\"63.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">D</text><text x=\"207.0\" y=\"131.0\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q6",
+          "type": "mc",
+          "stem": "Which statement correctly defines both a tangent and a minor sector on a circle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 185\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"185\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"96\" r=\"64\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><circle cx=\"110\" cy=\"96\" r=\"2.5\" fill=\"#111827\"/></svg>"
+          },
+          "options": [
+            "A tangent is a straight line touching the circle at exactly one point; a minor sector is the smaller slice bounded by two radii and the minor arc",
+            "A tangent is a line segment joining two points on the circle; a minor sector is the region between a chord and an arc",
+            "A tangent passes through the centre of the circle; a minor sector is the larger region covering more than half the circle",
+            "A tangent cuts the circle at two points; a minor sector is the curved boundary of the circle"
+          ],
+          "answer": 0,
+          "hint": "Distinguish a tangent (touches at 1 point) from a chord/secant (cuts at 2 points), and a sector (pizza slice made by two radii) from a segment (cut off by a chord).",
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Distinguish a tangent (touches at 1 point) from a chord/secant (cuts at 2 points), and a sector (pizza slice made by two radii) from a segment (cut off by a chord)."
+            },
+            {
+              "text": "minor sector",
+              "note": "Key step: Identify a minor sector on the circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify a tangent on the circle",
+              "work": "A tangent (shown in red) is a straight line outside the circle that touches the circumference at exactly one point.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 185\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"185\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"96\" r=\"64\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><circle cx=\"110\" cy=\"96\" r=\"2.5\" fill=\"#111827\"/><line x1=\"111.2\" y1=\"6.8\" x2=\"207.2\" y2=\"102.8\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><circle cx=\"155.2\" cy=\"50.8\" r=\"3.5\" fill=\"#dc2626\"/><rect x=\"175.2\" y=\"36.8\" width=\"52\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"201.248\" y=\"49.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#dc2626\">tangent</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify a minor sector on the circle",
+              "work": "A minor sector (shaded blue) is the smaller pizza-slice region bounded by two radii from the centre and the minor arc between them (central angle \\(< 180^\\circ\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 185\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"185\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"96\" r=\"64\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><circle cx=\"110\" cy=\"96\" r=\"2.5\" fill=\"#111827\"/><path d=\"M 110.0 96.0 L 168.0 123.0 A 64 64 0 0 1 123.3 158.6 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"none\"/><path d=\"M 168.0 123.0 A 64 64 0 0 1 123.3 158.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"168.0\" y2=\"123.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"110\" y1=\"96\" x2=\"123.3\" y2=\"158.6\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"160.0\" y=\"142.0\" width=\"76\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"198\" y=\"154.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">minor sector</text></svg>"
+              }
+            },
+            {
+              "explain": "Contrast with common distractors",
+              "work": "A line cutting at two points is a secant (or chord if a segment); a region bounded by a chord and an arc is a segment, not a sector."
+            },
+            {
+              "explain": "Review both labelled features together",
+              "work": "Both the tangent and the minor sector are shown clearly on the circle.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 185\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"185\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"96\" r=\"64\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><circle cx=\"110\" cy=\"96\" r=\"2.5\" fill=\"#111827\"/><line x1=\"111.2\" y1=\"6.8\" x2=\"207.2\" y2=\"102.8\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><circle cx=\"155.2\" cy=\"50.8\" r=\"3.5\" fill=\"#dc2626\"/><rect x=\"175.2\" y=\"36.8\" width=\"52\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"201.248\" y=\"49.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#dc2626\">tangent</text><path d=\"M 110.0 96.0 L 168.0 123.0 A 64 64 0 0 1 123.3 158.6 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"none\"/><path d=\"M 168.0 123.0 A 64 64 0 0 1 123.3 158.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"168.0\" y2=\"123.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"110\" y1=\"96\" x2=\"123.3\" y2=\"158.6\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"160.0\" y=\"142.0\" width=\"76\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"198\" y=\"154.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">minor sector</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3766,6 +3821,52 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 142\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 130.0 58.0 L 151.8 47.9 A 24 24 0 0 0 108.2 47.9 Z\" fill=\"#3b82f6\" fill-opacity=\"0.16\"/><path d=\"M 151.8 47.9 A 24 24 0 0 0 108.2 47.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"42\" y1=\"17\" x2=\"218\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"99\" x2=\"218\" y2=\"17\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"58\" x2=\"114\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"130\" y=\"38\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">130°</text><text x=\"104\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">a°</text><text x=\"150\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">80°</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q1",
+          "type": "mc",
+          "stem": "Which statement accurately describes two adjacent angles that are complementary?",
+          "options": [
+            "They share a common vertex and a common arm, do not overlap, and together form a \\(90^\\circ\\) right angle",
+            "They share a common vertex and a common arm, do not overlap, and together form a \\(180^\\circ\\) straight angle",
+            "They are opposite each other at an intersection and are equal in size",
+            "They are any two angles in separate triangles whose sum is \\(90^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Break the phrase into two definitions: \"adjacent\" means side-by-side sharing a vertex and arm, and \"complementary\" means adding to \\(90^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "adjacent angles",
+              "note": "Break the phrase into two definitions: \"adjacent\" means side-by-side sharing a vertex and arm, and \"complementary\" means adding to \\(90^\\circ\\)."
+            },
+            {
+              "text": "complementary",
+              "note": "Key step: Recall the definition of complementary angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition of adjacent angles",
+              "work": "Adjacent angles share a common vertex and a common arm (ray) between them, with no interior overlap."
+            },
+            {
+              "explain": "Recall the definition of complementary angles",
+              "work": "Complementary angles have measures that add up to \\(90^\\circ\\)."
+            },
+            {
+              "explain": "Combine both conditions visually",
+              "work": "Drawing a right angle (\\(90^\\circ\\)) and splitting it with an interior ray creates two adjacent complementary angles \\(a\\) and \\(b\\) with \\(a + b = 90^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 155\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"155\" fill=\"#ffffff\"/><line x1=\"55\" y1=\"130\" x2=\"55\" y2=\"24\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"130\" x2=\"195\" y2=\"130\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"130\" x2=\"165\" y2=\"48\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><polyline points=\"55,114 71,114 71,130\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 55.0 130.0 L 55.0 94.0 A 36 36 0 0 1 83.8 108.3 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"none\"/><path d=\"M 55.0 94.0 A 36 36 0 0 1 83.8 108.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 55.0 130.0 L 90.1 103.5 A 44 44 0 0 1 99.0 130.0 Z\" fill=\"rgba(22,163,74,0.16)\" stroke=\"none\"/><path d=\"M 90.1 103.5 A 44 44 0 0 1 99.0 130.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"74\" y=\"84\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#2563eb\">a</text><text x=\"108\" y=\"116\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#16a34a\">b</text><rect x=\"128.0\" y=\"19.0\" width=\"74\" height=\"18\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"32.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">a + b = 90°</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the correct option",
+              "work": "They share a common vertex and common arm, do not overlap, and sum to \\(90^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5024,6 +5125,59 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 142\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 154.0 48.0 L 130.0 48.0 A 24 24 0 0 0 137.0 65.0 Z\" fill=\"#3b82f6\" fill-opacity=\"0.22\"/><path d=\"M 130.0 48.0 A 24 24 0 0 0 137.0 65.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 98.0 104.0 L 122.0 104.0 A 24 24 0 0 0 115.0 87.0 Z\" fill=\"#10b981\" fill-opacity=\"0.22\"/><path d=\"M 122.0 104.0 A 24 24 0 0 0 115.0 87.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"42\" y1=\"48\" x2=\"218\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"104\" x2=\"218\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"184,44 190,48 184,52\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"184,100 190,104 184,108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"134\" x2=\"184\" y2=\"18\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"116\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">45°</text><text x=\"136\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#047857\">q</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q3ii",
+          "type": "mc",
+          "stem": "In the diagram below, \\(AC \\parallel DE\\) and \\(\\angle BCE = 69^\\circ\\). Find the value of \\(\\beta\\) and the correct geometrical reason.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 225\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"225\" fill=\"#ffffff\"/><line x1=\"30.651999999999997\" y1=\"90.768\" x2=\"236.30599999999998\" y2=\"31.703999999999994\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"67.596\" y1=\"190.426\" x2=\"238.65400000000002\" y2=\"141.298\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"81.1\" y1=\"20.1\" x2=\"134.1\" y2=\"204.6\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"207.8\" y1=\"12.3\" x2=\"205.4\" y2=\"190.5\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"108.5,68.4 112.1,80.9 99.6,84.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><polyline points=\"137.7,170.3 141.3,182.8 128.8,186.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 207.2 60.0 A 20 20 0 0 1 188.3 45.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 205.7 170.7 A 20 20 0 0 1 186.8 156.2\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><circle cx=\"55.6\" cy=\"83.6\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"205.4\" cy=\"190.5\" r=\"2.6\" fill=\"#111827\"/><text x=\"47.638\" y=\"75.592\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"80\" y=\"65\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"195.476\" y=\"30.983999999999995\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"109.256\" y=\"166.86599999999999\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"211.98000000000002\" y=\"139.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">E</text><text x=\"213.44144000000003\" y=\"194.53328\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">F</text><text x=\"175.476\" y=\"63.983999999999995\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">69°</text><text x=\"181.98000000000002\" y=\"176.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">β</text></svg>"
+          },
+          "options": [
+            "\\(\\beta = 111^\\circ\\) (co-interior angles on parallel lines sum to \\(180^\\circ\\))",
+            "\\(\\beta = 69^\\circ\\) (alternate angles on parallel lines are equal)",
+            "\\(\\beta = 21^\\circ\\) (complementary angles sum to \\(90^\\circ\\))",
+            "\\(\\beta = 69^\\circ\\) (corresponding angles on parallel lines \\(AC \\parallel DE\\) are equal)"
+          ],
+          "answer": 3,
+          "hint": "Follow transversal \\(CF\\) across the parallel lines \\(AC \\parallel DE\\). Both \\(69^\\circ\\) and \\(\\beta\\) are on the left side of \\(CF\\) and below their respective parallel lines.",
+          "keyPoints": [
+            {
+              "text": "AC \\parallel DE",
+              "note": "Follow transversal \\(CF\\) across the parallel lines \\(AC \\parallel DE\\). Both \\(69^\\circ\\) and \\(\\beta\\) are on the left side of \\(CF\\) and below their respective parallel lines."
+            },
+            {
+              "text": "\\angle BCE = 69^\\circ",
+              "note": "Key step: Compare the positions of \\(69^\\circ\\) and \\(\\beta\\)."
+            },
+            {
+              "text": "value of \\(\\beta\\)",
+              "note": "Key step: Apply the corresponding angles rule."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the parallel lines and transversal \\(CF\\)",
+              "work": "\\(AC \\parallel DE\\) (green) is crossed by transversal \\(CF\\) (blue).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 225\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"225\" fill=\"#ffffff\"/><line x1=\"30.651999999999997\" y1=\"90.768\" x2=\"236.30599999999998\" y2=\"31.703999999999994\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"67.596\" y1=\"190.426\" x2=\"238.65400000000002\" y2=\"141.298\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"81.1\" y1=\"20.1\" x2=\"134.1\" y2=\"204.6\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"207.8\" y1=\"12.3\" x2=\"205.4\" y2=\"190.5\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polyline points=\"108.5,68.4 112.1,80.9 99.6,84.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><polyline points=\"137.7,170.3 141.3,182.8 128.8,186.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 207.5 40.0 L 207.2 60.0 A 20 20 0 0 1 188.3 45.5 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 207.2 60.0 A 20 20 0 0 1 188.3 45.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 206.0 150.7 L 205.7 170.7 A 20 20 0 0 1 186.8 156.2 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 205.7 170.7 A 20 20 0 0 1 186.8 156.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><circle cx=\"55.6\" cy=\"83.6\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"205.4\" cy=\"190.5\" r=\"2.6\" fill=\"#111827\"/><text x=\"47.638\" y=\"75.592\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"80\" y=\"65\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"195.476\" y=\"30.983999999999995\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"109.256\" y=\"166.86599999999999\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"211.98000000000002\" y=\"139.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">E</text><text x=\"213.44144000000003\" y=\"194.53328\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">F</text><text x=\"175.476\" y=\"63.983999999999995\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">69°</text><text x=\"181.98000000000002\" y=\"176.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#2563eb\">β</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the positions of \\(69^\\circ\\) and \\(\\beta\\)",
+              "work": "Both \\(69^\\circ\\) (at \\(C\\)) and \\(\\beta\\) (at \\(E\\)) lie to the left of transversal \\(CF\\) and underneath the parallel lines \\(AC\\) and \\(DE\\)."
+            },
+            {
+              "explain": "Apply the corresponding angles rule",
+              "work": "Corresponding angles on parallel lines are equal, so \\(\\beta = 69^\\circ\\)."
+            },
+            {
+              "explain": "Verify the full reason",
+              "work": "Always include \"parallel lines\": \\(\\beta = 69^\\circ\\) (corresponding angles on parallel lines \\(AC \\parallel DE\\) are equal)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5650,6 +5804,51 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 142\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 78.0 84.0 L 78.0 106.0 A 22 22 0 0 0 98.9 77.2 Z\" fill=\"#dc2626\" fill-opacity=\"0.18\"/><path d=\"M 78.0 106.0 A 22 22 0 0 0 98.9 77.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M 166.0 56.0 L 145.1 62.8 A 22 22 0 0 0 166.0 78.0 Z\" fill=\"#2563eb\" fill-opacity=\"0.18\"/><path d=\"M 145.1 62.8 A 22 22 0 0 0 166.0 78.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"78\" y1=\"24\" x2=\"78\" y2=\"116\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"166\" y1=\"22\" x2=\"166\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"56\" y1=\"91\" x2=\"192\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"78\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">A</text><text x=\"78\" y=\"130\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">B</text><text x=\"166\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text><text x=\"166\" y=\"128\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">D</text><text x=\"106\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\">108°</text><text x=\"148\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">74°</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q3i",
+          "type": "mc",
+          "stem": "In the diagram below, explain why \\(AC \\parallel DE\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 225\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"225\" fill=\"#ffffff\"/><line x1=\"30.651999999999997\" y1=\"90.768\" x2=\"236.30599999999998\" y2=\"31.703999999999994\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"67.596\" y1=\"190.426\" x2=\"238.65400000000002\" y2=\"141.298\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"81.1\" y1=\"20.1\" x2=\"134.1\" y2=\"204.6\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"207.8\" y1=\"12.3\" x2=\"205.4\" y2=\"190.5\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"108.5,68.4 112.1,80.9 99.6,84.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><polyline points=\"137.7,170.3 141.3,182.8 128.8,186.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 207.2 60.0 A 20 20 0 0 1 188.3 45.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 205.7 170.7 A 20 20 0 0 1 186.8 156.2\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><circle cx=\"55.6\" cy=\"83.6\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"205.4\" cy=\"190.5\" r=\"2.6\" fill=\"#111827\"/><text x=\"47.638\" y=\"75.592\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"80\" y=\"65\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"195.476\" y=\"30.983999999999995\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"109.256\" y=\"166.86599999999999\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"211.98000000000002\" y=\"139.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">E</text><text x=\"213.44144000000003\" y=\"194.53328\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">F</text><text x=\"175.476\" y=\"63.983999999999995\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">69°</text><text x=\"181.98000000000002\" y=\"176.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">β</text></svg>"
+          },
+          "options": [
+            "Angles in a triangle sum to \\(180^\\circ\\)",
+            "The transversal \\(CF\\) makes an angle of \\(69^\\circ\\) at \\(C\\)",
+            "Corresponding angles (the two marked \\(90^\\circ\\) angles at \\(B\\) and \\(D\\)) are equal",
+            "Vertically opposite angles at \\(B\\) and \\(D\\) are equal"
+          ],
+          "answer": 2,
+          "hint": "Look at the transversal \\(BD\\) crossing both \\(AC\\) and \\(DE\\): both marked right angles sit in the same bottom-right position relative to the lines and transversal.",
+          "keyPoints": [
+            {
+              "text": "AC \\parallel DE",
+              "note": "Look at the transversal \\(BD\\) crossing both \\(AC\\) and \\(DE\\): both marked right angles sit in the same bottom-right position relative to the lines and transversal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the transversal joining \\(AC\\) and \\(DE\\)",
+              "work": "Line \\(BD\\) (highlighted in red) cuts across both \\(AC\\) and \\(DE\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 225\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"225\" fill=\"#ffffff\"/><line x1=\"30.651999999999997\" y1=\"90.768\" x2=\"236.30599999999998\" y2=\"31.703999999999994\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"67.596\" y1=\"190.426\" x2=\"238.65400000000002\" y2=\"141.298\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"81.1\" y1=\"20.1\" x2=\"134.1\" y2=\"204.6\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"207.8\" y1=\"12.3\" x2=\"205.4\" y2=\"190.5\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"108.5,68.4 112.1,80.9 99.6,84.5\" fill=\"rgba(220,38,38,0.18)\" stroke=\"#dc2626\" stroke-width=\"2\"/><polyline points=\"137.7,170.3 141.3,182.8 128.8,186.4\" fill=\"rgba(220,38,38,0.18)\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M 207.2 60.0 A 20 20 0 0 1 188.3 45.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 205.7 170.7 A 20 20 0 0 1 186.8 156.2\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><circle cx=\"55.6\" cy=\"83.6\" r=\"2.6\" fill=\"#111827\"/><circle cx=\"205.4\" cy=\"190.5\" r=\"2.6\" fill=\"#111827\"/><text x=\"47.638\" y=\"75.592\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"80\" y=\"65\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"195.476\" y=\"30.983999999999995\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"109.256\" y=\"166.86599999999999\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"211.98000000000002\" y=\"139.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">E</text><text x=\"213.44144000000003\" y=\"194.53328\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">F</text><text x=\"175.476\" y=\"63.983999999999995\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">69°</text><text x=\"181.98000000000002\" y=\"176.682\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">β</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the two marked angles along transversal \\(BD\\)",
+              "work": "Both marked angles — \\(\\angle CBD\\) and the corresponding angle below \\(DE\\) at \\(D\\) — are \\(90^\\circ\\)."
+            },
+            {
+              "explain": "Identify their angle-pair relationship",
+              "work": "Both angles lie in matching (corresponding) positions: to the right of transversal \\(BD\\) and below each green line."
+            },
+            {
+              "explain": "State the parallel-lines test",
+              "work": "Because corresponding angles are equal (both \\(90^\\circ\\)), \\(AC \\parallel DE\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

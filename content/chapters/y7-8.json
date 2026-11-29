@@ -3672,6 +3672,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q4a",
+          "type": "mc",
+          "stem": "Convert \\(32.4\\text{ m}\\) to \\(\\text{cm}\\).",
+          "options": [
+            "\\(3240\\text{ cm}\\)",
+            "\\(324\\text{ cm}\\)",
+            "\\(0.324\\text{ cm}\\)",
+            "\\(32400\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(1\\text{ m} = 100\\text{ cm}\\), multiply \\(32.4\\) by \\(100\\) by shifting the decimal point two places to the right.",
+          "keyPoints": [
+            {
+              "text": "32.4\\text{ m}",
+              "note": "Since \\(1\\text{ m} = 100\\text{ cm}\\), multiply \\(32.4\\) by \\(100\\) by shifting the decimal point two places to the right."
+            },
+            {
+              "text": "\\text{cm}",
+              "note": "Key step: Set up the multiplication."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the conversion factor",
+              "work": "\\(1\\text{ m} = 100\\text{ cm}\\)."
+            },
+            {
+              "explain": "Set up the multiplication",
+              "work": "\\(32.4\\text{ m} = 32.4 \\times 100\\text{ cm}\\)."
+            },
+            {
+              "explain": "Shift the decimal point two places right",
+              "work": "\\(32.4 \\times 100 = 3240\\)."
+            },
+            {
+              "explain": "State the answer with units",
+              "work": "\\(3240\\text{ cm}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q4b",
+          "type": "mc",
+          "stem": "Convert \\(400{,}000\\text{ m}^2\\) to \\(\\text{km}^2\\).",
+          "options": [
+            "\\(4\\text{ km}^2\\)",
+            "\\(0.4\\text{ km}^2\\)",
+            "\\(400\\text{ km}^2\\)",
+            "\\(0.04\\text{ km}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "For area units, square the length conversion factor: \\(1\\text{ km}^2 = 1000\\text{ m} \\times 1000\\text{ m} = 1{,}000{,}000\\text{ m}^2\\). Divide by \\(1{,}000{,}000\\).",
+          "keyPoints": [
+            {
+              "text": "400{,}000\\text{ m}^2",
+              "note": "For area units, square the length conversion factor: \\(1\\text{ km}^2 = 1000\\text{ m} \\times 1000\\text{ m} = 1{,}000{,}000\\text{ m}^2\\). Divide by \\(1{,}000{,}000\\)."
+            },
+            {
+              "text": "\\text{km}^2",
+              "note": "Key step: Divide by \\(1{,}000{,}000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area conversion factor",
+              "work": "\\(1\\text{ km} = 1000\\text{ m}\\), so \\(1\\text{ km}^2 = 1000^2\\text{ m}^2 = 1{,}000{,}000\\text{ m}^2\\)."
+            },
+            {
+              "explain": "Divide by \\(1{,}000{,}000\\)",
+              "work": "\\(400{,}000 \\div 1{,}000{,}000\\)."
+            },
+            {
+              "explain": "Cancel five zeros",
+              "work": "\\(\\frac{400{,}000}{1{,}000{,}000} = \\frac{4}{10} = 0.4\\)."
+            },
+            {
+              "explain": "State the answer with units",
+              "work": "\\(0.4\\text{ km}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4224,6 +4310,49 @@
             {
               "explain": "Therefore, there are \\(25{,}000\\text{ m}^2\\) in \\(2.5\\text{ hectares}\\).",
               "work": "\\(\\text{Answer: } 25{,}000\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q4c",
+          "type": "mc",
+          "stem": "How many litres are there in \\(5.3\\text{ m}^3\\)?",
+          "options": [
+            "\\(53{,}000\\text{ L}\\)",
+            "\\(0.0053\\text{ L}\\)",
+            "\\(5300\\text{ L}\\)",
+            "\\(530\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember that \\(1\\text{ m}^3 = 1000\\text{ L}\\). Multiply \\(5.3\\) by \\(1000\\).",
+          "keyPoints": [
+            {
+              "text": "litres",
+              "note": "Remember that \\(1\\text{ m}^3 = 1000\\text{ L}\\). Multiply \\(5.3\\) by \\(1000\\)."
+            },
+            {
+              "text": "5.3\\text{ m}^3",
+              "note": "Key step: Multiply by \\(1000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the volume-to-capacity conversion",
+              "work": "\\(1\\text{ m}^3 = 1\\text{ kL} = 1000\\text{ L}\\)."
+            },
+            {
+              "explain": "Multiply by \\(1000\\)",
+              "work": "\\(5.3\\text{ m}^3 = 5.3 \\times 1000\\text{ L}\\)."
+            },
+            {
+              "explain": "Shift the decimal point three places right",
+              "work": "\\(5.3 \\times 1000 = 5300\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "There are \\(5300\\text{ L}\\) in \\(5.3\\text{ m}^3\\)."
             }
           ],
           "timeLimit": 60,
@@ -7020,6 +7149,54 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"76,22 110,22 110,56 164,56 164,90 212,90 212,108 118,108 118,128 76,128\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"66\" y=\"78\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">65 mm</text><text x=\"97\" y=\"143\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">2.5 cm</text><text x=\"165\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">5.0 cm</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q7",
+          "type": "mc",
+          "stem": "Find the exact value of the perimeter of the shaded shape below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 205\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"205\" fill=\"#ffffff\"/><path d=\"M 120 110 L 135.0 39.6 A 72 72 0 1 1 51.5 132.2 Z\" fill=\"#e5e7eb\" stroke=\"#374151\" stroke-width=\"1.7\"/><path d=\"M 123.7 92.4 A 18 18 0 0 0 102.9 115.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"108\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text><text x=\"96\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">120°</text></svg>"
+          },
+          "options": [
+            "\\(\\left(8 + \\frac{32}{3}\\pi\\right)\\text{ cm}\\)",
+            "\\(\\left(8 + \\frac{16}{3}\\pi\\right)\\text{ cm}\\)",
+            "\\(\\frac{16}{3}\\pi\\text{ cm}\\)",
+            "\\(\\left(8 + \\frac{8}{3}\\pi\\right)\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Perimeter includes BOTH the curved arc of the \\(240^\\circ\\) major sector (\\(\\frac{240}{360} \\times 2\\pi r\\)) AND the two straight radii (\\(4\\text{ cm} + 4\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "exact value of the perimeter",
+              "note": "Perimeter includes BOTH the curved arc of the \\(240^\\circ\\) major sector (\\(\\frac{240}{360} \\times 2\\pi r\\)) AND the two straight radii (\\(4\\text{ cm} + 4\\text{ cm}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the fraction of the full circle",
+              "work": "The shaded sector angle is \\(360^\\circ - 120^\\circ = 240^\\circ\\), which is \\(\\frac{240}{360} = \\frac{2}{3}\\) of a full circle.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 205\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"205\" fill=\"#ffffff\"/><path d=\"M 120 110 L 135.0 39.6 A 72 72 0 1 1 51.5 132.2 Z\" fill=\"#e5e7eb\" stroke=\"#374151\" stroke-width=\"1.7\"/><path d=\"M 123.7 92.4 A 18 18 0 0 0 102.9 115.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 135.0 39.6 A 72 72 0 1 1 51.5 132.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 120.0 110.0 L 125.0 86.5 A 24 24 0 1 1 97.2 117.4 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"none\"/><path d=\"M 125.0 86.5 A 24 24 0 1 1 97.2 117.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"125.0\" y=\"130.0\" width=\"54\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"152\" y=\"142.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">240° arc</text><text x=\"108\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text><text x=\"96\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">120°</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the exact arc length",
+              "work": "\\(\\text{Arc length} = \\frac{2}{3} \\times 2\\pi r = \\frac{2}{3} \\times 2\\pi(4) = \\frac{16}{3}\\pi\\text{ cm}\\)."
+            },
+            {
+              "explain": "Add the two straight radii to close the perimeter",
+              "work": "The perimeter also includes the two red straight edges of length \\(4\\text{ cm}\\) each: \\(4 + 4 = 8\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 205\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"205\" fill=\"#ffffff\"/><path d=\"M 120 110 L 135.0 39.6 A 72 72 0 1 1 51.5 132.2 Z\" fill=\"#e5e7eb\" stroke=\"#374151\" stroke-width=\"1.7\"/><path d=\"M 123.7 92.4 A 18 18 0 0 0 102.9 115.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 135.0 39.6 A 72 72 0 1 1 51.5 132.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"120\" y1=\"110\" x2=\"135.0\" y2=\"39.6\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"120\" y1=\"110\" x2=\"51.5\" y2=\"132.2\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><rect x=\"71.0\" y=\"130.0\" width=\"34\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"88\" y=\"142.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#dc2626\">4 cm</text><text x=\"108\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">4 cm</text><text x=\"96\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">120°</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the exact perimeter",
+              "work": "\\(P = \\left(8 + \\frac{16}{3}\\pi\\right)\\text{ cm}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9277,6 +9454,51 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"190\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"57\" y=\"28\" width=\"126\" height=\"140\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"71\" y=\"42\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"71\" y=\"112\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"127\" y=\"42\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"127\" y=\"112\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"120\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">9 m</text><text x=\"120\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1 m</text><text x=\"120\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">2 m</text><text x=\"120\" y=\"165\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1 m</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y7-yr-s4-q5",
+          "type": "mc",
+          "stem": "Find the area of the shaded polygon shown on the unit square grid below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"250\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"25\" x2=\"225\" y2=\"25\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"50\" y1=\"25\" x2=\"50\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"50\" x2=\"225\" y2=\"50\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"75\" y1=\"25\" x2=\"75\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"100\" x2=\"225\" y2=\"100\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"125\" y1=\"25\" x2=\"125\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"125\" x2=\"225\" y2=\"125\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"150\" x2=\"225\" y2=\"150\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"175\" y1=\"25\" x2=\"175\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"175\" x2=\"225\" y2=\"175\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"200\" y1=\"25\" x2=\"200\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"200\" x2=\"225\" y2=\"200\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"225\" y1=\"25\" x2=\"225\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"225\" x2=\"225\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><polygon points=\"75,50 150,50 125,125 175,175 75,200\" fill=\"#9ca3af\" fill-opacity=\"0.72\" stroke=\"#111827\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "\\(14\\text{ units}^2\\)",
+            "\\(16\\text{ units}^2\\)",
+            "\\(17\\frac{1}{2}\\text{ units}^2\\)",
+            "\\(15\\frac{1}{2}\\text{ units}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Split the polygon along the grid lines into one \\(2 \\times 5\\) rectangle and three right-angled triangles, calculate each area using \\(A = bh\\) or \\(A = \\frac{1}{2}bh\\), and add them up.",
+          "keyPoints": [
+            {
+              "text": "area of the shaded polygon",
+              "note": "Split the polygon along the grid lines into one \\(2 \\times 5\\) rectangle and three right-angled triangles, calculate each area using \\(A = bh\\) or \\(A = \\frac{1}{2}bh\\), and add them up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Decompose the polygon into four simple shapes",
+              "work": "Split along the vertical and horizontal grid lines into rectangle \\(A\\) (blue) and three right-angled triangles \\(B\\) (green), \\(C\\) (orange), and \\(D\\) (red).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"250\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"25\" x2=\"225\" y2=\"25\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"50\" y1=\"25\" x2=\"50\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"50\" x2=\"225\" y2=\"50\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"75\" y1=\"25\" x2=\"75\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"75\" x2=\"225\" y2=\"75\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"100\" x2=\"225\" y2=\"100\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"125\" y1=\"25\" x2=\"125\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"125\" x2=\"225\" y2=\"125\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"150\" x2=\"225\" y2=\"150\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"175\" y1=\"25\" x2=\"175\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"175\" x2=\"225\" y2=\"175\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"200\" y1=\"25\" x2=\"200\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"200\" x2=\"225\" y2=\"200\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"225\" y1=\"25\" x2=\"225\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"225\" x2=\"225\" y2=\"225\" stroke=\"#374151\" stroke-width=\"0.9\"/><rect x=\"75\" y=\"50\" width=\"50\" height=\"125\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><polygon points=\"125,50 150,50 125,125\" fill=\"rgba(22,163,74,0.32)\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><polygon points=\"125,125 175,175 125,175\" fill=\"rgba(217,119,6,0.32)\" stroke=\"#d97706\" stroke-width=\"1.8\"/><polygon points=\"75,175 175,175 75,200\" fill=\"rgba(220,38,38,0.28)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><rect x=\"79.0\" y=\"104.5\" width=\"42\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"100\" y=\"116.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#1d4ed8\">A = 10</text><rect x=\"124.5\" y=\"70.0\" width=\"46\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"147.5\" y=\"81.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#15803d\">B = 1.5</text><rect x=\"136.0\" y=\"150.0\" width=\"38\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"155\" y=\"161.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#b45309\">C = 2</text><rect x=\"93.5\" y=\"182.5\" width=\"38\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"112.5\" y=\"193.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#b91c1c\">D = 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of rectangle \\(A\\) and triangle \\(B\\)",
+              "work": "\\(\\text{Area}(A) = 2 \\times 5 = 10\\). \\(\\text{Area}(B) = \\frac{1}{2} \\times 1 \\times 3 = 1.5\\)."
+            },
+            {
+              "explain": "Calculate the areas of triangles \\(C\\) and \\(D\\)",
+              "work": "\\(\\text{Area}(C) = \\frac{1}{2} \\times 2 \\times 2 = 2\\). \\(\\text{Area}(D) = \\frac{1}{2} \\times 4 \\times 1 = 2\\)."
+            },
+            {
+              "explain": "Sum all four areas",
+              "work": "\\(\\text{Total Area} = 10 + 1.5 + 2 + 2 = 15.5 = 15\\frac{1}{2}\\text{ units}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
