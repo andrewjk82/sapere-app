@@ -10,6 +10,7 @@ import { attemptAutoReload } from './utils/crashRecovery'
 import './utils/katexGlobal'
 import './index.css'
 import App from './App.jsx'
+import ErrorBoundary from './components/ErrorBoundary'
 
 // ErrorBoundary (components/ErrorBoundary.jsx) only catches errors thrown
 // during React's render/commit phase. A known crash signature — a stale
@@ -30,6 +31,9 @@ window.addEventListener('unhandledrejection', (event) => {
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    {/* Last resort: a crash outside the page boundaries (sidebar, pop-ups, providers) showed a blank white screen;
+        this shows the error and a Reload button instead. */}
+    <ErrorBoundary>
     <AuthProvider>
       <ProfileProvider>
         <StudyTimerProvider>
@@ -41,6 +45,7 @@ createRoot(document.getElementById('root')).render(
         </StudyTimerProvider>
       </ProfileProvider>
     </AuthProvider>
+    </ErrorBoundary>
   </StrictMode>,
 )
 
