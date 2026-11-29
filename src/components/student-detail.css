@@ -104,25 +104,6 @@
   }
 }
 
-.dashboard-preview-card {
-  padding-top: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.dashboard-preview-card .section-title {
-  padding: 24px 24px 0 24px;
-}
-
-@media (min-width: 768px) {
-  .dashboard-preview-card {
-    height: 380px !important;
-  }
-}
-
 /* Tab Active Styles */
 .tab-btn-mobile {
   padding: 16px !important;

@@ -456,20 +456,6 @@ const StudentDetail = ({ studentId, onBack }) => {
       color: "#6366f1",
       boxShadow: "0 10px 20px rgba(99, 102, 241, 0.1)",
     },
-    visionBoard: {
-      borderRadius: "24px",
-      backgroundSize: "cover",
-      backgroundPosition: "center",
-      backgroundColor: "#f1f5f9",
-      position: "relative",
-      display: "flex",
-      alignItems: "flex-end",
-      padding: "24px",
-      color: "white",
-      overflow: "hidden",
-      flex: 1,
-      minHeight: "200px",
-    },
   };
 
   useEffect(() => {
@@ -1804,7 +1790,6 @@ const StudentDetail = ({ studentId, onBack }) => {
             {/* 2. Dashboard & Progress */}
       <StudentDashboardCard
         styles={styles}
-        student={student}
         chapters={chapters}
         completedChapters={completedChapters}
         topicProgress={topicProgress}
