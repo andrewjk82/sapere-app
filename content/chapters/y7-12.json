@@ -5670,6 +5670,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s5-q2",
+          "type": "mc",
+          "stem": "Find the value of \\(x^\\circ\\) in the isosceles triangle below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 165\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect width=\"180\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"90,20 34,142 146,142\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"78\" x2=\"66\" y2=\"83\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"58\" y1=\"74\" x2=\"68\" y2=\"79\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"114\" y1=\"83\" x2=\"124\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"112\" y1=\"79\" x2=\"122\" y2=\"74\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 100.0 41.8 A 24 24 0 0 1 80.0 41.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 43.2 122.0 A 22 22 0 0 1 56.0 142.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"90\" y=\"60\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">30°</text><text x=\"58\" y=\"134\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">x°</text></svg>"
+          },
+          "options": [
+            "\\(30^\\circ\\)",
+            "\\(75^\\circ\\)",
+            "\\(150^\\circ\\)",
+            "\\(60^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "The two equal sides make both base angles equal to \\(x^\\circ\\). Subtract \\(30^\\circ\\) from \\(180^\\circ\\) and divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "value of \\(x^\\circ\\)",
+              "note": "The two equal sides make both base angles equal to \\(x^\\circ\\). Subtract \\(30^\\circ\\) from \\(180^\\circ\\) and divide by \\(2\\)."
+            },
+            {
+              "text": "isosceles triangle",
+              "note": "Key step: Set up the triangle angle-sum equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the property of an isosceles triangle",
+              "work": "The angles opposite the two equal sides are equal, so both base angles equal \\(x^\\circ\\) (highlighted in red).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 165\" width=\"65%\" height=\"auto\" style=\"max-width:234px;display:block;margin:0 auto;\"><rect width=\"180\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"90,20 34,142 146,142\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"78\" x2=\"66\" y2=\"83\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"58\" y1=\"74\" x2=\"68\" y2=\"79\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"114\" y1=\"83\" x2=\"124\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"112\" y1=\"79\" x2=\"122\" y2=\"74\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 100.0 41.8 A 24 24 0 0 1 80.0 41.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 34.0 142.0 L 43.2 122.0 A 22 22 0 0 1 56.0 142.0 Z\" fill=\"rgba(220,38,38,0.18)\" stroke=\"none\"/><path d=\"M 43.2 122.0 A 22 22 0 0 1 56.0 142.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 146.0 142.0 L 124.0 142.0 A 22 22 0 0 1 136.8 122.0 Z\" fill=\"rgba(220,38,38,0.18)\" stroke=\"none\"/><path d=\"M 124.0 142.0 A 22 22 0 0 1 136.8 122.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"118\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x°</text><text x=\"90\" y=\"60\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">30°</text><text x=\"58\" y=\"134\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#dc2626\">x°</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the triangle angle-sum equation",
+              "work": "\\(x^\\circ + x^\\circ + 30^\\circ = 180^\\circ \\implies 2x^\\circ + 30^\\circ = 180^\\circ\\)."
+            },
+            {
+              "explain": "Subtract \\(30^\\circ\\) from both sides",
+              "work": "\\(2x^\\circ = 150^\\circ\\)."
+            },
+            {
+              "explain": "Divide by \\(2\\)",
+              "work": "\\(x^\\circ = 75^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

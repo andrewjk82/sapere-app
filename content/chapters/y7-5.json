@@ -1405,6 +1405,59 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q2",
+          "type": "mc",
+          "stem": "Which option correctly defines a diameter, a minor sector, and a tangent on the circle with centre \\(O\\) below?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"190\" fill=\"#ffffff\"/><circle cx=\"115\" cy=\"95\" r=\"64\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><circle cx=\"115\" cy=\"95\" r=\"3.2\" fill=\"#111827\"/><text x=\"101\" y=\"109\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">O</text></svg>"
+          },
+          "options": [
+            "Diameter: chord passing through \\(O\\); Minor sector: smaller slice bounded by two radii and an arc; Tangent: line touching the circle at one point",
+            "Diameter: line from \\(O\\) to the edge; Minor sector: region between a chord and an arc; Tangent: line cutting the circle at two points",
+            "Diameter: chord passing through \\(O\\); Minor sector: larger half of the circle; Tangent: line passing through \\(O\\)",
+            "Diameter: curved distance around the circle; Minor sector: two radii; Tangent: chord not passing through \\(O\\)"
+          ],
+          "answer": 0,
+          "hint": "Match each circle feature carefully: diameter goes edge-to-edge through \\(O\\), sector uses two radii (pizza slice), and tangent touches at exactly one point.",
+          "keyPoints": [
+            {
+              "text": "diameter",
+              "note": "Match each circle feature carefully: diameter goes edge-to-edge through \\(O\\), sector uses two radii (pizza slice), and tangent touches at exactly one point."
+            },
+            {
+              "text": "minor sector",
+              "note": "Key step: Define a minor sector."
+            },
+            {
+              "text": "tangent",
+              "note": "Key step: Define a tangent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define a diameter",
+              "work": "A diameter (red) is a straight chord joining two points on the circumference and passing through the centre \\(O\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"190\" fill=\"#ffffff\"/><circle cx=\"115\" cy=\"95\" r=\"64\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><path d=\"M 115.0 95.0 L 164.0 53.9 A 64 64 0 0 1 176.8 111.6 Z\" fill=\"rgba(37,99,235,0.20)\" stroke=\"none\"/><path d=\"M 164.0 53.9 A 64 64 0 0 1 176.8 111.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"115\" y1=\"95\" x2=\"164.0\" y2=\"53.9\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"53.2\" y1=\"78.4\" x2=\"176.8\" y2=\"111.6\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"88.0\" y1=\"178.0\" x2=\"204.0\" y2=\"124.0\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><circle cx=\"142.0\" cy=\"153.0\" r=\"3.2\" fill=\"#16a34a\"/><rect x=\"57.0\" y=\"64.5\" width=\"54\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"84\" y=\"76.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#dc2626\">diameter</text><rect x=\"171.0\" y=\"58.5\" width=\"74\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"208\" y=\"70.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#2563eb\">minor sector</text><rect x=\"181.0\" y=\"146.5\" width=\"50\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"206\" y=\"158.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#16a34a\">tangent</text><circle cx=\"115\" cy=\"95\" r=\"3.2\" fill=\"#111827\"/><text x=\"101\" y=\"109\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Define a minor sector",
+              "work": "A minor sector (shaded blue) is the smaller region enclosed by two radii from \\(O\\) and the minor arc between them."
+            },
+            {
+              "explain": "Define a tangent",
+              "work": "A tangent (green) is a straight line outside the circle that touches the circumference at exactly one point."
+            },
+            {
+              "explain": "Select the matching description",
+              "work": "Only the first option accurately defines all three circle features."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3867,6 +3920,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s5-q1",
+          "type": "mc",
+          "stem": "What is the complement of \\(21^\\circ\\)?",
+          "options": [
+            "\\(69^\\circ\\)",
+            "\\(159^\\circ\\)",
+            "\\(79^\\circ\\)",
+            "\\(339^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Complementary angles add up to \\(90^\\circ\\), so subtract \\(21^\\circ\\) from \\(90^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "complement of \\(21^\\circ\\)",
+              "note": "Complementary angles add up to \\(90^\\circ\\), so subtract \\(21^\\circ\\) from \\(90^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition of complementary angles",
+              "work": "Two angles are complementary if their sum is \\(90^\\circ\\)."
+            },
+            {
+              "explain": "Set up the subtraction",
+              "work": "\\(\\text{Complement} = 90^\\circ - 21^\\circ\\)."
+            },
+            {
+              "explain": "Evaluate",
+              "work": "\\(90^\\circ - 21^\\circ = 69^\\circ\\)."
+            },
+            {
+              "explain": "Verify",
+              "work": "\\(69^\\circ + 21^\\circ = 90^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5178,6 +5270,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s5-q3",
+          "type": "mc",
+          "stem": "Find the value of \\(\\theta^\\circ\\) in the diagram below, giving the correct reason.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 185\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"185\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"108\" x2=\"164\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"86\" y1=\"174\" x2=\"214\" y2=\"84\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"12\" x2=\"146\" y2=\"178\" stroke=\"#111827\" stroke-width=\"1.5\"/><polyline points=\"82,70 90,70 86,77\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><polyline points=\"154,121 162,121 158,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 125.2 45.4 A 18 18 0 0 1 115.5 73.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 121.0 149.4 A 18 18 0 0 1 130.6 121.7\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"132.5\" y=\"67.8\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">115°</text><text x=\"107.69999999999999\" y=\"135\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">θ</text></svg>"
+          },
+          "options": [
+            "\\(\\theta = 115^\\circ\\) (corresponding angles on parallel lines are equal)",
+            "\\(\\theta = 115^\\circ\\) (vertically opposite angles are equal)",
+            "\\(\\theta = 115^\\circ\\) (alternate angles on parallel lines are equal)",
+            "\\(\\theta = 65^\\circ\\) (co-interior angles on parallel lines sum to \\(180^\\circ\\))"
+          ],
+          "answer": 2,
+          "hint": "Trace the Z-shape between the two parallel lines and the transversal: \\(115^\\circ\\) and \\(\\theta\\) are on opposite sides of the transversal between the parallel lines.",
+          "keyPoints": [
+            {
+              "text": "value of \\(\\theta^\\circ\\)",
+              "note": "Trace the Z-shape between the two parallel lines and the transversal: \\(115^\\circ\\) and \\(\\theta\\) are on opposite sides of the transversal between the parallel lines."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the parallel lines and transversal",
+              "work": "The two green parallel lines are cut by the blue transversal.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 185\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"185\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"108\" x2=\"164\" y2=\"18\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"86\" y1=\"174\" x2=\"214\" y2=\"84\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"98\" y1=\"12\" x2=\"146\" y2=\"178\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polyline points=\"82,70 90,70 86,77\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><polyline points=\"154,121 162,121 158,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 110.5 55.8 L 125.2 45.4 A 18 18 0 0 1 115.5 73.1 Z\" fill=\"rgba(220,38,38,0.18)\" stroke=\"none\"/><path d=\"M 125.2 45.4 A 18 18 0 0 1 115.5 73.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 135.7 139.0 L 121.0 149.4 A 18 18 0 0 1 130.6 121.7 Z\" fill=\"rgba(220,38,38,0.18)\" stroke=\"none\"/><path d=\"M 121.0 149.4 A 18 18 0 0 1 130.6 121.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"132.5\" y=\"67.8\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">115°</text><text x=\"107.69999999999999\" y=\"135\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#dc2626\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the angle relationship",
+              "work": "\\(115^\\circ\\) and \\(\\theta\\) (both red) lie between the parallel lines on opposite sides of the transversal, forming alternate angles."
+            },
+            {
+              "explain": "Apply the alternate angles rule",
+              "work": "Alternate angles on parallel lines are equal."
+            },
+            {
+              "explain": "State the final value and reason",
+              "work": "\\(\\theta = 115^\\circ\\) (alternate angles on parallel lines are equal)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5588,6 +5725,51 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 174\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"174\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 56.0 88.0 L 73.0 105.0 A 24 24 0 0 0 80.0 88.0 Z\" fill=\"#3b82f6\" fill-opacity=\"0.2\"/><path d=\"M 73.0 105.0 A 24 24 0 0 0 80.0 88.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 186.0 40.0 L 162.0 40.0 A 24 24 0 0 0 203.0 57.0 Z\" fill=\"#10b981\" fill-opacity=\"0.22\"/><path d=\"M 162.0 40.0 A 24 24 0 0 0 203.0 57.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"56,88 104,40 186,40 234,88 186,136 104,136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"56\" y1=\"88\" x2=\"234\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polyline points=\"138,37 142,40 138,43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"142,37 146,40 142,43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"146,37 150,40 146,43\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"138,85 142,88 138,91\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"142,85 146,88 142,91\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"146,85 150,88 146,91\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"138,133 142,136 138,139\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"142,133 146,136 142,139\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><polyline points=\"146,133 150,136 146,139\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"88\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">45°</text><text x=\"44\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">R</text><text x=\"100\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"188\" y=\"32\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">V</text><text x=\"246\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"188\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">T</text><text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">S</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs18-y7-yr-s5-q4",
+          "type": "mc",
+          "stem": "Find the value of \\(x^\\circ\\) in the diagram below, giving the correct geometrical reasoning.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 175\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"175\" fill=\"#ffffff\"/><line x1=\"28\" y1=\"28\" x2=\"236\" y2=\"28\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"28\" y1=\"152\" x2=\"236\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.7\"/><polyline points=\"108,28 166,56 124,152\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><path d=\"M 158.0 74.3 A 20 20 0 0 1 148.0 47.3\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"132\" y=\"64\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">96°</text><path d=\"M 130.0 28.0 A 22 22 0 0 1 127.8 37.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 132.8 131.8 A 22 22 0 0 1 146.0 152.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><circle cx=\"108\" cy=\"28\" r=\"3\" fill=\"#111827\"/><circle cx=\"166\" cy=\"56\" r=\"3\" fill=\"#111827\"/><circle cx=\"124\" cy=\"152\" r=\"3\" fill=\"#111827\"/><text x=\"142\" y=\"42\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12.5\" fill=\"#111827\">x°</text><text x=\"152\" y=\"138\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12.5\" fill=\"#111827\">2x°</text></svg>"
+          },
+          "options": [
+            "\\(x = 48^\\circ\\) (assuming \\(2x = 96^\\circ\\))",
+            "\\(x = 28^\\circ\\) (solving \\(3x + 96^\\circ = 180^\\circ\\))",
+            "\\(x = 96^\\circ\\) (alternate angles are equal)",
+            "\\(x = 32^\\circ\\) (constructing a parallel line through the \\(96^\\circ\\) vertex gives \\(x + 2x = 96^\\circ\\) by alternate angles)"
+          ],
+          "answer": 3,
+          "hint": "Draw an auxiliary line parallel to the top and bottom lines right through the \\(96^\\circ\\) bend! It splits \\(96^\\circ\\) into two alternate angles: \\(x^\\circ\\) on top and \\(2x^\\circ\\) on the bottom.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x^\\circ\\)",
+              "note": "Draw an auxiliary line parallel to the top and bottom lines right through the \\(96^\\circ\\) bend! It splits \\(96^\\circ\\) into two alternate angles: \\(x^\\circ\\) on top and \\(2x^\\circ\\) on the bottom."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Construct an auxiliary parallel line through the \\(96^\\circ\\) vertex",
+              "work": "Draw the red dashed line parallel to the top and bottom lines through the middle vertex.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 175\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"175\" fill=\"#ffffff\"/><line x1=\"28\" y1=\"28\" x2=\"236\" y2=\"28\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"28\" y1=\"152\" x2=\"236\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.7\"/><polyline points=\"108,28 166,56 124,152\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"48\" y1=\"56\" x2=\"226\" y2=\"56\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/><path d=\"M 166.0 56.0 L 142.0 56.0 A 24 24 0 0 1 144.4 45.6 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 142.0 56.0 A 24 24 0 0 1 144.4 45.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 166.0 56.0 L 156.4 78.0 A 24 24 0 0 1 142.0 56.0 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"none\"/><path d=\"M 156.4 78.0 A 24 24 0 0 1 142.0 56.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><rect x=\"113.0\" y=\"38.5\" width=\"22\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"124\" y=\"50.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#2563eb\">x°</text><rect x=\"117.0\" y=\"66.5\" width=\"26\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"130\" y=\"78.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#16a34a\">2x°</text><path d=\"M 108.0 28.0 L 130.0 28.0 A 22 22 0 0 1 127.8 37.6 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"none\"/><path d=\"M 130.0 28.0 A 22 22 0 0 1 127.8 37.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 124.0 152.0 L 132.8 131.8 A 22 22 0 0 1 146.0 152.0 Z\" fill=\"rgba(22,163,74,0.16)\" stroke=\"none\"/><path d=\"M 132.8 131.8 A 22 22 0 0 1 146.0 152.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.4\"/><circle cx=\"108\" cy=\"28\" r=\"3\" fill=\"#111827\"/><circle cx=\"166\" cy=\"56\" r=\"3\" fill=\"#111827\"/><circle cx=\"124\" cy=\"152\" r=\"3\" fill=\"#111827\"/><text x=\"142\" y=\"42\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12.5\" fill=\"#2563eb\">x°</text><text x=\"152\" y=\"138\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12.5\" fill=\"#16a34a\">2x°</text></svg>"
+              }
+            },
+            {
+              "explain": "Use alternate angles to split \\(96^\\circ\\)",
+              "work": "The upper part equals \\(x^\\circ\\) (blue, alternate angles) and the lower part equals \\(2x^\\circ\\) (green, alternate angles)."
+            },
+            {
+              "explain": "Form the equation",
+              "work": "\\(x^\\circ + 2x^\\circ = 96^\\circ \\implies 3x^\\circ = 96^\\circ\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(x^\\circ = \\frac{96^\\circ}{3} = 32^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

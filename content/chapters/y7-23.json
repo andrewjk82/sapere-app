@@ -58513,6 +58513,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q4a",
+          "type": "mc",
+          "stem": "Fully factorise: \\(28 - 42x\\).",
+          "options": [
+            "\\(14(2 + 3x)\\)",
+            "\\(14(2 - 3x)\\)",
+            "\\(7(4 - 6x)\\)",
+            "\\(2(14 - 21x)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the HIGHEST common factor of \\(28\\) and \\(42\\) (which is \\(14\\), not just \\(7\\) or \\(2\\)) and divide both terms by \\(14\\).",
+          "keyPoints": [
+            {
+              "text": "28 - 42x",
+              "note": "Find the HIGHEST common factor of \\(28\\) and \\(42\\) (which is \\(14\\), not just \\(7\\) or \\(2\\)) and divide both terms by \\(14\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\text{HCF}(28, 42)\\)",
+              "work": "\\(28 = 14 \\times 2\\) and \\(42 = 14 \\times 3\\), so \\(\\text{HCF} = 14\\)."
+            },
+            {
+              "explain": "Divide each term by \\(14\\)",
+              "work": "\\(\\frac{28}{14} = 2\\) and \\(\\frac{-42x}{14} = -3x\\)."
+            },
+            {
+              "explain": "Write in factorised form",
+              "work": "\\(14(2 - 3x)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(14(2 - 3x) = 28 - 42x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q4b",
+          "type": "mc",
+          "stem": "Fully factorise: \\(a^2x^2 + ax\\).",
+          "options": [
+            "\\(a(ax^2 + x)\\)",
+            "\\(x(a^2x + a)\\)",
+            "\\(ax(ax + 1)\\)",
+            "\\(ax(ax)\\)"
+          ],
+          "answer": 2,
+          "hint": "The HCF of \\(a^2x^2\\) and \\(ax\\) is \\(ax\\). Remember that \\(ax \\div ax = 1\\), so keep \\(+1\\) inside the bracket!",
+          "keyPoints": [
+            {
+              "text": "a^2x^2 + ax",
+              "note": "The HCF of \\(a^2x^2\\) and \\(ax\\) is \\(ax\\). Remember that \\(ax \\div ax = 1\\), so keep \\(+1\\) inside the bracket!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the HCF of \\(a^2x^2\\) and \\(ax\\)",
+              "work": "Both terms contain \\(a\\) and \\(x\\), so \\(\\text{HCF} = ax\\)."
+            },
+            {
+              "explain": "Divide each term by \\(ax\\)",
+              "work": "\\(\\frac{a^2x^2}{ax} = ax\\) and \\(\\frac{ax}{ax} = 1\\)."
+            },
+            {
+              "explain": "Write the factorised expression",
+              "work": "\\(ax(ax + 1)\\)."
+            },
+            {
+              "explain": "Check by expanding",
+              "work": "\\(ax(ax + 1) = a^2x^2 + ax\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q4c",
+          "type": "mc",
+          "stem": "Fully factorise: \\(6px - 3py + 6pq\\).",
+          "options": [
+            "\\(3(2px - py + 2pq)\\)",
+            "\\(p(6x - 3y + 6q)\\)",
+            "\\(3p(2x - 3y + 2q)\\)",
+            "\\(3p(2x - y + 2q)\\)"
+          ],
+          "answer": 3,
+          "hint": "Both \\(3\\) and \\(p\\) divide every single term, so extract the full HCF \\(3p\\).",
+          "keyPoints": [
+            {
+              "text": "6px - 3py + 6pq",
+              "note": "Both \\(3\\) and \\(p\\) divide every single term, so extract the full HCF \\(3p\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of all three terms",
+              "work": "\\(\\text{HCF}(6, 3, 6) = 3\\) and \\(p\\) appears in every term, so \\(\\text{HCF} = 3p\\)."
+            },
+            {
+              "explain": "Divide each term by \\(3p\\)",
+              "work": "\\(\\frac{6px}{3p} = 2x\\), \\(\\frac{-3py}{3p} = -y\\), \\(\\frac{6pq}{3p} = 2q\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\(3p(2x - y + 2q)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(3p(2x - y + 2q) = 6px - 3py + 6pq\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

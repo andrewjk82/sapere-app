@@ -3085,6 +3085,139 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q2",
+          "type": "mc",
+          "stem": "Substitute \\(a = -1\\) and \\(b = 2\\) to evaluate \\(a - 3b + 5a^2\\).",
+          "options": [
+            "\\(-12\\)",
+            "\\(12\\)",
+            "\\(0\\)",
+            "\\(-2\\)"
+          ],
+          "answer": 3,
+          "hint": "Place brackets around \\(a = -1\\) when squaring: \\((-1)^2 = +1\\), so \\(5(-1)^2 = +5\\).",
+          "keyPoints": [
+            {
+              "text": "a = -1",
+              "note": "Place brackets around \\(a = -1\\) when squaring: \\((-1)^2 = +1\\), so \\(5(-1)^2 = +5\\)."
+            },
+            {
+              "text": "b = 2",
+              "note": "Key step: Evaluate the power first."
+            },
+            {
+              "text": "a - 3b + 5a^2",
+              "note": "Key step: Multiply \\(-3(2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(a = -1\\) and \\(b = 2\\) with brackets",
+              "work": "\\((-1) - 3(2) + 5(-1)^2\\)."
+            },
+            {
+              "explain": "Evaluate the power first",
+              "work": "\\((-1)^2 = +1\\), so \\(5(-1)^2 = 5(1) = 5\\)."
+            },
+            {
+              "explain": "Multiply \\(-3(2)\\)",
+              "work": "\\(-1 - 6 + 5\\)."
+            },
+            {
+              "explain": "Add and subtract from left to right",
+              "work": "\\(-7 + 5 = -2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q5a",
+          "type": "mc",
+          "stem": "If the operation \\(\\star\\) is defined by \\(a \\star b = ab + a + b\\), find the value of \\(6 \\star 5\\).",
+          "options": [
+            "\\(41\\)",
+            "\\(30\\)",
+            "\\(36\\)",
+            "\\(42\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(a = 6\\) and \\(b = 5\\) into \\(ab + a + b\\).",
+          "keyPoints": [
+            {
+              "text": "a \\star b = ab + a + b",
+              "note": "Substitute \\(a = 6\\) and \\(b = 5\\) into \\(ab + a + b\\)."
+            },
+            {
+              "text": "6 \\star 5",
+              "note": "Key step: Substitute into \\(ab + a + b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match \\(a\\) and \\(b\\)",
+              "work": "Here \\(a = 6\\) and \\(b = 5\\)."
+            },
+            {
+              "explain": "Substitute into \\(ab + a + b\\)",
+              "work": "\\(6 \\star 5 = (6)(5) + 6 + 5\\)."
+            },
+            {
+              "explain": "Evaluate the product first",
+              "work": "\\(30 + 6 + 5\\)."
+            },
+            {
+              "explain": "Add the three numbers",
+              "work": "\\(30 + 6 + 5 = 41\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q5c",
+          "type": "mc",
+          "stem": "If \\(a \\star b = ab + a + b\\), find the value of \\(1 \\star (2 \\star (3 \\star 4))\\).",
+          "options": [
+            "\\(120\\)",
+            "\\(118\\)",
+            "\\(119\\)",
+            "\\(59\\)"
+          ],
+          "answer": 2,
+          "hint": "Work from the innermost brackets outward: evaluate \\(3 \\star 4\\) first, then \\(2 \\star (\\text{result})\\), and finally \\(1 \\star (\\text{result})\\).",
+          "keyPoints": [
+            {
+              "text": "a \\star b = ab + a + b",
+              "note": "Work from the innermost brackets outward: evaluate \\(3 \\star 4\\) first, then \\(2 \\star (\\text{result})\\), and finally \\(1 \\star (\\text{result})\\)."
+            },
+            {
+              "text": "1 \\star (2 \\star (3 \\star 4))",
+              "note": "Key step: Evaluate the next bracket \\(2 \\star 19\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the innermost bracket \\(3 \\star 4\\)",
+              "work": "\\(3 \\star 4 = 3(4) + 3 + 4 = 12 + 7 = 19\\)."
+            },
+            {
+              "explain": "Evaluate the next bracket \\(2 \\star 19\\)",
+              "work": "\\(2 \\star 19 = 2(19) + 2 + 19 = 38 + 21 = 59\\)."
+            },
+            {
+              "explain": "Evaluate the outermost operation \\(1 \\star 59\\)",
+              "work": "\\(1 \\star 59 = 1(59) + 1 + 59 = 59 + 60 = 119\\)."
+            },
+            {
+              "explain": "State the final value",
+              "work": "\\(1 \\star (2 \\star (3 \\star 4)) = 119\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4362,6 +4495,56 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q4",
+          "type": "mc",
+          "stem": "When the points \\(A(0, 300)\\), \\(B(2, -100)\\), and \\(C(-5, 0)\\) are plotted on a Cartesian plane, which statement correctly describes all three locations?",
+          "options": [
+            "\\(A\\) is in Quadrant I, \\(B\\) is in Quadrant III, and \\(C\\) is on the negative \\(x\\)-axis",
+            "\\(A\\) is on the positive \\(y\\)-axis, \\(B\\) is in Quadrant IV, and \\(C\\) is on the negative \\(x\\)-axis",
+            "\\(A\\) is on the positive \\(x\\)-axis, \\(B\\) is in Quadrant IV, and \\(C\\) is on the negative \\(y\\)-axis",
+            "\\(A\\) is on the positive \\(y\\)-axis, \\(B\\) is in Quadrant II, and \\(C\\) is on the negative \\(x\\)-axis"
+          ],
+          "answer": 1,
+          "hint": "Points with \\(x = 0\\) lie on the \\(y\\)-axis, points with \\(y = 0\\) lie on the \\(x\\)-axis, and \\((+, -)\\) lies in Quadrant IV.",
+          "keyPoints": [
+            {
+              "text": "A(0, 300)",
+              "note": "Points with \\(x = 0\\) lie on the \\(y\\)-axis, points with \\(y = 0\\) lie on the \\(x\\)-axis, and \\((+, -)\\) lies in Quadrant IV."
+            },
+            {
+              "text": "B(2, -100)",
+              "note": "Key step: Locate \\(B(2, -100)\\)."
+            },
+            {
+              "text": "C(-5, 0)",
+              "note": "Key step: Locate \\(C(-5, 0)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(A(0, 300)\\)",
+              "work": "\\(x = 0\\) and \\(y = 300 > 0\\), so \\(A\\) lies on the positive \\(y\\)-axis."
+            },
+            {
+              "explain": "Locate \\(B(2, -100)\\)",
+              "work": "\\(x = 2 > 0\\) (right) and \\(y = -100 < 0\\) (down), so \\(B\\) lies in Quadrant IV."
+            },
+            {
+              "explain": "Locate \\(C(-5, 0)\\)",
+              "work": "\\(x = -5 < 0\\) and \\(y = 0\\), so \\(C\\) lies on the negative \\(x\\)-axis."
+            },
+            {
+              "explain": "Verify on the Cartesian plane",
+              "work": "All three points plotted on scaled axes match the description.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"220\" fill=\"#ffffff\"/><line x1=\"35\" y1=\"22\" x2=\"35\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"55\" y1=\"22\" x2=\"55\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"75\" y1=\"22\" x2=\"75\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"95\" y1=\"22\" x2=\"95\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"115\" y1=\"22\" x2=\"115\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"135\" y1=\"22\" x2=\"135\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"155\" y1=\"22\" x2=\"155\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"175\" y1=\"22\" x2=\"175\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"195\" y1=\"22\" x2=\"195\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"215\" y1=\"22\" x2=\"215\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"235\" y1=\"22\" x2=\"235\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"255\" y1=\"22\" x2=\"255\" y2=\"195\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"192\" x2=\"265\" y2=\"192\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"162\" x2=\"265\" y2=\"162\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"132\" x2=\"265\" y2=\"132\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"102\" x2=\"265\" y2=\"102\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"72\" x2=\"265\" y2=\"72\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"30\" y1=\"42\" x2=\"265\" y2=\"42\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"25\" y1=\"132\" x2=\"270\" y2=\"132\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"155\" y1=\"18\" x2=\"155\" y2=\"200\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"275\" y=\"136\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"163\" y=\"22\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><circle cx=\"155\" cy=\"42\" r=\"4.8\" fill=\"#dc2626\"/><rect x=\"173.0\" y=\"34.0\" width=\"60\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"203\" y=\"45.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">A(0, 300)</text><circle cx=\"195\" cy=\"162\" r=\"4.8\" fill=\"#2563eb\"/><rect x=\"174.0\" y=\"173.5\" width=\"66\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"207\" y=\"185.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#2563eb\">B(2, −100)</text><circle cx=\"55\" cy=\"132\" r=\"4.8\" fill=\"#16a34a\"/><rect x=\"38.0\" y=\"103.0\" width=\"54\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"65\" y=\"114.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#16a34a\">C(−5, 0)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4519,6 +4702,98 @@
             {
               "explain": "Therefore, the graph is a straight line crossing the \\(y\\)-axis at \\((0, -3)\\) and rising \\(2\\) units for every \\(1\\) unit right.",
               "work": "\\(\\text{y-intercept } (0, -3), \\text{ gradient } 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s3-q2ab",
+          "type": "mc",
+          "stem": "Complete the table of values for the linear rule \\(y = 2 - 3x\\) at \\(x = -1, 0, 1, 2\\). What are the corresponding \\(y\\)-values?",
+          "options": [
+            "\\(-1, 2, 5, 8\\)",
+            "\\(5, 2, 1, -4\\)",
+            "\\(-5, 2, -1, -4\\)",
+            "\\(5, 2, -1, -4\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute each \\(x\\)-value into \\(y = 2 - 3x\\). Notice that each time \\(x\\) increases by \\(1\\), \\(y\\) decreases by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "y = 2 - 3x",
+              "note": "Substitute each \\(x\\)-value into \\(y = 2 - 3x\\). Notice that each time \\(x\\) increases by \\(1\\), \\(y\\) decreases by \\(3\\)."
+            },
+            {
+              "text": "x = -1, 0, 1, 2",
+              "note": "Key step: Substitute \\(x = 1\\) and \\(x = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = -1\\) and \\(x = 0\\)",
+              "work": "At \\(x = -1\\): \\(y = 2 - 3(-1) = 2 + 3 = 5\\). At \\(x = 0\\): \\(y = 2 - 0 = 2\\)."
+            },
+            {
+              "explain": "Substitute \\(x = 1\\) and \\(x = 2\\)",
+              "work": "At \\(x = 1\\): \\(y = 2 - 3(1) = -1\\). At \\(x = 2\\): \\(y = 2 - 3(2) = -4\\)."
+            },
+            {
+              "explain": "Check the constant difference",
+              "work": "The \\(y\\)-values \\(5, 2, -1, -4\\) decrease by \\(3\\) each step, matching the gradient \\(-3\\)."
+            },
+            {
+              "explain": "Plot the straight-line graph",
+              "work": "Plotting \\((-1, 5), (0, 2), (1, -1), (2, -4)\\) forms a downward-sloping straight line.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"230\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"205\" x2=\"25\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"205\" x2=\"205\" y2=\"205\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"43\" y1=\"205\" x2=\"43\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"187\" x2=\"205\" y2=\"187\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"61\" y1=\"205\" x2=\"61\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"169\" x2=\"205\" y2=\"169\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"79\" y1=\"205\" x2=\"79\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"151\" x2=\"205\" y2=\"151\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"97\" y1=\"205\" x2=\"97\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"133\" x2=\"205\" y2=\"133\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"115\" y1=\"205\" x2=\"115\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"115\" x2=\"205\" y2=\"115\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"133\" y1=\"205\" x2=\"133\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"97\" x2=\"205\" y2=\"97\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"151\" y1=\"205\" x2=\"151\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"79\" x2=\"205\" y2=\"79\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"169\" y1=\"205\" x2=\"169\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"61\" x2=\"205\" y2=\"61\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"187\" y1=\"205\" x2=\"187\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"43\" x2=\"205\" y2=\"43\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"205\" y1=\"205\" x2=\"205\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"25\" x2=\"205\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"16\" y1=\"115\" x2=\"214\" y2=\"115\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"214\" x2=\"115\" y2=\"16\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"219.39999999999998\" y=\"119\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"105\" y=\"17.799999999999997\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><line x1=\"97\" y1=\"25\" x2=\"151\" y2=\"187\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><circle cx=\"97\" cy=\"25\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"115\" cy=\"79\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"133\" cy=\"133\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"151\" cy=\"187\" r=\"4\" fill=\"#dc2626\"/><rect x=\"131.4\" y=\"56.1\" width=\"68\" height=\"17\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"165.4\" y=\"68.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">y = 2 − 3x</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s3-q2c",
+          "type": "mc",
+          "stem": "For what value of \\(x\\) does the graph of \\(y = 2 - 3x\\) intersect the \\(x\\)-axis?",
+          "options": [
+            "\\(x = \\frac{2}{3}\\)",
+            "\\(x = \\frac{3}{2}\\)",
+            "\\(x = 2\\)",
+            "\\(x = -\\frac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Every point on the \\(x\\)-axis has \\(y = 0\\). Substitute \\(y = 0\\) into \\(y = 2 - 3x\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "y = 2 - 3x",
+              "note": "Every point on the \\(x\\)-axis has \\(y = 0\\). Substitute \\(y = 0\\) into \\(y = 2 - 3x\\) and solve for \\(x\\)."
+            },
+            {
+              "text": "intersect the \\(x\\)-axis",
+              "note": "Key step: Add \\(3x\\) to both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(y = 0\\) on the \\(x\\)-axis",
+              "work": "\\(0 = 2 - 3x\\)."
+            },
+            {
+              "explain": "Add \\(3x\\) to both sides",
+              "work": "\\(3x = 2\\)."
+            },
+            {
+              "explain": "Divide by \\(3\\)",
+              "work": "\\(x = \\frac{2}{3}\\)."
+            },
+            {
+              "explain": "Verify on the graph",
+              "work": "The line crosses the \\(x\\)-axis between \\(0\\) and \\(1\\), at \\(x = \\frac{2}{3}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"230\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"205\" x2=\"25\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"205\" x2=\"205\" y2=\"205\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"43\" y1=\"205\" x2=\"43\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"187\" x2=\"205\" y2=\"187\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"61\" y1=\"205\" x2=\"61\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"169\" x2=\"205\" y2=\"169\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"79\" y1=\"205\" x2=\"79\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"151\" x2=\"205\" y2=\"151\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"97\" y1=\"205\" x2=\"97\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"133\" x2=\"205\" y2=\"133\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"115\" y1=\"205\" x2=\"115\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"115\" x2=\"205\" y2=\"115\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"133\" y1=\"205\" x2=\"133\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"97\" x2=\"205\" y2=\"97\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"151\" y1=\"205\" x2=\"151\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"79\" x2=\"205\" y2=\"79\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"169\" y1=\"205\" x2=\"169\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"61\" x2=\"205\" y2=\"61\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"187\" y1=\"205\" x2=\"187\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"43\" x2=\"205\" y2=\"43\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"205\" y1=\"205\" x2=\"205\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"25\" y1=\"25\" x2=\"205\" y2=\"25\" stroke=\"#d1d5db\" stroke-width=\"0.9\"/><line x1=\"16\" y1=\"115\" x2=\"214\" y2=\"115\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"214\" x2=\"115\" y2=\"16\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"219.39999999999998\" y=\"119\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"105\" y=\"17.799999999999997\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><line x1=\"97\" y1=\"25\" x2=\"151\" y2=\"187\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><circle cx=\"97\" cy=\"25\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"115\" cy=\"79\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"133\" cy=\"133\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"151\" cy=\"187\" r=\"4\" fill=\"#dc2626\"/><rect x=\"131.4\" y=\"56.1\" width=\"68\" height=\"17\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"165.4\" y=\"68.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">y = 2 − 3x</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,

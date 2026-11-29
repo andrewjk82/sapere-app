@@ -1592,6 +1592,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q3a",
+          "type": "mc",
+          "stem": "One card is selected at random from a well-shuffled deck of \\(52\\) playing cards (Clubs and Spades are black; Hearts and Diamonds are red). Find \\(P(\\text{black card})\\).",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(\\frac{1}{2}\\)",
+            "\\(\\frac{1}{4}\\)",
+            "\\(\\frac{13}{52}\\)"
+          ],
+          "answer": 1,
+          "hint": "Two of the four suits (Clubs and Spades, \\(13 + 13 = 26\\) cards) are black out of \\(52\\) total cards.",
+          "keyPoints": [
+            {
+              "text": "52\\) playing cards",
+              "note": "Two of the four suits (Clubs and Spades, \\(13 + 13 = 26\\) cards) are black out of \\(52\\) total cards."
+            },
+            {
+              "text": "P(\\text{black card})",
+              "note": "Key step: Write the probability fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the number of black cards",
+              "work": "\\(13\\) Clubs \\(+ 13\\) Spades \\(= 26\\) black cards."
+            },
+            {
+              "explain": "Write the probability fraction",
+              "work": "\\(P(\\text{black card}) = \\frac{26}{52}\\)."
+            },
+            {
+              "explain": "Simplify the fraction",
+              "work": "Divide numerator and denominator by \\(26\\): \\(\\frac{26}{52} = \\frac{1}{2}\\)."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(\\frac{1}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q3b",
+          "type": "mc",
+          "stem": "One card is selected at random from a well-shuffled deck of \\(52\\) playing cards. Find \\(P(\\text{a King or a Club})\\).",
+          "options": [
+            "\\(\\frac{1}{52}\\)",
+            "\\(\\frac{3}{13}\\)",
+            "\\(\\frac{4}{13}\\)",
+            "\\(\\frac{17}{52}\\)"
+          ],
+          "answer": 2,
+          "hint": "There are \\(4\\) Kings and \\(13\\) Clubs, but the King of Clubs is counted in BOTH groups! Subtract \\(1\\) overlap before dividing by \\(52\\).",
+          "keyPoints": [
+            {
+              "text": "52\\) playing cards",
+              "note": "There are \\(4\\) Kings and \\(13\\) Clubs, but the King of Clubs is counted in BOTH groups! Subtract \\(1\\) overlap before dividing by \\(52\\)."
+            },
+            {
+              "text": "King or a Club",
+              "note": "Key step: Subtract the overlap (King of Clubs)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the Kings and the Clubs",
+              "work": "\\(4\\) Kings and \\(13\\) Clubs."
+            },
+            {
+              "explain": "Subtract the overlap (King of Clubs)",
+              "work": "Favourable cards \\(= 4 + 13 - 1 = 16\\)."
+            },
+            {
+              "explain": "Write the probability",
+              "work": "\\(P(\\text{King or Club}) = \\frac{16}{52}\\)."
+            },
+            {
+              "explain": "Simplify to lowest terms",
+              "work": "Divide top and bottom by \\(4\\): \\(\\frac{16}{52} = \\frac{4}{13}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q3c",
+          "type": "mc",
+          "stem": "One card is selected at random from a well-shuffled deck of \\(52\\) playing cards. Find \\(P(\\text{even number and red})\\).",
+          "options": [
+            "\\(\\frac{5}{13}\\)",
+            "\\(\\frac{6}{26}\\)",
+            "\\(\\frac{1}{4}\\)",
+            "\\(\\frac{5}{26}\\)"
+          ],
+          "answer": 3,
+          "hint": "The even numbered cards in each red suit (Hearts and Diamonds) are \\(2, 4, 6, 8, 10\\) — that is \\(5\\) cards per red suit, so \\(10\\) cards in total out of \\(52\\).",
+          "keyPoints": [
+            {
+              "text": "52\\) playing cards",
+              "note": "The even numbered cards in each red suit (Hearts and Diamonds) are \\(2, 4, 6, 8, 10\\) — that is \\(5\\) cards per red suit, so \\(10\\) cards in total out of \\(52\\)."
+            },
+            {
+              "text": "even number and red",
+              "note": "Key step: Count across both red suits (Hearts and Diamonds)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the even numbered cards in one suit",
+              "work": "The even numbered cards are \\(2, 4, 6, 8, 10\\) (\\(5\\) cards per suit; Ace, J, Q, K are not even numbers)."
+            },
+            {
+              "explain": "Count across both red suits (Hearts and Diamonds)",
+              "work": "\\(5 \\text{ Hearts} + 5 \\text{ Diamonds} = 10\\) cards."
+            },
+            {
+              "explain": "Write the probability fraction",
+              "work": "\\(P(\\text{even number and red}) = \\frac{10}{52}\\)."
+            },
+            {
+              "explain": "Simplify by dividing by \\(2\\)",
+              "work": "\\(\\frac{10}{52} = \\frac{5}{26}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

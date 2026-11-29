@@ -642,6 +642,53 @@
             "grade": "7",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q6",
+          "type": "mc",
+          "stem": "A frog is at the bottom of a \\(10\\)-metre well. Each day it crawls up \\(3\\) metres and at night slips back \\(2\\) metres. How many days will it take the frog to get out of the well?",
+          "options": [
+            "\\(10\\) days",
+            "\\(9\\) days",
+            "\\(7\\) days",
+            "\\(8\\) days"
+          ],
+          "answer": 3,
+          "hint": "Each full day+night gives a net gain of \\(1\\text{ m}\\), EXCEPT on the final day when the frog reaches the top (\\(10\\text{ m}\\)) during the daytime and escapes without slipping back!",
+          "keyPoints": [
+            {
+              "text": "10\\)-metre well",
+              "note": "Each full day+night gives a net gain of \\(1\\text{ m}\\), EXCEPT on the final day when the frog reaches the top (\\(10\\text{ m}\\)) during the daytime and escapes without slipping back!"
+            },
+            {
+              "text": "crawls up \\(3\\) metres",
+              "note": "Key step: Find the frog's height at the end of Day 7."
+            },
+            {
+              "text": "slips back \\(2\\) metres",
+              "note": "Key step: Track Day 8 daytime climb."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the net progress after each complete day and night",
+              "work": "Each full day+night: \\(+3 - 2 = +1\\text{ m}\\)."
+            },
+            {
+              "explain": "Find the frog's height at the end of Day 7",
+              "work": "After \\(7\\) full days and nights, the frog is at \\(7\\text{ m}\\)."
+            },
+            {
+              "explain": "Track Day 8 daytime climb",
+              "work": "During Day 8, the frog climbs \\(3\\text{ m}\\) from \\(7\\text{ m}\\) to \\(7 + 3 = 10\\text{ m}\\) and exits the well."
+            },
+            {
+              "explain": "Conclude the number of days",
+              "work": "Once out, it does not slip back — so it takes \\(8\\) days."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

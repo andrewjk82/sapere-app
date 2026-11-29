@@ -43812,6 +43812,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q2a",
+          "type": "mc",
+          "stem": "A lift can carry a maximum of \\(15\\) people or a combined mass of \\(1080\\text{ kg}\\). What is the average mass per person?",
+          "options": [
+            "\\(68\\text{ kg}\\)",
+            "\\(72\\text{ kg}\\)",
+            "\\(70\\text{ kg}\\)",
+            "\\(75\\text{ kg}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the total maximum mass (\\(1080\\text{ kg}\\)) by the maximum number of people (\\(15\\)).",
+          "keyPoints": [
+            {
+              "text": "15\\) people",
+              "note": "Divide the total maximum mass (\\(1080\\text{ kg}\\)) by the maximum number of people (\\(15\\))."
+            },
+            {
+              "text": "1080\\text{ kg}",
+              "note": "Key step: Substitute \\(1080\\text{ kg}\\) and \\(15\\) people."
+            },
+            {
+              "text": "average mass per person",
+              "note": "Key step: Divide \\(1080\\) by \\(15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the average mass formula",
+              "work": "\\(\\text{Average mass} = \\frac{\\text{Total mass}}{\\text{Number of people}}\\)"
+            },
+            {
+              "explain": "Substitute \\(1080\\text{ kg}\\) and \\(15\\) people",
+              "work": "\\(\\frac{1080}{15}\\)."
+            },
+            {
+              "explain": "Divide \\(1080\\) by \\(15\\)",
+              "work": "\\(15 \\times 70 = 1050\\), remaining \\(30 \\div 15 = 2\\), so \\(1080 \\div 15 = 72\\)."
+            },
+            {
+              "explain": "State the answer with units",
+              "work": "The average mass is \\(72\\text{ kg}\\) per person."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -61868,6 +61915,53 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"76%\" style=\"max-width:380px;display:block;margin:0 auto\" role=\"img\" aria-label=\"Table with the symbols therefore and greater than or equal to\"><g font-family=\"Arial, sans-serif\" fill=\"#1e293b\"><rect x=\"55\" y=\"38\" width=\"270\" height=\"150\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"82\" x2=\"325\" y2=\"82\" stroke=\"#94a3b8\"/><line x1=\"55\" y1=\"135\" x2=\"325\" y2=\"135\" stroke=\"#94a3b8\"/><line x1=\"145\" y1=\"38\" x2=\"145\" y2=\"188\" stroke=\"#94a3b8\"/><line x1=\"55\" y1=\"38\" x2=\"325\" y2=\"38\" stroke=\"#94a3b8\"/><line x1=\"55\" y1=\"38\" x2=\"55\" y2=\"188\" stroke=\"#94a3b8\"/><line x1=\"325\" y1=\"38\" x2=\"325\" y2=\"188\" stroke=\"#94a3b8\"/><text x=\"100\" y=\"67\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Symbol</text><text x=\"230\" y=\"67\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\">Meaning</text><text x=\"100\" y=\"117\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"400\" fill=\"#1e293b\">∴</text><text x=\"100\" y=\"170\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"400\" fill=\"#1e293b\">≥</text></g></svg>"
           }
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q2b",
+          "type": "mc",
+          "stem": "A lift can carry a maximum of \\(15\\) people or a combined mass of \\(1080\\text{ kg}\\) (average \\(72\\text{ kg}\\) per person). If the lift already has nine people weighing \\(600\\text{ kg}\\), how many more people (of average mass) can enter the lift to meet the legal requirements?",
+          "options": [
+            "\\(5\\) more people",
+            "\\(8\\) more people",
+            "\\(6\\) more people",
+            "\\(7\\) more people"
+          ],
+          "answer": 2,
+          "hint": "Check BOTH limits: remaining person capacity is \\(15 - 9 = 6\\), and remaining mass capacity is \\(1080 - 600 = 480\\text{ kg}\\) (\\(480 \\div 72 = 6.\\dot{6}\\)). Round down to a whole number of people.",
+          "keyPoints": [
+            {
+              "text": "15\\) people",
+              "note": "Check BOTH limits: remaining person capacity is \\(15 - 9 = 6\\), and remaining mass capacity is \\(1080 - 600 = 480\\text{ kg}\\) (\\(480 \\div 72 = 6.\\dot{6}\\)). Round down to a whole number of people."
+            },
+            {
+              "text": "1080\\text{ kg}",
+              "note": "Key step: Divide remaining mass by average mass \\(72\\text{ kg}\\)."
+            },
+            {
+              "text": "nine people weighing \\(600\\text{ kg}\\)",
+              "note": "Key step: Check the maximum person count limit."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the remaining mass allowance",
+              "work": "\\(1080 - 600 = 480\\text{ kg}\\)."
+            },
+            {
+              "explain": "Divide remaining mass by average mass \\(72\\text{ kg}\\)",
+              "work": "\\(\\frac{480}{72} = \\frac{20}{3} = 6.\\dot{6}\\), so at most \\(6\\) whole people fit by weight."
+            },
+            {
+              "explain": "Check the maximum person count limit",
+              "work": "\\(15 - 9 = 6\\) more people allowed by the \\(15\\)-person limit."
+            },
+            {
+              "explain": "State the legal maximum",
+              "work": "At most \\(6\\) more people can enter the lift."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -1087,6 +1087,229 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q1a",
+          "type": "mc",
+          "stem": "Let \\(U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\\), \\(X = \\{1, 2, 3, 4, 5, 6, 7, 8\\}\\), \\(Y = \\{1, 2, 4, 6, 8\\}\\), and \\(Z = \\{3, 5, 6, 7, 8, 9\\}\\). Find \\(X \\cap Y\\).",
+          "options": [
+            "\\(\\{1, 2, 4, 6, 8\\}\\)",
+            "\\(\\{1, 2, 3, 4, 5, 6, 7, 8\\}\\)",
+            "\\(\\{3, 5, 7\\}\\)",
+            "\\(\\{2, 4, 6, 8\\}\\)"
+          ],
+          "answer": 0,
+          "hint": "The intersection \\(X \\cap Y\\) contains all elements that appear in BOTH \\(X\\) and \\(Y\\). Notice that every element of \\(Y\\) is already in \\(X\\)!",
+          "keyPoints": [
+            {
+              "text": "X \\cap Y",
+              "note": "The intersection \\(X \\cap Y\\) contains all elements that appear in BOTH \\(X\\) and \\(Y\\). Notice that every element of \\(Y\\) is already in \\(X\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition of intersection",
+              "work": "\\(X \\cap Y\\) contains only elements belonging to both \\(X\\) and \\(Y\\)."
+            },
+            {
+              "explain": "Compare \\(Y\\) against \\(X\\)",
+              "work": "Every element of \\(Y = \\{1, 2, 4, 6, 8\\}\\) is inside \\(X = \\{1, 2, 3, 4, 5, 6, 7, 8\\}\\)."
+            },
+            {
+              "explain": "List the common elements",
+              "work": "\\(1, 2, 4, 6, 8\\)."
+            },
+            {
+              "explain": "Write in set notation",
+              "work": "\\(X \\cap Y = \\{1, 2, 4, 6, 8\\}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q1b",
+          "type": "mc",
+          "stem": "Let \\(U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\\), \\(X = \\{1, 2, 3, 4, 5, 6, 7, 8\\}\\), \\(Y = \\{1, 2, 4, 6, 8\\}\\), and \\(Z = \\{3, 5, 6, 7, 8, 9\\}\\). Find \\(\\overline{X \\cup Z}\\).",
+          "options": [
+            "\\(\\{\\}\\)",
+            "\\(\\{10\\}\\)",
+            "\\(\\{6, 10\\}\\)",
+            "\\(\\{9, 10\\}\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the union \\(X \\cup Z\\) (all numbers in \\(X\\) or \\(Z\\)), then take the complement inside \\(U = \\{1, \\ldots, 10\\}\\).",
+          "keyPoints": [
+            {
+              "text": "\\overline{X \\cup Z}",
+              "note": "First find the union \\(X \\cup Z\\) (all numbers in \\(X\\) or \\(Z\\)), then take the complement inside \\(U = \\{1, \\ldots, 10\\}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the union \\(X \\cup Z\\)",
+              "work": "Combining \\(X = \\{1, 2, 3, 4, 5, 6, 7, 8\\}\\) and \\(Z = \\{3, 5, 6, 7, 8, 9\\}\\) gives \\(X \\cup Z = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}\\)."
+            },
+            {
+              "explain": "Recall the meaning of the complement bar",
+              "work": "\\(\\overline{X \\cup Z}\\) consists of all elements in \\(U = \\{1, \\ldots, 10\\}\\) that are NOT in \\(X \\cup Z\\)."
+            },
+            {
+              "explain": "Identify the missing element(s) from \\(U\\)",
+              "work": "Only \\(10\\) is not in \\(X \\cup Z\\)."
+            },
+            {
+              "explain": "Write in set notation",
+              "work": "\\(\\overline{X \\cup Z} = \\{10\\}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q1c",
+          "type": "mc",
+          "stem": "Let \\(U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}\\), \\(X = \\{1, 2, 3, 4, 5, 6, 7, 8\\}\\), \\(Y = \\{1, 2, 4, 6, 8\\}\\), and \\(Z = \\{3, 5, 6, 7, 8, 9\\}\\). Find \\(|\\overline{X \\cup Z}|\\).",
+          "options": [
+            "\\(9\\)",
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 2,
+          "hint": "The vertical bars \\(|\\cdot|\\) mean the number of elements in the set \\(\\overline{X \\cup Z}\\).",
+          "keyPoints": [
+            {
+              "text": "|\\overline{X \\cup Z}|",
+              "note": "The vertical bars \\(|\\cdot|\\) mean the number of elements in the set \\(\\overline{X \\cup Z}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(X \\cup Z\\)",
+              "work": "\\(X \\cup Z = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}\\) (which has \\(9\\) elements)."
+            },
+            {
+              "explain": "Find its complement in \\(U\\)",
+              "work": "\\(\\overline{X \\cup Z} = \\{10\\}\\)."
+            },
+            {
+              "explain": "Count the elements",
+              "work": "There is exactly \\(1\\) element in \\(\\{10\\}\\)."
+            },
+            {
+              "explain": "State the cardinality",
+              "work": "\\(|\\overline{X \\cup Z}| = 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q2a",
+          "type": "mc",
+          "stem": "In a class of \\(30\\) students, \\(16\\) study French, \\(18\\) study Japanese, and \\(7\\) students study both languages. When the Venn diagram is completed, what are the four region counts (French only, both, Japanese only, neither)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"67.0\" y=\"20.5\" width=\"46\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"90\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">French</text><rect x=\"152.0\" y=\"20.5\" width=\"56\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"180\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">Japanese</text></svg>"
+          },
+          "options": [
+            "\\(16, 7, 18, 0\\)",
+            "\\(9, 7, 11, 4\\)",
+            "\\(11, 7, 9, 3\\)",
+            "\\(9, 7, 11, 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Put \\(7\\) in the middle overlap first, subtract \\(7\\) from \\(16\\) and from \\(18\\) for the \"only\" regions, and subtract their sum from \\(30\\) for the outside region.",
+          "keyPoints": [
+            {
+              "text": "30\\) students",
+              "note": "Put \\(7\\) in the middle overlap first, subtract \\(7\\) from \\(16\\) and from \\(18\\) for the \"only\" regions, and subtract their sum from \\(30\\) for the outside region."
+            },
+            {
+              "text": "16\\) study French",
+              "note": "Key step: Calculate French only and Japanese only."
+            },
+            {
+              "text": "18\\) study Japanese",
+              "note": "Key step: Calculate the neither region."
+            },
+            {
+              "text": "7\\) students study both",
+              "note": "Key step: Verify the sum equals \\(30\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Fill the intersection (both) first",
+              "work": "\\(7\\) students study both French and Japanese (red)."
+            },
+            {
+              "explain": "Calculate French only and Japanese only",
+              "work": "French only \\(= 16 - 7 = 9\\) (blue); Japanese only \\(= 18 - 7 = 11\\) (green)."
+            },
+            {
+              "explain": "Calculate the neither region",
+              "work": "Total studying at least one language \\(= 9 + 7 + 11 = 27\\), so neither \\(= 30 - 27 = 3\\) (purple).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"67.0\" y=\"20.5\" width=\"46\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"90\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">French</text><rect x=\"152.0\" y=\"20.5\" width=\"56\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"180\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">Japanese</text><text x=\"92\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563eb\">9</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#dc2626\">7</text><text x=\"178\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\">11</text><text x=\"34\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#7c3aed\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify the sum equals \\(30\\)",
+              "work": "\\(9 + 7 + 11 + 3 = 30\\), so the counts are \\(9, 7, 11, 3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s6-q2b",
+          "type": "mc",
+          "stem": "In a class of \\(30\\) students, \\(16\\) study French, \\(18\\) study Japanese, and \\(7\\) study both languages. How many students are not studying any languages?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"67.0\" y=\"20.5\" width=\"46\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"90\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">French</text><rect x=\"152.0\" y=\"20.5\" width=\"56\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"180\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">Japanese</text></svg>"
+          },
+          "options": [
+            "\\(3\\) students",
+            "\\(4\\) students",
+            "\\(2\\) students",
+            "\\(7\\) students"
+          ],
+          "answer": 0,
+          "hint": "Find the union \\(|F \\cup J| = 16 + 18 - 7 = 27\\), then subtract from the class total of \\(30\\) students.",
+          "keyPoints": [
+            {
+              "text": "30\\) students",
+              "note": "Find the union \\(|F \\cup J| = 16 + 18 - 7 = 27\\), then subtract from the class total of \\(30\\) students."
+            },
+            {
+              "text": "not studying any languages",
+              "note": "Key step: Subtract from the total class size."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of students studying at least one language",
+              "work": "\\(|F \\cup J| = 16 + 18 - 7 = 27\\) students.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"10\" width=\"250\" height=\"145\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"83\" r=\"52\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"165\" cy=\"83\" r=\"52\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"67.0\" y=\"20.5\" width=\"46\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"90\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">French</text><rect x=\"152.0\" y=\"20.5\" width=\"56\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"180\" y=\"32.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">Japanese</text><text x=\"92\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#2563eb\">9</text><text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#dc2626\">7</text><text x=\"178\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#16a34a\">11</text><text x=\"34\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#7c3aed\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract from the total class size",
+              "work": "\\(30 - 27 = 3\\)."
+            },
+            {
+              "explain": "Check against the Venn diagram",
+              "work": "Outside both circles sits the count \\(3\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(3\\) students are not studying any languages."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

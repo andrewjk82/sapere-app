@@ -6239,6 +6239,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1a",
+          "type": "mc",
+          "stem": "Fully simplify: \\(5x + 2y - 3y - 9x + y\\).",
+          "options": [
+            "\\(4x\\)",
+            "\\(-4x - y\\)",
+            "\\(-4x\\)",
+            "\\(-4x + y\\)"
+          ],
+          "answer": 2,
+          "hint": "Group the \\(x\\)-terms together and the \\(y\\)-terms together: notice that \\(2y - 3y + y = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "5x + 2y - 3y - 9x + y",
+              "note": "Group the \\(x\\)-terms together and the \\(y\\)-terms together: notice that \\(2y - 3y + y = 0\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms",
+              "work": "\\((5x - 9x) + (2y - 3y + y)\\)."
+            },
+            {
+              "explain": "Combine the \\(x\\)-terms",
+              "work": "\\(5x - 9x = -4x\\)."
+            },
+            {
+              "explain": "Combine the \\(y\\)-terms",
+              "work": "\\(2y - 3y + 1y = 0\\)."
+            },
+            {
+              "explain": "Write the simplified result",
+              "work": "\\(-4x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1b",
+          "type": "mc",
+          "stem": "Fully simplify: \\(4b^2 - 7b^3 + 3b^2 - 7b^2\\).",
+          "options": [
+            "\\(-7b^3 + b^2\\)",
+            "\\(-7b^5\\)",
+            "\\(0\\)",
+            "\\(-7b^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Collect all the \\(b^2\\)-terms separately from \\(-7b^3\\): \\(4b^2 + 3b^2 - 7b^2 = 0\\).",
+          "keyPoints": [
+            {
+              "text": "4b^2 - 7b^3 + 3b^2 - 7b^2",
+              "note": "Collect all the \\(b^2\\)-terms separately from \\(-7b^3\\): \\(4b^2 + 3b^2 - 7b^2 = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate \\(b^2\\)-terms and \\(b^3\\)-terms",
+              "work": "\\((4b^2 + 3b^2 - 7b^2) - 7b^3\\)."
+            },
+            {
+              "explain": "Combine the \\(b^2\\)-terms",
+              "work": "\\((4 + 3 - 7)b^2 = 0b^2 = 0\\)."
+            },
+            {
+              "explain": "Keep the remaining \\(b^3\\)-term",
+              "work": "Only \\(-7b^3\\) remains."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(-7b^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8115,6 +8193,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q3",
+          "type": "mc",
+          "stem": "Expand and fully simplify: \\(a(6 - a) - 3(2a - 7)\\).",
+          "options": [
+            "\\(-a^2 + 21\\)",
+            "\\(-a^2 - 21\\)",
+            "\\(-a^2 + 12a + 21\\)",
+            "\\(a^2 + 21\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully — note \\(-3 \\times (-7) = +21\\) — and see that \\(6a - 6a = 0\\).",
+          "keyPoints": [
+            {
+              "text": "a(6 - a) - 3(2a - 7)",
+              "note": "Expand both brackets carefully — note \\(-3 \\times (-7) = +21\\) — and see that \\(6a - 6a = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket",
+              "work": "\\(a(6 - a) = 6a - a^2\\)."
+            },
+            {
+              "explain": "Expand the second bracket",
+              "work": "\\(-3(2a - 7) = -6a + 21\\)."
+            },
+            {
+              "explain": "Combine the two expansions",
+              "work": "\\(6a - a^2 - 6a + 21\\)."
+            },
+            {
+              "explain": "Cancel \\(6a - 6a = 0\\)",
+              "work": "\\(-a^2 + 21\\) (equivalently \\(21 - a^2\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9548,6 +9665,45 @@
             {
               "explain": "Combine all factors",
               "work": "\\(14a^5b^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1c",
+          "type": "mc",
+          "stem": "Fully simplify: \\((4x^2y)(2yx)(3xy^3)\\).",
+          "options": [
+            "\\(24x^4y^5\\)",
+            "\\(24x^3y^5\\)",
+            "\\(9x^4y^5\\)",
+            "\\(24x^4y^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients \\(4 \\times 2 \\times 3 = 24\\), add all indices on \\(x\\) (\\(2 + 1 + 1\\)), and add all indices on \\(y\\) (\\(1 + 1 + 3\\)).",
+          "keyPoints": [
+            {
+              "text": "(4x^2y)(2yx)(3xy^3)",
+              "note": "Multiply the coefficients \\(4 \\times 2 \\times 3 = 24\\), add all indices on \\(x\\) (\\(2 + 1 + 1\\)), and add all indices on \\(y\\) (\\(1 + 1 + 3\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients",
+              "work": "\\(4 \\times 2 \\times 3 = 24\\)."
+            },
+            {
+              "explain": "Combine the powers of \\(x\\)",
+              "work": "\\(x^2 \\times x^1 \\times x^1 = x^{2+1+1} = x^4\\)."
+            },
+            {
+              "explain": "Combine the powers of \\(y\\)",
+              "work": "\\(y^1 \\times y^1 \\times y^3 = y^{1+1+3} = y^5\\)."
+            },
+            {
+              "explain": "Write the single simplified term",
+              "work": "\\(24x^4y^5\\)."
             }
           ],
           "timeLimit": 60,
@@ -11658,6 +11814,59 @@
             {
               "explain": "Add the two parts (or use \\((n+1)(2n+1)\\))",
               "work": "\\(Y_{50} = 2550 + 2601 = 5151\\). Check: \\((50 + 1)(2 \\times 50 + 1) = 51 \\times 101 = 5151\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s8-q3",
+          "type": "mc",
+          "stem": "The dots below are arranged in triangular numbers \\(T_1, T_2, T_3, T_4, \\ldots\\). How many triangular numbers from \\(T_1\\) up to \\(T_{100}\\) are multiples of \\(3\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"115\" fill=\"#ffffff\"/><circle cx=\"36.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"36\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan></text><circle cx=\"100.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"93.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"107.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan></text><circle cx=\"178.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"171.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"185.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"164.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"178.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"192.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"178\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan></text><circle cx=\"272.0\" cy=\"39.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"258.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"272.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"286.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"251.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"293.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"272\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">4</tspan></text><text x=\"326\" y=\"64\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"16\" fill=\"#111827\">…</text></svg>"
+          },
+          "options": [
+            "\\(33\\)",
+            "\\(67\\)",
+            "\\(66\\)",
+            "\\(60\\)"
+          ],
+          "answer": 2,
+          "hint": "Check the pattern of remainders modulo \\(3\\) for \\(T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15, T_6 = 21, \\ldots\\). In every group of \\(3\\) consecutive triangular numbers, exactly \\(2\\) are multiples of \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "triangular numbers",
+              "note": "Check the pattern of remainders modulo \\(3\\) for \\(T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, T_5 = 15, T_6 = 21, \\ldots\\). In every group of \\(3\\) consecutive triangular numbers, exactly \\(2\\) are multiples of \\(3\\)!"
+            },
+            {
+              "text": "multiples of \\(3\\)",
+              "note": "Key step: Prove the repeating 3-term pattern using \\(T_n = \\frac{n(n+1)}{2}\\)."
+            },
+            {
+              "text": "T_{100}",
+              "note": "Key step: Count multiples of \\(3\\) in the \\(33\\) full blocks from \\(T_1\\) to \\(T_{99}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the first several triangular numbers modulo \\(3\\)",
+              "work": "\\(T_1 = 1\\) (no), \\(T_2 = 3\\) (yes), \\(T_3 = 6\\) (yes), \\(T_4 = 10\\) (no), \\(T_5 = 15\\) (yes), \\(T_6 = 21\\) (yes).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 115\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"115\" fill=\"#ffffff\"/><circle cx=\"36.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"36\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">1</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=1</tspan></text><circle cx=\"100.0\" cy=\"63.7\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"93.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"107.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><text x=\"100\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#16a34a\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">2</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=3</tspan></text><circle cx=\"178.0\" cy=\"51.4\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"171.0\" cy=\"63.7\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"185.0\" cy=\"63.7\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"164.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"178.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><circle cx=\"192.0\" cy=\"76.0\" r=\"3.8\" fill=\"#16a34a\"/><text x=\"178\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#16a34a\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">3</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=6</tspan></text><circle cx=\"272.0\" cy=\"39.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"51.4\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"258.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"272.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"286.0\" cy=\"63.7\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"251.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"265.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"279.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><circle cx=\"293.0\" cy=\"76.0\" r=\"3.8\" fill=\"#111827\"/><text x=\"272\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T<tspan dy=\"3\" font-size=\"9.5\" font-family=\"KaTeX_Main, Times New Roman, serif\">4</tspan><tspan dy=\"-3\" font-family=\"KaTeX_Main, Times New Roman, serif\">=10</tspan></text><text x=\"326\" y=\"64\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"16\" fill=\"#111827\">…</text></svg>"
+              }
+            },
+            {
+              "explain": "Prove the repeating 3-term pattern using \\(T_n = \\frac{n(n+1)}{2}\\)",
+              "work": "\\(T_n\\) is divisible by \\(3\\) whenever either \\(n\\) or \\(n + 1\\) is a multiple of \\(3\\) — i.e., for \\(n \\equiv 2\\) or \\(0 \\pmod{3}\\). Thus \\(2\\) out of every \\(3\\) terms are multiples of \\(3\\)."
+            },
+            {
+              "explain": "Count multiples of \\(3\\) in the \\(33\\) full blocks from \\(T_1\\) to \\(T_{99}\\)",
+              "work": "\\(99 \\div 3 = 33\\) complete blocks of \\(3\\), giving \\(33 \\times 2 = 66\\) multiples of \\(3\\)."
+            },
+            {
+              "explain": "Check the final term \\(T_{100}\\)",
+              "work": "\\(T_{100} = \\frac{100 \\times 101}{2} = 5050\\), and \\(5 + 0 + 5 + 0 = 10\\) is not divisible by \\(3\\). Thus the exact count is \\(66\\)."
             }
           ],
           "timeLimit": 60,

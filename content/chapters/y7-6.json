@@ -5044,6 +5044,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1d",
+          "type": "mc",
+          "stem": "Fully simplify: \\(\\frac{8x \\times 12xy}{4y}\\).",
+          "options": [
+            "\\(96x^2\\)",
+            "\\(24x^2\\)",
+            "\\(24xy\\)",
+            "\\(24x\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numerator first to get \\(96x^2y\\), then divide by \\(4y\\) and cancel \\(y\\) with \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{8x \\times 12xy}{4y}",
+              "note": "Multiply the numerator first to get \\(96x^2y\\), then divide by \\(4y\\) and cancel \\(y\\) with \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the terms in the numerator",
+              "work": "\\(8x \\times 12xy = 96x^2y\\)."
+            },
+            {
+              "explain": "Divide the coefficients",
+              "work": "\\(\\frac{96}{4} = 24\\)."
+            },
+            {
+              "explain": "Cancel the common factor \\(y\\)",
+              "work": "\\(\\frac{y}{y} = 1\\)."
+            },
+            {
+              "explain": "Write the simplified result",
+              "work": "\\(24x^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q1e",
+          "type": "mc",
+          "stem": "Fully simplify: \\(12a^2 \\div (-28a^3)\\).",
+          "options": [
+            "\\(-\\frac{3a}{7}\\)",
+            "\\(-\\frac{4}{7a}\\)",
+            "\\(-\\frac{3}{7a}\\)",
+            "\\(\\frac{3}{7a}\\)"
+          ],
+          "answer": 2,
+          "hint": "Write as \\(\\frac{12a^2}{-28a^3}\\), divide top and bottom by \\(4\\) and by \\(a^2\\), and keep the negative sign!",
+          "keyPoints": [
+            {
+              "text": "12a^2 \\div (-28a^3)",
+              "note": "Write as \\(\\frac{12a^2}{-28a^3}\\), divide top and bottom by \\(4\\) and by \\(a^2\\), and keep the negative sign!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite as a fraction",
+              "work": "\\(\\frac{12a^2}{-28a^3}\\)."
+            },
+            {
+              "explain": "Simplify the numerical fraction by dividing by \\(4\\)",
+              "work": "\\(\\frac{12}{-28} = -\\frac{3}{7}\\)."
+            },
+            {
+              "explain": "Cancel \\(a^2\\) from numerator and denominator",
+              "work": "\\(\\frac{a^2}{a^3} = \\frac{1}{a}\\)."
+            },
+            {
+              "explain": "Combine into the final simplified fraction",
+              "work": "\\(-\\frac{3}{7a}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

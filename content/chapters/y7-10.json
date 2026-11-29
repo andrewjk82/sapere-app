@@ -5631,6 +5631,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q3a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(67 - 5 \\times (4 - 13)\\).",
+          "options": [
+            "\\(22\\)",
+            "\\(-558\\)",
+            "\\(102\\)",
+            "\\(112\\)"
+          ],
+          "answer": 3,
+          "hint": "Follow BODMAS: evaluate \\(4 - 13 = -9\\) inside the brackets first, then multiply \\(-5 \\times (-9) = +45\\), and finally add to \\(67\\).",
+          "keyPoints": [
+            {
+              "text": "67 - 5 \\times (4 - 13)",
+              "note": "Follow BODMAS: evaluate \\(4 - 13 = -9\\) inside the brackets first, then multiply \\(-5 \\times (-9) = +45\\), and finally add to \\(67\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate inside the brackets first",
+              "work": "\\(4 - 13 = -9\\), giving \\(67 - 5 \\times (-9)\\)."
+            },
+            {
+              "explain": "Multiply before subtracting",
+              "work": "\\(-5 \\times (-9) = +45\\)."
+            },
+            {
+              "explain": "Add \\(67\\) and \\(45\\)",
+              "work": "\\(67 + 45 = 112\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(112\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q3b",
+          "type": "mc",
+          "stem": "Simplify fully: \\([(32 \\div 4 - 4) \\times 5] - (24 \\div (-2))\\).",
+          "options": [
+            "\\(32\\)",
+            "\\(8\\)",
+            "\\(28\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate each bracket separately: \\(32 \\div 4 - 4 = 8 - 4 = 4\\), multiply by \\(5\\) to get \\(20\\), and \\(24 \\div (-2) = -12\\). Subtracting \\(-12\\) adds \\(12\\)!",
+          "keyPoints": [
+            {
+              "text": "[(32 \\div 4 - 4) \\times 5] - (24 \\div (-2))",
+              "note": "Evaluate each bracket separately: \\(32 \\div 4 - 4 = 8 - 4 = 4\\), multiply by \\(5\\) to get \\(20\\), and \\(24 \\div (-2) = -12\\). Subtracting \\(-12\\) adds \\(12\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the inner bracket \\(32 \\div 4 - 4\\)",
+              "work": "Division first: \\(32 \\div 4 = 8\\), then \\(8 - 4 = 4\\)."
+            },
+            {
+              "explain": "Multiply by \\(5\\) inside the square brackets",
+              "work": "\\(4 \\times 5 = 20\\)."
+            },
+            {
+              "explain": "Evaluate the second bracket \\(24 \\div (-2)\\)",
+              "work": "\\(24 \\div (-2) = -12\\)."
+            },
+            {
+              "explain": "Subtract \\(-12\\) from \\(20\\)",
+              "work": "\\(20 - (-12) = 20 + 12 = 32\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -6424,6 +6424,166 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q2a",
+          "type": "mc",
+          "stem": "Simplify \\(3^2 \\times 2^3 \\times 3^2 \\times 5^3\\), leaving your answer in index form.",
+          "options": [
+            "\\(2^3 \\times 9^4 \\times 5^3\\)",
+            "\\(2^3 \\times 3^4 \\times 5^3\\)",
+            "\\(2^3 \\times 3^2 \\times 5^3\\)",
+            "\\(30^4\\)"
+          ],
+          "answer": 1,
+          "hint": "Group the powers with the same base (\\(3^2 \\times 3^2 = 3^{2+2}\\)) and keep the other prime bases \\(2^3\\) and \\(5^3\\) in ascending base order.",
+          "keyPoints": [
+            {
+              "text": "3^2 \\times 2^3 \\times 3^2 \\times 5^3",
+              "note": "Group the powers with the same base (\\(3^2 \\times 3^2 = 3^{2+2}\\)) and keep the other prime bases \\(2^3\\) and \\(5^3\\) in ascending base order."
+            },
+            {
+              "text": "index form",
+              "note": "Key step: Apply the multiplication index law to base \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group powers with identical bases",
+              "work": "\\(2^3 \\times (3^2 \\times 3^2) \\times 5^3\\)."
+            },
+            {
+              "explain": "Apply the multiplication index law to base \\(3\\)",
+              "work": "\\(3^2 \\times 3^2 = 3^{2+2} = 3^4\\)."
+            },
+            {
+              "explain": "Check whether \\(2^3\\) or \\(5^3\\) can combine with \\(3^4\\)",
+              "work": "Different prime bases cannot be combined by adding indices."
+            },
+            {
+              "explain": "Write in neat index form",
+              "work": "\\(2^3 \\times 3^4 \\times 5^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q2b",
+          "type": "mc",
+          "stem": "Simplify \\(5^3 \\times 5^7 \\div 5^2\\), leaving your answer in index form.",
+          "options": [
+            "\\(5^{19}\\)",
+            "\\(5^5\\)",
+            "\\(5^8\\)",
+            "\\(5^{12}\\)"
+          ],
+          "answer": 2,
+          "hint": "All bases are \\(5\\): add the exponents for multiplication and subtract the exponent for division (\\(3 + 7 - 2\\)).",
+          "keyPoints": [
+            {
+              "text": "5^3 \\times 5^7 \\div 5^2",
+              "note": "All bases are \\(5\\): add the exponents for multiplication and subtract the exponent for division (\\(3 + 7 - 2\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law first",
+              "work": "\\(5^3 \\times 5^7 = 5^{3+7} = 5^{10}\\)."
+            },
+            {
+              "explain": "Apply the division index law",
+              "work": "\\(5^{10} \\div 5^2 = 5^{10-2}\\)."
+            },
+            {
+              "explain": "Simplify the exponent",
+              "work": "\\(10 - 2 = 8\\)."
+            },
+            {
+              "explain": "State the answer in index form",
+              "work": "\\(5^8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q2c",
+          "type": "mc",
+          "stem": "Simplify \\((2^4)^5\\), leaving your answer in index form.",
+          "options": [
+            "\\(2^9\\)",
+            "\\(10^4\\)",
+            "\\(2^{625}\\)",
+            "\\(2^{20}\\)"
+          ],
+          "answer": 3,
+          "hint": "For a power raised to another power, multiply the exponents: \\((a^m)^n = a^{mn}\\).",
+          "keyPoints": [
+            {
+              "text": "(2^4)^5",
+              "note": "For a power raised to another power, multiply the exponents: \\((a^m)^n = a^{mn}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the power-of-a-power law",
+              "work": "\\((a^m)^n = a^{m \\times n}\\)."
+            },
+            {
+              "explain": "Multiply the exponents \\(4\\) and \\(5\\)",
+              "work": "\\(4 \\times 5 = 20\\)."
+            },
+            {
+              "explain": "Keep base \\(2\\)",
+              "work": "\\((2^4)^5 = 2^{20}\\)."
+            },
+            {
+              "explain": "Avoid adding exponents",
+              "work": "Adding gives \\(2^9\\), which is incorrect; multiplying gives \\(2^{20}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q2d",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3^2 \\times 5^0 \\times 9 \\times 25^2}{15}\\), leaving your answer in index form.",
+          "options": [
+            "\\(3^3 \\times 5^3\\)",
+            "\\(3^4 \\times 5^4\\)",
+            "\\(3^3 \\times 5^4\\)",
+            "\\(3^2 \\times 5^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite every composite number in prime powers: \\(5^0 = 1\\), \\(9 = 3^2\\), \\(25^2 = (5^2)^2 = 5^4\\), and \\(15 = 3 \\times 5\\), then cancel!",
+          "keyPoints": [
+            {
+              "text": "\\frac{3^2 \\times 5^0 \\times 9 \\times 25^2}{15}",
+              "note": "Rewrite every composite number in prime powers: \\(5^0 = 1\\), \\(9 = 3^2\\), \\(25^2 = (5^2)^2 = 5^4\\), and \\(15 = 3 \\times 5\\), then cancel!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each factor to prime powers",
+              "work": "\\(5^0 = 1\\), \\(9 = 3^2\\), \\(25^2 = (5^2)^2 = 5^4\\), and \\(15 = 3^1 \\times 5^1\\)."
+            },
+            {
+              "explain": "Combine the numerator powers",
+              "work": "\\(3^2 \\times 1 \\times 3^2 \\times 5^4 = 3^4 \\times 5^4\\)."
+            },
+            {
+              "explain": "Divide by \\(3^1 \\times 5^1\\)",
+              "work": "\\(\\frac{3^4 \\times 5^4}{3^1 \\times 5^1} = 3^{4-1} \\times 5^{4-1}\\)."
+            },
+            {
+              "explain": "Write the simplified index form",
+              "work": "\\(3^3 \\times 5^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8213,6 +8373,49 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 174\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"174\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"112\" y=\"34\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\">70</text><line x1=\"106\" y1=\"42\" x2=\"72\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"118\" y1=\"42\" x2=\"148\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"68\" cy=\"100\" r=\"15\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"152\" y=\"105\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">10</text><line x1=\"146\" y1=\"112\" x2=\"116\" y2=\"144\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"112\" x2=\"188\" y2=\"144\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"112\" cy=\"156\" r=\"15\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"192\" cy=\"156\" r=\"15\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/></svg>"
           }
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q3a",
+          "type": "mc",
+          "stem": "Write \\(32{,}400\\) as a product of its prime factors in index form.",
+          "options": [
+            "\\(2^2 \\times 3^4 \\times 5^4\\)",
+            "\\(2^4 \\times 3^4 \\times 5^2\\)",
+            "\\(2^3 \\times 3^4 \\times 5^2\\)",
+            "\\(2^4 \\times 3^2 \\times 5^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Split off the factor \\(100 = 2^2 \\times 5^2\\) first: \\(32{,}400 = 324 \\times 100\\), then factorise \\(324 = 4 \\times 81 = 2^2 \\times 3^4\\) and combine the powers of \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "32{,}400",
+              "note": "Split off the factor \\(100 = 2^2 \\times 5^2\\) first: \\(32{,}400 = 324 \\times 100\\), then factorise \\(324 = 4 \\times 81 = 2^2 \\times 3^4\\) and combine the powers of \\(2\\)."
+            },
+            {
+              "text": "product of its prime factors",
+              "note": "Key step: Prime factorise \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split off the factor \\(100\\)",
+              "work": "\\(32{,}400 = 324 \\times 100\\)."
+            },
+            {
+              "explain": "Prime factorise \\(100\\)",
+              "work": "\\(100 = 4 \\times 25 = 2^2 \\times 5^2\\)."
+            },
+            {
+              "explain": "Prime factorise \\(324\\)",
+              "work": "\\(324 = 4 \\times 81 = 2^2 \\times 3^4\\)."
+            },
+            {
+              "explain": "Combine all prime powers",
+              "work": "\\((2^2 \\times 3^4) \\times (2^2 \\times 5^2) = 2^4 \\times 3^4 \\times 5^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9492,6 +9695,49 @@
             {
               "explain": "Therefore, the answer is \\(32\\).",
               "work": "\\(32\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q3b",
+          "type": "mc",
+          "stem": "Given that \\(32{,}400 = 2^4 \\times 3^4 \\times 5^2\\), evaluate \\(\\sqrt{32{,}400}\\).",
+          "options": [
+            "\\(360\\)",
+            "\\(162\\)",
+            "\\(180\\)",
+            "\\(90\\)"
+          ],
+          "answer": 2,
+          "hint": "To take the square root of a prime factorisation, halve every exponent: \\(\\sqrt{2^4 \\times 3^4 \\times 5^2} = 2^2 \\times 3^2 \\times 5^1\\).",
+          "keyPoints": [
+            {
+              "text": "32{,}400 = 2^4 \\times 3^4 \\times 5^2",
+              "note": "To take the square root of a prime factorisation, halve every exponent: \\(\\sqrt{2^4 \\times 3^4 \\times 5^2} = 2^2 \\times 3^2 \\times 5^1\\)."
+            },
+            {
+              "text": "\\sqrt{32{,}400}",
+              "note": "Key step: Evaluate each prime power."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve every exponent to take the square root",
+              "work": "\\(\\sqrt{2^4 \\times 3^4 \\times 5^2} = 2^{4/2} \\times 3^{4/2} \\times 5^{2/2} = 2^2 \\times 3^2 \\times 5\\)."
+            },
+            {
+              "explain": "Evaluate each prime power",
+              "work": "\\(2^2 = 4\\), \\(3^2 = 9\\), and \\(5^1 = 5\\)."
+            },
+            {
+              "explain": "Multiply the factors",
+              "work": "\\(4 \\times 9 \\times 5 = 36 \\times 5 = 180\\)."
+            },
+            {
+              "explain": "Verify by squaring",
+              "work": "\\(180^2 = 32{,}400\\)."
             }
           ],
           "timeLimit": 60,
@@ -11262,6 +11508,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q1",
+          "type": "mc",
+          "stem": "Find the highest common factor (HCF) of \\(416\\) and \\(512\\).",
+          "options": [
+            "\\(32\\)",
+            "\\(16\\)",
+            "\\(64\\)",
+            "\\(8\\)"
+          ],
+          "answer": 0,
+          "hint": "Write both numbers in prime factorised form: \\(512 = 2^9\\) and \\(416 = 2^5 \\times 13\\). The HCF is the lowest power of their common prime factor \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "highest common factor",
+              "note": "Write both numbers in prime factorised form: \\(512 = 2^9\\) and \\(416 = 2^5 \\times 13\\). The HCF is the lowest power of their common prime factor \\(2\\)."
+            },
+            {
+              "text": "416",
+              "note": "Key step: Prime factorise \\(416\\)."
+            },
+            {
+              "text": "512",
+              "note": "Key step: Take the lowest power of common primes."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Prime factorise \\(512\\)",
+              "work": "\\(512 = 2^9\\)."
+            },
+            {
+              "explain": "Prime factorise \\(416\\)",
+              "work": "\\(416 = 2 \\times 208 = 4 \\times 104 = 8 \\times 52 = 16 \\times 26 = 32 \\times 13 = 2^5 \\times 13\\)."
+            },
+            {
+              "explain": "Take the lowest power of common primes",
+              "work": "Only prime \\(2\\) is common, and \\(\\min(5, 9) = 5\\)."
+            },
+            {
+              "explain": "Evaluate the HCF",
+              "work": "\\(\\text{HCF}(416, 512) = 2^5 = 32\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12390,6 +12683,88 @@
             {
               "explain": "Add the two congruences",
               "work": "\\(2^{30} + (3^{20})(9^{20}) \\equiv -1 + 1 = 0 \\pmod{13}\\), proving the sum is divisible by \\(13\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s7-q4",
+          "type": "mc",
+          "stem": "Which of the numbers \\(336, 914, 834, 116, 5431, 12178, 45664\\) are divisible by \\(4\\)?",
+          "options": [
+            "\\(336,\\; 914,\\; 116,\\; 45664\\)",
+            "\\(336,\\; 834,\\; 116,\\; 45664\\)",
+            "\\(336,\\; 116,\\; 12178,\\; 45664\\)",
+            "\\(336,\\; 116,\\; 45664\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the divisibility test for \\(4\\): a whole number is divisible by \\(4\\) if and only if the number formed by its LAST TWO DIGITS is divisible by \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "divisible by \\(4\\)",
+              "note": "Use the divisibility test for \\(4\\): a whole number is divisible by \\(4\\) if and only if the number formed by its LAST TWO DIGITS is divisible by \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the divisibility test for \\(4\\)",
+              "work": "Check only the last two digits of each number (since \\(100\\) is divisible by \\(4\\))."
+            },
+            {
+              "explain": "Test each number's last two digits",
+              "work": "\\(36 \\div 4 = 9\\) (yes), \\(14\\) (no), \\(34\\) (no), \\(16 \\div 4 = 4\\) (yes), \\(31\\) (no), \\(78\\) (no), \\(64 \\div 4 = 16\\) (yes)."
+            },
+            {
+              "explain": "Collect the numbers that pass",
+              "work": "\\(336, 116,\\) and \\(45664\\)."
+            },
+            {
+              "explain": "State the final list",
+              "work": "\\(336, 116, 45664\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s8-q2",
+          "type": "mc",
+          "stem": "Find the remainder when \\(7778 \\times 7779 \\times 7780 \\times 7781 \\times 7782 \\times 7783\\) is divided by \\(7\\).",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(0\\)",
+            "\\(1\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice \\(7777\\) is an exact multiple of \\(7\\)! So the six factors leave remainders \\(1, 2, 3, 4, 5, 6\\) when divided by \\(7\\). Multiply \\(1 \\times 2 \\times 3 \\times 4 \\times 5 \\times 6 = 720\\) and find the remainder of \\(720 \\div 7\\).",
+          "keyPoints": [
+            {
+              "text": "7778 \\times 7779 \\times 7780 \\times 7781 \\times 7782 \\times 7783",
+              "note": "Notice \\(7777\\) is an exact multiple of \\(7\\)! So the six factors leave remainders \\(1, 2, 3, 4, 5, 6\\) when divided by \\(7\\). Multiply \\(1 \\times 2 \\times 3 \\times 4 \\times 5 \\times 6 = 720\\) and find the remainder of \\(720 \\div 7\\)."
+            },
+            {
+              "text": "divided by \\(7\\)",
+              "note": "Key step: Find each factor's remainder modulo \\(7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Spot the nearby multiple of \\(7\\)",
+              "work": "\\(7777 = 7 \\times 1111\\) is divisible by \\(7\\)."
+            },
+            {
+              "explain": "Find each factor's remainder modulo \\(7\\)",
+              "work": "\\(7778 \\equiv 1\\), \\(7779 \\equiv 2\\), \\(7780 \\equiv 3\\), \\(7781 \\equiv 4\\), \\(7782 \\equiv 5\\), \\(7783 \\equiv 6 \\pmod{7}\\)."
+            },
+            {
+              "explain": "Multiply the remainders together",
+              "work": "\\(1 \\times 2 \\times 3 \\times 4 \\times 5 \\times 6 = 720\\)."
+            },
+            {
+              "explain": "Find the remainder of \\(720 \\div 7\\)",
+              "work": "\\(720 = 7 \\times 102 + 6\\), so the remainder is \\(6\\)."
             }
           ],
           "timeLimit": 60,

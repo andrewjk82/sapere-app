@@ -3197,6 +3197,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s1-q1",
+          "type": "mc",
+          "stem": "Evaluate \\(4\\frac{2}{5} \\div \\frac{13}{8}\\).",
+          "options": [
+            "\\(\\frac{176}{65}\\)",
+            "\\(\\frac{286}{40}\\)",
+            "\\(\\frac{65}{176}\\)",
+            "\\(\\frac{168}{65}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert the mixed numeral \\(4\\frac{2}{5}\\) to the improper fraction \\(\\frac{22}{5}\\), then multiply by the reciprocal \\(\\frac{8}{13}\\).",
+          "keyPoints": [
+            {
+              "text": "4\\frac{2}{5} \\div \\frac{13}{8}",
+              "note": "Convert the mixed numeral \\(4\\frac{2}{5}\\) to the improper fraction \\(\\frac{22}{5}\\), then multiply by the reciprocal \\(\\frac{8}{13}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(4\\frac{2}{5}\\) to an improper fraction",
+              "work": "\\(4\\frac{2}{5} = \\frac{4 \\times 5 + 2}{5} = \\frac{22}{5}\\)."
+            },
+            {
+              "explain": "Change division to multiplication by the reciprocal",
+              "work": "\\(\\frac{22}{5} \\div \\frac{13}{8} = \\frac{22}{5} \\times \\frac{8}{13}\\)."
+            },
+            {
+              "explain": "Multiply numerators and denominators",
+              "work": "\\(\\frac{22 \\times 8}{5 \\times 13} = \\frac{176}{65}\\)."
+            },
+            {
+              "explain": "Check simplest form",
+              "work": "\\(\\text{HCF}(176, 65) = 1\\), so \\(\\frac{176}{65}\\) (or \\(2\\frac{46}{65}\\)) is fully simplified."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

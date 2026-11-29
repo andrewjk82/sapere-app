@@ -3711,6 +3711,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s2-q5b",
+          "type": "mc",
+          "stem": "If \\(a \\star b = ab + a + b\\), find \\(x\\) if \\(x \\star 10 = 76\\).",
+          "options": [
+            "\\(x = 5\\)",
+            "\\(x = 6\\)",
+            "\\(x = 7\\)",
+            "\\(x = 6.6\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(a = x\\) and \\(b = 10\\) into \\(ab + a + b = 76\\) to form the linear equation \\(10x + x + 10 = 76\\), then solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "a \\star b = ab + a + b",
+              "note": "Substitute \\(a = x\\) and \\(b = 10\\) into \\(ab + a + b = 76\\) to form the linear equation \\(10x + x + 10 = 76\\), then solve for \\(x\\)."
+            },
+            {
+              "text": "x \\star 10 = 76",
+              "note": "Key step: Set equal to \\(76\\) and combine like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the definition to \\(x \\star 10\\)",
+              "work": "\\(x \\star 10 = 10x + x + 10\\)."
+            },
+            {
+              "explain": "Set equal to \\(76\\) and combine like terms",
+              "work": "\\(11x + 10 = 76\\)."
+            },
+            {
+              "explain": "Subtract \\(10\\) from both sides",
+              "work": "\\(11x = 66\\)."
+            },
+            {
+              "explain": "Divide by \\(11\\)",
+              "work": "\\(x = \\frac{66}{11} = 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4355,6 +4398,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s3-q1b",
+          "type": "mc",
+          "stem": "Solve the equation \\(2(4 - t) - 3(7 - 2t) = 1\\).",
+          "options": [
+            "\\(t = 7\\)",
+            "\\(t = \\frac{7}{2}\\)",
+            "\\(t = \\frac{13}{4}\\)",
+            "\\(t = -\\frac{7}{4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both brackets carefully — note \\(-3(-2t) = +6t\\) — collect like terms on the left, and solve for \\(t\\).",
+          "keyPoints": [
+            {
+              "text": "2(4 - t) - 3(7 - 2t) = 1",
+              "note": "Expand both brackets carefully — note \\(-3(-2t) = +6t\\) — collect like terms on the left, and solve for \\(t\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(8 - 2t - 21 + 6t = 1\\)."
+            },
+            {
+              "explain": "Collect like terms",
+              "work": "\\((-2t + 6t) + (8 - 21) = 1 \\implies 4t - 13 = 1\\)."
+            },
+            {
+              "explain": "Add \\(13\\) to both sides",
+              "work": "\\(4t = 14\\)."
+            },
+            {
+              "explain": "Divide by \\(4\\) and simplify",
+              "work": "\\(t = \\frac{14}{4} = \\frac{7}{2}\\) (or \\(3.5\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4553,6 +4635,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s3-q1c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{2x - 1}{2} - \\frac{2x - 3}{5} = 3\\).",
+          "options": [
+            "\\(x = \\frac{29}{14}\\)",
+            "\\(x = 5\\)",
+            "\\(x = \\frac{29}{6}\\)",
+            "\\(x = \\frac{41}{6}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply every term by the LCD \\(10\\), keeping brackets around \\((2x - 3)\\) so \\(-2(2x - 3) = -4x + 6\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x - 1}{2} - \\frac{2x - 3}{5} = 3",
+              "note": "Multiply every term by the LCD \\(10\\), keeping brackets around \\((2x - 3)\\) so \\(-2(2x - 3) = -4x + 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(10\\)",
+              "work": "\\(5(2x - 1) - 2(2x - 3) = 30\\)."
+            },
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(10x - 5 - 4x + 6 = 30\\)."
+            },
+            {
+              "explain": "Collect like terms",
+              "work": "\\(6x + 1 = 30 \\implies 6x = 29\\)."
+            },
+            {
+              "explain": "Divide by \\(6\\)",
+              "work": "\\(x = \\frac{29}{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4726,6 +4847,45 @@
             {
               "explain": "Simplify the fraction",
               "work": "Divide numerator and denominator by \\(4\\): \\(x = \\frac{1}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s3-q1a",
+          "type": "mc",
+          "stem": "Solve the equation \\(15 - 5y = 12 + 3y\\).",
+          "options": [
+            "\\(y = \\frac{3}{8}\\)",
+            "\\(y = -\\frac{3}{2}\\)",
+            "\\(y = \\frac{27}{8}\\)",
+            "\\(y = \\frac{8}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(5y\\) to both sides to keep the coefficient of \\(y\\) positive, then subtract \\(12\\) from both sides and divide by \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "15 - 5y = 12 + 3y",
+              "note": "Add \\(5y\\) to both sides to keep the coefficient of \\(y\\) positive, then subtract \\(12\\) from both sides and divide by \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(5y\\) to both sides",
+              "work": "\\(15 = 12 + 3y + 5y \\implies 15 = 12 + 8y\\)."
+            },
+            {
+              "explain": "Subtract \\(12\\) from both sides",
+              "work": "\\(15 - 12 = 8y \\implies 3 = 8y\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(8\\)",
+              "work": "\\(y = \\frac{3}{8}\\)."
+            },
+            {
+              "explain": "Verify by substitution",
+              "work": "LHS \\(= 15 - \\frac{15}{8} = \\frac{105}{8}\\); RHS \\(= 12 + \\frac{9}{8} = \\frac{105}{8}\\)."
             }
           ],
           "timeLimit": 60,

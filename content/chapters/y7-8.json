@@ -3758,6 +3758,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q1a",
+          "type": "mc",
+          "stem": "Convert \\(24{,}000{,}000\\text{ cm}\\) to \\(\\text{km}\\).",
+          "options": [
+            "\\(24{,}000\\text{ km}\\)",
+            "\\(240\\text{ km}\\)",
+            "\\(2400\\text{ km}\\)",
+            "\\(24\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert in two steps: divide by \\(100\\) to get metres, then divide by \\(1000\\) to get kilometres (total division by \\(100{,}000\\)).",
+          "keyPoints": [
+            {
+              "text": "24{,}000{,}000\\text{ cm}",
+              "note": "Convert in two steps: divide by \\(100\\) to get metres, then divide by \\(1000\\) to get kilometres (total division by \\(100{,}000\\))."
+            },
+            {
+              "text": "\\text{km}",
+              "note": "Key step: Convert metres to kilometres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert centimetres to metres",
+              "work": "\\(24{,}000{,}000\\text{ cm} \\div 100 = 240{,}000\\text{ m}\\)."
+            },
+            {
+              "explain": "Convert metres to kilometres",
+              "work": "\\(240{,}000\\text{ m} \\div 1000 = 240\\text{ km}\\)."
+            },
+            {
+              "explain": "Verify total factor",
+              "work": "\\(1\\text{ km} = 100{,}000\\text{ cm}\\), and \\(24{,}000{,}000 \\div 100{,}000 = 240\\)."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(240\\text{ km}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q1b",
+          "type": "mc",
+          "stem": "Convert \\(2.5\\text{ km}^2\\) to \\(\\text{m}^2\\).",
+          "options": [
+            "\\(250{,}000\\text{ m}^2\\)",
+            "\\(25{,}000{,}000\\text{ m}^2\\)",
+            "\\(2{,}500{,}000\\text{ m}^2\\)",
+            "\\(2500\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "For area units, square the length factor: \\(1\\text{ km}^2 = 1000^2\\text{ m}^2 = 1{,}000{,}000\\text{ m}^2\\).",
+          "keyPoints": [
+            {
+              "text": "2.5\\text{ km}^2",
+              "note": "For area units, square the length factor: \\(1\\text{ km}^2 = 1000^2\\text{ m}^2 = 1{,}000{,}000\\text{ m}^2\\)."
+            },
+            {
+              "text": "\\text{m}^2",
+              "note": "Key step: Multiply \\(2.5\\) by \\(1{,}000{,}000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area conversion factor",
+              "work": "\\(1\\text{ km} = 1000\\text{ m} \\implies 1\\text{ km}^2 = 1000 \\times 1000 = 1{,}000{,}000\\text{ m}^2\\)."
+            },
+            {
+              "explain": "Multiply \\(2.5\\) by \\(1{,}000{,}000\\)",
+              "work": "\\(2.5 \\times 1{,}000{,}000 = 2{,}500{,}000\\)."
+            },
+            {
+              "explain": "Check decimal shift",
+              "work": "Shifting the decimal point \\(6\\) places right gives \\(2{,}500{,}000\\)."
+            },
+            {
+              "explain": "State the answer with units",
+              "work": "\\(2{,}500{,}000\\text{ m}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4353,6 +4439,49 @@
             {
               "explain": "State the final answer",
               "work": "There are \\(5300\\text{ L}\\) in \\(5.3\\text{ m}^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q1c",
+          "type": "mc",
+          "stem": "Convert \\(3.5\\text{ L}\\) to \\(\\text{cm}^3\\).",
+          "options": [
+            "\\(350\\text{ cm}^3\\)",
+            "\\(35{,}000\\text{ cm}^3\\)",
+            "\\(0.0035\\text{ cm}^3\\)",
+            "\\(3500\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember \\(1\\text{ L} = 1000\\text{ mL} = 1000\\text{ cm}^3\\), so multiply \\(3.5\\) by \\(1000\\).",
+          "keyPoints": [
+            {
+              "text": "3.5\\text{ L}",
+              "note": "Remember \\(1\\text{ L} = 1000\\text{ mL} = 1000\\text{ cm}^3\\), so multiply \\(3.5\\) by \\(1000\\)."
+            },
+            {
+              "text": "\\text{cm}^3",
+              "note": "Key step: Multiply by \\(1000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the capacity-to-volume conversion",
+              "work": "\\(1\\text{ mL} = 1\\text{ cm}^3\\), so \\(1\\text{ L} = 1000\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "Multiply by \\(1000\\)",
+              "work": "\\(3.5 \\times 1000 = 3500\\)."
+            },
+            {
+              "explain": "Verify units",
+              "work": "\\(3.5\\text{ L} = 3500\\text{ mL} = 3500\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(3500\\text{ cm}^3\\)."
             }
           ],
           "timeLimit": 60,
@@ -7197,6 +7326,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q3",
+          "type": "mc",
+          "stem": "A water tank has a diameter of \\(3.5\\text{ m}\\). Find its circumference in exact form.",
+          "options": [
+            "\\(3.0625\\pi\\text{ m}\\)",
+            "\\(3.5\\pi\\text{ m}\\)",
+            "\\(7\\pi\\text{ m}\\)",
+            "\\(1.75\\pi\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the circumference formula \\(C = \\pi d\\) directly with diameter \\(d = 3.5\\text{ m}\\), and leave \\(\\pi\\) in your answer.",
+          "keyPoints": [
+            {
+              "text": "diameter of \\(3.5\\text{ m}\\)",
+              "note": "Use the circumference formula \\(C = \\pi d\\) directly with diameter \\(d = 3.5\\text{ m}\\), and leave \\(\\pi\\) in your answer."
+            },
+            {
+              "text": "circumference",
+              "note": "Key step: Substitute \\(d = 3.5\\text{ m}\\)."
+            },
+            {
+              "text": "exact form",
+              "note": "Key step: Keep in exact form with length units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the circumference formula in terms of diameter",
+              "work": "\\(C = \\pi d\\)."
+            },
+            {
+              "explain": "Substitute \\(d = 3.5\\text{ m}\\)",
+              "work": "\\(C = \\pi \\times 3.5 = 3.5\\pi\\)."
+            },
+            {
+              "explain": "Keep in exact form with length units",
+              "work": "Circumference is a length, so the unit is \\(\\text{m}\\) (not \\(\\text{m}^2\\))."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "\\(3.5\\pi\\text{ m}\\) (equivalently \\(\\frac{7\\pi}{2}\\text{ m}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9495,6 +9671,153 @@
             {
               "explain": "Sum all four areas",
               "work": "\\(\\text{Total Area} = 10 + 1.5 + 2 + 2 = 15.5 = 15\\frac{1}{2}\\text{ units}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q4",
+          "type": "mc",
+          "stem": "Find the area of the shaded shape below in square units (each grid square is \\(1\\) square unit).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 210\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect width=\"210\" height=\"210\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"54\" y1=\"20\" x2=\"54\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"54\" x2=\"190\" y2=\"54\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"88\" y1=\"20\" x2=\"88\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"88\" x2=\"190\" y2=\"88\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"122\" y1=\"20\" x2=\"122\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"122\" x2=\"190\" y2=\"122\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"156\" y1=\"20\" x2=\"156\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"156\" x2=\"190\" y2=\"156\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"190\" x2=\"190\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><polygon points=\"54,122 122,54 156,88 122,156\" fill=\"rgba(99,102,241,0.28)\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "\\(4\\text{ units}^2\\)",
+            "\\(6\\text{ units}^2\\)",
+            "\\(4.5\\text{ units}^2\\)",
+            "\\(5\\text{ units}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Draw a vertical line along the grid connecting the top vertex to the bottom vertex (length \\(3\\) units) to split the shape into two triangles with heights \\(2\\) and \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "area of the shaded shape",
+              "note": "Draw a vertical line along the grid connecting the top vertex to the bottom vertex (length \\(3\\) units) to split the shape into two triangles with heights \\(2\\) and \\(1\\)."
+            },
+            {
+              "text": "1\\) square unit",
+              "note": "Key step: Find the area of the left triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the quadrilateral vertically along the grid line",
+              "work": "Drawing the red dashed vertical diagonal of length \\(3\\) units splits the shape into a left triangle and a right triangle.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 210\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect width=\"210\" height=\"210\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"20\" x2=\"190\" y2=\"20\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"54\" y1=\"20\" x2=\"54\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"54\" x2=\"190\" y2=\"54\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"88\" y1=\"20\" x2=\"88\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"88\" x2=\"190\" y2=\"88\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"122\" y1=\"20\" x2=\"122\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"122\" x2=\"190\" y2=\"122\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"156\" y1=\"20\" x2=\"156\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"156\" x2=\"190\" y2=\"156\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><line x1=\"20\" y1=\"190\" x2=\"190\" y2=\"190\" stroke=\"#93c5fd\" stroke-width=\"1.1\"/><polygon points=\"54,122 122,54 156,88 122,156\" fill=\"rgba(99,102,241,0.28)\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/><line x1=\"122\" y1=\"54\" x2=\"122\" y2=\"156\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><rect x=\"77.8\" y=\"107.7\" width=\"34\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"94.80000000000001\" y=\"119.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#1d4ed8\">3 u²</text><rect x=\"120.7\" y=\"94.1\" width=\"40\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"140.7\" y=\"105.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#15803d\">1.5 u²</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the left triangle",
+              "work": "Base \\(= 3\\), perpendicular height \\(= 2\\): \\(A_{\\text{left}} = \\frac{1}{2} \\times 3 \\times 2 = 3\\text{ units}^2\\)."
+            },
+            {
+              "explain": "Find the area of the right triangle",
+              "work": "Base \\(= 3\\), perpendicular height \\(= 1\\): \\(A_{\\text{right}} = \\frac{1}{2} \\times 3 \\times 1 = 1.5\\text{ units}^2\\)."
+            },
+            {
+              "explain": "Add the two triangle areas",
+              "work": "\\(A = 3 + 1.5 = 4.5\\text{ units}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s4-q5",
+          "type": "mc",
+          "stem": "Find the area of the composite shape below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 155\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"54,122 222,122 222,74 180,26 54,74\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/><text x=\"44\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">2 m</text><text x=\"138\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">7 m</text><line x1=\"238\" y1=\"26\" x2=\"238\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"26\" x2=\"246\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"230\" y1=\"122\" x2=\"246\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"252\" y=\"78\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">4 m</text></svg>"
+          },
+          "options": [
+            "\\(28\\text{ m}^2\\)",
+            "\\(14\\text{ m}^2\\)",
+            "\\(24\\text{ m}^2\\)",
+            "\\(21\\text{ m}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Split horizontally into a \\(7\\text{ m} \\times 2\\text{ m}\\) rectangle at the bottom and a triangle of base \\(7\\text{ m}\\) and height \\(4 - 2 = 2\\text{ m}\\) on top.",
+          "keyPoints": [
+            {
+              "text": "area of the composite shape",
+              "note": "Split horizontally into a \\(7\\text{ m} \\times 2\\text{ m}\\) rectangle at the bottom and a triangle of base \\(7\\text{ m}\\) and height \\(4 - 2 = 2\\text{ m}\\) on top."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the shape into a rectangle and a triangle",
+              "work": "Draw the red dashed horizontal line at height \\(2\\text{ m}\\) to form a bottom rectangle (blue) and a top triangle (green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 155\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"155\" fill=\"#ffffff\"/><rect x=\"54\" y=\"74\" width=\"168\" height=\"48\" fill=\"rgba(37,99,235,0.14)\"/><polygon points=\"54,74 180,26 222,74\" fill=\"rgba(22,163,74,0.16)\"/><line x1=\"54\" y1=\"74\" x2=\"222\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><rect x=\"97.0\" y=\"90.0\" width=\"82\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"138\" y=\"102.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#1d4ed8\">7 × 2 = 14 m²</text><rect x=\"116.0\" y=\"48.0\" width=\"84\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"158\" y=\"59.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#15803d\">½×7×2 = 7 m²</text><polygon points=\"54,122 222,122 222,74 180,26 54,74\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/><text x=\"44\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">2 m</text><text x=\"138\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">7 m</text><line x1=\"238\" y1=\"26\" x2=\"238\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"26\" x2=\"246\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.2\"/><line x1=\"230\" y1=\"122\" x2=\"246\" y2=\"122\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"252\" y=\"78\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"14\" fill=\"#111827\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the bottom rectangle",
+              "work": "\\(A_{\\text{rect}} = 7 \\times 2 = 14\\text{ m}^2\\)."
+            },
+            {
+              "explain": "Calculate the area of the top triangle",
+              "work": "Triangle base \\(= 7\\text{ m}\\) and height \\(= 4 - 2 = 2\\text{ m}\\): \\(A_{\\text{tri}} = \\frac{1}{2} \\times 7 \\times 2 = 7\\text{ m}^2\\)."
+            },
+            {
+              "explain": "Sum both areas",
+              "work": "\\(A = 14 + 7 = 21\\text{ m}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y7-yr-s8-q1",
+          "type": "mc",
+          "stem": "Five identical \\(10\\text{ cm} \\times 10\\text{ cm}\\) square pieces of paper are overlapped as shown below, leaving \\(4\\text{ cm}\\) exposed along each side of the first four squares. If all four overlapping regions are identical squares, what is the total shaded area?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"210\" fill=\"#ffffff\"/><rect x=\"36\" y=\"26\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"50\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"84\" y=\"74\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"108\" y=\"98\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"132\" y=\"122\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"66\" y=\"19\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">10 cm</text><text x=\"102\" y=\"42\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">4 cm</text><text x=\"48\" y=\"99\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">4 cm</text></svg>"
+          },
+          "options": [
+            "\\(356\\text{ cm}^2\\)",
+            "\\(500\\text{ cm}^2\\)",
+            "\\(436\\text{ cm}^2\\)",
+            "\\(320\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Each overlap square has side \\(10 - 4 = 6\\text{ cm}\\) (area \\(36\\text{ cm}^2\\)). Subtract the \\(4\\) overlapping squares from the total area of \\(5\\) squares: \\(5(100) - 4(36)\\).",
+          "keyPoints": [
+            {
+              "text": "Five identical \\(10\\text{ cm} \\times 10\\text{ cm}\\)",
+              "note": "Each overlap square has side \\(10 - 4 = 6\\text{ cm}\\) (area \\(36\\text{ cm}^2\\)). Subtract the \\(4\\) overlapping squares from the total area of \\(5\\) squares: \\(5(100) - 4(36)\\)."
+            },
+            {
+              "text": "4\\text{ cm}\\) exposed",
+              "note": "Key step: Find the visible area of each of the first \\(4\\) squares."
+            },
+            {
+              "text": "total shaded area",
+              "note": "Key step: Add the full front square (\\(100\\text{ cm}^2\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the dimensions of each overlapping square",
+              "work": "Each square has side \\(10\\text{ cm}\\) with \\(4\\text{ cm}\\) exposed, so each red overlapping square has side \\(10 - 4 = 6\\text{ cm}\\) and area \\(6 \\times 6 = 36\\text{ cm}^2\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"210\" fill=\"#ffffff\"/><rect x=\"36\" y=\"26\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"50\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"84\" y=\"74\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"108\" y=\"98\" width=\"60\" height=\"60\" fill=\"#9ca3af\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"132\" y=\"122\" width=\"60\" height=\"60\" fill=\"#bfdbfe\" stroke=\"#111827\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"50\" width=\"36\" height=\"36\" fill=\"rgba(220,38,38,0.35)\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"3,2\"/><rect x=\"112.0\" y=\"20.0\" width=\"66\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"145\" y=\"31.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">6×6 overlap</text><text x=\"66\" y=\"19\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">10 cm</text><text x=\"102\" y=\"42\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">4 cm</text><text x=\"48\" y=\"99\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">4 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the visible area of each of the first \\(4\\) squares",
+              "work": "Each of the first \\(4\\) squares contributes \\(100 - 36 = 64\\text{ cm}^2\\) (equivalently two rectangles \\(10 \\times 4 = 40\\) and \\(6 \\times 4 = 24\\))."
+            },
+            {
+              "explain": "Add the full front square (\\(100\\text{ cm}^2\\))",
+              "work": "\\(\\text{Total shaded area} = 4 \\times 64 + 100 = 256 + 100\\)."
+            },
+            {
+              "explain": "Verify by inclusion-exclusion",
+              "work": "\\(5 \\times 100 - 4 \\times 36 = 500 - 144 = 356\\text{ cm}^2\\)."
             }
           ],
           "timeLimit": 60,
