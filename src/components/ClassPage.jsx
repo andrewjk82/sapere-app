@@ -8,7 +8,7 @@ import { localCache } from '../services/localCacheService';
 import ClassMonthCalendar from './ClassMonthCalendar';
 import MakeupClasses from './MakeupClasses';
 import ExamMistakesButton from './class/ExamMistakes';
-import ScoreCard from './class/TestScores';
+import StudentColumn from './class/TestScores';
 import { subscribeScheduleSessions, subscribeSessionHistory, resetSessionHistory } from '../services/teacherSessions';
 import WaitingList from './WaitingList';
 import LessonWorkspace from './LessonWorkspace';
@@ -718,6 +718,8 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
   );
 }
 
+const STUDENT_COLOURS = ['#6f55c8', '#1f8f6a', '#c8701c', '#bd3d76'];
+
 function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake, onAssignHomework, unit, sessions, isNow, today, weekFor, findStudent, onSelectStudent, offline }) {
   const members = unit.sessions.map((s) => {
     const id = sessionStudentId(s);
@@ -750,65 +752,50 @@ function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake
 
       {lessonNav}
 
-      <div className="cls-grid">
-        <div className="cls-flow">
-          <article className="cls-card">
-            <h3>Last group lesson{lastUnit ? <small>{shortDate(lastUnit.date)} · {relative(lastUnit.date)}</small> : null}</h3>
-            {!sessions ? <p className="cls-muted">Loading…</p> : !lastUnit ? <p className="cls-muted">No earlier lesson for this group.</p> : (
-              <>
-                {lastPapers.length > 0 ? <PaperList papers={lastPapers} /> : lastTopics.length > 0
-                  ? <ul className="cls-topics">{lastTopics.map((t) => <li key={t.id || topicText(t)}>{topicText(t)}</li>)}</ul>
-                  : <p className="cls-muted">No papers recorded.</p>}
-                <LastNote lessonKey={lastUnit.key} />
-              </>
-            )}
-          </article>
+      <article className="cls-card cls-card--today">
+        <h3>Papers covered {unit.date === today ? 'today' : `· ${shortDate(unit.date)}`}<button type="button" className="cls-open-pill" onClick={openLesson}>Open lesson</button></h3>
+        <PapersEditor unit={unit} />
+        {lastUnit && (
+          <div className="cls-lasttime">
+            <p className="cls-muted">
+              Last time · {shortDate(lastUnit.date)}: {lastPapers.length ? lastPapers.map((p) => p.title).join(', ') : lastTopics.length ? lastTopics.map(topicText).join(', ') : 'no papers recorded'}
+            </p>
+            <LastNote lessonKey={lastUnit.key} />
+          </div>
+        )}
+      </article>
 
-          <article className="cls-card cls-card--today">
-            <h3>Papers covered {unit.date === today ? 'today' : `· ${shortDate(unit.date)}`}<button type="button" className="cls-open-pill" onClick={openLesson}>Open lesson</button></h3>
-            <PapersEditor unit={unit} />
-          </article>
-
-          {sessions && <PaperRecord key={unit.groupId} lessons={paperLessons} />}
-        </div>
-
-        <aside className="cls-side">
-          <article className="cls-card">
-            <h3>Students<small>Daily this week</small></h3>
-            <ul className="cls-roster">
-              {members.map((m) => {
-                const week = weekFor(m.id, m.student?.calculationEnabled !== false);
-                const hw = (sessions || []).filter((s) => sessionStudentId(s) === m.id && s.id !== m.session.id && homeworkOpen(s)).length;
-                return (
-                  <li key={m.id}>
-                    <button type="button" className="cls-roster-name" onClick={() => onSelectStudent && m.student && onSelectStudent(m.student.id)}>
-                      {m.name}
-                      <span className="cls-muted">{[m.student?.year || m.student?.level, m.student?.school].filter(Boolean).join(' · ')}</span>
-                    </button>
-                    <WeekDots week={week} small />
-                    {hw > 0 && <span className="cls-hw-state">{hw} HW</span>}
-                  </li>
-                );
-              })}
-            </ul>
-            {offline && <p className="cls-muted">Offline — showing saved data.</p>}
-          </article>
-
-          <HomeworkCard
-            title={`Group · ${members.length} students`}
-            sessions={sessions}
-            openList={groupOpenHomework}
-            mistakes={mistakes}
-            onAssign={onAssignHomework}
-            onCheck={onCheckMistake}
-            showWho
-          />
-        </aside>
+      <div className="cls-cols">
+        {members.map((m, i) => {
+          const week = weekFor(m.id, m.student?.calculationEnabled !== false);
+          const hw = (sessions || []).filter((s) => sessionStudentId(s) === m.id && s.id !== m.session.id && homeworkOpen(s)).length;
+          return (
+            <StudentColumn
+              key={m.id}
+              student={{ id: m.id, name: m.name }}
+              color={STUDENT_COLOURS[i % STUDENT_COLOURS.length]}
+              detail={m.student?.school || ''}
+              onOpenProfile={() => onSelectStudent && m.student && onSelectStudent(m.student.id)}
+            >
+              <div className="cls-col-line"><span className="cls-muted">Daily</span><WeekDots week={week} small /></div>
+              <div className="cls-col-line"><span className="cls-muted">Homework</span>{!sessions ? <span className="cls-muted">…</span> : hw ? <span className="cls-hw-state">{hw} open</span> : <span className="cls-muted">nothing outstanding</span>}</div>
+            </StudentColumn>
+          );
+        })}
       </div>
+      {offline && <p className="cls-muted">Offline — showing saved data.</p>}
 
-      <h2 className="cls-members-title">Test scores</h2>
-      <div className="cls-members cls-members--row">
-        {members.map((m) => <ScoreCard key={m.id} student={{ id: m.id, name: m.name }} />)}
+      <div className="cls-grid">
+        {sessions ? <PaperRecord key={unit.groupId} lessons={paperLessons} /> : <article className="cls-card"><p className="cls-muted">Loading…</p></article>}
+        <HomeworkCard
+          title={`Group · ${members.length} students`}
+          sessions={sessions}
+          openList={groupOpenHomework}
+          mistakes={mistakes}
+          onAssign={onAssignHomework}
+          onCheck={onCheckMistake}
+          showWho
+        />
       </div>
     </>
   );

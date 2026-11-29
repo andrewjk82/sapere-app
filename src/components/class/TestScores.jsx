@@ -5,7 +5,7 @@ import { db } from '../../firebase/config';
 import useLiveDoc from '../../hooks/useLiveDoc';
 
 // Test scores of one student (problem-solving group). Kept in class_notes/scores_{studentId} — admin-only by rules —
-// as a map, so adding or deleting one entry never overwrites the others. One document read per card on screen.
+// as a map, so adding or deleting one entry never overwrites the others. One document read per student column on screen.
 
 const scoreRef = (id) => doc(db, 'class_notes', `scores_${id}`);
 const todayKey = () => new Date().toLocaleDateString('en-CA');
@@ -101,22 +101,60 @@ function ScoreModal({ student, entries, loading, onClose }) {
   );
 }
 
-export default function ScoreCard({ student }) {
+// Latest scores, small enough for a student column.
+const MINI = 6;
+function MiniChart({ entries, color }) {
+  const shown = entries.slice(-MINI);
+  const W = 260; const H = 160; const left = 28; const right = 22; const top = 18; const bottom = 22;
+  const low = Math.min(40, Math.floor(Math.min(...shown.map(percent)) / 20) * 20);
+  const x = (i) => (shown.length === 1 ? (left + W - right) / 2 : left + ((W - left - right) * i) / (shown.length - 1));
+  const y = (p) => top + (H - top - bottom) * (1 - (p - low) / (100 - low));
+  const ticks = [low, Math.round((low + 100) / 2), 100];
+  return (
+    <svg className="cls-score-mini" viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={`Last ${shown.length} test scores, in percent`}>
+      {ticks.map((p) => (
+        <g key={p}>
+          <line x1={left} x2={W - 8} y1={y(p)} y2={y(p)} stroke="#ebe4f0" />
+          <text x={left - 6} y={y(p) + 4} textAnchor="end">{p}</text>
+        </g>
+      ))}
+      <polyline fill="none" stroke={color} strokeWidth="2.5" strokeLinejoin="round" points={shown.map((e, i) => `${x(i)},${y(percent(e))}`).join(' ')} />
+      {shown.map((e, i) => (
+        <g key={e.id}>
+          <circle cx={x(i)} cy={y(percent(e))} r="4" fill={color}><title>{`${e.title}: ${e.score}/${e.total}`}</title></circle>
+          <text className="cls-score-val" x={x(i)} y={y(percent(e)) - 8} textAnchor="middle">{percent(e)}</text>
+          {(i === 0 || i === shown.length - 1) && <text x={x(i)} y={H - 6} textAnchor="middle">{day(e.date)}</text>}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+// One student's column on the problem-solving group screen: latest score and trend, then whatever the page adds.
+export default function StudentColumn({ student, color, detail, onOpenProfile, children }) {
   const [open, setOpen] = useState(false);
   const live = useLiveDoc(['class_notes', `scores_${student.id}`]);
   const entries = toEntries(live.data);
   const latest = entries[entries.length - 1];
+  const previous = entries[entries.length - 2];
+  const change = latest && previous ? percent(latest) - percent(previous) : null;
   const loading = live.data === undefined;
   return (
-    <>
-      <button type="button" className="cls-member cls-score-card" onClick={() => setOpen(true)}>
-        <strong>{student.name}</strong>
-        <span className="cls-muted">
-          {loading ? 'Test scores' : latest ? `${latest.title} · ${latest.score}/${latest.total} (${percent(latest)}%)` : 'No scores yet'}
+    <section className="cls-col" style={{ borderTopColor: color }} aria-label={student.name}>
+      <header className="cls-col-head">
+        <button type="button" className="cls-col-name" onClick={onOpenProfile}>{student.name}</button>
+        <span className="cls-muted">{detail}</span>
+      </header>
+      <button type="button" className="cls-col-score" onClick={() => setOpen(true)} aria-label={`Test scores of ${student.name}`}>
+        <strong style={{ color: latest ? color : undefined }}>{latest ? `${percent(latest)}%` : '–'}</strong>
+        <span className="cls-muted cls-col-sub">
+          {loading ? 'Loading…' : !latest ? 'No scores yet' : `${latest.title}${change === null ? '' : ` · ${change > 0 ? '+' : ''}${change} from last`}`}
         </span>
-        <span className="cls-muted">{entries.length ? `${entries.length} ${entries.length === 1 ? 'test' : 'tests'} · ` : ''}Open ›</span>
+        {latest ? <MiniChart entries={entries} color={color} /> : <span className="cls-col-empty">The graph appears after the first score.</span>}
       </button>
+      {children}
+      <button type="button" className="cls-col-add" onClick={() => setOpen(true)}>+ Add score</button>
       {open && <ScoreModal student={student} entries={entries} loading={loading} onClose={() => setOpen(false)} />}
-    </>
+    </section>
   );
 }
