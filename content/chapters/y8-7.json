@@ -3929,6 +3929,41 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q25",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A restaurant bill is \\($132\\). A \\(10\\%\\) service charge is included in the bill. How much is the service charge?",
+          "options": [
+            "\\($12\\)",
+            "\\($13.20\\)",
+            "\\($120\\)",
+            "\\($10\\)"
+          ],
+          "answer": 0,
+          "hint": "The total bill is 110%: 100% for the food plus 10% for service.",
+          "steps": [
+            {
+              "explain": "The full bill represents 110% of the food cost.",
+              "work": "\\(100\\%+10\\%=110\\%\\)"
+            },
+            {
+              "explain": "Find one 10% part by dividing the 110% total into 11 equal parts.",
+              "work": "\\(\\$132\\div11=\\$12\\)"
+            },
+            {
+              "explain": "One part is the 10% service charge.",
+              "work": "\\(\\$12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
         }
       ]
     },
@@ -6017,6 +6052,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q5b",
+          "type": "mc",
+          "stem": "A certain quantity is increased by \\(20\\%\\), then that new quantity is decreased by \\(15\\%\\). Express the original quantity to the final quantity as a simplified ratio.",
+          "options": [
+            "\\(51 : 50\\)",
+            "\\(100 : 105\\)",
+            "\\(50 : 51\\)",
+            "\\(20 : 21\\)"
+          ],
+          "answer": 2,
+          "hint": "Let the original quantity be \\(100\\) (or \\(x\\)). Multiply by \\(1.20\\) for a \\(20\\%\\) increase, then multiply that result by \\(0.85\\) for a \\(15\\%\\) decrease, and simplify the ratio.",
+          "keyPoints": [
+            {
+              "text": "increased by \\(20\\%\\)",
+              "note": "Let the original quantity be \\(100\\) (or \\(x\\)). Multiply by \\(1.20\\) for a \\(20\\%\\) increase, then multiply that result by \\(0.85\\) for a \\(15\\%\\) decrease, and simplify the ratio."
+            },
+            {
+              "text": "decreased by \\(15\\%\\)",
+              "note": "Focus on this key detail: Apply the \\(20\\%\\) increase."
+            },
+            {
+              "text": "simplified ratio",
+              "note": "Focus on this key detail: Apply the \\(15\\%\\) decrease to the new quantity."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Choose a starting value of \\(100\\)",
+              "work": "Let the original quantity be \\(100\\)."
+            },
+            {
+              "explain": "Apply the \\(20\\%\\) increase",
+              "work": "\\(100 \\times 1.20 = 120\\)."
+            },
+            {
+              "explain": "Apply the \\(15\\%\\) decrease to the new quantity",
+              "work": "\\(120 \\times (1 - 0.15) = 120 \\times 0.85 = 102\\)."
+            },
+            {
+              "explain": "Write and simplify the ratio (original : final)",
+              "work": "\\(100 : 102\\). Dividing both sides by \\(2\\) gives \\(50 : 51\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q5eii",
+          "type": "mc",
+          "stem": "A Nimbus 2000 costs \\(150\\) galleons. Ron buys one by paying a \\(10\\%\\) deposit plus \\(8\\) galleons each month for \\(2\\) years, while Draco buys a Nimbus 2000 and pays all \\(150\\) galleons upfront. How much more did Ron have to pay than Draco, expressed as a percentage?",
+          "options": [
+            "\\(27.5\\%\\)",
+            "\\(42\\%\\)",
+            "\\(38\\%\\)",
+            "\\(28\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Add Ron's deposit and all \\(24\\) monthly payments to find his total cost, subtract Draco's \\(150\\) galleons, and divide the extra amount by Draco's price of \\(150\\) galleons.",
+          "keyPoints": [
+            {
+              "text": "150\\) galleons",
+              "note": "Add Ron's deposit and all \\(24\\) monthly payments to find his total cost, subtract Draco's \\(150\\) galleons, and divide the extra amount by Draco's price of \\(150\\) galleons."
+            },
+            {
+              "text": "How much more did Ron have to pay than Draco",
+              "note": "Focus on this key detail: Find the extra amount Ron paid."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find Ron's total payment",
+              "work": "Deposit \\(= 15\\) galleons; loan repayments \\(= 8 \\times 24 = 192\\) galleons. Total paid by Ron \\(= 15 + 192 = 207\\) galleons."
+            },
+            {
+              "explain": "Find the extra amount Ron paid",
+              "work": "Extra paid \\(= 207 - 150 = 57\\) galleons (which equals the interest charged)."
+            },
+            {
+              "explain": "Express the difference as a percentage of Draco's cost",
+              "work": "\\(\\frac{57}{150} \\times 100\\% = 0.38 \\times 100\\% = 38\\%\\)."
+            },
+            {
+              "explain": "State the conclusion",
+              "work": "Ron paid \\(38\\%\\) more than Draco."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6600,6 +6725,57 @@
             {
               "explain": "Therefore, \\(\\$398.86\\) of compound interest has been earned.",
               "work": "\\(\\text{Answer: } \\$398.86\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q5ei",
+          "type": "mc",
+          "stem": "Ron wants to buy a Nimbus 2000 but does not have enough money. A Nimbus 2000 costs \\(150\\) galleons. Ron makes a \\(10\\%\\) deposit and then takes out a loan from Gringott's Bank for the rest of the money. He pays Gringott's \\(8\\) galleons each month for \\(2\\) years. What is the annual rate of simple interest on the loan (to the nearest whole percentage)?",
+          "options": [
+            "\\(38\\%\\text{ p.a.}\\)",
+            "\\(21\\%\\text{ p.a.}\\)",
+            "\\(19\\%\\text{ p.a.}\\)",
+            "\\(42\\%\\text{ p.a.}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the \\(10\\%\\) deposit to find the loan principal \\(P\\), calculate the total repayments over \\(24\\) months to get the interest \\(I\\), and then solve \\(I = Prn\\) for \\(r\\).",
+          "keyPoints": [
+            {
+              "text": "150\\) galleons",
+              "note": "Subtract the \\(10\\%\\) deposit to find the loan principal \\(P\\), calculate the total repayments over \\(24\\) months to get the interest \\(I\\), and then solve \\(I = Prn\\) for \\(r\\)."
+            },
+            {
+              "text": "10\\%\\) deposit",
+              "note": "Focus on this key detail: Calculate total loan repayments and interest \\(I\\)."
+            },
+            {
+              "text": "8\\) galleons each month for \\(2\\) years",
+              "note": "Focus on this key detail: Substitute into \\(I = Prn\\)."
+            },
+            {
+              "text": "simple interest",
+              "note": "Focus on this key detail: Solve for \\(r\\) as a percentage."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the deposit and loan principal \\(P\\)",
+              "work": "Deposit \\(= 10\\% \\times 150 = 15\\) galleons. Loan amount \\(P = 150 - 15 = 135\\) galleons."
+            },
+            {
+              "explain": "Calculate total loan repayments and interest \\(I\\)",
+              "work": "Over \\(2\\) years (\\(24\\) months), Ron repays \\(8 \\times 24 = 192\\) galleons. Simple interest \\(I = 192 - 135 = 57\\) galleons."
+            },
+            {
+              "explain": "Substitute into \\(I = Prn\\)",
+              "work": "\\(57 = 135 \\times r \\times 2 \\implies 57 = 270r\\)."
+            },
+            {
+              "explain": "Solve for \\(r\\) as a percentage",
+              "work": "\\(r = \\frac{57}{270} = \\frac{19}{90} \\approx 0.2111\\ldots = 21.1\\%\\text{ p.a.} \\approx 21\\%\\text{ p.a.}\\) (to the nearest whole percentage)."
             }
           ],
           "timeLimit": 60,

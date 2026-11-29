@@ -3940,6 +3940,312 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "I think of a number. I double my number and the answer is \\(178\\). What is my number?",
+          "options": [
+            "\\(89\\)",
+            "\\(356\\)",
+            "\\(176\\)",
+            "\\(90\\)"
+          ],
+          "answer": 0,
+          "hint": "Doubling means multiplying by 2. Undo it by dividing the final answer by 2.",
+          "steps": [
+            {
+              "explain": "Let the number be \\(n\\). The statement says twice the number is 178.",
+              "work": "\\(2n=178\\)"
+            },
+            {
+              "explain": "Divide both sides by 2 to undo the doubling.",
+              "work": "\\(n=178\\div2\\)"
+            },
+            {
+              "explain": "Calculate the number.",
+              "work": "\\(n=89\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": [
+            {
+              "text": "double my number",
+              "note": "To undo doubling, divide by 2."
+            }
+          ]
+        },
+        {
+          "id": "y8-revision-2020-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "I think of a different number. I double my number, then I double again. The answer is \\(312\\). What is my number?",
+          "options": [
+            "\\(78\\)",
+            "\\(156\\)",
+            "\\(39\\)",
+            "\\(624\\)"
+          ],
+          "answer": 0,
+          "hint": "Doubling twice means multiplying by 4, so divide the final answer by 4.",
+          "steps": [
+            {
+              "explain": "Doubling once multiplies by 2; doubling again multiplies by another 2.",
+              "work": "\\(n\\times2\\times2=4n\\)"
+            },
+            {
+              "explain": "Write the equation using the final answer.",
+              "work": "\\(4n=312\\)"
+            },
+            {
+              "explain": "Divide both sides by 4.",
+              "work": "\\(n=312\\div4=78\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": [
+            {
+              "text": "double again",
+              "note": "Two doublings make four equal copies of the starting number."
+            }
+          ]
+        },
+        {
+          "id": "y8-revision-2020-q7a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the equation \\(a+12=24\\).",
+          "options": [
+            "\\(a=12\\)",
+            "\\(a=36\\)",
+            "\\(a=-12\\)",
+            "\\(a=2\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo the addition of 12 by subtracting 12 from both sides.",
+          "steps": [
+            {
+              "explain": "Subtract 12 from both sides to keep the equation balanced.",
+              "work": "\\(a+12-12=24-12\\)"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "\\(a=12\\)"
+            },
+            {
+              "explain": "Check by substitution.",
+              "work": "\\(12+12=24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q7b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the equation \\(b-12=24\\).",
+          "options": [
+            "\\(b=36\\)",
+            "\\(b=12\\)",
+            "\\(b=-36\\)",
+            "\\(b=2\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo subtracting 12 by adding 12 to both sides.",
+          "steps": [
+            {
+              "explain": "Add 12 to both sides to isolate \\(b\\).",
+              "work": "\\(b-12+12=24+12\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(b=36\\)"
+            },
+            {
+              "explain": "Check by substitution.",
+              "work": "\\(36-12=24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q21",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve this equation. \\(2(2n+5)=12\\).",
+          "options": [
+            "\\(n=0.5\\)",
+            "\\(n=1\\)",
+            "\\(n=3.5\\)",
+            "\\(n=6\\)"
+          ],
+          "answer": 0,
+          "hint": "First divide both sides by the factor outside the bracket, then undo the addition inside.",
+          "steps": [
+            {
+              "explain": "The left side is multiplied by 2, so divide both sides by 2.",
+              "work": "\\(2n+5=12\\div2=6\\)"
+            },
+            {
+              "explain": "Subtract 5 from both sides.",
+              "work": "\\(2n=6-5=1\\)"
+            },
+            {
+              "explain": "Divide both sides by 2.",
+              "work": "\\(n=\\frac12=0.5\\)"
+            },
+            {
+              "explain": "Check the original equation.",
+              "work": "\\(2(2\\times0.5+5)=2(6)=12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1ai",
+          "type": "mc",
+          "stem": "Solve the equation \\(3x - 5 = x + 3\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = 2\\)",
+            "\\(x = -1\\)",
+            "\\(x = 8\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect the \\(x\\)-terms on the left-hand side by subtracting \\(x\\) from both sides, then add \\(5\\) to both sides before dividing by the coefficient of \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 5 = x + 3",
+              "note": "Collect the \\(x\\)-terms on the left-hand side by subtracting \\(x\\) from both sides, then add \\(5\\) to both sides before dividing by the coefficient of \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the equation",
+              "work": "We have \\(x\\)-terms on both sides: \\(3x - 5 = x + 3\\)."
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides",
+              "work": "\\(3x - x - 5 = x - x + 3 \\implies 2x - 5 = 3\\)."
+            },
+            {
+              "explain": "Add \\(5\\) to both sides",
+              "work": "\\(2x - 5 + 5 = 3 + 5 \\implies 2x = 8\\)."
+            },
+            {
+              "explain": "Divide by \\(2\\) and verify",
+              "work": "\\(x = \\frac{8}{2} = 4\\). Check: LHS \\(= 3(4) - 5 = 7\\), RHS \\(= 4 + 3 = 7\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1aiii",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{x - 2}{3} = \\frac{2x}{7}\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = \\frac{14}{13}\\)",
+            "\\(x = 14\\)",
+            "\\(x = -14\\)"
+          ],
+          "answer": 2,
+          "hint": "Cross-multiply (or multiply both sides by the LCD \\(21\\)) to clear both denominators, expand the bracket, and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x - 2}{3} = \\frac{2x}{7}",
+              "note": "Cross-multiply (or multiply both sides by the LCD \\(21\\)) to clear both denominators, expand the bracket, and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Clear denominators by multiplying by \\(21\\)",
+              "work": "Multiply both sides by \\(3 \\times 7 = 21\\): \\(7(x - 2) = 3(2x)\\)."
+            },
+            {
+              "explain": "Expand both sides",
+              "work": "\\(7x - 14 = 6x\\)."
+            },
+            {
+              "explain": "Isolate \\(x\\)",
+              "work": "Subtract \\(6x\\) from both sides: \\(x - 14 = 0\\). Add \\(14\\) to both sides: \\(x = 14\\)."
+            },
+            {
+              "explain": "Verify the solution",
+              "work": "LHS \\(= \\frac{14 - 2}{3} = \\frac{12}{3} = 4\\); RHS \\(= \\frac{2(14)}{7} = \\frac{28}{7} = 4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1aiv",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{x}{3} - \\frac{2x + 1}{5} = 1\\).",
+          "options": [
+            "\\(x = 18\\)",
+            "\\(x = -12\\)",
+            "\\(x = -14\\)",
+            "\\(x = -18\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every term by the lowest common denominator \\(15\\), keeping brackets around \\((2x + 1)\\) so the negative sign distributes to both terms.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x}{3} - \\frac{2x + 1}{5} = 1",
+              "note": "Multiply every term by the lowest common denominator \\(15\\), keeping brackets around \\((2x + 1)\\) so the negative sign distributes to both terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by the LCD \\(15\\)",
+              "work": "\\(15 \\cdot \\frac{x}{3} - 15 \\cdot \\frac{2x + 1}{5} = 15 \\cdot 1 \\implies 5x - 3(2x + 1) = 15\\)."
+            },
+            {
+              "explain": "Expand the bracket carefully",
+              "work": "Distribute \\(-3\\) to both terms inside: \\(5x - 6x - 3 = 15\\)."
+            },
+            {
+              "explain": "Combine like terms",
+              "work": "\\(-x - 3 = 15 \\implies -x = 18\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\) and check",
+              "work": "Divide by \\(-1\\): \\(x = -18\\). Check: \\(\\frac{-18}{3} - \\frac{-36 + 1}{5} = -6 - (-7) = 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4423,6 +4729,85 @@
             {
               "explain": "Therefore, there is NO solution to \\(x + 3 = x + 5\\).",
               "work": "\\(\\text{Answer: No solution } (3 \\neq 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q19",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Multiply out and simplify \\(5(x+3)-3(x+2)\\).",
+          "options": [
+            "\\(2x+9\\)",
+            "\\(2x+21\\)",
+            "\\(8x+21\\)",
+            "\\(2x+3\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand each bracket before collecting the like terms.",
+          "steps": [
+            {
+              "explain": "Multiply every term in the first bracket by 5.",
+              "work": "\\(5(x+3)=5x+15\\)"
+            },
+            {
+              "explain": "Multiply every term in the second bracket by negative 3. Keep the negative sign.",
+              "work": "\\(-3(x+2)=-3x-6\\)"
+            },
+            {
+              "explain": "Collect the \\(x\\)-terms and constants.",
+              "work": "\\(5x+15-3x-6=2x+9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": [
+            {
+              "text": "Multiply out and simplify",
+              "note": "Expand both brackets fully before combining like terms."
+            }
+          ]
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1aii",
+          "type": "mc",
+          "stem": "Solve the equation \\(2(x + 5) = 3x - 2(1 - x)\\).",
+          "options": [
+            "\\(x = \\frac{8}{3}\\)",
+            "\\(x = 4\\)",
+            "\\(x = 2\\)",
+            "\\(x = 12\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both brackets carefully first — pay close attention to the minus sign in \\(-2(1 - x) = -2 + 2x\\) — then simplify and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "2(x + 5) = 3x - 2(1 - x)",
+              "note": "Expand both brackets carefully first — pay close attention to the minus sign in \\(-2(1 - x) = -2 + 2x\\) — then simplify and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets",
+              "work": "Left side: \\(2(x + 5) = 2x + 10\\). Right side: \\(3x - 2(1 - x) = 3x - 2 + 2x\\)."
+            },
+            {
+              "explain": "Collect like terms on the right",
+              "work": "\\(2x + 10 = 5x - 2\\)."
+            },
+            {
+              "explain": "Move \\(x\\)-terms to one side and constants to the other",
+              "work": "Subtract \\(2x\\) from both sides: \\(10 = 3x - 2\\). Add \\(2\\) to both sides: \\(12 = 3x\\)."
+            },
+            {
+              "explain": "Divide by \\(3\\) and verify",
+              "work": "\\(x = \\frac{12}{3} = 4\\). Check: LHS \\(= 2(9) = 18\\), RHS \\(= 12 - 2(-3) = 18\\)."
             }
           ],
           "timeLimit": 60,
@@ -5852,6 +6237,123 @@
             {
               "explain": "Multiply \\(70 \\times 12 = 840\\). Therefore, \\(840\\text{ tiles}\\) are needed.",
               "work": "\\(70 \\times 12 = 840\\text{ tiles}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2ci",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x^2 + 5x}{x^2 + 10x + 25}\\).",
+          "options": [
+            "\\(\\frac{1}{2x + 5}\\)",
+            "\\(\\frac{x}{x + 25}\\)",
+            "\\(\\frac{5x}{10x + 25}\\)",
+            "\\(\\frac{x}{x + 5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise both the numerator (common factor \\(x\\)) and the denominator (perfect square \\((x + 5)^2\\)) before cancelling the common factor \\((x + 5)\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x^2 + 5x}{x^2 + 10x + 25}",
+              "note": "Factorise both the numerator (common factor \\(x\\)) and the denominator (perfect square \\((x + 5)^2\\)) before cancelling the common factor \\((x + 5)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator",
+              "work": "Take out the common factor \\(x\\): \\(x^2 + 5x = x(x + 5)\\)."
+            },
+            {
+              "explain": "Factorise the denominator",
+              "work": "Recognise the perfect square trinomial: \\(x^2 + 10x + 25 = (x + 5)^2 = (x + 5)(x + 5)\\)."
+            },
+            {
+              "explain": "Write as a fraction of factors",
+              "work": "\\(\\frac{x(x + 5)}{(x + 5)(x + 5)}\\)."
+            },
+            {
+              "explain": "Cancel one factor of \\((x + 5)\\)",
+              "work": "Dividing numerator and denominator by \\((x + 5)\\) gives \\(\\frac{x}{x + 5}\\) (for \\(x \\ne -5\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2cii",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x + 1}{x^2 + 2x} - \\frac{1}{x + 2}\\).",
+          "options": [
+            "\\(\\frac{1}{x(x + 2)}\\)",
+            "\\(\\frac{2x + 1}{x(x + 2)}\\)",
+            "\\(\\frac{1}{x^2 + 2x - x - 2}\\)",
+            "\\(\\frac{x}{x(x + 2)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the first denominator as \\(x(x + 2)\\) to see that the lowest common denominator is \\(x(x + 2)\\), then multiply the second fraction by \\(\\frac{x}{x}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 1}{x^2 + 2x} - \\frac{1}{x + 2}",
+              "note": "Factorise the first denominator as \\(x(x + 2)\\) to see that the lowest common denominator is \\(x(x + 2)\\), then multiply the second fraction by \\(\\frac{x}{x}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the first denominator",
+              "work": "\\(x^2 + 2x = x(x + 2)\\), so the expression becomes \\(\\frac{x + 1}{x(x + 2)} - \\frac{1}{x + 2}\\)."
+            },
+            {
+              "explain": "Find the lowest common denominator (LCD)",
+              "work": "The LCD is \\(x(x + 2)\\). Rewrite the second fraction: \\(\\frac{1}{x + 2} = \\frac{x}{x(x + 2)}\\)."
+            },
+            {
+              "explain": "Subtract the numerators over the common denominator",
+              "work": "\\(\\frac{(x + 1) - x}{x(x + 2)}\\)."
+            },
+            {
+              "explain": "Simplify the numerator",
+              "work": "\\(x + 1 - x = 1\\), giving \\(\\frac{1}{x(x + 2)}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2ciii",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x^2 - x - 6}{x - 2} \\div \\frac{x^2 - 9}{x^2 - 4x + 4}\\).",
+          "options": [
+            "\\(\\frac{(x - 2)^2}{x + 3}\\)",
+            "\\(\\frac{(x - 2)(x + 2)}{x + 3}\\)",
+            "\\(\\frac{(x - 3)(x + 2)}{x + 3}\\)",
+            "\\(\\frac{x + 2}{(x - 2)(x + 3)}\\)"
+          ],
+          "answer": 1,
+          "hint": "Flip the second fraction to change division into multiplication, factorise all three quadratics, and cancel the common factors \\((x - 3)\\) and \\((x - 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x^2 - x - 6}{x - 2} \\div \\frac{x^2 - 9}{x^2 - 4x + 4}",
+              "note": "Flip the second fraction to change division into multiplication, factorise all three quadratics, and cancel the common factors \\((x - 3)\\) and \\((x - 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert division to multiplication by the reciprocal",
+              "work": "\\(\\frac{x^2 - x - 6}{x - 2} \\times \\frac{x^2 - 4x + 4}{x^2 - 9}\\)."
+            },
+            {
+              "explain": "Factorise every quadratic expression",
+              "work": "\\(x^2 - x - 6 = (x - 3)(x + 2)\\), \\(x^2 - 4x + 4 = (x - 2)^2\\), and \\(x^2 - 9 = (x - 3)(x + 3)\\)."
+            },
+            {
+              "explain": "Substitute the factored forms",
+              "work": "\\(\\frac{(x - 3)(x + 2)}{x - 2} \\times \\frac{(x - 2)(x - 2)}{(x - 3)(x + 3)}\\)."
+            },
+            {
+              "explain": "Cancel common factors \\((x - 3)\\) and \\((x - 2)\\)",
+              "work": "Cancelling leaves \\(\\frac{(x + 2)(x - 2)}{x + 3} = \\frac{(x - 2)(x + 2)}{x + 3}\\)."
             }
           ],
           "timeLimit": 60,
@@ -8350,6 +8852,51 @@
             {
               "explain": "Therefore, the answer is \\(x = \\pm 10\\).",
               "work": "\\(\\text{Answer: } x = \\pm 10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1b",
+          "type": "mc",
+          "stem": "Solve the inequality \\(10 - 2x > 32\\) and identify its number line representation.",
+          "options": [
+            "\\(x < -11\\) (open circle at \\(-11\\), arrow pointing left)",
+            "\\(x > -11\\) (open circle at \\(-11\\), arrow pointing right)",
+            "\\(x \\le -11\\) (closed circle at \\(-11\\), arrow pointing left)",
+            "\\(x < -21\\) (open circle at \\(-21\\), arrow pointing left)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(10\\) from both sides, then divide by \\(-2\\). Remember that dividing an inequality by a negative number reverses the inequality sign, and strict \\(<\\) uses an open circle.",
+          "keyPoints": [
+            {
+              "text": "10 - 2x > 32",
+              "note": "Subtract \\(10\\) from both sides, then divide by \\(-2\\). Remember that dividing an inequality by a negative number reverses the inequality sign, and strict \\(<\\) uses an open circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(10\\) from both sides",
+              "work": "\\(10 - 2x - 10 > 32 - 10 \\implies -2x > 22\\)."
+            },
+            {
+              "explain": "Divide by \\(-2\\) and reverse the inequality sign",
+              "work": "Because we divide by a negative number (\\(-2\\)), \\(>\\) flips to \\(<\\): \\(x < \\frac{22}{-2} \\implies x < -11\\)."
+            },
+            {
+              "explain": "Determine the endpoint style",
+              "work": "Since \\(x < -11\\) is a strict inequality (\\(-11\\) is not included), plot an open circle at \\(-11\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 92\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"92\" fill=\"#ffffff\"/><line x1=\"18\" y1=\"57\" x2=\"322\" y2=\"57\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"14,57 22,53 22,61\" fill=\"#111827\"/><polygon points=\"326,57 318,53 318,61\" fill=\"#111827\"/><line x1=\"40\" y1=\"52\" x2=\"40\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−14</text><line x1=\"82\" y1=\"52\" x2=\"82\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−13</text><line x1=\"124\" y1=\"52\" x2=\"124\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"124\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−12</text><line x1=\"166\" y1=\"52\" x2=\"166\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"166\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">−11</text><line x1=\"208\" y1=\"52\" x2=\"208\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"208\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−10</text><line x1=\"250\" y1=\"52\" x2=\"250\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"250\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−9</text><line x1=\"292\" y1=\"52\" x2=\"292\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"292\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−8</text><circle cx=\"166\" cy=\"32\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"166\" y=\"19\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">open circle at −11</text></svg>"
+              }
+            },
+            {
+              "explain": "Sketch the ray on the number line",
+              "work": "Values less than \\(-11\\) lie to the left of \\(-11\\), so draw an arrow pointing left from the open circle at \\(-11\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 92\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"92\" fill=\"#ffffff\"/><line x1=\"18\" y1=\"57\" x2=\"322\" y2=\"57\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"14,57 22,53 22,61\" fill=\"#111827\"/><polygon points=\"326,57 318,53 318,61\" fill=\"#111827\"/><line x1=\"40\" y1=\"52\" x2=\"40\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−14</text><line x1=\"82\" y1=\"52\" x2=\"82\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−13</text><line x1=\"124\" y1=\"52\" x2=\"124\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"124\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−12</text><line x1=\"166\" y1=\"52\" x2=\"166\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"166\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">−11</text><line x1=\"208\" y1=\"52\" x2=\"208\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"208\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−10</text><line x1=\"250\" y1=\"52\" x2=\"250\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"250\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−9</text><line x1=\"292\" y1=\"52\" x2=\"292\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"292\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#111827\">−8</text><line x1=\"160\" y1=\"32\" x2=\"26\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"3\"/><polygon points=\"20,32 30,27 30,37\" fill=\"#dc2626\"/><circle cx=\"166\" cy=\"32\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"96\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x &lt; −11</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,

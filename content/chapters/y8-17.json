@@ -1942,6 +1942,200 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q6a-area",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows a rectangle. Its dimensions are \\(3a\\) by \\(5b\\). Write a simplified expression for the area of this rectangle.",
+          "options": [
+            "\\(15ab\\)",
+            "\\(8ab\\)",
+            "\\(15a+15b\\)",
+            "\\(30ab\\)"
+          ],
+          "answer": 0,
+          "hint": "Area of a rectangle is length multiplied by width.",
+          "steps": [
+            {
+              "explain": "Use the two labelled side lengths.",
+              "work": "\\(l=5b,\\quad w=3a\\)"
+            },
+            {
+              "explain": "Use the rectangle area formula.",
+              "work": "\\(A=lw\\)"
+            },
+            {
+              "explain": "Multiply the coefficients and variables.",
+              "work": "\\(A=(5b)(3a)=15ab\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"50%\" role=\"img\" aria-label=\"Rectangle with width 5b and height 3a\"><rect x=\"70\" y=\"45\" width=\"220\" height=\"110\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"30\" x2=\"290\" y2=\"30\" stroke=\"#334155\" stroke-width=\"1.2\"/><path d=\"M70 25v10M290 25v10\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\">5b</text><line x1=\"48\" y1=\"45\" x2=\"48\" y2=\"155\" stroke=\"#334155\" stroke-width=\"1.2\"/><path d=\"M43 45h10M43 155h10\" stroke=\"#334155\" stroke-width=\"1.2\"/><text x=\"37\" y=\"105\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\">3a</text></svg>"
+          },
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q6a-perimeter",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows a rectangle. Its dimensions are \\(3a\\) by \\(5b\\). Write a simplified expression for the perimeter of this rectangle.",
+          "options": [
+            "\\(6a+10b\\)",
+            "\\(15ab\\)",
+            "\\(3a+5b\\)",
+            "\\(8ab\\)"
+          ],
+          "answer": 0,
+          "hint": "Perimeter is the distance around all four sides, so each dimension is used twice.",
+          "steps": [
+            {
+              "explain": "A rectangle has two sides of length 3a and two sides of length 5b.",
+              "work": "\\(P=3a+5b+3a+5b\\)"
+            },
+            {
+              "explain": "Collect the like terms.",
+              "work": "\\(P=(3a+3a)+(5b+5b)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(P=6a+10b\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q6b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A different rectangle has area \\(12a^2\\) and perimeter \\(14a\\). What are the dimensions of this rectangle?",
+          "options": [
+            "\\(4a\\text{ by }3a\\)",
+            "\\(6a\\text{ by }2a\\)",
+            "\\(12a\\text{ by }a\\)",
+            "\\(7a\\text{ by }2a\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two side lengths whose product is 12a² and whose double sum is 14a.",
+          "steps": [
+            {
+              "explain": "For a perimeter of 14a, the sum of one length and one width is 7a.",
+              "work": "\\(2(l+w)=14a\\Rightarrow l+w=7a\\)"
+            },
+            {
+              "explain": "Factor the area expression.",
+              "work": "\\(12a^2=(4a)(3a)\\)"
+            },
+            {
+              "explain": "Check the side sum and perimeter.",
+              "work": "\\(4a+3a=7a,\\quad2(7a)=14a\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1ci",
+          "type": "mc",
+          "stem": "Make \\(x\\) the subject of the formula \\(y = mx + b\\).",
+          "options": [
+            "\\(x = m(y - b)\\)",
+            "\\(x = \\frac{y - b}{m}\\)",
+            "\\(x = \\frac{y + b}{m}\\)",
+            "\\(x = \\frac{y}{m} - b\\)"
+          ],
+          "answer": 1,
+          "hint": "Undo the operations on \\(x\\) in reverse order: first subtract \\(b\\) from both sides, then divide the entire resulting expression by \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "Undo the operations on \\(x\\) in reverse order: first subtract \\(b\\) from both sides, then divide the entire resulting expression by \\(m\\)."
+            },
+            {
+              "text": "y = mx + b",
+              "note": "Focus on this key detail: Subtract \\(b\\) from both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the target variable",
+              "work": "In \\(y = mx + b\\), \\(x\\) is multiplied by \\(m\\) and then \\(b\\) is added."
+            },
+            {
+              "explain": "Subtract \\(b\\) from both sides",
+              "work": "\\(y - b = mx\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(m\\)",
+              "work": "\\(\\frac{y - b}{m} = x\\)."
+            },
+            {
+              "explain": "Write with \\(x\\) on the left",
+              "work": "\\(x = \\frac{y - b}{m}\\) (assuming \\(m \\ne 0\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q1cii",
+          "type": "mc",
+          "stem": "Make \\(x\\) the subject of the formula \\(2 - x = px - q\\).",
+          "options": [
+            "\\(x = \\frac{q + 2}{p - 1}\\)",
+            "\\(x = \\frac{q - 2}{p + 1}\\)",
+            "\\(x = \\frac{q + 2}{p + 1}\\)",
+            "\\(x = \\frac{2 - q}{p + 1}\\)"
+          ],
+          "answer": 2,
+          "hint": "Collect all terms containing \\(x\\) on one side and all other terms on the opposite side, factor out \\(x\\), and divide by the bracket.",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "Collect all terms containing \\(x\\) on one side and all other terms on the opposite side, factor out \\(x\\), and divide by the bracket."
+            },
+            {
+              "text": "2 - x = px - q",
+              "note": "Focus on this key detail: Factorise \\(x\\) out of the right-hand side."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Collect \\(x\\)-terms on the right and constants on the left",
+              "work": "Add \\(x\\) and add \\(q\\) to both sides: \\(2 + q = px + x\\)."
+            },
+            {
+              "explain": "Factorise \\(x\\) out of the right-hand side",
+              "work": "Since \\(x = 1 \\cdot x\\), we obtain \\(2 + q = x(p + 1)\\)."
+            },
+            {
+              "explain": "Divide both sides by \\((p + 1)\\)",
+              "work": "\\(x = \\frac{2 + q}{p + 1}\\)."
+            },
+            {
+              "explain": "Write in standard form",
+              "work": "\\(x = \\frac{q + 2}{p + 1}\\) (for \\(p \\ne -1\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2762,6 +2956,244 @@
             {
               "explain": "Therefore, the answer is \\(3m(1 + 2m)\\).",
               "work": "\\(\\text{Answer: } 3m(1 + 2m)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q8a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Expand \\(4(x+2)\\).",
+          "options": [
+            "\\(4x+8\\)",
+            "\\(4x+2\\)",
+            "\\(x+8\\)",
+            "\\(4x+6\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply 4 by both terms inside the bracket.",
+          "steps": [
+            {
+              "explain": "Multiply 4 by \\(x\\).",
+              "work": "\\(4\\times x=4x\\)"
+            },
+            {
+              "explain": "Multiply 4 by 2.",
+              "work": "\\(4\\times2=8\\)"
+            },
+            {
+              "explain": "Write both products as a sum.",
+              "work": "\\(4(x+2)=4x+8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2bi",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 - 5x - 24\\).",
+          "options": [
+            "\\((x - 6)(x + 4)\\)",
+            "\\((x - 12)(x + 2)\\)",
+            "\\((x - 8)(x + 3)\\)",
+            "\\((x + 8)(x - 3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find two integers whose product is \\(-24\\) and whose sum is \\(-5\\). Since the product is negative, one factor is negative and the other is positive.",
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Find two integers whose product is \\(-24\\) and whose sum is \\(-5\\). Since the product is negative, one factor is negative and the other is positive."
+            },
+            {
+              "text": "x^2 - 5x - 24",
+              "note": "Focus on this key detail: Test factor pairs of \\(-24\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the target product and sum",
+              "work": "For \\(x^2 + bx + c\\), we need two numbers that multiply to \\(-24\\) and add to \\(-5\\)."
+            },
+            {
+              "explain": "Test factor pairs of \\(-24\\)",
+              "work": "Checking \\(-8\\) and \\(+3\\): \\((-8)(3) = -24\\) and \\(-8 + 3 = -5\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\(x^2 - 5x - 24 = (x - 8)(x + 3)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\((x - 8)(x + 3) = x^2 + 3x - 8x - 24 = x^2 - 5x - 24\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2bii",
+          "type": "mc",
+          "stem": "Factorise \\(70 - 3x - x^2\\).",
+          "options": [
+            "\\((10 - x)(7 + x)\\)",
+            "\\((x - 7)(x + 10)\\)",
+            "\\((7 - x)(10 - x)\\)",
+            "\\((7 - x)(10 + x)\\)"
+          ],
+          "answer": 3,
+          "hint": "Factor out \\(-1\\) first to get \\(-(x^2 + 3x - 70)\\), factorise the monic quadratic inside, and then absorb the negative sign into \\((x - 7)\\).",
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Factor out \\(-1\\) first to get \\(-(x^2 + 3x - 70)\\), factorise the monic quadratic inside, and then absorb the negative sign into \\((x - 7)\\)."
+            },
+            {
+              "text": "70 - 3x - x^2",
+              "note": "Focus on this key detail: Find two numbers with product \\(-70\\) and sum \\(+3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(-1\\) to make the \\(x^2\\) term positive",
+              "work": "\\(70 - 3x - x^2 = -(x^2 + 3x - 70)\\)."
+            },
+            {
+              "explain": "Find two numbers with product \\(-70\\) and sum \\(+3\\)",
+              "work": "\\(+10\\) and \\(-7\\) satisfy \\(10 \\times (-7) = -70\\) and \\(10 + (-7) = 3\\)."
+            },
+            {
+              "explain": "Factorise the quadratic inside the bracket",
+              "work": "\\(-(x^2 + 3x - 70) = -(x - 7)(x + 10)\\)."
+            },
+            {
+              "explain": "Distribute the minus sign into the first bracket",
+              "work": "\\(-(x - 7) = 7 - x\\), giving \\((7 - x)(10 + x)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2biii",
+          "type": "mc",
+          "stem": "Factorise \\(9a^2 - 36b^2\\) completely.",
+          "options": [
+            "\\(9(a - 2b)(a + 2b)\\)",
+            "\\((3a - 6b)(3a + 6b)\\)",
+            "\\(9(a - 4b)(a + 4b)\\)",
+            "\\(9(a - 2b)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Always extract the highest common factor (\\(9\\)) first, then apply the difference of two squares \\(x^2 - y^2 = (x - y)(x + y)\\) to the remaining expression.",
+          "keyPoints": [
+            {
+              "text": "9a^2 - 36b^2",
+              "note": "Always extract the highest common factor (\\(9\\)) first, then apply the difference of two squares \\(x^2 - y^2 = (x - y)(x + y)\\) to the remaining expression."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Extract the highest common factor (HCF)",
+              "work": "Both \\(9a^2\\) and \\(36b^2\\) are divisible by \\(9\\): \\(9a^2 - 36b^2 = 9(a^2 - 4b^2)\\)."
+            },
+            {
+              "explain": "Recognise the difference of two squares",
+              "work": "Inside the bracket, \\(a^2 - 4b^2 = a^2 - (2b)^2\\)."
+            },
+            {
+              "explain": "Apply \\(X^2 - Y^2 = (X - Y)(X + Y)\\)",
+              "work": "\\(9(a^2 - (2b)^2) = 9(a - 2b)(a + 2b)\\)."
+            },
+            {
+              "explain": "Verify complete factorisation",
+              "work": "Neither \\((a - 2b)\\) nor \\((a + 2b)\\) has any further common factor, so \\(9(a - 2b)(a + 2b)\\) is fully factorised."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2biv",
+          "type": "mc",
+          "stem": "Factorise \\(2x(x - y) - y(x - y)\\).",
+          "options": [
+            "\\(2xy(x - y)\\)",
+            "\\((x - y)(2x - y)\\)",
+            "\\((x - y)(2x + y)\\)",
+            "\\((x + y)(2x - y)\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice that the entire bracket \\((x - y)\\) is a common factor of both terms. Pull \\((x - y)\\) out to the front.",
+          "keyPoints": [
+            {
+              "text": "2x(x - y) - y(x - y)",
+              "note": "Notice that the entire bracket \\((x - y)\\) is a common factor of both terms. Pull \\((x - y)\\) out to the front."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Spot the common binomial factor",
+              "work": "Both terms \\(2x(x - y)\\) and \\(-y(x - y)\\) share the common factor \\((x - y)\\)."
+            },
+            {
+              "explain": "Factor out \\((x - y)\\)",
+              "work": "Write \\((x - y)\\) outside and place the remaining multipliers \\(2x\\) and \\(-y\\) inside a second bracket."
+            },
+            {
+              "explain": "Write the factorised expression",
+              "work": "\\((x - y)(2x - y)\\)."
+            },
+            {
+              "explain": "Check by expanding back",
+              "work": "\\((x - y)(2x - y) = 2x(x - y) - y(x - y)\\), matching the original expression."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q2bv",
+          "type": "mc",
+          "stem": "Factorise \\(a^2 + 2ab - a - 2b\\).",
+          "options": [
+            "\\((a + 2b)(a + 1)\\)",
+            "\\(a(a + 2b - 1) - 2b\\)",
+            "\\((a + 2b)(a - 1)\\)",
+            "\\((a - 2b)(a + 1)\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise by grouping in pairs: take \\(a\\) out of the first two terms and \\(-1\\) out of the last two terms so both pairs share \\((a + 2b)\\).",
+          "keyPoints": [
+            {
+              "text": "a^2 + 2ab - a - 2b",
+              "note": "Factorise by grouping in pairs: take \\(a\\) out of the first two terms and \\(-1\\) out of the last two terms so both pairs share \\((a + 2b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group into two pairs",
+              "work": "\\((a^2 + 2ab) + (-a - 2b)\\)."
+            },
+            {
+              "explain": "Factorise each pair separately",
+              "work": "First pair: \\(a(a + 2b)\\). Second pair: \\(-1(a + 2b)\\)."
+            },
+            {
+              "explain": "Extract the common bracket \\((a + 2b)\\)",
+              "work": "\\(a(a + 2b) - 1(a + 2b) = (a + 2b)(a - 1)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\((a + 2b)(a - 1) = a^2 - a + 2ab - 2b = a^2 + 2ab - a - 2b\\)."
             }
           ],
           "timeLimit": 60,

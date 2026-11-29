@@ -1763,6 +1763,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q5d",
+          "type": "mc",
+          "stem": "If it takes \\(3\\) painters \\(5\\) days to paint a classroom, how many painters would need to be hired to paint \\(30\\) classrooms in \\(30\\) days?",
+          "options": [
+            "\\(15\\) painters",
+            "\\(18\\) painters",
+            "\\(10\\) painters",
+            "\\(6\\) painters"
+          ],
+          "answer": 0,
+          "hint": "Find how many painter-days are needed for \\(1\\) classroom (\\(3 \\times 5 = 15\\) painter-days), multiply by \\(30\\) classrooms, and divide by the \\(30\\) available days.",
+          "keyPoints": [
+            {
+              "text": "3\\) painters",
+              "note": "Find how many painter-days are needed for \\(1\\) classroom (\\(3 \\times 5 = 15\\) painter-days), multiply by \\(30\\) classrooms, and divide by the \\(30\\) available days."
+            },
+            {
+              "text": "5\\) days",
+              "note": "Focus on this key detail: Find how many classrooms \\(1\\) painter paints in \\(30\\) days."
+            },
+            {
+              "text": "30\\) classrooms in \\(30\\) days",
+              "note": "Focus on this key detail: Scale up to \\(30\\) classrooms in \\(30\\) days."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the work required for \\(1\\) classroom",
+              "work": "\\(3\\) painters working for \\(5\\) days equals \\(3 \\times 5 = 15\\) painter-days per classroom (so \\(1\\) painter takes \\(15\\) days per classroom)."
+            },
+            {
+              "explain": "Find how many classrooms \\(1\\) painter paints in \\(30\\) days",
+              "work": "In \\(30\\) days, \\(1\\) painter can paint \\(30 \\div 15 = 2\\) classrooms."
+            },
+            {
+              "explain": "Scale up to \\(30\\) classrooms in \\(30\\) days",
+              "work": "Since each painter completes \\(2\\) classrooms in \\(30\\) days, we need \\(30 \\div 2 = 15\\) painters."
+            },
+            {
+              "explain": "Verify with total painter-days",
+              "work": "Total work needed \\(= 30 \\times 15 = 450\\) painter-days; \\(15\\text{ painters} \\times 30\\text{ days} = 450\\) painter-days."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3790,6 +3837,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q5c",
+          "type": "mc",
+          "stem": "At the NSBHS swimming carnival, Mr Berry swims \\(50\\) metres in \\(32\\) seconds. Calculate the speed at which Mr Berry swims in kilometres per hour.",
+          "options": [
+            "\\(1.5625\\text{ km/h}\\)",
+            "\\(2.304\\text{ km/h}\\)",
+            "\\(9.375\\text{ km/h}\\)",
+            "\\(5.625\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "First calculate his speed in \\(\\text{m/s}\\) using \\(\\text{speed} = \\frac{\\text{distance}}{\\text{time}}\\), then multiply by \\(3.6\\) to convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\).",
+          "keyPoints": [
+            {
+              "text": "50\\) metres",
+              "note": "First calculate his speed in \\(\\text{m/s}\\) using \\(\\text{speed} = \\frac{\\text{distance}}{\\text{time}}\\), then multiply by \\(3.6\\) to convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\)."
+            },
+            {
+              "text": "32\\) seconds",
+              "note": "Focus on this key detail: Recall the conversion factor from \\(\\text{m/s}\\) to \\(\\text{km/h}\\)."
+            },
+            {
+              "text": "kilometres per hour",
+              "note": "Focus on this key detail: Multiply to convert to \\(\\text{km/h}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the speed in metres per second",
+              "work": "\\(\\text{Speed} = \\frac{50\\text{ m}}{32\\text{ s}} = 1.5625\\text{ m/s}\\)."
+            },
+            {
+              "explain": "Recall the conversion factor from \\(\\text{m/s}\\) to \\(\\text{km/h}\\)",
+              "work": "There are \\(3600\\) seconds in \\(1\\) hour and \\(1000\\) metres in \\(1\\) km, so multiply by \\(\\frac{3600}{1000} = 3.6\\)."
+            },
+            {
+              "explain": "Multiply to convert to \\(\\text{km/h}\\)",
+              "work": "\\(1.5625 \\times 3.6 = 5.625\\text{ km/h}\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "Mr Berry swims at \\(5.625\\text{ km/h}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5176,6 +5270,72 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q24a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify the ratio \\(12:9\\).",
+          "options": [
+            "\\(4:3\\)",
+            "\\(3:4\\)",
+            "\\(6:3\\)",
+            "\\(12:9\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both parts by their highest common factor.",
+          "steps": [
+            {
+              "explain": "The highest common factor of 12 and 9 is 3.",
+              "work": "\\(\\operatorname{HCF}(12,9)=3\\)"
+            },
+            {
+              "explain": "Divide both terms by 3.",
+              "work": "\\(12:9=4:3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q24b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a class, the ratio of girls to boys is \\(3:1\\). There are \\(18\\) girls in the class. How many boys are there?",
+          "options": [
+            "\\(6\\)",
+            "\\(18\\)",
+            "\\(54\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the value of one ratio part using the 3 parts that represent 18 girls.",
+          "steps": [
+            {
+              "explain": "Three ratio parts represent the 18 girls.",
+              "work": "\\(3\\text{ parts}=18\\)"
+            },
+            {
+              "explain": "Find one part.",
+              "work": "\\(1\\text{ part}=18\\div3=6\\)"
+            },
+            {
+              "explain": "Boys are represented by one part.",
+              "work": "\\(6\\text{ boys}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
         }
       ]
     },
@@ -6191,6 +6351,49 @@
             {
               "explain": "Check: petrol \\(= 25 \\times 150 = 3750\\text{ mL}\\), and \\(3750 + 150 = 3900\\text{ mL} = 3.9\\text{ L}\\).",
               "work": "\\(\\text{Answer: } 150\\text{ mL}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q5a",
+          "type": "mc",
+          "stem": "Divide \\(\\$136\\) into the ratio \\(8 : 9\\).",
+          "options": [
+            "\\(\\$60 : \\$76\\)",
+            "\\(\\$64 : \\$72\\)",
+            "\\(\\$56 : \\$80\\)",
+            "\\(\\$68 : \\$68\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the ratio parts (\\(8 + 9 = 17\\)), divide \\(\\$136\\) by \\(17\\) to find the value of \\(1\\) part, then multiply by \\(8\\) and by \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "\\$136",
+              "note": "Add the ratio parts (\\(8 + 9 = 17\\)), divide \\(\\$136\\) by \\(17\\) to find the value of \\(1\\) part, then multiply by \\(8\\) and by \\(9\\)."
+            },
+            {
+              "text": "8 : 9",
+              "note": "Focus on this key detail: Find the value of \\(1\\) part."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts",
+              "work": "\\(8 + 9 = 17\\) parts in total."
+            },
+            {
+              "explain": "Find the value of \\(1\\) part",
+              "work": "\\(\\$136 \\div 17 = \\$8\\) per part."
+            },
+            {
+              "explain": "Multiply to find each share",
+              "work": "First share: \\(8 \\times \\$8 = \\$64\\). Second share: \\(9 \\times \\$8 = \\$72\\)."
+            },
+            {
+              "explain": "Check the total",
+              "work": "\\(\\$64 + \\$72 = \\$136\\), so the ratio is \\(\\$64 : \\$72\\)."
             }
           ],
           "timeLimit": 60,

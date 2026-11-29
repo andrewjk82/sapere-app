@@ -2045,6 +2045,164 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q4a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a school, lessons are \\(55\\) minutes long. A maths lesson starts at 9:15am. At what time does the lesson end?",
+          "options": [
+            "\\(10{:}10\\text{ am}\\)",
+            "\\(9{:}70\\text{ am}\\)",
+            "\\(10{:}00\\text{ am}\\)",
+            "\\(10{:}15\\text{ am}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add 55 minutes using 60 minutes for one hour.",
+          "steps": [
+            {
+              "explain": "Start at 9:15 am and add 45 minutes to reach the next hour.",
+              "work": "\\(9{:}15\\text{ am}+45\\text{ min}=10{:}00\\text{ am}\\)"
+            },
+            {
+              "explain": "There are \\(55-45=10\\) minutes still to add.",
+              "work": "\\(10{:}00\\text{ am}+10\\text{ min}=10{:}10\\text{ am}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q4b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In a school, lessons are \\(55\\) minutes long. A history lesson ends at 3:30pm. At what time does the lesson start?",
+          "options": [
+            "\\(2{:}35\\text{ pm}\\)",
+            "\\(2{:}45\\text{ pm}\\)",
+            "\\(2{:}25\\text{ pm}\\)",
+            "\\(3{:}25\\text{ pm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Work backwards by subtracting 55 minutes.",
+          "steps": [
+            {
+              "explain": "Subtract 30 minutes to reach 3:00 pm.",
+              "work": "\\(3{:}30\\text{ pm}-30\\text{ min}=3{:}00\\text{ pm}\\)"
+            },
+            {
+              "explain": "Subtract the remaining 25 minutes.",
+              "work": "\\(3{:}00\\text{ pm}-25\\text{ min}=2{:}35\\text{ pm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Calculate the area of this parallelogram.",
+          "options": [
+            "\\(48\\text{ cm}^2\\)",
+            "\\(72\\text{ cm}^2\\)",
+            "\\(24\\text{ cm}^2\\)",
+            "\\(36\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the base and its perpendicular height. The sloping side is not used to find the area.",
+          "steps": [
+            {
+              "explain": "Identify the base and its perpendicular height in the diagram.",
+              "work": "\\(b=12\\text{ cm},\\quad h=4\\text{ cm}\\)"
+            },
+            {
+              "explain": "Use the area formula for a parallelogram.",
+              "work": "\\(A=bh\\)"
+            },
+            {
+              "explain": "Substitute the labelled base and height.",
+              "work": "\\(A=12\\times4=48\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "The 6 cm sloping side is not a perpendicular height, so it is not used.",
+              "work": "\\(A=48\\text{ cm}^2\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"50%\" role=\"img\" aria-label=\"Parallelogram with a 12 centimetre base, 4 centimetre perpendicular height and 6 centimetre sloping side\"><defs><marker id=\"arrow\" markerWidth=\"7\" markerHeight=\"7\" refX=\"3.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7Z\" fill=\"#334155\"/></marker></defs><path d=\"M72 170 L285 170 L335 60 L122 60 Z\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"72\" y1=\"190\" x2=\"285\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.2\" marker-start=\"url(#arrow)\" marker-end=\"url(#arrow)\"/><text x=\"178\" y=\"213\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\">12 cm</text><line x1=\"205\" y1=\"165\" x2=\"205\" y2=\"65\" stroke=\"#334155\" stroke-width=\"1.2\" marker-start=\"url(#arrow)\" marker-end=\"url(#arrow)\"/><text x=\"217\" y=\"121\" font-family=\"serif\" font-size=\"16\">4 cm</text><line x1=\"292\" y1=\"172\" x2=\"342\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1.2\" marker-start=\"url(#arrow)\" marker-end=\"url(#arrow)\"/><text x=\"325\" y=\"122\" font-family=\"serif\" font-size=\"16\">6 cm</text><text x=\"280\" y=\"32\" font-family=\"serif\" font-size=\"14\">not drawn accurately</text></svg>"
+          },
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": [
+            {
+              "text": "area of this parallelogram",
+              "note": "Use base × perpendicular height, not the sloping side."
+            }
+          ]
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8dviii",
+          "type": "mc",
+          "stem": "In square \\(ABCD\\) below, add the areas of the four corner triangles \\(AEH, BFE, CGF, DHG\\) and the inner square \\(EFGH\\) to find another expression for the area of \\(ABCD\\) in terms of \\(a, b,\\) and \\(c\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "\\(4ab + c^2\\)",
+            "\\(\\frac{1}{2}ab + c^2\\)",
+            "\\(2ab + 4c\\)",
+            "\\(2ab + c^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Each of the \\(4\\) right-angled triangles has area \\(\\frac{1}{2}ab\\), and the inner square \\(EFGH\\) of side \\(c\\) has area \\(c^2\\).",
+          "keyPoints": [
+            {
+              "text": "areas of the four corner triangles",
+              "note": "Each of the \\(4\\) right-angled triangles has area \\(\\frac{1}{2}ab\\), and the inner square \\(EFGH\\) of side \\(c\\) has area \\(c^2\\)."
+            },
+            {
+              "text": "inner square \\(EFGH\\)",
+              "note": "Focus on this key detail: Find the combined area of all \\(4\\) corner triangles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of one corner right-angled triangle",
+              "work": "Each congruent triangle has base \\(a\\) and height \\(b\\), so \\(\\text{Area}(\\triangle AEH) = \\frac{1}{2}ab\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><polygon points=\"52,36 188,36 52,96\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"248,36 248,172 188,36\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"248,232 112,232 248,172\" fill=\"rgba(22,163,74,0.18)\"/><polygon points=\"52,232 52,96 112,232\" fill=\"rgba(22,163,74,0.18)\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"rgba(220,38,38,0.14)\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><rect x=\"137.0\" y=\"124.0\" width=\"26\" height=\"20\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"150\" y=\"139.6\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\">c²</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the combined area of all \\(4\\) corner triangles",
+              "work": "\\(4 \\times \\frac{1}{2}ab = 2ab\\)."
+            },
+            {
+              "explain": "Find the area of the inner square \\(EFGH\\)",
+              "work": "Since \\(EFGH\\) is a square of side \\(c\\) (shaded red), \\(\\text{Area}(EFGH) = c^2\\)."
+            },
+            {
+              "explain": "Add all five regions together",
+              "work": "\\(\\text{Area}(ABCD) = 2ab + c^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2611,6 +2769,57 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"48,118 156,118 134,58 70,58\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"70,58 134,58 202,26 138,26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"156,118 224,86 202,26 134,58\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"102\" y1=\"58\" x2=\"102\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"102\" y=\"51\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">6 cm</text><text x=\"110\" y=\"92\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text><text x=\"102\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">8 cm</text><text x=\"200\" y=\"114\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">20 cm</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y8-yr-q7c",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the following diagram if the total area is \\(34\\text{ cm}^2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"82,34 208,34 278,128 46,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"34\" x2=\"208\" y2=\"34\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"128\" x2=\"278\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"208\" y1=\"34\" x2=\"208\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"145\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"162\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">10 cm</text><text x=\"54\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">5 cm</text><text x=\"200\" y=\"86\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text></svg>"
+          },
+          "options": [
+            "\\(7\\text{ cm}\\)",
+            "\\(3.6\\text{ cm}\\)",
+            "\\(17\\text{ cm}\\)",
+            "\\(8.5\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the trapezium area formula \\(A = \\frac{h}{2}(a + b)\\) with the perpendicular height \\(h = 4\\text{ cm}\\) (not the slanted side \\(5\\text{ cm}\\)) and parallel sides \\(x\\) and \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "total area is \\(34\\text{ cm}^2\\)",
+              "note": "Use the trapezium area formula \\(A = \\frac{h}{2}(a + b)\\) with the perpendicular height \\(h = 4\\text{ cm}\\) (not the slanted side \\(5\\text{ cm}\\)) and parallel sides \\(x\\) and \\(10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parallel sides \\(a\\) and \\(b\\)",
+              "work": "The two horizontal parallel sides are \\(a = x\\text{ cm}\\) and \\(b = 10\\text{ cm}\\) (highlighted in red).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"82,34 208,34 278,128 46,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"34\" x2=\"208\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"46\" y1=\"128\" x2=\"278\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"208\" y1=\"34\" x2=\"208\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"145\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"162\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">10 cm</text><text x=\"54\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">5 cm</text><text x=\"200\" y=\"86\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the perpendicular height \\(h\\)",
+              "work": "The perpendicular height is the dashed vertical line \\(h = 4\\text{ cm}\\) (highlighted in blue); the slanted side \\(5\\text{ cm}\\) is not used in the area formula.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"82,34 208,34 278,128 46,128\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"34\" x2=\"208\" y2=\"34\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"128\" x2=\"278\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"208\" y1=\"34\" x2=\"208\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"4,3\"/><text x=\"145\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"162\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">10 cm</text><text x=\"54\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#9ca3af\">5 cm</text><text x=\"200\" y=\"86\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">4 cm</text><rect x=\"227.0\" y=\"78.0\" width=\"58\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"256\" y=\"90.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#2563eb\">h = 4 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the trapezium area formula",
+              "work": "\\(A = \\frac{h}{2}(a + b) \\implies 34 = \\frac{4}{2}(x + 10) \\implies 34 = 2(x + 10)\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "Divide by \\(2\\): \\(17 = x + 10\\). Subtract \\(10\\): \\(x = 7\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"82,34 208,34 278,128 46,128\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"34\" x2=\"208\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"46\" y1=\"128\" x2=\"278\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"208\" y1=\"34\" x2=\"208\" y2=\"128\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"145\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"162\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">10 cm</text><text x=\"54\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">5 cm</text><text x=\"200\" y=\"86\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2890,6 +3099,112 @@
             {
               "explain": "Check by finding the edges: \\(l = 7\\text{ cm}, w = 6\\text{ cm}, h = 4\\text{ cm}\\) gives faces \\(42, 24, 28\\) and \\(V = 7 \\times 6 \\times 4 = 168\\text{ cm}^3\\).",
               "work": "\\(\\text{Answer: } 168\\text{ cm}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q7di",
+          "type": "mc",
+          "stem": "A goblin from Gringott's is making cylindrical galleons. She has \\(15\\) gold ingots, each in the shape of a rectangular prism measuring \\(10\\text{ cm}\\) by \\(5\\text{ cm}\\) by \\(3\\text{ cm}\\). What is the total volume of all \\(15\\) gold ingots in cubic centimetres?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 135\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"135\" fill=\"#ffffff\"/><path d=\"M 38,54 L 90,24 L 256,24 L 204,54 Z\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 204,54 L 256,24 L 256,66 L 204,96 Z\" fill=\"#f3f4f6\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 38,54 L 204,54 L 204,96 L 38,96 Z\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"121\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#111827\">10 cm</text><text x=\"242\" y=\"96\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#111827\">5 cm</text><text x=\"266\" y=\"50\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#111827\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(270\\text{ cm}^3\\)",
+            "\\(2250\\text{ cm}^3\\)",
+            "\\(150\\text{ cm}^3\\)",
+            "\\(1500\\text{ cm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the volume of one rectangular prism ingot using \\(V = l \\times w \\times h\\), then multiply by \\(15\\).",
+          "keyPoints": [
+            {
+              "text": "15\\) gold ingots",
+              "note": "First find the volume of one rectangular prism ingot using \\(V = l \\times w \\times h\\), then multiply by \\(15\\)."
+            },
+            {
+              "text": "10\\text{ cm}\\) by \\(5\\text{ cm}\\) by \\(3\\text{ cm}\\)",
+              "note": "Focus on this key detail: Calculate the volume of \\(1\\) gold ingot."
+            },
+            {
+              "text": "total volume",
+              "note": "Focus on this key detail: Multiply by \\(15\\) ingots."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the volume formula for a rectangular prism",
+              "work": "\\(V_{\\text{ingot}} = l \\times w \\times h\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 135\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"135\" fill=\"#ffffff\"/><path d=\"M 38,54 L 90,24 L 256,24 L 204,54 Z\" fill=\"#fef3c7\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 204,54 L 256,24 L 256,66 L 204,96 Z\" fill=\"#fde68a\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 38,54 L 204,54 L 204,96 L 38,96 Z\" fill=\"#fffbeb\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"121\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#dc2626\">10 cm</text><text x=\"242\" y=\"96\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#2563eb\">5 cm</text><text x=\"266\" y=\"50\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#16a34a\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the volume of \\(1\\) gold ingot",
+              "work": "\\(V_{\\text{ingot}} = 10 \\times 5 \\times 3 = 150\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "Multiply by \\(15\\) ingots",
+              "work": "\\(V_{\\text{total}} = 15 \\times 150 = 2250\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "State the final answer with units",
+              "work": "The total volume of all \\(15\\) gold ingots is \\(2250\\text{ cm}^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q7dii",
+          "type": "mc",
+          "stem": "A goblin has \\(15\\) rectangular gold ingots, each measuring \\(10\\text{ cm}\\) by \\(5\\text{ cm}\\) by \\(3\\text{ cm}\\) (total volume \\(2250\\text{ cm}^3\\)). After melting down the ingots, the goblin uses all the gold to make \\(200\\) identical galleons. What is the volume of each galleon?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 135\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"135\" fill=\"#ffffff\"/><path d=\"M 38,54 L 90,24 L 256,24 L 204,54 Z\" fill=\"#f9fafb\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 204,54 L 256,24 L 256,66 L 204,96 Z\" fill=\"#f3f4f6\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 38,54 L 204,54 L 204,96 L 38,96 Z\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"121\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#111827\">10 cm</text><text x=\"242\" y=\"96\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#111827\">5 cm</text><text x=\"266\" y=\"50\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#111827\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(112.5\\text{ cm}^3\\)",
+            "\\(22.5\\text{ cm}^3\\)",
+            "\\(11.25\\text{ cm}^3\\)",
+            "\\(0.75\\text{ cm}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Melting and recasting conserves total volume. Divide the total volume of gold (\\(2250\\text{ cm}^3\\)) equally among the \\(200\\) galleons.",
+          "keyPoints": [
+            {
+              "text": "2250\\text{ cm}^3",
+              "note": "Melting and recasting conserves total volume. Divide the total volume of gold (\\(2250\\text{ cm}^3\\)) equally among the \\(200\\) galleons."
+            },
+            {
+              "text": "200\\) identical galleons",
+              "note": "Focus on this key detail: Divide equally among \\(200\\) galleons."
+            },
+            {
+              "text": "volume of each galleon",
+              "note": "Focus on this key detail: Simplify the fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm total volume of melted gold",
+              "work": "Each ingot has volume \\(10 \\times 5 \\times 3 = 150\\text{ cm}^3\\), so \\(15\\) ingots give \\(2250\\text{ cm}^3\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 135\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"135\" fill=\"#ffffff\"/><path d=\"M 38,54 L 90,24 L 256,24 L 204,54 Z\" fill=\"#fef3c7\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 204,54 L 256,24 L 256,66 L 204,96 Z\" fill=\"#fde68a\" stroke=\"#111827\" stroke-width=\"1.5\"/><path d=\"M 38,54 L 204,54 L 204,96 L 38,96 Z\" fill=\"#fffbeb\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"121\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#dc2626\">10 cm</text><text x=\"242\" y=\"96\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#2563eb\">5 cm</text><text x=\"266\" y=\"50\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"15\" fill=\"#16a34a\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide equally among \\(200\\) galleons",
+              "work": "\\(V_{\\text{galleon}} = \\frac{2250}{200}\\)."
+            },
+            {
+              "explain": "Simplify the fraction",
+              "work": "\\(\\frac{2250}{200} = \\frac{225}{20} = \\frac{45}{4} = 11.25\\text{ cm}^3\\)."
+            },
+            {
+              "explain": "State the final answer",
+              "work": "Each galleon has a volume of \\(11.25\\text{ cm}^3\\)."
             }
           ],
           "timeLimit": 60,
@@ -3782,6 +4097,59 @@
             {
               "explain": "Round to the nearest litre: \\(5089\\text{ L}\\).",
               "work": "\\(\\text{Answer: } 5089\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q7diii",
+          "type": "mc",
+          "stem": "Each galleon is cylindrical with a volume of \\(11.25\\text{ cm}^3\\). If a galleon is \\(0.4\\text{ cm}\\) thick, find the radius of the galleon correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 105\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"105\" fill=\"#ffffff\"/><path d=\"M 52,34 L 52,44 A 68,17 0 0 0 188,44 L 188,34\" fill=\"#fef3c7\" stroke=\"#374151\" stroke-width=\"1.3\"/><line x1=\"185.7\" y1=\"38.4\" x2=\"185.7\" y2=\"48.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"181.6\" y1=\"41.2\" x2=\"181.6\" y2=\"51.2\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"175.7\" y1=\"43.8\" x2=\"175.7\" y2=\"53.8\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"168.1\" y1=\"46.0\" x2=\"168.1\" y2=\"56.0\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"159.0\" y1=\"47.9\" x2=\"159.0\" y2=\"57.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"148.7\" y1=\"49.4\" x2=\"148.7\" y2=\"59.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"137.6\" y1=\"50.4\" x2=\"137.6\" y2=\"60.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"125.9\" y1=\"50.9\" x2=\"125.9\" y2=\"60.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"114.1\" y1=\"50.9\" x2=\"114.1\" y2=\"60.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"102.4\" y1=\"50.4\" x2=\"102.4\" y2=\"60.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"91.3\" y1=\"49.4\" x2=\"91.3\" y2=\"59.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"81.0\" y1=\"47.9\" x2=\"81.0\" y2=\"57.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"71.9\" y1=\"46.0\" x2=\"71.9\" y2=\"56.0\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"64.3\" y1=\"43.8\" x2=\"64.3\" y2=\"53.8\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"58.4\" y1=\"41.2\" x2=\"58.4\" y2=\"51.2\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"54.3\" y1=\"38.4\" x2=\"54.3\" y2=\"48.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><ellipse cx=\"120\" cy=\"34\" rx=\"68\" ry=\"17\" fill=\"#fffbeb\" stroke=\"#374151\" stroke-width=\"1.3\"/><text x=\"120\" y=\"84\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">V</tspan> = π<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">r</tspan><tspan dy=\"-4\" font-size=\"9\">2</tspan><tspan dy=\"4\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">h</tspan>)</text></svg>"
+          },
+          "options": [
+            "\\(8.95\\text{ cm}\\)",
+            "\\(5.98\\text{ cm}\\)",
+            "\\(1.43\\text{ cm}\\)",
+            "\\(2.99\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Rearrange the cylinder volume formula \\(V = \\pi r^2 h\\) to \\(r^2 = \\frac{V}{\\pi h}\\), substitute \\(V = 11.25\\) and \\(h = 0.4\\), and take the square root.",
+          "keyPoints": [
+            {
+              "text": "11.25\\text{ cm}^3",
+              "note": "Rearrange the cylinder volume formula \\(V = \\pi r^2 h\\) to \\(r^2 = \\frac{V}{\\pi h}\\), substitute \\(V = 11.25\\) and \\(h = 0.4\\), and take the square root."
+            },
+            {
+              "text": "0.4\\text{ cm}\\) thick",
+              "note": "Focus on this key detail: Substitute \\(V = 11.25\\) and \\(h = 0.4\\)."
+            },
+            {
+              "text": "radius of the galleon",
+              "note": "Focus on this key detail: Evaluate \\(r^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(V = \\pi r^2 h\\) for \\(r^2\\)",
+              "work": "Divide both sides by \\(\\pi h\\): \\(r^2 = \\frac{V}{\\pi h}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 105\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"105\" fill=\"#ffffff\"/><path d=\"M 52,34 L 52,44 A 68,17 0 0 0 188,44 L 188,34\" fill=\"#fef3c7\" stroke=\"#374151\" stroke-width=\"1.3\"/><line x1=\"185.7\" y1=\"38.4\" x2=\"185.7\" y2=\"48.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"181.6\" y1=\"41.2\" x2=\"181.6\" y2=\"51.2\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"175.7\" y1=\"43.8\" x2=\"175.7\" y2=\"53.8\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"168.1\" y1=\"46.0\" x2=\"168.1\" y2=\"56.0\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"159.0\" y1=\"47.9\" x2=\"159.0\" y2=\"57.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"148.7\" y1=\"49.4\" x2=\"148.7\" y2=\"59.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"137.6\" y1=\"50.4\" x2=\"137.6\" y2=\"60.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"125.9\" y1=\"50.9\" x2=\"125.9\" y2=\"60.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"114.1\" y1=\"50.9\" x2=\"114.1\" y2=\"60.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"102.4\" y1=\"50.4\" x2=\"102.4\" y2=\"60.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"91.3\" y1=\"49.4\" x2=\"91.3\" y2=\"59.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"81.0\" y1=\"47.9\" x2=\"81.0\" y2=\"57.9\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"71.9\" y1=\"46.0\" x2=\"71.9\" y2=\"56.0\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"64.3\" y1=\"43.8\" x2=\"64.3\" y2=\"53.8\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"58.4\" y1=\"41.2\" x2=\"58.4\" y2=\"51.2\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><line x1=\"54.3\" y1=\"38.4\" x2=\"54.3\" y2=\"48.4\" stroke=\"#6b7280\" stroke-width=\"0.9\"/><ellipse cx=\"120\" cy=\"34\" rx=\"68\" ry=\"17\" fill=\"#fffbeb\" stroke=\"#374151\" stroke-width=\"1.3\"/><line x1=\"120\" y1=\"34\" x2=\"188\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><circle cx=\"120\" cy=\"34\" r=\"3\" fill=\"#dc2626\"/><text x=\"154\" y=\"29\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">r</text><line x1=\"194\" y1=\"34\" x2=\"194\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"200\" y=\"43\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#2563eb\">0.4 cm</text><text x=\"120\" y=\"84\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">(<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">V</tspan> = π<tspan font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">r</tspan><tspan dy=\"-4\" font-size=\"9\">2</tspan><tspan dy=\"4\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\">h</tspan>)</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(V = 11.25\\) and \\(h = 0.4\\)",
+              "work": "\\(r^2 = \\frac{11.25}{\\pi \\times 0.4} = \\frac{11.25}{0.4\\pi}\\)."
+            },
+            {
+              "explain": "Evaluate \\(r^2\\)",
+              "work": "\\(r^2 \\approx \\frac{11.25}{1.256637} \\approx 8.95247\\)."
+            },
+            {
+              "explain": "Take the positive square root and round to \\(2\\) d.p.",
+              "work": "\\(r = \\sqrt{8.95247} \\approx 2.99207 \\approx 2.99\\text{ cm}\\) (2 d.p.)."
             }
           ],
           "timeLimit": 60,

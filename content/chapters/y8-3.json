@@ -1853,6 +1853,161 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "y8-revision-2020-q10a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "From the list \\(6,9,11,27,30,36,90\\), write down the multiple of \\(12\\).",
+          "options": [
+            "\\(36\\)",
+            "\\(30\\)",
+            "\\(27\\)",
+            "\\(90\\)"
+          ],
+          "answer": 0,
+          "hint": "Test each candidate by dividing by 12 and look for a whole number answer.",
+          "steps": [
+            {
+              "explain": "A multiple of 12 can be written as 12 times a whole number.",
+              "work": "\\(12\\times3=36\\)"
+            },
+            {
+              "explain": "Therefore 36 is a multiple of 12.",
+              "work": "\\(36\\div12=3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q10c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "From the list \\(6,9,11,27,30,36,90\\), write down the prime number.",
+          "options": [
+            "\\(11\\)",
+            "\\(9\\)",
+            "\\(27\\)",
+            "\\(30\\)"
+          ],
+          "answer": 0,
+          "hint": "A prime number has exactly two factors: 1 and itself.",
+          "steps": [
+            {
+              "explain": "Check whether 11 has any factor apart from 1 and itself.",
+              "work": "\\(11\\text{ is not divisible by }2,3,4,5\\)"
+            },
+            {
+              "explain": "So its only positive factors are 1 and 11.",
+              "work": "\\(11\\text{ is prime}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q10d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "From the list \\(6,9,11,27,30,36,90\\), write down the cube number.",
+          "options": [
+            "\\(27\\)",
+            "\\(9\\)",
+            "\\(36\\)",
+            "\\(90\\)"
+          ],
+          "answer": 0,
+          "hint": "A cube number is a whole number multiplied by itself three times.",
+          "steps": [
+            {
+              "explain": "Test the cube of a small whole number.",
+              "work": "\\(3^3=3\\times3\\times3=27\\)"
+            },
+            {
+              "explain": "So 27 is the cube number in the list.",
+              "work": "\\(27\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q11a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the highest common factor (HCF) of \\(18\\) and \\(24\\)?",
+          "options": [
+            "\\(6\\)",
+            "\\(3\\)",
+            "\\(12\\)",
+            "\\(72\\)"
+          ],
+          "answer": 0,
+          "hint": "List the factors of both numbers and choose the greatest factor that appears in both lists.",
+          "steps": [
+            {
+              "explain": "List the factors of 18 and 24.",
+              "work": "\\(18:1,2,3,6,9,18;\\quad24:1,2,3,4,6,8,12,24\\)"
+            },
+            {
+              "explain": "The common factors are 1, 2, 3 and 6.",
+              "work": "\\(\\operatorname{HCF}(18,24)=6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q26",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write \\(240\\) as a product of its prime factors.",
+          "options": [
+            "\\(2^4\\times3\\times5\\)",
+            "\\(2^3\\times3\\times5\\)",
+            "\\(2^4\\times15\\)",
+            "\\(24\\times10\\)"
+          ],
+          "answer": 0,
+          "hint": "Keep factorising until every factor is prime, then collect equal prime factors.",
+          "steps": [
+            {
+              "explain": "Split 240 into factors and continue until the leaves are prime.",
+              "work": "\\(240=24\\times10=(2^3\\times3)\\times(2\\times5)\\)"
+            },
+            {
+              "explain": "Collect the four factors of 2.",
+              "work": "\\(240=2^4\\times3\\times5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
         }
       ]
     },
@@ -3358,6 +3513,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q3ai",
+          "type": "mc",
+          "stem": "Fully simplify \\(y^5 \\times y^3 \\times y^{-6}\\), expressing your answer with positive index values.",
+          "options": [
+            "\\(y^{-90}\\)",
+            "\\(\\frac{1}{y^2}\\)",
+            "\\(y^2\\)",
+            "\\(y^{14}\\)"
+          ],
+          "answer": 2,
+          "hint": "When multiplying terms with the same base \\(y\\), add all the indices together: \\(y^a \\times y^b \\times y^c = y^{a + b + c}\\).",
+          "keyPoints": [
+            {
+              "text": "y^5 \\times y^3 \\times y^{-6}",
+              "note": "When multiplying terms with the same base \\(y\\), add all the indices together: \\(y^a \\times y^b \\times y^c = y^{a + b + c}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the multiplication index law",
+              "work": "For the same base \\(y\\), \\(y^a \\times y^b \\times y^c = y^{a + b + c}\\)."
+            },
+            {
+              "explain": "Add the exponents",
+              "work": "\\(5 + 3 + (-6) = 8 - 6 = 2\\)."
+            },
+            {
+              "explain": "Write the simplified power",
+              "work": "\\(y^5 \\times y^3 \\times y^{-6} = y^2\\)."
+            },
+            {
+              "explain": "Check the positive index condition",
+              "work": "The exponent \\(2\\) is already positive, so the final answer is \\(y^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q3aii",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{(2a^2b)^3}{4a^2b^4}\\), expressing your answer with positive index values.",
+          "options": [
+            "\\(\\frac{a^4}{2b}\\)",
+            "\\(\\frac{2a^3}{b}\\)",
+            "\\(2a^4b\\)",
+            "\\(\\frac{2a^4}{b}\\)"
+          ],
+          "answer": 3,
+          "hint": "Cube every factor inside the numerator bracket — including the coefficient \\(2^3 = 8\\) — then simplify the numerical fraction and subtract indices for \\(a\\) and \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{(2a^2b)^3}{4a^2b^4}",
+              "note": "Cube every factor inside the numerator bracket — including the coefficient \\(2^3 = 8\\) — then simplify the numerical fraction and subtract indices for \\(a\\) and \\(b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the power of a product in the numerator",
+              "work": "\\((2a^2b)^3 = 2^3 \\cdot (a^2)^3 \\cdot b^3 = 8a^6b^3\\)."
+            },
+            {
+              "explain": "Rewrite the fraction",
+              "work": "\\(\\frac{8a^6b^3}{4a^2b^4}\\)."
+            },
+            {
+              "explain": "Simplify coefficients and subtract indices",
+              "work": "\\(\\frac{8}{4} = 2\\), \\(\\frac{a^6}{a^2} = a^{6-2} = a^4\\), and \\(\\frac{b^3}{b^4} = b^{3-4} = b^{-1}\\)."
+            },
+            {
+              "explain": "Convert negative index to positive index",
+              "work": "\\(2a^4b^{-1} = \\frac{2a^4}{b}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q3aiii",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\left(\\frac{xy^{-2}}{x^2z^{-1}}\\right)^{-2}\\), expressing your answer with positive index values.",
+          "options": [
+            "\\(\\frac{x^2y^4}{z^2}\\)",
+            "\\(\\frac{z^2}{x^2y^4}\\)",
+            "\\(\\frac{x^6y^4}{z^2}\\)",
+            "\\(\\frac{x^2}{y^4z^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the outer negative exponent by flipping the fraction inside to make the outer power \\(+2\\), simplify the inside to positive indices, and then square every factor.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{xy^{-2}}{x^2z^{-1}}\\right)^{-2}",
+              "note": "Apply the outer negative exponent by flipping the fraction inside to make the outer power \\(+2\\), simplify the inside to positive indices, and then square every factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the fraction to remove the outer negative sign",
+              "work": "\\(\\left(\\frac{xy^{-2}}{x^2z^{-1}}\\right)^{-2} = \\left(\\frac{x^2z^{-1}}{xy^{-2}}\\right)^{2}\\)."
+            },
+            {
+              "explain": "Simplify inside the bracket using positive indices",
+              "work": "\\(\\frac{x^2}{x} = x\\), \\(y^{-2}\\) in the denominator moves up as \\(y^2\\), and \\(z^{-1}\\) in the numerator moves down as \\(z\\): \\(\\left(\\frac{xy^2}{z}\\right)^2\\)."
+            },
+            {
+              "explain": "Apply the outer power of \\(2\\) to every factor",
+              "work": "\\(\\frac{x^2 (y^2)^2}{z^2}\\)."
+            },
+            {
+              "explain": "Multiply the exponents on \\(y\\)",
+              "work": "\\((y^2)^2 = y^4\\), giving the final answer \\(\\frac{x^2y^4}{z^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3397,6 +3669,41 @@
             }
           ],
           "xp": 2
+        },
+        {
+          "id": "y8-revision-2020-q29",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write \\(90\\) as a product of its prime factors.",
+          "options": [
+            "\\(2\\times3^2\\times5\\)",
+            "\\(2\\times3\\times5\\)",
+            "\\(2^2\\times3\\times5\\)",
+            "\\(9\\times10\\)"
+          ],
+          "answer": 0,
+          "hint": "Split 90 into prime factors, then write repeated primes as powers.",
+          "steps": [
+            {
+              "explain": "Factor 90 into two smaller composite factors.",
+              "work": "\\(90=9\\times10\\)"
+            },
+            {
+              "explain": "Factor each one completely.",
+              "work": "\\(9=3\\times3,\\quad10=2\\times5\\)"
+            },
+            {
+              "explain": "Collect the repeated factor of 3.",
+              "work": "\\(90=2\\times3^2\\times5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
         }
       ]
     },
@@ -5130,6 +5437,84 @@
             {
               "explain": "Since \\(680 = 68 \\times 10\\) and no larger two-digit \\(n\\) works, the largest two-digit integer is \\(n = 77\\).",
               "work": "\\(\\text{Answer: } n = 77\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q3bi",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(2^{2x+1} = 32\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = 2\\)",
+            "\\(x = 3\\)",
+            "\\(x = \\frac{15}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Express \\(32\\) as a power of \\(2\\) (\\(32 = 2^5\\)), then equate the exponents on both sides and solve the linear equation.",
+          "keyPoints": [
+            {
+              "text": "2^{2x+1} = 32",
+              "note": "Express \\(32\\) as a power of \\(2\\) (\\(32 = 2^5\\)), then equate the exponents on both sides and solve the linear equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(32\\) with base \\(2\\)",
+              "work": "Since \\(2^5 = 32\\), the equation becomes \\(2^{2x+1} = 2^5\\)."
+            },
+            {
+              "explain": "Equate the exponents",
+              "work": "Because the bases are equal (and not \\(0, 1,\\) or \\(-1\\)), \\(2x + 1 = 5\\)."
+            },
+            {
+              "explain": "Solve the linear equation",
+              "work": "Subtract \\(1\\): \\(2x = 4\\). Divide by \\(2\\): \\(x = 2\\)."
+            },
+            {
+              "explain": "Verify by substitution",
+              "work": "\\(2^{2(2)+1} = 2^5 = 32\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q3bii",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(3^{x+4} = \\frac{1}{27^x}\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = -2\\)",
+            "\\(x = -1\\)",
+            "\\(x = 1\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite \\(27\\) as \\(3^3\\), so \\(\\frac{1}{27^x} = \\frac{1}{3^{3x}} = 3^{-3x}\\). Then equate the exponents and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "3^{x+4} = \\frac{1}{27^x}",
+              "note": "Rewrite \\(27\\) as \\(3^3\\), so \\(\\frac{1}{27^x} = \\frac{1}{3^{3x}} = 3^{-3x}\\). Then equate the exponents and solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(27^x\\) with base \\(3\\)",
+              "work": "Since \\(27 = 3^3\\), we have \\(27^x = (3^3)^x = 3^{3x}\\)."
+            },
+            {
+              "explain": "Rewrite the reciprocal using a negative index",
+              "work": "\\(\\frac{1}{3^{3x}} = 3^{-3x}\\), so \\(3^{x+4} = 3^{-3x}\\)."
+            },
+            {
+              "explain": "Equate the exponents",
+              "work": "\\(x + 4 = -3x\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "Add \\(3x\\) to both sides: \\(4x + 4 = 0 \\implies 4x = -4 \\implies x = -1\\)."
             }
           ],
           "timeLimit": 60,

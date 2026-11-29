@@ -4700,6 +4700,142 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 178\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"178\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"64,34 212,34 242,146 94,146\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"64\" y1=\"34\" x2=\"242\" y2=\"146\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"130,29 138,34 130,39\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"136,29 144,34 136,39\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"160,141 168,146 160,151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"166,141 174,146 166,151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"73,94 78,86 84,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polyline points=\"221,94 226,86 232,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"116\" y=\"52\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">30°</text><text x=\"98\" y=\"84\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">50°</text><text x=\"192\" y=\"138\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"800\" fill=\"#0f172a\">x°</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"800\" fill=\"#0f172a\">y°</text><text x=\"50\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">A</text><text x=\"218\" y=\"34\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">D</text><text x=\"248\" y=\"156\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">C</text><text x=\"80\" y=\"158\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\">B</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8a",
+          "type": "mc",
+          "stem": "Which of the following is a valid test for congruent triangles?",
+          "options": [
+            "SAA",
+            "AAA",
+            "SSA",
+            "RHA"
+          ],
+          "answer": 0,
+          "hint": "The four valid congruence tests are SSS, SAS, AAS (also written SAA), and RHS. AAA only proves similarity, not congruence.",
+          "keyPoints": [
+            {
+              "text": "test for congruent triangles",
+              "note": "The four valid congruence tests are SSS, SAS, AAS (also written SAA), and RHS. AAA only proves similarity, not congruence."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the four congruence tests",
+              "work": "Two triangles are congruent if they satisfy SSS, SAS, AAS (equivalent to SAA), or RHS."
+            },
+            {
+              "explain": "Eliminate AAA",
+              "work": "AAA only guarantees the triangles are similar (same shape, possibly different sizes), not congruent."
+            },
+            {
+              "explain": "Eliminate SSA and RHA",
+              "work": "SSA is ambiguous and does not guarantee congruence in general; RHA is not a standard congruence test (the right-angle test requires hypotenuse and side, RHS)."
+            },
+            {
+              "explain": "Select the valid test",
+              "work": "SAA (two angles and a corresponding side, equivalent to AAS) is a valid test for congruent triangles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8bi",
+          "type": "mc",
+          "stem": "Two connected triangles \\(\\triangle MLN\\) and \\(\\triangle MPN\\) are drawn below. Which congruence test proves that \\(\\triangle MLN \\equiv \\triangle MPN\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"244,206 48,206 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"244,206 138,32 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"206\" x2=\"124\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.6\"/><path d=\"M 65.7 189.7 A 24 24 0 0 1 72.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 151.5 54.2 A 26 26 0 0 1 134.5 57.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 212.9 187.9 A 36 36 0 0 0 208.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 221.1 168.4 A 44 44 0 0 0 206.0 183.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"134\" y=\"24\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">P</text><text x=\"106\" y=\"132\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">N</text><text x=\"40\" y=\"224\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">L</text><text x=\"250\" y=\"212\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">M</text><text x=\"80\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"140\" y=\"76\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"186\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"190\" y=\"164\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"146\" y=\"224\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">12</text><text x=\"203\" y=\"115\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text></svg>"
+          },
+          "options": [
+            "RHS",
+            "AAS (or SAA)",
+            "SAS",
+            "SSS"
+          ],
+          "answer": 1,
+          "hint": "List the equal pairs between \\(\\triangle MLN\\) and \\(\\triangle MPN\\): two pairs of equal angles (\\(40^\\circ\\) and \\(29^\\circ\\)) plus the shared side \\(MN\\).",
+          "keyPoints": [
+            {
+              "text": "\\triangle MLN \\equiv \\triangle MPN",
+              "note": "List the equal pairs between \\(\\triangle MLN\\) and \\(\\triangle MPN\\): two pairs of equal angles (\\(40^\\circ\\) and \\(29^\\circ\\)) plus the shared side \\(MN\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two pairs of equal angles",
+              "work": "From the diagram (highlighted in red and blue), \\(\\angle NLM = \\angle NPM = 40^\\circ\\) (given) and \\(\\angle NML = \\angle NMP = 29^\\circ\\) (given).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"244,206 48,206 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"244,206 138,32 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"206\" x2=\"124\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.6\"/><path d=\"M 48.0 206.0 L 65.7 189.7 A 24 24 0 0 1 72.0 206.0 Z\" fill=\"rgba(220,38,38,0.16)\" stroke=\"none\"/><path d=\"M 65.7 189.7 A 24 24 0 0 1 72.0 206.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 138.0 32.0 L 151.5 54.2 A 26 26 0 0 1 134.5 57.8 Z\" fill=\"rgba(220,38,38,0.16)\" stroke=\"none\"/><path d=\"M 151.5 54.2 A 26 26 0 0 1 134.5 57.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 244.0 206.0 L 212.9 187.9 A 36 36 0 0 0 208.0 206.0 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"none\"/><path d=\"M 212.9 187.9 A 36 36 0 0 0 208.0 206.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 244.0 206.0 L 221.1 168.4 A 44 44 0 0 0 206.0 183.8 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"none\"/><path d=\"M 221.1 168.4 A 44 44 0 0 0 206.0 183.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><text x=\"134\" y=\"24\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">P</text><text x=\"106\" y=\"132\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">N</text><text x=\"40\" y=\"224\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">L</text><text x=\"250\" y=\"212\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">M</text><text x=\"80\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">40°</text><text x=\"140\" y=\"76\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">40°</text><text x=\"186\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#2563eb\">29°</text><text x=\"190\" y=\"164\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#2563eb\">29°</text><text x=\"146\" y=\"224\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">12</text><text x=\"203\" y=\"115\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the equal corresponding side",
+              "work": "Side \\(MN\\) is common to both \\(\\triangle MLN\\) and \\(\\triangle MPN\\) (highlighted in green), so \\(MN = MN\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"244,206 48,206 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"244,206 138,32 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"206\" x2=\"124\" y2=\"136\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M 65.7 189.7 A 24 24 0 0 1 72.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 151.5 54.2 A 26 26 0 0 1 134.5 57.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 212.9 187.9 A 36 36 0 0 0 208.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 221.1 168.4 A 44 44 0 0 0 206.0 183.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"134\" y=\"24\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">P</text><text x=\"106\" y=\"132\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">N</text><text x=\"40\" y=\"224\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">L</text><text x=\"250\" y=\"212\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">M</text><text x=\"80\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"140\" y=\"76\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"186\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"190\" y=\"164\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"146\" y=\"224\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">12</text><text x=\"203\" y=\"115\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the correspondence of side \\(MN\\)",
+              "work": "In both triangles, \\(MN\\) is opposite the \\(40^\\circ\\) angle (\\(\\angle L\\) and \\(\\angle P\\)), so it is a matching side."
+            },
+            {
+              "explain": "Conclude the congruence test",
+              "work": "Two pairs of equal angles and a matching pair of sides gives \\(\\triangle MLN \\equiv \\triangle MPN\\) by AAS (or SAA)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8bii",
+          "type": "mc",
+          "stem": "Given that \\(\\triangle MLN \\equiv \\triangle MPN\\) in the diagram below, find the value of \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"244,206 48,206 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"244,206 138,32 124,136\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"206\" x2=\"124\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.6\"/><path d=\"M 65.7 189.7 A 24 24 0 0 1 72.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 151.5 54.2 A 26 26 0 0 1 134.5 57.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 212.9 187.9 A 36 36 0 0 0 208.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 221.1 168.4 A 44 44 0 0 0 206.0 183.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"134\" y=\"24\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">P</text><text x=\"106\" y=\"132\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">N</text><text x=\"40\" y=\"224\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">L</text><text x=\"250\" y=\"212\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">M</text><text x=\"80\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"140\" y=\"76\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"186\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"190\" y=\"164\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"146\" y=\"224\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#111827\">12</text><text x=\"203\" y=\"115\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text></svg>"
+          },
+          "options": [
+            "\\(40\\)",
+            "\\(6\\)",
+            "\\(12\\)",
+            "\\(29\\)"
+          ],
+          "answer": 2,
+          "hint": "Match the corresponding vertices in \\(\\triangle MLN \\equiv \\triangle MPN\\): side \\(MP\\) corresponds directly to side \\(ML\\).",
+          "keyPoints": [
+            {
+              "text": "\\triangle MLN \\equiv \\triangle MPN",
+              "note": "Match the corresponding vertices in \\(\\triangle MLN \\equiv \\triangle MPN\\): side \\(MP\\) corresponds directly to side \\(ML\\)."
+            },
+            {
+              "text": "value of \\(x\\)",
+              "note": "Focus on this key detail: Identify the matching sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the vertex order in the congruence statement",
+              "work": "In \\(\\triangle MLN \\equiv \\triangle MPN\\), vertex \\(M\\) corresponds to \\(M\\), \\(L\\) corresponds to \\(P\\), and \\(N\\) corresponds to \\(N\\)."
+            },
+            {
+              "explain": "Identify the matching sides",
+              "work": "Therefore side \\(MP\\) (length \\(x\\)) matches side \\(ML\\) (length \\(12\\)), both highlighted in red.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect width=\"300\" height=\"240\" fill=\"#ffffff\"/><polygon points=\"244,206 48,206 124,136\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"244,206 138,32 124,136\" fill=\"rgba(22,163,74,0.08)\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"206\" x2=\"124\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"206\" x2=\"48\" y2=\"206\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"244\" y1=\"206\" x2=\"138\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 65.7 189.7 A 24 24 0 0 1 72.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 151.5 54.2 A 26 26 0 0 1 134.5 57.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 212.9 187.9 A 36 36 0 0 0 208.0 206.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 221.1 168.4 A 44 44 0 0 0 206.0 183.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"134\" y=\"24\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">P</text><text x=\"106\" y=\"132\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">N</text><text x=\"40\" y=\"224\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">L</text><text x=\"250\" y=\"212\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">M</text><text x=\"80\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"140\" y=\"76\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">40°</text><text x=\"186\" y=\"196\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"190\" y=\"164\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">29°</text><text x=\"146\" y=\"224\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13.5\" fill=\"#dc2626\">12</text><text x=\"203\" y=\"115\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the property of congruent triangles",
+              "work": "Matching sides in congruent triangles are equal, so \\(MP = ML\\)."
+            },
+            {
+              "explain": "State the value of \\(x\\)",
+              "work": "\\(x = 12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10341,6 +10477,149 @@
             }
           ],
           "xp": 2
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8di",
+          "type": "mc",
+          "stem": "\\(ABCD\\) is a square. Points \\(E, F, G\\) and \\(H\\) divide each of the square's sides in the ratio \\(a : b\\) as shown below, with \\(HE = c\\) and \\(\\angle AEH = \\theta\\). Which congruence test proves \\(\\triangle AEH \\equiv \\triangle BFE\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "SAS",
+            "SSS",
+            "AAS",
+            "RHS"
+          ],
+          "answer": 0,
+          "hint": "Compare the two legs \\(a\\) and \\(b\\) of \\(\\triangle AEH\\) and \\(\\triangle BFE\\), and note the \\(90^\\circ\\) corner angle included between those two legs.",
+          "keyPoints": [
+            {
+              "text": "ABCD\\) is a square",
+              "note": "Compare the two legs \\(a\\) and \\(b\\) of \\(\\triangle AEH\\) and \\(\\triangle BFE\\), and note the \\(90^\\circ\\) corner angle included between those two legs."
+            },
+            {
+              "text": "\\triangle AEH \\equiv \\triangle BFE",
+              "note": "Focus on this key detail: Match the two pairs of equal sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two triangles to compare",
+              "work": "Highlight \\(\\triangle AEH\\) (blue) and \\(\\triangle BFE\\) (green) in the corners of square \\(ABCD\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><polygon points=\"52,36 188,36 52,96\" fill=\"rgba(37,99,235,0.16)\"/><polygon points=\"248,36 248,172 188,36\" fill=\"rgba(22,163,74,0.16)\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the two pairs of equal sides",
+              "work": "\\(AE = BF = a\\) (given) and \\(AH = BE = b\\) (given)."
+            },
+            {
+              "explain": "Match the included right angle",
+              "work": "Because \\(ABCD\\) is a square, \\(\\angle HAE = \\angle EBF = 90^\\circ\\), and each \\(90^\\circ\\) angle lies directly between the sides of lengths \\(a\\) and \\(b\\)."
+            },
+            {
+              "explain": "Conclude the congruence test",
+              "work": "Two sides and the included angle are equal, so \\(\\triangle AEH \\equiv \\triangle BFE\\) by SAS."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8dii",
+          "type": "mc",
+          "stem": "In square \\(ABCD\\) below, points \\(E, F, G\\) and \\(H\\) divide each side in the ratio \\(a : b\\) and \\(\\triangle AEH \\equiv \\triangle BFE\\). Name the two other triangles in the diagram that are also congruent to \\(\\triangle AEH\\) and \\(\\triangle BFE\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "\\(\\triangle AEF\\) and \\(\\triangle CDG\\)",
+            "\\(\\triangle CGF\\) and \\(\\triangle DHG\\)",
+            "\\(\\triangle EFH\\) and \\(\\triangle FGH\\)",
+            "\\(\\triangle CFG\\) and \\(\\triangle DGH\\)"
+          ],
+          "answer": 1,
+          "hint": "Look at the other two corner right-angled triangles at vertices \\(C\\) and \\(D\\), and list their vertices in matching order (right-angle vertex first, then the side of length \\(a\\), then the side of length \\(b\\)).",
+          "keyPoints": [
+            {
+              "text": "two other triangles",
+              "note": "Look at the other two corner right-angled triangles at vertices \\(C\\) and \\(D\\), and list their vertices in matching order (right-angle vertex first, then the side of length \\(a\\), then the side of length \\(b\\))."
+            },
+            {
+              "text": "congruent to \\(\\triangle AEH\\)",
+              "note": "Focus on this key detail: Match the corner triangle at \\(C\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the vertex order of \\(\\triangle AEH\\) and \\(\\triangle BFE\\)",
+              "work": "In \\(\\triangle AEH\\): \\(A\\) is the \\(90^\\circ\\) corner, \\(AE = a\\), \\(AH = b\\). In \\(\\triangle BFE\\): \\(B\\) is the \\(90^\\circ\\) corner, \\(BF = a\\), \\(BE = b\\)."
+            },
+            {
+              "explain": "Match the corner triangle at \\(C\\)",
+              "work": "\\(C\\) is the \\(90^\\circ\\) corner, \\(CG = a\\), \\(CF = b\\), giving \\(\\triangle CGF\\) (shaded green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><polygon points=\"52,36 188,36 52,96\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"248,36 248,172 188,36\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"248,232 112,232 248,172\" fill=\"rgba(22,163,74,0.18)\"/><polygon points=\"52,232 52,96 112,232\" fill=\"rgba(22,163,74,0.18)\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the corner triangle at \\(D\\)",
+              "work": "\\(D\\) is the \\(90^\\circ\\) corner, \\(DH = a\\), \\(DG = b\\), giving \\(\\triangle DHG\\) (shaded green)."
+            },
+            {
+              "explain": "State both congruent triangles",
+              "work": "The two other congruent triangles are \\(\\triangle CGF\\) and \\(\\triangle DHG\\) (all four corner triangles have legs \\(a\\) and \\(b\\) with an included \\(90^\\circ\\) angle)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8diii",
+          "type": "mc",
+          "stem": "In square \\(ABCD\\) below, all four corner triangles \\(\\triangle AEH, \\triangle BFE, \\triangle CGF,\\) and \\(\\triangle DHG\\) are congruent. Why is \\(HE = EF = FG = GH\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "All four segments bisect the sides of \\(ABCD\\)",
+            "Alternate angles on parallel lines are equal",
+            "Matching sides in congruent triangles are equal",
+            "Opposite sides of a square are equal"
+          ],
+          "answer": 2,
+          "hint": "Each segment \\(HE, EF, FG, GH\\) is the hypotenuse of one of the four congruent corner triangles.",
+          "keyPoints": [
+            {
+              "text": "HE = EF = FG = GH",
+              "note": "Each segment \\(HE, EF, FG, GH\\) is the hypotenuse of one of the four congruent corner triangles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the role of \\(HE, EF, FG,\\) and \\(GH\\)",
+              "work": "Each red segment is the hypotenuse opposite the \\(90^\\circ\\) corner in one of the four congruent corner triangles.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#dc2626\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Match corresponding sides across the four triangles",
+              "work": "Since \\(\\triangle AEH \\equiv \\triangle BFE \\equiv \\triangle CGF \\equiv \\triangle DHG\\), their hypotenuses \\(HE, EF, FG,\\) and \\(GH\\) are corresponding (matching) sides."
+            },
+            {
+              "explain": "Apply the congruence property",
+              "work": "Matching sides in congruent triangles are equal."
+            },
+            {
+              "explain": "Conclude the equality",
+              "work": "Therefore \\(HE = EF = FG = GH = c\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

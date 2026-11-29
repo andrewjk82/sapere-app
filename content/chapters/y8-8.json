@@ -2283,6 +2283,61 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 168\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"64,140 184,140 184,28\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polyline points=\"172,140 172,128 184,128\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"114\" y=\"76\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">15 cm</text><text x=\"196\" y=\"88\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">x cm</text><text x=\"124\" y=\"158\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">13 cm</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y8-yr-q7ai",
+          "type": "mc",
+          "stem": "Find the value of the pronumeral \\(x\\) to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><line x1=\"104\" y1=\"24\" x2=\"54.1\" y2=\"106.0\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"279.1\" y2=\"130.6\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"54.1\" y1=\"106.0\" x2=\"279.1\" y2=\"130.6\" stroke=\"#111827\" stroke-width=\"1.7\"/><polyline points=\"97.2,35.1 108.3,41.9 115.1,30.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"58\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3.7 cm</text><text x=\"195\" y=\"64\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"164\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">7.3 cm</text></svg>"
+          },
+          "options": [
+            "\\(6.2\\text{ cm}\\)",
+            "\\(6.3\\text{ cm}\\)",
+            "\\(8.2\\text{ cm}\\)",
+            "\\(3.6\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Identify the hypotenuse (the side opposite the \\(90^\\circ\\) right angle, \\(7.3\\text{ cm}\\)). Since \\(x\\) is a shorter side, subtract the squares: \\(x^2 = 7.3^2 - 3.7^2\\).",
+          "keyPoints": [
+            {
+              "text": "pronumeral",
+              "note": "Identify the hypotenuse (the side opposite the \\(90^\\circ\\) right angle, \\(7.3\\text{ cm}\\)). Since \\(x\\) is a shorter side, subtract the squares: \\(x^2 = 7.3^2 - 3.7^2\\)."
+            },
+            {
+              "text": "1\\) decimal place",
+              "note": "Focus on this key detail: Apply Pythagoras' theorem for a shorter side."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse",
+              "work": "The side opposite the right angle is \\(7.3\\text{ cm}\\) (highlighted in red), so \\(c = 7.3\\) and \\(x\\) is a shorter side.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><line x1=\"104\" y1=\"24\" x2=\"54.1\" y2=\"106.0\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"279.1\" y2=\"130.6\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"54.1\" y1=\"106.0\" x2=\"279.1\" y2=\"130.6\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polyline points=\"97.2,35.1 108.3,41.9 115.1,30.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"58\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3.7 cm</text><text x=\"195\" y=\"64\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"164\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">7.3 cm</text><rect x=\"91.0\" y=\"146.0\" width=\"146\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"164\" y=\"158.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#dc2626\">hypotenuse (opposite 90°)</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem for a shorter side",
+              "work": "\\(x^2 + 3.7^2 = 7.3^2 \\implies x^2 = 7.3^2 - 3.7^2\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><line x1=\"104\" y1=\"24\" x2=\"54.1\" y2=\"106.0\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"104\" y1=\"24\" x2=\"279.1\" y2=\"130.6\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"54.1\" y1=\"106.0\" x2=\"279.1\" y2=\"130.6\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polyline points=\"97.2,35.1 108.3,41.9 115.1,30.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"58\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">3.7 cm</text><text x=\"195\" y=\"64\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"164\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#dc2626\">7.3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the squares and subtract",
+              "work": "\\(7.3^2 = 53.29\\) and \\(3.7^2 = 13.69\\), so \\(x^2 = 53.29 - 13.69 = 39.6\\)."
+            },
+            {
+              "explain": "Take the square root and round to \\(1\\) decimal place",
+              "work": "\\(x = \\sqrt{39.6} \\approx 6.2929\\ldots \\approx 6.3\\text{ cm}\\) (1 d.p.).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect width=\"320\" height=\"165\" fill=\"#ffffff\"/><line x1=\"104\" y1=\"24\" x2=\"54.1\" y2=\"106.0\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"104\" y1=\"24\" x2=\"279.1\" y2=\"130.6\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"54.1\" y1=\"106.0\" x2=\"279.1\" y2=\"130.6\" stroke=\"#111827\" stroke-width=\"1.7\"/><polyline points=\"97.2,35.1 108.3,41.9 115.1,30.8\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"58\" y=\"64\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">3.7 cm</text><text x=\"195\" y=\"64\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#16a34a\">x<tspan font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\"> cm</tspan></text><text x=\"164\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">7.3 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4004,6 +4059,103 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 184\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"104\" x2=\"286\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"16\" x2=\"56\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"166\" cy=\"104\" r=\"66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"56,104 126.4,51.2 166,104\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polyline points=\"118.4,57.2 124.4,65.2 132.4,59.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"44\" y=\"120\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">O</text><text x=\"166\" y=\"122\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">Q(5, 0)</text><text x=\"120.4\" y=\"43.2\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">P</text><text x=\"154.2\" y=\"73.6\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\">3</text><text x=\"292\" y=\"108\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">x</text><text x=\"44\" y=\"22\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">y</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y8-yr-q7aii",
+          "type": "mc",
+          "stem": "Find the exact length of \\(CD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"44,126 132,34 306,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"132\" y1=\"34\" x2=\"132\" y2=\"126\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><polyline points=\"121,126 121,115 132,115\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"44\" y1=\"146\" x2=\"132\" y2=\"146\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"51,142 44,146 51,150\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"125,142 132,146 125,150\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"88\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text><text x=\"36\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"132\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"310\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"132\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"74\" y=\"74\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">7 cm</text><text x=\"226\" y=\"70\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">15 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\sqrt{160}\\text{ cm}\\)",
+            "\\(\\sqrt{176}\\text{ cm}\\)",
+            "\\(\\sqrt{192}\\text{ cm}\\)",
+            "\\(\\sqrt{258}\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use Pythagoras' theorem twice: first in the left right-angled triangle \\(\\triangle ABD\\) to find \\(BD^2\\), then in the right-angled triangle \\(\\triangle BCD\\) to find \\(CD\\).",
+          "keyPoints": [
+            {
+              "text": "exact length of \\(CD\\)",
+              "note": "Use Pythagoras' theorem twice: first in the left right-angled triangle \\(\\triangle ABD\\) to find \\(BD^2\\), then in the right-angled triangle \\(\\triangle BCD\\) to find \\(CD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(BD^2\\) in right-angled \\(\\triangle ABD\\)",
+              "work": "In \\(\\triangle ABD\\) (shaded blue), \\(AB = 7\\text{ cm}\\) is the hypotenuse and \\(AD = 4\\text{ cm}\\): \\(BD^2 = 7^2 - 4^2 = 49 - 16 = 33\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"44,126 132,34 132,126\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"44,126 132,34 306,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"132\" y1=\"34\" x2=\"132\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><polyline points=\"121,126 121,115 132,115\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"44\" y1=\"146\" x2=\"132\" y2=\"146\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"51,142 44,146 51,150\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"125,142 132,146 125,150\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"88\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">4 cm</text><text x=\"36\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"132\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"310\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"132\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"74\" y=\"74\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#2563eb\">7 cm</text><text x=\"226\" y=\"70\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Keep \\(BD^2 = 33\\) in exact form",
+              "work": "Keeping \\(BD^2 = 33\\) avoids rounding error before the second Pythagoras calculation."
+            },
+            {
+              "explain": "Apply Pythagoras' theorem in \\(\\triangle BCD\\)",
+              "work": "In \\(\\triangle BCD\\) (shaded green), \\(BC = 15\\text{ cm}\\) is the hypotenuse: \\(CD^2 = BC^2 - BD^2 = 15^2 - 33 = 225 - 33 = 192\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"132,126 132,34 306,126\" fill=\"rgba(22,163,74,0.12)\"/><polygon points=\"44,126 132,34 306,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"/><line x1=\"132\" y1=\"34\" x2=\"132\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><polyline points=\"121,126 121,115 132,115\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"44\" y1=\"146\" x2=\"132\" y2=\"146\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"51,142 44,146 51,150\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"125,142 132,146 125,150\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"88\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">4 cm</text><text x=\"36\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"132\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"310\" y=\"142\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"132\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"74\" y=\"74\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#111827\">7 cm</text><text x=\"226\" y=\"70\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"13\" fill=\"#16a34a\">15 cm</text><line x1=\"132\" y1=\"126\" x2=\"306\" y2=\"126\" stroke=\"#16a34a\" stroke-width=\"3\"/><rect x=\"133.0\" y=\"76.0\" width=\"58\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"162\" y=\"88.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#dc2626\">BD² = 33</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the square root for the exact length",
+              "work": "\\(CD = \\sqrt{192}\\text{ cm}\\) (which also simplifies to \\(8\\sqrt{3}\\text{ cm}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8dix",
+          "type": "mc",
+          "stem": "From square \\(ABCD\\) below, the area of \\(ABCD\\) is both \\((a + b)^2\\) and \\(2ab + c^2\\). Equating these two expressions gives \\((a + b)^2 = 2ab + c^2\\). Which algebraic steps correctly prove Pythagoras' theorem \\(a^2 + b^2 = c^2\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "Expand \\((a + b)^2 = a^2 + 2ab + b^2\\), then subtract \\(2ab\\) from both sides to get \\(a^2 + b^2 = c^2\\)",
+            "Expand \\((a + b)^2 = a^2 + b^2\\), then cancel \\(2ab\\) on the right-hand side",
+            "Take the square root of both sides to get \\(a + b = 2ab + c\\)",
+            "Divide both sides by \\(2ab\\) to get \\(a^2 + b^2 = c^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand the perfect square \\((a + b)^2\\) on the left-hand side into three terms, then cancel the identical \\(2ab\\) term from both sides.",
+          "keyPoints": [
+            {
+              "text": "(a + b)^2 = 2ab + c^2",
+              "note": "Expand the perfect square \\((a + b)^2\\) on the left-hand side into three terms, then cancel the identical \\(2ab\\) term from both sides."
+            },
+            {
+              "text": "a^2 + b^2 = c^2",
+              "note": "Focus on this key detail: Expand the perfect square on the left-hand side."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Equate the two area expressions for square \\(ABCD\\)",
+              "work": "Both \\((a + b)^2\\) and \\(2ab + c^2\\) represent the exact area of \\(ABCD\\), so \\((a + b)^2 = 2ab + c^2\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><polygon points=\"52,36 188,36 52,96\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"248,36 248,172 188,36\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"248,232 112,232 248,172\" fill=\"rgba(22,163,74,0.18)\"/><polygon points=\"52,232 52,96 112,232\" fill=\"rgba(22,163,74,0.18)\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"rgba(220,38,38,0.14)\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><rect x=\"137.0\" y=\"124.0\" width=\"26\" height=\"20\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"150\" y=\"139.6\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\">c²</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Expand the perfect square on the left-hand side",
+              "work": "\\((a + b)^2 = a^2 + 2ab + b^2\\), giving \\(a^2 + 2ab + b^2 = 2ab + c^2\\)."
+            },
+            {
+              "explain": "Subtract \\(2ab\\) from both sides",
+              "work": "\\(a^2 + 2ab + b^2 - 2ab = 2ab + c^2 - 2ab\\)."
+            },
+            {
+              "explain": "Conclude Pythagoras' theorem",
+              "work": "The \\(2ab\\) terms cancel cleanly, proving \\(a^2 + b^2 = c^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -1124,6 +1124,51 @@
             "origin": "teacher",
             "note": "Loose sheet not included in the paper; stem reworded only to describe the second construction."
           }
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8dv",
+          "type": "mc",
+          "stem": "In square \\(ABCD\\) below, \\(\\angle AHE = 90^\\circ - \\theta\\) and \\(\\angle DHG = \\theta\\). Which geometric relationship proves that \\(\\angle EHG = 90^\\circ\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "\\((90^\\circ - \\theta) + \\angle EHG + \\theta = 180^\\circ\\) (angles on straight line \\(AD\\) are supplementary)",
+            "\\((90^\\circ - \\theta) + \\angle EHG + \\theta = 360^\\circ\\) (angles at a point)",
+            "\\(\\angle EHG = \\angle HAE = 90^\\circ\\) (corresponding angles)",
+            "\\(\\angle EHG + \\theta = 180^\\circ\\) (co-interior angles)"
+          ],
+          "answer": 0,
+          "hint": "Point \\(H\\) lies on the straight side \\(AD\\) of the square, so the three adjacent angles \\(\\angle AHE\\), \\(\\angle EHG\\), and \\(\\angle DHG\\) form a straight angle of \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "\\angle EHG = 90^\\circ",
+              "note": "Point \\(H\\) lies on the straight side \\(AD\\) of the square, so the three adjacent angles \\(\\angle AHE\\), \\(\\angle EHG\\), and \\(\\angle DHG\\) form a straight angle of \\(180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe the straight line \\(AD\\) through point \\(H\\)",
+              "work": "The three adjacent angles \\(\\angle AHE\\), \\(\\angle EHG\\), and \\(\\angle DHG\\) lie on the straight side \\(AD\\) (highlighted in blue).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"232\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 52.0 96.0 L 52.0 76.0 A 20 20 0 0 1 70.3 87.9 Z\" fill=\"rgba(220,38,38,0.14)\" stroke=\"none\"/><path d=\"M 52.0 76.0 A 20 20 0 0 1 70.3 87.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 52.0 96.0 L 60.1 114.3 A 20 20 0 0 1 52.0 116.0 Z\" fill=\"rgba(220,38,38,0.14)\" stroke=\"none\"/><path d=\"M 60.1 114.3 A 20 20 0 0 1 52.0 116.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 52.0 96.0 L 72.1 87.1 A 22 22 0 0 1 60.9 116.1 Z\" fill=\"rgba(22,163,74,0.22)\" stroke=\"none\"/><path d=\"M 72.1 87.1 A 22 22 0 0 1 60.9 116.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><rect x=\"76.0\" y=\"94.0\" width=\"28\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"90\" y=\"106.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#16a34a\">90°</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the straight-line angle sum equation",
+              "work": "Angles on a straight line are supplementary: \\(\\angle AHE + \\angle EHG + \\angle DHG = 180^\\circ\\)."
+            },
+            {
+              "explain": "Substitute \\(\\angle AHE = 90^\\circ - \\theta\\) and \\(\\angle DHG = \\theta\\)",
+              "work": "\\((90^\\circ - \\theta) + \\angle EHG + \\theta = 180^\\circ\\)."
+            },
+            {
+              "explain": "Simplify to find \\(\\angle EHG\\)",
+              "work": "The \\(-\\theta\\) and \\(+\\theta\\) cancel, leaving \\(90^\\circ + \\angle EHG = 180^\\circ \\implies \\angle EHG = 90^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2006,6 +2051,61 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"190\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"56\" y=\"74\" width=\"188\" height=\"84\" fill=\"#f8fafc\" fill-opacity=\"0.45\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polygon points=\"80,54 144,158 196,126 132,22\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polyline points=\"190.8,117.5 182.2,122.7 187.5,131.2\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.8\"/><path d=\"M 164.0 74.0 L 185.0 74.0 A 21 21 0 0 1 175.0 91.9 Z\" fill=\"#3b82f6\" fill-opacity=\"0.22\"/><path d=\"M 185.0 74.0 A 21 21 0 0 1 175.0 91.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 144.0 158.0 L 165.3 144.9 A 25 25 0 0 1 169.0 158.0 Z\" fill=\"#10b981\" fill-opacity=\"0.22\"/><path d=\"M 165.3 144.9 A 25 25 0 0 1 169.0 158.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"45\" y=\"77\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">A</text><text x=\"45\" y=\"162\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">B</text><text x=\"253\" y=\"77\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">C</text><text x=\"253\" y=\"162\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">D</text><text x=\"71\" y=\"55\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">E</text><text x=\"140\" y=\"173\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">F</text><text x=\"206\" y=\"122\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">G</text><text x=\"132\" y=\"15\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">H</text><text x=\"168\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#0f172a\">I</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8c",
+          "type": "mc",
+          "stem": "Find the values of \\(x\\) and \\(y\\) in the diagram below, where \\(AB \\parallel CD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 235\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"235\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"76\" x2=\"272\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"132.5\" y1=\"194\" x2=\"272\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"88\" y1=\"22\" x2=\"132.5\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"200,76 192,71 194,76 192,81\" fill=\"#111827\"/><polygon points=\"200,194 192,189 194,194 192,199\" fill=\"#111827\"/><path d=\"M 83.0 76.0 A 19 19 0 0 1 97.2 57.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 121.0 76.0 A 19 19 0 0 1 106.8 94.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 148.5 194.0 A 16 16 0 1 1 128.5 178.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"22\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"278\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"278\" y=\"198\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"74\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">F</text><text x=\"108\" y=\"68\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">E</text><text x=\"140.5\" y=\"186\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"76\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">76°</text><text x=\"124\" y=\"98\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">x</text><text x=\"112.5\" y=\"216\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">y</text></svg>"
+          },
+          "options": [
+            "\\(x = 76^\\circ,\\; y = 104^\\circ\\)",
+            "\\(x = 104^\\circ,\\; y = 256^\\circ\\)",
+            "\\(x = 76^\\circ,\\; y = 284^\\circ\\)",
+            "\\(x = 76^\\circ,\\; y = 256^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "First find \\(x\\) using vertically opposite angles at \\(E\\). Then use co-interior angles on \\(AB \\parallel CD\\) to find \\(\\angle ECD\\), and subtract from \\(360^\\circ\\) to get reflex angle \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "values of \\(x\\) and \\(y\\)",
+              "note": "First find \\(x\\) using vertically opposite angles at \\(E\\). Then use co-interior angles on \\(AB \\parallel CD\\) to find \\(\\angle ECD\\), and subtract from \\(360^\\circ\\) to get reflex angle \\(y\\)."
+            },
+            {
+              "text": "AB \\parallel CD",
+              "note": "Focus on this key detail: Find \\(\\angle ECD\\) using co-interior angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(x\\) using vertically opposite angles",
+              "work": "\\(\\angle BEC = x\\) and \\(\\angle FEA = 76^\\circ\\) are vertically opposite angles (highlighted in red), so \\(x = 76^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 235\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"235\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"76\" x2=\"272\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"132.5\" y1=\"194\" x2=\"272\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"88\" y1=\"22\" x2=\"132.5\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"200,76 192,71 194,76 192,81\" fill=\"#111827\"/><polygon points=\"200,194 192,189 194,194 192,199\" fill=\"#111827\"/><path d=\"M 102.0 76.0 L 83.0 76.0 A 19 19 0 0 1 97.2 57.6 Z\" fill=\"rgba(220,38,38,0.16)\" stroke=\"none\"/><path d=\"M 83.0 76.0 A 19 19 0 0 1 97.2 57.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 102.0 76.0 L 121.0 76.0 A 19 19 0 0 1 106.8 94.4 Z\" fill=\"rgba(220,38,38,0.16)\" stroke=\"none\"/><path d=\"M 121.0 76.0 A 19 19 0 0 1 106.8 94.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 148.5 194.0 A 16 16 0 1 1 128.5 178.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"22\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"278\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"278\" y=\"198\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"74\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">F</text><text x=\"108\" y=\"68\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">E</text><text x=\"140.5\" y=\"186\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"76\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">76°</text><text x=\"124\" y=\"98\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#dc2626\">x</text><text x=\"112.5\" y=\"216\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\angle ECD\\) using co-interior angles",
+              "work": "Since \\(AB \\parallel CD\\), \\(x\\) and \\(\\angle ECD\\) (highlighted in blue) are co-interior angles and sum to \\(180^\\circ\\): \\(\\angle ECD = 180^\\circ - 76^\\circ = 104^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 235\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"235\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"76\" x2=\"272\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"132.5\" y1=\"194\" x2=\"272\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"88\" y1=\"22\" x2=\"132.5\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"200,76 192,71 194,76 192,81\" fill=\"#111827\"/><polygon points=\"200,194 192,189 194,194 192,199\" fill=\"#111827\"/><path d=\"M 83.0 76.0 A 19 19 0 0 1 97.2 57.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 102.0 76.0 L 121.0 76.0 A 19 19 0 0 1 106.8 94.4 Z\" fill=\"rgba(220,38,38,0.16)\" stroke=\"none\"/><path d=\"M 121.0 76.0 A 19 19 0 0 1 106.8 94.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 132.5 194.0 L 127.2 173.7 A 21 21 0 0 1 153.5 194.0 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 127.2 173.7 A 21 21 0 0 1 153.5 194.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"149.5\" y=\"168.0\" width=\"34\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"166.5\" y=\"180.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">104°</text><path d=\"M 148.5 194.0 A 16 16 0 1 1 128.5 178.5\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"22\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"278\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"278\" y=\"198\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"74\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">F</text><text x=\"108\" y=\"68\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">E</text><text x=\"140.5\" y=\"186\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"76\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">76°</text><text x=\"124\" y=\"98\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#dc2626\">x</text><text x=\"112.5\" y=\"216\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Find reflex angle \\(y\\) using angles at a point",
+              "work": "Angles in a full revolution around point \\(C\\) sum to \\(360^\\circ\\): \\(y + \\angle ECD = 360^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 235\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"235\" fill=\"#ffffff\"/><line x1=\"36\" y1=\"76\" x2=\"272\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"132.5\" y1=\"194\" x2=\"272\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"88\" y1=\"22\" x2=\"132.5\" y2=\"194\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"200,76 192,71 194,76 192,81\" fill=\"#111827\"/><polygon points=\"200,194 192,189 194,194 192,199\" fill=\"#111827\"/><path d=\"M 83.0 76.0 A 19 19 0 0 1 97.2 57.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 121.0 76.0 A 19 19 0 0 1 106.8 94.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 132.5 194.0 L 127.2 173.7 A 21 21 0 0 1 153.5 194.0 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 127.2 173.7 A 21 21 0 0 1 153.5 194.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"149.5\" y=\"168.0\" width=\"34\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"166.5\" y=\"180.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">104°</text><path d=\"M 132.5 194.0 L 148.5 194.0 A 16 16 0 1 1 128.5 178.5 Z\" fill=\"rgba(22,163,74,0.16)\" stroke=\"none\"/><path d=\"M 148.5 194.0 A 16 16 0 1 1 128.5 178.5\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><text x=\"22\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">A</text><text x=\"278\" y=\"80\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">B</text><text x=\"278\" y=\"198\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">D</text><text x=\"74\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">F</text><text x=\"108\" y=\"68\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">E</text><text x=\"140.5\" y=\"186\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">C</text><text x=\"76\" y=\"62\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">76°</text><text x=\"124\" y=\"98\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">x</text><text x=\"112.5\" y=\"216\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#16a34a\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(y\\)",
+              "work": "\\(y = 360^\\circ - 104^\\circ = 256^\\circ\\). Thus \\(x = 76^\\circ\\) and \\(y = 256^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2370,6 +2470,167 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 130\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"130\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 80.0 46.0 L 62.3 36.6 A 20 20 0 0 0 88.8 64.0 Z\" fill=\"#dc2626\" fill-opacity=\"0.2\"/><path d=\"M 62.3 36.6 A 20 20 0 0 0 88.8 64.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M 106.0 100.0 L 124.0 100.0 A 18 18 0 0 0 98.1 83.8 Z\" fill=\"#3b82f6\" fill-opacity=\"0.2\"/><path d=\"M 124.0 100.0 A 18 18 0 0 0 98.1 83.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 238.0 100.0 L 215.0 87.8 A 26 26 0 0 0 212.0 100.0 Z\" fill=\"#10b981\" fill-opacity=\"0.2\"/><path d=\"M 215.0 87.8 A 26 26 0 0 0 212.0 100.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"106,100 238,100 80,46\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"80\" y1=\"46\" x2=\"36\" y2=\"31\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"62\" y=\"66\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\">140°</text><text x=\"122\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">120°</text><text x=\"184\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">10<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text></svg>"
           }
+        },
+        {
+          "id": "y8-revision-2020-q13a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows triangle PQR. Work out the size of angle \\(a\\).",
+          "options": [
+            "\\(50^\\circ\\)",
+            "\\(40^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(130^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the smaller right-angled triangle that has angles 90° and 40°.",
+          "steps": [
+            {
+              "explain": "In the smaller triangle, the angle at P is a right angle and the angle at Q is 40°.",
+              "work": "\\(\\angle P=90^\\circ,\\quad\\angle Q=40^\\circ\\)"
+            },
+            {
+              "explain": "Angles in a triangle total 180°.",
+              "work": "\\(a+90^\\circ+40^\\circ=180^\\circ\\)"
+            },
+            {
+              "explain": "Subtract the two known angles.",
+              "work": "\\(a=180^\\circ-130^\\circ=50^\\circ\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" width=\"50%\" role=\"img\" aria-label=\"Right triangle PQR with 30 degree angle at R, a 40 degree angle at Q, and an interior segment\"><g fill=\"none\" stroke=\"#111827\" stroke-width=\"1.7\"><path d=\"M55 278 L55 40 L282 278 Z\"/><path d=\"M55 185 L282 278\"/><path d=\"M55 278h18v-18\"/><path d=\"M55 162 A24 24 0 0 1 75 175\"/><path d=\"M248 278 A34 34 0 0 1 253 255\"/><path d=\"M265 270 A24 24 0 0 1 278 248\"/><path d=\"M55 75 A27 27 0 0 1 69 80\"/></g><g font-family=\"serif\" font-size=\"17\" fill=\"#111827\"><text x=\"35\" y=\"294\">P</text><text x=\"45\" y=\"33\">R</text><text x=\"287\" y=\"294\">Q</text><text x=\"64\" y=\"201\" font-style=\"italic\">a</text><text x=\"66\" y=\"155\" font-style=\"italic\">b</text><text x=\"258\" y=\"252\" font-style=\"italic\">c</text><text x=\"221\" y=\"271\">40°</text><text x=\"62\" y=\"95\">30°</text><text x=\"185\" y=\"70\" font-size=\"14\">Not drawn accurately</text></g></svg>"
+          },
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q13b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows triangle PQR. Work out the size of angle \\(b\\).",
+          "options": [
+            "\\(130^\\circ\\)",
+            "\\(50^\\circ\\)",
+            "\\(90^\\circ\\)",
+            "\\(40^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Angles a and b form a straight line at the point on PR.",
+          "steps": [
+            {
+              "explain": "First find the adjacent angle a from the smaller triangle.",
+              "work": "\\(a=180^\\circ-90^\\circ-40^\\circ=50^\\circ\\)"
+            },
+            {
+              "explain": "Angles on a straight line add to 180°.",
+              "work": "\\(a+b=180^\\circ\\)"
+            },
+            {
+              "explain": "Substitute a and subtract.",
+              "work": "\\(b=180^\\circ-50^\\circ=130^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "y8-revision-2020-q13c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows triangle PQR. Work out the size of angle \\(c\\).",
+          "options": [
+            "\\(20^\\circ\\)",
+            "\\(30^\\circ\\)",
+            "\\(40^\\circ\\)",
+            "\\(60^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the whole angle at Q in triangle PQR, then remove the given 40° part.",
+          "steps": [
+            {
+              "explain": "Use the large triangle PQR, where P is 90° and R is 30°.",
+              "work": "\\(\\angle PQR=180^\\circ-90^\\circ-30^\\circ=60^\\circ\\)"
+            },
+            {
+              "explain": "The whole Q angle is split into 40° and c.",
+              "work": "\\(40^\\circ+c=60^\\circ\\)"
+            },
+            {
+              "explain": "Subtract 40°.",
+              "work": "\\(c=20^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
+        },
+        {
+          "id": "nsbhs19-y8-yr-q8div",
+          "type": "mc",
+          "stem": "In square \\(ABCD\\) below, \\(\\angle AEH = \\theta\\) and \\(\\triangle AEH \\equiv \\triangle DHG\\). Find \\(\\angle AHE\\) and \\(\\angle DHG\\) in terms of \\(\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+          },
+          "options": [
+            "\\(\\angle AHE = \\theta,\\; \\angle DHG = 90^\\circ - \\theta\\)",
+            "\\(\\angle AHE = 180^\\circ - \\theta,\\; \\angle DHG = \\theta\\)",
+            "\\(\\angle AHE = 90^\\circ - \\theta,\\; \\angle DHG = 90^\\circ - \\theta\\)",
+            "\\(\\angle AHE = 90^\\circ - \\theta,\\; \\angle DHG = \\theta\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the angle sum of \\(\\triangle AEH\\) (\\(180^\\circ\\)) to find \\(\\angle AHE\\), and use matching angles in congruent triangles \\(\\triangle DHG \\equiv \\triangle AEH\\) to find \\(\\angle DHG\\).",
+          "keyPoints": [
+            {
+              "text": "\\angle AEH = \\theta",
+              "note": "Use the angle sum of \\(\\triangle AEH\\) (\\(180^\\circ\\)) to find \\(\\angle AHE\\), and use matching angles in congruent triangles \\(\\triangle DHG \\equiv \\triangle AEH\\) to find \\(\\angle DHG\\)."
+            },
+            {
+              "text": "\\angle AHE",
+              "note": "Focus on this key detail: Identify the matching angle in \\(\\triangle DHG\\)."
+            },
+            {
+              "text": "\\angle DHG",
+              "note": "Focus on this key detail: Match \\(\\angle DHG\\) to \\(\\angle AEH\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the angle sum of \\(\\triangle AEH\\)",
+              "work": "In \\(\\triangle AEH\\), \\(\\angle HAE = 90^\\circ\\) and \\(\\angle AEH = \\theta\\), so \\(\\angle AHE = 180^\\circ - 90^\\circ - \\theta = 90^\\circ - \\theta\\) (highlighted in red).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 285\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect width=\"290\" height=\"285\" fill=\"#ffffff\"/><rect x=\"52\" y=\"36\" width=\"196\" height=\"196\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polygon points=\"188,36 248,172 112,232 52,96\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><polyline points=\"63,36 63,47 52,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,36 237,47 248,47\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"237,232 237,221 248,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><polyline points=\"63,232 63,221 52,221\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/><path d=\"M 166.0 45.7 A 24 24 0 0 1 164.0 36.0\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"156\" y=\"50\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ</text><path d=\"M 52.0 96.0 L 52.0 74.0 A 22 22 0 0 1 72.1 87.1 Z\" fill=\"rgba(220,38,38,0.18)\" stroke=\"none\"/><path d=\"M 52.0 74.0 A 22 22 0 0 1 72.1 87.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><path d=\"M 52.0 96.0 L 60.9 116.1 A 22 22 0 0 1 52.0 118.0 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"none\"/><path d=\"M 60.9 116.1 A 22 22 0 0 1 52.0 118.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><rect x=\"59.0\" y=\"62.5\" width=\"42\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"80\" y=\"73.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">90°−θ</text><rect x=\"61.0\" y=\"122.5\" width=\"18\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"70\" y=\"134.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#16a34a\">θ</text><text x=\"42\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">A</text><text x=\"254\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">B</text><text x=\"254\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">C</text><text x=\"40\" y=\"248\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">D</text><text x=\"188\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">E</text><text x=\"256\" y=\"176\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">F</text><text x=\"112\" y=\"250\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">G</text><text x=\"36\" y=\"100\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">H</text><text x=\"120\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"218\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"259\" y=\"104\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"259\" y=\"206\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"180\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"82\" y=\"249\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">b</text><text x=\"39\" y=\"168\" text-anchor=\"end\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">a</text><text x=\"126\" y=\"81\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13.5\" fill=\"#111827\">c</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the matching angle in \\(\\triangle DHG\\)",
+              "work": "In \\(\\triangle DHG \\equiv \\triangle AEH\\), side \\(DH = a\\) matches \\(AE = a\\) and side \\(DG = b\\) matches \\(AH = b\\)."
+            },
+            {
+              "explain": "Match \\(\\angle DHG\\) to \\(\\angle AEH\\)",
+              "work": "\\(\\angle DHG\\) (highlighted in green) lies opposite side \\(b\\), just like \\(\\angle AEH\\), so \\(\\angle DHG = \\angle AEH = \\theta\\) (matching angles in congruent triangles are equal)."
+            },
+            {
+              "explain": "State both angles",
+              "work": "\\(\\angle AHE = 90^\\circ - \\theta\\) and \\(\\angle DHG = \\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2843,6 +3104,41 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 150\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"56,48 184,30 212,108 96,124\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"74\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">70°</text><text x=\"172\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">100°</text><text x=\"192\" y=\"101\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">80°</text><text x=\"44\" y=\"52\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">B</text><text x=\"188\" y=\"22\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">E</text><text x=\"220\" y=\"114\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">D</text><text x=\"90\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text></svg>"
           }
+        },
+        {
+          "id": "y8-revision-2020-q33",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "P and Q are vertices of a regular polygon. The exterior angle at Q is \\(30^\\circ\\). How many sides does the polygon have?",
+          "options": [
+            "\\(12\\)",
+            "\\(6\\)",
+            "\\(30\\)",
+            "\\(10\\)"
+          ],
+          "answer": 0,
+          "hint": "The exterior angles of every polygon add to 360°.",
+          "steps": [
+            {
+              "explain": "The sum of all exterior angles is 360°.",
+              "work": "\\(\\text{sum}=360^\\circ\\)"
+            },
+            {
+              "explain": "Every exterior angle is 30° because the polygon is regular.",
+              "work": "\\(n\\times30^\\circ=360^\\circ\\)"
+            },
+            {
+              "explain": "Divide by 30° to find the number of sides.",
+              "work": "\\(n=360\\div30=12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Y8_Revision.pdf",
+            "school": "Year 8 End of Year Assessment Revision"
+          },
+          "keyPoints": []
         }
       ]
     },
