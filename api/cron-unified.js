@@ -7,6 +7,7 @@ import { settleSprintWeek } from './_lib/timesTableSprintSettlement.js';
 import { purgeCheckedHomeworkOriginals } from './_lib/homeworkRetention.js';
 import { purgeOldLogs } from './_lib/logRetention.js';
 import { syncPoolMembership, isOffPeak } from './_lib/poolMembershipSync.js';
+import { buildStudentParentReport, parentRecipients } from './_lib/parentReportData.js';
 
 // Emails sent per hourly run — the queue carries the rest to the next hour,
 // spreading the load (avoids email throttling).
@@ -402,6 +403,30 @@ export default async function handler(req, res) {
           logs.push(`[Weekly] Report already complete for week ${week.weekId}.`);
         } else {
           const sentIds = new Set(reportData.sentIds || []);
+          // Students whose parents already have this week's report, so a retry never sends it twice.
+          const parentSentIds = new Set(reportData.parentSentIds || []);
+          // Parents with a saved address get their own report (their language), whether or not the student's
+          // email has anything to say. A failure is logged; the teacher's "Parent report" button resends.
+          const sendParents = async (id, student) => {
+            if (parentSentIds.has(id)) return;
+            try {
+              const contact = (await db.collection('parent_contacts').doc(id).get()).data() || {};
+              const { recipients } = parentRecipients(contact);
+              if (!recipients.length) return;
+              const { subject, html } = await buildStudentParentReport(db, id, student, contact.parentLang === 'ko' ? 'ko' : 'en');
+              // One message per address, so recipients never see each other's email.
+              for (const to of recipients) {
+                try {
+                  await transporter.sendMail({ from: `"Secret Study" <${process.env.GMAIL_USER}>`, to, subject, html });
+                  parentSentIds.add(id);
+                } catch (err) {
+                  logs.push(`[Weekly] parent email failed for student ${id}: ${err.message}`);
+                }
+              }
+            } catch (err) {
+              logs.push(`[Weekly] parent report failed for student ${id}: ${err.message}`);
+            }
+          };
           // Build the student roster once per week and cache the ids on the
           // report doc. Later Sunday runs (1/2/3/4 PM) reuse that list and
           // fetch only the pending batch by id, instead of re-scanning the
@@ -430,6 +455,7 @@ export default async function handler(req, res) {
             // path never saw it, but the cached-roster path can. Drop it so it
             // stops being retried and counted as pending forever.
             if (!student) return { id: sd.id, done: true, skipped: true };
+            await sendParents(sd.id, student);
             const email = normalizeEmail(student.email);
             const name = student.name || student.displayName ||
               `${student.firstName || ''} ${student.lastName || ''}`.trim() || 'Student';
@@ -476,11 +502,12 @@ export default async function handler(req, res) {
             status: complete ? 'complete' : 'partial',
             rosterIds,
             sentIds: Array.from(sentIds),
+            parentSentIds: Array.from(parentSentIds),
             sentCount: sentIds.size,
             lastRunAt: admin.firestore.FieldValue.serverTimestamp(),
             ...(complete ? { completedAt: admin.firestore.FieldValue.serverTimestamp() } : {}),
           }, { merge: true });
-          logs.push(`[Weekly] ${sent} sent, ${skipped} skipped this run; ${remaining} remaining.`);
+          logs.push(`[Weekly] ${sent} sent, ${skipped} skipped this run; ${remaining} remaining; parents ${parentSentIds.size} so far.`);
         }
       } catch (e) {
         logs.push(`[Weekly] Error: ${e.message}`);

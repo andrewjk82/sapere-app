@@ -1,11 +1,10 @@
 import admin from 'firebase-admin';
 import nodemailer from 'nodemailer';
-import { getWeekRangeSydney, gatherStudentWeek } from './_lib/weeklyReport.js';
-import { buildParentReport } from './_lib/parentWeeklyReport.js';
+import { buildStudentParentReport, parentRecipients, studentDisplayName } from './_lib/parentReportData.js';
 import { buildParentGreeting } from './_lib/parentGreeting.js';
 
 /**
- * Parent weekly report — triggered by the teacher from a student's profile.
+ * Parent weekly report — sent by the teacher from a student's profile (cron-unified also sends it on Sundays).
  * POST { studentId, lang?: 'en' | 'ko', preview?: boolean, type?: 'greeting' }
  *   - type: 'greeting' + test: true → both languages to the teacher's own address only; nothing is recorded.
  *   - type: 'greeting' → the one-time welcome email instead; refused once parent_contacts/{id}.greetingSentAt is set.
@@ -13,8 +12,6 @@ import { buildParentGreeting } from './_lib/parentGreeting.js';
  *     in `lang` (default: parent_contacts/{id}.parentLang, else 'en').
  *   - preview: true → returns { subject, html } and sends nothing.
  */
-const EMAIL_RE = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
-
 // Same rule as firestore.rules isAdmin(): the teacher's own account only.
 const ADMIN_EMAIL = (process.env.ADMIN_EMAIL || 'andrewjk82@gmail.com').toLowerCase();
 
@@ -78,18 +75,14 @@ export default async function handler(req, res) {
     const student = userSnap.data();
     // Parent contact is in parent_contacts/{uid} (admin-only), not on the student's own document.
     const contact = (await db.collection('parent_contacts').doc(studentId).get()).data() || {};
-    const saved = [contact.parentEmail, ...(Array.isArray(contact.parentExtraEmails) ? contact.parentExtraEmails : [])]
-      .map((e) => String(e || '').trim().toLowerCase())
-      .filter(Boolean);
-    const recipients = [...new Set(saved)].filter((e) => EMAIL_RE.test(e)).slice(0, 5);
-    const invalid = [...new Set(saved)].filter((e) => !EMAIL_RE.test(e));
+    const { recipients, invalid } = parentRecipients(contact);
     const lang = (body.lang || contact.parentLang) === 'ko' ? 'ko' : 'en';
     const isTest = body.type === 'greeting' && body.test === true;
     if (!preview && !isTest && recipients.length === 0) {
       return res.status(200).json({ success: false, emailError: 'No valid parent email saved for this student (add it in Edit profile).' });
     }
 
-    const name = `${student.firstName || ''} ${student.lastName || ''}`.trim() || student.name || student.displayName || 'Student';
+    const name = studentDisplayName(student);
 
     if (isTest) {
       const results = [];
@@ -121,33 +114,7 @@ export default async function handler(req, res) {
       return res.status(200).json({ success: true, lang, email: sent.join(', '), failed });
     }
 
-    // Sent on a Monday (the week has just started) → report the week that just ended.
-    let week = getWeekRangeSydney(new Date());
-    if (week.dow === 1) week = getWeekRangeSydney(new Date(Date.now() - 24 * 3600 * 1000));
-    const { dailyByDate, sessions } = await gatherStudentWeek(db, studentId, week.days, student.email || '');
-
-    // Textbook progress: every lesson the student has had, per book (one bounded query on their own sessions).
-    const allSnap = await db.collection('sessions').where('studentId', '==', studentId).get();
-    const allSessions = allSnap.docs.map((d) => ({ id: d.id, ...d.data() }));
-    const groupKeys = [...new Set(allSessions.flatMap((s) => (s.learnedTopics || []).map((t) => t.groupKey)).filter(Boolean))];
-    const curricula = {};
-    await Promise.all(groupKeys.map(async (k) => {
-      const [year, course] = k.split('|');
-      const snap = await db.collection('curriculum').doc([String(year).replace(/ /g, '_'), course].filter(Boolean).join('_')).get();
-      if (snap.exists) curricula[k] = snap.data();
-    }));
-
-    const { subject, html } = buildParentReport({
-      lang,
-      name,
-      subtitle: [student.year || student.level, 'Maths'].filter(Boolean).join(' · '),
-      days: week.days,
-      dailyByDate,
-      sessions,
-      allSessions,
-      curricula,
-      dailyGoal: Number(student.dailyQuestionCount) || 10,
-    });
+    const { subject, html } = await buildStudentParentReport(db, studentId, student, lang);
     if (preview) return res.status(200).json({ success: true, preview: true, subject, html, lang });
 
     const { sent, failed } = await sendToParents(recipients, { subject, html }, invalid);
