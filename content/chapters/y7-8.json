@@ -3312,6 +3312,366 @@
               "note": "Choose the listed mixed number with the smallest distance from the measured position."
             }
           ]
+        },
+        {
+          "id": "wghs22-y7-t2-q9c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The heights (in centimetres) of the boys in a Year 9 French class are: \\(167, 193, 179, 186, 191, 174, 174, 184, 190\\). Geoff is the tallest boy in the class. Geoff's brother Scott is in Year 12 and is \\(85\\text{ mm}\\) taller than him. How tall is Scott?",
+          "options": [
+            "\\(193.85\\text{ cm}\\)",
+            "\\(201.5\\text{ cm}\\)",
+            "\\(278\\text{ cm}\\)",
+            "\\(198.5\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the tallest height in the list (193 cm). Convert 85 mm to centimetres by dividing by 10, then add!",
+          "keyPoints": [
+            {
+              "text": "85\\text{ mm}\\) taller",
+              "note": "Convert 85 mm into cm first: 10 mm = 1 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the tallest boy in the class (Geoff) from the list: \\(193\\text{ cm}\\).",
+              "work": "\\(\\text{Geoff} = 193\\text{ cm}\\)"
+            },
+            {
+              "explain": "Convert \\(85\\text{ mm}\\) to centimetres by dividing by \\(10\\) (since \\(10\\text{ mm} = 1\\text{ cm}\\)).",
+              "work": "\\(85\\text{ mm} = \\dfrac{85}{10}\\text{ cm} = 8.5\\text{ cm}\\)"
+            },
+            {
+              "explain": "Add \\(8.5\\text{ cm}\\) to Geoff's height of \\(193\\text{ cm}\\).",
+              "work": "\\(193 + 8.5 = 201.5\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, Scott is \\(201.5\\text{ cm}\\) tall.",
+              "work": "\\(\\text{Scott} = 201.5\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(2.8\\text{ km}\\) to \\(\\text{m}\\).",
+          "options": [
+            "\\(280\\text{ m}\\)",
+            "\\(2800\\text{ m}\\)",
+            "\\(28\\,000\\text{ m}\\)",
+            "\\(0.0028\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "1 km = 1000 m. Multiply 2.8 by 1000.",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Use the exact metric/time conversion factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the unit conversion relationship: \\(1\\text{ km} = 1000\\text{ m}\\).",
+              "work": "\\(1\\text{ km} = 1000\\text{ m}\\)"
+            },
+            {
+              "explain": "Apply the multiplication or division conversion factor.",
+              "work": "\\(2.8 \\times 1000 = 2800\\text{ m}\\)"
+            },
+            {
+              "explain": "Check whether the answer should be larger or smaller than the starting number.",
+              "work": "\\(\\text{Verified: } 2.8 \\times 1000 = 2800\\text{ m}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(2800\\text{ m}\\).",
+              "work": "\\(2.8 \\times 1000 = 2800\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q1b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(2400\\text{ cm}^2\\) to \\(\\text{m}^2\\).",
+          "options": [
+            "\\(24\\text{ m}^2\\)",
+            "\\(2.4\\text{ m}^2\\)",
+            "\\(0.24\\text{ m}^2\\)",
+            "\\(0.024\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "For area, 1 m² = 100² = 10 000 cm². Divide 2400 by 10 000!",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Use the exact metric/time conversion factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the unit conversion relationship: \\(1\\text{ m}^2 = 10\\,000\\text{ cm}^2\\).",
+              "work": "\\(1\\text{ m}^2 = 10\\,000\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Apply the multiplication or division conversion factor.",
+              "work": "\\(2400 \\div 10\\,000 = 0.24\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Check whether the answer should be larger or smaller than the starting number.",
+              "work": "\\(\\text{Verified: } 2400 \\div 10\\,000 = 0.24\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(0.24\\text{ m}^2\\).",
+              "work": "\\(2400 \\div 10\\,000 = 0.24\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q1c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(560\\text{ g}\\) to \\(\\text{kg}\\).",
+          "options": [
+            "\\(5.6\\text{ kg}\\)",
+            "\\(0.56\\text{ kg}\\)",
+            "\\(0.056\\text{ kg}\\)",
+            "\\(560\\,000\\text{ kg}\\)"
+          ],
+          "answer": 1,
+          "hint": "1 kg = 1000 g. Divide 560 by 1000.",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Use the exact metric/time conversion factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the unit conversion relationship: \\(1\\text{ kg} = 1000\\text{ g}\\).",
+              "work": "\\(1\\text{ kg} = 1000\\text{ g}\\)"
+            },
+            {
+              "explain": "Apply the multiplication or division conversion factor.",
+              "work": "\\(560 \\div 1000 = 0.56\\text{ kg}\\)"
+            },
+            {
+              "explain": "Check whether the answer should be larger or smaller than the starting number.",
+              "work": "\\(\\text{Verified: } 560 \\div 1000 = 0.56\\text{ kg}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(0.56\\text{ kg}\\).",
+              "work": "\\(560 \\div 1000 = 0.56\\text{ kg}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q1e",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(52\\text{ L}\\) to \\(\\text{mL}\\).",
+          "options": [
+            "\\(520\\text{ mL}\\)",
+            "\\(5200\\text{ mL}\\)",
+            "\\(52\\,000\\text{ mL}\\)",
+            "\\(0.052\\text{ mL}\\)"
+          ],
+          "answer": 2,
+          "hint": "1 L = 1000 mL. Multiply 52 by 1000.",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Use the exact metric/time conversion factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the unit conversion relationship: \\(1\\text{ L} = 1000\\text{ mL}\\).",
+              "work": "\\(1\\text{ L} = 1000\\text{ mL}\\)"
+            },
+            {
+              "explain": "Apply the multiplication or division conversion factor.",
+              "work": "\\(52 \\times 1000 = 52\\,000\\text{ mL}\\)"
+            },
+            {
+              "explain": "Check whether the answer should be larger or smaller than the starting number.",
+              "work": "\\(\\text{Verified: } 52 \\times 1000 = 52\\,000\\text{ mL}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(52\\,000\\text{ mL}\\).",
+              "work": "\\(52 \\times 1000 = 52\\,000\\text{ mL}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t3-q12a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(13.4\\text{ m}\\) to \\(\\text{cm}\\).",
+          "options": [
+            "\\(134\\text{ cm}\\)",
+            "\\(1340\\text{ cm}\\)",
+            "\\(13\\,400\\text{ cm}\\)",
+            "\\(0.134\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "1 m = 100 cm. Multiply 13.4 by 100 (move decimal point 2 places right).",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Follow order of operations and sign rules step by step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform the first algebraic, conversion, or inverse step.",
+              "work": "\\(1\\text{ m} = 100\\text{ cm}\\)"
+            },
+            {
+              "explain": "Complete the calculation carefully.",
+              "work": "\\(13.4 \\times 100 = 1340\\text{ cm}\\)"
+            },
+            {
+              "explain": "Double-check by reversing or testing.",
+              "work": "\\(\\text{Verified: } 1340\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(1340\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 1340\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t3-q12b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(10\\text{ cm}^2\\) to \\(\\text{mm}^2\\).",
+          "options": [
+            "\\(100\\text{ mm}^2\\)",
+            "\\(1000\\text{ mm}^2\\)",
+            "\\(10\\,000\\text{ mm}^2\\)",
+            "\\(1\\text{ mm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "For area units, 1 cm² = 10² = 100 mm²! Multiply 10 by 100.",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Follow order of operations and sign rules step by step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform the first algebraic, conversion, or inverse step.",
+              "work": "\\(1\\text{ cm}^2 = 100\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Complete the calculation carefully.",
+              "work": "\\(10 \\times 100 = 1000\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Double-check by reversing or testing.",
+              "work": "\\(\\text{Verified: } 1000\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(1000\\text{ mm}^2\\).",
+              "work": "\\(\\text{Answer: } 1000\\text{ mm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y7-t3-q26",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A man plants \\(12\\) rows of beans in rows that are \\(10\\text{ m}\\) long. The plants in each row are spaced \\(50\\text{ cm}\\) apart. If the first and last plants in a row are \\(25\\text{ cm}\\) from the ends of the row, what is the total number of plants?",
+          "options": [
+            "\\(228\\)",
+            "\\(240\\)",
+            "\\(252\\)",
+            "\\(216\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 10 m to 1000 cm, subtract BOTH 25 cm margins (950 cm), divide by 50 cm to get 19 spaces, and ADD 1 (fencepost rule!) for 20 plants per row!",
+          "keyPoints": [
+            {
+              "text": "25\\text{ cm}\\) from the ends",
+              "note": "Usable length = 1000 - 25 - 25 = 950 cm; plants = (950 ÷ 50) + 1 = 20 per row."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each row length to centimetres and subtract both \\(25\\text{ cm}\\) end margins: \\(1000 - 25 - 25 = 950\\text{ cm}\\).",
+              "work": "\\(10\\text{ m} = 1000\\text{ cm} \\implies 1000 - 50 = 950\\text{ cm}\\)"
+            },
+            {
+              "explain": "Divide \\(950\\text{ cm}\\) by the \\(50\\text{ cm}\\) spacing to find the number of gaps per row: \\(950 \\div 50 = 19\\) gaps.",
+              "work": "\\(950 \\div 50 = 19\\text{ gaps}\\)"
+            },
+            {
+              "explain": "Add \\(1\\) to count both the first and last plant in the row: \\(19 + 1 = 20\\) plants per row.",
+              "work": "\\(19 + 1 = 20\\text{ plants per row}\\)"
+            },
+            {
+              "explain": "Multiply by \\(12\\) rows: \\(12 \\times 20 = 240\\) plants in total.",
+              "work": "\\(12 \\times 20 = 240\\text{ plants}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y7-t4a-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(1270\\text{ mm}\\) into \\(\\text{cm}\\).",
+          "options": [
+            "\\(12.7\\text{ cm}\\)",
+            "\\(127\\text{ cm}\\)",
+            "\\(12{,}700\\text{ cm}\\)",
+            "\\(1.27\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), divide millimetres by \\(10\\) to convert to centimetres!",
+          "keyPoints": [
+            {
+              "text": "1270\\text{ mm}",
+              "note": "1 cm = 10 mm → 1270 ÷ 10 = 127 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the metric length conversion: \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "\\(1\\text{ cm} = 10\\text{ mm}\\)"
+            },
+            {
+              "explain": "Divide \\(1270\\) by \\(10\\) to convert from smaller units (\\(\\text{mm}\\)) to larger units (\\(\\text{cm}\\)).",
+              "work": "\\(1270 \\div 10 = 127\\text{ cm}\\)"
+            },
+            {
+              "explain": "Check: \\(127\\text{ cm} \\times 10 = 1270\\text{ mm}\\). Exact!",
+              "work": "\\(127 \\times 10 = 1270\\text{ mm}\\)"
+            },
+            {
+              "explain": "Therefore, \\(1270\\text{ mm} = 127\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 127\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3828,6 +4188,46 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 330\" width=\"420\" height=\"266.5\" role=\"img\" aria-label=\"Open rectangular horse trough with dimensions 50 cm, 80 cm, and 40 cm\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"4\" refY=\"4\" orient=\"auto-start-reverse\"><path d=\"M0 0L8 4L0 8Z\" fill=\"#334155\"/></marker></defs><rect x=\"1\" y=\"1\" width=\"518\" height=\"328\" rx=\"12\" fill=\"#fff\" stroke=\"#dbe4f0\" stroke-width=\"2\"/><style>text{font-family:Arial,sans-serif;fill:#334155}.title{font-size:20px;font-weight:700}.lab{font-size:19px;font-weight:700}.note{font-size:16px}.small{font-size:14px}.shape{fill:#eff6ff;stroke:#334155;stroke-width:3;stroke-linejoin:round}</style><polygon points=\"135,105 330,105 400,65 205,65\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"2.5\" stroke-linejoin=\"round\" /><polygon points=\"135,105 330,105 330,250 135,250\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2.5\" stroke-linejoin=\"round\" /><polygon points=\"330,105 400,65 400,210 330,250\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2.5\" stroke-linejoin=\"round\" /><polygon points=\"148,105 322,105 322,238 148,238\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linejoin=\"round\" /><line x1=\"140\" y1=\"275\" x2=\"325\" y2=\"275\" stroke=\"#334155\" stroke-width=\"2\"  marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"232\" y=\"301\" text-anchor=\"middle\" class=\"lab\" >50 cm</text><line x1=\"114\" y1=\"110\" x2=\"114\" y2=\"245\" stroke=\"#334155\" stroke-width=\"2\"  marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"92\" y=\"184\" text-anchor=\"end\" class=\"lab\" >40 cm</text><line x1=\"340\" y1=\"267\" x2=\"405\" y2=\"228\" stroke=\"#334155\" stroke-width=\"2\"  marker-start=\"url(#arr)\" marker-end=\"url(#arr)\"/><text x=\"378\" y=\"274\" text-anchor=\"middle\" class=\"note\" transform=\"rotate(-30 378 274)\">80 cm</text></svg>"
           }
+        },
+        {
+          "id": "khs22-y7-t4a-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "There are \\(10\\,000\\text{ m}^2\\) in one hectare. How many square metres (\\(\\text{m}^2\\)) are there in \\(2.5\\text{ hectares}\\)?",
+          "options": [
+            "\\(2500\\text{ m}^2\\)",
+            "\\(25{,}000\\text{ m}^2\\)",
+            "\\(250{,}000\\text{ m}^2\\)",
+            "\\(12{,}500\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(2.5 \\times 10{,}000\\) by shifting the decimal point \\(4\\) places to the right!",
+          "keyPoints": [
+            {
+              "text": "2.5\\text{ hectares}",
+              "note": "2.5 × 10,000 = 25,000 m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the given conversion: \\(1\\text{ hectare} = 10{,}000\\text{ m}^2\\).",
+              "work": "\\(2.5\\text{ ha} = 2.5 \\times 10{,}000\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Multiply \\(2.5\\) by \\(10{,}000\\): \\(2 \\times 10{,}000 = 20{,}000\\) and \\(0.5 \\times 10{,}000 = 5000\\).",
+              "work": "\\(20{,}000 + 5000 = 25{,}000\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Check by shifting the decimal point \\(4\\) places right: \\(2.5 \\to 25{,}000\\).",
+              "work": "\\(25{,}000\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Therefore, there are \\(25{,}000\\text{ m}^2\\) in \\(2.5\\text{ hectares}\\).",
+              "work": "\\(\\text{Answer: } 25{,}000\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4470,6 +4870,126 @@
             "grade": "7",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "wghs22-y7-t2-q14",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Determine which is the better buy, A or B: Option A is \\(1250\\text{ mL}\\) of milk for \\(\\$2.50\\), and Option B is \\(2\\text{ Litres}\\) of milk for \\(\\$4.20\\).",
+          "options": [
+            "Option A, because it costs $2.00 per litre compared to $2.10 per litre for Option B.",
+            "Option B, because it costs $2.00 per litre compared to $2.10 per litre for Option A.",
+            "Option B, because 2 Litres is more milk than 1250 mL.",
+            "Both options cost the exact same price per litre."
+          ],
+          "answer": 0,
+          "hint": "Convert both to the same unit (litres or mL) and find the unit price (cost per 1 L or cost per 1 mL). The lower unit price is the better buy!",
+          "keyPoints": [
+            {
+              "text": "better buy",
+              "note": "Compare the cost per 1 Litre (or per 1 mL) for both options."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert Option A's volume to litres: \\(1250\\text{ mL} = 1.25\\text{ L}\\).",
+              "work": "\\(1250\\text{ mL} = 1.25\\text{ L}\\)"
+            },
+            {
+              "explain": "Find the cost per litre for Option A by dividing \\(\\$2.50\\) by \\(1.25\\text{ L}\\) (or \\(\\$2.50 \\div 1250\\text{ mL} = \\$0.002/\\text{mL}\\)).",
+              "work": "\\(\\text{Option A: } \\dfrac{\\$2.50}{1.25\\text{ L}} = \\$2.00\\text{ per L}\\)"
+            },
+            {
+              "explain": "Find the cost per litre for Option B by dividing \\(\\$4.20\\) by \\(2\\text{ L}\\) (or \\(\\$4.20 \\div 2000\\text{ mL} = \\$0.0021/\\text{mL}\\)).",
+              "work": "\\(\\text{Option B: } \\dfrac{\\$4.20}{2\\text{ L}} = \\$2.10\\text{ per L}\\)"
+            },
+            {
+              "explain": "Compare unit prices: \\(\\$2.00/\\text{L} < \\$2.10/\\text{L}\\), so Option A is cheaper (the better buy).",
+              "work": "\\(\\text{Option A is the better buy}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q15a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The price of petrol at a service station was \\(\\$2.19\\) per litre. Find the cost of \\(48.6\\) Litres (rounded to the nearest cent).",
+          "options": [
+            "\\(\\$105.43\\)",
+            "\\(\\$106.43\\)",
+            "\\(\\$106.44\\)",
+            "\\(\\$22.19\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the number of litres (48.6) by the price per litre ($2.19), then round to 2 decimal places (nearest cent).",
+          "keyPoints": [
+            {
+              "text": "\\$2.19\\) per litre",
+              "note": "Total cost = Litres × Price per litre."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the formula for total cost: \\(\\text{Cost} = \\text{Litres} \\times \\text{Price per litre}\\).",
+              "work": "\\(\\text{Cost} = 48.6 \\times \\$2.19\\)"
+            },
+            {
+              "explain": "Multiply \\(48.6 \\times 2.19\\) to get the exact amount.",
+              "work": "\\(48.6 \\times 2.19 = 106.434\\)"
+            },
+            {
+              "explain": "Round \\(\\$106.434\\) to the nearest cent (2 decimal places): the third decimal digit is \\(4 < 5\\), so round down.",
+              "work": "\\(\\$106.434 \\approx \\$106.43\\)"
+            },
+            {
+              "explain": "Therefore, \\(48.6\\) Litres of petrol costs \\(\\$106.43\\).",
+              "work": "\\(\\text{Answer: } \\$106.43\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q15b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The price of petrol at a service station was \\(\\$2.19\\) per litre. How many litres would you get for \\(\\$30\\)? Round your answer to \\(1\\) decimal place.",
+          "options": [
+            "\\(13.6\\text{ L}\\)",
+            "\\(13.7\\text{ L}\\)",
+            "\\(14.0\\text{ L}\\)",
+            "\\(65.7\\text{ L}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the total money ($30) by the price of 1 litre ($2.19), then round to 1 decimal place.",
+          "keyPoints": [
+            {
+              "text": "for \\(\\$30\\)",
+              "note": "Litres = Total money ÷ Price per litre."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the division to find how many litres fit into \\(\\$30\\) at \\(\\$2.19\\) per litre.",
+              "work": "\\(\\text{Litres} = \\dfrac{30}{2.19}\\)"
+            },
+            {
+              "explain": "Perform the division: \\(30 \\div 2.19 = 13.6986...\\)",
+              "work": "\\(30 \\div 2.19 \\approx 13.6986\\text{ L}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: the second decimal digit is \\(9 \\ge 5\\), so round \\(13.69...\\) up to \\(13.7\\).",
+              "work": "\\(13.6986 \\approx 13.7\\text{ L}\\)"
+            },
+            {
+              "explain": "Therefore, you would get \\(13.7\\text{ L}\\) of petrol for \\(\\$30\\).",
+              "work": "\\(\\text{Answer: } 13.7\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6224,6 +6744,282 @@
             "number": "(c)",
             "page": 1
           }
+        },
+        {
+          "id": "khs23-y7-t3-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Calculate the perimeter of an equilateral triangle with side length \\(5\\text{ cm}\\).",
+          "options": [
+            "\\(10\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)",
+            "\\(20\\text{ cm}\\)",
+            "\\(25\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "All 3 sides of an equilateral triangle are equal (marked with matching ticks): 5 + 5 + 5 = 15 cm.",
+          "keyPoints": [
+            {
+              "text": "equilateral triangle",
+              "note": "All three sides have equal length 5 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the matching tick marks: all three sides equal \\(5\\text{ cm}\\).",
+              "work": "\\(P = 5 + 5 + 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"175\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,26 56,120 164,120\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"77\" y1=\"69\" x2=\"89\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"69\" x2=\"131\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"114\" x2=\"110\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"156\" y=\"76\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"64\" y=\"76\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">5 cm</text><text x=\"110\" y=\"140\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">5 cm</text><text x=\"120\" y=\"167\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">All 3 equal sides (blue) = 5 cm each -> Perimeter = 15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply \\(3 \\times 5 = 15\\text{ cm}\\).",
+              "work": "\\(P = 3 \\times 5 = 15\\text{ cm}\\)"
+            },
+            {
+              "explain": "Confirm the unit is cm (length, not cm²).",
+              "work": "\\(15\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, the perimeter is \\(15\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 15\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 148\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"148\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,26 56,120 164,120\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"77\" y1=\"69\" x2=\"89\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"69\" x2=\"131\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"114\" x2=\"110\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"156\" y=\"76\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q17a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the perimeter of the isosceles triangle shown (top side \\(12\\text{ cm}\\), two equal sides \\(9\\text{ cm}\\)).",
+          "options": [
+            "\\(21\\text{ cm}\\)",
+            "\\(30\\text{ cm}\\)",
+            "\\(33\\text{ cm}\\)",
+            "\\(54\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "The matching tick marks show BOTH slanted sides are 9 cm! Add all three sides: 12 + 9 + 9.",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Add all three sides: 12 + 9 + 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the tick marks: both slanted sides (blue) equal \\(9\\text{ cm}\\), and the top side (red) is \\(12\\text{ cm}\\).",
+              "work": "\\(P = 12 + 9 + 9\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 170\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"48,36 212,36 130,122\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"36\" x2=\"130\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"212\" y1=\"36\" x2=\"130\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"48\" y1=\"36\" x2=\"212\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"83\" y1=\"84\" x2=\"95\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"177\" y1=\"84\" x2=\"165\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><text x=\"130\" y=\"26\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\">12 cm</text><text x=\"184\" y=\"92\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">9 cm</text><text x=\"76\" y=\"92\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"800\" fill=\"#2563eb\">9 cm</text><text x=\"135\" y=\"162\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Two equal 9 cm sides (blue) + 12 cm top (red) = 30 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two equal sides: \\(9 + 9 = 18\\text{ cm}\\).",
+              "work": "\\(12 + 18 = 30\\text{ cm}\\)"
+            },
+            {
+              "explain": "Verify: \\(12 + 9 + 9 = 30\\text{ cm}\\).",
+              "work": "\\(P = 30\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, the perimeter is \\(30\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 30\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 144\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"144\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"48,36 212,36 130,122\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"83\" y1=\"84\" x2=\"95\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"177\" y1=\"84\" x2=\"165\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><text x=\"130\" y=\"26\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">12 cm</text><text x=\"184\" y=\"92\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">9 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q17b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the perimeter of the five-sided figure shown (side lengths \\(3\\text{ m}, 2\\text{ m}, 9\\text{ m}, 11\\text{ m}, 1\\text{ m}\\)).",
+          "options": [
+            "\\(24\\text{ m}\\)",
+            "\\(25\\text{ m}\\)",
+            "\\(26\\text{ m}\\)",
+            "\\(27\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add all FIVE outer side lengths carefully (don't miss the short 1 m edge at the bottom-left!).",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Sum all five side lengths around the boundary."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List all \\(5\\) side lengths going clockwise around the polygon: \\(3, 2, 9, 11,\\) and \\(1\\).",
+              "work": "\\(P = 3 + 2 + 9 + 11 + 1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"185\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"70,126 88,66 134,28 214,102 96,134\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"68\" y=\"94\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">3 m</text><text x=\"104\" y=\"46\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">2 m</text><text x=\"186\" y=\"60\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">9 m</text><text x=\"166\" y=\"138\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">11 m</text><text x=\"76\" y=\"146\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">1 m</text><text x=\"135\" y=\"177\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Sum all 5 boundary edges (blue): 3 + 2 + 9 + 11 + 1 = 26 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Group convenient pairs: \\((9 + 11) = 20\\) and \\((3 + 2 + 1) = 6\\).",
+              "work": "\\(20 + 6 = 26\\text{ m}\\)"
+            },
+            {
+              "explain": "Double-check every edge was counted exactly once.",
+              "work": "\\(P = 26\\text{ m}\\)"
+            },
+            {
+              "explain": "Therefore, the perimeter is \\(26\\text{ m}\\).",
+              "work": "\\(\\text{Answer: } 26\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 158\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"158\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"70,126 88,66 134,28 214,102 96,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"68\" y=\"94\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">3 m</text><text x=\"104\" y=\"46\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">2 m</text><text x=\"186\" y=\"60\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">9 m</text><text x=\"166\" y=\"138\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">11 m</text><text x=\"76\" y=\"146\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">1 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the perimeter of the shape shown.",
+          "options": [
+            "\\(30\\text{ mm}\\)",
+            "\\(45\\text{ mm}\\)",
+            "\\(60\\text{ mm}\\)",
+            "\\(225\\text{ mm}\\)"
+          ],
+          "answer": 2,
+          "hint": "The tick marks show all \\(4\\) sides are equal to \\(15\\text{ mm}\\), so multiply \\(4 \\times 15\\text{ mm}\\)!",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Square has 4 equal sides of 15 mm → P = 4 × 15 = 60 mm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "The single tick mark on all four sides shows the shape is a square with side length \\(15\\text{ mm}\\).",
+              "work": "\\(\\text{Each side} = 15\\text{ mm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 168\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"62\" y=\"26\" width=\"86\" height=\"86\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"105\" y1=\"21\" x2=\"105\" y2=\"31\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"105\" y1=\"107\" x2=\"105\" y2=\"117\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"57\" y1=\"69\" x2=\"67\" y2=\"69\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"69\" x2=\"153\" y2=\"69\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"105\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">15 mm</text><text x=\"105\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">15 mm</text><text x=\"52\" y=\"73\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">15 mm</text><text x=\"158\" y=\"73\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2563eb\">15 mm</text><text x=\"105\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">All 4 sides = 15 mm → P = 4 × 15 = 60 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add all four sides around the boundary: \\(15 + 15 + 15 + 15 = 4 \\times 15\\).",
+              "work": "\\(P = 4 \\times 15\\text{ mm}\\)"
+            },
+            {
+              "explain": "Calculate \\(4 \\times 15 = 60\\text{ mm}\\).",
+              "work": "\\(P = 60\\text{ mm}\\)"
+            },
+            {
+              "explain": "Therefore, the perimeter is \\(60\\text{ mm}\\).",
+              "work": "\\(\\text{Answer: } 60\\text{ mm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 144\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"144\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"62\" y=\"26\" width=\"86\" height=\"86\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"105\" y1=\"21\" x2=\"105\" y2=\"31\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"105\" y1=\"107\" x2=\"105\" y2=\"117\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"57\" y1=\"69\" x2=\"67\" y2=\"69\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"143\" y1=\"69\" x2=\"153\" y2=\"69\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"105\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">15 mm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the perimeter of the triangle shown.",
+          "options": [
+            "\\(12\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)",
+            "\\(16\\text{ cm}\\)",
+            "\\(105\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Perimeter is the total distance around the outside: add all three side lengths (\\(3 + 5 + 7\\))!",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "3 + 5 + 7 = 15 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read all three side lengths of the triangle: \\(3\\text{ cm}\\), \\(5\\text{ cm}\\), and \\(7\\text{ cm}\\).",
+              "work": "\\(P = 3 + 5 + 7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 142\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"44,86 94,34 218,86\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"58\" y=\"54\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">3 cm</text><text x=\"166\" y=\"52\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"131\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">7 cm</text><text x=\"130\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Perimeter = 3 + 5 + 7 = 15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the first two sides: \\(3 + 5 = 8\\text{ cm}\\).",
+              "work": "\\(3 + 5 = 8\\)"
+            },
+            {
+              "explain": "Add the third side: \\(8 + 7 = 15\\text{ cm}\\).",
+              "work": "\\(8 + 7 = 15\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, the perimeter of the triangle is \\(15\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 15\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 116\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"116\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"44,86 94,34 218,86\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><text x=\"58\" y=\"54\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">3 cm</text><text x=\"166\" y=\"52\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text><text x=\"131\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">7 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q30",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the perimeter of the stepped shape shown.",
+          "options": [
+            "\\(14\\text{ cm}\\)",
+            "\\(28\\text{ cm}\\)",
+            "\\(33\\text{ cm}\\)",
+            "\\(145\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "First convert \\(65\\text{ mm} = 6.5\\text{ cm}\\)! Then notice all right-facing vertical steps together equal \\(6.5\\text{ cm}\\), and all top horizontal steps together equal \\(2.5 + 5.0 = 7.5\\text{ cm}\\)!",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "65 mm = 6.5 cm; width = 2.5 + 5.0 = 7.5 cm → P = 2(6.5 + 7.5) = 28 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert all lengths to the same unit (centimetres): \\(65\\text{ mm} = 6.5\\text{ cm}\\).",
+              "work": "\\(65\\text{ mm} = 6.5\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 176\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"176\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"76,22 110,22 110,56 164,56 164,90 212,90 212,108 118,108 118,128 76,128\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"76\" y1=\"22\" x2=\"76\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"56\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"164\" y1=\"56\" x2=\"164\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"212\" y1=\"90\" x2=\"212\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"118\" y1=\"108\" x2=\"118\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"76\" y1=\"128\" x2=\"118\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"118\" y1=\"108\" x2=\"212\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"66\" y=\"78\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">65 mm</text><text x=\"97\" y=\"143\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">2.5 cm</text><text x=\"165\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">5.0 cm</text><text x=\"130\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Blue verticals = 6.5 + 6.5 = 13 cm; Red horizontals = 7.5 + 7.5 = 15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum all vertical edges (blue): the left edge is \\(6.5\\text{ cm}\\), and all downward steps on the right together also span \\(6.5\\text{ cm}\\).",
+              "work": "\\(\\text{Vertical total} = 6.5 + 6.5 = 13\\text{ cm}\\)"
+            },
+            {
+              "explain": "Sum all horizontal edges (red): bottom segments total \\(2.5 + 5.0 = 7.5\\text{ cm}\\), and the top steps match \\(7.5\\text{ cm}\\).",
+              "work": "\\(\\text{Horizontal total} = 7.5 + 7.5 = 15\\text{ cm}\\)"
+            },
+            {
+              "explain": "Add vertical and horizontal totals: \\(13 + 15 = 28\\text{ cm}\\) (or \\(280\\text{ mm}\\)).",
+              "work": "\\(P = 13 + 15 = 28\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"76,22 110,22 110,56 164,56 164,90 212,90 212,108 118,108 118,128 76,128\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><text x=\"66\" y=\"78\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">65 mm</text><text x=\"97\" y=\"143\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">2.5 cm</text><text x=\"165\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">5.0 cm</text></svg>"
+          }
         }
       ]
     },
@@ -7278,6 +8074,184 @@
             "number": "1 (a)",
             "page": 2
           }
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q2a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the area AND perimeter of the \\(12\\text{ m} \\times 4\\text{ m}\\) rectangle shown.",
+          "options": [
+            "Area = 48 m², Perimeter = 32 m",
+            "Area = 32 m², Perimeter = 48 m",
+            "Area = 48 m², Perimeter = 16 m",
+            "Area = 16 m², Perimeter = 32 m"
+          ],
+          "answer": 0,
+          "hint": "Area = length × width (12 × 4). Perimeter = sum of ALL FOUR sides = 2 × (12 + 4).",
+          "keyPoints": [
+            {
+              "text": "area AND perimeter",
+              "note": "Area uses m² (12 × 4); Perimeter uses m (12 + 4 + 12 + 4)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the rectangle: \\(A = l \\times w = 12 \\times 4 = 48\\text{ m}^2\\).",
+              "work": "\\(A = 12 \\times 4 = 48\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"155\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"34\" width=\"168\" height=\"66\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><polyline points=\"74,34 74,44 64,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"222,34 222,44 232,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"74,100 74,90 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"222,100 222,90 232,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"148\" y=\"25\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">12 m</text><text x=\"48\" y=\"72\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\">4 m</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">12 m</text><text x=\"242\" y=\"72\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">4 m</text><text x=\"145\" y=\"147\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Area = 12 × 4 = 48 m²; Perimeter = 12 + 4 + 12 + 4 = 32 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Label the two opposite sides of the rectangle: \\(12\\text{ m}\\) and \\(4\\text{ m}\\).",
+              "work": "\\(P = 12 + 4 + 12 + 4\\)"
+            },
+            {
+              "explain": "Calculate the perimeter: \\(P = 2(12 + 4) = 2 \\times 16 = 32\\text{ m}\\).",
+              "work": "\\(P = 32\\text{ m}\\)"
+            },
+            {
+              "explain": "Therefore, Area \\(= 48\\text{ m}^2\\) and Perimeter \\(= 32\\text{ m}\\).",
+              "work": "\\(A = 48\\text{ m}^2, \\; P = 32\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 130\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"130\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"34\" width=\"168\" height=\"66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><polyline points=\"74,34 74,44 64,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"222,34 222,44 232,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"74,100 74,90 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"222,100 222,90 232,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"148\" y=\"25\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">12 m</text><text x=\"48\" y=\"72\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">4 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the area of a rectangle with length \\(5\\text{ cm}\\) and breadth \\(6\\text{ cm}\\)?",
+          "options": [
+            "\\(11\\text{ cm}^2\\)",
+            "\\(22\\text{ cm}^2\\)",
+            "\\(30\\text{ cm}^2\\)",
+            "\\(36\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Area of a rectangle = length × breadth = 5 × 6.",
+          "keyPoints": [
+            {
+              "text": "area of a rectangle",
+              "note": "A = l × b = 5 × 6 = 30 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two perpendicular side lengths: \\(5\\text{ cm}\\) (blue) and \\(6\\text{ cm}\\) (red).",
+              "work": "\\(l = 5\\text{ cm}, \\; b = 6\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"165\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"34\" width=\"112\" height=\"78\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.9\"/><line x1=\"120\" y1=\"28\" x2=\"120\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"106\" x2=\"120\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"71\" x2=\"70\" y2=\"71\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"75\" x2=\"70\" y2=\"75\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"71\" x2=\"182\" y2=\"71\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"75\" x2=\"182\" y2=\"75\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\">6 cm</text><text x=\"188\" y=\"78\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"120\" y=\"78\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">5 × 6 = 30 cm²</text><text x=\"130\" y=\"157\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Area = 5 cm × 6 cm = 30 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply length by breadth: \\(A = 5 \\times 6 = 30\\text{ cm}^2\\).",
+              "work": "\\(A = 30\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Check the unit: area is measured in square centimetres (\\(\\text{cm}^2\\)).",
+              "work": "\\(30\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the rectangle is \\(30\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 30\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 138\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"138\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"34\" width=\"112\" height=\"78\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\"/><line x1=\"120\" y1=\"28\" x2=\"120\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"106\" x2=\"120\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"71\" x2=\"70\" y2=\"71\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"75\" x2=\"70\" y2=\"75\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"71\" x2=\"182\" y2=\"71\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"75\" x2=\"182\" y2=\"75\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"120\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">6 cm</text><text x=\"188\" y=\"78\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q19b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the area of the rectangle shown (\\(9\\text{ cm} \\times 8\\text{ cm}\\)).",
+          "options": [
+            "\\(17\\text{ cm}^2\\)",
+            "\\(34\\text{ cm}^2\\)",
+            "\\(72\\text{ cm}^2\\)",
+            "\\(81\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Area of a rectangle = length × width = 9 × 8.",
+          "keyPoints": [
+            {
+              "text": "area of the rectangle",
+              "note": "Multiply 9 cm × 8 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the length (\\(9\\text{ cm}\\), red) and width (\\(8\\text{ cm}\\), blue).",
+              "work": "\\(l = 9\\text{ cm}, \\; w = 8\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 175\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"175\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"74\" y=\"34\" width=\"124\" height=\"90\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"74,112 86,112 86,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"186,124 186,112 198,112\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"136\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\">9 cm</text><text x=\"64\" y=\"84\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">8 cm</text><text x=\"136\" y=\"84\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">9 × 8 = 72 cm²</text><text x=\"130\" y=\"167\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Area = 9 cm × 8 cm = 72 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply \\(A = l \\times w = 9 \\times 8\\).",
+              "work": "\\(A = 72\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Confirm the area unit is \\(\\text{cm}^2\\).",
+              "work": "\\(72\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area is \\(72\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 72\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 148\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"148\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"74\" y=\"34\" width=\"124\" height=\"90\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"74,112 86,112 86,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"186,124 186,112 198,112\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"136\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">9 cm</text><text x=\"64\" y=\"84\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">8 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q29",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(907\\text{ cm}^2\\) into \\(\\text{mm}^2\\).",
+          "options": [
+            "\\(9070\\text{ mm}^2\\)",
+            "\\(90{,}700\\text{ mm}^2\\)",
+            "\\(90.7\\text{ mm}^2\\)",
+            "\\(9.07\\text{ mm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "For AREA units, square the length conversion factor! Since \\(1\\text{ cm} = 10\\text{ mm}\\), \\(1\\text{ cm}^2 = 10^2 = 100\\text{ mm}^2\\)!",
+          "keyPoints": [
+            {
+              "text": "907\\text{ cm}^2",
+              "note": "1 cm² = 100 mm² → 907 × 100 = 90,700 mm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Square the linear conversion \\(1\\text{ cm} = 10\\text{ mm}\\) to get the area conversion.",
+              "work": "\\(1\\text{ cm}^2 = 10\\text{ mm} \\times 10\\text{ mm} = 100\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Multiply \\(907\\) by \\(100\\) to convert \\(\\text{cm}^2\\) to \\(\\text{mm}^2\\).",
+              "work": "\\(907 \\times 100 = 90{,}700\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Avoid the common mistake of multiplying by only \\(10\\).",
+              "work": "\\(907\\text{ cm}^2 = 90{,}700\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Therefore, \\(907\\text{ cm}^2 = 90{,}700\\text{ mm}^2\\).",
+              "work": "\\(\\text{Answer: } 90{,}700\\text{ mm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7981,6 +8955,328 @@
               }
             }
           ]
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q2b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area AND perimeter of the L-shaped figure shown (outer sides \\(12\\text{ m}\\) and \\(12\\text{ m}\\), inner cut-out sides \\(8\\text{ m}\\) and \\(8\\text{ m}\\), arm widths \\(4\\text{ m}\\)).",
+          "options": [
+            "Area = 80 m², Perimeter = 48 m",
+            "Area = 80 m², Perimeter = 40 m",
+            "Area = 96 m², Perimeter = 48 m",
+            "Area = 64 m², Perimeter = 48 m"
+          ],
+          "answer": 0,
+          "hint": "Area = full 12×12 square minus the cut-out 8×8 square! Perimeter = sum of all 6 outer sides (12 + 12 + 4 + 8 + 8 + 4 = 48 m).",
+          "keyPoints": [
+            {
+              "text": "area AND perimeter",
+              "note": "Subtract the 8×8 cut-out from the 12×12 square; add all 6 edges for perimeter."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area by subtracting the cut-out \\(8\\text{ m} \\times 8\\text{ m}\\) square (red) from the full \\(12\\text{ m} \\times 12\\text{ m}\\) square.",
+              "work": "\\(A = (12 \\times 12) - (8 \\times 8) = 144 - 64 = 80\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 210\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"120\" y=\"20\" width=\"88\" height=\"88\" fill=\"#fee2e2\" fill-opacity=\"0.65\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><text x=\"164\" y=\"68\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\">Cut: 8×8 = 64</text><polygon points=\"76,20 120,20 120,108 208,108 208,152 76,152\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"142\" y=\"170\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">12 m</text><text x=\"164\" y=\"102\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">8 m</text><text x=\"218\" y=\"134\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">4 m</text><text x=\"64\" y=\"90\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">12 m</text><text x=\"98\" y=\"15\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">4 m</text><text x=\"140\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Area = 144 - 64 = 80 m²; Perimeter = 12 + 12 + 4 + 8 + 8 + 4 = 48 m</text></svg>"
+              }
+            },
+            {
+              "explain": "List all \\(6\\) outer side lengths around the L-shape: \\(12, 12, 4, 8, 8,\\) and \\(4\\).",
+              "work": "\\(P = 12 + 12 + 4 + 8 + 8 + 4\\)"
+            },
+            {
+              "explain": "Add all six sides (note: it equals the perimeter of the full \\(12 \\times 12\\) square): \\(48\\text{ m}\\).",
+              "work": "\\(P = 48\\text{ m}\\)"
+            },
+            {
+              "explain": "Therefore, Area \\(= 80\\text{ m}^2\\) and Perimeter \\(= 48\\text{ m}\\).",
+              "work": "\\(A = 80\\text{ m}^2, \\; P = 48\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 186\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"186\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"76,20 120,20 120,108 208,108 208,152 76,152\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"142\" y=\"170\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">12 m</text><text x=\"164\" y=\"102\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">8 m</text><text x=\"218\" y=\"134\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">4 m</text></svg>"
+          }
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q3b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Calculate the area of the composite pentagon shown (left side \\(8\\text{ m}\\), bottom \\(17\\text{ m}\\), top \\(7.5\\text{ m}\\), right side \\(3\\text{ m}\\)).",
+          "options": [
+            "\\(100.1\\text{ m}^2\\)",
+            "\\(112.25\\text{ m}^2\\)",
+            "\\(136\\text{ m}^2\\)",
+            "\\(88.5\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Enclose the shape in a full 17 m × 8 m rectangle (area 136 m²), then subtract the missing top-right triangle (base = 17 - 7.5 = 9.5 m, height = 8 - 3 = 5 m)!",
+          "keyPoints": [
+            {
+              "text": "composite pentagon",
+              "note": "Full rectangle (17 × 8) minus cut-out right triangle (1/2 × 9.5 × 5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the full enclosing \\(17\\text{ m} \\times 8\\text{ m}\\) rectangle.",
+              "work": "\\(A_{\\text{rect}} = 17 \\times 8 = 136\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"190\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"142.5,46 247,46 247,101\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><text x=\"196\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">9.5 m</text><text x=\"255\" y=\"76\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">5 m</text><polygon points=\"60,46 142.5,46 247,101 247,134 60,134\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"60,56 70,56 70,46\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"60,124 70,124 70,134\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"237,134 237,124 247,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"48\" y=\"94\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">8 m</text><text x=\"102\" y=\"38\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">7.5 m</text><text x=\"154\" y=\"152\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">17 m</text><text x=\"256\" y=\"122\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">3 m</text><text x=\"155\" y=\"182\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Missing top-right triangle (red): base 9.5 m, height 5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the dimensions of the missing top-right triangle (red): base \\(= 17 - 7.5 = 9.5\\text{ m}\\), height \\(= 8 - 3 = 5\\text{ m}\\).",
+              "work": "\\(b = 9.5\\text{ m}, \\quad h = 5\\text{ m}\\)"
+            },
+            {
+              "explain": "Calculate the area of the missing triangle: \\(A_{\\text{tri}} = \\dfrac{1}{2} \\times 9.5 \\times 5 = 23.75\\text{ m}^2\\).",
+              "work": "\\(A_{\\text{tri}} = 23.75\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Subtract the triangle from the full rectangle: \\(136 - 23.75 = 112.25\\text{ m}^2\\).",
+              "work": "\\(A = 136 - 23.75 = 112.25\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 164\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"164\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"60,46 142.5,46 247,101 247,134 60,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"60,56 70,56 70,46\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"60,124 70,124 70,134\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polyline points=\"237,134 237,124 247,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"48\" y=\"94\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">8 m</text><text x=\"102\" y=\"38\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">7.5 m</text><text x=\"154\" y=\"152\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">17 m</text><text x=\"256\" y=\"122\" font-family=\"Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">3 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q20a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area of the composite rectilinear shape shown.",
+          "options": [
+            "\\(13\\text{ cm}^2\\)",
+            "\\(15\\text{ cm}^2\\)",
+            "\\(19\\text{ cm}^2\\)",
+            "\\(25\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Enclose the shape in a full 5 cm × 5 cm square (area 25 cm²), then subtract the two empty corner rectangles: bottom-left (2 × 2 = 4 cm²) and bottom-right (2 × 3 = 6 cm²)!",
+          "keyPoints": [
+            {
+              "text": "composite rectilinear shape",
+              "note": "Full 5×5 square minus the 2×2 and 2×3 cut-out corners."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total height: \\(3 + 2 = 5\\text{ cm}\\) (also \\(2 + 3 = 5\\text{ cm}\\) on the right), so the shape fits inside a \\(5\\text{ cm} \\times 5\\text{ cm}\\) square of area \\(25\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{full}} = 5 \\times 5 = 25\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 220\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"220\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"74\" y=\"114\" width=\"56\" height=\"56\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,2\"/><rect x=\"158\" y=\"86\" width=\"56\" height=\"84\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,2\"/><text x=\"102\" y=\"147.60000000000002\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">4 cm²</text><text x=\"186\" y=\"133.60000000000002\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">6 cm²</text><polygon points=\"74,30 214,30 214,86 158,86 158,170 130,170 130,114 74,114\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"144\" y=\"22\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">5 cm</text><text x=\"66\" y=\"72\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">3 cm</text><text x=\"222\" y=\"58\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">2 cm</text><text x=\"186\" y=\"100\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">2 cm</text><text x=\"166\" y=\"128\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">3 cm</text><text x=\"102\" y=\"128\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">2 cm</text><text x=\"122\" y=\"144.79999999999998\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">2 cm</text><text x=\"145\" y=\"212\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Full 5×5 square (25 cm²) minus red cut-outs (4 cm² + 6 cm²) = 15 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the bottom-left cut-out rectangle (red): \\(2 \\times 2 = 4\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{left cut}} = 2 \\times 2 = 4\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Calculate the area of the bottom-right cut-out rectangle (red): \\(2 \\times 3 = 6\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{right cut}} = 2 \\times 3 = 6\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Subtract both cut-outs from the full square: \\(25 - 4 - 6 = 15\\text{ cm}^2\\).",
+              "work": "\\(A = 25 - 10 = 15\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 194\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"194\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"74,30 214,30 214,86 158,86 158,170 130,170 130,114 74,114\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"144\" y=\"22\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">5 cm</text><text x=\"66\" y=\"72\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">3 cm</text><text x=\"222\" y=\"58\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">2 cm</text><text x=\"186\" y=\"100\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">2 cm</text><text x=\"166\" y=\"128\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">3 cm</text><text x=\"102\" y=\"128\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">2 cm</text><text x=\"122\" y=\"144.79999999999998\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\">2 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q20b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area of the composite five-sided shape shown (top \\(7\\text{ cm}\\), right \\(11\\text{ cm}\\), bottom \\(12\\text{ cm}\\), left \\(5\\text{ cm}\\)).",
+          "options": [
+            "\\(102\\text{ cm}^2\\)",
+            "\\(117\\text{ cm}^2\\)",
+            "\\(120\\text{ cm}^2\\)",
+            "\\(132\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Enclose the shape in a 12 cm × 11 cm rectangle (132 cm²), then subtract the missing top-left triangle (base = 12 - 7 = 5 cm, height = 11 - 5 = 6 cm)!",
+          "keyPoints": [
+            {
+              "text": "composite five-sided shape",
+              "note": "Full 12×11 rectangle minus missing top-left right triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the full enclosing \\(12\\text{ cm} \\times 11\\text{ cm}\\) rectangle.",
+              "work": "\\(A_{\\text{rect}} = 12 \\times 11 = 132\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 200\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"200\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"76,30 126,30 76,90\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,2\"/><text x=\"101\" y=\"24\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">5 cm</text><text x=\"68\" y=\"62\" text-anchor=\"end\" font-family=\"Arial,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\">6 cm</text><polygon points=\"76,140 196,140 196,30 126,30 76,90\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"161\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">7 cm</text><text x=\"206\" y=\"88\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">11 cm</text><text x=\"136\" y=\"158\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">12 cm</text><text x=\"68\" y=\"120\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">5 cm</text><text x=\"135\" y=\"192\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Missing top-left triangle (red): 5 cm × 6 cm -> Area = 15 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the base and height of the missing top-left triangle (red): base \\(= 12 - 7 = 5\\text{ cm}\\), height \\(= 11 - 5 = 6\\text{ cm}\\).",
+              "work": "\\(b = 5\\text{ cm}, \\; h = 6\\text{ cm}\\)"
+            },
+            {
+              "explain": "Calculate the area of the missing triangle: \\(\\dfrac{1}{2} \\times 5 \\times 6 = 15\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{tri}} = 15\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Subtract the triangle from the rectangle: \\(132 - 15 = 117\\text{ cm}^2\\).",
+              "work": "\\(A = 132 - 15 = 117\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 174\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"174\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"76,140 196,140 196,30 126,30 76,90\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"161\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">7 cm</text><text x=\"206\" y=\"88\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">11 cm</text><text x=\"136\" y=\"158\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">12 cm</text><text x=\"68\" y=\"120\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\">5 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q25",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "\\(ABCD\\) is a square with side length \\(3\\text{ cm}\\). \\(X\\) is the midpoint of side \\(CD\\) and \\(Y\\) is a point on \\(BC\\) such that \\(BY = 2\\text{ cm}\\) (with \\(WY \\perp BC\\)). Find the shaded area \\(AWXD\\).",
+          "options": [
+            "\\(3.5\\text{ cm}^2\\)",
+            "\\(3.75\\text{ cm}^2\\)",
+            "\\(4.0\\text{ cm}^2\\)",
+            "\\(4.5\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Look at the half-square △ACD (area = 1/2 × 3 × 3 = 4.5 cm²)! The shaded region is △ACD MINUS the small unshaded triangle △CWX (base CX = 1.5 cm, height YC = 3 - 2 = 1 cm)!",
+          "keyPoints": [
+            {
+              "text": "shaded area",
+              "note": "Shaded AWXD = Area(△ACD) - Area(△CWX)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of half-square \\(\\triangle ACD\\): \\(\\text{Area}(\\triangle ACD) = \\dfrac{1}{2} \\times 3 \\times 3 = 4.5\\text{ cm}^2\\).",
+              "work": "\\(\\text{Area}(\\triangle ACD) = 4.5\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Find the dimensions of the unshaded triangle \\(\\triangle CWX\\) (red): base \\(CX = \\dfrac{3}{2} = 1.5\\text{ cm}\\) (since \\(X\\) is midpoint of \\(CD\\)), and perpendicular height from \\(W\\) to \\(CD\\) equals \\(YC = 3 - 2 = 1\\text{ cm}\\).",
+              "work": "\\(CX = 1.5\\text{ cm}, \\; YC = 1\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"215\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"68\" y=\"36\" width=\"126\" height=\"126\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"68,162 152,78 194,99 194,162\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"194,36 152,78 194,99\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"178\" y=\"76\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\">0.75</text><text x=\"172\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\">1 cm</text><line x1=\"68\" y1=\"162\" x2=\"194\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"68\" y1=\"36\" x2=\"194\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"36\" x2=\"152\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><polyline points=\"160,36 160,44 152,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"64\" y=\"30\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"152\" y=\"28\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">Y</text><text x=\"198\" y=\"30\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"202\" y=\"104\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">X</text><text x=\"198\" y=\"176\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">D</text><text x=\"64\" y=\"176\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"148\" y=\"96\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">W</text><text x=\"130\" y=\"207\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Shaded AWXD = △ACD (4.5 cm²) - red △CWX (0.75 cm²) = 3.75 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of \\(\\triangle CWX\\): \\(\\dfrac{1}{2} \\times 1.5 \\times 1 = 0.75\\text{ cm}^2\\).",
+              "work": "\\(\\text{Area}(\\triangle CWX) = 0.75\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Subtract from \\(\\triangle ACD\\): \\(4.5 - 0.75 = 3.75\\text{ cm}^2\\).",
+              "work": "\\(\\text{Shaded area} = 4.5 - 0.75 = 3.75\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 188\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"188\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"68\" y=\"36\" width=\"126\" height=\"126\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"68,162 152,78 194,99 194,162\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"68\" y1=\"162\" x2=\"194\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"68\" y1=\"36\" x2=\"194\" y2=\"99\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"36\" x2=\"152\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"3,2\"/><polyline points=\"160,36 160,44 152,44\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"64\" y=\"30\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"152\" y=\"28\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">Y</text><text x=\"198\" y=\"30\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"202\" y=\"104\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">X</text><text x=\"198\" y=\"176\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">D</text><text x=\"64\" y=\"176\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"148\" y=\"96\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">W</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area of the shaded shape shown.",
+          "options": [
+            "\\(180\\text{ mm}^2\\)",
+            "\\(204\\text{ mm}^2\\)",
+            "\\(216\\text{ mm}^2\\)",
+            "\\(300\\text{ mm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the white triangle from the \\(20 \\times 15\\text{ mm}\\) rectangle! First find the triangle's base by subtracting both \\(2\\text{ mm}\\) margins: \\(20 - 2 - 2 = 16\\text{ mm}\\)!",
+          "keyPoints": [
+            {
+              "text": "shaded shape",
+              "note": "Rect (20×15=300) − Triangle (½×16×12=96) = 204 mm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the full outer rectangle: \\(20\\text{ mm} \\times 15\\text{ mm} = 300\\text{ mm}^2\\).",
+              "work": "\\(A_{\\text{rect}} = 20 \\times 15 = 300\\text{ mm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 196\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"196\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"50\" y=\"30\" width=\"160\" height=\"120\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polygon points=\"66,150 194,150 130,54\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"130\" y1=\"54\" x2=\"130\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">20 mm</text><text x=\"40\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">15 mm</text><text x=\"122\" y=\"114\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">12 mm</text><text x=\"58\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\">2 mm</text><text x=\"202\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\">2 mm</text><text x=\"130\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#dc2626\">base = 16 mm</text><text x=\"130\" y=\"189\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Shaded = 300 − (½ × 16 × 12) = 300 − 96 = 204 mm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the base of the unshaded white triangle by subtracting the two \\(2\\text{ mm}\\) gaps from \\(20\\text{ mm}\\): \\(20 - 2 - 2 = 16\\text{ mm}\\).",
+              "work": "\\(b_{\\text{tri}} = 20 - 2 - 2 = 16\\text{ mm}\\)"
+            },
+            {
+              "explain": "Calculate the area of the white triangle: \\(\\dfrac{1}{2} \\times 16 \\times 12 = 96\\text{ mm}^2\\).",
+              "work": "\\(A_{\\text{tri}} = \\dfrac{1}{2} \\times 16 \\times 12 = 96\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Subtract the white triangle from the rectangle: \\(300 - 96 = 204\\text{ mm}^2\\).",
+              "work": "\\(A_{\\text{shaded}} = 300 - 96 = 204\\text{ mm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"50\" y=\"30\" width=\"160\" height=\"120\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polygon points=\"66,150 194,150 130,54\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"54\" x2=\"130\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">20 mm</text><text x=\"40\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">15 mm</text><text x=\"122\" y=\"114\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">12 mm</text><text x=\"58\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\">2 mm</text><text x=\"202\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#334155\">2 mm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q32",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "In the composite shape shown, each of the four small white squares has a side length of \\(3\\text{ m}\\). Calculate the area of the shaded region.",
+          "options": [
+            "\\(36\\text{ m}^2\\)",
+            "\\(54\\text{ m}^2\\)",
+            "\\(63\\text{ m}^2\\)",
+            "\\(90\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the total height of the outer rectangle by adding all vertical pieces (\\(1 + 3 + 2 + 3 + 1 = 10\\text{ m}\\)), find its area (\\(9 \\times 10\\)), then subtract the \\(4\\) white \\(3 \\times 3\\) squares!",
+          "keyPoints": [
+            {
+              "text": "area of the shaded region",
+              "note": "Outer height = 1+3+2+3+1 = 10 m → Area = 9×10 − 4×9 = 90 − 36 = 54 m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total height of the outer rectangle by adding the margins and two square heights: \\(1 + 3 + 2 + 3 + 1 = 10\\text{ m}\\).",
+              "work": "\\(\\text{Height} = 1 + 3 + 2 + 3 + 1 = 10\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 216\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"216\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"57\" y=\"28\" width=\"126\" height=\"140\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"71\" y=\"42\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"92\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">3×3</text><rect x=\"71\" y=\"112\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"92\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">3×3</text><rect x=\"127\" y=\"42\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"148\" y=\"67\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">3×3</text><rect x=\"127\" y=\"112\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">3×3</text><text x=\"120\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">9 m</text><text x=\"120\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1 m</text><text x=\"120\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">2 m</text><text x=\"120\" y=\"165\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1 m</text><text x=\"196\" y=\"102\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">10 m</text><text x=\"120\" y=\"209\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Outer = 9 × 10 = 90 m²; 4 white squares = 4 × 9 = 36 m²</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the outer rectangle: \\(9\\text{ m} \\times 10\\text{ m} = 90\\text{ m}^2\\).",
+              "work": "\\(A_{\\text{outer}} = 9 \\times 10 = 90\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Calculate the total area of the \\(4\\) unshaded \\(3\\text{ m} \\times 3\\text{ m}\\) squares: \\(4 \\times (3 \\times 3) = 4 \\times 9 = 36\\text{ m}^2\\).",
+              "work": "\\(A_{\\text{white}} = 4 \\times 3^2 = 36\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Subtract the white squares from the outer rectangle: \\(90 - 36 = 54\\text{ m}^2\\).",
+              "work": "\\(A_{\\text{shaded}} = 90 - 36 = 54\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"190\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"57\" y=\"28\" width=\"126\" height=\"140\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"71\" y=\"42\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"71\" y=\"112\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"127\" y=\"42\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"127\" y=\"112\" width=\"42\" height=\"42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"120\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">9 m</text><text x=\"120\" y=\"39\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1 m</text><text x=\"120\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">2 m</text><text x=\"120\" y=\"165\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1 m</text></svg>"
+          }
         }
       ]
     },
@@ -8807,6 +10103,328 @@
             "grade": "7",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Calculate the area of the triangle shown (base \\(10\\text{ cm}\\), perpendicular height \\(4\\text{ cm}\\)).",
+          "options": [
+            "\\(14\\text{ cm}^2\\)",
+            "\\(20\\text{ cm}^2\\)",
+            "\\(40\\text{ cm}^2\\)",
+            "\\(28\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use Area of a triangle = 1/2 × base × perpendicular height. Even for an obtuse triangle whose height lies outside, the formula is still 1/2 × b × h!",
+          "keyPoints": [
+            {
+              "text": "area of the triangle",
+              "note": "A = 1/2 × base × perpendicular height."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base \\(b = 10\\text{ cm}\\) (blue) and the perpendicular height \\(h = 4\\text{ cm}\\) (red).",
+              "work": "\\(b = 10\\text{ cm}, \\quad h = 4\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"155\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"44,96 164,96 208,36\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"44\" y1=\"96\" x2=\"164\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"164\" y1=\"96\" x2=\"208\" y2=\"96\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3,2\"/><line x1=\"222\" y1=\"36\" x2=\"222\" y2=\"96\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"222,36 218,44 226,44\" fill=\"#dc2626\"/><polygon points=\"222,96 218,88 226,88\" fill=\"#dc2626\"/><text x=\"104\" y=\"116\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\">10 cm</text><text x=\"232\" y=\"70\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\">4 cm</text><text x=\"145\" y=\"147\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Base b = 10 cm (blue) and perpendicular height h = 4 cm (red)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the triangle area formula: \\(A = \\dfrac{1}{2} \\times b \\times h\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 10 \\times 4\\)"
+            },
+            {
+              "explain": "Compute: \\(\\dfrac{1}{2} \\times 10 = 5\\), then \\(5 \\times 4 = 20\\text{ cm}^2\\).",
+              "work": "\\(A = 20\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the triangle is \\(20\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 20\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 130\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"130\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"44,96 164,96 208,36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"222\" y1=\"36\" x2=\"222\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"222,36 218,44 226,44\" fill=\"#0f172a\"/><polygon points=\"222,96 218,88 226,88\" fill=\"#0f172a\"/><text x=\"104\" y=\"116\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">10 cm</text><text x=\"232\" y=\"70\" font-family=\"Georgia,serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">4 cm</text></svg>"
+          }
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q3c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Calculate the area of the parallelogram shown (base \\(17\\text{ mm}\\), perpendicular height \\(5.3\\text{ mm}\\)).",
+          "options": [
+            "\\(45.05\\text{ mm}^2\\)",
+            "\\(90.1\\text{ mm}^2\\)",
+            "\\(22.3\\text{ mm}^2\\)",
+            "\\(44.6\\text{ mm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Area of a parallelogram = base × perpendicular height (do NOT divide by 2!).",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "A = base × perpendicular height = 17 × 5.3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base \\(b = 17\\text{ mm}\\) (blue) and the perpendicular height \\(h = 5.3\\text{ mm}\\) (red).",
+              "work": "\\(b = 17\\text{ mm}, \\quad h = 5.3\\text{ mm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"155\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"54,98 194,98 224,34 84,34\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"54\" y1=\"98\" x2=\"194\" y2=\"98\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"126\" y1=\"34\" x2=\"126\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-dasharray=\"4,3\"/><polyline points=\"126,88 136,88 136,98\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"124\" y=\"116\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">17 mm</text><text x=\"134\" y=\"70\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\">5.3 mm</text><text x=\"140\" y=\"147\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Base b = 17 mm (blue) × perpendicular height h = 5.3 mm (red)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the parallelogram area formula: \\(A = b \\times h\\).",
+              "work": "\\(A = 17 \\times 5.3\\)"
+            },
+            {
+              "explain": "Multiply \\(17 \\times 5.3 = 90.1\\text{ mm}^2\\).",
+              "work": "\\(A = 90.1\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the parallelogram is \\(90.1\\text{ mm}^2\\).",
+              "work": "\\(\\text{Answer: } 90.1\\text{ mm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 130\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"130\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"54,98 194,98 224,34 84,34\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"126\" y1=\"34\" x2=\"126\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><polyline points=\"126,88 136,88 136,98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"124\" y=\"116\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">17 mm</text><text x=\"134\" y=\"70\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">5.3 mm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q19a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the area of the right-angled triangle shown (perpendicular sides \\(12\\text{ cm}\\) and \\(5\\text{ cm}\\), hypotenuse \\(13\\text{ cm}\\)).",
+          "options": [
+            "\\(30\\text{ cm}^2\\)",
+            "\\(32.5\\text{ cm}^2\\)",
+            "\\(60\\text{ cm}^2\\)",
+            "\\(78\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use ONLY the two perpendicular sides meeting at the right-angle square (12 cm and 5 cm) — ignore the slanted 13 cm hypotenuse!",
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "A = 1/2 × base × height using the two perpendicular sides (12 and 5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two sides that meet at the right angle: base \\(= 12\\text{ cm}\\) (blue) and height \\(= 5\\text{ cm}\\) (red). Ignore the \\(13\\text{ cm}\\) hypotenuse.",
+              "work": "\\(b = 12\\text{ cm}, \\; h = 5\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 160\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"160\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"52,38 202,38 202,104\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polyline points=\"191,38 191,49 202,49\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"52\" y1=\"38\" x2=\"202\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"202\" y1=\"38\" x2=\"202\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><text x=\"127\" y=\"28\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">12 cm</text><text x=\"214\" y=\"76\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\">5 cm</text><text x=\"108\" y=\"96\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#64748b\">13 cm</text><text x=\"140\" y=\"152\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Use perpendicular legs 12 cm (blue) & 5 cm (red), NOT 13 cm!</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the triangle area formula: \\(A = \\dfrac{1}{2} \\times b \\times h\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 12 \\times 5\\)"
+            },
+            {
+              "explain": "Compute \\(\\dfrac{1}{2} \\times 12 = 6\\), then \\(6 \\times 5 = 30\\text{ cm}^2\\).",
+              "work": "\\(A = 30\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the triangle is \\(30\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 30\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 134\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"134\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"52,38 202,38 202,104\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><polyline points=\"191,38 191,49 202,49\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"127\" y=\"28\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">12 cm</text><text x=\"214\" y=\"76\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text><text x=\"108\" y=\"96\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#64748b\">13 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y7-t3-q20c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The area of a kite is given by \\(A = \\dfrac{1}{2}xy\\). Find the area of the kite shown with diagonals \\(9\\text{ m}\\) and \\(18\\text{ m}\\).",
+          "options": [
+            "\\(27\\text{ m}^2\\)",
+            "\\(81\\text{ m}^2\\)",
+            "\\(162\\text{ m}^2\\)",
+            "\\(54\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute x = 9 m and y = 18 m into A = 1/2 × x × y.",
+          "keyPoints": [
+            {
+              "text": "A = \\dfrac{1}{2}xy",
+              "note": "Multiply 1/2 × 9 × 18."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two perpendicular diagonals: \\(x = 9\\text{ m}\\) (red) and \\(y = 18\\text{ m}\\) (blue).",
+              "work": "\\(x = 9\\text{ m}, \\; y = 18\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"215\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"114,34 154,68 114,162 74,68\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"74\" y1=\"68\" x2=\"154\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-dasharray=\"4,2\"/><line x1=\"114\" y1=\"34\" x2=\"114\" y2=\"162\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"4,2\"/><text x=\"114\" y=\"22\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">9 m</text><text x=\"172\" y=\"102\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">18 m</text><text x=\"125\" y=\"207\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Diagonals x = 9 m (red) and y = 18 m (blue) -> A = 1/2 × 9 × 18 = 81 m²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the kite area formula: \\(A = \\dfrac{1}{2} \\times 9 \\times 18\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 9 \\times 18\\)"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac{1}{2} \\times 18 = 9\\), then multiply \\(9 \\times 9 = 81\\text{ m}^2\\).",
+              "work": "\\(A = 81\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the kite is \\(81\\text{ m}^2\\).",
+              "work": "\\(\\text{Answer: } 81\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 188\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"188\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"114,34 154,68 114,162 74,68\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><line x1=\"74\" y1=\"68\" x2=\"154\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,2\"/><line x1=\"114\" y1=\"34\" x2=\"114\" y2=\"162\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,2\"/><text x=\"114\" y=\"22\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">9 m</text><text x=\"172\" y=\"102\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">18 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q11",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "What is the area of the triangle shown?",
+          "options": [
+            "\\(12\\text{ m}^2\\)",
+            "\\(16\\text{ m}^2\\)",
+            "\\(24\\text{ m}^2\\)",
+            "\\(32\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the triangle area formula \\(A = \\dfrac{1}{2} \\times b \\times h\\) with base \\(b = 8\\text{ m}\\) and perpendicular height \\(h = 4\\text{ m}\\)!",
+          "keyPoints": [
+            {
+              "text": "area of the triangle",
+              "note": "A = (1/2) × 8 × 4 = 16 m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base (\\(b = 8\\text{ m}\\), blue) and the perpendicular height (\\(h = 4\\text{ m}\\), red).",
+              "work": "\\(b = 8\\text{ m}, \\quad h = 4\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 154\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"154\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"38,96 212,96 110,26\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"38\" y1=\"96\" x2=\"212\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"110\" y1=\"26\" x2=\"110\" y2=\"96\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><rect x=\"110\" y=\"86\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><text x=\"128\" y=\"66\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">4 m</text><text x=\"125\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">8 m</text><text x=\"125\" y=\"146\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">A = ½ × base (8 m) × height (4 m) = 16 m²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the triangle area formula \\(A = \\dfrac{1}{2}bh\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 8 \\times 4\\)"
+            },
+            {
+              "explain": "Multiply: \\(\\dfrac{1}{2} \\times 8 = 4\\), then \\(4 \\times 4 = 16\\text{ m}^2\\).",
+              "work": "\\(A = 16\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the triangle is \\(16\\text{ m}^2\\).",
+              "work": "\\(\\text{Answer: } 16\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 128\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"128\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"38,96 212,96 110,26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"26\" x2=\"110\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"110\" y=\"86\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"128\" y=\"66\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">4 m</text><text x=\"125\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">8 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q27a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area of the parallelogram shown.",
+          "options": [
+            "\\(72\\text{ cm}^2\\)",
+            "\\(96\\text{ cm}^2\\)",
+            "\\(108\\text{ cm}^2\\)",
+            "\\(48\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(A = b \\times h\\) where \\(h = 8\\text{ cm}\\) is PERPENDICULAR to the \\(12\\text{ cm}\\) base (ignore the slanted \\(9\\text{ cm}\\) side)!",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Perpendicular height 8 cm meets base 12 cm → A = 12 × 8 = 96 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify which base the perpendicular height \\(8\\text{ cm}\\) (red) meets at \\(90^\\circ\\): it meets the \\(12\\text{ cm}\\) side (blue), NOT the \\(9\\text{ cm}\\) slanted side.",
+              "work": "\\(b = 12\\text{ cm}, \\quad h = 8\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 172\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"172\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"56,48 128,22 226,94 154,120\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"128\" y1=\"22\" x2=\"226\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"56\" y1=\"48\" x2=\"154\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"128\" y1=\"22\" x2=\"90.4\" y2=\"73.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><text x=\"84\" y=\"28\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#475569\">9 cm</text><text x=\"190\" y=\"48\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">12 cm</text><text x=\"118\" y=\"66\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">8 cm</text><text x=\"135\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">A = base (12 cm) × perp. height (8 cm) = 96 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the parallelogram area formula \\(A = b \\times h\\).",
+              "work": "\\(A = 12 \\times 8\\)"
+            },
+            {
+              "explain": "Multiply: \\(12 \\times 8 = 96\\text{ cm}^2\\).",
+              "work": "\\(A = 96\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the parallelogram is \\(96\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 96\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 146\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"146\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"56,48 128,22 226,94 154,120\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"128\" y1=\"22\" x2=\"90.4\" y2=\"73.2\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"84\" y=\"28\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#475569\">9 cm</text><text x=\"190\" y=\"48\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">12 cm</text><text x=\"118\" y=\"66\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">8 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y7-t4a-q27b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the area of the triangle shown.",
+          "options": [
+            "\\(35\\text{ cm}^2\\)",
+            "\\(45.5\\text{ cm}^2\\)",
+            "\\(65\\text{ cm}^2\\)",
+            "\\(70\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The perpendicular height \\(7\\text{ cm}\\) meets the extended \\(10\\text{ cm}\\) side at \\(90^\\circ\\)! Use \\(A = \\dfrac{1}{2} \\times 10 \\times 7\\) (ignore the \\(13\\text{ cm}\\) side)!",
+          "keyPoints": [
+            {
+              "text": "area of the triangle",
+              "note": "Height 7 cm is perpendicular to base 10 cm → A = ½ × 10 × 7 = 35 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base perpendicular to the \\(7\\text{ cm}\\) height (red): it is the \\(10\\text{ cm}\\) side (blue), NOT the \\(13\\text{ cm}\\) side.",
+              "work": "\\(b = 10\\text{ cm}, \\quad h = 7\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 156\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"156\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"64,96 226,96 118,44\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"118\" y1=\"44\" x2=\"226\" y2=\"96\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"118\" y1=\"44\" x2=\"86\" y2=\"29\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"64\" y1=\"96\" x2=\"86\" y2=\"29\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><text x=\"64\" y=\"60\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">7 cm</text><text x=\"180\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2563eb\">10 cm</text><text x=\"145\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#475569\">13 cm</text><text x=\"135\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">A = ½ × base (10 cm) × height (7 cm) = 35 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(A = \\dfrac{1}{2}bh\\).",
+              "work": "\\(A = \\dfrac{1}{2} \\times 10 \\times 7\\)"
+            },
+            {
+              "explain": "Calculate: \\(5 \\times 7 = 35\\text{ cm}^2\\).",
+              "work": "\\(A = 35\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the area of the triangle is \\(35\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 35\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 130\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"130\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"64,96 226,96 118,44\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"118\" y1=\"44\" x2=\"86\" y2=\"29\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"64\" y1=\"96\" x2=\"86\" y2=\"29\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"64\" y=\"60\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">7 cm</text><text x=\"180\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">10 cm</text><text x=\"145\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#475569\">13 cm</text></svg>"
+          }
         }
       ]
     },
@@ -9346,6 +10964,132 @@
             "number": "41",
             "napId": "NAP-37743"
           }
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Calculate the volume of the rectangular prism shown (\\(8\\text{ cm} \\times 4\\text{ cm} \\times 3\\text{ cm}\\)).",
+          "options": [
+            "\\(15\\text{ cm}^3\\)",
+            "\\(48\\text{ cm}^3\\)",
+            "\\(96\\text{ cm}^3\\)",
+            "\\(128\\text{ cm}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Volume of a rectangular prism = length × width × height (8 × 4 × 3).",
+          "keyPoints": [
+            {
+              "text": "volume of the rectangular prism",
+              "note": "V = l × w × h."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the three perpendicular dimensions: length \\(8\\text{ cm}\\) (red), width \\(4\\text{ cm}\\) (green), and height \\(3\\text{ cm}\\) (blue).",
+              "work": "\\(l = 8, \\; w = 4, \\; h = 3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"175\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"56\" width=\"132\" height=\"68\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"64,56 96,32 228,32 196,56\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"196,56 228,32 228,100 196,124\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"96\" y1=\"32\" x2=\"96\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"96\" y1=\"100\" x2=\"228\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"124\" x2=\"96\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"96\" y1=\"32\" x2=\"228\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><line x1=\"64\" y1=\"56\" x2=\"64\" y2=\"124\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"196\" y1=\"124\" x2=\"228\" y2=\"100\" stroke=\"#16a34a\" stroke-width=\"3.6\"/><text x=\"162\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#dc2626\">8 cm</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">3 cm</text><text x=\"224\" y=\"122\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#15803d\">4 cm</text><text x=\"145\" y=\"167\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Highlighted dimensions: 8 cm (red) × 4 cm (green) × 3 cm (blue)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula: \\(V = l \\times w \\times h\\).",
+              "work": "\\(V = 8 \\times 4 \\times 3\\)"
+            },
+            {
+              "explain": "Multiply step by step: \\(8 \\times 4 = 32\\), then \\(32 \\times 3 = 96\\text{ cm}^3\\).",
+              "work": "\\(V = 32 \\times 3 = 96\\text{ cm}^3\\)"
+            },
+            {
+              "explain": "Therefore, the volume is \\(96\\text{ cm}^3\\).",
+              "work": "\\(\\text{Answer: } 96\\text{ cm}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 150\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"64\" y=\"56\" width=\"132\" height=\"68\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"64,56 96,32 228,32 196,56\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"196,56 228,32 228,100 196,124\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"96\" y1=\"32\" x2=\"96\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"96\" y1=\"100\" x2=\"228\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"124\" x2=\"96\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"162\" y=\"24\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">8 cm</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">3 cm</text><text x=\"224\" y=\"122\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">4 cm</text></svg>"
+          }
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q5a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The dimensions of a swimming pool are \\(11\\text{ metres}\\) long, \\(4\\text{ metres}\\) wide, and \\(1.8\\text{ metres}\\) deep. Find its volume.",
+          "options": [
+            "\\(16.8\\text{ m}^3\\)",
+            "\\(44\\text{ m}^3\\)",
+            "\\(79.2\\text{ m}^3\\)",
+            "\\(88.2\\text{ m}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "A rectangular swimming pool is a rectangular prism: Volume = length × width × depth = 11 × 4 × 1.8.",
+          "keyPoints": [
+            {
+              "text": "volume",
+              "note": "Multiply 11 m × 4 m × 1.8 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume formula for a rectangular prism: \\(V = l \\times w \\times d\\).",
+              "work": "\\(V = 11 \\times 4 \\times 1.8\\)"
+            },
+            {
+              "explain": "Multiply length by width first: \\(11 \\times 4 = 44\\text{ m}^2\\).",
+              "work": "\\(V = 44 \\times 1.8\\)"
+            },
+            {
+              "explain": "Multiply \\(44 \\times 1.8 = 79.2\\text{ m}^3\\).",
+              "work": "\\(V = 79.2\\text{ m}^3\\)"
+            },
+            {
+              "explain": "Therefore, the volume of the swimming pool is \\(79.2\\text{ m}^3\\).",
+              "work": "\\(\\text{Answer: } 79.2\\text{ m}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q5b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A swimming pool has a volume of \\(79.2\\text{ m}^3\\). Find its capacity in litres.",
+          "options": [
+            "\\(792\\text{ L}\\)",
+            "\\(7920\\text{ L}\\)",
+            "\\(79\\,200\\text{ L}\\)",
+            "\\(792\\,000\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember that 1 m³ = 1000 L (1 kL)! Multiply 79.2 by 1000.",
+          "keyPoints": [
+            {
+              "text": "capacity in litres",
+              "note": "1 m³ = 1000 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the metric conversion: \\(1\\text{ m}^3 = 1000\\text{ L}\\) (or \\(1\\text{ kL}\\)).",
+              "work": "\\(1\\text{ m}^3 = 1000\\text{ L}\\)"
+            },
+            {
+              "explain": "Multiply \\(79.2\\text{ m}^3\\) by \\(1000\\).",
+              "work": "\\(79.2 \\times 1000 = 79\\,200\\text{ L}\\)"
+            },
+            {
+              "explain": "Check by moving the decimal point \\(3\\) places right: \\(79.2 \\to 792 \\to 7920 \\to 79\\,200\\).",
+              "work": "\\(79\\,200\\text{ L}\\)"
+            },
+            {
+              "explain": "Therefore, the swimming pool holds \\(79\\,200\\text{ L}\\).",
+              "work": "\\(\\text{Answer: } 79\\,200\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9879,6 +11623,126 @@
               "note": "Convert the hours to minutes before forming the fraction."
             }
           ]
+        },
+        {
+          "id": "wghs22-y7-t2-q13a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the time of day that is \\(5\\) hours and \\(20\\) minutes after \\(3:00\\text{ p.m.}\\).",
+          "options": [
+            "\\(8:00\\text{ p.m.}\\)",
+            "\\(8:20\\text{ p.m.}\\)",
+            "\\(8:20\\text{ a.m.}\\)",
+            "\\(7:20\\text{ p.m.}\\)"
+          ],
+          "answer": 1,
+          "hint": "Add 5 hours to 3:00 p.m. first to reach 8:00 p.m., then add the remaining 20 minutes.",
+          "keyPoints": [
+            {
+              "text": "after \\(3:00\\text{ p.m.}\\)",
+              "note": "Add hours first, then minutes, keeping p.m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start at \\(3:00\\text{ p.m.}\\) and add \\(5\\) hours.",
+              "work": "\\(3:00\\text{ p.m.} + 5\\text{ hours} = 8:00\\text{ p.m.}\\)"
+            },
+            {
+              "explain": "Now add the remaining \\(20\\) minutes to \\(8:00\\text{ p.m.}\\).",
+              "work": "\\(8:00\\text{ p.m.} + 20\\text{ minutes} = 8:20\\text{ p.m.}\\)"
+            },
+            {
+              "explain": "Check whether we crossed midnight: \\(8:20\\) is before \\(12:00\\), so it stays \\(\\text{p.m.}\\).",
+              "work": "\\(\\text{Stays p.m.}\\)"
+            },
+            {
+              "explain": "Therefore, the time of day is \\(8:20\\text{ p.m.}\\).",
+              "work": "\\(\\text{Answer: } 8:20\\text{ p.m.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t2-q13b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the time of day that is \\(8\\) hours and \\(5\\) minutes before \\(2345\\) (in 24-hour time).",
+          "options": [
+            "\\(1540\\) (\\(3:40\\text{ p.m.}\\))",
+            "\\(1550\\) (\\(3:50\\text{ p.m.}\\))",
+            "\\(1440\\) (\\(2:40\\text{ p.m.}\\))",
+            "\\(1640\\) (\\(4:40\\text{ p.m.}\\))"
+          ],
+          "answer": 0,
+          "hint": "2345 means 23 hours and 45 minutes. Subtract 8 from 23 hours and subtract 5 from 45 minutes.",
+          "keyPoints": [
+            {
+              "text": "before \\(2345\\)",
+              "note": "Subtract 8 hours from 23 and 5 minutes from 45."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(2345\\) into \\(23\\) hours and \\(45\\) minutes.",
+              "work": "\\(23\\text{ h } 45\\text{ min}\\)"
+            },
+            {
+              "explain": "Subtract \\(8\\) hours from \\(23\\) hours: \\(23 - 8 = 15\\) hours.",
+              "work": "\\(23 - 8 = 15\\text{ hours}\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) minutes from \\(45\\) minutes: \\(45 - 5 = 40\\) minutes.",
+              "work": "\\(45 - 5 = 40\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Combine to get \\(1540\\) in 24-hour time, which is \\(3:40\\text{ p.m.}\\).",
+              "work": "\\(1540 \\text{ or } 3:40\\text{ p.m.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs20-y7-yr-p2-s3-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Convert \\(1\\text{ week}\\) to \\(\\text{hours}\\).",
+          "options": [
+            "\\(84\\text{ hours}\\)",
+            "\\(144\\text{ hours}\\)",
+            "\\(168\\text{ hours}\\)",
+            "\\(180\\text{ hours}\\)"
+          ],
+          "answer": 2,
+          "hint": "There are 7 days in 1 week and 24 hours in 1 day. Multiply 7 × 24.",
+          "keyPoints": [
+            {
+              "text": "Convert",
+              "note": "Use the exact metric/time conversion factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the unit conversion relationship: \\(1\\text{ week} = 7\\text{ days}, \\; 1\\text{ day} = 24\\text{ hours}\\).",
+              "work": "\\(1\\text{ week} = 7\\text{ days}, \\; 1\\text{ day} = 24\\text{ hours}\\)"
+            },
+            {
+              "explain": "Apply the multiplication or division conversion factor.",
+              "work": "\\(7 \\times 24 = 168\\text{ hours}\\)"
+            },
+            {
+              "explain": "Check whether the answer should be larger or smaller than the starting number.",
+              "work": "\\(\\text{Verified: } 7 \\times 24 = 168\\text{ hours}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(168\\text{ hours}\\).",
+              "work": "\\(7 \\times 24 = 168\\text{ hours}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -1777,6 +1777,117 @@
           ],
           "manual": true,
           "xp": 4
+        },
+        {
+          "id": "caringbah2020-y11e1-q2",
+          "type": "mc",
+          "stem": "What are the integers \\(x\\) and \\(y\\) such that \\(\\dfrac{\\sqrt{3}}{2\\sqrt{3}+3}=x+y\\sqrt{3}\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=-1\\) and \\(y=2\\)",
+            "\\(x=1\\) and \\(y=-2\\)",
+            "\\(x=2\\) and \\(y=-1\\)",
+            "\\(x=-2\\) and \\(y=1\\)"
+          ],
+          "answer": 2,
+          "hint": "Rationalise the denominator: multiply top and bottom by the CONJUGATE \\(2\\sqrt{3}-3\\), then use \\((a+b)(a-b)=a^{2}-b^{2}\\).",
+          "steps": [
+            {
+              "explain": "The denominator is \\(2\\sqrt{3}+3\\); its conjugate is \\(2\\sqrt{3}-3\\).",
+              "work": "\\(\\dfrac{\\sqrt{3}}{2\\sqrt{3}+3}\\times\\dfrac{2\\sqrt{3}-3}{2\\sqrt{3}-3}\\)"
+            },
+            {
+              "explain": "Numerator: expand \\(\\sqrt{3}(2\\sqrt{3}-3)=2\\cdot3-3\\sqrt{3}=6-3\\sqrt{3}\\).",
+              "work": "\\(\\text{numerator}=6-3\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Denominator: difference of two squares \\(\\left(2\\sqrt{3}\\right)^{2}-3^{2}=12-9=3\\).",
+              "work": "\\(\\text{denominator}=3\\)"
+            },
+            {
+              "explain": "Divide each term by 3.",
+              "work": "\\(\\dfrac{6-3\\sqrt{3}}{3}=2-\\sqrt{3}=2+(-1)\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Compare with \\(x+y\\sqrt{3}\\): \\(x=2\\) and \\(y=-1\\). Check numerically: LHS \\(=\\dfrac{1.732}{6.464}=0.268\\) and \\(2-1.732=0.268\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What are the integers",
+              "note": "Multiply by the conjugate; the denominator becomes 12 − 9 = 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2020 Preliminary Task 3 Mathematics Extension 1",
+            "school": "Caringbah High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-pre-q11d",
+          "type": "mc",
+          "stem": "Find the centre and radius of the circle \\(x^{2}+y^{2}-6x+2y+6=0\\).",
+          "difficulty": "medium",
+          "options": [
+            "centre \\((3,-1)\\), radius \\(2\\)",
+            "centre \\((-3,1)\\), radius \\(2\\)",
+            "centre \\((3,-1)\\), radius \\(4\\)",
+            "centre \\((6,-2)\\), radius \\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "COMPLETE THE SQUARE in \\(x\\) and in \\(y\\) separately to reach \\((x-a)^{2}+(y-b)^{2}=r^{2}\\): centre \\((a,b)\\), radius \\(r\\). Move the constant to the right first. To complete the square add \\(\\left(\\dfrac{\\text{coefficient}}{2}\\right)^{2}\\) to BOTH sides.",
+          "steps": [
+            {
+              "explain": "Group the \\(x\\) terms and the \\(y\\) terms; move 6 to the right side.",
+              "work": "\\(x^{2}-6x+y^{2}+2y=-6\\)"
+            },
+            {
+              "explain": "Complete the square: \\(x\\): \\(\\left(\\dfrac{-6}{2}\\right)^{2}=9\\). \\(y\\): \\(\\left(\\dfrac{2}{2}\\right)^{2}=1\\). Add 9 and 1 to BOTH sides.",
+              "work": "\\(x^{2}-6x+9+y^{2}+2y+1=-6+9+1\\)"
+            },
+            {
+              "explain": "Factorise the perfect squares and add up the right side: \\(-6+9+1=4\\).",
+              "work": "\\((x-3)^{2}+(y+1)^{2}=4\\)"
+            },
+            {
+              "explain": "Read off: centre \\((3,-1)\\) (note the sign change: \\(y+1\\) means \\(y-(-1)\\)); \\(r^{2}=4\\Rightarrow r=2\\).",
+              "work": "\\(\\text{centre }(3,-1),\\quad r=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 300\" width=\"100%\" height=\"auto\" style=\"max-width:430px;display:block;margin:0 auto\"><line x1=\"20.0\" y1=\"100.0\" x2=\"415.0\" y2=\"100.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"280.0\" x2=\"90.0\" y2=\"10.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"415.0\" y1=\"100.0\" x2=\"408.1\" y2=\"96.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"415.0\" y1=\"100.0\" x2=\"408.1\" y2=\"104.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"10.0\" x2=\"86.0\" y2=\"16.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"10.0\" x2=\"94.0\" y2=\"16.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"240.0\" cy=\"150.0\" r=\"100\" fill=\"#3b4ea8\" fill-opacity=\"0.12\" stroke=\"#3b4ea8\" stroke-width=\"3\"/><line x1=\"240.0\" y1=\"150.0\" x2=\"340.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">r = 2</text><circle cx=\"240.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"234.0\" y=\"168.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">centre (3, −1)</text><text x=\"84.0\" y=\"94.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><text x=\"415.0\" y=\"92.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"98.0\" y=\"18.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B has the signs of the centre reversed; C gives \\(r=\\sqrt{16}\\) (forgot the right side is \\(r^{2}\\), here 4); D doubles the centre.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the centre and radius of the circle",
+              "note": "Complete the square in \\(x\\) and \\(y\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Year 11 Preliminary Mathematics Extension 1 Final Assessment",
+            "school": "Gosford High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5558,6 +5669,60 @@
           ],
           "timeLimit": 90,
           "xp": 2
+        },
+        {
+          "id": "caringbah2020-y11e1-q15a",
+          "type": "mc",
+          "stem": "Solve: \\(2\\times4^{x}-3\\times2^{x}+1=0\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=-1\\) or \\(x=0\\)",
+            "\\(x=\\dfrac{1}{2}\\) or \\(x=1\\)",
+            "\\(x=1\\) or \\(x=2\\)",
+            "\\(x=-1\\) only"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4^{x}=\\left(2^{2}\\right)^{x}=\\left(2^{x}\\right)^{2}\\). Then the equation is a QUADRATIC in \\(u=2^{x}\\). Solve for \\(u\\), then go back to \\(x\\).",
+          "steps": [
+            {
+              "explain": "Rewrite \\(4^{x}\\) with base 2: \\(4^{x}=\\left(2^{2}\\right)^{x}=\\left(2^{x}\\right)^{2}\\).",
+              "work": "\\(2\\left(2^{x}\\right)^{2}-3\\left(2^{x}\\right)+1=0\\)"
+            },
+            {
+              "explain": "Substitute \\(u=2^{x}\\) (note \\(u>0\\)).",
+              "work": "\\(2u^{2}-3u+1=0\\)"
+            },
+            {
+              "explain": "Factorise: two numbers multiplying to \\(2\\times1=2\\) and adding to \\(-3\\): \\(-2\\) and \\(-1\\).",
+              "work": "\\((2u-1)(u-1)=0\\ \\Rightarrow\\ u=\\dfrac{1}{2}\\ \\text{or}\\ u=1\\)"
+            },
+            {
+              "explain": "Back-substitute \\(2^{x}=u\\).",
+              "work": "\\(2^{x}=\\dfrac{1}{2}=2^{-1}\\Rightarrow x=-1,\\qquad2^{x}=1=2^{0}\\Rightarrow x=0\\)"
+            },
+            {
+              "explain": "Check \\(x=-1\\): \\(2\\cdot\\dfrac{1}{4}-3\\cdot\\dfrac{1}{2}+1=0\\) ✓; \\(x=0\\): \\(2-3+1=0\\) ✓. Option B gives \\(u\\) values as \\(x\\) values.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Let u = 2 to the x: it becomes a quadratic 2u squared − 3u + 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2020 Preliminary Task 3 Mathematics Extension 1",
+            "school": "Caringbah High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
         }
       ]
     }

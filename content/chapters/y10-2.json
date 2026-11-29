@@ -6268,6 +6268,60 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2010-y10-q4e",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{x^{3}}+\\sqrt{x}-\\sqrt{9x}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(x\\sqrt{x}-2\\sqrt{x}\\)",
+            "\\(x\\sqrt{x}-\\sqrt{x}\\)",
+            "\\(x\\sqrt{x}+4\\sqrt{x}\\)",
+            "\\(\\sqrt{x}-2x\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify each root into a multiple of \\(\\sqrt{x}\\): \\(\\sqrt{x^{3}}=x\\sqrt{x}\\) and \\(\\sqrt{9x}=3\\sqrt{x}\\). Then collect the \\(\\sqrt{x}\\) terms.",
+          "steps": [
+            {
+              "explain": "\\(\\sqrt{x^{3}}=\\sqrt{x^{2}\\times x}=\\sqrt{x^{2}}\\times\\sqrt{x}=x\\sqrt{x}\\).",
+              "work": "\\(\\sqrt{x^{3}}=x\\sqrt{x}\\)"
+            },
+            {
+              "explain": "\\(\\sqrt{9x}=\\sqrt{9}\\times\\sqrt{x}=3\\sqrt{x}\\).",
+              "work": "\\(\\sqrt{9x}=3\\sqrt{x}\\)"
+            },
+            {
+              "explain": "Rewrite the whole expression.",
+              "work": "\\(x\\sqrt{x}+\\sqrt{x}-3\\sqrt{x}\\)"
+            },
+            {
+              "explain": "Collect the like terms \\(\\sqrt{x}-3\\sqrt{x}=-2\\sqrt{x}\\) (the \\(x\\sqrt{x}\\) term is not like them).",
+              "work": "\\(=x\\sqrt{x}-2\\sqrt{x}=\\sqrt{x}(x-2)\\)"
+            },
+            {
+              "explain": "Option B forgets that \\(\\sqrt{9x}=3\\sqrt{x}\\) (not \\(\\sqrt{x}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Write each root as a multiple of the square root of x, then collect like terms."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School Year 10 Yearly Mathematics Examination (October 2010)",
+            "school": "Baulkham Hills High School",
+            "grade": "10",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12697,6 +12751,60 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "abbots2023y10-a1",
+          "type": "mc",
+          "stem": "\\(\\sqrt{72}\\) in its simplest form is",
+          "difficulty": "easy",
+          "options": [
+            "\\(2\\sqrt{6}\\)",
+            "\\(3\\sqrt{8}\\)",
+            "\\(8\\sqrt{3}\\)",
+            "\\(6\\sqrt{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the biggest PERFECT SQUARE that divides 72, take its square root outside the surd, and leave the remaining factor inside. 'Simplest form' means nothing inside the root can be square-rooted any more.",
+          "steps": [
+            {
+              "explain": "List perfect squares: 4, 9, 16, 25, 36… The biggest one that divides 72 is \\(36\\) (\\(72=36\\times2\\)).",
+              "work": "\\(72=36\\times2\\)"
+            },
+            {
+              "explain": "Split the root of a product: \\(\\sqrt{ab}=\\sqrt{a}\\times\\sqrt{b}\\).",
+              "work": "\\(\\sqrt{72}=\\sqrt{36}\\times\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Take the square root of 36.",
+              "work": "\\(=6\\sqrt{2}\\)"
+            },
+            {
+              "explain": "\\(\\sqrt{2}\\) cannot be simplified further, so this is the simplest form. Check: \\(6\\sqrt{2}\\approx8.485\\) and \\(\\sqrt{72}\\approx8.485\\) ✓.",
+              "work": "\\(6\\sqrt{2}=\\sqrt{72}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(3\\sqrt{8}\\) is equal to \\(\\sqrt{72}\\) but \\(8=4\\times2\\) can still be simplified (so it is not simplest); \\(2\\sqrt{6}=\\sqrt{24}\\) and \\(8\\sqrt{3}=\\sqrt{192}\\) are different numbers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{72}\\) in its simplest form is",
+              "note": "Use the largest perfect square factor: \\(72=36\\times2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Year 10 Mathematics Stage 5.3 Ext Assessment Task 4",
+            "school": "Abbotsleigh",
+            "grade": "10",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18614,6 +18722,110 @@
             "grade": "10",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "bhhs2010-y10-q1e",
+          "type": "mc",
+          "stem": "Rationalise the denominator, leaving your answer in simplest form: \\(\\dfrac{3\\sqrt{5}}{\\sqrt{8}}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{3\\sqrt{10}}{4}\\)",
+            "\\(\\dfrac{3\\sqrt{40}}{8}\\)",
+            "\\(\\dfrac{3\\sqrt{5}}{2\\sqrt{2}}\\)",
+            "\\(\\dfrac{3\\sqrt{10}}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply top and bottom by \\(\\sqrt{8}\\) (or by \\(\\sqrt{2}\\), which gives smaller numbers). Then simplify the surd and cancel.",
+          "steps": [
+            {
+              "explain": "To remove the root from the denominator, multiply top and bottom by \\(\\sqrt{8}\\) (this is multiplying by 1, so the value does not change).",
+              "work": "\\(\\dfrac{3\\sqrt{5}}{\\sqrt{8}}\\times\\dfrac{\\sqrt{8}}{\\sqrt{8}}=\\dfrac{3\\sqrt{40}}{8}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{40}=\\sqrt{4\\times 10}=2\\sqrt{10}\\).",
+              "work": "\\(=\\dfrac{3\\times 2\\sqrt{10}}{8}=\\dfrac{6\\sqrt{10}}{8}\\)"
+            },
+            {
+              "explain": "Cancel the common factor 2 on top and bottom.",
+              "work": "\\(=\\dfrac{3\\sqrt{10}}{4}\\)"
+            },
+            {
+              "explain": "Option B is correct but NOT in simplest form (\\(\\sqrt{40}\\) can be simplified and the fraction cancelled); option C still has a root in the denominator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply top and bottom by the root, then simplify the surd and cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School Year 10 Yearly Mathematics Examination (October 2010)",
+            "school": "Baulkham Hills High School",
+            "grade": "10",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "abbots2023y10-b10",
+          "type": "mc",
+          "stem": "Rationalise the following expression. \\(\\dfrac{\\sqrt{7}}{3\\sqrt{5}}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\sqrt{35}}{15}\\)",
+            "\\(\\dfrac{\\sqrt{35}}{5}\\)",
+            "\\(\\dfrac{\\sqrt{7}}{15}\\)",
+            "\\(\\dfrac{\\sqrt{35}}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "To remove the surd from the denominator multiply the top and bottom by that surd, \\(\\sqrt{5}\\) (the \\(3\\) is already rational). Remember \\(\\sqrt{5}\\times\\sqrt{5}=5\\) and \\(3\\times5=15\\).",
+          "steps": [
+            {
+              "explain": "The denominator is \\(3\\sqrt{5}\\). Multiply top and bottom by \\(\\sqrt{5}\\) (this is multiplying by 1).",
+              "work": "\\(\\dfrac{\\sqrt{7}}{3\\sqrt{5}}\\times\\dfrac{\\sqrt{5}}{\\sqrt{5}}\\)"
+            },
+            {
+              "explain": "Numerator: \\(\\sqrt{7}\\times\\sqrt{5}=\\sqrt{35}\\).",
+              "work": "\\(\\text{top}=\\sqrt{35}\\)"
+            },
+            {
+              "explain": "Denominator: \\(3\\times\\sqrt{5}\\times\\sqrt{5}=3\\times5=15\\).",
+              "work": "\\(\\text{bottom}=3\\times5=15\\)"
+            },
+            {
+              "explain": "Put together.",
+              "work": "\\(\\dfrac{\\sqrt{35}}{15}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{\\sqrt{7}}{3\\sqrt{5}}=\\dfrac{2.6458}{6.708}=0.3944\\) and \\(\\dfrac{\\sqrt{35}}{15}=\\dfrac{5.916}{15}=0.3944\\) ✓. Why not the others: B forgets the 3; C forgets to multiply the top; D forgets the \\(\\sqrt{5}\\) in the bottom.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Rationalise the following expression.",
+              "note": "Multiply top and bottom by \\(\\sqrt{5}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Abbotsleigh 2023 Year 10 Mathematics Stage 5.3 Ext Assessment Task 4",
+            "school": "Abbotsleigh",
+            "grade": "10",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -22305,61 +22517,71 @@
           "id": "y10-2f-q20bi",
           "type": "review",
           "difficulty": "medium",
-          "stem": "Show that: \\(k^2 = k + 1\\). State your algebraic proof steps.",
-          "answer": "Proof: Since \\(k^2 = \\frac{3+\\sqrt{5}}{2}\\) and \\(k+1 = \\frac{1+\\sqrt{5}}{2} + 1 = \\frac{3+\\sqrt{5}}{2}\\), we have \\(k^2 = k + 1\\).",
-          "solution": "Substitute \\(k^2 = \\frac{3+\\sqrt{5}}{2}\\). Also evaluate \\(k + 1 = \\frac{\\sqrt{5}+1}{2} + 1 = \\frac{\\sqrt{5}+3}{2}\\). Since Left Hand Side equals Right Hand Side, the relationship is proven.",
+          "stem": "Given that \\(k=\\dfrac{\\sqrt{5}+1}{2}\\), show that \\(k^2=k+1\\). State your algebraic proof steps.",
+          "answer": "\\(k^2=\\dfrac{\\left(\\sqrt{5}+1\\right)^2}{4}=\\dfrac{6+2\\sqrt{5}}{4}=\\dfrac{3+\\sqrt{5}}{2}\\) and \\(k+1=\\dfrac{\\sqrt{5}+1}{2}+\\dfrac{2}{2}=\\dfrac{3+\\sqrt{5}}{2}\\), so \\(k^2=k+1\\).",
+          "solution": "\\(k^2=\\dfrac{\\left(\\sqrt{5}+1\\right)^2}{4}=\\dfrac{6+2\\sqrt{5}}{4}=\\dfrac{3+\\sqrt{5}}{2}\\) and \\(k+1=\\dfrac{\\sqrt{5}+1}{2}+\\dfrac{2}{2}=\\dfrac{3+\\sqrt{5}}{2}\\), so \\(k^2=k+1\\).",
           "steps": [
             {
-              "explain": "We know from previous parts that \\(k = \\frac{\\sqrt{5}+1}{2}\\) and \\(k^2 = \\frac{3+\\sqrt{5}}{2}\\).",
-              "work": "\\( k^2 = \\\\frac{3+\\\\sqrt{5}}{2} \\)"
+              "explain": "Left-hand side: square the given value of k.",
+              "work": "\\(k^2=\\dfrac{\\left(\\sqrt{5}+1\\right)^2}{4}\\)"
             },
             {
-              "explain": "Compute \\(k+1\\).",
-              "work": "\\( k+1 = \\\\frac{\\\\sqrt{5}+1}{2} + \\\\frac{2}{2} = \\\\frac{3+\\\\sqrt{5}}{2} \\)"
+              "explain": "Expand the numerator and simplify.",
+              "work": "\\(k^2=\\dfrac{5+2\\sqrt{5}+1}{4}=\\dfrac{6+2\\sqrt{5}}{4}=\\dfrac{3+\\sqrt{5}}{2}\\)"
             },
             {
-              "explain": "Since both expressions are equal, the relationship holds.",
-              "work": "\\( \\\\therefore k^2 = k+1 \\)"
+              "explain": "Right-hand side: add 1 to k.",
+              "work": "\\(k+1=\\dfrac{\\sqrt{5}+1}{2}+\\dfrac{2}{2}=\\dfrac{3+\\sqrt{5}}{2}\\)"
+            },
+            {
+              "explain": "Both sides are equal, so the statement is true.",
+              "work": "\\(\\therefore k^2=k+1\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 3,
           "keyPoints": [
             {
-              "text": "Show that: \\(k^2 = k + 1\\). State your algebraic proof steps",
-              "note": "Expand or transform one side using the surd laws, and show each algebraic step until it matches the other side."
+              "text": "show that",
+              "note": "Work out each side separately and show every step until the two sides match."
             }
-          ]
+          ],
+          "hint": "Work out each side separately and compare."
         },
         {
           "id": "y10-2f-q20bii",
           "type": "review",
           "difficulty": "medium",
-          "stem": "Show that: \\(k^3 = k^2 + k\\). State your algebraic proof steps.",
-          "answer": "Proof: \\(k^2 + k = \\frac{3+\\sqrt{5}}{2} + \\frac{1+\\sqrt{5}}{2} = \\frac{4+2\\sqrt{5}}{2} = 2+\\sqrt{5} = k^3\\).",
-          "solution": "Multiply the identity \\(k^2 = k + 1\\) by \\(k\\) on both sides: \\(k(k^2) = k(k + 1) \\implies k^3 = k^2 + k\\). Alternatively, sum \\(k^2 + k = \\frac{3+\\sqrt{5}}{2} + \\frac{1+\\sqrt{5}}{2} = \\frac{4+2\\sqrt{5}}{2} = 2+\\sqrt{5} = k^3\\).",
+          "stem": "Given that \\(k=\\dfrac{\\sqrt{5}+1}{2}\\), show that \\(k^3=k^2+k\\). State your algebraic proof steps.",
+          "answer": "\\(k^2=\\dfrac{3+\\sqrt{5}}{2}\\), so \\(k^3=k\\times k^2=\\dfrac{\\left(\\sqrt{5}+1\\right)\\left(3+\\sqrt{5}\\right)}{4}=2+\\sqrt{5}\\) and \\(k^2+k=\\dfrac{3+\\sqrt{5}}{2}+\\dfrac{\\sqrt{5}+1}{2}=2+\\sqrt{5}\\). Hence \\(k^3=k^2+k\\).",
+          "solution": "\\(k^2=\\dfrac{3+\\sqrt{5}}{2}\\), so \\(k^3=k\\times k^2=\\dfrac{\\left(\\sqrt{5}+1\\right)\\left(3+\\sqrt{5}\\right)}{4}=2+\\sqrt{5}\\) and \\(k^2+k=\\dfrac{3+\\sqrt{5}}{2}+\\dfrac{\\sqrt{5}+1}{2}=2+\\sqrt{5}\\). Hence \\(k^3=k^2+k\\).",
           "steps": [
             {
-              "explain": "Start from the established relationship \\(k^2 = k+1\\).",
-              "work": "\\( k^2 = k+1 \\)"
+              "explain": "Square the given value of k.",
+              "work": "\\(k^2=\\dfrac{\\left(\\sqrt{5}+1\\right)^2}{4}=\\dfrac{6+2\\sqrt{5}}{4}=\\dfrac{3+\\sqrt{5}}{2}\\)"
             },
             {
-              "explain": "Multiply both sides by \\(k\\).",
-              "work": "\\( k \\\\cdot k^2 = k(k+1) \\)"
+              "explain": "Left-hand side: multiply k by k².",
+              "work": "\\(k^3=\\dfrac{\\left(\\sqrt{5}+1\\right)\\left(3+\\sqrt{5}\\right)}{4}=\\dfrac{8+4\\sqrt{5}}{4}=2+\\sqrt{5}\\)"
             },
             {
-              "explain": "Expand the right side.",
-              "work": "\\( k^3 = k^2 + k \\)"
+              "explain": "Right-hand side: add k² and k.",
+              "work": "\\(k^2+k=\\dfrac{3+\\sqrt{5}}{2}+\\dfrac{\\sqrt{5}+1}{2}=\\dfrac{4+2\\sqrt{5}}{2}=2+\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Both sides are equal, so the statement is true.",
+              "work": "\\(\\therefore k^3=k^2+k\\)"
             }
           ],
           "timeLimit": 90,
           "xp": 3,
           "keyPoints": [
             {
-              "text": "Show that: \\(k^3 = k^2 + k\\). State your algebraic proof steps",
-              "note": "Expand or transform one side using the surd laws, and show each algebraic step until it matches the other side."
+              "text": "show that",
+              "note": "Work out each side separately and show every step until the two sides match."
             }
-          ]
+          ],
+          "hint": "First find k², then work out each side separately."
         },
         {
           "id": "y10-2f-q20biii",

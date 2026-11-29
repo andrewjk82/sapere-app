@@ -1,4 +1,4 @@
-import { Fragment, useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { TIME_OPTIONS } from "../constants/timeOptions";
 import {
@@ -17,10 +17,10 @@ import {
   X,
   Target,
   ClipboardList,
-  CheckCircle2,
-  Circle,
+  LayoutGrid,
+  Settings as SettingsIcon,
 } from "lucide-react";
-import { db } from "../firebase/config";
+import { db, auth } from "../firebase/config";
 import {
   doc,
   updateDoc,
@@ -38,13 +38,13 @@ import {
   orderBy,
   documentId,
   deleteField,
+  increment,
 } from "firebase/firestore";
 
 // Stat docs are date-keyed (YYYY-MM-DD) and grow by 1-2/day per student, so an
 // unbounded subscription costs more reads every week. 60 recent docs ≈ 2 months
 // of history — enough for every panel; XP recalculation still scans everything.
 const STAT_HISTORY_LIMIT = 60;
-import { upsertRegisteredUserLeaderboard, upsertManualStudentLeaderboard } from "../services/leaderboardService";
 import {
   fetchHscResultsIncremental,
   loadCachedHscResults,
@@ -62,7 +62,6 @@ import { CURRICULUM_DATA } from "../constants/curriculumData";
 import MathView, { toDisplayText } from "./MathView";
 import HscScoreChart from "./HscScoreChart";
 import HscTab from "./studentDetail/HscTab";
-import CurriculumTab from "./studentDetail/CurriculumTab";
 import WeeklyProgressTrackers from "./studentDetail/WeeklyProgressTrackers";
 import ChallengeDetailModal from "./studentDetail/ChallengeDetailModal";
 import ExtraRoundsPanel from "./challenge/ExtraRoundsPanel";
@@ -71,6 +70,12 @@ import DailyPracticeSettings from "./studentDetail/DailyPracticeSettings";
 import ChallengeAnalyticsPanel from "./studentDetail/ChallengeAnalyticsPanel";
 import ChallengePerformanceHero from "./studentDetail/ChallengePerformanceHero";
 import CollapsibleSection from "./studentDetail/CollapsibleSection";
+import LearningOverview from "./studentDetail/LearningOverview";
+import TermResultsCard from "./studentDetail/TermResultsCard";
+import QuickSwitches from "./studentDetail/QuickSwitches";
+import HomeworkTab from "./studentDetail/HomeworkTab";
+import PracticeHistory from "./studentDetail/PracticeHistory";
+import ProgressTab from "./studentDetail/ProgressTab";
 import SecretNotebookPanel from "./studentDetail/SecretNotebookPanel";
 import ExamPrepPanel from "./studentDetail/ExamPrepPanel";
 import HscPastPaperPanel from "./studentDetail/HscPastPaperPanel";
@@ -81,13 +86,13 @@ import EditStudentModal from "./studentDetail/EditStudentModal";
 import ScheduleModal from "./studentDetail/ScheduleModal";
 import StudentHeaderCard from "./studentDetail/StudentHeaderCard";
 import StudentDashboardCard from "./studentDetail/StudentDashboardCard";
-import ChallengeHistoryCard from "./ChallengeHistoryCard";
 import HomeworkSubmissionViewer from "./homework/HomeworkSubmissionViewer";
 import { markHomeworkChecked } from "../services/homeworkService";
 import useStudentSessions from "../hooks/useStudentSessions";
+import { adjustXp } from "../services/xpService";
+import { subscribeSessionHistory, resetSessionHistory } from "../services/teacherSessions";
 import { courseTopics, deriveTopicStates, topicStatuses, summarize, byChapter } from "../utils/topicProgress";
 import "./student-detail.css";
-import { compressAvatarImage } from '../utils/avatarUtils';
 
 const ROLE_OPTIONS = [
   { value: "", label: "Not set" },
@@ -179,15 +184,15 @@ const hasFieldDifferences = (current = {}, next = {}) =>
 const StudentDetail = ({ studentId, onBack }) => {
   const [student, setStudent] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [uploading, setUploading] = useState(false);
-  const fileInputRef = useRef(null);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false);
   const [isScheduleModalOpen, setIsScheduleModalOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState("curriculum");
+  const [activeTab, setActiveTab] = useState("overview");
   const [assignedChapters, setAssignedChapters] = useState([]);
   const [completedChapters, setCompletedChapters] = useState([]);
   const [homeworkSessions, setHomeworkSessions] = useState([]);
   const [homeworkLoading, setHomeworkLoading] = useState(false);
+  const [homeworkError, setHomeworkError] = useState(false);
+  const [homeworkTry, setHomeworkTry] = useState(0);
   const [viewHomeworkId, setViewHomeworkId] = useState(null);
   const [dailyPracticeConfig, setDailyPracticeConfig] = useState({ years: [], chapters: [] });
 
@@ -196,6 +201,11 @@ const StudentDetail = ({ studentId, onBack }) => {
   const [messageText, setMessageText] = useState("");
   const [sendingMessage, setSendingMessage] = useState(false);
   const [sendingReport, setSendingReport] = useState(false);
+  const [sendingParentReport, setSendingParentReport] = useState(false);
+  // Parent contact lives in parent_contacts/{uid} (admin-only in firestore.rules), never on the student's own doc.
+  const [greetingSent, setGreetingSent] = useState(false);
+  const [sendingGreeting, setSendingGreeting] = useState(false);
+  const [parentContact, setParentContact] = useState({ parentEmail: "", parentExtraEmails: [], parentLang: "en" });
   const [exportingDailyPdf, setExportingDailyPdf] = useState(false);
   const [dailyStats, setDailyStats] = useState([]);
   const [hscRecords, setHscRecords] = useState([]);
@@ -381,6 +391,9 @@ const StudentDetail = ({ studentId, onBack }) => {
     year: "",
     dreamJob: "",
     address: "",
+    parentEmail: "",
+    parentExtraEmails: [],
+    parentLang: "en",
     role: "",
     assignedYear: ["Year 11"],
     assignedCourse: ["Advanced"],
@@ -460,9 +473,37 @@ const StudentDetail = ({ studentId, onBack }) => {
   };
 
   useEffect(() => {
+    if (!challengeResultsUid) return undefined;
+    let cancelled = false;
+    getDoc(doc(db, "parent_contacts", challengeResultsUid)).then((snap) => {
+      if (cancelled) return;
+      const d = snap.exists() ? snap.data() : {};
+      const contact = { parentEmail: d.parentEmail || "", parentExtraEmails: Array.isArray(d.parentExtraEmails) ? d.parentExtraEmails : [], parentLang: d.parentLang === "ko" ? "ko" : "en" };
+      setParentContact(contact);
+      setGreetingSent(Boolean(d.greetingSentAt));
+      setEditForm((f) => ({ ...f, ...contact }));
+    }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [challengeResultsUid]);
+
+  useEffect(() => {
     if (!studentId) return;
     let cancelled = false;
     let unsubManual = null;
+    let shown = false;
+
+    // The page opens on the student's own document. The manual↔registered link needs one-off reads and writes, which
+    // on the iPad app can stay unanswered for ever, so on first open it runs behind the page instead of before it.
+    const showThenLink = async (id, source, data, link) => {
+      const run = () => link().catch((err) => { console.warn("Duplicate record sync skipped:", err); return false; });
+      if (!shown) {
+        shown = true;
+        applyStudentData(id, source, data);
+        run();
+        return;
+      }
+      if (!(await run())) applyStudentData(id, source, data);
+    };
 
     const applyStudentData = (id, source, data, extra = {}) => {
       if (cancelled) return;
@@ -605,13 +646,7 @@ const StudentDetail = ({ studentId, onBack }) => {
           }
 
           const mData = mSnap.data();
-          try {
-            const linked = await syncManualToRegistered(mSnap.id, mData);
-            if (linked) return;
-          } catch (err) {
-            console.warn("Manual-to-registered curriculum sync skipped:", err);
-          }
-          applyStudentData(mSnap.id, "manual", mData);
+          await showThenLink(mSnap.id, "manual", mData, () => syncManualToRegistered(mSnap.id, mData));
         },
       );
     };
@@ -621,13 +656,7 @@ const StudentDetail = ({ studentId, onBack }) => {
         const data = snap.data();
         // If loading a registered user directly, track their UID immediately
         if (!cancelled) setRegisteredUid(studentId);
-        try {
-          const linked = await syncRegisteredWithManual(snap.id, data);
-          if (linked) return;
-        } catch (err) {
-          console.warn("Registered duplicate curriculum sync skipped:", err);
-        }
-        applyStudentData(snap.id, "users", data);
+        await showThenLink(snap.id, "users", data, () => syncRegisteredWithManual(snap.id, data));
       } else {
         loadManualStudent();
       }
@@ -731,6 +760,102 @@ const StudentDetail = ({ studentId, onBack }) => {
       showToast(e.message, "error");
     } finally {
       setSendingReport(false);
+    }
+  };
+
+  // Email this week's report to the student's parent, in the language saved on the profile (or the one picked).
+  const handleSendParentReport = async (lang) => {
+    const reportUid = challengeResultsUid;
+    if (!reportUid) {
+      showToast("Parent reports are only available for registered students (this profile has no linked account).", "warning", 7000);
+      return;
+    }
+    if (![parentContact.parentEmail, ...(parentContact.parentExtraEmails || [])].some((e) => (e || "").trim())) {
+      showToast("No parent email saved. Add it in Edit profile first.", "warning", 7000);
+      return;
+    }
+    try {
+      setSendingParentReport(true);
+      const idToken = await auth.currentUser?.getIdToken();
+      const response = await fetch("/api/send-parent-report", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${idToken}` },
+        body: JSON.stringify({ studentId: reportUid, lang }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Failed to send parent report");
+      if (data.success) {
+        showToast(`Parent report (${lang === "ko" ? "한국어" : "English"}) sent to ${data.email}.${data.failed?.length ? ` Not sent: ${data.failed.join(", ")}` : ""}`, data.failed?.length ? "warning" : "success", data.failed?.length ? 9000 : 3000);
+      } else {
+        showToast(`Parent report not sent: ${data.emailError || "unknown error"}`, "error", 7000);
+      }
+    } catch (e) {
+      showToast(e.message, "error");
+    } finally {
+      setSendingParentReport(false);
+    }
+  };
+
+  // One-time welcome email to the parents, in the saved parent language. The server refuses a second send.
+  const handleSendParentGreeting = async () => {
+    const uid = challengeResultsUid;
+    if (!uid) {
+      showToast("Parent emails are only available for registered students (this profile has no linked account).", "warning", 7000);
+      return;
+    }
+    const emails = [parentContact.parentEmail, ...(parentContact.parentExtraEmails || [])].map((e) => (e || "").trim()).filter(Boolean);
+    if (!emails.length) {
+      showToast("No parent email saved. Add it in Edit profile first.", "warning", 7000);
+      return;
+    }
+    const lang = parentContact.parentLang === "ko" ? "ko" : "en";
+    if (!window.confirm(`Send the welcome email (${lang === "ko" ? "한국어" : "English"}) to ${emails.join(", ")}?\nIt can only be sent once.`)) return;
+    try {
+      setSendingGreeting(true);
+      const idToken = await auth.currentUser?.getIdToken();
+      const response = await fetch("/api/send-parent-report", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${idToken}` },
+        body: JSON.stringify({ studentId: uid, lang, type: "greeting" }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Failed to send welcome email");
+      if (data.success || data.alreadySent) setGreetingSent(true);
+      if (data.success) {
+        showToast(`Welcome email sent to ${data.email}.${data.failed?.length ? ` Not sent: ${data.failed.join(", ")}` : ""}`, data.failed?.length ? "warning" : "success", data.failed?.length ? 9000 : 3000);
+      } else {
+        showToast(`Welcome email not sent: ${data.emailError || "unknown error"}`, "error", 7000);
+      }
+    } catch (e) {
+      showToast(e.message, "error");
+    } finally {
+      setSendingGreeting(false);
+    }
+  };
+
+  // Both language versions of the welcome email to the teacher's own address; does not count as the one-time send.
+  const handleTestParentGreeting = async () => {
+    const uid = challengeResultsUid;
+    if (!uid) {
+      showToast("Pick a registered student for the test (this profile has no linked account).", "warning", 7000);
+      return;
+    }
+    try {
+      setSendingGreeting(true);
+      const idToken = await auth.currentUser?.getIdToken();
+      const response = await fetch("/api/send-parent-report", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${idToken}` },
+        body: JSON.stringify({ studentId: uid, type: "greeting", test: true }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "Failed to send test email");
+      if (data.success) showToast(`Test welcome emails (한국어 + English) sent to ${data.email}.`, "success", 5000);
+      else showToast(`Test not sent: ${data.emailError || "unknown error"}`, "error", 7000);
+    } catch (e) {
+      showToast(e.message, "error");
+    } finally {
+      setSendingGreeting(false);
     }
   };
 
@@ -1060,28 +1185,30 @@ const StudentDetail = ({ studentId, onBack }) => {
     if (activeTab !== 'homework') return;
     if (!activeStudentId) return;
     setHomeworkLoading(true);
-    const q = query(
-      collection(db, 'sessions'),
-      where('studentId', '==', activeStudentId),
-    );
-    getDocs(q).then((snap) => {
-      const all = snap.docs
-        .map((d) => ({ id: d.id, ...d.data() }))
+    setHomeworkError(false);
+    let received = false;
+    return subscribeSessionHistory('studentId', activeStudentId, ({ docs }) => {
+      received = true;
+      setHomeworkSessions(docs
         .filter((s) => s.homework || (s.learnedTopics && s.learnedTopics.length > 0))
-        .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
-      setHomeworkSessions(all);
+        .sort((a, b) => (b.date || '').localeCompare(a.date || '')));
       setHomeworkLoading(false);
-    }).catch(() => setHomeworkLoading(false));
-  }, [activeTab, activeStudentId]);
+      setHomeworkError(false);
+    }, () => {
+      if (!received) { setHomeworkError(true); setHomeworkLoading(false); }
+    });
+  }, [activeTab, activeStudentId, homeworkTry]);
 
   // Progress by topic, worked out from the lessons (same rule as the Class page: taught → homework checked →
   // mistakes reviewed = done; the teacher's own Done / Not done always wins).
   const progressSessions = useStudentSessions(activeStudentId);
   const topicProgress = useMemo(() => {
-    const { topics } = courseTopics(student || {});
     const derived = progressSessions ? deriveTopicStates(progressSessions, new Date().toLocaleDateString('en-CA')) : new Map();
-    const statuses = topicStatuses(topics, derived, { completed: completedChapters, overrides: student?.progressOverrides || {} });
-    return { loaded: Boolean(progressSessions), sum: summarize(statuses), chapters: byChapter(statuses) };
+    const statusesFor = (topics) => topicStatuses(topics, derived, { completed: completedChapters, overrides: student?.progressOverrides || {} });
+    // The total follows the course being taught; chapter bars also keep the assigned year's chapters.
+    const current = statusesFor(courseTopics(student || {}, progressSessions || []).topics);
+    const assigned = statusesFor(courseTopics(student || {}).topics);
+    return { loaded: Boolean(progressSessions), sum: summarize(current), chapters: { ...byChapter(assigned), ...byChapter(current) } };
   }, [student, progressSessions, completedChapters]);
 
   // Toggle a homework session's completed flag (teacher checks off HW as done).
@@ -1115,17 +1242,24 @@ const StudentDetail = ({ studentId, onBack }) => {
   const handleUpdateProfile = async () => {
     try {
       const normalizedRole = editForm.role || "";
+      // Parent contact details are kept out of the student's own document.
+      const { parentEmail, parentExtraEmails, parentLang, ...profileFields } = editForm;
       await updateDoc(doc(db, activeStudentCollection, activeStudentId), {
-        ...editForm,
+        ...profileFields,
         role: normalizedRole,
         status: "Active",
         updatedAt: serverTimestamp(),
       });
       updateLocalStudentProfileCache({
-        ...editForm,
+        ...profileFields,
         role: normalizedRole,
         status: "Active",
       });
+      if (challengeResultsUid) {
+        const contact = { parentEmail: (parentEmail || "").trim(), parentExtraEmails: (parentExtraEmails || []).map((e) => e.trim()).filter(Boolean), parentLang: parentLang === "ko" ? "ko" : "en" };
+        await setDoc(doc(db, "parent_contacts", challengeResultsUid), { ...contact, updatedAt: serverTimestamp() }, { merge: true });
+        setParentContact(contact);
+      }
       touchStudentListMeta();
       setIsEditModalOpen(false);
       showToast("Profile updated successfully!", "success");
@@ -1233,47 +1367,6 @@ const StudentDetail = ({ studentId, onBack }) => {
     }
   };
 
-  const handleImageUpload = async (e) => {
-    const file = e.target.files[0];
-    if (!file || !activeStudentId) return;
-    setUploading(true);
-    const reader = new FileReader();
-    reader.onerror = () => {
-      showToast("Error reading file.", "error");
-      setUploading(false);
-    };
-    reader.onload = (event) => {
-      const img = new Image();
-      img.onerror = () => {
-        showToast("Error loading image.", "error");
-        setUploading(false);
-      };
-      img.onload = async () => {
-        try {
-          const url = compressAvatarImage(img);
-          if (!url) {
-            showToast(
-              "Image is too large. Please try a smaller photo.",
-              "warning",
-            );
-            setUploading(false);
-            return;
-          }
-
-          await updateDoc(doc(db, activeStudentCollection, activeStudentId), { dreamImageUrl: url });
-          touchStudentListMeta();
-        } catch (err) {
-          console.error(err);
-          showToast("Failed to save image.", "error");
-        } finally {
-          setUploading(false);
-        }
-      };
-      img.src = event.target.result;
-    };
-    reader.readAsDataURL(file);
-  };
-
   const handleBookSession = async () => {
     if (!sessionForm.focus || !sessionForm.date) {
       showToast("Please fill in subject and date.", "warning");
@@ -1335,33 +1428,6 @@ const StudentDetail = ({ studentId, onBack }) => {
     }
   };
 
-  const handleRecalculateXP = async () => {
-    if (!student || !activeStudentId) return;
-    if (
-      !confirm(
-        "Recalculate total XP and challenge count from history? This will overwrite the current totals.",
-      )
-    )
-      return;
-
-    try {
-      setLoading(true);
-      // Season-aware overwrite: only post-cutoff daily/calc stats count.
-      // Pre-season history must not re-inflate totalXP after bulk XP reset.
-      const totals = await recalculateStudentTotals(activeStudentCollection, { allowDecrease: true });
-
-      showToast(
-        `Success! Total XP: ${totals.totalXP}, Challenges: ${totals.challengesCompleted}${totals.seasonStartDateKey ? ` (since ${totals.seasonStartDateKey})` : ''}`,
-        "success",
-      );
-    } catch (err) {
-      console.error("Recalculate error:", err);
-      showToast("Recalculation failed: " + err.message, "error");
-    } finally {
-      setLoading(false);
-    }
-  };
-
   // ── Manual XP adjustment (add or subtract a fixed amount) ──────────────
   const handleAdjustXP = async () => {
     const raw = window.prompt(`Manually adjust XP for ${student?.name || student?.firstName || 'this student'}.\nEnter a number (positive to add, negative to subtract):`);
@@ -1371,19 +1437,8 @@ const StudentDetail = ({ studentId, onBack }) => {
     if (!confirm(`${delta > 0 ? 'Add' : 'Remove'} ${Math.abs(delta)} XP ${delta > 0 ? 'to' : 'from'} ${student?.name || student?.firstName}?`)) return;
     try {
       setLoading(true);
-      const { increment: fbIncrement, getDoc: fbGetDoc } = await import('firebase/firestore');
-      const userRef = doc(db, activeStudentCollection, activeStudentId);
-      const snap = await fbGetDoc(userRef);
-      const currentXP = Number(snap.data()?.totalXP) || 0;
-      const newXP = Math.max(0, currentXP + delta);
-      await setDoc(userRef, { totalXP: newXP }, { merge: true });
-      // Sync leaderboard
-      try {
-        const fullStudentData = { ...student, totalXP: newXP };
-        if (student.source === 'manual') await upsertManualStudentLeaderboard(activeStudentId, fullStudentData);
-        else await upsertRegisteredUserLeaderboard(activeStudentId, fullStudentData);
-      } catch {}
-      showToast(`XP adjusted: ${currentXP} → ${newXP} (${delta > 0 ? '+' : ''}${delta})`, 'success');
+      const { applied, total } = await adjustXp(challengeResultsUid || activeStudentId, delta);
+      showToast(`XP adjusted: ${total - applied} → ${total} (${applied > 0 ? '+' : ''}${applied})`, 'success');
     } catch (err) {
       showToast('XP adjustment failed: ' + err.message, 'error');
     } finally {
@@ -1391,125 +1446,6 @@ const StudentDetail = ({ studentId, onBack }) => {
     }
   };
 
-  const recalculateStudentTotals = async (colName = activeStudentCollection, { allowDecrease = false } = {}) => {
-    const hasCalculationTest = student.calculationEnabled !== false;
-    const getFallbackXp = (data, type) => {
-      const score = Number(data.score) || 0;
-      const total = Number(data.total) || 0;
-      if (total <= 0) return 0;
-      const maxXp = type === "calc" ? 50 : hasCalculationTest ? 50 : 100;
-      return Math.round((score / total) * maxXp);
-    };
-    const includeStat = (data) =>
-      data.completed || (Number(data.score) || 0) > 0;
-
-    // Season boundary: bulk "Reset ALL XP" stamps secretNoteXpCutoff (and optionally
-    // system_config/xpReset). Stats before that day must NOT re-inflate totalXP.
-    const userSnapForCutoff = await getDoc(doc(db, colName, activeStudentId));
-    let cutoffMs = Number(userSnapForCutoff.data()?.secretNoteXpCutoff)
-      || Number(student?.secretNoteXpCutoff)
-      || 0;
-    if (!cutoffMs) {
-      try {
-        const sys = await getDoc(doc(db, 'system_config', 'xpReset'));
-        cutoffMs = Number(sys.data()?.secretNoteXpCutoff) || 0;
-      } catch { /* ignore */ }
-    }
-    const seasonStartDateKey = cutoffMs > 0
-      ? new Date(cutoffMs).toLocaleDateString('en-CA', { timeZone: 'Australia/Sydney' })
-      : null;
-    const isInCurrentSeason = (docId, data) => {
-      if (!seasonStartDateKey) return true;
-      const dateKey = String(data?.date || docId || '').slice(0, 10);
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(dateKey)) return true; // unknown → keep (safer for non-date ids)
-      return dateKey >= seasonStartDateKey;
-    };
-
-    // Collect stats from both paths, deduplicating by doc ID so registered
-    // students (whose results are written to users/{registeredUid}) aren't
-    // under-counted when the primary and registered paths differ.
-    const paths = [[colName, activeStudentId]];
-    if (challengeResultsUid && challengeResultsUid !== activeStudentId) {
-      paths.push(["users", challengeResultsUid]);
-    }
-
-    const mergedDaily = new Map();
-    const mergedCalc = new Map();
-    await Promise.all(paths.map(async ([col, uid]) => {
-      const [dailySnap, calcSnap] = await Promise.all([
-        getDocs(query(collection(db, col, uid, "daily_stats"), orderBy("date", "desc"), limit(400))),
-        getDocs(query(collection(db, col, uid, "calc_stats"), orderBy("date", "desc"), limit(400))),
-      ]);
-      dailySnap.forEach((d) => { if (!mergedDaily.has(d.id)) mergedDaily.set(d.id, d.data()); });
-      calcSnap.forEach((d) => { if (!mergedCalc.has(d.id)) mergedCalc.set(d.id, d.data()); });
-    }));
-
-    let seasonXP = 0;
-    let allTimeXP = 0;
-    let challengesCompleted = 0;
-
-    mergedDaily.forEach((data, docId) => {
-      if (!includeStat(data)) return;
-      const xp = Number(data.xpEarned) || getFallbackXp(data, "daily");
-      allTimeXP += xp;
-      if (!isInCurrentSeason(docId, data)) return;
-      seasonXP += xp;
-      challengesCompleted += 1;
-    });
-    mergedCalc.forEach((data, docId) => {
-      if (!includeStat(data)) return;
-      const xp = Number(data.xpEarned) || getFallbackXp(data, "calc");
-      allTimeXP += xp;
-      if (!isInCurrentSeason(docId, data)) return;
-      seasonXP += xp;
-      challengesCompleted += 1;
-    });
-
-    // Also count one-shot clear bonuses stored on the user doc (not in stats).
-    const clearBonus = Number(userSnapForCutoff.data()?.secretNoteClearBonus?.xp) || 0;
-    const currentXP = Number(userSnapForCutoff.data()?.totalXP) || 0;
-
-    // Base = season challenge XP only (pre-cutoff history ignored).
-    // Unexplained bonus = XP on the user doc above all-time stats sum (true extras,
-    // not pre-season inflation — inflation makes current ≈ allTimeXP).
-    const unexplainedBonus = Math.max(0, currentXP - allTimeXP);
-    let finalXP = seasonXP + clearBonus + unexplainedBonus;
-
-    // allowDecrease=false: never drop below current ONLY when current is not
-    // inflated by pre-season stats (current roughly equals all-time sum).
-    if (!allowDecrease) {
-      const looksInflated = seasonStartDateKey
-        && currentXP > seasonXP + clearBonus + 20
-        && currentXP >= Math.floor(allTimeXP * 0.85);
-      if (!looksInflated) {
-        finalXP = Math.max(finalXP, currentXP);
-      }
-    }
-
-    await setDoc(
-      doc(db, colName, activeStudentId),
-      {
-        totalXP: finalXP,
-        challengesCompleted,
-        updatedAt: new Date().toISOString(),
-      },
-      { merge: true },
-    );
-
-    // Sync to Leaderboard
-    try {
-      const fullStudentData = { ...student, totalXP: finalXP, challengesCompleted };
-      if (student.source === 'manual') {
-        await upsertManualStudentLeaderboard(activeStudentId, fullStudentData);
-      } else {
-        await upsertRegisteredUserLeaderboard(activeStudentId, fullStudentData);
-      }
-    } catch (lbErr) {
-      console.warn('Leaderboard sync failed during totals update:', lbErr);
-    }
-
-    return { totalXP: finalXP, challengesCompleted, seasonStartDateKey };
-  };
 
   const deleteWorkingOutForChallenge = async (stat) => {
     const questionIds = new Set([
@@ -1543,7 +1479,7 @@ const StudentDetail = ({ studentId, onBack }) => {
   const handleResetChallenge = async (stat) => {
     if (
       !confirm(
-        "Are you sure you want to reset this challenge? This will delete the attempt and recalculate XP from the remaining history.",
+        "Reset this challenge? The attempt is deleted and only the XP earned in it is taken back.",
       )
     )
       return;
@@ -1593,8 +1529,12 @@ const StudentDetail = ({ studentId, onBack }) => {
       // Read the xpEarned from the stat doc BEFORE deleting so we can deduct it precisely
       // instead of wiping the whole totalXP with a full recalculation (which would lose
       // Secret Note XP and manual bonus XP that live only on the user doc).
-      const statSnap = await getDoc(statRef);
-      const statXpEarned = Number(statSnap.data()?.xpEarned) || 0;
+      // The student's own account holds the attempt and the XP; a linked manual record is only the teacher's copy.
+      const ownSnap = await getDoc(doc(db, "users", syncUid, statCollection, stat.id));
+      const statSnap = ownSnap.exists() ? ownSnap : await getDoc(statRef);
+      const statData = statSnap.data() || {};
+      // Only this attempt's own XP (extra rounds of the day keep theirs).
+      const statXpEarned = Math.max(0, Number(statData.xpEarned) || 0);
       // Archive the original attempt before deleting it — a reset must never make a
       // score unrecoverable. Archived under the same student doc so it survives even
       // if the student is later deleted independently.
@@ -1665,50 +1605,23 @@ const StudentDetail = ({ studentId, onBack }) => {
         }),
       }).catch((err) => console.warn("Challenge reset notification failed:", err));
 
-      // Step 5: Deduct precisely what THIS attempt was worth — do NOT full-recalculate
-      // with allowDecrease:true. That path re-sums the student's entire season history
-      // and overwrites totalXP with no floor, so any XP source recalculateStudentTotals
-      // doesn't fully capture (Secret Note, Sprint, Exam Prep, manual adjustments —
-      // preserved only via an "unexplainedBonus" estimate) gets wiped on a SINGLE test
-      // reset instead of just that test's XP (2026-08-07 incident: one reset dragged
-      // totalXP down far past the reset attempt's own worth).
-      // Full season recalculation for pre-season-inflation cleanup stays available via
-      // the explicit "Recalculate XP" button (handleRecalculateXP), which still uses
-      // allowDecrease:true deliberately.
-      let finalXP;
+      // Step 5: take back exactly what THIS attempt earned, and nothing else. An unfinished attempt earned nothing,
+      // so XP is left alone. (It used to fall back to a full recalculation, which took XP from before the last season
+      // reset off the current total again, every time.)
+      let removedXP = 0;
+      let finalXP = null;
       if (statXpEarned > 0) {
-        const userDocRef = doc(db, activeStudentCollection, activeStudentId);
-        const userSnap = await getDoc(userDocRef);
-        const currentXP = Number(userSnap.data()?.totalXP) || 0;
-        const currentChallengesCompleted = Number(userSnap.data()?.challengesCompleted) || 0;
-        finalXP = Math.max(0, currentXP - statXpEarned);
-        await setDoc(
-          userDocRef,
-          {
-            totalXP: finalXP,
-            challengesCompleted: Math.max(0, currentChallengesCompleted - 1),
-            updatedAt: new Date().toISOString(),
-          },
-          { merge: true },
-        );
-        try {
-          const fullStudentData = { ...student, totalXP: finalXP };
-          if (student.source === "manual") {
-            await upsertManualStudentLeaderboard(activeStudentId, fullStudentData);
-          } else {
-            await upsertRegisteredUserLeaderboard(activeStudentId, fullStudentData);
-          }
-        } catch (lbErr) {
-          console.warn("Leaderboard sync failed after challenge reset:", lbErr);
-        }
-      } else {
-        // No XP recorded on this attempt (incomplete/abandoned) — nothing precise to
-        // deduct, so fall back to the season-aware recalculation with its safety floor.
-        const totals = await recalculateStudentTotals(activeStudentCollection, { allowDecrease: false });
-        finalXP = totals.totalXP;
+        const userSnap = await getDoc(doc(db, "users", syncUid));
+        const id = userSnap.exists() ? syncUid : activeStudentId;
+        const done = Number(userSnap.data()?.challengesCompleted) || 0;
+        const result = await adjustXp(id, -statXpEarned, {
+          extra: statData.completed && done > 0 ? { challengesCompleted: increment(-1) } : {},
+        });
+        removedXP = -result.applied;
+        finalXP = result.total;
       }
       showToast(
-        `Challenge reset. XP adjusted to ${finalXP}${statXpEarned > 0 ? ` (−${statXpEarned} from this attempt)` : ''}. Removed ${deletedWorkingOutCount} working out item${deletedWorkingOutCount === 1 ? "" : "s"}.`,
+        `Challenge reset. ${removedXP > 0 ? `−${removedXP} XP (now ${finalXP}).` : "No XP was earned in it, so XP is unchanged."} Removed ${deletedWorkingOutCount} working out item${deletedWorkingOutCount === 1 ? "" : "s"}.`,
         "success",
       );
     } catch (err) {
@@ -1860,24 +1773,23 @@ const StudentDetail = ({ studentId, onBack }) => {
   });
   chapters = uniqueChapters;
 
+  const todayKeyForHw = new Date().toLocaleDateString("en-CA");
+  const openHomeworkCount = (progressSessions || []).filter((x) => String(x.homework || "").trim()
+    && !["checked", "excused", "deleted", "submitted"].includes(x.homeworkStatus) && x.isHomeworkCompleted !== true
+    && (x.date || "") < todayKeyForHw).length;
+
   const renderTabContent = () => {
     switch (activeTab) {
-      case "curriculum":
-        return (
-          <CurriculumTab
-            styles={styles}
-            assignedYears={assignedYears}
-            chapters={chapters}
-            assignedChapters={assignedChapters}
-            completedChapters={completedChapters}
-            topicProgress={topicProgress}
-            onToggleChapter={handleToggleChapter}
-          />
-        );
-      case "challenge":
+      case "overview":
         return (
           <div style={{ display: "grid", gap: "24px" }}>
-
+            <LearningOverview
+              student={student}
+              dailyStats={dailyStats}
+              sessions={progressSessions}
+              topicProgress={topicProgress}
+              onGoTab={setActiveTab}
+            />
             {/* PERFORMANCE HERO — snapshot of accuracy, insight and key counters */}
             {studentAnalytics && (
               <ChallengePerformanceHero
@@ -1889,6 +1801,48 @@ const StudentDetail = ({ studentId, onBack }) => {
               />
             )}
 
+            {/* 2. Dashboard & Progress */}
+      <StudentDashboardCard
+        styles={styles}
+        student={student}
+        chapters={chapters}
+        completedChapters={completedChapters}
+        topicProgress={topicProgress}
+      />
+      {/* 3-4. Weekly progress trackers */}
+      <WeeklyProgressTrackers
+        dailyStats={dailyStats}
+        calculationEnabled={student?.calculationEnabled}
+      />
+
+          </div>
+        );
+      case "curriculum":
+        return (
+          <ProgressTab
+            student={student}
+            collectionName={activeStudentCollection}
+            studentDocId={activeStudentId}
+            chapters={chapters}
+            assignedYears={assignedYears}
+            assignedChapters={assignedChapters}
+            completedChapters={completedChapters}
+            sessions={progressSessions}
+            onToggleChapter={handleToggleChapter}
+          />
+        );
+      case "challenge":
+        return (
+          <div style={{ display: "grid", gap: "24px" }}>
+            <PracticeHistory
+              dailyPracticeStats={dailyPracticeStats}
+              calculationStats={calculationStats}
+              calculationEnabled={student?.calculationEnabled}
+              onSelect={setSelectedChallenge}
+              onReset={handleResetChallenge}
+              renderExtra={(stat) => <ExtraRoundsPanel uid={challengeResultsUid} date={stat.id} summary={stat.extraSummary} />}
+            />
+
             {/* ANALYTICS PANEL */}
             {studentAnalytics && (
               <ChallengeAnalyticsPanel
@@ -1899,7 +1853,12 @@ const StudentDetail = ({ studentId, onBack }) => {
 
             {/* SECRET NOTEBOOK PANEL */}
             <SecretNotebookPanel student={student} />
-
+          </div>
+        );
+      case "settings":
+        return (
+          <div style={{ display: "grid", gap: "24px" }}>
+            <QuickSwitches student={student} onUpdateSetting={handleUpdateCurriculumSetting} />
             {/* DAILY PRACTICE SETTINGS - Accordion Design */}
             <CollapsibleSection
               title="Daily practice settings"
@@ -1918,226 +1877,12 @@ const StudentDetail = ({ studentId, onBack }) => {
               />
             </CollapsibleSection>
 
-            <CollapsibleSection
-              title="Challenge history"
-              summary={`${dailyPracticeStats.length} daily · ${calculationStats.length} calc sessions`}
-              badge={String(dailyPracticeStats.length + calculationStats.length)}
-            >
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  marginBottom: "24px",
-                }}
-              >
-                <div
-                  className="section-title"
-                  style={{
-                    fontSize: "0.75rem",
-                    fontWeight: 800,
-                    color: "#94a3b8",
-                    margin: 0,
-                  }}
-                >
-                  CHALLENGE HISTORY
-                </div>
-                <button
-                  onClick={handleRecalculateXP}
-                  style={{
-                    padding: "6px 12px",
-                    borderRadius: "8px",
-                    background: "#f5f3ff",
-                    color: "#6366f1",
-                    border: "1px solid #e0e7ff",
-                    fontSize: "0.7rem",
-                    fontWeight: 800,
-                    cursor: "pointer",
-                  }}
-                >
-                  Recalculate XP
-                </button>
-                <button
-                  onClick={handleAdjustXP}
-                  style={{
-                    padding: "6px 12px",
-                    borderRadius: "8px",
-                    background: "#fefce8",
-                    color: "#ca8a04",
-                    border: "1px solid #fef08a",
-                    fontSize: "0.7rem",
-                    fontWeight: 800,
-                    cursor: "pointer",
-                  }}
-                >
-                  ± Adjust XP
-                </button>
-                <button
-                  onClick={async () => {
-                    const todayStr = new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" });
-                    const syncUid = challengeResultsUid || activeStudentId;
-                    await handleResetChallenge({
-                      id: todayStr,
-                      studentId: syncUid,
-                      challengeType: "daily",
-                      statCollection: "daily_stats",
-                    });
-                  }}
-                  style={{
-                    padding: "6px 12px",
-                    borderRadius: "8px",
-                    background: "#fff1f2",
-                    color: "#e11d48",
-                    border: "1px solid #ffe4e6",
-                    fontSize: "0.7rem",
-                    fontWeight: 800,
-                    cursor: "pointer",
-                    marginLeft: "8px",
-                  }}
-                >
-                  Force Reset Daily
-                </button>
-                <button
-                  onClick={async () => {
-                    const todayStr = new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" });
-                    const syncUid = challengeResultsUid || activeStudentId;
-                    await handleResetChallenge({
-                      id: todayStr,
-                      studentId: syncUid,
-                      challengeType: "calc",
-                      statCollection: "calc_stats",
-                    });
-                  }}
-                  style={{
-                    padding: "6px 12px",
-                    borderRadius: "8px",
-                    background: "#fff1f2",
-                    color: "#e11d48",
-                    border: "1px solid #ffe4e6",
-                    fontSize: "0.7rem",
-                    fontWeight: 800,
-                    cursor: "pointer",
-                    marginLeft: "8px",
-                  }}
-                >
-                  Force Reset Calc
-                </button>
-              </div>
-              <div style={{ display: "grid", gap: "12px" }}>
-                <div
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    marginTop: "4px",
-                  }}
-                >
-                  <div
-                    style={{
-                      fontSize: "0.72rem",
-                      fontWeight: 900,
-                      color: "#64748b",
-                      letterSpacing: "0.08em",
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    Daily Practice
-                  </div>
-                  <div
-                    style={{
-                      fontSize: "0.72rem",
-                      fontWeight: 900,
-                      color: "#94a3b8",
-                    }}
-                  >
-                    {dailyPracticeStats.length}
-                  </div>
-                </div>
-                {dailyPracticeStats.length > 0 ? (
-                  dailyPracticeStats.map((stat) => (
-                    <Fragment key={`${stat.statCollection || stat.challengeType || 'daily'}-${stat.id}`}>
-                      <ChallengeHistoryCard
-                        stat={stat}
-                        onSelect={setSelectedChallenge}
-                        onReset={handleResetChallenge}
-                      />
-                      {stat.hasExtraRounds && (
-                        <ExtraRoundsPanel uid={challengeResultsUid} date={stat.id} summary={stat.extraSummary} />
-                      )}
-                    </Fragment>
-                  ))
-                ) : (
-                  <div
-                    style={{
-                      textAlign: "center",
-                      padding: "24px",
-                      color: "#94a3b8",
-                      fontWeight: 600,
-                      background: "#f8fafc",
-                      borderRadius: "18px",
-                      border: "1px dashed #e2e8f0",
-                    }}
-                  >
-                    No Daily Practice history yet.
-                  </div>
-                )}
-
-                <div
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    marginTop: "16px",
-                  }}
-                >
-                  <div
-                    style={{
-                      fontSize: "0.72rem",
-                      fontWeight: 900,
-                      color: "#92400e",
-                      letterSpacing: "0.08em",
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    Daily Calculation
-                  </div>
-                  <div
-                    style={{
-                      fontSize: "0.72rem",
-                      fontWeight: 900,
-                      color: "#d97706",
-                    }}
-                  >
-                    {calculationStats.length}
-                  </div>
-                </div>
-                {calculationStats.length > 0 ? (
-                  calculationStats.map((stat) => (
-                    <ChallengeHistoryCard
-                      key={`${stat.statCollection || stat.challengeType || 'calc'}-${stat.id}`}
-                      stat={stat}
-                      onSelect={setSelectedChallenge}
-                      onReset={handleResetChallenge}
-                    />
-                  ))
-                ) : (
-                  <div
-                    style={{
-                      textAlign: "center",
-                      padding: "24px",
-                      color: "#b45309",
-                      fontWeight: 700,
-                      background: "#fffbeb",
-                      borderRadius: "18px",
-                      border: "1px dashed #fde68a",
-                    }}
-                  >
-                    No Daily Calculation history yet.
-                  </div>
-                )}
-              </div>
-            </CollapsibleSection>
-
+            {[student.calculationEnabled === false && "Daily Calculation", student.examPrepEnabled !== true && "Exam prep", student.scholarshipEnabled !== true && "Special tests", student.hscPastPaperEnabled !== true && "HSC past paper questions"].filter(Boolean).length > 0 && (
+              <p className="sd-muted" style={{ margin: 0, fontSize: "0.85rem" }}>
+                Off: {[student.calculationEnabled === false && "Daily Calculation", student.examPrepEnabled !== true && "Exam prep", student.scholarshipEnabled !== true && "Special tests", student.hscPastPaperEnabled !== true && "HSC past paper questions"].filter(Boolean).join(", ")}. Turn one on in Features above to see its options.
+              </p>
+            )}
+            {student.calculationEnabled !== false && (
             <CollapsibleSection
               title="Daily Calculation"
               summary={student.calculationEnabled === false ? 'Disabled' : 'Timed calculation rounds'}
@@ -2170,10 +1915,12 @@ const StudentDetail = ({ studentId, onBack }) => {
                   }}
                 />
             </CollapsibleSection>
+            )}
 
             {/* EXAM PREP — same accordion shape as Basic calculation. The
                 ENABLE/DISABLE toggle inside the panel controls the per-student
                 flag, replacing the toggle that used to live in Edit Student. */}
+            {student.examPrepEnabled === true && (
             <CollapsibleSection
               title="Exam prep"
               summary={student.examPrepEnabled === true ? '15-question random rounds · no daily limit' : 'Disabled'}
@@ -2189,7 +1936,9 @@ const StudentDetail = ({ studentId, onBack }) => {
               />
 
             </CollapsibleSection>
+            )}
 
+            {student.scholarshipEnabled === true && (
             <CollapsibleSection
               title="Special tests"
               summary={student.scholarshipEnabled === true ? 'OC · Selective · Scholarship pages' : 'Disabled'}
@@ -2202,7 +1951,9 @@ const StudentDetail = ({ studentId, onBack }) => {
                 onUpdateSetting={handleUpdateCurriculumSetting}
               />
             </CollapsibleSection>
+            )}
 
+            {student.hscPastPaperEnabled === true && (
             <CollapsibleSection
               title="HSC past paper questions"
               summary={student.hscPastPaperEnabled === true ? `+${student.hscPastPaperCount || 3} questions per Daily Challenge` : 'Disabled'}
@@ -2215,6 +1966,36 @@ const StudentDetail = ({ studentId, onBack }) => {
                 onUpdateSetting={handleUpdateCurriculumSetting}
               />
             </CollapsibleSection>
+            )}
+
+            <section className="sd-tile">
+              <h3 className="sd-h">XP <small>{`${Number(student.totalXP) || 0} XP`}</small></h3>
+              <div className="sd-setting-row">
+                <span>Adjust XP<small>add or take away XP by hand</small></span>
+                <button type="button" className="sd-btn sd-btn--soft" onClick={handleAdjustXP}>± Adjust</button>
+              </div>
+            </section>
+
+            <section className="sd-tile sd-danger">
+              <h3 className="sd-h">Reset <small>can’t be undone · asks to confirm</small></h3>
+              <div className="sd-setting-row">
+                <span>Force reset today’s Daily Challenge<small>clears today’s result so the student can do it again</small></span>
+                <button type="button" className="sd-btn sd-btn--warn" onClick={async () => {
+                  const todayStr = new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" });
+                  const syncUid = challengeResultsUid || activeStudentId;
+                  await handleResetChallenge({ id: todayStr, studentId: syncUid, challengeType: "daily", statCollection: "daily_stats" });
+                }}>Reset</button>
+              </div>
+              <div className="sd-setting-row">
+                <span>Force reset today’s Daily Calculation<small>clears today’s result so the student can do it again</small></span>
+                <button type="button" className="sd-btn sd-btn--warn" onClick={async () => {
+                  const todayStr = new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" });
+                  const syncUid = challengeResultsUid || activeStudentId;
+                  await handleResetChallenge({ id: todayStr, studentId: syncUid, challengeType: "calc", statCollection: "calc_stats" });
+                }}>Reset</button>
+              </div>
+              <p className="sd-muted" style={{ margin: "10px 0 0", fontSize: "0.82rem" }}>Secret Notebook reset is in Practice → Secret Notebook.</p>
+            </section>
           </div>
         );
       case "special":
@@ -2222,121 +2003,14 @@ const StudentDetail = ({ studentId, onBack }) => {
       case "homework":
         return (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '4px' }}>
-              <ClipboardList size={20} style={{ color: '#7c3aed' }} />
-              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#1e1b4b', margin: 0 }}>Homework History</h3>
-            </div>
-            {homeworkLoading ? (
-              <div style={{ textAlign: 'center', padding: '40px', color: '#94a3b8', fontWeight: 700 }}>Loading…</div>
-            ) : homeworkSessions.length === 0 ? (
-              <div style={{ textAlign: 'center', padding: '40px', color: '#94a3b8', fontWeight: 700, background: '#f8fafc', borderRadius: '16px', border: '1px dashed #e2e8f0' }}>
-                No homework recorded yet.
-              </div>
-            ) : (
-              homeworkSessions.map((session) => {
-                const done = session.isHomeworkCompleted === true;
-                const excused = session.homeworkStatus === 'excused';
-                const hasPending = session.homework && !done && !excused;
-                return (
-                  <div key={session.id} style={{
-                    background: '#fff',
-                    borderRadius: '16px',
-                    border: `1.5px solid ${done ? '#bbf7d0' : hasPending ? '#fde68a' : '#e2e8f0'}`,
-                    padding: '18px 20px',
-                    boxShadow: '0 2px 8px rgba(15,23,42,0.04)',
-                  }}>
-                    {/* Header row */}
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
-                      <span style={{ fontSize: '0.82rem', fontWeight: 800, color: '#64748b' }}>
-                        📅 {session.date || '—'}
-                        {session.startTime && ` · ${session.startTime}`}
-                      </span>
-                      <span style={{
-                        display: 'inline-flex', alignItems: 'center', gap: '5px',
-                        fontSize: '0.72rem', fontWeight: 900, padding: '3px 10px', borderRadius: '999px',
-                        background: done ? '#f0fdf4' : hasPending ? '#fffbeb' : '#f8fafc',
-                        color: done ? '#15803d' : hasPending ? '#b45309' : '#64748b',
-                        border: `1px solid ${done ? '#bbf7d0' : hasPending ? '#fde68a' : '#e2e8f0'}`,
-                      }}>
-                        {done ? <><CheckCircle2 size={12} /> Done</> : hasPending ? <><Circle size={12} /> Pending</> : excused ? 'Excused' : 'No homework'}
-                      </span>
-                    </div>
-
-                    {/* Topics covered */}
-                    {Array.isArray(session.learnedTopics) && session.learnedTopics.length > 0 && (
-                      <div style={{ marginBottom: '10px' }}>
-                        <div style={{ fontSize: '0.7rem', fontWeight: 900, color: '#7c3aed', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '6px' }}>Topics Covered</div>
-                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
-                          {session.learnedTopics.map((t, i) => (
-                            <span key={i} style={{ background: '#f5f3ff', color: '#6d28d9', fontSize: '0.75rem', fontWeight: 700, padding: '3px 10px', borderRadius: '999px' }}>
-                              {t.label || t.id || t}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    )}
-
-                    {/* Homework text */}
-                    {session.homework && (
-                      <div>
-                        <div style={{ fontSize: '0.7rem', fontWeight: 900, color: '#f59e0b', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '6px' }}>Homework</div>
-                        <div style={{ fontSize: '0.9rem', fontWeight: 600, color: '#1e293b', whiteSpace: 'pre-wrap', lineHeight: 1.6 }}>
-                          {session.homework}
-                        </div>
-                      </div>
-                    )}
-
-                    {/* Score */}
-                    {(session.homeworkScore !== undefined && session.homeworkScore !== '') && (
-                      <div style={{ marginTop: '10px', fontSize: '0.8rem', fontWeight: 800, color: '#64748b' }}>
-                        Score: <span style={{ color: '#7c3aed' }}>{session.homeworkScore}{session.homeworkTotal ? ` / ${session.homeworkTotal}` : ''}</span>
-                      </div>
-                    )}
-
-                    {/* Notes */}
-                    {session.notes && (
-                      <div style={{ marginTop: '10px', padding: '10px 12px', background: '#f8fafc', borderRadius: '10px', fontSize: '0.82rem', color: '#475569', fontWeight: 600, lineHeight: 1.5 }}>
-                        📝 {session.notes}
-                      </div>
-                    )}
-
-                    {(session.homeworkStatus === 'submitted' || session.homeworkStatus === 'checked') && (
-                      <div style={{ marginTop: '12px' }}>
-                        <button
-                          type="button"
-                          onClick={() => setViewHomeworkId(session.id)}
-                          style={{ padding: '8px 14px', borderRadius: '12px', border: '1.5px solid #ddd6fe', background: '#f5f3ff', color: '#6d28d9', fontWeight: 800, fontSize: '0.82rem', cursor: 'pointer' }}
-                        >
-                          View submission{session.homeworkStatus === 'submitted' ? ' · new' : ''}
-                        </button>
-                      </div>
-                    )}
-
-                    {/* Complete toggle — teacher checks HW off as done */}
-                    {session.homework && (
-                      <div style={{ marginTop: '14px', display: 'flex', justifyContent: 'flex-end' }}>
-                        <button
-                          onClick={() => toggleHomeworkComplete(session)}
-                          style={{
-                            display: 'inline-flex', alignItems: 'center', gap: '7px',
-                            padding: '9px 16px', borderRadius: '12px', cursor: 'pointer',
-                            border: `1.5px solid ${done ? '#bbf7d0' : '#ddd6fe'}`,
-                            background: done ? '#f0fdf4' : 'linear-gradient(135deg, #a78bfa, #7c3aed)',
-                            color: done ? '#15803d' : '#fff',
-                            fontSize: '0.82rem', fontWeight: 800,
-                            boxShadow: done ? 'none' : '0 6px 16px rgba(124,58,237,0.22)',
-                          }}
-                        >
-                          {done
-                            ? <><CheckCircle2 size={15} /> Completed · tap to undo</>
-                            : <><Circle size={15} /> Mark as completed</>}
-                        </button>
-                      </div>
-                    )}
-                  </div>
-                );
-              })
-            )}
+            <HomeworkTab
+              sessions={homeworkSessions}
+              loading={homeworkLoading}
+              error={homeworkError}
+              onRetry={() => { resetSessionHistory('studentId', activeStudentId); setHomeworkTry((n) => n + 1); }}
+              onToggleComplete={toggleHomeworkComplete}
+              onView={setViewHomeworkId}
+            />
             {viewHomeworkId && (
               <HomeworkSubmissionViewer
                 sessionId={viewHomeworkId}
@@ -2349,6 +2023,14 @@ const StudentDetail = ({ studentId, onBack }) => {
         );
       case "hsc":
         return (
+          <div style={{ display: "grid", gap: "24px" }}>
+          <TermResultsCard
+            student={student}
+            editingTerm={editingTerm}
+            setEditingTerm={setEditingTerm}
+            showToast={showToast}
+            onUpdateCurriculumSetting={handleUpdateCurriculumSetting}
+          />
           <HscTab
             hscRecords={hscRecords}
             styles={styles}
@@ -2361,6 +2043,7 @@ const StudentDetail = ({ studentId, onBack }) => {
             onUpdateModeration={handleUpdateHscModeration}
             hscTypeStats={hscTypeStats}
           />
+          </div>
         );
       default:
         return null;
@@ -2381,6 +2064,12 @@ const StudentDetail = ({ studentId, onBack }) => {
         onOpenMessage={() => setMessageOpen(true)}
         onSendReport={handleSendReport}
         sendingReport={sendingReport}
+        onSendParentReport={handleSendParentReport}
+        sendingParentReport={sendingParentReport}
+        onSendParentGreeting={handleSendParentGreeting}
+        onTestParentGreeting={handleTestParentGreeting}
+        sendingGreeting={sendingGreeting}
+        greetingSent={greetingSent}
         onExportDailyPdf={handleExportDailyPdf}
         exportingDailyPdf={exportingDailyPdf}
         onEditProfile={() => setIsEditModalOpen(true)}
@@ -2389,92 +2078,30 @@ const StudentDetail = ({ studentId, onBack }) => {
         )}
       />
 
-      {/* 2. Dashboard & Progress */}
-      <StudentDashboardCard
-        styles={styles}
-        student={student}
-        uploading={uploading}
-        fileInputRef={fileInputRef}
-        onImageUpload={handleImageUpload}
-        chapters={chapters}
-        completedChapters={completedChapters}
-        topicProgress={topicProgress}
-        editingTerm={editingTerm}
-        setEditingTerm={setEditingTerm}
-        showToast={showToast}
-        onUpdateCurriculumSetting={handleUpdateCurriculumSetting}
-      />
-      {/* 3-4. Weekly progress trackers */}
-      <WeeklyProgressTrackers
-        dailyStats={dailyStats}
-        calculationEnabled={student?.calculationEnabled}
-      />
-
       {/* 5. Navigation */}
-      <div
-        className="nav-tabs-mobile"
-        style={{
-          display: "flex",
-          gap: "12px",
-          marginBottom: "24px",
-          flexWrap: "wrap",
-        }}
-      >
-        <button
-          onClick={() => setActiveTab("curriculum")}
-          style={{
-            ...styles.navBtn,
-            ...(activeTab === "curriculum" ? styles.navBtnActive : {}),
-          }}
-        >
-          <BookOpen size={18} /> Curriculum
-        </button>
-        <button
-          onClick={() => setActiveTab("challenge")}
-          style={{
-            ...styles.navBtn,
-            ...(activeTab === "challenge" ? styles.navBtnActive : {}),
-          }}
-        >
-          <Trophy size={18} /> Challenge
-        </button>
-        <button
-          onClick={() => setActiveTab("homework")}
-          style={{
-            ...styles.navBtn,
-            ...(activeTab === "homework" ? styles.navBtnActive : {}),
-          }}
-        >
-          <ClipboardList size={18} /> Homework
-        </button>
-        <button
-          onClick={() => setActiveTab("hsc")}
-          style={{
-            ...styles.navBtn,
-            ...(activeTab === "hsc" ? styles.navBtnActive : {}),
-          }}
-        >
-          <FileText size={18} /> HSC
-        </button>
-        {/* Only for students doing OC / Selective / Scholarship (or with results already stored). */}
-        {(student?.scholarshipEnabled === true || Object.keys(student?.specialWeekly || {}).length > 0) && (
-          <button
-            onClick={() => setActiveTab("special")}
-            style={{
-              ...styles.navBtn,
-              ...(activeTab === "special" ? styles.navBtnActive : {}),
-            }}
-          >
-            <Target size={18} /> Special tests
+      <nav className="sd-tabs" aria-label="Student sections">
+        {[
+          ["overview", LayoutGrid, "Overview"],
+          ["curriculum", BookOpen, "Progress"],
+          ["challenge", Trophy, "Practice"],
+          ["homework", ClipboardList, "Homework"],
+          ["hsc", FileText, "Results"],
+          ...((student?.scholarshipEnabled === true || Object.keys(student?.specialWeekly || {}).length > 0)
+            ? [["special", Target, "Special tests"]] : []),
+        ].map(([key, Icon, label]) => (
+          <button key={key} type="button" className={`sd-tab${activeTab === key ? " is-on" : ""}`} aria-current={activeTab === key ? "page" : undefined} onClick={() => setActiveTab(key)}>
+            <Icon size={17} /> {label}
+            {key === "homework" && openHomeworkCount > 0 && <span className="sd-tab-count">{openHomeworkCount}</span>}
           </button>
-        )}
-        <button
-          onClick={() => setIsScheduleModalOpen(true)}
-          style={styles.navBtn}
-        >
-          <Calendar size={18} /> Add Schedule
+        ))}
+        <span className="sd-tab-gap" />
+        <button type="button" className="sd-tab sd-tab--action" onClick={() => setIsScheduleModalOpen(true)}>
+          <Calendar size={17} /> Add lesson
         </button>
-      </div>
+        <button type="button" className={`sd-tab${activeTab === "settings" ? " is-on" : ""}`} aria-current={activeTab === "settings" ? "page" : undefined} onClick={() => setActiveTab("settings")}>
+          <SettingsIcon size={17} /> Settings
+        </button>
+      </nav>
 
       {/* 4. Content */}
       {renderTabContent()}

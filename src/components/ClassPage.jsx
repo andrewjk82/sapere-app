@@ -1,12 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { collection, doc, getDoc, onSnapshot, query, where, writeBatch, updateDoc, serverTimestamp } from 'firebase/firestore';
+import { doc, getDoc, writeBatch, updateDoc, serverTimestamp } from 'firebase/firestore';
 import { db } from '../firebase/config';
 import useLiveDoc from '../hooks/useLiveDoc';
 import { useLessonNote, useNoteFlush, saveNoteLocal, deleteNoteLocal, flushNotes } from '../utils/classNotes';
 import { localCache } from '../services/localCacheService';
 import ClassMonthCalendar from './ClassMonthCalendar';
+import MakeupClasses from './MakeupClasses';
+import ExamMistakesButton from './class/ExamMistakes';
+import { subscribeScheduleSessions, subscribeSessionHistory, resetSessionHistory } from '../services/teacherSessions';
+import WaitingList from './WaitingList';
 import LessonWorkspace from './LessonWorkspace';
+import ErrorBoundary from './ErrorBoundary';
 import ClassHomeworkModal from './ClassHomeworkModal';
 import ClassProgressCard from './ClassProgressCard';
 import { courseTopics } from '../utils/topicProgress';
@@ -231,6 +236,33 @@ function ReportsCard({ studentId, studentName, reports, reviews, onOpen }) {
   );
 }
 
+// Every paper the group has worked through in class, newest lesson first. Built from the history already loaded.
+const PAPER_LESSONS_SHOWN = 5;
+const papersOf = (u) => u.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
+
+function PaperRecord({ lessons }) {
+  const [all, setAll] = useState(false);
+  const total = lessons.reduce((n, u) => n + papersOf(u).length, 0);
+  return (
+    <article className="cls-card">
+      <h3>Paper record{total ? <small>{total} {total === 1 ? 'paper' : 'papers'} · {lessons.length} {lessons.length === 1 ? 'lesson' : 'lessons'}</small> : null}</h3>
+      {!total ? <p className="cls-muted">Papers saved in earlier lessons will be listed here.</p> : (
+        <ul className="cls-record">
+          {(all ? lessons : lessons.slice(0, PAPER_LESSONS_SHOWN)).map((u) => (
+            <li key={u.key}>
+              <span className="cls-muted">{shortDate(u.date)}</span>
+              <PaperList papers={papersOf(u)} />
+            </li>
+          ))}
+        </ul>
+      )}
+      {lessons.length > PAPER_LESSONS_SHOWN && (
+        <button type="button" className="cls-link" onClick={() => setAll((v) => !v)}>{all ? 'Show recent only' : `Show all ${lessons.length} lessons`}</button>
+      )}
+    </article>
+  );
+}
+
 // Compact card: just whether there is homework / mistakes to go through. Tap it for the details (modal).
 function HomeworkCard({ title, sessions, openList, mistakes, onAssign, onCheck, showWho = false }) {
   const [open, setOpen] = useState(false);
@@ -291,6 +323,8 @@ const PaperList = ({ papers }) => (
 
 export default function ClassPage({ students = [], onSelectStudent, onOpenReports }) {
   const [now, setNow] = useState(() => new Date());
+  const [makeupOpen, setMakeupOpen] = useState(false);
+  const [waitingOpen, setWaitingOpen] = useState(false);
   useEffect(() => {
     const tick = () => setNow(new Date());
     const t = window.setInterval(tick, 30000);
@@ -310,20 +344,12 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
   const [liveUpcoming, setLiveUpcoming] = useState(false);
   useEffect(() => {
     const end = dateKey(addDays(new Date(`${today}T12:00:00`), 7));
-    const q = query(collection(db, 'sessions'), where('date', '>=', today), where('date', '<=', end));
-    let unsub = () => {};
-    const attach = () => {
-      unsub();
-      unsub = onSnapshot(q, { includeMetadataChanges: true }, (snap) => {
-        const list = snap.docs.map((d) => ({ id: d.id, ...d.data() })).filter((s) => sessionStudentId(s) && s.attendance !== 'cancelled');
-        setUpcoming(list);
-        if (!snap.metadata.fromCache) { setLiveUpcoming(true); localCache.set(UPCOMING_CACHE, { savedAt: Date.now(), list }); }
-      }, () => setUpcoming((prev) => prev || []));
-    };
-    const onVis = () => { if (document.visibilityState === 'hidden') { unsub(); unsub = () => {}; } else { setLiveUpcoming(false); attach(); } };
-    attach();
-    document.addEventListener('visibilitychange', onVis);
-    return () => { unsub(); document.removeEventListener('visibilitychange', onVis); };
+    return subscribeScheduleSessions(({ docs, fresh }) => {
+      const list = docs.filter((s) => (s.date || '') >= today && (s.date || '') <= end && sessionStudentId(s) && s.attendance !== 'cancelled');
+      setUpcoming(list);
+      setLiveUpcoming(fresh);
+      if (fresh) localCache.set(UPCOMING_CACHE, { savedAt: Date.now(), list });
+    }, () => setUpcoming((prev) => prev || []));
   }, [today]);
 
   const dayUnits = useMemo(() => {
@@ -365,25 +391,11 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
   const [historyTry, setHistoryTry] = useState(0);
   useEffect(() => {
     if (!historyKey) return undefined;
-    let cancelled = false;
     const [kind, id] = [historyKey.slice(0, 1), historyKey.slice(2)];
-    // A live listener, not getDocs: on the iPad a one-off getDocs for this query can wait forever while listeners
-    // keep working (the lesson list above is one). The listener also answers from the on-device copy first.
-    const q = query(collection(db, 'sessions'), where(kind === 'g' ? 'groupId' : 'studentId', '==', id));
-    const stall = window.setTimeout(() => {
-      if (!cancelled) setHistory((h) => (h.key === historyKey && h.list ? h : { key: historyKey, list: null, fresh: false, failed: true }));
-    }, 15000);
-    const unsub = onSnapshot(q, { includeMetadataChanges: true }, (snap) => {
-      if (cancelled) return;
-      // Nothing saved on this device yet and the server has not answered: wait, do not claim "no lessons".
-      if (snap.metadata.fromCache && snap.empty) return;
-      window.clearTimeout(stall);
-      const list = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
-      const fresh = !snap.metadata.fromCache;
+    return subscribeSessionHistory(kind === 'g' ? 'groupId' : 'studentId', id, ({ docs: list, fresh }) => {
       if (fresh) localCache.set(historyCacheKey(historyKey), { savedAt: Date.now(), list });
       setHistory({ key: historyKey, list, fresh });
-    }, () => { if (!cancelled) setHistory({ key: historyKey, list: null, fresh: false, failed: true }); });
-    return () => { cancelled = true; window.clearTimeout(stall); unsub(); };
+    }, () => setHistory((h) => (h.key === historyKey && h.list ? h : { key: historyKey, list: null, fresh: false, failed: true })));
   }, [historyKey, historyTry]);
   const savedHistory = useMemo(() => {
     const c = historyKey ? localCache.get(historyCacheKey(historyKey)) : null;
@@ -415,11 +427,13 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
     return { key: k, future: k > today, state: k > today ? 'future' : dailyState(summary[studentId], calcEnabled) };
   });
 
+  if (makeupOpen) return <MakeupClasses students={students} onBack={() => setMakeupOpen(false)} />;
+  if (waitingOpen) return <WaitingList onBack={() => setWaitingOpen(false)} />;
   if (upcoming === null) return <div className="cls"><div className="cls-empty">Loading lessons…</div></div>;
   if (!unit) {
     return (
       <div className="cls">
-        <header className="cls-top"><h2 className="cls-title">Class</h2></header>
+        <header className="cls-top"><h2 className="cls-title">Class</h2><button type="button" className="cls-pad-btn" onClick={() => setMakeupOpen(true)}>Make-up</button><button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button></header>
         <div className="cls-empty">No lessons in the next 7 days.</div>
       </div>
     );
@@ -475,7 +489,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
         {historyFailed && (
           <span className="cls-sync" role="alert">
             Couldn’t load lessons.{' '}
-            <button type="button" className="cls-link" onClick={() => { setHistory({ key: '', list: null, fresh: false }); setHistoryTry((n) => n + 1); }}>Retry</button>
+            <button type="button" className="cls-link" onClick={() => { resetSessionHistory(historyKey.startsWith('g') ? 'groupId' : 'studentId', historyKey.slice(2)); setHistory({ key: '', list: null, fresh: false }); setHistoryTry((n) => n + 1); }}>Retry</button>
           </span>
         )}
         {!historyFailed && (!liveUpcoming || (historyKey && !historyFresh)) && (
@@ -484,9 +498,15 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
         <button type="button" className={`cls-pad-btn${padOpen ? ' is-on' : ''}${note.exists ? ' has-notes' : ''}`} onClick={() => setPadOpen((v) => !v)}>
           Notes
         </button>
+        <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setMakeupOpen(true)}>Make-up</button>
+        <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button>
       </header>
 
       {padOpen && <NotePad key={`pad:${unit.key}`} unit={unit} onClose={() => setPadOpen(false)} />}
+
+      {unit.isGroup && (
+        <ExamMistakesButton students={unit.sessions.map((x) => ({ id: findStudent(sessionStudentId(x))?.id, name: firstName(x.studentName) }))} />
+      )}
 
       {unit.isGroup ? <GroupView key={`view:${unit.key}`} {...shared} /> : <SoloView key={`view:${unit.key}`} {...shared} />}
 
@@ -512,13 +532,15 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
           onClose={() => setMistakeReview(null)}
         />
       )}
-      {lessonOpen && (
-        <LessonWorkspace
-          session={unit.isGroup ? { ...unit.sessions[0], isGroupedClass: true, groupStudents: unit.sessions } : unit.sessions[0]}
-          sessions={sessions || upcoming || []}
-          students={students}
-          onClose={() => setLessonOpen(false)}
-        />
+      {lessonOpen && unit?.sessions?.[0] && (
+        <ErrorBoundary>
+          <LessonWorkspace
+            session={unit.isGroup ? { ...unit.sessions[0], isGroupedClass: true, groupStudents: unit.sessions } : unit.sessions[0]}
+            sessions={sessions || upcoming || []}
+            students={students}
+            onClose={() => setLessonOpen(false)}
+          />
+        </ErrorBoundary>
       )}
     </div>
   );
@@ -547,7 +569,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
   const allOpenHomework = useMemo(() => (sessions || []).filter(homeworkOpen).sort((a, b) => (b.date || '').localeCompare(a.date || '')), [sessions]);
 
   const progress = (() => {
-    const { year, topics } = courseTopics(student || {});
+    const { year, topics } = courseTopics(student || {}, sessions || []);
     if (!topics.length || !sessions) return { year, topics, index: -1 };
     const at = new Map(topics.map((t, i) => [t.id, i]));
     let index = -1;
@@ -656,6 +678,7 @@ function SoloView({ openReports, pendingGrading, onOpenReports, lessonNav, openL
             <h3>Daily Practice<small>{week.filter((d) => d.state === 'done').length}/{week.filter((d) => !d.future).length} this week</small></h3>
             <WeekDots week={week} />
             <p className="cls-muted">Today: {todayDaily === 'done' ? 'done' : todayDaily === 'part' ? 'started' : 'not yet'}{offline ? ' · offline' : ''}</p>
+            <ExamMistakesButton students={[{ id: student?.id, name: firstName(lesson.studentName) }]} />
           </article>
         </aside>
     </>
@@ -670,11 +693,12 @@ function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHo
   }).sort((a, b) => a.name.localeCompare(b.name));
 
   // Earlier lessons of this group, one entry per lesson.
-  const lastUnit = useMemo(() => {
-    if (!sessions) return null;
-    const units = toUnits(sessions.filter((s) => (s.date || '') < unit.date && s.attendance !== 'cancelled'));
-    return units[units.length - 1] || null;
-  }, [sessions, unit.date]);
+  const earlier = useMemo(
+    () => (sessions ? toUnits(sessions.filter((s) => (s.date || '') < unit.date && s.attendance !== 'cancelled')) : []),
+    [sessions, unit.date],
+  );
+  const lastUnit = earlier[earlier.length - 1] || null;
+  const paperLessons = [...earlier].reverse().filter((u) => papersOf(u).length);
   const lastPapers = lastUnit?.sessions.find((s) => Array.isArray(s.papersCovered) && s.papersCovered.length)?.papersCovered || [];
   const lastTopics = lastUnit?.sessions.find((s) => (s.learnedTopics || []).length)?.learnedTopics || [];
   const years = [...new Set(members.map((m) => m.student?.year || m.student?.level).filter(Boolean))];
@@ -710,6 +734,8 @@ function GroupView({ lessonNav, openLesson, mistakes, onCheckMistake, onAssignHo
             <h3>Papers covered {unit.date === today ? 'today' : `· ${shortDate(unit.date)}`}<button type="button" className="cls-open-pill" onClick={openLesson}>Open lesson</button></h3>
             <PapersEditor unit={unit} />
           </article>
+
+          {sessions && <PaperRecord key={unit.groupId} lessons={paperLessons} />}
         </div>
 
         <aside className="cls-side">

@@ -1,3 +1,5 @@
+import { packReport } from '../utils/packReport';
+import { syncSpecialWeekly } from '../services/specialWeeklyService';
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -1099,7 +1101,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         try { sketchDataUrl = await canvasRef.current?.exportImage?.({ force: false }) || null; } catch { /* ignore */ }
       }
 
-      await addDoc(collection(db, 'reports'), {
+      await addDoc(collection(db, 'reports'), await packReport({
         studentId: user.uid,
         studentName: user.displayName || user.email || 'Student',
         questionId: currentQ?.id || '',
@@ -1108,11 +1110,14 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         answerResult,
         sketchDataUrl,
         hasSketch: Boolean(sketchDataUrl),
-        source: challengeType === 'calc' ? 'calc' : 'daily',
-        // Direct pointers so Restore Credit never needs to scan all stat docs
-        statRoot: 'users',
-        statCollection: challengeType === 'calc' ? 'calc_stats' : 'daily_stats',
-        statId: today,
+        source: challengeType === 'extra' ? 'extra' : challengeType === 'calc' ? 'calc' : 'daily',
+        // Direct pointers so Restore Credit never needs to scan all stat docs. Extra rounds have no stat record of
+        // their own: pointing at today's challenge would restore credit on an unrelated question.
+        ...(challengeType === 'extra' ? {} : {
+          statRoot: 'users',
+          statCollection: challengeType === 'calc' ? 'calc_stats' : 'daily_stats',
+          statId: today,
+        }),
         questionData: {
           id: currentQ?.id || '',
           question: currentQ?.question || currentQ?.text || '',
@@ -1131,7 +1136,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         message: reportMessage,
         status: 'open',
         createdAt: serverTimestamp()
-      });
+      }));
       markSessionReportSubmitted();
       setIsReporting(false);
       setReportedQuestion(null);
@@ -1324,7 +1329,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             typeof opt === 'string' ? opt : (opt?.text || String(opt))
           ) : [],
           graphData: currentQ?.graphData || null,
-          answerImage: canvasDataUrl || null,
+          // One copy only when page images exist: every reader uses answerImages first (the admin feed downloads this doc in full).
+          answerImage: (canvasPageImages || []).some(url => url && url.length > 100) ? null : (canvasDataUrl || null),
           // Filter out empty/falsy pages so the grading view doesn't render blank image slots
           answerImages: (canvasPageImages || []).filter(url => url && url.length > 100),
           // Always save typed text — shown alongside or instead of the drawing
@@ -1588,6 +1594,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
       // manual click) permanently blocks every later click from doing
       // anything, which looks like "Finish button doesn't respond".
       isFinishingRef.current = false;
+      // Any special-test result still waiting on this device goes to the teacher too (writes only if there is one).
+      if (!isAdmin && user?.uid) syncSpecialWeekly({ uid: user.uid }).catch(() => {});
     }
   };
   // A finished extra round goes on the device only. Everything is sent in one batch when the student stops (see
@@ -1958,7 +1966,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
               : []),
           ],
           // XP and progress. increment() instead of a transaction: a transaction needs the server, so it cannot be
-          // queued. The leaderboard keeps an absolute total so it still self-corrects and works for a first entry.
+          // queued. The leaderboard gets the same increment (its entry is created at sign-up).
           [
             (batch) => batch.set(doc(db, 'users', user.uid, 'chapterProgress', `${String(assignedYear || 'General').replace(' ', '_')}_daily`), {
               year: assignedYear || 'General',
@@ -1990,7 +1998,8 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
             (batch) => batch.set(doc(db, 'leaderboard', user.uid), {
               name: leaderboardName,
               avatarUrl: leaderboardAvatarUrl,
-              ...(studentProfile ? { totalXP: xpBefore + xpEarned } : {}),
+              // Same increment as the student document, so a stale on-device total cannot overwrite newer XP.
+              totalXP: increment(xpEarned),
               lastUpdated: serverTimestamp(),
               role: studentProfile?.role || 'student',
               year: assignedYear || '',
@@ -2698,6 +2707,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
                 <ChallengeQuizView
                   key="quiz"
                   step={step}
+                  onReport={() => { reportedQuestionRef.current = null; setReportedQuestion(null); setIsReporting(true); }}
                   questions={questions}
                   currentIdx={currentIdx}
                   TOTAL_QUESTIONS={TOTAL_QUESTIONS}

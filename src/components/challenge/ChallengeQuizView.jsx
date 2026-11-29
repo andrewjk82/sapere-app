@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Clock, Lightbulb, CheckCircle2, XCircle, Check, ArrowRight, PenLine } from 'lucide-react';
+import { Clock, Lightbulb, CheckCircle2, XCircle, Check, ArrowRight, PenLine, Flag } from 'lucide-react';
 import MathView from '../MathView';
 import MathInput from '../MathInput';
 import NumberLine from '../NumberLine';
@@ -198,6 +198,8 @@ const ChallengeQuizView = ({
   // Tapping one shows its tip in a bubble. Omitted → no highlights (normal quiz).
   keyPoints = null,
   partKeyPoints = null,
+  // Report a problem with the question on screen. Omitted (teacher preview) → no button.
+  onReport = null,
 }) => {
   const currentQuestion = questions[currentIdx] || {};
   // Use pre-shuffled options if provided, else fall back to question's own options
@@ -293,6 +295,11 @@ const ChallengeQuizView = ({
     return () => window.clearTimeout(timer);
   }, [isFeedback, currentIdx, showSideCanvas]);
 
+  // Draw-your-answer questions render their own pad beside the Submit button on narrow screens.
+  const isDrawQuestion = currentQuestion?.type === 'graph_sketch' || currentQuestion?.type === 'teacher_review' || (currentQuestion?.requiresManualGrading && /(draw|sketch|construct)/i.test(currentQuestion?.question || ''));
+  // The pad below the answer: tablet widths, and phones whenever there is a pad to show (Daily Calculation).
+  const padBelow = !showSideCanvas && (isTabletCanvasLayout || (showSplitScreen && !isDrawQuestion));
+
   // Subtle full-screen pastel flash right after grading: green = correct,
   // red = wrong, amber = pending review. Animates 0.45 → 0 over ~650ms.
   const flashColor =
@@ -379,6 +386,12 @@ const ChallengeQuizView = ({
               <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em' }}>{sessionLabel}</span>
               <div style={{ fontSize: '1.1rem', fontWeight: 900, color: '#1e1b4b' }}>Question {currentIdx + 1} of {TOTAL_QUESTIONS}</div>
             </div>
+            {onReport && (
+              <button type="button" onClick={onReport} title="Report a problem with this question"
+                style={{ marginLeft: 'auto', marginRight: timed ? 8 : 0, minHeight: 40, padding: '0 14px', border: 'none', borderRadius: 12, background: '#fff', color: '#ef4444', display: 'flex', alignItems: 'center', gap: 6, fontSize: '0.8rem', fontWeight: 800, cursor: 'pointer', boxShadow: '0 4px 12px rgba(0,0,0,0.06)' }}>
+                <Flag size={14} /> Report
+              </button>
+            )}
             {timed && (
             <div style={{ textAlign: 'right', display: 'flex', flexWrap: 'nowrap', alignItems: 'center', gap: '8px' }}>
                <div style={{
@@ -535,12 +548,12 @@ const ChallengeQuizView = ({
                         readOnly={partDone}
                         value={subAnswers[sq.id || sIdx] || ''}
                         onChange={(e) => !partDone && setSubAnswers(prev => ({ ...prev, [sq.id || sIdx]: e.target.value }))}
-                        placeholder="Type answer..."
+                        placeholder="Type your answer here"
                         style={{ 
                           width: '100%',
                           padding: '12px 16px', 
                           borderRadius: '12px', 
-                          border: `2px solid ${!isFeedback && partDone ? '#10b981' : step === 'feedback' ? (String(subAnswers[sq.id || sIdx]).replace(/\s+/g, '').toLowerCase() === String(sq.answer).replace(/\s+/g, '').toLowerCase() ? '#10b981' : '#ef4444') : '#f1f5f9'}`, 
+                          border: `2px solid ${!isFeedback && partDone ? '#10b981' : !isFeedback && !String(subAnswers[sq.id || sIdx] || '').trim() ? '#a5b4fc' : step === 'feedback' ? (String(subAnswers[sq.id || sIdx]).replace(/\s+/g, '').toLowerCase() === String(sq.answer).replace(/\s+/g, '').toLowerCase() ? '#10b981' : '#ef4444') : '#f1f5f9'}`, 
                           background: 'white',
                           fontWeight: 700,
                           fontSize: '0.95rem'
@@ -557,16 +570,33 @@ const ChallengeQuizView = ({
                 );
               })}
 
-              {step !== 'feedback' && (
-                <button
-                  onClick={() => handleAnswer(subAnswers)}
-                  disabled={currentQuestion.subQuestions.some((sq, sIdx) => !subNeedsTeacher(sq) && subAnswers[sq.id || sIdx] === undefined)}
-                  className="app-button app-button--primary"
-                  style={{ padding: '20px', borderRadius: '24px', fontSize: '1.1rem', marginTop: '12px' }}
-                >
-                  Submit All Parts
-                </button>
-              )}
+              {step !== 'feedback' && (() => {
+                // Say which parts still block the button — written parts go on the sketch board, so a
+                // student can otherwise think everything is answered (2026-11-28, Y10 8E Q3).
+                const missing = currentQuestion.subQuestions.flatMap((sq, sIdx) => {
+                  if (subNeedsTeacher(sq)) return [];
+                  const v = subAnswers[sq.id || sIdx];
+                  const blank = v === undefined || (sq.type !== 'multiple_choice' && !String(v).trim());
+                  return blank ? [`(${String.fromCharCode(97 + sIdx)})`] : [];
+                });
+                return (
+                  <>
+                    <button
+                      onClick={() => handleAnswer(subAnswers)}
+                      disabled={missing.length > 0}
+                      className="app-button app-button--primary"
+                      style={{ padding: '20px', borderRadius: '24px', fontSize: '1.1rem', marginTop: '12px' }}
+                    >
+                      Submit All Parts
+                    </button>
+                    {missing.length > 0 && (
+                      <p role="status" style={{ margin: 0, textAlign: 'center', color: '#b45309', fontWeight: 800, fontSize: '0.9rem' }}>
+                        To submit, answer part {missing.join(', ')} in the box above — not on the sketch board.
+                      </p>
+                    )}
+                  </>
+                );
+              })()}
             </div>
           ) : currentQuestion?.type === 'fill_blank' ? (() => {
             const blanks = Array.isArray(currentQuestion.blanks) ? currentQuestion.blanks : [];
@@ -710,7 +740,7 @@ const ChallengeQuizView = ({
                 </button>
               )}
             </div>
-          ) : (currentQuestion?.type === 'graph_sketch' || currentQuestion?.type === 'teacher_review' || (currentQuestion?.requiresManualGrading && /(draw|sketch|construct)/i.test(currentQuestion?.question || ''))) ? (
+          ) : isDrawQuestion ? (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               {/* Inline canvas for mobile / non-split-screen layouts so the
                   student always has somewhere to draw AND the export captures ink */}
@@ -955,8 +985,8 @@ const ChallengeQuizView = ({
             );
           })()}
 
-          {/* Sketch pad — portrait layout: below the answer input */}
-          {isTabletCanvasLayout && (
+          {/* Sketch pad — portrait / phone layout: below the answer input */}
+          {padBelow && (
             <ChallengeSketchBoard
               placement="tablet"
               questionId={currentQuestion?.id || currentIdx}

@@ -1,10 +1,10 @@
 /**
  * Weekly summary of a student's OC / Selective / Scholarship work, for the teacher.
  *
- * Every finished test is already kept on the student's device (utils/scholarshipTest). Once a week — the first time the
- * app is opened after a week has ended — the previous week's totals are sent to the student's own profile document in
- * ONE write, as `specialWeekly.w<monday>.<device>`. The teacher's student page already listens to that document, so it
- * costs the teacher no extra reads. Nothing is written while a week is still running, and nothing per question.
+ * Every finished test is already kept on the student's device (utils/scholarshipTest). A week's totals are sent to the
+ * student's own profile document as `specialWeekly.w<monday>.<device>`: right after a test, and — only if that did not
+ * get through — the next time the app is opened or a Daily Practice is finished. The teacher's student page already listens to that document, so it
+ * costs the teacher no extra reads. Nothing is written when there is no unsent result, and nothing per question.
  *
  * Shape of one device's week:
  *   { tests, marks, total, secs, at,
@@ -15,7 +15,7 @@ import { getSprintWeekId } from './sprintWeek.js';
 
 export const SCHTEST_PREFIX = 'sapere:schtest:';
 export const KEEP_WEEKS = 12;
-export const MAX_WRONG_IDS = 30;
+export const MAX_WRONG_IDS = 60;
 
 /** 'sapere:schtest:<uid>:<[mock:|daily:]examId>:<topicId>' → { kind, examId, topicId } (null for any other key). */
 export const parseTestKey = (uid, key) => {
@@ -63,11 +63,20 @@ export const buildWeeks = (items) => {
   return weeks;
 };
 
-/** Weeks that are over and have not been sent from this device, oldest first. */
-export const pendingWeeks = (weeks, sent = {}, now = new Date()) => {
-  const current = getSprintWeekId(now);
-  return Object.keys(weeks).filter((w) => w < current && !sent[w]).sort();
-};
+/** { [weekId]: time of its latest submitted attempt } */
+export const latestByWeek = (items) => items.reduce((out, { attempt }) => {
+  const wk = getSprintWeekId(new Date(attempt.submittedAt));
+  out[wk] = Math.max(out[wk] || 0, Number(new Date(attempt.submittedAt)));
+  return out;
+}, {});
+
+/**
+ * Weeks (the running one included) holding a result this device has not sent yet, oldest first.
+ * `sent[week]` is when that week last reached the server; `latest` comes from latestByWeek.
+ */
+export const pendingWeeks = (weeks, sent = {}, latest = {}) => Object.keys(weeks)
+  .filter((w) => !sent[w] || (latest[w] || 0) > Date.parse(sent[w]))
+  .sort();
 
 /** Firestore field names cannot start with a digit or hold '-', so week 2026-10-26 is stored as w2026_10_26. */
 export const weekKey = (weekId) => `w${weekId.replace(/-/g, '_')}`;

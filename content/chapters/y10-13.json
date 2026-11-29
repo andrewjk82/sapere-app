@@ -1571,156 +1571,37 @@
           "id": "y10-13a-q3d",
           "type": "mc",
           "difficulty": "medium",
-          "stem": "Find the value of \\(\\gamma\\).",
+          "stem": "In the diagram, \\(A\\), \\(B\\) and \\(C\\) lie on a circle with centre \\(O\\). The reflex angle \\(AOB\\), on the same side of \\(O\\) as \\(C\\), is \\(200^\\circ\\). Find the value of \\(\\gamma = \\angle ACB\\).",
           "figure": {
-            "svg": "fig:9b183d8eba",
-            "jsxGraph": {
-              "width": 300,
-              "height": 300,
-              "boundingbox": [
-                -6,
-                6,
-                6,
-                -6
-              ],
-              "boardOptions": {
-                "axis": false,
-                "keepaspectratio": true,
-                "showNavigation": false
-              },
-              "elements": [
-                {
-                  "type": "circle",
-                  "id": "c1",
-                  "center": "O",
-                  "radius": 5
-                },
-                {
-                  "type": "point",
-                  "id": "O",
-                  "coords": [
-                    0,
-                    0
-                  ],
-                  "name": "O",
-                  "color": "red",
-                  "label": {
-                    "offset": [
-                      8,
-                      8
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "A",
-                  "on": "c1",
-                  "angle": 260,
-                  "name": "A",
-                  "label": {
-                    "offset": [
-                      -2,
-                      -12
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "B",
-                  "on": "c1",
-                  "angle": 90,
-                  "name": "B",
-                  "label": {
-                    "offset": [
-                      0,
-                      12
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "C",
-                  "on": "c1",
-                  "angle": 30,
-                  "name": "C",
-                  "label": {
-                    "offset": [
-                      10,
-                      6
-                    ]
-                  }
-                },
-                {
-                  "type": "polygon",
-                  "points": [
-                    "A",
-                    "B",
-                    "C"
-                  ]
-                },
-                {
-                  "type": "segment",
-                  "from": "O",
-                  "to": "A"
-                },
-                {
-                  "type": "segment",
-                  "from": "O",
-                  "to": "B"
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "B",
-                    "O",
-                    "A"
-                  ],
-                  "name": "200°",
-                  "radius": 1.5,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "A",
-                    "C",
-                    "B"
-                  ],
-                  "name": "γ",
-                  "radius": 1.5,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                }
-              ]
-            },
-            "html": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='100%' height='100%'>\n  <rect width='300' height='300' fill='#ffffff' />\n  <polygon points='130.89870045663767,258.3288528313429 150,40 245.26279441628827,95' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5' stroke-linejoin='round' />\n  <circle cx='150' cy='150' r='110' fill='none' stroke='#cbd5e1' stroke-width='1.5' />\n  <line x1='150' y1='150' x2='130.89870045663767' y2='258.3288528313429' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'  />\n  <line x1='150' y1='150' x2='150' y2='40' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'  />\n  <path d='M 150 117 A 33 33 0 1 1 144.2696101369913 182.49865584940287' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='192.83637201794505' y='157.7476969381493' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>200°</text>\n  <path d='M 226.33477201670374 122.03201746153673 A 33 33 0 0 1 216.6839560914018 78.5' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='203.28206611013113' y='108.30690339933841' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>γ</text>\n  <circle cx='150' cy='150' r='3' fill='#94a3b8' stroke='#ffffff' stroke-width='1.5' />\n  <text x='158' y='142' text-anchor='start' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>O</text>\n  <circle cx='130.89870045663767' cy='258.3288528313429' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='128.89870045663767' y='270.3288528313429' text-anchor='end' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>A</text>\n  <circle cx='150' cy='40' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='150' y='28' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>B</text>\n  <circle cx='245.26279441628827' cy='95' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='255.26279441628827' y='89' text-anchor='start' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>C</text>\n</svg>"
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><rect width=\"320\" height=\"320\" fill=\"#fff\"/><circle cx=\"160\" cy=\"160\" r=\"115\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"160.0\" x2=\"120.7\" y2=\"268.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"160.0\" x2=\"160.0\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"268.1\" y1=\"120.7\" x2=\"120.7\" y2=\"268.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"268.1\" y1=\"120.7\" x2=\"160.0\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M160.0 130.0 A30 30 0 1 1 149.7 188.2\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"209.5\" y=\"153.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#c2410c\">200°</text><path d=\"M252.5 136.2 A22 22 0 0 1 250.0 108.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"231.2\" y=\"123.9\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\">γ</text><circle cx=\"160\" cy=\"160\" r=\"3.5\" fill=\"#111\"/><circle cx=\"120.7\" cy=\"268.1\" r=\"3.5\" fill=\"#111\"/><circle cx=\"160.0\" cy=\"45.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"268.1\" cy=\"120.7\" r=\"3.5\" fill=\"#111\"/><text x=\"146.0\" y=\"148.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"115.2\" y=\"283.1\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"160.0\" y=\"30.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"283.1\" y=\"115.2\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">C</text></svg>"
           },
           "options": [
-            "\\\\(\\gamma = 200^\\\\circ\\\\)",
-            "\\\\(\\gamma = 50^\\\\circ\\\\)",
-            "\\\\(\\gamma = 100^\\\\circ\\\\)",
-            "\\\\(\\gamma = 80^\\\\circ\\\\)"
+            "\\(\\gamma = 200^\\circ\\)",
+            "\\(\\gamma = 50^\\circ\\)",
+            "\\(\\gamma = 100^\\circ\\)",
+            "\\(\\gamma = 80^\\circ\\)"
           ],
-          "answer": 2,
-          "hint": "Use circle theorems: angle at centre, angle in a semicircle, isosceles triangles from radii.",
-          "solution": "The angle at the circumference is half the reflex angle at the centre. \\(\\gamma = 200^\\circ / 2 = 100^\\circ\\).",
+          "answer": 3,
+          "hint": "Which arc does angle ACB stand on? It is the arc that does not contain C.",
           "steps": [
             {
-              "explain": "Use the circle theorem for reflex angles.",
-              "work": "The reflex angle at the centre is twice the obtuse angle at the circumference."
+              "explain": "Angle \\(ACB\\) stands on the arc \\(AB\\) that does not contain \\(C\\) (shown in orange). Find the angle at the centre on that arc: angles at a point add to \\(360^\\circ\\).",
+              "work": "\\(\\angle AOB = 360^\\circ - 200^\\circ = 160^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 320\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><rect width=\"320\" height=\"320\" fill=\"#fff\"/><circle cx=\"160\" cy=\"160\" r=\"115\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M160.0 45.0 A115 115 0 0 0 120.7 268.1\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"4\"/><text x=\"112.0\" y=\"172.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ea580c\">160°</text><line x1=\"160.0\" y1=\"160.0\" x2=\"120.7\" y2=\"268.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"160.0\" x2=\"160.0\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"268.1\" y1=\"120.7\" x2=\"120.7\" y2=\"268.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"268.1\" y1=\"120.7\" x2=\"160.0\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M160.0 130.0 A30 30 0 1 1 149.7 188.2\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"209.5\" y=\"153.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#c2410c\">200°</text><path d=\"M252.5 136.2 A22 22 0 0 1 250.0 108.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"231.2\" y=\"123.9\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\">80°</text><circle cx=\"160\" cy=\"160\" r=\"3.5\" fill=\"#111\"/><circle cx=\"120.7\" cy=\"268.1\" r=\"3.5\" fill=\"#111\"/><circle cx=\"160.0\" cy=\"45.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"268.1\" cy=\"120.7\" r=\"3.5\" fill=\"#111\"/><text x=\"146.0\" y=\"148.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"115.2\" y=\"283.1\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">A</text><text x=\"160.0\" y=\"30.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">B</text><text x=\"283.1\" y=\"115.2\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">C</text></svg>"
+              }
             },
             {
-              "explain": "Calculate $\\gamma$.",
-              "work": "The reflex central angle is \\(200^\\circ\\). The corresponding angle at the circumference is \\(\\gamma\\).\n\n\\(2\\gamma = 200^\\circ\\)\n\n\\(\\gamma = \\frac{200^\\circ}{2}\\)\n\n\\(\\gamma = 100^\\circ\\)"
+              "explain": "The angle at the centre is twice the angle at the circumference standing on the same arc.",
+              "work": "\\(2\\gamma = 160^\\circ\\)"
+            },
+            {
+              "explain": "Halve the angle at the centre.",
+              "work": "\\(\\gamma = 80^\\circ\\)"
+            },
+            {
+              "explain": "Common mistake: halving \\(200^\\circ\\) gives \\(100^\\circ\\), but the \\(200^\\circ\\) angle opens onto the arc that contains \\(C\\).",
+              "work": "\\(\\text{Answer: }\\gamma = 80^\\circ\\)"
             }
           ],
           "timeLimit": 90,
@@ -3265,193 +3146,36 @@
           "id": "y10-13a-q4e",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "Find the values of \\(\\alpha\\) and \\(\\theta\\). Enter your answer as two numbers separated by a comma.",
+          "stem": "In the diagram, \\(P\\), \\(Q\\), \\(R\\) and \\(S\\) lie on a circle with centre \\(O\\), and \\(\\angle PSR = 20^\\circ\\). Find the values of \\(\\alpha = \\angle PQR\\) and \\(\\theta = \\angle POR\\).",
           "figure": {
-            "svg": "fig:d7ccf1139c",
-            "jsxGraph": {
-              "width": 300,
-              "height": 300,
-              "boundingbox": [
-                -6,
-                6,
-                6,
-                -6
-              ],
-              "boardOptions": {
-                "axis": false,
-                "keepaspectratio": true,
-                "showNavigation": false
-              },
-              "elements": [
-                {
-                  "type": "circle",
-                  "id": "c1",
-                  "center": "O",
-                  "radius": 5
-                },
-                {
-                  "type": "point",
-                  "id": "O",
-                  "coords": [
-                    0,
-                    0
-                  ],
-                  "name": "O",
-                  "color": "red",
-                  "label": {
-                    "offset": [
-                      8,
-                      8
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "P",
-                  "on": "c1",
-                  "angle": 160,
-                  "name": "P",
-                  "label": {
-                    "offset": [
-                      -12,
-                      4
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "Q",
-                  "on": "c1",
-                  "angle": 30,
-                  "name": "Q",
-                  "label": {
-                    "offset": [
-                      10,
-                      6
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "S",
-                  "on": "c1",
-                  "angle": 240,
-                  "name": "S",
-                  "label": {
-                    "offset": [
-                      -6,
-                      -12
-                    ]
-                  }
-                },
-                {
-                  "type": "point",
-                  "id": "R",
-                  "on": "c1",
-                  "angle": 300,
-                  "name": "R",
-                  "label": {
-                    "offset": [
-                      6,
-                      -12
-                    ]
-                  }
-                },
-                {
-                  "type": "polygon",
-                  "points": [
-                    "P",
-                    "Q",
-                    "R"
-                  ]
-                },
-                {
-                  "type": "polygon",
-                  "points": [
-                    "P",
-                    "S",
-                    "R"
-                  ]
-                },
-                {
-                  "type": "segment",
-                  "from": "O",
-                  "to": "P"
-                },
-                {
-                  "type": "segment",
-                  "from": "O",
-                  "to": "R"
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "P",
-                    "S",
-                    "R"
-                  ],
-                  "name": "20°",
-                  "radius": 1.5,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "P",
-                    "Q",
-                    "R"
-                  ],
-                  "name": "α",
-                  "radius": 1,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                },
-                {
-                  "type": "angle",
-                  "points": [
-                    "R",
-                    "O",
-                    "P"
-                  ],
-                  "name": "θ",
-                  "radius": 1,
-                  "label": {
-                    "offset": [
-                      0,
-                      0
-                    ]
-                  }
-                }
-              ]
-            },
-            "html": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='100%' height='100%'>\n  <rect width='300' height='300' fill='#ffffff' />\n  <polygon points='46.63381171355009,112.37778423417643 245.26279441628827,95 205,245.26279441628824' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5' stroke-linejoin='round' />\n  <polygon points='46.63381171355009,112.37778423417643 94.99999999999994,245.26279441628824 205,245.26279441628824' fill='#f8fafc' stroke='#cbd5e1' stroke-width='1.5' stroke-linejoin='round' />\n  <circle cx='150' cy='150' r='110' fill='none' stroke='#cbd5e1' stroke-width='1.5' />\n  <line x1='150' y1='150' x2='46.63381171355009' y2='112.37778423417643' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'  />\n  <line x1='150' y1='150' x2='205' y2='245.26279441628824' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'  />\n  <path d='M 83.71333527025288 214.25293793035326 A 33 33 0 0 1 127.99999999999994 245.26279441628824' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='119.66378676309493' y='214.0392565118616' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>20°</text>\n  <path d='M 223.34651105826987 96.91742634044847 A 22 22 0 0 0 239.56877542403282 116.25036817835951' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='220.74937223648098' y='119.56920350996926' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>α</text>\n  <path d='M 161 169.05255888325766 A 22 22 0 0 1 129.32676234271003 142.47555684683527' fill='none' stroke='#f59e0b' stroke-width='1.5' stroke-linecap='round' />\n  <text x='129.43079649003073' y='178.5134221798073' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='500' font-style='italic' fill='#d97706'>θ</text>\n  <circle cx='150' cy='150' r='3' fill='#94a3b8' stroke='#ffffff' stroke-width='1.5' />\n  <text x='158' y='142' text-anchor='start' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>O</text>\n  <circle cx='46.63381171355009' cy='112.37778423417643' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='34.63381171355009' y='108.37778423417643' text-anchor='end' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>P</text>\n  <circle cx='245.26279441628827' cy='95' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='255.26279441628827' y='89' text-anchor='start' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>Q</text>\n  <circle cx='94.99999999999994' cy='245.26279441628824' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='88.99999999999994' y='257.2627944162882' text-anchor='end' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>S</text>\n  <circle cx='205' cy='245.26279441628824' r='4' fill='#3b82f6' stroke='#ffffff' stroke-width='1.5' />\n  <text x='211' y='257.2627944162882' text-anchor='start' font-family='sans-serif' font-size='13' font-weight='600' fill='#475569'>R</text>\n</svg>"
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><rect width=\"340\" height=\"340\" fill=\"#fff\"/><circle cx=\"170\" cy=\"170\" r=\"140\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"48.8\" y1=\"100.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"48.8\" y1=\"100.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"291.2\" y1=\"100.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"291.2\" y1=\"100.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M69.3 156.4 A60 60 0 0 0 87.3 146.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"94.8\" y=\"179.7\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\">20°</text><path d=\"M252.7 146.0 A60 60 0 0 0 270.7 156.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"245.2\" y=\"179.7\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\">α</text><path d=\"M162.5 190.7 A22 22 0 0 0 177.5 190.7\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"170.0\" y=\"214.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#047857\">θ</text><circle cx=\"170.0\" cy=\"170.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"122.1\" cy=\"301.6\" r=\"3.5\" fill=\"#111\"/><circle cx=\"291.2\" cy=\"100.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"217.9\" cy=\"301.6\" r=\"3.5\" fill=\"#111\"/><circle cx=\"48.8\" cy=\"100.0\" r=\"3.5\" fill=\"#111\"/><text x=\"170.0\" y=\"154.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"116.6\" y=\"316.6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"305.1\" y=\"92.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"223.4\" y=\"316.6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"34.9\" y=\"92.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">S</text></svg>"
           },
           "options": [
-            "\\\\(\\alpha = 40^\\\\circ, \\theta = 20^\\\\circ\\\\)",
-            "\\\\(\\alpha = 40^\\\\circ, \\theta = 80^\\\\circ\\\\)",
-            "\\\\(\\alpha = 20^\\\\circ, \\theta = 40^\\\\circ\\\\)",
-            "\\\\(\\alpha = 10^\\\\circ, \\theta = 20^\\\\circ\\\\)"
+            "\\(\\alpha = 40^\\circ,\\ \\theta = 20^\\circ\\)",
+            "\\(\\alpha = 40^\\circ,\\ \\theta = 80^\\circ\\)",
+            "\\(\\alpha = 20^\\circ,\\ \\theta = 40^\\circ\\)",
+            "\\(\\alpha = 10^\\circ,\\ \\theta = 20^\\circ\\)"
           ],
           "answer": 2,
-          "hint": "Use circle theorems: angle at centre, angle in a semicircle, isosceles triangles from radii.",
-          "solution": "Angles subtended by the same arc are equal, so \\(\\alpha = \\angle PSR = 20^\\circ\\).\nThe angle at the centre is twice the angle at the circumference, so \\(\\theta = 2 \\times 20^\\circ = 40^\\circ\\).",
+          "hint": "Which arc do all three angles stand on?",
           "steps": [
             {
-              "explain": "Find $\\alpha$ using angles subtended by the same arc.",
-              "work": "Angles subtended by the same arc at the circumference are equal. Both the \\(20^\\circ\\) angle and \\(\\alpha\\) are subtended by the same arc \\(PR\\).\n\n\\(\\alpha = 20^\\circ\\)"
+              "explain": "Angles PSR and PQR both stand on the arc PR (shown in orange). Angles at the circumference standing on the same arc are equal.",
+              "work": "\\(\\alpha = \\angle PQR = \\angle PSR = 20^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><rect width=\"340\" height=\"340\" fill=\"#fff\"/><circle cx=\"170\" cy=\"170\" r=\"140\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M122.1 301.6 A140 140 0 0 0 217.9 301.6\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"5\"/><line x1=\"48.8\" y1=\"100.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"48.8\" y1=\"100.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"291.2\" y1=\"100.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"291.2\" y1=\"100.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M69.3 156.4 A60 60 0 0 0 87.3 146.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"94.8\" y=\"179.7\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\">20°</text><path d=\"M252.7 146.0 A60 60 0 0 0 270.7 156.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"245.2\" y=\"179.7\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\">20°</text><path d=\"M162.5 190.7 A22 22 0 0 0 177.5 190.7\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"170.0\" y=\"214.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#047857\">θ</text><circle cx=\"170.0\" cy=\"170.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"122.1\" cy=\"301.6\" r=\"3.5\" fill=\"#111\"/><circle cx=\"291.2\" cy=\"100.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"217.9\" cy=\"301.6\" r=\"3.5\" fill=\"#111\"/><circle cx=\"48.8\" cy=\"100.0\" r=\"3.5\" fill=\"#111\"/><text x=\"170.0\" y=\"154.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"116.6\" y=\"316.6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"305.1\" y=\"92.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"223.4\" y=\"316.6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"34.9\" y=\"92.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">S</text></svg>"
+              }
             },
             {
-              "explain": "Calculate the central angle $\\theta$.",
-              "work": "The angle at the centre is twice the angle at the circumference. The central angle \\(\\theta\\) corresponds to the same arc \\(PR\\) as the \\(20^\\circ\\) angle.\n\n\\(\\theta = 2 \\times 20^\\circ\\)\n\n\\(\\theta = 40^\\circ\\)"
+              "explain": "Angle POR is the angle at the centre on the same arc PR. It is twice the angle at the circumference.",
+              "work": "\\(\\theta = 2 \\times 20^\\circ = 40^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><rect width=\"340\" height=\"340\" fill=\"#fff\"/><circle cx=\"170\" cy=\"170\" r=\"140\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M122.1 301.6 A140 140 0 0 0 217.9 301.6\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"5\"/><line x1=\"48.8\" y1=\"100.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"48.8\" y1=\"100.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"291.2\" y1=\"100.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"291.2\" y1=\"100.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"122.1\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"217.9\" y2=\"301.6\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M69.3 156.4 A60 60 0 0 0 87.3 146.0\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"94.8\" y=\"179.7\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\">20°</text><path d=\"M252.7 146.0 A60 60 0 0 0 270.7 156.4\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><text x=\"245.2\" y=\"179.7\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#c2410c\">20°</text><path d=\"M162.5 190.7 A22 22 0 0 0 177.5 190.7\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"170.0\" y=\"214.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#047857\">40°</text><circle cx=\"170.0\" cy=\"170.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"122.1\" cy=\"301.6\" r=\"3.5\" fill=\"#111\"/><circle cx=\"291.2\" cy=\"100.0\" r=\"3.5\" fill=\"#111\"/><circle cx=\"217.9\" cy=\"301.6\" r=\"3.5\" fill=\"#111\"/><circle cx=\"48.8\" cy=\"100.0\" r=\"3.5\" fill=\"#111\"/><text x=\"170.0\" y=\"154.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">O</text><text x=\"116.6\" y=\"316.6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">P</text><text x=\"305.1\" y=\"92.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">Q</text><text x=\"223.4\" y=\"316.6\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">R</text><text x=\"34.9\" y=\"92.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "So the two values are:",
+              "work": "\\(\\alpha = 20^\\circ,\\ \\theta = 40^\\circ\\)"
             }
           ],
           "timeLimit": 90,
@@ -5601,6 +5325,62 @@
             "grade": "10"
           },
           "xp": 2
+        },
+        {
+          "id": "bhhs2010-y10-q6ci",
+          "type": "mc",
+          "stem": "Given the radius \\(r=5\\) cm and the length of the chord \\(AB=6\\) cm. Find the distance of \\(O\\) from the chord \\(AB\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><circle cx=\"190\" cy=\"170\" r=\"110\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"124.0\" y1=\"82.0\" x2=\"256.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"190.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"198.0\" y=\"126.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">d</text><text x=\"190.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><polyline points=\"180,82.0 180,92.0 190,92.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"170\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"186.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><text x=\"118.0\" y=\"76.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"262.0\" y=\"76.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text></svg>"
+          },
+          "options": [
+            "\\(4\\ \\text{cm}\\)",
+            "\\(3\\ \\text{cm}\\)",
+            "\\(\\sqrt{34}\\ \\text{cm}\\)",
+            "\\(8\\ \\text{cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The perpendicular from the centre to a chord BISECTS the chord. This makes a right triangle with hypotenuse \\(r=5\\) and one side half the chord \\(=3\\).",
+          "steps": [
+            {
+              "explain": "The distance from \\(O\\) to the chord is the PERPENDICULAR distance \\(d\\). A perpendicular from the centre bisects the chord, so the half-chord is \\(\\dfrac{6}{2}=3\\) cm.",
+              "work": "\\(\\text{half-chord}=3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><circle cx=\"190\" cy=\"170\" r=\"110\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"124.0\" y1=\"82.0\" x2=\"256.0\" y2=\"82.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"190,170 124.0,82.0 190,82.0\" fill=\"#fde68a\" fill-opacity=\"0.6\"/><polygon points=\"190,170 256.0,82.0 190,82.0\" fill=\"#bfdbfe\" fill-opacity=\"0.6\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"190.0\" y2=\"82.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"82.0\" x2=\"256.0\" y2=\"82.0\" stroke=\"#047857\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"256.0\" y2=\"82.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"126.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">d = ?</text><text x=\"223.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"237.0\" y=\"130.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">r = 5</text><polyline points=\"180,82.0 180,92.0 190,92.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"170\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"182.0\" y=\"186.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><text x=\"118.0\" y=\"76.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"262.0\" y=\"76.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Right triangle: hypotenuse \\(OB=r=5\\) (purple), sides \\(d\\) (red) and 3 (green). Pythagoras.",
+              "work": "\\(d^{2}+3^{2}=5^{2}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(d^{2}=25-9=16\\ \\Rightarrow\\ d=4\\ \\text{cm}\\)"
+            },
+            {
+              "explain": "This is the 3–4–5 triangle. Option B (3) is the half-chord; option C adds instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the distance of \\(O\\) from the chord",
+              "note": "Perpendicular from the centre bisects the chord: Pythagoras with half the chord."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School Year 10 Yearly Mathematics Examination (October 2010)",
+            "school": "Baulkham Hills High School",
+            "grade": "10",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5755,6 +5535,133 @@
               "xp": 1
             }
           ]
+        },
+        {
+          "id": "bhhs2010-y10-q6cii",
+          "type": "mc",
+          "stem": "A secant \\(PAB\\) and a tangent \\(PT\\) are drawn from the external point \\(P\\) to a circle (\\(AB=12\\), \\(BP=8\\), \\(PT=x\\)). Find \\(x\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><circle cx=\"150\" cy=\"150\" r=\"90\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"67.3\" y1=\"94.5\" x2=\"370.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"170.0\" x2=\"150.4\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"158.2\" y=\"103.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"304.6\" y=\"139.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"284.5\" y=\"218.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"71.3\" y=\"89.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"239.1\" y=\"129.4\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><text x=\"378.0\" y=\"174.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"173.1\" y=\"251.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">T</text></svg>"
+          },
+          "options": [
+            "\\(12.65\\)",
+            "\\(9.80\\)",
+            "\\(20\\)",
+            "\\(10\\)"
+          ],
+          "answer": 0,
+          "hint": "Tangent–secant theorem: the square of the tangent \\(=\\) (whole secant from \\(P\\)) \\(\\times\\) (the outside part): \\(PT^{2}=PA\\times PB\\).",
+          "steps": [
+            {
+              "explain": "Tangent-secant theorem: \\(PT^{2}=PB\\times PA\\), where \\(PB\\) is the part of the secant OUTSIDE the circle (8) and \\(PA\\) is the WHOLE secant from \\(P\\) to the far point \\(A\\).",
+              "work": "\\(PT^{2}=PB\\times PA\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><circle cx=\"150\" cy=\"150\" r=\"90\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"67.3\" y1=\"94.5\" x2=\"370.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"170.0\" x2=\"150.4\" y2=\"245.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"170.0\" x2=\"239.1\" y2=\"137.4\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"170.0\" x2=\"77.3\" y2=\"97.0\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"170.0\" x2=\"179.1\" y2=\"235.2\" stroke=\"#7c3aed\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"304.6\" y=\"139.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">PB = 8</text><text x=\"158.2\" y=\"103.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">AB = 12</text><text x=\"286.5\" y=\"218.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = PT</text><text x=\"71.3\" y=\"89.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"239.1\" y=\"129.4\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><text x=\"378.0\" y=\"174.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"173.1\" y=\"251.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">T</text></svg>"
+              }
+            },
+            {
+              "explain": "The whole secant: \\(PA=PB+BA=8+12=20\\).",
+              "work": "\\(PA=20\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(x^{2}=8\\times 20=160\\)"
+            },
+            {
+              "explain": "Take the positive square root (a length can't be negative).",
+              "work": "\\(x=\\sqrt{160}=12.649\\ldots\\approx 12.65\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(8\\times 12\\) (forgetting that the whole secant is 20); C is \\(PA\\); D is not from the theorem.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(x\\)",
+              "note": "Tangent squared equals outside part times the whole secant."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School Year 10 Yearly Mathematics Examination (October 2010)",
+            "school": "Baulkham Hills High School",
+            "grade": "10",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "bhhs2010-y10-q7d",
+          "type": "mc",
+          "stem": "Given is a circle with centre \\(O\\) and radius 2 units. If \\(PD=2\\) units and \\(PA=AB\\), show \\(\\cos\\theta=\\dfrac{1}{4}\\) (where \\(\\theta=\\angle AOB\\); \\(P\\), \\(D\\), \\(O\\), \\(C\\) are on one line and \\(P\\), \\(A\\), \\(B\\) are on another). Which working correctly shows this?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 360\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><circle cx=\"280\" cy=\"200\" r=\"120\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"400.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"175.0\" y2=\"141.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"107.5\" y=\"161.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"242.5\" y=\"102.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"100.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"220.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"340.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><path d=\"M253.8,185.5 A30,30 0 0 0 287.5,171.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"284.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">θ</text><circle cx=\"40.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"216.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><circle cx=\"160.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"280.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"284.0\" y=\"218.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"400.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"410.0\" y=\"204.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"175.0\" cy=\"141.9\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"167.0\" y=\"135.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"310.0\" cy=\"83.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"75.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text></svg>"
+          },
+          "options": [
+            "Let \\(PA=AB=x\\). Secants theorem: \\(PA\\cdot PB=PD\\cdot PC\\), so \\(x\\cdot 2x=2\\times 6\\), \\(x^{2}=6\\). In \\(\\triangle OAB\\): \\(\\cos\\theta=\\dfrac{2^{2}+2^{2}-x^{2}}{2\\times2\\times2}=\\dfrac{8-6}{8}=\\dfrac{1}{4}\\).",
+            "Let \\(PA=AB=x\\). Secants theorem: \\(x\\cdot x=2\\times 6\\), \\(x^{2}=12\\). Then \\(\\cos\\theta=\\dfrac{8-12}{8}=-\\dfrac{1}{2}\\).",
+            "Let \\(PA=AB=x\\). Secants theorem: \\(x\\cdot 2x=2\\times 4\\), \\(x^{2}=4\\). Then \\(\\cos\\theta=\\dfrac{8-4}{8}=\\dfrac{1}{2}\\).",
+            "Use \\(\\cos\\theta=\\dfrac{PD}{PO}=\\dfrac{2}{4}=\\dfrac{1}{2}\\) since \\(\\theta\\) is at \\(O\\)."
+          ],
+          "answer": 0,
+          "hint": "Two steps: (1) Intersecting secants theorem to find \\(x^{2}\\); (2) the cosine rule in the isosceles triangle \\(OAB\\) (\\(OA=OB=2\\) radii). Note \\(PC=PD+DC=2+4=6\\).",
+          "steps": [
+            {
+              "explain": "Let \\(PA=AB=x\\), so the whole secant \\(PB=PA+AB=2x\\). The other secant is \\(PDOC\\): \\(PD=2\\) and \\(PC=PD+DC=2+4=6\\) (\\(DC\\) is a diameter \\(=2\\times2\\)).",
+              "work": "\\(PB=2x,\\qquad PC=2+4=6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 360\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><circle cx=\"280\" cy=\"200\" r=\"120\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"400.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"175.0\" y2=\"141.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"280,200 175.0,141.9 310.0,83.8\" fill=\"#fde68a\" fill-opacity=\"0.6\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"175.0\" y2=\"141.9\" stroke=\"#047857\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#047857\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"141.9\" x2=\"310.0\" y2=\"83.8\" stroke=\"#dc2626\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><text x=\"219.5\" y=\"187.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"303.0\" y=\"141.9\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"242.5\" y=\"100.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">AB = x</text><line x1=\"40.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"400.0\" y2=\"200.0\" stroke=\"#047857\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"240.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">PB = 2x (red)</text><text x=\"36.0\" y=\"258.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">PC = 6 (green)</text><path d=\"M253.8,185.5 A30,30 0 0 0 287.5,171.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"284.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">θ</text><circle cx=\"40.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"216.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><circle cx=\"160.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"280.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"284.0\" y=\"218.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"400.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"410.0\" y=\"204.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"175.0\" cy=\"141.9\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"167.0\" y=\"135.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"310.0\" cy=\"83.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"75.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Secants theorem: (part outside) \\(\\times\\) (whole secant) is equal for both secants: \\(PA\\times PB=PD\\times PC\\).",
+              "work": "\\(x\\times 2x=2\\times 6\\)"
+            },
+            {
+              "explain": "Solve: \\(2x^{2}=12\\).",
+              "work": "\\(x^{2}=6\\)"
+            },
+            {
+              "explain": "Now triangle \\(OAB\\): \\(OA=OB=2\\) (radii, green) and \\(AB=x\\) (red) opposite \\(\\theta\\). Cosine rule for the angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{OA^{2}+OB^{2}-AB^{2}}{2(OA)(OB)}=\\dfrac{2^{2}+2^{2}-x^{2}}{2\\times 2\\times 2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 360\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><circle cx=\"280\" cy=\"200\" r=\"120\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"400.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"175.0\" y2=\"141.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"280,200 175.0,141.9 310.0,83.8\" fill=\"#fde68a\" fill-opacity=\"0.6\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"175.0\" y2=\"141.9\" stroke=\"#047857\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"280.0\" y1=\"200.0\" x2=\"310.0\" y2=\"83.8\" stroke=\"#047857\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"175.0\" y1=\"141.9\" x2=\"310.0\" y2=\"83.8\" stroke=\"#dc2626\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><text x=\"219.5\" y=\"187.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"303.0\" y=\"141.9\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"242.5\" y=\"100.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">AB = x</text><path d=\"M253.8,185.5 A30,30 0 0 0 287.5,171.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"284.0\" y=\"160.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">θ</text><circle cx=\"40.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"32.0\" y=\"216.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><circle cx=\"160.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"154.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">D</text><circle cx=\"280.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"284.0\" y=\"218.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"400.0\" cy=\"200.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"410.0\" y=\"204.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"175.0\" cy=\"141.9\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"167.0\" y=\"135.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"310.0\" cy=\"83.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"75.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(x^{2}=6\\).",
+              "work": "\\(\\cos\\theta=\\dfrac{4+4-6}{8}=\\dfrac{2}{8}=\\dfrac{1}{4}\\quad\\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets that \\(PB=2x\\); C uses \\(PC=4\\) instead of 6 (the secant goes right through to \\(C\\)); D treats \\(\\theta\\) as an angle in a right triangle with \\(P\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show \\(\\cos\\theta=\\dfrac{1}{4}\\)",
+              "note": "Secants theorem gives x squared, then the cosine rule in triangle OAB with two radii."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Baulkham Hills High School Year 10 Yearly Mathematics Examination (October 2010)",
+            "school": "Baulkham Hills High School",
+            "grade": "10",
+            "origin": "teacher"
+          }
         }
       ]
     }

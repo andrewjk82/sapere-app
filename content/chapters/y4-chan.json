@@ -1,0 +1,1889 @@
+{
+  "chapterId": "y4-chan",
+  "title": "Chance (B)",
+  "year": "Year 4",
+  "topics": [
+    {
+      "topicId": "y4-chan-1",
+      "code": "MA2-CHAN-01",
+      "title": "Likelihood of outcomes: Describe and compare the likelihood of outcomes using everyday language",
+      "questions": [
+        {
+          "id": "y4-chan-1-th5-p20-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"You will ride an elephant to school tomorrow.\"",
+          "options": [
+            "impossible",
+            "likely",
+            "very likely",
+            "certain"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"You will ride an elephant to school tomorrow.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: impossible</text></svg>"
+              }
+            },
+            {
+              "explain": "Elephants are not a mode of school transport, so this will not happen.",
+              "work": "\\(\\text{Best position on scale: impossible}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"impossible\".",
+              "work": "\\(\\text{Answer: impossible}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"You will do some writing at school this week.\"",
+          "options": [
+            "impossible",
+            "very unlikely",
+            "very likely",
+            "never"
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"You will do some writing at school this week.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: very likely</text></svg>"
+              }
+            },
+            {
+              "explain": "Students write in class almost every school day, making it very likely.",
+              "work": "\\(\\text{Best position on scale: very likely}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"very likely\".",
+              "work": "\\(\\text{Answer: very likely}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"You will talk to someone today.\"",
+          "options": [
+            "impossible",
+            "very unlikely",
+            "unlikely",
+            "certain"
+          ],
+          "answer": 3,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"You will talk to someone today.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: certain</text></svg>"
+              }
+            },
+            {
+              "explain": "You speak with family, friends, or teachers every day, so it is certain (or nearly certain).",
+              "work": "\\(\\text{Best position on scale: certain}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"certain\".",
+              "work": "\\(\\text{Answer: certain}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"You will eat some fruit this week.\"",
+          "options": [
+            "impossible",
+            "very unlikely",
+            "likely",
+            "never"
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"You will eat some fruit this week.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: likely</text></svg>"
+              }
+            },
+            {
+              "explain": "Eating fruit at least once during a whole week is a common everyday event, so it is likely.",
+              "work": "\\(\\text{Best position on scale: likely}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"likely\".",
+              "work": "\\(\\text{Answer: likely}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"An alien spaceship will land in the school grounds.\"",
+          "options": [
+            "impossible",
+            "likely",
+            "very likely",
+            "certain"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"An alien spaceship will land in the school grounds.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: impossible</text></svg>"
+              }
+            },
+            {
+              "explain": "An alien spaceship landing at school is imaginary and cannot happen.",
+              "work": "\\(\\text{Best position on scale: impossible}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"impossible\".",
+              "work": "\\(\\text{Answer: impossible}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"Your parents will receive some mail today.\"",
+          "options": [
+            "impossible",
+            "likely",
+            "certain",
+            "never"
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"Your parents will receive some mail today.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: likely</text></svg>"
+              }
+            },
+            {
+              "explain": "Mail arrives on many weekdays, though not guaranteed every single day, so it is likely.",
+              "work": "\\(\\text{Best position on scale: likely}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"likely\".",
+              "work": "\\(\\text{Answer: likely}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"You will go to the beach this summer.\"",
+          "options": [
+            "impossible",
+            "likely",
+            "certain",
+            "never"
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"You will go to the beach this summer.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: likely</text></svg>"
+              }
+            },
+            {
+              "explain": "Going to the beach during summer is a common possibility, though not guaranteed, so it is likely.",
+              "work": "\\(\\text{Best position on scale: likely}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"likely\".",
+              "work": "\\(\\text{Answer: likely}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Using the likely scale, which label best describes the chance of this event happening: \"You will get younger every day.\"",
+          "options": [
+            "impossible",
+            "likely",
+            "very likely",
+            "certain"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide first whether the event can happen at all (impossible), must happen (certain), or sits somewhere in between.",
+          "keyPoints": [
+            {
+              "text": "likely scale",
+              "note": "Scale from least to most likely: impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the event carefully: \"You will get younger every day.\"",
+              "work": "\\(\\text{Assess how often or whether this event can happen}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: impossible</text></svg>"
+              }
+            },
+            {
+              "explain": "Time only moves forward, so every person gets older every day — getting younger is impossible.",
+              "work": "\\(\\text{Best position on scale: impossible}\\)"
+            },
+            {
+              "explain": "Check the other options and confirm they are at the wrong end of the probability scale.",
+              "work": "\\(\\text{Other choices do not fit the real-world likelihood}\\)"
+            },
+            {
+              "explain": "Therefore, the best label on the likely scale is \"impossible\".",
+              "work": "\\(\\text{Answer: impossible}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q9to13a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider these events for a Year 4 student this year: (A) You will grow older, (B) Your family will win the lottery, (C) You will become Prime Minister, (D) You will meet someone new. Which event should be numbered \\(5\\) (certain)?",
+          "options": [
+            "This year you will grow older",
+            "This year your family will win the lottery",
+            "This year you will become Prime Minister",
+            "This year you will meet someone new"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "An event numbered 5 (certain) MUST happen with 100% guarantee — there is no chance it fails to happen.",
+          "keyPoints": [
+            {
+              "text": "certain",
+              "note": "Certain means it is 100% guaranteed to happen."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Understand what 5 (certain) means on the scale: the event is 100% guaranteed to happen.",
+              "work": "\\(5 = \\text{certain (must happen)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">5 = certain (rightmost point)</text></svg>"
+              }
+            },
+            {
+              "explain": "Check \"become Prime Minister\" (impossible for a Year 4 child = 1) and \"win the lottery\" (very unlikely = 2).",
+              "work": "\\(\\text{Prime Minister} = 1, \\quad \\text{Lottery} = 2\\)"
+            },
+            {
+              "explain": "Compare \"meet someone new\" (very likely = 4) and \"grow older\" (guaranteed as time passes = 5).",
+              "work": "\\(\\text{Grow older} = 5 \\text{ (certain)}\\)"
+            },
+            {
+              "explain": "Therefore, \"This year you will grow older\" is numbered 5 (certain).",
+              "work": "\\(\\text{Answer: This year you will grow older}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th5-p20-q9to13b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which list correctly orders these five events from \\(1\\) (impossible) to \\(5\\) (certain) for a Year 4 student this year?",
+          "options": [
+            "Become Prime Minister, win the lottery, go on a family outing, meet someone new, grow older",
+            "Win the lottery, become Prime Minister, go on a family outing, grow older, meet someone new",
+            "Grow older, meet someone new, go on a family outing, win the lottery, become Prime Minister",
+            "Become Prime Minister, go on a family outing, win the lottery, meet someone new, grow older"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Start with the impossible event (1 = become Prime Minister) and end with the certain event (5 = grow older).",
+          "keyPoints": [
+            {
+              "text": "(impossible) to",
+              "note": "Put the least likely event first (1) and the guaranteed event last (5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Place the two endpoints first: 1 (impossible) = become Prime Minister; 5 (certain) = grow older.",
+              "work": "\\(1: \\text{Prime Minister}, \\quad 5: \\text{grow older}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Start at 1 (impossible) and move to 5 (certain)</text></svg>"
+              }
+            },
+            {
+              "explain": "Next is 2 (very unlikely): winning the lottery has a tiny chance of happening.",
+              "work": "\\(2: \\text{win the lottery}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">2 = very unlikely (win the lottery)</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the remaining two events: going on a family outing (3, likely) and meeting someone new over an entire year (4, very likely).",
+              "work": "\\(3: \\text{family outing}, \\quad 4: \\text{meet someone new}\\)"
+            },
+            {
+              "explain": "Combine all five events in order from 1 to 5.",
+              "work": "\\(\\text{1. Prime Minister, 2. lottery, 3. family outing, 4. meet someone new, 5. grow older}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th-rev1-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How likely is this statement on the probability scale: \"There will be kangaroos in Australia tomorrow.\"",
+          "options": [
+            "impossible",
+            "very unlikely",
+            "unlikely",
+            "certain"
+          ],
+          "answer": 3,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the event is guaranteed (certain), cannot happen (impossible), or sits in between.",
+          "keyPoints": [
+            {
+              "text": "probability scale",
+              "note": "impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the statement carefully: \"There will be kangaroos in Australia tomorrow.\"",
+              "work": "\\(\\text{Evaluate real-world chance}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: certain</text></svg>"
+              }
+            },
+            {
+              "explain": "On the five-point likelihood scale, this statement best fits \"certain\".",
+              "work": "\\(\\text{Scale label: certain}\\)"
+            },
+            {
+              "explain": "Confirm the other options are at the wrong end of the scale.",
+              "work": "\\(\\text{Other options eliminated}\\)"
+            },
+            {
+              "explain": "Therefore, the best label is \"certain\".",
+              "work": "\\(\\text{Answer: certain}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th-rev1-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How likely is this statement on the probability scale: \"I will travel to Mars tomorrow.\"",
+          "options": [
+            "impossible",
+            "likely",
+            "very likely",
+            "certain"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the event is guaranteed (certain), cannot happen (impossible), or sits in between.",
+          "keyPoints": [
+            {
+              "text": "probability scale",
+              "note": "impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the statement carefully: \"I will travel to Mars tomorrow.\"",
+              "work": "\\(\\text{Evaluate real-world chance}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: impossible</text></svg>"
+              }
+            },
+            {
+              "explain": "On the five-point likelihood scale, this statement best fits \"impossible\".",
+              "work": "\\(\\text{Scale label: impossible}\\)"
+            },
+            {
+              "explain": "Confirm the other options are at the wrong end of the scale.",
+              "work": "\\(\\text{Other options eliminated}\\)"
+            },
+            {
+              "explain": "Therefore, the best label is \"impossible\".",
+              "work": "\\(\\text{Answer: impossible}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th-rev1-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How likely is this statement on the probability scale: \"You will go to bed at the exact same second as your friend tonight.\"",
+          "options": [
+            "very unlikely",
+            "very likely",
+            "certain",
+            "always"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the event is guaranteed (certain), cannot happen (impossible), or sits in between.",
+          "keyPoints": [
+            {
+              "text": "probability scale",
+              "note": "impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the statement carefully: \"You will go to bed at the exact same second as your friend tonight.\"",
+              "work": "\\(\\text{Evaluate real-world chance}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: very unlikely</text></svg>"
+              }
+            },
+            {
+              "explain": "On the five-point likelihood scale, this statement best fits \"very unlikely\".",
+              "work": "\\(\\text{Scale label: very unlikely}\\)"
+            },
+            {
+              "explain": "Confirm the other options are at the wrong end of the scale.",
+              "work": "\\(\\text{Other options eliminated}\\)"
+            },
+            {
+              "explain": "Therefore, the best label is \"very unlikely\".",
+              "work": "\\(\\text{Answer: very unlikely}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th-rev1-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How likely is this statement on the probability scale: \"A chef working in a restaurant will wear a hat.\"",
+          "options": [
+            "impossible",
+            "very unlikely",
+            "very likely",
+            "never"
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the event is guaranteed (certain), cannot happen (impossible), or sits in between.",
+          "keyPoints": [
+            {
+              "text": "probability scale",
+              "note": "impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the statement carefully: \"A chef working in a restaurant will wear a hat.\"",
+              "work": "\\(\\text{Evaluate real-world chance}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: very likely</text></svg>"
+              }
+            },
+            {
+              "explain": "On the five-point likelihood scale, this statement best fits \"very likely\".",
+              "work": "\\(\\text{Scale label: very likely}\\)"
+            },
+            {
+              "explain": "Confirm the other options are at the wrong end of the scale.",
+              "work": "\\(\\text{Other options eliminated}\\)"
+            },
+            {
+              "explain": "Therefore, the best label is \"very likely\".",
+              "work": "\\(\\text{Answer: very likely}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th-rev1-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How likely is this statement on the probability scale: \"The day after Thursday will be Friday.\"",
+          "options": [
+            "impossible",
+            "very unlikely",
+            "likely",
+            "certain"
+          ],
+          "answer": 3,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the event is guaranteed (certain), cannot happen (impossible), or sits in between.",
+          "keyPoints": [
+            {
+              "text": "probability scale",
+              "note": "impossible -> very unlikely -> likely -> very likely -> certain."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the statement carefully: \"The day after Thursday will be Friday.\"",
+              "work": "\\(\\text{Evaluate real-world chance}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 102\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"102\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"10\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"2.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b45309\">certain</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Matches: certain</text></svg>"
+              }
+            },
+            {
+              "explain": "On the five-point likelihood scale, this statement best fits \"certain\".",
+              "work": "\\(\\text{Scale label: certain}\\)"
+            },
+            {
+              "explain": "Confirm the other options are at the wrong end of the scale.",
+              "work": "\\(\\text{Other options eliminated}\\)"
+            },
+            {
+              "explain": "Therefore, the best label is \"certain\".",
+              "work": "\\(\\text{Answer: certain}\\)"
+            }
+          ],
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 78\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"440\" height=\"78\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"32\" x2=\"392\" y2=\"32\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"48\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">impossible</text><circle cx=\"134\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"134\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very unlikely</text><circle cx=\"220\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"220\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">likely</text><circle cx=\"306\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"306\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">very likely</text><circle cx=\"392\" cy=\"32\" r=\"7\" fill=\"#ef4444\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"392\" y=\"58\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#1e293b\">certain</text></svg>"
+          }
+        },
+        {
+          "id": "y4-chan-1-th27-p120-q1to6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Consider these events: (A) I will eat something today, (B) I will speak to a friend this week, (C) I will get a cold this year, (D) I will be a hippopotamus when I wake up tomorrow. Which event is LEAST likely (1) and which is MOST likely (6)?",
+          "options": [
+            "Least likely: hippopotamus; Most likely: eat something today",
+            "Least likely: get a cold; Most likely: speak to a friend",
+            "Least likely: eat something today; Most likely: hippopotamus",
+            "Least likely: hippopotamus; Most likely: get a cold"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Waking up as a hippopotamus is impossible (least likely), whereas eating something today is almost certain (most likely).",
+          "keyPoints": [
+            {
+              "text": "LEAST likely",
+              "note": "Impossible events sit at the bottom; everyday necessities sit at the top."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the impossible event: turning into a hippopotamus overnight cannot happen (least likely).",
+              "work": "\\(\\text{Least likely} = \\text{hippopotamus}\\)"
+            },
+            {
+              "explain": "Identify the almost certain event: eating something today happens every day (most likely).",
+              "work": "\\(\\text{Most likely} = \\text{eat something today}\\)"
+            },
+            {
+              "explain": "Eliminate the other three pairings.",
+              "work": "\\(\\text{Verified on likelihood scale}\\)"
+            },
+            {
+              "explain": "Therefore, hippopotamus is least likely and eating today is most likely.",
+              "work": "\\(\\text{Answer: hippopotamus / eat something today}\\)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "y4-chan-2",
+      "code": "MA2-CHAN-01",
+      "title": "Dependent and independent: Identify when events are affected or not affected by previous events",
+      "questions": [
+        {
+          "id": "y4-chan-2-th7-p28-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which event CANNOT happen at the same time as: \"I will buy some red shoes from my favourite shoe shop.\"?",
+          "options": [
+            "No new cars come in blue.",
+            "I only have yellow and green pencils.",
+            "My favourite shoe shop doesn't sell red shoes.",
+            "My teacher cancelled the maths test this week."
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the statement that directly contradicts or makes the given event impossible.",
+          "keyPoints": [
+            {
+              "text": "CANNOT happen at the same time",
+              "note": "Mutually exclusive events cannot both be true together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the given event carefully and identify what must be true for it to happen.",
+              "work": "\\(\\text{Check what condition is required}\\)"
+            },
+            {
+              "explain": "If your favourite shoe shop does not sell red shoes, it is impossible to buy red shoes there.",
+              "work": "\\(\\text{Direct contradiction found}\\)"
+            },
+            {
+              "explain": "Verify that the other three statements talk about unrelated situations and do not prevent the given event.",
+              "work": "\\(\\text{Other 3 options do not conflict}\\)"
+            },
+            {
+              "explain": "Therefore, \"My favourite shoe shop doesn't sell red shoes.\" cannot happen at the same time.",
+              "work": "\\(\\text{Answer: My favourite shoe shop doesn't sell red shoes.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th7-p28-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which event CANNOT happen at the same time as: \"I will draw a red car.\"?",
+          "options": [
+            "No new cars come in blue.",
+            "I only have yellow and green pencils.",
+            "My favourite shoe shop doesn't sell red shoes.",
+            "My teacher cancelled the maths test this week."
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the statement that directly contradicts or makes the given event impossible.",
+          "keyPoints": [
+            {
+              "text": "CANNOT happen at the same time",
+              "note": "Mutually exclusive events cannot both be true together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the given event carefully and identify what must be true for it to happen.",
+              "work": "\\(\\text{Check what condition is required}\\)"
+            },
+            {
+              "explain": "If you only have yellow and green pencils, you have no red pencil to draw a red car.",
+              "work": "\\(\\text{Direct contradiction found}\\)"
+            },
+            {
+              "explain": "Verify that the other three statements talk about unrelated situations and do not prevent the given event.",
+              "work": "\\(\\text{Other 3 options do not conflict}\\)"
+            },
+            {
+              "explain": "Therefore, \"I only have yellow and green pencils.\" cannot happen at the same time.",
+              "work": "\\(\\text{Answer: I only have yellow and green pencils.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th7-p28-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which event CANNOT happen at the same time as: \"I will get 10 out of 10 in my maths test this week.\"?",
+          "options": [
+            "My teacher cancelled the maths test this week.",
+            "I only have yellow and green pencils.",
+            "No new cars come in blue.",
+            "My favourite shoe shop doesn't sell red shoes."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the statement that directly contradicts or makes the given event impossible.",
+          "keyPoints": [
+            {
+              "text": "CANNOT happen at the same time",
+              "note": "Mutually exclusive events cannot both be true together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the given event carefully and identify what must be true for it to happen.",
+              "work": "\\(\\text{Check what condition is required}\\)"
+            },
+            {
+              "explain": "If the maths test is cancelled this week, you cannot take it or score 10 out of 10 in it.",
+              "work": "\\(\\text{Direct contradiction found}\\)"
+            },
+            {
+              "explain": "Verify that the other three statements talk about unrelated situations and do not prevent the given event.",
+              "work": "\\(\\text{Other 3 options do not conflict}\\)"
+            },
+            {
+              "explain": "Therefore, \"My teacher cancelled the maths test this week.\" cannot happen at the same time.",
+              "work": "\\(\\text{Answer: My teacher cancelled the maths test this week.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th7-p28-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which event CANNOT happen at the same time as: \"Dad will buy a new blue car.\"?",
+          "options": [
+            "I only have yellow and green pencils.",
+            "My favourite shoe shop doesn't sell red shoes.",
+            "My teacher cancelled the maths test this week.",
+            "No new cars come in blue."
+          ],
+          "answer": 3,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the statement that directly contradicts or makes the given event impossible.",
+          "keyPoints": [
+            {
+              "text": "CANNOT happen at the same time",
+              "note": "Mutually exclusive events cannot both be true together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the given event carefully and identify what must be true for it to happen.",
+              "work": "\\(\\text{Check what condition is required}\\)"
+            },
+            {
+              "explain": "If no new cars come in blue, Dad cannot buy a new blue car.",
+              "work": "\\(\\text{Direct contradiction found}\\)"
+            },
+            {
+              "explain": "Verify that the other three statements talk about unrelated situations and do not prevent the given event.",
+              "work": "\\(\\text{Other 3 options do not conflict}\\)"
+            },
+            {
+              "explain": "Therefore, \"No new cars come in blue.\" cannot happen at the same time.",
+              "work": "\\(\\text{Answer: No new cars come in blue.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th7-p29-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "There are \\(5\\) coloured marbles in a bag: \\(3\\) red ones, \\(1\\) green one, and \\(1\\) blue one. Abby takes a blue marble out of the bag (and does not put it back). What CANNOT happen next?",
+          "options": [
+            "Ben takes out a blue marble.",
+            "Ben takes out a red marble.",
+            "Ben takes out a green marble.",
+            "Ben takes out either a red or a green marble."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Count how many blue marbles are LEFT in the bag after Abby takes the only blue marble out!",
+          "keyPoints": [
+            {
+              "text": "blue marble out of the bag",
+              "note": "There was only 1 blue marble to begin with, so 0 blue marbles remain."
+            },
+            {
+              "text": "CANNOT happen next",
+              "note": "This is a dependent event: removing a marble changes what is left."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the marbles in the bag at the start: \\(3\\) red, \\(1\\) green, and \\(1\\) blue (\\(5\\) total).",
+              "work": "\\(\\text{Start: } 3\\text{ red},\\ 1\\text{ green},\\ 1\\text{ blue}\\)"
+            },
+            {
+              "explain": "Subtract the \\(1\\) blue marble that Abby removes from the bag.",
+              "work": "\\(1\\text{ blue} - 1\\text{ blue} = 0\\text{ blue remaining}\\)"
+            },
+            {
+              "explain": "List what remains in the bag for Ben: \\(3\\) red and \\(1\\) green (\\(4\\) marbles). Ben can still draw red or green, but NOT blue.",
+              "work": "\\(\\text{Remaining: } 3\\text{ red},\\ 1\\text{ green},\\ 0\\text{ blue}\\)"
+            },
+            {
+              "explain": "Therefore, \"Ben takes out a blue marble\" cannot happen next.",
+              "work": "\\(\\text{Answer: Ben takes out a blue marble.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th7-p29-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "I own three pairs of shoes: one black pair, one white pair, and one red pair. I pack two pairs of my shoes to go away on holiday. What CANNOT happen?",
+          "options": [
+            "I pack one white and one black pair of shoes.",
+            "I pack one pink and one black pair of shoes.",
+            "I pack one red and one black pair of shoes.",
+            "I pack one white and one red pair of shoes."
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Check the three colours of shoes you actually own (black, white, red). Which option mentions a colour you do NOT own?",
+          "keyPoints": [
+            {
+              "text": "one black pair, one white pair, and one red pair",
+              "note": "You can only pack colours from this exact set."
+            },
+            {
+              "text": "CANNOT happen",
+              "note": "Look for a colour that is not among the three pairs you own."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the exact three pairs of shoes owned: black, white, and red.",
+              "work": "\\(\\text{Owned colours: black, white, red}\\)"
+            },
+            {
+              "explain": "List all possible ways to pack 2 of the 3 pairs: (black + white), (black + red), or (white + red).",
+              "work": "\\(\\text{Possible pairs: (W, B), (R, B), (W, R)}\\)"
+            },
+            {
+              "explain": "Notice that pink is NOT one of the colours owned, so packing a pink pair is impossible.",
+              "work": "\\(\\text{Pink} \\notin \\{\\text{black, white, red}\\}\\)"
+            },
+            {
+              "explain": "Therefore, \"I pack one pink and one black pair of shoes\" cannot happen.",
+              "work": "\\(\\text{Answer: I pack one pink and one black pair of shoes.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th-rev1-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "There are \\(6\\) coloured marbles in a bag: \\(3\\) red ones, \\(2\\) green ones, and \\(1\\) blue one. Abby takes two green marbles out of the bag. What CANNOT happen next?",
+          "options": [
+            "Tanya takes out a red marble.",
+            "Tanya takes out a blue marble.",
+            "Tanya takes out a green marble.",
+            "Tanya takes out either a red or a blue marble."
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "There were only 2 green marbles in the bag and Abby took BOTH of them out!",
+          "keyPoints": [
+            {
+              "text": "two green marbles out",
+              "note": "2 - 2 = 0 green marbles remain in the bag."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start counts: 3 red, 2 green, 1 blue.",
+              "work": "\\(\\text{Start: } 3\\text{ red},\\ 2\\text{ green},\\ 1\\text{ blue}\\)"
+            },
+            {
+              "explain": "Abby removes 2 green marbles, leaving 0 green marbles in the bag.",
+              "work": "\\(2\\text{ green} - 2\\text{ green} = 0\\text{ green}\\)"
+            },
+            {
+              "explain": "Remaining marbles: 3 red and 1 blue. Tanya can still pick red or blue, but NOT green.",
+              "work": "\\(\\text{Remaining: } 3\\text{ red},\\ 1\\text{ blue},\\ 0\\text{ green}\\)"
+            },
+            {
+              "explain": "Therefore, \"Tanya takes out a green marble.\" cannot happen next.",
+              "work": "\\(\\text{Answer: Tanya takes out a green marble.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p56-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Yesterday, the teacher told off Thomas for making a mess in the art area.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "Thomas didn't go to school yesterday.",
+            "Thomas' favourite sport is football.",
+            "Thomas was absent from art class yesterday.",
+            "The art room was closed yesterday."
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Yesterday, the teacher told off Thomas for making a mess in the art area.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"Thomas' favourite sport is football.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"Thomas' favourite sport is football.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: Thomas' favourite sport is football.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p56-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Emma fixed the puncture in her bike's tyre.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "Emma learnt to ride last year.",
+            "Emma's dad taught her how to mend a puncture.",
+            "Emma has a puncture repair kit.",
+            "The bike tyre had a hole in it."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Emma fixed the puncture in her bike's tyre.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"Emma learnt to ride last year.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"Emma learnt to ride last year.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: Emma learnt to ride last year.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p57-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Tomorrow, Jake will fall and hurt his knee at the park.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "Jake's best friend is Paul.",
+            "Jake's mum is planning a surprise indoor outing for him tomorrow.",
+            "The park is closed for repairs tomorrow.",
+            "Jake stays home all day tomorrow."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Tomorrow, Jake will fall and hurt his knee at the park.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"Jake's best friend is Paul.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"Jake's best friend is Paul.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: Jake's best friend is Paul.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p57-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Mum discovered she had run out of potatoes.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "It was a lovely sunny day.",
+            "Mum decided she would cook some chips.",
+            "Mum looked inside the potato basket.",
+            "Mum checked the kitchen pantry before dinner."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Mum discovered she had run out of potatoes.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"It was a lovely sunny day.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"It was a lovely sunny day.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: It was a lovely sunny day.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p57-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Tomorrow, Dad will find his lost car keys.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "Dad looks for his keys.",
+            "Dad cooked spaghetti for tea.",
+            "Dad cleans out his coat pockets.",
+            "Dad searches under the couch cushions."
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Tomorrow, Dad will find his lost car keys.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"Dad cooked spaghetti for tea.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"Dad cooked spaghetti for tea.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: Dad cooked spaghetti for tea.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p57-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Tomorrow, we will go to the beach and have a swim.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "Our neighbour is a champion swimmer.",
+            "The forecast for tomorrow is for thunder, lightning and rain.",
+            "The beach is closed due to a storm.",
+            "Our car breaks down in the morning."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Tomorrow, we will go to the beach and have a swim.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"Our neighbour is a champion swimmer.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"Our neighbour is a champion swimmer.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: Our neighbour is a champion swimmer.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p57-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Tonight, I will watch my favourite TV program at 7 pm.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "My favourite TV program is Sneaky Peaky.",
+            "Tonight, my bus was late and I arrived home at 8 pm.",
+            "There is a power blackout at 7 pm.",
+            "Our TV stopped working this afternoon."
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Tonight, I will watch my favourite TV program at 7 pm.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"My favourite TV program is Sneaky Peaky.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"My favourite TV program is Sneaky Peaky.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: My favourite TV program is Sneaky Peaky.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th13-p57-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "First event: \"Georgie made an apple pie for her nan.\" Which event CANNOT make any difference to the chances of the first event happening?",
+          "options": [
+            "Georgie loves baking.",
+            "Georgie's nan likes watching tennis.",
+            "Georgie had apples and pastry in the kitchen.",
+            "Georgie had time to bake after school."
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Look for the completely unrelated (independent) fact — the other three options directly help or prevent the first event.",
+          "keyPoints": [
+            {
+              "text": "CANNOT make any difference",
+              "note": "Independent events have zero effect on each other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the first event carefully: \"Georgie made an apple pie for her nan.\"",
+              "work": "\\(\\text{Test each option for cause-and-effect}\\)"
+            },
+            {
+              "explain": "Check \"Georgie's nan likes watching tennis.\": this fact is completely unrelated (independent) and does not change the chance of the first event.",
+              "work": "\\(\\text{Independent event found}\\)"
+            },
+            {
+              "explain": "Verify that the other three options WOULD either prevent or directly help the first event.",
+              "work": "\\(\\text{Other 3 options affect the outcome}\\)"
+            },
+            {
+              "explain": "Therefore, \"Georgie's nan likes watching tennis.\" cannot make any difference.",
+              "work": "\\(\\text{Answer: Georgie's nan likes watching tennis.}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p92-q1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Mike and Sam are playing a game with a standard 6-sided die. Mike throws a six. Is it true or false that Sam has a 1 in 6 chance of throwing a six too?",
+          "options": [
+            "True, because each roll of a fair die is independent and always has a 1 in 6 chance of rolling 6",
+            "False, because Mike already rolled the six",
+            "False, because Sam now has a 2 in 6 chance",
+            "False, because two sixes can never be rolled in a row"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the first event changes what is left (dependent, like removing a marble) or does NOT change the next trial (independent, like rolling a die).",
+          "keyPoints": [
+            {
+              "text": "true or false",
+              "note": "Check whether the outcome is independent or dependent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check whether the first event changes the possible outcomes for the second event.",
+              "work": "\\(\\text{Check independence vs dependence}\\)"
+            },
+            {
+              "explain": "True, because each roll of a fair die is independent and always has a 1 in 6 chance of rolling 6.",
+              "work": "\\(\\text{Result: True}\\)"
+            },
+            {
+              "explain": "Eliminate the three incorrect explanations.",
+              "work": "\\(\\text{Other 3 options contain chance misconceptions}\\)"
+            },
+            {
+              "explain": "Therefore, the statement is True.",
+              "work": "\\(\\text{Answer: True}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p92-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Sarah’s mum is expecting a baby. Because she already had a girl, is it true or false that this baby will DEFINITELY be a boy?",
+          "options": [
+            "True, because families must alternate girl and boy",
+            "False, because each baby is an independent event and could be either a boy or a girl",
+            "True, because having two girls is impossible",
+            "False, because the baby must be a girl"
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the first event changes what is left (dependent, like removing a marble) or does NOT change the next trial (independent, like rolling a die).",
+          "keyPoints": [
+            {
+              "text": "true or false",
+              "note": "Check whether the outcome is independent or dependent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check whether the first event changes the possible outcomes for the second event.",
+              "work": "\\(\\text{Check independence vs dependence}\\)"
+            },
+            {
+              "explain": "False, because each baby is an independent event and could be either a boy or a girl.",
+              "work": "\\(\\text{Result: False}\\)"
+            },
+            {
+              "explain": "Eliminate the three incorrect explanations.",
+              "work": "\\(\\text{Other 3 options contain chance misconceptions}\\)"
+            },
+            {
+              "explain": "Therefore, the statement is False.",
+              "work": "\\(\\text{Answer: False}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "There are \\(6\\) marbles in a bag: \\(3\\) blue, \\(2\\) red, and \\(1\\) green. Without looking, Max pulls a blue marble out (and keeps it out). For his next turn, is it true or false that Max has a greater chance of pulling a blue or red marble than a green one?",
+          "options": [
+            "True, because 2 blue and 2 red remain (4 total), compared with only 1 green marble",
+            "False, because all colours now have an equal chance",
+            "False, because green is now the most common colour",
+            "False, because no blue marbles remain"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Decide whether the first event changes what is left (dependent, like removing a marble) or does NOT change the next trial (independent, like rolling a die).",
+          "keyPoints": [
+            {
+              "text": "true or false",
+              "note": "Check whether the outcome is independent or dependent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check whether the first event changes the possible outcomes for the second event.",
+              "work": "\\(\\text{Check independence vs dependence}\\)"
+            },
+            {
+              "explain": "True, because 2 blue and 2 red remain (4 total), compared with only 1 green marble.",
+              "work": "\\(\\text{Result: True}\\)"
+            },
+            {
+              "explain": "Eliminate the three incorrect explanations.",
+              "work": "\\(\\text{Other 3 options contain chance misconceptions}\\)"
+            },
+            {
+              "explain": "Therefore, the statement is True.",
+              "work": "\\(\\text{Answer: True}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Complete this mutually exclusive event statement: \"If the television is on, it cannot be ___.\"",
+          "options": [
+            "off",
+            "closed",
+            "cold",
+            "tails"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Choose the exact opposite state that cannot happen at the same time.",
+          "keyPoints": [
+            {
+              "text": "cannot",
+              "note": "Mutually exclusive states cannot both be true at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the condition in \"If the television is on, it cannot be ___.\".",
+              "work": "\\(\\text{Find the opposite mutually exclusive state}\\)"
+            },
+            {
+              "explain": "The exact opposite state that cannot occur simultaneously is \"off\".",
+              "work": "\\(\\text{Opposite} = \\text{off}\\)"
+            },
+            {
+              "explain": "Confirm the other three words do not describe the opposite of the given condition.",
+              "work": "\\(\\text{Other 3 words do not match}\\)"
+            },
+            {
+              "explain": "Therefore, the missing word is \"off\".",
+              "work": "\\(\\text{Answer: off}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Complete this mutually exclusive event statement: \"If a coin lands on heads, it cannot show ___.\"",
+          "options": [
+            "off",
+            "tails",
+            "closed",
+            "summer"
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Choose the exact opposite state that cannot happen at the same time.",
+          "keyPoints": [
+            {
+              "text": "cannot",
+              "note": "Mutually exclusive states cannot both be true at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the condition in \"If a coin lands on heads, it cannot show ___.\".",
+              "work": "\\(\\text{Find the opposite mutually exclusive state}\\)"
+            },
+            {
+              "explain": "The exact opposite state that cannot occur simultaneously is \"tails\".",
+              "work": "\\(\\text{Opposite} = \\text{tails}\\)"
+            },
+            {
+              "explain": "Confirm the other three words do not describe the opposite of the given condition.",
+              "work": "\\(\\text{Other 3 words do not match}\\)"
+            },
+            {
+              "explain": "Therefore, the missing word is \"tails\".",
+              "work": "\\(\\text{Answer: tails}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q6",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Complete this mutually exclusive event statement: \"If it is hot outside, it cannot be ___ outside.\"",
+          "options": [
+            "summer",
+            "cold",
+            "closed",
+            "off"
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Choose the exact opposite state that cannot happen at the same time.",
+          "keyPoints": [
+            {
+              "text": "cannot",
+              "note": "Mutually exclusive states cannot both be true at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the condition in \"If it is hot outside, it cannot be ___ outside.\".",
+              "work": "\\(\\text{Find the opposite mutually exclusive state}\\)"
+            },
+            {
+              "explain": "The exact opposite state that cannot occur simultaneously is \"cold\".",
+              "work": "\\(\\text{Opposite} = \\text{cold}\\)"
+            },
+            {
+              "explain": "Confirm the other three words do not describe the opposite of the given condition.",
+              "work": "\\(\\text{Other 3 words do not match}\\)"
+            },
+            {
+              "explain": "Therefore, the missing word is \"cold\".",
+              "work": "\\(\\text{Answer: cold}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Complete this mutually exclusive event statement: \"If Grant is a child, he cannot be an ___.\"",
+          "options": [
+            "adult",
+            "summer",
+            "off",
+            "tails"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Choose the exact opposite state that cannot happen at the same time.",
+          "keyPoints": [
+            {
+              "text": "cannot",
+              "note": "Mutually exclusive states cannot both be true at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the condition in \"If Grant is a child, he cannot be an ___.\".",
+              "work": "\\(\\text{Find the opposite mutually exclusive state}\\)"
+            },
+            {
+              "explain": "The exact opposite state that cannot occur simultaneously is \"adult\".",
+              "work": "\\(\\text{Opposite} = \\text{adult}\\)"
+            },
+            {
+              "explain": "Confirm the other three words do not describe the opposite of the given condition.",
+              "work": "\\(\\text{Other 3 words do not match}\\)"
+            },
+            {
+              "explain": "Therefore, the missing word is \"adult\".",
+              "work": "\\(\\text{Answer: adult}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Complete this mutually exclusive event statement: \"If it is winter, it cannot be ___.\"",
+          "options": [
+            "cold",
+            "closed",
+            "summer",
+            "adult"
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Choose the exact opposite state that cannot happen at the same time.",
+          "keyPoints": [
+            {
+              "text": "cannot",
+              "note": "Mutually exclusive states cannot both be true at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the condition in \"If it is winter, it cannot be ___.\".",
+              "work": "\\(\\text{Find the opposite mutually exclusive state}\\)"
+            },
+            {
+              "explain": "The exact opposite state that cannot occur simultaneously is \"summer\".",
+              "work": "\\(\\text{Opposite} = \\text{summer}\\)"
+            },
+            {
+              "explain": "Confirm the other three words do not describe the opposite of the given condition.",
+              "work": "\\(\\text{Other 3 words do not match}\\)"
+            },
+            {
+              "explain": "Therefore, the missing word is \"summer\".",
+              "work": "\\(\\text{Answer: summer}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th21-p93-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Complete this mutually exclusive event statement: \"If the window is open, it cannot be ___.\"",
+          "options": [
+            "off",
+            "cold",
+            "closed",
+            "tails"
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Choose the exact opposite state that cannot happen at the same time.",
+          "keyPoints": [
+            {
+              "text": "cannot",
+              "note": "Mutually exclusive states cannot both be true at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the condition in \"If the window is open, it cannot be ___.\".",
+              "work": "\\(\\text{Find the opposite mutually exclusive state}\\)"
+            },
+            {
+              "explain": "The exact opposite state that cannot occur simultaneously is \"closed\".",
+              "work": "\\(\\text{Opposite} = \\text{closed}\\)"
+            },
+            {
+              "explain": "Confirm the other three words do not describe the opposite of the given condition.",
+              "work": "\\(\\text{Other 3 words do not match}\\)"
+            },
+            {
+              "explain": "Therefore, the missing word is \"closed\".",
+              "work": "\\(\\text{Answer: closed}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th27-p120-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Tina and Susan plan to have a picnic tomorrow, and Tina wakes up with the measles. What will probably happen next?",
+          "options": [
+            "The picnic will most likely be cancelled",
+            "The picnic is certain to go ahead",
+            "Tina will definitely run a marathon",
+            "Susan will also turn into a frog"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Think about how the second event directly affects (prevents or changes) the first planned event.",
+          "keyPoints": [
+            {
+              "text": "probably happen next",
+              "note": "Dependent events: the second event makes the original plan very unlikely."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the original plan and the new event that occurred.",
+              "work": "\\(\\text{Check cause-and-effect between the two events}\\)"
+            },
+            {
+              "explain": "The second event directly interferes with the planned activity, making it very unlikely to happen.",
+              "work": "\\(\\text{Outcome: The picnic will most likely be cancelled}\\)"
+            },
+            {
+              "explain": "Eliminate the three illogical options.",
+              "work": "\\(\\text{Other 3 options ignore the obstacle}\\)"
+            },
+            {
+              "explain": "Therefore, \"The picnic will most likely be cancelled\".",
+              "work": "\\(\\text{Answer: The picnic will most likely be cancelled}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th27-p120-q8",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Dad planned to take me on a bike ride tomorrow, but today Dad had to go away for work for a week. What will probably happen next?",
+          "options": [
+            "The bike ride is likely to go ahead",
+            "The bike ride is most unlikely to go ahead",
+            "The bike ride will definitely be twice as long",
+            "Dad will be home tonight for the ride"
+          ],
+          "answer": 1,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Think about how the second event directly affects (prevents or changes) the first planned event.",
+          "keyPoints": [
+            {
+              "text": "probably happen next",
+              "note": "Dependent events: the second event makes the original plan very unlikely."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the original plan and the new event that occurred.",
+              "work": "\\(\\text{Check cause-and-effect between the two events}\\)"
+            },
+            {
+              "explain": "The second event directly interferes with the planned activity, making it very unlikely to happen.",
+              "work": "\\(\\text{Outcome: The bike ride is most unlikely to go ahead}\\)"
+            },
+            {
+              "explain": "Eliminate the three illogical options.",
+              "work": "\\(\\text{Other 3 options ignore the obstacle}\\)"
+            },
+            {
+              "explain": "Therefore, \"The bike ride is most unlikely to go ahead\".",
+              "work": "\\(\\text{Answer: The bike ride is most unlikely to go ahead}\\)"
+            }
+          ]
+        },
+        {
+          "id": "y4-chan-2-th27-p121-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "We plan to watch a play on Saturday, but the theatre was flooded on Friday. What will probably happen next?",
+          "options": [
+            "It is most unlikely that we will watch the play",
+            "It is certain that we will watch the play",
+            "The flood will make the play start early",
+            "The play will definitely sell extra tickets"
+          ],
+          "answer": 0,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Think about how the second event directly affects (prevents or changes) the first planned event.",
+          "keyPoints": [
+            {
+              "text": "probably happen next",
+              "note": "Dependent events: the second event makes the original plan very unlikely."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the original plan and the new event that occurred.",
+              "work": "\\(\\text{Check cause-and-effect between the two events}\\)"
+            },
+            {
+              "explain": "The second event directly interferes with the planned activity, making it very unlikely to happen.",
+              "work": "\\(\\text{Outcome: It is most unlikely that we will watch the play}\\)"
+            },
+            {
+              "explain": "Eliminate the three illogical options.",
+              "work": "\\(\\text{Other 3 options ignore the obstacle}\\)"
+            },
+            {
+              "explain": "Therefore, \"It is most unlikely that we will watch the play\".",
+              "work": "\\(\\text{Answer: It is most unlikely that we will watch the play}\\)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "y4-chan-3",
+      "code": "MA2-CHAN-01",
+      "title": "Predict and compare: Predict possible outcomes; conduct experiments and compare results",
+      "questions": [
+        {
+          "id": "y4-chan-3-th31-p137-ps1",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "When you throw two standard 6-sided dice, how many different ordered combinations (out of \\(36\\)) give a total of MORE than \\(6\\) (i.e. \\(7, 8, 9, 10, 11,\\) or \\(12\\))?",
+          "options": [
+            "15 combinations",
+            "18 combinations",
+            "21 combinations",
+            "24 combinations"
+          ],
+          "answer": 2,
+          "timeLimit": 60,
+          "xp": 1,
+          "hint": "Count the ordered pairs for each sum greater than 6: sum 7 (6 ways), sum 8 (5 ways), sum 9 (4 ways), sum 10 (3 ways), sum 11 (2 ways), sum 12 (1 way), then add them!",
+          "keyPoints": [
+            {
+              "text": "MORE than",
+              "note": "Count ordered outcomes for sums 7, 8, 9, 10, 11, and 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count combinations for sum 7 (6 ways: 1+6, 2+5, 3+4, 4+3, 5+2, 6+1) and sum 8 (5 ways: 2+6 to 6+2).",
+              "work": "\\(\\text{Sum 7: } 6, \\quad \\text{Sum 8: } 5\\)"
+            },
+            {
+              "explain": "Count combinations for sum 9 (4 ways) and sum 10 (3 ways).",
+              "work": "\\(\\text{Sum 9: } 4, \\quad \\text{Sum 10: } 3\\)"
+            },
+            {
+              "explain": "Count combinations for sum 11 (2 ways: 5+6, 6+5) and sum 12 (1 way: 6+6).",
+              "work": "\\(\\text{Sum 11: } 2, \\quad \\text{Sum 12: } 1\\)"
+            },
+            {
+              "explain": "Add all ways together: \\(6 + 5 + 4 + 3 + 2 + 1 = 21\\) combinations.",
+              "work": "\\(6 + 5 + 4 + 3 + 2 + 1 = 21\\)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

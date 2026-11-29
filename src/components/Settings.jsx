@@ -3,9 +3,11 @@ import { Bell, KeyRound, LogOut, Mail, ShieldCheck, User, Pencil, X, Check, Came
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
-import { db, requestNotificationPermission } from '../firebase/config';
+import { db, requestNotificationPermission, wantsForcedLongPolling, requestForcedLongPolling, clearForcedLongPolling } from '../firebase/config';
 import { doc, setDoc, updateDoc, getDoc } from 'firebase/firestore';
 import AvatarPickerModal from './AvatarPickerModal';
+import { MyHero } from './hero/PixelHero';
+import Face from './hero/Face';
 import FilmingGuidelinesModal from './FilmingGuidelinesModal';
 import ShareAppQrModal from './ShareAppQrModal';
 import { CURRENT_APP_VERSION } from '../constants/appVersion';
@@ -14,7 +16,7 @@ import { isScribbleEraseOn, setScribbleEraseOn } from '../utils/scribbleErase';
 import { isHoldToShapeOn, setHoldToShapeOn } from '../utils/shapeSnap';
 import { requestSecretNoteClearModalPreview } from '../services/secretNoteBonusService';
 import { SPRINT_PAYOUT_PREVIEW_EVENT } from '../services/timesTableSprintService';
-import { compressAvatarImage } from '../utils/avatarUtils';
+import { THEMES, getTheme, applyTheme } from '../utils/themeStyle';
 
 // Extra QR codes in the teacher's Share dialog (students only see the app's own).
 const TEACHER_QR_LINKS = [{ id: 'jjmoney', label: 'JJ Money', url: 'https://jjmoney-public.vercel.app', display: 'jjmoney-public.vercel.app' }];
@@ -37,8 +39,15 @@ const Settings = () => {
   const [answerSoundOn, setAnswerSoundState] = useState(() => isAnswerSoundOn());
   const [scribbleEraseOn, setScribbleEraseState] = useState(() => isScribbleEraseOn());
   const [holdToShapeOn, setHoldToShapeState] = useState(() => isHoldToShapeOn());
+  const [themeId, setThemeId] = useState(() => getTheme());
   const { showToast } = useToast();
   const [loading, setLoading] = useState(false);
+  const pickTheme = async (id) => {
+    setThemeId(applyTheme(id));
+    if (!user?.uid) return;
+    try { await setDoc(doc(db, 'users', user.uid), { theme: id }, { merge: true }); }
+    catch { showToast('Saved on this device only — check your connection to keep it on every device.', 'error'); }
+  };
   const [avatarOpen, setAvatarOpen] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const { profile } = useProfile();
@@ -52,14 +61,12 @@ const Settings = () => {
     dreamJob: '',
     dreamImageUrl: ''
   });
-  const [uploading, setUploading] = useState(false);
   const [cloudVersion, setCloudVersion] = useState(null);
   const [studySession, setStudySession] = useState({ enabled: false, zoomLink: '', zoomLink2: '', manualOpen: false });
   const [studySessionSaving, setStudySessionSaving] = useState(false);
   const [studySessionOpening, setStudySessionOpening] = useState(false);
   const [showFilmingGuidelinesPreview, setShowFilmingGuidelinesPreview] = useState(false);
   const [qrModalOpen, setQrModalOpen] = useState(false);
-  const fileInputRef = useRef(null);
 
   const displayName = useMemo(() => profile?.firstName ? `${profile.firstName} ${profile.lastName}` : (user?.displayName || user?.email?.split('@')[0] || 'Account'), [profile, user]);
   const fallbackUrl = useMemo(() => {
@@ -155,39 +162,6 @@ const Settings = () => {
     }
   };
 
-  const handleImageUpload = async (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-
-    setUploading(true);
-    const reader = new FileReader();
-    reader.onload = (event) => {
-      const img = new Image();
-      img.onload = async () => {
-        const compressedDataUrl = compressAvatarImage(img);
-        if (!compressedDataUrl) {
-          showToast("Image is too large. Please try a smaller photo.", 'warning');
-          setUploading(false);
-          return;
-        }
-
-        try {
-          await setDoc(doc(db, 'users', user.uid), { dreamImageUrl: compressedDataUrl }, { merge: true });
-          setEditData(prev => ({ ...prev, dreamImageUrl: compressedDataUrl }));
-          // Sync dream image to leaderboard so the race view updates immediately
-          setDoc(doc(db, 'leaderboard', user.uid), { avatarUrl: compressedDataUrl }, { merge: true })
-            .catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-        } catch (error) {
-          console.error("Save failed:", error);
-          showToast("Failed to save image.", 'error');
-        } finally {
-          setUploading(false);
-        }
-      };
-      img.src = event.target.result;
-    };
-    reader.readAsDataURL(file);
-  };
 
   const handleResetPassword = async () => {
     if (!user?.email) return;
@@ -287,6 +261,7 @@ const Settings = () => {
       <div className="app-page__header">
         <div className="app-page__title">
           <h2>Settings</h2>
+          <p>Your profile, colours, sounds and account</p>
         </div>
       </div>
 
@@ -316,8 +291,8 @@ const Settings = () => {
             </div>
 
             <div className="settings-profile" style={{ marginBottom: '2rem' }}>
-              <div className="settings-profile__avatar clickable-avatar" onClick={() => setAvatarOpen(true)} role="button" tabIndex={0}>
-                <img src={avatarUrl} alt="Avatar" />
+              <div className="settings-profile__avatar clickable-avatar" onClick={() => (isAdmin ? setAvatarOpen(true) : window.dispatchEvent(new Event('sapere:open-hero')))} role="button" tabIndex={0}>
+                {isAdmin ? <img src={avatarUrl} alt="Avatar" /> : <Face photo={profile?.dreamImageUrl} hero={profile?.avatar} />}
                 <div className="avatar-overlay">Change</div>
               </div>
               <div>
@@ -462,6 +437,59 @@ const Settings = () => {
               </label>
             </section>
           )}
+
+          {!isAdmin && (
+            <section className="app-panel page-card" style={{ marginTop: '24px' }}>
+              <div className="page-card__header"><h3>My Hero</h3></div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 14, flexWrap: 'wrap' }}>
+                <div style={{ width: 84 }}><MyHero walkPet /></div>
+                <button type="button" className="app-button app-button--primary" onClick={() => window.dispatchEvent(new Event('sapere:open-hero'))}>Wardrobe &amp; Shop</button>
+              </div>
+            </section>
+          )}
+
+          {!isAdmin && (
+            <section className="app-panel page-card" style={{ marginTop: '24px' }}>
+              <div className="page-card__header">
+                <h3>Colour theme</h3>
+              </div>
+              <p className="settings-muted" style={{ marginTop: 8 }}>Pick the colours you like. It stays on every device you sign in on.</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 16 }}>
+                {THEMES.map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => pickTheme(t.id)}
+                    aria-pressed={themeId === t.id}
+                    style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, padding: '12px 14px', borderRadius: 22, cursor: 'pointer', background: t.bg, border: themeId === t.id ? `3px solid ${t.accent}` : '3px solid transparent', minWidth: 92, fontWeight: 800, color: t.ink || '#4a2f2a' }}
+                  >
+                    <span style={{ width: 40, height: 40, borderRadius: 999, background: t.accent, display: 'grid', placeItems: 'center', color: '#fff', fontWeight: 900 }}>{themeId === t.id ? '✓' : ''}</span>
+                    {t.name}
+                  </button>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <section className="app-panel page-card" style={{ marginTop: '24px' }}>
+            <div className="page-card__header">
+              <h3>Connection</h3>
+            </div>
+            <p className="settings-muted" style={{ marginTop: 8 }}>
+              If lists, lessons or sync keep failing on this device (some school or centre Wi-Fi blocks the data connection), switch to the compatibility connection. It is a little slower but gets through.
+            </p>
+            <div className="settings-actions" style={{ marginTop: 12 }}>
+              {wantsForcedLongPolling() ? (
+                <button type="button" className="app-button" onClick={() => { clearForcedLongPolling(); window.location.reload(); }}>
+                  Compatibility connection is ON — turn off
+                </button>
+              ) : (
+                <button type="button" className="app-button app-button--primary" onClick={() => { requestForcedLongPolling(); window.location.reload(); }}>
+                  Use compatibility connection
+                </button>
+              )}
+            </div>
+          </section>
 
           <section className="app-panel page-card" style={{ marginTop: '24px' }}>
             <div className="page-card__header">

@@ -4944,6 +4944,222 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "knox2021-y12a-q1",
+          "type": "mc",
+          "stem": "\\(\\dfrac{(2p)^{3}}{\\sqrt{p}}=\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(8\\sqrt{p^{5}}\\)",
+            "\\(8\\sqrt[5]{p^{2}}\\)",
+            "\\(6\\sqrt{p^{5}}\\)",
+            "\\(6\\sqrt[5]{p^{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cube the bracket (cube BOTH the 2 and the \\(p\\)), write \\(\\sqrt{p}\\) as \\(p^{\\frac{1}{2}}\\), then subtract indices when dividing: \\(\\dfrac{p^{3}}{p^{\\frac{1}{2}}}=p^{3-\\frac{1}{2}}\\).",
+          "steps": [
+            {
+              "explain": "Expand the cube: \\((2p)^{3}=2^{3}p^{3}=8p^{3}\\) (the 2 is cubed too, giving 8, not 6).",
+              "work": "\\((2p)^{3}=8p^{3}\\)"
+            },
+            {
+              "explain": "Write the root as an index: \\(\\sqrt{p}=p^{\\frac{1}{2}}\\).",
+              "work": "\\(\\dfrac{(2p)^{3}}{\\sqrt{p}}=\\dfrac{8p^{3}}{p^{\\frac{1}{2}}}\\)"
+            },
+            {
+              "explain": "Index law for division: subtract the powers, \\(3-\\dfrac{1}{2}=\\dfrac{5}{2}\\).",
+              "work": "\\(8p^{3-\\frac{1}{2}}=8p^{\\frac{5}{2}}\\)"
+            },
+            {
+              "explain": "Convert \\(p^{\\frac{5}{2}}\\) back to a root: \\(p^{\\frac{m}{n}}=\\sqrt[n]{p^{m}}\\) with \\(m=5,\\ n=2\\).",
+              "work": "\\(8p^{\\frac{5}{2}}=8\\sqrt{p^{5}}\\)"
+            },
+            {
+              "explain": "Why not the others: C and D use 6 (they multiplied \\(2\\times3\\) instead of cubing 2); B and D have a fifth root (they swapped the numerator and denominator of the index).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{(2p)^{3}}{\\sqrt{p}}",
+              "note": "Cube the 2 as well, then subtract indices."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "intgrammar2020p-q1",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{5m^{2}\\times4m^{6}}{10m^{3}}\\) .",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{m^{4}}{2}\\)",
+            "\\(\\dfrac{m^{5}}{2}\\)",
+            "\\(2m^{4}\\)",
+            "\\(2m^{5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Handle the numbers (coefficients) and the powers of \\(m\\) separately. Multiplying powers of the same base ADDS the indices; dividing SUBTRACTS them.",
+          "steps": [
+            {
+              "explain": "Multiply the numbers in the numerator: \\(5\\times4=20\\).",
+              "work": "\\(5\\times4=20\\)"
+            },
+            {
+              "explain": "Multiply the powers of \\(m\\) in the numerator: same base, so ADD the indices (\\(a^{x}\\times a^{y}=a^{x+y}\\)).",
+              "work": "\\(m^{2}\\times m^{6}=m^{2+6}=m^{8}\\)"
+            },
+            {
+              "explain": "The fraction is now one product over \\(10m^{3}\\).",
+              "work": "\\(\\dfrac{5m^{2}\\times4m^{6}}{10m^{3}}=\\dfrac{20m^{8}}{10m^{3}}\\)"
+            },
+            {
+              "explain": "Divide the numbers: \\(20\\div10=2\\).",
+              "work": "\\(\\dfrac{20}{10}=2\\)"
+            },
+            {
+              "explain": "Divide the powers of \\(m\\): same base, so SUBTRACT the indices (\\(\\dfrac{a^{x}}{a^{y}}=a^{x-y}\\)).",
+              "work": "\\(\\dfrac{m^{8}}{m^{3}}=m^{8-3}=m^{5}\\)"
+            },
+            {
+              "explain": "Put the number and the power together.",
+              "work": "\\(2m^{5}\\)"
+            },
+            {
+              "explain": "Check with \\(m=2\\): original \\(=\\dfrac{5(4)\\times4(64)}{10(8)}=\\dfrac{5120}{80}=64\\) and \\(2m^{5}=2\\times32=64\\) ✓. Why not the others: A and B forget to multiply by 2 (they divide \\(20\\) by \\(10\\) wrongly or drop the number); C subtracts the indices \\(8-3\\) wrongly as \\(4\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Multiply: add indices. Divide: subtract indices. Numbers separately."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "International Grammar School 2020 Assessment Task 3 Mathematics Advanced",
+            "school": "International Grammar School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-y11a-q12b",
+          "type": "mc",
+          "stem": "Fully factorise the following expression: \\(3^{x}+3^{x+2}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(10\\cdot3^{x}\\)",
+            "\\(3^{2x+2}\\)",
+            "\\(3^{x}\\left(1+3^{2}\\right)\\ \\text{only}\\)",
+            "\\(9\\cdot3^{x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(3^{x+2}\\) using the index law \\(a^{m+n}=a^{m}\\cdot a^{n}\\): \\(3^{x+2}=3^{x}\\times3^{2}\\). Then take the common factor \\(3^{x}\\) out. (It is NOT \\(3^{x+x+2}\\): you do not multiply when you ADD terms.)",
+          "steps": [
+            {
+              "explain": "Split the second power: \\(3^{x+2}=3^{x}\\times3^{2}=9\\times3^{x}\\).",
+              "work": "\\(3^{x}+3^{x+2}=3^{x}+9\\cdot3^{x}\\)"
+            },
+            {
+              "explain": "Both terms contain \\(3^{x}\\): take it out as a common factor.",
+              "work": "\\(=3^{x}(1+9)\\)"
+            },
+            {
+              "explain": "Calculate the bracket.",
+              "work": "\\(=10\\cdot3^{x}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(3^{2x+2}\\)) wrongly ADDS the powers (that rule is for MULTIPLYING); C stops before simplifying (\\(1+3^{2}=10\\)); D forgets the first \\(3^{x}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Fully factorise the following expression",
+              "note": "\\(3^{x+2}=3^x\\cdot9\\); common factor \\(3^x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Year 11 Mathematics Advanced Task 3 Examination",
+            "school": "Killara High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2020-y11a-q3",
+          "type": "mc",
+          "stem": "What is the value of \\(p\\) so that \\(\\dfrac{a^{2}a^{-3}}{\\sqrt a}=a^{p}\\) ?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-3\\)",
+            "\\(12\\)",
+            "\\(-\\dfrac{1}{2}\\)",
+            "\\(-\\dfrac{3}{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the index laws: \\(a^{m}\\times a^{n}=a^{m+n}\\) (ADD powers when multiplying), \\(\\dfrac{a^{m}}{a^{n}}=a^{m-n}\\) (SUBTRACT when dividing) and \\(\\sqrt a=a^{\\frac12}\\).",
+          "steps": [
+            {
+              "explain": "Numerator: multiply, so add the powers: \\(2+(-3)=-1\\).",
+              "work": "\\(a^{2}a^{-3}=a^{-1}\\)"
+            },
+            {
+              "explain": "Rewrite the root as a power: \\(\\sqrt a=a^{\\frac12}\\).",
+              "work": "\\(\\dfrac{a^{-1}}{a^{\\frac12}}\\)"
+            },
+            {
+              "explain": "Divide, so subtract the powers: \\(-1-\\dfrac{1}{2}=-\\dfrac{3}{2}\\).",
+              "work": "\\(=a^{-1-\\frac12}=a^{-\\frac32}\\)"
+            },
+            {
+              "explain": "Compare with \\(a^{p}\\): \\(p=-\\dfrac{3}{2}\\). Why not the others: A (\\(-3\\)) forgets \\(\\sqrt a\\); B multiplies powers; C subtracts \\(\\dfrac{1}{2}\\) wrongly (\\(-1+\\dfrac{1}{2}\\)).",
+              "work": "\\(p=-\\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of \\(p\\)",
+              "note": "Add powers when multiplying; subtract when dividing."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
+            "school": "Knox Grammar School",
+            "grade": "11",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5539,6 +5755,56 @@
             "sourceQuestion": "18",
             "course": "Advanced",
             "grade": "12"
+          }
+        },
+        {
+          "id": "knox2021-y12a-q4",
+          "type": "mc",
+          "stem": "When evaluated, \\(\\log_{3}100\\) lies between which pair of consecutive integers?",
+          "difficulty": "medium",
+          "options": [
+            "\\(0\\) and \\(1\\)",
+            "\\(1\\) and \\(2\\)",
+            "\\(4\\) and \\(5\\)",
+            "\\(33\\) and \\(34\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(\\log_{3}100=x\\) means \\(3^{x}=100\\). Find the two powers of 3 on either side of 100.",
+          "steps": [
+            {
+              "explain": "Convert to index form.",
+              "work": "\\(\\log_{3}100=x\\iff3^{x}=100\\)"
+            },
+            {
+              "explain": "Powers of 3: \\(3^{1}=3,\\ 3^{2}=9,\\ 3^{3}=27,\\ 3^{4}=81,\\ 3^{5}=243\\). 100 is between \\(81\\) and \\(243\\).",
+              "work": "\\(3^{4}=81<100<243=3^{5}\\)"
+            },
+            {
+              "explain": "So \\(4<x<5\\).",
+              "work": "\\(4<\\log_{3}100<5\\)"
+            },
+            {
+              "explain": "Check by change of base: \\(\\log_{3}100=\\dfrac{\\ln100}{\\ln3}=\\dfrac{4.605}{1.0986}\\approx4.19\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "lies between which pair of consecutive integers",
+              "note": "Compare 100 with powers of 3: 81 and 243."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "11",
+            "origin": "teacher"
           }
         }
       ]
@@ -6310,6 +6576,210 @@
           "meta": {
             "source": "Barker College 2021 Year 11 Preliminary Mathematics Advanced",
             "school": "Barker College",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-y12a-q16",
+          "type": "mc",
+          "stem": "Given that \\(\\log_{a}b=3.14\\) and \\(\\log_{a}c=2.45\\), find the value of \\(\\log_{a}\\sqrt{bc}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(2.795\\)",
+            "\\(5.59\\)",
+            "\\(7.693\\)",
+            "\\(1.57\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the square root as the power \\(\\dfrac{1}{2}\\), then use \\(\\log x^{n}=n\\log x\\) and \\(\\log(bc)=\\log b+\\log c\\).",
+          "steps": [
+            {
+              "explain": "A square root is the power \\(\\dfrac{1}{2}\\): \\(\\sqrt{bc}=(bc)^{\\frac{1}{2}}\\).",
+              "work": "\\(\\log_{a}\\sqrt{bc}=\\log_{a}(bc)^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Power law: \\(\\log_{a}x^{n}=n\\log_{a}x\\), so the \\(\\dfrac{1}{2}\\) comes out the front.",
+              "work": "\\(=\\dfrac{1}{2}\\log_{a}(bc)\\)"
+            },
+            {
+              "explain": "Product law: \\(\\log_{a}(bc)=\\log_{a}b+\\log_{a}c\\).",
+              "work": "\\(=\\dfrac{1}{2}\\left(\\log_{a}b+\\log_{a}c\\right)\\)"
+            },
+            {
+              "explain": "Substitute the given values.",
+              "work": "\\(=\\dfrac{1}{2}(3.14+2.45)=\\dfrac{1}{2}(5.59)=2.795\\)"
+            },
+            {
+              "explain": "Option B forgets the \\(\\dfrac{1}{2}\\) (it is \\(\\log_{a}(bc)\\)); option C multiplies \\(3.14\\times 2.45\\) (the product law ADDS logs); option D is \\(\\dfrac{1}{2}\\times 3.14\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of",
+              "note": "A root is a half power; then use the power law and the product law of logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2020-q1",
+          "type": "mc",
+          "stem": "Given \\(\\log_3 5=1.46\\) and \\(\\log_3 2=0.63\\), evaluate \\(\\log_3 100\\)",
+          "difficulty": "easy",
+          "options": [
+            "2.09",
+            "2.72",
+            "3.55",
+            "4.18"
+          ],
+          "answer": 3,
+          "hint": "Write \\(100=10^{2}=(2\\times5)^{2}\\), then use the log laws: power law \\(\\log a^{n}=n\\log a\\) and product law \\(\\log(ab)=\\log a+\\log b\\).",
+          "steps": [
+            {
+              "explain": "Write 100 using 2 and 5 only: \\(100=2^{2}\\times5^{2}\\), or \\(100=(2\\times 5)^{2}\\).",
+              "work": "\\(\\log_3 100=\\log_3 (2\\times5)^{2}\\)"
+            },
+            {
+              "explain": "Power law: the index 2 comes to the front.",
+              "work": "\\(=2\\log_3(2\\times5)\\)"
+            },
+            {
+              "explain": "Product law: the log of a product is the SUM of the logs (add, do not multiply).",
+              "work": "\\(=2\\left(\\log_3 2+\\log_3 5\\right)\\)"
+            },
+            {
+              "explain": "Substitute the given values.",
+              "work": "\\(=2(0.63+1.46)=2\\times2.09=4.18\\)"
+            },
+            {
+              "explain": "Why not the others: \\(2.09\\) forgets the factor 2; \\(2.72\\) is \\(2\\times1.36\\), a slip; \\(3.55\\) is \\(2\\times1.775\\) — comes from wrong arithmetic.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Given \\(\\log_3 5=1.46\\) and \\(\\log_3 2=0.63\\)",
+              "note": "Break 100 into 2s and 5s, then add the logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-q4",
+          "type": "mc",
+          "stem": "What is the value of \\((\\log a)^{2}\\div\\log(a^{2})\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\log a}{2}\\)",
+            "\\(1\\)",
+            "\\(\\log a\\)",
+            "\\(2\\log a\\)"
+          ],
+          "answer": 0,
+          "hint": "Be careful: \\((\\log a)^{2}\\) is the log SQUARED, but \\(\\log(a^{2})\\) uses the log law \\(\\log a^{n}=n\\log a\\) (the power comes OUT FRONT). Then cancel one \\(\\log a\\).",
+          "steps": [
+            {
+              "explain": "Log law on the denominator: \\(\\log(a^{2})=2\\log a\\).",
+              "work": "\\((\\log a)^{2}\\div\\log(a^{2})=\\dfrac{(\\log a)^{2}}{2\\log a}\\)"
+            },
+            {
+              "explain": "Cancel one factor of \\(\\log a\\) from top and bottom.",
+              "work": "\\(=\\dfrac{\\log a}{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B (1) wrongly treats \\((\\log a)^2\\) as \\(\\log(a^2)\\); C forgets the 2; D multiplies instead of dividing.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of",
+              "note": "\\(\\log a^{2}=2\\log a\\), but \\((\\log a)^{2}\\) stays squared."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
+            "school": "Merewether High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2020-y11a-q7",
+          "type": "mc",
+          "stem": "When evaluated, \\(\\log_{3}15+\\log_{3}18-\\log_{3}10=\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(\\log_{3}23\\)"
+          ],
+          "answer": 2,
+          "hint": "Log laws (same base): \\(\\log a+\\log b=\\log(ab)\\) (add \\(\\to\\) multiply) and \\(\\log a-\\log b=\\log\\dfrac{a}{b}\\) (subtract \\(\\to\\) divide). Then convert: \\(\\log_{3}27=3\\) because \\(3^{3}=27\\).",
+          "steps": [
+            {
+              "explain": "Combine into ONE log: add \\(\\to\\) multiply, subtract \\(\\to\\) divide.",
+              "work": "\\(\\log_{3}\\dfrac{15\\times18}{10}\\)"
+            },
+            {
+              "explain": "Calculate: \\(15\\times18=270\\); \\(270\\div10=27\\).",
+              "work": "\\(=\\log_{3}27\\)"
+            },
+            {
+              "explain": "Convert: the power of 3 that gives 27 (\\(3^{3}=27\\)).",
+              "work": "\\(\\log_{3}27=3\\)"
+            },
+            {
+              "explain": "Why not the others: D (\\(\\log_{3}23\\)) adds and subtracts the numbers instead of using the log laws; A, B are other powers of 3 (3, 9).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "When evaluated,",
+              "note": "Add \\(\\to\\) multiply; subtract \\(\\to\\) divide; \\(3^3=27\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
+            "school": "Knox Grammar School",
             "grade": "11",
             "origin": "teacher"
           }
@@ -7156,6 +7626,343 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "kings2022-y12a-q4",
+          "type": "mc",
+          "stem": "What is the correct solution to \\(\\log_{3}(2x+5)=3\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(3\\)",
+            "\\(11\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert the logarithm to index form: \\(\\log_{a}b=c\\) means \\(b=a^{c}\\).",
+          "steps": [
+            {
+              "explain": "Use the definition: \\(\\log_{3}(2x+5)=3\\) means \\(3\\) raised to the power \\(3\\) equals \\(2x+5\\).",
+              "work": "\\(2x+5=3^{3}\\)"
+            },
+            {
+              "explain": "Evaluate the power: \\(3^{3}=27\\).",
+              "work": "\\(2x+5=27\\)"
+            },
+            {
+              "explain": "Subtract 5, then divide by 2.",
+              "work": "\\(2x=22\\ \\Rightarrow\\ x=11\\)"
+            },
+            {
+              "explain": "Check: \\(\\log_{3}(2\\times11+5)=\\log_{3}27=3\\) ✓ (and \\(2x+5=27>0\\), so the logarithm is defined). Option C (3) is the exponent, not \\(x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the correct solution to",
+              "note": "Rewrite log in index form: the base raised to the answer equals the inside."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2022 Year 12 Mathematics Advanced Trial Examination",
+            "school": "The King's School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2024-q27",
+          "type": "mc",
+          "stem": "The graph shows the linear relationship between \\(\\log_5y\\) and \\(\\log_5x\\). The Cartesian equation for the relationship between \\(x\\) and \\(y\\) has the form \\(x^{a}y^{b}=c\\). Find the values of \\(a\\), \\(b\\) and \\(c\\). Write the value of \\(c\\) using index notation.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 185\" width=\"100%\" height=\"auto\" style=\"max-width:350px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"120.0\" x2=\"330.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"120.0\" x2=\"323.1\" y2=\"116.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"120.0\" x2=\"323.1\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"170.0\" x2=\"80.0\" y2=\"10.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"10.0\" x2=\"76.0\" y2=\"16.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"10.0\" x2=\"84.0\" y2=\"16.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"326.0\" y=\"136.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">log₅ x</text><text x=\"88.0\" y=\"14.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">log₅ y</text><text x=\"72.0\" y=\"134.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><line x1=\"39.2\" y1=\"40.3\" x2=\"369.0\" y2=\"134.6\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"52.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"42.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 2)</text><circle cx=\"318.0\" cy=\"120.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"110.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(7, 0)</text></svg>"
+          },
+          "options": [
+            "\\(a=2,\\ b=7,\\ c=5^{14}\\)",
+            "\\(a=7,\\ b=2,\\ c=5^{14}\\)",
+            "\\(a=2,\\ b=7,\\ c=5^{2}\\)",
+            "\\(a=2,\\ b=-7,\\ c=5^{14}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the equation of the straight line (let \\(Y=\\log_5y\\), \\(X=\\log_5x\\)) from its two intercepts, clear the fraction so that \\(a,b\\) are whole numbers, then rewrite using log laws: \\(a\\log_5x+b\\log_5y=\\log_5\\left(x^{a}y^{b}\\right)\\), then convert from log form to index form.",
+          "steps": [
+            {
+              "explain": "Line through \\((0,2)\\) and \\((7,0)\\): gradient and intercept.",
+              "work": "\\(m=\\dfrac{0-2}{7-0}=-\\dfrac{2}{7},\\qquad Y\\text{-intercept }=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 185\" width=\"100%\" height=\"auto\" style=\"max-width:350px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"120.0\" x2=\"330.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"120.0\" x2=\"323.1\" y2=\"116.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"120.0\" x2=\"323.1\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"170.0\" x2=\"80.0\" y2=\"10.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"10.0\" x2=\"76.0\" y2=\"16.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"10.0\" x2=\"84.0\" y2=\"16.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"326.0\" y=\"136.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">log₅ x</text><text x=\"88.0\" y=\"14.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">log₅ y</text><text x=\"72.0\" y=\"134.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><line x1=\"39.2\" y1=\"40.3\" x2=\"369.0\" y2=\"134.6\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"52.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"42.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 2)</text><circle cx=\"318.0\" cy=\"120.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"110.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(7, 0)</text><line x1=\"80.0\" y1=\"52.0\" x2=\"318.0\" y2=\"52.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"318.0\" y1=\"52.0\" x2=\"318.0\" y2=\"120.0\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"199.0\" y=\"44.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">run = 7</text><text x=\"312.0\" y=\"90.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">drop = 2</text><text x=\"209.0\" y=\"101.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\"></text></svg>"
+              }
+            },
+            {
+              "explain": "Equation: \\(Y=-\\dfrac{2}{7}X+2\\). Multiply by 7 to clear the fraction, and move the \\(X\\) term across.",
+              "work": "\\(7Y=-2X+14\\ \\Rightarrow\\ 2X+7Y=14\\)"
+            },
+            {
+              "explain": "Put back \\(X=\\log_5x\\), \\(Y=\\log_5y\\) and use the log laws: \\(a\\log_5x=\\log_5x^{a}\\) and the product law.",
+              "work": "\\(2\\log_5x+7\\log_5y=14\\ \\Rightarrow\\ \\log_5\\left(x^{2}y^{7}\\right)=14\\)"
+            },
+            {
+              "explain": "Convert to index form: \\(\\log_5A=14\\) means \\(A=5^{14}\\).",
+              "work": "\\(x^{2}y^{7}=5^{14}\\ \\Rightarrow\\ a=2,\\ b=7,\\ c=5^{14}\\)"
+            },
+            {
+              "explain": "Why not the others: B swaps \\(a\\) and \\(b\\); C has \\(c=5^{2}\\) (the \\(y\\)-intercept used instead of 14); D has the wrong sign for \\(b\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the values of \\(a\\), \\(b\\) and \\(c\\).",
+              "note": "Line → 2X + 7Y = 14 → log form → index form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Loreto Kirribilli",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kambala2020p-q30",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\log_{2}(x+1)+\\log_{2}(x-1)=3\\) .",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\pm3\\)",
+            "\\(x=3\\)",
+            "\\(x=\\sqrt{7}\\)",
+            "\\(x=\\sqrt{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "Combine the two logs with the LOG LAW \\(\\log a+\\log b=\\log(ab)\\), convert to an index equation (\\(\\log_{2}N=3\\iff N=2^{3}\\)), solve — and then CHECK that every answer keeps the log arguments POSITIVE (\\(x+1>0\\) and \\(x-1>0\\), so \\(x>1\\)).",
+          "steps": [
+            {
+              "explain": "Add of logs = log of a PRODUCT (same base).",
+              "work": "\\(\\log_{2}\\big[(x+1)(x-1)\\big]=3\\)"
+            },
+            {
+              "explain": "Difference of two squares: \\((x+1)(x-1)=x^{2}-1\\).",
+              "work": "\\(\\log_{2}(x^{2}-1)=3\\)"
+            },
+            {
+              "explain": "Convert to index form: \\(\\log_{2}N=3\\) means \\(N=2^{3}=8\\).",
+              "work": "\\(x^{2}-1=2^{3}=8\\)"
+            },
+            {
+              "explain": "Solve: \\(x^{2}=9\\), so \\(x=3\\) or \\(x=-3\\).",
+              "work": "\\(x^{2}=9\\ \\Rightarrow\\ x=\\pm3\\)"
+            },
+            {
+              "explain": "Check the domain: both \\(\\log_{2}(x+1)\\) and \\(\\log_{2}(x-1)\\) need positive inside, so \\(x>1\\). \\(x=-3\\) gives \\(\\log_{2}(-2)\\): impossible. Reject it.",
+              "work": "\\(x=-3\\ \\text{rejected},\\quad x=3\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"103.5\" y1=\"8.0\" x2=\"103.5\" y2=\"242.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"6.0\" y1=\"148.3\" x2=\"334.0\" y2=\"148.3\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"59.2\" y1=\"244.0\" x2=\"59.2\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"148.3\" x2=\"327.1\" y2=\"144.3\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"148.3\" x2=\"327.1\" y2=\"152.3\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"59.2\" y1=\"6.0\" x2=\"55.2\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"59.2\" y1=\"6.0\" x2=\"63.2\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"163.3\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"68.2\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"106.3,217.6 106.6,213.0 107.0,209.0 107.4,205.4 107.8,202.1 108.2,199.1 108.5,196.3 108.9,193.7 109.3,191.3 109.7,189.0 110.1,186.9 110.5,184.8 110.8,182.9 111.2,181.1 111.6,179.3 112.0,177.6 112.4,176.0 112.7,174.5 113.1,173.0 113.5,171.6 113.9,170.2 114.3,168.8 114.6,167.5 115.0,166.3 115.4,165.0 115.8,163.9 116.2,162.7 116.5,161.6 116.9,160.5 117.3,159.4 117.7,158.4 118.1,157.4 118.4,156.4 118.8,155.4 119.2,154.5 119.6,153.5 120.0,152.6 120.3,151.7 120.7,150.9 121.1,150.0 121.5,149.2 121.9,148.3 122.2,147.5 122.6,146.7 123.0,146.0 123.4,145.2 123.8,144.4 124.1,143.7 124.5,143.0 124.9,142.2 125.3,141.5 125.7,140.8 126.0,140.2 126.4,139.5 126.8,138.8 127.2,138.2 127.6,137.5 127.9,136.9 128.3,136.2 128.7,135.6 129.1,135.0 129.5,134.4 129.8,133.8 130.2,133.2 130.6,132.6 131.0,132.0 131.4,131.5 131.7,130.9 132.1,130.3 132.5,129.8 132.9,129.2 133.3,128.7 133.6,128.2 134.0,127.6 134.4,127.1 134.8,126.6 135.2,126.1 135.5,125.6 135.9,125.1 136.3,124.6 136.7,124.1 137.1,123.6 137.4,123.1 137.8,122.6 138.2,122.2 138.6,121.7 139.0,121.2 139.3,120.8 139.7,120.3 140.1,119.9 140.5,119.4 140.9,119.0 141.2,118.5 141.6,118.1 142.0,117.7 142.4,117.2 142.8,116.8 143.1,116.4 143.5,116.0 143.9,115.5 144.3,115.1 144.7,114.7 145.0,114.3 145.4,113.9 145.8,113.5 146.2,113.1 146.6,112.7 146.9,112.3 147.3,111.9 147.7,111.5 148.1,111.2 148.5,110.8 148.8,110.4 149.2,110.0 149.6,109.7 150.0,109.3 150.4,108.9 150.7,108.5 151.1,108.2 151.5,107.8 151.9,107.5 152.3,107.1 152.6,106.8 153.0,106.4 153.4,106.1 153.8,105.7 154.2,105.4 154.5,105.0 154.9,104.7 155.3,104.3 155.7,104.0 156.1,103.7 156.4,103.3 156.8,103.0 157.2,102.7 157.6,102.4 158.0,102.0 158.3,101.7 158.7,101.4 159.1,101.1 159.5,100.8 159.9,100.4 160.2,100.1 160.6,99.8 161.0,99.5 161.4,99.2 161.8,98.9 162.1,98.6 162.5,98.3 162.9,98.0 163.3,97.7 163.7,97.4 164.0,97.1 164.4,96.8 164.8,96.5 165.2,96.2 165.6,95.9 165.9,95.6 166.3,95.3 166.7,95.0 167.1,94.8 167.5,94.5 167.8,94.2 168.2,93.9 168.6,93.6 169.0,93.4 169.4,93.1 169.7,92.8 170.1,92.5 170.5,92.3 170.9,92.0 171.3,91.7 171.6,91.4 172.0,91.2 172.4,90.9 172.8,90.6 173.2,90.4 173.6,90.1 173.9,89.9 174.3,89.6 174.7,89.3 175.1,89.1 175.5,88.8 175.8,88.6 176.2,88.3 176.6,88.1 177.0,87.8 177.4,87.5 177.7,87.3 178.1,87.0 178.5,86.8 178.9,86.5 179.3,86.3 179.6,86.1 180.0,85.8 180.4,85.6 180.8,85.3 181.2,85.1 181.5,84.8 181.9,84.6 182.3,84.4 182.7,84.1 183.1,83.9 183.4,83.7 183.8,83.4 184.2,83.2 184.6,83.0 185.0,82.7 185.3,82.5 185.7,82.3 186.1,82.0 186.5,81.8 186.9,81.6 187.2,81.3 187.6,81.1 188.0,80.9 188.4,80.7 188.8,80.4 189.1,80.2 189.5,80.0 189.9,79.8 190.3,79.6 190.7,79.3 191.0,79.1 191.4,78.9 191.8,78.7 192.2,78.5 192.6,78.3 192.9,78.0 193.3,77.8 193.7,77.6 194.1,77.4 194.5,77.2 194.8,77.0 195.2,76.8 195.6,76.6 196.0,76.4 196.4,76.1 196.7,75.9 197.1,75.7 197.5,75.5 197.9,75.3 198.3,75.1 198.6,74.9 199.0,74.7 199.4,74.5 199.8,74.3 200.2,74.1 200.5,73.9 200.9,73.7 201.3,73.5 201.7,73.3 202.1,73.1 202.4,72.9 202.8,72.7 203.2,72.5 203.6,72.3 204.0,72.1 204.3,71.9 204.7,71.7 205.1,71.5 205.5,71.4 205.9,71.2 206.2,71.0 206.6,70.8 207.0,70.6 207.4,70.4 207.8,70.2 208.1,70.0 208.5,69.8 208.9,69.6 209.3,69.5 209.7,69.3 210.0,69.1 210.4,68.9 210.8,68.7 211.2,68.5 211.6,68.4 211.9,68.2 212.3,68.0 212.7,67.8 213.1,67.6 213.5,67.4 213.8,67.3 214.2,67.1 214.6,66.9 215.0,66.7 215.4,66.6 215.7,66.4 216.1,66.2 216.5,66.0 216.9,65.8 217.3,65.7 217.6,65.5 218.0,65.3 218.4,65.1 218.8,65.0 219.2,64.8 219.5,64.6 219.9,64.5 220.3,64.3 220.7,64.1 221.1,63.9 221.4,63.8 221.8,63.6 222.2,63.4 222.6,63.3 223.0,63.1 223.3,62.9 223.7,62.8 224.1,62.6 224.5,62.4 224.9,62.3 225.2,62.1 225.6,61.9 226.0,61.8 226.4,61.6 226.8,61.4 227.1,61.3 227.5,61.1 227.9,60.9 228.3,60.8 228.7,60.6 229.0,60.5 229.4,60.3 229.8,60.1 230.2,60.0 230.6,59.8 230.9,59.7 231.3,59.5 231.7,59.3 232.1,59.2 232.5,59.0 232.8,58.9 233.2,58.7 233.6,58.6 234.0,58.4 234.4,58.2 234.7,58.1 235.1,57.9 235.5,57.8 235.9,57.6 236.3,57.5 236.7,57.3 237.0,57.2 237.4,57.0 237.8,56.9 238.2,56.7 238.6,56.6 238.9,56.4 239.3,56.3 239.7,56.1 240.1,56.0 240.5,55.8 240.8,55.7 241.2,55.5 241.6,55.4 242.0,55.2 242.4,55.1 242.7,54.9 243.1,54.8 243.5,54.6 243.9,54.5 244.3,54.3 244.6,54.2 245.0,54.0 245.4,53.9 245.8,53.7 246.2,53.6 246.5,53.5 246.9,53.3 247.3,53.2 247.7,53.0 248.1,52.9 248.4,52.7 248.8,52.6 249.2,52.5 249.6,52.3 250.0,52.2 250.3,52.0 250.7,51.9 251.1,51.7 251.5,51.6 251.9,51.5 252.2,51.3 252.6,51.2 253.0,51.0 253.4,50.9 253.8,50.8 254.1,50.6 254.5,50.5 254.9,50.4 255.3,50.2 255.7,50.1 256.0,49.9 256.4,49.8 256.8,49.7 257.2,49.5 257.6,49.4 257.9,49.3 258.3,49.1 258.7,49.0 259.1,48.9 259.5,48.7 259.8,48.6 260.2,48.5 260.6,48.3 261.0,48.2 261.4,48.1 261.7,47.9 262.1,47.8 262.5,47.7 262.9,47.5 263.3,47.4 263.6,47.3 264.0,47.1 264.4,47.0 264.8,46.9 265.2,46.7 265.5,46.6 265.9,46.5 266.3,46.4 266.7,46.2 267.1,46.1 267.4,46.0 267.8,45.8 268.2,45.7 268.6,45.6 269.0,45.5 269.3,45.3 269.7,45.2 270.1,45.1 270.5,45.0 270.9,44.8 271.2,44.7 271.6,44.6 272.0,44.5 272.4,44.3 272.8,44.2 273.1,44.1 273.5,44.0 273.9,43.8 274.3,43.7 274.7,43.6 275.0,43.5 275.4,43.3 275.8,43.2 276.2,43.1 276.6,43.0 276.9,42.8 277.3,42.7 277.7,42.6 278.1,42.5 278.5,42.4 278.8,42.2 279.2,42.1 279.6,42.0 280.0,41.9 280.4,41.8 280.7,41.6 281.1,41.5 281.5,41.4 281.9,41.3 282.3,41.2 282.6,41.0 283.0,40.9 283.4,40.8 283.8,40.7 284.2,40.6 284.5,40.4 284.9,40.3 285.3,40.2 285.7,40.1 286.1,40.0 286.4,39.9 286.8,39.7 287.2,39.6 287.6,39.5 288.0,39.4 288.3,39.3 288.7,39.2 289.1,39.0 289.5,38.9 289.9,38.8 290.2,38.7 290.6,38.6 291.0,38.5 291.4,38.4 291.8,38.2 292.1,38.1 292.5,38.0 292.9,37.9 293.3,37.8 293.7,37.7 294.0,37.6\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><circle cx=\"192.2\" cy=\"78.5\" r=\"4.6\" fill=\"#dc2626\"/><line x1=\"147.8\" y1=\"145.3\" x2=\"147.8\" y2=\"151.3\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"147.8\" y=\"162.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"192.2\" y1=\"145.3\" x2=\"192.2\" y2=\"151.3\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"192.2\" y=\"162.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"236.5\" y1=\"145.3\" x2=\"236.5\" y2=\"151.3\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"236.5\" y=\"162.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"280.8\" y1=\"145.3\" x2=\"280.8\" y2=\"151.3\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.8\" y=\"162.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"37.1\" y1=\"78.5\" x2=\"302.9\" y2=\"78.5\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"192.2\" y1=\"78.5\" x2=\"192.2\" y2=\"148.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"200.2\" y=\"96.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(3, 3)</text><text x=\"97.5\" y=\"39.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = 1</text><text x=\"77.0\" y=\"194.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = log₂(x² − 1)</text><text x=\"302.9\" y=\"70.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Verify: \\(\\log_{2}4+\\log_{2}2=2+1=3\\) ✓. Why not the others: A keeps the invalid \\(x=-3\\); C and D come from \\(x^{2}=7\\) and \\(x^{2}=10\\) (wrong arithmetic).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve for \\(x\\)",
+              "note": "Combine logs, convert to index form, then reject \\(x\\leq1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kambala 2020 Preliminary Yearly Mathematics Advanced",
+            "school": "Kambala",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2021-q7",
+          "type": "mc",
+          "stem": "It is given that \\(2\\ln x=3\\ln y+1\\), where \\(x\\) and \\(y\\) are both positive. Which of the following statements is true?",
+          "difficulty": "medium",
+          "options": [
+            "\\(2x-3y=e\\)",
+            "\\(x^{2}=y^{3}+e\\)",
+            "\\(\\dfrac{x^{2}}{y^{3}}=1\\)",
+            "\\(\\dfrac{x^{2}}{y^{3}}=e\\)"
+          ],
+          "answer": 3,
+          "hint": "Collect the logs on ONE side: \\(2\\ln x-3\\ln y=1\\). Use \\(a\\ln b=\\ln b^{a}\\) and \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\). Then remember \\(1=\\ln e\\) (or \\(\\ln A=1\\Rightarrow A=e\\)).",
+          "steps": [
+            {
+              "explain": "Move the \\(\\ln y\\) term to the left.",
+              "work": "\\(2\\ln x-3\\ln y=1\\)"
+            },
+            {
+              "explain": "Power law: \\(2\\ln x=\\ln x^{2}\\) and \\(3\\ln y=\\ln y^{3}\\).",
+              "work": "\\(\\ln x^{2}-\\ln y^{3}=1\\)"
+            },
+            {
+              "explain": "Subtraction law: \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\).",
+              "work": "\\(\\ln\\dfrac{x^{2}}{y^{3}}=1\\)"
+            },
+            {
+              "explain": "Convert to exponential form: \\(\\ln A=1\\Rightarrow A=e^{1}\\).",
+              "work": "\\(\\dfrac{x^{2}}{y^{3}}=e\\)"
+            },
+            {
+              "explain": "Why not the others: A and B treat \\(\\ln\\) as if it could be removed term by term (\\(\\ln(x^{2})\\ne2x\\), and \\(\\ln A-\\ln B\\ne\\ln(A-B)\\)); C uses \\(1=\\ln1\\) (that is \\(0\\)); the constant 1 equals \\(\\ln e\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following statements is true?",
+              "note": "\\(2\\ln x-3\\ln y=1\\Rightarrow\\ln\\dfrac{x^{2}}{y^{3}}=1\\Rightarrow=e\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2021-q24",
+          "type": "mc",
+          "stem": "Solve \\(\\ln(8-2x)=\\dfrac{1}{2}\\ln(4-x)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\dfrac{15}{4}\\)",
+            "\\(x=4\\) only",
+            "\\(x=4\\) or \\(x=\\dfrac{15}{4}\\)",
+            "\\(x=\\dfrac{7}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the right side as a single log using the power law (\\(\\dfrac{1}{2}\\ln A=\\ln\\sqrt A\\)). Then, since \\(\\ln P=\\ln Q\\Rightarrow P=Q\\), solve the resulting equation. ALWAYS CHECK the answers in the original: the argument of a \\(\\ln\\) must be POSITIVE.",
+          "steps": [
+            {
+              "explain": "Power law: \\(\\dfrac{1}{2}\\ln(4-x)=\\ln(4-x)^{\\frac12}\\).",
+              "work": "\\(\\ln(8-2x)=\\ln\\sqrt{4-x}\\)"
+            },
+            {
+              "explain": "Equal logs \\(\\Rightarrow\\) equal arguments. Then square both sides.",
+              "work": "\\(8-2x=\\sqrt{4-x}\\ \\Rightarrow\\ (8-2x)^{2}=4-x\\)"
+            },
+            {
+              "explain": "Note \\(8-2x=2(4-x)\\). So \\(4(4-x)^{2}=(4-x)\\).",
+              "work": "\\(4(4-x)^{2}-(4-x)=0\\)"
+            },
+            {
+              "explain": "Factor out \\((4-x)\\).",
+              "work": "\\((4-x)\\left[4(4-x)-1\\right]=0\\ \\Rightarrow\\ (4-x)(15-4x)=0\\)"
+            },
+            {
+              "explain": "Solutions: \\(x=4\\) or \\(x=\\dfrac{15}{4}\\). CHECK: \\(x=4\\) gives \\(\\ln(0)\\), which is undefined (the argument must be \\(>0\\)), so REJECT \\(x=4\\). \\(x=\\dfrac{15}{4}\\): \\(8-2x=0.5>0\\) and \\(4-x=0.25>0\\), \\(\\ln0.5=\\dfrac{1}{2}\\ln0.25\\) ✓.",
+              "work": "\\(x=\\dfrac{15}{4}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C include the extraneous root \\(x=4\\) (\\(\\ln0\\) undefined); D is a guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "\\(\\dfrac{1}{2}\\ln A=\\ln\\sqrt A\\); check \\(\\ln\\) arguments \\(>0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-q12b",
+          "type": "mc",
+          "stem": "Solve the following equation, express in simplest form: \\(x^{\\ln2}=8\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=e^{3}\\)",
+            "\\(x=3\\)",
+            "\\(x=\\ln3\\)",
+            "\\(x=e^{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "The unknown is in the BASE with a power \\(\\ln2\\). Take \\(\\ln\\) of both sides, bring the power down (\\(\\ln a^{n}=n\\ln a\\)), and use \\(8=2^{3}\\) so \\(\\ln8=3\\ln2\\).",
+          "steps": [
+            {
+              "explain": "Take natural logs of both sides and bring the power down.",
+              "work": "\\(\\ln\\left(x^{\\ln2}\\right)=\\ln8\\ \\Rightarrow\\ \\ln2\\cdot\\ln x=\\ln8\\)"
+            },
+            {
+              "explain": "Rewrite \\(\\ln8=\\ln2^{3}=3\\ln2\\).",
+              "work": "\\(\\ln2\\cdot\\ln x=3\\ln2\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(\\ln2\\) (which is not 0).",
+              "work": "\\(\\ln x=3\\)"
+            },
+            {
+              "explain": "Convert to exponential form: \\(\\ln x=3\\Rightarrow x=e^{3}\\).",
+              "work": "\\(x=e^{3}\\)"
+            },
+            {
+              "explain": "Check: \\(\\ln x\\,\\ln 2\\): \\(e^{3\\ln2}=2^{3}=8\\) ✓. Why not the others: B (3) is \\(\\ln x\\), not \\(x\\); C takes \\(\\ln\\) of the wrong side; D uses 8 as the exponent (\\(e^{8}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve the following equation",
+              "note": "Take \\(\\ln\\): \\(\\ln2\\cdot\\ln x=\\ln8=3\\ln2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
+            "school": "Merewether High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7692,6 +8499,118 @@
           "meta": {
             "source": "Barker College 2021 Year 11 Preliminary Mathematics Advanced",
             "school": "Barker College",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kings2022-y12a-q6",
+          "type": "mc",
+          "stem": "The graph below shows the function \\(y=f(x)\\). Which of the following functions best represents \\(y=f(x)\\)?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"29.0\" y1=\"8.0\" x2=\"29.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"8.0\" x2=\"58.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"8.0\" x2=\"87.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"8.0\" x2=\"116.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"8.0\" x2=\"145.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"8.0\" x2=\"174.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"203.0\" y1=\"8.0\" x2=\"203.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"8.0\" x2=\"232.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"261.0\" y1=\"8.0\" x2=\"261.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"8.0\" x2=\"290.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"319.0\" y1=\"8.0\" x2=\"319.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"348.0\" y1=\"8.0\" x2=\"348.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"377.0\" y1=\"8.0\" x2=\"377.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"288.0\" x2=\"377.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"260.0\" x2=\"377.0\" y2=\"260.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"232.0\" x2=\"377.0\" y2=\"232.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"204.0\" x2=\"377.0\" y2=\"204.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"176.0\" x2=\"377.0\" y2=\"176.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"148.0\" x2=\"377.0\" y2=\"148.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"120.0\" x2=\"377.0\" y2=\"120.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"92.0\" x2=\"377.0\" y2=\"92.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"64.0\" x2=\"377.0\" y2=\"64.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"36.0\" x2=\"377.0\" y2=\"36.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"8.0\" x2=\"377.0\" y2=\"8.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.0\" y1=\"120.0\" x2=\"387.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"292.0\" x2=\"58.0\" y2=\"0.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"387.0\" y1=\"120.0\" x2=\"380.1\" y2=\"116.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"387.0\" y1=\"120.0\" x2=\"380.1\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"0.0\" x2=\"54.0\" y2=\"6.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"0.0\" x2=\"62.0\" y2=\"6.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"385.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"68.0\" y=\"6.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"29.9,218.2 30.7,198.8 31.6,187.4 32.5,179.4 33.4,173.1 34.2,168.0 35.1,163.7 36.0,160.0 36.8,156.7 37.7,153.7 38.6,151.0 39.4,148.6 40.3,146.4 41.2,144.3 42.0,142.4 42.9,140.6 43.8,138.9 44.7,137.3 45.5,135.7 46.4,134.3 47.3,132.9 48.1,131.6 49.0,130.4 49.9,129.2 50.8,128.1 51.6,127.0 52.5,125.9 53.4,124.9 54.2,123.9 55.1,123.0 56.0,122.0 56.8,121.1 57.7,120.3 58.6,119.4 59.5,118.6 60.3,117.8 61.2,117.1 62.1,116.3 62.9,115.6 63.8,114.9 64.7,114.2 65.5,113.5 66.4,112.9 67.3,112.2 68.2,111.6 69.0,111.0 69.9,110.4 70.8,109.8 71.6,109.2 72.5,108.6 73.4,108.1 74.2,107.5 75.1,107.0 76.0,106.5 76.8,106.0 77.7,105.5 78.6,105.0 79.5,104.5 80.3,104.0 81.2,103.5 82.1,103.1 82.9,102.6 83.8,102.2 84.7,101.7 85.5,101.3 86.4,100.9 87.3,100.5 88.2,100.0 89.0,99.6 89.9,99.2 90.8,98.8 91.6,98.4 92.5,98.1 93.4,97.7 94.2,97.3 95.1,96.9 96.0,96.6 96.9,96.2 97.7,95.8 98.6,95.5 99.5,95.1 100.3,94.8 101.2,94.5 102.1,94.1 102.9,93.8 103.8,93.5 104.7,93.1 105.6,92.8 106.4,92.5 107.3,92.2 108.2,91.9 109.0,91.6 109.9,91.3 110.8,91.0 111.7,90.7 112.5,90.4 113.4,90.1 114.3,89.8 115.1,89.5 116.0,89.2 116.9,89.0 117.7,88.7 118.6,88.4 119.5,88.1 120.3,87.9 121.2,87.6 122.1,87.3 123.0,87.1 123.8,86.8 124.7,86.6 125.6,86.3 126.4,86.1 127.3,85.8 128.2,85.6 129.1,85.3 129.9,85.1 130.8,84.8 131.7,84.6 132.5,84.4 133.4,84.1 134.3,83.9 135.1,83.7 136.0,83.4 136.9,83.2 137.8,83.0 138.6,82.8 139.5,82.5 140.4,82.3 141.2,82.1 142.1,81.9 143.0,81.7 143.8,81.5 144.7,81.3 145.6,81.0 146.4,80.8 147.3,80.6 148.2,80.4 149.1,80.2 149.9,80.0 150.8,79.8 151.7,79.6 152.5,79.4 153.4,79.2 154.3,79.0 155.1,78.8 156.0,78.6 156.9,78.5 157.8,78.3 158.6,78.1 159.5,77.9 160.4,77.7 161.2,77.5 162.1,77.3 163.0,77.1 163.9,77.0 164.7,76.8 165.6,76.6 166.5,76.4 167.3,76.3 168.2,76.1 169.1,75.9 169.9,75.7 170.8,75.6 171.7,75.4 172.6,75.2 173.4,75.0 174.3,74.9 175.2,74.7 176.0,74.5 176.9,74.4 177.8,74.2 178.6,74.1 179.5,73.9 180.4,73.7 181.2,73.6 182.1,73.4 183.0,73.3 183.9,73.1 184.7,72.9 185.6,72.8 186.5,72.6 187.3,72.5 188.2,72.3 189.1,72.2 189.9,72.0 190.8,71.9 191.7,71.7 192.6,71.6 193.4,71.4 194.3,71.3 195.2,71.1 196.0,71.0 196.9,70.8 197.8,70.7 198.6,70.5 199.5,70.4 200.4,70.3 201.3,70.1 202.1,70.0 203.0,69.8 203.9,69.7 204.7,69.6 205.6,69.4 206.5,69.3 207.4,69.1 208.2,69.0 209.1,68.9 210.0,68.7 210.8,68.6 211.7,68.5 212.6,68.3 213.4,68.2 214.3,68.1 215.2,67.9 216.1,67.8 216.9,67.7 217.8,67.5 218.7,67.4 219.5,67.3 220.4,67.2 221.3,67.0 222.1,66.9 223.0,66.8 223.9,66.7 224.8,66.5 225.6,66.4 226.5,66.3 227.4,66.2 228.2,66.0 229.1,65.9 230.0,65.8 230.8,65.7 231.7,65.6 232.6,65.4 233.4,65.3 234.3,65.2 235.2,65.1 236.1,65.0 236.9,64.8 237.8,64.7 238.7,64.6 239.5,64.5 240.4,64.4 241.3,64.3 242.1,64.1 243.0,64.0 243.9,63.9 244.8,63.8 245.6,63.7 246.5,63.6 247.4,63.5 248.2,63.4 249.1,63.2 250.0,63.1 250.9,63.0 251.7,62.9 252.6,62.8 253.5,62.7 254.3,62.6 255.2,62.5 256.1,62.4 256.9,62.3 257.8,62.2 258.7,62.1 259.6,62.0 260.4,61.8 261.3,61.7 262.2,61.6 263.0,61.5 263.9,61.4 264.8,61.3 265.6,61.2 266.5,61.1 267.4,61.0 268.2,60.9 269.1,60.8 270.0,60.7 270.9,60.6 271.7,60.5 272.6,60.4 273.5,60.3 274.3,60.2 275.2,60.1 276.1,60.0 277.0,59.9 277.8,59.8 278.7,59.7 279.6,59.6 280.4,59.5 281.3,59.4 282.2,59.3 283.0,59.2 283.9,59.1 284.8,59.0 285.6,58.9 286.5,58.9 287.4,58.8 288.3,58.7 289.1,58.6 290.0,58.5 290.9,58.4 291.7,58.3 292.6,58.2 293.5,58.1 294.4,58.0 295.2,57.9 296.1,57.8 297.0,57.7 297.8,57.7 298.7,57.6 299.6,57.5 300.4,57.4 301.3,57.3 302.2,57.2 303.0,57.1 303.9,57.0 304.8,56.9 305.7,56.8 306.5,56.8 307.4,56.7 308.3,56.6 309.1,56.5 310.0,56.4 310.9,56.3 311.8,56.2 312.6,56.2 313.5,56.1 314.4,56.0 315.2,55.9 316.1,55.8 317.0,55.7 317.8,55.6 318.7,55.6 319.6,55.5 320.5,55.4 321.3,55.3 322.2,55.2 323.1,55.1 323.9,55.1 324.8,55.0 325.7,54.9 326.5,54.8 327.4,54.7 328.3,54.6 329.1,54.6 330.0,54.5 330.9,54.4 331.8,54.3 332.6,54.2 333.5,54.2 334.4,54.1 335.2,54.0 336.1,53.9 337.0,53.8 337.9,53.8 338.7,53.7 339.6,53.6 340.5,53.5 341.3,53.5 342.2,53.4 343.1,53.3 343.9,53.2 344.8,53.1 345.7,53.1 346.5,53.0 347.4,52.9 348.3,52.8 349.2,52.8 350.0,52.7 350.9,52.6 351.8,52.5 352.6,52.5 353.5,52.4 354.4,52.3 355.2,52.2 356.1,52.2 357.0,52.1 357.9,52.0 358.7,51.9 359.6,51.9 360.5,51.8 361.3,51.7 362.2,51.6 363.1,51.6 364.0,51.5 364.8,51.4 365.7,51.3 366.6,51.3 367.4,51.2 368.3,51.1 369.2,51.1 370.0,51.0 370.9,50.9 371.8,50.8 372.6,50.8 373.5,50.7 374.4,50.6 375.3,50.6 376.1,50.5 377.0,50.4\" fill=\"none\" stroke=\"#7c6fd6\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"116.0\" y1=\"116.0\" x2=\"116.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"174.0\" y1=\"116.0\" x2=\"174.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"174.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"232.0\" y1=\"116.0\" x2=\"232.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"290.0\" y1=\"116.0\" x2=\"290.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"348.0\" y1=\"116.0\" x2=\"348.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"348.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"54.0\" y1=\"288.0\" x2=\"62.0\" y2=\"288.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"292.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">-6</text><line x1=\"54.0\" y1=\"232.0\" x2=\"62.0\" y2=\"232.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"236.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">-4</text><line x1=\"54.0\" y1=\"176.0\" x2=\"62.0\" y2=\"176.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"180.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">-2</text><line x1=\"54.0\" y1=\"64.0\" x2=\"62.0\" y2=\"64.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"68.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"54.0\" y1=\"8.0\" x2=\"62.0\" y2=\"8.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"12.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text></svg>"
+          },
+          "options": [
+            "\\(y=\\sqrt{x}\\)",
+            "\\(y=\\ln(x+1)\\)",
+            "\\(y=-e^{-x}+1\\)",
+            "\\(y=-\\dfrac{1}{x+1}+1\\)"
+          ],
+          "answer": 1,
+          "hint": "Read three features off the graph: where it crosses the axes, what happens near \\(x=-1\\) (a vertical asymptote) and whether it keeps rising past 1. Test each option against them.",
+          "steps": [
+            {
+              "explain": "Features of the graph: it passes through the origin \\((0,0)\\); it exists for \\(x\\) slightly below 0 and plunges downwards near \\(x=-1\\) (a vertical asymptote); and it keeps climbing slowly, reaching about \\(2.4\\) at \\(x=10\\) (green dashed line and red points).",
+              "work": "\\((0,0),\\quad x=-1\\ \\text{asymptote},\\quad (10,\\,2.4)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"29.0\" y1=\"8.0\" x2=\"29.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"8.0\" x2=\"58.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"8.0\" x2=\"87.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"116.0\" y1=\"8.0\" x2=\"116.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"145.0\" y1=\"8.0\" x2=\"145.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"8.0\" x2=\"174.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"203.0\" y1=\"8.0\" x2=\"203.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"232.0\" y1=\"8.0\" x2=\"232.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"261.0\" y1=\"8.0\" x2=\"261.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"8.0\" x2=\"290.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"319.0\" y1=\"8.0\" x2=\"319.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"348.0\" y1=\"8.0\" x2=\"348.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"377.0\" y1=\"8.0\" x2=\"377.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"288.0\" x2=\"377.0\" y2=\"288.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"260.0\" x2=\"377.0\" y2=\"260.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"232.0\" x2=\"377.0\" y2=\"232.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"204.0\" x2=\"377.0\" y2=\"204.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"176.0\" x2=\"377.0\" y2=\"176.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"148.0\" x2=\"377.0\" y2=\"148.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"120.0\" x2=\"377.0\" y2=\"120.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"92.0\" x2=\"377.0\" y2=\"92.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"64.0\" x2=\"377.0\" y2=\"64.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"36.0\" x2=\"377.0\" y2=\"36.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"8.0\" x2=\"377.0\" y2=\"8.0\" stroke=\"#e5e7eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"29.0\" y1=\"8.0\" x2=\"29.0\" y2=\"288.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"23.0\" y1=\"120.0\" x2=\"387.0\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"292.0\" x2=\"58.0\" y2=\"0.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"387.0\" y1=\"120.0\" x2=\"380.1\" y2=\"116.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"387.0\" y1=\"120.0\" x2=\"380.1\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"0.0\" x2=\"54.0\" y2=\"6.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"0.0\" x2=\"62.0\" y2=\"6.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"385.0\" y=\"112.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"68.0\" y=\"6.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"29.9,218.2 30.7,198.8 31.6,187.4 32.5,179.4 33.4,173.1 34.2,168.0 35.1,163.7 36.0,160.0 36.8,156.7 37.7,153.7 38.6,151.0 39.4,148.6 40.3,146.4 41.2,144.3 42.0,142.4 42.9,140.6 43.8,138.9 44.7,137.3 45.5,135.7 46.4,134.3 47.3,132.9 48.1,131.6 49.0,130.4 49.9,129.2 50.8,128.1 51.6,127.0 52.5,125.9 53.4,124.9 54.2,123.9 55.1,123.0 56.0,122.0 56.8,121.1 57.7,120.3 58.6,119.4 59.5,118.6 60.3,117.8 61.2,117.1 62.1,116.3 62.9,115.6 63.8,114.9 64.7,114.2 65.5,113.5 66.4,112.9 67.3,112.2 68.2,111.6 69.0,111.0 69.9,110.4 70.8,109.8 71.6,109.2 72.5,108.6 73.4,108.1 74.2,107.5 75.1,107.0 76.0,106.5 76.8,106.0 77.7,105.5 78.6,105.0 79.5,104.5 80.3,104.0 81.2,103.5 82.1,103.1 82.9,102.6 83.8,102.2 84.7,101.7 85.5,101.3 86.4,100.9 87.3,100.5 88.2,100.0 89.0,99.6 89.9,99.2 90.8,98.8 91.6,98.4 92.5,98.1 93.4,97.7 94.2,97.3 95.1,96.9 96.0,96.6 96.9,96.2 97.7,95.8 98.6,95.5 99.5,95.1 100.3,94.8 101.2,94.5 102.1,94.1 102.9,93.8 103.8,93.5 104.7,93.1 105.6,92.8 106.4,92.5 107.3,92.2 108.2,91.9 109.0,91.6 109.9,91.3 110.8,91.0 111.7,90.7 112.5,90.4 113.4,90.1 114.3,89.8 115.1,89.5 116.0,89.2 116.9,89.0 117.7,88.7 118.6,88.4 119.5,88.1 120.3,87.9 121.2,87.6 122.1,87.3 123.0,87.1 123.8,86.8 124.7,86.6 125.6,86.3 126.4,86.1 127.3,85.8 128.2,85.6 129.1,85.3 129.9,85.1 130.8,84.8 131.7,84.6 132.5,84.4 133.4,84.1 134.3,83.9 135.1,83.7 136.0,83.4 136.9,83.2 137.8,83.0 138.6,82.8 139.5,82.5 140.4,82.3 141.2,82.1 142.1,81.9 143.0,81.7 143.8,81.5 144.7,81.3 145.6,81.0 146.4,80.8 147.3,80.6 148.2,80.4 149.1,80.2 149.9,80.0 150.8,79.8 151.7,79.6 152.5,79.4 153.4,79.2 154.3,79.0 155.1,78.8 156.0,78.6 156.9,78.5 157.8,78.3 158.6,78.1 159.5,77.9 160.4,77.7 161.2,77.5 162.1,77.3 163.0,77.1 163.9,77.0 164.7,76.8 165.6,76.6 166.5,76.4 167.3,76.3 168.2,76.1 169.1,75.9 169.9,75.7 170.8,75.6 171.7,75.4 172.6,75.2 173.4,75.0 174.3,74.9 175.2,74.7 176.0,74.5 176.9,74.4 177.8,74.2 178.6,74.1 179.5,73.9 180.4,73.7 181.2,73.6 182.1,73.4 183.0,73.3 183.9,73.1 184.7,72.9 185.6,72.8 186.5,72.6 187.3,72.5 188.2,72.3 189.1,72.2 189.9,72.0 190.8,71.9 191.7,71.7 192.6,71.6 193.4,71.4 194.3,71.3 195.2,71.1 196.0,71.0 196.9,70.8 197.8,70.7 198.6,70.5 199.5,70.4 200.4,70.3 201.3,70.1 202.1,70.0 203.0,69.8 203.9,69.7 204.7,69.6 205.6,69.4 206.5,69.3 207.4,69.1 208.2,69.0 209.1,68.9 210.0,68.7 210.8,68.6 211.7,68.5 212.6,68.3 213.4,68.2 214.3,68.1 215.2,67.9 216.1,67.8 216.9,67.7 217.8,67.5 218.7,67.4 219.5,67.3 220.4,67.2 221.3,67.0 222.1,66.9 223.0,66.8 223.9,66.7 224.8,66.5 225.6,66.4 226.5,66.3 227.4,66.2 228.2,66.0 229.1,65.9 230.0,65.8 230.8,65.7 231.7,65.6 232.6,65.4 233.4,65.3 234.3,65.2 235.2,65.1 236.1,65.0 236.9,64.8 237.8,64.7 238.7,64.6 239.5,64.5 240.4,64.4 241.3,64.3 242.1,64.1 243.0,64.0 243.9,63.9 244.8,63.8 245.6,63.7 246.5,63.6 247.4,63.5 248.2,63.4 249.1,63.2 250.0,63.1 250.9,63.0 251.7,62.9 252.6,62.8 253.5,62.7 254.3,62.6 255.2,62.5 256.1,62.4 256.9,62.3 257.8,62.2 258.7,62.1 259.6,62.0 260.4,61.8 261.3,61.7 262.2,61.6 263.0,61.5 263.9,61.4 264.8,61.3 265.6,61.2 266.5,61.1 267.4,61.0 268.2,60.9 269.1,60.8 270.0,60.7 270.9,60.6 271.7,60.5 272.6,60.4 273.5,60.3 274.3,60.2 275.2,60.1 276.1,60.0 277.0,59.9 277.8,59.8 278.7,59.7 279.6,59.6 280.4,59.5 281.3,59.4 282.2,59.3 283.0,59.2 283.9,59.1 284.8,59.0 285.6,58.9 286.5,58.9 287.4,58.8 288.3,58.7 289.1,58.6 290.0,58.5 290.9,58.4 291.7,58.3 292.6,58.2 293.5,58.1 294.4,58.0 295.2,57.9 296.1,57.8 297.0,57.7 297.8,57.7 298.7,57.6 299.6,57.5 300.4,57.4 301.3,57.3 302.2,57.2 303.0,57.1 303.9,57.0 304.8,56.9 305.7,56.8 306.5,56.8 307.4,56.7 308.3,56.6 309.1,56.5 310.0,56.4 310.9,56.3 311.8,56.2 312.6,56.2 313.5,56.1 314.4,56.0 315.2,55.9 316.1,55.8 317.0,55.7 317.8,55.6 318.7,55.6 319.6,55.5 320.5,55.4 321.3,55.3 322.2,55.2 323.1,55.1 323.9,55.1 324.8,55.0 325.7,54.9 326.5,54.8 327.4,54.7 328.3,54.6 329.1,54.6 330.0,54.5 330.9,54.4 331.8,54.3 332.6,54.2 333.5,54.2 334.4,54.1 335.2,54.0 336.1,53.9 337.0,53.8 337.9,53.8 338.7,53.7 339.6,53.6 340.5,53.5 341.3,53.5 342.2,53.4 343.1,53.3 343.9,53.2 344.8,53.1 345.7,53.1 346.5,53.0 347.4,52.9 348.3,52.8 349.2,52.8 350.0,52.7 350.9,52.6 351.8,52.5 352.6,52.5 353.5,52.4 354.4,52.3 355.2,52.2 356.1,52.2 357.0,52.1 357.9,52.0 358.7,51.9 359.6,51.9 360.5,51.8 361.3,51.7 362.2,51.6 363.1,51.6 364.0,51.5 364.8,51.4 365.7,51.3 366.6,51.3 367.4,51.2 368.3,51.1 369.2,51.1 370.0,51.0 370.9,50.9 371.8,50.8 372.6,50.8 373.5,50.7 374.4,50.6 375.3,50.6 376.1,50.5 377.0,50.4\" fill=\"none\" stroke=\"#7c6fd6\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"116.0\" y1=\"116.0\" x2=\"116.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"116.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"174.0\" y1=\"116.0\" x2=\"174.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"174.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"232.0\" y1=\"116.0\" x2=\"232.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"290.0\" y1=\"116.0\" x2=\"290.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"348.0\" y1=\"116.0\" x2=\"348.0\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"348.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"54.0\" y1=\"288.0\" x2=\"62.0\" y2=\"288.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"292.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">-6</text><line x1=\"54.0\" y1=\"232.0\" x2=\"62.0\" y2=\"232.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"236.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">-4</text><line x1=\"54.0\" y1=\"176.0\" x2=\"62.0\" y2=\"176.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"180.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">-2</text><line x1=\"54.0\" y1=\"64.0\" x2=\"62.0\" y2=\"64.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"68.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"54.0\" y1=\"8.0\" x2=\"62.0\" y2=\"8.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"12.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><circle cx=\"58\" cy=\"120\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"50.0\" y=\"138.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 0)</text><circle cx=\"348\" cy=\"52.85893236164563\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"344.0\" y=\"40.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(10, 2.4)</text><text x=\"37.0\" y=\"274.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">asymptote x = −1</text></svg>"
+              }
+            },
+            {
+              "explain": "Option A, \\(y=\\sqrt{x}\\): it does not exist for \\(x<0\\), but the graph does. Also \\(\\sqrt{10}=3.16\\ne2.4\\). Rejected.",
+              "work": "\\(\\sqrt{x}\\ \\text{undefined for}\\ x<0\\)"
+            },
+            {
+              "explain": "Option C, \\(y=-e^{-x}+1\\): as \\(x\\to\\infty\\), \\(e^{-x}\\to0\\) so \\(y\\to1\\). The graph goes above 1, so this is rejected. Option D, \\(y=-\\dfrac{1}{x+1}+1\\): also levels off at \\(y=1\\) (and has an asymptote at \\(x=-1\\) but the shape is wrong). Rejected.",
+              "work": "\\(y\\to1\\ \\text{(horizontal asymptote)}\\ \\ne\\ \\text{graph}\\)"
+            },
+            {
+              "explain": "Option B, \\(y=\\ln(x+1)\\): at \\(x=0\\), \\(\\ln1=0\\) ✓; vertical asymptote where \\(x+1=0\\), i.e. \\(x=-1\\) ✓; at \\(x=10\\), \\(\\ln11=2.40\\) ✓ and it keeps growing slowly ✓.",
+              "work": "\\(\\ln(0+1)=0,\\qquad \\ln(10+1)=\\ln11\\approx2.4\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following functions best represents",
+              "note": "Test each option at x = 0 and look for the asymptote at x = −1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "The King's School 2022 Year 12 Mathematics Advanced Trial Examination",
+            "school": "The King's School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2024-q31b",
+          "type": "mc",
+          "stem": "Consider the series \\(\\log_e x-3\\left(\\log_e x\\right)^{2}+9\\left(\\log_e x\\right)^{3}-27\\left(\\log_e x\\right)^{4}+\\dots\\) On the same set of axes, sketch the graphs of \\(y=\\ln x\\), \\(y=-\\dfrac{1}{3}\\) and \\(y=\\dfrac{1}{3}\\). Show all intercepts and points of intersection. Which sketch is correct?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 614 474\" width=\"100%\" height=\"auto\" style=\"max-width:620px;display:block;margin:0 auto\"><g transform=\"translate(3,3)\"><rect x=\"-3\" y=\"-3\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"8.0\" y1=\"126.5\" x2=\"292.0\" y2=\"126.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"224.0\" x2=\"60.0\" y2=\"12.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"122.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"56.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"64.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"141.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"69.0\" y=\"22.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"68.1,225.6 68.4,223.0 68.8,220.5 69.1,218.1 69.5,215.8 69.8,213.6 70.2,211.5 70.5,209.4 70.9,207.4 71.2,205.4 71.5,203.6 71.9,201.7 72.2,200.0 72.6,198.2 72.9,196.6 73.3,194.9 73.6,193.3 74.0,191.8 74.3,190.3 74.6,188.8 75.0,187.4 75.3,186.0 75.7,184.6 76.0,183.2 76.4,181.9 76.7,180.6 77.1,179.4 77.4,178.1 77.7,176.9 78.1,175.7 78.4,174.5 78.8,173.4 79.1,172.3 79.5,171.1 79.8,170.1 80.2,169.0 80.5,167.9 80.8,166.9 81.2,165.9 81.5,164.9 81.9,163.9 82.2,162.9 82.6,162.0 82.9,161.0 83.3,160.1 83.6,159.2 83.9,158.3 84.3,157.4 84.6,156.5 85.0,155.7 85.3,154.8 85.7,154.0 86.0,153.2 86.4,152.4 86.7,151.5 87.0,150.8 87.4,150.0 87.7,149.2 88.1,148.4 88.4,147.7 88.8,146.9 89.1,146.2 89.5,145.5 89.8,144.7 90.2,144.0 90.5,143.3 90.8,142.6 91.2,141.9 91.5,141.3 91.9,140.6 92.2,139.9 92.6,139.3 92.9,138.6 93.3,138.0 93.6,137.3 93.9,136.7 94.3,136.1 94.6,135.4 95.0,134.8 95.3,134.2 95.7,133.6 96.0,133.0 96.4,132.4 96.7,131.8 97.0,131.3 97.4,130.7 97.7,130.1 98.1,129.6 98.4,129.0 98.8,128.4 99.1,127.9 99.5,127.3 99.8,126.8 100.1,126.3 100.5,125.7 100.8,125.2 101.2,124.7 101.5,124.2 101.9,123.7 102.2,123.2 102.6,122.7 102.9,122.2 103.2,121.7 103.6,121.2 103.9,120.7 104.3,120.2 104.6,119.7 105.0,119.2 105.3,118.8 105.7,118.3 106.0,117.8 106.4,117.4 106.7,116.9 107.0,116.4 107.4,116.0 107.7,115.5 108.1,115.1 108.4,114.7 108.8,114.2 109.1,113.8 109.5,113.3 109.8,112.9 110.1,112.5 110.5,112.1 110.8,111.6 111.2,111.2 111.5,110.8 111.9,110.4 112.2,110.0 112.6,109.6 112.9,109.2 113.2,108.8 113.6,108.4 113.9,108.0 114.3,107.6 114.6,107.2 115.0,106.8 115.3,106.4 115.7,106.0 116.0,105.6 116.3,105.3 116.7,104.9 117.0,104.5 117.4,104.1 117.7,103.8 118.1,103.4 118.4,103.0 118.8,102.7 119.1,102.3 119.4,101.9 119.8,101.6 120.1,101.2 120.5,100.9 120.8,100.5 121.2,100.2 121.5,99.8 121.9,99.5 122.2,99.1 122.6,98.8 122.9,98.4 123.2,98.1 123.6,97.8 123.9,97.4 124.3,97.1 124.6,96.8 125.0,96.4 125.3,96.1 125.7,95.8 126.0,95.5 126.3,95.1 126.7,94.8 127.0,94.5 127.4,94.2 127.7,93.9 128.1,93.5 128.4,93.2 128.8,92.9 129.1,92.6 129.4,92.3 129.8,92.0 130.1,91.7 130.5,91.4 130.8,91.1 131.2,90.8 131.5,90.5 131.9,90.2 132.2,89.9 132.5,89.6 132.9,89.3 133.2,89.0 133.6,88.7 133.9,88.4 134.3,88.1 134.6,87.8 135.0,87.6 135.3,87.3 135.6,87.0 136.0,86.7 136.3,86.4 136.7,86.2 137.0,85.9 137.4,85.6 137.7,85.3 138.1,85.0 138.4,84.8 138.8,84.5 139.1,84.2 139.4,84.0 139.8,83.7 140.1,83.4 140.5,83.2 140.8,82.9 141.2,82.6 141.5,82.4 141.9,82.1 142.2,81.8 142.5,81.6 142.9,81.3 143.2,81.1 143.6,80.8 143.9,80.6 144.3,80.3 144.6,80.1 145.0,79.8 145.3,79.5 145.6,79.3 146.0,79.0 146.3,78.8 146.7,78.6 147.0,78.3 147.4,78.1 147.7,77.8 148.1,77.6 148.4,77.3 148.7,77.1 149.1,76.9 149.4,76.6 149.8,76.4 150.1,76.1 150.5,75.9 150.8,75.7 151.2,75.4 151.5,75.2 151.8,75.0 152.2,74.7 152.5,74.5 152.9,74.3 153.2,74.0 153.6,73.8 153.9,73.6 154.3,73.4 154.6,73.1 154.9,72.9 155.3,72.7 155.6,72.5 156.0,72.2 156.3,72.0 156.7,71.8 157.0,71.6 157.4,71.3 157.7,71.1 158.1,70.9 158.4,70.7 158.7,70.5 159.1,70.3 159.4,70.0 159.8,69.8 160.1,69.6 160.5,69.4 160.8,69.2 161.2,69.0 161.5,68.8 161.8,68.6 162.2,68.3 162.5,68.1 162.9,67.9 163.2,67.7 163.6,67.5 163.9,67.3 164.3,67.1 164.6,66.9 164.9,66.7 165.3,66.5 165.6,66.3 166.0,66.1 166.3,65.9 166.7,65.7 167.0,65.5 167.4,65.3 167.7,65.1 168.0,64.9 168.4,64.7 168.7,64.5 169.1,64.3 169.4,64.1 169.8,63.9 170.1,63.7 170.5,63.5 170.8,63.3 171.1,63.1 171.5,62.9 171.8,62.8 172.2,62.6 172.5,62.4 172.9,62.2 173.2,62.0 173.6,61.8 173.9,61.6 174.3,61.4 174.6,61.2 174.9,61.1 175.3,60.9 175.6,60.7 176.0,60.5 176.3,60.3 176.7,60.1 177.0,60.0 177.4,59.8 177.7,59.6 178.0,59.4 178.4,59.2 178.7,59.0 179.1,58.9 179.4,58.7 179.8,58.5 180.1,58.3 180.5,58.2 180.8,58.0 181.1,57.8 181.5,57.6 181.8,57.4 182.2,57.3 182.5,57.1 182.9,56.9 183.2,56.7 183.6,56.6 183.9,56.4 184.2,56.2 184.6,56.1 184.9,55.9 185.3,55.7 185.6,55.5 186.0,55.4 186.3,55.2 186.7,55.0 187.0,54.9 187.3,54.7 187.7,54.5 188.0,54.4 188.4,54.2 188.7,54.0 189.1,53.9 189.4,53.7 189.8,53.5 190.1,53.4 190.4,53.2 190.8,53.0 191.1,52.9 191.5,52.7 191.8,52.6 192.2,52.4 192.5,52.2 192.9,52.1 193.2,51.9 193.6,51.8 193.9,51.6 194.2,51.4 194.6,51.3 194.9,51.1 195.3,51.0 195.6,50.8 196.0,50.6 196.3,50.5 196.7,50.3 197.0,50.2 197.3,50.0 197.7,49.9 198.0,49.7 198.4,49.6 198.7,49.4 199.1,49.2 199.4,49.1 199.8,48.9 200.1,48.8 200.4,48.6 200.8,48.5 201.1,48.3 201.5,48.2 201.8,48.0 202.2,47.9 202.5,47.7 202.9,47.6 203.2,47.4 203.5,47.3 203.9,47.1 204.2,47.0 204.6,46.8 204.9,46.7 205.3,46.5 205.6,46.4 206.0,46.2 206.3,46.1 206.6,46.0 207.0,45.8 207.3,45.7 207.7,45.5 208.0,45.4 208.4,45.2 208.7,45.1 209.1,44.9 209.4,44.8 209.8,44.7 210.1,44.5 210.4,44.4 210.8,44.2 211.1,44.1 211.5,43.9 211.8,43.8 212.2,43.7 212.5,43.5 212.9,43.4 213.2,43.2 213.5,43.1 213.9,43.0 214.2,42.8 214.6,42.7 214.9,42.5 215.3,42.4 215.6,42.3 216.0,42.1 216.3,42.0 216.6,41.9 217.0,41.7 217.3,41.6 217.7,41.5 218.0,41.3 218.4,41.2 218.7,41.1 219.1,40.9 219.4,40.8 219.7,40.6 220.1,40.5 220.4,40.4 220.8,40.2 221.1,40.1 221.5,40.0 221.8,39.9 222.2,39.7\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"105.8\" x2=\"288.0\" y2=\"105.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"14.0\" y1=\"147.2\" x2=\"288.0\" y2=\"147.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"115.8\" cy=\"105.8\" r=\"4.6\" fill=\"#d97706\"/><circle cx=\"88.7\" cy=\"147.2\" r=\"4.6\" fill=\"#d97706\"/><circle cx=\"100.0\" cy=\"126.5\" r=\"4.6\" fill=\"#d97706\"/><text x=\"266.0\" y=\"91.8\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y =</text><text x=\"276.0\" y=\"85.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"270.1\" y1=\"89.8\" x2=\"281.9\" y2=\"89.8\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"276.0\" y=\"99.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"258.0\" y=\"171.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = −</text><text x=\"268.0\" y=\"165.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"262.1\" y1=\"169.2\" x2=\"273.9\" y2=\"169.2\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"178.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"108.0\" y=\"142.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 0)</text><text x=\"121.8\" y=\"79.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1.40, 0.33)</text><text x=\"80.7\" y=\"175.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0.72, −0.33)</text><text x=\"8\" y=\"22\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#1e293b\">A</text></g><g transform=\"translate(317,3)\"><rect x=\"-3\" y=\"-3\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"8.0\" y1=\"126.5\" x2=\"292.0\" y2=\"126.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"224.0\" x2=\"60.0\" y2=\"12.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"122.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"56.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"64.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"141.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"69.0\" y=\"22.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"68.1,225.6 68.4,223.0 68.8,220.5 69.1,218.1 69.5,215.8 69.8,213.6 70.2,211.5 70.5,209.4 70.9,207.4 71.2,205.4 71.5,203.6 71.9,201.7 72.2,200.0 72.6,198.2 72.9,196.6 73.3,194.9 73.6,193.3 74.0,191.8 74.3,190.3 74.6,188.8 75.0,187.4 75.3,186.0 75.7,184.6 76.0,183.2 76.4,181.9 76.7,180.6 77.1,179.4 77.4,178.1 77.7,176.9 78.1,175.7 78.4,174.5 78.8,173.4 79.1,172.3 79.5,171.1 79.8,170.1 80.2,169.0 80.5,167.9 80.8,166.9 81.2,165.9 81.5,164.9 81.9,163.9 82.2,162.9 82.6,162.0 82.9,161.0 83.3,160.1 83.6,159.2 83.9,158.3 84.3,157.4 84.6,156.5 85.0,155.7 85.3,154.8 85.7,154.0 86.0,153.2 86.4,152.4 86.7,151.5 87.0,150.8 87.4,150.0 87.7,149.2 88.1,148.4 88.4,147.7 88.8,146.9 89.1,146.2 89.5,145.5 89.8,144.7 90.2,144.0 90.5,143.3 90.8,142.6 91.2,141.9 91.5,141.3 91.9,140.6 92.2,139.9 92.6,139.3 92.9,138.6 93.3,138.0 93.6,137.3 93.9,136.7 94.3,136.1 94.6,135.4 95.0,134.8 95.3,134.2 95.7,133.6 96.0,133.0 96.4,132.4 96.7,131.8 97.0,131.3 97.4,130.7 97.7,130.1 98.1,129.6 98.4,129.0 98.8,128.4 99.1,127.9 99.5,127.3 99.8,126.8 100.1,126.3 100.5,125.7 100.8,125.2 101.2,124.7 101.5,124.2 101.9,123.7 102.2,123.2 102.6,122.7 102.9,122.2 103.2,121.7 103.6,121.2 103.9,120.7 104.3,120.2 104.6,119.7 105.0,119.2 105.3,118.8 105.7,118.3 106.0,117.8 106.4,117.4 106.7,116.9 107.0,116.4 107.4,116.0 107.7,115.5 108.1,115.1 108.4,114.7 108.8,114.2 109.1,113.8 109.5,113.3 109.8,112.9 110.1,112.5 110.5,112.1 110.8,111.6 111.2,111.2 111.5,110.8 111.9,110.4 112.2,110.0 112.6,109.6 112.9,109.2 113.2,108.8 113.6,108.4 113.9,108.0 114.3,107.6 114.6,107.2 115.0,106.8 115.3,106.4 115.7,106.0 116.0,105.6 116.3,105.3 116.7,104.9 117.0,104.5 117.4,104.1 117.7,103.8 118.1,103.4 118.4,103.0 118.8,102.7 119.1,102.3 119.4,101.9 119.8,101.6 120.1,101.2 120.5,100.9 120.8,100.5 121.2,100.2 121.5,99.8 121.9,99.5 122.2,99.1 122.6,98.8 122.9,98.4 123.2,98.1 123.6,97.8 123.9,97.4 124.3,97.1 124.6,96.8 125.0,96.4 125.3,96.1 125.7,95.8 126.0,95.5 126.3,95.1 126.7,94.8 127.0,94.5 127.4,94.2 127.7,93.9 128.1,93.5 128.4,93.2 128.8,92.9 129.1,92.6 129.4,92.3 129.8,92.0 130.1,91.7 130.5,91.4 130.8,91.1 131.2,90.8 131.5,90.5 131.9,90.2 132.2,89.9 132.5,89.6 132.9,89.3 133.2,89.0 133.6,88.7 133.9,88.4 134.3,88.1 134.6,87.8 135.0,87.6 135.3,87.3 135.6,87.0 136.0,86.7 136.3,86.4 136.7,86.2 137.0,85.9 137.4,85.6 137.7,85.3 138.1,85.0 138.4,84.8 138.8,84.5 139.1,84.2 139.4,84.0 139.8,83.7 140.1,83.4 140.5,83.2 140.8,82.9 141.2,82.6 141.5,82.4 141.9,82.1 142.2,81.8 142.5,81.6 142.9,81.3 143.2,81.1 143.6,80.8 143.9,80.6 144.3,80.3 144.6,80.1 145.0,79.8 145.3,79.5 145.6,79.3 146.0,79.0 146.3,78.8 146.7,78.6 147.0,78.3 147.4,78.1 147.7,77.8 148.1,77.6 148.4,77.3 148.7,77.1 149.1,76.9 149.4,76.6 149.8,76.4 150.1,76.1 150.5,75.9 150.8,75.7 151.2,75.4 151.5,75.2 151.8,75.0 152.2,74.7 152.5,74.5 152.9,74.3 153.2,74.0 153.6,73.8 153.9,73.6 154.3,73.4 154.6,73.1 154.9,72.9 155.3,72.7 155.6,72.5 156.0,72.2 156.3,72.0 156.7,71.8 157.0,71.6 157.4,71.3 157.7,71.1 158.1,70.9 158.4,70.7 158.7,70.5 159.1,70.3 159.4,70.0 159.8,69.8 160.1,69.6 160.5,69.4 160.8,69.2 161.2,69.0 161.5,68.8 161.8,68.6 162.2,68.3 162.5,68.1 162.9,67.9 163.2,67.7 163.6,67.5 163.9,67.3 164.3,67.1 164.6,66.9 164.9,66.7 165.3,66.5 165.6,66.3 166.0,66.1 166.3,65.9 166.7,65.7 167.0,65.5 167.4,65.3 167.7,65.1 168.0,64.9 168.4,64.7 168.7,64.5 169.1,64.3 169.4,64.1 169.8,63.9 170.1,63.7 170.5,63.5 170.8,63.3 171.1,63.1 171.5,62.9 171.8,62.8 172.2,62.6 172.5,62.4 172.9,62.2 173.2,62.0 173.6,61.8 173.9,61.6 174.3,61.4 174.6,61.2 174.9,61.1 175.3,60.9 175.6,60.7 176.0,60.5 176.3,60.3 176.7,60.1 177.0,60.0 177.4,59.8 177.7,59.6 178.0,59.4 178.4,59.2 178.7,59.0 179.1,58.9 179.4,58.7 179.8,58.5 180.1,58.3 180.5,58.2 180.8,58.0 181.1,57.8 181.5,57.6 181.8,57.4 182.2,57.3 182.5,57.1 182.9,56.9 183.2,56.7 183.6,56.6 183.9,56.4 184.2,56.2 184.6,56.1 184.9,55.9 185.3,55.7 185.6,55.5 186.0,55.4 186.3,55.2 186.7,55.0 187.0,54.9 187.3,54.7 187.7,54.5 188.0,54.4 188.4,54.2 188.7,54.0 189.1,53.9 189.4,53.7 189.8,53.5 190.1,53.4 190.4,53.2 190.8,53.0 191.1,52.9 191.5,52.7 191.8,52.6 192.2,52.4 192.5,52.2 192.9,52.1 193.2,51.9 193.6,51.8 193.9,51.6 194.2,51.4 194.6,51.3 194.9,51.1 195.3,51.0 195.6,50.8 196.0,50.6 196.3,50.5 196.7,50.3 197.0,50.2 197.3,50.0 197.7,49.9 198.0,49.7 198.4,49.6 198.7,49.4 199.1,49.2 199.4,49.1 199.8,48.9 200.1,48.8 200.4,48.6 200.8,48.5 201.1,48.3 201.5,48.2 201.8,48.0 202.2,47.9 202.5,47.7 202.9,47.6 203.2,47.4 203.5,47.3 203.9,47.1 204.2,47.0 204.6,46.8 204.9,46.7 205.3,46.5 205.6,46.4 206.0,46.2 206.3,46.1 206.6,46.0 207.0,45.8 207.3,45.7 207.7,45.5 208.0,45.4 208.4,45.2 208.7,45.1 209.1,44.9 209.4,44.8 209.8,44.7 210.1,44.5 210.4,44.4 210.8,44.2 211.1,44.1 211.5,43.9 211.8,43.8 212.2,43.7 212.5,43.5 212.9,43.4 213.2,43.2 213.5,43.1 213.9,43.0 214.2,42.8 214.6,42.7 214.9,42.5 215.3,42.4 215.6,42.3 216.0,42.1 216.3,42.0 216.6,41.9 217.0,41.7 217.3,41.6 217.7,41.5 218.0,41.3 218.4,41.2 218.7,41.1 219.1,40.9 219.4,40.8 219.7,40.6 220.1,40.5 220.4,40.4 220.8,40.2 221.1,40.1 221.5,40.0 221.8,39.9 222.2,39.7\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"100.0\" cy=\"126.5\" r=\"4.6\" fill=\"#d97706\"/><text x=\"108.0\" y=\"142.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 0)</text><text x=\"8\" y=\"22\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#1e293b\">B</text></g><g transform=\"translate(3,247)\"><rect x=\"-3\" y=\"-3\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"8.0\" y1=\"126.5\" x2=\"292.0\" y2=\"126.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"224.0\" x2=\"60.0\" y2=\"12.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"122.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"56.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"64.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"141.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"69.0\" y=\"22.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"-112.0,125.7 -111.6,125.7 -111.2,125.6 -110.9,125.6 -110.5,125.6 -110.1,125.6 -109.7,125.6 -109.3,125.6 -109.0,125.6 -108.6,125.6 -108.2,125.6 -107.8,125.6 -107.4,125.6 -107.1,125.5 -106.7,125.5 -106.3,125.5 -105.9,125.5 -105.5,125.5 -105.2,125.5 -104.8,125.5 -104.4,125.5 -104.0,125.5 -103.6,125.5 -103.3,125.5 -102.9,125.4 -102.5,125.4 -102.1,125.4 -101.7,125.4 -101.4,125.4 -101.0,125.4 -100.6,125.4 -100.2,125.4 -99.8,125.4 -99.5,125.3 -99.1,125.3 -98.7,125.3 -98.3,125.3 -97.9,125.3 -97.6,125.3 -97.2,125.3 -96.8,125.3 -96.4,125.3 -96.0,125.2 -95.7,125.2 -95.3,125.2 -94.9,125.2 -94.5,125.2 -94.1,125.2 -93.8,125.2 -93.4,125.2 -93.0,125.1 -92.6,125.1 -92.2,125.1 -91.9,125.1 -91.5,125.1 -91.1,125.1 -90.7,125.1 -90.3,125.1 -90.0,125.0 -89.6,125.0 -89.2,125.0 -88.8,125.0 -88.4,125.0 -88.1,125.0 -87.7,125.0 -87.3,124.9 -86.9,124.9 -86.5,124.9 -86.2,124.9 -85.8,124.9 -85.4,124.9 -85.0,124.8 -84.6,124.8 -84.3,124.8 -83.9,124.8 -83.5,124.8 -83.1,124.8 -82.7,124.8 -82.4,124.7 -82.0,124.7 -81.6,124.7 -81.2,124.7 -80.8,124.7 -80.5,124.6 -80.1,124.6 -79.7,124.6 -79.3,124.6 -78.9,124.6 -78.6,124.6 -78.2,124.5 -77.8,124.5 -77.4,124.5 -77.0,124.5 -76.7,124.5 -76.3,124.4 -75.9,124.4 -75.5,124.4 -75.1,124.4 -74.8,124.4 -74.4,124.3 -74.0,124.3 -73.6,124.3 -73.2,124.3 -72.9,124.3 -72.5,124.2 -72.1,124.2 -71.7,124.2 -71.3,124.2 -71.0,124.2 -70.6,124.1 -70.2,124.1 -69.8,124.1 -69.4,124.1 -69.1,124.0 -68.7,124.0 -68.3,124.0 -67.9,124.0 -67.5,123.9 -67.2,123.9 -66.8,123.9 -66.4,123.9 -66.0,123.8 -65.6,123.8 -65.3,123.8 -64.9,123.8 -64.5,123.7 -64.1,123.7 -63.7,123.7 -63.4,123.7 -63.0,123.6 -62.6,123.6 -62.2,123.6 -61.8,123.6 -61.5,123.5 -61.1,123.5 -60.7,123.5 -60.3,123.4 -59.9,123.4 -59.6,123.4 -59.2,123.3 -58.8,123.3 -58.4,123.3 -58.0,123.3 -57.7,123.2 -57.3,123.2 -56.9,123.2 -56.5,123.1 -56.1,123.1 -55.8,123.1 -55.4,123.0 -55.0,123.0 -54.6,123.0 -54.2,122.9 -53.9,122.9 -53.5,122.9 -53.1,122.8 -52.7,122.8 -52.3,122.8 -52.0,122.7 -51.6,122.7 -51.2,122.7 -50.8,122.6 -50.4,122.6 -50.1,122.5 -49.7,122.5 -49.3,122.5 -48.9,122.4 -48.5,122.4 -48.2,122.3 -47.8,122.3 -47.4,122.3 -47.0,122.2 -46.6,122.2 -46.3,122.1 -45.9,122.1 -45.5,122.1 -45.1,122.0 -44.7,122.0 -44.4,121.9 -44.0,121.9 -43.6,121.8 -43.2,121.8 -42.8,121.8 -42.5,121.7 -42.1,121.7 -41.7,121.6 -41.3,121.6 -40.9,121.5 -40.6,121.5 -40.2,121.4 -39.8,121.4 -39.4,121.3 -39.0,121.3 -38.7,121.2 -38.3,121.2 -37.9,121.1 -37.5,121.1 -37.1,121.0 -36.8,121.0 -36.4,120.9 -36.0,120.9 -35.6,120.8 -35.2,120.8 -34.9,120.7 -34.5,120.7 -34.1,120.6 -33.7,120.5 -33.3,120.5 -33.0,120.4 -32.6,120.4 -32.2,120.3 -31.8,120.3 -31.4,120.2 -31.1,120.1 -30.7,120.1 -30.3,120.0 -29.9,120.0 -29.5,119.9 -29.2,119.8 -28.8,119.8 -28.4,119.7 -28.0,119.6 -27.6,119.6 -27.3,119.5 -26.9,119.4 -26.5,119.4 -26.1,119.3 -25.7,119.2 -25.4,119.2 -25.0,119.1 -24.6,119.0 -24.2,118.9 -23.8,118.9 -23.5,118.8 -23.1,118.7 -22.7,118.7 -22.3,118.6 -21.9,118.5 -21.6,118.4 -21.2,118.4 -20.8,118.3 -20.4,118.2 -20.0,118.1 -19.7,118.0 -19.3,118.0 -18.9,117.9 -18.5,117.8 -18.1,117.7 -17.8,117.6 -17.4,117.5 -17.0,117.5 -16.6,117.4 -16.2,117.3 -15.9,117.2 -15.5,117.1 -15.1,117.0 -14.7,116.9 -14.3,116.8 -14.0,116.7 -13.6,116.6 -13.2,116.6 -12.8,116.5 -12.4,116.4 -12.1,116.3 -11.7,116.2 -11.3,116.1 -10.9,116.0 -10.5,115.9 -10.2,115.8 -9.8,115.7 -9.4,115.6 -9.0,115.5 -8.6,115.4 -8.3,115.2 -7.9,115.1 -7.5,115.0 -7.1,114.9 -6.7,114.8 -6.4,114.7 -6.0,114.6 -5.6,114.5 -5.2,114.4 -4.8,114.2 -4.5,114.1 -4.1,114.0 -3.7,113.9 -3.3,113.8 -2.9,113.6 -2.6,113.5 -2.2,113.4 -1.8,113.3 -1.4,113.1 -1.0,113.0 -0.7,112.9 -0.3,112.8 0.1,112.6 0.5,112.5 0.9,112.4 1.2,112.2 1.6,112.1 2.0,112.0 2.4,111.8 2.8,111.7 3.1,111.5 3.5,111.4 3.9,111.2 4.3,111.1 4.7,111.0 5.0,110.8 5.4,110.7 5.8,110.5 6.2,110.4 6.6,110.2 6.9,110.0 7.3,109.9 7.7,109.7 8.1,109.6 8.5,109.4 8.8,109.2 9.2,109.1 9.6,108.9 10.0,108.7 10.4,108.6 10.7,108.4 11.1,108.2 11.5,108.1 11.9,107.9 12.3,107.7 12.6,107.5 13.0,107.3 13.4,107.2 13.8,107.0 14.2,106.8 14.5,106.6 14.9,106.4 15.3,106.2 15.7,106.0 16.1,105.8 16.4,105.6 16.8,105.4 17.2,105.2 17.6,105.0 18.0,104.8 18.3,104.6 18.7,104.4 19.1,104.2 19.5,104.0 19.9,103.8 20.2,103.6 20.6,103.3 21.0,103.1 21.4,102.9 21.8,102.7 22.1,102.4 22.5,102.2 22.9,102.0 23.3,101.7 23.7,101.5 24.0,101.3 24.4,101.0 24.8,100.8 25.2,100.5 25.6,100.3 25.9,100.0 26.3,99.8 26.7,99.5 27.1,99.3 27.5,99.0 27.8,98.8 28.2,98.5 28.6,98.2 29.0,98.0 29.4,97.7 29.7,97.4 30.1,97.1 30.5,96.8 30.9,96.6 31.3,96.3 31.6,96.0 32.0,95.7 32.4,95.4 32.8,95.1 33.2,94.8 33.5,94.5 33.9,94.2 34.3,93.9 34.7,93.6 35.1,93.3 35.4,92.9 35.8,92.6 36.2,92.3 36.6,92.0 37.0,91.6 37.3,91.3 37.7,91.0 38.1,90.6 38.5,90.3 38.9,90.0 39.2,89.6 39.6,89.3 40.0,88.9 40.4,88.5 40.8,88.2 41.1,87.8 41.5,87.4 41.9,87.1 42.3,86.7 42.7,86.3 43.0,85.9 43.4,85.5 43.8,85.1 44.2,84.8 44.6,84.4 44.9,84.0 45.3,83.5 45.7,83.1 46.1,82.7 46.5,82.3 46.8,81.9 47.2,81.5 47.6,81.0 48.0,80.6 48.4,80.2 48.7,79.7 49.1,79.3 49.5,78.8 49.9,78.4 50.3,77.9 50.6,77.4 51.0,77.0 51.4,76.5 51.8,76.0 52.2,75.5 52.5,75.0 52.9,74.6 53.3,74.1 53.7,73.6 54.1,73.1 54.4,72.5 54.8,72.0 55.2,71.5 55.6,71.0 56.0,70.5 56.3,69.9 56.7,69.4 57.1,68.8 57.5,68.3 57.9,67.7 58.2,67.2 58.6,66.6 59.0,66.0 59.4,65.5 59.8,64.9 60.1,64.3 60.5,63.7 60.9,63.1 61.3,62.5 61.7,61.9 62.0,61.3 62.4,60.6 62.8,60.0 63.2,59.4 63.6,58.7 63.9,58.1 64.3,57.4 64.7,56.8 65.1,56.1 65.5,55.4 65.8,54.8 66.2,54.1 66.6,53.4 67.0,52.7 67.4,52.0 67.7,51.3 68.1,50.5 68.5,49.8 68.9,49.1 69.3,48.3 69.6,47.6 70.0,46.9 70.4,46.1 70.8,45.3 71.2,44.5 71.5,43.8 71.9,43.0 72.3,42.2 72.7,41.4 73.1,40.6 73.4,39.7\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"105.8\" x2=\"288.0\" y2=\"105.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"14.0\" y1=\"147.2\" x2=\"288.0\" y2=\"147.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"16.1\" cy=\"105.8\" r=\"4.6\" fill=\"#d97706\"/><circle cx=\"60.0\" cy=\"64.5\" r=\"4.6\" fill=\"#d97706\"/><text x=\"68.0\" y=\"58.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(0, 1)</text><text x=\"24.1\" y=\"93.8\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(−1.10, 0.33)</text><text x=\"8\" y=\"22\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#1e293b\">C</text></g><g transform=\"translate(317,247)\"><rect x=\"-3\" y=\"-3\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#fff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"8.0\" y1=\"126.5\" x2=\"292.0\" y2=\"126.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"224.0\" x2=\"60.0\" y2=\"12.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"122.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"126.5\" x2=\"285.1\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"56.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"12.0\" x2=\"64.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"141.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"69.0\" y=\"22.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"70.2,41.5 70.5,43.6 70.9,45.6 71.2,47.6 71.5,49.4 71.9,51.3 72.2,53.0 72.6,54.8 72.9,56.4 73.3,58.1 73.6,59.7 74.0,61.2 74.3,62.7 74.6,64.2 75.0,65.6 75.3,67.0 75.7,68.4 76.0,69.8 76.4,71.1 76.7,72.4 77.1,73.6 77.4,74.9 77.7,76.1 78.1,77.3 78.4,78.5 78.8,79.6 79.1,80.7 79.5,81.9 79.8,82.9 80.2,84.0 80.5,85.1 80.8,86.1 81.2,87.1 81.5,88.1 81.9,89.1 82.2,90.1 82.6,91.0 82.9,92.0 83.3,92.9 83.6,93.8 83.9,94.7 84.3,95.6 84.6,96.5 85.0,97.3 85.3,98.2 85.7,99.0 86.0,99.8 86.4,100.6 86.7,101.5 87.0,102.2 87.4,103.0 87.7,103.8 88.1,104.6 88.4,105.3 88.8,106.1 89.1,106.8 89.5,107.5 89.8,108.3 90.2,109.0 90.5,109.7 90.8,110.4 91.2,111.1 91.5,111.7 91.9,112.4 92.2,113.1 92.6,113.7 92.9,114.4 93.3,115.0 93.6,115.7 93.9,116.3 94.3,116.9 94.6,117.6 95.0,118.2 95.3,118.8 95.7,119.4 96.0,120.0 96.4,120.6 96.7,121.2 97.0,121.7 97.4,122.3 97.7,122.9 98.1,123.4 98.4,124.0 98.8,124.6 99.1,125.1 99.5,125.7 99.8,126.2 100.1,126.7 100.5,127.3 100.8,127.8 101.2,128.3 101.5,128.8 101.9,129.3 102.2,129.8 102.6,130.3 102.9,130.8 103.2,131.3 103.6,131.8 103.9,132.3 104.3,132.8 104.6,133.3 105.0,133.8 105.3,134.2 105.7,134.7 106.0,135.2 106.4,135.6 106.7,136.1 107.0,136.6 107.4,137.0 107.7,137.5 108.1,137.9 108.4,138.3 108.8,138.8 109.1,139.2 109.5,139.7 109.8,140.1 110.1,140.5 110.5,140.9 110.8,141.4 111.2,141.8 111.5,142.2 111.9,142.6 112.2,143.0 112.6,143.4 112.9,143.8 113.2,144.2 113.6,144.6 113.9,145.0 114.3,145.4 114.6,145.8 115.0,146.2 115.3,146.6 115.7,147.0 116.0,147.4 116.3,147.7 116.7,148.1 117.0,148.5 117.4,148.9 117.7,149.2 118.1,149.6 118.4,150.0 118.8,150.3 119.1,150.7 119.4,151.1 119.8,151.4 120.1,151.8 120.5,152.1 120.8,152.5 121.2,152.8 121.5,153.2 121.9,153.5 122.2,153.9 122.6,154.2 122.9,154.6 123.2,154.9 123.6,155.2 123.9,155.6 124.3,155.9 124.6,156.2 125.0,156.6 125.3,156.9 125.7,157.2 126.0,157.5 126.3,157.9 126.7,158.2 127.0,158.5 127.4,158.8 127.7,159.1 128.1,159.5 128.4,159.8 128.8,160.1 129.1,160.4 129.4,160.7 129.8,161.0 130.1,161.3 130.5,161.6 130.8,161.9 131.2,162.2 131.5,162.5 131.9,162.8 132.2,163.1 132.5,163.4 132.9,163.7 133.2,164.0 133.6,164.3 133.9,164.6 134.3,164.9 134.6,165.2 135.0,165.4 135.3,165.7 135.6,166.0 136.0,166.3 136.3,166.6 136.7,166.8 137.0,167.1 137.4,167.4 137.7,167.7 138.1,168.0 138.4,168.2 138.8,168.5 139.1,168.8 139.4,169.0 139.8,169.3 140.1,169.6 140.5,169.8 140.8,170.1 141.2,170.4 141.5,170.6 141.9,170.9 142.2,171.2 142.5,171.4 142.9,171.7 143.2,171.9 143.6,172.2 143.9,172.4 144.3,172.7 144.6,172.9 145.0,173.2 145.3,173.5 145.6,173.7 146.0,174.0 146.3,174.2 146.7,174.4 147.0,174.7 147.4,174.9 147.7,175.2 148.1,175.4 148.4,175.7 148.7,175.9 149.1,176.1 149.4,176.4 149.8,176.6 150.1,176.9 150.5,177.1 150.8,177.3 151.2,177.6 151.5,177.8 151.8,178.0 152.2,178.3 152.5,178.5 152.9,178.7 153.2,179.0 153.6,179.2 153.9,179.4 154.3,179.6 154.6,179.9 154.9,180.1 155.3,180.3 155.6,180.5 156.0,180.8 156.3,181.0 156.7,181.2 157.0,181.4 157.4,181.7 157.7,181.9 158.1,182.1 158.4,182.3 158.7,182.5 159.1,182.7 159.4,183.0 159.8,183.2 160.1,183.4 160.5,183.6 160.8,183.8 161.2,184.0 161.5,184.2 161.8,184.4 162.2,184.7 162.5,184.9 162.9,185.1 163.2,185.3 163.6,185.5 163.9,185.7 164.3,185.9 164.6,186.1 164.9,186.3 165.3,186.5 165.6,186.7 166.0,186.9 166.3,187.1 166.7,187.3 167.0,187.5 167.4,187.7 167.7,187.9 168.0,188.1 168.4,188.3 168.7,188.5 169.1,188.7 169.4,188.9 169.8,189.1 170.1,189.3 170.5,189.5 170.8,189.7 171.1,189.9 171.5,190.1 171.8,190.2 172.2,190.4 172.5,190.6 172.9,190.8 173.2,191.0 173.6,191.2 173.9,191.4 174.3,191.6 174.6,191.8 174.9,191.9 175.3,192.1 175.6,192.3 176.0,192.5 176.3,192.7 176.7,192.9 177.0,193.0 177.4,193.2 177.7,193.4 178.0,193.6 178.4,193.8 178.7,194.0 179.1,194.1 179.4,194.3 179.8,194.5 180.1,194.7 180.5,194.8 180.8,195.0 181.1,195.2 181.5,195.4 181.8,195.6 182.2,195.7 182.5,195.9 182.9,196.1 183.2,196.3 183.6,196.4 183.9,196.6 184.2,196.8 184.6,196.9 184.9,197.1 185.3,197.3 185.6,197.5 186.0,197.6 186.3,197.8 186.7,198.0 187.0,198.1 187.3,198.3 187.7,198.5 188.0,198.6 188.4,198.8 188.7,199.0 189.1,199.1 189.4,199.3 189.8,199.5 190.1,199.6 190.4,199.8 190.8,200.0 191.1,200.1 191.5,200.3 191.8,200.4 192.2,200.6 192.5,200.8 192.9,200.9 193.2,201.1 193.6,201.2 193.9,201.4 194.2,201.6 194.6,201.7 194.9,201.9 195.3,202.0 195.6,202.2 196.0,202.4 196.3,202.5 196.7,202.7 197.0,202.8 197.3,203.0 197.7,203.1 198.0,203.3 198.4,203.4 198.7,203.6 199.1,203.8 199.4,203.9 199.8,204.1 200.1,204.2 200.4,204.4 200.8,204.5 201.1,204.7 201.5,204.8 201.8,205.0 202.2,205.1 202.5,205.3 202.9,205.4 203.2,205.6 203.5,205.7 203.9,205.9 204.2,206.0 204.6,206.2 204.9,206.3 205.3,206.5 205.6,206.6 206.0,206.8 206.3,206.9 206.6,207.0 207.0,207.2 207.3,207.3 207.7,207.5 208.0,207.6 208.4,207.8 208.7,207.9 209.1,208.1 209.4,208.2 209.8,208.3 210.1,208.5 210.4,208.6 210.8,208.8 211.1,208.9 211.5,209.1 211.8,209.2 212.2,209.3 212.5,209.5 212.9,209.6 213.2,209.8 213.5,209.9 213.9,210.0 214.2,210.2 214.6,210.3 214.9,210.5 215.3,210.6 215.6,210.7 216.0,210.9 216.3,211.0 216.6,211.1 217.0,211.3 217.3,211.4 217.7,211.5 218.0,211.7 218.4,211.8 218.7,211.9 219.1,212.1 219.4,212.2 219.7,212.4 220.1,212.5 220.4,212.6 220.8,212.8 221.1,212.9 221.5,213.0 221.8,213.1 222.2,213.3 222.5,213.4 222.8,213.5 223.2,213.7 223.5,213.8 223.9,213.9 224.2,214.1 224.6,214.2 224.9,214.3 225.3,214.5 225.6,214.6 226.0,214.7 226.3,214.8 226.6,215.0 227.0,215.1 227.3,215.2 227.7,215.4 228.0,215.5 228.4,215.6 228.7,215.7 229.1,215.9 229.4,216.0 229.7,216.1 230.1,216.2 230.4,216.4 230.8,216.5 231.1,216.6 231.5,216.7 231.8,216.9 232.2,217.0 232.5,217.1 232.8,217.2 233.2,217.4 233.5,217.5 233.9,217.6 234.2,217.7 234.6,217.9 234.9,218.0 235.3,218.1 235.6,218.2 235.9,218.3 236.3,218.5 236.6,218.6 237.0,218.7 237.3,218.8 237.7,218.9 238.0,219.1 238.4,219.2 238.7,219.3 239.0,219.4 239.4,219.5 239.7,219.7 240.1,219.8 240.4,219.9 240.8,220.0 241.1,220.1 241.5,220.3 241.8,220.4 242.2,220.5 242.5,220.6 242.8,220.7 243.2,220.8 243.5,221.0 243.9,221.1 244.2,221.2 244.6,221.3 244.9,221.4 245.3,221.5 245.6,221.7 245.9,221.8 246.3,221.9 246.6,222.0 247.0,222.1 247.3,222.2 247.7,222.3 248.0,222.5 248.4,222.6 248.7,222.7 249.0,222.8 249.4,222.9 249.7,223.0 250.1,223.1 250.4,223.2 250.8,223.4 251.1,223.5 251.5,223.6 251.8,223.7 252.1,223.8 252.5,223.9 252.8,224.0 253.2,224.1 253.5,224.2 253.9,224.4 254.2,224.5 254.6,224.6 254.9,224.7 255.2,224.8 255.6,224.9 255.9,225.0 256.3,225.1 256.6,225.2 257.0,225.3 257.3,225.4 257.7,225.6 258.0,225.7\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"105.8\" x2=\"288.0\" y2=\"105.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"14.0\" y1=\"147.2\" x2=\"288.0\" y2=\"147.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"88.7\" cy=\"105.8\" r=\"4.6\" fill=\"#d97706\"/><circle cx=\"115.8\" cy=\"147.2\" r=\"4.6\" fill=\"#d97706\"/><circle cx=\"100.0\" cy=\"126.5\" r=\"4.6\" fill=\"#d97706\"/><text x=\"266.0\" y=\"91.8\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y =</text><text x=\"276.0\" y=\"85.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"270.1\" y1=\"89.8\" x2=\"281.9\" y2=\"89.8\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"276.0\" y=\"99.3\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"258.0\" y=\"171.2\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = −</text><text x=\"268.0\" y=\"165.2\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"262.1\" y1=\"169.2\" x2=\"273.9\" y2=\"169.2\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"178.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"108.0\" y=\"118.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 0)</text><text x=\"8\" y=\"22\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"19\" font-weight=\"800\" fill=\"#1e293b\">D</text></g></svg>"
+          },
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": 0,
+          "hint": "Draw \\(y=\\ln x\\) (domain \\(x>0\\), \\(x\\)-intercept at \\(x=1\\), increasing, vertical asymptote \\(x=0\\)) and the two horizontal lines. Solve \\(\\ln x=\\pm\\dfrac{1}{3}\\) for the intersection \\(x\\)-values using \\(\\ln x=k\\Rightarrow x=e^{k}\\).",
+          "steps": [
+            {
+              "explain": "\\(y=\\ln x\\): passes through \\((1,0)\\) (\\(\\ln1=0\\)), is increasing, and is only defined for \\(x>0\\) (asymptote \\(x=0\\)).",
+              "work": "\\((1,0)\\)"
+            },
+            {
+              "explain": "Intersection with \\(y=\\dfrac{1}{3}\\): \\(\\ln x=\\dfrac{1}{3}\\Rightarrow x=e^{\\frac{1}{3}}\\approx1.40\\).",
+              "work": "\\(\\left(e^{\\frac{1}{3}},\\dfrac{1}{3}\\right)\\approx(1.40,\\,0.33)\\)"
+            },
+            {
+              "explain": "Intersection with \\(y=-\\dfrac{1}{3}\\): \\(\\ln x=-\\dfrac{1}{3}\\Rightarrow x=e^{-\\frac{1}{3}}\\approx0.72\\).",
+              "work": "\\(\\left(e^{-\\frac{1}{3}},-\\dfrac{1}{3}\\right)\\approx(0.72,\\,-0.33)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"8.0\" y1=\"126.5\" x2=\"352.0\" y2=\"126.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"224.0\" x2=\"70.0\" y2=\"12.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"126.5\" x2=\"345.1\" y2=\"122.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"352.0\" y1=\"126.5\" x2=\"345.1\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"12.0\" x2=\"66.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"12.0\" x2=\"74.0\" y2=\"18.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"354.0\" y=\"141.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"79.0\" y=\"22.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"79.1,237.0 79.5,233.9 79.9,230.9 80.3,228.1 80.7,225.4 81.1,222.8 81.5,220.2 81.9,217.8 82.3,215.4 82.8,213.2 83.2,211.0 83.6,208.8 84.0,206.7 84.4,204.7 84.8,202.8 85.2,200.9 85.6,199.0 86.0,197.2 86.4,195.4 86.8,193.7 87.3,192.0 87.7,190.4 88.1,188.8 88.5,187.2 88.9,185.7 89.3,184.2 89.7,182.7 90.1,181.3 90.5,179.9 90.9,178.5 91.3,177.2 91.7,175.8 92.2,174.5 92.6,173.3 93.0,172.0 93.4,170.8 93.8,169.6 94.2,168.4 94.6,167.2 95.0,166.0 95.4,164.9 95.8,163.8 96.2,162.7 96.6,161.6 97.1,160.5 97.5,159.5 97.9,158.5 98.3,157.4 98.7,156.4 99.1,155.5 99.5,154.5 99.9,153.5 100.3,152.6 100.7,151.6 101.1,150.7 101.5,149.8 102.0,148.9 102.4,148.0 102.8,147.1 103.2,146.3 103.6,145.4 104.0,144.6 104.4,143.7 104.8,142.9 105.2,142.1 105.6,141.3 106.0,140.5 106.4,139.7 106.9,138.9 107.3,138.1 107.7,137.4 108.1,136.6 108.5,135.9 108.9,135.1 109.3,134.4 109.7,133.7 110.1,133.0 110.5,132.2 110.9,131.5 111.3,130.8 111.8,130.2 112.2,129.5 112.6,128.8 113.0,128.1 113.4,127.5 113.8,126.8 114.2,126.2 114.6,125.5 115.0,124.9 115.4,124.3 115.8,123.6 116.3,123.0 116.7,122.4 117.1,121.8 117.5,121.2 117.9,120.6 118.3,120.0 118.7,119.4 119.1,118.8 119.5,118.2 119.9,117.7 120.3,117.1 120.7,116.5 121.2,116.0 121.6,115.4 122.0,114.8 122.4,114.3 122.8,113.8 123.2,113.2 123.6,112.7 124.0,112.1 124.4,111.6 124.8,111.1 125.2,110.6 125.6,110.1 126.1,109.6 126.5,109.0 126.9,108.5 127.3,108.0 127.7,107.5 128.1,107.0 128.5,106.6 128.9,106.1 129.3,105.6 129.7,105.1 130.1,104.6 130.5,104.2 131.0,103.7 131.4,103.2 131.8,102.8 132.2,102.3 132.6,101.8 133.0,101.4 133.4,100.9 133.8,100.5 134.2,100.0 134.6,99.6 135.0,99.1 135.4,98.7 135.9,98.3 136.3,97.8 136.7,97.4 137.1,97.0 137.5,96.6 137.9,96.1 138.3,95.7 138.7,95.3 139.1,94.9 139.5,94.5 139.9,94.1 140.4,93.6 140.8,93.2 141.2,92.8 141.6,92.4 142.0,92.0 142.4,91.6 142.8,91.3 143.2,90.9 143.6,90.5 144.0,90.1 144.4,89.7 144.8,89.3 145.3,88.9 145.7,88.6 146.1,88.2 146.5,87.8 146.9,87.4 147.3,87.1 147.7,86.7 148.1,86.3 148.5,86.0 148.9,85.6 149.3,85.2 149.7,84.9 150.2,84.5 150.6,84.2 151.0,83.8 151.4,83.5 151.8,83.1 152.2,82.8 152.6,82.4 153.0,82.1 153.4,81.7 153.8,81.4 154.2,81.0 154.6,80.7 155.1,80.4 155.5,80.0 155.9,79.7 156.3,79.4 156.7,79.0 157.1,78.7 157.5,78.4 157.9,78.0 158.3,77.7 158.7,77.4 159.1,77.1 159.5,76.8 160.0,76.4 160.4,76.1 160.8,75.8 161.2,75.5 161.6,75.2 162.0,74.9 162.4,74.6 162.8,74.2 163.2,73.9 163.6,73.6 164.0,73.3 164.5,73.0 164.9,72.7 165.3,72.4 165.7,72.1 166.1,71.8 166.5,71.5 166.9,71.2 167.3,70.9 167.7,70.6 168.1,70.4 168.5,70.1 168.9,69.8 169.4,69.5 169.8,69.2 170.2,68.9 170.6,68.6 171.0,68.3 171.4,68.1 171.8,67.8 172.2,67.5 172.6,67.2 173.0,66.9 173.4,66.7 173.8,66.4 174.3,66.1 174.7,65.8 175.1,65.6 175.5,65.3 175.9,65.0 176.3,64.8 176.7,64.5 177.1,64.2 177.5,64.0 177.9,63.7 178.3,63.4 178.7,63.2 179.2,62.9 179.6,62.6 180.0,62.4 180.4,62.1 180.8,61.9 181.2,61.6 181.6,61.3 182.0,61.1 182.4,60.8 182.8,60.6 183.2,60.3 183.6,60.1 184.1,59.8 184.5,59.6 184.9,59.3 185.3,59.1 185.7,58.8 186.1,58.6 186.5,58.3 186.9,58.1 187.3,57.8 187.7,57.6 188.1,57.4 188.5,57.1 189.0,56.9 189.4,56.6 189.8,56.4 190.2,56.2 190.6,55.9 191.0,55.7 191.4,55.5 191.8,55.2 192.2,55.0 192.6,54.7 193.0,54.5 193.5,54.3 193.9,54.1 194.3,53.8 194.7,53.6 195.1,53.4 195.5,53.1 195.9,52.9 196.3,52.7 196.7,52.5 197.1,52.2 197.5,52.0 197.9,51.8 198.4,51.6 198.8,51.3 199.2,51.1 199.6,50.9 200.0,50.7 200.4,50.5 200.8,50.2 201.2,50.0 201.6,49.8 202.0,49.6 202.4,49.4 202.8,49.1 203.3,48.9 203.7,48.7 204.1,48.5 204.5,48.3 204.9,48.1 205.3,47.9 205.7,47.7 206.1,47.4 206.5,47.2 206.9,47.0 207.3,46.8 207.7,46.6 208.2,46.4 208.6,46.2 209.0,46.0 209.4,45.8 209.8,45.6 210.2,45.4 210.6,45.2 211.0,45.0 211.4,44.8 211.8,44.6 212.2,44.4 212.6,44.2 213.1,44.0 213.5,43.8 213.9,43.6 214.3,43.4 214.7,43.2 215.1,43.0 215.5,42.8 215.9,42.6 216.3,42.4 216.7,42.2 217.1,42.0 217.6,41.8 218.0,41.6 218.4,41.4 218.8,41.2 219.2,41.0 219.6,40.8 220.0,40.6 220.4,40.5 220.8,40.3 221.2,40.1 221.6,39.9 222.0,39.7 222.5,39.5 222.9,39.3 223.3,39.1 223.7,39.0 224.1,38.8 224.5,38.6 224.9,38.4 225.3,38.2 225.7,38.0 226.1,37.8 226.5,37.7 226.9,37.5 227.4,37.3 227.8,37.1 228.2,36.9 228.6,36.8 229.0,36.6 229.4,36.4 229.8,36.2 230.2,36.0 230.6,35.9 231.0,35.7 231.4,35.5 231.8,35.3 232.3,35.2 232.7,35.0 233.1,34.8 233.5,34.6 233.9,34.4 234.3,34.3 234.7,34.1 235.1,33.9 235.5,33.8 235.9,33.6 236.3,33.4 236.7,33.2 237.2,33.1 237.6,32.9 238.0,32.7 238.4,32.6 238.8,32.4 239.2,32.2 239.6,32.0 240.0,31.9 240.4,31.7 240.8,31.5 241.2,31.4 241.7,31.2 242.1,31.0 242.5,30.9 242.9,30.7 243.3,30.5 243.7,30.4 244.1,30.2 244.5,30.1 244.9,29.9 245.3,29.7 245.7,29.6 246.1,29.4 246.6,29.2 247.0,29.1 247.4,28.9 247.8,28.8 248.2,28.6 248.6,28.4 249.0,28.3 249.4,28.1 249.8,28.0 250.2,27.8 250.6,27.6 251.0,27.5 251.5,27.3 251.9,27.2 252.3,27.0 252.7,26.9 253.1,26.7 253.5,26.5 253.9,26.4 254.3,26.2 254.7,26.1 255.1,25.9 255.5,25.8 255.9,25.6 256.4,25.5 256.8,25.3 257.2,25.2\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><line x1=\"14.0\" y1=\"103.2\" x2=\"348.0\" y2=\"103.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"14.0\" y1=\"149.8\" x2=\"348.0\" y2=\"149.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"101.5\" y1=\"149.8\" x2=\"101.5\" y2=\"126.5\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"131.4\" y1=\"103.2\" x2=\"131.4\" y2=\"126.5\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><circle cx=\"101.5\" cy=\"149.8\" r=\"5.4\" fill=\"#047857\"/><circle cx=\"131.4\" cy=\"103.2\" r=\"5.4\" fill=\"#047857\"/><circle cx=\"114.0\" cy=\"126.5\" r=\"5\" fill=\"#d97706\"/><text x=\"97.5\" y=\"118.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.72</text><text x=\"137.4\" y=\"118.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1.40</text><text x=\"114.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"101.5\" y1=\"176.5\" x2=\"131.4\" y2=\"176.5\" stroke=\"#047857\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"114.0\" y=\"194.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">between the two lines</text><line x1=\"101.5\" y1=\"166.5\" x2=\"101.5\" y2=\"182.5\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"131.4\" y1=\"166.5\" x2=\"131.4\" y2=\"182.5\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compare: only A has \\(\\ln x\\) with the lines at \\(y=\\pm\\dfrac{1}{3}\\) and both intersection points. B uses lines \\(y=\\pm3\\); C is \\(e^{x}\\); D is \\(-\\ln x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "On the same set of axes, sketch the graphs of",
+              "note": "\\(\\ln x=k\\Rightarrow x=e^{k}\\) gives the intersections."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Loreto Kirribilli",
             "grade": "11",
             "origin": "teacher"
           }
@@ -8563,6 +9482,191 @@
           "meta": {
             "source": "Barker College 2021 Year 11 Preliminary Mathematics Advanced",
             "school": "Barker College",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kambala2020p-q21",
+          "type": "mc",
+          "stem": "Use the formula \\(S=V_{0}(1-r)^{n}\\) to find correct to \\(2\\) decimal places the time (\\(n\\) years) it takes for an item with initial value \\(V_{0}=2000\\) dollars to depreciate to the value \\(S=100\\) dollars at an annual rate of depreciation \\(r=10\\%\\) .",
+          "difficulty": "medium",
+          "options": [
+            "\\(28.43\\) years",
+            "\\(0.05\\) years",
+            "\\(2.84\\) years",
+            "\\(44.52\\) years"
+          ],
+          "answer": 0,
+          "hint": "Substitute into the formula, DIVIDE by \\(2000\\) to isolate the power \\(0.9^{n}\\), then take logs of both sides so that the unknown index \\(n\\) comes down: \\(\\log a^{n}=n\\log a\\).",
+          "steps": [
+            {
+              "explain": "Write \\(r=10\\%=0.1\\), so \\(1-r=0.9\\). Substitute \\(S=100\\) and \\(V_{0}=2000\\).",
+              "work": "\\(100=2000(1-0.1)^{n}=2000(0.9)^{n}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2000\\).",
+              "work": "\\(\\dfrac{100}{2000}=0.9^{n}\\ \\Rightarrow\\ 0.05=0.9^{n}\\)"
+            },
+            {
+              "explain": "Take logs of both sides (any base; the calculator's \\(\\log\\) or \\(\\ln\\)).",
+              "work": "\\(\\log0.05=\\log0.9^{n}\\)"
+            },
+            {
+              "explain": "Log law: the index \\(n\\) comes down in front, \\(\\log a^{n}=n\\log a\\).",
+              "work": "\\(\\log0.05=n\\log0.9\\)"
+            },
+            {
+              "explain": "Divide by \\(\\log0.9\\) (a negative number; the negative of the top cancels it).",
+              "work": "\\(n=\\dfrac{\\log0.05}{\\log0.9}=\\dfrac{-1.3010}{-0.04576}\\)"
+            },
+            {
+              "explain": "Calculate and round to 2 decimal places.",
+              "work": "\\(n\\approx28.43\\ \\text{years}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"6.0\" y1=\"205.0\" x2=\"334.0\" y2=\"205.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"49.2\" y1=\"244.0\" x2=\"49.2\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"205.0\" x2=\"327.1\" y2=\"201.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"205.0\" x2=\"327.1\" y2=\"209.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"49.2\" y1=\"6.0\" x2=\"45.2\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"49.2\" y1=\"6.0\" x2=\"53.2\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"220.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">n</text><text x=\"58.2\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">S</text><polyline points=\"49.2,45.0 49.7,46.3 50.2,47.7 50.8,49.0 51.3,50.3 51.8,51.6 52.3,52.9 52.8,54.2 53.3,55.4 53.8,56.7 54.3,57.9 54.8,59.2 55.3,60.4 55.8,61.6 56.3,62.8 56.9,64.0 57.4,65.2 57.9,66.4 58.4,67.5 58.9,68.7 59.4,69.8 59.9,71.0 60.4,72.1 60.9,73.2 61.4,74.3 61.9,75.4 62.4,76.5 63.0,77.6 63.5,78.6 64.0,79.7 64.5,80.7 65.0,81.8 65.5,82.8 66.0,83.9 66.5,84.9 67.0,85.9 67.5,86.9 68.0,87.9 68.5,88.9 69.1,89.8 69.6,90.8 70.1,91.8 70.6,92.7 71.1,93.6 71.6,94.6 72.1,95.5 72.6,96.4 73.1,97.3 73.6,98.2 74.1,99.1 74.7,100.0 75.2,100.9 75.7,101.8 76.2,102.6 76.7,103.5 77.2,104.4 77.7,105.2 78.2,106.0 78.7,106.9 79.2,107.7 79.7,108.5 80.2,109.3 80.8,110.1 81.3,110.9 81.8,111.7 82.3,112.5 82.8,113.3 83.3,114.0 83.8,114.8 84.3,115.6 84.8,116.3 85.3,117.1 85.8,117.8 86.3,118.5 86.9,119.2 87.4,120.0 87.9,120.7 88.4,121.4 88.9,122.1 89.4,122.8 89.9,123.5 90.4,124.2 90.9,124.8 91.4,125.5 91.9,126.2 92.5,126.8 93.0,127.5 93.5,128.1 94.0,128.8 94.5,129.4 95.0,130.1 95.5,130.7 96.0,131.3 96.5,131.9 97.0,132.6 97.5,133.2 98.0,133.8 98.6,134.4 99.1,135.0 99.6,135.5 100.1,136.1 100.6,136.7 101.1,137.3 101.6,137.8 102.1,138.4 102.6,139.0 103.1,139.5 103.6,140.1 104.1,140.6 104.7,141.2 105.2,141.7 105.7,142.2 106.2,142.8 106.7,143.3 107.2,143.8 107.7,144.3 108.2,144.8 108.7,145.3 109.2,145.8 109.7,146.3 110.2,146.8 110.8,147.3 111.3,147.8 111.8,148.3 112.3,148.7 112.8,149.2 113.3,149.7 113.8,150.1 114.3,150.6 114.8,151.1 115.3,151.5 115.8,152.0 116.4,152.4 116.9,152.8 117.4,153.3 117.9,153.7 118.4,154.2 118.9,154.6 119.4,155.0 119.9,155.4 120.4,155.8 120.9,156.2 121.4,156.7 121.9,157.1 122.5,157.5 123.0,157.9 123.5,158.3 124.0,158.7 124.5,159.0 125.0,159.4 125.5,159.8 126.0,160.2 126.5,160.6 127.0,160.9 127.5,161.3 128.0,161.7 128.6,162.0 129.1,162.4 129.6,162.8 130.1,163.1 130.6,163.5 131.1,163.8 131.6,164.2 132.1,164.5 132.6,164.8 133.1,165.2 133.6,165.5 134.1,165.8 134.7,166.2 135.2,166.5 135.7,166.8 136.2,167.1 136.7,167.5 137.2,167.8 137.7,168.1 138.2,168.4 138.7,168.7 139.2,169.0 139.7,169.3 140.3,169.6 140.8,169.9 141.3,170.2 141.8,170.5 142.3,170.8 142.8,171.1 143.3,171.4 143.8,171.6 144.3,171.9 144.8,172.2 145.3,172.5 145.8,172.7 146.4,173.0 146.9,173.3 147.4,173.5 147.9,173.8 148.4,174.1 148.9,174.3 149.4,174.6 149.9,174.8 150.4,175.1 150.9,175.4 151.4,175.6 151.9,175.8 152.5,176.1 153.0,176.3 153.5,176.6 154.0,176.8 154.5,177.1 155.0,177.3 155.5,177.5 156.0,177.7 156.5,178.0 157.0,178.2 157.5,178.4 158.0,178.7 158.6,178.9 159.1,179.1 159.6,179.3 160.1,179.5 160.6,179.7 161.1,180.0 161.6,180.2 162.1,180.4 162.6,180.6 163.1,180.8 163.6,181.0 164.2,181.2 164.7,181.4 165.2,181.6 165.7,181.8 166.2,182.0 166.7,182.2 167.2,182.4 167.7,182.6 168.2,182.7 168.7,182.9 169.2,183.1 169.7,183.3 170.3,183.5 170.8,183.7 171.3,183.8 171.8,184.0 172.3,184.2 172.8,184.4 173.3,184.5 173.8,184.7 174.3,184.9 174.8,185.0 175.3,185.2 175.8,185.4 176.4,185.5 176.9,185.7 177.4,185.9 177.9,186.0 178.4,186.2 178.9,186.4 179.4,186.5 179.9,186.7 180.4,186.8 180.9,187.0 181.4,187.1 182.0,187.3 182.5,187.4 183.0,187.6 183.5,187.7 184.0,187.9 184.5,188.0 185.0,188.1 185.5,188.3 186.0,188.4 186.5,188.6 187.0,188.7 187.5,188.8 188.1,189.0 188.6,189.1 189.1,189.2 189.6,189.4 190.1,189.5 190.6,189.6 191.1,189.8 191.6,189.9 192.1,190.0 192.6,190.1 193.1,190.3 193.6,190.4 194.2,190.5 194.7,190.6 195.2,190.8 195.7,190.9 196.2,191.0 196.7,191.1 197.2,191.2 197.7,191.3 198.2,191.5 198.7,191.6 199.2,191.7 199.7,191.8 200.3,191.9 200.8,192.0 201.3,192.1 201.8,192.2 202.3,192.3 202.8,192.5 203.3,192.6 203.8,192.7 204.3,192.8 204.8,192.9 205.3,193.0 205.9,193.1 206.4,193.2 206.9,193.3 207.4,193.4 207.9,193.5 208.4,193.6 208.9,193.7 209.4,193.8 209.9,193.8 210.4,193.9 210.9,194.0 211.4,194.1 212.0,194.2 212.5,194.3 213.0,194.4 213.5,194.5 214.0,194.6 214.5,194.7 215.0,194.7 215.5,194.8 216.0,194.9 216.5,195.0 217.0,195.1 217.5,195.2 218.1,195.3 218.6,195.3 219.1,195.4 219.6,195.5 220.1,195.6 220.6,195.7 221.1,195.7 221.6,195.8 222.1,195.9 222.6,196.0 223.1,196.0 223.6,196.1 224.2,196.2 224.7,196.3 225.2,196.3 225.7,196.4 226.2,196.5 226.7,196.6 227.2,196.6 227.7,196.7 228.2,196.8 228.7,196.8 229.2,196.9 229.8,197.0 230.3,197.0 230.8,197.1 231.3,197.2 231.8,197.2 232.3,197.3 232.8,197.4 233.3,197.4 233.8,197.5 234.3,197.6 234.8,197.6 235.3,197.7 235.9,197.7 236.4,197.8 236.9,197.9 237.4,197.9 237.9,198.0 238.4,198.0 238.9,198.1 239.4,198.2 239.9,198.2 240.4,198.3 240.9,198.3 241.4,198.4 242.0,198.4 242.5,198.5 243.0,198.6 243.5,198.6 244.0,198.7 244.5,198.7 245.0,198.8 245.5,198.8 246.0,198.9 246.5,198.9 247.0,199.0 247.5,199.0 248.1,199.1 248.6,199.1 249.1,199.2 249.6,199.2 250.1,199.3 250.6,199.3 251.1,199.4 251.6,199.4 252.1,199.5 252.6,199.5 253.1,199.6 253.7,199.6 254.2,199.6 254.7,199.7 255.2,199.7 255.7,199.8 256.2,199.8 256.7,199.9 257.2,199.9 257.7,200.0 258.2,200.0 258.7,200.0 259.2,200.1 259.8,200.1 260.3,200.2 260.8,200.2 261.3,200.2 261.8,200.3 262.3,200.3 262.8,200.4 263.3,200.4 263.8,200.4 264.3,200.5 264.8,200.5 265.3,200.5 265.9,200.6 266.4,200.6 266.9,200.7 267.4,200.7 267.9,200.7 268.4,200.8 268.9,200.8 269.4,200.8 269.9,200.9 270.4,200.9 270.9,200.9 271.5,201.0 272.0,201.0 272.5,201.0 273.0,201.1 273.5,201.1 274.0,201.1 274.5,201.2 275.0,201.2 275.5,201.2 276.0,201.3 276.5,201.3 277.0,201.3 277.6,201.4 278.1,201.4 278.6,201.4 279.1,201.5 279.6,201.5 280.1,201.5 280.6,201.5 281.1,201.6 281.6,201.6 282.1,201.6 282.6,201.7 283.1,201.7 283.7,201.7 284.2,201.7 284.7,201.8 285.2,201.8 285.7,201.8 286.2,201.9 286.7,201.9 287.2,201.9 287.7,201.9 288.2,202.0 288.7,202.0 289.2,202.0 289.8,202.0 290.3,202.1 290.8,202.1 291.3,202.1 291.8,202.1 292.3,202.2 292.8,202.2 293.3,202.2 293.8,202.2 294.3,202.2 294.8,202.3 295.4,202.3 295.9,202.3 296.4,202.3 296.9,202.4 297.4,202.4 297.9,202.4 298.4,202.4 298.9,202.4 299.4,202.5 299.9,202.5 300.4,202.5 300.9,202.5 301.5,202.6 302.0,202.6 302.5,202.6 303.0,202.6 303.5,202.6\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><line x1=\"112.8\" y1=\"202.0\" x2=\"112.8\" y2=\"208.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"112.8\" y=\"219.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"176.4\" y1=\"202.0\" x2=\"176.4\" y2=\"208.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"176.4\" y=\"219.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"239.9\" y1=\"202.0\" x2=\"239.9\" y2=\"208.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"239.9\" y=\"219.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"303.5\" y1=\"202.0\" x2=\"303.5\" y2=\"208.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"303.5\" y=\"219.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"46.2\" y1=\"165.0\" x2=\"52.2\" y2=\"165.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.2\" y=\"169.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">500</text><line x1=\"46.2\" y1=\"125.0\" x2=\"52.2\" y2=\"125.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.2\" y=\"129.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1000</text><line x1=\"46.2\" y1=\"85.0\" x2=\"52.2\" y2=\"85.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.2\" y=\"89.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1500</text><line x1=\"46.2\" y1=\"45.0\" x2=\"52.2\" y2=\"45.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.2\" y=\"49.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2000</text><line x1=\"49.2\" y1=\"197.0\" x2=\"230.0\" y2=\"197.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"230.0\" y1=\"197.0\" x2=\"230.0\" y2=\"205.0\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"230.0\" cy=\"197.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"138.2\" y=\"109.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">S = 100 at n ≈ 28.43</text><text x=\"68.3\" y=\"67.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">S = 2000(0.9)ⁿ</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: \\(0.05\\) is the value of \\(0.9^{n}\\) (not \\(n\\)); \\(2.84\\) misplaces the decimal; \\(44.52\\) uses \\(r=0.1\\) wrongly as the multiplier (\\(\\dfrac{\\log0.05}{\\log0.936}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find correct to \\(2\\) decimal places the time (\\(n\\) years)",
+              "note": "Isolate \\(0.9^{n}\\), then take logs: \\(n=\\dfrac{\\log0.05}{\\log0.9}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kambala 2020 Preliminary Yearly Mathematics Advanced",
+            "school": "Kambala",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kambala2020p-q31a",
+          "type": "mc",
+          "stem": "The energy, \\(E\\) Megajoules, radiated by an earthquake is given by the formula \\(E=k\\times10^{1.5M}\\) where \\(M\\) is the magnitude of the earthquake on the Richter scale and \\(k\\) is a constant. An earthquake of magnitude \\(1\\) radiates \\(2\\) Megajoules of energy. Show that \\(\\log_{10}E=\\log_{10}2+1.5(M-1)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{-1.5}\\\\ &\\log_{10}E=\\log_{10}2-1.5+1.5M=\\log_{10}2+1.5(M-1)\\end{aligned}\\)",
+            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{1.5}\\\\ &\\log_{10}E=\\log_{10}2+1.5+1.5M=\\log_{10}2+1.5(M+1)\\end{aligned}\\)",
+            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=\\dfrac{10^{1.5}}{2}\\\\ &\\log_{10}E=-\\log_{10}2-1.5+1.5M\\end{aligned}\\)",
+            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{-1.5}\\\\ &\\log_{10}E=\\log_{10}2\\times1.5(M-1)\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "hint": "First use the given information (\\(M=1\\), \\(E=2\\)) to find the constant \\(k\\). Then take \\(\\log_{10}\\) of \\(E=k\\times10^{1.5M}\\) using \\(\\log(ab)=\\log a+\\log b\\) and \\(\\log10^{n}=n\\). Finally factorise \\(1.5M-1.5\\) as \\(1.5(M-1)\\).",
+          "steps": [
+            {
+              "explain": "Use the data: magnitude \\(1\\) radiates \\(2\\) MJ. Substitute \\(M=1\\), \\(E=2\\) into the formula.",
+              "work": "\\(2=k\\times10^{1.5(1)}=k\\times10^{1.5}\\)"
+            },
+            {
+              "explain": "Solve for \\(k\\) (divide by \\(10^{1.5}\\); \\(\\dfrac{1}{10^{1.5}}=10^{-1.5}\\)).",
+              "work": "\\(k=\\dfrac{2}{10^{1.5}}=2\\times10^{-1.5}\\)"
+            },
+            {
+              "explain": "So the formula is \\(E=2\\times10^{-1.5}\\times10^{1.5M}\\). Add the indices (same base).",
+              "work": "\\(E=2\\times10^{1.5M-1.5}\\)"
+            },
+            {
+              "explain": "Take \\(\\log_{10}\\) of both sides. Log of a product is the sum of the logs.",
+              "work": "\\(\\log_{10}E=\\log_{10}2+\\log_{10}10^{1.5M-1.5}\\)"
+            },
+            {
+              "explain": "\\(\\log_{10}10^{n}=n\\), so the second term is just the index \\(1.5M-1.5\\).",
+              "work": "\\(\\log_{10}E=\\log_{10}2+1.5M-1.5\\)"
+            },
+            {
+              "explain": "Factorise the last two terms: take out \\(1.5\\).",
+              "work": "\\(\\log_{10}E=\\log_{10}2+1.5(M-1)\\ \\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(k=2\\times10^{1.5}\\) (wrong sign of the index) and ends with \\(M+1\\); C inverts \\(k\\); D multiplies instead of adding at the end.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\log_{10}E=\\log_{10}2+1.5(M-1)\\).",
+              "note": "Find \\(k\\) from \\(M=1,E=2\\); then take \\(\\log_{10}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kambala 2020 Preliminary Yearly Mathematics Advanced",
+            "school": "Kambala",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "kambala2020p-q31b",
+          "type": "mc",
+          "stem": "The energy, \\(E\\) Megajoules, radiated by an earthquake is given by the formula \\(E=k\\times10^{1.5M}\\) where \\(M\\) is the magnitude of the earthquake on the Richter scale and \\(k\\) is a constant. An earthquake of magnitude \\(1\\) radiates \\(2\\) Megajoules of energy. Find the magnitude of an earthquake which radiates \\(2\\times10^{6}\\) Megajoules of energy.",
+          "difficulty": "medium",
+          "options": [
+            "\\(M=4\\)",
+            "\\(M=5\\)",
+            "\\(M=6\\)",
+            "\\(M=7.5\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the result of part (a): \\(\\log_{10}E=\\log_{10}2+1.5(M-1)\\). Put \\(E=2\\times10^{6}\\), split \\(\\log_{10}(2\\times10^{6})=\\log_{10}2+6\\), the \\(\\log_{10}2\\) cancels, and solve for \\(M\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(E=2\\times10^{6}\\) into the formula from part (a).",
+              "work": "\\(\\log_{10}(2\\times10^{6})=\\log_{10}2+1.5(M-1)\\)"
+            },
+            {
+              "explain": "Split the left side: \\(\\log(ab)=\\log a+\\log b\\) and \\(\\log_{10}10^{6}=6\\).",
+              "work": "\\(\\log_{10}2+6=\\log_{10}2+1.5(M-1)\\)"
+            },
+            {
+              "explain": "Subtract \\(\\log_{10}2\\) from both sides.",
+              "work": "\\(6=1.5(M-1)\\)"
+            },
+            {
+              "explain": "Divide by \\(1.5\\).",
+              "work": "\\(M-1=\\dfrac{6}{1.5}=4\\)"
+            },
+            {
+              "explain": "Add 1.",
+              "work": "\\(M=5\\)"
+            },
+            {
+              "explain": "Check: \\(M=5\\): \\(E=2\\times10^{-1.5}\\times10^{7.5}=2\\times10^{6}\\) ✓. Why not the others: \\(4\\) forgets to add 1 (\\(M-1=4\\)); \\(6\\) and \\(7.5\\) use wrong steps (\\(6\\) is the index of 10, \\(7.5=1.5\\times5\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the magnitude of an earthquake which radiates",
+              "note": "\\(\\log_{10}(2\\times10^{6})=\\log_{10}2+6\\); then solve."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Kambala 2020 Preliminary Yearly Mathematics Advanced",
+            "school": "Kambala",
             "grade": "11",
             "origin": "teacher"
           }

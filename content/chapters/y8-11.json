@@ -2653,6 +2653,406 @@
             "grade": "8",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs18-y8-q1bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(3m + 6m\\).",
+          "options": [
+            "\\(9m\\)",
+            "\\(9m^2\\)",
+            "\\(18m\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms are like terms with m: add the coefficients 3 + 6 and keep m.",
+          "keyPoints": [
+            {
+              "text": "Simplify \\(3m",
+              "note": "Apply the core arithmetic/algebra rule carefully step by step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the rule or operation required and write out the first step.",
+              "work": "\\((3 + 6)m\\)"
+            },
+            {
+              "explain": "Complete the calculation or simplification.",
+              "work": "\\(9m\\)"
+            },
+            {
+              "explain": "Double-check your result against the original question.",
+              "work": "\\(\\text{Verified: } 9m\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(9m\\).",
+              "work": "\\(\\text{Answer: } 9m\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q1d",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Expand \\(3(6 - 4x)\\).",
+          "options": [
+            "\\(18 - 4x\\)",
+            "\\(18 - 12x\\)",
+            "\\(9 - 12x\\)",
+            "\\(18 + 12x\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply 3 by BOTH terms inside the brackets: 3 × 6 and 3 × (-4x).",
+          "keyPoints": [
+            {
+              "text": "Expand \\(3(6",
+              "note": "Apply the core arithmetic/algebra rule carefully step by step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the rule or operation required and write out the first step.",
+              "work": "\\(3 \\times 6 - 3 \\times 4x\\)"
+            },
+            {
+              "explain": "Complete the calculation or simplification.",
+              "work": "\\(18 - 12x\\)"
+            },
+            {
+              "explain": "Double-check your result against the original question.",
+              "work": "\\(\\text{Verified: } 18 - 12x\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(18 - 12x\\).",
+              "work": "\\(\\text{Answer: } 18 - 12x\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q2bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(r + r + 3r\\).",
+          "options": [
+            "\\(4r\\)",
+            "\\(5r\\)",
+            "\\(3r^3\\)",
+            "\\(5r^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Write each r as 1r and add the coefficients: 1 + 1 + 3 = 5.",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Perform each algebraic or arithmetic step carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the key operation or inverse step first.",
+              "work": "\\(1r + 1r + 3r\\)"
+            },
+            {
+              "explain": "Simplify to obtain the exact result.",
+              "work": "\\(5r\\)"
+            },
+            {
+              "explain": "Verify the answer by reversing or checking the calculation.",
+              "work": "\\(\\text{Verified: } 5r\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(5r\\).",
+              "work": "\\(\\text{Answer: } 5r\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q3ai",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Expand and simplify \\(3(x + 2) + 2(4 - x)\\).",
+          "options": [
+            "\\(x + 14\\)",
+            "\\(5x + 14\\)",
+            "\\(x + 10\\)",
+            "\\(5x + 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets first (3x + 6 + 8 - 2x), then collect like terms (3x - 2x and 6 + 8).",
+          "keyPoints": [
+            {
+              "text": "Expand and simplify",
+              "note": "Work carefully through each term and sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the expansion, substitution, or formula carefully.",
+              "work": "\\(3x + 6 + 8 - 2x\\)"
+            },
+            {
+              "explain": "Simplify step by step without skipping signs.",
+              "work": "\\(x + 14\\)"
+            },
+            {
+              "explain": "Verify the result.",
+              "work": "\\(\\text{Verified: } x + 14\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x + 14\\).",
+              "work": "\\(\\text{Answer: } x + 14\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q4",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(3a^2 + 5a^2\\).",
+          "options": [
+            "\\(8a^2\\)",
+            "\\(8a^4\\)",
+            "\\(15a^2\\)",
+            "\\(8a\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms are like terms (a²): add 3 + 5 and keep a² unchanged!",
+          "keyPoints": [
+            {
+              "text": "Simplify \\(3a^2",
+              "note": "Apply the fundamental rule accurately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the rule or first step.",
+              "work": "\\((3 + 5)a^2\\)"
+            },
+            {
+              "explain": "Evaluate or simplify.",
+              "work": "\\(8a^2\\)"
+            },
+            {
+              "explain": "Double-check your result.",
+              "work": "\\(\\text{Verified: } 8a^2\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(8a^2\\).",
+              "work": "\\(\\text{Answer: } 8a^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q5",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Identify the like terms in the list: \\(x^2, \\; 3x, \\; 3xy, \\; 5x^2, \\; 6xy^2\\).",
+          "options": [
+            "\\(x^2 \\text{ and } 5x^2\\)",
+            "\\(3x \\text{ and } 3xy\\)",
+            "\\(x^2, \\; 3x, \\; 5x^2\\)",
+            "\\(3xy \\text{ and } 6xy^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Like terms must have the EXACT same letters raised to the EXACT same powers!",
+          "keyPoints": [
+            {
+              "text": "Identify the",
+              "note": "Apply the fundamental rule accurately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the rule or first step.",
+              "work": "\\(\\text{Same variable power } x^2\\)"
+            },
+            {
+              "explain": "Evaluate or simplify.",
+              "work": "\\(x^2 \\text{ and } 5x^2\\)"
+            },
+            {
+              "explain": "Double-check your result.",
+              "work": "\\(\\text{Verified: } x^2 \\text{ and } 5x^2\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x^2 \\text{ and } 5x^2\\).",
+              "work": "\\(\\text{Answer: } x^2 \\text{ and } 5x^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q14a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(4d \\times 6c\\).",
+          "options": [
+            "\\(10cd\\)",
+            "\\(24cd\\)",
+            "\\(24c + d\\)",
+            "\\(46cd\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply 4 × 6 = 24 and write the letters alphabetically (cd).",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Apply index laws, factorisation, or inverse operations carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the primary law or inverse operation.",
+              "work": "\\((4 \\times 6) \\times c \\times d\\)"
+            },
+            {
+              "explain": "Simplify to the final result.",
+              "work": "\\(24cd\\)"
+            },
+            {
+              "explain": "Verify signs and powers.",
+              "work": "\\(\\text{Verified: } 24cd\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(24cd\\).",
+              "work": "\\(\\text{Answer: } 24cd\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q14b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(3a + 2b - a\\).",
+          "options": [
+            "\\(2a + 2b\\)",
+            "\\(4a + 2b\\)",
+            "\\(4ab\\)",
+            "\\(2 + 2b\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the like a terms (3a - 1a = 2a) and keep +2b separate.",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Apply index laws, factorisation, or inverse operations carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the primary law or inverse operation.",
+              "work": "\\((3a - a) + 2b\\)"
+            },
+            {
+              "explain": "Simplify to the final result.",
+              "work": "\\(2a + 2b\\)"
+            },
+            {
+              "explain": "Verify signs and powers.",
+              "work": "\\(\\text{Verified: } 2a + 2b\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(2a + 2b\\).",
+              "work": "\\(\\text{Answer: } 2a + 2b\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q19a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Expand \\(3(2x - 8)\\).",
+          "options": [
+            "\\(6x - 8\\)",
+            "\\(6x - 24\\)",
+            "\\(5x - 11\\)",
+            "\\(6x + 24\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the outside \\(3\\) by BOTH terms inside the brackets: \\(3 \\times 2x\\) and \\(3 \\times (-8)\\)!",
+          "keyPoints": [
+            {
+              "text": "3(2x - 8)",
+              "note": "3 × 2x − 3 × 8 = 6x − 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law \\(a(b - c) = ab - ac\\) to multiply \\(3\\) by each term inside.",
+              "work": "\\(3(2x - 8) = 3 \\times 2x - 3 \\times 8\\)"
+            },
+            {
+              "explain": "Multiply the first term: \\(3 \\times 2x = 6x\\).",
+              "work": "\\(3 \\times 2x = 6x\\)"
+            },
+            {
+              "explain": "Multiply the second term: \\(3 \\times (-8) = -24\\).",
+              "work": "\\(3 \\times (-8) = -24\\)"
+            },
+            {
+              "explain": "Combine the terms: \\(6x - 24\\).",
+              "work": "\\(\\text{Answer: } 6x - 24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q19b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Expand \\(-6x(x - 7)\\).",
+          "options": [
+            "\\(-6x^2 - 42x\\)",
+            "\\(-6x^2 + 42x\\)",
+            "\\(-6x^2 + 42\\)",
+            "\\(6x^2 - 42x\\)"
+          ],
+          "answer": 1,
+          "hint": "Watch the double negative! Multiply \\((-6x) \\times x = -6x^2\\) and \\((-6x) \\times (-7) = +42x\\)!",
+          "keyPoints": [
+            {
+              "text": "-6x(x - 7)",
+              "note": "(−6x)(x) + (−6x)(−7) = −6x² + 42x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(-6x\\) to both \\(x\\) and \\(-7\\) inside the brackets.",
+              "work": "\\(-6x(x - 7) = (-6x)(x) + (-6x)(-7)\\)"
+            },
+            {
+              "explain": "First product: \\((-6x)(x) = -6x^2\\).",
+              "work": "\\((-6x)(x) = -6x^2\\)"
+            },
+            {
+              "explain": "Second product: negative times negative is positive, so \\((-6x)(-7) = +42x\\).",
+              "work": "\\((-6x)(-7) = +42x\\)"
+            },
+            {
+              "explain": "Combine the two terms: \\(-6x^2 + 42x\\).",
+              "work": "\\(\\text{Answer: } -6x^2 + 42x\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4023,6 +4423,86 @@
             }
           ],
           "xp": 2
+        },
+        {
+          "id": "khs22-y8-t4b-q21a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Factorise \\(2y + 6\\).",
+          "options": [
+            "\\(2(y + 3)\\)",
+            "\\(2(y + 6)\\)",
+            "\\(3(y + 2)\\)",
+            "\\(2y(1 + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor of \\(2y\\) and \\(6\\) (which is \\(2\\)) and divide each term by \\(2\\) inside the brackets!",
+          "keyPoints": [
+            {
+              "text": "2y + 6",
+              "note": "HCF = 2 → 2(y + 3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor (HCF) of \\(2y\\) and \\(6\\): \\(\\text{HCF} = 2\\).",
+              "work": "\\(\\text{HCF}(2y, 6) = 2\\)"
+            },
+            {
+              "explain": "Divide each term by \\(2\\): \\(2y \\div 2 = y\\) and \\(6 \\div 2 = 3\\).",
+              "work": "\\(2y + 6 = 2(y + 3)\\)"
+            },
+            {
+              "explain": "Check by expanding back: \\(2(y + 3) = 2y + 6\\). Exact!",
+              "work": "\\(2(y + 3) = 2y + 6\\)"
+            },
+            {
+              "explain": "Therefore, the factorised form is \\(2(y + 3)\\).",
+              "work": "\\(\\text{Answer: } 2(y + 3)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q21b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise \\(-6ax + 3bx\\).",
+          "options": [
+            "\\(-3x(2a - b)\\)",
+            "\\(-3x(2a + b)\\)",
+            "\\(3x(2a - b)\\)",
+            "\\(-3(2ax - bx)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the full HCF \\(-3x\\): remember factoring out a negative flips the sign of \\(+3bx\\) to \\(-b\\) inside the brackets!",
+          "keyPoints": [
+            {
+              "text": "-6ax + 3bx",
+              "note": "Factor out −3x: −6ax ÷ (−3x) = 2a and +3bx ÷ (−3x) = −b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(-6ax\\) and \\(3bx\\): both share \\(3\\) and \\(x\\). Factor out \\(-3x\\) so the leading term inside is positive.",
+              "work": "\\(\\text{Common factor} = -3x\\)"
+            },
+            {
+              "explain": "Divide each term by \\(-3x\\): \\(\\dfrac{-6ax}{-3x} = 2a\\) and \\(\\dfrac{+3bx}{-3x} = -b\\).",
+              "work": "\\(-6ax + 3bx = -3x(2a - b)\\)"
+            },
+            {
+              "explain": "Check by expanding back: \\(-3x(2a) - 3x(-b) = -6ax + 3bx\\). Exact!",
+              "work": "\\(-3x(2a - b) = -6ax + 3bx\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised form is \\(-3x(2a - b)\\).",
+              "work": "\\(\\text{Answer: } -3x(2a - b)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

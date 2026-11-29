@@ -1,6 +1,7 @@
+import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Check, Trophy, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, FileText, Award } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, FileText, Award } from 'lucide-react';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -34,55 +35,12 @@ import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
 import { loadLastStudy, continueCaption, requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
 import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
 import { requestPlanStart } from '../utils/planStart';
+import DailyBingoCard from './DailyBingoCard';
 
 // 카드에 마우스를 올리면 살짝 떠오르는 hover 효과 (Journey Map 카드와 동일한 느낌).
 const liftHover = {
   onMouseEnter: (e) => { e.currentTarget.style.transform = 'translateY(-3px)'; },
   onMouseLeave: (e) => { e.currentTarget.style.transform = ''; },
-};
-
-// Student "Today's plan" checklist — sits where the big dream-image hero used to.
-const TodayPlanCard = ({ items }) => {
-  const tracked = items.filter((i) => i.done !== null);
-  const doneCount = tracked.filter((i) => i.done).length;
-  const pct = tracked.length ? Math.round((doneCount / tracked.length) * 100) : 0;
-  return (
-    <div style={{ height: '100%', boxSizing: 'border-box', background: '#fff', borderRadius: '28px', padding: '28px', border: '1px solid #f1f5f9', boxShadow: '0 15px 35px rgba(0,0,0,0.06)', display: 'flex', flexDirection: 'column' }}>
-      <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap', marginBottom: '20px' }}>
-        <h2 style={{ margin: 0, fontFamily: "'Poppins', sans-serif", fontSize: '1.6rem', fontWeight: 800, color: '#0f172a' }}>Today&apos;s plan</h2>
-        <span style={{ fontSize: '0.95rem', fontWeight: 700, color: '#475569' }}>{doneCount} of {tracked.length} done</span>
-      </div>
-      <div style={{ height: 8, borderRadius: 999, background: '#eef2ff', marginBottom: '22px', overflow: 'hidden' }}>
-        <div style={{ width: `${pct}%`, height: '100%', background: '#4f46e5', borderRadius: 999, transition: 'width 0.35s ease' }} />
-      </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', flex: 1 }}>
-        {items.map(({ key, icon: Icon, title, sub, cta, done, onClick }) => (
-          <button
-            key={key}
-            type="button"
-            onClick={onClick}
-            {...liftHover}
-            style={{ flex: 1, display: 'flex', alignItems: 'center', gap: '18px', width: '100%', minHeight: '76px', padding: '14px 20px', borderRadius: '18px', border: '1px solid #e2e8f0', background: done ? '#f8fafc' : '#fff', cursor: 'pointer', textAlign: 'left', transition: 'transform 0.15s' }}
-          >
-            {done ? (
-              <span style={{ width: 32, height: 32, borderRadius: 999, background: '#4f46e5', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
-                <Check size={16} color="#fff" strokeWidth={3} />
-              </span>
-            ) : (
-              <span style={{ width: 32, height: 32, borderRadius: 999, border: '2px solid #cbd5e1', boxSizing: 'border-box', display: 'grid', placeItems: 'center', flexShrink: 0, color: '#64748b' }}>
-                {done === null && <Icon size={15} strokeWidth={2.4} />}
-              </span>
-            )}
-            <span style={{ flex: 1, minWidth: 0 }}>
-              <span style={{ display: 'block', fontWeight: 800, fontSize: '1.05rem', color: '#0f172a' }}>{title}</span>
-              <span style={{ display: 'block', fontSize: '0.85rem', color: '#475569', marginTop: 3, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{sub}</span>
-            </span>
-            <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#4338ca', flexShrink: 0 }}>{cta}</span>
-          </button>
-        ))}
-      </div>
-    </div>
-  );
 };
 
 // Mon→Sun of the current week: [{ day, dateStr, isToday }].
@@ -104,6 +62,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const { showToast } = useToast();
   const { profile } = useProfile();
   const [avatarOpen, setAvatarOpen] = useState(false);
+  const [studyRoomOn, setStudyRoomOn] = useState(false);
   const [showScheduleModal, setShowScheduleModal] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
@@ -420,6 +379,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     const dailyDone = dailyToday?.completed === true;
     const rows = [{
       key: 'daily',
+      kind: 'must',
       icon: Zap,
       title: 'Daily Challenge',
       sub: dailyDone ? scoreText(dailyToday) : "Today's questions are ready",
@@ -432,6 +392,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       const calcDone = calcToday?.completed === true;
       rows.push({
         key: 'calc',
+        kind: 'must',
         icon: Calculator,
         title: 'Daily Calculation',
         sub: calcDone ? scoreText(calcToday) : 'A quick timed calculation round',
@@ -444,6 +405,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       const setDone = user?.uid ? dailySetDoneToday(user.uid, examId) : false;
       rows.push({
         key: `special-${examId}`,
+        kind: 'extra',
         icon: examId === 'sch-acer' ? Award : Target,
         title: `${dailySetFor(examId, profile).label} daily`,
         sub: setDone ? 'Completed today' : "Today's set is ready",
@@ -458,13 +420,12 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     });
     const hwItems = getHomeworkItems(studentSessions);
     const pending = hwItems.filter(i => i.status === 'todo');
-    rows.push({
+    if (hwItems.length > 0) rows.push({
       key: 'homework',
+      kind: 'must',
       icon: PenLine,
-      title: pending.length > 0 ? `Homework — ${pending.length} to do` : 'Homework',
-      sub: pending.length > 0
-        ? pending.map(p => p.topics.map(t => t.label).join(', ')).join(' · ')
-        : (hwItems.length > 0 ? 'All handed in' : 'No homework right now'),
+      title: 'Homework',
+      sub: pending.length > 0 ? `${pending.length} to do` : 'All handed in',
       cta: pending.length > 0 ? 'Start' : 'Open',
       done: pending.length === 0,
       onClick: () => {
@@ -475,6 +436,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     if (profile?.examPrepEnabled === true) {
       rows.push({
         key: 'exam-prep',
+        kind: 'extra',
         icon: Target,
         title: 'Exam Prep',
         sub: nextTermExam
@@ -550,26 +512,46 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         className="app-page"
       >
         {!isAdmin && (
-          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '16px' : '24px', margin: isMobile ? '0 0 16px' : '0 0 24px' }}>
-            <img
-              src={profile?.dreamImageUrl || 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format\u0026fit=crop\u0026q=80\u0026w=600'}
-              alt="My dream"
-              style={{ width: isMobile ? 88 : 128, height: isMobile ? 88 : 128, objectFit: 'cover', objectPosition: 'center top', borderRadius: isMobile ? '22px' : '28px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)' }}
-            />
+          <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '24px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
+            <span aria-hidden="true" style={{ width: isMobile ? 56 : 128, height: isMobile ? 56 : 128, overflow: 'hidden', borderRadius: isMobile ? '18px' : '28px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
+              <Face hero={profile?.avatar} />
+            </span>
             <div style={{ minWidth: 0 }}>
-              <div style={{ fontSize: isMobile ? '0.75rem' : '0.85rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#475569' }}>{getGreeting()}</div>
-              <h1 style={{ fontFamily: "'Poppins', sans-serif", fontSize: isMobile ? '1.9rem' : '2.6rem', fontWeight: 900, margin: '2px 0 0', lineHeight: 1.1, color: '#0f172a', letterSpacing: '-0.02em', overflowWrap: 'anywhere' }}>
+              <div style={{ fontSize: isMobile ? '0.65rem' : '0.85rem', fontWeight: 700, letterSpacing: isMobile ? '0.08em' : '0.14em', textTransform: 'uppercase', color: '#475569', whiteSpace: 'nowrap' }}>{getGreeting()}</div>
+              <h1 style={{ fontFamily: "'Poppins', sans-serif", fontSize: isMobile ? '1.5rem' : '2.6rem', fontWeight: 900, margin: '2px 0 0', lineHeight: 1.1, color: '#0f172a', letterSpacing: '-0.02em', overflowWrap: 'anywhere' }}>
                 {userName}
               </h1>
+            </div>
+            <div style={{ marginLeft: 'auto', display: 'flex', gap: isMobile ? 6 : 14, flexDirection: 'row', flexWrap: 'nowrap', justifyContent: 'flex-end' }}>
+              <div title="Consecutive days of Daily Practice" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: isMobile ? '6px 10px' : '12px 22px', borderRadius: 999, background: '#fff7ed', border: '2px solid #fdba74' }}>
+                <span style={{ fontSize: isMobile ? '1.3rem' : '1.7rem', lineHeight: 1 }} aria-hidden="true">🔥</span>
+                <div>
+                  <div style={{ fontWeight: 900, fontSize: isMobile ? '0.9rem' : '1.5rem', lineHeight: 1, color: '#c2410c' }}>
+                    {isMobile ? practiceStreak : (practiceStreak > 0 ? `${practiceStreak} day${practiceStreak === 1 ? '' : 's'}` : 'Start today')}
+                  </div>
+                  <div style={{ display: isMobile ? 'none' : 'block', fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.1em', color: '#c2410c' }}>STREAK</div>
+                </div>
+              </div>
+              <div title="Total XP" style={{ display: 'flex', alignItems: 'center', gap: 10, padding: isMobile ? '6px 10px' : '12px 22px', borderRadius: 999, background: '#fffbeb', border: '2px solid #fcd34d' }}>
+                <span style={{ fontSize: isMobile ? '1.3rem' : '1.7rem', lineHeight: 1 }} aria-hidden="true">⭐</span>
+                <div>
+                  <div style={{ fontWeight: 900, fontSize: isMobile ? '0.9rem' : '1.5rem', lineHeight: 1, color: '#92400e' }}>{(Number(profile?.totalXP) || 0).toLocaleString()}</div>
+                  <div style={{ display: isMobile ? 'none' : 'block', fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.1em', color: '#92400e' }}>XP</div>
+                </div>
+              </div>
             </div>
           </header>
         )}
         {!isAdmin && (
-          <div className="student-hero-container" style={{ display: 'grid', gridTemplateColumns: isMobile ? 'minmax(0, 1fr)' : 'repeat(12, 1fr)', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'stretch' }}>
-            <div style={{ gridColumn: isMobile ? 'span 1' : 'span 7' }}>
-              <TodayPlanCard items={todayPlan} />
+          <div className="student-hero-container dash-split" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
+            {/* Bingo on the left, everything else beside it, so the whole dashboard fits on one screen. */}
+            <div className="dash-split__main">
+              <DailyBingoCard uid={user?.uid} profile={profile} planItems={todayPlan} studyRoomOn={studyRoomOn} setActiveTab={setActiveTab} showToast={showToast} compact={isMobile} />
             </div>
-            <div style={{ gridColumn: isMobile ? 'span 1' : 'span 5', display: 'flex', flexDirection: 'column', gap: isMobile ? '16px' : '20px', padding: 0 }}>
+            <div className="dash-split__side" style={{ display: 'grid', gap: isMobile ? '16px' : '18px', alignItems: 'start', padding: 0 }}>
+              <div id="sapere-study-room" className="dash-split__room">
+                <OnlineStudySessionCard onConfig={(c) => setStudyRoomOn(Boolean(c?.enabled && c?.zoomLink))} />
+              </div>
               {/* Journey Map snapshot */}
               <JourneyMapSnapshot
                 profile={profile}
@@ -668,53 +650,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   <label style={{ display: 'block', fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: '#94a3b8', margin: 0 }}>
                     Daily Practice
                   </label>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
-                    {/* Shared pill metrics — same height/padding so XP + streak feel like a pair */}
-                    {(() => {
-                      const pillBase = {
-                        boxSizing: 'border-box',
-                        height: '28px',
-                        minHeight: '28px',
-                        padding: '0 12px',
-                        borderRadius: '999px',
-                        fontSize: '0.72rem',
-                        fontWeight: 800,
-                        lineHeight: 1,
-                        whiteSpace: 'nowrap',
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '5px',
-                      };
-                      return (
-                        <>
-                          <span
-                            style={{
-                              ...pillBase,
-                              color: '#4f46e5',
-                              background: 'linear-gradient(135deg, #eef2ff, #e0e7ff)',
-                            }}
-                            title="Total XP"
-                          >
-                            <Trophy size={12} strokeWidth={2.5} style={{ flexShrink: 0 }} />
-                            {(Number(profile?.totalXP) || 0).toLocaleString()} XP
-                          </span>
-                          <span
-                            style={{
-                              ...pillBase,
-                              color: practiceStreak > 0 ? '#ea580c' : '#6366f1',
-                              background: practiceStreak > 0 ? '#fff7ed' : '#eef2ff',
-                            }}
-                            title="Consecutive days of Daily Practice"
-                          >
-                            {practiceStreak > 0
-                              ? `${practiceStreak} day${practiceStreak === 1 ? '' : 's'} streak`
-                              : 'No streak yet'}
-                          </span>
-                        </>
-                      );
-                    })()}
-                  </div>
                 </div>
 
                 <div style={{ flex: 1, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: '5px', minHeight: 0, paddingTop: '2px' }}>
@@ -783,7 +718,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
           </div>
         )}
 
-        {!isAdmin && <OnlineStudySessionCard />}
 
         {!isAdmin && (() => {
           // Collect every upcoming exam (term D-Day + per-subject study exams)

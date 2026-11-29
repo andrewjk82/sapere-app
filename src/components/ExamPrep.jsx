@@ -1,3 +1,4 @@
+import { packReport } from '../utils/packReport';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
 import { createPortal } from 'react-dom';
@@ -281,7 +282,8 @@ const QuizView = ({
         questionType: q.type || 'short_answer',
         options: Array.isArray(q.options) ? q.options.map(o => typeof o === 'string' ? o : (o?.text || String(o))) : [],
         answerText: typeof userAnswer === 'string' ? userAnswer.trim() : null,
-        answerImage: canvasDataUrl,
+        // One copy only: every reader uses answerImages first (this doc is downloaded in full by the admin feed).
+        answerImage: answerImages.length ? null : canvasDataUrl,
         answerImages,
         hasDrawing: answerImages.length > 0,
         status: 'pending',
@@ -1083,7 +1085,7 @@ const ResultPanel = ({ result, onRestart, onExit, onReview, cumulativeAnalysis, 
       <button onClick={onExit} className="app-button" style={{ padding: '16px', borderRadius: '18px', background: '#fff', color: '#475569', fontWeight: 800, border: '1px solid #e2e8f0', display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: '8px' }}>
         <ArrowLeft size={16} /> Back to setup
       </button>
-      <button onClick={onRestart} className="app-button app-button--primary" style={{ padding: '16px', borderRadius: '18px', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: '8px' }}>
+      <button onClick={onRestart} className="app-button app-button--primary exam-prep-start" style={{ padding: '16px', borderRadius: '18px', background: 'linear-gradient(135deg, #a78bfa, #7c3aed)', display: 'inline-flex', justifyContent: 'center', alignItems: 'center', gap: '8px' }}>
         <Play size={16} /> Continue practice
       </button>
     </div>
@@ -1264,7 +1266,6 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
   }, []);
   const selectedChips = selection.chapters.map((id) => allChapters.find((c) => c.id === id)).filter(Boolean);
   const hasTopics = selectedChips.length > 0;
-  const today = new Date().toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' });
 
   // Topics from pool analysis (deck progress + lifetime accuracy)
   const topicRows = useMemo(() => {
@@ -1309,7 +1310,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
   };
 
   return (
-    <div style={{ maxWidth: '960px', width: '100%', minWidth: 0, margin: '0 auto' }}>
+    <div style={{ width: '100%', minWidth: 0 }}>
       {/* Shared SVG gradients for rings */}
       <svg width={0} height={0} style={{ position: 'absolute', overflow: 'hidden' }} aria-hidden>
         <defs>
@@ -1322,24 +1323,10 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
       </svg>
 
       {/* ── Header ── */}
-      <div style={{
-        display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between',
-        gap: '16px', flexWrap: 'wrap', marginBottom: '22px',
-      }}>
-        <div>
-          <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#7c3aed' }}>
-            Exam Prep
-          </div>
-          <h1 style={{
-            fontWeight: 800, fontSize: isNarrow ? '1.75rem' : '2rem', lineHeight: 1.15,
-            color: '#0f172a', margin: '6px 0 0', letterSpacing: '-0.03em',
-          }}>
-            Practice deck
-          </h1>
-        </div>
-        <div style={{ textAlign: isNarrow ? 'left' : 'right', fontSize: '0.8rem', color: '#94a3b8', fontWeight: 600, lineHeight: 1.5, paddingTop: '4px' }}>
-          <div>{today}</div>
-          <div>{stats.sessions || 0} session{(stats.sessions || 0) === 1 ? '' : 's'} · quit anytime</div>
+      <div className="app-page__header" style={{ marginBottom: '22px' }}>
+        <div className="app-page__title">
+          <h2>Exam Prep</h2>
+          <p>Practice deck · {stats.sessions || 0} session{(stats.sessions || 0) === 1 ? '' : 's'} · quit anytime</p>
         </div>
       </div>
 
@@ -1453,6 +1440,7 @@ const SetupDashboard = ({ stats, selection, analysis, progressSummary, noteCount
                   <button
                     onClick={onStart}
                     disabled={!hasTopics || loading}
+                    className={hasTopics && !loading ? 'exam-prep-start' : undefined}
                     style={{
                       ...btnBase,
                       background: !hasTopics || loading
@@ -1869,7 +1857,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
     if (!target || !reportMessage.trim() || !user?.uid) return;
     setSubmittingReport(true);
     try {
-      await addDoc(collection(db, 'reports'), {
+      await addDoc(collection(db, 'reports'), await packReport({
         studentId: user.uid,
         studentName: user.displayName || user.email || 'Student',
         questionId: target.id || '',
@@ -1892,7 +1880,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
         message: reportMessage.trim(),
         status: 'open',
         createdAt: serverTimestamp(),
-      });
+      }));
       showToast('Report submitted — we will review it.', 'success');
       reportTargetRef.current = null;
       setReportTarget(null);
@@ -2042,8 +2030,8 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
   const inQuiz = stage === 'quiz';
 
   return (
-    <div className="app-page" style={{ padding: inQuiz ? 'clamp(8px, 1.5vw, 16px)' : 'clamp(16px, 3vw, 28px) clamp(12px, 3vw, 28px) 80px', minHeight: inQuiz ? '100vh' : undefined }}>
-      <div style={{ maxWidth: inQuiz ? '100%' : 'min(1080px, 100%)', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '16px' }}>
+    <div className="app-page" style={{ padding: inQuiz ? 'clamp(8px, 1.5vw, 16px)' : '0 0 80px', minHeight: inQuiz ? '100vh' : undefined }}>
+      <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '16px' }}>
 
         {/* ── Exam Prep content ── */}
         {true && (

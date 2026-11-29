@@ -2221,6 +2221,46 @@
             "grade": "8",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs18-y8-q3d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "If \\(a = 3\\), \\(b = -2\\), and \\(c = 5\\), evaluate \\(c^2 - 2ab\\).",
+          "options": [
+            "\\(13\\)",
+            "\\(37\\)",
+            "\\(22\\)",
+            "\\(31\\)"
+          ],
+          "answer": 1,
+          "hint": "Watch the minus signs! 2ab = 2(3)(-2) = -12, and subtracting -12 means ADDING 12: 25 - (-12) = 37!",
+          "keyPoints": [
+            {
+              "text": "If \\(a =",
+              "note": "Work carefully through each term and sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the expansion, substitution, or formula carefully.",
+              "work": "\\(5^2 - 2(3)(-2) = 25 - (-12)\\)"
+            },
+            {
+              "explain": "Simplify step by step without skipping signs.",
+              "work": "\\(25 + 12 = 37\\)"
+            },
+            {
+              "explain": "Verify the result.",
+              "work": "\\(\\text{Verified: } 37\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(37\\).",
+              "work": "\\(\\text{Answer: } 37\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3420,6 +3460,486 @@
             "grade": "8",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q1ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the equation \\(6x + 4 = 28\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 4\\)",
+            "\\(x = 5\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract 4 from both sides first to get 6x = 24, then divide both sides by 6.",
+          "keyPoints": [
+            {
+              "text": "6x + 4 = 28",
+              "note": "Undo +4 first, then undo ×6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(4\\) from both sides of \\(6x + 4 = 28\\).",
+              "work": "\\(6x = 28 - 4 = 24\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) to isolate \\(x\\).",
+              "work": "\\(x = \\dfrac{24}{6} = 4\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = 4\\): \\(6(4) + 4 = 24 + 4 = 28\\).",
+              "work": "\\(6(4) + 4 = 28\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = 4\\).",
+              "work": "\\(\\text{Answer: } x = 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q1aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the equation \\(5a - 3 = 12\\).",
+          "options": [
+            "\\(a = 1.8\\)",
+            "\\(a = 3\\)",
+            "\\(a = 5\\)",
+            "\\(a = 15\\)"
+          ],
+          "answer": 1,
+          "hint": "Add 3 to both sides first to get 5a = 15, then divide both sides by 5.",
+          "keyPoints": [
+            {
+              "text": "5a - 3 = 12",
+              "note": "Add 3 to both sides before dividing by 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(3\\) to both sides of \\(5a - 3 = 12\\).",
+              "work": "\\(5a = 12 + 3 = 15\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to solve for \\(a\\).",
+              "work": "\\(a = \\dfrac{15}{5} = 3\\)"
+            },
+            {
+              "explain": "Check by substituting \\(a = 3\\): \\(5(3) - 3 = 15 - 3 = 12\\).",
+              "work": "\\(5(3) - 3 = 12\\)"
+            },
+            {
+              "explain": "Therefore, \\(a = 3\\).",
+              "work": "\\(\\text{Answer: } a = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q1aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(\\dfrac{2h}{5} - 7 = 3\\).",
+          "options": [
+            "\\(h = 10\\)",
+            "\\(h = 20\\)",
+            "\\(h = 25\\)",
+            "\\(h = 50\\)"
+          ],
+          "answer": 2,
+          "hint": "Add 7 to both sides first (giving 2h/5 = 10), then multiply by 5 (giving 2h = 50), then divide by 2.",
+          "keyPoints": [
+            {
+              "text": "- 7 = 3",
+              "note": "Undo -7 first, then ×5, then ÷2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(7\\) to both sides to isolate the fraction term.",
+              "work": "\\(\\dfrac{2h}{5} = 3 + 7 = 10\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(5\\) to clear the denominator.",
+              "work": "\\(2h = 10 \\times 5 = 50\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to solve for \\(h\\).",
+              "work": "\\(h = \\dfrac{50}{2} = 25\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{2(25)}{5} - 7 = \\dfrac{50}{5} - 7 = 10 - 7 = 3\\). Correct!",
+              "work": "\\(\\text{Answer: } h = 25\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q2di",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(4x = 20\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = 5\\)",
+            "\\(x = 16\\)",
+            "\\(x = 80\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide both sides by 4.",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Perform each algebraic or arithmetic step carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the key operation or inverse step first.",
+              "work": "\\(x = \\dfrac{20}{4}\\)"
+            },
+            {
+              "explain": "Simplify to obtain the exact result.",
+              "work": "\\(x = 5\\)"
+            },
+            {
+              "explain": "Verify the answer by reversing or checking the calculation.",
+              "work": "\\(\\text{Verified: } x = 5\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x = 5\\).",
+              "work": "\\(\\text{Answer: } x = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q2dii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(3x - 14 = -2\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = -4\\)",
+            "\\(x = \\dfrac{16}{3}\\)",
+            "\\(x = -\\dfrac{16}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add 14 to both sides first (-2 + 14 = 12), then divide both sides by 3!",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Perform each algebraic or arithmetic step carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the key operation or inverse step first.",
+              "work": "\\(3x = -2 + 14 = 12\\)"
+            },
+            {
+              "explain": "Simplify to obtain the exact result.",
+              "work": "\\(x = \\dfrac{12}{3} = 4\\)"
+            },
+            {
+              "explain": "Verify the answer by reversing or checking the calculation.",
+              "work": "\\(\\text{Verified: } x = 4\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x = 4\\).",
+              "work": "\\(\\text{Answer: } x = 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q9",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve for \\(x\\): \\(3x = 6\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = 3\\)",
+            "\\(x = 9\\)",
+            "\\(x = 18\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by 3.",
+          "keyPoints": [
+            {
+              "text": "Solve for",
+              "note": "Apply the fundamental rule accurately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the rule or first step.",
+              "work": "\\(x = \\dfrac{6}{3}\\)"
+            },
+            {
+              "explain": "Evaluate or simplify.",
+              "work": "\\(x = 2\\)"
+            },
+            {
+              "explain": "Double-check your result.",
+              "work": "\\(\\text{Verified: } x = 2\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x = 2\\).",
+              "work": "\\(\\text{Answer: } x = 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q16a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve for \\(x\\): \\(2x + 7 = -3\\).",
+          "options": [
+            "\\(x = -5\\)",
+            "\\(x = 5\\)",
+            "\\(x = 2\\)",
+            "\\(x = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract 7 from both sides (-3 - 7 = -10), then divide by 2.",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Apply index laws, factorisation, or inverse operations carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the primary law or inverse operation.",
+              "work": "\\(2x = -3 - 7 = -10\\)"
+            },
+            {
+              "explain": "Simplify to the final result.",
+              "work": "\\(x = \\dfrac{-10}{2} = -5\\)"
+            },
+            {
+              "explain": "Verify signs and powers.",
+              "work": "\\(\\text{Verified: } x = -5\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x = -5\\).",
+              "work": "\\(\\text{Answer: } x = -5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(3x = 9\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = 6\\)",
+            "\\(x = 12\\)",
+            "\\(x = 27\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo multiplying by \\(3\\): divide both sides of \\(3x = 9\\) by \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "3x = 9",
+              "note": "Divide both sides by 3: x = 9 ÷ 3 = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation on \\(x\\): \\(x\\) is multiplied by \\(3\\).",
+              "work": "\\(3x = 9\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to isolate \\(x\\).",
+              "work": "\\(\\dfrac{3x}{3} = \\dfrac{9}{3}\\)"
+            },
+            {
+              "explain": "Simplify both sides: \\(x = 3\\). Check: \\(3(3) = 9\\).",
+              "work": "\\(x = 3\\)"
+            },
+            {
+              "explain": "Therefore, the solution is \\(x = 3\\).",
+              "work": "\\(\\text{Answer: } x = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q22a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve \\(7x + 2 = 16\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = 3\\)",
+            "\\(x = 7\\)",
+            "\\(x = 14\\)"
+          ],
+          "answer": 0,
+          "hint": "First subtract \\(2\\) from both sides to get \\(7x = 14\\), then divide both sides by \\(7\\)!",
+          "keyPoints": [
+            {
+              "text": "7x + 2 = 16",
+              "note": "Subtract 2 (7x = 14), then divide by 7 (x = 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(2\\) from both sides to isolate the \\(7x\\) term.",
+              "work": "\\(7x + 2 - 2 = 16 - 2 \\implies 7x = 14\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(7\\) to solve for \\(x\\).",
+              "work": "\\(x = \\dfrac{14}{7} = 2\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = 2\\): \\(7(2) + 2 = 14 + 2 = 16\\). Exact!",
+              "work": "\\(7(2) + 2 = 16\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = 2\\).",
+              "work": "\\(\\text{Answer: } x = 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q22b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\dfrac{5m}{2} = 40\\).",
+          "options": [
+            "\\(m = 4\\)",
+            "\\(m = 8\\)",
+            "\\(m = 16\\)",
+            "\\(m = 20\\)"
+          ],
+          "answer": 2,
+          "hint": "Undo dividing by \\(2\\) first (multiply both sides by \\(2\\) to get \\(5m = 80\\)), then divide both sides by \\(5\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{5m}{2} = 40",
+              "note": "Multiply by 2 → 5m = 80 → divide by 5 → m = 16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(2\\) to clear the denominator.",
+              "work": "\\(\\dfrac{5m}{2} \\times 2 = 40 \\times 2 \\implies 5m = 80\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to isolate \\(m\\).",
+              "work": "\\(m = \\dfrac{80}{5} = 16\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{5 \\times 16}{2} = \\dfrac{80}{2} = 40\\). Exact!",
+              "work": "\\(\\dfrac{5(16)}{2} = 40\\)"
+            },
+            {
+              "explain": "Therefore, \\(m = 16\\).",
+              "work": "\\(\\text{Answer: } m = 16\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(2x^2 = 18\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = \\pm 3\\)",
+            "\\(x = \\pm 9\\)",
+            "\\(x = 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide by \\(2\\) to get \\(x^2 = 9\\), and remember BOTH a positive and negative number square to \\(9\\): \\((+3)^2 = 9\\) and \\((-3)^2 = 9\\)!",
+          "keyPoints": [
+            {
+              "text": "2x^2 = 18",
+              "note": "x² = 9 has TWO solutions: x = 3 and x = −3 (x = ±3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(2\\) to isolate \\(x^2\\).",
+              "work": "\\(x^2 = \\dfrac{18}{2} = 9\\)"
+            },
+            {
+              "explain": "Take the square root of both sides, remembering to include both the positive and negative roots.",
+              "work": "\\(x = \\pm\\sqrt{9} = \\pm 3\\)"
+            },
+            {
+              "explain": "Verify both solutions: \\(2(3)^2 = 18\\) and \\(2(-3)^2 = 2(9) = 18\\).",
+              "work": "\\(x = 3 \\text{ or } x = -3\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = \\pm 3\\).",
+              "work": "\\(\\text{Answer: } x = \\pm 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-c2",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve \\(2 \\times \\dfrac{1}{x} + \\dfrac{1}{5} + \\dfrac{1}{x} = \\dfrac{1}{6}\\).",
+          "options": [
+            "\\(x = -90\\)",
+            "\\(x = 90\\)",
+            "\\(x = -30\\)",
+            "\\(x = -10\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the like terms \\(2 \\times \\dfrac{1}{x} + \\dfrac{1}{x} = \\dfrac{3}{x}\\), then subtract \\(\\dfrac{1}{5}\\) from \\(\\dfrac{1}{6}\\) using common denominator \\(30\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{x}",
+              "note": "3/x = 1/6 − 1/5 = −1/30 → x = −90."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two \\(\\dfrac{1}{x}\\) terms on the left: \\(\\dfrac{2}{x} + \\dfrac{1}{x} = \\dfrac{3}{x}\\).",
+              "work": "\\(\\dfrac{3}{x} + \\dfrac{1}{5} = \\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Subtract \\(\\dfrac{1}{5}\\) from both sides using the common denominator \\(30\\).",
+              "work": "\\(\\dfrac{3}{x} = \\dfrac{1}{6} - \\dfrac{1}{5} = \\dfrac{5 - 6}{30} = -\\dfrac{1}{30}\\)"
+            },
+            {
+              "explain": "Cross-multiply (or divide both sides by \\(3\\) to get \\(\\dfrac{1}{x} = -\\dfrac{1}{90}\\)) and take reciprocals.",
+              "work": "\\(3 \\times 30 = -x \\implies x = -90\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{3}{-90} + \\dfrac{1}{5} = -\\dfrac{1}{30} + \\dfrac{6}{30} = \\dfrac{5}{30} = \\dfrac{1}{6}\\). Exact!",
+              "work": "\\(\\text{Answer: } x = -90\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3547,6 +4067,366 @@
               "note": "Add 5y to both sides and subtract 18 from both sides to gather the y-term."
             }
           ]
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q1aiv",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the equation \\(2a + 1 = a + 7\\).",
+          "options": [
+            "\\(a = 2\\)",
+            "\\(a = 6\\)",
+            "\\(a = 8\\)",
+            "\\(a = \\dfrac{8}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract a from both sides to collect pronumerals on the left, then subtract 1 from both sides.",
+          "keyPoints": [
+            {
+              "text": "2a + 1 = a + 7",
+              "note": "Collect pronumerals on one side and constants on the other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(a\\) from both sides so all \\(a\\) terms are on the left.",
+              "work": "\\(2a - a + 1 = 7 \\implies a + 1 = 7\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides to isolate \\(a\\).",
+              "work": "\\(a = 7 - 1 = 6\\)"
+            },
+            {
+              "explain": "Check: LHS \\(= 2(6) + 1 = 13\\), RHS \\(= 6 + 7 = 13\\). Both sides match!",
+              "work": "\\(\\text{LHS} = \\text{RHS} = 13\\)"
+            },
+            {
+              "explain": "Therefore, \\(a = 6\\).",
+              "work": "\\(\\text{Answer: } a = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q1av",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the equation \\(5(a - 7) = 2(7a - 4)\\).",
+          "options": [
+            "\\(a = -3\\)",
+            "\\(a = 3\\)",
+            "\\(a = -\\dfrac{27}{19}\\)",
+            "\\(a = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets first: 5a - 35 = 14a - 8. Then subtract 5a from both sides and add 8 to both sides.",
+          "keyPoints": [
+            {
+              "text": "5(a - 7) = 2(7a - 4)",
+              "note": "Expand both brackets completely before collecting like terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets carefully: \\(5(a - 7) = 5a - 35\\) and \\(2(7a - 4) = 14a - 8\\).",
+              "work": "\\(5a - 35 = 14a - 8\\)"
+            },
+            {
+              "explain": "Subtract \\(5a\\) from both sides so the \\(a\\) term stays positive on the right.",
+              "work": "\\(-35 = 9a - 8\\)"
+            },
+            {
+              "explain": "Add \\(8\\) to both sides: \\(-35 + 8 = -27\\).",
+              "work": "\\(-27 = 9a\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(9\\): \\(a = \\dfrac{-27}{9} = -3\\). Check: \\(5(-10) = -50\\) and \\(2(-25) = -50\\).",
+              "work": "\\(a = -3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q1c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve the equation \\(2(3x + 4) + 5(6x + 7) = 64x + 1\\).",
+          "options": [
+            "\\(x = 1.5\\)",
+            "\\(x = 2\\)",
+            "\\(x = -1.5\\)",
+            "\\(x = \\dfrac{2}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets on the left (6x + 8 + 30x + 35), collect like terms to get 36x + 43 = 64x + 1, then solve for x.",
+          "keyPoints": [
+            {
+              "text": "2(3x + 4) + 5(6x + 7)",
+              "note": "Expand both brackets and simplify the LHS before moving terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets on the left-hand side: \\(2(3x + 4) = 6x + 8\\) and \\(5(6x + 7) = 30x + 35\\).",
+              "work": "\\(6x + 8 + 30x + 35 = 64x + 1\\)"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side: \\(6x + 30x = 36x\\) and \\(8 + 35 = 43\\).",
+              "work": "\\(36x + 43 = 64x + 1\\)"
+            },
+            {
+              "explain": "Subtract \\(36x\\) and subtract \\(1\\) from both sides.",
+              "work": "\\(43 - 1 = 64x - 36x \\implies 42 = 28x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(28\\) and simplify: \\(x = \\dfrac{42}{28} = \\dfrac{3}{2} = 1.5\\).",
+              "work": "\\(x = \\dfrac{42}{28} = 1.5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q8a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(\\dfrac{2x}{3} = 1 + \\dfrac{3x - 2}{9}\\).",
+          "options": [
+            "\\(x = \\dfrac{7}{3}\\)",
+            "\\(x = \\dfrac{11}{3}\\)",
+            "\\(x = 3\\)",
+            "\\(x = \\dfrac{7}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply EVERY term on both sides by 9 (including the 1!) to clear all fractions: 6x = 9 + 3x - 2.",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Multiply every term (including 1) by the LCD 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by the lowest common denominator \\(9\\).",
+              "work": "\\(9\\left(\\dfrac{2x}{3}\\right) = 9(1) + 9\\left(\\dfrac{3x - 2}{9}\\right)\\)"
+            },
+            {
+              "explain": "Cancel the denominators to get a linear equation without fractions.",
+              "work": "\\(6x = 9 + 3x - 2 \\implies 6x = 3x + 7\\)"
+            },
+            {
+              "explain": "Subtract \\(3x\\) from both sides: \\(3x = 7\\).",
+              "work": "\\(3x = 7\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\): \\(x = \\dfrac{7}{3}\\).",
+              "work": "\\(\\text{Answer: } x = \\dfrac{7}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q16b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve for \\(x\\): \\(4x - 2 = 2x + 28\\).",
+          "options": [
+            "\\(x = 13\\)",
+            "\\(x = 15\\)",
+            "\\(x = 5\\)",
+            "\\(x = 30\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract 2x from both sides (2x - 2 = 28), add 2 (2x = 30), then divide by 2.",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Apply index laws, factorisation, or inverse operations carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the primary law or inverse operation.",
+              "work": "\\(4x - 2x = 28 + 2 \\implies 2x = 30\\)"
+            },
+            {
+              "explain": "Simplify to the final result.",
+              "work": "\\(x = 15\\)"
+            },
+            {
+              "explain": "Verify signs and powers.",
+              "work": "\\(\\text{Verified: } x = 15\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x = 15\\).",
+              "work": "\\(\\text{Answer: } x = 15\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q3",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Which of the following could be added to \\(3y\\) to form a single term?",
+          "options": [
+            "\\(2x\\)",
+            "\\(2xy\\)",
+            "\\(2y\\)",
+            "\\(2y^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Only LIKE TERMS (same pronumeral and same power — here just \\(y^1\\)) can be added to \\(3y\\) to make one single term!",
+          "keyPoints": [
+            {
+              "text": "single term",
+              "note": "Like terms have the exact same variable and exponent: 3y + 2y = 5y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To combine two algebraic terms by addition into a single term, they must be like terms (identical pronumeral part and identical exponent).",
+              "work": "\\(3y \\text{ has pronumeral part } y\\)"
+            },
+            {
+              "explain": "Check each option: \\(2x\\) has \\(x\\), \\(2xy\\) has \\(xy\\), \\(2y^2\\) has \\(y^2\\), and \\(2y\\) has \\(y\\).",
+              "work": "\\(3y + 2y = (3 + 2)y = 5y\\)"
+            },
+            {
+              "explain": "Only \\(2y\\) matches the pronumeral part \\(y\\) exactly.",
+              "work": "\\(2y \\text{ is a like term with } 3y\\)"
+            },
+            {
+              "explain": "Therefore, the correct option is \\(2y\\).",
+              "work": "\\(\\text{Answer: } 2y\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q22c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(3x + 1 = x + 2\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{2}\\)",
+            "\\(x = 2\\)",
+            "\\(x = \\dfrac{3}{2}\\)",
+            "\\(x = \\dfrac{3}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect the \\(x\\) terms on the left by subtracting \\(x\\) from both sides, and collect constants on the right by subtracting \\(1\\) from both sides!",
+          "keyPoints": [
+            {
+              "text": "3x + 1 = x + 2",
+              "note": "Subtract x and subtract 1 → 2x = 1 → x = 1/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(x\\) from both sides so all \\(x\\) terms are on the left.",
+              "work": "\\(3x - x + 1 = 2 \\implies 2x + 1 = 2\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\) from both sides to isolate \\(2x\\).",
+              "work": "\\(2x = 2 - 1 = 1\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\): \\(x = \\dfrac{1}{2}\\). Check: LHS \\(= 3(\\tfrac{1}{2}) + 1 = 2.5\\), RHS \\(= 0.5 + 2 = 2.5\\).",
+              "work": "\\(x = \\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = \\dfrac{1}{2}\\).",
+              "work": "\\(\\text{Answer: } x = \\dfrac{1}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q22d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve \\(3(a + 2) + a + 5 = 15\\).",
+          "options": [
+            "\\(a = 1\\)",
+            "\\(a = 2\\)",
+            "\\(a = 3\\)",
+            "\\(a = \\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(3(a + 2) = 3a + 6\\) first, then collect like terms (\\(3a + a = 4a\\) and \\(6 + 5 = 11\\))!",
+          "keyPoints": [
+            {
+              "text": "3(a + 2) + a + 5 = 15",
+              "note": "Expand → 4a + 11 = 15 → 4a = 4 → a = 1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets: \\(3(a + 2) = 3a + 6\\).",
+              "work": "\\(3a + 6 + a + 5 = 15\\)"
+            },
+            {
+              "explain": "Collect like terms on the left: \\(3a + a = 4a\\) and \\(6 + 5 = 11\\).",
+              "work": "\\(4a + 11 = 15\\)"
+            },
+            {
+              "explain": "Subtract \\(11\\) from both sides and divide by \\(4\\): \\(4a = 4 \\implies a = 1\\).",
+              "work": "\\(4a = 15 - 11 = 4 \\implies a = 1\\)"
+            },
+            {
+              "explain": "Check: \\(3(1 + 2) + 1 + 5 = 9 + 1 + 5 = 15\\). Exact!",
+              "work": "\\(\\text{Answer: } a = 1\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q28",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Is there a solution to \\(x + 3 = x + 5\\)?",
+          "options": [
+            "No, because subtracting \\(x\\) from both sides gives the impossible statement \\(3 = 5\\).",
+            "Yes, \\(x = 2\\).",
+            "Yes, \\(x = 0\\).",
+            "Yes, every real number \\(x\\) is a solution."
+          ],
+          "answer": 0,
+          "hint": "Try subtracting \\(x\\) from both sides of \\(x + 3 = x + 5\\) — what statement is left behind?",
+          "keyPoints": [
+            {
+              "text": "x + 3 = x + 5",
+              "note": "Subtracting x leaves 3 = 5 (contradiction), so no solution exists."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Attempt to collect the \\(x\\) terms by subtracting \\(x\\) from both sides.",
+              "work": "\\(x + 3 - x = x + 5 - x\\)"
+            },
+            {
+              "explain": "Both \\(x\\) terms cancel out, leaving \\(3 = 5\\).",
+              "work": "\\(3 = 5 \\; (\\text{false!})\\)"
+            },
+            {
+              "explain": "No number \\(x\\) can give the same value when \\(3\\) is added as when \\(5\\) is added.",
+              "work": "\\(\\text{Contradiction} \\implies \\text{no solution}\\)"
+            },
+            {
+              "explain": "Therefore, there is NO solution to \\(x + 3 = x + 5\\).",
+              "work": "\\(\\text{Answer: No solution } (3 \\neq 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3938,6 +4818,335 @@
             "grade": "8",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "khs23-y8-t4b-q23b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The interior angles of a triangle are \\(x^\\circ\\), \\((x + 25)^\\circ\\), and \\((x - 40)^\\circ\\) (so \\(3x - 15 = 180\\)). Solve for \\(x\\).",
+          "options": [
+            "\\(x = 55\\)",
+            "\\(x = 65\\)",
+            "\\(x = 70\\)",
+            "\\(x = 125\\)"
+          ],
+          "answer": 1,
+          "hint": "Add 15 to both sides of 3x - 15 = 180 to get 3x = 195, then divide both sides by 3!",
+          "keyPoints": [
+            {
+              "text": "3x - 15 = 180",
+              "note": "Add 15 first, then divide by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(15\\) to both sides of \\(3x - 15 = 180\\).",
+              "work": "\\(3x = 180 + 15 = 195\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\): \\(x = \\dfrac{195}{3} = 65\\).",
+              "work": "\\(x = 65\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"195\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"56,24 56,146 262,86\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"54\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">65°</text><text x=\"94\" y=\"130\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">90°</text><text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">25°</text><text x=\"155\" y=\"187\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">x = 65 gives angles 65°, 90°, and 25° (sum = 180°)</text></svg>"
+              }
+            },
+            {
+              "explain": "Check all three angles: \\(65^\\circ\\), \\(65 + 25 = 90^\\circ\\), and \\(65 - 40 = 25^\\circ\\).",
+              "work": "\\(65^\\circ + 90^\\circ + 25^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Therefore, \\(x = 65\\).",
+              "work": "\\(\\text{Answer: } x = 65\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 168\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"56,24 56,146 262,86\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"54\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">x°</text><text x=\"94\" y=\"130\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">(x + 25)°</text><text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">(x − 40)°</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y8-t4b-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find three consecutive odd numbers such that seven times the middle number is eleven more than three times the sum of the first and third numbers.",
+          "options": [
+            "\\(9, 11, 13\\)",
+            "\\(7, 9, 11\\)",
+            "\\(11, 13, 15\\)",
+            "\\(5, 7, 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Represent the three consecutive odd numbers symmetrically as (x - 2), x, and (x + 2)! Then the sum of the first and third is simply 2x, giving 7x = 3(2x) + 11!",
+          "keyPoints": [
+            {
+              "text": "three consecutive odd numbers",
+              "note": "Use (x - 2), x, (x + 2) so the first + third = 2x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the three consecutive odd numbers be \\(x - 2\\), \\(x\\), and \\(x + 2\\).",
+              "work": "\\((x - 2) + (x + 2) = 2x\\)"
+            },
+            {
+              "explain": "Translate the sentence into an equation: \\(7x = 3(2x) + 11\\).",
+              "work": "\\(7x = 6x + 11\\)"
+            },
+            {
+              "explain": "Subtract \\(6x\\) from both sides: \\(x = 11\\) (the middle odd number).",
+              "work": "\\(x = 11\\)"
+            },
+            {
+              "explain": "Write all three numbers: \\(9, 11, 13\\). Check: \\(7(11) = 77\\) and \\(3(9 + 13) + 11 = 66 + 11 = 77\\). Exact!",
+              "work": "\\(\\text{Answer: } 9, 11, 13\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q24",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write an equation for the following statement and solve it: \"A number \\(x\\) is subtracted from \\(20\\), and the result is \\(10\\).\"",
+          "options": [
+            "\\(20 - x = 10, \\; x = 10\\)",
+            "\\(x - 20 = 10, \\; x = 30\\)",
+            "\\(20 - x = 10, \\; x = 30\\)",
+            "\\(20 + x = 10, \\; x = -10\\)"
+          ],
+          "answer": 0,
+          "hint": "\"\\(x\\) is subtracted FROM \\(20\\)\" means start with \\(20\\) and take away \\(x\\): \\(20 - x = 10\\) (not \\(x - 20\\))!",
+          "keyPoints": [
+            {
+              "text": "subtracted from \\(20\\)",
+              "note": "20 − x = 10 → x = 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Translate the phrase carefully: \"\\(x\\) is subtracted from \\(20\\)\" writes \\(20\\) first, then \\(- x\\).",
+              "work": "\\(20 - x = 10\\)"
+            },
+            {
+              "explain": "Add \\(x\\) to both sides: \\(20 = 10 + x\\).",
+              "work": "\\(20 = 10 + x\\)"
+            },
+            {
+              "explain": "Subtract \\(10\\) from both sides: \\(x = 20 - 10 = 10\\).",
+              "work": "\\(x = 10\\)"
+            },
+            {
+              "explain": "Check: \\(20 - 10 = 10\\). Therefore, \\(20 - x = 10\\) and \\(x = 10\\).",
+              "work": "\\(\\text{Answer: } 20 - x = 10, \\; x = 10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q30a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Hamish purchases a horse and a saddle and pays \\(4250\\) dollars to get them delivered to his stable. The cost of the horse is four times the cost of the saddle. By letting the price of the saddle be \\(x\\) dollars, form an equation for the cost of the horse and saddle.",
+          "options": [
+            "\\(4x + x = 4250\\)",
+            "\\(4x = 4250\\)",
+            "\\(x + 4 = 4250\\)",
+            "\\(4x - x = 4250\\)"
+          ],
+          "answer": 0,
+          "hint": "If the saddle costs \\(x\\) dollars, the horse costs \\(4x\\) dollars — add BOTH together to equal \\(4250\\)!",
+          "keyPoints": [
+            {
+              "text": "four times the cost of the saddle",
+              "note": "Saddle = x, Horse = 4x → 4x + x = 4250."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write expressions for each item: saddle \\(= x\\) dollars, and horse \\(= 4x\\) dollars (four times the saddle).",
+              "work": "\\(\\text{Saddle} = x, \\quad \\text{Horse} = 4x\\)"
+            },
+            {
+              "explain": "Add the cost of the horse and the cost of the saddle to equal the total paid (\\(\\$4250\\)).",
+              "work": "\\(4x + x = 4250\\)"
+            },
+            {
+              "explain": "Collecting like terms gives \\(5x = 4250\\).",
+              "work": "\\(5x = 4250\\)"
+            },
+            {
+              "explain": "Therefore, the equation is \\(4x + x = 4250\\).",
+              "work": "\\(\\text{Answer: } 4x + x = 4250\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q30b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Hamish purchases a horse and a saddle for a total of \\(\\$4250\\), where the cost of the horse is four times the cost of the saddle. Letting the price of the saddle be \\(x\\) dollars, solve the equation to find the price of the saddle.",
+          "options": [
+            "\\(\\$850\\)",
+            "\\(\\$1062.50\\)",
+            "\\(\\$3400\\)",
+            "\\(\\$825\\)"
+          ],
+          "answer": 0,
+          "hint": "From \\(4x + x = 4250\\), simplify to \\(5x = 4250\\), then divide \\(4250\\) by \\(5\\)!",
+          "keyPoints": [
+            {
+              "text": "price of the saddle",
+              "note": "5x = 4250 → x = 4250 ÷ 5 = $850."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the equation with saddle \\(= x\\) and horse \\(= 4x\\): \\(4x + x = 4250\\).",
+              "work": "\\(4x + x = 4250\\)"
+            },
+            {
+              "explain": "Combine like terms: \\(5x = 4250\\).",
+              "work": "\\(5x = 4250\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\): \\(4250 \\div 5 = 850\\).",
+              "work": "\\(x = \\dfrac{4250}{5} = 850\\)"
+            },
+            {
+              "explain": "Check: saddle \\(= \\$850\\), horse \\(= 4 \\times \\$850 = \\$3400\\), total \\(= \\$4250\\). Exact!",
+              "work": "\\(\\text{Answer: } \\$850\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q31",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A basketball team won \\(\\dfrac{2}{9}\\) of its games in a season. If it lost \\(15\\) more games than it won, how many games were played in the season?",
+          "options": [
+            "\\(21\\text{ games}\\)",
+            "\\(27\\text{ games}\\)",
+            "\\(36\\text{ games}\\)",
+            "\\(45\\text{ games}\\)"
+          ],
+          "answer": 1,
+          "hint": "If they won \\(\\dfrac{2}{9}\\) of the games, they lost \\(\\dfrac{7}{9}\\) of the games! The difference \\(\\dfrac{7}{9} - \\dfrac{2}{9} = \\dfrac{5}{9}\\) of the season equals \\(15\\) games!",
+          "keyPoints": [
+            {
+              "text": "lost \\(15\\) more games than it won",
+              "note": "7/9 − 2/9 = 5/9 of total = 15 → total = 15 × 9/5 = 27."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the total games played. The team won \\(\\dfrac{2}{9}x\\) games, so it lost the remaining \\(1 - \\dfrac{2}{9} = \\dfrac{7}{9}x\\) games.",
+              "work": "\\(\\text{Won} = \\dfrac{2}{9}x, \\quad \\text{Lost} = \\dfrac{7}{9}x\\)"
+            },
+            {
+              "explain": "Use the fact that losses exceed wins by \\(15\\): \\(\\dfrac{7}{9}x - \\dfrac{2}{9}x = 15\\).",
+              "work": "\\(\\dfrac{5}{9}x = 15\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\dfrac{9}{5}\\): \\(x = 15 \\times \\dfrac{9}{5} = 3 \\times 9 = 27\\).",
+              "work": "\\(x = 15 \\times \\dfrac{9}{5} = 27\\)"
+            },
+            {
+              "explain": "Check: won \\(= \\dfrac{2}{9}(27) = 6\\), lost \\(= 21\\), and \\(21 - 6 = 15\\). Exact!",
+              "work": "\\(\\text{Answer: } 27\\text{ games}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q32b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Carl and Flo each must read a \\(500\\)-page novel. Carl reads \\(1\\) page a minute starting at \\(\\text{1:00 pm}\\), and Flo reads \\(5\\) pages a minute starting at \\(\\text{1:40 pm}\\). At what time will Flo overtake Carl?",
+          "options": [
+            "\\(\\text{1:48 pm}\\)",
+            "\\(\\text{1:50 pm}\\)",
+            "\\(\\text{1:55 pm}\\)",
+            "\\(\\text{2:00 pm}\\)"
+          ],
+          "answer": 1,
+          "hint": "At \\(\\text{1:40 pm}\\), Carl has a \\(40\\)-page head start! Let \\(x\\) be the minutes after \\(\\text{1:40 pm}\\): solve \\(5x = 40 + x\\)!",
+          "keyPoints": [
+            {
+              "text": "overtake Carl",
+              "note": "5x = 40 + x → 4x = 40 → x = 10 min after 1:40 pm = 1:50 pm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "By \\(\\text{1:40 pm}\\), Carl has already read \\(40\\text{ pages}\\). Let \\(x\\) be the number of minutes after \\(\\text{1:40 pm}\\) until Flo catches up.",
+              "work": "\\(\\text{Carl: } 40 + x, \\quad \\text{Flo: } 5x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 210\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"87.0\" y1=\"28\" x2=\"87.0\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"143.0\" x2=\"282\" y2=\"143.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"28\" x2=\"126.0\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"120.0\" x2=\"282\" y2=\"120.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"165.0\" y1=\"28\" x2=\"165.0\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"97.0\" x2=\"282\" y2=\"97.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"28\" x2=\"204.0\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"74.0\" x2=\"282\" y2=\"74.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"243.0\" y1=\"28\" x2=\"243.0\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"51.0\" x2=\"282\" y2=\"51.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"282.0\" y1=\"28\" x2=\"282.0\" y2=\"166\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"28.0\" x2=\"282\" y2=\"28.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"48\" y1=\"166\" x2=\"288\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"166\" x2=\"48\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"48.0\" y=\"181\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1:00</text><text x=\"126.0\" y=\"181\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1:20</text><text x=\"204.0\" y=\"181\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1:40</text><text x=\"243.0\" y=\"181\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">1:50</text><text x=\"282.0\" y=\"181\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">2:00</text><text x=\"41\" y=\"123.5\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">20</text><text x=\"41\" y=\"77.5\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">40</text><text x=\"41\" y=\"54.5\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">50</text><text x=\"41\" y=\"31.5\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"9.5\" fill=\"#334155\">60</text><text x=\"16\" y=\"98\" text-anchor=\"middle\" transform=\"rotate(-90 16 98)\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">Pages read</text><line x1=\"48\" y1=\"166\" x2=\"282\" y2=\"28\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"204\" y1=\"166\" x2=\"250.8\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"243\" y1=\"51\" x2=\"243\" y2=\"166\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><line x1=\"48\" y1=\"51\" x2=\"243\" y2=\"51\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-dasharray=\"3,2\"/><circle cx=\"243\" cy=\"51\" r=\"5\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"106\" width=\"44\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2563eb\">Carl</text><rect x=\"218\" y=\"116\" width=\"34\" height=\"16\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"235\" y=\"128\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Flo</text><rect x=\"116\" y=\"34\" width=\"118\" height=\"17\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.94\" stroke=\"#86efac\" stroke-width=\"1\"/><text x=\"175\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#15803d\">Overtake: 1:50 pm (50 p)</text><text x=\"155\" y=\"203\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Flo catches Carl 10 min after 1:40 pm → 1:50 pm</text></svg>"
+              }
+            },
+            {
+              "explain": "Set their page counts equal to find when Flo overtakes Carl.",
+              "work": "\\(5x = 40 + x\\)"
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides and divide by \\(4\\): \\(4x = 40 \\implies x = 10\\text{ minutes}\\).",
+              "work": "\\(4x = 40 \\implies x = 10\\text{ min}\\)"
+            },
+            {
+              "explain": "Add \\(10\\text{ minutes}\\) to \\(\\text{1:40 pm}\\): \\(\\text{1:50 pm}\\) (both are on page \\(50\\)).",
+              "work": "\\(\\text{1:40 pm} + 10\\text{ min} = \\text{1:50 pm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-c1",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Cindy was asked by her teacher to subtract \\(3\\) from a certain number and then divide the result by \\(9\\). Instead, she subtracted \\(9\\) from the number and divided the result by \\(3\\), giving the answer \\(43\\). What would her answer be if she had completed the problem correctly?",
+          "options": [
+            "\\(13\\)",
+            "\\(15\\)",
+            "\\(16\\)",
+            "\\(138\\)"
+          ],
+          "answer": 1,
+          "hint": "First recover the original number \\(x\\) from Cindy's wrong calculation \\(\\dfrac{x - 9}{3} = 43\\), then substitute \\(x\\) into the CORRECT formula \\(\\dfrac{x - 3}{9}\\)!",
+          "keyPoints": [
+            {
+              "text": "completed the problem correctly",
+              "note": "(x − 9)/3 = 43 → x = 138 → (138 − 3)/9 = 15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the certain number be \\(x\\). Write Cindy's mistaken calculation as an equation: \\(\\dfrac{x - 9}{3} = 43\\).",
+              "work": "\\(\\dfrac{x - 9}{3} = 43\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\): multiply both sides by \\(3\\) to get \\(x - 9 = 129\\), then add \\(9\\) to get \\(x = 138\\).",
+              "work": "\\(x - 9 = 129 \\implies x = 138\\)"
+            },
+            {
+              "explain": "Now perform the teacher's intended calculation on \\(x = 138\\): subtract \\(3\\), then divide by \\(9\\).",
+              "work": "\\(\\dfrac{138 - 3}{9} = \\dfrac{135}{9} = 15\\)"
+            },
+            {
+              "explain": "Therefore, Cindy's correct answer would have been \\(15\\).",
+              "work": "\\(\\text{Answer: } 15\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4284,6 +5493,369 @@
             "grade": "8",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "sgs18-y8-q2biii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\dfrac{24a^3b}{3ab^2}\\).",
+          "options": [
+            "\\(8a^2b\\)",
+            "\\(\\dfrac{8a^2}{b}\\)",
+            "\\(\\dfrac{8a^3}{b}\\)",
+            "\\(8ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide 24 ÷ 3 = 8, cancel a (leaving a² on top), and cancel b (leaving b on the bottom!).",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Perform each algebraic or arithmetic step carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the key operation or inverse step first.",
+              "work": "\\(\\dfrac{24}{3} \\times \\dfrac{a^3}{a} \\times \\dfrac{b}{b^2}\\)"
+            },
+            {
+              "explain": "Simplify to obtain the exact result.",
+              "work": "\\(\\dfrac{8a^2}{b}\\)"
+            },
+            {
+              "explain": "Verify the answer by reversing or checking the calculation.",
+              "work": "\\(\\text{Verified: } \\dfrac{8a^2}{b}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(\\dfrac{8a^2}{b}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{8a^2}{b}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q5bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{6}{x} \\div \\dfrac{18}{x^2}\\).",
+          "options": [
+            "\\(\\dfrac{x}{3}\\)",
+            "\\(\\dfrac{3}{x}\\)",
+            "\\(3x\\)",
+            "\\(\\dfrac{1}{3x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by the reciprocal: (6/x) × (x²/18), then cancel 6 into 18 (leaving 3) and cancel x into x² (leaving x)!",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Keep-Change-Flip, then cancel common factors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite division as multiplication by the reciprocal of the second fraction.",
+              "work": "\\(\\dfrac{6}{x} \\times \\dfrac{x^2}{18}\\)"
+            },
+            {
+              "explain": "Multiply numerators and denominators: \\(\\dfrac{6x^2}{18x}\\).",
+              "work": "\\(\\dfrac{6x^2}{18x}\\)"
+            },
+            {
+              "explain": "Cancel \\(6\\) from \\(6\\) and \\(18\\) (leaving \\(3\\) below) and cancel \\(x\\) from \\(x^2\\) and \\(x\\) (leaving \\(x\\) above).",
+              "work": "\\(\\dfrac{x}{3}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified expression is \\(\\dfrac{x}{3}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{x}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q5bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify \\(\\dfrac{a}{3} + \\dfrac{2a}{7}\\).",
+          "options": [
+            "\\(\\dfrac{3a}{10}\\)",
+            "\\(\\dfrac{13a}{21}\\)",
+            "\\(\\dfrac{9a}{21}\\)",
+            "\\(\\dfrac{11a}{21}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the lowest common denominator of 3 and 7 (which is 21): convert a/3 to 7a/21 and 2a/7 to 6a/21, then add!",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Use the common denominator 21 before adding the numerators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(3\\) and \\(7\\): \\(\\text{LCM}(3, 7) = 21\\).",
+              "work": "\\(\\text{LCD} = 21\\)"
+            },
+            {
+              "explain": "Convert each fraction to denominator \\(21\\): \\(\\dfrac{a}{3} = \\dfrac{7a}{21}\\) and \\(\\dfrac{2a}{7} = \\dfrac{6a}{21}\\).",
+              "work": "\\(\\dfrac{7a}{21} + \\dfrac{6a}{21}\\)"
+            },
+            {
+              "explain": "Add the numerators over the common denominator: \\(7a + 6a = 13a\\).",
+              "work": "\\(\\dfrac{13a}{21}\\)"
+            },
+            {
+              "explain": "Since \\(13\\) and \\(21\\) share no common factor, the answer is \\(\\dfrac{13a}{21}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{13a}{21}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q7e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Simplify \\(\\dfrac{2x + 1}{3} - \\dfrac{3 - x}{5}\\).",
+          "options": [
+            "\\(\\dfrac{13x - 4}{15}\\)",
+            "\\(\\dfrac{7x - 4}{15}\\)",
+            "\\(\\dfrac{13x + 14}{15}\\)",
+            "\\(\\dfrac{7x + 14}{15}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use LCD = 15 and put BRACKETS around (3 - x)! Watch the double negative: -3(-x) = +3x!",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Be careful subtracting (3 - x): -3(3 - x) = -9 + 3x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite both fractions over the common denominator \\(15\\), keeping brackets around each numerator.",
+              "work": "\\(\\dfrac{5(2x + 1) - 3(3 - x)}{15}\\)"
+            },
+            {
+              "explain": "Expand both brackets carefully (remember \\(-3 \\times (-x) = +3x\\)).",
+              "work": "\\(\\dfrac{10x + 5 - 9 + 3x}{15}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(10x + 3x = 13x\\) and \\(5 - 9 = -4\\).",
+              "work": "\\(\\dfrac{13x - 4}{15}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified fraction is \\(\\dfrac{13x - 4}{15}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{13x - 4}{15}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q7",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(5x \\times 3y\\).",
+          "options": [
+            "\\(8xy\\)",
+            "\\(15xy\\)",
+            "\\(15x + y\\)",
+            "\\(53xy\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numerical coefficients (\\(5 \\times 3\\)) and combine the pronumerals (\\(x \\times y = xy\\))!",
+          "keyPoints": [
+            {
+              "text": "5x \\times 3y",
+              "note": "(5 × 3) × (x × y) = 15xy."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numerical coefficients together and the pronumerals together.",
+              "work": "\\(5x \\times 3y = (5 \\times 3) \\times (x \\times y)\\)"
+            },
+            {
+              "explain": "Multiply the coefficients: \\(5 \\times 3 = 15\\).",
+              "work": "\\(5 \\times 3 = 15\\)"
+            },
+            {
+              "explain": "Multiply the pronumerals in alphabetical order: \\(x \\times y = xy\\).",
+              "work": "\\(15 \\times xy = 15xy\\)"
+            },
+            {
+              "explain": "Therefore, \\(5x \\times 3y = 15xy\\).",
+              "work": "\\(\\text{Answer: } 15xy\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q10",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(6x^2 \\div 3x\\).",
+          "options": [
+            "\\(2x\\)",
+            "\\(2x^2\\)",
+            "\\(3x\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write as a fraction \\(\\dfrac{6x^2}{3x}\\): divide the numbers (\\(6 \\div 3 = 2\\)) and subtract the powers of \\(x\\) (\\(x^{2 - 1} = x\\))!",
+          "keyPoints": [
+            {
+              "text": "6x^2 \\div 3x",
+              "note": "6 ÷ 3 = 2 and x² ÷ x = x, giving 2x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as an algebraic fraction.",
+              "work": "\\(6x^2 \\div 3x = \\dfrac{6x^2}{3x}\\)"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(6 \\div 3 = 2\\).",
+              "work": "\\(\\dfrac{6}{3} = 2\\)"
+            },
+            {
+              "explain": "Apply the index division law to the pronumeral: \\(\\dfrac{x^2}{x^1} = x^{2 - 1} = x\\).",
+              "work": "\\(x^{2 - 1} = x\\)"
+            },
+            {
+              "explain": "Combine the results to get \\(2x\\).",
+              "work": "\\(\\text{Answer: } 2x\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q16",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify \\(\\dfrac{12ab}{9}\\).",
+          "options": [
+            "\\(\\dfrac{4ab}{3}\\)",
+            "\\(\\dfrac{3ab}{4}\\)",
+            "\\(3ab\\)",
+            "\\(\\dfrac{4}{3ab}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor (HCF) of \\(12\\) and \\(9\\) (which is \\(3\\)) and divide both numerator and denominator by \\(3\\)!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{12ab}{9}",
+              "note": "Divide numerator and denominator by HCF(12, 9) = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numbers \\(12\\) and \\(9\\): \\(\\text{HCF}(12, 9) = 3\\).",
+              "work": "\\(\\text{HCF}(12, 9) = 3\\)"
+            },
+            {
+              "explain": "Divide both the numerator and denominator by \\(3\\).",
+              "work": "\\(\\dfrac{12ab \\div 3}{9 \\div 3}\\)"
+            },
+            {
+              "explain": "Simplify: \\(12 \\div 3 = 4\\) and \\(9 \\div 3 = 3\\), keeping \\(ab\\) in the numerator.",
+              "work": "\\(\\dfrac{4ab}{3}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified expression is \\(\\dfrac{4ab}{3}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{4ab}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q18",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which of the following is equivalent to \\(\\dfrac{a}{bc}\\)?",
+          "options": [
+            "\\(a \\div b \\times c\\)",
+            "\\(a \\div (c \\times b)\\)",
+            "\\(\\dfrac{a}{b} \\times c\\)",
+            "\\((a \\times b) \\div c\\)"
+          ],
+          "answer": 1,
+          "hint": "In \\(\\dfrac{a}{bc}\\), BOTH \\(b\\) and \\(c\\) are in the denominator — you need brackets around \\((c \\times b)\\) after the \\(\\div\\) sign!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{a}{bc}",
+              "note": "Dividing by the entire product bc requires brackets: a ÷ (c × b)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the fraction \\(\\dfrac{a}{bc}\\), \\(a\\) is divided by the entire product \\(b \\times c\\).",
+              "work": "\\(\\dfrac{a}{bc} = a \\div (b \\times c)\\)"
+            },
+            {
+              "explain": "By the commutative law of multiplication, \\(b \\times c = c \\times b\\), so \\(a \\div (c \\times b) = \\dfrac{a}{bc}\\).",
+              "work": "\\(a \\div (c \\times b) = \\dfrac{a}{cb} = \\dfrac{a}{bc}\\)"
+            },
+            {
+              "explain": "Check why the other options fail: \\(a \\div b \\times c = \\dfrac{a}{b} \\times c = \\dfrac{ac}{b}\\), which puts \\(c\\) in the numerator!",
+              "work": "\\(a \\div b \\times c = \\dfrac{ac}{b} \\neq \\dfrac{a}{bc}\\)"
+            },
+            {
+              "explain": "Therefore, the equivalent expression is \\(a \\div (c \\times b)\\).",
+              "work": "\\(\\text{Answer: } a \\div (c \\times b)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs22-y8-t4b-q33",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A floor of a room is rectangular in shape, has length \\(10x\\text{ metres}\\) and width \\(7x\\text{ metres}\\). The floor is to be tiled with rectangular tiles each of length \\(\\dfrac{x}{3}\\text{ metres}\\) and width \\(\\dfrac{x}{4}\\text{ metres}\\). How many tiles are needed to tile this floor area?",
+          "options": [
+            "\\(420\\text{ tiles}\\)",
+            "\\(700\\text{ tiles}\\)",
+            "\\(840\\text{ tiles}\\)",
+            "\\(1200\\text{ tiles}\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(A_{\\text{room}} = 10x \\times 7x = 70x^2\\) and \\(A_{\\text{tile}} = \\dfrac{x}{3} \\times \\dfrac{x}{4} = \\dfrac{x^2}{12}\\), then divide \\(A_{\\text{room}} \\div A_{\\text{tile}}\\) (the \\(x^2\\) cancels out)!",
+          "keyPoints": [
+            {
+              "text": "How many tiles",
+              "note": "70x² ÷ (x²/12) = 70 × 12 = 840 tiles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the rectangular room: \\(10x \\times 7x = 70x^2\\text{ m}^2\\).",
+              "work": "\\(A_{\\text{room}} = 10x \\times 7x = 70x^2\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 176\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"330\" height=\"176\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"36\" width=\"142\" height=\"96\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"109\" y=\"28\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">10<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> m</text><text x=\"24\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">7<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan></text><text x=\"109\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e3a8a\">Room: 70<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan><tspan dy=\"-4\" font-size=\"9\">2</tspan><tspan dy=\"4\"> m</tspan><tspan dy=\"-4\" font-size=\"9\">2</tspan></text><rect x=\"234\" y=\"64\" width=\"56\" height=\"42\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/><text x=\"262\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#15803d\">x</text><line x1=\"254\" y1=\"49\" x2=\"270\" y2=\"49\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"262\" y=\"60\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#15803d\">3</text><text x=\"304\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\" fill=\"#15803d\">x</text><line x1=\"296\" y1=\"85\" x2=\"312\" y2=\"85\" stroke=\"#15803d\" stroke-width=\"1.2\"/><text x=\"304\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" fill=\"#15803d\">4</text><text x=\"262\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Tile</text><text x=\"165\" y=\"167\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Tiles = (70x²) ÷ (x²/12) = 70 × 12 = 840</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of one rectangular tile: \\(\\dfrac{x}{3} \\times \\dfrac{x}{4} = \\dfrac{x^2}{12}\\text{ m}^2\\).",
+              "work": "\\(A_{\\text{tile}} = \\dfrac{x}{3} \\times \\dfrac{x}{4} = \\dfrac{x^2}{12}\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Divide the room area by the tile area (multiply by the reciprocal and cancel \\(x^2\\)).",
+              "work": "\\(\\text{Tiles} = 70x^2 \\div \\dfrac{x^2}{12} = 70x^2 \\times \\dfrac{12}{x^2} = 70 \\times 12\\)"
+            },
+            {
+              "explain": "Multiply \\(70 \\times 12 = 840\\). Therefore, \\(840\\text{ tiles}\\) are needed.",
+              "work": "\\(70 \\times 12 = 840\\text{ tiles}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6370,6 +7942,418 @@
             "part": "",
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q2ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the quadratic equation \\(x^2 = 100\\).",
+          "options": [
+            "\\(x = 10\\) only",
+            "\\(x = \\pm 10\\)",
+            "\\(x = \\pm 50\\)",
+            "\\(x = -10\\) only"
+          ],
+          "answer": 1,
+          "hint": "Remember that BOTH (+10)² = 100 and (-10)² = 100! Include both the positive and negative square root (±).",
+          "keyPoints": [
+            {
+              "text": "x^2 = 100",
+              "note": "Taking the square root of a positive number gives two solutions: + and -."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the square root of both sides, remembering to include both \\(+\\) and \\(-\\).",
+              "work": "\\(x = \\pm\\sqrt{100}\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{100} = 10\\).",
+              "work": "\\(x = \\pm 10\\)"
+            },
+            {
+              "explain": "Check both solutions: \\((10)^2 = 100\\) and \\((-10)^2 = 100\\).",
+              "work": "\\(x = 10 \\text{ or } x = -10\\)"
+            },
+            {
+              "explain": "Therefore, the solutions are \\(x = \\pm 10\\).",
+              "work": "\\(\\text{Answer: } x = \\pm 10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q2aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve the quadratic equation \\(b^2 = 0\\).",
+          "options": [
+            "\\(b = 0\\)",
+            "\\(b = \\pm 1\\)",
+            "\\(b = 1\\)",
+            "No real solution"
+          ],
+          "answer": 0,
+          "hint": "What number multiplied by itself equals 0? Zero is neither positive nor negative, so there is only one solution.",
+          "keyPoints": [
+            {
+              "text": "b^2 = 0",
+              "note": "0 is the only number whose square is 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the square root of both sides of \\(b^2 = 0\\).",
+              "work": "\\(b = \\pm\\sqrt{0}\\)"
+            },
+            {
+              "explain": "Since \\(+0\\) and \\(-0\\) are both equal to \\(0\\), there is a single solution.",
+              "work": "\\(b = 0\\)"
+            },
+            {
+              "explain": "Check: \\(0^2 = 0\\). Correct!",
+              "work": "\\(0^2 = 0\\)"
+            },
+            {
+              "explain": "Therefore, \\(b = 0\\).",
+              "work": "\\(\\text{Answer: } b = 0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q2aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the quadratic equation \\(p^2 = 39\\), rounding to \\(2\\) decimal places.",
+          "options": [
+            "\\(p = 6.24\\) only",
+            "\\(p = \\pm 6.24\\)",
+            "\\(p = \\pm 6.25\\)",
+            "\\(p = \\pm 19.50\\)"
+          ],
+          "answer": 1,
+          "hint": "Take ±√39 on your calculator (6.24499...) and round to 2 decimal places — do not forget the ± sign!",
+          "keyPoints": [
+            {
+              "text": "2\\) decimal places",
+              "note": "√39 ≈ 6.24499..., which rounds to 6.24 (not 6.25)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the positive and negative square roots of both sides.",
+              "work": "\\(p = \\pm\\sqrt{39}\\)"
+            },
+            {
+              "explain": "Calculate \\(\\sqrt{39}\\) to several decimal places: \\(\\sqrt{39} \\approx 6.244997...\\)",
+              "work": "\\(p \\approx \\pm 6.24499...\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: the third decimal digit is \\(4 < 5\\), so round down to \\(6.24\\).",
+              "work": "\\(p \\approx \\pm 6.24\\)"
+            },
+            {
+              "explain": "Therefore, \\(p = \\pm 6.24\\) (to 2 decimal places).",
+              "work": "\\(\\text{Answer: } p = \\pm 6.24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q2aiv",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the quadratic equation \\(-2w^2 = -50\\).",
+          "options": [
+            "\\(w = 5\\) only",
+            "\\(w = \\pm 5\\)",
+            "\\(w = \\pm 25\\)",
+            "No real solution"
+          ],
+          "answer": 1,
+          "hint": "Divide both sides by -2 FIRST! A negative divided by a negative gives positive 25 (w² = 25), then take ±√25.",
+          "keyPoints": [
+            {
+              "text": "-2w^2 = -50",
+              "note": "Divide by -2 first: (-50) ÷ (-2) = +25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide both sides by \\(-2\\) to isolate \\(w^2\\).",
+              "work": "\\(w^2 = \\dfrac{-50}{-2} = 25\\)"
+            },
+            {
+              "explain": "Take the square root of both sides, including both \\(+\\) and \\(-\\).",
+              "work": "\\(w = \\pm\\sqrt{25} = \\pm 5\\)"
+            },
+            {
+              "explain": "Check both solutions: \\(-2(5)^2 = -50\\) and \\(-2(-5)^2 = -2(25) = -50\\).",
+              "work": "\\(-2(\\pm 5)^2 = -50\\)"
+            },
+            {
+              "explain": "Therefore, \\(w = \\pm 5\\).",
+              "work": "\\(\\text{Answer: } w = \\pm 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y8-p1-s3-q2b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Why does the equation \\(y^2 = -3\\) have no real solution?",
+          "options": [
+            "The square of any real number is always zero or positive, so negative numbers have no real square roots.",
+            "Because 3 is a prime number and cannot be divided by 2.",
+            "Because y must always be a positive integer.",
+            "Because -3 is an odd number."
+          ],
+          "answer": 0,
+          "hint": "Think about what happens when you square a positive number, zero, or a negative number. Can y × y ever be negative?",
+          "keyPoints": [
+            {
+              "text": "y^2 = -3",
+              "note": "Positive × positive = positive, and negative × negative = positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test squaring a positive number: \\((+) \\times (+) = (+)> 0\\).",
+              "work": "\\(y > 0 \\implies y^2 > 0\\)"
+            },
+            {
+              "explain": "Test squaring zero or a negative number: \\(0^2 = 0\\), and \\((-) \\times (-) = (+) > 0\\).",
+              "work": "\\(y \\le 0 \\implies y^2 \\ge 0\\)"
+            },
+            {
+              "explain": "Therefore, for every real number \\(y\\), \\(y^2 \\ge 0\\), so \\(y^2\\) can never equal \\(-3\\).",
+              "work": "\\(y^2 \\ge 0 \\neq -3\\)"
+            },
+            {
+              "explain": "Hence, negative numbers have no real square roots, so \\(y^2 = -3\\) has no real solution.",
+              "work": "\\(\\text{No real solution}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q4ei",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write an inequation to describe the solution set graphed on the number line shown.",
+          "options": [
+            "\\(x > 3\\)",
+            "\\(x \\ge 3\\)",
+            "\\(x < 3\\)",
+            "\\(x \\le 3\\)"
+          ],
+          "answer": 1,
+          "hint": "A SOLID (filled) dot means \"or equal to\" (≥ or ≤); the arrow pointing RIGHT means greater than!",
+          "keyPoints": [
+            {
+              "text": "inequation",
+              "note": "Filled dot = included (≥); arrow pointing right = greater than."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the endpoint on the number line: the dot is at \\(3\\) and it is SOLID (filled in), meaning \\(3\\) IS included.",
+              "work": "\\(\\text{Solid dot at } 3 \\implies \\text{includes } =\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 104\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"104\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"48\" x2=\"286\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"286,48 278,44 278,52\" fill=\"#0f172a\"/><text x=\"296\" y=\"52\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">x</text><line x1=\"40\" y1=\"48\" x2=\"40\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">0</text><line x1=\"78\" y1=\"48\" x2=\"78\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"78\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">1</text><line x1=\"116\" y1=\"48\" x2=\"116\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"116\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">2</text><line x1=\"154\" y1=\"48\" x2=\"154\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"154\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">3</text><line x1=\"192\" y1=\"48\" x2=\"192\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"192\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">4</text><line x1=\"230\" y1=\"48\" x2=\"230\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"230\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">5</text><line x1=\"154\" y1=\"24\" x2=\"266\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polygon points=\"266,24 256,19 256,29\" fill=\"#dc2626\"/><circle cx=\"154\" cy=\"24\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"155\" y=\"96\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Solid dot at 3 + arrow pointing right -> x ≥ 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the arrow direction: it points to the RIGHT (towards \\(4, 5, ...\\)), meaning greater than.",
+              "work": "\\(\\text{Arrow right} \\implies \\text{greater than}\\)"
+            },
+            {
+              "explain": "Combine both into a single inequation: \\(x \\ge 3\\).",
+              "work": "\\(x \\ge 3\\)"
+            },
+            {
+              "explain": "Therefore, the inequation is \\(x \\ge 3\\).",
+              "work": "\\(\\text{Answer: } x \\ge 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 80\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"80\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"48\" x2=\"286\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"286,48 278,44 278,52\" fill=\"#0f172a\"/><text x=\"296\" y=\"52\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">x</text><line x1=\"40\" y1=\"48\" x2=\"40\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">0</text><line x1=\"78\" y1=\"48\" x2=\"78\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"78\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">1</text><line x1=\"116\" y1=\"48\" x2=\"116\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"116\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">2</text><line x1=\"154\" y1=\"48\" x2=\"154\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"154\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">3</text><line x1=\"192\" y1=\"48\" x2=\"192\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"192\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">4</text><line x1=\"230\" y1=\"48\" x2=\"230\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"230\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">5</text><line x1=\"154\" y1=\"24\" x2=\"266\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"266,24 256,19 256,29\" fill=\"#0f172a\"/><circle cx=\"154\" cy=\"24\" r=\"5\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/></svg>"
+          }
+        },
+        {
+          "id": "sgs18-y8-q4eii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Write an inequation to describe the solution set graphed on the number line shown.",
+          "options": [
+            "\\(x < -2\\)",
+            "\\(x \\le -2\\)",
+            "\\(x > -2\\)",
+            "\\(x \\ge -2\\)"
+          ],
+          "answer": 0,
+          "hint": "An OPEN (hollow) circle means strictly less/greater (NOT equal to); the arrow pointing LEFT means less than!",
+          "keyPoints": [
+            {
+              "text": "inequation",
+              "note": "Open circle = not included (<); arrow pointing left = less than."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the endpoint at \\(-2\\): it is an OPEN (hollow) circle, so \\(-2\\) is NOT included.",
+              "work": "\\(\\text{Open circle at } -2 \\implies \\text{strict inequality}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 104\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"104\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"48\" x2=\"286\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"286,48 278,44 278,52\" fill=\"#0f172a\"/><text x=\"296\" y=\"52\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">x</text><line x1=\"40\" y1=\"48\" x2=\"40\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-4</text><line x1=\"78\" y1=\"48\" x2=\"78\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"78\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-3</text><line x1=\"116\" y1=\"48\" x2=\"116\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"116\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-2</text><line x1=\"154\" y1=\"48\" x2=\"154\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"154\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-1</text><line x1=\"192\" y1=\"48\" x2=\"192\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"192\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">0</text><line x1=\"230\" y1=\"48\" x2=\"230\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"230\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">1</text><line x1=\"111\" y1=\"24\" x2=\"24\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polygon points=\"24,24 34,19 34,29\" fill=\"#dc2626\"/><circle cx=\"116\" cy=\"24\" r=\"5\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"155\" y=\"96\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Open circle at -2 + arrow pointing left -> x < -2</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the arrow direction: it points to the LEFT (towards \\(-3, -4, ...\\)), meaning less than.",
+              "work": "\\(\\text{Arrow left} \\implies \\text{less than}\\)"
+            },
+            {
+              "explain": "Combine both into the inequation \\(x < -2\\).",
+              "work": "\\(x < -2\\)"
+            },
+            {
+              "explain": "Therefore, the inequation is \\(x < -2\\).",
+              "work": "\\(\\text{Answer: } x < -2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 80\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"310\" height=\"80\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"48\" x2=\"286\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"286,48 278,44 278,52\" fill=\"#0f172a\"/><text x=\"296\" y=\"52\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\">x</text><line x1=\"40\" y1=\"48\" x2=\"40\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"40\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-4</text><line x1=\"78\" y1=\"48\" x2=\"78\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"78\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-3</text><line x1=\"116\" y1=\"48\" x2=\"116\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"116\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-2</text><line x1=\"154\" y1=\"48\" x2=\"154\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"154\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">-1</text><line x1=\"192\" y1=\"48\" x2=\"192\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"192\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">0</text><line x1=\"230\" y1=\"48\" x2=\"230\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"230\" y=\"70\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">1</text><line x1=\"111\" y1=\"24\" x2=\"24\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"24,24 34,19 34,29\" fill=\"#0f172a\"/><circle cx=\"116\" cy=\"24\" r=\"5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/></svg>"
+          }
+        },
+        {
+          "id": "sgs18-y8-q6b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the inequation \\(5 - 2x > 11\\).",
+          "options": [
+            "\\(x > -3\\)",
+            "\\(x < -3\\)",
+            "\\(x > 3\\)",
+            "\\(x < -8\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract 5 from both sides (-2x > 6), then REVERSED SIGN ALERT: dividing both sides by negative -2 flips > to <!",
+          "keyPoints": [
+            {
+              "text": "5 - 2x > 11",
+              "note": "Dividing an inequality by a negative number reverses the inequality sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides of \\(5 - 2x > 11\\).",
+              "work": "\\(-2x > 11 - 5 \\implies -2x > 6\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\) and REVERSE the inequality sign (\\(>\\) becomes \\(<\\)).",
+              "work": "\\(x < \\dfrac{6}{-2}\\)"
+            },
+            {
+              "explain": "Simplify: \\(x < -3\\).",
+              "work": "\\(x < -3\\)"
+            },
+            {
+              "explain": "Check with \\(x = -4\\): \\(5 - 2(-4) = 5 + 8 = 13 > 11\\). Correct!",
+              "work": "\\(\\text{Answer: } x < -3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "sgs18-y8-q9b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the inequation \\(\\dfrac{2(x - 3)}{3} \\le 3 + \\dfrac{x}{2}\\).",
+          "options": [
+            "\\(x \\le 30\\)",
+            "\\(x \\ge 30\\)",
+            "\\(x \\le 18\\)",
+            "\\(x \\le 24\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by 6 (the LCD of 3 and 2): 4(x - 3) ≤ 18 + 3x, then expand and solve for x!",
+          "keyPoints": [
+            {
+              "text": "Solve the inequation",
+              "note": "Multiply every term by 6 (positive, so ≤ stays ≤)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(6\\) (since \\(6 > 0\\), the inequality sign does not flip).",
+              "work": "\\(4(x - 3) \\le 18 + 3x\\)"
+            },
+            {
+              "explain": "Expand the bracket on the left-hand side: \\(4x - 12 \\le 18 + 3x\\).",
+              "work": "\\(4x - 12 \\le 18 + 3x\\)"
+            },
+            {
+              "explain": "Subtract \\(3x\\) from both sides and add \\(12\\) to both sides.",
+              "work": "\\(4x - 3x \\le 18 + 12 \\implies x \\le 30\\)"
+            },
+            {
+              "explain": "Therefore, the solution is \\(x \\le 30\\).",
+              "work": "\\(\\text{Answer: } x \\le 30\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q16c",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve for \\(x\\): \\(2x^2 = 200\\).",
+          "options": [
+            "\\(x = 10\\) only",
+            "\\(x = \\pm 10\\)",
+            "\\(x = \\pm 50\\)",
+            "\\(x = \\pm 100\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide both sides by 2 first (x² = 100), then take BOTH + and - square roots!",
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Apply index laws, factorisation, or inverse operations carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the primary law or inverse operation.",
+              "work": "\\(x^2 = \\dfrac{200}{2} = 100\\)"
+            },
+            {
+              "explain": "Simplify to the final result.",
+              "work": "\\(x = \\pm\\sqrt{100} = \\pm 10\\)"
+            },
+            {
+              "explain": "Verify signs and powers.",
+              "work": "\\(\\text{Verified: } x = \\pm 10\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(x = \\pm 10\\).",
+              "work": "\\(\\text{Answer: } x = \\pm 10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

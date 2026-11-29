@@ -1,12 +1,13 @@
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, Filter, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, BellRing, RotateCcw } from 'lucide-react';
+import { Search, Filter, Plus, MoreVertical, Mail, BookOpen, AlertCircle, CheckCircle, Trophy, RefreshCw, UserPlus, BellRing, RotateCcw } from 'lucide-react';
 import { studentService } from '../services/studentService';
-import { db } from '../firebase/config';
+import { db, requestForcedLongPolling, wantsForcedLongPolling } from '../firebase/config';
 import { collection, doc, getDoc, getDocs, setDoc, writeBatch } from 'firebase/firestore';
 import { useAdminFeed } from '../context/AdminFeedContext';
 import useLiveDoc from '../hooks/useLiveDoc';
 import AvatarPickerModal from './AvatarPickerModal';
+import Face from './hero/Face';
 import StudentProfileModal from './StudentProfileModal';
 
 const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStudent }) => {
@@ -169,6 +170,12 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
       await onRefreshStudents(false, true);
     } catch (err) {
       console.error('Refresh failed:', err);
+      // Installed app (no address bar): switch this device to the slower but sturdier connection and reload.
+      if (!wantsForcedLongPolling() && window.confirm('Sync failed — this network may be blocking the data connection.\n\nSwitch to the compatibility connection and reload?')) {
+        requestForcedLongPolling();
+        window.location.reload();
+        return;
+      }
       window.alert('Sync failed — the student list could not be fully loaded. Check the connection and try again.');
     } finally {
       setIsRefreshing(false);
@@ -233,7 +240,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
             </span>
           )}
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
           <button
             onClick={handleResetAllXP}
             disabled={isResettingAllXP}
@@ -263,6 +270,10 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
             <RefreshCw size={18} className={isRefreshing ? 'animate-spin' : ''} />
             {isRefreshing ? 'Syncing...' : 'Sync Students'}
           </button>
+          <button onClick={onAddStudent} className="app-button app-button--primary" style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <UserPlus size={18} />
+            Add Student
+          </button>
         </div>
       </div>
 
@@ -286,9 +297,6 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
         {filteredStudents.length > 0 ? (
           filteredStudents.map((student, index) => {
             const isMenuOpen = activeMenuId === student.id;
-            // Prioritize dreamImageUrl (photo) > avatarUrl > Dicebear fallback
-            const studentImage = student.dreamImageUrl || student.avatarUrl || `https://api.dicebear.com/7.x/avataaars/svg?seed=${encodeURIComponent(student.name || student.id)}`;
-
             const isActive = (student.status || 'Active') === 'Active';
             // Normalise the year label — some records store just "9".
             const rawLevel = String(student.level || '').trim();
@@ -307,7 +315,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
             const weekCount = Math.min(7, weeklyActivity[student.id] || 0);
             const xpLabel = (student.totalXP || 0).toLocaleString();
 
-            const tileStyle = { flex: 1, minWidth: 0, background: '#f8fafc', borderRadius: '13px', padding: '10px 12px' };
+            const tileStyle = { flex: '1 1 0', minWidth: 0, background: '#f8fafc', borderRadius: '13px', padding: '10px 11px' };
             const tileLabelStyle = { fontSize: '0.58rem', fontWeight: 800, letterSpacing: '0.09em', textTransform: 'uppercase', color: '#94a3b8' };
 
             return (
@@ -342,7 +350,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
                       border: '1px solid rgba(15,23,42,0.05)', flexShrink: 0,
                     }}
                   >
-                    <img src={studentImage} alt={student.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                    <Face photo={student.dreamImageUrl} hero={student.avatar} label={student.name} />
                   </div>
 
                   <div style={{ flex: 1, minWidth: 0 }}>
@@ -418,7 +426,7 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
 
                 {/* Info tiles — today / this week / XP */}
                 <div style={{ display: 'flex', gap: '8px' }}>
-                  <div style={tileStyle}>
+                  <div style={{ ...tileStyle, flexGrow: 1.25 }}>
                     <div style={tileLabelStyle}>Today</div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '6px' }}>
                       <span style={{ width: '7px', height: '7px', borderRadius: '50%', background: today.color, flexShrink: 0 }} />
@@ -428,19 +436,19 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
                     </div>
                   </div>
 
-                  <div style={tileStyle}>
+                  <div style={{ ...tileStyle, flexGrow: 1.3 }}>
                     <div style={tileLabelStyle}>This week</div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '6px' }}>
-                      <div style={{ display: 'flex', gap: '3px' }}>
+                      <div style={{ display: 'flex', gap: '2px', flex: '1 1 auto', minWidth: 0 }}>
                         {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-                          <span key={i} style={{ width: '6px', height: '6px', borderRadius: '50%', background: i < weekCount ? '#6366f1' : '#e2e8f0' }} />
+                          <span key={i} style={{ flex: '1 1 0', maxWidth: '6px', aspectRatio: '1', borderRadius: '50%', background: i < weekCount ? '#6366f1' : '#e2e8f0' }} />
                         ))}
                       </div>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1e1b4b' }}>{weekCount}/7</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1e1b4b', flexShrink: 0 }}>{weekCount}/7</span>
                     </div>
                   </div>
 
-                  <div style={tileStyle}>
+                  <div style={{ ...tileStyle, flexGrow: 0.95 }}>
                     <div style={tileLabelStyle}>XP</div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '5px', marginTop: '6px' }}>
                       <Trophy size={13} style={{ color: '#f59e0b', flexShrink: 0 }} />

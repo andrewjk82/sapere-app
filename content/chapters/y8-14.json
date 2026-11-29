@@ -810,6 +810,178 @@
             "grade": "8",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "wghs16-y8-p2-s1-q3aii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate the perimeter of the quadrant (quarter circle) with radius \\(12\\text{ m}\\), rounded to \\(2\\) decimal places.",
+          "options": [
+            "\\(18.85\\text{ m}\\)",
+            "\\(30.85\\text{ m}\\)",
+            "\\(42.85\\text{ m}\\)",
+            "\\(113.10\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Do NOT forget the two straight radius edges! Perimeter = (1/4 of full circumference 2πr) + r + r.",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Include BOTH the quarter-circle curved arc AND the two straight 12 m radii."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Break the perimeter into the curved quarter-circle arc (red) plus the two straight radius edges of \\(12\\text{ m}\\) each (blue).",
+              "work": "\\(P = \\dfrac{1}{4}(2\\pi r) + 2r\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 196\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"196\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 185 136 L 87 136 A 98 98 0 0 1 185 38 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"173,136 173,124 185,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 87 136 A 98 98 0 0 1 185 38\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"185\" y1=\"136\" x2=\"185\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"185\" y1=\"136\" x2=\"87\" y2=\"136\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><text x=\"136\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.5\" font-weight=\"800\" fill=\"#2563eb\">12 m</text><text x=\"108\" y=\"62\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\">Arc = 6π m</text><text x=\"197\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#2563eb\">12 m</text><text x=\"145\" y=\"186\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0369a1\">Curved arc (red) + two 12 m radii (blue)</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 12\\text{ m}\\) into the formula.",
+              "work": "\\(P = \\dfrac{1}{4} \\times 2 \\times \\pi \\times 12 + 2 \\times 12\\)"
+            },
+            {
+              "explain": "Simplify the exact expression: \\(\\dfrac{24\\pi}{4} + 24 = 6\\pi + 24\\).",
+              "work": "\\(P = 6\\pi + 24 \\approx 18.8496 + 24 = 42.8496\\text{ m}\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: \\(42.85\\text{ m}\\).",
+              "work": "\\(P \\approx 42.85\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 170\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 185 136 L 87 136 A 98 98 0 0 1 185 38 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"173,136 173,124 185,124\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"197\" y=\"92\" font-family=\"Arial,sans-serif\" font-size=\"14.5\" font-weight=\"700\" fill=\"#0f172a\">12 m</text></svg>"
+          }
+        },
+        {
+          "id": "sgs18-y8-q3c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the circumference of a circle with diameter \\(28\\text{ cm}\\). Use the approximation \\(\\pi \\approx \\dfrac{22}{7}\\).",
+          "options": [
+            "\\(44\\text{ cm}\\)",
+            "\\(88\\text{ cm}\\)",
+            "\\(176\\text{ cm}\\)",
+            "\\(616\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use C = πd = (22/7) × 28. Cancel 28 ÷ 7 = 4 first, then multiply 22 × 4!",
+          "keyPoints": [
+            {
+              "text": "Find the circumference",
+              "note": "Work carefully through each term and sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set up the expansion, substitution, or formula carefully.",
+              "work": "\\(C = \\pi d = \\dfrac{22}{7} \\times 28\\)"
+            },
+            {
+              "explain": "Simplify step by step without skipping signs.",
+              "work": "\\(22 \\times 4 = 88\\text{ cm}\\)"
+            },
+            {
+              "explain": "Verify the result.",
+              "work": "\\(\\text{Verified: } 88\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, the answer is \\(88\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 88\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs23-y8-t4b-q19",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Calculate the perimeter of the \\(60^\\circ\\) sector shown (radius \\(5\\text{ cm}\\)), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(5.24\\text{ cm}\\)",
+            "\\(10.24\\text{ cm}\\)",
+            "\\(15.24\\text{ cm}\\)",
+            "\\(20.47\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Perimeter = curved arc (60/360 × 2πr) PLUS the TWO straight 5 cm radii!",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Include the 60° arc AND both 5 cm straight radii."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Break the perimeter into the \\(60^\\circ\\) curved arc (red) plus the two \\(5\\text{ cm}\\) straight radii (blue).",
+              "work": "\\(P = \\dfrac{60}{360} \\times 2\\pi r + 2r\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 190\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 74 126 L 185.4 137.7 A 112 112 0 0 0 139.8 35.4 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><path d=\"M 185.4 137.7 A 112 112 0 0 0 139.8 35.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><line x1=\"74\" y1=\"126\" x2=\"185.4\" y2=\"137.7\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"74\" y1=\"126\" x2=\"139.8\" y2=\"35.4\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 99.9 128.7 A 26 26 0 0 0 89.3 105.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"116\" y=\"114\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\">60°</text><line x1=\"130\" y1=\"126\" x2=\"130\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"103\" y1=\"77\" x2=\"112\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"132\" y=\"150\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">5 cm</text><text x=\"92\" y=\"72\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#2563eb\">5 cm</text><text x=\"135\" y=\"182\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">60° arc (red) + two 5 cm radii (blue) ≈ 5.24 + 10 = 15.24 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 5\\text{ cm}\\): \\(P = \\dfrac{1}{6} \\times 10\\pi + 10 = \\dfrac{5\\pi}{3} + 10\\).",
+              "work": "\\(P = \\dfrac{5\\pi}{3} + 10\\)"
+            },
+            {
+              "explain": "Evaluate: \\(\\dfrac{5\\pi}{3} \\approx 5.23599\\), so \\(P \\approx 15.23599\\text{ cm}\\).",
+              "work": "\\(P \\approx 15.24\\text{ cm}\\)"
+            },
+            {
+              "explain": "Therefore, the perimeter to \\(2\\) decimal places is \\(15.24\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 15.24\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 164\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"270\" height=\"164\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 74 126 L 185.4 137.7 A 112 112 0 0 0 139.8 35.4 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.9\" stroke-linejoin=\"round\"/><path d=\"M 99.9 128.7 A 26 26 0 0 0 89.3 105.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"116\" y=\"114\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\">60°</text><line x1=\"130\" y1=\"126\" x2=\"130\" y2=\"138\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"103\" y1=\"77\" x2=\"112\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"132\" y=\"150\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">5 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y8-t4a-q23",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "A bicycle wheel has a diameter of \\(62\\text{ cm}\\). The wheel makes \\(80\\) complete revolutions. How far has the bicycle travelled? Give your answer to the nearest centimetre.",
+          "options": [
+            "\\(7791\\text{ cm}\\)",
+            "\\(15{,}582\\text{ cm}\\)",
+            "\\(31{,}165\\text{ cm}\\)",
+            "\\(4960\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "One revolution equals the circumference \\(C = \\pi d = 62\\pi\\text{ cm}\\), so multiply by \\(80\\) revolutions!",
+          "keyPoints": [
+            {
+              "text": "80\\) complete revolutions",
+              "note": "Distance = 80 × π × 62 = 4960π ≈ 15,582 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the distance travelled in one revolution (the circumference \\(C = \\pi d\\)).",
+              "work": "\\(C = \\pi \\times 62 = 62\\pi\\text{ cm}\\)"
+            },
+            {
+              "explain": "Multiply by \\(80\\) complete revolutions.",
+              "work": "\\(D = 80 \\times 62\\pi = 4960\\pi\\text{ cm}\\)"
+            },
+            {
+              "explain": "Evaluate using \\(\\pi \\approx 3.14159265\\): \\(4960 \\times \\pi \\approx 15{,}582.299\\ldots\\text{ cm}\\).",
+              "work": "\\(D \\approx 15{,}582.30\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to the nearest centimetre: \\(15{,}582\\text{ cm}\\).",
+              "work": "\\(\\text{Answer: } 15{,}582\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1047,6 +1219,98 @@
           ],
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"50%\" height=\"auto\"><path d=\"M35 150 A120 120 0 0 1 275 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M83 150 A72 72 0 0 1 227 150\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><path d=\"M131 150 A24 24 0 0 1 179 150\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"2\"/><line x1=\"35\" y1=\"150\" x2=\"275\" y2=\"150\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"35\" y1=\"26\" x2=\"35\" y2=\"150\" stroke=\"#334155\" stroke-width=\"1.3\"/><g stroke=\"#f59e0b\" stroke-width=\"1.4\"><line x1=\"213.3\" y1=\"107.7\" x2=\"252.1\" y2=\"79.4\"/><line x1=\"197.4\" y1=\"91.7\" x2=\"225.6\" y2=\"52.9\"/><line x1=\"112.6\" y1=\"91.7\" x2=\"84.4\" y2=\"52.9\"/><line x1=\"96.7\" y1=\"107.7\" x2=\"57.9\" y2=\"79.4\"/></g><g stroke=\"#7c3aed\" stroke-width=\"1.4\"><line x1=\"167\" y1=\"129.2\" x2=\"191\" y2=\"87.6\"/><line x1=\"143\" y1=\"129.2\" x2=\"119\" y2=\"87.6\"/></g><g font-size=\"11\" font-weight=\"bold\"><text x=\"149\" y=\"111\" fill=\"#6d28d9\">A</text><text x=\"124\" y=\"124\" fill=\"#6d28d9\">A</text><text x=\"181\" y=\"124\" fill=\"#6d28d9\">A</text><text x=\"66\" y=\"115\" fill=\"#b45309\">B</text><text x=\"94\" y=\"66\" fill=\"#b45309\">B</text><text x=\"150\" y=\"49\" fill=\"#b45309\">B</text><text x=\"212\" y=\"66\" fill=\"#b45309\">B</text><text x=\"239\" y=\"115\" fill=\"#b45309\">B</text></g><text x=\"23\" y=\"170\" font-size=\"10\" fill=\"#334155\">0</text><text x=\"75\" y=\"170\" font-size=\"10\" fill=\"#334155\">2</text><text x=\"123\" y=\"170\" font-size=\"10\" fill=\"#334155\">4</text><text x=\"171\" y=\"170\" font-size=\"10\" fill=\"#334155\">6</text><text x=\"219\" y=\"170\" font-size=\"10\" fill=\"#334155\">8</text><text x=\"267\" y=\"170\" font-size=\"10\" fill=\"#334155\">10</text></svg>"
+          }
+        },
+        {
+          "id": "sgs18-y8-q7fi",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The diagram shows two concentric circles. The radius of the larger circle is \\(10\\text{ metres}\\) and the radius of the smaller circle is \\(r\\text{ metres}\\). Find the exact area of the larger circle.",
+          "options": [
+            "\\(20\\pi\\text{ m}^2\\)",
+            "\\(100\\pi\\text{ m}^2\\)",
+            "\\(10\\pi\\text{ m}^2\\)",
+            "\\(400\\pi\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use A = πr² with r = 10 m, and leave π in your answer for the exact area!",
+          "keyPoints": [
+            {
+              "text": "exact area of the larger circle",
+              "note": "A = π × 10² = 100π m²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius of the larger circle: \\(R = 10\\text{ m}\\) (highlighted in red).",
+              "work": "\\(R = 10\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"92\" r=\"72\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"92\" r=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"92\" r=\"3\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"92\" x2=\"94\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"130\" y1=\"92\" x2=\"181\" y2=\"41\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"112\" y=\"86\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">r = 6</text><text x=\"168\" y=\"74\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" transform=\"rotate(-45 168 74)\">10 m</text><text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Outer radius R = 10 m (red) -> Area = π(10)² = 100π m²</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the circle area formula: \\(A = \\pi R^2\\).",
+              "work": "\\(A = \\pi \\times 10^2\\)"
+            },
+            {
+              "explain": "Square \\(10\\): \\(10^2 = 100\\), keeping \\(\\pi\\) exact.",
+              "work": "\\(A = 100\\pi\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Therefore, the exact area of the larger circle is \\(100\\pi\\text{ m}^2\\).",
+              "work": "\\(\\text{Answer: } 100\\pi\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 184\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"92\" r=\"72\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"92\" r=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"92\" r=\"3\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"92\" x2=\"94\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"92\" x2=\"181\" y2=\"41\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"112\" y=\"86\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">r</text><text x=\"168\" y=\"74\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-45 168 74)\">10 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y8-t4a-q12",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The circle shown has a radius of \\(8\\text{ cm}\\). Find the area of the circle, leaving your answer as an exact value.",
+          "options": [
+            "\\(16\\pi\\text{ cm}^2\\)",
+            "\\(64\\pi\\text{ cm}^2\\)",
+            "\\(8\\pi\\text{ cm}^2\\)",
+            "\\(128\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(A = \\pi r^2\\) with \\(r = 8\\text{ cm}\\) — keep \\(\\pi\\) in your answer for an exact value!",
+          "keyPoints": [
+            {
+              "text": "exact value",
+              "note": "A = πr² = π(8)² = 64π cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the radius from the diagram: \\(r = 8\\text{ cm}\\).",
+              "work": "\\(r = 8\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 168\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><circle cx=\"110\" cy=\"70\" r=\"52\" fill=\"#eff6ff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"110\" y1=\"70\" x2=\"162\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"110\" cy=\"70\" r=\"3\" fill=\"#0f172a\"/><text x=\"136\" y=\"62\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">8 cm</text><text x=\"110\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">A = πr² = π × 8² = 64π cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 8\\) into the circle area formula \\(A = \\pi r^2\\).",
+              "work": "\\(A = \\pi \\times 8^2\\)"
+            },
+            {
+              "explain": "Square the radius: \\(8^2 = 64\\), giving \\(64\\pi\\text{ cm}^2\\).",
+              "work": "\\(A = 64\\pi\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Therefore, the exact area of the circle is \\(64\\pi\\text{ cm}^2\\).",
+              "work": "\\(\\text{Answer: } 64\\pi\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 142\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><circle cx=\"110\" cy=\"70\" r=\"52\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"110\" y1=\"70\" x2=\"162\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"70\" r=\"3\" fill=\"#0f172a\"/><text x=\"136\" y=\"62\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">8 cm</text></svg>"
           }
         }
       ]
@@ -1514,6 +1778,144 @@
             "school": "Form II Annual",
             "grade": "8",
             "origin": "teacher"
+          }
+        },
+        {
+          "id": "sgs18-y8-q7fii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "In the concentric circles diagram (larger radius \\(10\\text{ m}\\), smaller radius \\(r\\text{ m}\\)), the area of the shaded region is \\(64\\pi\\text{ m}^2\\). Determine the value of \\(r\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(6\\)",
+            "\\(8\\)",
+            "\\(36\\)"
+          ],
+          "answer": 1,
+          "hint": "Shaded area = Large circle (100π) - Small circle (πr²) = 64π! Subtract to find πr² = 36π, so r² = 36.",
+          "keyPoints": [
+            {
+              "text": "shaded region is \\(64\\pi\\text{ m}^2\\)",
+              "note": "100π - πr² = 64π -> r² = 36 -> r = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the equation for the shaded ring (annulus): \\(\\text{Large area} - \\text{Small area} = 64\\pi\\).",
+              "work": "\\(100\\pi - \\pi r^2 = 64\\pi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"92\" r=\"72\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"92\" r=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"92\" r=\"3\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"92\" x2=\"94\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"130\" y1=\"92\" x2=\"181\" y2=\"41\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"112\" y=\"86\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">r = 6</text><text x=\"168\" y=\"74\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\" transform=\"rotate(-45 168 74)\">10 m</text><text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Small circle area = 100π - 64π = 36π -> r = 6 m (blue)</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide every term by \\(\\pi\\) to simplify: \\(100 - r^2 = 64\\).",
+              "work": "\\(100 - r^2 = 64\\)"
+            },
+            {
+              "explain": "Solve for \\(r^2\\): \\(r^2 = 100 - 64 = 36\\).",
+              "work": "\\(r^2 = 36\\)"
+            },
+            {
+              "explain": "Take the positive square root (radius is positive): \\(r = \\sqrt{36} = 6\\).",
+              "work": "\\(\\text{Answer: } r = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 184\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"92\" r=\"72\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"92\" r=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"92\" r=\"3\" fill=\"#0f172a\"/><line x1=\"130\" y1=\"92\" x2=\"94\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"92\" x2=\"181\" y2=\"41\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"112\" y=\"86\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">r</text><text x=\"168\" y=\"74\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-45 168 74)\">10 m</text></svg>"
+          }
+        },
+        {
+          "id": "khs23-y8-t4b-q27",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Calculate the area of the composite shape shown (a right-angled isosceles triangle with legs \\(4\\text{ cm}\\) joined to a semicircle along its hypotenuse), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(14.28\\text{ cm}^2\\)",
+            "\\(20.57\\text{ cm}^2\\)",
+            "\\(33.13\\text{ cm}^2\\)",
+            "\\(16.00\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "1) Triangle area = 1/2 × 4 × 4 = 8 cm². 2) Hypotenuse (diameter) = √(4² + 4²) = √32, so radius r = √32 ÷ 2 = √8 (meaning r² = 8!). 3) Semicircle area = 1/2 π r² = 4π!",
+          "keyPoints": [
+            {
+              "text": "composite shape",
+              "note": "Area = Triangle (8) + Semicircle (4π) ≈ 20.57 cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the right isosceles triangle (blue): \\(A_{\\text{tri}} = \\dfrac{1}{2} \\times 4 \\times 4 = 8\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{tri}} = 8\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 72 46 A 70.7 70.7 0 0 1 172 146 Z\" fill=\"#fef3c7\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"72,46 72,146 172,146\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"72,135 83,135 83,146\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"66\" y1=\"96\" x2=\"78\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"122\" y1=\"140\" x2=\"122\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"122\" y=\"166\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\">4 cm</text><text x=\"104\" y=\"124\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">8 cm²</text><text x=\"150\" y=\"78\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">4π cm²</text><text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Triangle = 8 cm² (blue) + Semicircle = 4π cm² (amber) ≈ 20.57 cm²</text></svg>"
+              }
+            },
+            {
+              "explain": "Use Pythagoras to find the hypotenuse (semicircle diameter): \\(d^2 = 4^2 + 4^2 = 32 \\implies d = \\sqrt{32}\\), so \\(r = \\dfrac{\\sqrt{32}}{2}\\) and \\(r^2 = \\dfrac{32}{4} = 8\\).",
+              "work": "\\(r^2 = 8\\)"
+            },
+            {
+              "explain": "Calculate the semicircle area (amber): \\(A_{\\text{semi}} = \\dfrac{1}{2}\\pi r^2 = \\dfrac{1}{2}\\pi(8) = 4\\pi \\approx 12.566\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{semi}} = 4\\pi \\approx 12.566\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Add both areas and round to \\(2\\) decimal places: \\(8 + 12.566 = 20.57\\text{ cm}^2\\).",
+              "work": "\\(A \\approx 20.57\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 184\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 72 46 A 70.7 70.7 0 0 1 172 146 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"72,46 72,146 172,146\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polyline points=\"72,135 83,135 83,146\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"66\" y1=\"96\" x2=\"78\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"122\" y1=\"140\" x2=\"122\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"122\" y=\"166\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13\" font-weight=\"700\">4 cm</text></svg>"
+          }
+        },
+        {
+          "id": "khs22-y8-t4a-q27",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The square in the figure has side length \\(9\\text{ cm}\\). The white circle has radius \\(2\\text{ cm}\\) and sits tangent to the top and right edges of the square, with the top-right corner outside the circle also unshaded. What is the exact area of the shaded region?",
+          "options": [
+            "\\((77 - 3\\pi)\\text{ cm}^2\\)",
+            "\\((81 - 4\\pi)\\text{ cm}^2\\)",
+            "\\((77 - 4\\pi)\\text{ cm}^2\\)",
+            "\\((81 - 3\\pi)\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the unshaded white region into TWO non-overlapping pieces: a \\(2 \\times 2\\) square in the top-right corner (\\(4\\text{ cm}^2\\)) PLUS the remaining \\(\\dfrac{3}{4}\\) of the circle!",
+          "keyPoints": [
+            {
+              "text": "exact area of the shaded region",
+              "note": "Square (81) − corner 2×2 square (4) − ¾ circle (3π) = 77 − 3π cm²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the full \\(9\\text{ cm} \\times 9\\text{ cm}\\) square: \\(9^2 = 81\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{square}} = 9^2 = 81\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"190\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"47\" y=\"22\" width=\"126\" height=\"126\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"145\" y=\"22\" width=\"28\" height=\"28\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><circle cx=\"145\" cy=\"50\" r=\"28\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"145\" y=\"22\" width=\"28\" height=\"28\" fill=\"#fee2e2\" fill-opacity=\"0.45\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"3,2\"/><circle cx=\"145\" cy=\"50\" r=\"2.2\" fill=\"#0f172a\"/><rect x=\"47\" y=\"22\" width=\"126\" height=\"126\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"110\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">9 cm</text><text x=\"135\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">r=2</text><text x=\"110\" y=\"183\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">White = red 2×2 corner (4) + ¾ of circle (3π) → Shaded = 77 − 3π</text></svg>"
+              }
+            },
+            {
+              "explain": "Split the unshaded white area into the top-right \\(2\\text{ cm} \\times 2\\text{ cm}\\) corner square (red, area \\(2^2 = 4\\text{ cm}^2\\)) and the remaining \\(\\dfrac{3}{4}\\) of the circle.",
+              "work": "\\(A_{\\text{corner}} = 2^2 = 4\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Calculate the area of \\(\\dfrac{3}{4}\\) of the circle with \\(r = 2\\text{ cm}\\): \\(\\dfrac{3}{4} \\times \\pi(2)^2 = 3\\pi\\text{ cm}^2\\).",
+              "work": "\\(A_{\\frac{3}{4}\\text{ circle}} = \\dfrac{3}{4} \\times 4\\pi = 3\\pi\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Subtract both unshaded parts from \\(81\\): \\(81 - 4 - 3\\pi = (77 - 3\\pi)\\text{ cm}^2\\) (\\(\\approx 67.58\\text{ cm}^2\\)).",
+              "work": "\\(A_{\\text{shaded}} = 81 - 4 - 3\\pi = (77 - 3\\pi)\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 164\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"164\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"47\" y=\"22\" width=\"126\" height=\"126\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"145\" y=\"22\" width=\"28\" height=\"28\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"1.6\"/><circle cx=\"145\" cy=\"50\" r=\"28\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"145\" cy=\"50\" r=\"2.2\" fill=\"#0f172a\"/><rect x=\"47\" y=\"22\" width=\"126\" height=\"126\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"110\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">9 cm</text><text x=\"135\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">r=2</text></svg>"
           }
         }
       ]
@@ -2096,6 +2498,52 @@
           "xp": 1,
           "meta": {
             "source": "Task 3 2022.pdf"
+          }
+        },
+        {
+          "id": "khs23-y8-t4b-q32",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "The shape comprises a rectangle of width \\(2\\text{ cm}\\) joined to a semicircle. If the total area of the shape is \\(\\left(6 + \\dfrac{1}{2}\\pi\\right)\\text{ cm}^2\\), calculate the perimeter (leaving your answer in terms of \\(\\pi\\)).",
+          "options": [
+            "\\((8 + \\pi)\\text{ cm}\\)",
+            "\\((8 + 2\\pi)\\text{ cm}\\)",
+            "\\((6 + \\pi)\\text{ cm}\\)",
+            "\\((10 + \\pi)\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The semicircle diameter is 2 cm (radius r = 1 cm), so its area is 1/2 π(1)² = 1/2 π cm². That leaves 6 cm² for the rectangle, so its length is 6 ÷ 2 = 3 cm! Now add the outer boundary!",
+          "keyPoints": [
+            {
+              "text": "calculate the perimeter",
+              "note": "Find rectangle length = 3 cm first, then add 2 + 3 + 3 + semicircle arc (π)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the semicircle radius: \\(r = \\dfrac{2}{2} = 1\\text{ cm}\\), so semicircle area \\(= \\dfrac{1}{2}\\pi(1)^2 = \\dfrac{1}{2}\\pi\\text{ cm}^2\\).",
+              "work": "\\(A_{\\text{semi}} = \\dfrac{1}{2}\\pi\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Subtract from total area to get rectangle area: \\(A_{\\text{rect}} = 6\\text{ cm}^2\\), so rectangle length \\(= \\dfrac{6}{2} = 3\\text{ cm}\\).",
+              "work": "\\(l = \\dfrac{6}{2} = 3\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 165\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"165\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 68 36 L 182 36 A 38 38 0 0 1 182 112 L 68 112 Z\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"182\" y1=\"36\" x2=\"182\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"58\" y=\"78\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\">2 cm</text><path d=\"M 182 36 A 38 38 0 0 1 182 112\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><text x=\"125\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">3 cm</text><text x=\"125\" y=\"126\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">3 cm</text><text x=\"234\" y=\"78\" font-family=\"Arial,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">π cm</text><text x=\"140\" y=\"157\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Rectangle length = 3 cm (blue), semicircle arc = π cm (red) -> P = 8 + π cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the curved semicircle arc length (red): \\(\\dfrac{1}{2}(2\\pi r) = \\pi(1) = \\pi\\text{ cm}\\).",
+              "work": "\\(\\text{Arc} = \\pi\\text{ cm}\\)"
+            },
+            {
+              "explain": "Add ONLY the outer edges (left \\(2\\), top \\(3\\), bottom \\(3\\), curved arc \\(\\pi\\)): \\(P = 2 + 3 + 3 + \\pi = (8 + \\pi)\\text{ cm}\\).",
+              "work": "\\(P = (8 + \\pi)\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 138\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"138\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 68 36 L 182 36 A 38 38 0 0 1 182 112 L 68 112 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"182\" y1=\"36\" x2=\"182\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"58\" y=\"78\" text-anchor=\"end\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\">2 cm</text></svg>"
           }
         }
       ]

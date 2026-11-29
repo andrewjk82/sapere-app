@@ -755,6 +755,468 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-e1-q11b",
+          "type": "mc",
+          "stem": "Show that the derivative of \\(y=\\dfrac{1}{2}\\cos^{-1}(3x+1)\\) is given by \\(y'=-\\dfrac{1}{2x}\\sqrt{\\dfrac{-3x}{3x+2}}\\). Which expression is the derivative of \\(y\\) obtained directly, before it is simplified?",
+          "difficulty": "medium",
+          "options": [
+            "\\(y'=-\\dfrac{3}{2\\sqrt{1-(3x+1)^{2}}}\\)",
+            "\\(y'=\\dfrac{3}{2\\sqrt{1-(3x+1)^{2}}}\\)",
+            "\\(y'=-\\dfrac{3}{\\sqrt{1-(3x+1)^{2}}}\\)",
+            "\\(y'=-\\dfrac{1}{2\\sqrt{1-(3x+1)^{2}}}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^{2}}}\\) with \\(u=3x+1\\), and keep the \\(\\dfrac{1}{2}\\) in front.",
+          "steps": [
+            {
+              "explain": "Use \\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{1}{\\sqrt{1-u^{2}}}\\cdot\\dfrac{du}{dx}\\) with \\(u=3x+1\\) and \\(\\dfrac{du}{dx}=3\\).",
+              "work": "\\(y'=\\dfrac{1}{2}\\times\\left(-\\dfrac{3}{\\sqrt{1-(3x+1)^{2}}}\\right)=-\\dfrac{3}{2\\sqrt{1-(3x+1)^{2}}}\\)"
+            },
+            {
+              "explain": "Expand the expression under the root: \\(1-(3x+1)^{2}=1-9x^{2}-6x-1\\).",
+              "work": "\\(1-(3x+1)^{2}=-9x^{2}-6x=-3x(3x+2)\\)"
+            },
+            {
+              "explain": "So the derivative can be written with this factorised root. Taking a factor out of the root to reach the printed form is the rearranging step the question asks for.",
+              "work": "\\(y'=-\\dfrac{3}{2\\sqrt{-3x(3x+2)}}\\)"
+            },
+            {
+              "explain": "Common errors: forgetting the \\(\\dfrac{1}{2}\\) (option C), forgetting the chain-rule factor 3 (option D), or the sign (option B: the derivative of \\(\\cos^{-1}\\) is NEGATIVE).",
+              "work": ""
+            },
+            {
+              "explain": "Note on the final form: the domain is \\(-1\\le 3x+1\\le 1\\), i.e. \\(-\\dfrac{2}{3}\\le x<0\\), so \\(x\\) is negative and \\(\\sqrt{9x^{2}}=|3x|=-3x\\). Tracking that sign, \\(y'=-\\dfrac{3}{2\\sqrt{-3x(3x+2)}}\\) is NEGATIVE on the whole domain (check \\(x=-\\dfrac{1}{2}\\): \\(y'=-\\sqrt{3}\\)). The printed rearranged form has the opposite sign for \\(x<0\\); the magnitude \\(\\dfrac{1}{2|x|}\\sqrt{\\dfrac{-3x}{3x+2}}\\) is the same.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "the derivative of",
+              "note": "Derivative of inverse cosine is negative; multiply by the inner derivative and the constant factor."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q12di",
+          "type": "mc",
+          "stem": "Differentiate \\(x\\sin^{-1}x+\\sqrt{1-x^{2}}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sin^{-1}x\\)",
+            "\\(\\sin^{-1}x+\\dfrac{2x}{\\sqrt{1-x^{2}}}\\)",
+            "\\(\\sin^{-1}x+\\dfrac{x}{\\sqrt{1-x^{2}}}\\)",
+            "\\(\\sin^{-1}x-\\dfrac{1}{\\sqrt{1-x^{2}}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Product rule on \\(x\\sin^{-1}x\\), and chain rule on \\(\\sqrt{1-x^{2}}=(1-x^{2})^{\\frac{1}{2}}\\).",
+          "steps": [
+            {
+              "explain": "Product rule for \\(x\\sin^{-1}x\\): \\(\\dfrac{d}{dx}\\left(x\\sin^{-1}x\\right)=x\\cdot\\dfrac{1}{\\sqrt{1-x^{2}}}+\\sin^{-1}x\\cdot 1\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left(x\\sin^{-1}x\\right)=\\dfrac{x}{\\sqrt{1-x^{2}}}+\\sin^{-1}x\\)"
+            },
+            {
+              "explain": "Chain rule for \\(\\sqrt{1-x^{2}}\\): \\(\\dfrac{1}{2}(1-x^{2})^{-\\frac{1}{2}}\\times(-2x)\\).",
+              "work": "\\(\\dfrac{d}{dx}\\sqrt{1-x^{2}}=\\dfrac{-2x}{2\\sqrt{1-x^{2}}}=-\\dfrac{x}{\\sqrt{1-x^{2}}}\\)"
+            },
+            {
+              "explain": "Add the two results: the \\(\\dfrac{x}{\\sqrt{1-x^{2}}}\\) terms cancel.",
+              "work": "\\(\\dfrac{x}{\\sqrt{1-x^{2}}}+\\sin^{-1}x-\\dfrac{x}{\\sqrt{1-x^{2}}}=\\sin^{-1}x\\)"
+            },
+            {
+              "explain": "Option C forgets the derivative of the square root term; B doubles it with the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "Product rule plus chain rule; the two fraction terms cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q1",
+          "type": "mc",
+          "stem": "What is the derivative of \\(\\cos^{-1}\\left(\\dfrac{x}{5}\\right)\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt{25-x^{2}}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{25-x^{2}}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{5-x^{2}}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{5-x^{2}}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^{2}}}\\) with \\(u=\\dfrac{x}{5}\\). Note the MINUS sign for \\(\\cos^{-1}\\). Then tidy the fraction (multiply top and bottom by 5).",
+          "steps": [
+            {
+              "explain": "Let \\(u=\\dfrac{x}{5}\\), so \\(u'=\\dfrac{1}{5}\\).",
+              "work": "\\(u=\\dfrac{x}{5},\\qquad u'=\\dfrac{1}{5}\\)"
+            },
+            {
+              "explain": "Derivative of inverse cosine (negative sign).",
+              "work": "\\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^{2}}}=-\\dfrac{\\frac{1}{5}}{\\sqrt{1-\\frac{x^{2}}{25}}}\\)"
+            },
+            {
+              "explain": "Write \\(\\sqrt{1-\\dfrac{x^{2}}{25}}=\\dfrac{\\sqrt{25-x^{2}}}{5}\\), then the 5s cancel.",
+              "work": "\\(-\\dfrac{\\frac{1}{5}}{\\frac{\\sqrt{25-x^{2}}}{5}}=-\\dfrac{1}{\\sqrt{25-x^{2}}}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign (that is \\(\\sin^{-1}\\)); C and D have \\(5-x^{2}\\) under the root (they forgot to square the 5).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the derivative of",
+              "note": "cos⁻¹ derivative has a minus; tidy with 25 − x²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q14c1",
+          "type": "mc",
+          "stem": "Consider the function \\(y=\\cos^{-1}(\\sin x)\\). Find \\(\\dfrac{dy}{dx}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\dfrac{\\cos x}{\\left|\\cos x\\right|}\\) (that is \\(-1\\) where \\(\\cos x>0\\) and \\(+1\\) where \\(\\cos x<0\\))",
+            "\\(-1\\) for all \\(x\\)",
+            "\\(-\\tan x\\)",
+            "\\(\\dfrac{1}{\\sqrt{1-\\sin^{2}x}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Chain rule: \\(\\dfrac{d}{dx}\\cos^{-1}u=-\\dfrac{u'}{\\sqrt{1-u^{2}}}\\) with \\(u=\\sin x\\), \\(u'=\\cos x\\). Then \\(1-\\sin^{2}x=\\cos^{2}x\\) and \\(\\sqrt{\\cos^{2}x}=|\\cos x|\\) (an absolute value!).",
+          "steps": [
+            {
+              "explain": "Let \\(u=\\sin x\\), so \\(u'=\\cos x\\).",
+              "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{\\cos x}{\\sqrt{1-\\sin^{2}x}}\\)"
+            },
+            {
+              "explain": "Pythagorean identity: \\(1-\\sin^{2}x=\\cos^{2}x\\).",
+              "work": "\\(=-\\dfrac{\\cos x}{\\sqrt{\\cos^{2}x}}\\)"
+            },
+            {
+              "explain": "\\(\\sqrt{\\cos^{2}x}=|\\cos x|\\) (a square root is never negative, so not just \\(\\cos x\\)).",
+              "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{\\cos x}{|\\cos x|}\\)"
+            },
+            {
+              "explain": "Meaning: where \\(\\cos x>0\\), \\(\\dfrac{\\cos x}{|\\cos x|}=1\\) so the gradient is \\(-1\\); where \\(\\cos x<0\\), it is \\(-(-1)=+1\\).",
+              "work": "\\(\\dfrac{dy}{dx}=\\begin{cases}-1&\\cos x>0\\\\+1&\\cos x<0\\end{cases}\\)"
+            },
+            {
+              "explain": "Why not the others: B ignores the absolute value; C is the derivative of a different function; D is missing the numerator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Consider the function \\(y=\\cos^{-1}(\\sin x)\\)",
+              "note": "√(cos²x) = |cos x|: the gradient is ±1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q14c2",
+          "type": "mc",
+          "stem": "Consider the function \\(y=\\cos^{-1}(\\sin x)\\), whose derivative is \\(\\dfrac{dy}{dx}=-\\dfrac{\\cos x}{|\\cos x|}\\). What does the derivative tell you about stationary points for this function?",
+          "difficulty": "medium",
+          "options": [
+            "There are no stationary points: the gradient is always \\(+1\\) or \\(-1\\), never \\(0\\)",
+            "There is a stationary point at every \\(x=\\dfrac{\\pi}{2}+k\\pi\\)",
+            "Stationary points occur at \\(x=k\\pi\\), where \\(\\sin x=0\\)",
+            "There are infinitely many stationary points because the gradient is constant"
+          ],
+          "answer": 0,
+          "hint": "A STATIONARY point is where the gradient equals 0. Look at the possible values of the gradient: can \\(-\\dfrac{\\cos x}{|\\cos x|}\\) ever equal 0?",
+          "steps": [
+            {
+              "explain": "The gradient is \\(-\\dfrac{\\cos x}{|\\cos x|}\\), which equals \\(+1\\) or \\(-1\\) (never 0), wherever it is defined.",
+              "work": "\\(\\dfrac{dy}{dx}=\\pm1\\ne0\\)"
+            },
+            {
+              "explain": "At \\(x=\\dfrac{\\pi}{2}+k\\pi\\) we have \\(\\cos x=0\\): the derivative is UNDEFINED (a sharp corner), it is not zero. So these are not stationary points.",
+              "work": "\\(\\cos x=0\\Rightarrow\\text{derivative undefined (sharp corner)}\\)"
+            },
+            {
+              "explain": "So the function has no stationary points (it is made of straight line pieces of gradient \\(\\pm1\\) joined at sharp corners).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B confuses undefined with zero gradient; C is where \\(\\sin x=0\\) but the gradient there is \\(\\pm1\\); D says 'constant' means stationary (a constant NON-ZERO gradient is not stationary).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What does the derivative tell you about stationary points for this function",
+              "note": "Stationary needs dy/dx = 0; here it is ±1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-e1-q3",
+          "type": "mc",
+          "stem": "Which of the following is the derivative of \\(\\tan^{-1}(3x)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(3\\tan^{-1}x\\)",
+            "\\(\\dfrac{3}{1+x^{2}}\\)",
+            "\\(\\dfrac{3}{1+9x^{2}}\\)",
+            "\\(3\\sec^{2}3x\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the standard derivative \\(\\dfrac{d}{dx}\\tan^{-1}u=\\dfrac{1}{1+u^{2}}\\cdot\\dfrac{du}{dx}\\) (chain rule), with \\(u=3x\\).",
+          "steps": [
+            {
+              "explain": "Let \\(u=3x\\), so \\(\\dfrac{du}{dx}=3\\).",
+              "work": "\\(y=\\tan^{-1}u,\\qquad\\dfrac{du}{dx}=3\\)"
+            },
+            {
+              "explain": "Standard derivative of inverse tangent: \\(\\dfrac{d}{du}\\tan^{-1}u=\\dfrac{1}{1+u^{2}}\\).",
+              "work": "\\(\\dfrac{dy}{du}=\\dfrac{1}{1+u^{2}}\\)"
+            },
+            {
+              "explain": "Chain rule: multiply.",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{1+(3x)^{2}}\\times3=\\dfrac{3}{1+9x^{2}}\\)"
+            },
+            {
+              "explain": "Why not the others: A treats \\(\\tan^{-1}\\) as a constant times \\(\\tan^{-1}x\\); B forgets to square the 3 in \\((3x)^{2}\\); D is the derivative of \\(\\tan3x\\), not \\(\\tan^{-1}3x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following is the derivative of",
+              "note": "Chain rule: (1 ÷ (1 + u²)) × u′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Girraween High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-e1-q11b",
+          "type": "mc",
+          "stem": "Differentiate \\(e^{x}\\tan^{-1}x\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(e^{x}\\tan^{-1}x+\\dfrac{e^{x}}{1+x^{2}}\\)",
+            "\\(\\dfrac{e^{x}}{1+x^{2}}\\)",
+            "\\(e^{x}\\tan^{-1}x-\\dfrac{e^{x}}{1+x^{2}}\\)",
+            "\\(e^{x}\\left(\\tan^{-1}x+1\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "It is a PRODUCT of two functions of \\(x\\): use the product rule \\(\\dfrac{d}{dx}(uv)=u'v+uv'\\) with \\(u=e^{x}\\) and \\(v=\\tan^{-1}x\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=e^{x}\\) and \\(v=\\tan^{-1}x\\) and differentiate each.",
+              "work": "\\(u'=e^{x},\\qquad v'=\\dfrac{1}{1+x^{2}}\\)"
+            },
+            {
+              "explain": "Product rule.",
+              "work": "\\(\\dfrac{d}{dx}\\left(e^{x}\\tan^{-1}x\\right)=u'v+uv'=e^{x}\\tan^{-1}x+e^{x}\\cdot\\dfrac{1}{1+x^{2}}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=e^{x}\\tan^{-1}x+\\dfrac{e^{x}}{1+x^{2}}\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the first term of the product rule; C has a sign error; D uses \\(\\dfrac{d}{dx}\\tan^{-1}x=1\\) (it is \\(\\dfrac{1}{1+x^{2}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate \\(e^{x}\\tan^{-1}x\\)",
+              "note": "Product rule: u′v + uv′."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Girraween High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q5",
+          "type": "mc",
+          "stem": "If \\(y=\\sin^{-1}\\dfrac{a}{x}\\) then \\(\\dfrac{dy}{dx}\\) equals:",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{-a}{x^{2}\\sqrt{x^{2}-a^{2}}}\\)",
+            "\\(\\dfrac{x}{\\sqrt{x^{2}-a^{2}}}\\)",
+            "\\(\\dfrac{-x}{\\sqrt{x^{2}-a^{2}}}\\)",
+            "\\(\\dfrac{-a}{x\\sqrt{x^{2}-a^{2}}}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(\\dfrac{d}{dx}\\sin^{-1}f(x)=\\dfrac{f'(x)}{\\sqrt{1-[f(x)]^{2}}}\\) with \\(f(x)=\\dfrac{a}{x}=ax^{-1}\\), so \\(f'(x)=-\\dfrac{a}{x^{2}}\\). Then simplify the square root: \\(\\sqrt{1-\\dfrac{a^{2}}{x^{2}}}=\\dfrac{\\sqrt{x^{2}-a^{2}}}{x}\\) (taking \\(x>0\\)).",
+          "steps": [
+            {
+              "explain": "Chain rule for inverse sine with \\(f=\\dfrac{a}{x}\\): \\(f'=-\\dfrac{a}{x^{2}}\\).",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{-\\dfrac{a}{x^{2}}}{\\sqrt{1-\\dfrac{a^{2}}{x^{2}}}}\\)"
+            },
+            {
+              "explain": "Simplify the root: \\(1-\\dfrac{a^{2}}{x^{2}}=\\dfrac{x^{2}-a^{2}}{x^{2}}\\), so \\(\\sqrt{\\ }=\\dfrac{\\sqrt{x^{2}-a^{2}}}{x}\\) (for \\(x>0\\)).",
+              "work": "\\(\\sqrt{1-\\dfrac{a^{2}}{x^{2}}}=\\dfrac{\\sqrt{x^{2}-a^{2}}}{x}\\)"
+            },
+            {
+              "explain": "Divide: multiply the top by the reciprocal of the bottom.",
+              "work": "\\(\\dfrac{dy}{dx}=-\\dfrac{a}{x^{2}}\\cdot\\dfrac{x}{\\sqrt{x^{2}-a^{2}}}=-\\dfrac{a}{x\\sqrt{x^{2}-a^{2}}}\\)"
+            },
+            {
+              "explain": "Why not the others: A leaves \\(x^{2}\\) in the denominator (the \\(x\\) from the root was not used); B and C have no \\(a\\) in the numerator (the derivative of \\(\\dfrac{a}{x}\\) is \\(-\\dfrac{a}{x^{2}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "If \\(y=\\sin^{-1}\\dfrac{a}{x}\\) then \\(\\dfrac{dy}{dx}\\) equals:",
+              "note": "\\(f=\\dfrac{a}{x}\\); \\(f\\,'=-\\dfrac a{x^{2}}\\); simplify \\(\\sqrt{1-f^{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q13e",
+          "type": "mc",
+          "stem": "Show that the equation of the tangent to the curve \\(y=x^{2}\\sin^{-1}x\\) at the point with coordinates \\(\\left(\\dfrac{1}{2},\\dfrac{\\pi}{24}\\right)\\) is \\(y=\\dfrac{\\sqrt3+\\pi}{6}x-\\dfrac{2\\sqrt3+\\pi}{24}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\begin{aligned}&y'=2x\\sin^{-1}x+\\dfrac{x^{2}}{\\sqrt{1-x^{2}}};\\ \\ x=\\dfrac{1}{2}:\\ \\ m=\\dfrac\\pi6+\\dfrac{1}{2\\sqrt3}=\\dfrac{\\pi+\\sqrt3}{6}\\\\ &y-\\dfrac{\\pi}{24}=\\dfrac{\\pi+\\sqrt3}{6}\\left(x-\\dfrac{1}{2}\\right)\\ \\Rightarrow\\ y=\\dfrac{\\sqrt3+\\pi}{6}x-\\dfrac{2\\sqrt3+\\pi}{24}\\end{aligned}\\)",
+            "\\(\\begin{aligned}&y'=2x\\sin^{-1}x+\\dfrac{x^{2}}{\\sqrt{1-x^{2}}};\\ \\ x=\\dfrac{1}{2}:\\ \\ m=\\dfrac\\pi6-\\dfrac{1}{2\\sqrt3}\\\\ &y=\\dfrac{\\pi-\\sqrt3}{6}x+\\ldots\\end{aligned}\\)",
+            "\\(\\begin{aligned}&y'=2x\\sin^{-1}x=\\dfrac\\pi6\\ \\ (\\text{product rule not used})\\\\ &y-\\dfrac{\\pi}{24}=\\dfrac\\pi6\\left(x-\\dfrac{1}{2}\\right)\\end{aligned}\\)",
+            "\\(\\begin{aligned}&y'=2x\\sin^{-1}x+\\dfrac{x^{2}}{1-x^{2}};\\ \\ x=\\dfrac{1}{2}:\\ \\ m=\\dfrac\\pi6+\\dfrac{1}{3}\\\\ &y=\\left(\\dfrac\\pi6+\\dfrac{1}{3}\\right)x-\\ldots\\end{aligned}\\)"
+          ],
+          "answer": 0,
+          "hint": "TANGENT: gradient \\(m=\\dfrac{dy}{dx}\\) at \\(x=\\dfrac{1}{2}\\), then \\(y-y_{1}=m(x-x_{1})\\). Differentiate with the PRODUCT rule: \\(\\dfrac{d}{dx}\\left(x^{2}\\sin^{-1}x\\right)=2x\\sin^{-1}x+x^{2}\\cdot\\dfrac{1}{\\sqrt{1-x^{2}}}\\).",
+          "steps": [
+            {
+              "explain": "Product rule \\(u=x^{2},\\ v=\\sin^{-1}x\\): \\(u'=2x\\), \\(v'=\\dfrac{1}{\\sqrt{1-x^{2}}}\\).",
+              "work": "\\(\\dfrac{dy}{dx}=2x\\sin^{-1}x+\\dfrac{x^{2}}{\\sqrt{1-x^{2}}}\\)"
+            },
+            {
+              "explain": "At \\(x=\\dfrac{1}{2}\\): \\(\\sin^{-1}\\dfrac{1}{2}=\\dfrac\\pi6\\); \\(\\sqrt{1-\\dfrac{1}{4}}=\\dfrac{\\sqrt3}{2}\\), so \\(\\dfrac{x^{2}}{\\sqrt{1-x^{2}}}=\\dfrac{\\dfrac{1}{4}}{\\dfrac{\\sqrt3}{2}}=\\dfrac{1}{2\\sqrt3}=\\dfrac{\\sqrt3}{6}\\).",
+              "work": "\\(m=2\\cdot\\dfrac{1}{2}\\cdot\\dfrac\\pi6+\\dfrac{\\sqrt3}{6}=\\dfrac{\\pi}{6}+\\dfrac{\\sqrt3}{6}=\\dfrac{\\pi+\\sqrt3}{6}\\)"
+            },
+            {
+              "explain": "Point-gradient form with \\(\\left(\\dfrac{1}{2},\\dfrac\\pi{24}\\right)\\).",
+              "work": "\\(y-\\dfrac{\\pi}{24}=\\dfrac{\\pi+\\sqrt3}{6}\\left(x-\\dfrac{1}{2}\\right)\\)"
+            },
+            {
+              "explain": "Expand the bracket: \\(\\dfrac{\\pi+\\sqrt3}{6}\\cdot\\dfrac{1}{2}=\\dfrac{\\pi+\\sqrt3}{12}=\\dfrac{2\\pi+2\\sqrt3}{24}\\). Then \\(-\\dfrac{2\\pi+2\\sqrt3}{24}+\\dfrac{\\pi}{24}=-\\dfrac{\\pi+2\\sqrt3}{24}\\).",
+              "work": "\\(y=\\dfrac{\\sqrt3+\\pi}{6}x-\\dfrac{2\\sqrt3+\\pi}{24}\\ \\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B has a sign error in the second term; C forgets the product rule (drops \\(x^{2}\\cdot v'\\)); D writes \\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{1-x^{2}}\\) (the root is missing).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the equation of the tangent to the curve",
+              "note": "Product rule; \\(m=\\dfrac\\pi6+\\dfrac{\\sqrt3}{6}\\); \\(y-y_{1}=m(x-x_{1})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1202,6 +1664,330 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "fortst2020-e1-q11a",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int 2x\\cos\\left(x^{2}-1\\right)dx\\), using \\(u=x^{2}-1\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sin\\left(x^{2}-1\\right)+C\\)",
+            "\\(\\dfrac{1}{2}\\sin\\left(x^{2}-1\\right)+C\\)",
+            "\\(-\\sin\\left(x^{2}-1\\right)+C\\)",
+            "\\(\\sin u+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Differentiate \\(u\\): \\(du=2x\\,dx\\), exactly the factor in front of the cosine. Give the final answer in \\(x\\).",
+          "steps": [
+            {
+              "explain": "Set up the substitution and differentiate.",
+              "work": "\\(u=x^{2}-1,\\qquad \\dfrac{du}{dx}=2x\\ \\Rightarrow\\ du=2x\\,dx\\)"
+            },
+            {
+              "explain": "The integrand \\(2x\\cos(x^{2}-1)\\,dx\\) becomes \\(\\cos u\\,du\\) exactly (no extra constant to fix).",
+              "work": "\\(\\int 2x\\cos\\left(x^{2}-1\\right)dx=\\int\\cos u\\,du\\)"
+            },
+            {
+              "explain": "Integrate.",
+              "work": "\\(=\\sin u+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=x^{2}-1\\): the answer must be written in terms of \\(x\\) and must include \\(+C\\).",
+              "work": "\\(=\\sin\\left(x^{2}-1\\right)+C\\)"
+            },
+            {
+              "explain": "Option D stays in \\(u\\) (incomplete); B inserts a factor \\(\\dfrac{1}{2}\\) that is not needed because \\(2x\\) is already in the integrand; C has the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "using \\(u=x^{2}-1\\)",
+              "note": "Substitution: if du matches the factor already in the integrand, no extra constant is needed; always substitute back."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "girraween2020-e1-q12a",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{15}\\dfrac{x}{\\sqrt{x+1}}\\,dx\\) using the substitution \\(u^{2}=x+1\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(36\\)",
+            "\\(72\\)",
+            "\\(18\\)",
+            "\\(30\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(u^{2}=x+1\\): express \\(x\\), \\(\\sqrt{x+1}\\) and \\(dx\\) in terms of \\(u\\) and CHANGE THE LIMITS. Then integrate a polynomial in \\(u\\).",
+          "steps": [
+            {
+              "explain": "From \\(u^{2}=x+1\\): \\(x=u^{2}-1\\) and \\(\\sqrt{x+1}=u\\) (take \\(u>0\\)). Differentiate \\(2u\\,du=dx\\).",
+              "work": "\\(x=u^{2}-1,\\qquad dx=2u\\,du,\\qquad\\sqrt{x+1}=u\\)"
+            },
+            {
+              "explain": "New limits: \\(x=0\\Rightarrow u^{2}=1\\Rightarrow u=1\\); \\(x=15\\Rightarrow u^{2}=16\\Rightarrow u=4\\).",
+              "work": "\\(x:\\ 0\\to15\\ \\Rightarrow\\ u:\\ 1\\to4\\)"
+            },
+            {
+              "explain": "Substitute and simplify (the \\(u\\) in the denominator cancels with the \\(u\\) in \\(2u\\,du\\)).",
+              "work": "\\(\\displaystyle\\int_{1}^{4}\\dfrac{u^{2}-1}{u}\\cdot2u\\,du=2\\displaystyle\\int_{1}^{4}\\left(u^{2}-1\\right)du\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int(u^{2}-1)du=\\dfrac{u^{3}}{3}-u\\).",
+              "work": "\\(=2\\left[\\dfrac{u^{3}}{3}-u\\right]_{1}^{4}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(=2\\left[\\left(\\dfrac{64}{3}-4\\right)-\\left(\\dfrac{1}{3}-1\\right)\\right]=2\\left[\\dfrac{52}{3}+\\dfrac{2}{3}\\right]=2\\times18=36\\)"
+            },
+            {
+              "explain": "Why not the others: 72 forgets the \\(\\dfrac{1}{3}\\) factors; 18 forgets the factor 2; 30 comes from not changing the limits.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Change the limits: x = 0 → u = 1, x = 15 → u = 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Girraween High School 2020 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Girraween High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q7",
+          "type": "mc",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{9-x^{2}}}\\,dx\\)? Use the substitution \\(u=9-x^{2}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\sqrt{9-x^{2}}+C\\)",
+            "\\(-2\\sqrt{9-x^{2}}+C\\)",
+            "\\(\\sqrt{9-x^{2}}+C\\)",
+            "\\(2\\sqrt{9-x^{2}}+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(u=9-x^{2}\\). Then \\(du=-2x\\,dx\\), so \\(x\\,dx=-\\dfrac12du\\). The integral becomes \\(-\\dfrac{1}{2}\\int u^{-\\frac{1}{2}}du\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution: \\(\\dfrac{du}{dx}=-2x\\), so \\(x\\,dx=-\\dfrac{du}{2}\\).",
+              "work": "\\(u=9-x^{2},\\qquad x\\,dx=-\\dfrac{1}{2}\\,du\\)"
+            },
+            {
+              "explain": "Rewrite the integral: \\(\\sqrt{9-x^{2}}=u^{\\frac12}\\).",
+              "work": "\\(\\int\\dfrac{x\\,dx}{\\sqrt{9-x^{2}}}=-\\dfrac{1}{2}\\int u^{-\\frac12}\\,du\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int u^{-\\frac12}du=\\dfrac{u^{\\frac12}}{\\dfrac{1}{2}}=2u^{\\frac12}\\).",
+              "work": "\\(=-\\dfrac{1}{2}\\cdot2u^{\\frac12}+C=-u^{\\frac12}+C\\)"
+            },
+            {
+              "explain": "Back-substitute \\(u=9-x^{2}\\).",
+              "work": "\\(=-\\sqrt{9-x^{2}}+C\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{d}{dx}\\left(-\\sqrt{9-x^{2}}\\right)=-\\dfrac{-2x}{2\\sqrt{9-x^{2}}}=\\dfrac{x}{\\sqrt{9-x^{2}}}\\) ✓. Why not the others: B has an extra factor 2 (the \\(-\\dfrac{1}{2}\\) was not applied); C and D have the wrong sign (\\(du=-2x\\,dx\\) gives a minus).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(u=9-x^{2}\\).",
+              "note": "\\(du=-2x\\,dx\\Rightarrow x\\,dx=-\\dfrac12du\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q11a",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=\\cos x+1\\), find the exact value of the following integral: \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}e^{\\cos x+1}\\sin x\\,dx\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(e^{2}-e\\)",
+            "\\(e-e^{2}\\)",
+            "\\(e^{2}-1\\)",
+            "\\(e^{2}+e\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(u=\\cos x+1\\), \\(du=-\\sin x\\,dx\\): the \\(\\sin x\\,dx\\) becomes \\(-du\\). Change the LIMITS as well: \\(x=0\\Rightarrow u=2\\) and \\(x=\\dfrac{\\pi}{2}\\Rightarrow u=1\\).",
+          "steps": [
+            {
+              "explain": "Differentiate: \\(\\dfrac{du}{dx}=-\\sin x\\), so \\(\\sin x\\,dx=-du\\).",
+              "work": "\\(u=\\cos x+1,\\qquad\\sin x\\,dx=-du\\)"
+            },
+            {
+              "explain": "New limits: \\(x=0\\Rightarrow u=\\cos0+1=2\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow u=\\cos\\dfrac{\\pi}{2}+1=1\\).",
+              "work": "\\(x:0\\to\\dfrac{\\pi}{2}\\ \\Longrightarrow\\ u:2\\to1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int_{2}^{1}e^{u}(-du)=-\\int_{2}^{1}e^{u}\\,du=\\int_{1}^{2}e^{u}\\,du\\)"
+            },
+            {
+              "explain": "Reversing the limits removed the minus sign. Integrate \\(e^{u}\\).",
+              "work": "\\(=\\Big[e^{u}\\Big]_{1}^{2}=e^{2}-e^{1}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the limits the wrong way round (negative); C evaluates the lower limit as \\(e^{0}=1\\) (it should be \\(u=1\\), \\(e^{1}\\)); D adds instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(u=\\cos x+1\\)",
+              "note": "\\(\\sin x\\,dx=-du\\); limits \\(2\\) to \\(1\\); reverse."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q2",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{1}\\dfrac{dx}{\\sqrt{25-x^{2}}}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sin^{-1}\\left(\\dfrac{1}{5}\\right)\\)",
+            "\\(\\dfrac{1}{5}\\sin^{-1}\\left(\\dfrac{1}{5}\\right)\\)",
+            "\\(\\tan^{-1}\\left(\\dfrac{1}{5}\\right)\\)",
+            "\\(\\dfrac{1}{5}\\tan^{-1}\\left(\\dfrac{1}{5}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Standard form: \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}-x^{2}}}=\\sin^{-1}\\dfrac{x}{a}\\) (NO factor \\(\\dfrac{1}{a}\\); that one belongs to the \\(\\tan^{-1}\\) form). Here \\(a^{2}=25\\), \\(a=5\\).",
+          "steps": [
+            {
+              "explain": "Compare \\(25-x^{2}\\) with \\(a^{2}-x^{2}\\): \\(a=5\\). The integral is the inverse SINE form (square root in the denominator, minus sign).",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{5^{2}-x^{2}}}=\\sin^{-1}\\dfrac{x}{5}\\)"
+            },
+            {
+              "explain": "Evaluate between the limits: upper \\(x=1\\), lower \\(x=0\\).",
+              "work": "\\(\\Big[\\sin^{-1}\\dfrac{x}{5}\\Big]_{0}^{1}=\\sin^{-1}\\dfrac{1}{5}-\\sin^{-1}0\\)"
+            },
+            {
+              "explain": "\\(\\sin^{-1}0=0\\).",
+              "work": "\\(=\\sin^{-1}\\dfrac{1}{5}\\)"
+            },
+            {
+              "explain": "Why not the others: B puts an extra \\(\\dfrac{1}{5}\\) (that belongs only to \\(\\int\\dfrac{dx}{a^{2}+x^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\)); C and D are \\(\\tan^{-1}\\) answers (they need \\(a^{2}+x^{2}\\) in the denominator, not a square root).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(\\int\\dfrac{dx}{\\sqrt{a^{2}-x^{2}}}=\\sin^{-1}\\dfrac{x}{a}\\); \\(a=5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q11b",
+          "type": "mc",
+          "stem": "Using the substitution \\(u=3x^{3}+2\\), or otherwise, find \\(\\displaystyle\\int x^{2}\\left(3x^{3}+2\\right)^{5}dx\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\left(3x^{3}+2\\right)^{6}}{54}+c\\)",
+            "\\(\\dfrac{\\left(3x^{3}+2\\right)^{6}}{6}+c\\)",
+            "\\(\\dfrac{\\left(3x^{3}+2\\right)^{6}}{18}+c\\)",
+            "\\(\\dfrac{\\left(3x^{3}+2\\right)^{6}}{9}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(u=3x^{3}+2\\Rightarrow du=9x^{2}dx\\), so \\(x^{2}dx=\\dfrac{du}{9}\\). The integral becomes \\(\\dfrac{1}{9}\\int u^{5}du\\). Don't forget the \\(\\dfrac{1}{9}\\) AND the \\(\\dfrac{1}{6}\\) from the power rule.",
+          "steps": [
+            {
+              "explain": "Differentiate: \\(\\dfrac{du}{dx}=9x^{2}\\), so \\(x^{2}\\,dx=\\dfrac{1}{9}\\,du\\).",
+              "work": "\\(u=3x^{3}+2,\\qquad x^{2}\\,dx=\\dfrac{1}{9}\\,du\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int x^{2}\\left(3x^{3}+2\\right)^{5}dx=\\dfrac{1}{9}\\int u^{5}\\,du\\)"
+            },
+            {
+              "explain": "Integrate with the power rule \\(\\int u^{5}du=\\dfrac{u^{6}}{6}\\).",
+              "work": "\\(=\\dfrac{1}{9}\\cdot\\dfrac{u^{6}}{6}+c=\\dfrac{u^{6}}{54}+c\\)"
+            },
+            {
+              "explain": "Back-substitute.",
+              "work": "\\(=\\dfrac{\\left(3x^{3}+2\\right)^{6}}{54}+c\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{d}{dx}\\dfrac{(3x^{3}+2)^{6}}{54}=\\dfrac{6(3x^{3}+2)^{5}\\cdot9x^{2}}{54}=x^{2}(3x^{3}+2)^{5}\\) ✓. Why not the others: B forgets the \\(\\dfrac{1}{9}\\); C is \\(\\dfrac{1}{3\\times6}\\) (used \\(du=3x^{2}\\)); D forgets the \\(\\dfrac{1}{6}\\) of the power rule.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(u=3x^{3}+2\\)",
+              "note": "\\(du=9x^{2}dx\\); \\(\\dfrac{1}{9}\\int u^{5}du\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1535,6 +2321,217 @@
           "meta": {
             "source": "Danebank School 2021 Trial HSC Examination Mathematics Extension 1",
             "school": "Danebank School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q11d",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=1+2\\tan x\\) to evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{1}{(1+2\\tan x)^{2}\\cos^{2}x}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\dfrac{d}{dx}\\tan x=\\sec^{2}x=\\dfrac{1}{\\cos^{2}x}\\). Change the limits to \\(u\\)-values as well.",
+          "steps": [
+            {
+              "explain": "Differentiate \\(u\\): \\(\\dfrac{du}{dx}=2\\sec^{2}x=\\dfrac{2}{\\cos^{2}x}\\), so \\(\\dfrac{dx}{\\cos^{2}x}=\\dfrac{1}{2}du\\).",
+              "work": "\\(u=1+2\\tan x,\\qquad du=\\dfrac{2}{\\cos^{2}x}dx\\ \\Rightarrow\\ \\dfrac{1}{\\cos^{2}x}dx=\\dfrac{1}{2}du\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0:\\ u=1+2\\tan 0=1;\\qquad x=\\dfrac{\\pi}{4}:\\ u=1+2\\tan\\dfrac{\\pi}{4}=3\\)"
+            },
+            {
+              "explain": "Rewrite the integral in \\(u\\) (limits now in \\(u\\)).",
+              "work": "\\(\\int_{1}^{3}\\dfrac{1}{u^{2}}\\cdot\\dfrac{1}{2}\\,du=\\dfrac{1}{2}\\int_{1}^{3}u^{-2}du\\)"
+            },
+            {
+              "explain": "Integrate \\(u^{-2}\\) to get \\(-\\dfrac{1}{u}\\) and substitute.",
+              "work": "\\(=\\dfrac{1}{2}\\left[-\\dfrac{1}{u}\\right]_{1}^{3}=\\dfrac{1}{2}\\left(-\\dfrac{1}{3}+1\\right)=\\dfrac{1}{2}\\times\\dfrac{2}{3}=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Forgetting the factor \\(\\dfrac{1}{2}\\) gives \\(\\dfrac{2}{3}\\) (option B).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution",
+              "note": "Substitute, convert the limits to u, and remember the factor from du."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q12dii",
+          "type": "mc",
+          "stem": "Hence evaluate \\(\\displaystyle\\int_{0}^{1}2\\sin^{-1}x\\,dx\\). (Use the result \\(\\dfrac{d}{dx}\\left(x\\sin^{-1}x+\\sqrt{1-x^{2}}\\right)=\\sin^{-1}x\\).)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\pi-2\\)",
+            "\\(\\pi+2\\)",
+            "\\(\\dfrac{\\pi}{2}-1\\)",
+            "\\(\\pi-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Since the derivative of \\(x\\sin^{-1}x+\\sqrt{1-x^{2}}\\) is \\(\\sin^{-1}x\\), the antiderivative of \\(2\\sin^{-1}x\\) is \\(2\\left(x\\sin^{-1}x+\\sqrt{1-x^{2}}\\right)\\).",
+          "steps": [
+            {
+              "explain": "Use part (i): \\(\\sin^{-1}x\\) is the derivative of \\(x\\sin^{-1}x+\\sqrt{1-x^{2}}\\), so integrating gives that expression back.",
+              "work": "\\(\\int_{0}^{1}2\\sin^{-1}x\\,dx=2\\left[x\\sin^{-1}x+\\sqrt{1-x^{2}}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=1\\): \\(1\\cdot\\sin^{-1}1+\\sqrt{0}=\\dfrac{\\pi}{2}\\). Lower limit \\(x=0\\): \\(0+\\sqrt{1}=1\\).",
+              "work": "\\(=2\\left[\\left(\\dfrac{\\pi}{2}+0\\right)-\\left(0+1\\right)\\right]\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=2\\left(\\dfrac{\\pi}{2}-1\\right)=\\pi-2\\)"
+            },
+            {
+              "explain": "Sense check: \\(\\pi-2\\approx 1.14\\) is positive and less than the rectangle area \\(2\\times\\dfrac{\\pi}{2}\\approx 3.14\\). Option B (\\(\\pi+2\\approx 5.14\\)) is too large; it comes from subtracting the lower limit as \\(-(-1)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence evaluate",
+              "note": "Use the antiderivative from part (i); the lower limit value is 1, not minus 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "frensham2021-y12e1-q2",
+          "type": "mc",
+          "stem": "What is the primitive of \\(\\dfrac{\\ln2}{\\sqrt{\\pi-x^{2}}}\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\((\\ln2)(x)\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{\\pi}}\\right)\\right)+C\\)",
+            "\\((\\ln2)\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{\\pi}}\\right)\\right)+C\\)",
+            "\\(\\left(\\dfrac{\\ln2}{\\sqrt{\\pi}}\\right)\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{\\pi}}\\right)\\right)+C\\)",
+            "\\((\\ln2)\\left(\\sin^{-1}\\left(\\dfrac{x}{\\pi}\\right)\\right)+C\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(\\ln2\\) is just a number (a constant). Use \\(\\int\\dfrac{1}{\\sqrt{a^{2}-x^{2}}}dx=\\sin^{-1}\\dfrac{x}{a}+C\\). Here \\(a^{2}=\\pi\\), so \\(a=\\sqrt{\\pi}\\).",
+          "steps": [
+            {
+              "explain": "\\(\\ln2\\) is a constant, so take it outside the integral.",
+              "work": "\\(\\int\\dfrac{\\ln2}{\\sqrt{\\pi-x^{2}}}dx=\\ln2\\int\\dfrac{1}{\\sqrt{\\pi-x^{2}}}dx\\)"
+            },
+            {
+              "explain": "Match with \\(\\sqrt{a^{2}-x^{2}}\\): the number under the root is \\(\\pi=a^{2}\\), so \\(a=\\sqrt{\\pi}\\) (NOT \\(\\pi\\)).",
+              "work": "\\(\\sqrt{\\pi-x^{2}}=\\sqrt{\\left(\\sqrt{\\pi}\\right)^{2}-x^{2}}\\)"
+            },
+            {
+              "explain": "Standard integral \\(\\int\\dfrac{dx}{\\sqrt{a^{2}-x^{2}}}=\\sin^{-1}\\dfrac{x}{a}+C\\).",
+              "work": "\\(=\\ln2\\cdot\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{\\pi}}\\right)+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac{x}{a}=\\dfrac{1}{\\sqrt{a^{2}-x^{2}}}\\) (the \\(\\dfrac{1}{a}\\) cancels with the \\(a\\) from the root), so no extra \\(\\dfrac{1}{\\sqrt{\\pi}}\\) appears; that is why C is wrong. D uses \\(a=\\pi\\); A has an extra \\(x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the primitive of",
+              "note": "Constant out front; the number under the root is a squared."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Frensham School 2021 Year 12 Trial HSC Examination Mathematics Extension 1",
+            "school": "Frensham School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-e1-q9",
+          "type": "mc",
+          "stem": "Which of the following expressions represents the area of the region bounded by the curve \\(y=\\sin^{3}x\\) and the \\(x\\)-axis from \\(x=-\\pi\\) to \\(x=2\\pi\\)? Use the substitution \\(u=\\cos x\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\displaystyle\\int_{-\\pi}^{2\\pi}\\left(1-u^{2}\\right)du\\)",
+            "\\(-3\\displaystyle\\int_{0}^{\\pi}\\left(1-u^{2}\\right)du\\)",
+            "\\(-\\displaystyle\\int_{-1}^{1}\\left(1-u^{2}\\right)du\\)",
+            "\\(3\\displaystyle\\int_{-1}^{1}\\left(1-u^{2}\\right)du\\)"
+          ],
+          "answer": 3,
+          "hint": "AREA must be positive: split at the \\(x\\)-intercepts \\(x=-\\pi,0,\\pi,2\\pi\\). The curve is below the axis on \\((-\\pi,0)\\) and \\((\\pi,2\\pi)\\) but above on \\((0,\\pi)\\), and all three pieces have the SAME area (the graph repeats). So area \\(=3\\times\\int_{0}^{\\pi}\\sin^{3}x\\,dx\\). Then \\(u=\\cos x\\) turns the limits \\(0\\to\\pi\\) into \\(1\\to-1\\).",
+          "steps": [
+            {
+              "explain": "Sketch \\(y=\\sin^{3}x\\): it crosses the axis at \\(-\\pi,0,\\pi,2\\pi\\), with lobes of equal size (one above, two below). Each lobe has area \\(A\\), so the total area is \\(3A\\) (areas below the axis are counted positively).",
+              "work": "\\(\\text{Area}=3\\int_{0}^{\\pi}\\sin^{3}x\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 230\" width=\"100%\" height=\"auto\" style=\"max-width:500px;display:block;margin:0 auto\"><line x1=\"5.2\" y1=\"120.0\" x2=\"487.6\" y2=\"120.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"210.0\" x2=\"170.0\" y2=\"14.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"487.6\" y1=\"120.0\" x2=\"480.7\" y2=\"116.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"487.6\" y1=\"120.0\" x2=\"480.7\" y2=\"124.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"14.0\" x2=\"166.0\" y2=\"20.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"14.0\" x2=\"174.0\" y2=\"20.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"19.2,120 19.2,120.0 21.1,120.0 23.0,120.0 24.9,120.1 26.7,120.3 28.6,120.5 30.5,120.9 32.4,121.4 34.3,122.1 36.2,122.9 38.1,123.9 39.9,125.1 41.8,126.5 43.7,128.2 45.6,130.0 47.5,132.0 49.4,134.2 51.2,136.6 53.1,139.2 55.0,141.9 56.9,144.7 58.8,147.7 60.7,150.8 62.6,153.9 64.4,157.1 66.3,160.2 68.2,163.4 70.1,166.5 72.0,169.5 73.9,172.4 75.8,175.2 77.6,177.8 79.5,180.2 81.4,182.4 83.3,184.4 85.2,186.0 87.1,187.4 88.9,188.6 90.8,189.4 92.7,189.8 94.6,190.0 96.5,189.8 98.4,189.4 100.3,188.6 102.1,187.4 104.0,186.0 105.9,184.4 107.8,182.4 109.7,180.2 111.6,177.8 113.5,175.2 115.3,172.4 117.2,169.5 119.1,166.5 121.0,163.4 122.9,160.2 124.8,157.1 126.6,153.9 128.5,150.8 130.4,147.7 132.3,144.7 134.2,141.9 136.1,139.2 138.0,136.6 139.8,134.2 141.7,132.0 143.6,130.0 145.5,128.2 147.4,126.5 149.3,125.1 151.2,123.9 153.0,122.9 154.9,122.1 156.8,121.4 158.7,120.9 160.6,120.5 162.5,120.3 164.3,120.1 166.2,120.0 168.1,120.0 170.0,120.0 170.0,120\" fill=\"#d97706\" fill-opacity=\"0.35\"/><polygon points=\"170.0,120 170.0,120.0 171.9,120.0 173.8,120.0 175.7,119.9 177.5,119.7 179.4,119.5 181.3,119.1 183.2,118.6 185.1,117.9 187.0,117.1 188.8,116.1 190.7,114.9 192.6,113.5 194.5,111.8 196.4,110.0 198.3,108.0 200.2,105.8 202.0,103.4 203.9,100.8 205.8,98.1 207.7,95.3 209.6,92.3 211.5,89.2 213.4,86.1 215.2,82.9 217.1,79.8 219.0,76.6 220.9,73.5 222.8,70.5 224.7,67.6 226.5,64.8 228.4,62.2 230.3,59.8 232.2,57.6 234.1,55.6 236.0,54.0 237.9,52.6 239.7,51.4 241.6,50.6 243.5,50.2 245.4,50.0 247.3,50.2 249.2,50.6 251.1,51.4 252.9,52.6 254.8,54.0 256.7,55.6 258.6,57.6 260.5,59.8 262.4,62.2 264.2,64.8 266.1,67.6 268.0,70.5 269.9,73.5 271.8,76.6 273.7,79.8 275.6,82.9 277.4,86.1 279.3,89.2 281.2,92.3 283.1,95.3 285.0,98.1 286.9,100.8 288.8,103.4 290.6,105.8 292.5,108.0 294.4,110.0 296.3,111.8 298.2,113.5 300.1,114.9 301.9,116.1 303.8,117.1 305.7,117.9 307.6,118.6 309.5,119.1 311.4,119.5 313.3,119.7 315.1,119.9 317.0,120.0 318.9,120.0 320.8,120.0 320.8,120\" fill=\"#3b4ea8\" fill-opacity=\"0.35\"/><polygon points=\"320.8,120 320.8,120.0 322.7,120.0 324.6,120.0 326.5,120.1 328.3,120.3 330.2,120.5 332.1,120.9 334.0,121.4 335.9,122.1 337.8,122.9 339.6,123.9 341.5,125.1 343.4,126.5 345.3,128.2 347.2,130.0 349.1,132.0 351.0,134.2 352.8,136.6 354.7,139.2 356.6,141.9 358.5,144.7 360.4,147.7 362.3,150.8 364.2,153.9 366.0,157.1 367.9,160.2 369.8,163.4 371.7,166.5 373.6,169.5 375.5,172.4 377.3,175.2 379.2,177.8 381.1,180.2 383.0,182.4 384.9,184.4 386.8,186.0 388.7,187.4 390.5,188.6 392.4,189.4 394.3,189.8 396.2,190.0 398.1,189.8 400.0,189.4 401.8,188.6 403.7,187.4 405.6,186.0 407.5,184.4 409.4,182.4 411.3,180.2 413.2,177.8 415.0,175.2 416.9,172.4 418.8,169.5 420.7,166.5 422.6,163.4 424.5,160.2 426.4,157.1 428.2,153.9 430.1,150.8 432.0,147.7 433.9,144.7 435.8,141.9 437.7,139.2 439.5,136.6 441.4,134.2 443.3,132.0 445.2,130.0 447.1,128.2 449.0,126.5 450.9,125.1 452.7,123.9 454.6,122.9 456.5,122.1 458.4,121.4 460.3,120.9 462.2,120.5 464.1,120.3 465.9,120.1 467.8,120.0 469.7,120.0 471.6,120.0 471.6,120\" fill=\"#d97706\" fill-opacity=\"0.35\"/><polyline points=\"19.2,120.0 20.7,120.0 22.2,120.0 23.7,120.1 25.2,120.1 26.7,120.3 28.3,120.5 29.8,120.7 31.3,121.1 32.8,121.5 34.3,122.1 35.8,122.7 37.3,123.5 38.8,124.4 40.3,125.4 41.8,126.5 43.3,127.8 44.8,129.2 46.3,130.8 47.9,132.4 49.4,134.2 50.9,136.1 52.4,138.1 53.9,140.2 55.4,142.5 56.9,144.7 58.4,147.1 59.9,149.5 61.4,152.0 62.9,154.5 64.4,157.1 66.0,159.6 67.5,162.1 69.0,164.6 70.5,167.1 72.0,169.5 73.5,171.9 75.0,174.1 76.5,176.3 78.0,178.3 79.5,180.2 81.0,182.0 82.5,183.6 84.0,185.1 85.6,186.3 87.1,187.4 88.6,188.4 90.1,189.1 91.6,189.6 93.1,189.9 94.6,190.0 96.1,189.9 97.6,189.6 99.1,189.1 100.6,188.4 102.1,187.4 103.6,186.3 105.2,185.1 106.7,183.6 108.2,182.0 109.7,180.2 111.2,178.3 112.7,176.3 114.2,174.1 115.7,171.9 117.2,169.5 118.7,167.1 120.2,164.6 121.7,162.1 123.3,159.6 124.8,157.1 126.3,154.5 127.8,152.0 129.3,149.5 130.8,147.1 132.3,144.7 133.8,142.5 135.3,140.2 136.8,138.1 138.3,136.1 139.8,134.2 141.3,132.4 142.9,130.8 144.4,129.2 145.9,127.8 147.4,126.5 148.9,125.4 150.4,124.4 151.9,123.5 153.4,122.7 154.9,122.1 156.4,121.5 157.9,121.1 159.4,120.7 161.0,120.5 162.5,120.3 164.0,120.1 165.5,120.1 167.0,120.0 168.5,120.0 170.0,120.0 171.5,120.0 173.0,120.0 174.5,119.9 176.0,119.9 177.5,119.7 179.0,119.5 180.6,119.3 182.1,118.9 183.6,118.5 185.1,117.9 186.6,117.3 188.1,116.5 189.6,115.6 191.1,114.6 192.6,113.5 194.1,112.2 195.6,110.8 197.1,109.2 198.7,107.6 200.2,105.8 201.7,103.9 203.2,101.9 204.7,99.8 206.2,97.5 207.7,95.3 209.2,92.9 210.7,90.5 212.2,88.0 213.7,85.5 215.2,82.9 216.7,80.4 218.3,77.9 219.8,75.4 221.3,72.9 222.8,70.5 224.3,68.1 225.8,65.9 227.3,63.7 228.8,61.7 230.3,59.8 231.8,58.0 233.3,56.4 234.8,54.9 236.4,53.7 237.9,52.6 239.4,51.6 240.9,50.9 242.4,50.4 243.9,50.1 245.4,50.0 246.9,50.1 248.4,50.4 249.9,50.9 251.4,51.6 252.9,52.6 254.4,53.7 256.0,54.9 257.5,56.4 259.0,58.0 260.5,59.8 262.0,61.7 263.5,63.7 265.0,65.9 266.5,68.1 268.0,70.5 269.5,72.9 271.0,75.4 272.5,77.9 274.0,80.4 275.6,82.9 277.1,85.5 278.6,88.0 280.1,90.5 281.6,92.9 283.1,95.3 284.6,97.5 286.1,99.8 287.6,101.9 289.1,103.9 290.6,105.8 292.1,107.6 293.7,109.2 295.2,110.8 296.7,112.2 298.2,113.5 299.7,114.6 301.2,115.6 302.7,116.5 304.2,117.3 305.7,117.9 307.2,118.5 308.7,118.9 310.2,119.3 311.7,119.5 313.3,119.7 314.8,119.9 316.3,119.9 317.8,120.0 319.3,120.0 320.8,120.0 322.3,120.0 323.8,120.0 325.3,120.1 326.8,120.1 328.3,120.3 329.8,120.5 331.4,120.7 332.9,121.1 334.4,121.5 335.9,122.1 337.4,122.7 338.9,123.5 340.4,124.4 341.9,125.4 343.4,126.5 344.9,127.8 346.4,129.2 347.9,130.8 349.4,132.4 351.0,134.2 352.5,136.1 354.0,138.1 355.5,140.2 357.0,142.5 358.5,144.7 360.0,147.1 361.5,149.5 363.0,152.0 364.5,154.5 366.0,157.1 367.5,159.6 369.1,162.1 370.6,164.6 372.1,167.1 373.6,169.5 375.1,171.9 376.6,174.1 378.1,176.3 379.6,178.3 381.1,180.2 382.6,182.0 384.1,183.6 385.6,185.1 387.1,186.3 388.7,187.4 390.2,188.4 391.7,189.1 393.2,189.6 394.7,189.9 396.2,190.0 397.7,189.9 399.2,189.6 400.7,189.1 402.2,188.4 403.7,187.4 405.2,186.3 406.8,185.1 408.3,183.6 409.8,182.0 411.3,180.2 412.8,178.3 414.3,176.3 415.8,174.1 417.3,171.9 418.8,169.5 420.3,167.1 421.8,164.6 423.3,162.1 424.8,159.6 426.4,157.1 427.9,154.5 429.4,152.0 430.9,149.5 432.4,147.1 433.9,144.7 435.4,142.5 436.9,140.2 438.4,138.1 439.9,136.1 441.4,134.2 442.9,132.4 444.4,130.8 446.0,129.2 447.5,127.8 449.0,126.5 450.5,125.4 452.0,124.4 453.5,123.5 455.0,122.7 456.5,122.1 458.0,121.5 459.5,121.1 461.0,120.7 462.5,120.5 464.1,120.3 465.6,120.1 467.1,120.1 468.6,120.0 470.1,120.0 471.6,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"19.2\" y1=\"117.0\" x2=\"19.2\" y2=\"123.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"19.2\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−π</text><line x1=\"320.8\" y1=\"117.0\" x2=\"320.8\" y2=\"123.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"320.8\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"471.6\" y1=\"117.0\" x2=\"471.6\" y2=\"123.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"471.6\" y=\"137.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2π</text><text x=\"94.6\" y=\"155.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"245.4\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"396.2\" y=\"155.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"481.6\" y=\"112.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"180.0\" y=\"22.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(u=\\cos x\\): \\(du=-\\sin x\\,dx\\). Write \\(\\sin^{3}x\\,dx=\\sin^{2}x\\cdot\\sin x\\,dx=(1-\\cos^{2}x)\\sin x\\,dx=-(1-u^{2})\\,du\\).",
+              "work": "\\(\\sin^{3}x\\,dx=-(1-u^{2})\\,du\\)"
+            },
+            {
+              "explain": "Change the limits: \\(x=0\\Rightarrow u=\\cos0=1\\); \\(x=\\pi\\Rightarrow u=\\cos\\pi=-1\\).",
+              "work": "\\(3\\int_{0}^{\\pi}\\sin^{3}x\\,dx=3\\int_{1}^{-1}-(1-u^{2})\\,du\\)"
+            },
+            {
+              "explain": "Reverse the limits to remove the minus sign: \\(-\\int_{1}^{-1}=\\int_{-1}^{1}\\).",
+              "work": "\\(=3\\int_{-1}^{1}\\left(1-u^{2}\\right)du\\)"
+            },
+            {
+              "explain": "Check the value: \\(3\\left[u-\\dfrac{u^{3}}{3}\\right]_{-1}^{1}=3\\left(\\dfrac{2}{3}+\\dfrac{2}{3}\\right)=4\\) ✓ (positive, as an area must be). Why not the others: A and C are NEGATIVE (\\(-\\int_{-1}^{1}(1-u^{2})du=-\\dfrac{4}{3}\\)); B has the limits \\(0\\) to \\(\\pi\\) left in \\(x\\) (not converted to \\(u\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the region",
+              "note": "Three equal lobes: \\(3\\int_{0}^{\\pi}\\sin^{3}x\\,dx\\); \\(u=\\cos x\\): limits \\(1\\to-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
+            "school": "Gosford High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -2169,6 +3166,594 @@
             "grade": "12",
             "origin": "teacher",
             "note": "Open response: teacher review."
+          }
+        },
+        {
+          "id": "fortst2020-e1-mc6",
+          "type": "mc",
+          "stem": "\\(\\displaystyle\\int\\cos^{2}2x\\,dx\\) is equal to",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{2}\\left(1+\\cos 2x\\right)+C\\)",
+            "\\(\\dfrac{1}{2}\\left(1+\\cos 4x\\right)+C\\)",
+            "\\(\\dfrac{1}{2}\\left(x+\\dfrac{1}{4}\\sin 4x\\right)+C\\)",
+            "\\(\\dfrac{1}{2}\\left(x+\\dfrac{1}{2}\\sin 2x\\right)+C\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(\\cos^{2}A=\\dfrac{1}{2}(1+\\cos 2A)\\) with \\(A=2x\\), then integrate term by term.",
+          "steps": [
+            {
+              "explain": "Use the double-angle identity \\(\\cos^{2}A=\\dfrac{1}{2}(1+\\cos 2A)\\) with \\(A=2x\\), so \\(2A=4x\\).",
+              "work": "\\(\\cos^{2}2x=\\dfrac{1}{2}\\left(1+\\cos 4x\\right)\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int 1\\,dx=x\\) and \\(\\int\\cos 4x\\,dx=\\dfrac{1}{4}\\sin 4x\\) (divide by the coefficient 4).",
+              "work": "\\(\\int\\cos^{2}2x\\,dx=\\dfrac{1}{2}\\int\\left(1+\\cos 4x\\right)dx=\\dfrac{1}{2}\\left(x+\\dfrac{1}{4}\\sin 4x\\right)+C\\)"
+            },
+            {
+              "explain": "Options A and B are not integrals (they are just the rewritten integrand without integrating); option D integrates \\(\\cos 4x\\) as \\(\\dfrac{1}{2}\\sin 2x\\), which is wrong.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "is equal to",
+              "note": "Square of cosine: rewrite with the double-angle identity before integrating."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q12e",
+          "type": "mc",
+          "stem": "The curve with equation \\(y=f(x)\\) passes through the point \\(\\left(\\dfrac{\\pi}{8},2\\right)\\) and has a gradient of \\(-1\\) at this point. Find the exact gradient of the curve at \\(x=\\dfrac{\\pi}{12}\\) given that \\(y''=-\\sec^{2}(2x)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\dfrac{\\sqrt{3}+3}{6}\\)",
+            "\\(\\dfrac{3-\\sqrt{3}}{6}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}-\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}+3}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Integrate \\(y''\\) to get \\(y'\\) (with \\(+C\\)); use \\(y'=-1\\) at \\(x=\\dfrac{\\pi}{8}\\) to find \\(C\\).",
+          "steps": [
+            {
+              "explain": "Integrate \\(y''=-\\sec^{2}(2x)\\): \\(\\int\\sec^{2}(2x)\\,dx=\\dfrac{1}{2}\\tan 2x\\) (divide by the coefficient 2).",
+              "work": "\\(y'=-\\dfrac{1}{2}\\tan 2x+C\\)"
+            },
+            {
+              "explain": "Use \\(y'=-1\\) at \\(x=\\dfrac{\\pi}{8}\\); then \\(2x=\\dfrac{\\pi}{4}\\) and \\(\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": "\\(-1=-\\dfrac{1}{2}(1)+C\\ \\Rightarrow\\ C=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "So the gradient function is",
+              "work": "\\(y'=-\\dfrac{1}{2}\\tan 2x-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "At \\(x=\\dfrac{\\pi}{12}\\): \\(2x=\\dfrac{\\pi}{6}\\) and \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt{3}}\\).",
+              "work": "\\(y'=-\\dfrac{1}{2}\\cdot\\dfrac{1}{\\sqrt{3}}-\\dfrac{1}{2}=-\\dfrac{\\sqrt{3}}{6}-\\dfrac{1}{2}=-\\dfrac{\\sqrt{3}+3}{6}\\)"
+            },
+            {
+              "explain": "Option D has the wrong sign; B uses \\(C=+\\dfrac{1}{2}\\); C uses \\(\\tan\\dfrac{\\pi}{6}=\\sqrt{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the exact gradient of the curve",
+              "note": "Integrate twice-differentiated information once: find C from the given gradient, then evaluate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "fortst2020-e1-q13b",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int_{0}^{\\pi}\\sin(mx)\\cos(nx)\\,dx\\) where \\(m\\) and \\(n\\) are both positive, even integers and \\(m\\ne n\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(0\\)",
+            "\\(\\dfrac{1}{m+n}+\\dfrac{1}{m-n}\\)",
+            "\\(\\dfrac{2m}{m^{2}-n^{2}}\\)",
+            "\\(\\dfrac{m}{m^{2}-n^{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert the product to a sum with \\(\\sin A\\cos B=\\dfrac{1}{2}\\left[\\sin(A+B)+\\sin(A-B)\\right]\\), integrate, and use that \\(m\\pm n\\) are even.",
+          "steps": [
+            {
+              "explain": "Product-to-sum identity: \\(\\sin A\\cos B=\\dfrac{1}{2}\\left[\\sin(A+B)+\\sin(A-B)\\right]\\) with \\(A=mx\\), \\(B=nx\\).",
+              "work": "\\(\\sin(mx)\\cos(nx)=\\dfrac{1}{2}\\left[\\sin(m+n)x+\\sin(m-n)x\\right]\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int\\sin(kx)\\,dx=-\\dfrac{\\cos kx}{k}\\). Both \\(m+n\\) and \\(m-n\\) are non-zero (since \\(m\\ne n\\), both positive), so the divisions are allowed.",
+              "work": "\\(\\int_{0}^{\\pi}=\\dfrac{1}{2}\\left[-\\dfrac{\\cos(m+n)x}{m+n}-\\dfrac{\\cos(m-n)x}{m-n}\\right]_{0}^{\\pi}\\)"
+            },
+            {
+              "explain": "Because \\(m\\) and \\(n\\) are even, \\(m+n\\) and \\(m-n\\) are even integers, so at \\(x=\\pi\\) the cosines equal \\(\\cos(\\text{even}\\times\\pi)=1\\). At \\(x=0\\) the cosines equal \\(\\cos 0=1\\) too.",
+              "work": "\\(\\cos(m+n)\\pi=1,\\quad \\cos(m-n)\\pi=1,\\quad \\cos 0=1\\)"
+            },
+            {
+              "explain": "Both limits give the same value, so subtracting gives zero.",
+              "work": "\\(=\\dfrac{1}{2}\\left[\\left(-\\dfrac{1}{m+n}-\\dfrac{1}{m-n}\\right)-\\left(-\\dfrac{1}{m+n}-\\dfrac{1}{m-n}\\right)\\right]=0\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Product-to-sum, integrate, then use that cos of an even multiple of pi is 1."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "frensham2021-y12e1-q14b1",
+          "type": "mc",
+          "stem": "The graph of the function \\(y=\\dfrac{1}{5+3\\cos x}\\) for \\(-2\\pi\\le x\\le2\\pi\\) is shown. By using the substitution \\(t=\\tan\\left(\\dfrac{x}{2}\\right)\\) and \\(t\\)-formula(s), show that \\(\\displaystyle\\int\\dfrac{1}{5+3\\cos x}\\,dx=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\left(\\dfrac{x}{2}\\right)\\right)+C\\) where \\(C\\) is a constant. Which working is correct?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 250\" width=\"100%\" height=\"auto\" style=\"max-width:480px;display:block;margin:0 auto\"><line x1=\"18.2\" y1=\"190.0\" x2=\"455.8\" y2=\"190.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"204.0\" x2=\"235.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.8\" y1=\"190.0\" x2=\"448.9\" y2=\"186.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.8\" y1=\"190.0\" x2=\"448.9\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"24.0\" x2=\"231.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"24.0\" x2=\"239.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"453.8\" y=\"206.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"245.0\" y=\"30.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><line x1=\"40.2\" y1=\"186.0\" x2=\"40.2\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2π</text><line x1=\"88.9\" y1=\"186.0\" x2=\"88.9\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"88.9\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3π</text><line x1=\"75.7\" y1=\"213.0\" x2=\"102.1\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"88.9\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"137.6\" y1=\"186.0\" x2=\"137.6\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"137.6\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−π</text><line x1=\"186.3\" y1=\"186.0\" x2=\"186.3\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"186.3\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−π</text><line x1=\"176.5\" y1=\"213.0\" x2=\"196.1\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"186.3\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"283.7\" y1=\"186.0\" x2=\"283.7\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"283.7\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"277.3\" y1=\"213.0\" x2=\"290.1\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"283.7\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"332.4\" y1=\"186.0\" x2=\"332.4\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"332.4\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"381.1\" y1=\"186.0\" x2=\"381.1\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"381.1\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3π</text><line x1=\"371.3\" y1=\"213.0\" x2=\"390.9\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"381.1\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"429.8\" y1=\"186.0\" x2=\"429.8\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"429.8\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2π</text><line x1=\"232.0\" y1=\"75.0\" x2=\"238.0\" y2=\"75.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"227.0\" y=\"79.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.5</text><polyline points=\"40.2,161.2 41.2,161.2 42.2,161.2 43.1,161.2 44.1,161.2 45.1,161.1 46.1,161.1 47.0,161.0 48.0,160.9 49.0,160.8 50.0,160.7 50.9,160.6 51.9,160.5 52.9,160.3 53.9,160.2 54.8,160.0 55.8,159.9 56.8,159.7 57.8,159.5 58.7,159.3 59.7,159.0 60.7,158.8 61.6,158.5 62.6,158.3 63.6,158.0 64.6,157.7 65.5,157.4 66.5,157.1 67.5,156.7 68.5,156.4 69.4,156.0 70.4,155.6 71.4,155.2 72.4,154.8 73.3,154.3 74.3,153.8 75.3,153.4 76.3,152.9 77.2,152.3 78.2,151.8 79.2,151.2 80.2,150.6 81.1,150.0 82.1,149.3 83.1,148.6 84.0,147.9 85.0,147.2 86.0,146.5 87.0,145.7 87.9,144.9 88.9,144.0 89.9,143.1 90.9,142.2 91.8,141.2 92.8,140.3 93.8,139.2 94.8,138.2 95.7,137.1 96.7,135.9 97.7,134.8 98.7,133.5 99.6,132.3 100.6,131.0 101.6,129.6 102.6,128.2 103.5,126.8 104.5,125.3 105.5,123.8 106.4,122.2 107.4,120.6 108.4,118.9 109.4,117.2 110.3,115.5 111.3,113.7 112.3,111.9 113.3,110.1 114.2,108.2 115.2,106.4 116.2,104.4 117.2,102.5 118.1,100.6 119.1,98.7 120.1,96.8 121.1,94.9 122.0,93.0 123.0,91.2 124.0,89.4 125.0,87.6 125.9,86.0 126.9,84.4 127.9,82.9 128.8,81.5 129.8,80.2 130.8,79.0 131.8,78.0 132.7,77.1 133.7,76.3 134.7,75.8 135.7,75.3 136.6,75.1 137.6,75.0 138.6,75.1 139.6,75.3 140.5,75.8 141.5,76.3 142.5,77.1 143.5,78.0 144.4,79.0 145.4,80.2 146.4,81.5 147.3,82.9 148.3,84.4 149.3,86.0 150.3,87.6 151.2,89.4 152.2,91.2 153.2,93.0 154.2,94.9 155.1,96.8 156.1,98.7 157.1,100.6 158.1,102.5 159.0,104.4 160.0,106.4 161.0,108.2 162.0,110.1 162.9,111.9 163.9,113.7 164.9,115.5 165.9,117.2 166.8,118.9 167.8,120.6 168.8,122.2 169.7,123.8 170.7,125.3 171.7,126.8 172.7,128.2 173.6,129.6 174.6,131.0 175.6,132.3 176.6,133.5 177.5,134.8 178.5,135.9 179.5,137.1 180.5,138.2 181.4,139.2 182.4,140.3 183.4,141.2 184.4,142.2 185.3,143.1 186.3,144.0 187.3,144.9 188.3,145.7 189.2,146.5 190.2,147.2 191.2,147.9 192.1,148.6 193.1,149.3 194.1,150.0 195.1,150.6 196.0,151.2 197.0,151.8 198.0,152.3 199.0,152.9 199.9,153.4 200.9,153.8 201.9,154.3 202.9,154.8 203.8,155.2 204.8,155.6 205.8,156.0 206.8,156.4 207.7,156.7 208.7,157.1 209.7,157.4 210.7,157.7 211.6,158.0 212.6,158.3 213.6,158.5 214.5,158.8 215.5,159.0 216.5,159.3 217.5,159.5 218.4,159.7 219.4,159.9 220.4,160.0 221.4,160.2 222.3,160.3 223.3,160.5 224.3,160.6 225.3,160.7 226.2,160.8 227.2,160.9 228.2,161.0 229.2,161.1 230.1,161.1 231.1,161.2 232.1,161.2 233.1,161.2 234.0,161.2 235.0,161.2 236.0,161.2 236.9,161.2 237.9,161.2 238.9,161.2 239.9,161.1 240.8,161.1 241.8,161.0 242.8,160.9 243.8,160.8 244.7,160.7 245.7,160.6 246.7,160.5 247.7,160.3 248.6,160.2 249.6,160.0 250.6,159.9 251.6,159.7 252.5,159.5 253.5,159.3 254.5,159.0 255.5,158.8 256.4,158.5 257.4,158.3 258.4,158.0 259.3,157.7 260.3,157.4 261.3,157.1 262.3,156.7 263.2,156.4 264.2,156.0 265.2,155.6 266.2,155.2 267.1,154.8 268.1,154.3 269.1,153.8 270.1,153.4 271.0,152.9 272.0,152.3 273.0,151.8 274.0,151.2 274.9,150.6 275.9,150.0 276.9,149.3 277.9,148.6 278.8,147.9 279.8,147.2 280.8,146.5 281.7,145.7 282.7,144.9 283.7,144.0 284.7,143.1 285.6,142.2 286.6,141.2 287.6,140.3 288.6,139.2 289.5,138.2 290.5,137.1 291.5,135.9 292.5,134.8 293.4,133.5 294.4,132.3 295.4,131.0 296.4,129.6 297.3,128.2 298.3,126.8 299.3,125.3 300.3,123.8 301.2,122.2 302.2,120.6 303.2,118.9 304.1,117.2 305.1,115.5 306.1,113.7 307.1,111.9 308.0,110.1 309.0,108.2 310.0,106.4 311.0,104.4 311.9,102.5 312.9,100.6 313.9,98.7 314.9,96.8 315.8,94.9 316.8,93.0 317.8,91.2 318.8,89.4 319.7,87.6 320.7,86.0 321.7,84.4 322.7,82.9 323.6,81.5 324.6,80.2 325.6,79.0 326.5,78.0 327.5,77.1 328.5,76.3 329.5,75.8 330.4,75.3 331.4,75.1 332.4,75.0 333.4,75.1 334.3,75.3 335.3,75.8 336.3,76.3 337.3,77.1 338.2,78.0 339.2,79.0 340.2,80.2 341.2,81.5 342.1,82.9 343.1,84.4 344.1,86.0 345.0,87.6 346.0,89.4 347.0,91.2 348.0,93.0 348.9,94.9 349.9,96.8 350.9,98.7 351.9,100.6 352.8,102.5 353.8,104.4 354.8,106.4 355.8,108.2 356.7,110.1 357.7,111.9 358.7,113.7 359.7,115.5 360.6,117.2 361.6,118.9 362.6,120.6 363.6,122.2 364.5,123.8 365.5,125.3 366.5,126.8 367.4,128.2 368.4,129.6 369.4,131.0 370.4,132.3 371.3,133.5 372.3,134.8 373.3,135.9 374.3,137.1 375.2,138.2 376.2,139.2 377.2,140.3 378.2,141.2 379.1,142.2 380.1,143.1 381.1,144.0 382.1,144.9 383.0,145.7 384.0,146.5 385.0,147.2 386.0,147.9 386.9,148.6 387.9,149.3 388.9,150.0 389.8,150.6 390.8,151.2 391.8,151.8 392.8,152.3 393.7,152.9 394.7,153.4 395.7,153.8 396.7,154.3 397.6,154.8 398.6,155.2 399.6,155.6 400.6,156.0 401.5,156.4 402.5,156.7 403.5,157.1 404.5,157.4 405.4,157.7 406.4,158.0 407.4,158.3 408.4,158.5 409.3,158.8 410.3,159.0 411.3,159.3 412.2,159.5 413.2,159.7 414.2,159.9 415.2,160.0 416.1,160.2 417.1,160.3 418.1,160.5 419.1,160.6 420.0,160.7 421.0,160.8 422.0,160.9 423.0,161.0 423.9,161.1 424.9,161.1 425.9,161.2 426.9,161.2 427.8,161.2 428.8,161.2 429.8,161.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"227.0\" y=\"207.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text></svg>"
+          },
+          "options": [
+            "\\(dt=\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}dx=\\dfrac{1+t^{2}}{2}dx\\), so \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\); \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\). Then \\(\\displaystyle\\int\\dfrac{1}{5+3\\frac{1-t^{2}}{1+t^{2}}}\\cdot\\dfrac{2\\,dt}{1+t^{2}}=\\int\\dfrac{2\\,dt}{5+5t^{2}+3-3t^{2}}=\\int\\dfrac{2\\,dt}{8+2t^{2}}=\\int\\dfrac{dt}{4+t^{2}}=\\dfrac{1}{2}\\tan^{-1}\\dfrac{t}{2}+C=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)+C\\).",
+            "\\(dx=\\dfrac{dt}{1+t^{2}}\\); \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\). Then \\(\\displaystyle\\int\\dfrac{dt}{8+2t^{2}}=\\dfrac{1}{4}\\int\\dfrac{dt}{4+t^{2}}=\\dfrac{1}{8}\\tan^{-1}\\dfrac{t}{2}+C\\).",
+            "\\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\); \\(\\cos x=\\dfrac{1+t^{2}}{1-t^{2}}\\). Then \\(\\displaystyle\\int\\dfrac{2\\,dt}{5(1-t^{2})+3(1+t^{2})}\\cdot\\dfrac{1}{1}=\\int\\dfrac{2\\,dt}{8-2t^{2}}\\), which gives a logarithm, not an inverse tangent.",
+            "\\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\); \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\). Then \\(\\displaystyle\\int\\dfrac{2\\,dt}{8+2t^{2}}=\\int\\dfrac{dt}{4-t^{2}}=\\dfrac{1}{4}\\ln\\left|\\dfrac{2+t}{2-t}\\right|+C\\)."
+          ],
+          "answer": 0,
+          "hint": "The \\(t\\)-formulas for \\(t=\\tan\\dfrac{x}{2}\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Substitute, put the denominator over \\(1+t^{2}\\), simplify, then \\(\\int\\dfrac{dt}{a^{2}+t^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{t}{a}\\).",
+          "steps": [
+            {
+              "explain": "Differentiate \\(t=\\tan\\dfrac{x}{2}\\): \\(\\dfrac{dt}{dx}=\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}\\). From the right-angled triangle (opposite \\(t\\), adjacent 1, hypotenuse \\(\\sqrt{1+t^{2}}\\)), \\(\\sec\\dfrac{x}{2}=\\sqrt{1+t^{2}}\\), so \\(\\sec^{2}\\dfrac{x}{2}=1+t^{2}\\).",
+              "work": "\\(\\dfrac{dt}{dx}=\\dfrac{1+t^{2}}{2}\\ \\Rightarrow\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "\\(t\\)-formula for cosine.",
+              "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Substitute both into the integral.",
+              "work": "\\(\\int\\dfrac{1}{5+3\\cdot\\dfrac{1-t^{2}}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\)"
+            },
+            {
+              "explain": "Put the denominator over \\(1+t^{2}\\): \\(5+\\dfrac{3(1-t^{2})}{1+t^{2}}=\\dfrac{5(1+t^{2})+3(1-t^{2})}{1+t^{2}}=\\dfrac{8+2t^{2}}{1+t^{2}}\\). The factors \\(1+t^{2}\\) cancel.",
+              "work": "\\(\\int\\dfrac{1+t^{2}}{8+2t^{2}}\\cdot\\dfrac{2}{1+t^{2}}dt=\\int\\dfrac{2}{8+2t^{2}}dt=\\int\\dfrac{1}{4+t^{2}}dt\\)"
+            },
+            {
+              "explain": "\\(\\int\\dfrac{dt}{a^{2}+t^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{t}{a}\\) with \\(a=2\\), then replace \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{t}{2}\\right)+C=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)+C\\ \\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor 2 in \\(dx\\); C uses the wrong \\(t\\)-formula; D gets \\(4-t^{2}\\) (a sign slip).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By using the substitution",
+              "note": "t = tan(x/2): dx = 2dt/(1+t squared) and cos x = (1 − t squared)/(1 + t squared)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Frensham School 2021 Year 12 Trial HSC Examination Mathematics Extension 1",
+            "school": "Frensham School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "frensham2021-y12e1-q14b2",
+          "type": "mc",
+          "stem": "The graph of \\(y=\\dfrac{1}{5+3\\cos x}\\) is shown, and \\(\\displaystyle\\int\\dfrac{1}{5+3\\cos x}dx=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)+C\\). Hence, show that the area bounded by the curve \\(y=\\dfrac{1}{5+3\\cos x}\\), the lines \\(x=0\\), \\(x=\\pi\\) and the \\(x\\)-axis is \\(\\dfrac{\\pi}{4}\\). You may use the substitution \\(\\tan\\dfrac{\\pi}{2}=\\infty\\) if necessary. Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(A=\\left[\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)\\right]_{0}^{\\pi}=\\dfrac{1}{2}\\left[\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{\\pi}{2}\\right)-\\tan^{-1}0\\right]=\\dfrac{1}{2}\\left[\\tan^{-1}(\\infty)-0\\right]=\\dfrac{1}{2}\\times\\dfrac{\\pi}{2}=\\dfrac{\\pi}{4}\\)",
+            "\\(A=\\dfrac{1}{2}\\left[\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{\\pi}{2}\\right)-\\tan^{-1}0\\right]=\\dfrac{1}{2}\\left[\\tan^{-1}0-0\\right]=0\\)",
+            "\\(A=\\dfrac{1}{2}\\left[\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{\\pi}{2}\\right)-\\tan^{-1}0\\right]=\\dfrac{1}{2}\\left[\\tan^{-1}1-0\\right]=\\dfrac{\\pi}{8}\\)",
+            "\\(A=\\dfrac{1}{2}\\left[\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\pi\\right)-\\tan^{-1}0\\right]=\\dfrac{1}{2}[0-0]=0\\)"
+          ],
+          "answer": 0,
+          "hint": "Area \\(=\\int_{0}^{\\pi}y\\,dx\\) (the curve is above the \\(x\\)-axis). Substitute the limits into the antiderivative. At \\(x=\\pi\\) you meet \\(\\tan\\dfrac{\\pi}{2}\\), which is \\(\\to\\infty\\); then \\(\\tan^{-1}(\\infty)=\\dfrac{\\pi}{2}\\).",
+          "steps": [
+            {
+              "explain": "The curve is above the \\(x\\)-axis (denominator \\(5+3\\cos x\\ge2>0\\)), so the shaded area (yellow) is the definite integral.",
+              "work": "\\(A=\\int_{0}^{\\pi}\\dfrac{1}{5+3\\cos x}dx=\\left[\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\right)\\right]_{0}^{\\pi}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 250\" width=\"100%\" height=\"auto\" style=\"max-width:480px;display:block;margin:0 auto\"><polygon points=\"235.0,161.2 236.0,161.2 236.9,161.2 237.9,161.2 238.9,161.2 239.9,161.1 240.8,161.1 241.8,161.0 242.8,160.9 243.8,160.8 244.7,160.7 245.7,160.6 246.7,160.5 247.7,160.3 248.6,160.2 249.6,160.0 250.6,159.9 251.6,159.7 252.5,159.5 253.5,159.3 254.5,159.0 255.5,158.8 256.4,158.5 257.4,158.3 258.4,158.0 259.3,157.7 260.3,157.4 261.3,157.1 262.3,156.7 263.2,156.4 264.2,156.0 265.2,155.6 266.2,155.2 267.1,154.8 268.1,154.3 269.1,153.8 270.1,153.4 271.0,152.9 272.0,152.3 273.0,151.8 274.0,151.2 274.9,150.6 275.9,150.0 276.9,149.3 277.9,148.6 278.8,147.9 279.8,147.2 280.8,146.5 281.7,145.7 282.7,144.9 283.7,144.0 284.7,143.1 285.6,142.2 286.6,141.2 287.6,140.3 288.6,139.2 289.5,138.2 290.5,137.1 291.5,135.9 292.5,134.8 293.4,133.5 294.4,132.3 295.4,131.0 296.4,129.6 297.3,128.2 298.3,126.8 299.3,125.3 300.3,123.8 301.2,122.2 302.2,120.6 303.2,118.9 304.1,117.2 305.1,115.5 306.1,113.7 307.1,111.9 308.0,110.1 309.0,108.2 310.0,106.4 311.0,104.4 311.9,102.5 312.9,100.6 313.9,98.7 314.9,96.8 315.8,94.9 316.8,93.0 317.8,91.2 318.8,89.4 319.7,87.6 320.7,86.0 321.7,84.4 322.7,82.9 323.6,81.5 324.6,80.2 325.6,79.0 326.5,78.0 327.5,77.1 328.5,76.3 329.5,75.8 330.4,75.3 331.4,75.1 332.4,75.0 332.4,190 235,190\" fill=\"#fde68a\" fill-opacity=\"0.85\"/><line x1=\"18.2\" y1=\"190.0\" x2=\"455.8\" y2=\"190.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"204.0\" x2=\"235.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.8\" y1=\"190.0\" x2=\"448.9\" y2=\"186.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"455.8\" y1=\"190.0\" x2=\"448.9\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"24.0\" x2=\"231.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"24.0\" x2=\"239.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"453.8\" y=\"206.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"245.0\" y=\"30.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><line x1=\"40.2\" y1=\"186.0\" x2=\"40.2\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"40.2\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2π</text><line x1=\"88.9\" y1=\"186.0\" x2=\"88.9\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"88.9\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3π</text><line x1=\"75.7\" y1=\"213.0\" x2=\"102.1\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"88.9\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"137.6\" y1=\"186.0\" x2=\"137.6\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"137.6\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−π</text><line x1=\"186.3\" y1=\"186.0\" x2=\"186.3\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"186.3\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−π</text><line x1=\"176.5\" y1=\"213.0\" x2=\"196.1\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"186.3\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"283.7\" y1=\"186.0\" x2=\"283.7\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"283.7\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"277.3\" y1=\"213.0\" x2=\"290.1\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"283.7\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"332.4\" y1=\"186.0\" x2=\"332.4\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"332.4\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"381.1\" y1=\"186.0\" x2=\"381.1\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"381.1\" y=\"209.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3π</text><line x1=\"371.3\" y1=\"213.0\" x2=\"390.9\" y2=\"213.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"381.1\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"429.8\" y1=\"186.0\" x2=\"429.8\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"429.8\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2π</text><line x1=\"232.0\" y1=\"75.0\" x2=\"238.0\" y2=\"75.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"227.0\" y=\"79.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.5</text><polyline points=\"40.2,161.2 41.2,161.2 42.2,161.2 43.1,161.2 44.1,161.2 45.1,161.1 46.1,161.1 47.0,161.0 48.0,160.9 49.0,160.8 50.0,160.7 50.9,160.6 51.9,160.5 52.9,160.3 53.9,160.2 54.8,160.0 55.8,159.9 56.8,159.7 57.8,159.5 58.7,159.3 59.7,159.0 60.7,158.8 61.6,158.5 62.6,158.3 63.6,158.0 64.6,157.7 65.5,157.4 66.5,157.1 67.5,156.7 68.5,156.4 69.4,156.0 70.4,155.6 71.4,155.2 72.4,154.8 73.3,154.3 74.3,153.8 75.3,153.4 76.3,152.9 77.2,152.3 78.2,151.8 79.2,151.2 80.2,150.6 81.1,150.0 82.1,149.3 83.1,148.6 84.0,147.9 85.0,147.2 86.0,146.5 87.0,145.7 87.9,144.9 88.9,144.0 89.9,143.1 90.9,142.2 91.8,141.2 92.8,140.3 93.8,139.2 94.8,138.2 95.7,137.1 96.7,135.9 97.7,134.8 98.7,133.5 99.6,132.3 100.6,131.0 101.6,129.6 102.6,128.2 103.5,126.8 104.5,125.3 105.5,123.8 106.4,122.2 107.4,120.6 108.4,118.9 109.4,117.2 110.3,115.5 111.3,113.7 112.3,111.9 113.3,110.1 114.2,108.2 115.2,106.4 116.2,104.4 117.2,102.5 118.1,100.6 119.1,98.7 120.1,96.8 121.1,94.9 122.0,93.0 123.0,91.2 124.0,89.4 125.0,87.6 125.9,86.0 126.9,84.4 127.9,82.9 128.8,81.5 129.8,80.2 130.8,79.0 131.8,78.0 132.7,77.1 133.7,76.3 134.7,75.8 135.7,75.3 136.6,75.1 137.6,75.0 138.6,75.1 139.6,75.3 140.5,75.8 141.5,76.3 142.5,77.1 143.5,78.0 144.4,79.0 145.4,80.2 146.4,81.5 147.3,82.9 148.3,84.4 149.3,86.0 150.3,87.6 151.2,89.4 152.2,91.2 153.2,93.0 154.2,94.9 155.1,96.8 156.1,98.7 157.1,100.6 158.1,102.5 159.0,104.4 160.0,106.4 161.0,108.2 162.0,110.1 162.9,111.9 163.9,113.7 164.9,115.5 165.9,117.2 166.8,118.9 167.8,120.6 168.8,122.2 169.7,123.8 170.7,125.3 171.7,126.8 172.7,128.2 173.6,129.6 174.6,131.0 175.6,132.3 176.6,133.5 177.5,134.8 178.5,135.9 179.5,137.1 180.5,138.2 181.4,139.2 182.4,140.3 183.4,141.2 184.4,142.2 185.3,143.1 186.3,144.0 187.3,144.9 188.3,145.7 189.2,146.5 190.2,147.2 191.2,147.9 192.1,148.6 193.1,149.3 194.1,150.0 195.1,150.6 196.0,151.2 197.0,151.8 198.0,152.3 199.0,152.9 199.9,153.4 200.9,153.8 201.9,154.3 202.9,154.8 203.8,155.2 204.8,155.6 205.8,156.0 206.8,156.4 207.7,156.7 208.7,157.1 209.7,157.4 210.7,157.7 211.6,158.0 212.6,158.3 213.6,158.5 214.5,158.8 215.5,159.0 216.5,159.3 217.5,159.5 218.4,159.7 219.4,159.9 220.4,160.0 221.4,160.2 222.3,160.3 223.3,160.5 224.3,160.6 225.3,160.7 226.2,160.8 227.2,160.9 228.2,161.0 229.2,161.1 230.1,161.1 231.1,161.2 232.1,161.2 233.1,161.2 234.0,161.2 235.0,161.2 236.0,161.2 236.9,161.2 237.9,161.2 238.9,161.2 239.9,161.1 240.8,161.1 241.8,161.0 242.8,160.9 243.8,160.8 244.7,160.7 245.7,160.6 246.7,160.5 247.7,160.3 248.6,160.2 249.6,160.0 250.6,159.9 251.6,159.7 252.5,159.5 253.5,159.3 254.5,159.0 255.5,158.8 256.4,158.5 257.4,158.3 258.4,158.0 259.3,157.7 260.3,157.4 261.3,157.1 262.3,156.7 263.2,156.4 264.2,156.0 265.2,155.6 266.2,155.2 267.1,154.8 268.1,154.3 269.1,153.8 270.1,153.4 271.0,152.9 272.0,152.3 273.0,151.8 274.0,151.2 274.9,150.6 275.9,150.0 276.9,149.3 277.9,148.6 278.8,147.9 279.8,147.2 280.8,146.5 281.7,145.7 282.7,144.9 283.7,144.0 284.7,143.1 285.6,142.2 286.6,141.2 287.6,140.3 288.6,139.2 289.5,138.2 290.5,137.1 291.5,135.9 292.5,134.8 293.4,133.5 294.4,132.3 295.4,131.0 296.4,129.6 297.3,128.2 298.3,126.8 299.3,125.3 300.3,123.8 301.2,122.2 302.2,120.6 303.2,118.9 304.1,117.2 305.1,115.5 306.1,113.7 307.1,111.9 308.0,110.1 309.0,108.2 310.0,106.4 311.0,104.4 311.9,102.5 312.9,100.6 313.9,98.7 314.9,96.8 315.8,94.9 316.8,93.0 317.8,91.2 318.8,89.4 319.7,87.6 320.7,86.0 321.7,84.4 322.7,82.9 323.6,81.5 324.6,80.2 325.6,79.0 326.5,78.0 327.5,77.1 328.5,76.3 329.5,75.8 330.4,75.3 331.4,75.1 332.4,75.0 333.4,75.1 334.3,75.3 335.3,75.8 336.3,76.3 337.3,77.1 338.2,78.0 339.2,79.0 340.2,80.2 341.2,81.5 342.1,82.9 343.1,84.4 344.1,86.0 345.0,87.6 346.0,89.4 347.0,91.2 348.0,93.0 348.9,94.9 349.9,96.8 350.9,98.7 351.9,100.6 352.8,102.5 353.8,104.4 354.8,106.4 355.8,108.2 356.7,110.1 357.7,111.9 358.7,113.7 359.7,115.5 360.6,117.2 361.6,118.9 362.6,120.6 363.6,122.2 364.5,123.8 365.5,125.3 366.5,126.8 367.4,128.2 368.4,129.6 369.4,131.0 370.4,132.3 371.3,133.5 372.3,134.8 373.3,135.9 374.3,137.1 375.2,138.2 376.2,139.2 377.2,140.3 378.2,141.2 379.1,142.2 380.1,143.1 381.1,144.0 382.1,144.9 383.0,145.7 384.0,146.5 385.0,147.2 386.0,147.9 386.9,148.6 387.9,149.3 388.9,150.0 389.8,150.6 390.8,151.2 391.8,151.8 392.8,152.3 393.7,152.9 394.7,153.4 395.7,153.8 396.7,154.3 397.6,154.8 398.6,155.2 399.6,155.6 400.6,156.0 401.5,156.4 402.5,156.7 403.5,157.1 404.5,157.4 405.4,157.7 406.4,158.0 407.4,158.3 408.4,158.5 409.3,158.8 410.3,159.0 411.3,159.3 412.2,159.5 413.2,159.7 414.2,159.9 415.2,160.0 416.1,160.2 417.1,160.3 418.1,160.5 419.1,160.6 420.0,160.7 421.0,160.8 422.0,160.9 423.0,161.0 423.9,161.1 424.9,161.1 425.9,161.2 426.9,161.2 427.8,161.2 428.8,161.2 429.8,161.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"227.0\" y=\"207.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><text x=\"283.7\" y=\"163.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#92400e\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><line x1=\"332.4\" y1=\"190.0\" x2=\"332.4\" y2=\"75.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"332.4\" y=\"230.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = π</text></svg>"
+              }
+            },
+            {
+              "explain": "Upper limit \\(x=\\pi\\): \\(\\tan\\dfrac{\\pi}{2}\\) is undefined, but as \\(x\\to\\pi\\), \\(\\tan\\dfrac{x}{2}\\to\\infty\\) (the substitution suggested), so \\(\\dfrac{1}{2}\\tan\\dfrac{x}{2}\\to\\infty\\) and \\(\\tan^{-1}(\\infty)=\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\tan^{-1}\\left(\\dfrac{1}{2}\\tan\\dfrac{\\pi}{2}\\right)\\to\\tan^{-1}(\\infty)=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Lower limit \\(x=0\\): \\(\\tan0=0\\), \\(\\tan^{-1}0=0\\).",
+              "work": "\\(\\tan^{-1}\\left(\\dfrac{1}{2}\\tan0\\right)=0\\)"
+            },
+            {
+              "explain": "Subtract and multiply by \\(\\dfrac{1}{2}\\).",
+              "work": "\\(A=\\dfrac{1}{2}\\left[\\dfrac{\\pi}{2}-0\\right]=\\dfrac{\\pi}{4}\\ \\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B and D treat \\(\\tan\\dfrac{\\pi}{2}\\) as 0; C treats it as 2 (\\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\) is wrong here).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that the area bounded by the curve",
+              "note": "Upper limit: tan(π/2) tends to infinity and arctan of infinity is π/2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Frensham School 2021 Year 12 Trial HSC Examination Mathematics Extension 1",
+            "school": "Frensham School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2020-y11e1-q14b1",
+          "type": "mc",
+          "stem": "Find a simplified expression for \\(\\operatorname{cosec}\\theta\\,(\\cos\\theta-1)\\) in terms of \\(t\\) where \\(t=\\tan\\dfrac{\\theta}{2}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-t\\)",
+            "\\(t\\)",
+            "\\(-\\dfrac{2t^{2}}{1+t^{2}}\\)",
+            "\\(\\dfrac{1+t^{2}}{2t}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(t\\)-formulas: \\(\\sin\\theta=\\dfrac{2t}{1+t^{2}}\\) (so \\(\\operatorname{cosec}\\theta=\\dfrac{1+t^{2}}{2t}\\)) and \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\). Substitute, put \\(\\cos\\theta-1\\) over \\(1+t^{2}\\) and simplify.",
+          "steps": [
+            {
+              "explain": "\\(t\\)-formulas.",
+              "work": "\\(\\operatorname{cosec}\\theta=\\dfrac{1+t^{2}}{2t},\\qquad\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Compute \\(\\cos\\theta-1\\) over a common denominator.",
+              "work": "\\(\\cos\\theta-1=\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{1+t^{2}}{1+t^{2}}=\\dfrac{-2t^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Multiply: the factors \\(1+t^{2}\\) cancel.",
+              "work": "\\(\\dfrac{1+t^{2}}{2t}\\times\\dfrac{-2t^{2}}{1+t^{2}}=\\dfrac{-2t^{2}}{2t}=-t\\)"
+            },
+            {
+              "explain": "Check with \\(\\theta=90^{\\circ}\\): \\(t=\\tan45^{\\circ}=1\\). Left: \\(\\operatorname{cosec}90^{\\circ}(\\cos90^{\\circ}-1)=1\\cdot(-1)=-1\\); right: \\(-t=-1\\) ✓. Option C is just \\(\\cos\\theta-1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find a simplified expression for",
+              "note": "t-formulas for cosec and cos; the factors 1 + t squared cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2020 Preliminary Task 3 Mathematics Extension 1",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "caringbah2020-y11e1-q14b2",
+          "type": "mc",
+          "stem": "Hence solve \\(\\operatorname{cosec}\\theta\\,(\\cos\\theta-1)=-1\\) for \\(0^{\\circ}\\le\\theta\\le180^{\\circ}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\theta=90^{\\circ}\\)",
+            "\\(\\theta=45^{\\circ}\\)",
+            "\\(\\theta=135^{\\circ}\\)",
+            "\\(\\theta=180^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use part (i): the left side equals \\(-t\\) where \\(t=\\tan\\dfrac{\\theta}{2}\\). Solve \\(-t=-1\\), then double the angle (\\(\\theta=2\\times\\) the angle in \\(\\tan\\dfrac{\\theta}{2}\\)).",
+          "steps": [
+            {
+              "explain": "By part (i), \\(\\operatorname{cosec}\\theta(\\cos\\theta-1)=-t\\). The equation becomes",
+              "work": "\\(-t=-1\\ \\Rightarrow\\ t=1\\)"
+            },
+            {
+              "explain": "Substitute back \\(t=\\tan\\dfrac{\\theta}{2}\\).",
+              "work": "\\(\\tan\\dfrac{\\theta}{2}=1\\ \\Rightarrow\\ \\dfrac{\\theta}{2}=45^{\\circ}\\)"
+            },
+            {
+              "explain": "Double. The domain \\(0^{\\circ}\\le\\theta\\le180^{\\circ}\\) means \\(0^{\\circ}\\le\\dfrac{\\theta}{2}\\le90^{\\circ}\\): only one solution.",
+              "work": "\\(\\theta=90^{\\circ}\\)"
+            },
+            {
+              "explain": "Check: \\(\\operatorname{cosec}90^{\\circ}(\\cos90^{\\circ}-1)=1\\times(-1)=-1\\) ✓. Option B forgets to double.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence solve",
+              "note": "Left side is minus t: tan of half-theta equals 1, then double."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Caringbah High School 2020 Preliminary Task 3 Mathematics Extension 1",
+            "school": "Caringbah High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q11c2",
+          "type": "mc",
+          "stem": "Hence, find \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\sin5x\\sin x\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(-\\dfrac{1}{12}\\)",
+            "\\(\\dfrac{1}{24}\\)"
+          ],
+          "answer": 0,
+          "hint": "Replace the product by the sum from part (i), then integrate each cosine: \\(\\displaystyle\\int\\cos kx\\,dx=\\dfrac{\\sin kx}{k}\\). Then substitute the limits \\(\\dfrac{\\pi}{4}\\) and \\(0\\).",
+          "steps": [
+            {
+              "explain": "Use part (i).",
+              "work": "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\sin5x\\sin x\\,dx=\\dfrac{1}{2}\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(\\cos4x-\\cos6x)\\,dx\\)"
+            },
+            {
+              "explain": "Integrate (divide by the coefficient of \\(x\\)).",
+              "work": "\\(=\\dfrac{1}{2}\\left[\\dfrac{\\sin4x}{4}-\\dfrac{\\sin6x}{6}\\right]_{0}^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=\\dfrac{\\pi}{4}\\): \\(\\sin\\pi=0\\) and \\(\\sin\\dfrac{3\\pi}{2}=-1\\).",
+              "work": "\\(\\dfrac{\\sin\\pi}{4}-\\dfrac{\\sin\\frac{3\\pi}{2}}{6}=0-\\dfrac{-1}{6}=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Lower limit \\(x=0\\): \\(\\sin0=0\\), so it contributes 0. Multiply by \\(\\dfrac{1}{2}\\).",
+              "work": "\\(=\\dfrac{1}{2}\\left(\\dfrac{1}{6}-0\\right)=\\dfrac{1}{12}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac{1}{6}\\) forgets the factor \\(\\dfrac{1}{2}\\); \\(-\\dfrac{1}{12}\\) treats \\(\\sin\\dfrac{3\\pi}{2}\\) as \\(+1\\); \\(\\dfrac{1}{24}\\) halves twice.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, find",
+              "note": "Product → sum, then integrate each cosine."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q12c1",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to show that \\(\\operatorname{cosec}x+\\cot x=\\cot\\dfrac{x}{2}\\). Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\operatorname{cosec}x+\\cot x=\\dfrac{1+t^{2}}{2t}+\\dfrac{1-t^{2}}{2t}=\\dfrac{2}{2t}=\\dfrac{1}{t}=\\cot\\dfrac{x}{2}\\)",
+            "\\(\\operatorname{cosec}x+\\cot x=\\dfrac{1+t^{2}}{2t}+\\dfrac{2t}{1-t^{2}}=\\dfrac{1}{t}\\)",
+            "\\(\\operatorname{cosec}x+\\cot x=\\dfrac{2t}{1+t^{2}}+\\dfrac{1-t^{2}}{1+t^{2}}=\\dfrac{2t+1-t^{2}}{1+t^{2}}=\\cot\\dfrac{x}{2}\\)",
+            "\\(\\operatorname{cosec}x+\\cot x=\\dfrac{1+t^{2}}{2t}-\\dfrac{1-t^{2}}{2t}=t=\\cot\\dfrac{x}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\tan x=\\dfrac{2t}{1-t^{2}}\\). Write \\(\\operatorname{cosec}x=\\dfrac{1}{\\sin x}\\) and \\(\\cot x=\\dfrac{1}{\\tan x}\\) (flip the fractions), add, simplify.",
+          "steps": [
+            {
+              "explain": "t-formulae.",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\qquad\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\qquad\\tan x=\\dfrac{2t}{1-t^{2}}\\)"
+            },
+            {
+              "explain": "Reciprocals: \\(\\operatorname{cosec}x=\\dfrac{1}{\\sin x}\\) and \\(\\cot x=\\dfrac{1}{\\tan x}\\).",
+              "work": "\\(\\operatorname{cosec}x=\\dfrac{1+t^{2}}{2t},\\qquad\\cot x=\\dfrac{1-t^{2}}{2t}\\)"
+            },
+            {
+              "explain": "Add: same denominator \\(2t\\).",
+              "work": "\\(\\operatorname{cosec}x+\\cot x=\\dfrac{1+t^{2}+1-t^{2}}{2t}=\\dfrac{2}{2t}=\\dfrac{1}{t}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{1}{t}=\\dfrac{1}{\\tan\\frac{x}{2}}=\\cot\\dfrac{x}{2}\\).",
+              "work": "\\(\\operatorname{cosec}x+\\cot x=\\cot\\dfrac{x}{2}\\ \\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\cot x=\\dfrac{2t}{1-t^{2}}\\) (that is \\(\\tan x\\)); C mixes \\(\\sin x\\) with \\(\\cos x\\) (not cosec and cot); D subtracts and gets \\(t\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to show that",
+              "note": "Use cosec = 1 ÷ sin and cot = 1 ÷ tan."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "glenwood2020-e1-q12c2",
+          "type": "mc",
+          "stem": "Hence evaluate \\(\\displaystyle\\int_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\left(\\operatorname{cosec}x+\\cot x\\right)dx\\). Answer in simplest exact form.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\ln\\sqrt{2}\\)",
+            "\\(2\\ln2\\)",
+            "\\(\\dfrac{1}{2}\\ln3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use part (i): the integrand equals \\(\\cot\\dfrac{x}{2}=\\dfrac{\\cos\\frac{x}{2}}{\\sin\\frac{x}{2}}\\). This is of the form \\(\\dfrac{f'}{f}\\): \\(\\displaystyle\\int\\cot\\dfrac{x}{2}\\,dx=2\\ln\\left|\\sin\\dfrac{x}{2}\\right|\\) (the 2 comes from the chain rule).",
+          "steps": [
+            {
+              "explain": "Replace the integrand using part (i).",
+              "work": "\\(\\displaystyle\\int_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\cot\\dfrac{x}{2}\\,dx=\\displaystyle\\int_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\dfrac{\\cos\\frac{x}{2}}{\\sin\\frac{x}{2}}\\,dx\\)"
+            },
+            {
+              "explain": "The derivative of \\(\\sin\\dfrac{x}{2}\\) is \\(\\dfrac{1}{2}\\cos\\dfrac{x}{2}\\), so to get \\(\\dfrac{f'}{f}\\) we write the integrand as \\(2\\times\\dfrac{\\frac{1}{2}\\cos\\frac{x}{2}}{\\sin\\frac{x}{2}}\\).",
+              "work": "\\(=2\\left[\\ln\\sin\\dfrac{x}{2}\\right]_{\\frac{\\pi}{3}}^{\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "Substitute the limits: \\(\\sin\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt{2}}\\) and \\(\\sin\\dfrac{\\pi}{6}=\\dfrac{1}{2}\\).",
+              "work": "\\(=2\\left[\\ln\\dfrac{1}{\\sqrt{2}}-\\ln\\dfrac{1}{2}\\right]\\)"
+            },
+            {
+              "explain": "Write with powers of 2: \\(\\ln\\dfrac{1}{\\sqrt{2}}=-\\dfrac{1}{2}\\ln2\\) and \\(\\ln\\dfrac{1}{2}=-\\ln2\\).",
+              "work": "\\(=2\\left[-\\dfrac{1}{2}\\ln2+\\ln2\\right]=2\\left[\\dfrac{1}{2}\\ln2\\right]\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(=\\ln2\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\ln\\sqrt{2}\\) forgets the factor 2 from the chain rule; \\(2\\ln2\\) misses the \\(\\dfrac{1}{2}\\); \\(\\dfrac{1}{2}\\ln3\\) is not obtained from these limits.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence evaluate",
+              "note": "∫cot(x/2) dx = 2 ln|sin(x/2)|."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Glenwood High School 2020 Year 12 Mathematics Extension 1 Trial HSC Examination",
+            "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hillsgrammar-25-3u-q11c",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{3}}\\cos^{2}2x\\,dx\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{6}+\\dfrac{\\sqrt3}{16}\\)",
+            "\\(\\dfrac{\\pi}{3}-\\dfrac{\\sqrt3}{8}\\)",
+            "\\(\\dfrac{\\pi}{6}-\\dfrac{\\sqrt3}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "A SQUARED trig function cannot be integrated directly. Use the double-angle identity \\(\\cos^{2}A=\\dfrac{1+\\cos2A}{2}\\) with \\(A=2x\\): \\(\\cos^{2}2x=\\dfrac{1+\\cos4x}{2}\\) (on the reference sheet).",
+          "steps": [
+            {
+              "explain": "Apply \\(\\cos^{2}nx=\\dfrac{1}{2}(1+\\cos2nx)\\) with \\(n=2\\).",
+              "work": "\\(\\cos^{2}2x=\\dfrac{1}{2}\\left(1+\\cos4x\\right)\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int1\\,dx=x\\) and \\(\\int\\cos4x\\,dx=\\dfrac{\\sin4x}{4}\\).",
+              "work": "\\(\\int_{0}^{\\frac\\pi3}\\dfrac{1}{2}(1+\\cos4x)\\,dx=\\dfrac{1}{2}\\Big[x+\\dfrac{\\sin4x}{4}\\Big]_{0}^{\\frac\\pi3}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=\\dfrac\\pi3\\): \\(\\dfrac\\pi3+\\dfrac{\\sin\\dfrac{4\\pi}{3}}{4}\\), where \\(\\sin\\dfrac{4\\pi}{3}=-\\sin\\dfrac\\pi3=-\\dfrac{\\sqrt3}{2}\\) (third quadrant). Lower limit: \\(0\\).",
+              "work": "\\(=\\dfrac{1}{2}\\left(\\dfrac\\pi3+\\dfrac{-\\dfrac{\\sqrt3}{2}}{4}\\right)=\\dfrac{1}{2}\\left(\\dfrac\\pi3-\\dfrac{\\sqrt3}{8}\\right)\\)"
+            },
+            {
+              "explain": "Distribute the \\(\\dfrac{1}{2}\\).",
+              "work": "\\(=\\dfrac{\\pi}{6}-\\dfrac{\\sqrt3}{16}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(\\dfrac\\pi6-\\dfrac{\\sqrt3}{16}\\approx0.5236-0.1083=0.4153\\), plausible since \\(\\cos^{2}2x\\) averages about \\(\\dfrac{1}{2}\\) over a length \\(\\approx1.05\\). Why not the others: B has the wrong sign (\\(\\sin\\dfrac{4\\pi}{3}<0\\)); C forgets the \\(\\dfrac{1}{2}\\) outside; D uses \\(\\dfrac{\\sqrt3}{4}\\) (forgot the \\(\\dfrac{1}{4}\\) from integrating \\(\\cos4x\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(\\cos^{2}2x=\\dfrac{1}{2}(1+\\cos4x)\\); \\(\\sin\\dfrac{4\\pi}{3}=-\\dfrac{\\sqrt3}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
+            "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
           }
         }
       ]

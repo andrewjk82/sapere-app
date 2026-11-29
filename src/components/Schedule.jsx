@@ -1,7 +1,10 @@
+import { notifyHomework } from '../utils/notifyHomework';
+import { subscribeScheduleSessions } from '../services/teacherSessions';
 import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react';
-import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, X, Save, Check, List, BookOpen, PenLine } from 'lucide-react';
+import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, RotateCcw, X, Save, Check, List, BookOpen, PenLine } from 'lucide-react';
 import { db } from '../firebase/config';
-import { collection, query, where, onSnapshot, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
+import { collection, query, where, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
+import { addMakeupFromSession } from '../services/makeupService';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
@@ -316,20 +319,11 @@ const Schedule = ({ students = [] }) => {
       if (cancelled || document.visibilityState === 'hidden') return;
 
       if (isAdmin) {
-        const { startDate, endDate } = getAdminScheduleWindow();
-        const q = query(
-          collection(db, 'sessions'),
-          where('date', '>=', startDate),
-          where('date', '<=', endDate)
-        );
-        unsub1 = onSnapshot(q, (snap) => {
-          const docs = sortSessions(snap.docs.map(d => ({ id: d.id, ...d.data() })));
-          setSessions(docs);
+        // Shared with the Class page (services/teacherSessions).
+        unsub1 = subscribeScheduleSessions(({ docs }) => {
+          setSessions(sortSessions([...docs]));
           setLoading(false);
-        }, (err) => {
-          console.error('Firestore error:', err);
-          setLoading(false);
-        });
+        }, () => setLoading(false));
       } else {
         const cached = getCachedSessions(user.uid);
         if (cached?.sessions?.length) {
@@ -622,10 +616,9 @@ const Schedule = ({ students = [] }) => {
         : buildScheduleUpdateHtml(selectedSession, updatePayload);
       // Fire update notifications in the background — don't block the save UI
       // on email delivery (Gmail SMTP can take several seconds per message).
-      Promise.allSettled(recipients.map((recipient) => fetch('/api/send-notif', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      const requests = recipients.map((recipient) => ({
+        name: recipient.studentName || selectedSession.studentName || 'Student',
+        payload: {
           studentId: recipient.studentId,
           email: recipient.studentEmail || recipient.email || '',
           subject: notificationTitle,
@@ -640,17 +633,26 @@ const Schedule = ({ students = [] }) => {
             learnedTopics: updatePayload.learnedTopics,
             homework: homeworkNotification ? updatePayload.homework : undefined,
           }
-        })
-      }))).then((results) => {
-        results
-          .filter(result => result.status === 'rejected')
-          .forEach(result => console.warn('Schedule update notification failed:', result.reason));
-      });
+        }
+      }));
+      if (!homeworkNotification) {
+        Promise.allSettled(requests.map(({ payload }) => fetch('/api/send-notif', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        }))).then((results) => {
+          results
+            .filter(result => result.status === 'rejected')
+            .forEach(result => console.warn('Schedule update notification failed:', result.reason));
+        });
+      }
 
       // The Firestore write is already done — close immediately.
       setSaveChoiceOpen(null);
       setSelectedSession(null);
       showToast(writeQueued ? 'Saved on this device — it will upload when the connection is back.' : 'Changes saved successfully!', writeQueued ? 'info' : 'success');
+      // After the save toast, so the delivery result is what stays on screen.
+      if (homeworkNotification) notifyHomework(requests, showToast);
     } catch (e) {
       console.error('Failed to update session:', e);
       showToast('Failed to update.', 'error');
@@ -658,6 +660,13 @@ const Schedule = ({ students = [] }) => {
       window.clearTimeout(stuckTimer);
       setIsSaving(false);
     }
+  };
+
+  // ── Add to the Make-up list (Class page). The lesson itself is left as it is. ──
+  const handleMakeup = (session) => {
+    if (!isAdmin) return;
+    showToast(`${session.studentName || session.groupStudentNames?.[0] || 'Student'} added to Make-up.`, 'success');
+    addMakeupFromSession(session).catch((e) => { console.error(e); showToast('Could not add to Make-up.', 'error'); });
   };
 
   // ── Delete session ─────────────────────────────────────────────────────────
@@ -1151,10 +1160,8 @@ const Schedule = ({ students = [] }) => {
       {/* ── Header ── */}
       <div className="app-page__header" style={{ marginBottom: 0, flexShrink: 0 }}>
         <div className="app-page__title">
-          <p style={{ margin: '0 0 6px', fontSize: '0.75rem', color: '#64748b', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-            {weekRangeLabel}
-          </p>
           <h2>Schedule</h2>
+          <p>{weekRangeLabel}</p>
         </div>
 
         <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: isMobile ? 'wrap' : 'nowrap' }}>
@@ -1317,6 +1324,13 @@ const Schedule = ({ students = [] }) => {
                               }}
                             >
                               {s.studentName}
+                              {isAdmin && (
+                                <button type="button" title="Add to Make-up" aria-label={`Add ${s.studentName} to Make-up`}
+                                  onClick={(e) => { e.stopPropagation(); handleMakeup(s); }}
+                                  style={{ marginLeft: '8px', background: 'rgba(255,255,255,0.25)', border: 'none', borderRadius: '8px', color: 'white', padding: '3px 8px', fontSize: '0.7rem', fontWeight: 800, cursor: 'pointer' }}>
+                                  Make-up
+                                </button>
+                              )}
                               {isAdmin && (
                                 <button
                                   onClick={async (e) => {
@@ -1583,6 +1597,11 @@ const Schedule = ({ students = [] }) => {
                     >
                       <Save size={20} /> {isSaving ? 'Saving...' : 'Save Changes'}
                     </button>
+                    {!selectedSession.isGroupedClass && (
+                      <button type="button" disabled={isSaving} onClick={() => handleMakeup(selectedSession)} style={{ padding: '18px', backgroundColor: '#eef2ff', color: '#4f46e5', borderRadius: '18px', border: 'none', fontWeight: 800, display: 'flex', alignItems: 'center', gap: '6px', cursor: isSaving ? 'not-allowed' : 'pointer' }}>
+                        <RotateCcw size={18} /> Make-up
+                      </button>
+                    )}
                     <button disabled={isSaving} onClick={() => selectedSession.groupId ? setDeleteChoiceOpen(selectedSession) : handleDeleteSession(selectedSession, 'single')} style={{ padding: '18px', backgroundColor: '#fff1f2', color: '#f43f5e', borderRadius: '18px', border: 'none', cursor: isSaving ? 'not-allowed' : 'pointer' }}>
                       <Trash2 size={20} />
                     </button>

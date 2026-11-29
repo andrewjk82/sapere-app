@@ -131,6 +131,110 @@
             "origin": "teacher",
             "note": "Open response: teacher review."
           }
+        },
+        {
+          "id": "frensham2021-y12e1-q12b",
+          "type": "mc",
+          "stem": "Use the identity \\((1+x)^{m}(1+x)^{n}=(1+x)^{m+n}\\) to show that \\(\\dbinom{m+n}{4}=\\dbinom{n}{4}+\\dbinom{n}{3}\\dbinom{m}{1}+\\dbinom{n}{2}\\dbinom{m}{2}+\\dbinom{n}{1}\\dbinom{m}{3}+\\dbinom{m}{4}\\). Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "Coefficient of \\(x^{4}\\) on the left: \\(\\dbinom{m}{0}\\dbinom{n}{4}+\\dbinom{m}{1}\\dbinom{n}{3}+\\dbinom{m}{2}\\dbinom{n}{2}+\\dbinom{m}{3}\\dbinom{n}{1}+\\dbinom{m}{4}\\dbinom{n}{0}\\) (pairs of terms whose powers add to 4). On the right: \\(\\dbinom{m+n}{4}\\). Equate and use \\(\\dbinom{m}{0}=\\dbinom{n}{0}=1\\).",
+            "Coefficient of \\(x^{4}\\) on the left: \\(\\dbinom{m}{4}+\\dbinom{n}{4}\\) (the \\(x^{4}\\) terms of each bracket). On the right: \\(\\dbinom{m+n}{4}\\). So \\(\\dbinom{m+n}{4}=\\dbinom{m}{4}+\\dbinom{n}{4}\\).",
+            "Coefficient of \\(x^{4}\\) on the left: \\(\\dbinom{m}{4}\\dbinom{n}{4}\\) (multiply the two \\(x^{4}\\) terms). On the right: \\(\\dbinom{m+n}{4}\\). So they are equal.",
+            "Coefficient of \\(x^{4}\\) on the left: \\(\\dbinom{m}{1}\\dbinom{n}{3}+\\dbinom{m}{3}\\dbinom{n}{1}\\) only (the odd-power pairs). On the right: \\(\\dbinom{m+n}{4}\\)."
+          ],
+          "answer": 0,
+          "hint": "Find the coefficient of \\(x^{4}\\) on BOTH sides of the identity. In \\((1+x)^{m}(1+x)^{n}\\), each \\(x^{4}\\) arises from \\(x^{r}\\) in the first bracket and \\(x^{4-r}\\) in the second, for \\(r=0,1,2,3,4\\).",
+          "steps": [
+            {
+              "explain": "Binomial expansions: the general terms are \\(\\dbinom{m}{r}x^{r}\\) in \\((1+x)^{m}\\) and \\(\\dbinom{n}{s}x^{s}\\) in \\((1+x)^{n}\\).",
+              "work": "\\((1+x)^{m}=\\sum\\dbinom{m}{r}x^{r},\\qquad(1+x)^{n}=\\sum\\dbinom{n}{s}x^{s}\\)"
+            },
+            {
+              "explain": "To get \\(x^{4}\\) in the product we need \\(r+s=4\\): \\((r,s)=(0,4),(1,3),(2,2),(3,1),(4,0)\\).",
+              "work": "\\(\\left[x^{4}\\right]=\\dbinom{m}{0}\\dbinom{n}{4}+\\dbinom{m}{1}\\dbinom{n}{3}+\\dbinom{m}{2}\\dbinom{n}{2}+\\dbinom{m}{3}\\dbinom{n}{1}+\\dbinom{m}{4}\\dbinom{n}{0}\\)"
+            },
+            {
+              "explain": "On the right-hand side \\((1+x)^{m+n}\\) the coefficient of \\(x^{4}\\) is \\(\\dbinom{m+n}{4}\\).",
+              "work": "\\(\\left[x^{4}\\right]=\\dbinom{m+n}{4}\\)"
+            },
+            {
+              "explain": "The two sides of an identity are equal for all \\(x\\), so their coefficients of \\(x^{4}\\) are equal. Use \\(\\dbinom{m}{0}=1\\) and \\(\\dbinom{n}{0}=1\\).",
+              "work": "\\(\\dbinom{m+n}{4}=\\dbinom{n}{4}+\\dbinom{m}{1}\\dbinom{n}{3}+\\dbinom{m}{2}\\dbinom{n}{2}+\\dbinom{m}{3}\\dbinom{n}{1}+\\dbinom{m}{4}\\ \\ \\checkmark\\)"
+            },
+            {
+              "explain": "Rearrange the products to the order in the question (multiplication is commutative). Why not the others: B adds instead of combining the products; C multiplies the \\(x^{4}\\) terms (which gives \\(x^{8}\\)); D leaves out terms.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the identity",
+              "note": "Equate the coefficient of x to the 4 on both sides; pairs of powers adding to 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Frensham School 2021 Year 12 Trial HSC Examination Mathematics Extension 1",
+            "school": "Frensham School",
+            "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "gosford2020-pre-q10dii",
+          "type": "mc",
+          "stem": "Use the expansion of \\((1+x)^{n}\\) to show that \\({}^{n}C_{0}+{}^{n}C_{1}+\\dots+{}^{n}C_{n}=2^{n}\\). Which working proves it?",
+          "difficulty": "medium",
+          "options": [
+            "Put \\(x=1\\): LHS \\(=(1+1)^{n}=2^{n}\\); RHS \\(={}^{n}C_{0}+{}^{n}C_{1}(1)+{}^{n}C_{2}(1)^{2}+\\dots+{}^{n}C_{n}(1)^{n}\\)",
+            "Put \\(x=0\\): LHS \\(=1\\), RHS \\(={}^{n}C_{0}\\)",
+            "Put \\(x=-1\\): LHS \\(=0\\), RHS \\(={}^{n}C_{0}-{}^{n}C_{1}+\\dots\\)",
+            "Put \\(x=2\\): LHS \\(=3^{n}\\)"
+          ],
+          "answer": 0,
+          "hint": "The identity \\((1+x)^{n}={}^{n}C_{0}+{}^{n}C_{1}x+\\dots+{}^{n}C_{n}x^{n}\\) is true for EVERY \\(x\\). Choose a value of \\(x\\) that makes every power of \\(x\\) equal to 1: \\(x=1\\).",
+          "steps": [
+            {
+              "explain": "Start from the expansion (true for all \\(x\\)).",
+              "work": "\\((1+x)^{n}={}^{n}C_{0}+{}^{n}C_{1}x+{}^{n}C_{2}x^{2}+\\dots+{}^{n}C_{n}x^{n}\\)"
+            },
+            {
+              "explain": "Substitute \\(x=1\\): every \\(x^{k}\\) becomes 1.",
+              "work": "\\((1+1)^{n}={}^{n}C_{0}+{}^{n}C_{1}+{}^{n}C_{2}+\\dots+{}^{n}C_{n}\\)"
+            },
+            {
+              "explain": "Left side: \\((1+1)^{n}=2^{n}\\).",
+              "work": "\\({}^{n}C_{0}+{}^{n}C_{1}+\\dots+{}^{n}C_{n}=2^{n}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: \\(x=0\\) gives only the first term; \\(x=-1\\) gives the ALTERNATING sum \\(=0\\); \\(x=2\\) gives \\(3^{n}={}^{n}C_{0}+2\\,{}^{n}C_{1}+\\dots\\) (a different identity).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the expansion of \\((1+x)^{n}\\) to show that",
+              "note": "Substitute \\(x=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Gosford High School 2020 Year 11 Preliminary Mathematics Extension 1 Final Assessment",
+            "school": "Gosford High School",
+            "grade": "11",
+            "origin": "teacher"
+          }
         }
       ]
     }

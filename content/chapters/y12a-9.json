@@ -1846,6 +1846,333 @@
             "origin": "teacher",
             "note": "Open response: teacher review."
           }
+        },
+        {
+          "id": "killara2020-y12a-q13a",
+          "type": "mc",
+          "stem": "The random variable \\(X\\) has the probability distribution shown in the table. Find \\(P(1<X\\le 3)\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 110\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><rect x=\"10\" y=\"10\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"50\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"60.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><text x=\"142.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"174\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"174\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"206.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"206.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"238\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"238\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"270.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.4</text><rect x=\"302\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"302\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"334.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"334.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"366\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"366\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"398.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"398.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text></svg>"
+          },
+          "options": [
+            "\\(0.6\\)",
+            "\\(0.8\\)",
+            "\\(0.4\\)",
+            "\\(0.2\\)"
+          ],
+          "answer": 0,
+          "hint": "Read which values of \\(x\\) are included: \\(1<X\\) EXCLUDES 1, and \\(X\\le 3\\) INCLUDES 3. Add those probabilities.",
+          "steps": [
+            {
+              "explain": "The inequality \\(1<X\\le 3\\) means \\(X\\) is bigger than 1 (so 1 itself is NOT included) and at most 3 (so 3 IS included). The possible values are 0, 1, 2, 3, 4, so the values that fit are \\(X=2\\) and \\(X=3\\) (highlighted).",
+              "work": "\\(1<X\\le 3\\ \\Rightarrow\\ X=2\\ \\text{or}\\ 3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 110\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><rect x=\"10\" y=\"10\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"50\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"60.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><text x=\"142.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"174\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"174\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"206.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"206.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"238\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"238\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"270.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.4</text><rect x=\"302\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"302\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"334.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"334.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"366\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"366\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"398.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"398.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text></svg>"
+              }
+            },
+            {
+              "explain": "Read their probabilities from the table.",
+              "work": "\\(P(X=2)=0.4,\\qquad P(X=3)=0.2\\)"
+            },
+            {
+              "explain": "The values are different outcomes that cannot happen together, so add the probabilities.",
+              "work": "\\(P(1<X\\le 3)=0.4+0.2=0.6\\)"
+            },
+            {
+              "explain": "Option B (0.8) wrongly includes \\(X=1\\) (0.2); option C and D are just single entries.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(P(1<X\\le 3)\\)",
+              "note": "Strict < excludes the end value, ≤ includes it; add the probabilities of the values that fit."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2021-y12a-q6",
+          "type": "mc",
+          "stem": "Which of the following is an example of a discrete random variable?",
+          "difficulty": "easy",
+          "options": [
+            "The time needed to run one kilometre.",
+            "The heights of trees in a local park.",
+            "The mass of all parcels delivered by Australia Post on a particular day.",
+            "The number of visits made by 100 patients to their doctor in a year."
+          ],
+          "answer": 3,
+          "hint": "A DISCRETE random variable takes separate (countable) values, usually whole numbers: it is COUNTED. A continuous variable is MEASURED (time, height, mass).",
+          "steps": [
+            {
+              "explain": "Test each option: ask 'is this counted or measured?'",
+              "work": "\\(\\text{discrete}=\\text{counted},\\quad\\text{continuous}=\\text{measured}\\)"
+            },
+            {
+              "explain": "A: time is measured (any value, e.g. 3 min 41.7 s). B: height is measured. C: mass is measured. All three can take any value in an interval, so they are CONTINUOUS.",
+              "work": "\\(\\text{A, B, C: continuous}\\)"
+            },
+            {
+              "explain": "D: the number of doctor visits can only be \\(0,1,2,3,\\dots\\) (whole numbers): we COUNT visits. It is DISCRETE.",
+              "work": "\\(\\text{D: }X\\in\\{0,1,2,3,\\dots\\}\\)"
+            },
+            {
+              "explain": "Answer: D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following is an example of a discrete random variable",
+              "note": "Discrete means counted whole numbers; continuous means measured."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2021-y12a-q13b1",
+          "type": "mc",
+          "stem": "The spinner is divided into three sectors of equal area. They are coloured red, yellow and green as shown. Rachel spins the spinner 5 times and lets the random variable, \\(X\\), be the number of times the spinner lands on red. This discrete random variable has the following probability distribution: \\(P(X=0)=\\dfrac{32}{243}\\), \\(P(X=1)=k\\), \\(P(X=2)=k\\), \\(P(X=3)=\\dfrac{40}{243}\\), \\(P(X=4)=\\dfrac{10}{243}\\), \\(P(X=5)=\\dfrac{1}{243}\\). Find the value of \\(k\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><circle cx=\"150\" cy=\"130\" r=\"105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"240.9\" y2=\"182.5\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"59.1\" y2=\"182.5\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">RED</text><text x=\"198.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">YELLOW</text><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">GREEN</text><circle cx=\"150\" cy=\"130\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"208.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"208.0\" y1=\"124.0\" x2=\"201.5\" y2=\"119.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"208.0\" y1=\"124.0\" x2=\"200.7\" y2=\"127.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{80}{243}\\)",
+            "\\(\\dfrac{40}{243}\\)",
+            "\\(\\dfrac{160}{243}\\)",
+            "\\(\\dfrac{83}{243}\\)"
+          ],
+          "answer": 0,
+          "hint": "All the probabilities in a distribution add to 1.",
+          "steps": [
+            {
+              "explain": "Add all the probabilities (two of them are \\(k\\)).",
+              "work": "\\(\\dfrac{32}{243}+k+k+\\dfrac{40}{243}+\\dfrac{10}{243}+\\dfrac{1}{243}=1\\)"
+            },
+            {
+              "explain": "Combine the known fractions: \\(32+40+10+1=83\\).",
+              "work": "\\(2k+\\dfrac{83}{243}=1\\)"
+            },
+            {
+              "explain": "Subtract \\(\\dfrac{83}{243}\\): \\(1-\\dfrac{83}{243}=\\dfrac{160}{243}\\).",
+              "work": "\\(2k=\\dfrac{160}{243}\\)"
+            },
+            {
+              "explain": "Divide by 2.",
+              "work": "\\(k=\\dfrac{80}{243}\\)"
+            },
+            {
+              "explain": "Check with the binomial \\(X\\sim B\\left(5,\\dfrac{1}{3}\\right)\\): \\(P(X=1)=5\\cdot\\dfrac{1}{3}\\cdot\\left(\\dfrac{2}{3}\\right)^{4}=\\dfrac{80}{243}\\) ✓. Option C forgets to divide by 2.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of",
+              "note": "Probabilities add to 1; two of the entries are k."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-y11a-q12e",
+          "type": "mc",
+          "stem": "An eight sided die is biased, so that the probability of a score \\(x\\) is given by \\(P(x)=k^{2}x\\), where \\(x=1,2,3,4,5,6,7,8\\). Find \\(k\\), giving a reason for your answer.",
+          "difficulty": "hard",
+          "options": [
+            "\\(k=\\pm\\dfrac{1}{6}\\)",
+            "\\(k=\\dfrac{1}{6}\\) only",
+            "\\(k=\\pm\\dfrac{1}{36}\\)",
+            "\\(k=\\dfrac{1}{36}\\) only"
+          ],
+          "answer": 0,
+          "hint": "The probabilities of all outcomes add to 1. The \\(k^{2}\\) is the SAME for every \\(x\\): take it out of the sum. Solve for \\(k^{2}\\), then take the square root (positive AND negative).",
+          "steps": [
+            {
+              "explain": "Sum of all probabilities \\(=1\\).",
+              "work": "\\(P(1)+P(2)+\\cdots+P(8)=1\\)"
+            },
+            {
+              "explain": "Substitute \\(P(x)=k^{2}x\\) and factorise out \\(k^{2}\\).",
+              "work": "\\(k^{2}(1+2+3+4+5+6+7+8)=1\\)"
+            },
+            {
+              "explain": "Add: \\(1+2+\\cdots+8=36\\).",
+              "work": "\\(36k^{2}=1\\ \\Rightarrow\\ k^{2}=\\dfrac{1}{36}\\)"
+            },
+            {
+              "explain": "Square root: BOTH signs work, because the probability uses \\(k^{2}\\) (always positive): \\(P(x)=k^{2}x>0\\) for either sign of \\(k\\).",
+              "work": "\\(k=\\pm\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Why not the others: B misses the negative root (\\(k\\) itself is not a probability, \\(k^{2}\\) is); C and D forget to take the square root (\\(\\dfrac{1}{36}\\) is \\(k^{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(k\\)",
+              "note": "Probabilities sum to 1: 36 k squared = 1, so k = ± 1/6."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Year 11 Task 3 Yearly Examination Mathematics Advanced",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2021-q11a",
+          "type": "mc",
+          "stem": "The following table shows a probability distribution of a discrete random variable \\(x\\). Find the value of \\(k\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 80\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><g transform=\"translate(4,4)\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">X</text><rect x=\"84\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"140\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"196\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"252\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"0\" y=\"36\" width=\"84\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"59.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"101.6\" y1=\"56.0\" x2=\"122.4\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><rect x=\"140\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"157.6\" y1=\"56.0\" x2=\"178.4\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><rect x=\"196\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"213.6\" y1=\"56.0\" x2=\"234.4\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><rect x=\"252\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"59.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k</text></g></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{3}{13}\\)",
+            "\\(\\dfrac{2}{13}\\)",
+            "\\(\\dfrac{10}{13}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "For ANY probability distribution the probabilities add up to 1 (something must happen). Add the known probabilities and subtract the total from 1.",
+          "steps": [
+            {
+              "explain": "Sum of all probabilities \\(=1\\).",
+              "work": "\\(\\dfrac{3}{13}+\\dfrac{5}{13}+\\dfrac{2}{13}+k=1\\)"
+            },
+            {
+              "explain": "Add the known fractions (same denominator): \\(3+5+2=10\\).",
+              "work": "\\(\\dfrac{10}{13}+k=1\\)"
+            },
+            {
+              "explain": "Subtract: \\(1=\\dfrac{13}{13}\\).",
+              "work": "\\(k=\\dfrac{13}{13}-\\dfrac{10}{13}=\\dfrac{3}{13}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the value of \\(P(X=2)\\) (copied); C is the sum of the known probabilities (\\(1-k\\)); D forgets the other terms.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(k\\).",
+              "note": "\\(\\sum P(X=x)=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-q14a",
+          "type": "mc",
+          "stem": "The table below shows the probability distribution of a discrete random variable \\(X\\). Show that \\(k=0.2\\). Which working is correct?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 76\" width=\"100%\" height=\"auto\" style=\"max-width:368px;display:block;margin:0 auto\"><g transform=\"translate(4,4)\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"107.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"130\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"153.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"176\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"222\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"268\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><rect x=\"314\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"337.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><rect x=\"0\" y=\"34\" width=\"84\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"107.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k²</text><rect x=\"130\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"153.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.16</text><rect x=\"176\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.18</text><rect x=\"222\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"268\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k</text><rect x=\"314\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"337.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.12</text></g></svg>"
+          },
+          "options": [
+            "\\(k^{2}+k+0.76=1\\Rightarrow k^{2}+k-0.24=0\\Rightarrow(k-0.2)(k+1.2)=0\\Rightarrow k=0.2\\)",
+            "\\(k^{2}+k+0.76=0\\Rightarrow k=-0.2\\)",
+            "\\(k^{2}+k=1\\Rightarrow k=0.62\\)",
+            "\\(2k+0.76=1\\Rightarrow k=0.12\\)"
+          ],
+          "answer": 0,
+          "hint": "All probabilities add up to 1. Add the known ones (0.16+0.18+0.3+0.12=0.76), set the total to 1, then solve the quadratic. A probability can't be negative, so reject the negative root.",
+          "steps": [
+            {
+              "explain": "Known probabilities: \\(0.16+0.18+0.3+0.12=0.76\\). Sum of all \\(=1\\).",
+              "work": "\\(k^{2}+k+0.76=1\\)"
+            },
+            {
+              "explain": "Rearrange to \\(=0\\).",
+              "work": "\\(k^{2}+k-0.24=0\\)"
+            },
+            {
+              "explain": "Factorise: two numbers multiplying to \\(-0.24\\) and adding to 1 are \\(1.2\\) and \\(-0.2\\).",
+              "work": "\\((k-0.2)(k+1.2)=0\\)"
+            },
+            {
+              "explain": "\\(k=0.2\\) or \\(k=-1.2\\). Reject \\(-1.2\\) (a probability cannot be negative).",
+              "work": "\\(k=0.2\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B sets the sum to 0; C forgets the 0.76; D treats \\(k^{2}\\) as \\(k\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(k=0.2\\)",
+              "note": "\\(\\sum P=1\\); reject the negative root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3179,6 +3506,382 @@
           "meta": {
             "source": "James Ruse Agricultural High School 2020 Mathematics Advanced Trial HSC Examination",
             "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-y12a-q13b",
+          "type": "mc",
+          "stem": "The random variable \\(X\\) has the probability distribution shown in the table (\\(x=0,1,2,3,4\\) with \\(P(X=x)=0.1,\\ 0.2,\\ 0.4,\\ 0.2,\\ 0.1\\)). Find \\(E(X)\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 110\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><rect x=\"10\" y=\"10\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"50\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"60.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><text x=\"142.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"174\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"174\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"206.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"206.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"238\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"238\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"270.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.4</text><rect x=\"302\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"302\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"334.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"334.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"366\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"366\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"398.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"398.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text></svg>"
+          },
+          "options": [
+            "\\(2\\)",
+            "\\(1.2\\)",
+            "\\(2.4\\)",
+            "\\(0.4\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(E(X)=\\sum x\\,P(X=x)\\): multiply each value by its probability, then add all five products.",
+          "steps": [
+            {
+              "explain": "The expected value is the probability-weighted average: \\(E(X)=\\mu=\\sum x\\,P(X=x)\\). Make a row of products \\(x\\,P(X=x)\\) under the table.",
+              "work": "\\(E(X)=\\sum x\\,P(X=x)\\)"
+            },
+            {
+              "explain": "Multiply each \\(x\\) by its probability.",
+              "work": "\\(0\\times0.1=0,\\quad 1\\times0.2=0.2,\\quad 2\\times0.4=0.8,\\quad 3\\times0.2=0.6,\\quad 4\\times0.1=0.4\\)"
+            },
+            {
+              "explain": "Add the five products.",
+              "work": "\\(E(X)=0+0.2+0.8+0.6+0.4=2\\)"
+            },
+            {
+              "explain": "Check: the distribution is symmetric about \\(x=2\\) (0.1, 0.2, 0.4, 0.2, 0.1), so the mean must be 2 ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(E(X)\\)",
+              "note": "Expected value = sum of each value times its probability."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2021-y12a-q13b2",
+          "type": "mc",
+          "stem": "The spinner is divided into three sectors of equal area. They are coloured red, yellow and green as shown. Rachel spins the spinner 5 times and lets the random variable, \\(X\\), be the number of times the spinner lands on red. This discrete random variable has the following probability distribution: \\(P(X=0)=\\dfrac{32}{243}\\), \\(P(X=1)=k\\), \\(P(X=2)=k\\), \\(P(X=3)=\\dfrac{40}{243}\\), \\(P(X=4)=\\dfrac{10}{243}\\), \\(P(X=5)=\\dfrac{1}{243}\\). Find \\(\\mathrm{E}(X)\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><circle cx=\"150\" cy=\"130\" r=\"105\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"240.9\" y2=\"182.5\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"59.1\" y2=\"182.5\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"105.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">RED</text><text x=\"198.0\" y=\"95.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">YELLOW</text><text x=\"150.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">GREEN</text><circle cx=\"150\" cy=\"130\" r=\"3.5\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"208.0\" y2=\"124.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"208.0\" y1=\"124.0\" x2=\"201.5\" y2=\"119.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"208.0\" y1=\"124.0\" x2=\"200.7\" y2=\"127.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{5}{3}\\)",
+            "\\(\\dfrac{5}{9}\\)",
+            "\\(3\\)",
+            "\\(\\dfrac{80}{243}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expected value \\(\\mathrm{E}(X)=\\sum x\\,P(X=x)\\): multiply each value by its probability and add.",
+          "steps": [
+            {
+              "explain": "Use \\(k=\\dfrac{80}{243}\\) from part (i) and multiply each \\(x\\) by its probability.",
+              "work": "\\(\\mathrm{E}(X)=0\\left(\\dfrac{32}{243}\\right)+1\\left(\\dfrac{80}{243}\\right)+2\\left(\\dfrac{80}{243}\\right)+3\\left(\\dfrac{40}{243}\\right)+4\\left(\\dfrac{10}{243}\\right)+5\\left(\\dfrac{1}{243}\\right)\\)"
+            },
+            {
+              "explain": "Add the numerators: \\(0+80+160+120+40+5=405\\).",
+              "work": "\\(=\\dfrac{405}{243}\\)"
+            },
+            {
+              "explain": "Simplify: divide numerator and denominator by 81.",
+              "work": "\\(=\\dfrac{5}{3}\\)"
+            },
+            {
+              "explain": "Check: \\(X\\) is the number of reds in 5 spins with \\(P(\\text{red})=\\dfrac{1}{3}\\), so \\(\\mathrm{E}(X)=np=5\\times\\dfrac{1}{3}=\\dfrac{5}{3}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Multiply each x by its probability and add."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2024-q15a",
+          "type": "mc",
+          "stem": "Alan works as a sales representative for a company that sells household appliances. The number of sales he makes in a day is given by the probability distribution table. Find the expected value of the number of sales that Alan makes on a particular day.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 64\" width=\"100%\" height=\"auto\" style=\"max-width:426px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"140\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"196\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"252\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"308\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"364\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"0\" y=\"30\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.14</text><rect x=\"140\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.20</text><rect x=\"196\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.26</text><rect x=\"252\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.15</text><rect x=\"308\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.14</text><rect x=\"364\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.11</text></svg>"
+          },
+          "options": [
+            "2.28",
+            "2.50",
+            "2.38",
+            "1.00"
+          ],
+          "answer": 0,
+          "hint": "\\(E(X)=\\sum x\\,P(X=x)\\): multiply each number of sales by its probability and add all the products.",
+          "steps": [
+            {
+              "explain": "Products \\(x\\times P(x)\\) (green row).",
+              "work": "\\(0(0.14)+1(0.20)+2(0.26)+3(0.15)+4(0.14)+5(0.11)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 116\" width=\"100%\" height=\"auto\" style=\"max-width:426px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"140\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"196\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"252\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"308\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"364\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"0\" y=\"30\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.14</text><rect x=\"140\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.20</text><rect x=\"196\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.26</text><rect x=\"252\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.15</text><rect x=\"308\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.14</text><rect x=\"364\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.11</text><rect x=\"0\" y=\"60\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x · P(x)</text><rect x=\"84\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"140\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.20</text><rect x=\"196\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.52</text><rect x=\"252\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.45</text><rect x=\"308\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.56</text><rect x=\"364\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.55</text><rect x=\"0\" y=\"60\" width=\"420\" height=\"30\" fill=\"#10b981\" fill-opacity=\".22\" stroke=\"#047857\" stroke-width=\"2.6\"/><text x=\"210.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">sum = 2.28 = E(X)</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate each product and add.",
+              "work": "\\(=0+0.20+0.52+0.45+0.56+0.55=2.28\\)"
+            },
+            {
+              "explain": "Why not the others: 2.50 is the simple average of \\(0,\\dots,5\\) (ignores the probabilities); 2.38 is the VARIANCE (see part b); 1.00 is a guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the expected value of the number of sales that Alan makes on a particular day.",
+              "note": "E(X) = Σ x·P(x)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2020-q10",
+          "type": "mc",
+          "stem": "The discrete random variable \\(X\\) has the following probability distribution. Let \\(\\mu\\) be the mean of \\(X\\). \\(P(X<\\mu)\\) is?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 84\" width=\"100%\" height=\"auto\" style=\"max-width:352px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"136\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"162.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"188\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"240\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"266.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"292\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"318.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><rect x=\"0\" y=\"40\" width=\"84\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"65.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"103.3\" y1=\"62.0\" x2=\"116.7\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"136\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"162.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"151.6\" y1=\"62.0\" x2=\"172.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"162.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><rect x=\"188\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"203.6\" y1=\"62.0\" x2=\"224.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><rect x=\"240\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"266.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"255.6\" y1=\"62.0\" x2=\"276.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><rect x=\"292\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"318.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"307.6\" y1=\"62.0\" x2=\"328.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{7}{10}\\)",
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(\\dfrac{17}{20}\\)"
+          ],
+          "answer": 1,
+          "hint": "First find \\(\\mu=E(X)=\\sum x\\,P(X=x)\\). Then add the probabilities of ALL values of \\(x\\) that are smaller than \\(\\mu\\).",
+          "steps": [
+            {
+              "explain": "Mean: multiply each \\(x\\) by its probability and add.",
+              "work": "\\(\\mu=0\\times\\dfrac{1}{4}+1\\times\\dfrac{9}{20}+2\\times\\dfrac{1}{10}+3\\times\\dfrac{1}{20}+6\\times\\dfrac{3}{20}\\)"
+            },
+            {
+              "explain": "Common denominator 20.",
+              "work": "\\(\\mu=\\dfrac{0+9+4+3+18}{20}=\\dfrac{34}{20}=1.7\\)"
+            },
+            {
+              "explain": "Which values of \\(x\\) are less than 1.7? Only \\(x=0\\) and \\(x=1\\) (since \\(2>1.7\\)).",
+              "work": "\\(X<1.7\\ \\Rightarrow\\ X=0\\ \\text{or}\\ X=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 110\" width=\"100%\" height=\"auto\" style=\"max-width:352px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"136\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"162.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"188\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"240\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"266.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"292\" y=\"0\" width=\"52\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"318.0\" y=\"25.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><rect x=\"0\" y=\"40\" width=\"84\" height=\"40\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"65.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"103.3\" y1=\"62.0\" x2=\"116.7\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"136\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"162.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"151.6\" y1=\"62.0\" x2=\"172.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"162.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><rect x=\"188\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"214.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"203.6\" y1=\"62.0\" x2=\"224.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"214.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><rect x=\"240\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"266.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"255.6\" y1=\"62.0\" x2=\"276.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><rect x=\"292\" y=\"40\" width=\"52\" height=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"318.0\" y=\"58.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"307.6\" y1=\"62.0\" x2=\"328.4\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><rect x=\"84\" y=\"0\" width=\"104\" height=\"80\" fill=\"#10b981\" fill-opacity=\".18\" stroke=\"#047857\" stroke-width=\"2.6\"/><text x=\"136.0\" y=\"98.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x < 1.7  →  x = 0, 1</text><rect x=\"188\" y=\"0\" width=\"156\" height=\"80\" fill=\"#ef4444\" fill-opacity=\".1\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"266.0\" y=\"98.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x > 1.7  (not counted)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add their probabilities.",
+              "work": "\\(P(X<\\mu)=\\dfrac{1}{4}+\\dfrac{9}{20}=\\dfrac{5}{20}+\\dfrac{9}{20}=\\dfrac{14}{20}=\\dfrac{7}{10}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac{1}{4}\\) counts only \\(x=0\\); \\(\\dfrac{4}{5}\\) and \\(\\dfrac{17}{20}\\) wrongly include \\(x=2\\) (and 3).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(\\mu\\) be the mean of \\(X\\)",
+              "note": "μ = Σ x·P(x); count only x below μ."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2020-q26a",
+          "type": "mc",
+          "stem": "A six-sided die is biased as shown in the probability distribution below. Find the expected value of \\(X\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 418 64\" width=\"100%\" height=\"auto\" style=\"max-width:424px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">X = x</text><rect x=\"82\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"138\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"194\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"250\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"306\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"362\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><rect x=\"0\" y=\"30\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"82\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"138\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.25</text><rect x=\"194\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.05</text><rect x=\"250\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"306\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.17</text><rect x=\"362\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.13</text></svg>"
+          },
+          "options": [
+            "3.58",
+            "3.50",
+            "3.85",
+            "2.46"
+          ],
+          "answer": 0,
+          "hint": "Expected value \\(E(X)=\\sum x\\,P(X=x)\\): multiply each value by its probability, then add.",
+          "steps": [
+            {
+              "explain": "Formula.",
+              "work": "\\(E(X)=\\sum x\\,P(X=x)\\)"
+            },
+            {
+              "explain": "Products \\(x\\times P(x)\\) (shown in the green row of the table).",
+              "work": "\\(1(0.1)+2(0.25)+3(0.05)+4(0.3)+5(0.17)+6(0.13)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 418 116\" width=\"100%\" height=\"auto\" style=\"max-width:424px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">X = x</text><rect x=\"82\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"138\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"194\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"250\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"306\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"362\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><rect x=\"0\" y=\"30\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"82\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"138\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.25</text><rect x=\"194\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.05</text><rect x=\"250\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"306\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.17</text><rect x=\"362\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.13</text><rect x=\"0\" y=\"60\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x · P(x)</text><rect x=\"82\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"138\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.5</text><rect x=\"194\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.15</text><rect x=\"250\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1.2</text><rect x=\"306\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.85</text><rect x=\"362\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.78</text><rect x=\"0\" y=\"60\" width=\"418\" height=\"30\" fill=\"#10b981\" fill-opacity=\".22\" stroke=\"#047857\" stroke-width=\"2.6\"/><text x=\"209.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">sum = 3.58 = E(X)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(=0.1+0.5+0.15+1.2+0.85+0.78=3.58\\)"
+            },
+            {
+              "explain": "Why not the others: 3.50 is the mean of a FAIR die; 3.85 has an adding slip; 2.46 is the VARIANCE (answer to part ii).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the expected value of \\(X\\).",
+              "note": "E(X) = Σ x·P(x)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2021-q11b",
+          "type": "mc",
+          "stem": "The following table shows a probability distribution of a discrete random variable \\(x\\). Find \\(E(X)\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 80\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><g transform=\"translate(4,4)\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">X</text><rect x=\"84\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"140\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"196\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"252\" y=\"0\" width=\"56\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"23.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"0\" y=\"36\" width=\"84\" height=\"36\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"59.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"101.6\" y1=\"56.0\" x2=\"122.4\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><rect x=\"140\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"157.6\" y1=\"56.0\" x2=\"178.4\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><rect x=\"196\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"213.6\" y1=\"56.0\" x2=\"234.4\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"68.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">13</text><rect x=\"252\" y=\"36\" width=\"56\" height=\"36\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"59.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k</text></g></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{18}{13}\\)",
+            "\\(\\dfrac{5}{13}\\)",
+            "\\(\\dfrac{10}{13}\\)",
+            "\\(\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expected value: multiply EACH value by ITS probability and ADD: \\(E(X)=\\sum x\\,P(X=x)\\).",
+          "steps": [
+            {
+              "explain": "First \\(k=1-\\dfrac{10}{13}=\\dfrac{3}{13}\\) (probabilities add to 1). Set up the sum \\(0\\cdot P(0)+1\\cdot P(1)+2\\cdot P(2)+3\\cdot P(3)\\).",
+              "work": "\\(E(X)=0\\times\\dfrac{3}{13}+1\\times\\dfrac{5}{13}+2\\times\\dfrac{2}{13}+3\\times\\dfrac{3}{13}\\)"
+            },
+            {
+              "explain": "Multiply each term: \\(0,\\ \\dfrac{5}{13},\\ \\dfrac{4}{13},\\ \\dfrac{9}{13}\\).",
+              "work": "\\(=0+\\dfrac{5}{13}+\\dfrac{4}{13}+\\dfrac{9}{13}\\)"
+            },
+            {
+              "explain": "Add the numerators: \\(5+4+9=18\\).",
+              "work": "\\(=\\dfrac{18}{13}\\approx1.38\\)"
+            },
+            {
+              "explain": "Why not the others: B only uses \\(P(1)\\); C forgets to multiply by \\(x\\) for the last two terms; D is the plain average of 0,1,2,3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(E(X)\\)",
+              "note": "\\(E(X)=\\sum x\\cdot P(x)\\); here \\(k=\\dfrac{3}{13}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2021 HSC Trial Examination Mathematics Advanced",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-q14b",
+          "type": "mc",
+          "stem": "The table gives the probability distribution of \\(X\\) (with \\(k=0.2\\), so \\(k^{2}=0.04\\)). Calculate \\(E(X)\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 76\" width=\"100%\" height=\"auto\" style=\"max-width:368px;display:block;margin:0 auto\"><g transform=\"translate(4,4)\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"107.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"130\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"153.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"176\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"222\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"268\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><rect x=\"314\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"337.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><rect x=\"0\" y=\"34\" width=\"84\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"107.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k²</text><rect x=\"130\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"153.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.16</text><rect x=\"176\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.18</text><rect x=\"222\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"268\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k</text><rect x=\"314\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"337.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.12</text></g></svg>"
+          },
+          "options": [
+            "\\(5.22\\)",
+            "\\(4.5\\)",
+            "\\(5.0\\)",
+            "\\(33.54\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(E(X)=\\sum x\\cdot P(X=x)\\): multiply each value by its probability, then add.",
+          "steps": [
+            {
+              "explain": "Products: \\(0\\times0.04=0\\); \\(2\\times0.16=0.32\\); \\(4\\times0.18=0.72\\); \\(5\\times0.3=1.5\\); \\(8\\times0.2=1.6\\); \\(9\\times0.12=1.08\\).",
+              "work": "\\(E(X)=0+0.32+0.72+1.5+1.6+1.08\\)"
+            },
+            {
+              "explain": "Add: \\(0.32+0.72=1.04\\); \\(+1.5=2.54\\); \\(+1.6=4.14\\); \\(+1.08=5.22\\).",
+              "work": "\\(E(X)=5.22\\)"
+            },
+            {
+              "explain": "Why not the others: B and C are guesses; D (33.54) is \\(E(X^{2})\\), not \\(E(X)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate \\(E(X)\\)",
+              "note": "\\(E(X)=\\sum xP(x)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4527,6 +5230,279 @@
           "meta": {
             "source": "James Ruse Agricultural High School 2020 Mathematics Advanced Trial HSC Examination",
             "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2020-y12a-q13c",
+          "type": "mc",
+          "stem": "The random variable \\(X\\) has the probability distribution shown in the table (\\(x=0,1,2,3,4\\) with \\(P(X=x)=0.1,\\ 0.2,\\ 0.4,\\ 0.2,\\ 0.1\\)). Find the variance of \\(X\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 110\" width=\"100%\" height=\"auto\" style=\"max-width:460px;display:block;margin:0 auto\"><rect x=\"10\" y=\"10\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"50\" width=\"100\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"60.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"110\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"142.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><text x=\"142.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"174\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"174\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"206.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"206.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"238\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"238\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"270.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"270.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.4</text><rect x=\"302\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"302\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"334.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"334.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.2</text><rect x=\"366\" y=\"10\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"366\" y=\"50\" width=\"64\" height=\"40\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"398.0\" y=\"36.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"398.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text></svg>"
+          },
+          "options": [
+            "\\(1.2\\)",
+            "\\(5.2\\)",
+            "\\(1.1\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "First \\(\\mu=E(X)=2\\). Then \\(\\text{Var}(X)=\\sum(x-\\mu)^{2}P(X=x)\\), or \\(E(X^{2})-\\mu^{2}\\).",
+          "steps": [
+            {
+              "explain": "From part (b), the mean is \\(\\mu=2\\). The variance measures the average squared distance from the mean: \\(\\text{Var}(X)=\\sum (x-\\mu)^{2}\\,P(X=x)\\).",
+              "work": "\\(\\mu=2\\)"
+            },
+            {
+              "explain": "Find \\((x-\\mu)^{2}\\) for each value of \\(x\\).",
+              "work": "\\((0-2)^{2}=4,\\ (1-2)^{2}=1,\\ (2-2)^{2}=0,\\ (3-2)^{2}=1,\\ (4-2)^{2}=4\\)"
+            },
+            {
+              "explain": "Multiply each by its probability.",
+              "work": "\\(4(0.1)=0.4,\\quad 1(0.2)=0.2,\\quad 0(0.4)=0,\\quad 1(0.2)=0.2,\\quad 4(0.1)=0.4\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\text{Var}(X)=0.4+0.2+0+0.2+0.4=1.2\\)"
+            },
+            {
+              "explain": "Second method check: \\(E(X^{2})=\\sum x^{2}P=0+0.2+1.6+1.8+1.6=5.2\\), so \\(\\text{Var}(X)=E(X^{2})-\\mu^{2}=5.2-4=1.2\\) ✓. Option B (5.2) is \\(E(X^{2})\\) without subtracting \\(\\mu^{2}\\), and option C is the standard deviation \\(\\sqrt{1.2}\\approx 1.1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the variance of",
+              "note": "Variance = average of (x − mean) squared, or E(X squared) minus mean squared."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "knox2021-y12a-q13b3",
+          "type": "mc",
+          "stem": "The spinner is divided into three sectors of equal area. They are coloured red, yellow and green as shown. Rachel spins the spinner 5 times and lets the random variable, \\(X\\), be the number of times the spinner lands on red. This discrete random variable has the following probability distribution: \\(P(X=0)=\\dfrac{32}{243}\\), \\(P(X=1)=k\\), \\(P(X=2)=k\\), \\(P(X=3)=\\dfrac{40}{243}\\), \\(P(X=4)=\\dfrac{10}{243}\\), \\(P(X=5)=\\dfrac{1}{243}\\). Find the standard deviation of the distribution.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\sqrt{10}}{3}\\)",
+            "\\(\\dfrac{10}{9}\\)",
+            "\\(\\dfrac{\\sqrt{10}}{9}\\)",
+            "\\(\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\mathrm{Var}(X)=\\mathrm{E}(X^{2})-\\mu^{2}\\), then \\(\\sigma=\\sqrt{\\mathrm{Var}(X)}\\). Find \\(\\mathrm{E}(X^{2})=\\sum x^{2}P(X=x)\\) first. Use \\(\\mu=\\dfrac{5}{3}\\) from part (ii).",
+          "steps": [
+            {
+              "explain": "Compute \\(\\mathrm{E}(X^{2})\\): square each \\(x\\) before multiplying by its probability.",
+              "work": "\\(\\mathrm{E}(X^{2})=0+1\\left(\\dfrac{80}{243}\\right)+4\\left(\\dfrac{80}{243}\\right)+9\\left(\\dfrac{40}{243}\\right)+16\\left(\\dfrac{10}{243}\\right)+25\\left(\\dfrac{1}{243}\\right)\\)"
+            },
+            {
+              "explain": "Numerators: \\(80+320+360+160+25=945\\).",
+              "work": "\\(=\\dfrac{945}{243}=\\dfrac{35}{9}\\)"
+            },
+            {
+              "explain": "Variance \\(=\\mathrm{E}(X^{2})-\\mu^{2}\\) with \\(\\mu=\\dfrac{5}{3}\\), so \\(\\mu^{2}=\\dfrac{25}{9}\\).",
+              "work": "\\(\\mathrm{Var}(X)=\\dfrac{35}{9}-\\dfrac{25}{9}=\\dfrac{10}{9}\\)"
+            },
+            {
+              "explain": "Standard deviation \\(=\\sqrt{\\text{variance}}\\).",
+              "work": "\\(\\sigma=\\sqrt{\\dfrac{10}{9}}=\\dfrac{\\sqrt{10}}{3}\\approx1.05\\)"
+            },
+            {
+              "explain": "Check with the binomial formula: \\(npq=5\\times\\dfrac{1}{3}\\times\\dfrac{2}{3}=\\dfrac{10}{9}\\) ✓. Option B is the variance, not the standard deviation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the standard deviation of the distribution",
+              "note": "Variance is E of X squared minus the mean squared; then take the square root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
+            "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "loreto2024-q15b",
+          "type": "mc",
+          "stem": "Alan works as a sales representative for a company that sells household appliances. The number of sales he makes in a day is given by the probability distribution table. Another sales representative, Lena, has an expected number of sales of 3.5 and a standard deviation in the number of sales of 1.2. The CEO of the company would like to promote a sales representative to be the team leader. If the CEO bases their decision on sales performance, are they more likely to promote Alan or Lena? Justify your answer with appropriate statistical reasoning.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 64\" width=\"100%\" height=\"auto\" style=\"max-width:426px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"140\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"196\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"252\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"308\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"364\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"0\" y=\"30\" width=\"84\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"112.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.14</text><rect x=\"140\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"168.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.20</text><rect x=\"196\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"224.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.26</text><rect x=\"252\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.15</text><rect x=\"308\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"336.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.14</text><rect x=\"364\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"392.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.11</text></svg>"
+          },
+          "options": [
+            "Lena: her mean (3.5) is higher than Alan's (2.28) and her standard deviation (1.2) is lower than Alan's (about 1.54), so she sells more and is more consistent",
+            "Alan: his standard deviation (about 1.54) is higher than Lena's (1.2), so he has more variety in his sales",
+            "Alan: his expected value (2.28) is lower, so he has less pressure and is more reliable",
+            "Neither: the means of 2.28 and 3.5 are too close to compare, so the standard deviation alone decides, and it is the same"
+          ],
+          "answer": 0,
+          "hint": "Compare the AVERAGE performance (mean) and the CONSISTENCY (standard deviation: smaller = more consistent). Alan's variance needs \\(E(X^{2})-\\mu^{2}\\) with \\(\\mu=2.28\\) from part (a).",
+          "steps": [
+            {
+              "explain": "Alan's variance: \\(E(X^{2})=0+0.20+4(0.26)+9(0.15)+16(0.14)+25(0.11)=7.58\\).",
+              "work": "\\(\\operatorname{Var}(X)=7.58-(2.28)^{2}=7.58-5.1984=2.3816\\)"
+            },
+            {
+              "explain": "Standard deviation.",
+              "work": "\\(\\sigma=\\sqrt{2.3816}\\approx1.54\\)"
+            },
+            {
+              "explain": "Compare: higher mean is better (more sales); lower standard deviation is better (more consistent).",
+              "work": "\\(\\text{Lena: }\\mu=3.5>2.28,\\quad\\sigma=1.2<1.54\\)"
+            },
+            {
+              "explain": "Lena is better on BOTH measures, so she is more likely to be promoted. Why not the others: B and C reverse the meaning of the standard deviation or the mean; D is false (3.5 is much larger than 2.28 and \\(1.2\\neq1.54\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "are they more likely to promote Alan or Lena?",
+              "note": "Higher mean and lower SD = better and steadier."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Loreto Kirribilli 2024 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "manly2020-q26b",
+          "type": "mc",
+          "stem": "A six-sided die is biased as shown in the probability distribution below. Hence, using part i, calculate the variance.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 418 64\" width=\"100%\" height=\"auto\" style=\"max-width:424px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">X = x</text><rect x=\"82\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"138\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"194\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"250\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"306\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"362\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><rect x=\"0\" y=\"30\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"82\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"138\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.25</text><rect x=\"194\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.05</text><rect x=\"250\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"306\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.17</text><rect x=\"362\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.13</text></svg>"
+          },
+          "options": [
+            "2.4636",
+            "15.28",
+            "12.8164",
+            "18.0964"
+          ],
+          "answer": 0,
+          "hint": "\\(\\operatorname{Var}(X)=E(X^{2})-\\mu^{2}\\) with \\(\\mu=E(X)=3.58\\) from part (i). Find \\(E(X^{2})=\\sum x^{2}P(x)\\) first.",
+          "steps": [
+            {
+              "explain": "Part (i) gave the mean \\(\\mu=E(X)=3.58\\).",
+              "work": "\\(\\mu=3.58\\)"
+            },
+            {
+              "explain": "\\(E(X^{2})\\): square each \\(x\\) before multiplying by its probability (green row).",
+              "work": "\\(E(X^{2})=1^{2}(0.1)+2^{2}(0.25)+3^{2}(0.05)+4^{2}(0.3)+5^{2}(0.17)+6^{2}(0.13)=15.28\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 418 116\" width=\"100%\" height=\"auto\" style=\"max-width:424px;display:block;margin:0 auto\"><rect x=\"0\" y=\"0\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">X = x</text><rect x=\"82\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"138\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"194\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><rect x=\"250\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"306\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"362\" y=\"0\" width=\"56\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><rect x=\"0\" y=\"30\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"82\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"138\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.25</text><rect x=\"194\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.05</text><rect x=\"250\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"306\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.17</text><rect x=\"362\" y=\"30\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.13</text><rect x=\"0\" y=\"60\" width=\"82\" height=\"30\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"41.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x² · P(x)</text><rect x=\"82\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"110.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1</text><rect x=\"138\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><rect x=\"194\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"222.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.45</text><rect x=\"250\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"278.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4.8</text><rect x=\"306\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"334.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4.25</text><rect x=\"362\" y=\"60\" width=\"56\" height=\"30\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"80.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4.68</text><rect x=\"0\" y=\"60\" width=\"418\" height=\"30\" fill=\"#10b981\" fill-opacity=\".22\" stroke=\"#047857\" stroke-width=\"2.6\"/><text x=\"209.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">sum = 15.28 = E(X²)</text></svg>"
+              }
+            },
+            {
+              "explain": "Variance formula.",
+              "work": "\\(\\operatorname{Var}(X)=E(X^{2})-\\mu^{2}=15.28-(3.58)^{2}=15.28-12.8164=2.4636\\)"
+            },
+            {
+              "explain": "Why not the others: 15.28 is only \\(E(X^{2})\\); 12.8164 is \\(\\mu^{2}\\); 18.0964 adds instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "calculate the variance",
+              "note": "Var = E(X²) − μ²."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Advanced",
+            "school": "Northern Beaches Secondary College, Manly Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-q14c",
+          "type": "mc",
+          "stem": "The table gives the probability distribution of \\(X\\) (with \\(k=0.2\\); \\(E(X)=5.22\\)). Calculate \\(\\text{Var}(X)\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 76\" width=\"100%\" height=\"auto\" style=\"max-width:368px;display:block;margin:0 auto\"><g transform=\"translate(4,4)\"><rect x=\"0\" y=\"0\" width=\"84\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><rect x=\"84\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"107.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><rect x=\"130\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"153.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><rect x=\"176\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><rect x=\"222\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><rect x=\"268\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><rect x=\"314\" y=\"0\" width=\"46\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"337.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><rect x=\"0\" y=\"34\" width=\"84\" height=\"34\" fill=\"#e0e7ff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">P(X = x)</text><rect x=\"84\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"107.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k²</text><rect x=\"130\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"153.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.16</text><rect x=\"176\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"199.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.18</text><rect x=\"222\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"245.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.3</text><rect x=\"268\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"291.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">k</text><rect x=\"314\" y=\"34\" width=\"46\" height=\"34\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.4\"/><text x=\"337.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.12</text></g></svg>"
+          },
+          "options": [
+            "\\(6.2916\\)",
+            "\\(33.54\\)",
+            "\\(27.2484\\)",
+            "\\(2.5\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\text{Var}(X)=E(X^{2})-[E(X)]^{2}\\). First find \\(E(X^{2})=\\sum x^{2}P(x)\\) (square the value, then multiply by the probability).",
+          "steps": [
+            {
+              "explain": "\\(E(X^{2})\\): \\(0\\times0.04+4\\times0.16+16\\times0.18+25\\times0.3+64\\times0.2+81\\times0.12\\).",
+              "work": "\\(E(X^{2})=0+0.64+2.88+7.5+12.8+9.72=33.54\\)"
+            },
+            {
+              "explain": "Square the mean: \\(5.22^{2}=27.2484\\).",
+              "work": "\\([E(X)]^{2}=27.2484\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\text{Var}(X)=33.54-27.2484=6.2916\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(E(X^{2})\\) only; C is \\([E(X)]^{2}\\) only; D is a guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate \\(\\text{Var}(X)\\)",
+              "note": "\\(\\text{Var}=E(X^2)-[E(X)]^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }
