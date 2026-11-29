@@ -97,6 +97,24 @@ body { margin:0; font-family: 'Inter', Arial, sans-serif; color: var(--ink); fon
 .key td:first-child { font-weight: 900; color: var(--violet); white-space: nowrap; width: 54px; }
 .key td:nth-child(2) { font-weight: 800; width: 34px; }
 .key tr:nth-child(even) td { background: #faf8ff; }
+.sol-q { display:flex; gap: 12px; margin: 0 0 16px; page-break-inside: avoid; break-inside: avoid; }
+.sol-b { flex:1; }
+.sol-stem { font-family: 'Lora', Georgia, serif; font-size: 10pt; color: #475569; background: #faf8ff; border-left: 3px solid var(--lav-200); padding: 5px 10px; border-radius: 0 6px 6px 0; margin-bottom: 6px; }
+.sol-steps { margin: 4px 0 6px; padding-left: 20px; font-family: 'Lora', Georgia, serif; font-size: 11pt; line-height: 1.5; }
+.sol-steps li { margin-bottom: 3px; }
+.fin { display:inline-block; background: var(--lav-100); border: 1.5px solid var(--lav); border-radius: 8px; padding: 3px 12px; font-size: 10.5pt; font-weight: 700; }
+.fin b { color: var(--violet); font-family: Inter, Arial, sans-serif; font-size: 8.5pt; letter-spacing: .08em; text-transform: uppercase; margin-right: 8px; }
+.grp { font-family: 'Lora', Georgia, serif; font-size: 10.5pt; color:#475569; margin: 0 0 6px 46px; }
+.summary { page-break-before: always; }
+.mcgrid { display:grid; grid-template-columns: repeat(10, 1fr); gap: 6px; margin-bottom: 10px; }
+.mcgrid div { border: 1.5px solid var(--lav); border-radius: 8px; text-align:center; padding: 5px 0; font-weight: 800; font-size: 10pt; }
+.mcgrid span { color: var(--muted); font-weight: 700; margin-right: 4px; }
+.mcgrid b { color: var(--violet); }
+.fa { columns: 2; column-gap: 26px; font-size: 9pt; margin-bottom: 12px; }
+.fa div { break-inside: avoid; padding: 1px 0; align-items:center; border-bottom: 1px solid var(--lav-100); display:flex; gap:8px; }
+.fa .l { flex: 0 0 36px; font-weight: 900; color: var(--violet); }
+.ki { border: 2px solid var(--lav); background: var(--lav-50); border-radius: 14px; padding: 10px 16px; font-size: 9pt; }
+.ki ul { margin: 6px 0 0; padding-left: 18px; } .ki li { margin-bottom: 3px; }
 .src { color:#94a3b8; font-size: 8pt; font-family: Arial, sans-serif; margin-top: 2px; }
 """
 
@@ -144,9 +162,9 @@ def cover(P):
 </div>"""
 
 
-def paper_html(P):
+def question_body(P):
     n_mc, n_sa, tot = totals(P)
-    h = [head(f"{YEAR} Test {P['code']}"), cover(P)]
+    h = [cover(P)]
     h.append(f"<div class='sec'><div class='sn'>Section I — Multiple choice</div><div class='sd'>{n_mc} marks · 1 mark each</div></div>")
     for i, (stem, opts, ans, src, sol) in enumerate(P['mc'], 1):
         o = ''.join(f"<div class='opt'><div class='bub'>{'ABCD'[k]}</div><div>{t}</div></div>" for k, t in enumerate(opts))
@@ -172,8 +190,73 @@ def paper_html(P):
                      f"{'' if single and bare else f'<div class=\'pl\'>{lab}</div>'}<div class='ptext part-text'>{stem}</div>"
                      f"<div class='mk'>{m} mark{'s' if m>1 else ''}</div></div>")
             h.append("<div class='ws'>" + "<div></div>" * LINES[m] + "</div></div>")
-    h.append("<div class='end'>END OF TEST</div>" + TAIL)
+    h.append("<div class='end'>END OF TEST</div>")
+    return h
+
+
+def paper_html(P, full=False):
+    """full=False: student copy (questions only). full=True: questions + worked solutions + one-page summary."""
+    h = [head(f"{YEAR} Test {P['code']}")] + question_body(P)
+    if full:
+        h.append(solutions_html(P))
+        h.append(summary_html(P))
+    h.append(TAIL)
     return ''.join(h)
+
+
+def strip_fig(t):
+    import re
+    return re.sub(r"<div class='fig'>.*?</div>", '', t, flags=re.S)
+
+
+def fin_box(t):
+    return f"<div class='fin'><b>Answer</b>{t}</div>"
+
+
+def solutions_html(P):
+    sol = SOLUTIONS[P['code']]
+    n_mc, n_sa, tot = totals(P)
+    h = ["<div class='sec pb'><div class='sn'>Worked solutions — Section I</div><div class='sd'>multiple choice</div></div>"]
+    for i, (stem, opts, ans, src, _) in enumerate(P['mc'], 1):
+        steps, _f = sol[f'm{i}']
+        li = ''.join(f'<li>{t}</li>' for t in steps)
+        correct = "ABCD"[ans] + ' &nbsp;' + opts[ans]
+        h.append(f"<div class='sol-q'><div class='qn'>{i}</div><div class='sol-b'><div class='sol-stem'>{stem}</div>"
+                 f"<ol class='sol-steps'>{li}</ol>{fin_box(correct)}</div></div>")
+    h.append("<div class='sec pb'><div class='sn'>Worked solutions — Section II</div><div class='sd'>written answers</div></div>")
+    qn = n_mc
+    for q in P['sa']:
+        qn += 1
+        if q.get('intro'):
+            h.append(f"<div class='grp keep'><b style='color:#7c3aed'>Q{qn}.</b> {strip_fig(q['intro'])}</div>")
+        for k, (stem, m, a, src) in enumerate(q['parts']):
+            steps, fin = sol[f'{qn}{ROMAN[k]}']
+            li = ''.join(f'<li>{t}</li>' for t in steps)
+            single = len(q['parts']) == 1
+            badge = f"{qn}" if single else f"{qn}{ROMAN[k]}"
+            h.append(f"<div class='sol-q'><div class='qn sa' style='flex-basis:{34 if single else 46}px'>{badge}</div><div class='sol-b'>"
+                     f"<div class='sol-stem'>{strip_fig(stem)} <span class='mk' style='margin-left:6px'>{m} mark{'s' if m>1 else ''}</span></div>"
+                     f"<ol class='sol-steps'>{li}</ol>{fin_box(fin)}</div></div>")
+    return ''.join(h)
+
+
+def summary_html(P):
+    sol = SOLUTIONS[P['code']]
+    n_mc, n_sa, tot = totals(P)
+    grid = ''.join(f"<div><span>{i}</span><b>{'ABCD'[ans]}</b></div>" for i, (_, _, ans, _, _) in enumerate(P['mc'], 1))
+    rows = []
+    qn = n_mc
+    for q in P['sa']:
+        qn += 1
+        single = len(q['parts']) == 1
+        for k, _p in enumerate(q['parts']):
+            lab = f"{qn}" if single else f"{qn}{ROMAN[k]}"
+            rows.append(f"<div><span class='l'>{lab}</span><span>{sol[f'{qn}{ROMAN[k]}'][1]}</span></div>")
+    ki = ''.join(f'<li>{t}</li>' for t in KEY_IDEAS)
+    return (f"<div class='summary'><div class='khead'>{brand()}<h1>{YEAR} Test {P['code']} — <span>Quick answers</span></h1></div>"
+            f"<div class='sec'><div class='sn'>Section I — Multiple choice</div><div class='sd'>{n_mc} marks</div></div><div class='mcgrid'>{grid}</div>"
+            f"<div class='sec'><div class='sn'>Section II — Written answers</div><div class='sd'>{tot-n_mc} marks</div></div><div class='fa'>{''.join(rows)}</div>"
+            f"<div class='ki'><div class='thead' style='margin:0'>Key ideas to remember</div><ul>{ki}</ul></div></div>")
 
 
 def key_html(P):
@@ -200,18 +283,19 @@ def key_html(P):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         sys.exit('usage: python3 tools/test-paper/build.py tools/test-paper/papers/<spec>.py')
-    spec_path = os.path.abspath(sys.argv[1])
+    spec_path = os.path.abspath(sys.argv[1]); sys.path.insert(0, os.path.dirname(spec_path))
     spec_mod = importlib.util.spec_from_file_location('spec', spec_path)
     spec = importlib.util.module_from_spec(spec_mod); spec_mod.loader.exec_module(spec)
     YEAR, TOPICS = spec.YEAR, spec.TOPICS
+    SOLUTIONS, KEY_IDEAS = spec.SOLUTIONS, spec.KEY_IDEAS
     out = os.path.join(HERE, 'out'); os.makedirs(out, exist_ok=True)
     jobs = []
     for P in spec.PAPERS:
         base = f"{spec.SLUG}_{P['code']}"
         label = f"{YEAR} Test {P['code']}"
-        open(f'{out}/{base}.html', 'w').write(paper_html(P))
-        open(f'{out}/{base}_Answers.html', 'w').write(key_html(P))
-        jobs += [f'{base}|{label}', f'{base}_Answers|{label} Answers']
+        open(f'{out}/{base}.html', 'w').write(paper_html(P, full=True))             # questions + solutions + summary
+        open(f'{out}/{base}_Student.html', 'w').write(paper_html(P, full=False))    # questions only, for printing
+        jobs += [f'{base}|{label}', f'{base}_Student|{label}']
         n_mc, n_sa, tot = totals(P)
         print(f"Test {P['code']}: {n_mc} MC + {n_sa} written parts = {n_mc + n_sa} items, {tot} marks")
     r = subprocess.run(['node', os.path.join(HERE, 'pdf.cjs'), out] + jobs)

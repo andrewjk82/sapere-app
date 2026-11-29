@@ -19,7 +19,16 @@ cp tools/test-paper/papers/y9_comprehensive.py tools/test-paper/papers/<slug>.py
 python3 tools/test-paper/build.py tools/test-paper/papers/<slug>.py                # → tools/test-paper/out/*.pdf
 ```
 (`npm ci` first if `node_modules/katex` is missing. Playwright/Chromium is pre-installed.)
-Send the 4 PDFs with SendUserFile. Commit the spec file (not `out/`, which is gitignored).
+Each spec also needs a `<slug>_sol.py` with `SOLUTIONS` (detailed steps + short final answer for every
+item) and `KEY_IDEAS` (see `y9_comprehensive_sol.py`). Send the 4 PDFs with SendUserFile. Commit the
+spec files (not `out/`, which is gitignored).
+
+## Paper structure (since 2026-11-29) — `<slug>_<code>.pdf`
+1. Cover (page 1) → 2. Questions (Section I MC, Section II written with working space) →
+3. **Detailed worked solutions** (every item: question restated, numbered steps, boxed answer) →
+4. **Last page = one-page quick summary** ("Quick answers": MC letter grid, short final answers for
+   every written part, "Key ideas to remember" box). `pdf.cjs` fails if the summary exceeds one page.
+Also written: `<slug>_<code>_Student.pdf` = questions only, for printing/handing out.
 
 ## Defaults (use unless the user says otherwise)
 - **Two papers**: Test A = real questions from the question bank (`content/chapters/<year>-*.json`,
@@ -40,7 +49,6 @@ Send the 4 PDFs with SendUserFile. Commit the spec file (not `out/`, which is gi
 - Questions start on page 2. MC: purple number badge, A–D bubbles, 56px between questions.
 - Section II starts on a new page; every part has ruled working lines (1 mark → 4 lines, 2 → 6,
   3 → 9), never split across pages. Footer: SECRET STUDY · <Year> Test A/B · page n / N.
-- Answer key: same header/theme, every answer with short working; Test A rows show the bank id.
 
 ## Content rules (the user's explicit complaints — never repeat them)
 1. **Only what students have learned.** Stay inside the year's bank chapters (ICE-EM order). School
