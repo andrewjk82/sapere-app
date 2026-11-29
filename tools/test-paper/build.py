@@ -17,7 +17,7 @@ TOPICS = []  # set from the spec
 YEAR = 'Year 9'  # set from the spec
 
 # lines of working space per mark (group-paper style ruled lines)
-LINES = {1: 4, 2: 6, 3: 9}
+LINES = {1: 4, 2: 6, 3: 9, 4: 12, 5: 14}
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
@@ -139,9 +139,21 @@ def totals(P):
     return len(P['mc']), n_sa, len(P['mc']) + sa
 
 
+def tlabel(P):
+    return f"{YEAR} Test" + (f" {P['code']}" if P.get('code') else '')
+
+
 def cover(P):
     n_mc, n_sa, tot = totals(P)
     lastq = n_mc + len(P['sa'])
+    if n_mc:
+        instr = (f"<li>Section I: Questions 1–{n_mc}, multiple choice (1 mark each). Circle the letter of the correct answer.</li>"
+                 f"<li>Section II: Questions {n_mc+1}–{lastq} ({n_sa} parts). Write your answers in the spaces provided and show all working.</li>")
+        rows = (f"<tr><td>I · Multiple choice</td><td>/ {n_mc}</td></tr><tr><td>II · Written answers</td><td>/ {tot-n_mc}</td></tr>")
+    else:
+        instr = (f"<li>Questions 1–{lastq} ({n_sa} parts). Write your answers in the spaces provided and show all working.</li>"
+                 "<li>The marks for each part are shown beside the question.</li>")
+        rows = ''
     return f"""<div class='cover'>
 <div class='cover-top'>{brand()}<div class='meta'>{YEAR} · Mathematics<br>{P.get('kind', 'Comprehensive Test')}</div></div>
 <div class='cover-mid'><div class='pill'>Mathematics Assessment</div>
@@ -150,26 +162,27 @@ def cover(P):
 <div class='field'>Teacher</div><div class='field'>Date</div></div>
 <div class='ibox'><div class='ititle'>General Instructions</div>
 <div class='times'><div class='tbox'><div class='tl'>Reading time</div><div class='tv'>5 minutes</div></div>
-<div class='tbox'><div class='tl'>Working time</div><div class='tv'>60 minutes</div></div>
+<div class='tbox'><div class='tl'>Working time</div><div class='tv'>{P.get('minutes', 60)} minutes</div></div>
 <div class='tbox'><div class='tl'>Total marks</div><div class='tv'>{tot}</div></div></div>
-<ol class='ilist'><li>Section I: Questions 1–{n_mc}, multiple choice (1 mark each). Circle the letter of the correct answer.</li>
-<li>Section II: Questions {n_mc+1}–{lastq} ({n_sa} parts). Write your answers in the spaces provided and show all working.</li>
+<ol class='ilist'>{instr}
 <li>Calculators may be used. Diagrams are not drawn to scale.</li></ol></div>
 <div class='lower'><div><div class='thead'>Topics covered in this paper</div><div class='tgrid'>{''.join(f'<div>{t}</div>' for t in TOPICS)}</div></div>
 <table class='marks'><tr><th>Section</th><th style='text-align:right'>Mark</th></tr>
-<tr><td>I · Multiple choice</td><td>/ {n_mc}</td></tr><tr><td>II · Written answers</td><td>/ {tot-n_mc}</td></tr>
-<tr class='tot'><td>Total</td><td>/ {tot}</td></tr></table></div>
+{rows}<tr class='tot'><td>Total</td><td>/ {tot}</td></tr></table></div>
 </div>"""
 
 
 def question_body(P):
     n_mc, n_sa, tot = totals(P)
     h = [cover(P)]
-    h.append(f"<div class='sec'><div class='sn'>Section I — Multiple choice</div><div class='sd'>{n_mc} marks · 1 mark each</div></div>")
-    for i, (stem, opts, ans, src, sol) in enumerate(P['mc'], 1):
-        o = ''.join(f"<div class='opt'><div class='bub'>{'ABCD'[k]}</div><div>{t}</div></div>" for k, t in enumerate(opts))
-        h.append(f"<div class='mc'><div class='qn'>{i}</div><div class='qb'><div class='qtext'>{stem}</div><div class='opts'>{o}</div></div></div>")
-    h.append(f"<div class='sec pb'><div class='sn'>Section II — Written answers</div><div class='sd'>{tot-n_mc} marks · show all working</div></div>")
+    if n_mc:
+        h.append(f"<div class='sec'><div class='sn'>Section I — Multiple choice</div><div class='sd'>{n_mc} marks · 1 mark each</div></div>")
+        for i, (stem, opts, ans, src, sol) in enumerate(P['mc'], 1):
+            o = ''.join(f"<div class='opt'><div class='bub'>{'ABCD'[k]}</div><div>{t}</div></div>" for k, t in enumerate(opts))
+            h.append(f"<div class='mc'><div class='qn'>{i}</div><div class='qb'><div class='qtext'>{stem}</div><div class='opts'>{o}</div></div></div>")
+        h.append(f"<div class='sec pb'><div class='sn'>Section II — Written answers</div><div class='sd'>{tot-n_mc} marks · show all working</div></div>")
+    else:
+        h.append(f"<div class='sec'><div class='sn'>Written answers</div><div class='sd'>{tot} marks · show all working</div></div>")
     qn = n_mc
     for q in P['sa']:
         qn += 1
@@ -196,7 +209,7 @@ def question_body(P):
 
 def paper_html(P, full=False):
     """full=False: student copy (questions only). full=True: questions + worked solutions + one-page summary."""
-    h = [head(f"{YEAR} Test {P['code']}")] + question_body(P)
+    h = [head(tlabel(P))] + question_body(P)
     if full:
         h.append(solutions_html(P))
         h.append(summary_html(P))
@@ -216,27 +229,31 @@ def fin_box(t):
 def solutions_html(P):
     sol = SOLUTIONS[P['code']]
     n_mc, n_sa, tot = totals(P)
-    h = ["<div class='sec pb'><div class='sn'>Worked solutions — Section I</div><div class='sd'>multiple choice</div></div>"]
+    h = []
+    if n_mc:
+        h.append("<div class='sec pb'><div class='sn'>Worked solutions — Section I</div><div class='sd'>multiple choice</div></div>")
     for i, (stem, opts, ans, src, _) in enumerate(P['mc'], 1):
         steps, _f = sol[f'm{i}']
         li = ''.join(f'<li>{t}</li>' for t in steps)
         correct = "ABCD"[ans] + ' &nbsp;' + opts[ans]
         h.append(f"<div class='sol-q'><div class='qn'>{i}</div><div class='sol-b'><div class='sol-stem'>{stem}</div>"
                  f"<ol class='sol-steps'>{li}</ol>{fin_box(correct)}</div></div>")
-    h.append("<div class='sec pb'><div class='sn'>Worked solutions — Section II</div><div class='sd'>written answers</div></div>")
+    h.append(f"<div class='sec pb'><div class='sn'>Worked solutions{' — Section II' if n_mc else ''}</div><div class='sd'>written answers</div></div>")
     qn = n_mc
     for q in P['sa']:
         qn += 1
         if q.get('intro'):
             h.append(f"<div class='grp keep'><b style='color:#7c3aed'>Q{qn}.</b> {strip_fig(q['intro'])}</div>")
         for k, (stem, m, a, src) in enumerate(q['parts']):
-            steps, fin = sol[f'{qn}{ROMAN[k]}']
+            ent = sol[f'{qn}{ROMAN[k]}']
+            steps, fin = ent[0], ent[1]
+            sfig = f"<div class='fig'>{ent[2]}</div>" if len(ent) > 2 else ''
             li = ''.join(f'<li>{t}</li>' for t in steps)
             single = len(q['parts']) == 1
             badge = f"{qn}" if single else f"{qn}{ROMAN[k]}"
             h.append(f"<div class='sol-q'><div class='qn sa' style='flex-basis:{34 if single else 46}px'>{badge}</div><div class='sol-b'>"
                      f"<div class='sol-stem'>{strip_fig(stem)} <span class='mk' style='margin-left:6px'>{m} mark{'s' if m>1 else ''}</span></div>"
-                     f"<ol class='sol-steps'>{li}</ol>{fin_box(fin)}</div></div>")
+                     f"<ol class='sol-steps'>{li}</ol>{sfig}{fin_box(fin)}</div></div>")
     return ''.join(h)
 
 
@@ -253,9 +270,10 @@ def summary_html(P):
             lab = f"{qn}" if single else f"{qn}{ROMAN[k]}"
             rows.append(f"<div><span class='l'>{lab}</span><span>{sol[f'{qn}{ROMAN[k]}'][1]}</span></div>")
     ki = ''.join(f'<li>{t}</li>' for t in KEY_IDEAS)
-    return (f"<div class='summary'><div class='khead'>{brand()}<h1>{YEAR} Test {P['code']} — <span>Quick answers</span></h1></div>"
-            f"<div class='sec'><div class='sn'>Section I — Multiple choice</div><div class='sd'>{n_mc} marks</div></div><div class='mcgrid'>{grid}</div>"
-            f"<div class='sec'><div class='sn'>Section II — Written answers</div><div class='sd'>{tot-n_mc} marks</div></div><div class='fa'>{''.join(rows)}</div>"
+    mcpart = (f"<div class='sec'><div class='sn'>Section I — Multiple choice</div><div class='sd'>{n_mc} marks</div></div><div class='mcgrid'>{grid}</div>" if n_mc else '')
+    return (f"<div class='summary'><div class='khead'>{brand()}<h1>{tlabel(P)} — <span>Quick answers</span></h1></div>"
+            f"{mcpart}"
+            f"<div class='sec'><div class='sn'>{'Section II — ' if n_mc else ''}Written answers</div><div class='sd'>{tot-n_mc} marks</div></div><div class='fa'>{''.join(rows)}</div>"
             f"<div class='ki'><div class='thead' style='margin:0'>Key ideas to remember</div><ul>{ki}</ul></div></div>")
 
 
@@ -291,11 +309,11 @@ if __name__ == '__main__':
     out = os.path.join(HERE, 'out'); os.makedirs(out, exist_ok=True)
     jobs = []
     for P in spec.PAPERS:
-        base = f"{spec.SLUG}_{P['code']}"
-        label = f"{YEAR} Test {P['code']}"
+        base = spec.SLUG + (f"_{P['code']}" if P.get('code') else '')
+        label = tlabel(P)
         open(f'{out}/{base}.html', 'w').write(paper_html(P, full=True))             # questions + solutions + summary
         jobs += [f'{base}|{label}']
         n_mc, n_sa, tot = totals(P)
-        print(f"Test {P['code']}: {n_mc} MC + {n_sa} written parts = {n_mc + n_sa} items, {tot} marks")
+        print(f"{label}: {n_mc} MC + {n_sa} written parts = {n_mc + n_sa} items, {tot} marks")
     r = subprocess.run(['node', os.path.join(HERE, 'pdf.cjs'), out] + jobs)
     sys.exit(r.returncode)
