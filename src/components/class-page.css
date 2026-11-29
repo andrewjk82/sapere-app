@@ -375,3 +375,15 @@
 .cls-member .cls-hw li { display: flex; flex-wrap: wrap; }
 .cls-member .cls-hw-text { flex: 1; min-width: 120px; }
 .cls-member-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+
+/* Test scores (problem-solving group). */
+.cls-score-card { text-align: left; font: inherit; cursor: pointer; gap: 4px; }
+.cls-score-chart { overflow-x: auto; margin-bottom: 10px; }
+.cls-score-chart text { font-size: 11px; fill: #6b6a85; }
+.cls-score-chart .cls-score-val { font-weight: 800; fill: #3b2d6b; }
+.cls-score-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cls-score-form input { border: 1px solid #dcd9ee; border-radius: 10px; padding: 9px 10px; font: inherit; font-size: 16px; background: #fff; color: inherit; min-width: 0; }
+.cls-score-form input[type="number"] { width: 84px; }
+.cls-score-form .cls-score-title { flex: 1 1 180px; }
+.cls-score-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.cls-score-list li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid #f1f0f8; font-size: 0.86rem; }

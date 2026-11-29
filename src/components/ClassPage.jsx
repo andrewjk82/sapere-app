@@ -8,6 +8,7 @@ import { localCache } from '../services/localCacheService';
 import ClassMonthCalendar from './ClassMonthCalendar';
 import MakeupClasses from './MakeupClasses';
 import ExamMistakesButton from './class/ExamMistakes';
+import ScoreCard from './class/TestScores';
 import { subscribeScheduleSessions, subscribeSessionHistory, resetSessionHistory } from '../services/teacherSessions';
 import WaitingList from './WaitingList';
 import LessonWorkspace from './LessonWorkspace';
@@ -803,6 +804,11 @@ function GroupView({ typeSwitch, lessonNav, openLesson, mistakes, onCheckMistake
             showWho
           />
         </aside>
+      </div>
+
+      <h2 className="cls-members-title">Test scores</h2>
+      <div className="cls-members">
+        {members.map((m) => <ScoreCard key={m.id} student={{ id: m.id, name: m.name }} />)}
       </div>
     </>
   );
