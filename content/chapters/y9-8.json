@@ -8105,6 +8105,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify fully \\((8x^6)^{\\frac{1}{3}} x^{-3}\\), leaving your answer with positive indices.",
+          "options": [
+            "\\(\\dfrac{2}{x}\\)",
+            "\\(\\dfrac{8}{x}\\)",
+            "\\(2x\\)",
+            "\\(\\dfrac{2}{x^5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply power \\(\\dfrac{1}{3}\\) to BOTH \\(8\\) (\\(\\sqrt[3]{8} = 2\\)) and \\(x^6\\) (\\(x^2\\)), then combine \\(x^2 \\times x^{-3} = x^{-1}\\)!",
+          "keyPoints": [
+            {
+              "text": "positive indices",
+              "note": "2x² × x⁻³ = 2x⁻¹ = 2/x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute the fractional index \\(\\dfrac{1}{3}\\) to both \\(8\\) and \\(x^6\\).",
+              "work": "\\(8^{\\frac{1}{3}} \\cdot (x^6)^{\\frac{1}{3}} \\cdot x^{-3} = 2x^2 \\cdot x^{-3}\\)"
+            },
+            {
+              "explain": "Add the indices of \\(x\\): \\(2 + (-3) = -1\\).",
+              "work": "\\(2x^{2 - 3} = 2x^{-1}\\)"
+            },
+            {
+              "explain": "Rewrite with a positive index: \\(2x^{-1} = \\dfrac{2}{x}\\).",
+              "work": "\\(\\dfrac{2}{x}\\)"
+            },
+            {
+              "explain": "Therefore, the simplified expression is \\(\\dfrac{2}{x}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{2}{x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8847,6 +8887,86 @@
             {
               "explain": "Therefore, \\((1000^{-2})^{\\frac{1}{3}} = \\dfrac{1}{100}\\).",
               "work": "\\(\\text{Answer: } \\dfrac{1}{100}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find one quarter of \\(\\left(\\dfrac{4}{9}\\right)^{-\\frac{1}{2}}\\).",
+          "options": [
+            "\\(\\dfrac{3}{8}\\)",
+            "\\(\\dfrac{3}{2}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{9}{16}\\)"
+          ],
+          "answer": 0,
+          "hint": "Flip the fraction to remove the negative index (\\(\\left(\\dfrac{9}{4}\\right)^{1/2} = \\dfrac{3}{2}\\)), then multiply by \\(\\dfrac{1}{4}\\)!",
+          "keyPoints": [
+            {
+              "text": "one quarter",
+              "note": "(1/4) × (9/4)^(1/2) = (1/4) × (3/2) = 3/8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Flip the fraction inside to change the negative index to positive: \\(\\left(\\dfrac{4}{9}\\right)^{-\\frac{1}{2}} = \\left(\\dfrac{9}{4}\\right)^{\\frac{1}{2}}\\).",
+              "work": "\\(\\dfrac{1}{4} \\times \\left(\\dfrac{9}{4}\\right)^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Apply the square root (power \\(\\dfrac{1}{2}\\)): \\(\\sqrt{\\dfrac{9}{4}} = \\dfrac{3}{2}\\).",
+              "work": "\\(\\dfrac{1}{4} \\times \\dfrac{3}{2}\\)"
+            },
+            {
+              "explain": "Multiply the fractions: \\(\\dfrac{1 \\times 3}{4 \\times 2} = \\dfrac{3}{8}\\).",
+              "work": "\\(\\dfrac{3}{8}\\)"
+            },
+            {
+              "explain": "Therefore, the value is \\(\\dfrac{3}{8}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{3}{8}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2f",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Solve for \\(x\\): \\(9\\sqrt{3} = 27^{2x}\\).",
+          "options": [
+            "\\(x = \\dfrac{5}{12}\\)",
+            "\\(x = \\dfrac{5}{6}\\)",
+            "\\(x = \\dfrac{3}{4}\\)",
+            "\\(x = \\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite EVERY term with base \\(3\\): \\(9 = 3^2\\), \\(\\sqrt{3} = 3^{1/2}\\), and \\(27 = 3^3\\), then equate the indices!",
+          "keyPoints": [
+            {
+              "text": "9\\sqrt{3} = 27^{2x}",
+              "note": "3^(5/2) = 3^(6x) → 6x = 5/2 → x = 5/12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express every number as a power of base \\(3\\): \\(9 = 3^2\\), \\(\\sqrt{3} = 3^{\\frac{1}{2}}\\), and \\(27 = 3^3\\).",
+              "work": "\\(3^2 \\times 3^{\\frac{1}{2}} = (3^3)^{2x}\\)"
+            },
+            {
+              "explain": "Simplify each side using index laws: \\(2 + \\dfrac{1}{2} = \\dfrac{5}{2}\\) on the left and \\(3 \\times 2x = 6x\\) on the right.",
+              "work": "\\(3^{\\frac{5}{2}} = 3^{6x}\\)"
+            },
+            {
+              "explain": "Equate the exponents since the bases are equal: \\(6x = \\dfrac{5}{2}\\).",
+              "work": "\\(6x = \\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\): \\(x = \\dfrac{5}{12}\\).",
+              "work": "\\(x = \\dfrac{5}{12}\\)"
             }
           ],
           "timeLimit": 60,
@@ -10062,6 +10182,166 @@
             {
               "explain": "Therefore, the answer is \\(4.50 \\times 10^{-3}\\).",
               "work": "\\(\\text{Answer: } 4.50 \\times 10^{-3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2g1",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How many significant figures are in the number \\(0.0017\\)?",
+          "options": [
+            "\\(2\\)",
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Leading zeros before the first non-zero digit are NEVER significant — start counting at \\(1\\)!",
+          "keyPoints": [
+            {
+              "text": "0.0017",
+              "note": "Leading zeros are not significant; only 1 and 7 count → 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Leading zeros in a decimal (\\(0.00\\)) are placeholders only and do NOT count as significant figures.",
+              "work": "\\(0.00\\mathbf{17}\\)"
+            },
+            {
+              "explain": "Start counting at the first non-zero digit (\\(1\\)) through to the end (\\(7\\)).",
+              "work": "\\(1, \\; 7 \\implies 2\\text{ significant figures}\\)"
+            },
+            {
+              "explain": "Check in scientific notation: \\(1.7 \\times 10^{-3}\\) clearly has \\(2\\) significant digits.",
+              "work": "\\(1.7 \\times 10^{-3}\\)"
+            },
+            {
+              "explain": "Therefore, \\(0.0017\\) has \\(2\\) significant figures.",
+              "work": "\\(\\text{Answer: } 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2g2",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "How many significant figures are in the number \\(1.705\\)?",
+          "options": [
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(2\\)",
+            "\\(5\\)"
+          ],
+          "answer": 1,
+          "hint": "Any zero SANDWICHED between non-zero digits (here between \\(7\\) and \\(5\\)) ALWAYS counts as significant!",
+          "keyPoints": [
+            {
+              "text": "1.705",
+              "note": "Captive zero between 7 and 5 is significant → 4 sig figs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "All non-zero digits (\\(1, 7, 5\\)) are significant.",
+              "work": "\\(\\mathbf{1}.\\mathbf{7}0\\mathbf{5}\\)"
+            },
+            {
+              "explain": "Zeros located between non-zero digits (captive zeros) are ALWAYS significant.",
+              "work": "\\(0 \\text{ between } 7 \\text{ and } 5 \\text{ is significant}\\)"
+            },
+            {
+              "explain": "Count all significant digits: \\(1, 7, 0, 5\\) → \\(4\\) significant figures.",
+              "work": "\\(4\\text{ significant figures}\\)"
+            },
+            {
+              "explain": "Therefore, \\(1.705\\) has \\(4\\) significant figures.",
+              "work": "\\(\\text{Answer: } 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2g3",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "How many significant figures can the whole number \\(700\\) (written without a decimal point) have?",
+          "options": [
+            "\\(1, 2,\\) or \\(3\\) (ambiguous trailing zeros)",
+            "Strictly \\(3\\) only",
+            "Strictly \\(2\\) only",
+            "\\(0\\)"
+          ],
+          "answer": 0,
+          "hint": "Trailing zeros in a whole number with NO decimal point may be placeholders or measured digits — so \\(700\\) could be rounded to \\(1, 2,\\) or \\(3\\) sig figs!",
+          "keyPoints": [
+            {
+              "text": "700",
+              "note": "Trailing zeros without a decimal point are ambiguous: 1, 2, or 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Trailing zeros in a whole number without a decimal point are ambiguous without context or scientific notation.",
+              "work": "\\(7 \\times 10^2 \\; (1), \\; 7.0 \\times 10^2 \\; (2), \\; 7.00 \\times 10^2 \\; (3)\\)"
+            },
+            {
+              "explain": "If rounded to the nearest hundred, \\(700\\) has \\(1\\) sig fig; to the nearest ten, \\(2\\); to the nearest unit, \\(3\\).",
+              "work": "\\(1, 2, \\text{ or } 3\\text{ significant figures}\\)"
+            },
+            {
+              "explain": "This matches the official marking key accepting \\(1, 2,\\) or \\(3\\).",
+              "work": "\\(1, 2, \\text{ or } 3\\)"
+            },
+            {
+              "explain": "Therefore, \\(700\\) can have \\(1, 2,\\) or \\(3\\) significant figures.",
+              "work": "\\(\\text{Answer: } 1, 2, \\text{ or } 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2h",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Express the value of \\(xy^n\\) in scientific notation, where \\(x = 5.5 \\times 10^3\\), \\(y = 4 \\times 10^{-2}\\), and \\(n = 3\\).",
+          "options": [
+            "\\(3.52 \\times 10^{-1}\\)",
+            "\\(3.52 \\times 10^1\\)",
+            "\\(3.52 \\times 10^{-2}\\)",
+            "\\(6.6 \\times 10^1\\)"
+          ],
+          "answer": 0,
+          "hint": "Cube \\(y\\) first: \\((4 \\times 10^{-2})^3 = 64 \\times 10^{-6}\\), then multiply by \\(5.5 \\times 10^3\\) and adjust into \\(a \\times 10^k\\) with \\(1 \\le a < 10\\)!",
+          "keyPoints": [
+            {
+              "text": "xy^n",
+              "note": "(5.5×10³)(64×10⁻⁶) = 352×10⁻³ = 0.352 = 3.52×10⁻¹."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cube \\(y\\) first: \\((4 \\times 10^{-2})^3 = 4^3 \\times 10^{-6} = 64 \\times 10^{-6}\\).",
+              "work": "\\(y^3 = 64 \\times 10^{-6}\\)"
+            },
+            {
+              "explain": "Multiply by \\(x = 5.5 \\times 10^3\\): \\(5.5 \\times 64 = 352\\), and \\(10^3 \\times 10^{-6} = 10^{-3}\\).",
+              "work": "\\(xy^3 = 352 \\times 10^{-3} = 0.352\\)"
+            },
+            {
+              "explain": "Rewrite \\(0.352\\) in scientific notation (shift decimal \\(1\\) place right): \\(3.52 \\times 10^{-1}\\).",
+              "work": "\\(0.352 = 3.52 \\times 10^{-1}\\)"
+            },
+            {
+              "explain": "Therefore, \\(xy^n = 3.52 \\times 10^{-1}\\).",
+              "work": "\\(\\text{Answer: } 3.52 \\times 10^{-1}\\)"
             }
           ],
           "timeLimit": 60,

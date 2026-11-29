@@ -1107,6 +1107,212 @@
             "\\(\\frac{4}{7}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the acute angle \\(\\theta\\) given \\(\\sin 2\\theta = \\cos 40^\\circ\\).",
+          "options": [
+            "\\(\\theta = 25^\\circ\\)",
+            "\\(\\theta = 50^\\circ\\)",
+            "\\(\\theta = 20^\\circ\\)",
+            "\\(\\theta = 70^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Use complementary angles: \\(\\sin A = \\cos(90^\\circ - A)\\), so \\(2\\theta + 40^\\circ = 90^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sin 2\\theta = \\cos 40^\\circ",
+              "note": "Complementary angles: 2θ + 40° = 90° → 2θ = 50° → θ = 25°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the complementary angle identity \\(\\cos 40^\\circ = \\sin(90^\\circ - 40^\\circ) = \\sin 50^\\circ\\).",
+              "work": "\\(\\sin 2\\theta = \\sin 50^\\circ\\)"
+            },
+            {
+              "explain": "Equate the acute angles: \\(2\\theta = 50^\\circ\\).",
+              "work": "\\(2\\theta = 50^\\circ\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\): \\(\\theta = 25^\\circ\\).",
+              "work": "\\(\\theta = 25^\\circ\\)"
+            },
+            {
+              "explain": "Check: \\(\\sin 50^\\circ = \\cos 40^\\circ\\). Exact!",
+              "work": "\\(\\text{Answer: } \\theta = 25^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the value of \\(y\\) to one decimal place in the right-angled triangle shown.",
+          "options": [
+            "\\(y = 28.6\\)",
+            "\\(y = 8.9\\)",
+            "\\(y = 19.3\\)",
+            "\\(y = 23.7\\)"
+          ],
+          "answer": 0,
+          "hint": "Relative to \\(34^\\circ\\), \\(16\\) is OPPOSITE and \\(y\\) is HYPOTENUSE → use \\(\\sin 34^\\circ = \\dfrac{16}{y}\\), so \\(y = \\dfrac{16}{\\sin 34^\\circ}\\)!",
+          "keyPoints": [
+            {
+              "text": "value of \\(y\\)",
+              "note": "sin 34° = 16 / y → y = 16 / sin 34° ≈ 28.6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the sides relative to \\(34^\\circ\\): \\(16\\) is Opposite (red) and \\(y\\) is Hypotenuse (blue), so choose Sine (SOH).",
+              "work": "\\(\\sin 34^\\circ = \\dfrac{16}{y}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 156\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"156\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 46.0 32.0 L 76.4 47.2 A 34 34 0 0 0 80.0 32.0 Z\" fill=\"#3b82f6\" fill-opacity=\"0.32\"/><path d=\"M 76.4 47.2 A 34 34 0 0 0 80.0 32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"46,32 198,32 198,108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"186\" y=\"32\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"32\" x2=\"198\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"46\" y1=\"32\" x2=\"198\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"102\" y=\"48\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">34°</text><text x=\"208\" y=\"74\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\">16</text><text x=\"110\" y=\"88\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#2563eb\">y</text><text x=\"130\" y=\"149\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">Opp = 16 (red), Hyp = y (blue) → y = 16 / sin 34° ≈ 28.6</text></svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to make \\(y\\) the subject (swap \\(y\\) and \\(\\sin 34^\\circ\\)).",
+              "work": "\\(y = \\dfrac{16}{\\sin 34^\\circ}\\)"
+            },
+            {
+              "explain": "Evaluate on a calculator: \\(16 \\div 0.55919\\ldots \\approx 28.6126\\ldots\\).",
+              "work": "\\(y \\approx 28.61\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: \\(y = 28.6\\).",
+              "work": "\\(\\text{Answer: } y = 28.6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"130\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><path d=\"M 46.0 32.0 L 76.4 47.2 A 34 34 0 0 0 80.0 32.0 Z\" fill=\"#3b82f6\" fill-opacity=\"0.18\"/><path d=\"M 76.4 47.2 A 34 34 0 0 0 80.0 32.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"46,32 198,32 198,108\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"186\" y=\"32\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"102\" y=\"48\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1d4ed8\">34°</text><text x=\"208\" y=\"74\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">16</text><text x=\"110\" y=\"88\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0f172a\">y</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5di",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the exact value of \\(\\sin 135^\\circ\\).",
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{2}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{2}}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(135^\\circ\\) is in Quadrant 2 (where sine is POSITIVE) with reference angle \\(180^\\circ - 135^\\circ = 45^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sin 135^\\circ",
+              "note": "Q2 (+), ref angle 45° → sin 135° = +sin 45° = 1/√2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(135^\\circ\\) in Quadrant 2, where \\(\\sin\\) is positive (ASTC rule).",
+              "work": "\\(135^\\circ \\in \\text{Q2} \\implies \\sin 135^\\circ > 0\\)"
+            },
+            {
+              "explain": "Find the related acute angle: \\(180^\\circ - 135^\\circ = 45^\\circ\\).",
+              "work": "\\(\\sin 135^\\circ = +\\sin 45^\\circ\\)"
+            },
+            {
+              "explain": "Recall the exact value \\(\\sin 45^\\circ = \\dfrac{1}{\\sqrt{2}}\\) (or \\(\\dfrac{\\sqrt{2}}{2}\\)).",
+              "work": "\\(\\sin 45^\\circ = \\dfrac{1}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\sin 135^\\circ = \\dfrac{1}{\\sqrt{2}}\\).",
+              "work": "\\(\\text{Answer: } \\dfrac{1}{\\sqrt{2}}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5dii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the exact value of \\(\\tan 660^\\circ\\).",
+          "options": [
+            "\\(-\\sqrt{3}\\)",
+            "\\(\\sqrt{3}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{3}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{3}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract a full revolution \\(360^\\circ\\): \\(660^\\circ - 360^\\circ = 300^\\circ\\) (Quadrant 4, where tangent is NEGATIVE, reference angle \\(60^\\circ\\))!",
+          "keyPoints": [
+            {
+              "text": "\\tan 660^\\circ",
+              "note": "660° − 360° = 300° (Q4, −) → −tan 60° = −√3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(360^\\circ\\) to find the coterminal angle between \\(0^\\circ\\) and \\(360^\\circ\\): \\(660^\\circ - 360^\\circ = 300^\\circ\\).",
+              "work": "\\(\\tan 660^\\circ = \\tan 300^\\circ\\)"
+            },
+            {
+              "explain": "\\(300^\\circ\\) lies in Quadrant 4 (where tangent is negative) with reference angle \\(360^\\circ - 300^\\circ = 60^\\circ\\).",
+              "work": "\\(\\tan 300^\\circ = -\\tan 60^\\circ\\)"
+            },
+            {
+              "explain": "Substitute the exact value \\(\\tan 60^\\circ = \\sqrt{3}\\).",
+              "work": "\\(-\\tan 60^\\circ = -\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\tan 660^\\circ = -\\sqrt{3}\\).",
+              "work": "\\(\\text{Answer: } -\\sqrt{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5e",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "If \\(\\sin\\theta = \\dfrac{5}{12}\\) and \\(\\cos\\theta < 0\\), find the exact value of \\(\\tan\\theta\\).",
+          "options": [
+            "\\(-\\dfrac{5}{\\sqrt{119}}\\)",
+            "\\(\\dfrac{5}{\\sqrt{119}}\\)",
+            "\\(-\\dfrac{5}{13}\\)",
+            "\\(-\\dfrac{\\sqrt{119}}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(\\sin\\theta > 0\\) and \\(\\cos\\theta < 0\\), \\(\\theta\\) is in Quadrant 2 (so \\(\\tan\\theta < 0\\))! Find the adjacent side using Pythagoras: \\(\\sqrt{12^2 - 5^2} = \\sqrt{119}\\)!",
+          "keyPoints": [
+            {
+              "text": "\\cos\\theta < 0",
+              "note": "Q2 (tan < 0), adj = √(12² − 5²) = √119 → tan θ = −5/√119."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the quadrant: \\(\\sin\\theta > 0\\) and \\(\\cos\\theta < 0\\) puts \\(\\theta\\) in Quadrant 2, where \\(\\tan\\theta\\) is NEGATIVE.",
+              "work": "\\(\\theta \\in \\text{Q2} \\implies \\tan\\theta < 0\\)"
+            },
+            {
+              "explain": "In a reference right triangle with opposite \\(= 5\\) and hypotenuse \\(= 12\\), find the adjacent side using Pythagoras.",
+              "work": "\\(\\text{adj} = \\sqrt{12^2 - 5^2} = \\sqrt{144 - 25} = \\sqrt{119}\\)"
+            },
+            {
+              "explain": "Write \\(\\tan\\theta = -\\dfrac{\\text{opp}}{\\text{adj}}\\) with the negative Quadrant 2 sign.",
+              "work": "\\(\\tan\\theta = -\\dfrac{5}{\\sqrt{119}}\\)"
+            },
+            {
+              "explain": "Therefore, the exact value is \\(-\\dfrac{5}{\\sqrt{119}}\\) (or \\(-\\dfrac{5\\sqrt{119}}{119}\\)).",
+              "work": "\\(\\text{Answer: } -\\dfrac{5}{\\sqrt{119}}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1539,6 +1745,46 @@
             "\\(17^\\circ 21\\prime\\)"
           ],
           "answer": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "If \\(\\tan\\theta = 2.1\\) and \\(\\theta\\) is an acute angle, find \\(\\theta\\) to the nearest minute.",
+          "options": [
+            "\\(64^\\circ 32'\\)",
+            "\\(64^\\circ 33'\\)",
+            "\\(64^\\circ 54'\\)",
+            "\\(25^\\circ 28'\\)"
+          ],
+          "answer": 0,
+          "hint": "Take \\(\\tan^{-1}(2.1) \\approx 64.5367^\\circ\\), then multiply the decimal part \\(0.5367 \\times 60\\) to convert to minutes!",
+          "keyPoints": [
+            {
+              "text": "nearest minute",
+              "note": "tan⁻¹(2.1) = 64.5367° = 64° 32.2' ≈ 64° 32'."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the inverse tangent of \\(2.1\\) on a calculator in degree mode.",
+              "work": "\\(\\theta = \\tan^{-1}(2.1) \\approx 64.53665^\\circ\\)"
+            },
+            {
+              "explain": "Multiply the fractional degree part by \\(60\\) to convert to minutes: \\(0.53665 \\times 60 \\approx 32.20'\\).",
+              "work": "\\(0.53665 \\times 60' \\approx 32.20'\\)"
+            },
+            {
+              "explain": "Round to the nearest minute (\\(0.20 < 0.5\\)): \\(32'\\).",
+              "work": "\\(\\theta \\approx 64^\\circ 32'\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\theta = 64^\\circ 32'\\) to the nearest minute.",
+              "work": "\\(\\text{Answer: } 64^\\circ 32'\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2871,6 +3117,98 @@
             "part": "3(b)",
             "marks": 2,
             "origin": "exam-import"
+          }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5fii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Terry cycles on a bearing of \\(125^\\circ\\) for \\(43\\text{ km}\\) while John cycles on a bearing of \\(035^\\circ\\) from the same starting point \\(O\\). Find the size of \\(\\angle TOJ\\).",
+          "options": [
+            "\\(90^\\circ\\)",
+            "\\(80^\\circ\\)",
+            "\\(160^\\circ\\)",
+            "\\(55^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Both bearings are measured clockwise from North \\(ON\\) — simply subtract the smaller bearing (\\(035^\\circ\\)) from the larger bearing (\\(125^\\circ\\))!",
+          "keyPoints": [
+            {
+              "text": "\\angle TOJ",
+              "note": "125° − 35° = 90°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Both bearings are measured clockwise from the North ray \\(ON\\): \\(\\angle NOJ = 35^\\circ\\) and \\(\\angle NOT = 125^\\circ\\).",
+              "work": "\\(\\angle NOJ = 35^\\circ, \\quad \\angle NOT = 125^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"164\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"34\" y1=\"96\" x2=\"210\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">N</text><path d=\"M 110.0 96.0 L 123.8 76.3 A 24 24 0 0 0 110.0 72.0 Z\" fill=\"#3b82f6\" fill-opacity=\"0.28\"/><path d=\"M 123.8 76.3 A 24 24 0 0 0 110.0 72.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 110.0 96.0 L 128.0 108.6 A 22 22 0 0 0 122.6 78.0 Z\" fill=\"#10b981\" fill-opacity=\"0.25\"/><path d=\"M 128.0 108.6 A 22 22 0 0 0 122.6 78.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"152.4\" y2=\"35.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"152.6\" y2=\"125.8\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">O</text><text x=\"158.4\" y=\"33.4\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">J</text><text x=\"158.6\" y=\"135.8\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">T</text><text x=\"126\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">43 km</text><text x=\"136\" y=\"88\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">90°</text><text x=\"130\" y=\"203\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">∠TOJ = 125° − 35° = 90° (right angle!)</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the smaller bearing from the larger bearing to find the angle between the two paths.",
+              "work": "\\(\\angle TOJ = 125^\\circ - 35^\\circ\\)"
+            },
+            {
+              "explain": "Calculate: \\(125^\\circ - 35^\\circ = 90^\\circ\\).",
+              "work": "\\(\\angle TOJ = 90^\\circ\\)"
+            },
+            {
+              "explain": "Therefore, \\(\\angle TOJ = 90^\\circ\\).",
+              "work": "\\(\\text{Answer: } 90^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 184\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"164\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"34\" y1=\"96\" x2=\"210\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">N</text><line x1=\"110\" y1=\"96\" x2=\"152.4\" y2=\"35.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"152.6\" y2=\"125.8\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">O</text><text x=\"158.4\" y=\"33.4\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">J</text><text x=\"158.6\" y=\"135.8\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">T</text><text x=\"126\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">43 km</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q5fiii",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Terry cycles on a bearing of \\(125^\\circ\\) for \\(43\\text{ km}\\) from \\(O\\) to \\(T\\), while John cycles on a bearing of \\(035^\\circ\\) from \\(O\\) to \\(J\\) (so \\(\\angle TOJ = 90^\\circ\\)). How far must John travel so that he is directly north of Terry? (Give your answer to \\(1\\) decimal place.)",
+          "options": [
+            "\\(61.4\\text{ km}\\)",
+            "\\(30.1\\text{ km}\\)",
+            "\\(52.5\\text{ km}\\)",
+            "\\(75.0\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(JT\\) runs North–South (parallel to \\(ON\\)), alternate angles give \\(\\angle OJT = 35^\\circ\\) and \\(\\angle OTJ = 55^\\circ\\) in right-angled \\(\\triangle TOJ\\)! Use \\(\\tan 55^\\circ = \\dfrac{x}{43}\\)!",
+          "keyPoints": [
+            {
+              "text": "directly north of Terry",
+              "note": "Right ΔTOJ with ∠OTJ = 55° → x = 43 tan 55° ≈ 61.4 km."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(J\\) is directly north of \\(T\\), line \\(JT\\) is parallel to the North line \\(ON\\). By alternate angles, \\(\\angle OJT = \\angle NOJ = 35^\\circ\\), so \\(\\angle OTJ = 90^\\circ - 35^\\circ = 55^\\circ\\).",
+              "work": "\\(\\angle OJT = 35^\\circ, \\quad \\angle OTJ = 55^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"210\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"164\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"34\" y1=\"96\" x2=\"210\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">N</text><path d=\"M 110.0 96.0 L 123.8 76.3 A 24 24 0 0 0 110.0 72.0 Z\" fill=\"#3b82f6\" fill-opacity=\"0.28\"/><path d=\"M 123.8 76.3 A 24 24 0 0 0 110.0 72.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M 110.0 96.0 L 128.0 108.6 A 22 22 0 0 0 122.6 78.0 Z\" fill=\"#10b981\" fill-opacity=\"0.25\"/><path d=\"M 128.0 108.6 A 22 22 0 0 0 122.6 78.0\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"152.4\" y1=\"35.4\" x2=\"152.6\" y2=\"125.8\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><text x=\"160.6\" y=\"86\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">North–South</text><line x1=\"110\" y1=\"96\" x2=\"152.4\" y2=\"35.4\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"152.6\" y2=\"125.8\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">O</text><text x=\"158.4\" y=\"33.4\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">J</text><text x=\"158.6\" y=\"135.8\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">T</text><text x=\"126\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">43 km</text><text x=\"122\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">x</text><text x=\"130\" y=\"203\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">In right ΔTOJ: tan 55° = x / 43 → x ≈ 61.4 km</text></svg>"
+              }
+            },
+            {
+              "explain": "In right-angled \\(\\triangle TOJ\\), let \\(x = OJ\\) (opposite \\(55^\\circ\\)) and \\(OT = 43\\text{ km}\\) (adjacent to \\(55^\\circ\\)).",
+              "work": "\\(\\tan 55^\\circ = \\dfrac{x}{43}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(43\\): \\(x = 43 \\tan 55^\\circ \\approx 61.410\\ldots\\text{ km}\\).",
+              "work": "\\(x = 43 \\tan 55^\\circ \\approx 61.41\\text{ km}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place: \\(61.4\\text{ km}\\).",
+              "work": "\\(\\text{Answer: } 61.4\\text{ km}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 184\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"164\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"34\" y1=\"96\" x2=\"210\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">N</text><line x1=\"110\" y1=\"96\" x2=\"152.4\" y2=\"35.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"152.6\" y2=\"125.8\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">O</text><text x=\"158.4\" y=\"33.4\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">J</text><text x=\"158.6\" y=\"135.8\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">T</text><text x=\"126\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">43 km</text></svg>"
           }
         }
       ]

@@ -194,6 +194,144 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q8ai",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "The times (in seconds) for a \\(200\\text{ m}\\) swim are shown in the stem-and-leaf plot. Find the median time.",
+          "options": [
+            "\\(72\\text{ s}\\)",
+            "\\(73\\text{ s}\\)",
+            "\\(70\\text{ s}\\)",
+            "\\(72.5\\text{ s}\\)"
+          ],
+          "answer": 0,
+          "hint": "Count all \\(15\\) leaves! For \\(n = 15\\), the median is the \\(\\dfrac{15 + 1}{2} = 8\\text{th}\\) ordered value!",
+          "keyPoints": [
+            {
+              "text": "median time",
+              "note": "15 values → 8th value is 72 s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the total number of leaves: \\(1 + 5 + 6 + 3 = 15\\) times.",
+              "work": "\\(n = 15 \\implies \\text{Median position} = \\dfrac{15 + 1}{2} = 8\\text{th}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 168\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"58\" y=\"24\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Stem</text><text x=\"82\" y=\"24\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Leaf</text><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"58\" y=\"46\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">5</text><text x=\"86\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">6</text><text x=\"86\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><text x=\"108\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">5</text><text x=\"152\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">8</text><text x=\"174\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">7</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><circle cx=\"108\" cy=\"89.5\" r=\"9\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"108\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#b91c1c\">2</text><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"174\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">7</text><text x=\"196\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">8</text><text x=\"86\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"125\" y=\"161\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">8th ordered value = 72 s (highlighted)</text></svg>"
+              }
+            },
+            {
+              "explain": "Count along the ordered leaves: row 5 has \\(1\\) (1st), row 6 has \\(5\\) (2nd–6th), so the 7th is \\(70\\) and the 8th is \\(72\\).",
+              "work": "\\(\\text{7th} = 70, \\quad \\text{8th} = 72\\)"
+            },
+            {
+              "explain": "Verify: there are \\(7\\) values below \\(72\\) and \\(7\\) values above \\(72\\).",
+              "work": "\\(\\text{Median} = 72\\text{ s}\\)"
+            },
+            {
+              "explain": "Therefore, the median time is \\(72\\text{ s}\\).",
+              "work": "\\(\\text{Answer: } 72\\text{ s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 142\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"58\" y=\"24\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Stem</text><text x=\"82\" y=\"24\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Leaf</text><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"58\" y=\"46\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">5</text><text x=\"86\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">6</text><text x=\"86\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><text x=\"108\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">5</text><text x=\"152\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">8</text><text x=\"174\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">7</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"108\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"174\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">7</text><text x=\"196\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">8</text><text x=\"86\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q8aii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "From the \\(200\\text{ m}\\) swim stem-and-leaf plot shown, find the mode.",
+          "options": [
+            "\\(84\\text{ s}\\)",
+            "\\(72\\text{ s}\\)",
+            "\\(4\\text{ s}\\)",
+            "\\(86\\text{ s}\\)"
+          ],
+          "answer": 0,
+          "hint": "Look for a repeated leaf digit in the SAME row — remember to combine the stem \\(8\\) and leaf \\(4\\) to read \\(84\\) (not \\(4\\))!",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "84 appears twice in row 8 → Mode = 84 s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan each row for repeated leaves: in stem \\(8\\), leaf \\(4\\) appears twice (\\(84, 84\\)), while every other value appears once.",
+              "work": "\\(8 \\mid 4 \\text{ appears twice} \\implies 84\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 168\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"58\" y=\"24\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Stem</text><text x=\"82\" y=\"24\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Leaf</text><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"58\" y=\"46\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">5</text><text x=\"86\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">6</text><text x=\"86\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><text x=\"108\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">5</text><text x=\"152\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">8</text><text x=\"174\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">7</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"108\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"174\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">7</text><text x=\"196\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">8</text><circle cx=\"86\" cy=\"113.5\" r=\"9\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"86\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#b91c1c\">4</text><circle cx=\"108\" cy=\"113.5\" r=\"9\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#b91c1c\">4</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"125\" y=\"161\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">84 s appears twice (most frequent) → Mode = 84 s</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine stem \\(8\\) and leaf \\(4\\) to read \\(84\\text{ s}\\).",
+              "work": "\\(\\text{Mode} = 84\\text{ s}\\)"
+            },
+            {
+              "explain": "Confirm no other value repeats.",
+              "work": "\\(\\text{Mode} = 84\\text{ s}\\)"
+            },
+            {
+              "explain": "Therefore, the mode is \\(84\\text{ s}\\).",
+              "work": "\\(\\text{Answer: } 84\\text{ s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 142\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"58\" y=\"24\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Stem</text><text x=\"82\" y=\"24\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Leaf</text><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"58\" y=\"46\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">5</text><text x=\"86\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">6</text><text x=\"86\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><text x=\"108\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">5</text><text x=\"152\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">8</text><text x=\"174\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">7</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"108\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"174\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">7</text><text x=\"196\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">8</text><text x=\"86\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text></svg>"
+          }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q8aiii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "From the \\(200\\text{ m}\\) swim stem-and-leaf plot shown (\\(15\\) times), find the interquartile range (IQR).",
+          "options": [
+            "\\(14\\text{ s}\\)",
+            "\\(13\\text{ s}\\)",
+            "\\(33\\text{ s}\\)",
+            "\\(15\\text{ s}\\)"
+          ],
+          "answer": 0,
+          "hint": "Excluding the median (\\(72\\)), split into a lower half of \\(7\\) values (middle = 4th = \\(Q_1 = 65\\)) and an upper half of \\(7\\) values (middle = 12th = \\(Q_3 = 79\\)), then compute \\(Q_3 - Q_1\\)!",
+          "keyPoints": [
+            {
+              "text": "interquartile range",
+              "note": "Q1 = 65, Q3 = 79 → IQR = 79 − 65 = 14 s."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Remove the median (8th value, \\(72\\)) to leave \\(7\\) values in the lower half (\\(53, 61, 62, 65, 68, 69, 70\\)) and \\(7\\) in the upper half (\\(73, 76, 77, 79, 84, 84, 86\\)).",
+              "work": "\\(Q_1 = 65, \\quad Q_3 = 79\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 168\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"168\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"58\" y=\"24\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Stem</text><text x=\"82\" y=\"24\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Leaf</text><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"58\" y=\"46\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">5</text><text x=\"86\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">6</text><text x=\"86\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><text x=\"108\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><circle cx=\"130\" cy=\"65.5\" r=\"9\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"130\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#b91c1c\">5</text><text x=\"152\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">8</text><text x=\"174\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">7</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"108\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"174\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">7</text><circle cx=\"196\" cy=\"89.5\" r=\"9\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"196\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#b91c1c\">9</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">8</text><text x=\"86\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"125\" y=\"161\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369a1\">Q₁ = 65 (4th), Q₃ = 79 (12th) → IQR = 79 − 65 = 14 s</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(Q_1\\) (middle of lower 7 values = 4th value): \\(65\\). Find \\(Q_3\\) (middle of upper 7 values = 12th value): \\(79\\).",
+              "work": "\\(Q_1 = 65, \\quad Q_3 = 79\\)"
+            },
+            {
+              "explain": "Subtract \\(Q_1\\) from \\(Q_3\\): \\(\\text{IQR} = 79 - 65 = 14\\).",
+              "work": "\\(\\text{IQR} = 79 - 65 = 14\\text{ s}\\)"
+            },
+            {
+              "explain": "Therefore, the interquartile range is \\(14\\text{ s}\\).",
+              "work": "\\(\\text{Answer: } 14\\text{ s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 142\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"142\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><text x=\"58\" y=\"24\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Stem</text><text x=\"82\" y=\"24\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">Leaf</text><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"58\" y=\"46\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">5</text><text x=\"86\" y=\"46\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"58\" y=\"70\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">6</text><text x=\"86\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">1</text><text x=\"108\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">5</text><text x=\"152\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">8</text><text x=\"174\" y=\"70\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">7</text><text x=\"86\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">0</text><text x=\"108\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">2</text><text x=\"130\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">3</text><text x=\"152\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text><text x=\"174\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">7</text><text x=\"196\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">9</text><text x=\"58\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"700\">8</text><text x=\"86\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"108\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">4</text><text x=\"130\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13.5\" font-weight=\"400\" fill=\"#0f172a\">6</text></svg>"
+          }
         }
       ]
     },
@@ -1690,6 +1828,126 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q8bi",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "A grouped frequency table has classes \\(41\\text{–}50, 51\\text{–}60, 61\\text{–}70, 71\\text{–}80, 81\\text{–}90, 91\\text{–}100\\) with frequencies \\(5, 0, 12, 10, 9, 4\\). What are the cumulative frequencies in order?",
+          "options": [
+            "\\(5, \\; 5, \\; 17, \\; 27, \\; 36, \\; 40\\)",
+            "\\(5, \\; 0, \\; 17, \\; 27, \\; 36, \\; 40\\)",
+            "\\(5, \\; 5, \\; 12, \\; 22, \\; 31, \\; 35\\)",
+            "\\(5, \\; 5, \\; 17, \\; 28, \\; 36, \\; 40\\)"
+          ],
+          "answer": 0,
+          "hint": "Keep a running total by adding each class's frequency to the previous cumulative frequency (notice \\(5 + 0 = 5\\), NOT \\(0\\)!)!",
+          "keyPoints": [
+            {
+              "text": "cumulative frequencies",
+              "note": "Running total: 5, 5, 17, 27, 36, 40."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the first frequency: \\(5\\), then add the second (\\(0\\)): \\(5 + 0 = 5\\).",
+              "work": "\\(5, \\quad 5 + 0 = 5\\)"
+            },
+            {
+              "explain": "Continue adding: \\(5 + 12 = 17\\), then \\(17 + 10 = 27\\).",
+              "work": "\\(17, \\quad 27\\)"
+            },
+            {
+              "explain": "Finish the last two classes: \\(27 + 9 = 36\\), then \\(36 + 4 = 40\\).",
+              "work": "\\(36, \\quad 40\\)"
+            },
+            {
+              "explain": "Therefore, the cumulative frequencies are \\(5, 5, 17, 27, 36, 40\\).",
+              "work": "\\(5, \\; 5, \\; 17, \\; 27, \\; 36, \\; 40\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q8bii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "In the grouped frequency table (classes \\(41\\text{–}50\\) to \\(91\\text{–}100\\), cumulative frequencies \\(5, 5, 17, 27, 36, 40\\)), find the median class.",
+          "options": [
+            "\\(71\\text{–}80\\)",
+            "\\(61\\text{–}70\\)",
+            "\\(81\\text{–}90\\)",
+            "\\(51\\text{–}60\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(40\\) scores in total, the median sits between the \\(20\\text{th}\\) and \\(21\\text{st}\\) values — which class's cumulative frequency first passes \\(20\\)?",
+          "keyPoints": [
+            {
+              "text": "median class",
+              "note": "20th & 21st scores fall between CF 17 and CF 27 → class 71–80."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Total frequency is \\(N = 40\\), so the median lies at the \\(20\\text{th}\\) and \\(21\\text{st}\\) scores.",
+              "work": "\\(\\text{Median position} = \\dfrac{40 + 1}{2} = 20.5\\)"
+            },
+            {
+              "explain": "Check cumulative frequencies: up to \\(61\\text{–}70\\) covers scores \\(1\\) to \\(17\\); class \\(71\\text{–}80\\) covers scores \\(18\\) to \\(27\\).",
+              "work": "\\(17 < 20.5 \\le 27\\)"
+            },
+            {
+              "explain": "Both the \\(20\\text{th}\\) and \\(21\\text{st}\\) scores fall inside \\(71\\text{–}80\\).",
+              "work": "\\(\\text{Median class} = 71\\text{–}80\\)"
+            },
+            {
+              "explain": "Therefore, the median class is \\(71\\text{–}80\\).",
+              "work": "\\(\\text{Answer: } 71\\text{–}80\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q8biii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "For the grouped frequency table (classes \\(41\\text{–}50, 51\\text{–}60, 61\\text{–}70, 71\\text{–}80, 81\\text{–}90, 91\\text{–}100\\) with frequencies \\(5, 0, 12, 10, 9, 4\\)), find the mean using class centres.",
+          "options": [
+            "\\(73\\)",
+            "\\(72.5\\)",
+            "\\(74\\)",
+            "\\(70.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Use class centres \\(45.5, 55.5, 65.5, 75.5, 85.5, 95.5\\), multiply each by its frequency, sum (\\(\\sum fx = 2920\\)), and divide by \\(40\\)!",
+          "keyPoints": [
+            {
+              "text": "find the mean",
+              "note": "Σ(f × cc) = 2920; Mean = 2920 ÷ 40 = 73."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find each class centre (midpoint): \\(45.5, \\; 55.5, \\; 65.5, \\; 75.5, \\; 85.5, \\; 95.5\\).",
+              "work": "\\(\\text{cc} = 45.5, 55.5, 65.5, 75.5, 85.5, 95.5\\)"
+            },
+            {
+              "explain": "Multiply each frequency by its class centre: \\(5(45.5) = 227.5\\), \\(0(55.5) = 0\\), \\(12(65.5) = 786\\), \\(10(75.5) = 755\\), \\(9(85.5) = 769.5\\), \\(4(95.5) = 382\\).",
+              "work": "\\(\\sum (f \\times \\text{cc}) = 227.5 + 0 + 786 + 755 + 769.5 + 382 = 2920\\)"
+            },
+            {
+              "explain": "Divide the total by the sum of frequencies (\\(40\\)): \\(2920 \\div 40 = 73\\).",
+              "work": "\\(\\text{Mean} = \\dfrac{2920}{40} = 73\\)"
+            },
+            {
+              "explain": "Therefore, the mean is \\(73\\).",
+              "work": "\\(\\text{Answer: } 73\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

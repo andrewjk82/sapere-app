@@ -4343,6 +4343,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q1c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Change the subject of the formula to \\(y\\): \\(x = \\dfrac{y}{y + 2}\\).",
+          "options": [
+            "\\(y = \\dfrac{-2x}{x - 1}\\)",
+            "\\(y = \\dfrac{2x}{x - 1}\\)",
+            "\\(y = \\dfrac{2x}{x + 1}\\)",
+            "\\(y = \\dfrac{x - 1}{2x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\((y + 2)\\) to get \\(xy + 2x = y\\), move all \\(y\\) terms to one side, and FACTOR out \\(y\\)!",
+          "keyPoints": [
+            {
+              "text": "subject of the formula to \\(y\\)",
+              "note": "xy + 2x = y → y(x − 1) = −2x → y = −2x/(x − 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\((y + 2)\\) and expand.",
+              "work": "\\(x(y + 2) = y \\implies xy + 2x = y\\)"
+            },
+            {
+              "explain": "Move all \\(y\\) terms to the left and non-\\(y\\) terms to the right.",
+              "work": "\\(xy - y = -2x\\)"
+            },
+            {
+              "explain": "Factor out \\(y\\) on the left-hand side.",
+              "work": "\\(y(x - 1) = -2x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((x - 1)\\): \\(y = \\dfrac{-2x}{x - 1}\\) (equivalently \\(\\dfrac{2x}{1 - x}\\)).",
+              "work": "\\(y = \\dfrac{-2x}{x - 1}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -3962,6 +3962,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3e",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Factorise fully: \\(2m^2 n^2 - 18n^4\\).",
+          "options": [
+            "\\(2n^2(m - 3n)(m + 3n)\\)",
+            "\\(2n^2(m^2 - 9n^2)\\)",
+            "\\(2(mn - 3n^2)(mn + 3n^2)\\)",
+            "\\(2n^2(m - 9n)(m + n)\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the HCF \\(2n^2\\) FIRST (leaving \\(m^2 - 9n^2\\)), then apply difference of two squares!",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "2n²(m² − 9n²) = 2n²(m − 3n)(m + 3n)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Pull out the highest common factor \\(2n^2\\) from both terms.",
+              "work": "\\(2n^2(m^2 - 9n^2)\\)"
+            },
+            {
+              "explain": "Recognise \\(m^2 - 9n^2 = m^2 - (3n)^2\\) as a difference of two squares.",
+              "work": "\\(2n^2(m^2 - (3n)^2)\\)"
+            },
+            {
+              "explain": "Factorise the difference of squares into \\((m - 3n)(m + 3n)\\).",
+              "work": "\\(2n^2(m - 3n)(m + 3n)\\)"
+            },
+            {
+              "explain": "Therefore, the fully factorised expression is \\(2n^2(m - 3n)(m + 3n)\\).",
+              "work": "\\(\\text{Answer: } 2n^2(m - 3n)(m + 3n)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

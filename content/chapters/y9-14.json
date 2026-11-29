@@ -6891,6 +6891,46 @@
             "\\(x=\\frac{19}{3},\\ y=\\frac{19}{2}\\)"
           ],
           "answer": 0
+        },
+        {
+          "id": "nsbhs17-y9-yr-q1d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve the simultaneous equations: \\(2x + 5y = 16\\) and \\(10x - 3y = -4\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{2}, \\; y = 3\\)",
+            "\\(x = 3, \\; y = \\dfrac{1}{2}\\)",
+            "\\(x = -\\dfrac{1}{2}, \\; y = 3\\)",
+            "\\(x = 2, \\; y = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(5\\) to get \\(10x + 25y = 80\\), then subtract the second equation to eliminate \\(x\\)!",
+          "keyPoints": [
+            {
+              "text": "simultaneous equations",
+              "note": "5×(1) − (2) gives 28y = 84 → y = 3 → x = 1/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply equation (1) by \\(5\\) so the \\(x\\)-coefficients match: \\(10x + 25y = 80\\).",
+              "work": "\\(10x + 25y = 80 \\quad (3)\\)"
+            },
+            {
+              "explain": "Subtract equation (2) (\\(10x - 3y = -4\\)) from equation (3): \\(25y - (-3y) = 80 - (-4)\\).",
+              "work": "\\(28y = 84 \\implies y = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 3\\) back into equation (1): \\(2x + 5(3) = 16 \\implies 2x = 1 \\implies x = \\dfrac{1}{2}\\).",
+              "work": "\\(2x + 15 = 16 \\implies x = \\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Check in equation (2): \\(10(\\tfrac{1}{2}) - 3(3) = 5 - 9 = -4\\). Exact!",
+              "work": "\\(x = \\dfrac{1}{2}, \\; y = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

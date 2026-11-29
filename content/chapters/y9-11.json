@@ -4696,6 +4696,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q9a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "The midpoint of interval \\(AB\\) is given by \\(M(-3, 4)\\). If \\(A\\) has coordinates \\((6, -2)\\), find the coordinates of \\(B\\).",
+          "options": [
+            "\\((-12, 10)\\)",
+            "\\((1.5, 1)\\)",
+            "\\((-12, 6)\\)",
+            "\\((0, 10)\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(\\dfrac{6 + x_2}{2} = -3\\) and \\(\\dfrac{-2 + y_2}{2} = 4\\) and solve for \\(x_2\\) and \\(y_2\\)!",
+          "keyPoints": [
+            {
+              "text": "coordinates of \\(B\\)",
+              "note": "(6+x)/2 = −3 → x = −12; (−2+y)/2 = 4 → y = 10 → B(−12, 10)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the midpoint formula \\(M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)\\) with \\(A(6, -2)\\) and \\(M(-3, 4)\\).",
+              "work": "\\(\\dfrac{6 + x_2}{2} = -3, \\quad \\dfrac{-2 + y_2}{2} = 4\\)"
+            },
+            {
+              "explain": "Solve for \\(x_2\\): multiply by \\(2\\) to get \\(6 + x_2 = -6\\), so \\(x_2 = -12\\).",
+              "work": "\\(6 + x_2 = -6 \\implies x_2 = -12\\)"
+            },
+            {
+              "explain": "Solve for \\(y_2\\): multiply by \\(2\\) to get \\(-2 + y_2 = 8\\), so \\(y_2 = 10\\).",
+              "work": "\\(-2 + y_2 = 8 \\implies y_2 = 10\\)"
+            },
+            {
+              "explain": "Check midpoint of \\((6, -2)\\) and \\((-12, 10)\\): \\((-3, 4)\\). Exact!",
+              "work": "\\(B = (-12, 10)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7158,6 +7198,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q9b",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Find the gradient of the interval joining the points \\((-5, 6)\\) and \\((3, -4)\\).",
+          "options": [
+            "\\(-\\dfrac{5}{4}\\)",
+            "\\(\\dfrac{5}{4}\\)",
+            "\\(-\\dfrac{4}{5}\\)",
+            "\\(-\\dfrac{1}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(m = \\dfrac{y_2 - y_1}{x_2 - x_1} = \\dfrac{-4 - 6}{3 - (-5)}\\) — watch the double negative \\(3 - (-5) = 8\\)!",
+          "keyPoints": [
+            {
+              "text": "gradient of the interval",
+              "note": "(−4 − 6)/(3 − (−5)) = −10/8 = −5/4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\((-5, 6)\\) and \\((3, -4)\\) into the gradient formula \\(m = \\dfrac{y_2 - y_1}{x_2 - x_1}\\).",
+              "work": "\\(m = \\dfrac{-4 - 6}{3 - (-5)}\\)"
+            },
+            {
+              "explain": "Evaluate numerator and denominator: \\(-4 - 6 = -10\\) and \\(3 + 5 = 8\\).",
+              "work": "\\(m = \\dfrac{-10}{8}\\)"
+            },
+            {
+              "explain": "Simplify by dividing top and bottom by \\(2\\): \\(-\\dfrac{5}{4}\\).",
+              "work": "\\(m = -\\dfrac{5}{4}\\)"
+            },
+            {
+              "explain": "Therefore, the gradient is \\(-\\dfrac{5}{4}\\).",
+              "work": "\\(\\text{Answer: } -\\dfrac{5}{4}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12649,6 +12729,46 @@
           "type": "review",
           "manual": true,
           "answer": "Teacher review: a straight line through (0,4) and (−8/3,0), with labelled axes and intercepts."
+        },
+        {
+          "id": "nsbhs17-y9-yr-q9d",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Which description correctly represents the region given by \\(y \\ge 1 - 3x\\) on the Cartesian plane?",
+          "options": [
+            "A solid line through \\((0, 1)\\) and \\(\\left(\\dfrac{1}{3}, 0\\right)\\), shaded ABOVE the line (origin \\((0, 0)\\) NOT included).",
+            "A dashed line through \\((0, 1)\\) and \\(\\left(\\dfrac{1}{3}, 0\\right)\\), shaded ABOVE the line.",
+            "A solid line through \\((0, 1)\\) and \\(\\left(\\dfrac{1}{3}, 0\\right)\\), shaded BELOW the line (origin \\((0, 0)\\) included).",
+            "A solid line through \\((0, -3)\\) and \\((1, 0)\\), shaded ABOVE the line."
+          ],
+          "answer": 0,
+          "hint": "Since the sign is \\(\\ge\\) (inclusive), the boundary line is SOLID! Test the origin \\((0, 0)\\): is \\(0 \\ge 1 - 0\\) true or false?",
+          "keyPoints": [
+            {
+              "text": "y \\ge 1 - 3x",
+              "note": "Solid line through (0,1) & (1/3,0); test (0,0): 0 ≥ 1 false → shade above."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the intercepts of the boundary line \\(y = 1 - 3x\\): \\(x = 0 \\implies y = 1\\) and \\(y = 0 \\implies x = \\dfrac{1}{3}\\).",
+              "work": "\\(y\\text{-int: } (0, 1), \\quad x\\text{-int: } \\left(\\dfrac{1}{3}, 0\\right)\\)"
+            },
+            {
+              "explain": "Because the inequality is \\(\\ge\\) (includes equals), draw a SOLID boundary line.",
+              "work": "\\(\\ge \\implies \\text{solid boundary line}\\)"
+            },
+            {
+              "explain": "Test the origin \\((0, 0)\\) in \\(y \\ge 1 - 3x\\): \\(0 \\ge 1\\) is FALSE, so shade the side NOT containing \\((0, 0)\\) (above the line).",
+              "work": "\\(0 \\ge 1 \\; (\\text{false}) \\implies \\text{shade above}\\)"
+            },
+            {
+              "explain": "Therefore, it is a solid line through \\((0, 1)\\) and \\(\\left(\\dfrac{1}{3}, 0\\right)\\), shaded above.",
+              "work": "\\(\\text{Answer: Solid line, shaded above}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -18970,6 +19090,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q9c",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "Find the equation of a line which passes through the point \\((-6, 2)\\) and is perpendicular to the line with equation \\(3x - 4y + 1 = 0\\). Give your answer in general form.",
+          "options": [
+            "\\(4x + 3y + 18 = 0\\)",
+            "\\(4x - 3y + 30 = 0\\)",
+            "\\(3x - 4y + 26 = 0\\)",
+            "\\(4x + 3y - 18 = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(3x - 4y + 1 = 0\\) as \\(y = \\dfrac{3}{4}x + \\dfrac{1}{4}\\) (gradient \\(\\dfrac{3}{4}\\)), take its negative reciprocal \\(-\\dfrac{4}{3}\\), and plug into \\(y - 2 = -\\dfrac{4}{3}(x + 6)\\)!",
+          "keyPoints": [
+            {
+              "text": "perpendicular to the line",
+              "note": "m = 3/4 → m_perp = −4/3 → y − 2 = (−4/3)(x + 6) → 4x + 3y + 18 = 0."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient of \\(3x - 4y + 1 = 0\\) by rearranging to \\(y = \\dfrac{3}{4}x + \\dfrac{1}{4}\\): \\(m_1 = \\dfrac{3}{4}\\).",
+              "work": "\\(m_1 = \\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "Take the negative reciprocal for the perpendicular gradient: \\(m_2 = -\\dfrac{4}{3}\\).",
+              "work": "\\(m_2 = -\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Use the point-gradient formula with \\((-6, 2)\\): \\(y - 2 = -\\dfrac{4}{3}(x + 6)\\), then multiply by \\(3\\).",
+              "work": "\\(3y - 6 = -4x - 24\\)"
+            },
+            {
+              "explain": "Rearrange into general form \\(Ax + By + C = 0\\): \\(4x + 3y + 18 = 0\\).",
+              "work": "\\(4x + 3y + 18 = 0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

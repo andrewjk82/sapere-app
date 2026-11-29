@@ -16653,6 +16653,46 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q3a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Expand and simplify \\(12 - 3(5 - 2x)\\).",
+          "options": [
+            "\\(6x - 3\\)",
+            "\\(-6x - 3\\)",
+            "\\(45 - 18x\\)",
+            "\\(6x + 27\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(-3(5 - 2x) = -15 + 6x\\) FIRST (do NOT do \\(12 - 3 = 9\\)!), then combine \\(12 - 15 = -3\\)!",
+          "keyPoints": [
+            {
+              "text": "12 - 3(5 - 2x)",
+              "note": "12 − 15 + 6x = 6x − 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(-3(5 - 2x)\\) carefully: \\((-3)(5) = -15\\) and \\((-3)(-2x) = +6x\\).",
+              "work": "\\(12 - 15 + 6x\\)"
+            },
+            {
+              "explain": "Combine the constant terms: \\(12 - 15 = -3\\).",
+              "work": "\\(-3 + 6x = 6x - 3\\)"
+            },
+            {
+              "explain": "Avoid the common BODMAS trap of subtracting \\(12 - 3 = 9\\) before multiplying.",
+              "work": "\\(6x - 3\\)"
+            },
+            {
+              "explain": "Therefore, the simplified expression is \\(6x - 3\\).",
+              "work": "\\(\\text{Answer: } 6x - 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

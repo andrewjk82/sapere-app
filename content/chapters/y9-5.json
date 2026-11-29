@@ -7688,6 +7688,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q1a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Solve for \\(x\\): \\(\\dfrac{2x}{3} = \\dfrac{5x - 1}{4}\\).",
+          "options": [
+            "\\(x = \\dfrac{3}{7}\\)",
+            "\\(x = -\\dfrac{3}{7}\\)",
+            "\\(x = \\dfrac{1}{7}\\)",
+            "\\(x = \\dfrac{7}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cross-multiply (or multiply both sides by LCD \\(12\\)): \\(4(2x) = 3(5x - 1)\\), then collect \\(x\\) terms!",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2x}{3} = \\dfrac{5x - 1}{4}",
+              "note": "Cross-multiply: 8x = 15x − 3 → 7x = 3 → x = 3/7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by the LCD \\(12\\) (cross-multiply) to clear the fractions.",
+              "work": "\\(4(2x) = 3(5x - 1)\\)"
+            },
+            {
+              "explain": "Expand both sides: \\(8x = 15x - 3\\).",
+              "work": "\\(8x = 15x - 3\\)"
+            },
+            {
+              "explain": "Subtract \\(15x\\) from both sides: \\(-7x = -3\\).",
+              "work": "\\(-7x = -3\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-7\\): \\(x = \\dfrac{3}{7}\\).",
+              "work": "\\(x = \\dfrac{3}{7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14577,6 +14617,86 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q1b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Solve for \\(y\\): \\(\\dfrac{-6 - 5y}{3} \\le -12\\).",
+          "options": [
+            "\\(y \\ge 6\\)",
+            "\\(y \\le 6\\)",
+            "\\(y \\ge -6\\)",
+            "\\(y \\le -6\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(3\\) (\\(-6 - 5y \\le -36\\)), add \\(6\\) (\\(-5y \\le -30\\)), and REMEMBER to FLIP the inequality sign when dividing by \\(-5\\)!",
+          "keyPoints": [
+            {
+              "text": "\\le -12",
+              "note": "−5y ≤ −30 → divide by −5 and flip sign → y ≥ 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by positive \\(3\\) (inequality direction stays the same).",
+              "work": "\\(-6 - 5y \\le -36\\)"
+            },
+            {
+              "explain": "Add \\(6\\) to both sides: \\(-5y \\le -30\\).",
+              "work": "\\(-5y \\le -30\\)"
+            },
+            {
+              "explain": "Divide both sides by negative \\(-5\\) — this REVERSES the inequality sign from \\(\\le\\) to \\(\\ge\\)!",
+              "work": "\\(y \\ge \\dfrac{-30}{-5} \\implies y \\ge 6\\)"
+            },
+            {
+              "explain": "Check with \\(y = 6\\): \\((-6 - 30)/3 = -12 \\le -12\\). Therefore, \\(y \\ge 6\\).",
+              "work": "\\(\\text{Answer: } y \\ge 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q10b",
+          "type": "mc",
+          "difficulty": "hard",
+          "stem": "A committee is to have \\(3\\) more women than men and the number on the committee must be at least \\(7\\) but no more than \\(15\\). Give the range of the possible number of women \\(w\\) on the committee (if it must contain both men and women).",
+          "options": [
+            "\\(5 \\le w \\le 9\\)",
+            "\\(2 \\le w \\le 6\\)",
+            "\\(4 \\le w \\le 9\\)",
+            "\\(5 \\le w \\le 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(m\\) be men and \\(w = m + 3\\) be women! Solve \\(7 \\le m + (m + 3) \\le 15\\) for \\(m\\) (\\(2 \\le m \\le 6\\)), then add \\(3\\) to find \\(w\\)!",
+          "keyPoints": [
+            {
+              "text": "at least \\(7\\) but no more than \\(15\\)",
+              "note": "7 ≤ 2m + 3 ≤ 15 → 2 ≤ m ≤ 6 → 5 ≤ w ≤ 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(m\\) be the number of men, so the number of women is \\(w = m + 3\\), and total members \\(= 2m + 3\\).",
+              "work": "\\(7 \\le 2m + 3 \\le 15\\)"
+            },
+            {
+              "explain": "Subtract \\(3\\) from all three parts of the inequality: \\(4 \\le 2m \\le 12\\).",
+              "work": "\\(4 \\le 2m \\le 12\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\): \\(2 \\le m \\le 6\\) (so there are always at least \\(2\\) men).",
+              "work": "\\(2 \\le m \\le 6\\)"
+            },
+            {
+              "explain": "Add \\(3\\) to get the number of women \\(w = m + 3\\): \\(5 \\le w \\le 9\\).",
+              "work": "\\(5 \\le w \\le 9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

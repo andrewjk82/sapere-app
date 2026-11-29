@@ -3666,6 +3666,126 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7a",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Tom is a junior shop assistant and earns \\(\\$14.35\\) per hour for the first \\(30\\) hours in a week. He receives time-and-a-half for the next \\(5\\) hours and double-time after that. Find his pay for a \\(42\\)-hour week.",
+          "options": [
+            "\\(\\$739.03\\)",
+            "\\(\\$602.70\\)",
+            "\\(\\$703.15\\)",
+            "\\(\\$753.38\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the \\(42\\) hours into \\(30\\) normal (\\(\\times 1\\)), \\(5\\) time-and-a-half (\\(\\times 1.5\\)), and \\(42 - 35 = 7\\) double-time (\\(\\times 2\\)) hours!",
+          "keyPoints": [
+            {
+              "text": "42\\)-hour week",
+              "note": "30(14.35) + 5(14.35)(1.5) + 7(14.35)(2) = $739.025 ≈ $739.03."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(42\\) hours into pay tiers: \\(30\\) normal hours, \\(5\\) hours at \\(1.5\\times\\), and \\(42 - 30 - 5 = 7\\) hours at \\(2\\times\\).",
+              "work": "\\(\\text{Equivalent normal hours} = 30 + 5(1.5) + 7(2) = 51.5\\text{ h}\\)"
+            },
+            {
+              "explain": "Calculate each tier: normal \\(30 \\times 14.35 = \\$430.50\\), time-and-a-half \\(7.5 \\times 14.35 = \\$107.625\\), double-time \\(14 \\times 14.35 = \\$200.90\\).",
+              "work": "\\(\\$430.50 + \\$107.625 + \\$200.90 = \\$739.025\\)"
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$739.025 \\approx \\$739.03\\).",
+              "work": "\\(\\$739.03\\)"
+            },
+            {
+              "explain": "Therefore, Tom's pay for the \\(42\\)-hour week is \\(\\$739.03\\).",
+              "work": "\\(\\text{Answer: } \\$739.03\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7ci",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Sid earns \\(\\$84\\,365\\) as a dancer and \\(\\$462\\) from his share portfolio. Find his total income.",
+          "options": [
+            "\\(\\$84{,}827\\)",
+            "\\(\\$83{,}903\\)",
+            "\\(\\$70{,}943\\)",
+            "\\(\\$84{,}727\\)"
+          ],
+          "answer": 0,
+          "hint": "Add ALL sources of income together: salary \\(\\$84{,}365\\) plus share income \\(\\$462\\)!",
+          "keyPoints": [
+            {
+              "text": "total income",
+              "note": "$84,365 + $462 = $84,827."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add Sid's dancing salary and share portfolio income.",
+              "work": "\\(\\text{Total income} = \\$84{,}365 + \\$462\\)"
+            },
+            {
+              "explain": "Calculate: \\(84{,}365 + 462 = 84{,}827\\).",
+              "work": "\\(\\$84{,}827\\)"
+            },
+            {
+              "explain": "Note that tax deductions are NOT subtracted until computing taxable income.",
+              "work": "\\(\\text{Gross income} = \\$84{,}827\\)"
+            },
+            {
+              "explain": "Therefore, Sid's total income is \\(\\$84{,}827\\).",
+              "work": "\\(\\text{Answer: } \\$84{,}827\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7cii",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Sid's total income is \\(\\$84\\,827\\) (\\(\\$84\\,365\\) salary plus \\(\\$462\\) shares) and he has allowable tax deductions of \\(\\$13\\,884\\). Find his taxable income.",
+          "options": [
+            "\\(\\$70{,}943\\)",
+            "\\(\\$70{,}481\\)",
+            "\\(\\$98{,}711\\)",
+            "\\(\\$68{,}839\\)"
+          ],
+          "answer": 0,
+          "hint": "Taxable income \\(= \\text{Total income} - \\text{Allowable deductions} = \\$84{,}827 - \\$13{,}884\\)!",
+          "keyPoints": [
+            {
+              "text": "taxable income",
+              "note": "$84,827 − $13,884 = $70,943."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the formula \\(\\text{Taxable income} = \\text{Total income} - \\text{Allowable deductions}\\).",
+              "work": "\\(\\text{Taxable income} = \\$84{,}827 - \\$13{,}884\\)"
+            },
+            {
+              "explain": "Subtract: \\(84{,}827 - 13{,}884 = 70{,}943\\).",
+              "work": "\\(\\$70{,}943\\)"
+            },
+            {
+              "explain": "Check: \\(70{,}943 + 13{,}884 = 84{,}827\\). Exact!",
+              "work": "\\(70{,}943 + 13{,}884 = 84{,}827\\)"
+            },
+            {
+              "explain": "Therefore, Sid's taxable income is \\(\\$70{,}943\\).",
+              "work": "\\(\\text{Answer: } \\$70{,}943\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6701,6 +6821,126 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7ciii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Using the tax bracket \"\\(\\$37\\,001\\) to \\(\\$87\\,000\\): \\(\\$3572\\) plus \\(32.5\\text{c}\\) for each \\(\\$1\\) over \\(\\$37\\,000\\)\", calculate the income tax payable on Sid's taxable income of \\(\\$70\\,943\\).",
+          "options": [
+            "\\(\\$14{,}603.48\\)",
+            "\\(\\$23{,}056.48\\)",
+            "\\(\\$11{,}031.48\\)",
+            "\\(\\$16{,}022.34\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the amount OVER \\(\\$37{,}000\\) (\\(70{,}943 - 37{,}000 = 33{,}943\\)), multiply by \\(0.325\\), and add the base tax \\(\\$3572\\)!",
+          "keyPoints": [
+            {
+              "text": "tax payable",
+              "note": "$3572 + 0.325 × (70,943 − 37,000) = $14,603.475 ≈ $14,603.48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the amount over \\(\\$37{,}000\\): \\(70{,}943 - 37{,}000 = \\$33{,}943\\).",
+              "work": "\\(\\text{Amount over } \\$37{,}000 = \\$33{,}943\\)"
+            },
+            {
+              "explain": "Multiply by the marginal rate \\(32.5\\text{c} = \\$0.325\\): \\(0.325 \\times 33{,}943 = \\$11{,}031.475\\).",
+              "work": "\\(0.325 \\times 33{,}943 = \\$11{,}031.475\\)"
+            },
+            {
+              "explain": "Add the base tax \\(\\$3572\\): \\(3572 + 11{,}031.475 = \\$14{,}603.475\\).",
+              "work": "\\(\\$3572 + \\$11{,}031.475 = \\$14{,}603.475\\)"
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$14{,}603.48\\).",
+              "work": "\\(\\text{Answer: } \\$14{,}603.48\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7civ",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Sid must pay a Medicare levy of \\(2\\%\\) of his taxable income (\\(\\$70\\,943\\)). Find the amount of this levy.",
+          "options": [
+            "\\(\\$1418.86\\)",
+            "\\(\\$1696.54\\)",
+            "\\(\\$709.43\\)",
+            "\\(\\$141.89\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute \\(2\\%\\) of \\(\\$70{,}943\\): multiply \\(0.02 \\times 70{,}943\\)!",
+          "keyPoints": [
+            {
+              "text": "2\\%\\) of his taxable income",
+              "note": "0.02 × $70,943 = $1,418.86."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\%\\) to a decimal: \\(0.02\\).",
+              "work": "\\(2\\% = 0.02\\)"
+            },
+            {
+              "explain": "Multiply by Sid's taxable income \\(\\$70{,}943\\).",
+              "work": "\\(0.02 \\times 70{,}943 = \\$1418.86\\)"
+            },
+            {
+              "explain": "Check: \\(1\\% = \\$709.43\\), so \\(2\\% = 2 \\times \\$709.43 = \\$1418.86\\).",
+              "work": "\\(2 \\times \\$709.43 = \\$1418.86\\)"
+            },
+            {
+              "explain": "Therefore, the Medicare levy is \\(\\$1418.86\\).",
+              "work": "\\(\\text{Answer: } \\$1418.86\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7cv",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Sid's income tax is \\(\\$14\\,603.48\\), his Medicare levy is \\(\\$1418.86\\), and throughout the year he already paid \\(\\$15\\,988\\) in PAYG tax instalments. Find the tax refund or tax still required to be paid.",
+          "options": [
+            "Tax bill (still to pay) of \\(\\$34.34\\)",
+            "Tax refund of \\(\\$34.34\\)",
+            "Tax refund of \\(\\$1384.52\\)",
+            "Tax bill (still to pay) of \\(\\$1453.20\\)"
+          ],
+          "answer": 0,
+          "hint": "Add tax + Medicare levy (\\(\\$14{,}603.48 + \\$1418.86 = \\$16{,}022.34\\)) and compare with PAYG paid (\\(\\$15{,}988\\)) — did he pay too much or too little?",
+          "keyPoints": [
+            {
+              "text": "PAYG tax instalments",
+              "note": "Total owed = $16,022.34 > $15,988 paid → still owes $34.34."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add income tax and Medicare levy to get total tax owed.",
+              "work": "\\(\\text{Total owed} = \\$14{,}603.48 + \\$1418.86 = \\$16{,}022.34\\)"
+            },
+            {
+              "explain": "Compare total owed (\\(\\$16{,}022.34\\)) with PAYG already paid (\\(\\$15{,}988\\)): Sid owes slightly more than he paid.",
+              "work": "\\(\\$16{,}022.34 > \\$15{,}988 \\implies \\text{tax bill}\\)"
+            },
+            {
+              "explain": "Subtract PAYG paid from total owed: \\(16{,}022.34 - 15{,}988 = \\$34.34\\).",
+              "work": "\\(\\$16{,}022.34 - \\$15{,}988 = \\$34.34\\)"
+            },
+            {
+              "explain": "Therefore, Sid still has a tax bill of \\(\\$34.34\\) to pay.",
+              "work": "\\(\\text{Answer: Tax bill of } \\$34.34\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7096,6 +7336,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7bii",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "An investment of \\(\\$22\\,000\\) earns \\(\\$7674.70\\) in compound interest over \\(5\\) years (at \\(6\\%\\text{ p.a.}\\) compounded monthly). Find the equivalent simple interest rate per annum, correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(6.98\\%\\text{ p.a.}\\)",
+            "\\(6.00\\%\\text{ p.a.}\\)",
+            "\\(6.17\\%\\text{ p.a.}\\)",
+            "\\(7.45\\%\\text{ p.a.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(I = 7674.70, P = 22{,}000, n = 5\\) into \\(I = Prn\\) and solve for \\(r\\), then multiply by \\(100\\%\\)!",
+          "keyPoints": [
+            {
+              "text": "equivalent simple interest rate",
+              "note": "r = 7674.70 / (22000 × 5) = 0.06977... → 6.98% p.a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the simple interest formula \\(I = P \\times r \\times n\\) with \\(I = 7674.70, P = 22{,}000, n = 5\\).",
+              "work": "\\(7674.70 = 22{,}000 \\times r \\times 5\\)"
+            },
+            {
+              "explain": "Solve for \\(r\\): \\(r = \\dfrac{7674.70}{110{,}000} \\approx 0.069770\\ldots\\).",
+              "work": "\\(r = \\dfrac{7674.70}{110{,}000} \\approx 0.06977\\)"
+            },
+            {
+              "explain": "Convert to a percentage and round to \\(2\\) decimal places: \\(6.977\\% \\approx 6.98\\%\\).",
+              "work": "\\(r \\approx 6.98\\%\\text{ p.a.}\\)"
+            },
+            {
+              "explain": "Therefore, the equivalent simple interest rate is \\(6.98\\%\\text{ p.a.}\\).",
+              "work": "\\(\\text{Answer: } 6.98\\%\\text{ p.a.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7494,6 +7774,46 @@
               }
             }
           ]
+        },
+        {
+          "id": "nsbhs17-y9-yr-q7bi",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Find the compound interest earned when \\(\\$22\\,000\\) is invested for \\(5\\) years at \\(6\\%\\text{ p.a.}\\), compounded monthly.",
+          "options": [
+            "\\(\\$7674.70\\)",
+            "\\(\\$29{,}674.70\\)",
+            "\\(\\$6600.00\\)",
+            "\\(\\$7440.96\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert to monthly periods: \\(r = \\dfrac{6\\%}{12} = 0.5\\% = 0.005\\) and \\(n = 5 \\times 12 = 60\\) months! Remember to subtract \\(\\$22{,}000\\) to get the INTEREST only!",
+          "keyPoints": [
+            {
+              "text": "compounded monthly",
+              "note": "A = 22000(1.005)⁶⁰ = $29,674.70; Interest = $29,674.70 − $22,000 = $7,674.70."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert rate and time to monthly units: \\(r = \\dfrac{0.06}{12} = 0.005\\) per month, and \\(n = 5 \\times 12 = 60\\) months.",
+              "work": "\\(r = 0.005, \\quad n = 60\\)"
+            },
+            {
+              "explain": "Compute the final amount using \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 22{,}000(1.005)^{60} \\approx \\$29{,}674.70\\)"
+            },
+            {
+              "explain": "Subtract the principal \\(\\$22{,}000\\) to find the compound interest earned.",
+              "work": "\\(I = 29{,}674.70 - 22{,}000 = \\$7674.70\\)"
+            },
+            {
+              "explain": "Therefore, the compound interest earned is \\(\\$7674.70\\).",
+              "work": "\\(\\text{Answer: } \\$7674.70\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -3107,6 +3107,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2b",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Simplify fully: \\(5\\sqrt{45} - 2\\sqrt{32}\\).",
+          "options": [
+            "\\(15\\sqrt{5} - 8\\sqrt{2}\\)",
+            "\\(15\\sqrt{5} - 4\\sqrt{2}\\)",
+            "\\(7\\sqrt{13}\\)",
+            "\\(45\\sqrt{5} - 16\\sqrt{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the largest square from each surd: \\(\\sqrt{45} = 3\\sqrt{5}\\) and \\(\\sqrt{32} = 4\\sqrt{2}\\)!",
+          "keyPoints": [
+            {
+              "text": "5\\sqrt{45} - 2\\sqrt{32}",
+              "note": "5(3√5) − 2(4√2) = 15√5 − 8√2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\sqrt{45} = \\sqrt{9 \\times 5} = 3\\sqrt{5}\\).",
+              "work": "\\(5\\sqrt{45} = 5(3\\sqrt{5}) = 15\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{32} = \\sqrt{16 \\times 2} = 4\\sqrt{2}\\).",
+              "work": "\\(2\\sqrt{32} = 2(4\\sqrt{2}) = 8\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Since \\(\\sqrt{5}\\) and \\(\\sqrt{2}\\) are unlike surds, leave them as separate terms.",
+              "work": "\\(15\\sqrt{5} - 8\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Therefore, the fully simplified form is \\(15\\sqrt{5} - 8\\sqrt{2}\\).",
+              "work": "\\(\\text{Answer: } 15\\sqrt{5} - 8\\sqrt{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4056,6 +4096,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2a",
+          "type": "mc",
+          "difficulty": "easy",
+          "stem": "Simplify fully: \\((\\sqrt{5} - 6)^2\\).",
+          "options": [
+            "\\(41 - 12\\sqrt{5}\\)",
+            "\\(31 - 12\\sqrt{5}\\)",
+            "\\(41 - 6\\sqrt{5}\\)",
+            "\\(-31\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = \\sqrt{5}\\) (\\(a^2 = 5\\)) and \\(b = 6\\) (\\(b^2 = 36\\))!",
+          "keyPoints": [
+            {
+              "text": "(\\sqrt{5} - 6)^2",
+              "note": "5 − 12√5 + 36 = 41 − 12√5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square identity \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((\\sqrt{5})^2 - 2(\\sqrt{5})(6) + 6^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\((\\sqrt{5})^2 = 5\\), \\(-2(6)\\sqrt{5} = -12\\sqrt{5}\\), and \\(6^2 = 36\\).",
+              "work": "\\(5 - 12\\sqrt{5} + 36\\)"
+            },
+            {
+              "explain": "Combine the rational terms: \\(5 + 36 = 41\\).",
+              "work": "\\(41 - 12\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Therefore, \\((\\sqrt{5} - 6)^2 = 41 - 12\\sqrt{5}\\).",
+              "work": "\\(\\text{Answer: } 41 - 12\\sqrt{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4821,6 +4901,46 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs17-y9-yr-q2c",
+          "type": "mc",
+          "difficulty": "medium",
+          "stem": "Rationalise the denominator of \\(\\dfrac{2\\sqrt{3} + \\sqrt{2}}{\\sqrt{3} + \\sqrt{2}}\\).",
+          "options": [
+            "\\(4 - \\sqrt{6}\\)",
+            "\\(4 + \\sqrt{6}\\)",
+            "\\(8 - \\sqrt{6}\\)",
+            "\\(4 - 3\\sqrt{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\((\\sqrt{3} - \\sqrt{2})\\) — the denominator simplifies to \\(3 - 2 = 1\\)!",
+          "keyPoints": [
+            {
+              "text": "Rationalise",
+              "note": "Multiply by (√3 − √2)/(√3 − √2) → (6 − 2√6 + √6 − 2)/(3 − 2) = 4 − √6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply top and bottom by the conjugate of the denominator: \\(\\sqrt{3} - \\sqrt{2}\\).",
+              "work": "\\(\\dfrac{(2\\sqrt{3} + \\sqrt{2})(\\sqrt{3} - \\sqrt{2})}{(\\sqrt{3} + \\sqrt{2})(\\sqrt{3} - \\sqrt{2})}\\)"
+            },
+            {
+              "explain": "Expand the denominator using difference of two squares: \\((\\sqrt{3})^2 - (\\sqrt{2})^2 = 3 - 2 = 1\\).",
+              "work": "\\(\\text{Denominator} = 3 - 2 = 1\\)"
+            },
+            {
+              "explain": "Expand the numerator using FOIL: \\(2(3) - 2\\sqrt{6} + \\sqrt{6} - 2 = 4 - \\sqrt{6}\\).",
+              "work": "\\(6 - 2\\sqrt{6} + \\sqrt{6} - 2 = 4 - \\sqrt{6}\\)"
+            },
+            {
+              "explain": "Dividing by \\(1\\) gives \\(4 - \\sqrt{6}\\).",
+              "work": "\\(\\text{Answer: } 4 - \\sqrt{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
