@@ -3123,6 +3123,45 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7ai",
+          "type": "mc",
+          "stem": "Solve \\(5x - 1 = 24\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = 5\\)",
+            "\\(x = \\frac{23}{5}\\)",
+            "\\(x = 25\\)"
+          ],
+          "answer": 1,
+          "hint": "Add \\(1\\) to both sides first, then divide by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5x - 1 = 24",
+              "note": "Add \\(1\\) to both sides first, then divide by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(1\\) to both sides",
+              "work": "\\(5x = 24 + 1 = 25\\)."
+            },
+            {
+              "explain": "Divide both sides by \\(5\\)",
+              "work": "\\(x = \\frac{25}{5}\\)."
+            },
+            {
+              "explain": "Simplify",
+              "work": "\\(x = 5\\)."
+            },
+            {
+              "explain": "Verify",
+              "work": "\\(5(5) - 1 = 24\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4451,6 +4490,45 @@
             {
               "explain": "Divide by \\(3\\)",
               "work": "\\(x = \\frac{8}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7aii",
+          "type": "mc",
+          "stem": "Solve \\(2(x + 5) = 3(x - 2)\\).",
+          "options": [
+            "\\(x = 12\\)",
+            "\\(x = -16\\)",
+            "\\(x = 16\\)",
+            "\\(x = 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand both brackets to get \\(2x + 10 = 3x - 6\\), then collect \\(x\\)-terms on the right and constants on the left.",
+          "keyPoints": [
+            {
+              "text": "2(x + 5) = 3(x - 2)",
+              "note": "Expand both brackets to get \\(2x + 10 = 3x - 6\\), then collect \\(x\\)-terms on the right and constants on the left."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets",
+              "work": "\\(2x + 10 = 3x - 6\\)."
+            },
+            {
+              "explain": "Subtract \\(2x\\) from both sides",
+              "work": "\\(10 = x - 6\\)."
+            },
+            {
+              "explain": "Add \\(6\\) to both sides",
+              "work": "\\(x = 16\\)."
+            },
+            {
+              "explain": "Check",
+              "work": "LHS \\(= 2(21) = 42\\); RHS \\(= 3(14) = 42\\)."
             }
           ],
           "timeLimit": 60,
@@ -7841,6 +7919,45 @@
             {
               "explain": "Verify by substitution",
               "work": "LHS \\(= \\frac{-16 + 1}{3} = -5\\); RHS \\(= \\frac{-8}{2} - 1 = -4 - 1 = -5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7aiii",
+          "type": "mc",
+          "stem": "Solve \\(\\frac{x}{4} - 1 = \\frac{2x}{3} + 1\\).",
+          "options": [
+            "\\(x = \\frac{24}{5}\\)",
+            "\\(x = 0\\)",
+            "\\(x = -\\frac{2}{5}\\)",
+            "\\(x = -\\frac{24}{5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every term by the LCD \\(12\\) (including both \\(-1\\) and \\(+1\\)!) to get \\(3x - 12 = 8x + 12\\), then solve.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x}{4} - 1 = \\frac{2x}{3} + 1",
+              "note": "Multiply every term by the LCD \\(12\\) (including both \\(-1\\) and \\(+1\\)!) to get \\(3x - 12 = 8x + 12\\), then solve."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(12\\)",
+              "work": "\\(3x - 12 = 8x + 12\\)."
+            },
+            {
+              "explain": "Move \\(3x\\) to the right and \\(12\\) to the left",
+              "work": "\\(-12 - 12 = 8x - 3x \\implies -24 = 5x\\)."
+            },
+            {
+              "explain": "Divide by \\(5\\)",
+              "work": "\\(x = -\\frac{24}{5}\\)."
+            },
+            {
+              "explain": "State the answer",
+              "work": "\\(x = -\\frac{24}{5}\\) (or \\(-4.8\\))."
             }
           ],
           "timeLimit": 60,
@@ -14849,6 +14966,48 @@
             {
               "explain": "Verify with a test value \\(x = -4\\)",
               "work": "\\(1 - 2(-4) = 9 > 7\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7b",
+          "type": "mc",
+          "stem": "Solve the inequality \\(3x - 4 < x + 2\\) and identify its number line representation.",
+          "options": [
+            "\\(x < 3\\) (open circle at \\(3\\), arrow pointing left)",
+            "\\(x \\le 3\\) (closed circle at \\(3\\), arrow pointing left)",
+            "\\(x > 3\\) (open circle at \\(3\\), arrow pointing right)",
+            "\\(x < -1\\) (open circle at \\(-1\\), arrow pointing left)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(x\\) and add \\(4\\) to both sides to get \\(2x < 6\\), divide by \\(2\\), and use an open circle for strict \\(<\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 4 < x + 2",
+              "note": "Subtract \\(x\\) and add \\(4\\) to both sides to get \\(2x < 6\\), divide by \\(2\\), and use an open circle for strict \\(<\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(x\\) from both sides",
+              "work": "\\(2x - 4 < 2\\)."
+            },
+            {
+              "explain": "Add \\(4\\) to both sides",
+              "work": "\\(2x < 6\\)."
+            },
+            {
+              "explain": "Divide by \\(2\\) (positive, so sign stays \\(<\\))",
+              "work": "\\(x < 3\\)."
+            },
+            {
+              "explain": "Sketch on the number line",
+              "work": "Open circle at \\(3\\) with arrow pointing left.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 84\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"84\" fill=\"#ffffff\"/><line x1=\"18\" y1=\"53\" x2=\"262\" y2=\"53\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"48\" x2=\"38\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"38\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">0</text><line x1=\"80\" y1=\"48\" x2=\"80\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"80\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">1</text><line x1=\"122\" y1=\"48\" x2=\"122\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"122\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">2</text><line x1=\"164\" y1=\"48\" x2=\"164\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"164\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">3</text><line x1=\"206\" y1=\"48\" x2=\"206\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"206\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">4</text><line x1=\"248\" y1=\"48\" x2=\"248\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"248\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5</text><line x1=\"158\" y1=\"28\" x2=\"24\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polygon points=\"18,28 28,23 28,33\" fill=\"#dc2626\"/><circle cx=\"164\" cy=\"28\" r=\"5.2\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"94\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x &lt; 3</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,

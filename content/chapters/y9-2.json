@@ -2820,6 +2820,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q6d",
+          "type": "mc",
+          "stem": "Express \\(5\\sqrt{7}\\) as a single surd.",
+          "options": [
+            "\\(\\sqrt{35}\\)",
+            "\\(\\sqrt{245}\\)",
+            "\\(\\sqrt{12}\\)",
+            "\\(\\sqrt{175}\\)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite the outside coefficient \\(5\\) as \\(\\sqrt{5^2} = \\sqrt{25}\\), then multiply inside the square root.",
+          "keyPoints": [
+            {
+              "text": "5\\sqrt{7}",
+              "note": "Rewrite the outside coefficient \\(5\\) as \\(\\sqrt{5^2} = \\sqrt{25}\\), then multiply inside the square root."
+            },
+            {
+              "text": "single surd",
+              "note": "Key step: Combine under a single square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(5\\) as a square root",
+              "work": "\\(5 = \\sqrt{25}\\)."
+            },
+            {
+              "explain": "Combine under a single square root",
+              "work": "\\(5\\sqrt{7} = \\sqrt{25} \\times \\sqrt{7} = \\sqrt{25 \\times 7}\\)."
+            },
+            {
+              "explain": "Multiply \\(25 \\times 7\\)",
+              "work": "\\(25 \\times 7 = 175\\)."
+            },
+            {
+              "explain": "State the single surd",
+              "work": "\\(\\sqrt{175}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3231,6 +3274,45 @@
             {
               "explain": "Therefore, the fully simplified form is \\(15\\sqrt{5} - 8\\sqrt{2}\\).",
               "work": "\\(\\text{Answer: } 15\\sqrt{5} - 8\\sqrt{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q6c",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{75} - \\sqrt{12}\\).",
+          "options": [
+            "\\(7\\sqrt{3}\\)",
+            "\\(3\\)",
+            "\\(3\\sqrt{3}\\)",
+            "\\(\\sqrt{63}\\)"
+          ],
+          "answer": 2,
+          "hint": "Simplify each surd into multiples of \\(\\sqrt{3}\\) first: \\(\\sqrt{75} = 5\\sqrt{3}\\) and \\(\\sqrt{12} = 2\\sqrt{3}\\), then subtract.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{75} - \\sqrt{12}",
+              "note": "Simplify each surd into multiples of \\(\\sqrt{3}\\) first: \\(\\sqrt{75} = 5\\sqrt{3}\\) and \\(\\sqrt{12} = 2\\sqrt{3}\\), then subtract."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\sqrt{75}\\)",
+              "work": "\\(\\sqrt{75} = \\sqrt{25 \\times 3} = 5\\sqrt{3}\\)."
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{12}\\)",
+              "work": "\\(\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}\\)."
+            },
+            {
+              "explain": "Subtract the like surds",
+              "work": "\\(5\\sqrt{3} - 2\\sqrt{3} = (5 - 2)\\sqrt{3}\\)."
+            },
+            {
+              "explain": "State the simplified surd",
+              "work": "\\(3\\sqrt{3}\\)."
             }
           ],
           "timeLimit": 60,
@@ -5107,6 +5189,49 @@
             {
               "explain": "Write the rationalised fraction",
               "work": "\\(\\frac{8 + 2\\sqrt{5}}{11}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q6e",
+          "type": "mc",
+          "stem": "Rationalise the denominator and fully simplify \\(\\frac{3}{\\sqrt{5} - \\sqrt{2}}\\).",
+          "options": [
+            "\\(\\sqrt{5} + \\sqrt{2}\\)",
+            "\\(\\frac{3(\\sqrt{5} + \\sqrt{2})}{7}\\)",
+            "\\(\\sqrt{5} - \\sqrt{2}\\)",
+            "\\(3(\\sqrt{5} + \\sqrt{2})\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\(\\sqrt{5} + \\sqrt{2}\\). The denominator becomes \\(5 - 2 = 3\\), which cancels cleanly with the \\(3\\) on top!",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{\\sqrt{5} - \\sqrt{2}}",
+              "note": "Multiply numerator and denominator by the conjugate \\(\\sqrt{5} + \\sqrt{2}\\). The denominator becomes \\(5 - 2 = 3\\), which cancels cleanly with the \\(3\\) on top!"
+            },
+            {
+              "text": "Rationalise the denominator",
+              "note": "Key step: Expand the denominator using difference of squares."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply top and bottom by the conjugate \\(\\sqrt{5} + \\sqrt{2}\\)",
+              "work": "\\(\\frac{3}{\\sqrt{5} - \\sqrt{2}} \\times \\frac{\\sqrt{5} + \\sqrt{2}}{\\sqrt{5} + \\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Expand the denominator using difference of squares",
+              "work": "\\((\\sqrt{5})^2 - (\\sqrt{2})^2 = 5 - 2 = 3\\)."
+            },
+            {
+              "explain": "Rewrite the fraction",
+              "work": "\\(\\frac{3(\\sqrt{5} + \\sqrt{2})}{3}\\)."
+            },
+            {
+              "explain": "Cancel the common factor \\(3\\)",
+              "work": "\\(\\sqrt{5} + \\sqrt{2}\\)."
             }
           ],
           "timeLimit": 60,

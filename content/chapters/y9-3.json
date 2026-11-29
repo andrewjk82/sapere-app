@@ -3884,6 +3884,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q2ai",
+          "type": "mc",
+          "stem": "Mr Cheung works as a Mathematics teacher and earns \\(\\$94{,}754\\text{ p.a.}\\) He pays \\(\\$100\\text{ p.a.}\\) for professional membership, \\(\\$1{,}127\\text{ p.a.}\\) in union fees, and \\(\\$700\\) on classroom supplies. Calculate Mr Cheung's taxable income.",
+          "options": [
+            "\\(\\$96{,}681\\)",
+            "\\(\\$93{,}527\\)",
+            "\\(\\$92{,}927\\)",
+            "\\(\\$92{,}827\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all three allowable work-related deductions (\\(\\$100 + \\$1{,}127 + \\$700\\)) and subtract the total from his gross salary of \\(\\$94{,}754\\).",
+          "keyPoints": [
+            {
+              "text": "\\$94{,}754",
+              "note": "Add all three allowable work-related deductions (\\(\\$100 + \\$1{,}127 + \\$700\\)) and subtract the total from his gross salary of \\(\\$94{,}754\\)."
+            },
+            {
+              "text": "taxable income",
+              "note": "Key step: Subtract deductions from gross income."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum all allowable tax deductions",
+              "work": "\\(\\$100 + \\$1{,}127 + \\$700 = \\$1{,}927\\)."
+            },
+            {
+              "explain": "Subtract deductions from gross income",
+              "work": "\\(\\text{Taxable Income} = \\$94{,}754 - \\$1{,}927\\)."
+            },
+            {
+              "explain": "Evaluate",
+              "work": "\\(\\$94{,}754 - \\$1{,}927 = \\$92{,}827\\)."
+            },
+            {
+              "explain": "State the taxable income",
+              "work": "Mr Cheung's taxable income is \\(\\$92{,}827\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7176,6 +7219,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q2aii",
+          "type": "mc",
+          "stem": "Using the tax bracket \\(\\$80{,}001\\)–\\(\\$180{,}000\\) (\\(\\$17{,}547\\) plus \\(37\\text{c}\\) for each \\(\\$1\\) over \\(\\$80{,}000\\)), calculate Mr Cheung's annual income tax on his taxable income of \\(\\$92{,}827\\).",
+          "options": [
+            "\\(\\$22{,}292.99\\)",
+            "\\(\\$34{,}345.99\\)",
+            "\\(\\$21{,}715.78\\)",
+            "\\(\\$4{,}745.99\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the excess over \\(\\$80{,}000\\), multiply by \\(0.37\\), and add the base tax of \\(\\$17{,}547\\).",
+          "keyPoints": [
+            {
+              "text": "\\$92{,}827",
+              "note": "Find the excess over \\(\\$80{,}000\\), multiply by \\(0.37\\), and add the base tax of \\(\\$17{,}547\\)."
+            },
+            {
+              "text": "annual income tax",
+              "note": "Key step: Calculate \\(37\\%\\) of the excess."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the amount over \\(\\$80{,}000\\)",
+              "work": "\\(\\$92{,}827 - \\$80{,}000 = \\$12{,}827\\)."
+            },
+            {
+              "explain": "Calculate \\(37\\%\\) of the excess",
+              "work": "\\(0.37 \\times \\$12{,}827 = \\$4{,}745.99\\)."
+            },
+            {
+              "explain": "Add the base tax \\(\\$17{,}547\\)",
+              "work": "\\(\\$17{,}547 + \\$4{,}745.99 = \\$22{,}292.99\\)."
+            },
+            {
+              "explain": "State the annual income tax",
+              "work": "\\(\\$22{,}292.99\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q2aiii",
+          "type": "mc",
+          "stem": "Mr Cheung's annual income tax is \\(\\$22{,}292.99\\) (no Medicare levy applies). If his employer takes \\(\\$860\\) per fortnight (\\(26\\) fortnights per year) out of his salary for PAYG tax, calculate the size of Mr Cheung's tax refund or bill.",
+          "options": [
+            "Tax bill of \\(\\$792.99\\)",
+            "Tax refund of \\(\\$67.01\\)",
+            "Tax bill of \\(\\$67.01\\)",
+            "Tax refund of \\(\\$927.01\\)"
+          ],
+          "answer": 1,
+          "hint": "Calculate total PAYG paid (\\(26 \\times \\$860 = \\$22{,}360\\)) and compare it to \\(\\$22{,}292.99\\). If he paid MORE than he owed, he receives a refund.",
+          "keyPoints": [
+            {
+              "text": "\\$22{,}292.99",
+              "note": "Calculate total PAYG paid (\\(26 \\times \\$860 = \\$22{,}360\\)) and compare it to \\(\\$22{,}292.99\\). If he paid MORE than he owed, he receives a refund."
+            },
+            {
+              "text": "\\$860\\) per fortnight",
+              "note": "Key step: Compare PAYG paid vs tax owed."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate total PAYG tax withheld over \\(26\\) fortnights",
+              "work": "\\(26 \\times \\$860 = \\$22{,}360\\)."
+            },
+            {
+              "explain": "Compare PAYG paid vs tax owed",
+              "work": "Since \\(\\$22{,}360 > \\$22{,}292.99\\), Mr Cheung overpaid and receives a tax refund."
+            },
+            {
+              "explain": "Calculate the refund amount",
+              "work": "\\(\\$22{,}360 - \\$22{,}292.99 = \\$67.01\\)."
+            },
+            {
+              "explain": "State the conclusion",
+              "work": "Mr Cheung receives a tax refund of \\(\\$67.01\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7607,6 +7736,57 @@
             {
               "explain": "Therefore, the equivalent simple interest rate is \\(6.98\\%\\text{ p.a.}\\).",
               "work": "\\(\\text{Answer: } 6.98\\%\\text{ p.a.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q2biii",
+          "type": "mc",
+          "stem": "Amy earned \\(\\$231.95\\) in compound interest on a \\(\\$1{,}500\\) investment over \\(4\\) years. What would be the equivalent flat (simple) annual rate of interest, correct to \\(3\\) decimal places?",
+          "options": [
+            "\\(3.866\\%\\text{ p.a.}\\)",
+            "\\(3.600\\%\\text{ p.a.}\\)",
+            "\\(15.463\\%\\text{ p.a.}\\)",
+            "\\(3.850\\%\\text{ p.a.}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(I = 231.95\\), \\(P = 1500\\), and \\(n = 4\\) into \\(I = Prn\\) and solve for \\(r\\) as a percentage.",
+          "keyPoints": [
+            {
+              "text": "\\$231.95",
+              "note": "Substitute \\(I = 231.95\\), \\(P = 1500\\), and \\(n = 4\\) into \\(I = Prn\\) and solve for \\(r\\) as a percentage."
+            },
+            {
+              "text": "\\$1{,}500",
+              "note": "Key step: Substitute \\(I = 231.95\\), \\(P = 1500\\), \\(n = 4\\)."
+            },
+            {
+              "text": "4\\) years",
+              "note": "Key step: Convert to a percentage."
+            },
+            {
+              "text": "equivalent flat",
+              "note": "Key step: Round to \\(3\\) decimal places."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(I = Prn\\) for \\(r\\)",
+              "work": "\\(r = \\frac{I}{Pn}\\)."
+            },
+            {
+              "explain": "Substitute \\(I = 231.95\\), \\(P = 1500\\), \\(n = 4\\)",
+              "work": "\\(r = \\frac{231.95}{1500 \\times 4} = \\frac{231.95}{6000}\\)."
+            },
+            {
+              "explain": "Convert to a percentage",
+              "work": "\\(\\frac{231.95}{6000} \\times 100\\% = 3.86583\\ldots\\%\\)."
+            },
+            {
+              "explain": "Round to \\(3\\) decimal places",
+              "work": "\\(3.866\\%\\text{ p.a.}\\)"
             }
           ],
           "timeLimit": 60,
@@ -8092,6 +8272,100 @@
             {
               "explain": "Calculate total compound interest earned",
               "work": "\\(I = A - P = \\$33{,}513.05 - \\$28{,}000 = \\$5{,}513.05\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q2bi",
+          "type": "mc",
+          "stem": "Amy invests \\(\\$1{,}500\\) into a bank account that pays \\(3.6\\%\\text{ p.a.}\\) interest compounded monthly. How much will she have at the end of four years (to the nearest cent)?",
+          "options": [
+            "\\(\\$1{,}727.95\\)",
+            "\\(\\$1{,}741.80\\)",
+            "\\(\\$1{,}731.95\\)",
+            "\\(\\$1{,}716.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert to monthly periods: \\(n = 4 \\times 12 = 48\\) months and \\(r = \\frac{3.6\\%}{12} = 0.003\\), then evaluate \\(A = 1500(1.003)^{48}\\).",
+          "keyPoints": [
+            {
+              "text": "\\$1{,}500",
+              "note": "Convert to monthly periods: \\(n = 4 \\times 12 = 48\\) months and \\(r = \\frac{3.6\\%}{12} = 0.003\\), then evaluate \\(A = 1500(1.003)^{48}\\)."
+            },
+            {
+              "text": "3.6\\%\\text{ p.a.}\\) interest compounded monthly",
+              "note": "Key step: Substitute into \\(A = P(1 + r)^n\\)."
+            },
+            {
+              "text": "four years",
+              "note": "Key step: Evaluate."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert time and rate to monthly periods",
+              "work": "\\(n = 4 \\times 12 = 48\\) months and \\(r = \\frac{0.036}{12} = 0.003\\)."
+            },
+            {
+              "explain": "Substitute into \\(A = P(1 + r)^n\\)",
+              "work": "\\(A = 1500(1.003)^{48}\\)."
+            },
+            {
+              "explain": "Evaluate",
+              "work": "\\(1500 \\times 1.1546326\\ldots = 1731.9489\\ldots\\)."
+            },
+            {
+              "explain": "Round to the nearest cent",
+              "work": "\\(\\$1{,}731.95\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q2bii",
+          "type": "mc",
+          "stem": "Amy invests \\(\\$1{,}500\\) at \\(3.6\\%\\text{ p.a.}\\) compounded monthly and has \\(\\$1{,}731.95\\) after four years. How much interest has she earned?",
+          "options": [
+            "\\(\\$216.00\\)",
+            "\\(\\$227.95\\)",
+            "\\(\\$131.95\\)",
+            "\\(\\$231.95\\)"
+          ],
+          "answer": 3,
+          "hint": "Total compound interest earned equals final amount minus original principal: \\(I = A - P\\).",
+          "keyPoints": [
+            {
+              "text": "\\$1{,}500",
+              "note": "Total compound interest earned equals final amount minus original principal: \\(I = A - P\\)."
+            },
+            {
+              "text": "\\$1{,}731.95",
+              "note": "Key step: Substitute \\(A = \\$1{,}731.95\\) and \\(P = \\$1{,}500\\)."
+            },
+            {
+              "text": "interest",
+              "note": "Key step: Subtract."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the interest formula",
+              "work": "\\(I = A - P\\)."
+            },
+            {
+              "explain": "Substitute \\(A = \\$1{,}731.95\\) and \\(P = \\$1{,}500\\)",
+              "work": "\\(I = \\$1{,}731.95 - \\$1{,}500\\)."
+            },
+            {
+              "explain": "Subtract",
+              "work": "\\(I = \\$231.95\\)."
+            },
+            {
+              "explain": "State the interest earned",
+              "work": "Amy earned \\(\\$231.95\\) in interest."
             }
           ],
           "timeLimit": 60,

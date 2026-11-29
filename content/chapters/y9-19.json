@@ -2197,6 +2197,289 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8ai",
+          "type": "mc",
+          "stem": "For the numbers \\(4, 5, 5, 7, 9, 9, 9, 9, 12, 15, 16, 25\\), find the exact mean.",
+          "options": [
+            "\\(10.5\\)",
+            "\\(\\frac{125}{12}\\) (\\(\\approx 10.42\\))",
+            "\\(9\\)",
+            "\\(\\frac{125}{11}\\)"
+          ],
+          "answer": 1,
+          "hint": "Add all \\(12\\) numbers together and divide by \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Add all \\(12\\) numbers together and divide by \\(12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the number of scores",
+              "work": "There are \\(12\\) scores in the list."
+            },
+            {
+              "explain": "Sum all \\(12\\) scores",
+              "work": "\\(4 + 5 + 5 + 7 + 9 + 9 + 9 + 9 + 12 + 15 + 16 + 25 = 125\\)."
+            },
+            {
+              "explain": "Divide by \\(12\\)",
+              "work": "\\(\\text{Mean} = \\frac{125}{12}\\)."
+            },
+            {
+              "explain": "Express as a mixed number/decimal",
+              "work": "\\(10\\frac{5}{12} \\approx 10.42\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8aii",
+          "type": "mc",
+          "stem": "For the numbers \\(4, 5, 5, 7, 9, 9, 9, 9, 12, 15, 16, 25\\), find the median.",
+          "options": [
+            "\\(8\\)",
+            "\\(10.5\\)",
+            "\\(9\\)",
+            "\\(10.42\\)"
+          ],
+          "answer": 2,
+          "hint": "With \\(12\\) sorted scores, average the 6th and 7th values.",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "With \\(12\\) sorted scores, average the 6th and 7th values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm the list is sorted",
+              "work": "\\(4, 5, 5, 7, 9, 9, 9, 9, 12, 15, 16, 25\\)."
+            },
+            {
+              "explain": "Find the 6th and 7th scores",
+              "work": "Both the 6th and 7th scores are \\(9\\)."
+            },
+            {
+              "explain": "Average the two middle scores",
+              "work": "\\(\\frac{9 + 9}{2} = 9\\)."
+            },
+            {
+              "explain": "State the median",
+              "work": "\\(9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8aiii",
+          "type": "mc",
+          "stem": "For the numbers \\(4, 5, 5, 7, 9, 9, 9, 9, 12, 15, 16, 25\\), find the mode.",
+          "options": [
+            "\\(5\\)",
+            "\\(25\\)",
+            "\\(10.42\\)",
+            "\\(9\\)"
+          ],
+          "answer": 3,
+          "hint": "The mode is the value that occurs most frequently.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "The mode is the value that occurs most frequently."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count repeated values",
+              "work": "\\(5\\) occurs \\(2\\) times; \\(9\\) occurs \\(4\\) times; all other values occur once."
+            },
+            {
+              "explain": "Identify the highest frequency",
+              "work": "\\(9\\) occurs \\(4\\) times, more than any other score."
+            },
+            {
+              "explain": "Avoid confusing mode with maximum",
+              "work": "\\(25\\) is the maximum, not the mode."
+            },
+            {
+              "explain": "State the mode",
+              "work": "\\(9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8aiv",
+          "type": "mc",
+          "stem": "When representing the data \\(4, 5, 5, 7, 9, 9, 9, 9, 12, 15, 16, 25\\) on a box-and-whisker graph, which five-number summary (Min, \\(Q_L\\), Median, \\(Q_U\\), Max) is correct?",
+          "options": [
+            "\\(4,\\; 6,\\; 9,\\; 13.5,\\; 25\\)",
+            "\\(4,\\; 5,\\; 9,\\; 15,\\; 25\\)",
+            "\\(4,\\; 7,\\; 9,\\; 12,\\; 25\\)",
+            "\\(4,\\; 6,\\; 10.4,\\; 13.5,\\; 25\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the \\(12\\) scores into a lower half of 6 (\\(4, 5, 5, 7, 9, 9\\)) and an upper half of 6 (\\(9, 9, 12, 15, 16, 25\\)) to find \\(Q_L = \\frac{5+7}{2} = 6\\) and \\(Q_U = \\frac{12+15}{2} = 13.5\\).",
+          "keyPoints": [
+            {
+              "text": "box-and-whisker graph",
+              "note": "Split the \\(12\\) scores into a lower half of 6 (\\(4, 5, 5, 7, 9, 9\\)) and an upper half of 6 (\\(9, 9, 12, 15, 16, 25\\)) to find \\(Q_L = \\frac{5+7}{2} = 6\\) and \\(Q_U = \\frac{12+15}{2} = 13.5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify Min, Median, and Max",
+              "work": "\\(\\text{Min} = 4\\), \\(\\text{Median} = 9\\), \\(\\text{Max} = 25\\)."
+            },
+            {
+              "explain": "Find \\(Q_L\\) from the lower half (\\(4, 5, 5, 7, 9, 9\\))",
+              "work": "\\(Q_L = \\frac{5 + 7}{2} = 6\\)."
+            },
+            {
+              "explain": "Find \\(Q_U\\) from the upper half (\\(9, 9, 12, 15, 16, 25\\))",
+              "work": "\\(Q_U = \\frac{12 + 15}{2} = 13.5\\)."
+            },
+            {
+              "explain": "Plot the box-and-whisker graph",
+              "work": "The five-number summary is \\(4, 6, 9, 13.5, 25\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 105\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"105\" fill=\"#ffffff\"/><line x1=\"16\" y1=\"74\" x2=\"324\" y2=\"74\" stroke=\"#111827\" stroke-width=\"1.3\"/><line x1=\"26\" y1=\"70\" x2=\"26\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"26\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">2</text><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"50\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">4</text><line x1=\"74\" y1=\"70\" x2=\"74\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"74\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">6</text><line x1=\"98\" y1=\"70\" x2=\"98\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"98\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">8</text><line x1=\"122\" y1=\"70\" x2=\"122\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"122\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">10</text><line x1=\"146\" y1=\"70\" x2=\"146\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"146\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">12</text><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"170\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">14</text><line x1=\"194\" y1=\"70\" x2=\"194\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"194\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">16</text><line x1=\"218\" y1=\"70\" x2=\"218\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"218\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">18</text><line x1=\"242\" y1=\"70\" x2=\"242\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"242\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">20</text><line x1=\"266\" y1=\"70\" x2=\"266\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"266\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">22</text><line x1=\"290\" y1=\"70\" x2=\"290\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"290\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">24</text><line x1=\"314\" y1=\"70\" x2=\"314\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.1\"/><text x=\"314\" y=\"93\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">26</text><line x1=\"50\" y1=\"42\" x2=\"74\" y2=\"42\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"50\" y1=\"32\" x2=\"50\" y2=\"52\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><rect x=\"74\" y=\"27\" width=\"90\" height=\"30\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"110\" y1=\"27\" x2=\"110\" y2=\"57\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"164\" y1=\"42\" x2=\"302\" y2=\"42\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><line x1=\"302\" y1=\"32\" x2=\"302\" y2=\"52\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"50\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#1d4ed8\">4</text><text x=\"74\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#1d4ed8\">6</text><text x=\"110\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#dc2626\">9</text><text x=\"164\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#1d4ed8\">13.5</text><text x=\"302\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#1d4ed8\">25</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8bi",
+          "type": "mc",
+          "stem": "David records his Starcraft APM in 6 classes: \\(0\\text{–}{<}50\\) (freq \\(2\\)), \\(50\\text{–}{<}100\\) (freq \\(6\\)), \\(100\\text{–}{<}150\\) (freq \\(8\\)), \\(150\\text{–}{<}200\\) (freq \\(4\\)), \\(200\\text{–}{<}250\\) (freq \\(3\\)), \\(250\\text{–}{<}300\\) (freq \\(2\\)). What are the cumulative frequencies (\\(\\text{cf}\\)) for the six classes respectively?",
+          "options": [
+            "\\(2, 8, 16, 20, 22, 25\\)",
+            "\\(2, 8, 16, 20, 23, 25\\)",
+            "\\(2, 6, 8, 4, 3, 2\\)",
+            "\\(2, 8, 14, 18, 21, 25\\)"
+          ],
+          "answer": 1,
+          "hint": "Add each class frequency to the running total from the previous row: \\(2\\), \\(2+6=8\\), \\(8+8=16\\), and so on.",
+          "keyPoints": [
+            {
+              "text": "cumulative frequencies",
+              "note": "Add each class frequency to the running total from the previous row: \\(2\\), \\(2+6=8\\), \\(8+8=16\\), and so on."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the first class frequency",
+              "work": "\\(\\text{cf}_1 = 2\\)."
+            },
+            {
+              "explain": "Add the next two frequencies",
+              "work": "\\(\\text{cf}_2 = 2 + 6 = 8\\); \\(\\text{cf}_3 = 8 + 8 = 16\\)."
+            },
+            {
+              "explain": "Add the remaining three frequencies",
+              "work": "\\(\\text{cf}_4 = 16 + 4 = 20\\); \\(\\text{cf}_5 = 20 + 3 = 23\\); \\(\\text{cf}_6 = 23 + 2 = 25\\)."
+            },
+            {
+              "explain": "Confirm the final cumulative frequency equals \\(\\sum f\\)",
+              "work": "\\(2, 8, 16, 20, 23, 25\\) (total \\(25\\) matches)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8bii",
+          "type": "mc",
+          "stem": "David records his Starcraft APM in 6 classes: \\(0\\text{–}{<}50\\) (freq \\(2\\)), \\(50\\text{–}{<}100\\) (freq \\(6\\)), \\(100\\text{–}{<}150\\) (freq \\(8\\)), \\(150\\text{–}{<}200\\) (freq \\(4\\)), \\(200\\text{–}{<}250\\) (freq \\(3\\)), \\(250\\text{–}{<}300\\) (freq \\(2\\)). Using class centres (\\(25, 75, 125, 175, 225, 275\\)), calculate David's mean APM.",
+          "options": [
+            "\\(142\\)",
+            "\\(150\\)",
+            "\\(137\\)",
+            "\\(125\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply each class centre \\(x\\) by its frequency \\(f\\), sum all six \\(fx\\) products to get \\(3425\\), and divide by \\(\\sum f = 25\\).",
+          "keyPoints": [
+            {
+              "text": "mean APM",
+              "note": "Multiply each class centre \\(x\\) by its frequency \\(f\\), sum all six \\(fx\\) products to get \\(3425\\), and divide by \\(\\sum f = 25\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compute \\(fx\\) for each class",
+              "work": "\\(25(2)=50\\), \\(75(6)=450\\), \\(125(8)=1000\\), \\(175(4)=700\\), \\(225(3)=675\\), \\(275(2)=550\\)."
+            },
+            {
+              "explain": "Sum all \\(fx\\) values",
+              "work": "\\(\\sum fx = 50 + 450 + 1000 + 700 + 675 + 550 = 3425\\)."
+            },
+            {
+              "explain": "Divide by \\(\\sum f = 25\\)",
+              "work": "\\(\\bar{x} = \\frac{3425}{25}\\)."
+            },
+            {
+              "explain": "Evaluate",
+              "work": "\\(\\bar{x} = 137\\) APM."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q8biv",
+          "type": "mc",
+          "stem": "David records his Starcraft APM in 6 classes: \\(0\\text{–}{<}50\\) (freq \\(2\\)), \\(50\\text{–}{<}100\\) (freq \\(6\\)), \\(100\\text{–}{<}150\\) (freq \\(8\\)), \\(150\\text{–}{<}200\\) (freq \\(4\\)), \\(200\\text{–}{<}250\\) (freq \\(3\\)), \\(250\\text{–}{<}300\\) (freq \\(2\\)) (total \\(25\\) matches, cumulative frequencies \\(2, 8, 16, 20, 23, 25\\)). Using a cumulative frequency polygon (ogive), what is the best estimate of David's median APM?",
+          "options": [
+            "\\(100\\text{ APM}\\)",
+            "\\(150\\text{ APM}\\)",
+            "\\(175\\text{ APM}\\)",
+            "\\(128\\text{ APM}\\) (approx. \\(125\\text{–}130\\))"
+          ],
+          "answer": 3,
+          "hint": "Half of \\(25\\) is \\(12.5\\). Draw a horizontal line from \\(\\text{cf} = 12.5\\) across to the ogive inside the \\(100\\text{–}150\\) class and read down to the APM axis.",
+          "keyPoints": [
+            {
+              "text": "cumulative frequency polygon",
+              "note": "Half of \\(25\\) is \\(12.5\\). Draw a horizontal line from \\(\\text{cf} = 12.5\\) across to the ogive inside the \\(100\\text{–}150\\) class and read down to the APM axis."
+            },
+            {
+              "text": "median APM",
+              "note": "Key step: Locate the median class on the ogive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the median cumulative frequency",
+              "work": "\\(50\\%\\) of \\(25\\) is \\(12.5\\)."
+            },
+            {
+              "explain": "Locate the median class on the ogive",
+              "work": "Since \\(8 < 12.5 \\le 16\\), the median lies in the \\(100\\text{–}150\\) APM class.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><rect width=\"340\" height=\"205\" fill=\"#ffffff\"/><line x1=\"46\" y1=\"166\" x2=\"318\" y2=\"166\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"166\" x2=\"46\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"46\" y=\"155.2\" width=\"42\" height=\"10.8\" fill=\"rgba(147,197,253,0.4)\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"88\" y=\"122.8\" width=\"42\" height=\"43.2\" fill=\"rgba(147,197,253,0.4)\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"130\" y=\"79.6\" width=\"42\" height=\"86.4\" fill=\"rgba(147,197,253,0.4)\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"172\" y=\"58.0\" width=\"42\" height=\"108.0\" fill=\"rgba(147,197,253,0.4)\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"214\" y=\"41.8\" width=\"42\" height=\"124.2\" fill=\"rgba(147,197,253,0.4)\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"31.0\" width=\"42\" height=\"135.0\" fill=\"rgba(147,197,253,0.4)\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><path d=\"M 46,166 L 88,155.2 L 130,122.8 L 172,79.6 L 214,58.0 L 256,41.8 L 298,31.0 \" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"2.2\"/><line x1=\"46\" y1=\"98.5\" x2=\"153.6\" y2=\"98.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><line x1=\"153.6\" y1=\"98.5\" x2=\"153.6\" y2=\"166\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"46\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">0</text><text x=\"88\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">50</text><text x=\"130\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">100</text><text x=\"172\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">150</text><text x=\"214\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">200</text><text x=\"256\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">250</text><text x=\"298\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">300</text><text x=\"38\" y=\"143.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">5</text><text x=\"38\" y=\"116.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">10</text><text x=\"38\" y=\"89.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">15</text><text x=\"38\" y=\"62.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">20</text><text x=\"38\" y=\"35.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"10.5\" fill=\"#111827\">25</text><text x=\"36\" y=\"16\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">cf</text><text x=\"180\" y=\"196\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">APM</text><rect x=\"148.6\" y=\"79.0\" width=\"78\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"187.625\" y=\"90.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">Median ≈ 128</text></svg>"
+              }
+            },
+            {
+              "explain": "Interpolate linearly along the ogive segment",
+              "work": "\\(100 + \\frac{12.5 - 8}{16 - 8} \\times 50 = 100 + \\frac{4.5}{8} \\times 50 = 100 + 28.125 = 128.125\\)."
+            },
+            {
+              "explain": "State the estimated median APM",
+              "work": "The estimated median APM is approximately \\(128\\text{ APM}\\) (about \\(125\\text{–}130\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

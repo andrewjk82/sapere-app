@@ -3528,6 +3528,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3bi",
+          "type": "mc",
+          "stem": "Factorise fully: \\(ab^2 - 2abc + a^2b^2\\).",
+          "options": [
+            "\\(ab(b - 2c + ab)\\)",
+            "\\(ab(b - 2c + a^2b)\\)",
+            "\\(a(b^2 - 2bc + ab^2)\\)",
+            "\\(ab(b - 2c + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "The highest common factor of all three terms is \\(ab\\). Divide each term by \\(ab\\).",
+          "keyPoints": [
+            {
+              "text": "ab^2 - 2abc + a^2b^2",
+              "note": "The highest common factor of all three terms is \\(ab\\). Divide each term by \\(ab\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of all three terms",
+              "work": "Every term contains at least \\(a^1\\) and \\(b^1\\), so \\(\\text{HCF} = ab\\)."
+            },
+            {
+              "explain": "Divide each term by \\(ab\\)",
+              "work": "\\(\\frac{ab^2}{ab} = b\\), \\(\\frac{-2abc}{ab} = -2c\\), and \\(\\frac{a^2b^2}{ab} = ab\\)."
+            },
+            {
+              "explain": "Write in factorised form",
+              "work": "\\(ab(b - 2c + ab)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(ab(b - 2c + ab) = ab^2 - 2abc + a^2b^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4805,6 +4844,45 @@
             {
               "explain": "Check: \\(5(x^2 - 9x + 20) = 5x^2 - 45x + 100\\). Exact!",
               "work": "\\(\\text{Answer: } 5(x - 4)(x - 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3bii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^2 + 3x - 28\\).",
+          "options": [
+            "\\((x + 7)(x + 4)\\)",
+            "\\((x + 7)(x - 4)\\)",
+            "\\((x - 7)(x + 4)\\)",
+            "\\((x + 14)(x - 2)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers whose product is \\(-28\\) and whose sum is \\(+3\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 3x - 28",
+              "note": "Find two integers whose product is \\(-28\\) and whose sum is \\(+3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify required product and sum",
+              "work": "Product \\(= -28\\) and sum \\(= +3\\)."
+            },
+            {
+              "explain": "Find the factor pair",
+              "work": "\\(+7 \\times (-4) = -28\\) and \\(7 + (-4) = +3\\)."
+            },
+            {
+              "explain": "Write the factorised form",
+              "work": "\\((x + 7)(x - 4)\\)."
+            },
+            {
+              "explain": "Verify by expanding",
+              "work": "\\(x^2 - 4x + 7x - 28 = x^2 + 3x - 28\\)."
             }
           ],
           "timeLimit": 60,

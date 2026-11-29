@@ -6974,6 +6974,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7d",
+          "type": "mc",
+          "stem": "Solve the pair of simultaneous equations \\(3x + 4y = 5\\) and \\(2x + 7y = 12\\).",
+          "options": [
+            "\\(x = -1,\\; y = 2\\)",
+            "\\(x = 1,\\; y = 2\\)",
+            "\\(x = -1,\\; y = -2\\)",
+            "\\(x = 2,\\; y = -1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(2\\) and the second by \\(3\\) to match \\(6x\\), subtract to eliminate \\(x\\) and find \\(y\\), then substitute back to find \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "3x + 4y = 5",
+              "note": "Multiply the first equation by \\(2\\) and the second by \\(3\\) to match \\(6x\\), subtract to eliminate \\(x\\) and find \\(y\\), then substitute back to find \\(x\\)."
+            },
+            {
+              "text": "2x + 7y = 12",
+              "note": "Key step: Subtract to eliminate \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scale both equations to get \\(6x\\)",
+              "work": "\\(2 \\times (1): 6x + 8y = 10\\). \\(3 \\times (2): 6x + 21y = 36\\)."
+            },
+            {
+              "explain": "Subtract to eliminate \\(x\\)",
+              "work": "\\((6x + 21y) - (6x + 8y) = 36 - 10 \\implies 13y = 26\\)."
+            },
+            {
+              "explain": "Solve for \\(y\\)",
+              "work": "\\(y = 2\\)."
+            },
+            {
+              "explain": "Substitute \\(y = 2\\) into \\(3x + 4y = 5\\)",
+              "work": "\\(3x + 8 = 5 \\implies 3x = -3 \\implies x = -1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

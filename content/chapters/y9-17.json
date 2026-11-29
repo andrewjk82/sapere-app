@@ -668,6 +668,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7ci",
+          "type": "mc",
+          "stem": "Solve \\(x^2 = 5x\\).",
+          "options": [
+            "\\(x = 0\\) or \\(x = -5\\)",
+            "\\(x = 0\\) or \\(x = 5\\)",
+            "\\(x = 5\\) only",
+            "\\(x = \\pm\\sqrt{5}\\)"
+          ],
+          "answer": 1,
+          "hint": "Bring \\(5x\\) to the left side to factorise \\(x(x - 5) = 0\\). Do not divide by \\(x\\) or you will miss \\(x = 0\\)!",
+          "keyPoints": [
+            {
+              "text": "x^2 = 5x",
+              "note": "Bring \\(5x\\) to the left side to factorise \\(x(x - 5) = 0\\). Do not divide by \\(x\\) or you will miss \\(x = 0\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move all terms to the left",
+              "work": "\\(x^2 - 5x = 0\\)."
+            },
+            {
+              "explain": "Factor out \\(x\\)",
+              "work": "\\(x(x - 5) = 0\\)."
+            },
+            {
+              "explain": "Apply the null factor law",
+              "work": "\\(x = 0\\) or \\(x - 5 = 0\\)."
+            },
+            {
+              "explain": "State both roots",
+              "work": "\\(x = 0\\) or \\(x = 5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7cii",
+          "type": "mc",
+          "stem": "Solve \\(x^2 + x = 20\\).",
+          "options": [
+            "\\(x = 4\\) only",
+            "\\(x = 10\\) or \\(x = -2\\)",
+            "\\(x = -5\\) or \\(x = 4\\)",
+            "\\(x = 5\\) or \\(x = -4\\)"
+          ],
+          "answer": 2,
+          "hint": "Rearrange to \\(x^2 + x - 20 = 0\\), factorise into \\((x + 5)(x - 4) = 0\\), and apply the null factor law.",
+          "keyPoints": [
+            {
+              "text": "x^2 + x = 20",
+              "note": "Rearrange to \\(x^2 + x - 20 = 0\\), factorise into \\((x + 5)(x - 4) = 0\\), and apply the null factor law."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(20\\) from both sides",
+              "work": "\\(x^2 + x - 20 = 0\\)."
+            },
+            {
+              "explain": "Factorise the quadratic",
+              "work": "\\((x + 5)(x - 4) = 0\\)."
+            },
+            {
+              "explain": "Apply the null factor law",
+              "work": "\\(x + 5 = 0\\) or \\(x - 4 = 0\\)."
+            },
+            {
+              "explain": "Solve for \\(x\\)",
+              "work": "\\(x = -5\\) or \\(x = 4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2341,6 +2419,45 @@
             {
               "explain": "Write the exact solutions",
               "work": "\\(x = \\frac{3 \\pm \\sqrt{13}}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q7ciii",
+          "type": "mc",
+          "stem": "Solve \\(2x^2 - 3x - 4 = 0\\) in exact form.",
+          "options": [
+            "\\(x = \\frac{-3 \\pm \\sqrt{41}}{4}\\)",
+            "\\(x = \\frac{3 \\pm \\sqrt{23}}{4}\\)",
+            "\\(x = \\frac{3 \\pm \\sqrt{41}}{2}\\)",
+            "\\(x = \\frac{3 \\pm \\sqrt{41}}{4}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the quadratic formula \\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 2, b = -3, c = -4\\).",
+          "keyPoints": [
+            {
+              "text": "2x^2 - 3x - 4 = 0",
+              "note": "Use the quadratic formula \\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 2, b = -3, c = -4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(a, b, c\\)",
+              "work": "\\(a = 2\\), \\(b = -3\\), \\(c = -4\\)."
+            },
+            {
+              "explain": "Substitute into the quadratic formula",
+              "work": "\\(x = \\frac{-(-3) \\pm \\sqrt{(-3)^2 - 4(2)(-4)}}{2(2)}\\)."
+            },
+            {
+              "explain": "Calculate the discriminant",
+              "work": "\\((-3)^2 - 4(2)(-4) = 9 + 32 = 41\\)."
+            },
+            {
+              "explain": "Write the exact roots",
+              "work": "\\(x = \\frac{3 \\pm \\sqrt{41}}{4}\\)."
             }
           ],
           "timeLimit": 60,

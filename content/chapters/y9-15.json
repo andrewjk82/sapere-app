@@ -399,6 +399,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3biv",
+          "type": "mc",
+          "stem": "Factorise fully: \\(8p^3 + 27q^6\\).",
+          "options": [
+            "\\((2p - 3q^2)(4p^2 + 6pq^2 + 9q^4)\\)",
+            "\\((2p + 3q^2)^3\\)",
+            "\\((2p + 3q^2)(4p^2 - 6pq^2 + 9q^4)\\)",
+            "\\((2p + 3q^2)(4p^2 + 6pq^2 + 9q^4)\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite as a sum of two cubes \\((2p)^3 + (3q^2)^3\\) and apply \\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\).",
+          "keyPoints": [
+            {
+              "text": "8p^3 + 27q^6",
+              "note": "Rewrite as a sum of two cubes \\((2p)^3 + (3q^2)^3\\) and apply \\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express each term as a cube",
+              "work": "\\(8p^3 = (2p)^3\\) and \\(27q^6 = (3q^2)^3\\)."
+            },
+            {
+              "explain": "Recall the sum of cubes formula",
+              "work": "\\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\)."
+            },
+            {
+              "explain": "Substitute \\(a = 2p\\) and \\(b = 3q^2\\)",
+              "work": "\\((2p + 3q^2)((2p)^2 - (2p)(3q^2) + (3q^2)^2)\\)."
+            },
+            {
+              "explain": "Simplify the second bracket",
+              "work": "\\((2p + 3q^2)(4p^2 - 6pq^2 + 9q^4)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2788,6 +2827,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3cii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 + 10x + 25}{4x} \\div \\frac{x^2 - 25}{2x^2 - 10x}\\).",
+          "options": [
+            "\\(\\frac{x + 5}{2}\\)",
+            "\\(\\frac{x - 5}{2}\\)",
+            "\\(\\frac{x + 5}{2x}\\)",
+            "\\(2(x + 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Flip the second fraction, factorise \\(x^2 + 10x + 25 = (x + 5)^2\\), \\(2x^2 - 10x = 2x(x - 5)\\), and \\(x^2 - 25 = (x - 5)(x + 5)\\), then cancel.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x^2 + 10x + 25}{4x} \\div \\frac{x^2 - 25}{2x^2 - 10x}",
+              "note": "Flip the second fraction, factorise \\(x^2 + 10x + 25 = (x + 5)^2\\), \\(2x^2 - 10x = 2x(x - 5)\\), and \\(x^2 - 25 = (x - 5)(x + 5)\\), then cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the second fraction to multiply",
+              "work": "\\(\\frac{x^2 + 10x + 25}{4x} \\times \\frac{2x^2 - 10x}{x^2 - 25}\\)."
+            },
+            {
+              "explain": "Factorise every expression",
+              "work": "\\(\\frac{(x + 5)^2}{4x} \\times \\frac{2x(x - 5)}{(x - 5)(x + 5)}\\)."
+            },
+            {
+              "explain": "Cancel common factors \\((x - 5)\\), \\((x + 5)\\), and \\(2x\\)",
+              "work": "\\(\\frac{2x}{4x} = \\frac{1}{2}\\), leaving \\(\\frac{x + 5}{2}\\)."
+            },
+            {
+              "explain": "State the final simplified fraction",
+              "work": "\\(\\frac{x + 5}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3591,6 +3669,84 @@
             {
               "explain": "Write the simplified fraction",
               "work": "\\(\\frac{x - 9}{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3ci",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x}{2} - \\frac{y}{7}\\).",
+          "options": [
+            "\\(\\frac{x - y}{5}\\)",
+            "\\(\\frac{2x - 7y}{14}\\)",
+            "\\(\\frac{7x - 2y}{9}\\)",
+            "\\(\\frac{7x - 2y}{14}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the lowest common denominator \\(2 \\times 7 = 14\\) and combine the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\frac{x}{2} - \\frac{y}{7}",
+              "note": "Use the lowest common denominator \\(2 \\times 7 = 14\\) and combine the numerators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the LCD of \\(2\\) and \\(7\\)",
+              "work": "\\(\\text{LCD} = 14\\)."
+            },
+            {
+              "explain": "Convert both fractions to denominator \\(14\\)",
+              "work": "\\(\\frac{7x}{14} - \\frac{2y}{14}\\)."
+            },
+            {
+              "explain": "Combine numerators over \\(14\\)",
+              "work": "\\(\\frac{7x - 2y}{14}\\)."
+            },
+            {
+              "explain": "Confirm simplest form",
+              "work": "No common factor divides \\(7x - 2y\\) and \\(14\\), so \\(\\frac{7x - 2y}{14}\\) is fully simplified."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q3ciii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3}{x + 2} - \\frac{2x + 7}{x^2 + 5x + 6}\\).",
+          "options": [
+            "\\(\\frac{5x + 16}{(x + 2)(x + 3)}\\)",
+            "\\(\\frac{1}{x + 3}\\)",
+            "\\(\\frac{1}{x + 2}\\)",
+            "\\(\\frac{x + 2}{x + 3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise \\(x^2 + 5x + 6 = (x + 2)(x + 3)\\) to find the LCD, combine the numerators carefully with brackets around \\((2x + 7)\\), and cancel \\((x + 2)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{x + 2} - \\frac{2x + 7}{x^2 + 5x + 6}",
+              "note": "Factorise \\(x^2 + 5x + 6 = (x + 2)(x + 3)\\) to find the LCD, combine the numerators carefully with brackets around \\((2x + 7)\\), and cancel \\((x + 2)\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the second denominator",
+              "work": "\\(x^2 + 5x + 6 = (x + 2)(x + 3)\\), so the LCD is \\((x + 2)(x + 3)\\)."
+            },
+            {
+              "explain": "Combine over the common denominator",
+              "work": "\\(\\frac{3(x + 3) - (2x + 7)}{(x + 2)(x + 3)}\\)."
+            },
+            {
+              "explain": "Expand and simplify the numerator",
+              "work": "\\(3x + 9 - 2x - 7 = x + 2\\)."
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\)",
+              "work": "\\(\\frac{x + 2}{(x + 2)(x + 3)} = \\frac{1}{x + 3}\\)."
             }
           ],
           "timeLimit": 60,

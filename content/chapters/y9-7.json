@@ -2846,6 +2846,103 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q10a",
+          "type": "mc",
+          "stem": "In the diagram below, \\(PQ \\parallel RS \\parallel TU\\). Evaluate the pronumeral \\(\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"92\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"122\" y1=\"86\" x2=\"212\" y2=\"86\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"212\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"92\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"122\" y2=\"86\" stroke=\"#111827\" stroke-width=\"1.6\"/><path d=\"M 114.0 26.0 A 22 22 0 0 1 84.4 46.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 63.1 104.0 A 32 32 0 0 1 78.4 115.9\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 142.0 86.0 A 20 20 0 0 1 105.5 97.3\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"80\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">P</text><text x=\"218\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">Q</text><text x=\"120\" y=\"78\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">R</text><text x=\"218\" y=\"90\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">S</text><text x=\"40\" y=\"146\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T</text><text x=\"218\" y=\"138\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">U</text><text x=\"104\" y=\"52\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ°</text><text x=\"78\" y=\"102\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">36°</text><text x=\"138\" y=\"108\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">144°</text></svg>"
+          },
+          "options": [
+            "\\(72^\\circ\\)",
+            "\\(144^\\circ\\)",
+            "\\(112^\\circ\\)",
+            "\\(108^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "First use co-interior angles on \\(RS \\parallel TU\\) to find \\(\\angle RTU = 180^\\circ - 144^\\circ = 36^\\circ\\), add the adjacent \\(36^\\circ\\) to get \\(\\angle PTU = 72^\\circ\\), and then use co-interior angles on \\(PQ \\parallel TU\\) to find \\(\\theta\\).",
+          "keyPoints": [
+            {
+              "text": "PQ \\parallel RS \\parallel TU",
+              "note": "First use co-interior angles on \\(RS \\parallel TU\\) to find \\(\\angle RTU = 180^\\circ - 144^\\circ = 36^\\circ\\), add the adjacent \\(36^\\circ\\) to get \\(\\angle PTU = 72^\\circ\\), and then use co-interior angles on \\(PQ \\parallel TU\\) to find \\(\\theta\\)."
+            },
+            {
+              "text": "pronumeral \\(\\theta\\)",
+              "note": "Key step: Find the full angle \\(\\angle PTU\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(\\angle RTU\\) using co-interior angles on \\(RS \\parallel TU\\)",
+              "work": "\\(\\angle RTU = 180^\\circ - 144^\\circ = 36^\\circ\\) (green, co-interior to the blue \\(144^\\circ\\) angle).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"92\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"122\" y1=\"86\" x2=\"212\" y2=\"86\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"212\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"92\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"122\" y2=\"86\" stroke=\"#111827\" stroke-width=\"1.6\"/><path d=\"M 114.0 26.0 A 22 22 0 0 1 84.4 46.6\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 63.1 104.0 A 32 32 0 0 1 78.4 115.9\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 122.0 86.0 L 142.0 86.0 A 20 20 0 0 1 105.5 97.3 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 142.0 86.0 A 20 20 0 0 1 105.5 97.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 52.0 134.0 L 73.4 119.3 A 26 26 0 0 1 78.0 134.0 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"none\"/><path d=\"M 73.4 119.3 A 26 26 0 0 1 78.0 134.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><rect x=\"83.0\" y=\"117.5\" width=\"26\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"129.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#16a34a\">36°</text><text x=\"80\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">P</text><text x=\"218\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">Q</text><text x=\"120\" y=\"78\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">R</text><text x=\"218\" y=\"90\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">S</text><text x=\"40\" y=\"146\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T</text><text x=\"218\" y=\"138\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">U</text><text x=\"104\" y=\"52\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">θ°</text><text x=\"78\" y=\"102\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">36°</text><text x=\"138\" y=\"108\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#2563eb\">144°</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the full angle \\(\\angle PTU\\)",
+              "work": "Adding the two adjacent angles at \\(T\\): \\(\\angle PTU = 36^\\circ + 36^\\circ = 72^\\circ\\)."
+            },
+            {
+              "explain": "Use co-interior angles on \\(PQ \\parallel TU\\)",
+              "work": "\\(\\theta^\\circ\\) (red) and \\(\\angle PTU = 72^\\circ\\) are co-interior angles, so \\(\\theta^\\circ + 72^\\circ = 180^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><line x1=\"92\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"122\" y1=\"86\" x2=\"212\" y2=\"86\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"212\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"92\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"134\" x2=\"122\" y2=\"86\" stroke=\"#111827\" stroke-width=\"1.6\"/><path d=\"M 92.0 26.0 L 114.0 26.0 A 22 22 0 0 1 84.4 46.6 Z\" fill=\"rgba(220,38,38,0.18)\" stroke=\"none\"/><path d=\"M 114.0 26.0 A 22 22 0 0 1 84.4 46.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 63.1 104.0 A 32 32 0 0 1 78.4 115.9\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/><path d=\"M 142.0 86.0 A 20 20 0 0 1 105.5 97.3\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/><path d=\"M 52.0 134.0 L 73.4 119.3 A 26 26 0 0 1 78.0 134.0 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"none\"/><path d=\"M 73.4 119.3 A 26 26 0 0 1 78.0 134.0\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><rect x=\"83.0\" y=\"117.5\" width=\"26\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"129.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#16a34a\">36°</text><text x=\"80\" y=\"28\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">P</text><text x=\"218\" y=\"30\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">Q</text><text x=\"120\" y=\"78\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">R</text><text x=\"218\" y=\"90\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">S</text><text x=\"40\" y=\"146\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">T</text><text x=\"218\" y=\"138\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">U</text><text x=\"104\" y=\"52\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">θ°</text><text x=\"78\" y=\"102\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">36°</text><text x=\"138\" y=\"108\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12\" fill=\"#111827\">144°</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(\\theta\\)",
+              "work": "\\(\\theta = 180^\\circ - 72^\\circ = 108^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q10biv",
+          "type": "mc",
+          "stem": "In quadrilateral \\(ABCD\\) below, both \\(\\triangle ABX\\) and \\(\\triangle CDX\\) are isosceles (\\(AX = BX\\) and \\(CX = DX\\)). Which argument proves \\(AB \\parallel DC\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+          },
+          "options": [
+            "All four sides of \\(ABCD\\) are equal, so it is a rhombus",
+            "The sum of angles in a quadrilateral is \\(360^\\circ\\)",
+            "Corresponding angles at \\(A\\) and \\(B\\) are supplementary",
+            "Vertically opposite apex angles \\(\\angle AXB = \\angle DXC\\) make base angles equal (\\(\\angle ABX = \\angle CDX\\)), so alternate angles are equal and \\(AB \\parallel DC\\)"
+          ],
+          "answer": 3,
+          "hint": "Both isosceles triangles share vertically opposite apex angles at \\(X\\), so their base angles must be identical: \\(\\angle ABX = \\angle CDX\\), which are alternate angles along transversal \\(BD\\).",
+          "keyPoints": [
+            {
+              "text": "AB \\parallel DC",
+              "note": "Both isosceles triangles share vertically opposite apex angles at \\(X\\), so their base angles must be identical: \\(\\angle ABX = \\angle CDX\\), which are alternate angles along transversal \\(BD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the apex angles at \\(X\\)",
+              "work": "\\(\\angle AXB = \\angle DXC\\) (vertically opposite angles are equal).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"82\" y1=\"118\" x2=\"198\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"44\" y1=\"30\" x2=\"236\" y2=\"30\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the base angles of both isosceles triangles",
+              "work": "In \\(\\triangle ABX\\), \\(\\angle ABX = \\frac{180^\\circ - \\angle AXB}{2}\\); in \\(\\triangle CDX\\), \\(\\angle CDX = \\frac{180^\\circ - \\angle DXC}{2}\\)."
+            },
+            {
+              "explain": "Equate the base angles",
+              "work": "Therefore \\(\\angle ABX = \\angle CDX\\) (i.e. \\(\\angle ABD = \\angle CDB\\))."
+            },
+            {
+              "explain": "Apply the alternate-angles test for parallel lines",
+              "work": "Since alternate angles along transversal \\(BD\\) are equal, \\(AB \\parallel DC\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3354,6 +3451,161 @@
             {
               "explain": "Conclude the congruence test",
               "work": "Two pairs of equal angles and a matching pair of sides gives \\(\\triangle ATD \\equiv \\triangle FTB\\) by AAS."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q10bi",
+          "type": "mc",
+          "stem": "The diagram below shows a quadrilateral \\(ABCD\\) where the diagonals \\(AC\\) and \\(BD\\) are equal and intersect at \\(X\\), and sides \\(AD\\) and \\(BC\\) are equal. Which congruence test proves \\(\\triangle ABC \\equiv \\triangle BAD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+          },
+          "options": [
+            "SSS",
+            "SAS",
+            "AAS",
+            "RHS"
+          ],
+          "answer": 0,
+          "hint": "Compare all three pairs of sides of \\(\\triangle ABC\\) and \\(\\triangle BAD\\): \\(AD = BC\\) (given), \\(AC = BD\\) (given), and \\(AB\\) is common!",
+          "keyPoints": [
+            {
+              "text": "AC\\) and \\(BD\\) are equal",
+              "note": "Compare all three pairs of sides of \\(\\triangle ABC\\) and \\(\\triangle BAD\\): \\(AD = BC\\) (given), \\(AC = BD\\) (given), and \\(AB\\) is common!"
+            },
+            {
+              "text": "AD\\) and \\(BC\\) are equal",
+              "note": "Key step: Match the two given equal pairs of sides."
+            },
+            {
+              "text": "\\triangle ABC \\equiv \\triangle BAD",
+              "note": "Key step: Identify the third pair of equal sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two overlapping triangles",
+              "work": "Highlight \\(\\triangle ABC\\) (blue) and \\(\\triangle BAD\\) (green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"82,118 198,118 236,30\" fill=\"rgba(37,99,235,0.12)\"/><polygon points=\"198,118 82,118 44,30\" fill=\"rgba(22,163,74,0.12)\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the two given equal pairs of sides",
+              "work": "\\(BC = AD\\) (given) and \\(AC = BD\\) (given)."
+            },
+            {
+              "explain": "Identify the third pair of equal sides",
+              "work": "Base \\(AB\\) is common to both triangles (\\(AB = BA\\))."
+            },
+            {
+              "explain": "Conclude the congruence test",
+              "work": "All three pairs of corresponding sides are equal, so \\(\\triangle ABC \\equiv \\triangle BAD\\) by SSS."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q10bii",
+          "type": "mc",
+          "stem": "Given \\(\\triangle ABC \\equiv \\triangle BAD\\) in the diagram below, why is \\(\\triangle ABX\\) isosceles?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+          },
+          "options": [
+            "\\(\\angle BAC + \\angle ABD = 180^\\circ\\) (co-interior angles)",
+            "\\(\\angle BAC = \\angle ABD\\) (matching angles in congruent triangles), so \\(\\triangle ABX\\) has two equal base angles",
+            "\\(\\angle AXB = 90^\\circ\\) because diagonals are perpendicular",
+            "\\(AB = AX\\) because \\(X\\) is the midpoint of \\(AC\\)"
+          ],
+          "answer": 1,
+          "hint": "From \\(\\triangle ABC \\equiv \\triangle BAD\\), match the angles at vertices \\(A\\) and \\(B\\): \\(\\angle BAC\\) and \\(\\angle ABD\\) are the base angles of \\(\\triangle ABX\\).",
+          "keyPoints": [
+            {
+              "text": "\\triangle ABC \\equiv \\triangle BAD",
+              "note": "From \\(\\triangle ABC \\equiv \\triangle BAD\\), match the angles at vertices \\(A\\) and \\(B\\): \\(\\angle BAC\\) and \\(\\angle ABD\\) are the base angles of \\(\\triangle ABX\\)."
+            },
+            {
+              "text": "\\triangle ABX\\) isosceles",
+              "note": "Key step: Relate these angles to \\(\\triangle ABX\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match corresponding angles in \\(\\triangle ABC \\equiv \\triangle BAD\\)",
+              "work": "Matching angles in congruent triangles are equal, so \\(\\angle BAC = \\angle ABD\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"82,118 198,118 140,84.8\" fill=\"rgba(37,99,235,0.18)\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+              }
+            },
+            {
+              "explain": "Relate these angles to \\(\\triangle ABX\\)",
+              "work": "Since \\(X\\) lies on both \\(AC\\) and \\(BD\\), \\(\\angle BAX = \\angle ABX\\)."
+            },
+            {
+              "explain": "Apply the isosceles triangle converse",
+              "work": "A triangle with two equal base angles has two equal sides opposite them (\\(AX = BX\\))."
+            },
+            {
+              "explain": "Conclude",
+              "work": "Therefore \\(\\triangle ABX\\) is isosceles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y9-yr-q10biii",
+          "type": "mc",
+          "stem": "In quadrilateral \\(ABCD\\) below, \\(AC = BD\\) and \\(\\triangle ABX\\) is isosceles (\\(AX = BX\\)). Why is \\(\\triangle CDX\\) also isosceles?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+          },
+          "options": [
+            "\\(\\angle DXC = 60^\\circ\\) so \\(\\triangle CDX\\) is equilateral",
+            "\\(DX = BX\\) because diagonals bisect each other",
+            "Subtracting \\(AX = BX\\) from \\(AC = BD\\) gives \\(CX = DX\\), so \\(\\triangle CDX\\) has two equal sides",
+            "\\(CD = AB\\) because opposite sides are equal"
+          ],
+          "answer": 2,
+          "hint": "Write each full diagonal as two pieces: \\(AC = AX + CX\\) and \\(BD = BX + DX\\). Since \\(AC = BD\\) and \\(AX = BX\\), subtract them!",
+          "keyPoints": [
+            {
+              "text": "AC = BD",
+              "note": "Write each full diagonal as two pieces: \\(AC = AX + CX\\) and \\(BD = BX + DX\\). Since \\(AC = BD\\) and \\(AX = BX\\), subtract them!"
+            },
+            {
+              "text": "AX = BX",
+              "note": "Key step: Express \\(CX\\) and \\(DX\\) by subtraction."
+            },
+            {
+              "text": "\\triangle CDX\\) also isosceles",
+              "note": "Key step: Compare \\(CX\\) and \\(DX\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "State the two known equalities",
+              "work": "\\(AC = BD\\) (given) and \\(AX = BX\\) (sides of isosceles \\(\\triangle ABX\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 145\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"236,30 44,30 140,84.8\" fill=\"rgba(22,163,74,0.18)\"/><polygon points=\"44,30 236,30 198,118 82,118\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"82\" y1=\"118\" x2=\"236\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"198\" y1=\"118\" x2=\"44\" y2=\"30\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"76\" x2=\"68\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"212\" y1=\"72\" x2=\"222\" y2=\"76\" stroke=\"#111827\" stroke-width=\"1.4\"/><text x=\"30\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">D</text><text x=\"242\" y=\"32\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">C</text><text x=\"70\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">A</text><text x=\"204\" y=\"130\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">B</text><text x=\"140\" y=\"72.8\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">X</text></svg>"
+              }
+            },
+            {
+              "explain": "Express \\(CX\\) and \\(DX\\) by subtraction",
+              "work": "\\(CX = AC - AX\\) and \\(DX = BD - BX\\)."
+            },
+            {
+              "explain": "Compare \\(CX\\) and \\(DX\\)",
+              "work": "Since \\(AC = BD\\) and \\(AX = BX\\), we get \\(CX = DX\\)."
+            },
+            {
+              "explain": "Conclude",
+              "work": "Because \\(\\triangle CDX\\) has two equal sides (\\(CX = DX\\)), it is isosceles."
             }
           ],
           "timeLimit": 60,
