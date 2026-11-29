@@ -20,6 +20,10 @@ import { nextReviewPhrase } from '../../utils/secretNote';
 import HomeworkCard from '../homework/HomeworkCard';
 import SpecialDailyCards from '../SpecialDailyCards';
 import { KIND } from './sessionKinds';
+import HubItem from './HubItem';
+import { StudyHubContext } from './studyHubContext';
+import './study-hub.css';
+import { getHomeworkItems } from '../../utils/homework';
 import { useProfile } from '../../context/ProfileContext';
 import { subscribeStudentSessions } from '../../services/studentSessionsService';
 
@@ -388,36 +392,46 @@ const WeeklyBars = ({ data, kind }) => {
   );
 };
 
-// ── Test card (Daily / Calculation) with attached Secret Note footer ───────
-const TestRow = ({
-  kind,
-  title,
-  state, // 'idle' | 'loading' | 'completed' | 'abandoned'
-  onBegin,
-  onReview,
-  note,
-  onOpenNote,
-}) => {
+// ── Daily Practice / Daily Calculation entry of the hub ───────────────────
+const TestItem = ({ kind, title, state, onBegin, onReview, note, onOpenNote, children }) => {
   const done = state === 'completed';
   const ended = state === 'abandoned';
   const loading = state === 'loading';
-  const Icon = kind === 'calc' ? Target : BookOpen;
-  const cardState = done ? 'completed' : loading ? 'loading' : 'pending';
-  const openSession = loading ? undefined : done || ended ? onReview : onBegin;
-  const stateLabel = done ? 'Completed' : ended ? 'Ended' : loading ? 'Checking…' : '';
-
+  const due = note?.due || 0;
+  const sub = loading ? 'Checking…' : done ? 'Completed' : ended ? 'Ended' : due > 0 ? `${due} to review` : 'Not done yet';
+  const text = loading ? 'Checking today’s set…'
+    : done ? 'Today’s set is done. Look back at your answers.'
+    : ended ? 'Today’s set has ended. Look back at your answers.'
+    : 'Today’s set is ready.';
   return (
-    <>
-      <article className={`cs__test-card cs__test-card--interactive cs__test-card--with-note cs__test-card--${cardState}${ended ? ' cs__test-card--ended' : ''}`}>
-        <button type="button" className="cs__tile-main" onClick={openSession} disabled={loading} aria-label={`${title}${stateLabel ? `: ${stateLabel}` : ''}`}>
-          {stateLabel && <span className="cs__tile-status">{stateLabel}</span>}
-          <Icon className="cs__tile-watermark" aria-hidden="true" />
-          <span className="cs__tile-title">{title}</span>
-        </button>
+    <HubItem
+      id={kind}
+      icon={kind === 'calc' ? Target : BookOpen}
+      title={title}
+      sub={sub}
+      tone={kind === 'calc' ? 'calc' : 'practice'}
+      done={done}
+      text={text}
+      actions={[{ label: done || ended ? 'View results' : 'Start', onClick: done || ended ? onReview : onBegin, disabled: loading }]}
+    >
+      <div className="hub-view__extra">
+        {children}
         <SecretNoteStrip kind={kind} note={note} onOpen={onOpenNote} />
-      </article>
-    </>
+      </div>
+    </HubItem>
   );
+};
+
+const WIDE_QUERY = '(min-width: 760px)';
+const useWide = () => {
+  const [wide, setWide] = useState(() => window.matchMedia(WIDE_QUERY).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(WIDE_QUERY);
+    const onChange = () => setWide(mq.matches);
+    mq.addEventListener?.('change', onChange);
+    return () => mq.removeEventListener?.('change', onChange);
+  }, []);
+  return wide;
 };
 
 // ── Main component ─────────────────────────────────────────
@@ -478,6 +492,11 @@ const ChallengeStartView = ({
     return lessons;
   }, [studentProfile]);
 
+  // ── Hub selection: until the student taps a row, show the first thing still to do ──
+  const [picked, setPicked] = useState(null);
+  const [host, setHost] = useState(null);
+  const wide = useWide();
+
   const dailyNote = secretNote?.daily || { total: 0, due: 0 };
   const calcNote = secretNote?.calc || { total: 0, due: 0 };
 
@@ -498,6 +517,16 @@ const ChallengeStartView = ({
     : calcAbandonedToday
     ? 'abandoned'
     : 'idle';
+
+  const homeworkItems = getHomeworkItems(hwSessions);
+  const todaySteps = [
+    todayCompleted,
+    ...(calculationEnabled ? [calcCompletedToday] : []),
+    ...(homeworkItems.length ? [!homeworkItems.some((i) => i.status === 'todo')] : []),
+  ].map(Boolean);
+  const stepsDone = todaySteps.filter(Boolean).length;
+  const nextUp = dailyState !== 'completed' || !calculationEnabled || calcState === 'completed' ? 'daily' : 'calc';
+  const hub = { selected: picked || nextUp, select: setPicked, host, wide };
 
   // Weekly grids — built from recentHistory or history
   const sourceHistory = recentHistory || history || [];
@@ -593,9 +622,9 @@ const ChallengeStartView = ({
               </button>
             </h2>
             <p>
-              {calculationEnabled
-                ? 'Two sessions today'
-                : 'Daily practice today'}
+              {todayStatusReady
+                ? `${stepsDone} of ${todaySteps.length} done today`
+                : 'Checking today…'}
               {streakDays > 0 ? ` · ${streakDays}-day streak in play` : ''}
             </p>
           </div>
@@ -610,58 +639,64 @@ const ChallengeStartView = ({
           )}
         </AnimatePresence>
 
-        {/* Test cards (each with its attached Secret Note footer) */}
-        <div className="cs__tests">
-          <TestRow
-            kind="daily"
-            title="Daily practice"
-            state={dailyState}
-            onBegin={onStartDailyQuiz}
-            onReview={() => onViewHistory?.('daily')}
-            note={dailyNote}
-            onOpenNote={onOpenSecretNote}
-          />
-          {dailyState === 'completed' && onStartExtraRound && (
-            <button
-              type="button"
-              onClick={onStartExtraRound}
-              disabled={extraRoundBusy}
-              style={{ width: '100%', padding: '14px 18px', borderRadius: 18, border: '1.5px solid #ddd6fe', background: '#f5f3ff', color: '#5b21b6', fontWeight: 800, fontSize: '0.95rem', cursor: extraRoundBusy ? 'wait' : 'pointer', textAlign: 'left' }}
-            >
-              {extraRoundBusy ? 'Loading…' : 'Extra round'}
-              <span style={{ display: 'block', marginTop: 2, fontWeight: 600, fontSize: '0.8rem', color: '#7c3aed' }}>
-                Keep practising for bonus XP, as many rounds as you like
-              </span>
-            </button>
-          )}
-          {dailyState === 'completed' && extraRoundsToday}
-          {calculationEnabled && (
-            <TestRow
-              kind="calc"
-              title="Daily Calculation"
-              state={calcState}
-              onBegin={onStartCalculationQuiz}
-              onReview={() => onViewHistory?.('calc')}
-              note={calcNote}
-              onOpenNote={onOpenSecretNote}
-            />
-          )}
-          <SpecialDailyCards profile={studentProfile} />
-          {(() => {
-            const hasNew = newFeedbackCount > 0;
-            const openFeedback = onOpenFeedback || onViewFeedback;
-            return (
-              <article className="cs__test-card cs__test-card--interactive cs__test-card--neutral">
-                <button type="button" className="cs__tile-main" onClick={openFeedback} aria-label="Teacher Feedback">
-                  {hasNew && <span className="cs__tile-status">{newFeedbackCount} new</span>}
-                  <MessageCircle className="cs__tile-watermark" aria-hidden="true" />
-                  <span className="cs__tile-title">Teacher Feedback</span>
-                </button>
-              </article>
-            );
-          })()}
-          <HomeworkCard sessions={hwSessions} profile={hwProfile} user={user} />
+        <div className="hub-progress" aria-hidden="true">
+          {todaySteps.map((_, i) => <i key={i} className={todayStatusReady && i < stepsDone ? 'is-done' : ''} />)}
         </div>
+
+        {/* List on the left, the selected item with its Start button on the right */}
+        <StudyHubContext.Provider value={hub}>
+          <div className="hub">
+            <div className="hub-list">
+              <TestItem
+                kind="daily"
+                title="Daily practice"
+                state={dailyState}
+                onBegin={onStartDailyQuiz}
+                onReview={() => onViewHistory?.('daily')}
+                note={dailyNote}
+                onOpenNote={onOpenSecretNote}
+              >
+                {dailyState === 'completed' && onStartExtraRound && (
+                  <button
+                    type="button"
+                    onClick={onStartExtraRound}
+                    disabled={extraRoundBusy}
+                    style={{ width: '100%', padding: '14px 18px', borderRadius: 18, border: '1.5px solid #ddd6fe', background: '#f5f3ff', color: '#5b21b6', fontWeight: 800, fontSize: '0.95rem', cursor: extraRoundBusy ? 'wait' : 'pointer', textAlign: 'left' }}
+                  >
+                    {extraRoundBusy ? 'Loading…' : 'Extra round'}
+                    <span style={{ display: 'block', marginTop: 2, fontWeight: 600, fontSize: '0.8rem', color: '#7c3aed' }}>
+                      Keep practising for bonus XP, as many rounds as you like
+                    </span>
+                  </button>
+                )}
+                {dailyState === 'completed' && extraRoundsToday}
+              </TestItem>
+              {calculationEnabled && (
+                <TestItem
+                  kind="calc"
+                  title="Daily Calculation"
+                  state={calcState}
+                  onBegin={onStartCalculationQuiz}
+                  onReview={() => onViewHistory?.('calc')}
+                  note={calcNote}
+                  onOpenNote={onOpenSecretNote}
+                />
+              )}
+              <HomeworkCard sessions={hwSessions} profile={hwProfile} user={user} />
+              <HubItem
+                id="feedback"
+                icon={MessageCircle}
+                title="Teacher Feedback"
+                sub={newFeedbackCount > 0 ? `${newFeedbackCount} new` : 'Read comments'}
+                badge={newFeedbackCount > 0 ? 'New' : null}
+                text="Comments from your teacher on your work."
+                actions={[{ label: 'Open feedback', onClick: onOpenFeedback || onViewFeedback }]}
+              />
+              <SpecialDailyCards profile={studentProfile} />
+            </div>
+            {wide && <div className="hub-pane" ref={setHost} />}
+          </div>
+        </StudyHubContext.Provider>
 
         {clockLessons.length > 0 && calculationEnabled && (
           <div className="cs__lessons">
@@ -862,7 +897,6 @@ const challengeStartStyles = `
   }
 
   /* Uniform full-card actions */
-  .cs__tests { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
   .cs__test-card {
     min-width: 0; height: 212px; border-radius: 18px; border: 1px solid #e9e7f2;
     background: #fff; box-shadow: 0 4px 14px rgba(40,34,91,.04); overflow: hidden;
@@ -1049,12 +1083,10 @@ const challengeStartStyles = `
 
   /* Mobile */
   @media (max-width: 900px) {
-    .cs__tests { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .cs__row2 { grid-template-columns: 1fr; }
     .cs__row3 { grid-template-columns: 1fr; }
   }
   @media (max-width: 540px) {
-    .cs__tests { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .cs__test-card { height: 196px; }
     .cs__tile-main { padding: 14px; }
     .cs__tile-watermark { width: 56px; height: 56px; }

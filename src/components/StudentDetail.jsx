@@ -1784,6 +1784,7 @@ const StudentDetail = ({ studentId, onBack }) => {
                 dailyPracticeStats={dailyPracticeStats}
                 calculationStats={calculationStats}
                 dailyPracticeConfig={dailyPracticeConfig}
+                onOpenSettings={() => setActiveTab("settings")}
               />
             )}
 

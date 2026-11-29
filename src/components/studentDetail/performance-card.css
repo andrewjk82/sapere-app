@@ -1,0 +1,14 @@
+.perf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px; padding: 28px; border-radius: 28px; background: #fffcf8; color: #4a2f2a; box-shadow: inset 0 2px 3px #fff, 0 10px 26px rgba(150,100,70,.13); font-family: 'Nunito', var(--font-sans); }
+.perf h3 { margin: 0; font-size: 1.15rem; font-weight: 900; }
+.perf-big { margin-top: 4px; font-size: 3.75rem; font-weight: 900; line-height: 1.1; }
+.perf-sub { font-size: .82rem; font-weight: 700; color: #7a6a64; }
+.perf-counters { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.perf-counters b { display: block; font-size: 1.6rem; font-weight: 900; line-height: 1.2; }
+.perf-counters span { font-size: .76rem; font-weight: 700; color: #7a6a64; }
+.perf-weak { min-width: 0; padding: 22px; border-radius: 20px; background: #fff4ec; }
+.perf-weak p { margin: 14px 0 0; font-size: .9rem; font-weight: 700; color: #7a6a64; }
+.perf-weak ul { list-style: none; margin: 0; padding: 0; }
+.perf-weak li { display: grid; grid-template-columns: 1fr auto; gap: 7px 12px; margin-top: 16px; font-size: .9rem; font-weight: 800; }
+.perf-weak li > i { grid-column: 1 / -1; height: 10px; border-radius: 9px; background: #fff; overflow: hidden; }
+.perf-weak li > i > i { display: block; height: 100%; border-radius: 9px; background: #e2763f; }
+.perf-weak button { margin-top: 22px; min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #c9b8f4; color: #3b2a78; font: 800 .9rem 'Nunito', var(--font-sans); cursor: pointer; }

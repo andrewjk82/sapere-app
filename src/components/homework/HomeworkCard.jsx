@@ -8,6 +8,7 @@ import HomeworkSubmissionViewer from './HomeworkSubmissionViewer';
 import HomeworkHistory from './HomeworkHistory';
 import HomeworkRedo from './HomeworkRedo';
 import { wrongQuestions } from '../../utils/homeworkRedo';
+import HubItem from '../challenge/HubItem';
 
 export const OPEN_HOMEWORK_FLAG = 'sapere:openHomework:v1';
 
@@ -39,9 +40,7 @@ const Row = ({ item, onOpen }) => {
   );
 };
 
-// Rendered inside the Challenge page's card list, so it uses that page's
-// cs__ card classes and ring icon to look like the Daily practice /
-// Calculation / Teacher Feedback cards above it.
+// The Homework entry of the Daily Study hub (list row + preview pane).
 const RECHECK_COOLDOWN_MS = 2 * 60 * 1000;
 const FRESH_TTL_MS = 10 * 60 * 1000;
 // Kept across the card remounting, but keyed by the signed-in student and expiring, so nothing outlives the account or goes stale.
@@ -122,36 +121,29 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
   const allChecked = active.length === 0;
   const otherActive = active.slice(1);
 
-  return (
-    <div className="cs__homework-wrap">
-      <article className={`cs__test-card cs__test-card--interactive cs__test-card--with-note cs__test-card--homework ${todoCount > 0 ? 'cs__test-card--pending' : 'cs__test-card--completed'}`}>
-        <button
-          type="button"
-          className="cs__tile-main"
-          onClick={() => latest ? setOpenItem(latest) : setShowHistory(true)}
-          aria-label={`Homework: ${todoCount > 0 ? `${todoCount} to do` : allChecked ? 'All checked' : 'Submitted'}`}
-        >
-          <span className="cs__tile-status">
-            {todoCount > 0 ? `${todoCount} to do` : allChecked ? 'All checked' : 'Submitted'}
-          </span>
-          <ClipboardCheck className="cs__tile-watermark" aria-hidden="true" />
-          <span className="cs__tile-title">Homework</span>
-        </button>
-        {/* Same footer strip as the Secret Note one on the cards beside it. */}
-        <button type="button" className="cs__note-strip" onClick={() => setShowHistory(true)}>
-          <History size={15} aria-hidden="true" />
-          <span className="cs__note-main">
-            <strong>Homework history</strong>
-            <span className="cs__note-sub">{pastCount} past assignment{pastCount === 1 ? '' : 's'}</span>
-          </span>
-        </button>
-      </article>
+  const statusLabel = todoCount > 0 ? `${todoCount} to do` : allChecked ? 'All checked' : 'Submitted';
+  const history = `${pastCount} past assignment${pastCount === 1 ? '' : 's'}`;
 
-      {otherActive.length > 0 && (
-        <div className="cs__homework-extra">
+  return (
+    <>
+      <HubItem
+        id="homework"
+        icon={ClipboardCheck}
+        title="Homework"
+        sub={statusLabel}
+        tone={todoCount > 0 ? 'plain' : 'done'}
+        done={todoCount === 0}
+        text={todoCount > 0 ? 'You have homework to hand in.' : allChecked ? 'Everything is checked.' : 'Handed in. Waiting for your teacher to check it.'}
+        actions={[
+          ...(latest ? [{ label: latest.status === 'todo' ? 'Start homework' : 'View homework', onClick: () => setOpenItem(latest) }] : []),
+          { label: 'Homework history', onClick: () => setShowHistory(true), secondary: Boolean(latest) },
+        ]}
+      >
+        <div className="hub-view__extra">
+          <p style={{ textAlign: 'center', maxWidth: 'none' }}><History size={14} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {history}</p>
           {otherActive.map((item) => <Row key={item.sessionId} item={item} onOpen={setOpenItem} />)}
         </div>
-      )}
+      </HubItem>
 
       {showHistory && (
         <HomeworkHistory sessions={sessions} uid={user?.uid} reloadKey={redoItem ? 'redo' : 'idle'} onOpen={openHomework} onClose={() => setShowHistory(false)} />
@@ -180,7 +172,7 @@ const HomeworkCard = ({ sessions: liveSessions, profile, user }) => {
       {redoItem && (
         <HomeworkRedo item={redoItem} user={user} profile={profile} onClose={() => setRedoItem(null)} />
       )}
-    </div>
+    </>
   );
 };
 

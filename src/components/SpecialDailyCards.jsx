@@ -7,12 +7,13 @@ import { getTopicQuestions } from '../services/contentLoader';
 import { DAILY_SET_QUESTIONS, DAILY_SET_TOPIC, HUB_PAGES, OPEN_DAILY_SET_KEY, dailySetToday, dailySetStorageId, dailySetFor, dailySetExamsFor, pickDailySet } from '../utils/examHub';
 import { isTestable } from '../utils/scholarshipTest';
 import ScholarshipTest from './ScholarshipTest';
+import HubItem from './challenge/HubItem';
 
 /**
  * Extra Daily Study cards for students with OC / Selective / Scholarship switched on: one set per exam, from the
  * subjects the teacher picked (utils/examHub.dailySetFor; by default 5 + 5 from two sections, DAILY_SETS). It runs on the same test screens as the exam pages —
  * score, trend chart and the step-by-step review — and keeps its history on the device (no Firestore).
- * Rendered inside the Daily Study card grid, so it uses that page's `cs__` card styles.
+ * Each set is one entry of the Daily Study hub (challenge/HubItem).
  */
 const SpecialDailyCards = ({ profile }) => {
   const { user } = useAuth();
@@ -49,13 +50,17 @@ const SpecialDailyCards = ({ profile }) => {
         const done = dailySetToday(uid, examId) !== null;
         const Icon = examId === 'sch-acer' ? Award : Target;
         return (
-          <article key={examId} className={`cs__test-card cs__test-card--interactive cs__test-card--${done ? 'completed' : 'pending'}`}>
-            <button type="button" className="cs__tile-main" onClick={() => setOpenId(examId)} aria-label={`${set.label} daily set${done ? ': completed' : ''}`}>
-              {done && <span className="cs__tile-status">Completed</span>}
-              <Icon className="cs__tile-watermark" aria-hidden="true" />
-              <span className="cs__tile-title">{set.label} daily</span>
-            </button>
-          </article>
+          <HubItem
+            key={examId}
+            id={`special:${examId}`}
+            icon={Icon}
+            title={`${set.label} daily`}
+            sub={done ? 'Completed' : 'Exam practice'}
+            tone={done ? 'done' : 'plain'}
+            done={done}
+            text={done ? "Today's set is done. A new one is ready tomorrow." : `Today's ${set.label} set is ready.`}
+            actions={[{ label: done ? 'View results' : 'Open', onClick: () => setOpenId(examId) }]}
+          />
         );
       })}
       {plan && createPortal(
