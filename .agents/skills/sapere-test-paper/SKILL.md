@@ -67,6 +67,6 @@ The teacher prints the question pages themselves — do NOT make a separate stud
    a label touches a side or leaves the viewBox) or a custom SVG. "NOT TO SCALE", never show the answer.
 
 ## Before sending
-- `build.py` must print `ok` for all 4 PDFs (it fails on KaTeX errors).
+- `build.py` must print `ok` for both PDFs (it fails on KaTeX errors).
 - Render pages with `pdftoppm -r 60` and look: cover, MC pages, a figure page, the answer key.
 - Report: item/mark totals, scope exclusions, any bank errors found.
