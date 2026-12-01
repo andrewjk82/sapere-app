@@ -101,6 +101,14 @@ export default async function handler(req, res) {
     if (!itemSnap.exists) return res.status(404).json({ error: 'Grading item not found' });
 
     const item = itemSnap.data();
+    // Photos live in a side doc for items written after 2026-12 (see src/utils/submissionMedia.js).
+    if (item.mediaSplit) {
+      const media = await adminDb.collection('grading_queue').doc(gradingItemId).collection('media').doc('images').get();
+      if (media.exists) {
+        const m = media.data() || {};
+        for (const f of ['answerImages', 'answerImage']) if (f in m) item[f] = m[f];
+      }
+    }
 
     // Build Gemini multimodal parts
     const parts = [];

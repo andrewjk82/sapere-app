@@ -2,7 +2,8 @@ import { packReport } from '../../utils/packReport';
 import { useState, useRef, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, CheckCircle2, XCircle, ArrowLeft, ArrowRight, Lightbulb, MessageCircle, Flag, PenLine, GraduationCap } from 'lucide-react';
-import { collection, addDoc, serverTimestamp, doc, getDoc } from 'firebase/firestore';
+import { collection, serverTimestamp, doc, getDoc } from 'firebase/firestore';
+import { writeWithMedia } from '../../utils/submissionMedia';
 import { db } from '../../firebase/config';
 import { useAuth } from '../../context/AuthContext';
 import MathView from '../MathView';
@@ -100,7 +101,7 @@ const ChallengeReviewView = ({
       sketchDataUrl = hadPages ? null : (reportImages[0] || null);
       workingOutPages = hadPages ? reportImages : [];
 
-      await withTimeout(addDoc(collection(db, 'reports'), await packReport({
+      await withTimeout(writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user?.uid || '',
         studentName: user?.displayName || user?.email || 'Student',
         questionId: reportQ.id || '',

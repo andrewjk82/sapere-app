@@ -12,6 +12,7 @@ import { db } from '../firebase/config';
 import { subscribeStudentSessions } from '../services/studentSessionsService';
 import { hasRecentPractice, recentPracticeDay } from '../utils/recentPractice';
 import { doc, onSnapshot, setDoc, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
+import { useWithMedia } from '../utils/submissionMedia';
 import { gradeSubmission } from '../services/gradingService';
 import { localCache } from '../services/localCacheService';
 
@@ -90,7 +91,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const [weekPracticeEpoch, setWeekPracticeEpoch] = useState(0);
   const { pendingGrading: feedPendingGrading } = useAdminFeed();
   const pendingGrading = useMemo(() => feedPendingGrading.slice(0, 5), [feedPendingGrading]);
-  const [selectedGradingItem, setSelectedGradingItem] = useState(null);
+  const [selectedGradingItemNoMedia, setSelectedGradingItem] = useState(null);
+  const selectedGradingItem = useWithMedia('grading_queue', selectedGradingItemNoMedia);
   const [gradeComment, setGradeComment] = useState('');
   const [annotatingItem, setAnnotatingItem] = useState(null);
   const [isImporting, setIsImporting] = useState(false);

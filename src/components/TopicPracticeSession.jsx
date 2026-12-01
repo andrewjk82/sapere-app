@@ -7,7 +7,8 @@ import {
   Lightbulb, Check, X, Flag, PenLine,
 } from 'lucide-react';
 import { db } from '../firebase/config';
-import { collection, addDoc, doc, setDoc, serverTimestamp } from 'firebase/firestore';
+import { collection, doc, serverTimestamp } from 'firebase/firestore';
+import { writeWithMedia } from '../utils/submissionMedia';
 import { getTopicQuestions } from '../services/contentLoader';
 import { notifyTeacherPendingReview } from '../utils/challengeUtils';
 
@@ -318,7 +319,7 @@ const TopicPracticeSession = ({ topic, chapter, profile, onBack }) => {
       requiresManualGrading: true,
     };
     // Not awaited — a stalled connection must never freeze the button (see DailyChallenge).
-    setDoc(doc(collection(db, 'grading_queue')), entry)
+    writeWithMedia('grading_queue', doc(collection(db, 'grading_queue')), entry)
       .catch((err) => console.warn('grading_queue write failed:', err));
     notifyTeacherPendingReview({
       studentId: user.uid,
@@ -478,7 +479,7 @@ const TopicPracticeSession = ({ topic, chapter, profile, onBack }) => {
     if (!target || !reportMessage.trim() || !user?.uid) return;
     setSubmittingReport(true);
     try {
-      await addDoc(collection(db, 'reports'), await packReport({
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
         studentName: user.displayName || user.email || profile?.name || 'Student',
         questionId: target.id || '',

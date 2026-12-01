@@ -11,8 +11,9 @@ import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { db, wantsForcedLongPolling, requestForcedLongPolling, resetFirestoreCacheOncePerDay } from '../firebase/config';
 import {
-  doc, getDoc, setDoc, deleteDoc, collection, addDoc, getDocs, query, updateDoc, serverTimestamp, writeBatch, increment, deleteField,
+  doc, getDoc, setDoc, deleteDoc, collection, getDocs, query, updateDoc, serverTimestamp, writeBatch, increment, deleteField,
 } from 'firebase/firestore';
+import { writeWithMedia } from '../utils/submissionMedia';
 import { localCache } from '../services/localCacheService';
 import { generateCalculationSet } from '../services/calculationGenerator';
 import { generateLearningRecommendations } from '../utils/analyticsUtils';
@@ -1101,7 +1102,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         try { sketchDataUrl = await canvasRef.current?.exportImage?.({ force: false }) || null; } catch { /* ignore */ }
       }
 
-      await addDoc(collection(db, 'reports'), await packReport({
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
         studentName: user.displayName || user.email || 'Student',
         questionId: currentQ?.id || '',
@@ -1367,7 +1368,7 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
         // submits all reached the server in the same second). Firestore queues the write offline and
         // flushes it later; the id is client-generated, so auto-grade just waits for the commit.
         const gradingDocRef = doc(collection(db, 'grading_queue'));
-        const gradingWrite = setDoc(gradingDocRef, gradingEntry);
+        const gradingWrite = writeWithMedia('grading_queue', gradingDocRef, gradingEntry);
         gradingWrite.catch((err) => console.error('Failed to submit for review', err));
         // Skip AI grading when:
         //  - nothing submitted (empty board + no typed answer), or
