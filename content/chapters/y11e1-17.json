@@ -2520,6 +2520,361 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q10",
+          "type": "mc",
+          "stem": "The letters A, B, C and D are used to form a four letter word. How many words can be written such that D comes before A?",
+          "difficulty": "easy",
+          "options": [
+            "3",
+            "6",
+            "12",
+            "24"
+          ],
+          "answer": 2,
+          "hint": "Count ALL arrangements of the four letters, then use SYMMETRY: in exactly half of them D comes before A and in the other half A comes before D.",
+          "steps": [
+            {
+              "explain": "Total arrangements of 4 different letters: \\(4!=24\\).",
+              "work": "\\(4!=24\\)"
+            },
+            {
+              "explain": "Symmetry: swapping the positions of D and A in any arrangement turns ‘D before A’ into ‘A before D’ (a one-to-one correspondence). So exactly half of the arrangements have D before A.",
+              "work": "\\(\\dfrac{24}{2}=12\\)"
+            },
+            {
+              "explain": "Alternative check: choose 2 of the 4 positions for D and A (\\(\\binom42=6\\) ways); D must take the earlier position (1 way); B and C fill the other 2 positions (\\(2!=2\\) ways): \\(6\\times1\\times2=12\\) ✓.",
+              "work": "\\(\\binom{4}{2}\\times1\\times2!=12\\)"
+            },
+            {
+              "explain": "Why not the others: \\(24\\) ignores the condition; \\(6\\) forgets to arrange B and C; \\(3\\) is a miscount.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "D comes before A",
+              "note": "Half of \\(4!\\) by symmetry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q12bi",
+          "type": "mc",
+          "stem": "An extended family sits down to dinner at a round table. The family consists of \\(5\\) adults, and \\(2\\) children. Find the number of arrangements possible if there are no restrictions placed on seating.",
+          "difficulty": "easy",
+          "options": [
+            "720",
+            "5040",
+            "840",
+            "49"
+          ],
+          "answer": 0,
+          "hint": "Round table: rotations of the same seating count as ONE arrangement. Fix one person in a seat (this removes the rotations), then arrange the remaining \\(n-1\\) people: \\((n-1)!\\).",
+          "steps": [
+            {
+              "explain": "There are \\(5+2=7\\) people at the table. Arrangements round a table are the same if everyone moves round one seat, so FIX one person (say a child, shaded) to remove the rotations.",
+              "work": "\\(7\\ \\text{people}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"130\" cy=\"110\" r=\"75\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"35.0\" r=\"13\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"130.0\" y=\"39.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">fix</text><circle cx=\"71.4\" cy=\"63.2\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"56.9\" cy=\"126.7\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"97.5\" cy=\"177.6\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"162.5\" cy=\"177.6\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"203.1\" cy=\"126.7\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"188.6\" cy=\"63.2\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+              }
+            },
+            {
+              "explain": "The other \\(6\\) people can be arranged in the remaining \\(6\\) seats in any order: \\(6!\\) ways.",
+              "work": "\\(6!=720\\)"
+            },
+            {
+              "explain": "Why not the others: \\(5040=7!\\) counts rotations as different (a straight line); \\(840\\) and \\(49\\) are slips.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "no restrictions",
+              "note": "Round table: \\((n-1)!=6!\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q12bii",
+          "type": "mc",
+          "stem": "An extended family sits down to dinner at a round table. The family consists of \\(5\\) adults, and \\(2\\) children. Find the number of arrangements possible if two of the adults must sit together.",
+          "difficulty": "medium",
+          "options": [
+            "240",
+            "1440",
+            "120",
+            "720"
+          ],
+          "answer": 0,
+          "hint": "Glue the two adults into ONE ‘block’, arrange the blocks round the table \\((n-1)!\\), then arrange the two adults inside the block \\(2!\\).",
+          "steps": [
+            {
+              "explain": "Treat the two adults as one block. Then there are \\(6\\) ‘people’ (the block + \\(5\\) others) at the table.",
+              "work": "\\(6\\ \\text{units}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"130\" cy=\"110\" r=\"75\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"35.0\" r=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"130.0\" y=\"39.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">AA</text><circle cx=\"65.0\" cy=\"72.5\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"65.0\" cy=\"147.5\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"130.0\" cy=\"185.0\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"195.0\" cy=\"147.5\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"195.0\" cy=\"72.5\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+              }
+            },
+            {
+              "explain": "Arrange \\(6\\) units round the table: \\((6-1)!=5!=120\\).",
+              "work": "\\(5!=120\\)"
+            },
+            {
+              "explain": "The two adults can swap places within the block: \\(2!=2\\) ways.",
+              "work": "\\(5!\\times2!=240\\)"
+            },
+            {
+              "explain": "Why not the others: \\(1440=6!\\times2\\) treats the table as a line; \\(120\\) forgets the swap; \\(720\\) is the unrestricted count.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "two of the adults must sit together",
+              "note": "Block: \\(5!\\times2!\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q12biii",
+          "type": "mc",
+          "stem": "An extended family sits down to dinner at a round table. The family consists of \\(5\\) adults, and \\(2\\) children. Find the number of arrangements possible if neither of the children can be seated together.",
+          "difficulty": "medium",
+          "options": [
+            "480",
+            "720",
+            "240",
+            "1440"
+          ],
+          "answer": 0,
+          "hint": "Fix one child. The other child must NOT be in the two seats next to the first child, so has \\(7-1-2=4\\) choices. Then the \\(5\\) adults fill the \\(5\\) remaining seats in \\(5!\\) ways. (Or: unrestricted \\(-\\) children together.)",
+          "steps": [
+            {
+              "explain": "Fix one child in a seat (green). The \\(6\\) other seats: \\(2\\) are next to that child. The second child may NOT use those \\(2\\) (red), so can sit in \\(4\\) seats.",
+              "work": "\\(6-2=4\\ \\text{seats for the other child}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"130\" cy=\"110\" r=\"75\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"35.0\" r=\"13\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"130.0\" y=\"39.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">C</text><circle cx=\"71.4\" cy=\"63.2\" r=\"13\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"71.4\" y=\"67.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">×</text><circle cx=\"56.9\" cy=\"126.7\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"97.5\" cy=\"177.6\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"162.5\" cy=\"177.6\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"203.1\" cy=\"126.7\" r=\"13\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"188.6\" cy=\"63.2\" r=\"13\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"188.6\" y=\"67.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">×</text></svg>"
+              }
+            },
+            {
+              "explain": "The \\(5\\) adults fill the \\(5\\) remaining seats: \\(5!=120\\) ways.",
+              "work": "\\(5!=120\\)"
+            },
+            {
+              "explain": "Multiply: \\(4\\times5!=4\\times120=480\\).",
+              "work": "\\(4\\times5!=480\\)"
+            },
+            {
+              "explain": "Alternative check: total \\(6!=720\\) minus children together (block: \\(5!\\times2!=240\\)) \\(=480\\) ✓. Why not the others: \\(720\\) is the total; \\(240\\) is ‘together’; \\(1440\\) is wrong.",
+              "work": "\\(720-240=480\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "neither of the children can be seated together",
+              "note": "Total \\(-\\) together: \\(720-240=480\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q14bi",
+          "type": "mc",
+          "stem": "Four friends go to a restaurant that serves \\(4\\) different main courses. In how many ways can the friends select meals from the courses available?",
+          "difficulty": "easy",
+          "options": [
+            "256",
+            "24",
+            "16",
+            "64"
+          ],
+          "answer": 0,
+          "hint": "Each friend CHOOSES one of the \\(4\\) courses independently (courses may repeat): multiply the number of choices for each friend, \\(4\\times4\\times4\\times4\\).",
+          "steps": [
+            {
+              "explain": "Friend 1 has \\(4\\) choices, friend 2 has \\(4\\) choices (it may be the same course), friend 3 has \\(4\\), friend 4 has \\(4\\).",
+              "work": "\\(4\\times4\\times4\\times4=4^{4}\\)"
+            },
+            {
+              "explain": "\\(4^{4}=256\\).",
+              "work": "\\(4^{4}=256\\)"
+            },
+            {
+              "explain": "Why not the others: \\(24=4!\\) would be everyone ordering a DIFFERENT course; \\(16=4^{2}\\) and \\(64=4^{3}\\) lose factors.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "In how many ways",
+              "note": "Independent choices: \\(4^{4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q3",
+          "type": "mc",
+          "stem": "80 students are allocated at random into different study groups. Determine the number of groups required so that at least one group has 9 or more students.",
+          "difficulty": "medium",
+          "options": [
+            "11",
+            "10",
+            "9",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "Pigeonhole principle: if \\(n\\) objects are placed into \\(k\\) boxes and \\(n>8k\\), some box has at least \\(9\\). Find when \\(80>8k\\) (that is, even \\(8\\) in every group is not enough to hold everyone). Take the LARGEST number of groups that guarantees it.",
+          "steps": [
+            {
+              "explain": "Suppose every group has at most \\(8\\) students. With \\(k\\) groups that holds at most \\(8k\\) students.",
+              "work": "\\(\\text{maximum seated with at most 8 per group}=8k\\)"
+            },
+            {
+              "explain": "We have \\(80\\) students, so ‘every group has at most \\(8\\)’ is only possible if \\(8k\\ge80\\), i.e. \\(k\\ge10\\). With \\(10\\) groups the students could split \\(8,8,\\dots,8\\) and no group has \\(9\\).",
+              "work": "\\(k=10:\\ 8\\times10=80\\ \\text{(possible: no group of 9)}\\)"
+            },
+            {
+              "explain": "With \\(k=9\\) groups: \\(8\\times9=72<80\\), so it is IMPOSSIBLE for every group to have \\(8\\) or fewer: at least one group has \\(9\\) or more.",
+              "work": "\\(k=9:\\ 8\\times9=72<80\\ \\Rightarrow\\ \\text{some group}\\ge9\\)"
+            },
+            {
+              "explain": "So the guarantee holds for \\(k\\le9\\); the largest such number of groups is \\(9\\) (the key’s answer). (Fewer groups, such as \\(8\\), also force a group of \\(9\\) or more, but \\(9\\) is the most groups you can use.) Options \\(10\\) and \\(11\\) do NOT guarantee it.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least one group has 9 or more students",
+              "note": "Pigeonhole: \\(8k<80\\Rightarrow k\\le9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q5",
+          "type": "mc",
+          "stem": "Four males and four females are to sit around a table. In how many ways can this be done if the males and females alternate?",
+          "difficulty": "easy",
+          "options": [
+            "144",
+            "2880",
+            "5040",
+            "40 320"
+          ],
+          "answer": 0,
+          "hint": "Round table: FIX one person to remove rotations. Then arrange the others. With alternating sexes, once the first male is fixed the seats alternate M F M F M F M F; the remaining males and the females each fill their own set of seats.",
+          "steps": [
+            {
+              "explain": "At a round table, rotations of the same arrangement count as one. Fix one male in a seat. The seats then alternate: M (fixed), F, M, F, M, F, M, F.",
+              "work": "\\(\\text{seats: }M_{\\text{fixed}},F,M,F,M,F,M,F\\)"
+            },
+            {
+              "explain": "The other \\(3\\) males go in the \\(3\\) remaining male seats: \\(3!\\) ways.",
+              "work": "\\(3!=6\\)"
+            },
+            {
+              "explain": "The \\(4\\) females go in the \\(4\\) female seats: \\(4!\\) ways.",
+              "work": "\\(4!=24\\)"
+            },
+            {
+              "explain": "Multiply (independent choices).",
+              "work": "\\(3!\\times4!=6\\times24=144\\)"
+            },
+            {
+              "explain": "Why not the others: \\(2880=4!\\times4!\\times5\\) no; \\(5040=7!\\) arranges all 8 as if one is fixed (ignores alternating); \\(40\\,320=8!\\) ignores both the round table and the alternating rule.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "males and females alternate",
+              "note": "Fix one male: \\(3!\\times4!\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3364,6 +3719,56 @@
             "source": "Gosford High School 2020 Year 11 Preliminary Mathematics Extension 1 Final Assessment",
             "school": "Gosford High School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q1",
+          "type": "mc",
+          "stem": "In how many ways can the letters of the word SUCCESS be arranged?",
+          "difficulty": "easy",
+          "options": [
+            "\\(7!\\)",
+            "\\(\\dfrac{7!}{2!}\\)",
+            "\\(\\dfrac{7!}{2!\\,3!}\\)",
+            "\\(4!\\)"
+          ],
+          "answer": 2,
+          "hint": "Arrangements of \\(n\\) letters with repeats: \\(\\dfrac{n!}{p!\\,q!\\cdots}\\), dividing by the factorial of each repeated letter's count. Count the letters carefully.",
+          "steps": [
+            {
+              "explain": "SUCCESS has \\(7\\) letters: S, U, C, C, E, S, S. Count the repeats: S appears \\(3\\) times, C appears \\(2\\) times, U and E once each.",
+              "work": "\\(\\begin{aligned}\\text{S}&:\\ 3\\ \\text{times}\\\\ \\text{C}&:\\ 2\\ \\text{times}\\\\ \\text{U, E}&:\\ \\text{once each}\\end{aligned}\\)"
+            },
+            {
+              "explain": "If all \\(7\\) letters were different there would be \\(7!\\) arrangements. Swapping the three S's among themselves gives \\(3!\\) identical-looking arrangements, and swapping the two C's gives \\(2!\\). Divide by these.",
+              "work": "\\(\\dfrac{7!}{3!\\,2!}\\)"
+            },
+            {
+              "explain": "Value: \\(\\dfrac{5040}{6\\times2}=420\\).",
+              "work": "\\(\\dfrac{7!}{2!\\,3!}=420\\)"
+            },
+            {
+              "explain": "Why not the others: A counts all letters as different; B only divides for the C's (forgets the S's); D is \\(4!\\), the number of arrangements of 4 different letters.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "SUCCESS",
+              "note": "\\(\\dfrac{7!}{3!\\,2!}\\): divide by the factorial of each repeat count."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }
@@ -5150,6 +5555,64 @@
             "source": "Glenwood High School 2020 Year 11 Mathematics Extension 1 Yearly Examination",
             "school": "Glenwood High School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q14bii",
+          "type": "mc",
+          "stem": "Four friends go to a restaurant that serves \\(4\\) different main courses. If each of the friends randomly chooses which meal they have, what is the probability that exactly two of the main course options are not chosen?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{21}{64}\\)",
+            "\\(\\dfrac{5}{16}\\)",
+            "\\(\\dfrac{15}{32}\\)",
+            "\\(\\dfrac{3}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Probability \\(=\\dfrac{\\text{favourable}}{\\text{total}}\\) with total \\(4^{4}=256\\). ‘Exactly two courses NOT chosen’ means exactly TWO courses ARE chosen (each at least once). Choose which two courses, then count the ways the 4 friends use BOTH of them (not all four friends on one course).",
+          "steps": [
+            {
+              "explain": "Total outcomes (part (i)): \\(4^{4}=256\\).",
+              "work": "\\(|S|=256\\)"
+            },
+            {
+              "explain": "Choose which \\(2\\) courses are used: \\(\\binom42=6\\) ways.",
+              "work": "\\(\\binom{4}{2}=6\\)"
+            },
+            {
+              "explain": "For those two courses (say X and Y) each friend picks X or Y: \\(2^{4}=16\\) ways, but \\(2\\) of these use only X or only Y (then three courses would be unchosen). So \\(16-2=14\\) ways use BOTH.",
+              "work": "\\(\\begin{aligned}2^{4}&=16\\\\ 16-2&=14\\end{aligned}\\)"
+            },
+            {
+              "explain": "Favourable outcomes \\(=6\\times14=84\\) (check by pattern: 3 friends + 1 friend: \\(\\binom43\\times2=8\\) ways per pair of courses; 2 + 2: \\(\\binom42=6\\) ways; total \\(8+6=14\\) ✓).",
+              "work": "\\(84\\)"
+            },
+            {
+              "explain": "Probability.",
+              "work": "\\(P=\\dfrac{84}{256}=\\dfrac{21}{64}\\approx0.328\\)"
+            },
+            {
+              "explain": "Note: the printed solution counts \\(20\\) per pair (double-counts the \\(2+2\\) split) and then states \\(\\dfrac{5}{16}\\); the correct count per pair is \\(14\\), giving \\(\\dfrac{21}{64}\\). Why not the others: \\(\\dfrac{5}{16}\\) is the printed (incorrect) value; \\(\\dfrac{15}{32}=\\dfrac{120}{256}\\) uses \\(20\\) per pair; \\(\\dfrac38\\) is a slip.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly two of the main course options are not chosen",
+              "note": "Choose 2 courses: \\(\\binom42=6\\); both used: \\(2^{4}-2=14\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

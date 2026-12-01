@@ -1217,6 +1217,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hornsby2020-e1-q2",
+          "type": "mc",
+          "stem": "What is the derivative of \\(\\tan^{-1}(2x-1)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{1}{4x^{2}-4x+2}\\)",
+            "\\(\\dfrac{2x-1}{2x^{2}-2x+1}\\)",
+            "\\(\\dfrac{2}{2x^{2}-2x+1}\\)",
+            "\\(\\dfrac{1}{2x^{2}-2x+1}\\)"
+          ],
+          "answer": 3,
+          "hint": "\\(\\dfrac{d}{dx}\\tan^{-1}f(x)=\\dfrac{f'(x)}{1+\\left(f(x)\\right)^{2}}\\). Here \\(f(x)=2x-1\\) so \\(f'(x)=2\\). Expand \\(1+(2x-1)^{2}\\) and cancel a common factor \\(2\\).",
+          "steps": [
+            {
+              "explain": "Formula: \\(\\dfrac{d}{dx}\\tan^{-1}f(x)=\\dfrac{f'(x)}{1+\\left(f(x)\\right)^{2}}\\). Identify \\(f(x)=2x-1\\), \\(f'(x)=2\\).",
+              "work": "\\(\\begin{aligned}f(x)&=2x-1\\\\ f'(x)&=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{2}{1+(2x-1)^{2}}\\)"
+            },
+            {
+              "explain": "Expand the bracket: \\((2x-1)^{2}=4x^{2}-4x+1\\), so \\(1+(2x-1)^{2}=4x^{2}-4x+2=2\\left(2x^{2}-2x+1\\right)\\).",
+              "work": "\\(\\dfrac{2}{4x^{2}-4x+2}=\\dfrac{2}{2\\left(2x^{2}-2x+1\\right)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(2\\).",
+              "work": "\\(\\dfrac{1}{2x^{2}-2x+1}\\)"
+            },
+            {
+              "explain": "Why not the others: A forgets the chain-rule factor \\(2\\); B has the wrong numerator (\\(f(x)\\) instead of \\(f'(x)\\)); C did not cancel the factor \\(2\\) (denominator should be \\(4x^{2}-4x+2\\), not \\(2x^{2}-2x+1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative of \\(\\tan^{-1}(2x-1)\\)",
+              "note": "\\(\\dfrac{f'}{1+f^{2}}\\); then cancel 2."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1988,6 +2042,210 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q11ei",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{-1}{\\sqrt{\\dfrac14-x^{2}}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\cos^{-1}(2x)+c\\)",
+            "\\(\\sin^{-1}(2x)+c\\)",
+            "\\(\\cos^{-1}\\left(\\dfrac{x}{2}\\right)+c\\)",
+            "\\(-\\sin^{-1}\\left(\\dfrac{x}{2}\\right)+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}-x^{2}}}=\\sin^{-1}\\dfrac xa\\) and \\(\\displaystyle\\int\\dfrac{-dx}{\\sqrt{a^{2}-x^{2}}}=\\cos^{-1}\\dfrac xa\\). Here \\(a^{2}=\\dfrac14\\), so \\(a=\\dfrac12\\) and \\(\\dfrac{x}{a}=2x\\).",
+          "steps": [
+            {
+              "explain": "Match the form: \\(\\dfrac14-x^{2}=\\left(\\dfrac12\\right)^{2}-x^{2}\\), so \\(a=\\dfrac12\\). The numerator has a MINUS sign: the cosine form.",
+              "work": "\\(\\displaystyle\\int\\dfrac{-dx}{\\sqrt{a^{2}-x^{2}}}=\\cos^{-1}\\dfrac{x}{a}+c\\)"
+            },
+            {
+              "explain": "With \\(a=\\dfrac12\\): \\(\\dfrac{x}{a}=\\dfrac{x}{\\dfrac12}=2x\\).",
+              "work": "\\(=\\cos^{-1}(2x)+c\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\cos^{-1}(2x)=-\\dfrac{2}{\\sqrt{1-4x^{2}}}=-\\dfrac{2}{2\\sqrt{\\dfrac14-x^{2}}}=\\dfrac{-1}{\\sqrt{\\dfrac14-x^{2}}}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign (that is the derivative of the integrand's negative); C and D use \\(\\dfrac x2\\) (that would be for \\(a=2\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\sqrt{\\dfrac14-x^{2}}",
+              "note": "\\(a=\\dfrac12\\), argument \\(2x\\); minus sign \\(\\Rightarrow\\cos^{-1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q12a",
+          "type": "mc",
+          "stem": "Using the substitution \\(u=\\sin x\\), evaluate \\(\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{3\\cos x}{1+\\sin x}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(3\\ln\\left(\\dfrac{2+\\sqrt3}{3}\\right)\\)",
+            "\\(3\\ln\\left(2+\\sqrt3\\right)\\)",
+            "\\(\\ln\\left(\\dfrac{2+\\sqrt3}{3}\\right)\\)",
+            "\\(3\\ln\\left(\\dfrac{3}{2+\\sqrt3}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(u=\\sin x\\): \\(du=\\cos x\\,dx\\), which is exactly the numerator (times \\(3\\)). Change the limits: \\(x=\\dfrac\\pi6\\to u=\\dfrac12\\); \\(x=\\dfrac\\pi3\\to u=\\dfrac{\\sqrt3}{2}\\).",
+          "steps": [
+            {
+              "explain": "\\(u=\\sin x\\Rightarrow du=\\cos x\\,dx\\). Limits: \\(\\sin\\dfrac\\pi6=\\dfrac12\\) and \\(\\sin\\dfrac\\pi3=\\dfrac{\\sqrt3}{2}\\).",
+              "work": "\\(x:\\dfrac\\pi6\\to\\dfrac\\pi3\\ \\Longrightarrow\\ u:\\dfrac12\\to\\dfrac{\\sqrt3}{2}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(3\\displaystyle\\int_{\\frac12}^{\\frac{\\sqrt3}{2}}\\dfrac{du}{1+u}=3\\left[\\ln(1+u)\\right]_{\\frac12}^{\\frac{\\sqrt3}{2}}\\)"
+            },
+            {
+              "explain": "Upper \\(u=\\dfrac{\\sqrt3}{2}\\): \\(\\ln\\left(1+\\dfrac{\\sqrt3}{2}\\right)=\\ln\\dfrac{2+\\sqrt3}{2}\\). Lower \\(u=\\dfrac12\\): \\(\\ln\\dfrac32\\).",
+              "work": "\\(\\begin{aligned}I&=3\\left[\\ln\\dfrac{2+\\sqrt3}{2}-\\ln\\dfrac{3}{2}\\right]\\\\ &=3\\ln\\left(\\dfrac{2+\\sqrt3}{2}\\times\\dfrac{2}{3}\\right)=3\\ln\\left(\\dfrac{2+\\sqrt3}{3}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Numerical check: \\(3\\ln(1.2440)\\approx0.655\\) ✓ (positive, since the integrand is positive). Why not the others: B forgets to divide by the lower limit value; C forgets the factor \\(3\\); D inverts the ratio (negative).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(u=\\sin x\\)",
+              "note": "\\(du=\\cos x\\,dx\\); limits \\(\\dfrac12\\) and \\(\\dfrac{\\sqrt3}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q11b",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=1+2\\tan x\\) to evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{1}{(1+2\\tan x)^{2}\\cos^{2}x}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac13\\)",
+            "\\(\\dfrac23\\)",
+            "\\(\\dfrac16\\)",
+            "\\(\\dfrac29\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\dfrac{1}{\\cos^{2}x}=\\sec^{2}x\\) is the derivative of \\(\\tan x\\). With \\(u=1+2\\tan x\\): \\(du=2\\sec^{2}x\\,dx\\). Change the limits too.",
+          "steps": [
+            {
+              "explain": "Differentiate: \\(\\dfrac{du}{dx}=2\\sec^{2}x=\\dfrac{2}{\\cos^{2}x}\\), so \\(\\dfrac{dx}{\\cos^{2}x}=\\dfrac{du}{2}\\).",
+              "work": "\\(\\dfrac{dx}{\\cos^{2}x}=\\dfrac12\\,du\\)"
+            },
+            {
+              "explain": "Limits: \\(x=0\\Rightarrow u=1+0=1\\). \\(x=\\dfrac\\pi4\\Rightarrow u=1+2\\tan\\dfrac\\pi4=3\\).",
+              "work": "\\(x:0\\to\\dfrac{\\pi}{4}\\ \\Longrightarrow\\ u:1\\to3\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\displaystyle\\int_{1}^{3}\\dfrac{1}{u^{2}}\\cdot\\dfrac12\\,du=\\dfrac12\\int_{1}^{3}u^{-2}\\,du\\)"
+            },
+            {
+              "explain": "Integrate \\(u^{-2}\\) to \\(-u^{-1}\\) and substitute the limits.",
+              "work": "\\(\\begin{aligned}\\dfrac12\\left[-\\dfrac{1}{u}\\right]_{1}^{3}&=\\dfrac12\\left(-\\dfrac13+1\\right)\\\\ &=\\dfrac12\\cdot\\dfrac23=\\dfrac13\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(\\dfrac12\\); C and D come from wrong limits or powers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(u=1+2\\tan x\\)",
+              "note": "\\(du=2\\sec^{2}x\\,dx\\); limits \\(1\\) and \\(3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q12a",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{2}{3}}\\dfrac{1}{\\sqrt{4-9x^{2}}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Match the form \\(\\dfrac{1}{\\sqrt{a^{2}-u^{2}}}\\) whose integral is \\(\\sin^{-1}\\dfrac ua\\). Here \\(4-9x^{2}=2^{2}-(3x)^{2}\\), so \\(u=3x\\) and \\(du=3\\,dx\\): a factor \\(\\dfrac13\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the root: \\(4-9x^{2}=2^{2}-(3x)^{2}\\), so \\(a=2\\) and \\(u=3x\\).",
+              "work": "\\(\\sqrt{4-9x^{2}}=\\sqrt{2^{2}-(3x)^{2}}\\)"
+            },
+            {
+              "explain": "Since \\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac{3x}{2}=\\dfrac{\\dfrac32}{\\sqrt{1-\\dfrac{9x^{2}}{4}}}=\\dfrac{3}{\\sqrt{4-9x^{2}}}\\), the antiderivative is \\(\\dfrac13\\sin^{-1}\\dfrac{3x}{2}\\).",
+              "work": "\\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{4-9x^{2}}}=\\dfrac13\\sin^{-1}\\dfrac{3x}{2}\\)"
+            },
+            {
+              "explain": "Limits: at \\(x=\\dfrac23\\): \\(\\dfrac{3x}{2}=1\\), \\(\\sin^{-1}1=\\dfrac\\pi2\\). At \\(x=0\\): \\(\\sin^{-1}0=0\\).",
+              "work": "\\(\\begin{aligned}&\\dfrac13\\left[\\sin^{-1}\\dfrac{3x}{2}\\right]_{0}^{\\frac{2}{3}}\\\\ =&\\dfrac13\\left(\\dfrac{\\pi}{2}-0\\right)=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac13\\); C and D use a wrong constant (\\(\\dfrac{\\pi}{12}\\), \\(\\dfrac{\\pi}{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\sqrt{4-9x^{2}}",
+              "note": "\\(\\dfrac13\\sin^{-1}\\dfrac{3x}{2}\\); limits give \\(\\dfrac\\pi6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2532,6 +2790,64 @@
           "meta": {
             "source": "Gosford High School 2020 Trial HSC Mathematics Extension 1",
             "school": "Gosford High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q11d",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=1-x\\) to evaluate \\(\\displaystyle\\int_{-3}^{0}\\dfrac{x}{\\sqrt{1-x}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{8}{3}\\)",
+            "\\(\\dfrac{8}{3}\\)",
+            "\\(-\\dfrac{4}{3}\\)",
+            "\\(\\dfrac{4}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(u=1-x\\): \\(x=1-u\\) (rewrite the numerator), \\(dx=-du\\), and change the limits (\\(x=-3\\to u=4\\); \\(x=0\\to u=1\\)). Then split into powers of \\(u\\).",
+          "steps": [
+            {
+              "explain": "Express everything in \\(u\\): \\(x=1-u\\), \\(du=-dx\\Rightarrow dx=-du\\), \\(\\sqrt{1-x}=\\sqrt u\\).",
+              "work": "\\(\\begin{aligned}x&=1-u\\\\ dx&=-du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Limits: \\(x=-3\\Rightarrow u=1-(-3)=4\\); \\(x=0\\Rightarrow u=1\\).",
+              "work": "\\(x:-3\\to0\\ \\Longrightarrow\\ u:4\\to1\\)"
+            },
+            {
+              "explain": "Substitute and use the minus sign to reverse the limits.",
+              "work": "\\(\\begin{aligned}\\int_{4}^{1}\\dfrac{1-u}{\\sqrt u}(-du)&=\\int_{1}^{4}\\dfrac{1-u}{\\sqrt u}\\,du\\\\ &=\\int_{1}^{4}\\left(u^{-\\frac12}-u^{\\frac12}\\right)du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate each power: \\(\\displaystyle\\int u^{-\\frac12}du=2u^{\\frac12}\\) and \\(\\displaystyle\\int u^{\\frac12}du=\\dfrac23u^{\\frac32}\\).",
+              "work": "\\(\\left[2\\sqrt u-\\dfrac23u^{\\frac32}\\right]_{1}^{4}\\)"
+            },
+            {
+              "explain": "Upper limit \\(u=4\\): \\(2(2)-\\dfrac23(8)=4-\\dfrac{16}{3}=-\\dfrac43\\). Lower limit \\(u=1\\): \\(2-\\dfrac23=\\dfrac43\\).",
+              "work": "\\(\\begin{aligned}&\\left(-\\dfrac43\\right)-\\left(\\dfrac43\\right)\\\\ =&-\\dfrac83\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sense check: for \\(-3\\le x\\le0\\), \\(x\\le0\\) and \\(\\sqrt{1-x}>0\\), so the integrand is NEGATIVE: the answer must be negative ✓. Why not the others: B has the wrong sign; C and D forget parts of the antiderivative.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(u=1-x\\)",
+              "note": "\\(x=1-u\\), \\(dx=-du\\), limits \\(4\\to1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3752,6 +4068,172 @@
           "meta": {
             "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
             "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q11eii",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\sin^{2}2x\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{x}{2}-\\dfrac{\\sin4x}{8}+c\\)",
+            "\\(\\dfrac{x}{2}+\\dfrac{\\sin4x}{8}+c\\)",
+            "\\(\\dfrac{\\sin^{3}2x}{6}+c\\)",
+            "\\(x-\\dfrac{\\sin4x}{4}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Cannot integrate \\(\\sin^{2}\\) directly: use the double-angle identity \\(\\cos2\\theta=1-2\\sin^{2}\\theta\\Rightarrow\\sin^{2}\\theta=\\dfrac12(1-\\cos2\\theta)\\) with \\(\\theta=2x\\).",
+          "steps": [
+            {
+              "explain": "Identity: \\(\\cos4x=1-2\\sin^{2}2x\\) (angle \\(2\\theta\\) with \\(\\theta=2x\\)), so \\(\\sin^{2}2x=\\dfrac12(1-\\cos4x)\\).",
+              "work": "\\(\\sin^{2}2x=\\dfrac{1}{2}(1-\\cos4x)\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int\\cos4x\\,dx=\\dfrac{\\sin4x}{4}\\).",
+              "work": "\\(\\displaystyle\\int\\sin^{2}2x\\,dx=\\dfrac12\\left(x-\\dfrac{\\sin4x}{4}\\right)+c\\)"
+            },
+            {
+              "explain": "Expand the bracket.",
+              "work": "\\(=\\dfrac{x}{2}-\\dfrac{\\sin4x}{8}+c\\)"
+            },
+            {
+              "explain": "Check: derivative \\(=\\dfrac12-\\dfrac{4\\cos4x}{8}=\\dfrac12(1-\\cos4x)=\\sin^{2}2x\\) ✓. Why not the others: B has a wrong sign; C uses the power rule (ignores the chain rule); D forgets the \\(\\dfrac12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\sin^{2}2x",
+              "note": "\\(\\sin^{2}\\theta=\\dfrac12(1-\\cos2\\theta)\\) with \\(\\theta=2x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q12bi",
+          "type": "mc",
+          "stem": "A proposed plan for a garden is shown in the diagram. The curved boundary of the garden is modelled by the function \\(f(x)=6\\sin^{2}\\left(\\dfrac{\\pi x}{8}\\right),\\ 0\\le x\\le8\\). Use the identity \\(\\sin A\\sin B=\\dfrac12\\left[\\cos(A-B)-\\cos(A+B)\\right]\\) to show that \\(\\sin^{2}\\left(\\dfrac{\\pi x}{8}\\right)=\\dfrac12\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)\\). Which working is correct?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"206.4\" x2=\"329.8\" y2=\"206.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,206.4 327.6,209.1 327.6,203.7\" fill=\"#1e293b\"/><line x1=\"56.9\" y1=\"236.0\" x2=\"56.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.9,16.0 59.6,22.4 54.2,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"221.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"66.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"171.4\" y1=\"203.4\" x2=\"171.4\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.4\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"285.9\" y1=\"203.4\" x2=\"285.9\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"285.9\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"53.9\" y1=\"132.5\" x2=\"59.9\" y2=\"132.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"136.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"53.9\" y1=\"58.5\" x2=\"59.9\" y2=\"58.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"62.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polyline points=\"56.9,206.4 58.3,206.4 59.8,206.2 61.2,205.9 62.6,205.5 64.1,205.0 65.5,204.4 66.9,203.6 68.4,202.8 69.8,201.8 71.2,200.8 72.6,199.6 74.1,198.4 75.5,197.0 76.9,195.5 78.4,194.0 79.8,192.3 81.2,190.5 82.7,188.7 84.1,186.8 85.5,184.8 87.0,182.7 88.4,180.5 89.8,178.2 91.3,175.9 92.7,173.6 94.1,171.1 95.5,168.6 97.0,166.0 98.4,163.4 99.8,160.8 101.3,158.1 102.7,155.3 104.1,152.5 105.6,149.7 107.0,146.9 108.4,144.0 109.9,141.2 111.3,138.3 112.7,135.4 114.2,132.5 115.6,129.6 117.0,126.7 118.5,123.8 119.9,120.9 121.3,118.0 122.7,115.2 124.2,112.4 125.6,109.6 127.0,106.9 128.5,104.2 129.9,101.5 131.3,98.9 132.8,96.3 134.2,93.8 135.6,91.4 137.1,89.0 138.5,86.7 139.9,84.4 141.4,82.3 142.8,80.2 144.2,78.2 145.6,76.2 147.1,74.4 148.5,72.6 149.9,71.0 151.4,69.4 152.8,67.9 154.2,66.6 155.7,65.3 157.1,64.1 158.5,63.1 160.0,62.1 161.4,61.3 162.8,60.6 164.3,59.9 165.7,59.4 167.1,59.0 168.5,58.7 170.0,58.6 171.4,58.5 172.8,58.6 174.3,58.7 175.7,59.0 177.1,59.4 178.6,59.9 180.0,60.6 181.4,61.3 182.9,62.1 184.3,63.1 185.7,64.1 187.2,65.3 188.6,66.6 190.0,67.9 191.5,69.4 192.9,71.0 194.3,72.6 195.7,74.4 197.2,76.2 198.6,78.2 200.0,80.2 201.5,82.3 202.9,84.4 204.3,86.7 205.8,89.0 207.2,91.4 208.6,93.8 210.1,96.3 211.5,98.9 212.9,101.5 214.4,104.2 215.8,106.9 217.2,109.6 218.6,112.4 220.1,115.2 221.5,118.0 222.9,120.9 224.4,123.8 225.8,126.7 227.2,129.6 228.7,132.5 230.1,135.4 231.5,138.3 233.0,141.2 234.4,144.0 235.8,146.9 237.3,149.7 238.7,152.5 240.1,155.3 241.5,158.1 243.0,160.8 244.4,163.4 245.8,166.0 247.3,168.6 248.7,171.1 250.1,173.6 251.6,175.9 253.0,178.2 254.4,180.5 255.9,182.7 257.3,184.8 258.7,186.8 260.2,188.7 261.6,190.5 263.0,192.3 264.5,194.0 265.9,195.5 267.3,197.0 268.7,198.4 270.2,199.6 271.6,200.8 273.0,201.8 274.5,202.8 275.9,203.6 277.3,204.4 278.8,205.0 280.2,205.5 281.6,205.9 283.1,206.2 284.5,206.4 285.9,206.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "Put \\(A=B=\\dfrac{\\pi x}{8}\\). Then \\(\\sin^{2}\\dfrac{\\pi x}{8}=\\dfrac12\\left[\\cos\\left(\\dfrac{\\pi x}{8}-\\dfrac{\\pi x}{8}\\right)-\\cos\\left(\\dfrac{\\pi x}{8}+\\dfrac{\\pi x}{8}\\right)\\right]=\\dfrac12\\left[\\cos0-\\cos\\dfrac{\\pi x}{4}\\right]=\\dfrac12\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)\\).",
+            "Put \\(A=B=\\dfrac{\\pi x}{8}\\). Then \\(\\sin^{2}\\dfrac{\\pi x}{8}=\\dfrac12\\left[\\cos\\dfrac{\\pi x}{4}-\\cos0\\right]=\\dfrac12\\left(\\cos\\dfrac{\\pi x}{4}-1\\right)\\).",
+            "Put \\(A=B=\\dfrac{\\pi x}{8}\\). Then \\(\\sin^{2}\\dfrac{\\pi x}{8}=\\dfrac12\\left[\\cos\\dfrac{\\pi x}{8}-\\cos\\dfrac{\\pi x}{8}\\right]=0\\).",
+            "Put \\(A=B=\\dfrac{\\pi x}{8}\\). Then \\(\\sin^{2}\\dfrac{\\pi x}{8}=\\dfrac12\\left[\\cos\\dfrac{\\pi x}{4}-\\cos\\dfrac{\\pi x}{4}\\right]\\), which gives the result."
+          ],
+          "answer": 0,
+          "hint": "Take \\(A=B\\). Then \\(A-B=0\\) and \\(A+B=2A\\). Remember \\(\\cos0=1\\).",
+          "steps": [
+            {
+              "explain": "We want \\(\\sin^{2}\\theta=\\sin\\theta\\sin\\theta\\), so let \\(A=B=\\dfrac{\\pi x}{8}\\) in \\(\\sin A\\sin B=\\dfrac12[\\cos(A-B)-\\cos(A+B)]\\).",
+              "work": "\\(A=B=\\dfrac{\\pi x}{8}\\)"
+            },
+            {
+              "explain": "Compute the two angles: \\(A-B=0\\) and \\(A+B=\\dfrac{\\pi x}{8}+\\dfrac{\\pi x}{8}=\\dfrac{\\pi x}{4}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}-B&=0\\\\ \\mathit{A}+B&=\\dfrac{\\pi x}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute (the order is \\(\\cos(A-B)\\) FIRST, then minus \\(\\cos(A+B)\\)); \\(\\cos0=1\\).",
+              "work": "\\(\\sin^{2}\\dfrac{\\pi x}{8}=\\dfrac12\\left[\\cos0-\\cos\\dfrac{\\pi x}{4}\\right]=\\dfrac12\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)\\)"
+            },
+            {
+              "explain": "Check at \\(x=4\\) (red dot, the top of the garden): LHS \\(=\\sin^{2}\\dfrac\\pi2=1\\); RHS \\(=\\dfrac12(1-\\cos\\pi)=\\dfrac12(2)=1\\) ✓. Why not the others: B has the order of the cosines reversed (negative result); C and D lose the angle \\(A+B\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"206.4\" x2=\"329.8\" y2=\"206.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,206.4 327.6,209.1 327.6,203.7\" fill=\"#1e293b\"/><line x1=\"56.9\" y1=\"236.0\" x2=\"56.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.9,16.0 59.6,22.4 54.2,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"221.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"66.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"171.4\" y1=\"203.4\" x2=\"171.4\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.4\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"285.9\" y1=\"203.4\" x2=\"285.9\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"285.9\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"53.9\" y1=\"132.5\" x2=\"59.9\" y2=\"132.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"136.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"53.9\" y1=\"58.5\" x2=\"59.9\" y2=\"58.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"62.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polyline points=\"56.9,206.4 58.3,206.4 59.8,206.2 61.2,205.9 62.6,205.5 64.1,205.0 65.5,204.4 66.9,203.6 68.4,202.8 69.8,201.8 71.2,200.8 72.6,199.6 74.1,198.4 75.5,197.0 76.9,195.5 78.4,194.0 79.8,192.3 81.2,190.5 82.7,188.7 84.1,186.8 85.5,184.8 87.0,182.7 88.4,180.5 89.8,178.2 91.3,175.9 92.7,173.6 94.1,171.1 95.5,168.6 97.0,166.0 98.4,163.4 99.8,160.8 101.3,158.1 102.7,155.3 104.1,152.5 105.6,149.7 107.0,146.9 108.4,144.0 109.9,141.2 111.3,138.3 112.7,135.4 114.2,132.5 115.6,129.6 117.0,126.7 118.5,123.8 119.9,120.9 121.3,118.0 122.7,115.2 124.2,112.4 125.6,109.6 127.0,106.9 128.5,104.2 129.9,101.5 131.3,98.9 132.8,96.3 134.2,93.8 135.6,91.4 137.1,89.0 138.5,86.7 139.9,84.4 141.4,82.3 142.8,80.2 144.2,78.2 145.6,76.2 147.1,74.4 148.5,72.6 149.9,71.0 151.4,69.4 152.8,67.9 154.2,66.6 155.7,65.3 157.1,64.1 158.5,63.1 160.0,62.1 161.4,61.3 162.8,60.6 164.3,59.9 165.7,59.4 167.1,59.0 168.5,58.7 170.0,58.6 171.4,58.5 172.8,58.6 174.3,58.7 175.7,59.0 177.1,59.4 178.6,59.9 180.0,60.6 181.4,61.3 182.9,62.1 184.3,63.1 185.7,64.1 187.2,65.3 188.6,66.6 190.0,67.9 191.5,69.4 192.9,71.0 194.3,72.6 195.7,74.4 197.2,76.2 198.6,78.2 200.0,80.2 201.5,82.3 202.9,84.4 204.3,86.7 205.8,89.0 207.2,91.4 208.6,93.8 210.1,96.3 211.5,98.9 212.9,101.5 214.4,104.2 215.8,106.9 217.2,109.6 218.6,112.4 220.1,115.2 221.5,118.0 222.9,120.9 224.4,123.8 225.8,126.7 227.2,129.6 228.7,132.5 230.1,135.4 231.5,138.3 233.0,141.2 234.4,144.0 235.8,146.9 237.3,149.7 238.7,152.5 240.1,155.3 241.5,158.1 243.0,160.8 244.4,163.4 245.8,166.0 247.3,168.6 248.7,171.1 250.1,173.6 251.6,175.9 253.0,178.2 254.4,180.5 255.9,182.7 257.3,184.8 258.7,186.8 260.2,188.7 261.6,190.5 263.0,192.3 264.5,194.0 265.9,195.5 267.3,197.0 268.7,198.4 270.2,199.6 271.6,200.8 273.0,201.8 274.5,202.8 275.9,203.6 277.3,204.4 278.8,205.0 280.2,205.5 281.6,205.9 283.1,206.2 284.5,206.4 285.9,206.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"171.4\" cy=\"58.5\" r=\"5\" fill=\"#dc2626\"/><text x=\"171.4\" y=\"49.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 4:  f(4) = 6</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the identity",
+              "note": "\\(A=B\\): \\(\\cos0-\\cos2A\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q12bii",
+          "type": "mc",
+          "stem": "A proposed plan for a garden is shown in the diagram. The curved boundary of the garden is modelled by the function \\(f(x)=6\\sin^{2}\\left(\\dfrac{\\pi x}{8}\\right),\\ 0\\le x\\le8\\). It is shown that \\(\\sin^{2}\\left(\\dfrac{\\pi x}{8}\\right)=\\dfrac12\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)\\). Use this result to find the area \\(A\\) of the garden.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"206.4\" x2=\"329.8\" y2=\"206.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,206.4 327.6,209.1 327.6,203.7\" fill=\"#1e293b\"/><line x1=\"56.9\" y1=\"236.0\" x2=\"56.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.9,16.0 59.6,22.4 54.2,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"221.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"66.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"171.4\" y1=\"203.4\" x2=\"171.4\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.4\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"285.9\" y1=\"203.4\" x2=\"285.9\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"285.9\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"53.9\" y1=\"132.5\" x2=\"59.9\" y2=\"132.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"136.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"53.9\" y1=\"58.5\" x2=\"59.9\" y2=\"58.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"62.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polyline points=\"56.9,206.4 58.3,206.4 59.8,206.2 61.2,205.9 62.6,205.5 64.1,205.0 65.5,204.4 66.9,203.6 68.4,202.8 69.8,201.8 71.2,200.8 72.6,199.6 74.1,198.4 75.5,197.0 76.9,195.5 78.4,194.0 79.8,192.3 81.2,190.5 82.7,188.7 84.1,186.8 85.5,184.8 87.0,182.7 88.4,180.5 89.8,178.2 91.3,175.9 92.7,173.6 94.1,171.1 95.5,168.6 97.0,166.0 98.4,163.4 99.8,160.8 101.3,158.1 102.7,155.3 104.1,152.5 105.6,149.7 107.0,146.9 108.4,144.0 109.9,141.2 111.3,138.3 112.7,135.4 114.2,132.5 115.6,129.6 117.0,126.7 118.5,123.8 119.9,120.9 121.3,118.0 122.7,115.2 124.2,112.4 125.6,109.6 127.0,106.9 128.5,104.2 129.9,101.5 131.3,98.9 132.8,96.3 134.2,93.8 135.6,91.4 137.1,89.0 138.5,86.7 139.9,84.4 141.4,82.3 142.8,80.2 144.2,78.2 145.6,76.2 147.1,74.4 148.5,72.6 149.9,71.0 151.4,69.4 152.8,67.9 154.2,66.6 155.7,65.3 157.1,64.1 158.5,63.1 160.0,62.1 161.4,61.3 162.8,60.6 164.3,59.9 165.7,59.4 167.1,59.0 168.5,58.7 170.0,58.6 171.4,58.5 172.8,58.6 174.3,58.7 175.7,59.0 177.1,59.4 178.6,59.9 180.0,60.6 181.4,61.3 182.9,62.1 184.3,63.1 185.7,64.1 187.2,65.3 188.6,66.6 190.0,67.9 191.5,69.4 192.9,71.0 194.3,72.6 195.7,74.4 197.2,76.2 198.6,78.2 200.0,80.2 201.5,82.3 202.9,84.4 204.3,86.7 205.8,89.0 207.2,91.4 208.6,93.8 210.1,96.3 211.5,98.9 212.9,101.5 214.4,104.2 215.8,106.9 217.2,109.6 218.6,112.4 220.1,115.2 221.5,118.0 222.9,120.9 224.4,123.8 225.8,126.7 227.2,129.6 228.7,132.5 230.1,135.4 231.5,138.3 233.0,141.2 234.4,144.0 235.8,146.9 237.3,149.7 238.7,152.5 240.1,155.3 241.5,158.1 243.0,160.8 244.4,163.4 245.8,166.0 247.3,168.6 248.7,171.1 250.1,173.6 251.6,175.9 253.0,178.2 254.4,180.5 255.9,182.7 257.3,184.8 258.7,186.8 260.2,188.7 261.6,190.5 263.0,192.3 264.5,194.0 265.9,195.5 267.3,197.0 268.7,198.4 270.2,199.6 271.6,200.8 273.0,201.8 274.5,202.8 275.9,203.6 277.3,204.4 278.8,205.0 280.2,205.5 281.6,205.9 283.1,206.2 284.5,206.4 285.9,206.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "24",
+            "12",
+            "48",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "Area under the curve \\(=\\displaystyle\\int_{0}^{8}6\\sin^{2}\\dfrac{\\pi x}{8}\\,dx\\). Replace \\(\\sin^{2}\\) using part (i), then integrate \\(\\cos\\dfrac{\\pi x}{4}\\) (divide by \\(\\dfrac\\pi4\\)).",
+          "steps": [
+            {
+              "explain": "The garden lies between the curve and the \\(x\\)-axis for \\(0\\le x\\le8\\) (green).",
+              "work": "\\(A=\\displaystyle\\int_{0}^{8}6\\sin^{2}\\dfrac{\\pi x}{8}\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"206.4\" x2=\"329.8\" y2=\"206.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,206.4 327.6,209.1 327.6,203.7\" fill=\"#1e293b\"/><line x1=\"56.9\" y1=\"236.0\" x2=\"56.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.9,16.0 59.6,22.4 54.2,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"221.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"66.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"171.4\" y1=\"203.4\" x2=\"171.4\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.4\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"285.9\" y1=\"203.4\" x2=\"285.9\" y2=\"209.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"285.9\" y=\"222.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"53.9\" y1=\"132.5\" x2=\"59.9\" y2=\"132.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"136.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"53.9\" y1=\"58.5\" x2=\"59.9\" y2=\"58.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.9\" y=\"62.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polygon points=\"56.9,206.4 56.9,206.4 59.8,206.2 62.6,205.5 65.5,204.4 68.4,202.8 71.2,200.8 74.1,198.4 76.9,195.5 79.8,192.3 82.7,188.7 85.5,184.8 88.4,180.5 91.3,175.9 94.1,171.1 97.0,166.0 99.8,160.8 102.7,155.3 105.6,149.7 108.4,144.0 111.3,138.3 114.2,132.5 117.0,126.7 119.9,120.9 122.7,115.2 125.6,109.6 128.5,104.2 131.3,98.9 134.2,93.8 137.1,89.0 139.9,84.4 142.8,80.2 145.6,76.2 148.5,72.6 151.4,69.4 154.2,66.6 157.1,64.1 160.0,62.1 162.8,60.6 165.7,59.4 168.5,58.7 171.4,58.5 174.3,58.7 177.1,59.4 180.0,60.6 182.9,62.1 185.7,64.1 188.6,66.6 191.5,69.4 194.3,72.6 197.2,76.2 200.0,80.2 202.9,84.4 205.8,89.0 208.6,93.8 211.5,98.9 214.4,104.2 217.2,109.6 220.1,115.2 222.9,120.9 225.8,126.7 228.7,132.5 231.5,138.3 234.4,144.0 237.3,149.7 240.1,155.3 243.0,160.8 245.8,166.0 248.7,171.1 251.6,175.9 254.4,180.5 257.3,184.8 260.2,188.7 263.0,192.3 265.9,195.5 268.7,198.4 271.6,200.8 274.5,202.8 277.3,204.4 280.2,205.5 283.1,206.2 285.9,206.4 285.9,206.4\" fill=\"#bbf7d0\" fill-opacity=\"0.85\"/><polyline points=\"56.9,206.4 58.3,206.4 59.8,206.2 61.2,205.9 62.6,205.5 64.1,205.0 65.5,204.4 66.9,203.6 68.4,202.8 69.8,201.8 71.2,200.8 72.6,199.6 74.1,198.4 75.5,197.0 76.9,195.5 78.4,194.0 79.8,192.3 81.2,190.5 82.7,188.7 84.1,186.8 85.5,184.8 87.0,182.7 88.4,180.5 89.8,178.2 91.3,175.9 92.7,173.6 94.1,171.1 95.5,168.6 97.0,166.0 98.4,163.4 99.8,160.8 101.3,158.1 102.7,155.3 104.1,152.5 105.6,149.7 107.0,146.9 108.4,144.0 109.9,141.2 111.3,138.3 112.7,135.4 114.2,132.5 115.6,129.6 117.0,126.7 118.5,123.8 119.9,120.9 121.3,118.0 122.7,115.2 124.2,112.4 125.6,109.6 127.0,106.9 128.5,104.2 129.9,101.5 131.3,98.9 132.8,96.3 134.2,93.8 135.6,91.4 137.1,89.0 138.5,86.7 139.9,84.4 141.4,82.3 142.8,80.2 144.2,78.2 145.6,76.2 147.1,74.4 148.5,72.6 149.9,71.0 151.4,69.4 152.8,67.9 154.2,66.6 155.7,65.3 157.1,64.1 158.5,63.1 160.0,62.1 161.4,61.3 162.8,60.6 164.3,59.9 165.7,59.4 167.1,59.0 168.5,58.7 170.0,58.6 171.4,58.5 172.8,58.6 174.3,58.7 175.7,59.0 177.1,59.4 178.6,59.9 180.0,60.6 181.4,61.3 182.9,62.1 184.3,63.1 185.7,64.1 187.2,65.3 188.6,66.6 190.0,67.9 191.5,69.4 192.9,71.0 194.3,72.6 195.7,74.4 197.2,76.2 198.6,78.2 200.0,80.2 201.5,82.3 202.9,84.4 204.3,86.7 205.8,89.0 207.2,91.4 208.6,93.8 210.1,96.3 211.5,98.9 212.9,101.5 214.4,104.2 215.8,106.9 217.2,109.6 218.6,112.4 220.1,115.2 221.5,118.0 222.9,120.9 224.4,123.8 225.8,126.7 227.2,129.6 228.7,132.5 230.1,135.4 231.5,138.3 233.0,141.2 234.4,144.0 235.8,146.9 237.3,149.7 238.7,152.5 240.1,155.3 241.5,158.1 243.0,160.8 244.4,163.4 245.8,166.0 247.3,168.6 248.7,171.1 250.1,173.6 251.6,175.9 253.0,178.2 254.4,180.5 255.9,182.7 257.3,184.8 258.7,186.8 260.2,188.7 261.6,190.5 263.0,192.3 264.5,194.0 265.9,195.5 267.3,197.0 268.7,198.4 270.2,199.6 271.6,200.8 273.0,201.8 274.5,202.8 275.9,203.6 277.3,204.4 278.8,205.0 280.2,205.5 281.6,205.9 283.1,206.2 284.5,206.4 285.9,206.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"171.4\" cy=\"58.5\" r=\"5\" fill=\"#dc2626\"/><text x=\"171.4\" y=\"49.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 6)</text><text x=\"171.4\" y=\"142.3\" font-size=\"12.5\" fill=\"#14532d\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area A = ∫ f(x) dx</text></svg>"
+              }
+            },
+            {
+              "explain": "Replace \\(\\sin^{2}\\) using part (i): \\(6\\times\\dfrac12\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)=3\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)\\).",
+              "work": "\\(A=3\\displaystyle\\int_{0}^{8}\\left(1-\\cos\\dfrac{\\pi x}{4}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int\\cos\\dfrac{\\pi x}{4}\\,dx=\\dfrac{4}{\\pi}\\sin\\dfrac{\\pi x}{4}\\).",
+              "work": "\\(A=3\\left[x-\\dfrac{4}{\\pi}\\sin\\dfrac{\\pi x}{4}\\right]_{0}^{8}\\)"
+            },
+            {
+              "explain": "At \\(x=8\\): \\(8-\\dfrac4\\pi\\sin2\\pi=8-0=8\\). At \\(x=0\\): \\(0\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=3(8-0)\\\\ &=24\\ \\text{square units}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sense check: the garden fits inside a \\(8\\times6=48\\) rectangle and the curve is above half-height most of the way: \\(24\\) is exactly half ✓ (the average of \\(6\\sin^{2}\\) is \\(3\\)). Why not the others: \\(12\\) forgets the \\(6\\); \\(48\\) uses the rectangle; \\(6\\) is a slip.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the area \\(A\\) of the garden",
+              "note": "\\(A=\\int_0^{8}f\\,dx\\); \\(\\sin^{2}\\to\\dfrac12(1-\\cos\\dfrac{\\pi x}{4})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

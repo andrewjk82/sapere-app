@@ -4471,6 +4471,372 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q5",
+          "type": "mc",
+          "stem": "The quadratic equation \\(3x^{2}-5x-6=0\\) has roots of \\(\\alpha\\) and \\(\\beta\\). The value for the expression \\(\\alpha^{2}+\\beta^{2}\\) is",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{5}{3}\\)",
+            "\\(\\dfrac{61}{9}\\)",
+            "\\(-\\dfrac{11}{9}\\)",
+            "\\(-2\\)"
+          ],
+          "answer": 1,
+          "hint": "Do NOT solve the quadratic. Use \\(\\alpha+\\beta=-\\dfrac ba\\) and \\(\\alpha\\beta=\\dfrac ca\\), and the identity \\(\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta\\).",
+          "steps": [
+            {
+              "explain": "For \\(ax^{2}+bx+c=0\\) with \\(a=3,\\ b=-5,\\ c=-6\\): sum \\(=-\\dfrac ba\\), product \\(=\\dfrac ca\\).",
+              "work": "\\(\\begin{aligned}\\alpha+\\beta&=-\\dfrac{-5}{3}=\\dfrac53\\\\ \\alpha\\beta&=\\dfrac{-6}{3}=-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Identity: \\((\\alpha+\\beta)^{2}=\\alpha^{2}+2\\alpha\\beta+\\beta^{2}\\), so \\(\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta\\).",
+              "work": "\\(\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}\\alpha^{2}+\\beta^{2}&=\\left(\\dfrac53\\right)^{2}-2(-2)\\\\ &=\\dfrac{25}{9}+4=\\dfrac{25+36}{9}=\\dfrac{61}{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A is \\(\\alpha+\\beta\\); C and D come from sign errors or using \\(\\alpha\\beta\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\alpha^{2}+\\beta^{2}\\)",
+              "note": "\\((\\alpha+\\beta)^{2}-2\\alpha\\beta\\); sum \\(\\dfrac53\\), product \\(-2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q11di",
+          "type": "mc",
+          "stem": "The cubic equation \\(x^{3}+3Ax^{2}-4A=0\\), where \\(A>0\\), has roots \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\). Use the sum of roots to show that \\(\\alpha+\\beta=-\\dfrac32A\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "For \\(x^{3}+3Ax^{2}+0x-4A=0\\) the sum of the roots is \\(-\\dfrac{b}{a}=-3A\\). So \\(\\alpha+\\beta+(\\alpha+\\beta)=-3A\\), i.e. \\(2(\\alpha+\\beta)=-3A\\) and \\(\\alpha+\\beta=-\\dfrac32A\\).",
+            "The sum of the roots is \\(+3A\\). So \\(2(\\alpha+\\beta)=3A\\) and \\(\\alpha+\\beta=\\dfrac32A\\).",
+            "The sum of the roots is \\(-3A\\). So \\(\\alpha+\\beta=-3A\\) (the third root is not needed).",
+            "The sum of the roots is \\(-4A\\). So \\(2(\\alpha+\\beta)=-4A\\) and \\(\\alpha+\\beta=-2A\\)."
+          ],
+          "answer": 0,
+          "hint": "For a cubic \\(ax^{3}+bx^{2}+cx+d=0\\): sum of roots \\(=-\\dfrac ba\\). Here the roots are \\(\\alpha\\), \\(\\beta\\) and \\(\\alpha+\\beta\\): ADD all three.",
+          "steps": [
+            {
+              "explain": "Coefficients: \\(a=1\\), \\(b=3A\\), \\(c=0\\), \\(d=-4A\\). Sum of roots \\(=-\\dfrac{b}{a}=-3A\\).",
+              "work": "\\(\\text{sum of roots}=-\\dfrac{3A}{1}=-3A\\)"
+            },
+            {
+              "explain": "The three roots are \\(\\alpha,\\ \\beta,\\ \\alpha+\\beta\\): add them.",
+              "work": "\\(\\alpha+\\beta+(\\alpha+\\beta)=-3A\\)"
+            },
+            {
+              "explain": "Simplify: \\(2(\\alpha+\\beta)=-3A\\).",
+              "work": "\\(\\alpha+\\beta=-\\dfrac{3}{2}A\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the minus sign of \\(-\\dfrac ba\\); C forgets that the third root is also \\(\\alpha+\\beta\\); D uses the constant \\(-4A\\) (that is for the product).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the sum of roots",
+              "note": "\\(-\\dfrac ba=-3A\\); the roots add to \\(2(\\alpha+\\beta)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q11dii",
+          "type": "mc",
+          "stem": "The cubic equation \\(x^{3}+3Ax^{2}-4A=0\\), where \\(A>0\\), has roots \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\). It is shown that \\(\\alpha+\\beta=-\\dfrac32A\\). Use the sum of the products of pairs of roots to show that \\(\\alpha\\beta=-\\dfrac94A^{2}\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "The coefficient of \\(x\\) is \\(0\\), so the sum of the products of pairs is \\(\\dfrac{c}{a}=0\\): \\(\\alpha\\beta+\\alpha(\\alpha+\\beta)+\\beta(\\alpha+\\beta)=0\\), so \\(\\alpha\\beta+(\\alpha+\\beta)^{2}=0\\), \\(\\alpha\\beta=-(\\alpha+\\beta)^{2}=-\\dfrac94A^{2}\\).",
+            "The sum of the products of pairs is \\(-4A\\): \\(\\alpha\\beta+(\\alpha+\\beta)^{2}=-4A\\), so \\(\\alpha\\beta=-4A-\\dfrac94A^{2}\\).",
+            "The sum of the products of pairs is \\(0\\): \\(\\alpha\\beta=-(\\alpha+\\beta)=\\dfrac32A\\).",
+            "The product of the roots is \\(0\\), so \\(\\alpha\\beta(\\alpha+\\beta)=0\\)."
+          ],
+          "answer": 0,
+          "hint": "For \\(ax^{3}+bx^{2}+cx+d=0\\): sum of products of pairs \\(=\\dfrac{c}{a}\\). Here \\(c=0\\) (no \\(x\\) term). The pairs are \\(\\alpha\\beta\\), \\(\\alpha(\\alpha+\\beta)\\), \\(\\beta(\\alpha+\\beta)\\); factor \\((\\alpha+\\beta)\\) from the last two.",
+          "steps": [
+            {
+              "explain": "Sum of products of pairs \\(=\\dfrac{c}{a}\\), and the \\(x\\)-coefficient is \\(c=0\\).",
+              "work": "\\(\\alpha\\beta+\\alpha(\\alpha+\\beta)+\\beta(\\alpha+\\beta)=0\\)"
+            },
+            {
+              "explain": "Factor \\((\\alpha+\\beta)\\) from the last two terms: \\(\\alpha(\\alpha+\\beta)+\\beta(\\alpha+\\beta)=(\\alpha+\\beta)(\\alpha+\\beta)\\).",
+              "work": "\\(\\alpha\\beta+(\\alpha+\\beta)^{2}=0\\)"
+            },
+            {
+              "explain": "Substitute \\(\\alpha+\\beta=-\\dfrac32A\\): \\((\\alpha+\\beta)^{2}=\\dfrac94A^{2}\\).",
+              "work": "\\(\\begin{aligned}\\alpha\\beta&=-(\\alpha+\\beta)^{2}\\\\ &=-\\dfrac94\\mathit{A}^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(d\\) (constant term) instead of \\(c\\); C forgets the square; D confuses the sum of pairs with the product of all three.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sum of the products of pairs of roots",
+              "note": "\\(\\dfrac{c}{a}=0\\): \\(\\alpha\\beta+(\\alpha+\\beta)^{2}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q11diii",
+          "type": "mc",
+          "stem": "The cubic equation \\(x^{3}+3Ax^{2}-4A=0\\), where \\(A>0\\), has roots \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\). It is shown that \\(\\alpha+\\beta=-\\dfrac32A\\) and \\(\\alpha\\beta=-\\dfrac94A^{2}\\). Show that \\(A=\\dfrac{2}{\\sqrt3}\\). Which statement about this is correct?",
+          "difficulty": "hard",
+          "options": [
+            "The product of the roots is \\(-\\dfrac{d}{a}=4A\\). So \\(\\alpha\\beta(\\alpha+\\beta)=\\left(-\\dfrac94A^{2}\\right)\\left(-\\dfrac32A\\right)=\\dfrac{27}{8}A^{3}=4A\\), giving \\(A^{2}=\\dfrac{32}{27}\\) and \\(A=\\dfrac{4\\sqrt6}{9}\\approx1.09\\). This is NOT \\(\\dfrac{2}{\\sqrt3}\\approx1.15\\): the printed result cannot be shown.",
+            "The product of the roots is \\(\\dfrac da=-4A\\). So \\(-\\dfrac{27}{8}A^{3}=-4A\\), giving \\(A^{2}=\\dfrac{36}{27}=\\dfrac43\\) and \\(A=\\dfrac{2}{\\sqrt3}\\). So the result is shown.",
+            "The product of the roots is \\(4A\\). So \\(\\dfrac{27}{8}A^{3}=4A\\), giving \\(A=\\dfrac{32}{27}\\).",
+            "The product of the roots is \\(-4A\\), so \\(\\dfrac{27}{8}A^{3}=-4A\\), which has no solution for \\(A>0\\)."
+          ],
+          "answer": 0,
+          "hint": "For \\(x^{3}+px^{2}+qx+r=0\\) the product of the three roots is \\(-r\\) (here \\(r=-4A\\), so the product is \\(+4A\\)). Multiply \\(\\alpha\\beta\\) by the third root \\(\\alpha+\\beta\\), set equal to \\(4A\\), and solve for \\(A>0\\). CHECK the final value against the one you are asked to show.",
+          "steps": [
+            {
+              "explain": "Product of the roots of \\(x^{3}+3Ax^{2}+0x-4A=0\\): \\(-\\dfrac{d}{a}=-\\dfrac{-4A}{1}=+4A\\).",
+              "work": "\\(\\alpha\\cdot\\beta\\cdot(\\alpha+\\beta)=4A\\)"
+            },
+            {
+              "explain": "Substitute \\(\\alpha\\beta=-\\dfrac94A^{2}\\) and \\(\\alpha+\\beta=-\\dfrac32A\\) (two negatives give a positive).",
+              "work": "\\(\\begin{aligned}\\alpha\\beta(\\alpha+\\beta)&=\\left(-\\dfrac94\\mathit{A}^{2}\\right)\\left(-\\dfrac32\\mathit{A}\\right)\\\\ &=\\dfrac{27}{8}\\mathit{A}^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Set \\(\\dfrac{27}{8}A^{3}=4A\\) and divide by \\(A\\) (\\(A>0\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{27}{8}\\mathit{A}^{2}&=4\\\\ \\mathit{A}^{2}&=\\dfrac{32}{27}\\\\ \\mathit{A}&=\\dfrac{4\\sqrt2}{3\\sqrt3}=\\dfrac{4\\sqrt6}{9}\\approx1.089\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare with the value to be shown: \\(\\dfrac{2}{\\sqrt3}\\approx1.155\\). They are different, so the statement ‘\\(A=\\dfrac{2}{\\sqrt3}\\)’ is not true for this cubic. (Numerical check: with \\(A=\\dfrac{4\\sqrt6}{9}\\) the roots are about \\(1.009,\\ -2.642,\\ -1.633\\); the third is the sum of the first two ✓.)",
+              "work": "\\(A=\\dfrac{4\\sqrt6}{9}\\ne\\dfrac{2}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Where the printed solution goes wrong: it writes the product as \\(-4A\\) (sign slip) and then evaluates \\(36\\) instead of \\(32\\) (arithmetic slip); the two errors accidentally give \\(\\dfrac{2}{\\sqrt3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(A=\\dfrac{2}{\\sqrt3}\\)",
+              "note": "Product of roots \\(=-\\dfrac da=4A\\); solve \\(\\dfrac{27}{8}A^{3}=4A\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q1",
+          "type": "mc",
+          "stem": "Let \\(P(x)=x^{2}+bx+c\\) where \\(b\\) and \\(c\\) are constants. The zeros of \\(P(x)\\) are \\(\\alpha\\) and \\(\\alpha+1\\). What are the correct expressions for \\(b\\) and \\(c\\) in terms of \\(\\alpha\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(b=-(2\\alpha+1)\\) and \\(c=\\alpha^{2}+\\alpha\\)",
+            "\\(b=2\\alpha+1\\) and \\(c=\\alpha^{2}+\\alpha\\)",
+            "\\(b=\\alpha^{2}+\\alpha\\) and \\(c=-(2\\alpha+1)\\)",
+            "\\(b=\\alpha^{2}+\\alpha\\) and \\(c=2\\alpha+1\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(x^{2}+bx+c\\) with zeros \\(r_1,r_2\\): sum of zeros \\(=-b\\) and product of zeros \\(=c\\). Careful with the minus sign on \\(b\\).",
+          "steps": [
+            {
+              "explain": "For a monic quadratic \\(x^{2}+bx+c=(x-r_1)(x-r_2)=x^{2}-(r_1+r_2)x+r_1r_2\\): sum of zeros \\(=-b\\), product \\(=c\\).",
+              "work": "\\(\\begin{aligned}r_1+r_2&=-b\\\\ r_1r_2&=c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sum of the zeros \\(\\alpha\\) and \\(\\alpha+1\\).",
+              "work": "\\(\\begin{aligned}\\alpha+(\\alpha+1)&=2\\alpha+1=-b\\\\ b&=-(2\\alpha+1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Product of the zeros.",
+              "work": "\\(c=\\alpha(\\alpha+1)=\\alpha^{2}+\\alpha\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the minus sign (sum \\(=-b\\), not \\(b\\)); C and D swap the roles of \\(b\\) and \\(c\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The zeros of \\(P(x)\\) are \\(\\alpha\\) and \\(\\alpha+1\\)",
+              "note": "Sum of zeros \\(=-b\\), product \\(=c\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q14bii",
+          "type": "mc",
+          "stem": "Use the identity \\(\\tan3\\theta=\\dfrac{3\\tan\\theta-\\tan^{3}\\theta}{1-3\\tan^{2}\\theta}\\) to show that the roots of the cubic equation \\(x^{3}-3x^{2}-3x+1=0\\) are \\(\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12}\\) and \\(-1\\). Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "Let \\(x=\\tan\\theta\\). Then \\(x^{3}-3x^{2}-3x+1=0\\Leftrightarrow3x-x^{3}=1-3x^{2}\\Leftrightarrow\\dfrac{3x-x^{3}}{1-3x^{2}}=1\\) (i.e. \\(\\tan3\\theta=1\\)). So \\(3\\theta=\\dfrac\\pi4+k\\pi\\), \\(\\theta=\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12},\\dfrac{9\\pi}{12}\\). The roots are \\(\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12},\\ \\tan\\dfrac{3\\pi}{4}=-1\\).",
+            "Let \\(x=\\tan\\theta\\). The equation gives \\(\\tan3\\theta=-1\\), so \\(3\\theta=-\\dfrac\\pi4+k\\pi\\), giving roots \\(\\tan\\dfrac{\\pi}{4}=1\\) and others.",
+            "Let \\(x=\\tan\\theta\\). Then \\(x^{3}-3x^{2}-3x+1=0\\) gives \\(\\tan3\\theta=0\\), so \\(\\theta=0,\\dfrac\\pi3,\\dfrac{2\\pi}{3}\\).",
+            "Substituting the three roots directly shows \\(\\tan\\dfrac\\pi{12}=0.268\\) works. Hence they are the roots."
+          ],
+          "answer": 0,
+          "hint": "Put \\(x=\\tan\\theta\\) and rearrange the cubic into the shape \\(\\dfrac{3x-x^{3}}{1-3x^{2}}\\). Move the odd-power terms to one side: \\(x^{3}-3x\\) and \\(-3x^{2}+1\\) pair up. Then \\(\\tan3\\theta\\) equals a constant: solve for \\(3\\theta\\) and divide by \\(3\\).",
+          "steps": [
+            {
+              "explain": "Let \\(x=\\tan\\theta\\). Group the terms: \\(x^{3}-3x^{2}-3x+1=0\\) \\(\\Leftrightarrow\\) \\(1-3x^{2}=3x-x^{3}\\) (move \\(x^{3}-3x\\) to the right with sign change).",
+              "work": "\\(1-3x^{2}=3x-x^{3}\\)"
+            },
+            {
+              "explain": "Divide by \\(1-3x^{2}\\) (non-zero for a valid root): the right side is exactly \\(\\tan3\\theta\\).",
+              "work": "\\(\\dfrac{3x-x^{3}}{1-3x^{2}}=1\\ \\Longrightarrow\\ \\tan3\\theta=1\\)"
+            },
+            {
+              "explain": "Solve \\(\\tan3\\theta=1\\): \\(3\\theta=\\dfrac\\pi4+k\\pi\\). Divide by \\(3\\) and list the distinct values of \\(\\tan\\theta\\) (period \\(\\pi\\)): \\(k=0,1,2\\).",
+              "work": "\\(\\begin{aligned}\\theta&=\\dfrac{\\pi}{12}+\\dfrac{k\\pi}{3}\\\\ \\theta&=\\dfrac{\\pi}{12},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{9\\pi}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the three roots are \\(\\tan\\dfrac\\pi{12}\\), \\(\\tan\\dfrac{5\\pi}{12}\\) and \\(\\tan\\dfrac{9\\pi}{12}=\\tan\\dfrac{3\\pi}{4}=-1\\). (Three distinct roots for a cubic: all of them.)",
+              "work": "\\(x=\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12},\\ -1\\)"
+            },
+            {
+              "explain": "Check \\(x=-1\\): \\((-1)^{3}-3(1)-3(-1)+1=-1-3+3+1=0\\) ✓. Why not the others: B uses the wrong constant (\\(-1\\) instead of \\(+1\\)); C solves \\(\\tan3\\theta=0\\); D only checks values, which does not use the identity.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the identity",
+              "note": "\\(x=\\tan\\theta\\): the cubic becomes \\(\\tan3\\theta=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q14biii",
+          "type": "mc",
+          "stem": "The roots of \\(x^{3}-3x^{2}-3x+1=0\\) are \\(\\tan\\dfrac{\\pi}{12},\\ \\tan\\dfrac{5\\pi}{12}\\) and \\(-1\\). Hence, show that \\(\\tan\\dfrac{\\pi}{12}=2-\\sqrt3\\). Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "Sum of roots \\(=-\\dfrac{-3}{1}=3\\): \\(\\tan\\dfrac\\pi{12}+\\tan\\dfrac{5\\pi}{12}-1=3\\), so \\(\\tan\\dfrac\\pi{12}+\\tan\\dfrac{5\\pi}{12}=4\\). Product of roots \\(=-\\dfrac{1}{1}=-1\\): \\(\\tan\\dfrac\\pi{12}\\tan\\dfrac{5\\pi}{12}(-1)=-1\\), so the product \\(=1\\). So \\(u=\\tan\\dfrac{\\pi}{12}\\) satisfies \\(u+\\dfrac1u=4\\), i.e. \\(u^{2}-4u+1=0\\), \\(u=2\\pm\\sqrt3\\). Since \\(0<\\tan\\dfrac{\\pi}{12}<1\\), \\(u=2-\\sqrt3\\).",
+            "Sum of roots \\(=-3\\) and product \\(=1\\). Then \\(u+\\dfrac1u=-2\\), so \\(u^{2}+2u+1=0\\), \\(u=-1\\).",
+            "Sum of roots \\(=3\\): \\(\\tan\\dfrac\\pi{12}+\\tan\\dfrac{5\\pi}{12}-1=3\\). So \\(\\tan\\dfrac\\pi{12}=\\dfrac{4}{2}=2\\), and then \\(2-\\sqrt3\\) follows.",
+            "\\(\\tan\\dfrac{\\pi}{12}=\\tan\\left(\\dfrac\\pi3-\\dfrac\\pi4\\right)=\\dfrac{\\sqrt3-1}{1+\\sqrt3}=2-\\sqrt3\\), using the \\(\\tan(A-B)\\) formula only (without the cubic)."
+          ],
+          "answer": 0,
+          "hint": "For \\(x^{3}-3x^{2}-3x+1=0\\): sum of roots \\(=-\\dfrac{b}{a}=3\\) and product of roots \\(=-\\dfrac{d}{a}=-1\\). Use the root \\(-1\\) to get the sum and product of the other two, then solve a quadratic. Choose the root that is less than \\(1\\).",
+          "steps": [
+            {
+              "explain": "For \\(ax^{3}+bx^{2}+cx+d=0\\) the sum of the roots is \\(-\\dfrac{b}{a}\\) and the product is \\(-\\dfrac{d}{a}\\). Here \\(a=1,\\ b=-3,\\ d=1\\).",
+              "work": "\\(\\begin{aligned}\\text{sum}&=3\\\\ \\text{product}&=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Let \\(u=\\tan\\dfrac\\pi{12}\\) and \\(v=\\tan\\dfrac{5\\pi}{12}\\); the third root is \\(-1\\). Sum: \\(u+v-1=3\\).",
+              "work": "\\(u+v=4\\)"
+            },
+            {
+              "explain": "Product: \\(uv(-1)=-1\\).",
+              "work": "\\(uv=1\\)"
+            },
+            {
+              "explain": "From \\(uv=1\\): \\(v=\\dfrac1u\\). Substitute into \\(u+v=4\\) and multiply by \\(u\\).",
+              "work": "\\(\\begin{aligned}u+\\dfrac1u&=4\\\\ u^{2}-4u+1&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quadratic formula: \\(u=\\dfrac{4\\pm\\sqrt{16-4}}{2}=2\\pm\\sqrt3\\). Since \\(\\dfrac{\\pi}{12}=15^{\\circ}\\) is less than \\(45^{\\circ}\\), \\(0<\\tan\\dfrac\\pi{12}<1\\): choose \\(2-\\sqrt3\\approx0.268\\) (not \\(2+\\sqrt3\\approx3.73\\), which is \\(\\tan\\dfrac{5\\pi}{12}\\)).",
+              "work": "\\(\\tan\\dfrac{\\pi}{12}=2-\\sqrt3\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign for the sum (\\(-\\dfrac ba=+3\\)); C solves \\(u+v=4\\) incorrectly (two unknowns); D does not use the cubic (the question says ‘Hence’).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, show that",
+              "note": "Sum of roots \\(=3\\), product \\(=-1\\): \\(u^{2}-4u+1=0\\); choose \\(u<1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

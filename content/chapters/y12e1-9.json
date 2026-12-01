@@ -674,6 +674,223 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q13di",
+          "type": "mc",
+          "stem": "In the parallelogram \\(OABC\\), \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\). \\(X\\) is the midpoint of the line \\(AC\\), and \\(OCD\\) is a straight line such that the ratio \\(OC:CD=k:1\\). Find \\(\\overrightarrow{OX}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"50.0\" y1=\"37.0\" x2=\"260.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.0\" y2=\"252.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"252.0\" x2=\"100.0\" y2=\"177.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"177.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.5\" y2=\"246.6\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"250.0,252.0 247.3,243.4 254.2,244.1\" fill=\"#2563eb\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"114.8\" y2=\"69.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"110.0,67.0 119.0,67.6 115.8,73.8\" fill=\"#2563eb\"/><text x=\"268.0\" y=\"197.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"190.0\" y=\"92.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><circle cx=\"260.0\" cy=\"142.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"136.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"250.0\" cy=\"252.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"260.0\" y=\"264.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"100.0\" cy=\"177.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"183.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"110.0\" cy=\"67.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"57.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"50.0\" cy=\"37.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac12\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{c}\\)",
+            "\\(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\)",
+            "\\(\\dfrac12\\underset{\\sim}{c}-\\dfrac12\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac12\\underset{\\sim}{a}-\\underset{\\sim}{c}\\)"
+          ],
+          "answer": 0,
+          "hint": "The position vector of the MIDPOINT of two points is the AVERAGE of their position vectors: \\(\\overrightarrow{OX}=\\dfrac12\\left(\\overrightarrow{OA}+\\overrightarrow{OC}\\right)\\).",
+          "steps": [
+            {
+              "explain": "\\(X\\) is the midpoint of \\(AC\\) (green). Go from \\(O\\) to \\(A\\) then half way along \\(AC\\): \\(\\overrightarrow{OX}=\\overrightarrow{OA}+\\dfrac12\\overrightarrow{AC}\\), with \\(\\overrightarrow{AC}=\\underset{\\sim}{c}-\\underset{\\sim}{a}\\).",
+              "work": "\\(\\overrightarrow{OX}=\\underset{\\sim}{a}+\\dfrac12\\left(\\underset{\\sim}{c}-\\underset{\\sim}{a}\\right)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"50.0\" y1=\"37.0\" x2=\"260.0\" y2=\"142.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.0\" y2=\"252.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"252.0\" x2=\"100.0\" y2=\"177.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"177.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"252.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"185.3\" y2=\"158.3\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"180.0,159.5 187.3,154.3 188.8,161.2\" fill=\"#dc2626\"/><circle cx=\"180.0\" cy=\"159.5\" r=\"5\" fill=\"#dc2626\"/><text x=\"188.0\" y=\"173.5\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><circle cx=\"260.0\" cy=\"142.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"136.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"250.0\" cy=\"252.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"260.0\" y=\"264.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"100.0\" cy=\"177.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"183.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"110.0\" cy=\"67.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"57.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"50.0\" cy=\"37.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify: \\(\\underset{\\sim}{a}-\\dfrac12\\underset{\\sim}{a}=\\dfrac12\\underset{\\sim}{a}\\).",
+              "work": "\\(\\overrightarrow{OX}=\\dfrac12\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{c}=\\dfrac12\\left(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)\\)"
+            },
+            {
+              "explain": "(This is also \\(\\dfrac12\\overrightarrow{OB}\\): the diagonals of a parallelogram bisect each other.) Why not the others: B is \\(\\overrightarrow{OB}\\) (the whole diagonal); C and D are slips with \\(\\overrightarrow{AC}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(\\overrightarrow{OX}\\)",
+              "note": "Midpoint: \\(\\dfrac12(\\underset{\\sim}{a}+\\underset{\\sim}{c})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q13dii",
+          "type": "mc",
+          "stem": "In the parallelogram \\(OABC\\), \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\). \\(X\\) is the midpoint of the line \\(AC\\), and \\(OCD\\) is a straight line such that the ratio \\(OC:CD=k:1\\). Write an expression for \\(\\overrightarrow{OD}\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"50.0\" y1=\"37.0\" x2=\"260.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.0\" y2=\"252.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"252.0\" x2=\"100.0\" y2=\"177.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"177.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.5\" y2=\"246.6\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"250.0,252.0 247.3,243.4 254.2,244.1\" fill=\"#2563eb\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"114.8\" y2=\"69.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"110.0,67.0 119.0,67.6 115.8,73.8\" fill=\"#2563eb\"/><text x=\"268.0\" y=\"197.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"190.0\" y=\"92.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><circle cx=\"260.0\" cy=\"142.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"136.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"250.0\" cy=\"252.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"260.0\" y=\"264.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"100.0\" cy=\"177.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"183.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"110.0\" cy=\"67.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"57.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"50.0\" cy=\"37.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{k+1}{k}\\underset{\\sim}{c}\\)",
+            "\\(\\dfrac{k}{k+1}\\underset{\\sim}{c}\\)",
+            "\\(\\left(k+1\\right)\\underset{\\sim}{c}\\)",
+            "\\(\\dfrac{1}{k}\\underset{\\sim}{c}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(OC:CD=k:1\\) means \\(OC\\) is \\(k\\) parts and \\(CD\\) is \\(1\\) part. So \\(\\overrightarrow{CD}=\\dfrac1k\\overrightarrow{OC}\\) and \\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\overrightarrow{CD}\\).",
+          "steps": [
+            {
+              "explain": "Ratio \\(OC:CD=k:1\\): \\(|CD|=\\dfrac{1}{k}|OC|\\), and \\(CD\\) points the same way as \\(OC\\) (\\(D\\) is beyond \\(C\\) on the line \\(OC\\)).",
+              "work": "\\(\\overrightarrow{CD}=\\dfrac{1}{k}\\overrightarrow{OC}=\\dfrac1k\\underset{\\sim}{c}\\)"
+            },
+            {
+              "explain": "Add: \\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\overrightarrow{CD}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OD}&=\\underset{\\sim}{c}+\\dfrac{1}{k}\\underset{\\sim}{c}\\\\ &=\\dfrac{k+1}{k}\\underset{\\sim}{c}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(k=1\\) (\\(OC=CD\\)): \\(\\overrightarrow{OD}=2\\underset{\\sim}{c}\\) ✓. Why not the others: B inverts the fraction; C forgets to divide by \\(k\\); D is just \\(\\overrightarrow{CD}\\)-type.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Write an expression for \\(\\overrightarrow{OD}\\)",
+              "note": "\\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\dfrac1k\\overrightarrow{OC}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q13diii",
+          "type": "mc",
+          "stem": "In the parallelogram \\(OABC\\), \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\). \\(X\\) is the midpoint of the line \\(AC\\), and \\(OCD\\) is a straight line such that the ratio \\(OC:CD=k:1\\). Given \\(\\overrightarrow{XD}=3\\underset{\\sim}{c}-\\dfrac12\\underset{\\sim}{a}\\), find the value of \\(k\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"50.0\" y1=\"37.0\" x2=\"260.0\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.0\" y2=\"252.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"252.0\" x2=\"100.0\" y2=\"177.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"177.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.5\" y2=\"246.6\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"250.0,252.0 247.3,243.4 254.2,244.1\" fill=\"#2563eb\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"114.8\" y2=\"69.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"110.0,67.0 119.0,67.6 115.8,73.8\" fill=\"#2563eb\"/><text x=\"268.0\" y=\"197.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"190.0\" y=\"92.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><circle cx=\"260.0\" cy=\"142.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"136.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"250.0\" cy=\"252.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"260.0\" y=\"264.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"100.0\" cy=\"177.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"183.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"110.0\" cy=\"67.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"57.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"50.0\" cy=\"37.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "options": [
+            "\\(k=\\dfrac25\\)",
+            "\\(k=\\dfrac52\\)",
+            "\\(k=\\dfrac13\\)",
+            "\\(k=2\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\overrightarrow{XD}=\\overrightarrow{OD}-\\overrightarrow{OX}\\) using parts (i) and (ii), collect the \\(\\underset{\\sim}{c}\\) terms, and equate the coefficient of \\(\\underset{\\sim}{c}\\) with \\(3\\) (vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\) are not parallel, so coefficients must match).",
+          "steps": [
+            {
+              "explain": "\\(\\overrightarrow{XD}=\\overrightarrow{OD}-\\overrightarrow{OX}\\) (orange: from \\(X\\) to \\(D\\)).",
+              "work": "\\(\\overrightarrow{XD}=\\dfrac{k+1}{k}\\underset{\\sim}{c}-\\dfrac12\\left(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"50.0\" y1=\"37.0\" x2=\"260.0\" y2=\"142.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"250.0\" y2=\"252.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"252.0\" x2=\"100.0\" y2=\"177.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"177.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"142.0\" x2=\"54.8\" y2=\"39.4\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,37.0 59.0,37.6 55.8,43.8\" fill=\"#047857\"/><line x1=\"180.0\" y1=\"159.5\" x2=\"53.9\" y2=\"40.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,37.0 58.4,40.1 53.6,45.2\" fill=\"#dc2626\"/><circle cx=\"180.0\" cy=\"159.5\" r=\"5\" fill=\"#d97706\"/><text x=\"188.0\" y=\"173.5\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><line x1=\"250.0\" y1=\"252.0\" x2=\"110.0\" y2=\"67.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"260.0\" cy=\"142.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"136.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"250.0\" cy=\"252.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"260.0\" y=\"264.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"100.0\" cy=\"177.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"183.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"110.0\" cy=\"67.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"57.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"50.0\" cy=\"37.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"42.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Collect the \\(\\underset{\\sim}{c}\\) terms: \\(\\dfrac{k+1}{k}-\\dfrac12=\\dfrac{2(k+1)-k}{2k}=\\dfrac{k+2}{2k}\\).",
+              "work": "\\(\\overrightarrow{XD}=\\dfrac{k+2}{2k}\\underset{\\sim}{c}-\\dfrac12\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Compare with the given \\(3\\underset{\\sim}{c}-\\dfrac12\\underset{\\sim}{a}\\). The \\(\\underset{\\sim}{a}\\) parts already match; equate the \\(\\underset{\\sim}{c}\\) coefficients.",
+              "work": "\\(\\dfrac{k+2}{2k}=3\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\begin{aligned}k+2&=6k\\\\ 2&=5k\\\\ k&=\\dfrac25\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{k+1}{k}=\\dfrac{\\dfrac75}{\\dfrac25}=\\dfrac72\\), and \\(\\dfrac72-\\dfrac12=3\\) ✓. Why not the others: \\(\\dfrac52\\) is \\(\\dfrac1k\\); others come from algebra slips.",
+              "work": "\\(\\dfrac72-\\dfrac12=3\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of \\(k\\)",
+              "note": "\\(\\overrightarrow{XD}=\\overrightarrow{OD}-\\overrightarrow{OX}\\); equate the \\(\\underset{\\sim}{c}\\) coefficients: \\(\\dfrac{k+2}{2k}=3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q7",
+          "type": "mc",
+          "stem": "The position vectors of points \\(A\\) and \\(B\\) are \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) respectively. Point \\(C\\) is the midpoint of \\(OB\\) and point \\(D\\) is such that \\(ABDC\\) is a parallelogram. Which of the following is the position vector of \\(D\\)?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"62.0\" y1=\"190.0\" x2=\"235.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"40.0\" x2=\"148.5\" y2=\"126.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"40.0\" x2=\"235.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"148.5\" y1=\"126.0\" x2=\"281.5\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"62.0\" x2=\"281.5\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"190.0\" x2=\"102.0\" y2=\"40.0\" stroke=\"#cbd5e1\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"62.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"52.0\" y=\"204.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"102.0\" cy=\"40.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"94.0\" y=\"34.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"235.0\" cy=\"62.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"243.0\" y=\"56.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"148.5\" cy=\"126.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"136.5\" y=\"132.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"281.5\" cy=\"148.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"291.5\" y=\"154.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{3}{2}\\underset{\\sim}{b}+\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{3}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{b}-\\dfrac12\\underset{\\sim}{a}\\)",
+            "\\(\\dfrac{1}{2}\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
+          ],
+          "answer": 1,
+          "hint": "Go from \\(O\\) to \\(D\\) by a route you know: \\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\overrightarrow{CD}\\). In a parallelogram \\(ABDC\\), the opposite sides \\(CD\\) and \\(AB\\) are equal and parallel: \\(\\overrightarrow{CD}=\\overrightarrow{AB}\\).",
+          "steps": [
+            {
+              "explain": "\\(C\\) is the midpoint of \\(OB\\), so \\(\\overrightarrow{OC}=\\dfrac12\\underset{\\sim}{b}\\) (green).",
+              "work": "\\(\\overrightarrow{OC}=\\dfrac{1}{2}\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "In parallelogram \\(ABDC\\) the sides \\(AB\\) and \\(CD\\) are opposite, so \\(\\overrightarrow{CD}=\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\) (red).",
+              "work": "\\(\\overrightarrow{CD}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"62.0\" y1=\"190.0\" x2=\"102.0\" y2=\"40.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"40.0\" x2=\"148.5\" y2=\"126.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"62.0\" x2=\"281.5\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"190.0\" x2=\"235.0\" y2=\"62.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"190.0\" x2=\"144.2\" y2=\"129.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"148.5,126.0 143.9,133.7 139.8,128.1\" fill=\"#047857\"/><line x1=\"148.5\" y1=\"126.0\" x2=\"276.2\" y2=\"147.1\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"281.5,148.0 272.7,150.1 273.9,143.2\" fill=\"#dc2626\"/><line x1=\"102.0\" y1=\"40.0\" x2=\"235.0\" y2=\"62.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"150.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OC = ½b</text><text x=\"235.0\" y=\"214.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">CD = AB = b − a</text><circle cx=\"62.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"52.0\" y=\"204.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"102.0\" cy=\"40.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"94.0\" y=\"34.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"235.0\" cy=\"62.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"243.0\" y=\"56.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"148.5\" cy=\"126.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"136.5\" y=\"132.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"281.5\" cy=\"148.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"291.5\" y=\"154.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Add: \\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\overrightarrow{CD}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OD}&=\\dfrac12\\underset{\\sim}{b}+\\underset{\\sim}{b}-\\underset{\\sim}{\\mathit{a}}\\\\ &=\\dfrac32\\underset{\\sim}{b}-\\underset{\\sim}{\\mathit{a}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A has \\(+\\underset{\\sim}{a}\\) (the direction \\(A\\to B\\) is \\(\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)); C and D forget one part of the route.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(ABDC\\) is a parallelogram",
+              "note": "Opposite sides equal: \\(\\overrightarrow{CD}=\\overrightarrow{AB}\\); \\(\\overrightarrow{OD}=\\overrightarrow{OC}+\\overrightarrow{CD}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1475,6 +1692,56 @@
           "meta": {
             "source": "Hills Grammar 2025 Trial HSC Mathematics Extension 1",
             "school": "The Hills Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q8",
+          "type": "mc",
+          "stem": "If \\(A\\) and \\(B\\) are the points \\((-1,4)\\) and \\((3,7)\\) respectively, then the unit vector in the direction of \\(\\overrightarrow{AB}\\) is",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac25\\underset{\\sim}{i}+\\dfrac{11}{5}\\underset{\\sim}{j}\\)",
+            "\\(4\\underset{\\sim}{i}+3\\underset{\\sim}{j}\\)",
+            "\\(-3\\underset{\\sim}{i}+28\\underset{\\sim}{j}\\)",
+            "\\(\\dfrac45\\underset{\\sim}{i}+\\dfrac35\\underset{\\sim}{j}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find \\(\\overrightarrow{AB}=B-A\\), then divide by its length: \\(\\hat{\\underset{\\sim}{u}}=\\dfrac{\\overrightarrow{AB}}{|\\overrightarrow{AB}|}\\). A unit vector must have length \\(1\\).",
+          "steps": [
+            {
+              "explain": "\\(\\overrightarrow{AB}=B-A\\) (end minus start).",
+              "work": "\\(\\overrightarrow{AB}=\\begin{pmatrix}3-(-1)\\\\ 7-4\\end{pmatrix}=\\begin{pmatrix}4\\\\ 3\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Length.",
+              "work": "\\(|\\overrightarrow{AB}|=\\sqrt{4^{2}+3^{2}}=\\sqrt{25}=5\\)"
+            },
+            {
+              "explain": "Divide by the length to get length \\(1\\).",
+              "work": "\\(\\hat{\\underset{\\sim}{u}}=\\dfrac15\\begin{pmatrix}4\\\\ 3\\end{pmatrix}=\\dfrac45\\underset{\\sim}{i}+\\dfrac35\\underset{\\sim}{j}\\)"
+            },
+            {
+              "explain": "Check: \\(\\sqrt{\\dfrac{16}{25}+\\dfrac{9}{25}}=1\\) ✓. Why not the others: B is \\(\\overrightarrow{AB}\\) itself (length 5, not a unit vector); A divides the SUM \\((2,11)\\) of the two points by \\(5\\); C multiplies the coordinates of the points instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "\\(\\hat u=\\dfrac{\\overrightarrow{AB}}{|\\overrightarrow{AB}|}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -2866,6 +3133,223 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q3",
+          "type": "mc",
+          "stem": "Which of the following vectors is perpendicular to \\(\\begin{pmatrix}-2\\\\ 3\\end{pmatrix}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\begin{pmatrix}-2\\\\ 3\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-3\\\\ 2\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-6\\\\ -4\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-4\\\\ 6\\end{pmatrix}\\)"
+          ],
+          "answer": 2,
+          "hint": "Two vectors are perpendicular when their DOT product is \\(0\\): \\(\\begin{pmatrix}a\\\\ b\\end{pmatrix}\\cdot\\begin{pmatrix}c\\\\ d\\end{pmatrix}=ac+bd=0\\). Test each option.",
+          "steps": [
+            {
+              "explain": "Perpendicular \\(\\Leftrightarrow\\) dot product \\(=0\\). Compute \\((-2,3)\\cdot\\) each option.",
+              "work": ""
+            },
+            {
+              "explain": "(A) \\((-2)(-2)+(3)(3)=4+9=13\\ne0\\) (this is the vector itself).",
+              "work": "\\(4+9=13\\)"
+            },
+            {
+              "explain": "(B) \\((-2)(-3)+(3)(2)=6+6=12\\ne0\\).",
+              "work": "\\(6+6=12\\)"
+            },
+            {
+              "explain": "(C) \\((-2)(-6)+(3)(-4)=12-12=0\\) ✓ perpendicular.",
+              "work": "\\(12-12=0\\)"
+            },
+            {
+              "explain": "(D) \\((-2)(-4)+(3)(6)=8+18=26\\ne0\\) (it is PARALLEL to the given vector, \\(2\\times(-2,3)\\)).",
+              "work": "\\(8+18=26\\)"
+            },
+            {
+              "explain": "Only (C) gives zero. (Quick method: swap the components and change one sign: \\((-2,3)\\to(3,2)\\) or \\((-3,-2)\\); \\((-6,-4)=2(-3,-2)\\) ✓.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular",
+              "note": "Dot product \\(=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q10",
+          "type": "mc",
+          "stem": "The diagram shows \\(OABC\\), a rhombus in which \\(\\overrightarrow{OA}=\\overrightarrow{CB}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OC}=\\overrightarrow{AB}=\\underset{\\sim}{c}\\). To prove that the diagonals of \\(OABC\\) are perpendicular, it is required to show that",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"190.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"205.0\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"35.0\" x2=\"155.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"155.0\" y1=\"190.0\" x2=\"25.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"25.0\" y1=\"190.0\" x2=\"73.3\" y2=\"40.1\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"75.0,35.0 75.8,44.0 69.1,41.8\" fill=\"#2563eb\"/><line x1=\"25.0\" y1=\"190.0\" x2=\"149.6\" y2=\"190.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"155.0,190.0 146.7,193.5 146.7,186.5\" fill=\"#2563eb\"/><text x=\"40.0\" y=\"110.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"90.0\" y=\"208.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><circle cx=\"25.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"15.0\" y=\"204.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"75.0\" cy=\"35.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"67.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"205.0\" cy=\"35.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"215.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"155.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"165.0\" y=\"204.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+          },
+          "options": [
+            "\\(\\left(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)\\cdot\\left(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)=0\\)",
+            "\\(\\left(\\underset{\\sim}{a}-\\underset{\\sim}{c}\\right)\\cdot\\left(\\underset{\\sim}{a}-\\underset{\\sim}{c}\\right)=0\\)",
+            "\\(\\left(\\underset{\\sim}{a}-\\underset{\\sim}{c}\\right)\\cdot\\left(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)=0\\)",
+            "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=0\\)"
+          ],
+          "answer": 2,
+          "hint": "Perpendicular vectors have dot product \\(0\\). Write the two DIAGONALS \\(\\overrightarrow{OB}\\) and \\(\\overrightarrow{CA}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\), then form their dot product.",
+          "steps": [
+            {
+              "explain": "Diagonal \\(OB\\) (red): \\(\\overrightarrow{OB}=\\overrightarrow{OA}+\\overrightarrow{AB}=\\underset{\\sim}{a}+\\underset{\\sim}{c}\\).",
+              "work": "\\(\\overrightarrow{OB}=\\underset{\\sim}{a}+\\underset{\\sim}{c}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 225\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"190.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"205.0\" y2=\"35.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"35.0\" x2=\"155.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"155.0\" y1=\"190.0\" x2=\"25.0\" y2=\"190.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"25.0\" y1=\"190.0\" x2=\"200.9\" y2=\"38.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"205.0,35.0 201.0,43.1 196.4,37.8\" fill=\"#dc2626\"/><line x1=\"155.0\" y1=\"190.0\" x2=\"77.5\" y2=\"39.8\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"75.0,35.0 81.9,40.8 75.7,44.0\" fill=\"#047857\"/><text x=\"150.0\" y=\"95.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OB = a + c</text><text x=\"72.0\" y=\"130.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">CA = a − c</text><circle cx=\"25.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"15.0\" y=\"204.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"75.0\" cy=\"35.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"67.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"205.0\" cy=\"35.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"215.0\" y=\"29.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"155.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"165.0\" y=\"204.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "Diagonal \\(CA\\) (green): \\(\\overrightarrow{CA}=\\overrightarrow{CO}+\\overrightarrow{OA}=-\\underset{\\sim}{c}+\\underset{\\sim}{a}=\\underset{\\sim}{a}-\\underset{\\sim}{c}\\).",
+              "work": "\\(\\overrightarrow{CA}=\\underset{\\sim}{a}-\\underset{\\sim}{c}\\)"
+            },
+            {
+              "explain": "The diagonals are perpendicular exactly when their dot product is zero.",
+              "work": "\\(\\overrightarrow{CA}\\cdot\\overrightarrow{OB}=\\left(\\underset{\\sim}{a}-\\underset{\\sim}{c}\\right)\\cdot\\left(\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)=0\\)"
+            },
+            {
+              "explain": "(Expanding gives \\(|\\underset{\\sim}{a}|^{2}-|\\underset{\\sim}{c}|^{2}\\), which is \\(0\\) because a rhombus has equal sides.) Why not the others: A and B are the dot product of a diagonal with ITSELF (that is its length squared, never \\(0\\)); D says adjacent SIDES are perpendicular (a square).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "diagonals of \\(OABC\\) are perpendicular",
+              "note": "\\(\\overrightarrow{OB}=a+c\\), \\(\\overrightarrow{CA}=a-c\\); dot product \\(=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q12ci",
+          "type": "mc",
+          "stem": "The work done \\(W\\), by a constant force \\(\\underset{\\sim}{F}\\), in moving a particle through a displacement \\(\\underset{\\sim}{s}\\), is defined by the formula \\(W=\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}\\). A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}4\\\\ -2\\end{pmatrix}\\) moves a particle along the line \\(l\\) from \\(P(-1,2)\\) to \\(Q(2,-2)\\) so that \\(\\underset{\\sim}{s}=\\overrightarrow{PQ}\\). Find \\(\\underset{\\sim}{s}\\) and hence find the value of \\(W\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\underset{\\sim}{s}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\) and \\(W=20\\)",
+            "\\(\\underset{\\sim}{s}=\\begin{pmatrix}-3\\\\ 4\\end{pmatrix}\\) and \\(W=-20\\)",
+            "\\(\\underset{\\sim}{s}=\\begin{pmatrix}1\\\\ 0\\end{pmatrix}\\) and \\(W=4\\)",
+            "\\(\\underset{\\sim}{s}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\) and \\(W=4\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\overrightarrow{PQ}=Q-P\\) (end minus start). Then the work is the DOT product \\(\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}\\): multiply matching components and add.",
+          "steps": [
+            {
+              "explain": "Displacement (green): \\(\\underset{\\sim}{s}=\\overrightarrow{PQ}=Q-P\\).",
+              "work": "\\(\\underset{\\sim}{s}=\\begin{pmatrix}2-(-1)\\\\ -2-2\\end{pmatrix}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"134.6\" x2=\"299.8\" y2=\"134.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,134.6 297.6,137.4 297.6,131.9\" fill=\"#1e293b\"/><line x1=\"148.6\" y1=\"276.0\" x2=\"148.6\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"148.6,16.0 151.4,22.4 145.9,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"149.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"158.6\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"115.9\" y1=\"131.6\" x2=\"115.9\" y2=\"137.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"115.9\" y=\"150.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"214.1\" y1=\"131.6\" x2=\"214.1\" y2=\"137.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"214.1\" y=\"150.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"145.6\" y1=\"73.2\" x2=\"151.6\" y2=\"73.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.6\" y=\"77.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"145.6\" y1=\"196.1\" x2=\"151.6\" y2=\"196.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.6\" y=\"200.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"115.9\" y1=\"73.2\" x2=\"210.8\" y2=\"191.9\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"214.1,196.1 206.2,191.8 211.7,187.4\" fill=\"#047857\"/><circle cx=\"115.9\" cy=\"73.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"214.1\" cy=\"196.1\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"107.9\" y=\"65.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P (−1, 2)</text><text x=\"222.1\" y=\"212.1\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q (2, −2)</text><text x=\"205.9\" y=\"177.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">s = PQ</text><line x1=\"115.9\" y1=\"73.2\" x2=\"242.0\" y2=\"132.3\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"246.9,134.6 237.9,134.3 240.9,127.9\" fill=\"#dc2626\"/><text x=\"252.9\" y=\"126.6\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F = (4, −2)</text></svg>"
+              }
+            },
+            {
+              "explain": "Work done: dot product of the force (red) and the displacement.",
+              "work": "\\(\\begin{aligned}W&=\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}=(4)(3)+(-2)(-4)\\\\ &=12+8=20\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\overrightarrow{QP}\\) (start minus end), giving negative work; C and D have a slip in \\(\\underset{\\sim}{s}\\) or in the dot product.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(\\underset{\\sim}{s}\\) and hence find the value of \\(W\\)",
+              "note": "\\(\\underset{\\sim}{s}=Q-P\\); \\(W=F\\cdot s\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q12cii",
+          "type": "mc",
+          "stem": "The work done \\(W\\), by a constant force \\(\\underset{\\sim}{F}\\), in moving a particle through a displacement \\(\\underset{\\sim}{s}\\), is defined by the formula \\(W=\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}\\). A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}4\\\\ -2\\end{pmatrix}\\) moves a particle along the line \\(l\\) from \\(P(-1,2)\\) to \\(Q(2,-2)\\) so that \\(\\underset{\\sim}{s}=\\overrightarrow{PQ}\\). Hence, verify that \\(W\\) is also given by \\(W=\\left(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}\\right)|\\underset{\\sim}{s}|\\). Which working is correct?",
+          "difficulty": "easy",
+          "options": [
+            "\\(|\\underset{\\sim}{s}|=\\sqrt{9+16}=5\\) and \\(\\hat{\\underset{\\sim}{s}}=\\dfrac{1}{5}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\). \\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=\\dfrac{12+8}{5}=4\\). Then \\(\\left(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}\\right)|\\underset{\\sim}{s}|=4\\times5=20=W\\) ✓.",
+            "\\(|\\underset{\\sim}{s}|=\\sqrt{9+16}=5\\) and \\(\\hat{\\underset{\\sim}{s}}=\\dfrac{1}{5}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\). \\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=\\dfrac{12+8}{5}=4\\). Then \\(4+5=9\\ne20\\).",
+            "\\(|\\underset{\\sim}{s}|=7\\) (\\(3+4\\)) and \\(\\hat{\\underset{\\sim}{s}}=\\dfrac17\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\). \\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=\\dfrac{20}{7}\\) and \\(\\dfrac{20}{7}\\times7=20\\) ✓.",
+            "\\(\\hat{\\underset{\\sim}{s}}=\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\) already (it is a unit vector). \\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=20\\), then \\(20\\times5=100\\ne20\\)."
+          ],
+          "answer": 0,
+          "hint": "The unit vector is \\(\\hat{\\underset{\\sim}{s}}=\\dfrac{\\underset{\\sim}{s}}{|\\underset{\\sim}{s}|}\\). Compute \\(|\\underset{\\sim}{s}|=\\sqrt{3^{2}+(-4)^{2}}\\) first. Then \\((F\\cdot\\hat s)\\times|s|\\) should reproduce \\(W=20\\).",
+          "steps": [
+            {
+              "explain": "Length of \\(\\underset{\\sim}{s}=(3,-4)\\): \\(|\\underset{\\sim}{s}|=\\sqrt{3^{2}+(-4)^{2}}=\\sqrt{25}=5\\).",
+              "work": "\\(|\\underset{\\sim}{s}|=5\\)"
+            },
+            {
+              "explain": "Unit vector in the direction of \\(\\underset{\\sim}{s}\\).",
+              "work": "\\(\\hat{\\underset{\\sim}{s}}=\\dfrac{1}{5}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Component of \\(\\underset{\\sim}{F}\\) in the direction of \\(\\underset{\\sim}{s}\\).",
+              "work": "\\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=\\dfrac{(4)(3)+(-2)(-4)}{5}=\\dfrac{20}{5}=4\\)"
+            },
+            {
+              "explain": "Multiply by \\(|\\underset{\\sim}{s}|\\).",
+              "work": "\\(\\left(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}\\right)|\\underset{\\sim}{s}|=4\\times5=20=W\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B adds instead of multiplying; C uses \\(|s|=3+4\\) (the length is \\(\\sqrt{3^{2}+4^{2}}\\)); D forgets to divide by \\(|s|\\) to make the unit vector.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "verify that \\(W\\) is also given by",
+              "note": "\\(\\hat s=\\dfrac{s}{|s|}\\); \\((F\\cdot\\hat s)|s|=F\\cdot s\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3259,6 +3743,214 @@
           "meta": {
             "source": "Fort Street High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Fort Street High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q14ci",
+          "type": "mc",
+          "stem": "A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\) newtons is applied to an object lying on the line \\(l\\) which is parallel to the vector \\(\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\). Find the component of the force \\(\\underset{\\sim}{F}\\) in the direction of the line \\(l\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+            "\\(\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+            "\\(-\\dfrac{4}{13}\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)",
+            "\\(-4\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "The component of \\(\\underset{\\sim}{F}\\) along \\(l\\) is the vector projection of \\(\\underset{\\sim}{F}\\) onto the direction vector \\(\\underset{\\sim}{d}=(2,5)\\): \\(\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{d}}{\\underset{\\sim}{d}\\cdot\\underset{\\sim}{d}}\\underset{\\sim}{d}\\). A negative dot product means it points BACKWARDS along \\(\\underset{\\sim}{d}\\).",
+          "steps": [
+            {
+              "explain": "Direction of the line: \\(\\underset{\\sim}{d}=(2,5)\\); \\(\\underset{\\sim}{F}=(3,-2)\\). Dot products.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{F}\\cdot\\underset{\\sim}{d}&=(3)(2)+(-2)(5)=6-10=-4\\\\ \\underset{\\sim}{d}\\cdot\\underset{\\sim}{d}&=4+25=29\\end{aligned}\\)"
+            },
+            {
+              "explain": "Vector projection of \\(\\underset{\\sim}{F}\\) onto the line (orange).",
+              "work": "\\(\\text{proj}_{\\underset{\\sim}{d}}\\underset{\\sim}{F}=\\dfrac{-4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}=\\begin{pmatrix}-\\dfrac{8}{29}\\\\ -\\dfrac{20}{29}\\end{pmatrix}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"166.2\" x2=\"299.8\" y2=\"166.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,166.2 297.6,168.9 297.6,163.4\" fill=\"#1e293b\"/><line x1=\"103.9\" y1=\"276.0\" x2=\"103.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"103.9,16.0 106.6,22.4 101.1,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"181.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"113.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"82.9\" y1=\"204.9\" x2=\"165.0\" y2=\"53.1\" stroke=\"#cbd5e1\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.8\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line l</text><line x1=\"103.9\" y1=\"166.2\" x2=\"230.0\" y2=\"228.4\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"234.9,230.8 225.9,230.2 229.0,224.0\" fill=\"#dc2626\"/><text x=\"240.9\" y=\"244.8\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"103.9\" y1=\"166.2\" x2=\"94.4\" y2=\"183.7\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,188.4 92.7,179.5 98.8,182.8\" fill=\"#d97706\"/><text x=\"83.8\" y=\"204.4\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">proj</text><circle cx=\"103.9\" cy=\"166.2\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "The negative sign: \\(\\underset{\\sim}{F}\\) makes an OBTUSE angle with \\(\\underset{\\sim}{d}\\), so its component points the opposite way to \\(\\underset{\\sim}{d}\\) (the signed length is \\(\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{d}}{|\\underset{\\sim}{d}|}=-\\dfrac{4}{\\sqrt{29}}\\)).",
+              "work": "\\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{d}}=-\\dfrac{4}{\\sqrt{29}}\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the sign; C projects onto \\(\\underset{\\sim}{F}\\) itself (a multiple of \\(\\underset{\\sim}{F}\\), not parallel to \\(l\\)); D forgets to divide by \\(29\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "component of the force",
+              "note": "\\(\\dfrac{F\\cdot d}{d\\cdot d}\\,d\\); \\(F\\cdot d=-4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q14cii",
+          "type": "mc",
+          "stem": "A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\) newtons is applied to an object lying on the line \\(l\\) which is parallel to the vector \\(\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\). It is shown that the component of \\(\\underset{\\sim}{F}\\) along \\(l\\) is \\(-\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\). What is the component of the force perpendicular to the line \\(l\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{19}{29}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{29}\\begin{pmatrix}79\\\\ -78\\end{pmatrix}\\)",
+            "\\(-\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "The perpendicular component is what is LEFT after removing the parallel component: \\(\\underset{\\sim}{F}_{\\perp}=\\underset{\\sim}{F}-\\text{proj}_{l}\\underset{\\sim}{F}\\). Careful: subtracting a NEGATIVE vector adds.",
+          "steps": [
+            {
+              "explain": "\\(\\underset{\\sim}{F}=\\underset{\\sim}{F}_{\\parallel}+\\underset{\\sim}{F}_{\\perp}\\), so \\(\\underset{\\sim}{F}_{\\perp}=\\underset{\\sim}{F}-\\underset{\\sim}{F}_{\\parallel}\\) (green).",
+              "work": "\\(\\underset{\\sim}{F}_{\\perp}=\\begin{pmatrix}3\\\\ -2\\end{pmatrix}-\\left(-\\dfrac{4}{29}\\right)\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"166.2\" x2=\"299.8\" y2=\"166.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,166.2 297.6,168.9 297.6,163.4\" fill=\"#1e293b\"/><line x1=\"103.9\" y1=\"276.0\" x2=\"103.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"103.9,16.0 106.6,22.4 101.1,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"181.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"113.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"82.9\" y1=\"204.9\" x2=\"165.0\" y2=\"53.1\" stroke=\"#cbd5e1\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.8\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line l</text><line x1=\"103.9\" y1=\"166.2\" x2=\"230.0\" y2=\"228.4\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"234.9,230.8 225.9,230.2 229.0,224.0\" fill=\"#dc2626\"/><text x=\"240.9\" y=\"244.8\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"103.9\" y1=\"166.2\" x2=\"94.4\" y2=\"183.7\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,188.4 92.7,179.5 98.8,182.8\" fill=\"#d97706\"/><text x=\"83.8\" y=\"204.4\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">proj</text><line x1=\"91.8\" y1=\"188.4\" x2=\"229.7\" y2=\"229.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"234.9,230.8 225.9,231.8 227.9,225.1\" fill=\"#047857\"/><text x=\"167.3\" y=\"231.6\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">perpendicular</text><circle cx=\"103.9\" cy=\"166.2\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Subtracting the negative adds: \\(+\\dfrac{4}{29}(2,5)=\\left(\\dfrac{8}{29},\\dfrac{20}{29}\\right)\\).",
+              "work": "\\(=\\begin{pmatrix}3+\\dfrac{8}{29}\\\\ -2+\\dfrac{20}{29}\\end{pmatrix}=\\begin{pmatrix}\\dfrac{95}{29}\\\\ -\\dfrac{38}{29}\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Factor \\(\\dfrac{19}{29}\\): \\(95=19\\cdot5\\) and \\(38=19\\cdot2\\).",
+              "work": "\\(\\underset{\\sim}{F}_{\\perp}=\\dfrac{19}{29}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Check perpendicular: \\(\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\cdot\\begin{pmatrix}2\\\\ 5\\end{pmatrix}=10-10=0\\) ✓. Check lengths: \\(|\\underset{\\sim}{F}|^{2}=13=\\dfrac{16}{29}+\\dfrac{361}{29}=\\dfrac{377}{29}=13\\) ✓.",
+              "work": "\\(\\dfrac{16}{29}+\\dfrac{361}{29}=13\\)"
+            },
+            {
+              "explain": "Why not the others: B subtracts with the wrong sign; C is the parallel component itself; D is the whole force. (The printed solution has an arithmetic error in this part.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular to the line \\(l\\)",
+              "note": "\\(F-\\text{proj}\\); minus a negative is plus."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q14ciii",
+          "type": "mc",
+          "stem": "A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}3\\\\ -2\\end{pmatrix}\\) newtons is applied to an object lying on the line \\(l\\) which is parallel to the vector \\(\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\). What force parallel to the line \\(l\\) must be applied to the object in order for it to remain stationary?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+            "\\(-\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-3\\\\ 2\\end{pmatrix}\\)",
+            "\\(\\dfrac{19}{29}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "The object stays stationary (along the line) when the TOTAL force along \\(l\\) is zero. The applied force \\(\\underset{\\sim}{F}\\) already has a component \\(-\\dfrac4{29}(2,5)\\) along \\(l\\): the new force must be its OPPOSITE.",
+          "steps": [
+            {
+              "explain": "Component of \\(\\underset{\\sim}{F}\\) along \\(l\\) (from (i)): \\(-\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}\\). For no motion along the line the extra force \\(\\underset{\\sim}{G}\\) (parallel to \\(l\\)) must satisfy: \\(\\underset{\\sim}{G}+\\left(-\\dfrac4{29}\\right)\\begin{pmatrix}2\\\\ 5\\end{pmatrix}=\\underset{\\sim}{0}\\).",
+              "work": "\\(\\underset{\\sim}{G}+\\underset{\\sim}{F}_{\\parallel}=\\underset{\\sim}{0}\\)"
+            },
+            {
+              "explain": "So \\(\\underset{\\sim}{G}=-\\underset{\\sim}{F}_{\\parallel}\\) (green, opposite to the orange component).",
+              "work": "\\(\\underset{\\sim}{G}=\\dfrac{4}{29}\\begin{pmatrix}2\\\\ 5\\end{pmatrix}=\\begin{pmatrix}\\dfrac{8}{29}\\\\ \\dfrac{20}{29}\\end{pmatrix}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"166.2\" x2=\"299.8\" y2=\"166.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,166.2 297.6,168.9 297.6,163.4\" fill=\"#1e293b\"/><line x1=\"103.9\" y1=\"276.0\" x2=\"103.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"103.9,16.0 106.6,22.4 101.1,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"181.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"113.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"82.9\" y1=\"204.9\" x2=\"165.0\" y2=\"53.1\" stroke=\"#cbd5e1\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"62.8\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">line l</text><line x1=\"103.9\" y1=\"166.2\" x2=\"230.0\" y2=\"228.4\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"234.9,230.8 225.9,230.2 229.0,224.0\" fill=\"#dc2626\"/><text x=\"240.9\" y=\"244.8\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"103.9\" y1=\"166.2\" x2=\"94.4\" y2=\"183.7\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,188.4 92.7,179.5 98.8,182.8\" fill=\"#d97706\"/><text x=\"83.8\" y=\"204.4\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">proj</text><line x1=\"103.9\" y1=\"166.2\" x2=\"113.3\" y2=\"148.6\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"115.9,143.9 115.1,152.8 108.9,149.5\" fill=\"#047857\"/><text x=\"123.9\" y=\"147.9\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">balancing force</text><circle cx=\"103.9\" cy=\"166.2\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "(The perpendicular component is balanced by the object's contact with the line/surface.) Why not the others: B is the component itself (it would double the motion); C is \\(-\\underset{\\sim}{F}\\) (not parallel to \\(l\\)); D is the perpendicular component.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "remain stationary",
+              "note": "Cancel the parallel component: \\(-\\left(-\\dfrac4{29}\\right)(2,5)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q12ciii",
+          "type": "mc",
+          "stem": "The work done \\(W\\), by a constant force \\(\\underset{\\sim}{F}\\), in moving a particle through a displacement \\(\\underset{\\sim}{s}\\), is defined by the formula \\(W=\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}\\). A force described by the vector \\(\\underset{\\sim}{F}=\\begin{pmatrix}4\\\\ -2\\end{pmatrix}\\) moves a particle along the line \\(l\\) from \\(P(-1,2)\\) to \\(Q(2,-2)\\) so that \\(\\underset{\\sim}{s}=\\overrightarrow{PQ}\\). Find the vector projection of \\(\\underset{\\sim}{F}\\) onto \\(\\underset{\\sim}{s}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{4}{5}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)",
+            "\\(4\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)",
+            "\\(\\dfrac{4}{5}\\begin{pmatrix}4\\\\ -2\\end{pmatrix}\\)",
+            "\\(\\dfrac{1}{5}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "The vector projection of \\(\\underset{\\sim}{F}\\) onto \\(\\underset{\\sim}{s}\\) is \\(\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}}{\\underset{\\sim}{s}\\cdot\\underset{\\sim}{s}}\\,\\underset{\\sim}{s}\\): a multiple of \\(\\underset{\\sim}{s}\\), not of \\(\\underset{\\sim}{F}\\).",
+          "steps": [
+            {
+              "explain": "Use the dot products from earlier: \\(\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}=20\\) and \\(\\underset{\\sim}{s}\\cdot\\underset{\\sim}{s}=|\\underset{\\sim}{s}|^{2}=25\\).",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}&=20\\\\ \\underset{\\sim}{s}\\cdot\\underset{\\sim}{s}&=25\\end{aligned}\\)"
+            },
+            {
+              "explain": "Formula: \\(\\text{proj}_{\\underset{\\sim}{s}}\\underset{\\sim}{F}=\\dfrac{\\underset{\\sim}{F}\\cdot\\underset{\\sim}{s}}{\\underset{\\sim}{s}\\cdot\\underset{\\sim}{s}}\\underset{\\sim}{s}\\) (orange: the part of \\(\\underset{\\sim}{F}\\) along the line).",
+              "work": "\\(=\\dfrac{20}{25}\\begin{pmatrix}3\\\\ -4\\end{pmatrix}=\\dfrac45\\begin{pmatrix}3\\\\ -4\\end{pmatrix}=\\begin{pmatrix}\\dfrac{12}{5}\\\\ -\\dfrac{16}{5}\\end{pmatrix}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"134.6\" x2=\"299.8\" y2=\"134.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,134.6 297.6,137.4 297.6,131.9\" fill=\"#1e293b\"/><line x1=\"148.6\" y1=\"276.0\" x2=\"148.6\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"148.6,16.0 151.4,22.4 145.9,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"149.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"158.6\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"115.9\" y1=\"131.6\" x2=\"115.9\" y2=\"137.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"115.9\" y=\"150.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"214.1\" y1=\"131.6\" x2=\"214.1\" y2=\"137.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"214.1\" y=\"150.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"145.6\" y1=\"73.2\" x2=\"151.6\" y2=\"73.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.6\" y=\"77.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"145.6\" y1=\"196.1\" x2=\"151.6\" y2=\"196.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"140.6\" y=\"200.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"115.9\" y1=\"73.2\" x2=\"210.8\" y2=\"191.9\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"214.1,196.1 206.2,191.8 211.7,187.4\" fill=\"#047857\"/><circle cx=\"115.9\" cy=\"73.2\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"214.1\" cy=\"196.1\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"107.9\" y=\"65.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P (−1, 2)</text><text x=\"222.1\" y=\"212.1\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q (2, −2)</text><text x=\"205.9\" y=\"177.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">s = PQ</text><line x1=\"115.9\" y1=\"73.2\" x2=\"242.0\" y2=\"132.3\" stroke=\"#94a3b8\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"246.9,134.6 237.9,134.3 240.9,127.9\" fill=\"#94a3b8\"/><text x=\"252.9\" y=\"126.6\" font-size=\"13\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"115.9\" y1=\"73.2\" x2=\"191.1\" y2=\"167.3\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"194.5,171.5 186.6,167.2 192.0,162.8\" fill=\"#d97706\"/><text x=\"204.5\" y=\"175.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">projection</text><line x1=\"246.9\" y1=\"134.6\" x2=\"194.5\" y2=\"171.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check: its length is \\(\\dfrac45\\times5=4\\), equal to the component \\(\\underset{\\sim}{F}\\cdot\\hat{\\underset{\\sim}{s}}=4\\) from part (ii) ✓. Why not the others: B forgets to divide by \\(25\\); C is a multiple of \\(\\underset{\\sim}{F}\\) (it should be parallel to \\(\\underset{\\sim}{s}\\)); D has the wrong scalar.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "vector projection of",
+              "note": "\\(\\dfrac{F\\cdot s}{s\\cdot s}\\,s\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

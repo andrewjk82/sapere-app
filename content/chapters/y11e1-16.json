@@ -1220,6 +1220,164 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q6",
+          "type": "mc",
+          "stem": "Which of the following expressions is equivalent to \\(2\\sin5\\theta\\cos3\\theta\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sin8\\theta+\\sin2\\theta\\)",
+            "\\(\\cos8\\theta+\\cos2\\theta\\)",
+            "\\(\\sin8\\theta-\\sin2\\theta\\)",
+            "\\(\\cos8\\theta-\\cos2\\theta\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the formulas \\(\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B\\) and \\(\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B\\): the \\(\\cos A\\sin B\\) terms cancel and you get \\(2\\sin A\\cos B\\).",
+          "steps": [
+            {
+              "explain": "Write the two compound-angle formulas.",
+              "work": "\\(\\begin{aligned}\\sin(\\mathit{A}+B)&=\\sin \\mathit{A}\\cos B+\\cos \\mathit{A}\\sin B\\\\ \\sin(\\mathit{A}-B)&=\\sin \\mathit{A}\\cos B-\\cos \\mathit{A}\\sin B\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add them: the \\(\\cos A\\sin B\\) terms cancel.",
+              "work": "\\(\\sin(A+B)+\\sin(A-B)=2\\sin A\\cos B\\)"
+            },
+            {
+              "explain": "Match \\(2\\sin5\\theta\\cos3\\theta\\) with \\(A=5\\theta\\) and \\(B=3\\theta\\): \\(A+B=8\\theta\\) and \\(A-B=2\\theta\\).",
+              "work": "\\(2\\sin5\\theta\\cos3\\theta=\\sin8\\theta+\\sin2\\theta\\)"
+            },
+            {
+              "explain": "Check \\(\\theta=\\dfrac{\\pi}{2}\\): LHS \\(=2\\sin\\dfrac{5\\pi}{2}\\cos\\dfrac{3\\pi}{2}=2(1)(0)=0\\); RHS \\(=\\sin4\\pi+\\sin\\pi=0\\) ✓. Why not the others: B and D use cosines (those come from \\(2\\cos A\\cos B\\) and \\(-2\\sin A\\sin B\\)); C subtracts.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(2\\sin5\\theta\\cos3\\theta\\)",
+              "note": "\\(2\\sin A\\cos B=\\sin(A+B)+\\sin(A-B)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q13ci",
+          "type": "mc",
+          "stem": "Prove the trigonometric identity \\(\\cos3\\theta=4\\cos^{3}\\theta-3\\cos\\theta\\). Which proof is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\cos3\\theta=\\cos(2\\theta+\\theta)=\\cos2\\theta\\cos\\theta-\\sin2\\theta\\sin\\theta=(2\\cos^{2}\\theta-1)\\cos\\theta-2\\sin\\theta\\cos\\theta\\sin\\theta=2\\cos^{3}\\theta-\\cos\\theta-2\\left(1-\\cos^{2}\\theta\\right)\\cos\\theta=4\\cos^{3}\\theta-3\\cos\\theta\\).",
+            "\\(\\cos3\\theta=\\cos2\\theta\\cos\\theta+\\sin2\\theta\\sin\\theta=(2\\cos^{2}\\theta-1)\\cos\\theta+2\\sin^{2}\\theta\\cos\\theta=\\dots=4\\cos^{3}\\theta-3\\cos\\theta\\) (using \\(\\cos(A+B)=\\cos A\\cos B+\\sin A\\sin B\\)).",
+            "\\(\\cos3\\theta=3\\cos\\theta\\) (multiply the angle), so \\(\\cos3\\theta=4\\cos^{3}\\theta-3\\cos\\theta\\) by expanding.",
+            "Test \\(\\theta=0\\): \\(\\cos0=1\\) and \\(4-3=1\\) ✓. Test \\(\\theta=\\dfrac\\pi3\\): \\(\\cos\\pi=-1\\) and \\(4\\cdot\\dfrac18-\\dfrac32=-1\\) ✓. So it is true."
+          ],
+          "answer": 0,
+          "hint": "Write \\(3\\theta=2\\theta+\\theta\\) and use \\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\). Then replace \\(\\cos2\\theta=2\\cos^{2}\\theta-1\\), \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\), and finally \\(\\sin^{2}\\theta=1-\\cos^{2}\\theta\\).",
+          "steps": [
+            {
+              "explain": "Compound angle: \\(\\cos(A+B)=\\cos A\\cos B-\\sin A\\sin B\\) (MINUS between the terms) with \\(A=2\\theta\\), \\(B=\\theta\\).",
+              "work": "\\(\\cos3\\theta=\\cos2\\theta\\cos\\theta-\\sin2\\theta\\sin\\theta\\)"
+            },
+            {
+              "explain": "Double-angle: \\(\\cos2\\theta=2\\cos^{2}\\theta-1\\) and \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\).",
+              "work": "\\(=(2\\cos^{2}\\theta-1)\\cos\\theta-2\\sin\\theta\\cos\\theta\\cdot\\sin\\theta\\)"
+            },
+            {
+              "explain": "Expand and collect: \\(2\\sin^{2}\\theta\\cos\\theta\\) appears.",
+              "work": "\\(=2\\cos^{3}\\theta-\\cos\\theta-2\\sin^{2}\\theta\\cos\\theta\\)"
+            },
+            {
+              "explain": "Replace \\(\\sin^{2}\\theta=1-\\cos^{2}\\theta\\).",
+              "work": "\\(\\begin{aligned}\\cos3\\theta&=2\\cos^{3}\\theta-\\cos\\theta-2\\left(1-\\cos^{2}\\theta\\right)\\cos\\theta\\\\ &=2\\cos^{3}\\theta-\\cos\\theta-2\\cos\\theta+2\\cos^{3}\\theta\\\\ &=4\\cos^{3}\\theta-3\\cos\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the wrong sign in \\(\\cos(A+B)\\); C is false (\\(\\cos3\\theta\\ne3\\cos\\theta\\)); D tests two values only (not a proof).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove the trigonometric identity",
+              "note": "\\(\\cos(2\\theta+\\theta)\\): minus sign; then \\(\\sin^{2}=1-\\cos^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q14bi",
+          "type": "mc",
+          "stem": "Prove the trigonometric identity \\(\\tan3\\theta=\\dfrac{3\\tan\\theta-\\tan^{3}\\theta}{1-3\\tan^{2}\\theta}\\). Which proof is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Write \\(3\\theta=2\\theta+\\theta\\) and let \\(t=\\tan\\theta\\). \\(\\tan3\\theta=\\dfrac{\\tan2\\theta+\\tan\\theta}{1-\\tan2\\theta\\tan\\theta}\\) with \\(\\tan2\\theta=\\dfrac{2t}{1-t^{2}}\\): \\(\\tan3\\theta=\\dfrac{\\dfrac{2t}{1-t^{2}}+t}{1-\\dfrac{2t}{1-t^{2}}\\cdot t}=\\dfrac{\\dfrac{2t+t-t^{3}}{1-t^{2}}}{\\dfrac{1-t^{2}-2t^{2}}{1-t^{2}}}=\\dfrac{3t-t^{3}}{1-3t^{2}}\\).",
+            "\\(\\tan3\\theta=3\\tan\\theta\\) (multiply the angle by 3), so \\(\\tan3\\theta=\\dfrac{3t-t^{3}}{1-3t^{2}}\\) after expanding.",
+            "Write \\(3\\theta=2\\theta+\\theta\\). \\(\\tan3\\theta=\\dfrac{\\tan2\\theta-\\tan\\theta}{1+\\tan2\\theta\\tan\\theta}=\\dfrac{3t-t^{3}}{1-3t^{2}}\\).",
+            "Test \\(\\theta=\\dfrac{\\pi}{4}\\): \\(\\tan\\dfrac{3\\pi}{4}=-1\\) and RHS \\(=\\dfrac{3-1}{1-3}=-1\\) ✓. So the identity is true for all \\(\\theta\\)."
+          ],
+          "answer": 0,
+          "hint": "Split \\(3\\theta=2\\theta+\\theta\\) and use the \\(\\tan(A+B)\\) formula \\(\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\), together with the double-angle formula \\(\\tan2\\theta=\\dfrac{2t}{1-t^{2}}\\). Simplify the complex fraction by multiplying the top and bottom by \\(1-t^{2}\\).",
+          "steps": [
+            {
+              "explain": "Let \\(t=\\tan\\theta\\) and write \\(3\\theta=2\\theta+\\theta\\).",
+              "work": "\\(\\tan3\\theta=\\tan(2\\theta+\\theta)=\\dfrac{\\tan2\\theta+\\tan\\theta}{1-\\tan2\\theta\\tan\\theta}\\)"
+            },
+            {
+              "explain": "Double-angle formula: \\(\\tan2\\theta=\\dfrac{2t}{1-t^{2}}\\). Substitute.",
+              "work": "\\(\\tan3\\theta=\\dfrac{\\dfrac{2t}{1-t^{2}}+t}{1-\\dfrac{2t}{1-t^{2}}\\cdot t}\\)"
+            },
+            {
+              "explain": "Multiply the numerator and denominator by \\(1-t^{2}\\) to clear the small fractions.",
+              "work": "\\(\\begin{aligned}\\text{numerator}&:\\ 2t+t(1-t^{2})=3t-t^{3}\\\\ \\text{denominator}&:\\ (1-t^{2})-2t^{2}=1-3t^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine and replace \\(t=\\tan\\theta\\).",
+              "work": "\\(\\tan3\\theta=\\dfrac{3t-t^{3}}{1-3t^{2}}=\\dfrac{3\\tan\\theta-\\tan^{3}\\theta}{1-3\\tan^{2}\\theta}\\)"
+            },
+            {
+              "explain": "Why not the others: B is false (\\(\\tan3\\theta\\ne3\\tan\\theta\\)); C uses the \\(\\tan(A-B)\\) signs; D tests one value only (not a proof).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove the trigonometric identity",
+              "note": "\\(\\tan(2\\theta+\\theta)\\) with \\(\\tan2\\theta=\\dfrac{2t}{1-t^{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3358,6 +3516,222 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hunters2020-e1-q12ci",
+          "type": "mc",
+          "stem": "Consider the equation \\(\\cos x-2\\sin x=1\\), for \\(-\\pi\\le x\\le\\pi\\). Show that the equation can be written as \\(t^{2}+2t=0\\), where \\(t=\\tan\\dfrac x2\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Use \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\): \\(\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{4t}{1+t^{2}}=1\\). Multiply by \\(1+t^{2}\\): \\(1-t^{2}-4t=1+t^{2}\\), so \\(2t^{2}+4t=0\\), i.e. \\(t^{2}+2t=0\\).",
+            "Use \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(\\sin x=\\dfrac{2t}{1-t^{2}}\\): then \\(\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{4t}{1-t^{2}}=1\\), which simplifies to \\(t^{2}+2t=0\\).",
+            "Use \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\): \\(1-t^{2}-2t=1+t^{2}\\), so \\(2t^{2}+2t=0\\), \\(t^{2}+t=0\\).",
+            "Divide the equation by \\(\\cos x\\): \\(1-2\\tan x=\\sec x\\), then substitute \\(t\\) for \\(\\tan x\\)."
+          ],
+          "answer": 0,
+          "hint": "Use the \\(t\\)-formulae \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) and \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) (same denominator \\(1+t^{2}\\)). Note the factor \\(2\\) multiplies \\(\\sin x\\): \\(2\\sin x=\\dfrac{4t}{1+t^{2}}\\).",
+          "steps": [
+            {
+              "explain": "\\(t\\)-formulae with \\(t=\\tan\\dfrac x2\\).",
+              "work": "\\(\\begin{aligned}\\cos x&=\\dfrac{1-t^{2}}{1+t^{2}}\\\\ \\sin x&=\\dfrac{2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(\\cos x-2\\sin x=1\\); note \\(2\\sin x=\\dfrac{4t}{1+t^{2}}\\).",
+              "work": "\\(\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{4t}{1+t^{2}}=1\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(1+t^{2}\\) (never zero).",
+              "work": "\\(\\begin{aligned}1-t^{2}-4t&=1+t^{2}\\\\ 0&=2t^{2}+4t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\).",
+              "work": "\\(t^{2}+2t=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B uses a wrong denominator for \\(\\sin x\\); C forgets the factor \\(2\\) on \\(\\sin x\\) (it should be \\(4t\\)); D is not a valid \\(t\\)-formula substitution.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the equation can be written as \\(t^{2}+2t=0\\)",
+              "note": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\); \\(2\\sin x\\) gives \\(4t\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q12cii",
+          "type": "mc",
+          "stem": "Consider the equation \\(\\cos x-2\\sin x=1\\), for \\(-\\pi\\le x\\le\\pi\\). It is shown that \\(t^{2}+2t=0\\) where \\(t=\\tan\\dfrac x2\\). Hence, solve the equation for \\(-\\pi\\le x\\le\\pi\\), giving solutions to \\(2\\) decimal places where necessary.",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=0\\) and \\(x=-2.21\\)",
+            "\\(x=0\\) and \\(x=2.21\\)",
+            "\\(x=0\\) and \\(x=-1.11\\)",
+            "\\(x=-2.21\\) only"
+          ],
+          "answer": 0,
+          "hint": "Factorise \\(t(t+2)=0\\), then convert \\(t=\\tan\\dfrac x2\\) back to \\(x\\): \\(x=2\\tan^{-1}t\\). Check the range \\(-\\pi\\le x\\le\\pi\\) (so \\(-\\dfrac\\pi2\\le\\dfrac x2\\le\\dfrac\\pi2\\) and \\(\\tan^{-1}\\) gives the only value).",
+          "steps": [
+            {
+              "explain": "Factorise.",
+              "work": "\\(\\begin{aligned}t^{2}+2t&=0\\\\ t(t+2)&=0\\Rightarrow t=0\\ \\text{or}\\ t=-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(t=0\\): \\(\\tan\\dfrac x2=0\\Rightarrow\\dfrac x2=0\\Rightarrow x=0\\).",
+              "work": "\\(x=0\\)"
+            },
+            {
+              "explain": "\\(t=-2\\): \\(\\tan\\dfrac x2=-2\\). Since \\(-\\pi\\le x\\le\\pi\\), \\(\\dfrac x2\\) lies in \\(\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\), so \\(\\dfrac x2=\\tan^{-1}(-2)\\approx-1.1071\\) (negative since \\(t<0\\)).",
+              "work": "\\(x=2\\tan^{-1}(-2)\\approx-2.2143\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) d.p.: \\(x\\approx-2.21\\). Check in the original: \\(\\cos(-2.2143)-2\\sin(-2.2143)=-0.6+1.6=1\\) ✓. Also check the excluded value \\(x=\\pm\\pi\\) (where \\(t\\) is undefined): \\(\\cos\\pi-2\\sin\\pi=-1\\ne1\\), so no extra solution.",
+              "work": "\\(x=0\\ \\text{or}\\ x\\approx-2.21\\)"
+            },
+            {
+              "explain": "Why not the others: B and C use the wrong sign or forget to double \\(\\tan^{-1}(-2)\\); D drops \\(x=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "solve the equation for \\(-\\pi\\le x\\le\\pi\\)",
+              "note": "\\(t=0,-2\\); \\(x=2\\tan^{-1}t\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hunters2020-e1-q13cii",
+          "type": "mc",
+          "stem": "Hence, find expressions for the exact values of the solutions to the equation \\(8x^{3}-6x=1\\). (Use \\(\\cos3\\theta=4\\cos^{3}\\theta-3\\cos\\theta\\).)",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\cos\\dfrac{\\pi}{9},\\ \\cos\\dfrac{5\\pi}{9},\\ \\cos\\dfrac{7\\pi}{9}\\)",
+            "\\(x=\\cos\\dfrac{\\pi}{3},\\ \\cos\\dfrac{5\\pi}{3},\\ \\cos\\dfrac{7\\pi}{3}\\)",
+            "\\(x=\\cos\\dfrac{\\pi}{9},\\ \\cos\\dfrac{2\\pi}{9},\\ \\cos\\dfrac{4\\pi}{9}\\)",
+            "\\(x=\\sin\\dfrac{\\pi}{9},\\ \\sin\\dfrac{5\\pi}{9},\\ \\sin\\dfrac{7\\pi}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(x=\\cos\\theta\\). Then \\(8x^{3}-6x=2\\left(4\\cos^{3}\\theta-3\\cos\\theta\\right)=2\\cos3\\theta\\). Solve \\(\\cos3\\theta=\\dfrac12\\), list \\(\\theta\\) over one full turn, and keep the distinct values of \\(\\cos\\theta\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=\\cos\\theta\\) and factor \\(2\\): \\(8\\cos^{3}\\theta-6\\cos\\theta=2\\left(4\\cos^{3}\\theta-3\\cos\\theta\\right)\\).",
+              "work": "\\(2\\left(4\\cos^{3}\\theta-3\\cos\\theta\\right)=1\\ \\Rightarrow\\ 2\\cos3\\theta=1\\)"
+            },
+            {
+              "explain": "Solve: \\(\\cos3\\theta=\\dfrac12\\). The basic angle is \\(\\dfrac\\pi3\\), and cosine is positive in quadrants 1 and 4.",
+              "work": "\\(3\\theta=\\pm\\dfrac\\pi3+2k\\pi\\)"
+            },
+            {
+              "explain": "List \\(3\\theta\\) for \\(0\\le3\\theta<6\\pi\\) (one full turn of \\(\\theta\\)): \\(\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3},\\ \\dfrac{7\\pi}{3},\\ \\dfrac{11\\pi}{3},\\ \\dfrac{13\\pi}{3},\\ \\dfrac{17\\pi}{3}\\). Divide by \\(3\\): \\(\\theta=\\dfrac{\\pi}{9},\\dfrac{5\\pi}{9},\\dfrac{7\\pi}{9},\\dfrac{11\\pi}{9},\\dfrac{13\\pi}{9},\\dfrac{17\\pi}{9}\\).",
+              "work": "\\(\\theta=\\dfrac{\\pi}{9},\\dfrac{5\\pi}{9},\\dfrac{7\\pi}{9},\\dfrac{11\\pi}{9},\\dfrac{13\\pi}{9},\\dfrac{17\\pi}{9}\\)"
+            },
+            {
+              "explain": "Cosine is even/periodic: \\(\\cos\\dfrac{11\\pi}{9}=\\cos\\dfrac{7\\pi}{9}\\), \\(\\cos\\dfrac{13\\pi}{9}=\\cos\\dfrac{5\\pi}{9}\\), \\(\\cos\\dfrac{17\\pi}{9}=\\cos\\dfrac{\\pi}{9}\\). A cubic has \\(3\\) roots:",
+              "work": "\\(x=\\cos\\dfrac{\\pi}{9},\\quad\\cos\\dfrac{5\\pi}{9},\\quad\\cos\\dfrac{7\\pi}{9}\\)"
+            },
+            {
+              "explain": "Numerical check: \\(x=\\cos20^{\\circ}=0.9397\\): \\(8(0.8298)-6(0.9397)=6.638-5.638=1\\) ✓. Why not the others: B and C use angles whose triple does not give \\(\\cos3\\theta=\\dfrac12\\) (e.g. \\(\\cos\\dfrac{2\\pi}{3}=-\\dfrac12\\)); D uses sines.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find expressions for the exact values of the solutions",
+              "note": "\\(x=\\cos\\theta\\Rightarrow2\\cos3\\theta=1\\); solve \\(\\cos3\\theta=\\dfrac12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q11c",
+          "type": "mc",
+          "stem": "Use \\(t\\)-formulae to solve the equation \\(\\cos x-\\sin x=-1\\), where \\(0\\le x\\le2\\pi\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\dfrac{\\pi}{2}\\) and \\(x=\\pi\\)",
+            "\\(x=\\dfrac{\\pi}{2}\\) only",
+            "\\(x=0\\) and \\(x=\\pi\\)",
+            "\\(x=\\pi\\) and \\(x=\\dfrac{3\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Put \\(t=\\tan\\dfrac x2\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\). But \\(t\\) is UNDEFINED at \\(x=\\pi\\): test \\(x=\\pi\\) separately in the original equation.",
+          "steps": [
+            {
+              "explain": "\\(t\\)-formulae with \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}\\cos x&=\\dfrac{1-t^{2}}{1+t^{2}}\\\\ \\sin x&=\\dfrac{2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute and multiply through by \\(1+t^{2}\\) (never \\(0\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{2t}{1+t^{2}}&=-1\\\\ 1-t^{2}-2t&=-1-t^{2}\\\\ -2t&=-2\\Rightarrow t=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\tan\\dfrac x2=1\\): \\(\\dfrac x2=\\dfrac\\pi4\\) (and \\(\\dfrac x2\\) is in \\([0,\\pi]\\), so only this one), so \\(x=\\dfrac\\pi2\\).",
+              "work": "\\(x=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "MISSING SOLUTION CHECK: the substitution fails when \\(\\tan\\dfrac x2\\) is undefined, i.e. \\(x=\\pi\\). Test it in the original: \\(\\cos\\pi-\\sin\\pi=-1-0=-1\\) ✓. So \\(x=\\pi\\) is also a solution.",
+              "work": "\\(x=\\pi:\\ \\cos\\pi-\\sin\\pi=-1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Check \\(x=\\dfrac\\pi2\\): \\(0-1=-1\\) ✓. Solutions \\(x=\\dfrac\\pi2,\\ \\pi\\). Why not the others: B misses \\(x=\\pi\\); C has \\(x=0\\) (\\(1-0=1\\ne-1\\)); D has \\(\\dfrac{3\\pi}{2}\\) (\\(0-(-1)=1\\ne-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use \\(t\\)-formulae",
+              "note": "\\(t=\\tan\\dfrac x2\\); check \\(x=\\pi\\) separately (t undefined)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5147,6 +5521,60 @@
             "source": "Gosford High School 2020 Year 11 Preliminary Mathematics Extension 1 Final Assessment",
             "school": "Gosford High School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hornsby2020-e1-q4",
+          "type": "mc",
+          "stem": "Which of the following expressions is equal to \\(\\cos x+\\sin x\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sqrt2\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(2\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(\\sqrt2\\sin\\left(x-\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(2\\sin\\left(x-\\dfrac{\\pi}{4}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\cos x+\\sin x=R\\sin(x+\\alpha)=R\\sin x\\cos\\alpha+R\\cos x\\sin\\alpha\\) and compare coefficients of \\(\\sin x\\) and \\(\\cos x\\). Then \\(R=\\sqrt{1^{2}+1^{2}}\\).",
+          "steps": [
+            {
+              "explain": "Expand \\(R\\sin(x+\\alpha)=R\\cos\\alpha\\,\\sin x+R\\sin\\alpha\\,\\cos x\\) and compare with \\(1\\cdot\\sin x+1\\cdot\\cos x\\).",
+              "work": "\\(\\begin{aligned}R\\cos\\alpha&=1\\quad(1)\\\\ R\\sin\\alpha&=1\\quad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square and add: \\(R^{2}(\\cos^{2}\\alpha+\\sin^{2}\\alpha)=1+1\\), so \\(R^{2}=2\\), \\(R=\\sqrt2\\) (\\(R>0\\)).",
+              "work": "\\(R=\\sqrt2\\)"
+            },
+            {
+              "explain": "Divide (2) by (1): \\(\\tan\\alpha=1\\) with \\(\\cos\\alpha>0\\) and \\(\\sin\\alpha>0\\) (acute): \\(\\alpha=\\dfrac{\\pi}{4}\\).",
+              "work": "\\(\\alpha=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "So \\(\\cos x+\\sin x=\\sqrt2\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\). Check at \\(x=0\\): LHS \\(=1\\); RHS \\(=\\sqrt2\\cdot\\dfrac{1}{\\sqrt2}=1\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has \\(R=2\\) (amplitude is \\(\\sqrt2\\), not \\(2\\)); C and D have \\(-\\dfrac\\pi4\\) (at \\(x=0\\) they give \\(-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\cos x+\\sin x\\)",
+              "note": "\\(R=\\sqrt{a^{2}+b^{2}}\\); angle from \\(\\tan\\alpha=\\dfrac{b}{a}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hornsby Girls High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }
