@@ -1951,6 +1951,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q1",
+          "type": "mc",
+          "stem": "Consider the statement \\(\\text{‘for any integers } m \\text{ and } n\\text{, if } m+n\\ge9 \\text{ then } m\\ge5 \\text{ or } n\\ge5\\text{’}\\). The contrapositive of this statement is:",
+          "difficulty": "easy",
+          "options": [
+            "If \\(m<5\\) or \\(n<5\\), then \\(m+n<9\\)",
+            "If \\(m\\ge5\\) or \\(n\\ge5\\), then \\(m+n\\ge9\\)",
+            "If \\(m<5\\) and \\(n<5\\), then \\(m+n<9\\)",
+            "If \\(m\\le5\\) and \\(n\\le5\\), then \\(m+n\\le9\\)"
+          ],
+          "answer": 2,
+          "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both. Remember that the negation of ‘\\(A\\) or \\(B\\)’ is ‘not \\(A\\) AND not \\(B\\)’.",
+          "steps": [
+            {
+              "explain": "Identify \\(P\\) and \\(Q\\) in ‘if \\(P\\) then \\(Q\\)’.",
+              "work": "\\(\\begin{aligned}P&:\\ m+n\\ge9\\\\ Q&:\\ m\\ge5\\ \\text{or}\\ n\\ge5\\end{aligned}\\)"
+            },
+            {
+              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\). First find \\(\\neg Q\\). De Morgan: the negation of ‘\\(A\\) or \\(B\\)’ is ‘not \\(A\\) and not \\(B\\)’.",
+              "work": "\\(\\begin{aligned}\\neg Q&:\\ \\text{not}(m\\ge5)\\ \\text{and not}(n\\ge5)\\\\ &:\\ m<5\\ \\text{and}\\ n<5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Now \\(\\neg P\\): the negation of \\(m+n\\ge9\\) is \\(m+n<9\\) (strict inequality: ‘not at least 9’ means ‘less than 9’).",
+              "work": "\\(\\neg P:\\ m+n<9\\)"
+            },
+            {
+              "explain": "Assemble \\(\\neg Q\\Rightarrow\\neg P\\).",
+              "work": "\\(\\text{If } m<5 \\text{ and } n<5,\\ \\text{then } m+n<9\\)"
+            },
+            {
+              "explain": "Why not the others: A keeps ‘or’ (the negation of ‘or’ must become ‘and’); B is the converse-style statement with nothing negated; D uses \\(\\le\\) instead of \\(<\\) (wrong negation).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The contrapositive of this statement",
+              "note": "Swap AND negate: \\(\\neg Q\\Rightarrow\\neg P\\); ‘or’ becomes ‘and’."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q3",
+          "type": "mc",
+          "stem": "The converse of the statement “If \\(p=0\\), then \\(pq=0\\)” is?",
+          "difficulty": "easy",
+          "options": [
+            "If \\(p\\ne0\\), then \\(pq=0\\).",
+            "If \\(p\\ne0\\), then \\(pq\\ne0\\).",
+            "If \\(pq=0\\), then \\(p=0\\).",
+            "If \\(pq=0\\), then \\(p=0\\) or \\(q=0\\)."
+          ],
+          "answer": 2,
+          "hint": "The converse of \\(P\\Rightarrow Q\\) is \\(Q\\Rightarrow P\\): swap the two parts, do NOT negate anything. (The inverse negates both; the contrapositive swaps AND negates.)",
+          "steps": [
+            {
+              "explain": "Identify the parts of ‘if \\(P\\) then \\(Q\\)’.",
+              "work": "\\(\\begin{aligned}P&:\\ p=0\\\\ Q&:\\ pq=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The converse swaps them: \\(Q\\Rightarrow P\\), with no negations.",
+              "work": "\\(\\text{If } pq=0 \\text{ then } p=0\\)"
+            },
+            {
+              "explain": "Related statements for comparison: inverse \\(\\neg P\\Rightarrow\\neg Q\\) is ‘if \\(p\\ne0\\) then \\(pq\\ne0\\)’ (option B); contrapositive \\(\\neg Q\\Rightarrow\\neg P\\) is ‘if \\(pq\\ne0\\) then \\(p\\ne0\\)’.",
+              "work": ""
+            },
+            {
+              "explain": "Note: the converse is FALSE here (\\(p=1,\\ q=0\\) gives \\(pq=0\\) but \\(p\\ne0\\)) — but the question only asks for the converse, not whether it is true. D is the true zero-product statement but it is not the converse. A has \\(P\\) negated only.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The converse of the statement",
+              "note": "Converse: swap, don't negate. \\(Q\\Rightarrow P\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2137,6 +2241,66 @@
           "meta": {
             "source": "Glenwood High School 2023 Year 12 Mathematics Extension 2 Trial HSC Examination (Assessment Task 4)",
             "school": "Glenwood High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q4",
+          "type": "mc",
+          "stem": "Which of the following statements is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\forall a,b\\in\\mathbb{R}\\qquad\\sin a<\\sin b\\Rightarrow a<b\\)",
+            "\\(\\forall a,b\\in\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\qquad\\sin a<\\sin b\\Rightarrow a<b\\)",
+            "\\(\\forall a,b\\in\\mathbb{R}\\qquad\\cos a<\\cos b\\Rightarrow a<b\\)",
+            "\\(\\forall a,b\\in[0,\\pi]\\qquad\\cos a<\\cos b\\Rightarrow a<b\\)"
+          ],
+          "answer": 1,
+          "hint": "A statement ‘\\(\\forall a,b\\ \\ f(a)<f(b)\\Rightarrow a<b\\)’ is true exactly when \\(f\\) is INCREASING on that domain. To disprove one, find a single counter-example. Sketch \\(\\sin\\) and \\(\\cos\\).",
+          "steps": [
+            {
+              "explain": "‘\\(f(a)<f(b)\\Rightarrow a<b\\)’ for all \\(a,b\\) in a domain means: whenever the output is smaller, the input is smaller, i.e. \\(f\\) is (strictly) increasing there. We need a domain where \\(\\sin\\) or \\(\\cos\\) is increasing.",
+              "work": ""
+            },
+            {
+              "explain": "(A) False. \\(\\sin\\) is not increasing on all of \\(\\mathbb{R}\\). Counter-example \\(a=\\pi,\\ b=\\dfrac{\\pi}{2}\\): \\(\\sin\\pi=0<1=\\sin\\dfrac{\\pi}{2}\\) but \\(a>b\\).",
+              "work": "\\(a=\\pi,\\ b=\\dfrac{\\pi}{2}:\\ 0<1\\ \\text{but}\\ \\pi\\not<\\dfrac{\\pi}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"119.5\" x2=\"329.8\" y2=\"119.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,119.5 327.6,122.3 327.6,116.8\" fill=\"#1e293b\"/><line x1=\"174.2\" y1=\"226.0\" x2=\"174.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"174.2,16.0 176.9,22.4 171.4,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"134.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"51.8\" y1=\"116.5\" x2=\"51.8\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.8\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"296.5\" y1=\"116.5\" x2=\"296.5\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.5\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"171.2\" y1=\"64.9\" x2=\"177.2\" y2=\"64.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"68.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"171.2\" y1=\"174.1\" x2=\"177.2\" y2=\"174.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"178.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"41.8,105.6 43.5,107.9 45.2,110.3 47.0,112.7 48.7,115.1 50.4,117.5 52.2,120.0 53.9,122.4 55.6,124.8 57.3,127.2 59.1,129.6 60.8,132.0 62.5,134.3 64.2,136.6 66.0,138.9 67.7,141.2 69.4,143.4 71.2,145.5 72.9,147.6 74.6,149.7 76.3,151.7 78.1,153.6 79.8,155.5 81.5,157.2 83.3,159.0 85.0,160.6 86.7,162.1 88.4,163.6 90.2,165.0 91.9,166.3 93.6,167.5 95.3,168.6 97.1,169.6 98.8,170.5 100.5,171.4 102.3,172.1 104.0,172.7 105.7,173.2 107.4,173.6 109.2,173.9 110.9,174.1 112.6,174.1 114.3,174.1 116.1,174.0 117.8,173.7 119.5,173.4 121.3,172.9 123.0,172.4 124.7,171.7 126.4,170.9 128.2,170.0 129.9,169.1 131.6,168.0 133.4,166.8 135.1,165.6 136.8,164.2 138.5,162.8 140.3,161.3 142.0,159.7 143.7,158.0 145.4,156.3 147.2,154.4 148.9,152.5 150.6,150.6 152.4,148.5 154.1,146.5 155.8,144.3 157.5,142.1 159.3,139.9 161.0,137.7 162.7,135.3 164.5,133.0 166.2,130.7 167.9,128.3 169.6,125.9 171.4,123.5 173.1,121.0 174.8,118.6 176.5,116.2 178.3,113.8 180.0,111.4 181.7,109.0 183.5,106.6 185.2,104.3 186.9,102.0 188.6,99.7 190.4,97.5 192.1,95.3 193.8,93.1 195.5,91.0 197.3,89.0 199.0,87.0 200.7,85.1 202.5,83.3 204.2,81.5 205.9,79.8 207.6,78.2 209.4,76.6 211.1,75.2 212.8,73.8 214.6,72.5 216.3,71.3 218.0,70.3 219.7,69.3 221.5,68.4 223.2,67.6 224.9,66.9 226.6,66.3 228.4,65.8 230.1,65.4 231.8,65.2 233.6,65.0 235.3,64.9 237.0,65.0 238.7,65.2 240.5,65.4 242.2,65.8 243.9,66.3 245.7,66.9 247.4,67.5 249.1,68.3 250.8,69.2 252.6,70.2 254.3,71.3 256.0,72.5 257.7,73.8 259.5,75.1 261.2,76.6 262.9,78.1 264.7,79.7 266.4,81.4 268.1,83.2 269.8,85.0 271.6,86.9 273.3,88.9 275.0,91.0 276.7,93.1 278.5,95.2 280.2,97.4 281.9,99.6 283.7,101.9 285.4,104.2 287.1,106.5 288.8,108.9 290.6,111.3 292.3,113.7 294.0,116.1 295.8,118.5 297.5,121.0 299.2,123.4 300.9,125.8 302.7,128.2 304.4,130.6 306.1,132.9 307.8,135.3 309.6,137.6 311.3,139.8 313.0,142.1 314.8,144.2 316.5,146.4 318.2,148.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><rect x=\"113.0\" y=\"37.6\" width=\"122.3\" height=\"163.8\" fill=\"#bbf7d0\" fill-opacity=\"0.5\"/><polyline points=\"113.0,174.1 113.8,174.1 114.5,174.1 115.3,174.0 116.1,174.0 116.8,173.9 117.6,173.8 118.4,173.6 119.1,173.5 119.9,173.3 120.6,173.1 121.4,172.9 122.2,172.6 122.9,172.4 123.7,172.1 124.5,171.8 125.2,171.5 126.0,171.1 126.8,170.8 127.5,170.4 128.3,170.0 129.1,169.6 129.8,169.1 130.6,168.7 131.4,168.2 132.1,167.7 132.9,167.2 133.6,166.6 134.4,166.1 135.2,165.5 135.9,164.9 136.7,164.3 137.5,163.7 138.2,163.1 139.0,162.4 139.8,161.7 140.5,161.1 141.3,160.4 142.1,159.6 142.8,158.9 143.6,158.1 144.3,157.4 145.1,156.6 145.9,155.8 146.6,155.0 147.4,154.2 148.2,153.3 148.9,152.5 149.7,151.6 150.5,150.8 151.2,149.9 152.0,149.0 152.8,148.1 153.5,147.1 154.3,146.2 155.0,145.3 155.8,144.3 156.6,143.4 157.3,142.4 158.1,141.4 158.9,140.4 159.6,139.4 160.4,138.4 161.2,137.4 161.9,136.4 162.7,135.4 163.5,134.4 164.2,133.3 165.0,132.3 165.8,131.2 166.5,130.2 167.3,129.1 168.0,128.1 168.8,127.0 169.6,126.0 170.3,124.9 171.1,123.8 171.9,122.8 172.6,121.7 173.4,120.6 174.2,119.5 174.9,118.5 175.7,117.4 176.5,116.3 177.2,115.3 178.0,114.2 178.7,113.1 179.5,112.1 180.3,111.0 181.0,109.9 181.8,108.9 182.6,107.8 183.3,106.8 184.1,105.8 184.9,104.7 185.6,103.7 186.4,102.7 187.2,101.7 187.9,100.6 188.7,99.6 189.4,98.6 190.2,97.7 191.0,96.7 191.7,95.7 192.5,94.8 193.3,93.8 194.0,92.9 194.8,91.9 195.6,91.0 196.3,90.1 197.1,89.2 197.9,88.3 198.6,87.5 199.4,86.6 200.2,85.7 200.9,84.9 201.7,84.1 202.4,83.3 203.2,82.5 204.0,81.7 204.7,80.9 205.5,80.2 206.3,79.5 207.0,78.7 207.8,78.0 208.6,77.3 209.3,76.7 210.1,76.0 210.9,75.4 211.6,74.8 212.4,74.1 213.1,73.6 213.9,73.0 214.7,72.4 215.4,71.9 216.2,71.4 217.0,70.9 217.7,70.4 218.5,70.0 219.3,69.5 220.0,69.1 220.8,68.7 221.6,68.3 222.3,68.0 223.1,67.6 223.8,67.3 224.6,67.0 225.4,66.7 226.1,66.5 226.9,66.2 227.7,66.0 228.4,65.8 229.2,65.6 230.0,65.5 230.7,65.3 231.5,65.2 232.3,65.1 233.0,65.0 233.8,65.0 234.6,65.0 235.3,64.9\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><circle cx=\"296.5\" cy=\"119.5\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"235.3\" cy=\"64.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"300.5\" y=\"109.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a=π</text><text x=\"211.3\" y=\"58.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b =</text><text x=\"223.3\" y=\"52.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"219.6\" y1=\"55.9\" x2=\"227.0\" y2=\"55.9\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"223.3\" y=\"66.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"37.9\" y=\"212.4\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">increasing only on the green piece</text></svg>"
+              }
+            },
+            {
+              "explain": "(B) TRUE. On \\(\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\) (green) \\(\\sin\\) is strictly increasing (derivative \\(\\cos x\\ge0\\)), so a smaller sine value means a smaller angle.",
+              "work": "\\(\\dfrac{d}{dx}\\sin x=\\cos x\\ge0\\ \\text{on}\\ \\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]\\)"
+            },
+            {
+              "explain": "(C) False. \\(\\cos\\) is not increasing on \\(\\mathbb{R}\\): \\(a=\\pi,\\ b=0\\): \\(\\cos\\pi=-1<1=\\cos0\\) but \\(a>b\\).",
+              "work": "\\(a=\\pi,\\ b=0\\)"
+            },
+            {
+              "explain": "(D) False. On \\([0,\\pi]\\) \\(\\cos\\) is DEcreasing (red): \\(\\cos a<\\cos b\\) gives \\(a>b\\), the opposite. (\\(a=\\pi,\\ b=0\\) again.)",
+              "work": "\\(\\cos a<\\cos b\\Rightarrow a>b\\ \\text{on}\\ [0,\\pi]\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"119.5\" x2=\"329.8\" y2=\"119.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,119.5 327.6,122.3 327.6,116.8\" fill=\"#1e293b\"/><line x1=\"174.2\" y1=\"226.0\" x2=\"174.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"174.2,16.0 176.9,22.4 171.4,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"134.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"51.8\" y1=\"116.5\" x2=\"51.8\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.8\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"296.5\" y1=\"116.5\" x2=\"296.5\" y2=\"122.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"296.5\" y=\"135.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"171.2\" y1=\"64.9\" x2=\"177.2\" y2=\"64.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"68.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"171.2\" y1=\"174.1\" x2=\"177.2\" y2=\"174.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"166.2\" y=\"178.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"41.8,172.3 43.5,172.9 45.2,173.4 47.0,173.7 48.7,174.0 50.4,174.1 52.2,174.1 53.9,174.1 55.6,173.9 57.3,173.6 59.1,173.2 60.8,172.7 62.5,172.1 64.2,171.4 66.0,170.6 67.7,169.7 69.4,168.7 71.2,167.6 72.9,166.4 74.6,165.1 76.3,163.7 78.1,162.2 79.8,160.7 81.5,159.0 83.3,157.3 85.0,155.5 86.7,153.7 88.4,151.8 90.2,149.8 91.9,147.7 93.6,145.6 95.3,143.5 97.1,141.3 98.8,139.0 100.5,136.7 102.3,134.4 104.0,132.1 105.7,129.7 107.4,127.3 109.2,124.9 110.9,122.5 112.6,120.1 114.3,117.7 116.1,115.2 117.8,112.8 119.5,110.4 121.3,108.1 123.0,105.7 124.7,103.4 126.4,101.1 128.2,98.8 129.9,96.6 131.6,94.4 133.4,92.3 135.1,90.2 136.8,88.2 138.5,86.2 140.3,84.4 142.0,82.5 143.7,80.8 145.4,79.1 147.2,77.5 148.9,76.0 150.6,74.6 152.4,73.3 154.1,72.0 155.8,70.9 157.5,69.8 159.3,68.9 161.0,68.0 162.7,67.3 164.5,66.6 166.2,66.1 167.9,65.6 169.6,65.3 171.4,65.1 173.1,65.0 174.8,65.0 176.5,65.0 178.3,65.3 180.0,65.6 181.7,66.0 183.5,66.5 185.2,67.1 186.9,67.8 188.6,68.7 190.4,69.6 192.1,70.6 193.8,71.8 195.5,73.0 197.3,74.3 199.0,75.7 200.7,77.2 202.5,78.7 204.2,80.4 205.9,82.1 207.6,83.9 209.4,85.8 211.1,87.7 212.8,89.7 214.6,91.8 216.3,93.9 218.0,96.1 219.7,98.3 221.5,100.5 223.2,102.8 224.9,105.1 226.6,107.5 228.4,109.9 230.1,112.3 231.8,114.7 233.6,117.1 235.3,119.5 237.0,121.9 238.7,124.3 240.5,126.7 242.2,129.1 243.9,131.5 245.7,133.9 247.4,136.2 249.1,138.5 250.8,140.7 252.6,142.9 254.3,145.1 256.0,147.2 257.7,149.3 259.5,151.3 261.2,153.2 262.9,155.1 264.7,156.9 266.4,158.6 268.1,160.3 269.8,161.9 271.6,163.3 273.3,164.7 275.0,166.1 276.7,167.3 278.5,168.4 280.2,169.4 281.9,170.4 283.7,171.2 285.4,171.9 287.1,172.6 288.8,173.1 290.6,173.5 292.3,173.8 294.0,174.0 295.8,174.1 297.5,174.1 299.2,174.0 300.9,173.8 302.7,173.4 304.4,173.0 306.1,172.5 307.8,171.8 309.6,171.1 311.3,170.2 313.0,169.3 314.8,168.2 316.5,167.1 318.2,165.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"174.2,64.9 174.9,65.0 175.7,65.0 176.5,65.0 177.2,65.1 178.0,65.2 178.7,65.3 179.5,65.5 180.3,65.6 181.0,65.8 181.8,66.0 182.6,66.2 183.3,66.5 184.1,66.7 184.9,67.0 185.6,67.3 186.4,67.6 187.2,68.0 187.9,68.3 188.7,68.7 189.4,69.1 190.2,69.5 191.0,70.0 191.7,70.4 192.5,70.9 193.3,71.4 194.0,71.9 194.8,72.4 195.6,73.0 196.3,73.6 197.1,74.1 197.9,74.8 198.6,75.4 199.4,76.0 200.2,76.7 200.9,77.3 201.7,78.0 202.4,78.7 203.2,79.5 204.0,80.2 204.7,80.9 205.5,81.7 206.3,82.5 207.0,83.3 207.8,84.1 208.6,84.9 209.3,85.7 210.1,86.6 210.9,87.5 211.6,88.3 212.4,89.2 213.1,90.1 213.9,91.0 214.7,91.9 215.4,92.9 216.2,93.8 217.0,94.8 217.7,95.7 218.5,96.7 219.3,97.7 220.0,98.6 220.8,99.6 221.6,100.6 222.3,101.7 223.1,102.7 223.8,103.7 224.6,104.7 225.4,105.8 226.1,106.8 226.9,107.8 227.7,108.9 228.4,109.9 229.2,111.0 230.0,112.1 230.7,113.1 231.5,114.2 232.3,115.3 233.0,116.3 233.8,117.4 234.6,118.5 235.3,119.5 236.1,120.6 236.8,121.7 237.6,122.8 238.4,123.8 239.1,124.9 239.9,126.0 240.7,127.0 241.4,128.1 242.2,129.1 243.0,130.2 243.7,131.2 244.5,132.3 245.3,133.3 246.0,134.4 246.8,135.4 247.5,136.4 248.3,137.4 249.1,138.4 249.8,139.4 250.6,140.4 251.4,141.4 252.1,142.4 252.9,143.4 253.7,144.3 254.4,145.3 255.2,146.2 256.0,147.1 256.7,148.1 257.5,149.0 258.2,149.9 259.0,150.8 259.8,151.6 260.5,152.5 261.3,153.3 262.1,154.2 262.8,155.0 263.6,155.8 264.4,156.6 265.1,157.4 265.9,158.1 266.7,158.9 267.4,159.6 268.2,160.4 269.0,161.1 269.7,161.7 270.5,162.4 271.2,163.1 272.0,163.7 272.8,164.3 273.5,164.9 274.3,165.5 275.1,166.1 275.8,166.6 276.6,167.2 277.4,167.7 278.1,168.2 278.9,168.7 279.7,169.1 280.4,169.6 281.2,170.0 281.9,170.4 282.7,170.8 283.5,171.1 284.2,171.5 285.0,171.8 285.8,172.1 286.5,172.4 287.3,172.6 288.1,172.9 288.8,173.1 289.6,173.3 290.4,173.5 291.1,173.6 291.9,173.8 292.7,173.9 293.4,174.0 294.2,174.0 294.9,174.1 295.7,174.1 296.5,174.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linejoin=\"round\"/><circle cx=\"174.2\" cy=\"64.9\" r=\"5\" fill=\"#d97706\"/><circle cx=\"296.5\" cy=\"174.1\" r=\"5\" fill=\"#d97706\"/><text x=\"183.9\" y=\"58.9\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos 0 = 1</text><text x=\"296.5\" y=\"192.1\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos π = −1</text><text x=\"37.9\" y=\"212.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cos is DEcreasing on the red piece</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following statements is correct?",
+              "note": "True only where the function is increasing; disprove with one counter-example."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3117,6 +3281,60 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q12a",
+          "type": "mc",
+          "stem": "Prove that, if \\(n\\) is an even integer, then \\(n^{3}-n\\) is divisible by \\(6\\). Which proof is correct and complete?",
+          "difficulty": "medium",
+          "options": [
+            "Let \\(n=2k\\), \\(k\\) an integer. Then \\(n^{3}-n=n(n-1)(n+1)=2k(2k-1)(2k+1)\\). It has the factor \\(2\\), so it is even. Also \\(2k-1,\\ 2k,\\ 2k+1\\) are three consecutive integers, so one of them is a multiple of \\(3\\). The product is divisible by both \\(2\\) and \\(3\\) (coprime), hence by \\(6\\).",
+            "Test \\(n=2,4,6\\): \\(n^{3}-n=6,\\ 60,\\ 210\\), all divisible by \\(6\\). Since it works for these even values it works for all even \\(n\\).",
+            "Let \\(n=2k\\). Then \\(n^{3}-n=8k^{3}-2k=2k(4k^{2}-1)\\). The factor \\(2k\\) is divisible by \\(2\\) and the factor \\(4k^{2}-1\\) is divisible by \\(3\\), so the whole expression is divisible by \\(6\\).",
+            "Let \\(n=2k\\). Then \\(n^{3}-n=2k(4k^{2}-1)\\). Both \\(n^{3}\\) and \\(n\\) are even, so their difference is even. Hence it is divisible by \\(2\\), and therefore by \\(6\\)."
+          ],
+          "answer": 0,
+          "hint": "Factorise \\(n^{3}-n=(n-1)n(n+1)\\): three CONSECUTIVE integers. Show divisibility by \\(2\\) (using \\(n\\) even) and by \\(3\\) (one of three consecutive integers is a multiple of 3), and combine since \\(2\\) and \\(3\\) are coprime.",
+          "steps": [
+            {
+              "explain": "Factorise: \\(n^{3}-n=n(n^{2}-1)=n(n-1)(n+1)\\). So it is the product of THREE CONSECUTIVE integers \\((n-1),\\,n,\\,(n+1)\\).",
+              "work": "\\(n^{3}-n=(n-1)\\,n\\,(n+1)\\)"
+            },
+            {
+              "explain": "Divisible by 2: \\(n\\) is even, so \\(n=2k\\) and the product has the factor \\(2k\\).",
+              "work": "\\(n^{3}-n=2k(2k-1)(2k+1)\\)"
+            },
+            {
+              "explain": "Divisible by 3: among any three consecutive integers exactly one is a multiple of \\(3\\) (the remainders on division by 3 of \\(n-1,n,n+1\\) are \\(0,1,2\\) in some order). So \\(3\\) divides the product.",
+              "work": ""
+            },
+            {
+              "explain": "\\(2\\) and \\(3\\) are coprime and both divide \\(n^{3}-n\\), so \\(2\\times3=6\\) divides it.",
+              "work": "\\(2\\mid(n^{3}-n)\\ \\text{and}\\ 3\\mid(n^{3}-n)\\Rightarrow6\\mid(n^{3}-n)\\)"
+            },
+            {
+              "explain": "Why not the others: B tests examples only (not a proof). C is false: \\(4k^{2}-1\\) is NOT always a multiple of 3 (e.g. \\(k=3\\): \\(35\\)). D only shows divisibility by 2 and never proves divisibility by 3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "divisible by \\(6\\)",
+              "note": "Show divisibility by 2 AND by 3 (coprime), using three consecutive integers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4505,6 +4723,176 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q15b",
+          "type": "mc",
+          "stem": "Prove by contradiction that if \\(x\\) is a rational number \\((x\\in\\mathbb{Q})\\), then \\(x^{2}\\ne2\\). Which proof is correct and complete?",
+          "difficulty": "medium",
+          "options": [
+            "Assume \\(x\\in\\mathbb{Q}\\) and \\(x^{2}=2\\). Write \\(x=\\dfrac{p}{q}\\) with integers \\(p,q\\), \\(q\\ne0\\), in LOWEST terms (\\(p,q\\) have no common factor). Then \\(p^{2}=2q^{2}\\), so \\(p^{2}\\) is even, so \\(p\\) is even: \\(p=2m\\). Then \\(4m^{2}=2q^{2}\\), so \\(q^{2}=2m^{2}\\) is even, so \\(q\\) is even. Both \\(p\\) and \\(q\\) are even: contradiction with lowest terms. Hence \\(x^{2}\\ne2\\).",
+            "Assume \\(x^{2}=2\\). Then \\(x=\\sqrt2\\). Since \\(\\sqrt2=1.41421356\\ldots\\) never terminates or repeats, \\(x\\) is not rational. So \\(x^{2}\\ne2\\).",
+            "Assume \\(x=\\dfrac{p}{q}\\) with \\(p,q\\) odd and \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\), so \\(p^{2}\\) is even, but \\(p\\) is odd: contradiction.",
+            "Assume \\(x=\\dfrac{p}{q}\\) in lowest terms and \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\), so \\(p\\) is even. Therefore \\(x\\) is irrational, which contradicts the assumption."
+          ],
+          "answer": 0,
+          "hint": "Assume the OPPOSITE: \\(x=\\dfrac{p}{q}\\) in LOWEST terms with \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\). Show BOTH \\(p\\) and \\(q\\) are even (using ‘\\(n^{2}\\) even \\(\\Rightarrow n\\) even’): that contradicts ‘lowest terms’.",
+          "steps": [
+            {
+              "explain": "Assume the negation: there is a rational \\(x\\) with \\(x^{2}=2\\). Write \\(x=\\dfrac pq\\), integers \\(p,q\\), \\(q\\ne0\\), with NO common factor (lowest terms).",
+              "work": "\\(\\left(\\dfrac pq\\right)^{2}=2\\)"
+            },
+            {
+              "explain": "Clear the fraction: \\(p^{2}=2q^{2}\\). So \\(p^{2}\\) is even.",
+              "work": "\\(p^{2}=2q^{2}\\)"
+            },
+            {
+              "explain": "If \\(p\\) were odd, \\(p=2j+1\\) gives \\(p^{2}=4j^{2}+4j+1\\), which is odd. So \\(p^{2}\\) even \\(\\Rightarrow p\\) even. Write \\(p=2m\\).",
+              "work": "\\(p=2m\\)"
+            },
+            {
+              "explain": "Substitute: \\((2m)^{2}=2q^{2}\\Rightarrow4m^{2}=2q^{2}\\Rightarrow q^{2}=2m^{2}\\). So \\(q^{2}\\) is even, hence \\(q\\) is even (same argument).",
+              "work": "\\(q^{2}=2m^{2}\\Rightarrow q\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Now \\(p\\) and \\(q\\) are BOTH even, so they have the common factor \\(2\\): this contradicts ‘lowest terms’. So the assumption was false.",
+              "work": "\\(\\therefore\\ x^{2}\\ne2\\ \\text{for every rational }x\\)"
+            },
+            {
+              "explain": "Why not the others: B assumes \\(\\sqrt2\\) is irrational — that is what we are proving (circular); C assumes \\(p,q\\) are both odd, which is not how a fraction is reduced; D never reaches a contradiction (and never shows \\(q\\) is even).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by contradiction that if \\(x\\) is a rational number",
+              "note": "Assume \\(x=\\dfrac pq\\) in lowest terms and \\(x^{2}=2\\); show \\(p\\) and \\(q\\) both even."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q12d",
+          "type": "mc",
+          "stem": "Let \\(p\\) and \\(q\\) both be positive integers. Prove that there does not exist values of \\(p\\) and \\(q\\) such that \\(4p^{2}-q^{2}=25\\). Which proof is correct and complete?",
+          "difficulty": "medium",
+          "options": [
+            "\\(4p^{2}-q^{2}=(2p+q)(2p-q)=25\\). Both factors are integers and \\(2p+q>2p-q\\) (as \\(q>0\\)) and \\(2p+q>0\\), so \\(2p-q>0\\) too. The only factor pairs of \\(25\\) are \\(1\\times25\\) and \\(5\\times5\\). Since \\(2p+q\\ne2p-q\\) we need \\(2p+q=25\\), \\(2p-q=1\\). Adding: \\(4p=26\\), \\(p=\\dfrac{13}{2}\\), not an integer. (The pair \\(5\\times5\\) gives \\(q=0\\), not positive.) Contradiction.",
+            "\\(4p^{2}-q^{2}=(2p+q)(2p-q)=25\\). Since \\(25=5\\times5\\), \\(2p+q=5\\) and \\(2p-q=5\\), so \\(q=0\\), which is not positive. Contradiction.",
+            "Test \\(p=1,2,3\\) and \\(q=1,2,3\\): \\(4p^{2}-q^{2}\\) is never \\(25\\). So there are no solutions.",
+            "\\(4p^{2}\\) is even and \\(25\\) is odd, so \\(q^{2}=4p^{2}-25\\) is odd. This is a contradiction, so there are no solutions."
+          ],
+          "answer": 0,
+          "hint": "Factorise the difference of squares: \\(4p^{2}-q^{2}=(2p+q)(2p-q)\\). Because \\(p,q\\) are positive integers, the two factors are integers whose product is \\(25\\): list the factor pairs and test each.",
+          "steps": [
+            {
+              "explain": "Factorise (difference of two squares).",
+              "work": "\\((2p+q)(2p-q)=25\\)"
+            },
+            {
+              "explain": "The factors are integers with product \\(25>0\\). Since \\(2p+q>0\\), the other factor \\(2p-q\\) is positive too. Also \\(2p+q>2p-q\\) because \\(q>0\\).",
+              "work": "\\(2p+q>2p-q>0\\)"
+            },
+            {
+              "explain": "Positive factor pairs of \\(25\\): \\(1\\times25\\) and \\(5\\times5\\). Because the factors are different, only \\(1\\times25\\) works.",
+              "work": "\\(\\begin{aligned}2p+q&=25\\\\ 2p-q&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two equations: \\(4p=26\\), so \\(p=\\dfrac{13}{2}\\) — not an integer. (The pair \\(5\\times5\\) would need \\(q=0\\), but \\(q\\) is positive.) So no positive integers satisfy the equation.",
+              "work": "\\(p=\\dfrac{13}{2}\\notin\\mathbb{Z}\\ \\Rightarrow\\ \\text{contradiction}\\)"
+            },
+            {
+              "explain": "Why not the others: B ignores the pair \\(1\\times25\\); C only tests a few values (not a proof); D finds no contradiction at all: \\(q^{2}\\) odd just means \\(q\\) is odd, which is perfectly possible.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that there does not exist values of \\(p\\) and \\(q\\)",
+              "note": "\\((2p+q)(2p-q)=25\\): test ALL factor pairs of 25."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q13c",
+          "type": "mc",
+          "stem": "Prove that \\(\\log_{2}n\\) is irrational when \\(n\\) is an odd integer greater than or equal to \\(3\\). Which proof is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Suppose \\(\\log_2n=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers (positive since \\(n\\ge3\\) gives \\(\\log_2n>1\\)). Then \\(2^{\\frac ab}=n\\), so \\(2^{a}=n^{b}\\). The left side is even (\\(a\\ge1\\)). The right side is odd, since \\(n\\) is odd and every power of an odd number is odd. An even number cannot equal an odd number: contradiction. So \\(\\log_2n\\) is irrational.",
+            "Suppose \\(\\log_2n=\\dfrac{a}{b}\\). Then \\(2^{a}=n^{b}\\), so \\(a=b\\) and \\(n=2\\). But \\(n\\ge3\\), contradiction.",
+            "\\(\\log_2 3=1.58496\\ldots\\), which does not terminate or repeat, so it is irrational. The same holds for every odd \\(n\\ge3\\).",
+            "Suppose \\(\\log_2n\\) is rational. Then \\(n=2^{\\log_2n}\\) is a power of \\(2\\), so \\(n\\) is even. But \\(n\\) is odd, contradiction."
+          ],
+          "answer": 0,
+          "hint": "Assume \\(\\log_{2}n=\\dfrac ab\\) (rational, positive integers \\(a,b\\)). Rewrite as \\(2^{a}=n^{b}\\) and compare PARITY (even/odd) of both sides.",
+          "steps": [
+            {
+              "explain": "Proof by contradiction: assume \\(\\log_{2}n\\) IS rational. Since \\(n\\ge3\\), \\(\\log_2n>\\log_22=1>0\\), so we can write it as a positive fraction of integers.",
+              "work": "\\(\\log_{2}n=\\dfrac{a}{b},\\qquad a,b\\in\\mathbb{Z}^{+}\\)"
+            },
+            {
+              "explain": "Convert the logarithm: \\(\\log_2n=\\dfrac ab\\) means \\(2^{\\frac ab}=n\\). Raise both sides to the power \\(b\\) (get rid of the fraction).",
+              "work": "\\(\\begin{aligned}2^{\\frac{\\mathit{a}}{b}}&=n\\\\ 2^{\\mathit{a}}&=n^{b}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Parity: \\(a\\ge1\\) so \\(2^{a}=2\\cdot2^{a-1}\\) is EVEN.",
+              "work": "\\(2^{a}\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "\\(n\\) is odd, and a product of odd numbers is odd, so \\(n^{b}=n\\cdot n\\cdots n\\) is ODD.",
+              "work": "\\(n^{b}\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "An even number cannot equal an odd number: CONTRADICTION. So \\(\\log_2n\\) is not rational, i.e. it is irrational.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B wrongly concludes \\(a=b\\) from \\(2^{a}=n^{b}\\); C is only a decimal for one value (a calculator shows digits, it does not prove irrationality); D is false (\\(2^{\\log_2 n}=n\\) says nothing like ‘\\(n\\) is a power of 2’ unless the exponent is an integer).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\log_{2}n\\) is irrational",
+              "note": "Assume \\(\\log_2n=\\dfrac ab\\Rightarrow2^{a}=n^{b}\\): even \\(=\\) odd."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7162,6 +7550,426 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q14ai",
+          "type": "mc",
+          "stem": "Let \\(x\\) and \\(y\\) be real numbers such that \\(x\\ge0\\) and \\(y\\ge0\\). Prove that \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\). Which proof is correct?",
+          "difficulty": "easy",
+          "options": [
+            "Since \\(x,y\\ge0\\), \\(\\sqrt x\\) and \\(\\sqrt y\\) are real and \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\). Expanding: \\(x-2\\sqrt{xy}+y\\ge0\\), so \\(x+y\\ge2\\sqrt{xy}\\), i.e. \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
+            "\\((x-y)^{2}\\ge0\\Rightarrow x^{2}+y^{2}\\ge2xy\\). Dividing by \\(2\\) and taking square roots gives \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
+            "\\(\\left(\\sqrt x+\\sqrt y\\right)^{2}\\ge0\\Rightarrow x+2\\sqrt{xy}+y\\ge0\\), so \\(\\dfrac{x+y}{2}\\ge-\\sqrt{xy}\\), which proves the result.",
+            "Test \\(x=4,\\ y=9\\): \\(\\dfrac{4+9}{2}=6.5\\ge\\sqrt{36}=6\\). It holds, so it is true for all \\(x,y\\ge0\\)."
+          ],
+          "answer": 0,
+          "hint": "Start from something that is ALWAYS true — a perfect square is \\(\\ge0\\) — and rearrange. Here the right square to use is \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\) (needs \\(x,y\\ge0\\) so the square roots exist).",
+          "steps": [
+            {
+              "explain": "Because \\(x\\ge0\\) and \\(y\\ge0\\), the numbers \\(\\sqrt x\\) and \\(\\sqrt y\\) are real. A square of a real number is non-negative.",
+              "work": "\\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\)"
+            },
+            {
+              "explain": "Expand using \\(\\sqrt x\\cdot\\sqrt y=\\sqrt{xy}\\).",
+              "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
+            },
+            {
+              "explain": "Rearrange and divide by \\(2\\).",
+              "work": "\\(\\begin{aligned}x+y&\\ge2\\sqrt{xy}\\\\ \\dfrac{x+y}{2}&\\ge\\sqrt{xy}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equality holds exactly when \\(\\sqrt x=\\sqrt y\\), i.e. \\(x=y\\). Why not the others: B proves a different inequality (\\(x^{2}+y^{2}\\ge2xy\\)) and the ‘square root’ step does not follow; C uses a plus sign so the conclusion is the weaker (trivial) \\(\\ge-\\sqrt{xy}\\); D is only one example, not a proof.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\)",
+              "note": "Use \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\) (AM–GM)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14aii",
+          "type": "mc",
+          "stem": "Suppose that \\(a\\), \\(b\\), \\(c\\) are real numbers. Prove that \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\). Which proof is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\left(a^{2}-b^{2}\\right)^{2}+\\left(a^{2}-c^{2}\\right)^{2}+\\left(b^{2}-c^{2}\\right)^{2}\\ge0\\) (sum of squares). Expanding: \\(2a^{4}+2b^{4}+2c^{4}-2a^{2}b^{2}-2a^{2}c^{2}-2b^{2}c^{2}\\ge0\\). Divide by \\(2\\) and rearrange.",
+            "\\(\\left(a^{2}+b^{2}+c^{2}\\right)^{2}\\ge0\\). Expanding gives \\(a^{4}+b^{4}+c^{4}+2\\left(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\right)\\ge0\\), and the result follows.",
+            "Test \\(a=b=c=1\\): \\(3\\ge3\\). It holds, so it is true for all real \\(a,b,c\\).",
+            "\\((a-b)^{2}+(b-c)^{2}+(a-c)^{2}\\ge0\\) gives \\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\). Squaring both sides gives \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}\\)."
+          ],
+          "answer": 0,
+          "hint": "Look for squares of DIFFERENCES that, when added, produce all the terms. Use \\(p=a^{2},\\ q=b^{2},\\ r=c^{2}\\): show \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) by summing \\((p-q)^{2},(p-r)^{2},(q-r)^{2}\\).",
+          "steps": [
+            {
+              "explain": "Each square of a real number is \\(\\ge0\\), so their sum is too.",
+              "work": "\\(\\left(a^{2}-b^{2}\\right)^{2}+\\left(a^{2}-c^{2}\\right)^{2}+\\left(b^{2}-c^{2}\\right)^{2}\\ge0\\)"
+            },
+            {
+              "explain": "Expand each square: \\((a^{2}-b^{2})^{2}=a^{4}-2a^{2}b^{2}+b^{4}\\), and similarly for the others. Add; each fourth power appears twice and each cross term \\(-2(\\dots)\\) once.",
+              "work": "\\(2a^{4}+2b^{4}+2c^{4}-2a^{2}b^{2}-2a^{2}c^{2}-2b^{2}c^{2}\\ge0\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) and move the cross terms to the right.",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B expands a square but the result (\\(\\ge0\\)) is true trivially and does not give the inequality; C is one example; D squares an inequality (you cannot square both sides of \\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\) and get these terms — \\((ab+bc+ca)^{2}\\ne a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)",
+              "note": "Sum of squares of differences: \\((a^{2}-b^{2})^{2}+\\dots\\ge0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14aiii",
+          "type": "mc",
+          "stem": "Suppose that \\(a,b,c\\) are real numbers. Show that \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Apply the result of part (ii) in the form \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) with \\(p=ab,\\ q=ac,\\ r=bc\\). Then \\(p^{2}+q^{2}+r^{2}=a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\) and \\(pq+pr+qr=a^{2}bc+ab^{2}c+abc^{2}\\).",
+            "Apply part (ii) with \\(a,b,c\\) replaced by \\(a^{2},b^{2},c^{2}\\). This gives \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\), which is the required statement.",
+            "Apply part (ii) with \\(p=a,\\ q=b,\\ r=c\\) to get \\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\) and multiply by \\(abc\\).",
+            "Take \\(p=a^{2},\\ q=b^{2},\\ r=c^{2}\\): then \\(pq+pr+qr=a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\), which is the right-hand side."
+          ],
+          "answer": 0,
+          "hint": "The inequality has the shape \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) (squares on the left, products on the right). Find \\(p,q,r\\) so that \\(p^{2},q^{2},r^{2}\\) are the three terms on the LEFT.",
+          "steps": [
+            {
+              "explain": "Part (ii) (written with \\(p=a^{2}\\) etc.) is the same as: for any real \\(p,q,r\\): \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) (sum of squares of differences \\(\\ge0\\)).",
+              "work": "\\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\)"
+            },
+            {
+              "explain": "The LEFT side needed is \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}=(ab)^{2}+(ac)^{2}+(bc)^{2}\\). So choose \\(p=ab,\\ q=ac,\\ r=bc\\).",
+              "work": "\\(p=ab,\\quad q=ac,\\quad r=bc\\)"
+            },
+            {
+              "explain": "Compute the products on the RIGHT: \\(pq=ab\\cdot ac=a^{2}bc\\); \\(pr=ab\\cdot bc=ab^{2}c\\); \\(qr=ac\\cdot bc=abc^{2}\\).",
+              "work": "\\(\\begin{aligned}pq&=\\mathit{a}^{2}bc\\\\ pr&=b^{2}ac\\\\ qr&=c^{2}ab\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\).",
+              "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
+            },
+            {
+              "explain": "Why not the others: B just restates part (ii) (it has \\(a^{4}\\), not the product terms); C multiplies a wrong inequality by \\(abc\\) (the sign of \\(abc\\) is unknown); D substitutes into the wrong side.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)",
+              "note": "Reuse part (ii) with \\(p=ab,\\ q=ac,\\ r=bc\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14aiv",
+          "type": "mc",
+          "stem": "Deduce that if \\(a+b+c=d\\), then \\(a^{4}+b^{4}+c^{4}\\ge abcd\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\) by (ii), and \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\) by (iii). Now \\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)=abcd\\). Hence \\(a^{4}+b^{4}+c^{4}\\ge abcd\\).",
+            "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\) directly by (iii), and \\(a^{2}bc+b^{2}ac+c^{2}ab=abc\\cdot abc=a^{2}b^{2}c^{2}\\), so the result follows.",
+            "By (iii), \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge abc(a+b+c)\\). Since \\(d=a+b+c\\), \\(abcd\\le a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\); this is the required inequality \\(a^{4}+b^{4}+c^{4}\\ge abcd\\).",
+            "Substitute \\(d=a+b+c\\) into the left side: \\(a^{4}+b^{4}+c^{4}=(a+b+c)^{4}\\ge abcd\\)."
+          ],
+          "answer": 0,
+          "hint": "Chain the two earlier results: \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+\\dots\\ \\ge\\ a^{2}bc+\\dots\\). Then FACTOR the last expression: \\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)\\).",
+          "steps": [
+            {
+              "explain": "Part (ii): \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Part (iii): \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\). Chain them (transitivity).",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
+            },
+            {
+              "explain": "Factor the common \\(abc\\) from the last expression: \\(a^{2}bc=abc\\cdot a,\\ b^{2}ac=abc\\cdot b,\\ c^{2}ab=abc\\cdot c\\).",
+              "work": "\\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)\\)"
+            },
+            {
+              "explain": "Use \\(a+b+c=d\\).",
+              "work": "\\(\\begin{aligned}abc(\\mathit{a}+b+c)&=abc\\cdot d=abcd\\\\ \\therefore\\ \\mathit{a}^{4}+b^{4}+c^{4}&\\ge abcd\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B mis-factorises (the sum is \\(abc(a+b+c)\\), not \\(abc\\cdot abc\\)); C only gives the middle inequality; D is false (\\((a+b+c)^{4}\\ne a^{4}+b^{4}+c^{4}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "if \\(a+b+c=d\\)",
+              "note": "Chain (ii) and (iii); factor \\(abc(a+b+c)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q15ai",
+          "type": "mc",
+          "stem": "Solve \\(x^{2}>2x+1\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(x<1-\\sqrt2\\) or \\(x>1+\\sqrt2\\)",
+            "\\(1-\\sqrt2<x<1+\\sqrt2\\)",
+            "\\(x<-1\\) or \\(x>1\\)",
+            "\\(x>1+\\sqrt2\\)"
+          ],
+          "answer": 0,
+          "hint": "Bring everything to one side: \\(x^{2}-2x-1>0\\). Find the roots with the quadratic formula, then use the graph of the upward parabola: it is POSITIVE outside the roots.",
+          "steps": [
+            {
+              "explain": "Rearrange so one side is \\(0\\).",
+              "work": "\\(x^{2}-2x-1>0\\)"
+            },
+            {
+              "explain": "Roots of \\(x^{2}-2x-1=0\\) by the quadratic formula (\\(a=1,\\ b=-2,\\ c=-1\\)).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{2\\pm\\sqrt{(-2)^{2}-4(1)(-1)}}{2}=\\dfrac{2\\pm\\sqrt8}{2}\\\\ &=\\dfrac{2\\pm2\\sqrt2}{2}=1\\pm\\sqrt2\\end{aligned}\\)"
+            },
+            {
+              "explain": "The parabola \\(y=x^{2}-2x-1\\) opens UPWARD (coefficient of \\(x^{2}\\) is positive), so it is above the \\(x\\)-axis (\\(>0\\)) OUTSIDE the two roots \\(1-\\sqrt2\\approx-0.41\\) and \\(1+\\sqrt2\\approx2.41\\).",
+              "work": "\\(x<1-\\sqrt2\\quad\\text{or}\\quad x>1+\\sqrt2\\)"
+            },
+            {
+              "explain": "Check: \\(x=0\\) (between the roots): \\(0>1\\) false ✓ (not a solution). \\(x=3\\): \\(9>7\\) true ✓. B is the solution of \\(x^{2}<2x+1\\); C is for \\(x^{2}>1\\); D forgets the left branch (\\(x=-1\\): \\(1>-1\\) is true).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve \\(x^{2}>2x+1\\)",
+              "note": "Roots \\(1\\pm\\sqrt2\\); upward parabola \\(>0\\) OUTSIDE the roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q6",
+          "type": "mc",
+          "stem": "Which of the following statements about inequality proofs is true?",
+          "difficulty": "medium",
+          "options": [
+            "If \\(a>b\\) and \\(c>d\\), then \\(a+c>b+d\\).",
+            "If \\(a>b\\) and \\(c>d\\), then \\(a-c>b-d\\).",
+            "If \\(a>b\\) and \\(c>d\\), then \\(ac>bd\\).",
+            "If \\(a>b\\) and \\(c>d\\), then \\(\\dfrac{a}{c}>\\dfrac{b}{d}\\)."
+          ],
+          "answer": 0,
+          "hint": "You may ADD inequalities pointing the same way, but you may NOT subtract, multiply or divide them in general. Test each false option with a small counter-example (e.g. negative numbers).",
+          "steps": [
+            {
+              "explain": "(A) Add the two inequalities: \\(a>b\\) and \\(c>d\\). Adding the left sides and right sides keeps the direction. TRUE.",
+              "work": "\\(\\begin{aligned}\\mathit{a}-b&>0\\quad\\text{and}\\quad c-d>0\\\\ \\Rightarrow(\\mathit{a}+c)-(b+d)&=(\\mathit{a}-b)+(c-d)>0\\end{aligned}\\)"
+            },
+            {
+              "explain": "(B) Subtracting reverses the effect. Counter-example \\(a=5,b=1,c=4,d=0\\): \\(a-c=1\\) and \\(b-d=1\\): not \\(>\\). (Or \\(c=10,d=0\\): \\(a-c=-5<1=b-d\\).)",
+              "work": "\\(a=5,\\ b=1,\\ c=10,\\ d=0:\\ -5>1\\ \\text{is false}\\)"
+            },
+            {
+              "explain": "(C) Multiplying needs positive numbers. Counter-example \\(a=-1,b=-2,c=-3,d=-4\\): \\(ac=3\\) and \\(bd=8\\), so \\(3>8\\) is false.",
+              "work": "\\(a=-1,\\ b=-2,\\ c=-3,\\ d=-4:\\ ac=3<8=bd\\)"
+            },
+            {
+              "explain": "(D) Dividing also fails. Counter-example \\(a=2,b=1,c=3,d=1\\): \\(\\dfrac ac=\\dfrac23\\) and \\(\\dfrac bd=1\\), so \\(\\dfrac23>1\\) is false.",
+              "work": "\\(\\dfrac{2}{3}>1\\ \\text{is false}\\)"
+            },
+            {
+              "explain": "Only (A) is always true.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "inequality proofs",
+              "note": "Add yes; subtract, multiply, divide need care (counter-examples)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q12ei",
+          "type": "mc",
+          "stem": "Consider the inequality \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) where \\(x\\) and \\(y\\) are non-negative. By writing down and using a contradiction, prove the inequality. Which proof is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Suppose, for contradiction, that \\(\\dfrac{x+y}{2}<\\sqrt{xy}\\). Both sides are \\(\\ge0\\) so we may square: \\(\\dfrac{(x+y)^{2}}{4}<xy\\), i.e. \\((x+y)^{2}<4xy\\), i.e. \\(x^{2}-2xy+y^{2}<0\\), i.e. \\((x-y)^{2}<0\\). But a real square is never negative: contradiction. Hence \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
+            "Suppose, for contradiction, that \\(\\dfrac{x+y}{2}>\\sqrt{xy}\\). Squaring gives \\((x-y)^{2}>0\\), which is true for \\(x\\ne y\\). So there is no contradiction and the inequality holds.",
+            "Suppose, for contradiction, that \\(\\dfrac{x+y}{2}<\\sqrt{xy}\\). Squaring gives \\((x+y)^{2}<4xy\\), so \\(x^{2}+y^{2}<2xy\\). This contradicts \\(x^{2}+y^{2}\\ge0\\).",
+            "Suppose \\(x=y\\). Then \\(\\dfrac{x+y}{2}=x=\\sqrt{xy}\\), so equality holds. The statement is therefore true for all \\(x,y\\)."
+          ],
+          "answer": 0,
+          "hint": "To prove ‘\\(P\\ge Q\\)’ by contradiction, ASSUME the negation: \\(P<Q\\). Square both sides (legitimate because both sides are non-negative) and rearrange until you reach something impossible, like \\((x-y)^{2}<0\\).",
+          "steps": [
+            {
+              "explain": "The negation of ‘\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\)’ is ‘\\(\\dfrac{x+y}{2}<\\sqrt{xy}\\)’. ASSUME this is true for some non-negative \\(x,y\\).",
+              "work": "\\(\\dfrac{x+y}{2}<\\sqrt{xy}\\)"
+            },
+            {
+              "explain": "Both sides are non-negative (\\(x,y\\ge0\\)), so squaring keeps the inequality.",
+              "work": "\\(\\dfrac{(x+y)^{2}}{4}<xy\\ \\Rightarrow\\ (x+y)^{2}<4xy\\)"
+            },
+            {
+              "explain": "Expand and collect.",
+              "work": "\\(\\begin{aligned}x^{2}+2xy+y^{2}&<4xy\\\\ x^{2}-2xy+y^{2}&<0\\\\ (x-y)^{2}&<0\\end{aligned}\\)"
+            },
+            {
+              "explain": "A square of a real number cannot be negative: CONTRADICTION. So the assumption is false and \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) is true.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B assumes the wrong negation (\\(>\\) instead of \\(<\\)) and reaches no contradiction; C reaches \\(x^{2}+y^{2}<2xy\\) correctly but then claims a contradiction with \\(x^{2}+y^{2}\\ge0\\), which is not one (\\(2xy\\ge0\\) is not negative): the real contradiction is \\(x^{2}+y^{2}\\ge2xy\\), i.e. \\((x-y)^{2}\\ge0\\); D checks one case only.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By writing down and using a contradiction",
+              "note": "Assume the negation \\(\\dfrac{x+y}{2}<\\sqrt{xy}\\); square; reach \\((x-y)^{2}<0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q12eii",
+          "type": "mc",
+          "stem": "Consider the inequality \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) where \\(x\\) and \\(y\\) are non-negative. A rectangle has dimensions \\(x\\) and \\(y\\). Given that the rectangle has perimeter \\(P\\), and area \\(A\\), use the inequality to show that \\(P^{2}\\ge16A\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(P=2(x+y)\\) and \\(A=xy\\). So \\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\ge\\sqrt{xy}=\\sqrt{A}\\). Both sides are non-negative, so squaring: \\(\\dfrac{P^{2}}{16}\\ge A\\), i.e. \\(P^{2}\\ge16A\\).",
+            "\\(P=x+y\\) and \\(A=xy\\). So \\(\\dfrac{P}{2}=\\dfrac{x+y}{2}\\ge\\sqrt{xy}=\\sqrt{A}\\); squaring gives \\(P^{2}\\ge4A\\).",
+            "\\(P=2(x+y)\\) and \\(A=xy\\). So \\(P=4\\cdot\\dfrac{x+y}{2}\\ge4\\sqrt{xy}=4\\sqrt A\\), so \\(P\\ge4\\sqrt A\\) and hence \\(P^{2}\\ge4A\\).",
+            "\\(P=2(x+y)\\) and \\(A=xy\\). So \\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\le\\sqrt{xy}=\\sqrt A\\); squaring gives \\(P^{2}\\le16A\\)."
+          ],
+          "answer": 0,
+          "hint": "Write \\(P\\) and \\(A\\) in terms of \\(x\\) and \\(y\\): \\(P=2(x+y)\\), \\(A=xy\\). Then relate \\(\\dfrac{x+y}{2}\\) to \\(P\\): \\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\). Use the inequality and square both sides.",
+          "steps": [
+            {
+              "explain": "Perimeter and area of an \\(x\\) by \\(y\\) rectangle.",
+              "work": "\\(\\begin{aligned}P&=2(x+y)\\\\ \\mathit{A}&=xy\\end{aligned}\\)"
+            },
+            {
+              "explain": "Express the left side of the inequality using \\(P\\): \\(\\dfrac{P}{4}=\\dfrac{2(x+y)}{4}=\\dfrac{x+y}{2}\\). And \\(\\sqrt{xy}=\\sqrt A\\).",
+              "work": "\\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\ge\\sqrt{xy}=\\sqrt{A}\\)"
+            },
+            {
+              "explain": "Both sides are non-negative (lengths), so square both sides.",
+              "work": "\\(\\dfrac{P^{2}}{16}\\ge A\\)"
+            },
+            {
+              "explain": "Multiply by \\(16\\).",
+              "work": "\\(P^{2}\\ge16A\\)"
+            },
+            {
+              "explain": "Check with a square \\(x=y=1\\): \\(P=4\\), \\(A=1\\): \\(16\\ge16\\) ✓ (equality). With \\(x=1,y=4\\): \\(P=10\\), \\(A=4\\): \\(100\\ge64\\) ✓. Why not the others: B and C mis-write the perimeter or square \\(4\\sqrt A\\) wrongly (\\((4\\sqrt A)^{2}=16A\\), not \\(4A\\)); D reverses the inequality.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "use the inequality to show that \\(P^{2}\\ge16A\\)",
+              "note": "\\(\\dfrac P4=\\dfrac{x+y}{2}\\ge\\sqrt{xy}=\\sqrt A\\); then square."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9299,6 +10107,176 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q15aii",
+          "type": "mc",
+          "stem": "Prove by mathematical induction that \\(2^{n}>n^{2}\\) for all integers \\(n\\ge5\\). Which proof is correct and complete?",
+          "difficulty": "hard",
+          "options": [
+            "BASE CASE \\(n=5\\): \\(2^{5}=32>25=5^{2}\\) ✓. ASSUME \\(2^{k}>k^{2}\\) for some integer \\(k\\ge5\\). Then \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\). By part (i), for \\(k\\ge5\\) we have \\(k^{2}>2k+1\\), so \\(2k^{2}=k^{2}+k^{2}>k^{2}+2k+1=(k+1)^{2}\\). Hence \\(2^{k+1}>(k+1)^{2}\\). True for \\(n=5\\) and true for \\(k+1\\) whenever true for \\(k\\): by induction true for all \\(n\\ge5\\).",
+            "BASE CASE \\(n=1\\): \\(2^{1}=2>1\\) ✓. ASSUME \\(2^{k}>k^{2}\\). Then \\(2^{k+1}=2\\cdot2^{k}>2k^{2}>(k+1)^{2}\\). By induction true for all \\(n\\ge5\\).",
+            "BASE CASE \\(n=5\\): \\(2^{5}=32>25\\) ✓. ASSUME \\(2^{k}>k^{2}\\). Then \\(2^{k+1}=2^{k}+2^{k}>k^{2}+k^{2}=2k^{2}\\). So \\(2^{k+1}>(k+1)^{2}\\). By induction true for all \\(n\\ge5\\).",
+            "BASE CASE \\(n=5\\): \\(32>25\\) ✓. ASSUME it is true for \\(n=k+1\\), then show it is true for \\(n=k\\): \\(2^{k}>k^{2}\\)."
+          ],
+          "answer": 0,
+          "hint": "Induction needs a BASE CASE (here \\(n=5\\)), an ASSUMPTION for \\(n=k\\) (\\(k\\ge5\\)), and a STEP showing \\(n=k+1\\). In the step: \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\), then compare \\(2k^{2}\\) with \\((k+1)^{2}\\) using part (i).",
+          "steps": [
+            {
+              "explain": "BASE CASE \\(n=5\\): compare both sides.",
+              "work": "\\(2^{5}=32>25=5^{2}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "ASSUMPTION: for some integer \\(k\\ge5\\), \\(2^{k}>k^{2}\\).",
+              "work": "\\(2^{k}>k^{2}\\quad(k\\ge5)\\)"
+            },
+            {
+              "explain": "STEP: prove \\(2^{k+1}>(k+1)^{2}\\). Start with \\(2^{k+1}=2\\cdot2^{k}\\) and use the assumption.",
+              "work": "\\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\)"
+            },
+            {
+              "explain": "Compare \\(2k^{2}\\) with \\((k+1)^{2}=k^{2}+2k+1\\). By part (i), \\(x^{2}>2x+1\\) for \\(x>1+\\sqrt2\\approx2.41\\), and \\(k\\ge5\\) is certainly in this range, so \\(k^{2}>2k+1\\).",
+              "work": "\\(\\begin{aligned}2k^{2}&=k^{2}+k^{2}>k^{2}+(2k+1)\\\\ &=(k+1)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Hence \\(2^{k+1}>2k^{2}>(k+1)^{2}\\). If true for \\(n=k\\), it is true for \\(n=k+1\\). With the base case, true for all integers \\(n\\ge5\\) by induction.",
+              "work": "\\(2^{k+1}>(k+1)^{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses a base case \\(n=1\\) (the claim is false for \\(n=2,3,4\\): \\(2^{4}=16=4^{2}\\)), and skips why \\(2k^{2}>(k+1)^{2}\\); C claims \\(2k^{2}>(k+1)^{2}\\) without justification (it is false for small \\(k\\)); D proves the converse of the induction step.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by mathematical induction that \\(2^{n}>n^{2}\\) for all integers \\(n\\ge5\\)",
+              "note": "Base \\(n=5\\); \\(2^{k+1}>2k^{2}\\); show \\(2k^{2}>(k+1)^{2}\\) using part (i)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16bi",
+          "type": "mc",
+          "stem": "A sequence is defined by the recursive formula \\(T_{n}=\\dfrac{2n+1}{2n-3}\\times T_{n-1}\\) where \\(T_{1}=3\\) and \\(n>1\\). Use mathematical induction to prove that \\(T_{n}=4n^{2}-1\\). Which proof is correct and complete?",
+          "difficulty": "medium",
+          "options": [
+            "BASE CASE \\(n=1\\): \\(4(1)^{2}-1=3=T_{1}\\) ✓. ASSUME \\(T_{k}=4k^{2}-1\\) for some \\(k\\ge1\\). Then \\(T_{k+1}=\\dfrac{2(k+1)+1}{2(k+1)-3}T_{k}=\\dfrac{2k+3}{2k-1}\\left(4k^{2}-1\\right)=\\dfrac{2k+3}{2k-1}(2k-1)(2k+1)=(2k+3)(2k+1)=4k^{2}+8k+3=4(k+1)^{2}-1\\). True for \\(n=1\\) and for \\(k+1\\) whenever true for \\(k\\): true for all \\(n\\ge1\\).",
+            "BASE CASE \\(n=1\\): \\(T_{1}=3\\) ✓. ASSUME \\(T_{k}=4k^{2}-1\\). Then \\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\left(4k^{2}-1\\right)=\\dfrac{2k+3}{2k-1}\\times4k^{2}-1=4(k+1)^{2}-1\\).",
+            "BASE CASE \\(n=1\\): \\(T_{1}=3\\) ✓. ASSUME the formula is true for \\(n=k+1\\), i.e. \\(T_{k+1}=4(k+1)^{2}-1\\). Then use the recursion to show \\(T_{k}=4k^{2}-1\\).",
+            "Check \\(n=2,3,4\\): \\(T_{2}=\\dfrac{5}{1}\\cdot3=15=4(4)-1\\), \\(T_{3}=\\dfrac{7}{3}\\cdot15=35=4(9)-1\\), \\(T_{4}=\\dfrac{9}{5}\\cdot35=63=4(16)-1\\). It holds each time, so the formula is true."
+          ],
+          "answer": 0,
+          "hint": "Induction: BASE CASE \\(n=1\\); ASSUMPTION for \\(n=k\\); STEP for \\(n=k+1\\) using the recursion. In the step, write \\(4k^{2}-1=(2k-1)(2k+1)\\) (difference of squares) so the factor \\((2k-1)\\) CANCELS.",
+          "steps": [
+            {
+              "explain": "BASE CASE: \\(n=1\\). The formula gives \\(4(1)^{2}-1=3\\), which equals the given \\(T_{1}=3\\).",
+              "work": "\\(4(1)^{2}-1=3=T_{1}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "ASSUMPTION: for some integer \\(k\\ge1\\), \\(T_{k}=4k^{2}-1\\).",
+              "work": "\\(T_{k}=4k^{2}-1\\)"
+            },
+            {
+              "explain": "STEP: prove \\(T_{k+1}=4(k+1)^{2}-1\\). By the recursion with \\(n=k+1\\): \\(\\dfrac{2(k+1)+1}{2(k+1)-3}=\\dfrac{2k+3}{2k-1}\\). Use the assumption.",
+              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\times T_{k}=\\dfrac{2k+3}{2k-1}\\left(4k^{2}-1\\right)\\)"
+            },
+            {
+              "explain": "Factorise \\(4k^{2}-1=(2k-1)(2k+1)\\): the factor \\((2k-1)\\) cancels.",
+              "work": "\\(\\begin{aligned}T_{k+1}&=\\dfrac{2k+3}{2k-1}\\cdot(2k-1)(2k+1)\\\\ &=(2k+3)(2k+1)=4k^{2}+8k+3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare with \\(4(k+1)^{2}-1=4k^{2}+8k+4-1=4k^{2}+8k+3\\) ✓ equal.",
+              "work": "\\(T_{k+1}=4(k+1)^{2}-1\\)"
+            },
+            {
+              "explain": "Conclusion: true for \\(n=1\\), and if true for \\(n=k\\) then true for \\(n=k+1\\); by mathematical induction \\(T_n=4n^{2}-1\\) for all \\(n\\ge1\\). Why not the others: B drops brackets (\\(\\dfrac{2k+3}{2k-1}\\times4k^{2}-1\\ne\\dfrac{2k+3}{2k-1}(4k^2-1)\\)); C assumes what has to be proved; D checks examples only.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction to prove that \\(T_{n}=4n^{2}-1\\)",
+              "note": "Base \\(n=1\\); step: \\(4k^{2}-1=(2k-1)(2k+1)\\) cancels with the denominator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16bii",
+          "type": "mc",
+          "stem": "A sequence is defined by the recursive formula \\(T_{n}=\\dfrac{2n+1}{2n-3}\\times T_{n-1}\\) where \\(T_{1}=3\\) and \\(n>1\\). It is proved that \\(T_{n}=4n^{2}-1\\). You are given \\(\\displaystyle\\sum_{r=1}^{n}r^{2}=\\dfrac{n(n+1)(2n+1)}{6}\\) (you don't need to prove it). Using it, or otherwise, find a factorised expression for the sum of the first \\(n\\) terms of \\(T_{n}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{n\\left(4n^{2}+6n-1\\right)}{3}\\)",
+            "\\(\\dfrac{n(n+1)(2n+1)}{6}-n\\)",
+            "\\(\\dfrac{2n(n+1)(2n+1)}{3}\\)",
+            "\\(\\dfrac{n\\left(4n^{2}+6n+1\\right)}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\displaystyle S_n=\\sum_{r=1}^{n}\\left(4r^{2}-1\\right)=4\\sum r^{2}-\\sum1\\). The sum of a constant \\(1\\) added \\(n\\) times is \\(n\\). Then take out a common factor \\(n\\) and put over a common denominator.",
+          "steps": [
+            {
+              "explain": "Write the sum and split it using the linearity of \\(\\sum\\).",
+              "work": "\\(S_n=\\displaystyle\\sum_{r=1}^{n}\\left(4r^{2}-1\\right)=4\\sum_{r=1}^{n}r^{2}-\\sum_{r=1}^{n}1\\)"
+            },
+            {
+              "explain": "Substitute the given formula, and \\(\\displaystyle\\sum_{r=1}^{n}1=n\\) (the number \\(1\\) added \\(n\\) times).",
+              "work": "\\(S_n=4\\cdot\\dfrac{n(n+1)(2n+1)}{6}-n=\\dfrac{2n(n+1)(2n+1)}{3}-n\\)"
+            },
+            {
+              "explain": "Common denominator \\(3\\): write \\(n=\\dfrac{3n}{3}\\). Then factor out \\(n\\).",
+              "work": "\\(S_n=\\dfrac{2n(n+1)(2n+1)-3n}{3}=\\dfrac{n\\left[2(n+1)(2n+1)-3\\right]}{3}\\)"
+            },
+            {
+              "explain": "Expand \\(2(n+1)(2n+1)=2\\left(2n^{2}+3n+1\\right)=4n^{2}+6n+2\\), then subtract \\(3\\).",
+              "work": "\\(\\begin{aligned}S_n&=\\dfrac{n\\left(4n^{2}+6n+2-3\\right)}{3}\\\\ &=\\dfrac{n\\left(4n^{2}+6n-1\\right)}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check \\(n=2\\): \\(T_1+T_2=3+15=18\\). Formula: \\(\\dfrac{2(16+12-1)}{3}=\\dfrac{2\\times27}{3}=18\\) ✓. Why not the others: B is not simplified/factorised (and has the wrong coefficient \\(1\\) instead of \\(4\\)); C forgets to subtract the \\(-1\\) terms; D has \\(+1\\) instead of \\(-1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find a factorised expression for the sum of the first \\(n\\) terms",
+              "note": "\\(4\\sum r^{2}-n\\); common denominator 3; factor \\(n\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10537,6 +11515,176 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q10",
+          "type": "mc",
+          "stem": "Without evaluating the integrals, which one of the following integrals is greater than zero?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\displaystyle\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{x}{2+\\cos x}\\,dx\\)",
+            "\\(\\displaystyle\\int_{-\\pi}^{\\pi}x^{3}\\sin x\\,dx\\)",
+            "\\(\\displaystyle\\int_{-1}^{1}\\left(e^{-x^{2}}-1\\right)dx\\)",
+            "\\(\\displaystyle\\int_{-2}^{2}\\tan^{-1}\\left(x^{3}\\right)dx\\)"
+          ],
+          "answer": 1,
+          "hint": "Over a symmetric interval \\([-a,a]\\): an ODD function integrates to \\(0\\); an EVEN function gives twice the integral over \\([0,a]\\), whose sign comes from the sign of the integrand.",
+          "steps": [
+            {
+              "explain": "Test (A): \\(f(x)=\\dfrac{x}{2+\\cos x}\\). \\(f(-x)=\\dfrac{-x}{2+\\cos x}=-f(x)\\): ODD. Symmetric interval, so the integral is \\(0\\), not \\(>0\\).",
+              "work": "\\(\\displaystyle\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\dfrac{x}{2+\\cos x}dx=0\\)"
+            },
+            {
+              "explain": "Test (D): \\(\\tan^{-1}\\left((-x)^{3}\\right)=\\tan^{-1}(-x^{3})=-\\tan^{-1}(x^{3})\\): ODD, integral \\(=0\\).",
+              "work": "\\(\\displaystyle\\int_{-2}^{2}\\tan^{-1}(x^{3})dx=0\\)"
+            },
+            {
+              "explain": "Test (C): \\(e^{-x^{2}}\\le1\\) for all \\(x\\) (since \\(-x^{2}\\le0\\)), so \\(e^{-x^{2}}-1\\le0\\), with strict inequality except at \\(x=0\\). The integral is NEGATIVE.",
+              "work": "\\(e^{-x^{2}}-1\\le0\\ \\Rightarrow\\ \\displaystyle\\int_{-1}^{1}(e^{-x^{2}}-1)dx<0\\)"
+            },
+            {
+              "explain": "Test (B): \\(g(x)=x^{3}\\sin x\\). \\(g(-x)=(-x)^{3}\\sin(-x)=(-x^{3})(-\\sin x)=x^{3}\\sin x=g(x)\\): EVEN, so \\(\\displaystyle\\int_{-\\pi}^{\\pi}g=2\\int_{0}^{\\pi}x^{3}\\sin x\\,dx\\).",
+              "work": "\\(\\displaystyle\\int_{-\\pi}^{\\pi}x^{3}\\sin x\\,dx=2\\int_{0}^{\\pi}x^{3}\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "On \\((0,\\pi)\\): \\(x^{3}>0\\) and \\(\\sin x>0\\), so \\(x^{3}\\sin x>0\\). The integral of a positive function is positive: B \\(>0\\).",
+              "work": "\\(2\\displaystyle\\int_{0}^{\\pi}x^{3}\\sin x\\,dx>0\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Without evaluating",
+              "note": "Use symmetry: odd \\(\\Rightarrow0\\); even \\(\\Rightarrow\\) sign of the integrand."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14ci",
+          "type": "mc",
+          "stem": "Prove that \\(1-x\\le e^{-x}\\) for \\(x\\ge0\\). Which proof is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f(0)=0\\) and \\(f'(x)=1-e^{-x}\\ge0\\) for \\(x\\ge0\\) (since \\(e^{-x}\\le1\\)). So \\(f\\) is non-decreasing on \\(x\\ge0\\) and \\(f(x)\\ge f(0)=0\\), i.e. \\(e^{-x}\\ge1-x\\).",
+            "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f(0)=0\\) and \\(f'(0)=1-e^{0}=0\\). Since \\(f(0)=0\\) and the gradient is \\(0\\) there, \\(f(x)\\ge0\\) for \\(x\\ge0\\).",
+            "Test \\(x=0\\): \\(1-0=1=e^{0}\\). Test \\(x=1\\): \\(0\\le e^{-1}\\). It holds for these values, so it holds for all \\(x\\ge0\\).",
+            "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f'(x)=e^{-x}+1>0\\) for all \\(x\\), so \\(f\\) is increasing and \\(f(x)\\ge f(0)=0\\)."
+          ],
+          "answer": 0,
+          "hint": "Define \\(f(x)=e^{-x}-(1-x)\\). Show \\(f(0)=0\\) and that \\(f\\) is increasing for \\(x\\ge0\\) (look at the sign of \\(f'(x)\\)).",
+          "steps": [
+            {
+              "explain": "Define the difference function \\(f(x)=e^{-x}-(1-x)=e^{-x}-1+x\\). We must show \\(f(x)\\ge0\\) for \\(x\\ge0\\).",
+              "work": "\\(f(x)=e^{-x}-1+x\\)"
+            },
+            {
+              "explain": "Value at the start: \\(f(0)=e^{0}-1+0=0\\).",
+              "work": "\\(f(0)=0\\)"
+            },
+            {
+              "explain": "Differentiate: \\(\\dfrac{d}{dx}e^{-x}=-e^{-x}\\).",
+              "work": "\\(f'(x)=-e^{-x}+1=1-e^{-x}\\)"
+            },
+            {
+              "explain": "For \\(x\\ge0\\): \\(-x\\le0\\), so \\(e^{-x}\\le e^{0}=1\\) and \\(f'(x)=1-e^{-x}\\ge0\\). So \\(f\\) is non-decreasing on \\([0,\\infty)\\).",
+              "work": "\\(f'(x)\\ge0\\ \\text{for}\\ x\\ge0\\)"
+            },
+            {
+              "explain": "A non-decreasing function starting at \\(f(0)=0\\) stays \\(\\ge0\\): \\(f(x)\\ge0\\Rightarrow e^{-x}-1+x\\ge0\\Rightarrow1-x\\le e^{-x}\\).",
+              "work": "\\(1-x\\le e^{-x}\\)"
+            },
+            {
+              "explain": "Why not the others: B only uses \\(f'(0)=0\\), which says nothing about the SIGN of \\(f'(x)\\) for \\(x>0\\) (you must show \\(f\\) is non-decreasing on the whole interval); C is only checking values; D has the wrong derivative (\\(+e^{-x}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(1-x\\le e^{-x}\\) for \\(x\\ge0\\)",
+              "note": "\\(f(x)=e^{-x}-1+x\\): \\(f(0)=0\\), \\(f'(x)\\ge0\\) for \\(x\\ge0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14cii",
+          "type": "mc",
+          "stem": "\\(X_{1},X_{2},X_{3},\\dots,X_{n}\\) are independent Bernoulli random variables with parameters \\(p_{1},p_{2},p_{3},\\dots,p_{n}\\) respectively. The random variable \\(T\\) is given by \\(T=X_{1}+X_{2}+X_{3}+\\dots+X_{n}\\) and \\(E(T)=\\mu\\) denotes the mean of \\(T\\). Prove that \\(P(T=0)\\le e^{-\\mu}\\). Which proof is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(T=0\\) means every \\(X_i=0\\). By independence \\(P(T=0)=\\prod_{i=1}^{n}(1-p_i)\\). By part (i), \\(1-p_i\\le e^{-p_i}\\) and every factor is non-negative, so \\(\\prod(1-p_i)\\le\\prod e^{-p_i}=e^{-(p_1+\\dots+p_n)}=e^{-\\mu}\\), since \\(E(T)=\\sum p_i=\\mu\\).",
+            "\\(P(T=0)=\\sum_{i=1}^{n}(1-p_i)\\) (add the probabilities). By part (i) each term \\(1-p_i\\le e^{-p_i}\\), so the sum is \\(\\le\\sum e^{-p_i}=e^{-\\mu}\\).",
+            "\\(P(T=0)=\\prod_{i=1}^{n}p_i\\). By part (i), \\(p_i\\le e^{-p_i}\\) hence \\(\\prod p_i\\le e^{-\\mu}\\).",
+            "\\(P(T=0)=\\prod_{i=1}^{n}(1-p_i)\\) and by part (i) \\(1-p_i\\ge e^{-p_i}\\), so \\(P(T=0)\\ge e^{-\\mu}\\)."
+          ],
+          "answer": 0,
+          "hint": "\\(T\\) is a sum of non-negative values (each \\(X_i\\) is 0 or 1), so \\(T=0\\) only if EVERY \\(X_i=0\\). Independence turns the probability of ‘all zero’ into a PRODUCT. Then use part (i) with \\(x=p_i\\) and \\(E(T)=\\sum p_i\\).",
+          "steps": [
+            {
+              "explain": "Each \\(X_i\\in\\{0,1\\}\\) so \\(T=0\\) only if all \\(X_i=0\\). For a Bernoulli variable with parameter \\(p_i\\): \\(P(X_i=0)=1-p_i\\).",
+              "work": "\\(P(X_i=0)=1-p_i\\)"
+            },
+            {
+              "explain": "Independence: the probability that ALL events occur is the PRODUCT.",
+              "work": "\\(P(T=0)=\\displaystyle\\prod_{i=1}^{n}(1-p_i)\\)"
+            },
+            {
+              "explain": "By part (i) with \\(x=p_i\\ge0\\): \\(1-p_i\\le e^{-p_i}\\). Both sides are non-negative (\\(1-p_i=P(X_i=0)\\ge0\\)), so we may multiply these \\(n\\) inequalities together.",
+              "work": "\\(\\displaystyle\\prod(1-p_i)\\le\\prod e^{-p_i}\\)"
+            },
+            {
+              "explain": "Combine the exponentials: \\(e^{-p_1}e^{-p_2}\\cdots e^{-p_n}=e^{-(p_1+p_2+\\dots+p_n)}\\).",
+              "work": "\\(\\displaystyle\\prod e^{-p_i}=e^{-\\sum p_i}\\)"
+            },
+            {
+              "explain": "Expected value of a sum (linearity): \\(E(T)=\\sum E(X_i)=\\sum p_i=\\mu\\). Therefore \\(P(T=0)\\le e^{-\\mu}\\).",
+              "work": "\\(E(T)=p_1+\\dots+p_n=\\mu\\ \\Rightarrow\\ P(T=0)\\le e^{-\\mu}\\)"
+            },
+            {
+              "explain": "Why not the others: B adds probabilities (should multiply independent events); C uses \\(P(X_i=0)=p_i\\) (that is \\(P(X_i=1)\\)); D reverses the inequality from part (i).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(P(T=0)\\le e^{-\\mu}\\)",
+              "note": "Independence: \\(P(T=0)=\\prod(1-p_i)\\); part (i) with \\(x=p_i\\); \\(\\mu=\\sum p_i\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }

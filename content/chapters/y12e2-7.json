@@ -438,6 +438,179 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q7",
+          "type": "mc",
+          "stem": "A light string passes over a smooth pulley. Attached to the ends of the string are masses of 6 kg and 4 kg, as shown. The acceleration due to gravity is \\(g\\ \\text{ms}^{-2}\\). What is the acceleration of the 6 kg mass?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 235\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"85\" y=\"6\" width=\"90\" height=\"8\" fill=\"#cbd5e1\"/><rect x=\"122\" y=\"14\" width=\"16\" height=\"16\" fill=\"#94a3b8\"/><circle cx=\"130\" cy=\"62\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"96.0\" y1=\"62.0\" x2=\"96.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"62.0\" x2=\"164.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"74\" y=\"190\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><rect x=\"142\" y=\"150\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><text x=\"96.0\" y=\"212.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">6 kg</text><text x=\"164.0\" y=\"172.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">4 kg</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{5}g\\)",
+            "\\(\\dfrac{1}{2}g\\)",
+            "\\(\\dfrac{2}{5}g\\)",
+            "\\(g\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(F=ma\\) for EACH mass in the direction it moves (the heavier 6 kg goes down, the 4 kg goes up). The tension \\(T\\) is the same on both sides (light string, smooth pulley). Add the two equations so \\(T\\) cancels.",
+          "steps": [
+            {
+              "explain": "Take the heavier mass going DOWN and the lighter one going UP, both with acceleration \\(a\\) (inextensible string). The forces are drawn: tension \\(T\\) (green) up on each mass, weights \\(6g\\) and \\(4g\\) (red) down.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 275\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"85\" y=\"6\" width=\"90\" height=\"8\" fill=\"#cbd5e1\"/><rect x=\"122\" y=\"14\" width=\"16\" height=\"16\" fill=\"#94a3b8\"/><circle cx=\"130\" cy=\"62\" r=\"34\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"62.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"96.0\" y1=\"62.0\" x2=\"96.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"62.0\" x2=\"164.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"74\" y=\"190\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><rect x=\"142\" y=\"150\" width=\"44\" height=\"34\" rx=\"3\" fill=\"#475569\"/><text x=\"96.0\" y=\"212.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">6 kg</text><text x=\"164.0\" y=\"172.0\" font-size=\"12.5\" fill=\"#fff\" font-weight=\"700\" text-anchor=\"middle\">4 kg</text><line x1=\"96.0\" y1=\"190.0\" x2=\"96.0\" y2=\"155.4\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96.0,150.0 99.5,158.3 92.5,158.3\" fill=\"#047857\"/><text x=\"88.0\" y=\"172.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"96.0\" y1=\"224.0\" x2=\"96.0\" y2=\"256.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96.0,262.0 92.5,253.7 99.5,253.7\" fill=\"#dc2626\"/><text x=\"106.0\" y=\"252.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6g</text><line x1=\"164.0\" y1=\"150.0\" x2=\"164.0\" y2=\"117.4\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"164.0,112.0 167.5,120.3 160.5,120.3\" fill=\"#047857\"/><text x=\"172.0\" y=\"130.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"164.0\" y1=\"184.0\" x2=\"164.0\" y2=\"216.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"164.0,222.0 160.5,213.7 167.5,213.7\" fill=\"#dc2626\"/><text x=\"174.0\" y=\"212.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4g</text><line x1=\"54.0\" y1=\"200.0\" x2=\"54.0\" y2=\"230.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"54.0,236.0 50.5,227.7 57.5,227.7\" fill=\"#d97706\"/><text x=\"46.0\" y=\"222.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><line x1=\"206.0\" y1=\"176.0\" x2=\"206.0\" y2=\"147.4\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"206.0,142.0 209.5,150.3 202.5,150.3\" fill=\"#d97706\"/><text x=\"214.0\" y=\"162.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "6 kg mass (moving down, so down is positive): weight minus tension.",
+              "work": "\\(6g-T=6a\\qquad(1)\\)"
+            },
+            {
+              "explain": "4 kg mass (moving up, so up is positive): tension minus weight.",
+              "work": "\\(T-4g=4a\\qquad(2)\\)"
+            },
+            {
+              "explain": "Add (1) and (2): \\(T\\) cancels.",
+              "work": "\\(\\begin{aligned}6g-4g&=6\\mathit{a}+4\\mathit{a}\\\\ 2g&=10\\mathit{a}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(a\\).",
+              "work": "\\(a=\\dfrac{2g}{10}=\\dfrac{g}{5}\\)"
+            },
+            {
+              "explain": "Check with (2): \\(T=4g+4\\cdot\\dfrac g5=\\dfrac{24g}{5}\\), and (1): \\(6g-\\dfrac{24g}{5}=\\dfrac{6g}{5}=6\\cdot\\dfrac g5\\) ✓. Option D (\\(a=g\\)) would be free fall; B and C use the wrong total mass.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "masses of 6 kg and 4 kg",
+              "note": "Net force \\((6-4)g\\) moves the TOTAL mass \\(6+4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q15bi",
+          "type": "mc",
+          "stem": "Two masses, \\(M_{1}\\) kilograms and \\(M_{2}\\) kilograms, are attached by a light inextensible string. The string is placed over a smooth pulley, and the mass \\(M_{1}\\) rests on a smooth frictionless plane inclined at \\(30\\) degrees to the horizontal, as shown. The mass \\(M_{2}\\) is suspended vertically by the string. The mass \\(M_{1}\\) accelerates down the inclined plane at \\(2\\ \\text{ms}^{-2}\\), and \\(g=10\\ \\text{ms}^{-2}\\). Let the tension in the string be \\(T\\). By resolving the forces on mass \\(M_{1}\\) down the inclined plane, show that \\(T=3M_{1}\\). Which working is correct?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"200.0\" x2=\"319.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"289.8\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"289.8\" y1=\"50.0\" x2=\"289.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><path d=\"M86.0,200.0 A56,56 0 0 0 78.5,172.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"188.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"297.8\" cy=\"41.0\" r=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"173.8,117.0 208.4,97.0 196.4,76.2 161.8,96.2\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"174.6\" y=\"82.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"290.8\" y2=\"28.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.8\" y1=\"41.0\" x2=\"311.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"297.8\" y=\"120.0\" width=\"28\" height=\"26\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"311.8\" y=\"138.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">M₂</text></svg>"
+          },
+          "options": [
+            "Down the plane (positive): the component of weight is \\(M_1g\\sin30^{\\circ}=10M_1\\cdot\\dfrac12=5M_1\\), the tension \\(T\\) acts UP the plane. \\(M_1\\times2=5M_1-T\\), so \\(T=5M_1-2M_1=3M_1\\).",
+            "Down the plane: \\(M_1\\times2=T-5M_1\\), so \\(T=7M_1\\).",
+            "Down the plane: the component of weight is \\(M_1g\\cos30^{\\circ}=5\\sqrt3M_1\\), so \\(2M_1=5\\sqrt3M_1-T\\) and \\(T=(5\\sqrt3-2)M_1\\).",
+            "Down the plane: \\(M_1\\times2=10M_1-T\\), so \\(T=8M_1\\)."
+          ],
+          "answer": 0,
+          "hint": "Take DOWN the plane as positive (the direction of the acceleration). Forces along the plane on \\(M_1\\): the weight component \\(M_1g\\sin30^{\\circ}\\) down the plane and the tension \\(T\\) up the plane (towards the pulley). The normal reaction is perpendicular and does not appear. Use \\(F=ma\\).",
+          "steps": [
+            {
+              "explain": "Forces on \\(M_1\\) ALONG the slope. Weight component down the slope (green): \\(M_1g\\sin30^{\\circ}=10M_1\\times\\dfrac12=5M_1\\). Tension up the slope towards the pulley (red): \\(T\\). The surface is smooth: no friction. The normal force acts at right angles to the slope, so it has no component along it.",
+              "work": "\\(M_1g\\sin30^{\\circ}=5M_1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"200.0\" x2=\"319.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"289.8\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"289.8\" y1=\"50.0\" x2=\"289.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><path d=\"M86.0,200.0 A56,56 0 0 0 78.5,172.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"188.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"297.8\" cy=\"41.0\" r=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"173.8,117.0 208.4,97.0 196.4,76.2 161.8,96.2\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"174.6\" y=\"82.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"290.8\" y2=\"28.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.8\" y1=\"41.0\" x2=\"311.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"297.8\" y=\"120.0\" width=\"28\" height=\"26\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"311.8\" y=\"138.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">M₂</text><line x1=\"167.8\" y1=\"106.6\" x2=\"129.1\" y2=\"128.9\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"124.5,131.6 129.9,124.4 133.4,130.5\" fill=\"#047857\"/><text x=\"118.5\" y=\"147.6\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10M₁ sin30° = 5M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"241.0\" y2=\"64.3\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"245.7,61.6 240.3,68.8 236.8,62.7\" fill=\"#dc2626\"/><text x=\"237.7\" y=\"51.8\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"185.1\" y1=\"96.6\" x2=\"185.1\" y2=\"139.2\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"185.1,144.6 181.6,136.3 188.6,136.3\" fill=\"#d97706\"/><text x=\"191.1\" y=\"154.6\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁g = 10M₁</text><line x1=\"331.8\" y1=\"90.0\" x2=\"331.8\" y2=\"63.4\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"331.8,58.0 335.3,66.3 328.3,66.3\" fill=\"#dc2626\"/><text x=\"337.8\" y=\"80.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"311.8\" y1=\"148.0\" x2=\"311.8\" y2=\"172.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"311.8,178.0 308.3,169.7 315.3,169.7\" fill=\"#d97706\"/><text x=\"319.8\" y=\"170.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10M₂</text></svg>"
+              }
+            },
+            {
+              "explain": "Newton’s second law down the slope: net force \\(=M_1a\\) with \\(a=2\\).",
+              "work": "\\(M_1\\times2=5M_1-T\\)"
+            },
+            {
+              "explain": "Solve for \\(T\\).",
+              "work": "\\(\\begin{aligned}T&=5M_1-2M_1\\\\ &=3M_1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B puts the forces on the wrong sides (tension is UP the slope); C uses \\(\\cos30^{\\circ}\\) (the component along the slope is \\(\\sin30^{\\circ}\\)); D forgets the \\(\\sin30^{\\circ}\\) (uses the full weight).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By resolving the forces on mass \\(M_{1}\\) down the inclined plane",
+              "note": "Along the slope: \\(M_1g\\sin30^{\\circ}-T=M_1a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q15bii",
+          "type": "mc",
+          "stem": "Two masses, \\(M_{1}\\) kilograms and \\(M_{2}\\) kilograms, are attached by a light inextensible string. The string is placed over a smooth pulley, and the mass \\(M_{1}\\) rests on a smooth frictionless plane inclined at \\(30\\) degrees to the horizontal, as shown. The mass \\(M_{2}\\) is suspended vertically by the string. The mass \\(M_{1}\\) accelerates down the inclined plane at \\(2\\ \\text{ms}^{-2}\\), and \\(g=10\\ \\text{ms}^{-2}\\). Let the tension in the string be \\(T\\). It is shown that \\(T=3M_{1}\\). Find the value of \\(\\dfrac{M_{1}}{M_{2}}\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"200.0\" x2=\"319.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"289.8\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"289.8\" y1=\"50.0\" x2=\"289.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><path d=\"M86.0,200.0 A56,56 0 0 0 78.5,172.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"188.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"297.8\" cy=\"41.0\" r=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"173.8,117.0 208.4,97.0 196.4,76.2 161.8,96.2\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"174.6\" y=\"82.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"290.8\" y2=\"28.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.8\" y1=\"41.0\" x2=\"311.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"297.8\" y=\"120.0\" width=\"28\" height=\"26\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"311.8\" y=\"138.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">M₂</text></svg>"
+          },
+          "options": [
+            "4",
+            "\\(\\dfrac14\\)",
+            "3",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Write \\(F=ma\\) for the HANGING mass \\(M_2\\). Since \\(M_1\\) moves DOWN the plane, \\(M_2\\) moves UP with the same acceleration \\(2\\ \\text{ms}^{-2}\\) (inextensible string). Then equate the two expressions for \\(T\\).",
+          "steps": [
+            {
+              "explain": "\\(M_1\\) goes down the slope, so \\(M_2\\) goes UP at the same acceleration \\(2\\ \\text{ms}^{-2}\\). Forces on \\(M_2\\): tension \\(T\\) up, weight \\(10M_2\\) down. Up is positive.",
+              "work": "\\(T-10M_2=2M_2\\)"
+            },
+            {
+              "explain": "Solve for \\(T\\).",
+              "work": "\\(T=12M_2\\)"
+            },
+            {
+              "explain": "Equate the two expressions for the tension: \\(T=3M_1\\) (part (i)) and \\(T=12M_2\\).",
+              "work": "\\(\\begin{aligned}3M_1&=12M_2\\\\ \\dfrac{M_1}{M_2}&=\\dfrac{12}{3}=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with numbers: \\(M_2=1\\), \\(M_1=4\\): \\(T=12\\); \\(M_1\\): \\(5(4)-12=8=4\\times2\\) ✓; \\(M_2\\): \\(12-10=2=1\\times2\\) ✓. Why not the others: \\(\\dfrac14\\) is the inverse; \\(3\\) and \\(12\\) come from forgetting the weight of \\(M_2\\) or mishandling \\(T\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(\\dfrac{M_{1}}{M_{2}}\\)",
+              "note": "\\(M_2\\) rises: \\(T-10M_2=2M_2\\); then \\(3M_1=12M_2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2542,6 +2715,60 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q2",
+          "type": "mc",
+          "stem": "A particle starts from rest, 2 metres to the right of the origin, and moves along the \\(x\\)-axis in simple harmonic motion with a period of 2 seconds. Which equation could represent the motion of the particle?",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=2\\cos\\pi t\\)",
+            "\\(x=2\\cos2t\\)",
+            "\\(x=2+2\\sin\\pi t\\)",
+            "\\(x=2+2\\sin2t\\)"
+          ],
+          "answer": 0,
+          "hint": "Period \\(T=\\dfrac{2\\pi}{n}\\) gives \\(n\\). Starting from REST means the particle is at an extreme (amplitude) at \\(t=0\\), so use cosine.",
+          "steps": [
+            {
+              "explain": "Find the angular frequency from the period \\(T=2\\) s.",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{n}\\\\ 2&=\\dfrac{2\\pi}{n}\\Rightarrow n=\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "‘Starts from rest 2 m to the right of the origin’: at \\(t=0\\), \\(x=2\\) and \\(v=0\\). The particle is at its greatest displacement, so the amplitude is \\(a=2\\) and the centre is the origin.",
+              "work": "\\(x(0)=2,\\quad \\dot x(0)=0\\)"
+            },
+            {
+              "explain": "At an extreme point at \\(t=0\\) the motion is \\(x=a\\cos nt\\) (cosine starts at its maximum, with zero gradient).",
+              "work": "\\(x=2\\cos\\pi t\\)"
+            },
+            {
+              "explain": "Check the options: B has \\(n=2\\) (period \\(\\pi\\) s, wrong). C and D have centre \\(x=2\\) (not the origin) and \\(\\dot x(0)\\neq0\\) (sine starts moving): e.g. C: \\(\\dot x=2\\pi\\cos\\pi t\\), \\(\\dot x(0)=2\\pi\\neq0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "starts from rest",
+              "note": "At rest at \\(t=0\\) means an extreme point: use \\(x=a\\cos nt\\)."
+            },
+            {
+              "text": "period of 2 seconds",
+              "note": "\\(n=\\dfrac{2\\pi}{T}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5004,6 +5231,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "moriah2023-e2-q12a",
+          "type": "mc",
+          "stem": "A particle is in simple harmonic motion about \\(x=2\\) with amplitude \\(a=3\\). The particle completes one full cycle every two seconds. Find the maximum acceleration of the particle.",
+          "difficulty": "easy",
+          "options": [
+            "\\(3\\pi^{2}\\)",
+            "\\(9\\pi^{2}\\)",
+            "\\(3\\pi\\)",
+            "\\(6\\pi^{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "In SHM \\(\\ddot x=-n^{2}(x-c)\\), so the maximum acceleration is \\(a\\,n^{2}\\) (at the extremes). Find \\(n\\) from the period \\(T=\\dfrac{2\\pi}{n}\\).",
+          "steps": [
+            {
+              "explain": "Period \\(T=2\\) s, so \\(n=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{2}=\\pi\\) rad/s.",
+              "work": "\\(n=\\pi\\)"
+            },
+            {
+              "explain": "SHM about \\(x=2\\): \\(x=2+3\\cos(\\pi t+\\varepsilon)\\), \\(\\ddot x=-n^{2}(x-2)\\). The acceleration is largest where \\(|x-2|\\) is largest, i.e. \\(|x-2|=a=3\\).",
+              "work": "\\(|\\ddot x|_{\\max}=n^{2}a\\)"
+            },
+            {
+              "explain": "Substitute \\(n=\\pi,\\ a=3\\).",
+              "work": "\\(|\\ddot x|_{\\max}=\\pi^{2}\\times3=3\\pi^{2}\\approx29.6\\ \\text{ms}^{-2}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(a^{2}\\); C uses \\(an\\) (that is the max SPEED \\(3\\pi\\)); D doubles it. The centre \\(x=2\\) does not change the maximum acceleration.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum acceleration",
+              "note": "\\(a_{max}=a\\,n^{2}\\) and \\(n=\\dfrac{2\\pi}{T}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6079,6 +6356,172 @@
           "meta": {
             "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14bi",
+          "type": "mc",
+          "stem": "A submarine of mass \\(m\\) is travelling underwater at maximum power. At maximum power, its engines deliver a force \\(F\\) on the submarine. The water exerts a resistive force proportional to the square of the submarine’s speed \\(v\\). Explain why \\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\) where \\(k\\) is a positive constant. Which explanation is correct?",
+          "difficulty": "easy",
+          "options": [
+            "By Newton’s second law, net force \\(=\\) mass \\(\\times\\) acceleration. The engines push FORWARD with \\(F\\); the water resists with a force \\(kv^{2}\\) acting BACKWARDS (opposite the motion). So \\(m\\dfrac{dv}{dt}=F-kv^{2}\\), and dividing by \\(m\\) gives the result.",
+            "The engines push forward with \\(F\\) and the water also pushes forward with \\(kv^{2}\\), so \\(m\\dfrac{dv}{dt}=F+kv^{2}\\).",
+            "Resistance is proportional to \\(v^{2}\\) so \\(F=kv^{2}\\) at all times; hence \\(\\dfrac{dv}{dt}=0\\).",
+            "By Newton’s second law \\(F-kv^{2}=\\dfrac{dv}{dt}\\); mass does not appear because the submarine is underwater."
+          ],
+          "answer": 0,
+          "hint": "Newton’s second law: net force \\(=m\\times\\) acceleration, with acceleration \\(=\\dfrac{dv}{dt}\\). Identify the forces along the direction of motion and their SIGNS: resistance always opposes motion.",
+          "steps": [
+            {
+              "explain": "Choose the direction of motion as positive. Forces along this line: the thrust \\(F\\) (forward, \\(+\\)) and the resistance \\(kv^{2}\\) (backward, \\(-\\); \\(k>0\\) is the constant of proportionality).",
+              "work": "\\(\\text{net force}=F-kv^{2}\\)"
+            },
+            {
+              "explain": "Newton’s second law: net force \\(=m\\,a\\) and the acceleration is \\(a=\\dfrac{dv}{dt}\\).",
+              "work": "\\(m\\dfrac{dv}{dt}=F-kv^{2}\\)"
+            },
+            {
+              "explain": "Divide by \\(m\\).",
+              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\)"
+            },
+            {
+              "explain": "Why not the others: B gives the resistance the wrong direction; C only holds at terminal speed (\\(v^{2}=\\dfrac{F}{k}\\)), not at all times; D forgets the mass in Newton’s second law.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why \\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\)",
+              "note": "\\(F_{net}=ma\\); resistance opposes motion so it is \\(-kv^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q14bii",
+          "type": "mc",
+          "stem": "A submarine of mass \\(m\\) is travelling underwater at maximum power. At maximum power, its engines deliver a force \\(F\\) on the submarine. The water exerts a resistive force proportional to the square of the submarine’s speed \\(v\\). The submarine increases its speed from \\(v_{1}\\) to \\(v_{2}\\). Show that the distance travelled during this time is \\(\\dfrac{m}{2k}\\log_{e}\\left(\\dfrac{F-kv_{1}^{2}}{F-kv_{2}^{2}}\\right)\\). Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}dv=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\)",
+            "\\(\\dfrac{dv}{dt}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dt}{dv}=\\dfrac{m}{F-kv^{2}}\\). Integrating gives the TIME taken, \\(\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\), which equals the distance.",
+            "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}dv=\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_2^{2}}{F-kv_1^{2}}\\right)\\)",
+            "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{m}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{m}{F-kv^{2}}dv=\\dfrac{m}{k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "The question asks for DISTANCE as the speed changes, so use acceleration in terms of \\(x\\): \\(a=v\\dfrac{dv}{dx}\\). Separate variables, integrate \\(\\displaystyle\\int\\dfrac{v}{F-kv^{2}}dv\\) (numerator \\(\\propto\\) derivative of the denominator \\(\\Rightarrow\\) logarithm), then substitute the limits.",
+          "steps": [
+            {
+              "explain": "Distance, so write the acceleration as a function of \\(x\\): \\(\\dfrac{dv}{dt}=v\\dfrac{dv}{dx}\\). Then use part (i).",
+              "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\ \\Rightarrow\\ \\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\)"
+            },
+            {
+              "explain": "The distance is the integral over the speed range \\(v_1\\to v_2\\).",
+              "work": "\\(x=\\displaystyle\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}\\,dv\\)"
+            },
+            {
+              "explain": "The derivative of the denominator \\(F-kv^{2}\\) is \\(-2kv\\), so write \\(mv=-\\dfrac{m}{2k}\\cdot(-2kv)\\) and integrate: \\(\\displaystyle\\int\\dfrac{f'}{f}=\\ln|f|\\).",
+              "work": "\\(x=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}\\)"
+            },
+            {
+              "explain": "Substitute the limits (upper \\(-\\) lower) and use \\(\\ln A-\\ln B=\\ln\\dfrac AB\\). The minus sign flips the fraction.",
+              "work": "\\(\\begin{aligned}x&=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv_2^{2}\\right)-\\ln\\left(F-kv_1^{2}\\right)\\right]\\\\ &=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sense check: the submarine speeds up (\\(v_2>v_1\\)) so \\(F-kv_2^{2}<F-kv_1^{2}\\) and the fraction is \\(>1\\); its log is positive: a positive distance ✓. B finds TIME (uses \\(\\dfrac{dt}{dv}\\)); C loses the minus sign (negative distance); D forgets the factor \\(v\\) from \\(v\\dfrac{dv}{dx}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the distance travelled during this time",
+              "note": "Distance \\(\\Rightarrow a=v\\dfrac{dv}{dx}\\); \\(\\displaystyle\\int\\dfrac{v}{F-kv^{2}}dv\\) gives a log."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q13a",
+          "type": "mc",
+          "stem": "A particle is initially \\(2\\) metres to the left of the origin, moving to the left at a speed of \\(3\\) metres per second. The acceleration of the particle is given by \\(a=v+v^{3}\\), where \\(v\\) is the velocity of the particle. Find an expression for \\(x\\), the displacement of the particle, in terms of \\(v\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\tan^{-1}v-2+\\tan^{-1}3\\)",
+            "\\(x=\\tan^{-1}v-2-\\tan^{-1}3\\)",
+            "\\(x=\\tan^{-1}v-2\\)",
+            "\\(x=\\ln\\left(1+v^{2}\\right)-2\\)"
+          ],
+          "answer": 0,
+          "hint": "Acceleration in terms of \\(v\\) and \\(x\\): \\(a=v\\dfrac{dv}{dx}\\). Then \\(v\\dfrac{dv}{dx}=v+v^{3}=v(1+v^{2})\\). Cancel \\(v\\) (the particle is moving, \\(v=-3\\ne0\\)), invert, and integrate with respect to \\(v\\). Use \\(x=-2\\) when \\(v=-3\\) (left is NEGATIVE).",
+          "steps": [
+            {
+              "explain": "Signs: ‘2 metres to the LEFT of the origin’ means \\(x=-2\\); ‘moving to the LEFT at 3 m/s’ means \\(v=-3\\).",
+              "work": "\\(x=-2\\ \\text{when}\\ v=-3\\)"
+            },
+            {
+              "explain": "Write the acceleration as \\(a=v\\dfrac{dv}{dx}\\) and set it equal to \\(v+v^{3}\\).",
+              "work": "\\(v\\dfrac{dv}{dx}=v+v^{3}=v\\left(1+v^{2}\\right)\\)"
+            },
+            {
+              "explain": "Cancel \\(v\\) (\\(v\\ne0\\) since the particle starts at \\(v=-3\\)) and invert to get \\(\\dfrac{dx}{dv}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dv}{dx}&=1+v^{2}\\\\ \\dfrac{dx}{dv}&=\\dfrac{1}{1+v^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(v\\): \\(\\displaystyle\\int\\dfrac{dv}{1+v^{2}}=\\tan^{-1}v\\).",
+              "work": "\\(x=\\tan^{-1}v+C\\)"
+            },
+            {
+              "explain": "Find \\(C\\) using \\(x=-2\\) when \\(v=-3\\). Note \\(\\tan^{-1}(-3)=-\\tan^{-1}3\\) (\\(\\tan^{-1}\\) is an odd function).",
+              "work": "\\(\\begin{aligned}-2&=\\tan^{-1}(-3)+C=-\\tan^{-1}3+C\\\\ C&=-2+\\tan^{-1}3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore the displacement in terms of \\(v\\) is",
+              "work": "\\(x=\\tan^{-1}v-2+\\tan^{-1}3\\)"
+            },
+            {
+              "explain": "Check: \\(v=-3\\): \\(x=-\\tan^{-1}3-2+\\tan^{-1}3=-2\\) ✓. Why not the others: B has the wrong sign for \\(\\tan^{-1}3\\) (forgot \\(\\tan^{-1}(-3)=-\\tan^{-1}3\\)); C drops the constant; D integrates \\(\\dfrac{1}{1+v^{2}}\\) wrongly.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(a=v+v^{3}\\)",
+              "note": "\\(a=v\\dfrac{dv}{dx}\\): get \\(\\dfrac{dx}{dv}\\); left means negative: \\(x=-2,\\ v=-3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7316,6 +7759,284 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "moriah2023-e2-q10",
+          "type": "mc",
+          "stem": "When a large helium balloon is attached to four bricks, each of mass one kilogram, the balloon is neutrally buoyant. This means that when the balloon and bricks are lifted from the ground and released they are stationary, neither rising nor falling back to the ground. The string attaching the bricks is cut at some point along its length, and at least one of the bricks falls away, causing the balloon to rise vertically. The balloon is subject to air resistance of magnitude \\(0.5v^{2}\\), where \\(v\\) is measured in metres per second, and gravity of \\(10\\ \\text{ms}^{-2}\\). The balloon and string have negligible mass. Given that the terminal velocity of the balloon is \\(2\\sqrt5\\) m/s, how many bricks fell from the balloon when the string was cut?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 235\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"130\" cy=\"62\" rx=\"42\" ry=\"52\" fill=\"#d1d5db\" stroke=\"#9ca3af\" stroke-width=\"1.4\"/><polygon points=\"108,104 152,104 130,128\" fill=\"#d1d5db\" stroke=\"#9ca3af\" stroke-width=\"1.4\"/><line x1=\"130.0\" y1=\"128.0\" x2=\"130.0\" y2=\"160.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"116\" y=\"160\" width=\"28\" height=\"15\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"130.0\" y=\"171.5\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">1 kg</text><rect x=\"116\" y=\"177\" width=\"28\" height=\"15\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"130.0\" y=\"188.5\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">1 kg</text><rect x=\"116\" y=\"194\" width=\"28\" height=\"15\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"130.0\" y=\"205.5\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">1 kg</text><rect x=\"116\" y=\"211\" width=\"28\" height=\"15\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"130.0\" y=\"222.5\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">1 kg</text></svg>"
+          },
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "‘Neutrally buoyant’ with 4 bricks means the UPWARD lift force on the balloon equals the weight of the 4 bricks: \\(4\\times1\\times10=40\\) N. After \\(n\\) bricks fall, the weight is smaller and the balloon rises; at TERMINAL velocity the net force is zero: lift \\(=\\) weight \\(+\\) air resistance.",
+          "steps": [
+            {
+              "explain": "Neutral buoyancy: with all 4 bricks attached (total weight \\(4\\times1\\times10=40\\) N) the balloon neither rises nor falls, so the net lift (buoyancy force) is \\(F=40\\) N upwards (green). The balloon and string have no mass.",
+              "work": "\\(F=4\\times1\\times10=40\\ \\text{N}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\" width=\"100%\" style=\"max-width:320px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"130\" cy=\"62\" rx=\"42\" ry=\"52\" fill=\"#d1d5db\" stroke=\"#9ca3af\" stroke-width=\"1.4\"/><polygon points=\"108,104 152,104 130,128\" fill=\"#d1d5db\" stroke=\"#9ca3af\" stroke-width=\"1.4\"/><line x1=\"130.0\" y1=\"128.0\" x2=\"130.0\" y2=\"150.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"116\" y=\"150\" width=\"28\" height=\"15\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"130.0\" y=\"161.5\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">(4−n) kg</text><line x1=\"70.0\" y1=\"60.0\" x2=\"70.0\" y2=\"19.4\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 73.5,22.3 66.5,22.3\" fill=\"#047857\"/><text x=\"62.0\" y=\"40.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F = 40 N</text><line x1=\"130.0\" y1=\"172.0\" x2=\"130.0\" y2=\"208.6\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,214.0 126.5,205.7 133.5,205.7\" fill=\"#dc2626\"/><text x=\"138.0\" y=\"200.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10(4−n) N</text><line x1=\"190.0\" y1=\"60.0\" x2=\"190.0\" y2=\"96.6\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,102.0 186.5,93.7 193.5,93.7\" fill=\"#d97706\"/><text x=\"198.0\" y=\"86.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5v²</text></svg>"
+              }
+            },
+            {
+              "explain": "Let \\(n\\) bricks fall off. The remaining \\(4-n\\) bricks have weight \\(10(4-n)\\) N (red, down). The air resistance \\(0.5v^{2}\\) (orange) opposes the upward motion, so it acts DOWN.",
+              "work": "\\(\\text{down}:\\ 10(4-n)+0.5v^{2}\\)"
+            },
+            {
+              "explain": "At terminal velocity the acceleration is \\(0\\): net force \\(=0\\), with \\(v=2\\sqrt5\\), \\(v^{2}=4\\times5=20\\).",
+              "work": "\\(\\begin{aligned}40-10(4-n)-0.5v^{2}&=0\\\\ 10n&=0.5v^{2}=0.5(20)=10\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve: \\(n=1\\).",
+              "work": "\\(n=1\\)"
+            },
+            {
+              "explain": "Check: after 1 brick falls, \\(F=40\\), weight \\(=30\\), net \\(=10-0.5v^{2}=0\\Rightarrow v^{2}=20\\Rightarrow v=2\\sqrt5\\) ✓. (With 2 bricks falling \\(v^{2}=40\\); 3 bricks \\(v^{2}=60\\); 4 bricks \\(v^{2}=80\\).)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "neutrally buoyant",
+              "note": "Lift force \\(=\\) weight of all 4 bricks \\(=40\\) N; terminal: lift \\(=\\) weight \\(+\\) drag."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16ci",
+          "type": "mc",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. Show that the equation of motion of \\(P_{1}\\) is given by \\(\\ddot x=-\\dfrac{100+v^{2}}{10}\\). Which working is correct?",
+          "difficulty": "easy",
+          "options": [
+            "Take UP as positive. Forces on the unit mass (\\(m=1\\)): weight \\(mg=10\\) DOWN and resistance \\(0.1v^{2}\\) which opposes the upward motion, so also DOWN. \\(m\\ddot x=-mg-0.1v^{2}\\), so \\(\\ddot x=-10-0.1v^{2}=-\\dfrac{100+v^{2}}{10}\\).",
+            "Take UP as positive. The resistance acts upwards (against gravity): \\(m\\ddot x=-mg+0.1v^{2}\\), so \\(\\ddot x=-10+0.1v^{2}=-\\dfrac{100-v^{2}}{10}\\).",
+            "Take UP as positive. \\(m\\ddot x=-mg-0.1v^{2}\\) with \\(m=10\\): \\(\\ddot x=-1-0.01v^{2}\\).",
+            "Take UP as positive. \\(m\\ddot x=mg+0.1v^{2}\\), so \\(\\ddot x=10+0.1v^{2}=\\dfrac{100+v^{2}}{10}\\)."
+          ],
+          "answer": 0,
+          "hint": "Choose a positive direction (UP). List the forces and their signs: gravity ALWAYS acts down; resistance ALWAYS opposes the motion, and while the mass is moving UP it acts DOWN. Then \\(F=ma\\) with \\(m=1\\).",
+          "steps": [
+            {
+              "explain": "Take UP as positive; unit mass \\(m=1\\) kg. Forces: weight \\(mg=1\\times10=10\\) N downwards \\((-)\\); resistance \\(0.1v^{2}\\) opposes the upward motion, so it also acts downwards \\((-)\\).",
+              "work": "\\(m\\ddot x=-mg-0.1v^{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(m=1\\), \\(g=10\\).",
+              "work": "\\(\\ddot x=-10-0.1v^{2}\\)"
+            },
+            {
+              "explain": "Put over a common denominator of \\(10\\): \\(10=\\dfrac{100}{10}\\) and \\(0.1v^{2}=\\dfrac{v^{2}}{10}\\).",
+              "work": "\\(\\ddot x=-\\dfrac{100}{10}-\\dfrac{v^{2}}{10}=-\\dfrac{100+v^{2}}{10}\\)"
+            },
+            {
+              "explain": "Why not the others: B gives the resistance the wrong direction (it would then reduce the deceleration); C uses \\(m=10\\) (the mass is a UNIT mass \\(=1\\)); D has the wrong overall sign (the mass decelerates while going up).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the equation of motion of \\(P_{1}\\)",
+              "note": "Up positive: gravity and resistance both act DOWN: \\(\\ddot x=-10-0.1v^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16cii",
+          "type": "mc",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. It is shown that \\(\\ddot x=-\\dfrac{100+v^{2}}{10}\\). Show that the time \\(T\\) taken for \\(P_{1}\\) to reach its maximum height is \\(T=\\dfrac{\\pi}{4}\\). Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\ddot x=\\dfrac{dv}{dt}=-\\dfrac{100+v^{2}}{10}\\Rightarrow\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=-\\dfrac{1}{10}\\int_{0}^{T}dt\\). LHS \\(=\\dfrac{1}{10}\\left[\\tan^{-1}\\dfrac{v}{10}\\right]_{10}^{0}=-\\dfrac{1}{10}\\tan^{-1}1=-\\dfrac{\\pi}{40}\\). So \\(-\\dfrac{T}{10}=-\\dfrac{\\pi}{40}\\) and \\(T=\\dfrac\\pi4\\).",
+            "\\(\\ddot x=v\\dfrac{dv}{dx}\\), so \\(\\displaystyle\\int\\dfrac{v\\,dv}{100+v^{2}}=-\\dfrac{1}{10}\\int dx\\), giving \\(\\ln\\left(100+v^{2}\\right)\\). Hence \\(T=\\dfrac{\\pi}{4}\\).",
+            "\\(\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=\\left[\\ln\\left(100+v^{2}\\right)\\right]_{10}^{0}=\\ln\\dfrac12\\), so \\(T=10\\ln2\\).",
+            "\\(\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=\\left[\\tan^{-1}v\\right]_{10}^{0}=-\\tan^{-1}10\\), so \\(T=10\\tan^{-1}10\\)."
+          ],
+          "answer": 0,
+          "hint": "TIME is wanted, so write the acceleration as \\(\\dfrac{dv}{dt}\\). Separate variables, integrate with \\(\\displaystyle\\int\\dfrac{dv}{a^{2}+v^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{v}{a}\\), using the limits \\(v=10\\) at \\(t=0\\) and \\(v=0\\) at \\(t=T\\) (maximum height: the velocity is zero).",
+          "steps": [
+            {
+              "explain": "TIME \\(\\Rightarrow\\) use \\(\\ddot x=\\dfrac{dv}{dt}\\). Separate variables.",
+              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{100+v^{2}}{10}\\ \\Rightarrow\\ \\dfrac{dv}{100+v^{2}}=-\\dfrac{dt}{10}\\)"
+            },
+            {
+              "explain": "Limits: at \\(t=0\\), \\(v=10\\) (launch); at \\(t=T\\), \\(v=0\\) (maximum height).",
+              "work": "\\(\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=-\\dfrac{1}{10}\\int_{0}^{T}dt\\)"
+            },
+            {
+              "explain": "Left side, with \\(a=10\\): \\(\\displaystyle\\int\\dfrac{dv}{10^{2}+v^{2}}=\\dfrac{1}{10}\\tan^{-1}\\dfrac{v}{10}\\).",
+              "work": "\\(\\dfrac{1}{10}\\left[\\tan^{-1}\\dfrac{v}{10}\\right]_{10}^{0}=\\dfrac{1}{10}\\left(0-\\tan^{-1}1\\right)=-\\dfrac{1}{10}\\cdot\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Right side: \\(-\\dfrac{T}{10}\\). Equate.",
+              "work": "\\(\\begin{aligned}-\\dfrac{\\pi}{40}&=-\\dfrac{T}{10}\\\\ T&=\\dfrac{\\pi}{4}\\ \\text{seconds}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(v\\dfrac{dv}{dx}\\) which gives DISTANCE, not time; C integrates \\(\\dfrac1{100+v^2}\\) as a logarithm (that is for \\(\\dfrac{v}{100+v^{2}}\\)); D forgets the factor \\(\\dfrac1{10}\\) from \\(\\int\\dfrac{dv}{a^{2}+v^{2}}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "the time \\(T\\) taken for \\(P_{1}\\) to reach its maximum height",
+              "note": "\\(\\dfrac{dv}{dt}\\); \\(\\int\\dfrac{dv}{100+v^{2}}=\\dfrac{1}{10}\\tan^{-1}\\dfrac{v}{10}\\); \\(v:10\\to0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16ciii",
+          "type": "mc",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. A second identical unit mass, \\(P_{2}\\), is projected vertically downwards at \\(10\\) m/s in the same medium as \\(P_{1}\\). Show that this initial speed of projection of \\(P_{2}\\) is in fact its terminal velocity. Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Take DOWN as positive for \\(P_2\\). Weight \\(10\\) acts down \\((+)\\), resistance \\(0.1v^{2}\\) acts UP \\((-)\\) opposing the downward motion: \\(\\ddot x=10-0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=10-0.1(100)=0\\). With no acceleration the speed stays \\(10\\) m/s: it is the terminal velocity (\\(v_T^{2}=100\\)).",
+            "Take DOWN as positive. \\(\\ddot x=10+0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=20\\), so the speed keeps increasing and there is no terminal velocity.",
+            "Take DOWN as positive. \\(\\ddot x=10-0.1v^{2}\\), and terminal velocity occurs when \\(v=0\\): \\(10-0=10\\ne0\\).",
+            "Take DOWN as positive. \\(\\ddot x=-10-0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=-20\\), so the mass slows down and stops."
+          ],
+          "answer": 0,
+          "hint": "TERMINAL VELOCITY means the acceleration is ZERO (weight balances resistance). For \\(P_2\\) moving DOWN: weight is down, resistance is UP. Set \\(\\ddot x=0\\) (or substitute \\(v=10\\) and check the acceleration is \\(0\\)).",
+          "steps": [
+            {
+              "explain": "Take DOWN as positive for \\(P_2\\). Weight \\(mg=10\\) N acts down \\((+)\\); the resistance \\(0.1v^{2}\\) opposes the downward motion so it acts UP \\((-)\\). Unit mass \\(m=1\\).",
+              "work": "\\(\\ddot x=10-0.1v^{2}\\)"
+            },
+            {
+              "explain": "Terminal velocity \\(v_T\\): the speed at which the acceleration is zero.",
+              "work": "\\(\\begin{aligned}10-0.1v_T^{2}&=0\\\\ v_T^{2}&=100\\Rightarrow v_T=10\\ \\text{ms}^{-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Alternatively substitute \\(v=10\\) directly: \\(\\ddot x=10-0.1(10)^{2}=10-10=0\\). The acceleration is zero from the very start, so the speed stays \\(10\\) m/s: the projection speed is already the terminal velocity.",
+              "work": "\\(\\ddot x=0\\ \\text{at}\\ v=10\\)"
+            },
+            {
+              "explain": "Why not the others: B has the resistance in the wrong direction (it would not oppose the motion); C says terminal velocity is at \\(v=0\\) (it is where \\(\\ddot x=0\\)); D uses the equation for the upward-moving mass \\(P_{1}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "this initial speed of projection of \\(P_{2}\\) is in fact its terminal velocity",
+              "note": "Terminal velocity: \\(\\ddot x=0\\). Down positive: \\(\\ddot x=10-0.1v^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16civ",
+          "type": "mc",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. A second identical unit mass \\(P_{2}\\) is projected vertically downwards at \\(10\\) m/s (its terminal velocity). The two masses are projected at the same time. Initially the two masses are \\(d\\) metres apart, as shown. If the two masses collide at the instant \\(P_{1}\\) reaches its maximum height, show that \\(d=5\\left(\\ln2+\\dfrac{\\pi}{2}\\right)\\) metres. Which working is correct?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"125\" y=\"22\" width=\"40\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"145.0\" y=\"41.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">P₂</text><rect x=\"125\" y=\"238\" width=\"40\" height=\"28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"145.0\" y=\"257.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">P₁</text><line x1=\"100.0\" y1=\"238.0\" x2=\"100.0\" y2=\"56.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,52.0 103.1,59.4 96.9,59.4\" fill=\"#1e293b\"/><line x1=\"100.0\" y1=\"52.0\" x2=\"100.0\" y2=\"233.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"100.0,238.0 96.9,230.6 103.1,230.6\" fill=\"#1e293b\"/><text x=\"88.0\" y=\"148.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><line x1=\"174.0\" y1=\"64.0\" x2=\"174.0\" y2=\"86.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"174.0,92.0 170.5,83.7 177.5,83.7\" fill=\"#1e293b\"/><text x=\"184.0\" y=\"86.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 m/s</text><line x1=\"174.0\" y1=\"236.0\" x2=\"174.0\" y2=\"211.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"174.0,206.0 177.5,214.3 170.5,214.3\" fill=\"#1e293b\"/><text x=\"184.0\" y=\"222.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 m/s</text></svg>"
+          },
+          "options": [
+            "\\(P_1\\): \\(v\\dfrac{dv}{dx}=-\\dfrac{100+v^{2}}{10}\\Rightarrow\\displaystyle\\int_{10}^{0}\\dfrac{-10v}{100+v^{2}}dv=\\int_{0}^{H}dx\\), so \\(H=-5\\left[\\ln\\left(100+v^{2}\\right)\\right]_{10}^{0}=5\\ln\\dfrac{200}{100}=5\\ln2\\). \\(P_2\\) moves at constant \\(10\\) m/s for \\(T=\\dfrac\\pi4\\) s: \\(10\\times\\dfrac\\pi4=\\dfrac{5\\pi}{2}\\). They meet when \\(P_1\\) has risen \\(5\\ln2\\) and \\(P_2\\) has fallen \\(\\dfrac{5\\pi}2\\): \\(d=5\\ln2+\\dfrac{5\\pi}{2}=5\\left(\\ln2+\\dfrac\\pi2\\right)\\).",
+            "\\(P_1\\): \\(H=5\\ln2\\). \\(P_2\\) falls for \\(\\dfrac\\pi4\\) s with initial speed \\(10\\) and acceleration \\(10\\): \\(s=10\\cdot\\dfrac\\pi4+\\dfrac12(10)\\left(\\dfrac\\pi4\\right)^{2}\\). So \\(d=5\\ln2+s\\).",
+            "\\(P_1\\): \\(H=5\\ln2\\). \\(P_2\\) falls \\(5\\ln2\\) too (they meet halfway), so \\(d=10\\ln2\\).",
+            "\\(P_1\\): \\(H=10\\ln2\\) (forgot the factor \\(\\dfrac12\\)). \\(P_2\\) falls \\(\\dfrac{5\\pi}{2}\\). So \\(d=10\\ln2+\\dfrac{5\\pi}{2}\\)."
+          ],
+          "answer": 0,
+          "hint": "Find (1) how HIGH \\(P_1\\) rises: use \\(v\\dfrac{dv}{dx}\\) (distance), \\(v:10\\to0\\); (2) how FAR \\(P_2\\) falls in the time \\(T=\\dfrac\\pi4\\) from part (ii). Since \\(P_2\\) is at terminal velocity (part (iii)) its speed is constant, so distance \\(=10\\times\\dfrac\\pi4\\). Then \\(d=\\) (rise of \\(P_1\\)) \\(+\\) (fall of \\(P_2\\)).",
+          "steps": [
+            {
+              "explain": "Maximum height \\(H\\) of \\(P_1\\): we want DISTANCE, so use \\(\\ddot x=v\\dfrac{dv}{dx}\\) in the equation of motion.",
+              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{100+v^{2}}{10}\\ \\Rightarrow\\ \\dfrac{dx}{dv}=-\\dfrac{10v}{100+v^{2}}\\)"
+            },
+            {
+              "explain": "Integrate from launch (\\(x=0\\), \\(v=10\\)) to the top (\\(x=H\\), \\(v=0\\)). \\(\\displaystyle\\int\\dfrac{2v}{100+v^{2}}dv=\\ln\\left(100+v^{2}\\right)\\), so \\(\\displaystyle\\int\\dfrac{10v}{100+v^{2}}dv=5\\ln\\left(100+v^{2}\\right)\\).",
+              "work": "\\(H=-5\\left[\\ln\\left(100+v^{2}\\right)\\right]_{10}^{0}\\)"
+            },
+            {
+              "explain": "Substitute: \\(H=-5\\left(\\ln100-\\ln200\\right)=5\\ln\\dfrac{200}{100}\\).",
+              "work": "\\(H=5\\ln2\\ \\text{metres}\\)"
+            },
+            {
+              "explain": "\\(P_2\\) is at terminal velocity (part (iii)), so its speed is CONSTANT at \\(10\\) m/s. It moves for the same time \\(T=\\dfrac{\\pi}{4}\\) s (until \\(P_1\\) reaches its top, part (ii)).",
+              "work": "\\(\\text{distance fallen}=10\\times\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{2}\\ \\text{m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"28.0\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"262\" r=\"7\" fill=\"#047857\"/><circle cx=\"150\" cy=\"28\" r=\"7\" fill=\"#d97706\"/><circle cx=\"150\" cy=\"120\" r=\"7\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"120.0\" stroke=\"#047857\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"150.0\" y2=\"28.0\" stroke=\"#d97706\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><text x=\"162.0\" y=\"266.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P₁ starts</text><text x=\"162.0\" y=\"32.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P₂ starts</text><text x=\"162.0\" y=\"124.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">meet when P₁ is at its highest</text><text x=\"138.0\" y=\"195.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H = 5 ln 2</text><text x=\"122.0\" y=\"73.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"113.9\" y1=\"76.0\" x2=\"130.1\" y2=\"76.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"88.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"70.0\" y1=\"262.0\" x2=\"70.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"262.0\" x2=\"76.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"28.0\" x2=\"76.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"149.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text></svg>"
+              }
+            },
+            {
+              "explain": "They collide when \\(P_1\\) is at its highest point. Initially \\(P_1\\) is at the bottom and \\(P_2\\) at the top, \\(d\\) apart. \\(P_1\\) has risen \\(H\\) and \\(P_2\\) has fallen \\(\\dfrac{5\\pi}{2}\\), so these two distances add up to \\(d\\) (green + orange).",
+              "work": "\\(\\begin{aligned}d&=H+\\dfrac{5\\pi}{2}=5\\ln2+\\dfrac{5\\pi}{2}\\\\ &=5\\left(\\ln2+\\dfrac{\\pi}{2}\\right)\\ \\text{metres}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B treats \\(P_2\\) as accelerating (but \\(\\ddot x=0\\) at terminal velocity); C wrongly assumes they meet halfway; D drops the factor \\(\\dfrac12\\) in the integration.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "If the two masses collide at the instant \\(P_{1}\\) reaches its maximum height",
+              "note": "\\(d=\\) height of \\(P_1\\) \\(+\\) distance fallen by \\(P_2\\) in \\(\\dfrac\\pi4\\) s; \\(P_2\\) is at constant speed."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8283,6 +9004,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q16a",
+          "type": "mc",
+          "stem": "A body of mass \\(m\\) kg is projected from point \\(O\\) with initial speed \\(V\\ \\text{ms}^{-1}\\) at an angle \\(\\alpha\\) above the horizontal. It moves in a vertical plane under gravity in a medium in which the resistance to motion has magnitude \\(mkv\\) Newtons where \\(v\\ \\text{ms}^{-1}\\) is its speed and \\(k>0\\) is a constant. What is an expression for the horizontal distance \\(x\\) metres travelled by the body in the first \\(t\\) seconds of its motion?",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=\\dfrac{V\\cos\\alpha}{k}\\left(1-e^{-kt}\\right)\\)",
+            "\\(x=\\dfrac{V\\cos\\alpha}{k}e^{-kt}\\)",
+            "\\(x=V\\cos\\alpha\\left(1-e^{-kt}\\right)\\)",
+            "\\(x=V\\cos\\alpha\\,t\\,e^{-kt}\\)"
+          ],
+          "answer": 0,
+          "hint": "The resistance \\(mkv\\) acts opposite to the velocity, so its HORIZONTAL component is \\(-mk\\dot x\\). Horizontal equation: \\(m\\ddot x=-mk\\dot x\\). Solve for \\(\\dot x\\), then integrate to get \\(x\\), using \\(\\dot x(0)=V\\cos\\alpha\\) and \\(x(0)=0\\).",
+          "steps": [
+            {
+              "explain": "Resolve the resistance. It has magnitude \\(mkv\\) and acts OPPOSITE to the velocity vector, so its components are \\(-mk\\dot x\\) (horizontal) and \\(-mk\\dot y\\) (vertical). There is no horizontal gravity.",
+              "work": "\\(m\\ddot x=-mk\\dot x\\ \\Rightarrow\\ \\ddot x=-k\\dot x\\)"
+            },
+            {
+              "explain": "Initial conditions: \\(x(0)=0\\) and \\(\\dot x(0)=V\\cos\\alpha\\) (horizontal component of the initial velocity).",
+              "work": "\\(x(0)=0,\\qquad\\dot x(0)=V\\cos\\alpha\\)"
+            },
+            {
+              "explain": "Solve \\(\\dfrac{d\\dot x}{dt}=-k\\dot x\\): separate and integrate.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{d\\dot x}{\\dot x}&=-k\\int dt\\\\ \\ln\\dot x&=-kt+C\\\\ \\dot x&=Ae^{-kt}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\dot x(0)=V\\cos\\alpha\\): \\(A=V\\cos\\alpha\\).",
+              "work": "\\(\\dot x=V\\cos\\alpha\\,e^{-kt}\\)"
+            },
+            {
+              "explain": "Integrate to get the displacement: \\(x=-\\dfrac{V\\cos\\alpha}{k}e^{-kt}+D\\). Use \\(x(0)=0\\): \\(0=-\\dfrac{V\\cos\\alpha}{k}+D\\Rightarrow D=\\dfrac{V\\cos\\alpha}{k}\\).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{V\\cos\\alpha}{k}-\\dfrac{V\\cos\\alpha}{k}e^{-kt}\\\\ &=\\dfrac{V\\cos\\alpha}{k}\\left(1-e^{-kt}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(x(0)=0\\) ✓; as \\(t\\to\\infty\\), \\(x\\to\\dfrac{V\\cos\\alpha}{k}\\) (the body stops moving horizontally, as expected with drag). B has \\(x(0)\\ne0\\); C has the wrong units (missing \\(\\dfrac1k\\)); D is not a solution of the equation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "resistance to motion has magnitude \\(mkv\\)",
+              "note": "Horizontal component of resistance is \\(-mk\\dot x\\); \\(\\ddot x=-k\\dot x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8944,6 +9723,164 @@
           "meta": {
             "source": "Kinross Wolaroi School 2022 Trial HSC Examination Mathematics Extension 2",
             "school": "Kinross Wolaroi School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q13ci",
+          "type": "mc",
+          "stem": "A particle is moving horizontally. Initially the particle is at the origin \\(O\\) moving with velocity \\(1\\ \\text{ms}^{-1}\\). The acceleration of the particle is given by \\(\\ddot x=x-1\\), where \\(x\\) is its displacement at time \\(t\\). Show that the velocity of the particle is given by \\(\\dot x=1-x\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x+c\\). At \\(x=0,\\ v=1\\): \\(c=\\dfrac12\\). So \\(v^{2}=x^{2}-2x+1=(1-x)^{2}\\), \\(v=\\pm(1-x)\\). Initially \\(v=1>0\\) and \\(1-0=1\\), so \\(v=1-x\\) (the other sign gives \\(-1\\)).",
+            "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x\\). At \\(x=0\\), \\(v=1\\) gives no condition needed, so \\(v=\\sqrt{x^{2}-2x}\\).",
+            "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow v^{2}=x^{2}-2x+c\\). At \\(x=0,\\ v=1\\): \\(c=1\\). So \\(v^{2}=(x-1)^{2}\\), \\(v=x-1\\).",
+            "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x+1\\). At \\(x=0\\): \\(v=\\sqrt2\\)."
+          ],
+          "answer": 0,
+          "hint": "Acceleration as a function of \\(x\\): use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\), integrate with respect to \\(x\\), find the constant from \\(x=0,v=1\\), then choose the correct SIGN of the square root using the initial velocity.",
+          "steps": [
+            {
+              "explain": "The acceleration depends on \\(x\\), so write \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=x-1\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(x\\) (include the constant).",
+              "work": "\\(\\dfrac12v^{2}=\\dfrac{x^{2}}{2}-x+c\\)"
+            },
+            {
+              "explain": "Initially \\(x=0\\) and \\(v=1\\): \\(\\dfrac12=0-0+c\\), so \\(c=\\dfrac12\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=\\dfrac{x^{2}}{2}-x+\\dfrac12\\\\ v^{2}&=x^{2}-2x+1=(1-x)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the square root: \\(v=\\pm(1-x)\\). Decide the sign using the initial condition: at \\(x=0\\) we need \\(v=+1\\). \\(+(1-x)=1\\) ✓ while \\(-(1-x)=-1\\) ✗.",
+              "work": "\\(\\dot x=1-x\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the constant (it contradicts \\(v(0)=1\\)); C has the wrong sign choice (\\(v=x-1\\) gives \\(v(0)=-1\\)); D has the wrong constant.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the velocity of the particle is given by \\(\\dot x=1-x\\)",
+              "note": "\\(\\dfrac{d}{dx}(\\dfrac12v^{2})=\\ddot x\\); constant from \\(x=0,v=1\\); pick the sign with \\(v(0)=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q13cii",
+          "type": "mc",
+          "stem": "A particle is moving horizontally. Initially the particle is at the origin \\(O\\) moving with velocity \\(1\\ \\text{ms}^{-1}\\). The acceleration of the particle is given by \\(\\ddot x=x-1\\), where \\(x\\) is its displacement at time \\(t\\). It is given that \\(\\dot x=1-x\\). Find an expression for \\(x\\) as a function of \\(t\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=1-e^{-t}\\)",
+            "\\(x=e^{-t}-1\\)",
+            "\\(x=1+e^{-t}\\)",
+            "\\(x=1-e^{t}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\dfrac{dx}{dt}=1-x\\) is separable: \\(\\displaystyle\\int\\dfrac{dx}{1-x}=\\int dt\\). Use \\(x=0\\) at \\(t=0\\) to find the constant. Then make \\(x\\) the subject.",
+          "steps": [
+            {
+              "explain": "Separate the variables.",
+              "work": "\\(\\dfrac{dx}{dt}=1-x\\ \\Rightarrow\\ \\displaystyle\\int\\dfrac{dx}{1-x}=\\int dt\\)"
+            },
+            {
+              "explain": "Integrate. Note \\(\\displaystyle\\int\\dfrac{dx}{1-x}=-\\ln|1-x|\\) (the derivative of \\(1-x\\) is \\(-1\\)).",
+              "work": "\\(-\\ln|1-x|=t+c\\)"
+            },
+            {
+              "explain": "At \\(t=0\\), \\(x=0\\): \\(-\\ln1=0=c\\).",
+              "work": "\\(-\\ln|1-x|=t\\)"
+            },
+            {
+              "explain": "Make \\(x\\) the subject: \\(\\ln|1-x|=-t\\), so \\(|1-x|=e^{-t}\\). Since \\(x=0\\) initially, \\(1-x=1>0\\), and it stays positive (\\(e^{-t}>0\\)), so \\(1-x=e^{-t}\\).",
+              "work": "\\(\\begin{aligned}1-x&=e^{-t}\\\\ x&=1-e^{-t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(x(0)=1-1=0\\) ✓; \\(\\dot x=e^{-t}=1-x\\) ✓; \\(\\dot x(0)=1\\) ✓. B has \\(x(0)=0\\) but \\(\\dot x=-e^{-t}\\) (wrong direction); C has \\(x(0)=2\\); D grows without bound and has the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find an expression for \\(x\\) as a function of \\(t\\)",
+              "note": "Separate variables; \\(\\int\\dfrac{dx}{1-x}=-\\ln|1-x|\\); use \\(x(0)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q13ciii",
+          "type": "mc",
+          "stem": "A particle is moving horizontally. Initially the particle is at the origin \\(O\\) moving with velocity \\(1\\ \\text{ms}^{-1}\\). The acceleration of the particle is given by \\(\\ddot x=x-1\\), where \\(x\\) is its displacement at time \\(t\\). It is given that \\(x=1-e^{-t}\\). Find the limiting position of the particle.",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=1\\)",
+            "\\(x=0\\)",
+            "\\(x=-1\\)",
+            "The particle goes to infinity"
+          ],
+          "answer": 0,
+          "hint": "The limiting position is the value \\(x\\) approaches as \\(t\\to\\infty\\). Find \\(\\lim_{t\\to\\infty}e^{-t}\\).",
+          "steps": [
+            {
+              "explain": "Let \\(t\\to\\infty\\) in \\(x=1-e^{-t}\\).",
+              "work": "\\(\\displaystyle\\lim_{t\\to\\infty}x=\\lim_{t\\to\\infty}\\left(1-e^{-t}\\right)\\)"
+            },
+            {
+              "explain": "\\(e^{-t}=\\dfrac{1}{e^{t}}\\to0\\) as \\(t\\to\\infty\\).",
+              "work": "\\(=1-0=1\\)"
+            },
+            {
+              "explain": "Cross-check with the velocity: \\(\\dot x=1-x\\) and as \\(x\\to1\\), \\(\\dot x\\to0\\): the particle slows and stops at \\(x=1\\) (the equilibrium of \\(\\ddot x=x-1\\) with zero velocity). It never passes \\(x=1\\) (\\(1-x=e^{-t}>0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the particle approaches \\(x=1\\) from below and never reaches it: limiting position \\(x=1\\). The others are not approached by \\(1-e^{-t}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "limiting position",
+              "note": "\\(t\\to\\infty\\): \\(e^{-t}\\to0\\), so \\(x\\to1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }

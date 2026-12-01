@@ -1517,6 +1517,224 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q15ci",
+          "type": "mc",
+          "stem": "Let \\(P(z)=z^{8}-\\dfrac52z^{4}+1\\). The complex number \\(w\\) is a root of \\(P(z)=0\\). Show that \\(iw\\) and \\(\\dfrac{1}{w}\\) are also roots of \\(P(z)=0\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(P(iw)=(iw)^{8}-\\dfrac52(iw)^{4}+1=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1=w^{8}-\\dfrac52w^{4}+1=P(w)=0\\) (as \\(i^{4}=i^{8}=1\\)). \\(w\\ne0\\) since \\(P(0)=1\\). \\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1=\\dfrac{1}{w^{8}}\\left(1-\\dfrac52w^{4}+w^{8}\\right)=\\dfrac{P(w)}{w^{8}}=0\\).",
+            "\\(P(iw)=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1\\). Since \\(i^{4}=-1\\) and \\(i^{8}=1\\), \\(P(iw)=w^{8}+\\dfrac52w^{4}+1\\), which is not \\(P(w)\\). So \\(iw\\) is not a root.",
+            "\\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1=\\dfrac{1}{P(w)}=\\dfrac10\\), undefined, so \\(\\dfrac1w\\) is not a root.",
+            "\\(P(iw)=iP(w)=0\\) and \\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{P(w)}=0\\), so both are roots."
+          ],
+          "answer": 0,
+          "hint": "To show a number is a root, SUBSTITUTE it into \\(P(z)\\) and reduce to \\(P(w)=0\\). For \\(iw\\): powers of \\(i\\) are \\(i^{4}=1\\), \\(i^{8}=1\\). For \\(\\dfrac1w\\): factor out \\(w^{-8}\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(z=iw\\). Use \\(i^{4}=(i^{2})^{2}=(-1)^{2}=1\\) and \\(i^{8}=1\\).",
+              "work": "\\(\\begin{aligned}P(iw)&=(iw)^{8}-\\dfrac52(iw)^{4}+1\\\\ &=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1\\\\ &=w^{8}-\\dfrac52w^{4}+1=P(w)=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "For \\(\\dfrac1w\\) we need \\(w\\ne0\\): \\(P(0)=1\\ne0\\), so \\(0\\) is not a root and \\(w\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Substitute \\(z=\\dfrac1w\\) and factor out \\(\\dfrac{1}{w^{8}}\\) (so that \\(\\dfrac{1}{w^{4}}=\\dfrac{w^{4}}{w^{8}}\\) and \\(1=\\dfrac{w^{8}}{w^{8}}\\)).",
+              "work": "\\(\\begin{aligned}P\\left(\\dfrac1w\\right)&=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1\\\\ &=\\dfrac{1}{w^{8}}\\left(1-\\dfrac52w^{4}+w^{8}\\right)=\\dfrac{P(w)}{w^{8}}=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Both substitutions give \\(0\\), so \\(iw\\) and \\(\\dfrac1w\\) are roots. Why not the others: B uses \\(i^{4}=-1\\) (it is \\(+1\\)); C divides by zero wrongly ; D claims \\(P(iw)=iP(w)\\) (false).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(iw\\) and \\(\\dfrac{1}{w}\\) are also roots",
+              "note": "Substitute: \\(i^{4}=i^{8}=1\\); for \\(\\dfrac1w\\) factor out \\(\\dfrac1{w^{8}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q15cii",
+          "type": "mc",
+          "stem": "Let \\(P(z)=z^{8}-\\dfrac52z^{4}+1\\). The complex number \\(w\\) is a root of \\(P(z)=0\\). Find one of the roots of \\(P(z)=0\\) in exact form.",
+          "difficulty": "medium",
+          "options": [
+            "\\(z=\\sqrt[4]{2}\\)",
+            "\\(z=\\sqrt2\\)",
+            "\\(z=2\\)",
+            "\\(z=\\dfrac12\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(P(z)\\) only has \\(z^{8}\\) and \\(z^{4}\\): let \\(u=z^{4}\\) to get a QUADRATIC in \\(u\\). Solve for \\(u\\), then take a fourth root.",
+          "steps": [
+            {
+              "explain": "Let \\(u=z^{4}\\) (so \\(z^{8}=u^{2}\\)).",
+              "work": "\\(u^{2}-\\dfrac52u+1=0\\)"
+            },
+            {
+              "explain": "Clear the fraction (multiply by \\(2\\)) and factorise.",
+              "work": "\\(\\begin{aligned}2u^{2}-5u+2&=0\\\\ (2u-1)(u-2)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(u=\\dfrac12\\) or \\(u=2\\), i.e. \\(z^{4}=\\dfrac12\\) or \\(z^{4}=2\\).",
+              "work": "\\(z^{4}=2\\quad\\text{or}\\quad z^{4}=\\dfrac12\\)"
+            },
+            {
+              "explain": "Take a real fourth root of \\(z^{4}=2\\): \\(z=2^{\\frac14}=\\sqrt[4]{2}\\). (Check: \\((\\sqrt[4]{2})^{4}=2\\), \\(z^{8}=4\\): \\(4-\\dfrac52\\cdot2+1=0\\) ✓.)",
+              "work": "\\(z=\\sqrt[4]{2}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\sqrt2\\) gives \\(z^{4}=4\\); \\(2\\) gives \\(z^{4}=16\\); \\(\\dfrac12\\) gives \\(z^{4}=\\dfrac1{16}\\): none is \\(2\\) or \\(\\dfrac12\\). (\\(\\sqrt[4]{\\dfrac12}=2^{-\\frac14}\\) would also be a root, but it is not listed.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find one of the roots of \\(P(z)=0\\) in exact form",
+              "note": "\\(u=z^{4}\\): \\(2u^{2}-5u+2=0\\Rightarrow u=2\\) or \\(\\dfrac12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q15ciii",
+          "type": "mc",
+          "stem": "Let \\(P(z)=z^{8}-\\dfrac52z^{4}+1\\). The complex number \\(w\\) is a root of \\(P(z)=0\\). Hence find all the roots of \\(P(z)=0\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\pm2^{\\frac14},\\ \\pm2^{\\frac14}i,\\ \\pm2^{-\\frac14},\\ \\pm2^{-\\frac14}i\\)",
+            "\\(\\pm2^{\\frac14},\\ \\pm2^{\\frac14}i\\) only",
+            "\\(\\pm\\sqrt2,\\ \\pm\\sqrt2\\,i,\\ \\pm\\dfrac{1}{\\sqrt2},\\ \\pm\\dfrac{1}{\\sqrt2}i\\)",
+            "\\(2^{\\frac14},\\ 2^{-\\frac14},\\ 2^{\\frac14}i,\\ 2^{-\\frac14}i\\)"
+          ],
+          "answer": 0,
+          "hint": "From part (ii), \\(r=2^{\\frac14}\\) is a root. Part (i) then gives \\(ir\\) and \\(\\dfrac1r\\). Keep applying the two rules (multiply by \\(i\\); take the reciprocal) and negate. A degree-8 polynomial has EXACTLY 8 roots.",
+          "steps": [
+            {
+              "explain": "Start with the root \\(r=2^{\\frac14}\\) from part (ii).",
+              "work": "\\(r=2^{\\frac14}\\)"
+            },
+            {
+              "explain": "Part (i): \\(iw\\) is a root whenever \\(w\\) is. Multiply by \\(i\\) repeatedly: \\(r,\\ ir,\\ i^{2}r=-r,\\ i^{3}r=-ir\\).",
+              "work": "\\(\\pm2^{\\frac14},\\quad\\pm2^{\\frac14}i\\)"
+            },
+            {
+              "explain": "Part (i): \\(\\dfrac1w\\) is a root whenever \\(w\\) is. Take reciprocals: \\(\\dfrac1r=2^{-\\frac14}\\) and then multiply by \\(i\\) again to get \\(\\pm2^{-\\frac14},\\ \\pm2^{-\\frac14}i\\).",
+              "work": "\\(\\pm2^{-\\frac14},\\quad\\pm2^{-\\frac14}i\\)"
+            },
+            {
+              "explain": "Count: \\(4+4=8\\) distinct roots, and \\(P\\) has degree \\(8\\), so this is ALL of them. (Equivalently, the 4th roots of \\(2\\) and of \\(\\dfrac12\\): \\(z^{4}=2\\Rightarrow z=2^{\\frac14}i^{k}\\), \\(z^{4}=\\dfrac12\\Rightarrow z=2^{-\\frac14}i^{k}\\), \\(k=0,1,2,3\\).)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has only 4 of the 8 roots; C uses \\(\\sqrt2\\) (fourth power \\(4\\), not \\(2\\)); D lists only the ‘positive’ ones (misses \\(-z\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence find all the roots of \\(P(z)=0\\)",
+              "note": "Use (i): multiply by \\(i\\) and take reciprocals; 8 roots in total."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q16a",
+          "type": "mc",
+          "stem": "Let \\(f(x)=x^{2}+bx+c\\). The solutions to \\(f(x)=0\\) are \\(x=1\\) and \\(x=3\\). The solutions to \\(f(x+m)+n=0\\) are \\(x=\\pm2i\\). Find the values of \\(m\\) and \\(n\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(m=2,\\ n=5\\)",
+            "\\(m=-2,\\ n=5\\)",
+            "\\(m=2,\\ n=-5\\)",
+            "\\(m=1,\\ n=5\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(f\\) in completed-square (vertex) form using the roots: \\(f(x)=(x-1)(x-3)=(x-2)^{2}-1\\). Then \\(f(x+m)+n\\) is the same parabola shifted. Roots \\(\\pm2i\\) mean \\(f(x+m)+n=x^{2}+4\\): the vertex must be at \\(x=0\\).",
+          "steps": [
+            {
+              "explain": "The roots \\(1\\) and \\(3\\) with leading coefficient \\(1\\) give \\(f(x)=(x-1)(x-3)=x^{2}-4x+3\\). Complete the square: \\(f(x)=(x-2)^{2}-1\\) (vertex \\((2,-1)\\), blue).",
+              "work": "\\(f(x)=(x-2)^{2}-1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"195.6\" x2=\"309.8\" y2=\"195.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,195.6 307.6,198.3 307.6,192.9\" fill=\"#1e293b\"/><line x1=\"160.2\" y1=\"236.0\" x2=\"160.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"160.2,16.0 162.9,22.4 157.5,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"210.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"104.1\" y1=\"192.6\" x2=\"104.1\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"104.1\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"216.3\" y1=\"192.6\" x2=\"216.3\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.3\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"272.4\" y1=\"192.6\" x2=\"272.4\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"272.4\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"114.9\" x2=\"163.2\" y2=\"114.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"118.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"215.8\" x2=\"163.2\" y2=\"215.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"219.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"165.8,150.4 166.5,152.2 167.2,154.0 167.9,155.7 168.6,157.5 169.3,159.2 170.0,160.8 170.7,162.5 171.4,164.1 172.1,165.7 172.8,167.3 173.5,168.9 174.2,170.4 174.9,171.9 175.6,173.4 176.3,174.8 177.0,176.2 177.7,177.6 178.4,179.0 179.1,180.4 179.8,181.7 180.5,183.0 181.2,184.3 181.9,185.5 182.6,186.7 183.3,187.9 184.0,189.1 184.7,190.3 185.4,191.4 186.1,192.5 186.8,193.5 187.5,194.6 188.2,195.6 188.9,196.6 189.6,197.6 190.3,198.5 191.0,199.5 191.7,200.4 192.4,201.2 193.1,202.1 193.8,202.9 194.5,203.7 195.2,204.5 195.9,205.2 196.6,205.9 197.3,206.6 198.0,207.3 198.7,207.9 199.4,208.5 200.1,209.1 200.8,209.7 201.5,210.2 202.2,210.8 202.9,211.3 203.6,211.7 204.4,212.2 205.1,212.6 205.8,213.0 206.5,213.3 207.2,213.7 207.9,214.0 208.6,214.3 209.3,214.5 210.0,214.8 210.7,215.0 211.4,215.2 212.1,215.4 212.8,215.5 213.5,215.6 214.2,215.7 214.9,215.8 215.6,215.8 216.3,215.8 217.0,215.8 217.7,215.8 218.4,215.7 219.1,215.6 219.8,215.5 220.5,215.4 221.2,215.2 221.9,215.0 222.6,214.8 223.3,214.5 224.0,214.3 224.7,214.0 225.4,213.7 226.1,213.3 226.8,213.0 227.5,212.6 228.2,212.2 228.9,211.7 229.6,211.3 230.3,210.8 231.0,210.2 231.7,209.7 232.4,209.1 233.1,208.5 233.8,207.9 234.5,207.3 235.2,206.6 235.9,205.9 236.6,205.2 237.3,204.5 238.0,203.7 238.7,202.9 239.4,202.1 240.1,201.2 240.8,200.4 241.5,199.5 242.2,198.5 242.9,197.6 243.6,196.6 244.3,195.6 245.0,194.6 245.7,193.5 246.4,192.5 247.1,191.4 247.8,190.3 248.5,189.1 249.2,187.9 249.9,186.7 250.6,185.5 251.3,184.3 252.0,183.0 252.7,181.7 253.4,180.4 254.1,179.0 254.8,177.6 255.5,176.2 256.2,174.8 256.9,173.4 257.6,171.9 258.3,170.4 259.0,168.9 259.7,167.3 260.4,165.7 261.1,164.1 261.8,162.5 262.5,160.8 263.2,159.2 263.9,157.5 264.6,155.7 265.3,154.0 266.0,152.2 266.7,150.4 267.4,148.6 268.1,146.7 268.8,144.8 269.5,142.9 270.2,141.0 270.9,139.0 271.6,137.1 272.4,135.0 273.1,133.0 273.8,131.0 274.5,128.9 275.2,126.8 275.9,124.6 276.6,122.5 277.3,120.3 278.0,118.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"188.2\" cy=\"195.6\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"244.3\" cy=\"195.6\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"184.2\" y=\"187.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"250.3\" y=\"187.6\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Replace \\(x\\) by \\(x+m\\) and add \\(n\\).",
+              "work": "\\(f(x+m)+n=(x+m-2)^{2}-1+n\\)"
+            },
+            {
+              "explain": "Roots \\(\\pm2i\\) mean the equation is \\(x^{2}+4=0\\) (\\((x-2i)(x+2i)=x^{2}+4\\)). So \\(f(x+m)+n=x^{2}+4\\) for all \\(x\\). Compare: the squared bracket must be \\(x^{2}\\), so \\(m-2=0\\); the constant must be \\(4\\), so \\(n-1=4\\).",
+              "work": "\\(\\begin{aligned}m-2&=0\\Rightarrow m=2\\\\ -1+n&=4\\Rightarrow n=5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Geometric meaning (red curve): shift \\(f\\) LEFT by \\(2\\) (\\(m=2\\)) so the vertex is on the \\(y\\)-axis, then UP by \\(5\\) (\\(n=5\\)) so the vertex is at \\((0,4)\\) above the axis: no real roots, only \\(\\pm2i\\).",
+              "work": "\\(f(x+2)+5=x^{2}+4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"195.6\" x2=\"309.8\" y2=\"195.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,195.6 307.6,198.3 307.6,192.9\" fill=\"#1e293b\"/><line x1=\"160.2\" y1=\"236.0\" x2=\"160.2\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"160.2,16.0 162.9,22.4 157.5,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"210.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"170.2\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"104.1\" y1=\"192.6\" x2=\"104.1\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"104.1\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"216.3\" y1=\"192.6\" x2=\"216.3\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.3\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"272.4\" y1=\"192.6\" x2=\"272.4\" y2=\"198.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"272.4\" y=\"211.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"114.9\" x2=\"163.2\" y2=\"114.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"118.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"157.2\" y1=\"215.8\" x2=\"163.2\" y2=\"215.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"152.2\" y=\"219.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><polyline points=\"165.8,150.4 166.5,152.2 167.2,154.0 167.9,155.7 168.6,157.5 169.3,159.2 170.0,160.8 170.7,162.5 171.4,164.1 172.1,165.7 172.8,167.3 173.5,168.9 174.2,170.4 174.9,171.9 175.6,173.4 176.3,174.8 177.0,176.2 177.7,177.6 178.4,179.0 179.1,180.4 179.8,181.7 180.5,183.0 181.2,184.3 181.9,185.5 182.6,186.7 183.3,187.9 184.0,189.1 184.7,190.3 185.4,191.4 186.1,192.5 186.8,193.5 187.5,194.6 188.2,195.6 188.9,196.6 189.6,197.6 190.3,198.5 191.0,199.5 191.7,200.4 192.4,201.2 193.1,202.1 193.8,202.9 194.5,203.7 195.2,204.5 195.9,205.2 196.6,205.9 197.3,206.6 198.0,207.3 198.7,207.9 199.4,208.5 200.1,209.1 200.8,209.7 201.5,210.2 202.2,210.8 202.9,211.3 203.6,211.7 204.4,212.2 205.1,212.6 205.8,213.0 206.5,213.3 207.2,213.7 207.9,214.0 208.6,214.3 209.3,214.5 210.0,214.8 210.7,215.0 211.4,215.2 212.1,215.4 212.8,215.5 213.5,215.6 214.2,215.7 214.9,215.8 215.6,215.8 216.3,215.8 217.0,215.8 217.7,215.8 218.4,215.7 219.1,215.6 219.8,215.5 220.5,215.4 221.2,215.2 221.9,215.0 222.6,214.8 223.3,214.5 224.0,214.3 224.7,214.0 225.4,213.7 226.1,213.3 226.8,213.0 227.5,212.6 228.2,212.2 228.9,211.7 229.6,211.3 230.3,210.8 231.0,210.2 231.7,209.7 232.4,209.1 233.1,208.5 233.8,207.9 234.5,207.3 235.2,206.6 235.9,205.9 236.6,205.2 237.3,204.5 238.0,203.7 238.7,202.9 239.4,202.1 240.1,201.2 240.8,200.4 241.5,199.5 242.2,198.5 242.9,197.6 243.6,196.6 244.3,195.6 245.0,194.6 245.7,193.5 246.4,192.5 247.1,191.4 247.8,190.3 248.5,189.1 249.2,187.9 249.9,186.7 250.6,185.5 251.3,184.3 252.0,183.0 252.7,181.7 253.4,180.4 254.1,179.0 254.8,177.6 255.5,176.2 256.2,174.8 256.9,173.4 257.6,171.9 258.3,170.4 259.0,168.9 259.7,167.3 260.4,165.7 261.1,164.1 261.8,162.5 262.5,160.8 263.2,159.2 263.9,157.5 264.6,155.7 265.3,154.0 266.0,152.2 266.7,150.4 267.4,148.6 268.1,146.7 268.8,144.8 269.5,142.9 270.2,141.0 270.9,139.0 271.6,137.1 272.4,135.0 273.1,133.0 273.8,131.0 274.5,128.9 275.2,126.8 275.9,124.6 276.6,122.5 277.3,120.3 278.0,118.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polyline points=\"90.1,-11.3 91.0,-8.2 91.8,-5.1 92.7,-2.0 93.6,1.0 94.5,3.9 95.3,6.9 96.2,9.8 97.1,12.6 98.0,15.5 98.8,18.2 99.7,21.0 100.6,23.7 101.5,26.3 102.4,29.0 103.2,31.6 104.1,34.1 105.0,36.6 105.9,39.1 106.7,41.5 107.6,43.9 108.5,46.2 109.4,48.5 110.2,50.8 111.1,53.0 112.0,55.2 112.9,57.4 113.7,59.5 114.6,61.5 115.5,63.6 116.4,65.6 117.2,67.5 118.1,69.4 119.0,71.3 119.9,73.1 120.8,74.9 121.6,76.7 122.5,78.4 123.4,80.1 124.3,81.7 125.1,83.3 126.0,84.9 126.9,86.4 127.8,87.9 128.6,89.3 129.5,90.7 130.4,92.1 131.3,93.4 132.1,94.7 133.0,95.9 133.9,97.1 134.8,98.3 135.6,99.4 136.5,100.5 137.4,101.5 138.3,102.5 139.2,103.5 140.0,104.4 140.9,105.3 141.8,106.2 142.7,107.0 143.5,107.7 144.4,108.5 145.3,109.2 146.2,109.8 147.0,110.4 147.9,111.0 148.8,111.5 149.7,112.0 150.5,112.5 151.4,112.9 152.3,113.3 153.2,113.6 154.1,113.9 154.9,114.1 155.8,114.4 156.7,114.5 157.6,114.7 158.4,114.8 159.3,114.8 160.2,114.9 161.1,114.8 161.9,114.8 162.8,114.7 163.7,114.5 164.6,114.4 165.4,114.1 166.3,113.9 167.2,113.6 168.1,113.3 168.9,112.9 169.8,112.5 170.7,112.0 171.6,111.5 172.5,111.0 173.3,110.4 174.2,109.8 175.1,109.2 176.0,108.5 176.8,107.7 177.7,107.0 178.6,106.2 179.5,105.3 180.3,104.4 181.2,103.5 182.1,102.5 183.0,101.5 183.8,100.5 184.7,99.4 185.6,98.3 186.5,97.1 187.4,95.9 188.2,94.7 189.1,93.4 190.0,92.1 190.9,90.7 191.7,89.3 192.6,87.9 193.5,86.4 194.4,84.9 195.2,83.3 196.1,81.7 197.0,80.1 197.9,78.4 198.7,76.7 199.6,74.9 200.5,73.1 201.4,71.3 202.2,69.4 203.1,67.5 204.0,65.6 204.9,63.6 205.8,61.5 206.6,59.5 207.5,57.4 208.4,55.2 209.3,53.0 210.1,50.8 211.0,48.5 211.9,46.2 212.8,43.9 213.6,41.5 214.5,39.1 215.4,36.6 216.3,34.1 217.1,31.6 218.0,29.0 218.9,26.3 219.8,23.7 220.6,21.0 221.5,18.2 222.4,15.5 223.3,12.6 224.2,9.8 225.0,6.9 225.9,3.9 226.8,1.0 227.7,-2.0 228.5,-5.1 229.4,-8.2 230.3,-11.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"216.3\" cy=\"215.8\" r=\"5\" fill=\"#2563eb\"/><text x=\"216.3\" y=\"247.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><circle cx=\"160.2\" cy=\"114.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"168.2\" y=\"118.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 4)</text><line x1=\"216.3\" y1=\"215.8\" x2=\"168.4\" y2=\"215.8\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"163.0,215.8 171.3,212.3 171.3,219.3\" fill=\"#047857\"/><text x=\"188.2\" y=\"231.8\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">left 2 (m = 2)</text><line x1=\"160.2\" y1=\"215.8\" x2=\"160.2\" y2=\"114.3\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"160.2,108.9 163.7,117.1 156.7,117.1\" fill=\"#d97706\"/><text x=\"154.2\" y=\"165.3\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">up 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(f(x+2)=(x+2)^{2}-4(x+2)+3=x^{2}+4x+4-4x-8+3=x^{2}-1\\), and \\(x^{2}-1+5=x^{2}+4\\) ✓. Why not the others: \\(m=-2\\) shifts the wrong way (vertex at \\(x=4\\)); \\(n=-5\\) gives \\(x^{2}-6=0\\) (real roots); \\(m=1\\) leaves the vertex off the \\(y\\)-axis.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the values of \\(m\\) and \\(n\\)",
+              "note": "\\(f(x)=(x-2)^{2}-1\\); need \\(f(x+m)+n=x^{2}+4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2483,6 +2701,64 @@
           "meta": {
             "source": "Killara High School 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q11c",
+          "type": "mc",
+          "stem": "Consider the complex number \\(z=(b-i)^{3}\\), where \\(b\\in\\mathbb{R}^{+}\\). Find \\(b\\) given that \\(\\arg(z)=-\\dfrac{\\pi}{2}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sqrt3\\)",
+            "\\(\\dfrac{1}{\\sqrt3}\\)",
+            "\\(3\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\arg(w^{3})=3\\arg w\\). Since \\(b>0\\), \\(b-i\\) is in the 4th quadrant, so \\(\\arg(b-i)=-\\tan^{-1}\\left(\\dfrac1b\\right)\\). Then solve \\(3\\arg(b-i)=-\\dfrac{\\pi}{2}\\).",
+          "steps": [
+            {
+              "explain": "Argument of a power: \\(\\arg(w^{n})=n\\arg w\\) (de Moivre).",
+              "work": "\\(\\arg z=3\\arg(b-i)\\)"
+            },
+            {
+              "explain": "\\(b-i\\) has positive real part and negative imaginary part (\\(b>0\\)): it is in the 4th quadrant, so \\(\\arg(b-i)=-\\theta\\) where \\(\\tan\\theta=\\dfrac{1}{b}\\) and \\(0<\\theta<\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\arg(b-i)=-\\tan^{-1}\\left(\\dfrac1b\\right)=-\\theta\\)"
+            },
+            {
+              "explain": "Set \\(\\arg z=-\\dfrac{\\pi}{2}\\). (Since \\(0<3\\theta<\\dfrac{3\\pi}{2}\\), the only possibility is \\(3\\theta=\\dfrac{\\pi}{2}\\).)",
+              "work": "\\(\\begin{aligned}-3\\theta&=-\\dfrac{\\pi}{2}\\\\ \\theta&=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\tan\\theta=\\dfrac1b\\) with \\(\\theta=\\dfrac{\\pi}{6}\\), \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{b}&=\\dfrac{1}{\\sqrt3}\\\\ b&=\\sqrt3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\sqrt3-i=2\\,\\text{cis}\\left(-\\dfrac{\\pi}{6}\\right)\\), so \\((\\sqrt3-i)^{3}=8\\,\\text{cis}\\left(-\\dfrac{\\pi}{2}\\right)=-8i\\) ✓ (negative imaginary axis).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(b=\\dfrac{1}{\\sqrt3}\\)) gives \\(\\theta=\\dfrac{\\pi}{3}\\), so \\(\\arg z=-\\pi\\); D (\\(b=1\\)) gives \\(\\theta=\\dfrac{\\pi}{4}\\), so \\(\\arg z=-\\dfrac{3\\pi}{4}\\); C (\\(b=3\\)) gives \\(\\arg z\\approx-55^{\\circ}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\arg(z)=-\\dfrac{\\pi}{2}\\)",
+              "note": "\\(3\\arg(b-i)=-\\dfrac{\\pi}{2}\\Rightarrow\\arg(b-i)=-\\dfrac{\\pi}{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4898,6 +5174,284 @@
           "meta": {
             "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Extension 2",
             "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q16ci",
+          "type": "mc",
+          "stem": "Use the formula for the sum of a geometric series to show that \\(\\displaystyle\\sum_{k=1}^{n}\\left(z+z^{2}+\\dots+z^{k}\\right)=\\dfrac{nz}{1-z}-\\dfrac{z^{2}}{(1-z)^{2}}\\left(1-z^{n}\\right),\\ z\\ne1\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "Each inner sum is geometric: \\(z+z^{2}+\\dots+z^{k}=\\dfrac{z(1-z^{k})}{1-z}\\). So the sum \\(=\\dfrac{z}{1-z}\\displaystyle\\sum_{k=1}^{n}\\left(1-z^{k}\\right)=\\dfrac{z}{1-z}\\left[n-\\dfrac{z(1-z^{n})}{1-z}\\right]=\\dfrac{nz}{1-z}-\\dfrac{z^{2}(1-z^{n})}{(1-z)^{2}}\\).",
+            "Each inner sum is \\(\\dfrac{1-z^{k}}{1-z}\\). So the sum \\(=\\dfrac{1}{1-z}\\displaystyle\\sum_{k=1}^{n}\\left(1-z^{k}\\right)=\\dfrac{n}{1-z}-\\dfrac{z(1-z^{n})}{(1-z)^{2}}\\).",
+            "Each inner sum is \\(\\dfrac{z(1-z^{k})}{1-z}\\). Summing over \\(k\\) gives \\(\\dfrac{z}{1-z}\\left[n-z(1-z^{n})\\right]\\).",
+            "Each inner sum is \\(\\dfrac{z(1-z^{k})}{1-z}\\), so the total is \\(\\dfrac{nz\\left(1-z^{k}\\right)}{1-z}\\)."
+          ],
+          "answer": 0,
+          "hint": "The inner sum \\(z+z^{2}+\\dots+z^{k}\\) is a geometric series with first term \\(z\\), ratio \\(z\\) and \\(k\\) terms: \\(S_k=\\dfrac{z(1-z^{k})}{1-z}\\). Then sum over \\(k\\): the \\(1\\) adds \\(n\\) times, and \\(\\sum z^{k}\\) is a SECOND geometric series.",
+          "steps": [
+            {
+              "explain": "Inner sum: first term \\(a=z\\), ratio \\(r=z\\), \\(k\\) terms. Use \\(S_k=\\dfrac{a(1-r^{k})}{1-r}\\) (valid since \\(z\\ne1\\)).",
+              "work": "\\(z+z^{2}+\\dots+z^{k}=\\dfrac{z\\left(1-z^{k}\\right)}{1-z}\\)"
+            },
+            {
+              "explain": "Sum over \\(k=1,\\dots,n\\) and take out the constant factor \\(\\dfrac{z}{1-z}\\).",
+              "work": "\\(\\displaystyle\\sum_{k=1}^{n}\\dfrac{z(1-z^{k})}{1-z}=\\dfrac{z}{1-z}\\sum_{k=1}^{n}\\left(1-z^{k}\\right)=\\dfrac{z}{1-z}\\left[n-\\sum_{k=1}^{n}z^{k}\\right]\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\sum_{k=1}^{n}z^{k}=z+z^{2}+\\dots+z^{n}=\\dfrac{z(1-z^{n})}{1-z}\\) (geometric again).",
+              "work": "\\(\\dfrac{z}{1-z}\\left[n-\\dfrac{z(1-z^{n})}{1-z}\\right]\\)"
+            },
+            {
+              "explain": "Expand the bracket: multiply \\(\\dfrac{z}{1-z}\\) into both terms.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{nz}{1-z}-\\dfrac{z\\cdot z(1-z^{n})}{(1-z)(1-z)}\\\\ &=\\dfrac{nz}{1-z}-\\dfrac{z^{2}}{(1-z)^{2}}\\left(1-z^{n}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the factor \\(z\\) of the inner sums; C forgets to divide the second geometric sum by \\(1-z\\); D leaves \\(k\\) in the answer (the sum over \\(k\\) has not been done).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the formula for the sum of a geometric series",
+              "note": "Inner sum \\(=\\dfrac{z(1-z^{k})}{1-z}\\); then \\(\\sum z^{k}\\) is a second geometric series."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q16cii",
+          "type": "mc",
+          "stem": "Let \\(z=\\cos\\theta+i\\sin\\theta\\), where \\(0<\\theta<2\\pi\\). By considering the imaginary part of the left-hand side of the equation of part (i), deduce that \\(\\displaystyle\\sum_{k=1}^{n}\\left(\\sin\\theta+\\sin2\\theta+\\dots+\\sin k\\theta\\right)=\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\). (You may assume that \\(\\dfrac{z}{1-z}=\\dfrac{i}{2\\sin\\dfrac{\\theta}{2}}\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)\\).) Which working is correct?",
+          "difficulty": "hard",
+          "options": [
+            "By de Moivre \\(z^{k}=\\cos k\\theta+i\\sin k\\theta\\), so \\(\\operatorname{Im}\\)(LHS) \\(=\\sum(\\sin\\theta+\\dots+\\sin k\\theta)\\). RHS: \\(\\operatorname{Im}\\left[\\dfrac{nz}{1-z}\\right]=\\dfrac{n\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}=\\dfrac{n\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\). Also \\(\\dfrac{z^{2}}{(1-z)^{2}}=\\left(\\dfrac{z}{1-z}\\right)^{2}=-\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\), and \\(\\operatorname{Im}\\left[(\\cos\\theta+i\\sin\\theta)(1-z^{n})\\right]=\\sin\\theta-\\sin(n+1)\\theta\\). So \\(\\operatorname{Im}\\) of the second term \\(=+\\dfrac{\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\). Adding: \\(\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\).",
+            "Taking the imaginary part of \\(\\dfrac{nz}{1-z}\\) gives \\(\\dfrac{n}{2\\sin\\dfrac{\\theta}{2}}\\) and of \\(\\dfrac{z^{2}}{(1-z)^{2}}(1-z^{n})\\) gives \\(\\dfrac{\\sin n\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\). Subtracting: \\(\\dfrac{2n\\sin\\dfrac{\\theta}{2}-\\sin n\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\).",
+            "\\(\\operatorname{Im}\\)(LHS) \\(=\\sum\\sin k\\theta\\) only (the first term of each inner sum is dropped). Then \\(\\operatorname{Im}\\left[\\dfrac{nz}{1-z}\\right]=n\\sin\\theta\\) and the result follows by subtracting \\(\\sin(n+1)\\theta\\).",
+            "\\(\\left(\\dfrac{z}{1-z}\\right)^{2}=\\dfrac{i^{2}}{4\\sin^{2}\\dfrac{\\theta}{2}}\\left(\\cos\\theta+i\\sin\\theta\\right)=\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\) (as \\(i^{2}=1\\)), which leads to \\(\\dfrac{(n-1)\\sin\\theta+\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)."
+          ],
+          "answer": 0,
+          "hint": "With \\(z=\\text{cis}\\,\\theta\\), de Moivre gives \\(\\operatorname{Im}(z^{k})=\\sin k\\theta\\), so the imaginary part of the LHS is the required sum. For the RHS: use the given \\(\\dfrac{z}{1-z}\\) for the first term, and SQUARE it (\\(i^{2}=-1\\)) for \\(\\dfrac{z^{2}}{(1-z)^{2}}\\). Use \\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\) to get a common denominator.",
+          "steps": [
+            {
+              "explain": "LEFT side: de Moivre \\(z^{j}=\\cos j\\theta+i\\sin j\\theta\\), so the imaginary part of \\(z+z^{2}+\\dots+z^{k}\\) is \\(\\sin\\theta+\\sin2\\theta+\\dots+\\sin k\\theta\\). Summing over \\(k\\) gives the required double sum.",
+              "work": "\\(\\operatorname{Im}(\\text{LHS})=\\displaystyle\\sum_{k=1}^{n}\\left(\\sin\\theta+\\sin2\\theta+\\dots+\\sin k\\theta\\right)\\)"
+            },
+            {
+              "explain": "RIGHT side, first term: from the given formula \\(\\dfrac{z}{1-z}=\\dfrac{i}{2\\sin\\dfrac{\\theta}{2}}\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)=\\dfrac{-\\sin\\dfrac{\\theta}{2}+i\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}\\), so \\(\\operatorname{Im}\\dfrac{z}{1-z}=\\dfrac{\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}\\). Multiply top and bottom by \\(2\\sin\\dfrac{\\theta}{2}\\) and use \\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\).",
+              "work": "\\(\\operatorname{Im}\\dfrac{nz}{1-z}=\\dfrac{n\\cos\\dfrac{\\theta}{2}}{2\\sin\\dfrac{\\theta}{2}}=\\dfrac{n\\cdot2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}}{4\\sin^{2}\\dfrac{\\theta}{2}}=\\dfrac{n\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
+            },
+            {
+              "explain": "RIGHT side, second term: square the given expression. \\(\\left(\\dfrac{i}{2\\sin\\dfrac{\\theta}{2}}\\right)^{2}=\\dfrac{i^{2}}{4\\sin^{2}\\dfrac{\\theta}{2}}=-\\dfrac{1}{4\\sin^{2}\\dfrac{\\theta}{2}}\\), and \\(\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)^{2}=\\cos\\theta+i\\sin\\theta\\) (de Moivre).",
+              "work": "\\(\\dfrac{z^{2}}{(1-z)^{2}}=-\\dfrac{\\cos\\theta+i\\sin\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
+            },
+            {
+              "explain": "Multiply by \\((1-z^{n})=(1-\\cos n\\theta)-i\\sin n\\theta\\) and find the imaginary part of \\((\\cos\\theta+i\\sin\\theta)\\left[(1-\\cos n\\theta)-i\\sin n\\theta\\right]\\): \\(\\sin\\theta(1-\\cos n\\theta)-\\cos\\theta\\sin n\\theta=\\sin\\theta-\\sin(n+1)\\theta\\) (using \\(\\sin(n+1)\\theta=\\sin\\theta\\cos n\\theta+\\cos\\theta\\sin n\\theta\\)).",
+              "work": "\\(\\operatorname{Im}\\left[(\\cos\\theta+i\\sin\\theta)(1-z^{n})\\right]=\\sin\\theta-\\sin(n+1)\\theta\\)"
+            },
+            {
+              "explain": "The second term of the RHS is MINUS this expression, and the \\(-\\dfrac{1}{4\\sin^{2}\\dfrac{\\theta}{2}}\\) factor adds a second minus: two minuses give a plus.",
+              "work": "\\(\\operatorname{Im}\\left[-\\dfrac{z^{2}(1-z^{n})}{(1-z)^{2}}\\right]=+\\dfrac{\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\)"
+            },
+            {
+              "explain": "Add the two imaginary parts (same denominator).",
+              "work": "\\(\\begin{aligned}\\operatorname{Im}(\\text{RHS})&=\\dfrac{n\\sin\\theta+\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\\\ &=\\dfrac{(n+1)\\sin\\theta-\\sin(n+1)\\theta}{4\\sin^{2}\\dfrac{\\theta}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equating the imaginary parts of both sides gives the result. Why not the others: B has the wrong imaginary part for the first term and no common denominator; C drops terms of the left side; D uses \\(i^{2}=+1\\) (it is \\(-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By considering the imaginary part of the left-hand side",
+              "note": "\\(\\operatorname{Im}z^{k}=\\sin k\\theta\\); square the given \\(\\dfrac{z}{1-z}\\) (\\(i^{2}=-1\\)); use \\(\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q14bi",
+          "type": "mc",
+          "stem": "Show that for any integer \\(n\\), \\(e^{in\\theta}-e^{-in\\theta}=2i\\sin(n\\theta)\\). Which working is correct?",
+          "difficulty": "easy",
+          "options": [
+            "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\) (cosine is even, sine is odd). Subtracting: \\(e^{in\\theta}-e^{-in\\theta}=2i\\sin n\\theta\\).",
+            "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=-\\cos n\\theta-i\\sin n\\theta\\). Subtracting: \\(e^{in\\theta}-e^{-in\\theta}=2\\cos n\\theta+2i\\sin n\\theta\\).",
+            "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) (the sign of the exponent does not matter). Subtracting gives \\(0\\).",
+            "Since \\(e^{-in\\theta}\\) is the complex conjugate of \\(e^{in\\theta}\\), \\(e^{in\\theta}-e^{-in\\theta}=2\\operatorname{Re}\\left(e^{in\\theta}\\right)=2\\cos n\\theta\\)."
+          ],
+          "answer": 0,
+          "hint": "Use Euler’s formula \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) with \\(\\phi=n\\theta\\) and \\(\\phi=-n\\theta\\), then use \\(\\cos(-x)=\\cos x\\) and \\(\\sin(-x)=-\\sin x\\).",
+          "steps": [
+            {
+              "explain": "Euler’s formula (de Moivre): \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\). With \\(\\phi=n\\theta\\):",
+              "work": "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "With \\(\\phi=-n\\theta\\) and the parity of the trig functions (\\(\\cos\\) even, \\(\\sin\\) odd): \\(\\cos(-n\\theta)=\\cos n\\theta\\) and \\(\\sin(-n\\theta)=-\\sin n\\theta\\).",
+              "work": "\\(e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "Subtract: the cosines cancel and the sines double.",
+              "work": "\\(\\begin{aligned}e^{in\\theta}-e^{-in\\theta}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B takes \\(\\cos(-n\\theta)=-\\cos n\\theta\\) (cosine is EVEN); C ignores the sign in the exponent (that is false); D confuses the real part with the imaginary part: a number minus its conjugate is \\(2i\\operatorname{Im}\\), not \\(2\\operatorname{Re}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that for any integer \\(n\\)",
+              "note": "\\(\\cos(-x)=\\cos x\\), \\(\\sin(-x)=-\\sin x\\): cosines cancel, sines double."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q14bii",
+          "type": "mc",
+          "stem": "By expanding \\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}\\), show that \\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "By part (i), \\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}=(2i\\sin\\theta)^{3}=-8i\\sin^{3}\\theta\\). Binomial expansion: \\(e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}=\\left(e^{3i\\theta}-e^{-3i\\theta}\\right)-3\\left(e^{i\\theta}-e^{-i\\theta}\\right)=2i\\sin3\\theta-6i\\sin\\theta\\). Equating: \\(-8i\\sin^{3}\\theta=2i\\sin3\\theta-6i\\sin\\theta\\), so \\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\).",
+            "\\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}=(2i\\sin\\theta)^{3}=8i\\sin^{3}\\theta\\) (since \\(i^{3}=i\\)). The expansion is \\(2i\\sin3\\theta-6i\\sin\\theta\\), so \\(\\sin3\\theta=3\\sin\\theta+4\\sin^{3}\\theta\\).",
+            "\\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}=e^{3i\\theta}-e^{-3i\\theta}=2i\\sin3\\theta\\), so \\(\\sin3\\theta=\\dfrac{(2i\\sin\\theta)^{3}}{2i}=-4\\sin^{3}\\theta\\).",
+            "Expanding gives \\(e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}=2i\\sin3\\theta-6i\\sin\\theta\\) (as in the first option) but the left side \\((2i\\sin\\theta)^{3}=-8\\sin^{3}\\theta\\), so \\(\\sin3\\theta=3\\sin\\theta-4i\\sin^{3}\\theta\\)."
+          ],
+          "answer": 0,
+          "hint": "Evaluate \\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}\\) in TWO ways: (1) using part (i), \\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\), cube it; (2) binomial expansion, regroup into the combos \\(e^{in\\theta}-e^{-in\\theta}\\), and use part (i) again. Then equate.",
+          "steps": [
+            {
+              "explain": "Way 1: cube using part (i). \\((2i\\sin\\theta)^{3}=8i^{3}\\sin^{3}\\theta\\) and \\(i^{3}=i^{2}\\cdot i=-i\\).",
+              "work": "\\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}=-8i\\sin^{3}\\theta\\quad\\text{(1)}\\)"
+            },
+            {
+              "explain": "Way 2: binomial theorem for \\((p-q)^{3}=p^{3}-3p^{2}q+3pq^{2}-q^{3}\\) with \\(p=e^{i\\theta},\\ q=e^{-i\\theta}\\), \\(pq=1\\).",
+              "work": "\\(=e^{3i\\theta}-3e^{i\\theta}+3e^{-i\\theta}-e^{-3i\\theta}\\)"
+            },
+            {
+              "explain": "Group: \\(\\left(e^{3i\\theta}-e^{-3i\\theta}\\right)-3\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\) and use part (i) with \\(n=3\\) and \\(n=1\\).",
+              "work": "\\(=2i\\sin3\\theta-3(2i\\sin\\theta)=2i\\sin3\\theta-6i\\sin\\theta\\quad\\text{(2)}\\)"
+            },
+            {
+              "explain": "Equate (1) and (2), then divide by \\(2i\\).",
+              "work": "\\(\\begin{aligned}-8i\\sin^{3}\\theta&=2i\\sin3\\theta-6i\\sin\\theta\\\\ -4\\sin^{3}\\theta&=\\sin3\\theta-3\\sin\\theta\\\\ \\sin3\\theta&=3\\sin\\theta-4\\sin^{3}\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(i^{3}=i\\) (it is \\(-i\\)); C wrongly says \\((p-q)^{3}=p^{3}-q^{3}\\); D has \\((2i\\sin\\theta)^{3}\\) with the wrong power of \\(i\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By expanding \\(\\left(e^{i\\theta}-e^{-i\\theta}\\right)^{3}\\)",
+              "note": "Cube \\(2i\\sin\\theta\\) (\\(i^{3}=-i\\)); binomial expansion; equate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q14biii",
+          "type": "mc",
+          "stem": "Consider the polynomial equation \\(4x^{3}-3x=\\dfrac{1}{\\sqrt2}\\). Using the substitution \\(x=\\sin\\theta\\), find the \\(3\\) distinct real roots of the equation, leaving your answers in trigonometric form.",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\sin\\dfrac{5\\pi}{12},\\ \\sin\\dfrac{13\\pi}{12},\\ \\sin\\dfrac{5\\pi}{4}\\)",
+            "\\(x=\\sin\\dfrac{\\pi}{12},\\ \\sin\\dfrac{5\\pi}{12},\\ \\sin\\dfrac{3\\pi}{4}\\)",
+            "\\(x=\\sin\\dfrac{5\\pi}{4},\\ \\sin\\dfrac{7\\pi}{4},\\ \\sin\\dfrac{9\\pi}{4}\\)",
+            "\\(x=\\sin\\dfrac{\\pi}{4},\\ \\sin\\dfrac{3\\pi}{4},\\ \\sin\\dfrac{9\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "From part (ii): \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\). So the equation becomes \\(\\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\). Solve for \\(3\\theta\\), divide by \\(3\\), then keep only the DISTINCT values of \\(\\sin\\theta\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=\\sin\\theta\\): \\(4x^{3}-3x=4\\sin^{3}\\theta-3\\sin\\theta\\). From part (ii), \\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\), so \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\).",
+              "work": "\\(-\\sin3\\theta=\\dfrac{1}{\\sqrt2}\\ \\Rightarrow\\ \\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Solve for \\(3\\theta\\) in one period \\([0,6\\pi)\\) (we need \\(\\theta\\in[0,2\\pi)\\)). \\(\\sin\\) is \\(-\\dfrac1{\\sqrt2}\\) in the 3rd and 4th quadrants: \\(\\dfrac{5\\pi}{4}\\) and \\(\\dfrac{7\\pi}{4}\\), plus multiples of \\(2\\pi\\).",
+              "work": "\\(3\\theta=\\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{13\\pi}{4},\\ \\dfrac{15\\pi}{4},\\ \\dfrac{21\\pi}{4},\\ \\dfrac{23\\pi}{4}\\)"
+            },
+            {
+              "explain": "Divide by \\(3\\).",
+              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\ \\dfrac{15\\pi}{12},\\ \\dfrac{21\\pi}{12},\\ \\dfrac{23\\pi}{12}\\)"
+            },
+            {
+              "explain": "Six values of \\(\\theta\\) but a cubic has only 3 roots: find which \\(\\sin\\theta\\) coincide. \\(\\sin\\dfrac{7\\pi}{12}=\\sin\\left(\\pi-\\dfrac{7\\pi}{12}\\right)=\\sin\\dfrac{5\\pi}{12}\\). \\(\\sin\\dfrac{23\\pi}{12}=\\sin\\left(2\\pi-\\dfrac{\\pi}{12}\\right)=-\\sin\\dfrac{\\pi}{12}=\\sin\\dfrac{13\\pi}{12}\\). \\(\\sin\\dfrac{21\\pi}{12}=\\sin\\dfrac{7\\pi}{4}=-\\dfrac{1}{\\sqrt2}=\\sin\\dfrac{15\\pi}{12}\\).",
+              "work": "\\(\\begin{aligned}\\sin\\dfrac{7\\pi}{12}&=\\sin\\dfrac{5\\pi}{12}\\\\ \\sin\\dfrac{23\\pi}{12}&=\\sin\\dfrac{13\\pi}{12}\\\\ \\sin\\dfrac{21\\pi}{12}&=\\sin\\dfrac{15\\pi}{12}=\\sin\\dfrac{5\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The three distinct real roots:",
+              "work": "\\(x=\\sin\\dfrac{5\\pi}{12},\\quad\\sin\\dfrac{13\\pi}{12},\\quad\\sin\\dfrac{5\\pi}{4}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(x=\\sin75^{\\circ}\\approx0.9659\\): \\(4(0.9012)-3(0.9659)=3.605-2.898=0.707\\) ✓. \\(x=\\sin\\dfrac{5\\pi}{4}=-\\dfrac{1}{\\sqrt2}\\): \\(4(-0.3536)+2.1213=0.7071\\) ✓. Why not the others: B and D use angles whose sine does not satisfy \\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\); C uses \\(\\dfrac{7\\pi}{4}\\) and \\(\\dfrac{9\\pi}{4}\\) (wrong, e.g. \\(\\sin\\dfrac{9\\pi}{4}=\\dfrac{1}{\\sqrt2}\\) gives \\(4x^3-3x=-\\dfrac{1}{\\sqrt{2}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(x=\\sin\\theta\\)",
+              "note": "\\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\): solve \\(\\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\); keep distinct \\(\\sin\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7556,6 +8110,60 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q13a",
+          "type": "mc",
+          "stem": "Given that \\(w\\) is a complex cube root of unity, determine the exact value of \\(1+w+w^{2}+w^{3}+\\dots+w^{1001}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(w\\)",
+            "\\(1+w\\)"
+          ],
+          "answer": 0,
+          "hint": "A complex cube root of unity satisfies \\(w^{3}=1\\) and \\(1+w+w^{2}=0\\). Count the terms and group them in threes (or use the geometric series formula).",
+          "steps": [
+            {
+              "explain": "Facts about \\(w\\): \\(w^{3}=1\\) and, since \\(w\\ne1\\), \\(1+w+w^{2}=0\\) (from \\(w^{3}-1=(w-1)(w^{2}+w+1)=0\\)).",
+              "work": "\\(\\begin{aligned}w^{3}&=1\\\\ 1+w+w^{2}&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Count the terms \\(w^{0},w^{1},\\dots,w^{1001}\\): there are \\(1002\\) terms. \\(1002=3\\times334\\), so they split into \\(334\\) groups of three.",
+              "work": "\\(1002\\div3=334\\)"
+            },
+            {
+              "explain": "Each group has the form \\(w^{3k}(1+w+w^{2})\\); and each equals \\(0\\).",
+              "work": "\\(\\begin{aligned}S&=(1+w+w^{2})+w^{3}(1+w+w^{2})+\\dots+w^{999}(1+w+w^{2})\\\\ &=334\\times0=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the geometric series: \\(S=\\dfrac{w^{1002}-1}{w-1}=\\dfrac{(w^{3})^{334}-1}{w-1}=\\dfrac{1-1}{w-1}=0\\).",
+              "work": "\\(S=0\\)"
+            },
+            {
+              "explain": "Why not the others: \\(1\\) would be the answer if there were \\(3k+1\\) terms (one leftover term \\(1\\)); \\(w\\) or \\(1+w\\) would appear with \\(3k+2\\) leftovers.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "complex cube root of unity",
+              "note": "\\(w^{3}=1\\), \\(1+w+w^{2}=0\\); count the terms in groups of 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }

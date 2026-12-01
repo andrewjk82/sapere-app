@@ -2672,6 +2672,284 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q5",
+          "type": "mc",
+          "stem": "Using the substitution \\(u=1+e^{x}\\), \\(\\displaystyle\\int_{0}^{\\ln2}\\dfrac{1}{1+e^{x}}\\,dx\\) can be expressed as:",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\displaystyle\\int_{0}^{\\ln2}\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u}\\right)du\\)",
+            "\\(\\displaystyle\\int_{2}^{3}\\left(\\dfrac{1}{u}-\\dfrac{1}{u-1}\\right)du\\)",
+            "\\(\\displaystyle\\int_{1}^{3}\\left(\\dfrac{1}{u}-\\dfrac{1}{u-1}\\right)du\\)",
+            "\\(\\displaystyle\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u}\\right)du\\)"
+          ],
+          "answer": 3,
+          "hint": "Do all three parts of a substitution: (1) \\(dx\\) in terms of \\(du\\), (2) the integrand, (3) NEW limits. Then split \\(\\dfrac{1}{u(u-1)}\\) into partial fractions.",
+          "steps": [
+            {
+              "explain": "Differentiate \\(u=1+e^{x}\\) and express \\(dx\\) using \\(e^{x}=u-1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{du}{dx}&=e^{x}=u-1\\\\ dx&=\\dfrac{du}{u-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Change the limits: \\(x=0\\Rightarrow u=1+e^{0}=2\\); \\(x=\\ln2\\Rightarrow u=1+e^{\\ln2}=1+2=3\\).",
+              "work": "\\(x:0\\to\\ln2\\ \\Longrightarrow\\ u:2\\to3\\)"
+            },
+            {
+              "explain": "Substitute into the integrand (\\(1+e^{x}=u\\)).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{\\ln2}\\dfrac{1}{1+e^{x}}\\,dx&=\\int_{2}^{3}\\dfrac{1}{u}\\cdot\\dfrac{1}{u-1}\\,du\\\\ &=\\int_{2}^{3}\\dfrac{1}{u(u-1)}\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Partial fractions: \\(\\dfrac{1}{u(u-1)}=\\dfrac{A}{u}+\\dfrac{B}{u-1}\\Rightarrow1=A(u-1)+Bu\\). Put \\(u=0\\): \\(1=-A\\Rightarrow A=-1\\). Put \\(u=1\\): \\(1=B\\).",
+              "work": "\\(\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac{1}{u}\\)"
+            },
+            {
+              "explain": "Therefore the integral is \\(\\displaystyle\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u}\\right)du\\). Option A keeps the OLD limits \\(0\\) to \\(\\ln2\\) (wrong), B has the signs swapped, C has the wrong lower limit \\(1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(u=1+e^{x}\\)",
+              "note": "Then \\(dx=\\dfrac{du}{u-1}\\) and the limits become 2 and 3."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q12bi",
+          "type": "mc",
+          "stem": "Show that the derivative of \\(\\sec\\theta\\) is \\(\\sec\\theta\\tan\\theta\\). Which working is correct?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot(-\\sin\\theta)=\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\cdot\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\)",
+            "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot\\sin\\theta=-\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=-\\sec\\theta\\tan\\theta\\)",
+            "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-1}\\cdot(-\\sin\\theta)=\\tan\\theta\\)",
+            "\\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\Rightarrow\\dfrac{d}{d\\theta}\\left(\\dfrac{1}{\\cos\\theta}\\right)=\\dfrac{1}{-\\sin\\theta}=-\\csc\\theta\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\sec\\theta=(\\cos\\theta)^{-1}\\) and use the chain rule: \\(\\dfrac{d}{d\\theta}u^{-1}=-u^{-2}\\dfrac{du}{d\\theta}\\) with \\(u=\\cos\\theta\\), \\(\\dfrac{du}{d\\theta}=-\\sin\\theta\\).",
+          "steps": [
+            {
+              "explain": "Rewrite \\(\\sec\\theta\\) as a power of cosine.",
+              "work": "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\)"
+            },
+            {
+              "explain": "Chain rule with \\(u=\\cos\\theta\\): \\(\\dfrac{d}{d\\theta}u^{-1}=-u^{-2}\\cdot\\dfrac{du}{d\\theta}\\) and \\(\\dfrac{du}{d\\theta}=-\\sin\\theta\\).",
+              "work": "\\(\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot(-\\sin\\theta)=\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}\\)"
+            },
+            {
+              "explain": "Split \\(\\cos^{2}\\theta=\\cos\\theta\\cdot\\cos\\theta\\) to recognise \\(\\sec\\theta\\) and \\(\\tan\\theta\\).",
+              "work": "\\(\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\cdot\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets that \\(\\dfrac{d}{d\\theta}\\cos\\theta=-\\sin\\theta\\) (the two minus signs cancel); C drops the power; D differentiates numerator and denominator separately (not a rule).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "the derivative of \\(\\sec\\theta\\)",
+              "note": "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\); two minus signs cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q12bii",
+          "type": "mc",
+          "stem": "Use the substitution \\(x=\\sec\\theta-1\\) to find the exact value of \\(\\displaystyle\\int_{\\sqrt2-1}^{1}\\dfrac{2}{(x+1)\\sqrt{x^{2}+2x}}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{12}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(x=\\sec\\theta-1\\): \\(x+1=\\sec\\theta\\), \\(x^{2}+2x=(x+1)^{2}-1=\\sec^{2}\\theta-1=\\tan^{2}\\theta\\), and \\(dx=\\sec\\theta\\tan\\theta\\,d\\theta\\) (part (i)). Don't forget to change the limits.",
+          "steps": [
+            {
+              "explain": "Express every part in \\(\\theta\\). \\(x+1=\\sec\\theta\\). Complete the square: \\(x^{2}+2x=(x+1)^{2}-1=\\sec^{2}\\theta-1=\\tan^{2}\\theta\\), so \\(\\sqrt{x^{2}+2x}=\\tan\\theta\\) (\\(\\theta\\) acute, \\(\\tan\\theta>0\\)). From part (i): \\(dx=\\sec\\theta\\tan\\theta\\,d\\theta\\).",
+              "work": "\\(\\begin{aligned}x+1&=\\sec\\theta\\\\ \\sqrt{x^{2}+2x}&=\\tan\\theta\\\\ dx&=\\sec\\theta\\tan\\theta\\,d\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "New limits: \\(x=\\sqrt2-1\\Rightarrow\\sec\\theta=\\sqrt2\\Rightarrow\\cos\\theta=\\dfrac{1}{\\sqrt2}\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\). \\(x=1\\Rightarrow\\sec\\theta=2\\Rightarrow\\cos\\theta=\\dfrac12\\Rightarrow\\theta=\\dfrac{\\pi}{3}\\).",
+              "work": "\\(x:\\ \\sqrt2-1\\to1\\ \\Longrightarrow\\ \\theta:\\ \\dfrac{\\pi}{4}\\to\\dfrac{\\pi}{3}\\)"
+            },
+            {
+              "explain": "Substitute: \\(\\sec\\theta\\tan\\theta\\) cancels completely.",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{2}{(x+1)\\sqrt{x^{2}+2x}}dx&=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{2}{\\sec\\theta\\cdot\\tan\\theta}\\cdot\\sec\\theta\\tan\\theta\\,d\\theta\\\\ &=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}2\\,d\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate and substitute the limits.",
+              "work": "\\(\\begin{aligned}\\left[2\\theta\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}&=2\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}\\right)=2\\cdot\\dfrac{\\pi}{12}\\\\ &=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(2\\); C and D use a wrong limit (e.g. \\(\\theta=0\\) or \\(\\dfrac{\\pi}{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(x=\\sec\\theta-1\\)",
+              "note": "\\(x+1=\\sec\\theta\\), \\(\\sqrt{x^{2}+2x}=\\tan\\theta\\), \\(dx=\\sec\\theta\\tan\\theta\\,d\\theta\\); change limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q2",
+          "type": "mc",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\tan^{3}x\\,\\sec^{2}x\\,dx\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{\\tan^{4}x}{4}+c\\)",
+            "\\(\\tan^{4}x+c\\)",
+            "\\(\\dfrac{\\tan^{5}x}{5}+\\dfrac{\\tan^{3}x}{3}+c\\)",
+            "\\(\\tan^{5}x+\\tan^{3}x+c\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\sec^{2}x\\) is the derivative of \\(\\tan x\\). Let \\(u=\\tan x\\): then \\(du=\\sec^{2}x\\,dx\\) and the integral becomes a simple power.",
+          "steps": [
+            {
+              "explain": "Substitution \\(u=\\tan x\\). Then \\(\\dfrac{du}{dx}=\\sec^{2}x\\), so \\(du=\\sec^{2}x\\,dx\\).",
+              "work": "\\(u=\\tan x,\\qquad du=\\sec^{2}x\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integral entirely in \\(u\\): \\(\\tan^{3}x=u^{3}\\) and \\(\\sec^{2}x\\,dx=du\\).",
+              "work": "\\(\\displaystyle\\int u^{3}\\,du\\)"
+            },
+            {
+              "explain": "Integrate with the power rule \\(\\displaystyle\\int u^{n}du=\\dfrac{u^{n+1}}{n+1}\\).",
+              "work": "\\(=\\dfrac{u^{4}}{4}+c\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=\\tan x\\).",
+              "work": "\\(=\\dfrac{\\tan^{4}x}{4}+c\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\dfrac{\\tan^{4}x}{4}=\\tan^{3}x\\cdot\\sec^{2}x\\) ✓. Why not the others: B forgets the \\(\\dfrac14\\); C and D come from replacing \\(\\sec^{2}x\\) by \\(1+\\tan^{2}x\\) and integrating without the chain-rule step.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\tan^{3}x\\,\\sec^{2}x",
+              "note": "\\(u=\\tan x\\), \\(du=\\sec^{2}x\\,dx\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q15a",
+          "type": "mc",
+          "stem": "Using the substitution \\(x=2+2\\cos^{2}\\theta\\), evaluate \\(\\displaystyle\\int_{2}^{3}\\sqrt{\\dfrac{x-2}{4-x}}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi}{2}-1\\)",
+            "\\(\\dfrac{\\pi}{2}+1\\)",
+            "\\(\\pi-2\\)",
+            "\\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute everywhere: \\(x-2=2\\cos^{2}\\theta\\), \\(4-x=2-2\\cos^{2}\\theta=2\\sin^{2}\\theta\\), \\(dx=-4\\cos\\theta\\sin\\theta\\,d\\theta\\), and NEW limits. The square root becomes \\(\\dfrac{\\cos\\theta}{\\sin\\theta}\\). Use \\(\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}\\) to integrate.",
+          "steps": [
+            {
+              "explain": "Express each part in \\(\\theta\\): \\(x-2=2\\cos^{2}\\theta\\) and \\(4-x=4-2-2\\cos^{2}\\theta=2\\left(1-\\cos^{2}\\theta\\right)=2\\sin^{2}\\theta\\).",
+              "work": "\\(\\begin{aligned}x-2&=2\\cos^{2}\\theta\\\\ 4-x&=2\\sin^{2}\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "The root: \\(\\sqrt{\\dfrac{x-2}{4-x}}=\\sqrt{\\dfrac{2\\cos^{2}\\theta}{2\\sin^{2}\\theta}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\) (taking \\(\\theta\\) between \\(\\dfrac\\pi4\\) and \\(\\dfrac\\pi2\\) where both are positive).",
+              "work": "\\(\\sqrt{\\dfrac{x-2}{4-x}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
+            },
+            {
+              "explain": "Differentiate: \\(\\dfrac{dx}{d\\theta}=4\\cos\\theta\\cdot(-\\sin\\theta)=-4\\cos\\theta\\sin\\theta\\).",
+              "work": "\\(dx=-4\\cos\\theta\\sin\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Limits: \\(x=2\\Rightarrow\\cos^{2}\\theta=0\\Rightarrow\\theta=\\dfrac\\pi2\\). \\(x=3\\Rightarrow\\cos^{2}\\theta=\\dfrac12\\Rightarrow\\theta=\\dfrac\\pi4\\).",
+              "work": "\\(x:2\\to3\\ \\Longrightarrow\\ \\theta:\\dfrac\\pi2\\to\\dfrac\\pi4\\)"
+            },
+            {
+              "explain": "Substitute: \\(\\sin\\theta\\) cancels. Reverse the limits to remove the minus sign.",
+              "work": "\\(\\begin{aligned}I&=\\int_{\\frac{\\pi}{2}}^{\\frac{\\pi}{4}}\\dfrac{\\cos\\theta}{\\sin\\theta}\\cdot\\left(-4\\cos\\theta\\sin\\theta\\right)d\\theta\\\\ &=4\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\cos^{2}\\theta\\,d\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}\\): \\(4\\cos^{2}\\theta=2(1+\\cos2\\theta)\\).",
+              "work": "\\(I=2\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}(1+\\cos2\\theta)\\,d\\theta=2\\left[\\theta+\\dfrac12\\sin2\\theta\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\)"
+            },
+            {
+              "explain": "At \\(\\dfrac\\pi2\\): \\(\\dfrac\\pi2+\\dfrac12\\sin\\pi=\\dfrac\\pi2\\). At \\(\\dfrac\\pi4\\): \\(\\dfrac\\pi4+\\dfrac12\\sin\\dfrac\\pi2=\\dfrac\\pi4+\\dfrac12\\).",
+              "work": "\\(I=2\\left[\\dfrac\\pi2-\\dfrac\\pi4-\\dfrac12\\right]=\\dfrac\\pi2-1\\approx0.571\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign on \\(1\\); C forgets the factor \\(\\dfrac12\\) in \\(\\int\\cos2\\theta\\); D forgets the \\(\\sin\\theta\\) cancelling factor.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(x=2+2\\cos^{2}\\theta\\)",
+              "note": "\\(x-2=2\\cos^{2}\\theta\\), \\(4-x=2\\sin^{2}\\theta\\), \\(dx=-4\\sin\\theta\\cos\\theta\\,d\\theta\\); limits \\(\\dfrac\\pi2\\to\\dfrac\\pi4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4407,6 +4685,234 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q11ei",
+          "type": "mc",
+          "stem": "Find \\(A\\), \\(B\\) and \\(C\\) such that: \\(\\dfrac{x}{(x-2)^{2}(x-1)}=\\dfrac{A}{x-2}+\\dfrac{B}{(x-2)^{2}}+\\dfrac{C}{x-1}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(A=-1,\\ B=2,\\ C=1\\)",
+            "\\(A=1,\\ B=2,\\ C=-1\\)",
+            "\\(A=-1,\\ B=-2,\\ C=1\\)",
+            "\\(A=1,\\ B=1,\\ C=-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\((x-2)^{2}(x-1)\\), then substitute convenient values: \\(x=2\\) kills \\(A\\) and \\(C\\); \\(x=1\\) kills \\(A\\) and \\(B\\). Use the \\(x^{2}\\) coefficient for \\(A\\).",
+          "steps": [
+            {
+              "explain": "Multiply through by \\((x-2)^{2}(x-1)\\) to clear the denominators.",
+              "work": "\\(x=A(x-2)(x-1)+B(x-1)+C(x-2)^{2}\\)"
+            },
+            {
+              "explain": "Put \\(x=2\\): the terms with \\(A\\) and \\(C\\) vanish.",
+              "work": "\\(\\begin{aligned}2&=B(1)\\\\ B&=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(x=1\\): the terms with \\(A\\) and \\(B\\) vanish.",
+              "work": "\\(\\begin{aligned}1&=C(-1)^{2}\\\\ C&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare coefficients of \\(x^{2}\\): the left side has none, the right has \\(A+C\\).",
+              "work": "\\(\\begin{aligned}0&=\\mathit{A}+C\\\\ \\mathit{A}&=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(x=0\\): LHS \\(=0\\). RHS \\(=A(-2)(-1)+B(-1)+C(4)=2A-B+4C=-2-2+4=0\\) ✓.",
+              "work": "\\(A=-1,\\quad B=2,\\quad C=1\\)"
+            },
+            {
+              "explain": "Why not the others: the signs of \\(A\\) and \\(C\\) must satisfy \\(A+C=0\\) with \\(C=1\\); options with \\(C=-1\\) fail \\(x=1\\), and B must be \\(+2\\) (from \\(x=2\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(A\\), \\(B\\) and \\(C\\)",
+              "note": "Cover-up: \\(x=2\\Rightarrow B\\), \\(x=1\\Rightarrow C\\); \\(x^{2}\\) coefficient gives \\(A\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q11eii",
+          "type": "mc",
+          "stem": "Hence show that: \\(\\displaystyle\\int_{3}^{4}\\dfrac{x}{(x-2)^{2}(x-1)}\\,dx=\\ln\\left(\\dfrac{3}{4}\\right)+1\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\displaystyle\\int_{3}^{4}\\left[\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\right]dx=\\left[\\ln\\left|\\dfrac{x-1}{x-2}\\right|-\\dfrac{2}{x-2}\\right]_{3}^{4}=\\left(\\ln\\dfrac32-1\\right)-\\left(\\ln2-2\\right)=\\ln\\dfrac34+1\\)",
+            "\\(\\displaystyle\\int_{3}^{4}\\left[\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\right]dx=\\left[-\\ln|x-2|+\\dfrac{2}{x-2}+\\ln|x-1|\\right]_{3}^{4}=\\ln\\dfrac34-1\\)",
+            "\\(\\displaystyle\\int_{3}^{4}\\left[\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\right]dx=\\left[\\ln\\left|\\dfrac{x-2}{x-1}\\right|-\\dfrac{2}{x-2}\\right]_{3}^{4}=\\ln\\dfrac43+1\\)",
+            "\\(\\displaystyle\\int_{3}^{4}\\left[\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\right]dx=\\left[\\ln\\left|\\dfrac{x-1}{x-2}\\right|+\\dfrac{2}{x-2}\\right]_{3}^{4}=\\ln\\dfrac34-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Use part (i) to split the integrand. Integrate each piece: \\(\\displaystyle\\int\\dfrac{k}{(x-2)^{2}}dx=-\\dfrac{k}{x-2}\\) (the power rule), and combine the logs. Then substitute the limits \\(4\\) and \\(3\\) (upper minus lower).",
+          "steps": [
+            {
+              "explain": "Use part (i): \\(A=-1,\\ B=2,\\ C=1\\).",
+              "work": "\\(\\dfrac{x}{(x-2)^{2}(x-1)}=\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\)"
+            },
+            {
+              "explain": "Integrate each term. \\(\\displaystyle\\int\\dfrac{-1}{x-2}dx=-\\ln|x-2|\\); \\(\\displaystyle\\int2(x-2)^{-2}dx=-\\dfrac{2}{x-2}\\) (power rule, \\(\\int u^{-2}du=-u^{-1}\\)); \\(\\displaystyle\\int\\dfrac{1}{x-1}dx=\\ln|x-1|\\).",
+              "work": "\\(\\left[-\\ln|x-2|-\\dfrac{2}{x-2}+\\ln|x-1|\\right]_{3}^{4}=\\left[\\ln\\left|\\dfrac{x-1}{x-2}\\right|-\\dfrac{2}{x-2}\\right]_{3}^{4}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=4\\): \\(\\ln\\dfrac{3}{2}-\\dfrac{2}{2}=\\ln\\dfrac32-1\\).",
+              "work": "\\(\\ln\\dfrac32-1\\)"
+            },
+            {
+              "explain": "Lower limit \\(x=3\\): \\(\\ln\\dfrac{2}{1}-\\dfrac{2}{1}=\\ln2-2\\).",
+              "work": "\\(\\ln2-2\\)"
+            },
+            {
+              "explain": "Subtract (upper \\(-\\) lower) and use \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(\\begin{aligned}&\\left(\\ln\\dfrac32-1\\right)-\\left(\\ln2-2\\right)\\\\ =&\\ln\\dfrac{3}{2}-\\ln2+1=\\ln\\left(\\dfrac{3}{2}\\cdot\\dfrac12\\right)+1\\\\ =&\\ln\\dfrac34+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and D integrate \\(\\dfrac{2}{(x-2)^{2}}\\) to \\(+\\dfrac{2}{x-2}\\) (sign error: the antiderivative of \\((x-2)^{-2}\\) is \\(-(x-2)^{-1}\\)); C has the log ratio upside-down.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence show that",
+              "note": "Reuse part (i); \\(\\int\\dfrac{2}{(x-2)^{2}}dx=-\\dfrac{2}{x-2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q11bi",
+          "type": "mc",
+          "stem": "Find the values of \\(a\\), \\(b\\) and \\(c\\) given \\(\\dfrac{1}{x\\left(x^{2}+1\\right)}=\\dfrac{a}{x}+\\dfrac{bx+c}{x^{2}+1}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(a=1,\\ b=-1,\\ c=0\\)",
+            "\\(a=1,\\ b=1,\\ c=0\\)",
+            "\\(a=-1,\\ b=1,\\ c=0\\)",
+            "\\(a=1,\\ b=0,\\ c=-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(x(x^{2}+1)\\) and compare coefficients (or substitute \\(x=0\\) for \\(a\\)).",
+          "steps": [
+            {
+              "explain": "Multiply by \\(x(x^{2}+1)\\).",
+              "work": "\\(1=a\\left(x^{2}+1\\right)+x(bx+c)\\)"
+            },
+            {
+              "explain": "Substitute \\(x=0\\): the term with \\(b,c\\) vanishes.",
+              "work": "\\(\\begin{aligned}1&=\\mathit{a}(1)\\\\ \\mathit{a}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand and collect powers of \\(x\\): \\(1=(a+b)x^{2}+cx+a\\).",
+              "work": "\\(1=(a+b)x^{2}+cx+a\\)"
+            },
+            {
+              "explain": "Compare coefficients. \\(x^{2}\\): \\(a+b=0\\). \\(x\\): \\(c=0\\). Constant: \\(a=1\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+b&=0\\Rightarrow b=-1\\\\ c&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac1x-\\dfrac{x}{x^{2}+1}=\\dfrac{x^{2}+1-x^{2}}{x(x^{2}+1)}=\\dfrac{1}{x(x^{2}+1)}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the values of \\(a\\), \\(b\\) and \\(c\\)",
+              "note": "Clear fractions; \\(x=0\\) gives \\(a\\); compare \\(x^{2},x\\) coefficients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q11bii",
+          "type": "mc",
+          "stem": "Hence, or otherwise, evaluate \\(\\displaystyle\\int_{1}^{2}\\dfrac{dx}{x\\left(x^{2}+1\\right)}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{8}{5}\\)",
+            "\\(\\dfrac{1}{2}\\ln\\dfrac{5}{8}\\)",
+            "\\(\\dfrac{3}{2}\\ln2+\\dfrac12\\ln5\\)",
+            "\\(\\ln\\dfrac{8}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use part (i): \\(\\dfrac{1}{x(x^{2}+1)}=\\dfrac1x-\\dfrac{x}{x^{2}+1}\\). The second term has the numerator \\(x\\), half the derivative of the denominator, so it integrates to \\(\\dfrac12\\ln(x^{2}+1)\\).",
+          "steps": [
+            {
+              "explain": "Use part (i) to split the integrand.",
+              "work": "\\(\\displaystyle\\int_{1}^{2}\\left(\\dfrac1x-\\dfrac{x}{x^{2}+1}\\right)dx\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\int\\dfrac1x\\,dx=\\ln x\\). For the second, \\(\\dfrac{d}{dx}(x^{2}+1)=2x\\), so \\(\\displaystyle\\int\\dfrac{x}{x^{2}+1}dx=\\dfrac12\\ln(x^{2}+1)\\).",
+              "work": "\\(=\\left[\\ln x-\\dfrac12\\ln\\left(x^{2}+1\\right)\\right]_{1}^{2}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=2\\): \\(\\ln2-\\dfrac12\\ln5\\). Lower limit \\(x=1\\): \\(\\ln1-\\dfrac12\\ln2=-\\dfrac12\\ln2\\).",
+              "work": "\\(\\begin{aligned}x=2&:\\ \\ln2-\\dfrac12\\ln5\\\\ x=1&:\\ 0-\\dfrac12\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract (upper \\(-\\) lower) and collect the \\(\\ln2\\) terms: \\(\\ln2+\\dfrac12\\ln2=\\dfrac32\\ln2\\).",
+              "work": "\\(\\dfrac32\\ln2-\\dfrac12\\ln5\\)"
+            },
+            {
+              "explain": "Combine the logs: \\(\\dfrac32\\ln2=\\dfrac12\\ln2^{3}=\\dfrac12\\ln8\\), so the value is \\(\\dfrac12\\ln8-\\dfrac12\\ln5=\\dfrac12\\ln\\dfrac85\\approx0.235\\).",
+              "work": "\\(\\dfrac12\\ln\\dfrac85\\)"
+            },
+            {
+              "explain": "Why not the others: B inverts the fraction; C is the un-combined sum with a sign error on \\(\\ln5\\); D forgets the factor \\(\\dfrac12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, or otherwise, evaluate",
+              "note": "Part (i), then \\(\\int\\dfrac{x}{x^{2}+1}dx=\\dfrac12\\ln(x^{2}+1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5670,6 +6176,60 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q11b",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{1}{x^{2}+2x+3}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt2}\\right)+c\\)",
+            "\\(\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt2}\\right)+c\\)",
+            "\\(\\sqrt2\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt2}\\right)+c\\)",
+            "\\(\\ln\\left|x^{2}+2x+3\\right|+c\\)"
+          ],
+          "answer": 0,
+          "hint": "The quadratic has no real roots (\\(\\Delta<0\\)), so COMPLETE THE SQUARE and use \\(\\displaystyle\\int\\dfrac{dx}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+          "steps": [
+            {
+              "explain": "Check the discriminant: \\(\\Delta=2^{2}-4(1)(3)=-8<0\\), so it does not factorise. Complete the square.",
+              "work": "\\(\\begin{aligned}x^{2}+2x+3&=(x+1)^{2}-1+3\\\\ &=(x+1)^{2}+2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite the integral in the form \\(\\dfrac{1}{u^{2}+a^{2}}\\) with \\(u=x+1\\) and \\(a^{2}=2\\), \\(a=\\sqrt2\\).",
+              "work": "\\(\\displaystyle\\int\\dfrac{dx}{(x+1)^{2}+(\\sqrt2)^{2}}\\)"
+            },
+            {
+              "explain": "Use the standard integral \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}+c\\) (\\(du=dx\\) since \\(u=x+1\\)).",
+              "work": "\\(=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt2}\\right)+c\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}\\right]=\\dfrac{1}{\\sqrt2}\\cdot\\dfrac{\\dfrac{1}{\\sqrt2}}{1+\\dfrac{(x+1)^{2}}{2}}=\\dfrac{1}{2+(x+1)^{2}}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and C have the wrong coefficient (the factor must be \\(\\dfrac{1}{a}=\\dfrac{1}{\\sqrt2}\\)); D is the integral of \\(\\dfrac{2x+2}{x^{2}+2x+3}\\), which needs the numerator to be the derivative of the denominator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{x^{2}+2x+3}",
+              "note": "No real roots: complete the square to \\((x+1)^{2}+2\\) and use \\(\\tan^{-1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7137,6 +7697,64 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q12c",
+          "type": "mc",
+          "stem": "Use integration by parts to evaluate \\(\\displaystyle\\int_{1}^{2}xe^{2x}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{3e^{4}}{4}-\\dfrac{e^{2}}{4}\\)",
+            "\\(\\dfrac{3e^{4}}{4}+\\dfrac{e^{2}}{4}\\)",
+            "\\(e^{4}-\\dfrac{e^{2}}{2}\\)",
+            "\\(\\dfrac{e^{4}-e^{2}}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Integration by parts: \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=x\\) (it differentiates to 1) and \\(dv=e^{2x}dx\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=x\\) so \\(du=dx\\), and \\(dv=e^{2x}dx\\) so \\(v=\\dfrac12e^{2x}\\).",
+              "work": "\\(\\begin{aligned}u&=x,\\quad du=dx\\\\ dv&=e^{2x}dx,\\quad v=\\dfrac12e^{2x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\displaystyle\\int_{1}^{2}u\\,dv=\\left[uv\\right]_{1}^{2}-\\int_{1}^{2}v\\,du\\).",
+              "work": "\\(\\displaystyle\\int_1^2xe^{2x}dx=\\left[\\dfrac{x}{2}e^{2x}\\right]_1^2-\\dfrac12\\int_1^2e^{2x}dx\\)"
+            },
+            {
+              "explain": "First part: at \\(2\\): \\(\\dfrac22e^{4}=e^{4}\\); at \\(1\\): \\(\\dfrac12e^{2}\\).",
+              "work": "\\(\\left[\\dfrac x2e^{2x}\\right]_1^2=e^{4}-\\dfrac{e^{2}}{2}\\)"
+            },
+            {
+              "explain": "Second part: \\(\\dfrac12\\displaystyle\\int_1^2e^{2x}dx=\\dfrac12\\cdot\\dfrac12\\left[e^{2x}\\right]_1^2=\\dfrac14\\left(e^{4}-e^{2}\\right)\\).",
+              "work": "\\(\\dfrac{e^{4}-e^{2}}{4}\\)"
+            },
+            {
+              "explain": "Subtract and collect terms: \\(e^{4}-\\dfrac{e^{4}}{4}=\\dfrac{3e^{4}}{4}\\) and \\(-\\dfrac{e^{2}}{2}+\\dfrac{e^{2}}{4}=-\\dfrac{e^{2}}{4}\\).",
+              "work": "\\(\\dfrac{3e^{4}}{4}-\\dfrac{e^{2}}{4}\\approx39.1\\)"
+            },
+            {
+              "explain": "Why not the others: B has a sign error on the \\(e^{2}\\) term; C stops after the first part; D comes from integrating \\(x\\) and \\(e^{2x}\\) separately.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use integration by parts",
+              "note": "\\(u=x,\\ dv=e^{2x}dx,\\ v=\\dfrac12e^{2x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -10420,6 +11038,118 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "merewether2025-e2-q13bi",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\tan^{n}x\\,dx\\), where \\(n\\) is an integer and \\(n\\ge3\\). Show that \\(I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\). Which working is correct?",
+          "difficulty": "medium",
+          "options": [
+            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x+1)\\,dx=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{n-1}\\)",
+            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x-1)\\,dx=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\dfrac{1}{n-1}\\)",
+            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x+1)\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}\\) and \\(\\tan\\dfrac{\\pi}{4}=0\\), so the result is \\(0\\)",
+            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n}x}{n}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac1n\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(\\tan^{n-2}x\\) from both terms. Then use \\(\\tan^{2}x+1=\\sec^{2}x\\) and note \\(\\sec^{2}x\\) is the derivative of \\(\\tan x\\): \\(\\displaystyle\\int\\tan^{k}x\\sec^{2}x\\,dx=\\dfrac{\\tan^{k+1}x}{k+1}\\).",
+          "steps": [
+            {
+              "explain": "Add the two integrals and factor out \\(\\tan^{n-2}x\\).",
+              "work": "\\(\\begin{aligned}I_n+I_{n-2}&=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\left(\\tan^{n}x+\\tan^{n-2}x\\right)dx\\\\ &=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\left(\\tan^{2}x+1\\right)dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pythagorean identity: \\(\\tan^{2}x+1=\\sec^{2}x\\).",
+              "work": "\\(=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,\\sec^{2}x\\,dx\\)"
+            },
+            {
+              "explain": "Reverse chain rule: with \\(u=\\tan x\\), \\(du=\\sec^{2}x\\,dx\\) the integral is \\(\\displaystyle\\int u^{n-2}du=\\dfrac{u^{n-1}}{n-1}\\).",
+              "work": "\\(=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}\\)"
+            },
+            {
+              "explain": "Substitute the limits: \\(\\tan\\dfrac{\\pi}{4}=1\\) and \\(\\tan0=0\\) (and \\(n-1\\ge2>0\\), so \\(0^{n-1}=0\\)).",
+              "work": "\\(=\\dfrac{1^{n-1}-0^{n-1}}{n-1}=\\dfrac{1}{n-1}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\tan^{2}x-1\\) (wrong identity, not \\(\\sec^{2}x\\)); C says \\(\\tan\\dfrac{\\pi}{4}=0\\) (it is \\(1\\)); D integrates to \\(\\dfrac{\\tan^{n}x}{n}\\) (the power after integrating is \\(n-1\\), not \\(n\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\)",
+              "note": "Factor \\(\\tan^{n-2}x\\); \\(\\tan^{2}x+1=\\sec^{2}x\\); reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "merewether2025-e2-q13bii",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\tan^{n}x\\,dx\\) and given \\(I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\) for \\(n\\ge3\\). Hence evaluate \\(I_{7}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{5}{12}-\\dfrac12\\ln2\\)",
+            "\\(\\dfrac{5}{12}+\\dfrac12\\ln2\\)",
+            "\\(\\dfrac{1}{6}-\\dfrac12\\ln2\\)",
+            "\\(\\dfrac{7}{12}-\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\) and apply it repeatedly: \\(I_7\\to I_5\\to I_3\\to I_1\\). Evaluate \\(I_1=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx\\) directly.",
+          "steps": [
+            {
+              "explain": "Rearrange the recurrence: \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\).",
+              "work": "\\(I_7=\\dfrac16-I_5,\\quad I_5=\\dfrac14-I_3,\\quad I_3=\\dfrac12-I_1\\)"
+            },
+            {
+              "explain": "Base case: \\(I_1=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx=\\left[-\\ln|\\cos x|\\right]_0^{\\frac{\\pi}{4}}=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1=\\ln\\sqrt2=\\dfrac12\\ln2\\).",
+              "work": "\\(I_1=\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Work upwards. \\(I_3=\\dfrac12-\\dfrac12\\ln2\\).",
+              "work": "\\(I_3=\\dfrac12-\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "\\(I_5=\\dfrac14-I_3=\\dfrac14-\\dfrac12+\\dfrac12\\ln2\\).",
+              "work": "\\(I_5=-\\dfrac14+\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "\\(I_7=\\dfrac16-I_5=\\dfrac16+\\dfrac14-\\dfrac12\\ln2\\) and \\(\\dfrac16+\\dfrac14=\\dfrac{2}{12}+\\dfrac{3}{12}=\\dfrac{5}{12}\\).",
+              "work": "\\(I_7=\\dfrac{5}{12}-\\dfrac12\\ln2\\approx0.0701\\)"
+            },
+            {
+              "explain": "Sense check: \\(0<\\tan^{7}x\\le1\\) and it is tiny until \\(x\\) is near \\(\\dfrac{\\pi}{4}\\), so \\(I_7\\) is a small positive number \\(\\approx0.07\\) ✓. B has the wrong sign on \\(\\ln2\\) (it would exceed the possible value); C and D skip steps of the recurrence.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence evaluate \\(I_{7}\\)",
+              "note": "\\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\); finish with \\(I_1=\\dfrac12\\ln2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
+            "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11481,6 +12211,60 @@
           "meta": {
             "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Extension 2",
             "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "moriah2023-e2-q7",
+          "type": "mc",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\left(x^{2}\\dfrac{d}{dx}\\left(x^{3}-1\\right)+\\left(x^{3}-1\\right)\\dfrac{d}{dx}\\left(x^{2}\\right)\\right)dx\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{x\\left(x^{2}-1\\right)}{6}+c\\)",
+            "\\(\\dfrac{x^{3}}{3}\\times\\dfrac{x^{4}-x}{4}+c\\)",
+            "\\(x^{2}\\left(x^{3}-1\\right)+c\\)",
+            "\\(2x\\left(3x^{2}-1\\right)+c\\)"
+          ],
+          "answer": 2,
+          "hint": "Look at the shape: \\(u\\,v'+v\\,u'\\) with \\(u=x^{2}\\) and \\(v=x^{3}-1\\). That is exactly the PRODUCT RULE for \\((uv)'\\), so the integral just undoes the derivative: \\(uv+c\\).",
+          "steps": [
+            {
+              "explain": "Name the parts: \\(u=x^{2}\\) and \\(v=x^{3}-1\\). Then \\(x^{2}\\dfrac{d}{dx}(x^{3}-1)=u\\,v'\\) and \\((x^{3}-1)\\dfrac{d}{dx}(x^{2})=v\\,u'\\).",
+              "work": "\\(\\text{integrand}=u\\,v'+v\\,u'\\)"
+            },
+            {
+              "explain": "Product rule: \\(\\dfrac{d}{dx}(uv)=u\\,v'+u'\\,v\\). So the integrand is exactly \\(\\dfrac{d}{dx}(uv)\\).",
+              "work": "\\(\\displaystyle\\int\\dfrac{d}{dx}(uv)\\,dx=uv+c\\)"
+            },
+            {
+              "explain": "Substitute \\(u\\) and \\(v\\).",
+              "work": "\\(x^{2}\\left(x^{3}-1\\right)+c\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^{2}(x^{3}-1)=x^{5}-x^{2}\\), derivative \\(5x^{4}-2x\\). Direct: \\(x^{2}\\cdot3x^{2}+(x^{3}-1)\\cdot2x=3x^{4}+2x^{4}-2x=5x^{4}-2x\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B integrates the two factors separately (the integral of a product is NOT the product of the integrals); A and D are the result of other (wrong) rules.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{d}{dx}\\left(x^{3}-1\\right)",
+              "note": "Recognise the product rule: \\(\\int(uv'+vu')\\,dx=uv+c\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
+            "school": "Moriah College",
             "grade": "12",
             "origin": "teacher"
           }
