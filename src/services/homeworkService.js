@@ -197,12 +197,24 @@ export async function fetchSubmissionPages(sessionId, pageCount) {
     }));
 }
 
+// Submitted, not yet checked: read from the lesson sessions, not from homework_submissions — those docs carry page
+// thumbnails (~170 KB each) and the list only needs names and topics. The session is flagged 'submitted' in the same
+// commit that completes the upload, so half-uploaded work never shows. No date window: old unchecked work stays listed.
 export async function fetchPendingSubmissions() {
-  const snap = await getDocs(query(collection(db, SUBMISSIONS), where('status', '==', 'submitted')));
+  const snap = await getDocs(query(collection(db, 'sessions'), where('homeworkStatus', '==', 'submitted')));
   return snap.docs
     .map((d) => ({ id: d.id, ...d.data() }))
-    .filter((item) => !item.uploading) // a long upload still in progress
-    .sort((a, b) => (a.submittedAt?.toMillis?.() || 0) - (b.submittedAt?.toMillis?.() || 0));
+    .filter((a) => a.isHomeworkCompleted !== true)
+    .map((a) => ({
+      id: a.id,
+      studentName: a.studentName || '',
+      sessionDate: a.date || '',
+      topics: (a.learnedTopics || [])
+        .map((t) => ({ id: t?.id || '', label: t?.label || t?.title || t?.id || '' }))
+        .filter((t) => t.id),
+      submittedAt: a.homeworkSubmittedAt || null,
+    }))
+    .sort((x, y) => (x.submittedAt?.toMillis?.() || 0) - (y.submittedAt?.toMillis?.() || 0));
 }
 
 // Assigned sessions still awaiting completion. Homework can be represented by
@@ -213,6 +225,7 @@ export async function fetchPendingSubmissions() {
 const ASSIGNMENT_WINDOW_DAYS = HOMEWORK_ACTIVE_WINDOW_DAYS;
 const ASSIGNMENT_CACHE_MS = 10 * 60 * 1000;
 let assignmentsCache = null; // { at, list }
+let assignmentsInFlight = null; // the inbox asks for the list twice at once; read the sessions once
 
 const dateKeyDaysAgo = (days) => {
   const d = new Date(Date.now() - days * 86400000);
@@ -224,6 +237,12 @@ export async function fetchHomeworkAssignments({ force = false } = {}) {
   if (!force && assignmentsCache && Date.now() - assignmentsCache.at < ASSIGNMENT_CACHE_MS) {
     return assignmentsCache.list;
   }
+  if (!force && assignmentsInFlight) return assignmentsInFlight;
+  assignmentsInFlight = loadHomeworkAssignments().finally(() => { assignmentsInFlight = null; });
+  return assignmentsInFlight;
+}
+
+async function loadHomeworkAssignments() {
   const snap = await getDocs(query(collection(db, 'sessions'), where('date', '>=', dateKeyDaysAgo(ASSIGNMENT_WINDOW_DAYS))));
   const sessions = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
   const assignments = sessions.filter((session) => (
