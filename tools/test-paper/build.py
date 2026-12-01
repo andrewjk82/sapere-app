@@ -110,10 +110,10 @@ body { margin:0; font-family: 'Inter', Arial, sans-serif; color: var(--ink); fon
 .mcgrid div { border: 1.5px solid var(--lav); border-radius: 8px; text-align:center; padding: 5px 0; font-weight: 800; font-size: 10pt; }
 .mcgrid span { color: var(--muted); font-weight: 700; margin-right: 4px; }
 .mcgrid b { color: var(--violet); }
-.fa { columns: 2; column-gap: 26px; font-size: 9pt; margin-bottom: 12px; }
+.fa { columns: 2; column-gap: 26px; font-size: 8.8pt; margin-bottom: 10px; }
 .fa div { break-inside: avoid; padding: 1px 0; align-items:center; border-bottom: 1px solid var(--lav-100); display:flex; gap:8px; }
 .fa .l { flex: 0 0 36px; font-weight: 900; color: var(--violet); }
-.ki { border: 2px solid var(--lav); background: var(--lav-50); border-radius: 14px; padding: 10px 16px; font-size: 9pt; }
+.ki { border: 2px solid var(--lav); background: var(--lav-50); border-radius: 14px; padding: 8px 14px; font-size: 8.6pt; }
 .ki ul { margin: 6px 0 0; padding-left: 18px; } .ki li { margin-bottom: 3px; }
 .src { color:#94a3b8; font-size: 8pt; font-family: Arial, sans-serif; margin-top: 2px; }
 """

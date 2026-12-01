@@ -70,3 +70,12 @@ The teacher prints the question pages themselves — do NOT make a separate stud
 - `build.py` must print `ok` for both PDFs (it fails on KaTeX errors).
 - Render pages with `pdftoppm -r 60` and look: cover, MC pages, a figure page, the answer key.
 - Report: item/mark totals, scope exclusions, any bank errors found.
+
+## Building from a school's assessment notification (2026-12, Marsden Y12 Task 1)
+Map the notification's topics to bank chapters, then pick real questions by id: see
+`tools/test-paper/papers/y12_task1_A.py` (bank-driven: ids -> stems/options/steps) and `y12_task1_B.py`
+(hand-authored, harder). Use the notification's times (`minutes` = writing time; reading time stays 5).
+Bank defects to handle when reusing bank questions/steps (the spec loader already does the first three):
+- double-escaped backslashes (`\\frac`) in some Killara 2026 items; - inline `<svg>` inside `steps[].work`;
+- steps that talk about MC options ("Option B", "→ A"); - wrong keys/stems: `hh2020-q12` (point (2,0) is not on
+  `f(x)=ln(x-1)+2`; the key only fits `ln(x-1)`), `wghs-y9-2016-t3-prob-q5c` (fixed). Re-compute every answer.
