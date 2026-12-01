@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { doc, updateDoc, deleteDoc, getDoc, setDoc, arrayUnion, increment, runTransaction, serverTimestamp } from 'firebase/firestore';
+import { useWithMedia, useListWithMedia, mediaRef, deleteMedia } from '../utils/submissionMedia';
 import { db } from '../firebase/config';
 import { useAdminFeed } from '../context/AdminFeedContext';
 import { gradeSubmission } from '../services/gradingService';
@@ -248,12 +249,15 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
   const [reports, setReports] = useState([]);
   // Pending grading items come from the shared AdminFeedContext listener —
   // opening this screen must not add a second grading_queue subscription.
-  const { pendingGrading: gradingQueueRaw } = useAdminFeed();
+  const { pendingGrading: gradingQueueNoMedia } = useAdminFeed();
+  // Photos are read when this page is open (see utils/submissionMedia).
+  const gradingQueueRaw = useListWithMedia('grading_queue', gradingQueueNoMedia);
   const [reportsLoading, setReportsLoading] = useState(true);
   const [reportsError, setReportsError] = useState('');
   const gradingLoading = false;
   const [editingQuestion, setEditingQuestion] = useState(null);
-  const [previewReport, setPreviewReport] = useState(null);
+  const [previewReportNoMedia, setPreviewReport] = useState(null);
+  const previewReport = useWithMedia('reports', previewReportNoMedia);
   const [previewQuestion, setPreviewQuestion] = useState(null);
   const [previewAttempt, setPreviewAttempt] = useState(null);
   const [previewAttemptLoading, setPreviewAttemptLoading] = useState(false);
@@ -877,6 +881,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
     if (!confirmed) return;
 
     try {
+      deleteDoc(mediaRef('reports', reportId)).catch(() => {});
       await deleteDoc(doc(db, 'reports', reportId));
     } catch (err) {
       console.error('Error deleting report:', err);
@@ -891,7 +896,7 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
 
     try {
       setIsDeletingAll(true);
-      await Promise.all(reports.map(report => deleteDoc(doc(db, 'reports', report.id))));
+      await Promise.all(reports.map(report => { deleteMedia('reports', report); return deleteDoc(doc(db, 'reports', report.id)); }));
     } catch (err) {
       console.error('Error deleting reports:', err);
       alert('Failed to delete reports. Please try again.');

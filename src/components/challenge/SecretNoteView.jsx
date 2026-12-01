@@ -12,7 +12,8 @@ import NumberLine from '../NumberLine';
 import { parseNumberLineFromText } from '../../utils/numberLineParser';
 import ChallengeSketchBoard from './ChallengeSketchBoard';
 import { db } from '../../firebase/config';
-import { collection, addDoc, serverTimestamp, doc, setDoc, increment } from 'firebase/firestore';
+import { collection, serverTimestamp, doc, setDoc, increment } from 'firebase/firestore';
+import { writeWithMedia } from '../../utils/submissionMedia';
 import { fetchQuestionsByIds } from '../../services/dailyAssignmentService';
 import { applyLiveContent, liveLookupIds, REVIEW_LIVE_FIELDS } from '../../utils/liveQuestionContent';
 
@@ -700,7 +701,7 @@ const SecretNoteView = ({ kind, uid, user, studentProfile, studentName, onClose,
       try {
         canvasImage = await canvasRef.current?.exportImage?.({ force: true });
       } catch { /* canvas optional */ }
-      await addDoc(collection(db, 'reports'), await packReport({
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: uid,
         studentName: studentName || user?.displayName || user?.email || 'Student',
         source: 'secret_note',

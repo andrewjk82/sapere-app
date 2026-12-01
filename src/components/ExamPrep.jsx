@@ -35,7 +35,8 @@ const EXAM_QUICK_INSERTS = [
   { label: '\u2265', latex: '\\ge', title: 'Greater than or equal to' },
 ];
 import { db } from '../firebase/config';
-import { addDoc, collection, serverTimestamp } from 'firebase/firestore';
+import { collection, doc, serverTimestamp } from 'firebase/firestore';
+import { writeWithMedia } from '../utils/submissionMedia';
 import { getNoteCount, getDueCount } from '../utils/secretNote';
 import { takePlanStart } from '../utils/planStart';
 import SecretNoteView from './challenge/SecretNoteView';
@@ -272,7 +273,7 @@ const QuizView = ({
     if (needsTeacher && user?.uid) {
       const canvasDataUrl = answerImages[0] || null;
 
-      addDoc(collection(db, 'grading_queue'), {
+      writeWithMedia('grading_queue', doc(collection(db, 'grading_queue')), {
         userId: user.uid,
         userName: user.displayName || user.email || 'Student',
         userEmail: user.email || '',
@@ -1857,7 +1858,7 @@ const ExamPrep = ({ profile, onExamActiveChange }) => {
     if (!target || !reportMessage.trim() || !user?.uid) return;
     setSubmittingReport(true);
     try {
-      await addDoc(collection(db, 'reports'), await packReport({
+      await writeWithMedia('reports', doc(collection(db, 'reports')), await packReport({
         studentId: user.uid,
         studentName: user.displayName || user.email || 'Student',
         questionId: target.id || '',

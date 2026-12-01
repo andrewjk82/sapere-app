@@ -3,6 +3,7 @@ import {
   increment, serverTimestamp, arrayUnion, collection, addDoc,
 } from 'firebase/firestore';
 import { db } from '../firebase/config';
+import { loadMedia, deleteMedia } from '../utils/submissionMedia';
 
 // On an iPad (or any flaky connection) a Firestore call can wait forever for the server's answer, which left the
 // teacher's Reject / Approve stuck on "Grading…". Writes are kept on the device by Firestore and sent when the
@@ -125,7 +126,9 @@ const feedbackOwnerRef = (userId) => doc(db, 'users', userId);
  * @param {boolean} approved
  * @returns {{ xpAwarded: number }}
  */
-export const gradeSubmission = async (item, approved, feedback = null, annotation = null) => {
+export const gradeSubmission = async (itemIn, approved, feedback = null, annotation = null) => {
+  // The student's photos go onto their feedback card; an item from the live list may not have them loaded yet.
+  const item = await loadMedia('grading_queue', itemIn);
   if (!item || !item.id) {
     throw new Error("Invalid grading item: missing document ID");
   }
@@ -159,7 +162,7 @@ export const gradeSubmission = async (item, approved, feedback = null, annotatio
     }
     // Always record the graded result as a Feedback card so the student can see it.
     const card = writeFeedbackCard(feedbackOwnerRef(userId), item, false, feedback, annotation);
-    const removal = deleteDoc(doc(db, 'grading_queue', item.id));
+    const removal = (deleteMedia('grading_queue', item), deleteDoc(doc(db, 'grading_queue', item.id)));
     await settleWithin(Promise.all([finalize, card, removal]));
     return { xpAwarded: 0 };
   }
@@ -179,13 +182,13 @@ export const gradeSubmission = async (item, approved, feedback = null, annotatio
       }),
     }));
     await writeFeedbackCard(feedbackOwnerRef(userId), item, true, feedback, annotation);
-    await settleWithin(deleteDoc(doc(db, 'grading_queue', item.id)));
+    await settleWithin((deleteMedia('grading_queue', item), deleteDoc(doc(db, 'grading_queue', item.id))));
     return { xpAwarded: 0 };
   }
   // Topic practice is unscored too: no XP, no stat doc — just the student's feedback card.
   if (type === 'curriculum') {
     await writeFeedbackCard(feedbackOwnerRef(userId), item, true, feedback, annotation);
-    await settleWithin(deleteDoc(doc(db, 'grading_queue', item.id)));
+    await settleWithin((deleteMedia('grading_queue', item), deleteDoc(doc(db, 'grading_queue', item.id))));
     return { xpAwarded: 0 };
   }
   const colName = type === 'calc' ? 'calc_stats' : 'daily_stats';
@@ -270,7 +273,7 @@ export const gradeSubmission = async (item, approved, feedback = null, annotatio
   await writeFeedbackCard(feedbackOwnerRef(userId), item, true, feedback, annotation);
 
   // Credit fully applied — now it is safe to remove the queue item.
-  await settleWithin(deleteDoc(doc(db, 'grading_queue', item.id)));
+  await settleWithin((deleteMedia('grading_queue', item), deleteDoc(doc(db, 'grading_queue', item.id))));
 
   return { xpAwarded: xpPerQuestion };
 };

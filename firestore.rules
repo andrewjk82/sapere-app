@@ -83,6 +83,15 @@ service cloud.firestore {
       allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
       allow create: if isSignedIn();
       allow update, delete: if isAdmin();
+      // Photos of the item (src/utils/submissionMedia.js), written in the same batch as the item.
+      match /media/{mediaId} {
+        allow read: if isAdmin() || (isSignedIn() && get(/databases/$(database)/documents/reports/$(reportId)).data.studentId == request.auth.uid);
+        // Only the student who owns the item (written in the same batch), and only photo fields.
+        allow create: if isSignedIn()
+          && getAfter(/databases/$(database)/documents/reports/$(reportId)).data.studentId == request.auth.uid
+          && request.resource.data.keys().hasOnly(['workingOutPages', 'sketchDataUrl', 'workingOut']);
+        allow update, delete: if isAdmin();
+      }
     }
 
     // Grading queue — students submit (create), admin reviews
@@ -90,6 +99,15 @@ service cloud.firestore {
       allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
       allow create: if isSignedIn();
       allow update, delete: if isAdmin();
+      // Photos of the item (src/utils/submissionMedia.js), written in the same batch as the item.
+      match /media/{mediaId} {
+        allow read: if isAdmin() || (isSignedIn() && get(/databases/$(database)/documents/grading_queue/$(queueId)).data.userId == request.auth.uid);
+        // Only the student who owns the item (written in the same batch), and only photo fields.
+        allow create: if isSignedIn()
+          && getAfter(/databases/$(database)/documents/grading_queue/$(queueId)).data.userId == request.auth.uid
+          && request.resource.data.keys().hasOnly(['answerImages', 'answerImage']);
+        allow update, delete: if isAdmin();
+      }
     }
 
     // Textbook answer keys, one doc per curriculum topic (tools/answer-keys/).
