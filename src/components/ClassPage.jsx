@@ -12,6 +12,7 @@ import StudentColumn from './class/TestScores';
 import { subscribeScheduleSessions, subscribeSessionHistory, resetSessionHistory } from '../services/teacherSessions';
 import WaitingList from './WaitingList';
 import LessonWorkspace from './LessonWorkspace';
+import { readLessonResume } from '../utils/lessonResume';
 import ErrorBoundary from './ErrorBoundary';
 import ClassHomeworkModal from './ClassHomeworkModal';
 import ClassProgressCard from './ClassProgressCard';
@@ -397,6 +398,8 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
   const unit = (picked.auto === autoPick?.key && dayUnits.find((u) => u.key === picked.key)) || autoPick;
   const [padOpen, setPadOpen] = useState(false);
   const [lessonOpen, setLessonOpen] = useState(false);
+  // A lesson that was open when the app reloaded comes straight back (also one opened from the Schedule).
+  const [resume, setResume] = useState(readLessonResume);
   const [hwOpen, setHwOpen] = useState(false);
   const [mistakeReview, setMistakeReview] = useState(null);   // { item, studentId, studentName }
   const { user } = useAuth();
@@ -445,6 +448,19 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
     const summary = k === today ? (todaySummary.data?.students || {}) : (pastWeek[k] || {});
     return { key: k, future: k > today, state: k > today ? 'future' : dailyState(summary[studentId], calcEnabled) };
   });
+
+  if (resume) {
+    return (
+      <ErrorBoundary>
+        <LessonWorkspace
+          session={resume.session}
+          sessions={sessions || upcoming || []}
+          students={students}
+          onClose={() => setResume(null)}
+        />
+      </ErrorBoundary>
+    );
+  }
 
   if (makeupOpen) return <MakeupClasses students={students} onBack={() => setMakeupOpen(false)} />;
   if (waitingOpen) return <WaitingList onBack={() => setWaitingOpen(false)} />;

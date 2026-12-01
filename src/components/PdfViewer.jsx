@@ -50,7 +50,14 @@ const PINCH_RESPONSE = 0.6;
 // One page bitmap never exceeds this many pixels. At 250% zoom a page used to be ~14 MP (58 MB) and pdf.js
 // drew each into a second buffer first, so a few visible pages pushed an iPad past its memory limit and iOS
 // reloaded the whole app (2026-11).
-const MAX_CANVAS_PIXELS = 7_000_000;
+// Lower again on iPad / iPhone (2026-12: the app still reloaded mid-lesson).
+const IS_IOS = typeof navigator !== 'undefined'
+  && (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+const MAX_CANVAS_PIXELS = IS_IOS ? 5_000_000 : 7_000_000;
+const NEAR_MARGIN = IS_IOS ? '500px 0px' : '900px 0px';
+// Where the reader was (page + how far down it), so a reload mid-lesson opens at the same place.
+const POSITION_MS = 3 * 60 * 60 * 1000;
+const positionKey = (storageKey) => `sapere:pdf-pos:${storageKey}`;
 
 let renderQueue = Promise.resolve();   // page rasterisation, one at a time (see PdfPage)
 
@@ -458,7 +465,7 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     if (!holderRef.current || !scrollRoot) return undefined;
     const io = new IntersectionObserver(
       (entries) => { const last = entries[entries.length - 1]; if (last) setNear(last.isIntersecting || pageNumber === 1); },
-      { root: scrollRoot, rootMargin: '900px 0px' },
+      { root: scrollRoot, rootMargin: NEAR_MARGIN },
     );
     io.observe(holderRef.current);
     return () => io.disconnect();
@@ -468,7 +475,9 @@ const PdfPage = memo(({ pdf, pageNumber, width, renderWidth, initialRatio, scrol
     if (near) return;
     const canvas = canvasRef.current;
     if (canvas && canvas.width > 1) { canvas.width = 1; canvas.height = 1; }
-  }, [near]);
+    // pdf.js also keeps the page's decoded images (large for scanned worksheets) until told to drop them.
+    pdf.getPage(pageNumber).then((page) => page.cleanup()).catch(() => {});
+  }, [near, pdf, pageNumber]);
 
   useEffect(() => {
     if (!near || !renderWidth) return undefined;
@@ -557,7 +566,7 @@ const centered = (style, children) => (
   </div>
 );
 
-const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
+const PdfViewer = ({ src, loading, fallback, style, storageKey, rememberPosition = false }) => {
   const [scrollEl, setScrollEl] = useState(null);
   const scrollRef = useRef(null);
   const handleScrollRef = useCallback((node) => {
@@ -807,6 +816,37 @@ const PdfViewer = ({ src, loading, fallback, style, storageKey }) => {
     ro.observe(scrollEl);
     return () => ro.disconnect();
   }, [scrollEl]);
+
+  // Remember / restore the reading position (lesson screen only). Nothing is saved before the restore has run,
+  // so the freshly opened top of the document never overwrites the saved spot.
+  const laidOut = Boolean(doc && width);
+  useEffect(() => {
+    const root = scrollRef.current;
+    const stack = pageStackRef.current;
+    if (!rememberPosition || !storageKey || !laidOut || !root || !stack) return undefined;
+    try {
+      const saved = JSON.parse(localStorage.getItem(positionKey(storageKey)) || 'null');
+      const child = saved && Date.now() - saved.at < POSITION_MS ? stack.children[saved.index] : null;
+      if (child) {
+        const rect = child.getBoundingClientRect();
+        root.scrollTop += rect.top + saved.frac * rect.height - root.getBoundingClientRect().top;
+      }
+    } catch { /* ignore */ }
+    let timer = 0;
+    const save = () => {
+      timer = 0;
+      const top = root.getBoundingClientRect().top;
+      const pages = Array.from(stack.children);
+      const index = pages.findIndex((el) => el.getBoundingClientRect().bottom > top + 1);
+      if (index < 0) return;
+      const rect = pages[index].getBoundingClientRect();
+      if (!rect.height) return;   // hidden pane
+      try { localStorage.setItem(positionKey(storageKey), JSON.stringify({ index, frac: (top - rect.top) / rect.height, at: Date.now() })); } catch { /* ignore */ }
+    };
+    const onScroll = () => { if (!timer) timer = window.setTimeout(save, 400); };
+    root.addEventListener('scroll', onScroll, { passive: true });
+    return () => { window.clearTimeout(timer); root.removeEventListener('scroll', onScroll); };
+  }, [rememberPosition, storageKey, laidOut, scrollEl]);
 
   const changeZoom = (nextValue) => {
     const current = zoomRef.current;

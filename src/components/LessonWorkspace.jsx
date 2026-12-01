@@ -3,6 +3,7 @@ import { FileUp, X, Loader2, FileText, BookOpen, ChevronLeft, ChevronRight, Note
 import { doc, getDoc } from 'firebase/firestore';
 import { db } from '../firebase/config';
 import PdfViewer from './PdfViewer';
+import { readLessonResume, saveLessonResume, clearLessonResume } from '../utils/lessonResume';
 import WorkingOutCanvas from './WorkingOutCanvas';
 import { SplitPanes, SplitLayoutToggle } from './SplitPanes';
 import { useSplitLayout } from '../utils/useSplitLayout';
@@ -34,6 +35,7 @@ const DrivePane = ({ record, studentId }) => {
       fallback={worksheet.fallback}
       // The pen / highlighter marks are kept per student: the same worksheet opened for another student starts clean.
       storageKey={`lesson:${studentId}:${worksheet.fileId || record.topicId}`}
+      rememberPosition
       style={{ flex: 1, minWidth: 0, minHeight: 0, width: '100%', maxWidth: '100%' }}
     />
   );
@@ -204,7 +206,12 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   const students = (session.isGroupedClass ? session.groupStudents : [session])
     .map((s) => ({ id: s.studentId, name: s.studentName, email: s.studentEmail }))
     .filter((s) => s.id);
-  const [activeId, setActiveId] = useState(students[0]?.id || '');
+  // Reopened after a reload: the same student tab and notepad as before.
+  const [resumed] = useState(() => {
+    const saved = readLessonResume();
+    return saved && saved.session.id === session.id && saved.session.date === session.date ? saved : null;
+  });
+  const [activeId, setActiveId] = useState(resumed?.activeId || students[0]?.id || '');
   const active = students.find((s) => s.id === activeId) || students[0];
   const activeStudentId = active?.id || '';
   const profile = profiles.find((p) => p.id === activeStudentId) || null;
@@ -213,7 +220,8 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   const [picking, setPicking] = useState(false);
   // The lesson opens with the worksheet filling the screen; the Notes button brings the notepad in beside it and
   // a second tap hides it again. The notepad stays mounted while hidden (tab-style, full size), so its ink is kept.
-  const [notesOpen, setNotesOpen] = useState(false);
+  const [notesOpen, setNotesOpen] = useState(Boolean(resumed?.notesOpen));
+  useEffect(() => { saveLessonResume(session, activeId, notesOpen); }, [session, activeId, notesOpen]);
   const fileRef = useRef(null);
   const canvasRef = useRef(null);
   const { layout, setLayoutChoice, split, setSplit } = useSplitLayout();
@@ -284,7 +292,7 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   // Saving the notes must never be able to block the screen: IndexedDB on iPad Safari can stop answering, and a
   // Close / tab tap that waits on it forever looked like a frozen lesson that only a page refresh fixed.
   const saveQuietly = () => withTimeout(Promise.resolve().then(saveNow), 2500).catch(() => false);
-  const close = async () => { await saveQuietly(); onClose(); };
+  const close = async () => { await saveQuietly(); clearLessonResume(); onClose(); };
   const switchStudent = async (id) => {
     if (id === activeId) return;
     await saveQuietly();
@@ -318,6 +326,7 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
           src={pdf.url}
           loading={false}
           storageKey={`lesson:${active.id}:${record.name}:${record.size}`}
+          rememberPosition
           style={{ flex: 1, minWidth: 0, minHeight: 0, width: '100%', maxWidth: '100%' }}
         />
       )}
