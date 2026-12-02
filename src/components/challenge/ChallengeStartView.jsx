@@ -423,6 +423,17 @@ const TestItem = ({ kind, title, state, onBegin, onReview, note, onOpenNote, chi
 };
 
 const WIDE_QUERY = '(min-width: 760px)';
+const SIDE_QUERY = '(min-width: 1100px)';
+const useSide = () => {
+  const [on, setOn] = useState(() => window.matchMedia(SIDE_QUERY).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(SIDE_QUERY);
+    const onChange = () => setOn(mq.matches);
+    mq.addEventListener?.('change', onChange);
+    return () => mq.removeEventListener?.('change', onChange);
+  }, []);
+  return on;
+};
 const useWide = () => {
   const [wide, setWide] = useState(() => window.matchMedia(WIDE_QUERY).matches);
   useEffect(() => {
@@ -496,6 +507,7 @@ const ChallengeStartView = ({
   const [picked, setPicked] = useState(null);
   const [host, setHost] = useState(null);
   const wide = useWide();
+  const side = useSide() && wide;
 
   const dailyNote = secretNote?.daily || { total: 0, due: 0 };
   const calcNote = secretNote?.calc || { total: 0, due: 0 };
@@ -593,134 +605,9 @@ const ChallengeStartView = ({
   const accuracyRingOffset =
     accuracy != null ? Math.PI * 2 * 100 * (1 - accuracy / 100) : Math.PI * 2 * 100;
 
-  return (
-    <div className="app-page">
-      <style>{challengeStartStyles}</style>
-
-      {previewLesson && (
-        <LessonPlayer lesson={previewLesson} onClose={() => setPreviewLesson(null)} />
-      )}
-
-      <motion.div
-        initial={{ opacity: 0, y: 8 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="cs"
-      >
-        {/* Header */}
-        <div className="cs__head">
-          <div>
-            <h2 style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              Daily Study
-              <button
-                type="button"
-                onClick={() => setShowStudyGuide(true)}
-                title="How to study this section"
-                aria-label="How to study this section"
-                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '22px', height: '22px', borderRadius: '50%', border: 'none', background: '#ede9fe', color: '#7c3aed', cursor: 'pointer', flexShrink: 0 }}
-              >
-                <HelpCircle size={14} />
-              </button>
-            </h2>
-            <p>
-              {todayStatusReady
-                ? `${stepsDone} of ${todaySteps.length} done today`
-                : 'Checking today…'}
-              {streakDays > 0 ? ` · ${streakDays}-day streak in play` : ''}
-            </p>
-          </div>
-          {streakDays > 0 && (
-            <div className="cs__streak">🔥 {streakDays}-day streak</div>
-          )}
-        </div>
-
-        <AnimatePresence>
-          {showStudyGuide && (
-            <StudyGuideModal calculationEnabled={calculationEnabled} onClose={() => setShowStudyGuide(false)} />
-          )}
-        </AnimatePresence>
-
-        <div className="hub-progress" aria-hidden="true">
-          {todaySteps.map((_, i) => <i key={i} className={todayStatusReady && i < stepsDone ? 'is-done' : ''} />)}
-        </div>
-
-        {/* List on the left, the selected item with its Start button on the right */}
-        <StudyHubContext.Provider value={hub}>
-          <div className="hub">
-            <div className="hub-list">
-              <TestItem
-                kind="daily"
-                title="Daily practice"
-                state={dailyState}
-                onBegin={onStartDailyQuiz}
-                onReview={() => onViewHistory?.('daily')}
-                note={dailyNote}
-                onOpenNote={onOpenSecretNote}
-              >
-                {dailyState === 'completed' && onStartExtraRound && (
-                  <button
-                    type="button"
-                    onClick={onStartExtraRound}
-                    disabled={extraRoundBusy}
-                    style={{ width: '100%', padding: '14px 18px', borderRadius: 18, border: '1.5px solid #ddd6fe', background: '#f5f3ff', color: '#5b21b6', fontWeight: 800, fontSize: '0.95rem', cursor: extraRoundBusy ? 'wait' : 'pointer', textAlign: 'left' }}
-                  >
-                    {extraRoundBusy ? 'Loading…' : 'Extra round'}
-                    <span style={{ display: 'block', marginTop: 2, fontWeight: 600, fontSize: '0.8rem', color: '#7c3aed' }}>
-                      Keep practising for bonus XP, as many rounds as you like
-                    </span>
-                  </button>
-                )}
-                {dailyState === 'completed' && extraRoundsToday}
-              </TestItem>
-              {calculationEnabled && (
-                <TestItem
-                  kind="calc"
-                  title="Daily Calculation"
-                  state={calcState}
-                  onBegin={onStartCalculationQuiz}
-                  onReview={() => onViewHistory?.('calc')}
-                  note={calcNote}
-                  onOpenNote={onOpenSecretNote}
-                />
-              )}
-              <HomeworkCard sessions={hwSessions} profile={hwProfile} user={user} />
-              <HubItem
-                id="feedback"
-                icon={MessageCircle}
-                title="Teacher Feedback"
-                sub={newFeedbackCount > 0 ? `${newFeedbackCount} new` : 'Read comments'}
-                badge={newFeedbackCount > 0 ? 'New' : null}
-                text="Comments from your teacher on your work."
-                actions={[{ label: 'Open feedback', onClick: onOpenFeedback || onViewFeedback }]}
-              />
-              <SpecialDailyCards profile={studentProfile} />
-            </div>
-            {wide && <div className="hub-pane" ref={setHost} />}
-          </div>
-        </StudyHubContext.Provider>
-
-        {clockLessons.length > 0 && calculationEnabled && (
-          <div className="cs__lessons">
-            <div className="cs__lessons-head">
-              <GraduationCap size={17} />
-              <span className="cs__lessons-title">Learn the path first</span>
-              <span className="cs__lessons-sub"> · reading a clock</span>
-            </div>
-            <div className="cs__lessons-grid">
-              {clockLessons.map((lesson, idx) => (
-                <button key={lesson.title} type="button" className="cs__lesson-tile" onClick={() => setPreviewLesson(lesson)}>
-                  <div className="cs__lesson-toprow">
-                    <span className="cs__lesson-play"><Play size={18} fill="currentColor" /></span>
-                    <span className="cs__lesson-mins">{4 + idx} min</span>
-                  </div>
-                  <div className="cs__lesson-name">{lesson.title}</div>
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {/* Row 2: weekly grids + accuracy ring */}
-        <div className="cs__row2">
+  // Weekly grids + accuracy ring: beside the Start pane on wide screens, a row under the hub otherwise.
+  const statsPanels = (
+    <>
           <div className="cs__panel">
             <div className="cs__phead">
               <h4>This week</h4>
@@ -834,7 +721,137 @@ const ChallengeStartView = ({
               </div>
             )}
           </div>
+    </>
+  );
+
+  return (
+    <div className="app-page">
+      <style>{challengeStartStyles}</style>
+
+      {previewLesson && (
+        <LessonPlayer lesson={previewLesson} onClose={() => setPreviewLesson(null)} />
+      )}
+
+      <motion.div
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="cs"
+      >
+        {/* Header */}
+        <div className="cs__head">
+          <div>
+            <h2 style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              Daily Study
+              <button
+                type="button"
+                onClick={() => setShowStudyGuide(true)}
+                title="How to study this section"
+                aria-label="How to study this section"
+                style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '22px', height: '22px', borderRadius: '50%', border: 'none', background: '#ede9fe', color: '#7c3aed', cursor: 'pointer', flexShrink: 0 }}
+              >
+                <HelpCircle size={14} />
+              </button>
+            </h2>
+            <p>
+              {todayStatusReady
+                ? `${stepsDone} of ${todaySteps.length} done today`
+                : 'Checking today…'}
+              {streakDays > 0 ? ` · ${streakDays}-day streak in play` : ''}
+            </p>
+          </div>
+          {streakDays > 0 && (
+            <div className="cs__streak">🔥 {streakDays}-day streak</div>
+          )}
         </div>
+
+        <AnimatePresence>
+          {showStudyGuide && (
+            <StudyGuideModal calculationEnabled={calculationEnabled} onClose={() => setShowStudyGuide(false)} />
+          )}
+        </AnimatePresence>
+
+        <div className="hub-progress" aria-hidden="true">
+          {todaySteps.map((_, i) => <i key={i} className={todayStatusReady && i < stepsDone ? 'is-done' : ''} />)}
+        </div>
+
+        {/* List on the left, the selected item with its Start button on the right */}
+        <StudyHubContext.Provider value={hub}>
+          <div className={`hub${side ? ' hub--side' : ''}`}>
+            <div className="hub-list">
+              <TestItem
+                kind="daily"
+                title="Daily practice"
+                state={dailyState}
+                onBegin={onStartDailyQuiz}
+                onReview={() => onViewHistory?.('daily')}
+                note={dailyNote}
+                onOpenNote={onOpenSecretNote}
+              >
+                {dailyState === 'completed' && onStartExtraRound && (
+                  <button
+                    type="button"
+                    onClick={onStartExtraRound}
+                    disabled={extraRoundBusy}
+                    style={{ width: '100%', padding: '14px 18px', borderRadius: 18, border: '1.5px solid #ddd6fe', background: '#f5f3ff', color: '#5b21b6', fontWeight: 800, fontSize: '0.95rem', cursor: extraRoundBusy ? 'wait' : 'pointer', textAlign: 'left' }}
+                  >
+                    {extraRoundBusy ? 'Loading…' : 'Extra round'}
+                    <span style={{ display: 'block', marginTop: 2, fontWeight: 600, fontSize: '0.8rem', color: '#7c3aed' }}>
+                      Keep practising for bonus XP, as many rounds as you like
+                    </span>
+                  </button>
+                )}
+                {dailyState === 'completed' && extraRoundsToday}
+              </TestItem>
+              {calculationEnabled && (
+                <TestItem
+                  kind="calc"
+                  title="Daily Calculation"
+                  state={calcState}
+                  onBegin={onStartCalculationQuiz}
+                  onReview={() => onViewHistory?.('calc')}
+                  note={calcNote}
+                  onOpenNote={onOpenSecretNote}
+                />
+              )}
+              <HomeworkCard sessions={hwSessions} profile={hwProfile} user={user} />
+              <HubItem
+                id="feedback"
+                icon={MessageCircle}
+                title="Teacher Feedback"
+                sub={newFeedbackCount > 0 ? `${newFeedbackCount} new` : 'Read comments'}
+                badge={newFeedbackCount > 0 ? 'New' : null}
+                text="Comments from your teacher on your work."
+                actions={[{ label: 'Open feedback', onClick: onOpenFeedback || onViewFeedback }]}
+              />
+              <SpecialDailyCards profile={studentProfile} />
+            </div>
+            {wide && <div className="hub-pane" ref={setHost} />}
+            {side && <div className="hub-side">{statsPanels}</div>}
+          </div>
+        </StudyHubContext.Provider>
+
+        {clockLessons.length > 0 && calculationEnabled && (
+          <div className="cs__lessons">
+            <div className="cs__lessons-head">
+              <GraduationCap size={17} />
+              <span className="cs__lessons-title">Learn the path first</span>
+              <span className="cs__lessons-sub"> · reading a clock</span>
+            </div>
+            <div className="cs__lessons-grid">
+              {clockLessons.map((lesson, idx) => (
+                <button key={lesson.title} type="button" className="cs__lesson-tile" onClick={() => setPreviewLesson(lesson)}>
+                  <div className="cs__lesson-toprow">
+                    <span className="cs__lesson-play"><Play size={18} fill="currentColor" /></span>
+                    <span className="cs__lesson-mins">{4 + idx} min</span>
+                  </div>
+                  <div className="cs__lesson-name">{lesson.title}</div>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {!side && <div className="cs__row2">{statsPanels}</div>}
 
         {/* Row 3: focus areas + recommendation */}
         {(weakTopics.length > 0 || strongTopics.length > 0 || topRec) && (

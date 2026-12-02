@@ -5,6 +5,9 @@
 .hub { display: grid; grid-template-columns: minmax(260px, 360px) minmax(0, 1fr); gap: 16px; align-items: stretch; margin-bottom: 16px; }
 .hub-list { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .hub-pane { display: flex; min-width: 0; }
+.hub--side { grid-template-columns: minmax(240px, 320px) minmax(0, 1fr) minmax(250px, 310px); }
+.hub-side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.hub-side .cs__panel { flex: 1 1 auto; min-width: 0; }
 
 .hub-row, .hub-view { --hub: var(--clay-purple, #7c6ad6); background: var(--clay-card, #fff); box-shadow: var(--clay-puff, 0 6px 16px rgba(60,50,110,.1)); }
 .hub-tone--practice { --hub: #8b6cf0; }
