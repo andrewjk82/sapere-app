@@ -115,7 +115,7 @@
           "parts": [
             {
               "id": "abbotsleigh2021-ext2-q13d-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
               "stem": "Show that the two sections of the tunnel will eventually meet at a point near Wentworth Falls and find the coordinates of this point.",
@@ -152,13 +152,7 @@
                 "year": 2021,
                 "number": "13(d)(i)"
               },
-              "options": [
-                "\\((5,\\ 7,\\ 5)\\)",
-                "\\((19,\\ 5,\\ 5)\\)",
-                "\\((5,\\ 5,\\ 5)\\)",
-                "\\((5,\\ 5,\\ 4)\\)"
-              ],
-              "answer": 2,
+              "answer": "\\((5,\\ 5,\\ 5)\\)",
               "keyPoints": [
                 {
                   "text": "will eventually meet",
@@ -1215,16 +1209,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q11c1",
-          "type": "mc",
+          "type": "review",
           "stem": "Consider the line \\(\\underset{\\sim}{r}=\\begin{pmatrix}5\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}\\) where \\(\\lambda\\in\\mathbb{R}\\). Show that the point \\((0,6)\\) lies on \\(\\underset{\\sim}{r}\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&5-5\\lambda=0\\Rightarrow\\lambda=1;\\quad3+3\\lambda=6\\Rightarrow\\lambda=1\\\\ &\\text{the same }\\lambda=1\\text{ works for both, so }(0,6)\\text{ lies on }\\underset{\\sim}{r}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&5-5\\lambda=0\\Rightarrow\\lambda=1;\\quad3+3\\lambda=6\\Rightarrow\\lambda=3\\\\ &\\text{different }\\lambda\\text{, so }(0,6)\\text{ is not on }\\underset{\\sim}{r}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&5-5\\lambda=0\\Rightarrow\\lambda=-1;\\quad3+3\\lambda=6\\Rightarrow\\lambda=1\\\\ &\\text{different }\\lambda\\text{, so }(0,6)\\text{ is not on }\\underset{\\sim}{r}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&5-5\\lambda=6\\Rightarrow\\lambda=-\\dfrac{1}{5};\\quad3+3\\lambda=0\\Rightarrow\\lambda=-1\\\\ &\\text{different }\\lambda\\text{, so }(0,6)\\text{ is not on }\\underset{\\sim}{r}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&5-5\\lambda=0\\Rightarrow\\lambda=1;\\quad3+3\\lambda=6\\Rightarrow\\lambda=1\\\\ &\\text{the same }\\lambda=1\\text{ works for both, so }(0,6)\\text{ lies on }\\underset{\\sim}{r}\\end{aligned}\\)",
           "hint": "A point is on the line if there is ONE value of \\(\\lambda\\) that gives BOTH its coordinates. Write \\(x=5-5\\lambda\\), \\(y=3+3\\lambda\\) and solve each for \\(\\lambda\\) using \\(x=0\\), \\(y=6\\).",
           "steps": [
             {
@@ -1242,14 +1230,6 @@
             {
               "explain": "Both coordinates give the SAME \\(\\lambda=1\\), so \\((0,6)\\) is the point of the line at \\(\\lambda=1\\). Check: \\(\\begin{pmatrix}5\\\\ 3\\end{pmatrix}+1\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}=\\begin{pmatrix}0\\\\ 6\\end{pmatrix}\\) ✓. ∎",
               "work": "\\(\\begin{pmatrix}5\\\\ 3\\end{pmatrix}+\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}=\\begin{pmatrix}0\\\\ 6\\end{pmatrix}\\)"
-            },
-            {
-              "explain": "Why not the others: B, C and D contain an arithmetic slip, so they produce two different \\(\\lambda\\) values and wrongly conclude the point is not on the line.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -2012,7 +1992,7 @@
           "parts": [
             {
               "id": "barker2025-ext2-q15a-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
               "stem": "Show that these lines intersect and find the point of intersection.",
@@ -2042,13 +2022,7 @@
                 "year": 2025,
                 "number": "15(a)(i)"
               },
-              "options": [
-                "\\((4,\\ 1,\\ 2)\\)",
-                "\\((3,\\ 0,\\ 2)\\)",
-                "\\((5,\\ 6,\\ 6)\\)",
-                "\\((4,\\ 3,\\ 4)\\)"
-              ],
-              "answer": 3,
+              "answer": "\\((4,\\ 3,\\ 4)\\)",
               "keyPoints": [
                 {
                   "text": "Show that these lines intersect",
@@ -2780,16 +2754,10 @@
         },
         {
           "id": "kinross2022-e2-q13c",
-          "type": "mc",
-          "stem": "Consider the lines \\(L_{1}\\), \\(L_{2}\\) determined by the vector equations \\(L_{1}:\\ \\underset{\\sim}{r}=\\begin{pmatrix}3\\\\ 2\\\\-1\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\-1\\\\ 1\\end{pmatrix}\\) and \\(L_{2}:\\ \\underset{\\sim}{r}=\\begin{pmatrix}-1\\\\ 1\\\\ 0\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\ 1\\\\-1\\end{pmatrix}\\). Show that \\(L_{1}\\) and \\(L_{2}\\) intersect and are perpendicular, stating the coordinates of the point of intersection. Which conclusion is correct?",
+          "type": "review",
+          "stem": "Consider the lines \\(L_{1}\\), \\(L_{2}\\) determined by the vector equations \\(L_{1}:\\ \\underset{\\sim}{r}=\\begin{pmatrix}3\\\\ 2\\\\-1\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\-1\\\\ 1\\end{pmatrix}\\) and \\(L_{2}:\\ \\underset{\\sim}{r}=\\begin{pmatrix}-1\\\\ 1\\\\ 0\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\ 1\\\\-1\\end{pmatrix}\\). Show that \\(L_{1}\\) and \\(L_{2}\\) intersect and are perpendicular, stating the coordinates of the point of intersection.",
           "difficulty": "hard",
-          "options": [
-            "They intersect at \\((1,3,-2)\\) and are perpendicular.",
-            "They intersect at \\((1,3,-2)\\) but are NOT perpendicular.",
-            "They intersect at \\((-1,1,0)\\) and are perpendicular.",
-            "They do not intersect (skew lines), but are perpendicular."
-          ],
-          "answer": 0,
+          "answer": "They intersect at \\((1,3,-2)\\) and are perpendicular.",
           "hint": "Intersection: set the \\(x\\)-, \\(y\\)- and \\(z\\)-components equal (use different parameters \\(\\lambda\\) and \\(\\mu\\)); solve two equations and CHECK the third. Perpendicular: the DOT PRODUCT of the direction vectors is zero.",
           "steps": [
             {
@@ -2814,14 +2782,6 @@
             },
             {
               "explain": "Since the dot product is 0, the lines are perpendicular. They intersect at \\((1,3,-2)\\).",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B contradicts the zero dot product; C gives the point \\(\\mu=0\\) of \\(L_{2}\\), not the intersection; D contradicts the consistent solution of the three equations.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -3156,16 +3116,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q11c2",
-          "type": "mc",
+          "type": "review",
           "stem": "Consider the line \\(\\underset{\\sim}{r}=\\begin{pmatrix}5\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}\\) where \\(\\lambda\\in\\mathbb{R}\\). Show that the line through the points \\(A(2,3)\\) and \\(B(-1,-2)\\) is perpendicular to \\(\\underset{\\sim}{r}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&\\overrightarrow{AB}=\\begin{pmatrix}-3\\\\-5\\end{pmatrix};\\quad\\begin{pmatrix}-3\\\\-5\\end{pmatrix}\\cdot\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}=15-15=0\\\\ &\\text{dot product }0\\Rightarrow\\text{perpendicular}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{AB}=\\begin{pmatrix}-3\\\\-5\\end{pmatrix};\\quad\\begin{pmatrix}-3\\\\-5\\end{pmatrix}\\cdot\\begin{pmatrix}5\\\\ 3\\end{pmatrix}=-15-15=-30\\\\ &\\text{not zero}\\Rightarrow\\text{not perpendicular}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{AB}=\\begin{pmatrix}3\\\\ 5\\end{pmatrix};\\quad\\begin{pmatrix}3\\\\ 5\\end{pmatrix}\\cdot\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}=-15+15=0\\ \\text{but }\\overrightarrow{AB}=B+A\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{AB}=\\begin{pmatrix}-3\\\\-5\\end{pmatrix};\\quad\\dfrac{-3}{-5}=\\dfrac{-5}{3}\\ ?\\ \\text{gradients equal}\\\\ &\\Rightarrow\\text{parallel, not perpendicular}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\overrightarrow{AB}=\\begin{pmatrix}-3\\\\-5\\end{pmatrix};\\quad\\begin{pmatrix}-3\\\\-5\\end{pmatrix}\\cdot\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}=15-15=0\\\\ &\\text{dot product }0\\Rightarrow\\text{perpendicular}\\end{aligned}\\)",
           "hint": "Two lines are PERPENDICULAR when their direction vectors have DOT PRODUCT \\(0\\). The direction of \\(\\underset{\\sim}{r}\\) is \\(\\begin{pmatrix}-5\\\\ 3\\end{pmatrix}\\) (the number multiplying \\(\\lambda\\)); find the direction of line \\(AB\\) as end minus start.",
           "steps": [
             {
@@ -3186,14 +3140,6 @@
             {
               "explain": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta=0\\) with both vectors non-zero means \\(\\cos\\theta=0\\), so \\(\\theta=90^{\\circ}\\): the lines are perpendicular. ∎",
               "work": "\\(\\overrightarrow{AB}\\perp\\underset{\\sim}{r}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(\\begin{pmatrix}5\\\\ 3\\end{pmatrix}\\) (the POINT vector) instead of the direction; C uses \\(A+B\\) not \\(B-A\\); D only shows the two directions are not parallel.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -3919,16 +3865,10 @@
         },
         {
           "id": "girr2020-y12e2-q14bi",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that the point \\(\\begin{pmatrix}12\\\\-6\\\\ 6\\end{pmatrix}\\) lies on the sphere \\((x-10)^{2}+(y+12)^{2}+(z-14)^{2}=104\\). What does the left side equal when \\((x,y,z)=(12,-6,6)\\)?",
           "difficulty": "easy",
-          "options": [
-            "\\(104\\)",
-            "\\(4\\)",
-            "\\(100\\)",
-            "\\(108\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(104\\)",
           "hint": "Substitute \\(x=12\\), \\(y=-6\\), \\(z=6\\) into the left side of the sphere equation.",
           "steps": [
             {
@@ -3945,10 +3885,6 @@
             },
             {
               "explain": "The left side equals the right side (104), so the point lies on the sphere.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -3969,16 +3905,10 @@
         },
         {
           "id": "girr2020-y12e2-q14bii",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that the line \\(\\begin{pmatrix}12\\\\-6\\\\ 6\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ 3\\\\-4\\end{pmatrix}\\) forms a diameter of the sphere \\((x-10)^{2}+(y+12)^{2}+(z-14)^{2}=104\\) and find the other point at which the line intersects with the sphere.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{pmatrix}14\\\\-6\\\\ 22\\end{pmatrix}\\)",
-            "\\(\\begin{pmatrix}8\\\\-18\\\\ 22\\end{pmatrix}\\)",
-            "\\(\\begin{pmatrix}11\\\\-9\\\\ 10\\end{pmatrix}\\)",
-            "\\(\\begin{pmatrix}8\\\\-18\\\\ 2\\end{pmatrix}\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\begin{pmatrix}8\\\\-18\\\\ 22\\end{pmatrix}\\)",
           "hint": "A line that passes through the CENTRE of a sphere gives a diameter. The centre is the midpoint of the two end points.",
           "steps": [
             {
@@ -3999,10 +3929,6 @@
             },
             {
               "explain": "Check (the point is also the line at \\(\\lambda=-4\\)): \\(12-4=8\\), \\(-6-12=-18\\), \\(6+16=22\\) \\(\\checkmark\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -4081,16 +4007,10 @@
         },
         {
           "id": "girr2020-y12e2-q14bv",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that the line \\(\\begin{pmatrix}-8\\\\ 12\\\\ 2\\end{pmatrix}+\\lambda\\begin{pmatrix}6\\\\-8\\\\ 5\\end{pmatrix}\\) passes directly above the centre of the sphere \\((x-10)^{2}+(y+12)^{2}+(z-14)^{2}=104\\) and find the point at which this happens.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{pmatrix}10\\\\-12\\\\ 17\\end{pmatrix}\\)",
-            "\\(\\begin{pmatrix}10\\\\-12\\\\ 14\\end{pmatrix}\\)",
-            "\\(\\begin{pmatrix}10\\\\-12\\\\ 11\\end{pmatrix}\\)",
-            "\\(\\begin{pmatrix}-8\\\\ 12\\\\ 17\\end{pmatrix}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{pmatrix}10\\\\-12\\\\ 17\\end{pmatrix}\\)",
           "hint": "'Directly above the centre' means the same \\(x\\) and \\(y\\) as the centre \\((10,-12)\\) but a larger \\(z\\).",
           "steps": [
             {
@@ -4111,10 +4031,6 @@
             },
             {
               "explain": "\\(17>14\\), so the point is above the centre. The point is \\((10,-12,17)\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -8426,19 +8342,13 @@
         },
         {
           "id": "hornsby2021e2-q15a1",
-          "type": "mc",
+          "type": "review",
           "stem": "Let \\(OACB\\) be a parallelogram with \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\) and \\(\\overrightarrow{OB}=\\underset{\\sim}{b}\\). \\(M\\) is a point on \\(OA\\) such that \\(|\\overrightarrow{OM}|=\\dfrac{1}{5}|\\overrightarrow{OA}|\\). \\(P\\) is a point on \\(MB\\) such that \\(|\\overrightarrow{MP}|=\\dfrac{1}{6}|\\overrightarrow{MB}|\\), as shown in the diagram. Show that \\(P\\) lies on \\(OC\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"40,190 260,190 330,50 110,50\" fill=\"#e0e7ff\" fill-opacity=\"0.35\" stroke=\"#64748b\" stroke-width=\"1.8\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"260.0\" y2=\"190.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"185.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"194.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"64.0\" y2=\"132.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"72.0\" y2=\"136.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"260.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"110.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"330.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"84.0\" cy=\"190.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"84.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"88.3\" cy=\"166.7\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"76.3\" y=\"162.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"56.0\" y=\"120.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&\\overrightarrow{OM}=\\dfrac{1}{5}\\underset{\\sim}{a},\\ \\overrightarrow{MB}=\\underset{\\sim}{b}-\\dfrac{1}{5}\\underset{\\sim}{a}\\\\ &\\overrightarrow{OP}=\\overrightarrow{OM}+\\dfrac{1}{6}\\overrightarrow{MB}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}-\\dfrac{1}{30}\\underset{\\sim}{a}=\\dfrac{1}{6}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}=\\dfrac{1}{6}\\overrightarrow{OC}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{OM}=\\dfrac{1}{5}\\underset{\\sim}{a},\\ \\overrightarrow{MB}=\\underset{\\sim}{b}-\\dfrac{1}{5}\\underset{\\sim}{a}\\\\ &\\overrightarrow{OP}=\\overrightarrow{OM}+\\dfrac{1}{6}\\overrightarrow{MB}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}-\\dfrac{1}{30}\\underset{\\sim}{a}=\\dfrac{1}{6}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}\\ \\text{but }\\overrightarrow{OC}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{OM}=\\dfrac{1}{5}\\underset{\\sim}{a},\\ \\overrightarrow{MB}=\\underset{\\sim}{b}+\\dfrac{1}{5}\\underset{\\sim}{a}\\\\ &\\overrightarrow{OP}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}+\\dfrac{1}{30}\\underset{\\sim}{a}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}\\ \\text{so }P\\text{ is not on }OC\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{OM}=\\dfrac{1}{5}\\underset{\\sim}{a},\\ \\overrightarrow{MB}=\\underset{\\sim}{b}-\\dfrac{1}{5}\\underset{\\sim}{a}\\\\ &\\overrightarrow{OP}=\\overrightarrow{OM}+\\overrightarrow{MB}\\cdot\\dfrac{1}{6}=\\dfrac{1}{6}\\underset{\\sim}{b}\\ \\text{so }P\\text{ is on }OB\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\overrightarrow{OM}=\\dfrac{1}{5}\\underset{\\sim}{a},\\ \\overrightarrow{MB}=\\underset{\\sim}{b}-\\dfrac{1}{5}\\underset{\\sim}{a}\\\\ &\\overrightarrow{OP}=\\overrightarrow{OM}+\\dfrac{1}{6}\\overrightarrow{MB}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}-\\dfrac{1}{30}\\underset{\\sim}{a}=\\dfrac{1}{6}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}=\\dfrac{1}{6}\\overrightarrow{OC}\\end{aligned}\\)",
           "hint": "Show \\(\\overrightarrow{OP}\\) is a SCALAR MULTIPLE of \\(\\overrightarrow{OC}\\). In a parallelogram \\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{OB}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\). Build \\(\\overrightarrow{OP}\\) by going \\(O\\to M\\) then \\(\\dfrac{1}{6}\\) of the way along \\(MB\\).",
           "steps": [
             {
@@ -8466,14 +8376,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"40,190 260,190 330,50 110,50\" fill=\"#e0e7ff\" fill-opacity=\"0.35\" stroke=\"#64748b\" stroke-width=\"1.8\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"260.0\" y2=\"190.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"185.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"194.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"64.0\" y2=\"132.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"72.0\" y2=\"136.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"260.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"110.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"330.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"84.0\" cy=\"190.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"84.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"88.3\" cy=\"166.7\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"76.3\" y=\"162.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"56.0\" y=\"120.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text></svg>"
               }
-            },
-            {
-              "explain": "Why not the others: B takes \\(\\overrightarrow{OC}=\\underset{\\sim}{a}-\\underset{\\sim}{b}\\) (that is \\(\\overrightarrow{BA}\\)); C has a sign error in \\(\\overrightarrow{MB}\\); D forgets the \\(\\overrightarrow{OM}\\) term and so finds a point on \\(OB\\) direction.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -8543,19 +8445,13 @@
         },
         {
           "id": "hillsgrammar-25-4u-q16c",
-          "type": "mc",
+          "type": "review",
           "stem": "\\(M\\) and \\(P\\) are two points with position vectors \\(\\overrightarrow{OM}=\\underset{\\sim}{m}\\) and \\(\\overrightarrow{OP}=\\underset{\\sim}{p}\\) respectively. \\(N\\) is the midpoint of \\(MP\\) and has position vector \\(\\overrightarrow{ON}=\\underset{\\sim}{n}\\). \\(PQ\\) is perpendicular to \\(MN\\) and \\(\\overrightarrow{NQ}=\\lambda\\overrightarrow{ON}\\), where \\(\\lambda\\in\\mathbb{R}\\). Show that \\(\\lambda=\\dfrac{\\left|\\underset{\\sim}{m}\\right|^{2}+\\left|\\underset{\\sim}{n}\\right|^{2}-2\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}}{\\left|\\underset{\\sim}{n}\\right|^{2}-\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}}\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"110.0\" y1=\"285.0\" x2=\"303.0\" y2=\"7.3\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"170.0\" x2=\"330.0\" y2=\"105.0\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"330.0\" y1=\"105.0\" x2=\"303.0\" y2=\"7.3\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"326.8,93.4 315.2,96.6 318.4,108.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"110.0\" cy=\"285.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"100.0\" y=\"299.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"95.0\" cy=\"170.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"83.0\" y=\"176.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"330.0\" cy=\"105.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"342.0\" y=\"111.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><circle cx=\"212.5\" cy=\"137.5\" r=\"4\" fill=\"#1e293b\"/><text x=\"200.5\" y=\"129.5\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">N</text><circle cx=\"303.0\" cy=\"7.3\" r=\"4\" fill=\"#1e293b\"/><text x=\"303.0\" y=\"-2.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Q</text><text x=\"412.0\" y=\"322.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(NOT TO SCALE)</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&\\underset{\\sim}{p}=2\\underset{\\sim}{n}-\\underset{\\sim}{m},\\ \\ \\overrightarrow{OQ}=(1+\\lambda)\\underset{\\sim}{n},\\ \\ \\overrightarrow{PQ}=(\\lambda-1)\\underset{\\sim}{n}+\\underset{\\sim}{m},\\ \\ \\overrightarrow{MN}=\\underset{\\sim}{n}-\\underset{\\sim}{m}\\\\ &\\overrightarrow{PQ}\\cdot\\overrightarrow{MN}=0\\Rightarrow\\lambda\\left(|\\underset{\\sim}{n}|^{2}-\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}\\right)=|\\underset{\\sim}{m}|^{2}+|\\underset{\\sim}{n}|^{2}-2\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\underset{\\sim}{p}=2\\underset{\\sim}{n}-\\underset{\\sim}{m},\\ \\ \\overrightarrow{OQ}=\\lambda\\underset{\\sim}{n}\\\\ &\\overrightarrow{PQ}=(\\lambda-2)\\underset{\\sim}{n}+\\underset{\\sim}{m},\\ \\ \\overrightarrow{PQ}\\cdot\\overrightarrow{MN}=0\\Rightarrow\\lambda=\\ldots\\ne\\text{the required form}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\underset{\\sim}{p}=\\underset{\\sim}{n}+\\underset{\\sim}{m},\\ \\ \\overrightarrow{OQ}=(1+\\lambda)\\underset{\\sim}{n}\\\\ &\\overrightarrow{PQ}=(1+\\lambda)\\underset{\\sim}{n}-\\underset{\\sim}{m}-\\underset{\\sim}{n}\\ \\ \\text{(midpoint misused)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\overrightarrow{PQ}\\parallel\\overrightarrow{MN}\\ \\text{(perpendicular confused with parallel)}\\\\ &\\overrightarrow{PQ}=k\\overrightarrow{MN}\\Rightarrow\\ldots\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\underset{\\sim}{p}=2\\underset{\\sim}{n}-\\underset{\\sim}{m},\\ \\ \\overrightarrow{OQ}=(1+\\lambda)\\underset{\\sim}{n},\\ \\ \\overrightarrow{PQ}=(\\lambda-1)\\underset{\\sim}{n}+\\underset{\\sim}{m},\\ \\ \\overrightarrow{MN}=\\underset{\\sim}{n}-\\underset{\\sim}{m}\\\\ &\\overrightarrow{PQ}\\cdot\\overrightarrow{MN}=0\\Rightarrow\\lambda\\left(|\\underset{\\sim}{n}|^{2}-\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}\\right)=|\\underset{\\sim}{m}|^{2}+|\\underset{\\sim}{n}|^{2}-2\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}\\end{aligned}\\)",
           "hint": "Perpendicular \\(\\Rightarrow\\) DOT PRODUCT \\(=0\\): \\(\\overrightarrow{PQ}\\cdot\\overrightarrow{MN}=0\\). Express \\(\\underset{\\sim}{p}\\) using the midpoint (\\(\\underset{\\sim}{n}=\\dfrac{1}{2}(\\underset{\\sim}{m}+\\underset{\\sim}{p})\\Rightarrow\\underset{\\sim}{p}=2\\underset{\\sim}{n}-\\underset{\\sim}{m}\\)), find \\(\\overrightarrow{OQ}\\) and \\(\\overrightarrow{PQ}\\) in terms of \\(\\underset{\\sim}{m},\\underset{\\sim}{n},\\lambda\\), expand, and solve for \\(\\lambda\\).",
           "steps": [
             {
@@ -8584,14 +8480,6 @@
             {
               "explain": "Divide by \\(|\\underset{\\sim}{n}|^{2}-\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}\\) (not zero, or \\(N\\) would coincide with the foot of the perpendicular).",
               "work": "\\(\\lambda=\\dfrac{|\\underset{\\sim}{m}|^{2}+|\\underset{\\sim}{n}|^{2}-2\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}}{|\\underset{\\sim}{n}|^{2}-\\underset{\\sim}{m}\\cdot\\underset{\\sim}{n}}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B takes \\(\\overrightarrow{OQ}=\\lambda\\underset{\\sim}{n}\\) (but \\(\\overrightarrow{NQ}=\\lambda\\underset{\\sim}{n}\\), so \\(\\overrightarrow{OQ}=(1+\\lambda)\\underset{\\sim}{n}\\)); C uses \\(\\underset{\\sim}{p}=\\underset{\\sim}{n}+\\underset{\\sim}{m}\\) (wrong midpoint relation); D uses parallel instead of perpendicular.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

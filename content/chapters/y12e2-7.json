@@ -266,19 +266,13 @@
         },
         {
           "id": "hillsgrammar-25-4u-q13e1",
-          "type": "mc",
+          "type": "review",
           "stem": "A tiler is working on the roof of a house which has an angle to the horizontal of \\(30^{\\circ}\\) on both sides as shown. The tiler uses a rope and pulley to move a 50-kilogram box 3 metres up the roof, with a 60-kilogram counterweight attached to the other end. Both masses are initially at rest. When the masses are released, the 60-kilogram mass slides down the roof until it hits the safety stop, pulling the 50-kilogram up the roof exactly 3 metres. Assume that there is no friction and no air resistance. The acceleration due to gravity is \\(10\\ \\mathrm{m\\,s^{-2}}\\). Prove that \\(v=\\dfrac{5t}{11}\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 250\" width=\"100%\" height=\"auto\" style=\"max-width:470px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"215.0\" x2=\"430.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"235.0\" y2=\"95.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"95.0\" x2=\"430.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"237\" cy=\"83\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><g transform=\"translate(133.6,157.4) rotate(-31.6)\"><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"34\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"0\" y=\"-13\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\">60 kg</text></g><g transform=\"translate(367.6,176.6) rotate(31.6)\"><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"34\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"0\" y=\"-13\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\">50 kg</text></g><g transform=\"translate(54.0,206.4) rotate(-31.6)\"><rect x=\"-14\" y=\"-24\" width=\"28\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/></g><text x=\"30.0\" y=\"178.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Safety</text><text x=\"30.0\" y=\"190.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">stop</text><text x=\"92.0\" y=\"208.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><text x=\"398.0\" y=\"208.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><line x1=\"133.6\" y1=\"157.4\" x2=\"133.6\" y2=\"157.4\" stroke=\"#1e293b\" stroke-width=\"0.1\" stroke-linecap=\"round\"/><line x1=\"154.0\" y1=\"144.8\" x2=\"226.0\" y2=\"81.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"347.2\" y1=\"164.0\" x2=\"246.0\" y2=\"81.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"272.6\" y1=\"95.4\" x2=\"384.5\" y2=\"162.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"356.5\" y=\"120.7\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3 metres</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&60g\\sin30^{\\circ}-T=60a,\\quad T-50g\\sin30^{\\circ}=50a\\\\ &\\Rightarrow(60-50)\\cdot5=110a\\Rightarrow a=\\dfrac{5}{11}\\Rightarrow v=\\dfrac{5}{11}t\\ \\ (v=0\\text{ at }t=0)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&60g-T=60a,\\quad T-50g=50a\\\\ &\\Rightarrow10\\cdot10=110a\\Rightarrow a=\\dfrac{10}{11}\\Rightarrow v=\\dfrac{10}{11}t\\end{aligned}\\)",
-            "\\(\\begin{aligned}&60g\\sin30^{\\circ}-T=60a,\\quad T-50g\\sin30^{\\circ}=50a\\\\ &\\Rightarrow(60+50)\\cdot5=110a\\Rightarrow a=5\\Rightarrow v=5t\\end{aligned}\\)",
-            "\\(\\begin{aligned}&60g\\cos30^{\\circ}-T=60a,\\quad T-50g\\cos30^{\\circ}=50a\\\\ &\\Rightarrow10\\cdot10\\cdot\\dfrac{\\sqrt3}{2}=110a\\Rightarrow v=\\dfrac{5\\sqrt3}{11}t\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&60g\\sin30^{\\circ}-T=60a,\\quad T-50g\\sin30^{\\circ}=50a\\\\ &\\Rightarrow(60-50)\\cdot5=110a\\Rightarrow a=\\dfrac{5}{11}\\Rightarrow v=\\dfrac{5}{11}t\\ \\ (v=0\\text{ at }t=0)\\end{aligned}\\)",
           "hint": "Draw a force diagram for EACH mass along its slope. The component of weight DOWN a \\(30^{\\circ}\\) slope is \\(mg\\sin30^{\\circ}=\\dfrac{mg}{2}\\). The rope tension \\(T\\) is the same on both sides and both masses have the same acceleration \\(a\\). Add the two equations to eliminate \\(T\\).",
           "steps": [
             {
@@ -303,14 +297,6 @@
             {
               "explain": "\\(a=\\dfrac{dv}{dt}\\) is constant, so \\(v=\\dfrac{5}{11}t+c\\). Released from rest: \\(v=0\\) when \\(t=0\\), so \\(c=0\\).",
               "work": "\\(v=\\dfrac{5t}{11}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B uses the full weights (it forgets the slope, i.e. \\(\\sin30^{\\circ}\\)); C adds the masses in the net force (they act in opposite directions, so they must be subtracted); D uses \\(\\cos30^{\\circ}\\) (that is the component perpendicular to the slope, balanced by the normal force).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -2385,16 +2371,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q14b1",
-          "type": "mc",
+          "type": "review",
           "stem": "A 2-kilogram mass is moving in simple harmonic motion along the \\(x\\)-axis about the origin, with a period of \\(\\pi\\) seconds. The greatest magnitude of the force acting on the mass during its motion is 24 newtons. Show that \\(\\ddot{x}=-4x\\) and the extremities of the mass' motion are 3 metres from the centre of its motion.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&T=\\dfrac{2\\pi}{n}=\\pi\\Rightarrow n=2;\\ \\ \\ddot{x}=-n^{2}x=-4x\\\\ &F_{max}=m|\\ddot{x}|_{max}=2\\cdot4a=24\\Rightarrow a=3\\end{aligned}\\)",
-            "\\(\\begin{aligned}&T=\\dfrac{2\\pi}{n}=\\pi\\Rightarrow n=2;\\ \\ \\ddot{x}=-nx=-2x\\\\ &F_{max}=2\\cdot2a=24\\Rightarrow a=6\\end{aligned}\\)",
-            "\\(\\begin{aligned}&T=\\dfrac{2\\pi}{n}=\\pi\\Rightarrow n=2;\\ \\ \\ddot{x}=-n^{2}x=-4x\\\\ &F_{max}=2\\cdot4a=24\\Rightarrow a=12\\end{aligned}\\)",
-            "\\(\\begin{aligned}&T=2\\pi n=\\pi\\Rightarrow n=\\dfrac{1}{2};\\ \\ \\ddot{x}=-\\dfrac14x\\\\ &F_{max}=2\\cdot\\dfrac14a=24\\Rightarrow a=48\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&T=\\dfrac{2\\pi}{n}=\\pi\\Rightarrow n=2;\\ \\ \\ddot{x}=-n^{2}x=-4x\\\\ &F_{max}=m|\\ddot{x}|_{max}=2\\cdot4a=24\\Rightarrow a=3\\end{aligned}\\)",
           "hint": "SHM about the origin: \\(\\ddot{x}=-n^{2}x\\) with period \\(T=\\dfrac{2\\pi}{n}\\). The force \\(F=m\\ddot{x}\\) is largest in size at the extremities \\(x=\\pm a\\) (where \\(|x|\\) is greatest), so \\(F_{max}=m\\,n^{2}a\\).",
           "steps": [
             {
@@ -2415,10 +2395,6 @@
             },
             {
               "explain": "So the extremities are at \\(x=\\pm3\\): 3 metres from the centre ∎. Why not the others: B uses \\(\\ddot{x}=-nx\\); C divides \\(24\\) by \\(2\\) instead of \\(8\\); D uses \\(T=2\\pi n\\) (wrong relationship).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -5818,19 +5794,13 @@
         },
         {
           "id": "hillsgrammar-25-4u-q12e1",
-          "type": "mc",
+          "type": "review",
           "stem": "An 80-kilogram mass is being dragged along a horizontal surface by a force of 100 newtons. The mass is subject to friction of \\(0.1v\\) newtons, where \\(v\\) is the speed of the mass in metres per second. The mass is initially at rest. The equation of motion is \\(\\ddot{x}=\\dfrac{1000-v}{800}\\). Show that the equation for time as a function of velocity is \\(t=800\\ln\\left(\\dfrac{1000}{1000-v}\\right)\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 150\" width=\"100%\" height=\"auto\" style=\"max-width:430px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"112.0\" x2=\"400.0\" y2=\"112.0\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"165\" y=\"64\" width=\"46\" height=\"48\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"188.0\" y=\"50.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">80 kg</text><line x1=\"165.0\" y1=\"88.0\" x2=\"92.0\" y2=\"88.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"88.0\" x2=\"100.7\" y2=\"93.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"88.0\" x2=\"100.7\" y2=\"83.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1v N</text><line x1=\"211.0\" y1=\"88.0\" x2=\"350.0\" y2=\"88.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"88.0\" x2=\"341.3\" y2=\"83.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"88.0\" x2=\"341.3\" y2=\"93.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"76.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">100 N</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\Rightarrow t=\\int_{0}^{v}\\dfrac{800}{1000-v}dv=\\Big[-800\\ln|1000-v|\\Big]_{0}^{v}\\\\ &t=-800\\ln(1000-v)+800\\ln1000=800\\ln\\dfrac{1000}{1000-v}\\quad(1000-v>0)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\Rightarrow t=\\int_{0}^{v}\\dfrac{800}{1000-v}dv=\\Big[800\\ln|1000-v|\\Big]_{0}^{v}\\\\ &t=800\\ln(1000-v)-800\\ln1000=800\\ln\\dfrac{1000-v}{1000}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\Rightarrow t=\\int\\dfrac{1000-v}{800}dv=\\dfrac{1000v-\\dfrac{v^{2}}{2}}{800}\\\\ &\\text{(not a logarithm)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\Rightarrow t=\\int_{0}^{v}\\dfrac{800}{1000-v}dv=\\Big[-800\\ln|1000-v|\\Big]_{0}^{v}\\\\ &t=-800\\ln(1000-v)\\quad(\\text{initial condition ignored})\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\Rightarrow t=\\int_{0}^{v}\\dfrac{800}{1000-v}dv=\\Big[-800\\ln|1000-v|\\Big]_{0}^{v}\\\\ &t=-800\\ln(1000-v)+800\\ln1000=800\\ln\\dfrac{1000}{1000-v}\\quad(1000-v>0)\\end{aligned}\\)",
           "hint": "\\(\\ddot{x}=\\dfrac{dv}{dt}\\). Flip it to get \\(\\dfrac{dt}{dv}=\\dfrac{800}{1000-v}\\), integrate from \\(v=0\\) (at rest) to \\(v\\), and use \\(-\\ln A+\\ln B=\\ln\\dfrac{B}{A}\\). Note \\(1000-v>0\\) because \\(\\ddot{x}>0\\) when the mass starts moving.",
           "steps": [
             {
@@ -5855,14 +5825,6 @@
             {
               "explain": "Since \\(\\ddot{x}>0\\) the velocity increases from \\(0\\) towards \\(1000\\), so \\(1000-v>0\\) and the modulus can be dropped. Use \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\) and the minus sign flips the fraction.",
               "work": "\\(t=800\\left(\\ln1000-\\ln(1000-v)\\right)=800\\ln\\left(\\dfrac{1000}{1000-v}\\right)\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B has the wrong sign (it gives a negative time); C integrates \\(\\dfrac{dv}{dt}\\) with respect to \\(v\\) (it forgets to flip); D ignores the initial condition \\(t=0\\) at \\(v=0\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7093,16 +7055,10 @@
         },
         {
           "id": "girr2020-y12e2-q16aii",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that the maximum height reached is \\(\\dfrac{1}{2k}\\ln\\left(1+\\dfrac{kU^{2}}{g}\\right)\\) metres. What value of \\(v\\) is used at the maximum height, and what does \\(x\\) become?",
           "difficulty": "medium",
-          "options": [
-            "\\(v=\\sqrt{\\dfrac{g}{k}}\\), so \\(x=\\dfrac{1}{2k}\\ln2\\)",
-            "\\(v=0\\), so \\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g}\\right)\\)",
-            "\\(v=U\\), so \\(x=0\\)",
-            "\\(v=0\\), so \\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g}{g+kU^{2}}\\right)\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(v=0\\), so \\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g}\\right)\\)",
           "hint": "At the top of the flight the particle is momentarily at rest. Put \\(v=0\\) into \\(x=\\dfrac{1}{2k}\\ln\\left(\\dfrac{g+kU^{2}}{g+kv^{2}}\\right)\\).",
           "steps": [
             {
@@ -7119,10 +7075,6 @@
             },
             {
               "explain": "Option 3 uses the terminal velocity, which is for falling, not rising; option 2 has the fraction upside down (it would give a negative height).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -7367,16 +7319,10 @@
         },
         {
           "id": "hunters2020-e2-q16aii",
-          "type": "mc",
+          "type": "review",
           "stem": "A skydiver falls from rest with \\(\\ddot x=g-\\dfrac{v^{2}}{360}\\) (down positive, \\(x=0\\) at \\(t=0\\), \\(g=9.8\\) ms\\(^{-2}\\)). Show that \\(x=180\\ln\\left(\\dfrac{360g}{360g-v^{2}}\\right)\\) and find the distance fallen when the skydiver reaches \\(50\\) ms\\(^{-1}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(v\\dfrac{dv}{dx}=\\dfrac{360g-v^{2}}{360}\\Rightarrow x=\\displaystyle\\int\\dfrac{360v}{360g-v^{2}}dv=-180\\ln\\left(360g-v^{2}\\right)+C\\), giving \\(x=180\\ln\\dfrac{360g}{360g-v^{2}}\\); at \\(v=50\\): \\(x\\approx222\\) m",
-            "\\(x=180\\ln\\dfrac{360g}{360g-v^{2}}\\) and at \\(v=50\\), \\(x=180\\ln\\dfrac{3528}{2500}\\approx62\\) m",
-            "\\(x=360\\ln\\left(360g-v^{2}\\right)\\) and \\(x\\approx2000\\) m",
-            "\\(x=\\dfrac{v^{2}}{2g}=127.6\\) m (free fall)"
-          ],
-          "answer": 0,
+          "answer": "\\(v\\dfrac{dv}{dx}=\\dfrac{360g-v^{2}}{360}\\Rightarrow x=\\displaystyle\\int\\dfrac{360v}{360g-v^{2}}dv=-180\\ln\\left(360g-v^{2}\\right)+C\\), giving \\(x=180\\ln\\dfrac{360g}{360g-v^{2}}\\); at \\(v=50\\): \\(x\\approx222\\) m",
           "hint": "With \\(v\\) and \\(x\\) use \\(\\ddot x=v\\dfrac{dv}{dx}\\). SEPARATE variables, integrate (the derivative of \\(360g-v^{2}\\) is \\(-2v\\), so a MINUS appears), and use \\(x=0\\) when \\(v=0\\) to find \\(C\\).",
           "steps": [
             {
@@ -7398,14 +7344,6 @@
             {
               "explain": "Calculate.",
               "work": "\\(x\\approx222\\ \\text{m}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(2500\\) (the wrong denominator); C and D are not what the integration gives (D ignores air resistance).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -8338,16 +8276,10 @@
         },
         {
           "id": "girr2020-y12e2-q15bi",
-          "type": "mc",
-          "stem": "A 5 kg projectile is launched at a speed of 600 m/s at an angle of \\(30^\\circ\\) up from the horizontal. It experiences gravity of 50 Newtons and air resistance opposite to its direction of motion of \\(\\dfrac{5}{6}v\\) Newtons. Show that \\(\\ddot{x}=-\\dfrac{1}{6}\\dot{x}\\) and \\(\\ddot{y}=-10-\\dfrac{1}{6}\\dot{y}\\), where \\(x\\) is horizontal displacement and \\(y\\) is vertical displacement. Which equations of motion result from \\(F=ma\\)?",
+          "type": "review",
+          "stem": "A 5 kg projectile is launched at a speed of 600 m/s at an angle of \\(30^\\circ\\) up from the horizontal. It experiences gravity of 50 Newtons and air resistance opposite to its direction of motion of \\(\\dfrac{5}{6}v\\) Newtons. Show that \\(\\ddot{x}=-\\dfrac{1}{6}\\dot{x}\\) and \\(\\ddot{y}=-10-\\dfrac{1}{6}\\dot{y}\\), where \\(x\\) is horizontal displacement and \\(y\\) is vertical displacement.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\ddot{x}=-\\dfrac{5}{6}\\dot{x}\\) and \\(\\ddot{y}=-50-\\dfrac{5}{6}\\dot{y}\\)",
-            "\\(5\\ddot{x}=-\\dfrac{5}{6}\\dot{x}\\) and \\(5\\ddot{y}=50-\\dfrac{5}{6}\\dot{y}\\)",
-            "\\(5\\ddot{x}=-\\dfrac{5}{6}\\dot{x}\\) and \\(5\\ddot{y}=-50-\\dfrac{5}{6}\\dot{y}\\)",
-            "\\(5\\ddot{x}=\\dfrac{5}{6}\\dot{x}\\) and \\(5\\ddot{y}=-50+\\dfrac{5}{6}\\dot{y}\\)"
-          ],
-          "answer": 2,
+          "answer": "\\(5\\ddot{x}=-\\dfrac{5}{6}\\dot{x}\\) and \\(5\\ddot{y}=-50-\\dfrac{5}{6}\\dot{y}\\)",
           "hint": "Apply \\(F=ma\\) separately in the horizontal and vertical directions. Air resistance opposes the motion: its components are \\(-\\dfrac{5}{6}\\dot{x}\\) and \\(-\\dfrac{5}{6}\\dot{y}\\). Gravity acts down.",
           "steps": [
             {
@@ -8369,10 +8301,6 @@
             {
               "explain": "Option 1 has the wrong signs, option 2 forgets to divide by \\(m\\), and option 3 has gravity acting upwards.",
               "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -8392,16 +8320,10 @@
         },
         {
           "id": "girr2020-y12e2-q15bii",
-          "type": "mc",
-          "stem": "Show that the initial velocities in the horizontal and vertical directions are \\(300\\sqrt{3}\\) m/s and 300 m/s respectively (launch speed 600 m/s at \\(30^\\circ\\) above the horizontal). Which resolution is correct?",
+          "type": "review",
+          "stem": "Show that the initial velocities in the horizontal and vertical directions are \\(300\\sqrt{3}\\) m/s and 300 m/s respectively (launch speed 600 m/s at \\(30^\\circ\\) above the horizontal).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\dot{x}(0)=600\\sin30^\\circ=300\\) and \\(\\dot{y}(0)=600\\cos30^\\circ=300\\sqrt{3}\\)",
-            "\\(\\dot{x}(0)=600\\cos60^\\circ=300\\sqrt{3}\\) and \\(\\dot{y}(0)=600\\sin60^\\circ=300\\)",
-            "\\(\\dot{x}(0)=600\\tan30^\\circ=200\\sqrt{3}\\) and \\(\\dot{y}(0)=600\\)",
-            "\\(\\dot{x}(0)=600\\cos30^\\circ=300\\sqrt{3}\\) and \\(\\dot{y}(0)=600\\sin30^\\circ=300\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(\\dot{x}(0)=600\\cos30^\\circ=300\\sqrt{3}\\) and \\(\\dot{y}(0)=600\\sin30^\\circ=300\\)",
           "hint": "Resolve the velocity: the horizontal component is next to the \\(30^\\circ\\) angle (use cos), the vertical component is opposite it (use sin).",
           "steps": [
             {
@@ -8418,10 +8340,6 @@
             },
             {
               "explain": "Option 2 uses the wrong trig function for the angle; option 1 swaps the components; option 3 uses tangent.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
@@ -8442,16 +8360,10 @@
         },
         {
           "id": "girr2020-y12e2-q15biii",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that \\(\\dot{x}=300\\sqrt{3}\\,e^{-\\frac{t}{6}}\\) and \\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\). Given \\(\\ddot{x}=-\\dfrac{1}{6}\\dot{x}\\), which is the correct expression for \\(x\\)?",
           "difficulty": "hard",
-          "options": [
-            "\\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\)",
-            "\\(x=1800\\sqrt{3}\\,e^{-\\frac{t}{6}}\\)",
-            "\\(x=300\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\)",
-            "\\(x=1800\\sqrt{3}\\left(e^{-\\frac{t}{6}}-1\\right)\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\)",
           "hint": "Write \\(\\ddot{x}=\\dfrac{d\\dot{x}}{dt}\\), separate the variables and integrate to get \\(\\dot{x}\\); integrate again to get \\(x\\) and use \\(x(0)=0\\).",
           "steps": [
             {
@@ -8477,10 +8389,6 @@
             {
               "explain": "Use \\(x=0\\) when \\(t=0\\): \\(0=-1800\\sqrt{3}+C\\), so \\(C=1800\\sqrt{3}\\).",
               "work": "\\(x=1800\\sqrt{3}\\left(1-e^{-\\frac{t}{6}}\\right)\\)"
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -8546,16 +8454,10 @@
         },
         {
           "id": "girr2020-y12e2-q15bv",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that \\(\\dot{y}=360e^{-\\frac{t}{6}}-60\\) and \\(y=-2160e^{-\\frac{t}{6}}-60t+2160\\). Given \\(\\ddot{y}=-10-\\dfrac{1}{6}\\dot{y}\\) and \\(\\dot{y}(0)=300\\), which is the correct expression for \\(y\\)?",
           "difficulty": "hard",
-          "options": [
-            "\\(y=-360e^{-\\frac{t}{6}}-60t+360\\)",
-            "\\(y=-2160e^{-\\frac{t}{6}}+60t+2160\\)",
-            "\\(y=-2160e^{-\\frac{t}{6}}-60t+2160\\)",
-            "\\(y=2160e^{-\\frac{t}{6}}-60t-2160\\)"
-          ],
-          "answer": 2,
+          "answer": "\\(y=-2160e^{-\\frac{t}{6}}-60t+2160\\)",
           "hint": "Use \\(\\ddot{y}=\\dfrac{dv}{dt}=-\\dfrac{60+v}{6}\\), separate the variables, integrate for \\(v\\), then integrate again for \\(y\\).",
           "steps": [
             {
@@ -8581,10 +8483,6 @@
             {
               "explain": "Use \\(y=0\\) when \\(t=0\\): \\(0=-2160+C\\), so \\(C=2160\\).",
               "work": "\\(y=-2160e^{-\\frac{t}{6}}-60t+2160\\)"
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

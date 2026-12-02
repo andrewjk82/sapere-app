@@ -815,16 +815,10 @@
         },
         {
           "id": "hunters2020-e2-q13ci",
-          "type": "mc",
+          "type": "review",
           "stem": "Consider the polynomial \\(P(z)=z^{4}+4z^{3}+14z^{2}+20z+25\\). It is known that \\(P(-1+2i)=0\\). Show that \\(P'(-1+2i)=0\\) and explain the significance of this.",
           "difficulty": "hard",
-          "options": [
-            "\\(P'(z)=4z^{3}+12z^{2}+28z+20\\); with \\(z=-1+2i\\) (\\(z^{2}=-3-4i\\), \\(z^{3}=11-2i\\)): \\(P'=44-8i-36-48i-28+56i+20=0\\). Since \\(P=P'=0\\), \\(-1+2i\\) is a DOUBLE root",
-            "\\(P'(-1+2i)=1\\ne0\\), so it is a simple root",
-            "\\(P'(z)=4z^{3}+12z^{2}+14z+20\\) gives \\(P'=0\\); this shows \\(P\\) has no real roots",
-            "\\(P'(-1+2i)=0\\) shows \\(P(-1+2i)=0\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(P'(z)=4z^{3}+12z^{2}+28z+20\\); with \\(z=-1+2i\\) (\\(z^{2}=-3-4i\\), \\(z^{3}=11-2i\\)): \\(P'=44-8i-36-48i-28+56i+20=0\\). Since \\(P=P'=0\\), \\(-1+2i\\) is a DOUBLE root",
           "hint": "If \\(P(a)=0\\) AND \\(P'(a)=0\\) then \\(a\\) is a REPEATED root (multiplicity at least 2). Differentiate carefully, then substitute \\(z=-1+2i\\), working out \\(z^{2}\\) and \\(z^{3}\\) first with \\(i^{2}=-1\\).",
           "steps": [
             {
@@ -842,14 +836,6 @@
             {
               "explain": "Significance: \\(P(a)=0\\) and \\(P'(a)=0\\) means \\(a=-1+2i\\) is a repeated (DOUBLE) root of \\(P(z)\\).",
               "work": "\\(P(-1+2i)=P'(-1+2i)=0\\ \\Rightarrow\\ \\text{double root}\\)"
-            },
-            {
-              "explain": "Why not the others: B is a wrong value; C has the wrong derivative (\\(14z\\) instead of \\(28z\\)) and the wrong conclusion; D confuses \\(P'=0\\) with \\(P=0\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -1297,16 +1283,10 @@
         },
         {
           "id": "kinross2022-e2-q11cii",
-          "type": "mc",
+          "type": "review",
           "stem": "The roots of \\(z^{3}-11z^{2}+55z-125=0\\) are \\(5\\), \\(3+4i\\) and \\(3-4i\\), represented on the Argand diagram by the points \\(A\\), \\(B\\) and \\(C\\) respectively. Show that the points \\(A\\), \\(B\\) and \\(C\\) lie on a circle of the form \\(|z|=k\\) for some constant \\(k\\), and find the area of \\(\\Delta ABC\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(k=5\\), area \\(=8\\)",
-            "\\(k=5\\), area \\(=16\\)",
-            "\\(k=5\\), area \\(=4\\)",
-            "\\(k=\\sqrt{34}\\), area \\(=8\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(k=5\\), area \\(=8\\)",
           "hint": "\\(|z|\\) is the distance from the origin: compute it for each root. Then take the triangle with the vertical side \\(BC\\) as the BASE and the horizontal distance from \\(A\\) to the line \\(BC\\) as the HEIGHT.",
           "steps": [
             {
@@ -1327,14 +1307,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><line x1=\"0.4\" y1=\"150.0\" x2=\"308.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"278.8\" x2=\"150.0\" y2=\"17.2\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"146.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"154.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"166.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re(z)</text><text x=\"158.0\" y=\"23.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im(z)</text><circle cx=\"150.0\" cy=\"150.0\" r=\"130.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"288.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (5)</text><circle cx=\"228.0\" cy=\"46.0\" r=\"4.6\" fill=\"#047857\"/><text x=\"236.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B (3 + 4i)</text><circle cx=\"228.0\" cy=\"254.0\" r=\"4.6\" fill=\"#d97706\"/><text x=\"236.0\" y=\"270.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C (3 − 4i)</text><polygon points=\"280.0,150.0 228.0,46.0 228.0,254.0\" fill=\"#c4cae5\" fill-opacity=\"0.75\" stroke=\"#3b4ea8\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"254.0\" x2=\"228.0\" y2=\"46.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"144.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">base 8</text><line x1=\"228.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"254.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">height 2</text></svg>"
               }
-            },
-            {
-              "explain": "Why not the others: 16 forgets the \\(\\dfrac{1}{2}\\); 4 uses base 4 (half of BC); \\(\\sqrt{34}\\) is \\(|3+5i|\\) (a wrong root).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4019,16 +3991,10 @@
         },
         {
           "id": "hornsby2021e2-q13c1",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that, for any integer \\(n\\), \\(e^{in\\theta}+e^{-in\\theta}=2\\cos n\\theta\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta,\\quad e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\\\ &\\text{Sum}=2\\cos n\\theta\\end{aligned}\\)",
-            "\\(\\begin{aligned}&e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta,\\quad e^{-in\\theta}=-\\cos n\\theta+i\\sin n\\theta\\\\ &\\text{Sum}=2i\\sin n\\theta\\end{aligned}\\)",
-            "\\(\\begin{aligned}&e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta,\\quad e^{-in\\theta}=\\cos n\\theta+i\\sin n\\theta\\\\ &\\text{Sum}=2\\cos n\\theta+2i\\sin n\\theta\\end{aligned}\\)",
-            "\\(\\begin{aligned}&e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta,\\quad e^{-in\\theta}=\\sin n\\theta-i\\cos n\\theta\\\\ &\\text{Sum}=\\cos n\\theta+\\sin n\\theta\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta,\\quad e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\\\ &\\text{Sum}=2\\cos n\\theta\\end{aligned}\\)",
           "hint": "Euler's form: \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\). For \\(e^{-in\\theta}\\) use \\(\\phi=-n\\theta\\) and the facts cosine is EVEN, sine is ODD.",
           "steps": [
             {
@@ -4042,14 +4008,6 @@
             {
               "explain": "Add: the \\(i\\sin n\\theta\\) terms cancel and the cosines double.",
               "work": "\\(e^{in\\theta}+e^{-in\\theta}=2\\cos n\\theta\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B uses the wrong sign for the cosine; C uses \\(+i\\sin\\) for both (so the imaginary parts do not cancel); D swaps sine and cosine.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4177,16 +4135,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q14c1",
-          "type": "mc",
+          "type": "review",
           "stem": "Let \\(z=\\cos\\theta+i\\sin\\theta\\). Show that \\(z^{n}+z^{-n}=2\\cos n\\theta\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&z^{n}=\\cos n\\theta+i\\sin n\\theta,\\quad z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\\\ &z^{n}+z^{-n}=2\\cos n\\theta\\end{aligned}\\)",
-            "\\(\\begin{aligned}&z^{n}=\\cos n\\theta+i\\sin n\\theta,\\quad z^{-n}=\\cos n\\theta+i\\sin n\\theta\\\\ &z^{n}+z^{-n}=2\\cos n\\theta+2i\\sin n\\theta\\end{aligned}\\)",
-            "\\(\\begin{aligned}&z^{n}=\\cos n\\theta+i\\sin n\\theta,\\quad z^{-n}=-\\cos n\\theta-i\\sin n\\theta\\\\ &z^{n}+z^{-n}=0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&z^{n}=\\cos\\theta^{n}+i\\sin\\theta^{n},\\quad z^{-n}=\\cos\\theta^{-n}+i\\sin\\theta^{-n}\\\\ &\\text{no simplification possible}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&z^{n}=\\cos n\\theta+i\\sin n\\theta,\\quad z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\\\ &z^{n}+z^{-n}=2\\cos n\\theta\\end{aligned}\\)",
           "hint": "De Moivre's theorem: \\((\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta\\) — it also holds for NEGATIVE integers \\(n\\). Then use cosine even, sine odd: \\(\\cos(-n\\theta)=\\cos n\\theta\\) and \\(\\sin(-n\\theta)=-\\sin n\\theta\\).",
           "steps": [
             {
@@ -4204,14 +4156,6 @@
             {
               "explain": "Add: the imaginary parts cancel.",
               "work": "\\(z^{n}+z^{-n}=2\\cos n\\theta\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the sign change on \\(\\sin\\); C negates both parts; D writes \\(\\cos\\theta^{n}\\) (a power of \\(\\theta\\), not \\(\\cos n\\theta\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7100,16 +7044,10 @@
         },
         {
           "id": "hornsby2021e2-q14c1",
-          "type": "mc",
+          "type": "review",
           "stem": "\\(1\\), \\(\\omega\\) and \\(\\omega^{2}\\) are the three cube roots of unity. Show that \\(1+\\omega+\\omega^{2}=0\\) where \\(\\omega\\) is a non-real root of unity.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&\\omega^{3}=1\\Rightarrow\\omega^{3}-1=0\\Rightarrow(\\omega-1)(\\omega^{2}+\\omega+1)=0\\\\ &\\omega\\ne1\\Rightarrow\\omega-1\\ne0\\Rightarrow1+\\omega+\\omega^{2}=0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\omega^{3}=1\\Rightarrow\\omega^{3}-1=0\\Rightarrow(\\omega-1)(\\omega^{2}+\\omega+1)=0\\\\ &\\text{so }\\omega=1\\ \\text{or}\\ 1+\\omega+\\omega^{2}=0\\ \\Rightarrow\\ 1+\\omega+\\omega^{2}=0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\omega^{3}=1\\Rightarrow\\omega^{3}-1=0\\Rightarrow(\\omega-1)^{3}=0\\\\ &\\Rightarrow\\omega=1\\ \\Rightarrow\\ 1+1+1=3\\ne0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\omega^{3}=1\\Rightarrow\\omega^{2}=\\dfrac{1}{\\omega}\\\\ &\\Rightarrow1+\\omega+\\dfrac{1}{\\omega}=0\\ \\text{(no reason given)}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\omega^{3}=1\\Rightarrow\\omega^{3}-1=0\\Rightarrow(\\omega-1)(\\omega^{2}+\\omega+1)=0\\\\ &\\omega\\ne1\\Rightarrow\\omega-1\\ne0\\Rightarrow1+\\omega+\\omega^{2}=0\\end{aligned}\\)",
           "hint": "\\(\\omega\\) satisfies \\(\\omega^{3}=1\\), so \\(\\omega^{3}-1=0\\). Factorise the difference of cubes \\(a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2})\\). Since \\(\\omega\\ne1\\), the factor \\(\\omega-1\\) is NOT zero, so the other factor must be.",
           "steps": [
             {
@@ -7123,14 +7061,6 @@
             {
               "explain": "\\(\\omega\\) is NON-REAL, so \\(\\omega\\ne1\\) and therefore \\(\\omega-1\\ne0\\). A product is zero only if a factor is zero, so the second factor must be zero.",
               "work": "\\(1+\\omega+\\omega^{2}=0\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B allows \\(\\omega=1\\) (which is excluded) so cannot conclude; C expands \\(\\omega^{3}-1\\) as \\((\\omega-1)^{3}\\) (false); D gives no justification.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

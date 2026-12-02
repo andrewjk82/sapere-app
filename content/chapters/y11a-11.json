@@ -4462,16 +4462,10 @@
             },
             {
               "id": "y11a-11-excel-radians-q31ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the exact value of the shaded area OABC is (2π+3√3)/24.",
-              "options": [
-                "(2π+3√3)/24",
-                "(2π−3√3)/24",
-                "(π+3√3)/12",
-                "(π+√3)/4"
-              ],
-              "answer": 0,
+              "answer": "(2π+3√3)/24",
               "hint": "Split OABC into triangle OAB and sector COB. Use OA=1/2, AB=√3/2 and sector angle π/6.",
               "steps": [
                 {
@@ -4536,15 +4530,9 @@
           "parts": [
             {
               "id": "killara2026-q25a",
-              "type": "mc",
+              "type": "review",
               "stem": "Show that the size of \\(\\angle AOB\\) is exactly 1.4 radians.",
-              "options": [
-                "\\(1.4\\text{ rad}\\)",
-                "\\(0.7\\text{ rad}\\)",
-                "\\(1.6\\text{ rad}\\)",
-                "\\(2835\\text{ rad}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(1.4\\text{ rad}\\)",
               "hint": "Use the arc length formula \\(l=r\\theta\\), rearranged for \\(\\theta\\).",
               "steps": [
                 {
@@ -6493,16 +6481,10 @@
           "parts": [
             {
               "id": "y11a-11-excel-radians-q13i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(r \\ge \\dfrac{5}{3}\\).",
-              "options": [
-                "\\(r \\ge \\dfrac{5}{3}\\)",
-                "\\(r \\le \\dfrac{5}{3}\\)",
-                "\\(r \\ge \\dfrac{10}{3}\\)",
-                "\\(r \\le \\dfrac{10}{3}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(r \\ge \\dfrac{5}{3}\\)",
               "hint": "Since \\(\\theta \\le 2\\pi\\) and \\(r\\theta = \\dfrac{10\\pi}{3}\\), the radius is at least the arc length divided by \\(2\\pi\\).",
               "steps": [
                 {
@@ -6588,16 +6570,10 @@
           "parts": [
             {
               "id": "y11a-11-excel-radians-q15i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(\\angle DAB = \\dfrac{2\\pi}{3}\\).",
-              "options": [
-                "\\(\\dfrac{\\pi}{3}\\)",
-                "\\(\\dfrac{2\\pi}{3}\\)",
-                "\\(\\dfrac{5\\pi}{6}\\)",
-                "\\(\\dfrac{\\pi}{6}\\)"
-              ],
-              "answer": 1,
+              "answer": "\\(\\dfrac{2\\pi}{3}\\)",
               "hint": "Use the straight line \\(ABC\\) first, then use \\(AB = AD\\) to identify the equal base angles in triangle \\(ABD\\).",
               "steps": [
                 {
@@ -7341,16 +7317,10 @@
           "parts": [
             {
               "id": "y11a-11-excel-radians-q24i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the length of \\(FD\\) is \\(8\\text{ cm}\\).",
-              "options": [
-                "\\(8\\text{ cm}\\)",
-                "\\(7\\text{ cm}\\)",
-                "\\(6\\text{ cm}\\)",
-                "\\(\\sqrt{136}\\text{ cm}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(8\\text{ cm}\\)",
               "hint": "In the right-angled triangle \\(OFD\\), \\(OF = 6\\text{ cm}\\) and the sphere radius is \\(OD = 10\\text{ cm}\\). Apply Pythagoras.",
               "steps": [
                 {

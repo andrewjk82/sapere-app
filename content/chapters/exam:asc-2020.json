@@ -3940,16 +3940,10 @@
         },
         {
           "id": "asc2020-q30v",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A fish population starts at 500. It grows by 8% per year but 60 fish are harvested at the end of each year.\n\n(a) Show that after 2 years the population is $T_2 = 500(1.08)^2 - 60(1.08+1)$.\n\n(b) Find a formula for $T_n$.\n\n(c) During what year does the population fall below zero?",
-          "options": [
-            "(b) \\(T_n = 500(1.08)^n - 60n\\) (c) During year \\(n = 8\\)",
-            "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 18\\)",
-            "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 10\\) from the start (approximately)",
-            "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 14\\) from the start (approximately)"
-          ],
-          "answer": 3,
+          "answer": "(b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 14\\) from the start (approximately)",
           "hint": "Follow the same structure as the drop-bear problem. Sum the geometric series for accumulated harvests.",
           "solution": "The correct answer is (b) \\(T_n = 750 - 250(1.08)^n\\) (c) During year \\(n = 14\\) from the start (approximately).",
           "steps": [

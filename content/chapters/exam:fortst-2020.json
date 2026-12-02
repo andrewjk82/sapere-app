@@ -2007,16 +2007,10 @@
         },
         {
           "id": "fortst2020-q12a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "A chemical concentration is $C = C_0 e^{-kt}$ (in kL/ha, $t$ in years). It is $6$ kL/ha at $t = 0$ and $2.4$ kL/ha at $t = 1$. Show that $C_0 = 6$ and $k = -\\ln\\!\\left(\\dfrac{2}{5}\\right)$.",
-          "options": [
-            "-C_0 = 6\\) and \\(k = -\\ln\\!\\left(\\dfrac{2}{5}\\right)",
-            "C_0 = 6\\) and \\(k = -\\ln\\!\\left(\\dfrac{2}{5}\\right)",
-            "C_0 = 6\\) and \\(k = -\\ln\\!\\left(\\frac{1}{5}\\right)",
-            "C_0 = 6\\) and \\(k = -\\ln\\!\\left(\\frac{5}{2}\\right)"
-          ],
-          "answer": 1,
+          "answer": "C_0 = 6\\) and \\(k = -\\ln\\!\\left(\\dfrac{2}{5}\\right)",
           "hint": "Substitute $t = 0$ to find $C_0$, then $t = 1$ to find $k$.",
           "solution": "The correct answer is C_0 = 6\\) and \\(k = -\\ln\\!\\left(\\dfrac{2}{5}\\right).",
           "steps": [
@@ -2232,7 +2226,7 @@
         },
         {
           "id": "fortst2020-q14a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "The diagram shows $y = 4e^{-x}$ and $y = e^x - 3$. Show that the curves intersect when $e^{2x} - 3e^x - 4 = 0$.",
           "figure": {
@@ -2251,13 +2245,7 @@
               "script": "board.suspendUpdate();\nboard.create('arrow', [[-2.5,0],[2.5,0]], {strokeColor:'black'});\nboard.create('arrow', [[0,-5],[0,6]], {strokeColor:'black'});\nboard.create('functiongraph', [function(x){ return 4*Math.exp(-x); }, -2.5, 1.8], {strokeColor:'#1d4ed8',strokeWidth:2});\nboard.create('functiongraph', [function(x){ return Math.exp(x) - 3; }, -2.5, 2.2], {strokeColor:'#15803d',strokeWidth:2});\nboard.create('point', [Math.log(4), 1], {name:'P', size:2.5, color:'red', fixed:true, label:{offset:[8,6]}});\nboard.create('text', [-1.7, 4.3, 'y = 4e^{-x}'], {fontSize:11, strokeColor:'#1d4ed8'});\nboard.create('text', [1.1, 3.2, 'y = e^x - 3'], {fontSize:11, strokeColor:'#15803d'});\nboard.create('text', [2.2, 0.4, 'x'], {fontSize:13});\nboard.create('text', [0.25, 5.4, 'y'], {fontSize:13});\nboard.unsuspendUpdate();"
             }
           },
-          "options": [
-            "\\(e^{-(2x)} - 3e^x - 4 = 0\\)",
-            "\\(e^{2x+1} - 3e^x - 4 = 0\\)",
-            "\\(e^{2x} + 3e^x + 4 = 0\\)",
-            "\\(e^{2x} - 3e^x - 4 = 0\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(e^{2x} - 3e^x - 4 = 0\\)",
           "hint": "Set the two expressions equal and multiply through by $e^x$.",
           "solution": "The correct answer is \\(e^{2x} - 3e^x - 4 = 0\\).",
           "steps": [
@@ -4727,16 +4715,10 @@
         },
         {
           "id": "fortst2020s-q12a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "A concentration is $C = C_0 e^{-kt}$ (kL/ha, $t$ in years). It is $8$ kL/ha at $t = 0$ and $3$ kL/ha at $t = 1$. Show that $C_0 = 8$ and $k = -\\ln\\!\\left(\\dfrac{3}{8}\\right)$.",
-          "options": [
-            "-C_0 = 8\\) and \\(k = -\\ln\\!\\left(\\dfrac{3}{8}\\right)",
-            "C_0 = 8\\) and \\(k = -\\ln\\!\\left(\\dfrac{3}{8}\\right)",
-            "C_0 = 8\\) and \\(k = -\\ln\\!\\left(\\frac{1}{8}\\right)",
-            "C_0 = 8\\) and \\(k = -\\ln\\!\\left(\\frac{8}{3}\\right)"
-          ],
-          "answer": 1,
+          "answer": "C_0 = 8\\) and \\(k = -\\ln\\!\\left(\\dfrac{3}{8}\\right)",
           "hint": "Substitute $t = 0$ then $t = 1$.",
           "solution": "The correct answer is C_0 = 8\\) and \\(k = -\\ln\\!\\left(\\dfrac{3}{8}\\right).",
           "steps": [
@@ -4928,7 +4910,7 @@
         },
         {
           "id": "fortst2020s-q14a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "The diagram shows $y = 6e^{-x}$ and $y = e^x - 1$. Show that the curves intersect when $e^{2x} - e^x - 6 = 0$.",
           "figure": {
@@ -4947,13 +4929,7 @@
               "script": "board.suspendUpdate();\nboard.create('arrow', [[-2.5,0],[2.5,0]], {strokeColor:'black'});\nboard.create('arrow', [[0,-4],[0,7]], {strokeColor:'black'});\nboard.create('functiongraph', [function(x){ return 6*Math.exp(-x); }, -2.0, 2.0], {strokeColor:'#1d4ed8',strokeWidth:2});\nboard.create('functiongraph', [function(x){ return Math.exp(x) - 1; }, -2.5, 2.0], {strokeColor:'#15803d',strokeWidth:2});\nboard.create('point', [Math.log(3), 2], {name:'P', size:2.5, color:'red', fixed:true, label:{offset:[8,6]}});\nboard.create('text', [-1.7, 5, 'y = 6e^{-x}'], {fontSize:11, strokeColor:'#1d4ed8'});\nboard.create('text', [1.0, 4, 'y = e^x - 1'], {fontSize:11, strokeColor:'#15803d'});\nboard.create('text', [2.2, 0.4, 'x'], {fontSize:13});\nboard.create('text', [0.25, 6.4, 'y'], {fontSize:13});\nboard.unsuspendUpdate();"
             }
           },
-          "options": [
-            "\\(e^{-(2x)} - e^x - 6 = 0\\)",
-            "\\(e^{2x+1} - e^x - 6 = 0\\)",
-            "\\(e^{2x} + e^x + 6 = 0\\)",
-            "\\(e^{2x} - e^x - 6 = 0\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(e^{2x} - e^x - 6 = 0\\)",
           "hint": "Set the expressions equal and multiply by $e^x$.",
           "solution": "The correct answer is \\(e^{2x} - e^x - 6 = 0\\).",
           "steps": [

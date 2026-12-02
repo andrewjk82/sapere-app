@@ -715,15 +715,9 @@
           "parts": [
             {
               "id": "asc2020-q31-a",
-              "type": "mc",
-              "stem": "(a) Show that the value of \\(a\\) is \\(\\dfrac{3}{500}\\). Which of the following equations correctly integrates the PDF to verify this?",
-              "options": [
-                "\\(a\\left[5x^2 - \\dfrac{x^3}{3}\\right]_0^{10} = a \\cdot \\dfrac{250}{3} = 1 \\implies a = \\dfrac{3}{250}\\)",
-                "\\(a\\left[5x^2 - \\dfrac{x^3}{3}\\right]_0^{10} = a \\cdot \\dfrac{500}{3} = 1 \\implies a = \\dfrac{3}{500}\\)",
-                "\\(a\\left[5x^2 - \\dfrac{x^3}{3}\\right]_0^{10} = a \\cdot \\dfrac{1000}{3} = 1 \\implies a = \\dfrac{3}{1000}\\)",
-                "\\(a\\left[5x^2 - \\dfrac{x^3}{3}\\right]_0^{10} = a \\cdot \\dfrac{500}{7} = 1 \\implies a = \\dfrac{7}{500}\\)"
-              ],
-              "answer": 1,
+              "type": "review",
+              "stem": "(a) Show that the value of \\(a\\) is \\(\\dfrac{3}{500}\\).",
+              "answer": "\\(a\\left[5x^2 - \\dfrac{x^3}{3}\\right]_0^{10} = a \\cdot \\dfrac{500}{3} = 1 \\implies a = \\dfrac{3}{500}\\)",
               "steps": [
                 {
                   "explain": "We begin by setting the definite integral of the PDF over the support [0, 10] equal to 1, as the total area under a valid PDF must equal 1.",

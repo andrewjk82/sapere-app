@@ -59,15 +59,9 @@
             },
             {
               "id": "y12a-3g-q10b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the combined area of the two squares is \\( A = \\frac{1}{8}(x^2 - 16x + 128) \\).",
-              "options": [
-                "\\( A = \\frac{1}{8}(x^2 - 16x + 128) \\)",
-                "\\( A = \\frac{1}{16}(2x^2 - 16x + 256) \\)",
-                "\\( A = x^2 - 16x + 128 \\)",
-                "\\( A = \\frac{1}{4}(x^2 - 8x + 64) \\)"
-              ],
-              "answer": 0,
+              "answer": "\\( A = \\frac{1}{8}(x^2 - 16x + 128) \\)",
               "steps": [
                 {
                   "explain": "Sum the areas of the two squares.",
@@ -137,15 +131,9 @@
           "parts": [
             {
               "id": "y12a-3g-q18a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the volume of the box is given by \\( V = 216h - 24h^2 \\).",
-              "options": [
-                "\\( V = 432h - 48h^2 \\)",
-                "\\( V = 216 - 24h \\)",
-                "\\( V = 216h - 24h^2 \\)",
-                "\\( V = 108h - 12h^2 \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( V = 216h - 24h^2 \\)",
               "steps": [
                 {
                   "explain": "First, use the constraint that the perimeter of the base is 48 m. The base is a rectangle with length \\(x\\) and width \\(y\\), so its perimeter is \\(2x + 2y\\).",
@@ -255,15 +243,9 @@
           "parts": [
             {
               "id": "y12a-3g-q21a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that \\( (y - 4)(x - 2) = 50 \\) and hence that \\( y = 4 + \\frac{50}{x - 2} \\).",
-              "options": [
-                "\\( (y - 4)(x - 4) = 50 \\implies y = 4 + \\frac{50}{x - 4} \\)",
-                "\\( (y - 4)(x - 2) = 50 \\implies y = 4 + \\frac{50}{x - 2} \\)",
-                "\\( xy - 8 = 50 \\implies y = \\frac{58}{x} \\)",
-                "\\( (y - 2)(x - 4) = 50 \\implies y = 2 + \\frac{50}{x - 4} \\)"
-              ],
-              "answer": 1,
+              "answer": "\\( (y - 4)(x - 2) = 50 \\implies y = 4 + \\frac{50}{x - 2} \\)",
               "steps": [
                 {
                   "explain": "Find dimensions of printed area.",
@@ -282,15 +264,9 @@
             },
             {
               "id": "y12a-3g-q21b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the area of the page is \\( A = \\frac{4x^2 + 42x}{x - 2} \\).",
-              "options": [
-                "\\( A = \\frac{2x^2 + 42x}{x - 2} \\)",
-                "\\( A = \\frac{4x^2 + 50x}{x - 2} \\)",
-                "\\( A = \\frac{4x^2 - 42x}{x - 2} \\)",
-                "\\( A = \\frac{4x^2 + 42x}{x - 2} \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( A = \\frac{4x^2 + 42x}{x - 2} \\)",
               "steps": [
                 {
                   "explain": "Total area.",

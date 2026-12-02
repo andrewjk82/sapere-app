@@ -1217,24 +1217,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-y12a-advanced-003-app-q33-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the particle is initially at rest.",
-              "options": [
-                {
-                  "text": "\\(v(0)=0\\text{ m/s}\\)"
-                },
-                {
-                  "text": "\\(v(0)=8\\text{ m/s}\\)"
-                },
-                {
-                  "text": "\\(a(0)=0\\text{ m/s}^2\\)"
-                },
-                {
-                  "text": "\\(x(0)=8\\text{ m}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(v(0)=0\\text{ m/s}\\)",
               "hint": "Substitute \\(t=0\\) into the given velocity function.",
               "steps": [
                 {
@@ -1258,24 +1244,10 @@
             },
             {
               "id": "y12a-advanced-003-app-y12a-advanced-003-app-q33-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the acceleration of the particle is always positive.",
-              "options": [
-                {
-                  "text": "\\(a(t)=16e^{-2t}>0\\)"
-                },
-                {
-                  "text": "\\(a(t)=-16e^{-2t}<0\\)"
-                },
-                {
-                  "text": "\\(a(t)=8e^{-2t}>0\\)"
-                },
-                {
-                  "text": "\\(a(t)=0\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(a(t)=16e^{-2t}>0\\)",
               "hint": "Acceleration is the derivative of velocity. Remember the chain-rule factor when differentiating \\(e^{-2t}\\).",
               "steps": [
                 {

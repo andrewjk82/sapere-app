@@ -2300,16 +2300,10 @@
       "questions": [
         {
           "id": "y12e2-2B-q1",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Prove that the sum of two odd integers is even. Which of the following is the correct setup for a direct proof?",
-          "options": [
-            "Let \\(m = 2a\\) and \\(n = 2b\\) for integers \\(a, b\\)",
-            "Let \\(m = 2a + 1\\) and \\(n = 2b + 1\\) for integers \\(a, b\\)",
-            "Let \\(m = 2a + 1\\) and \\(n = 2b\\) for integers \\(a, b\\)",
-            "Assume \\(m + n\\) is odd and derive a contradiction"
-          ],
-          "answer": 1,
+          "stem": "Prove that the sum of two odd integers is even.",
+          "answer": "Let \\(m = 2a + 1\\) and \\(n = 2b + 1\\) for integers \\(a, b\\)",
           "solution": "Since \\(m\\) and \\(n\\) are odd, we write \\(m = 2a+1\\) and \\(n = 2b+1\\). Then \\(m+n = 2a+2b+2 = 2(a+b+1)\\), which is even.",
           "steps": [
             {
@@ -2459,16 +2453,10 @@
         },
         {
           "id": "girr2020-y12e2-q13d",
-          "type": "mc",
+          "type": "review",
           "stem": "Prove for all integers \\(x,y\\) that if \\(10x+y\\) is divisible by 17, \\(3y-4x\\) is also divisible by 17. If \\(10x+y=17k\\), what is \\(3y-4x\\) in terms of \\(k\\) and \\(x\\)?",
           "difficulty": "medium",
-          "options": [
-            "\\(17(3-2x)\\)",
-            "\\(17(3k+2x)\\)",
-            "\\(51k-4x\\)",
-            "\\(17(3k-2x)\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(17(3k-2x)\\)",
           "hint": "Make \\(y\\) the subject of \\(10x+y=17k\\), substitute into \\(3y-4x\\) and take out a factor of 17.",
           "steps": [
             {
@@ -2489,10 +2477,6 @@
             },
             {
               "explain": "Since \\(k\\) and \\(x\\) are integers, \\(3k-2x\\) is an integer, so \\(3y-4x\\) is a multiple of 17. (Notice the factor is \\(3k-2x\\), not \\(3-2x\\): the \\(k\\) from \\(17k\\) must stay.)",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
@@ -2709,16 +2693,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q12c",
-          "type": "mc",
+          "type": "review",
           "stem": "Prove that \\((n+1)^{n}-n^{n+1}\\) is odd for all positive integers \\(n\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&n\\text{ odd}\\Rightarrow n+1\\text{ even}:\\ (n+1)^{n}\\text{ even},\\ n^{n+1}\\text{ odd}\\Rightarrow\\text{even}-\\text{odd}=\\text{odd}\\\\ &n\\text{ even}\\Rightarrow n+1\\text{ odd}:\\ (n+1)^{n}\\text{ odd},\\ n^{n+1}\\text{ even}\\Rightarrow\\text{odd}-\\text{even}=\\text{odd}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&n\\text{ odd}\\Rightarrow n+1\\text{ even}:\\ (n+1)^{n}\\text{ even},\\ n^{n+1}\\text{ odd}\\Rightarrow\\text{even}-\\text{odd}=\\text{even}\\\\ &n\\text{ even}\\Rightarrow n+1\\text{ odd}:\\ (n+1)^{n}\\text{ odd},\\ n^{n+1}\\text{ even}\\Rightarrow\\text{odd}-\\text{even}=\\text{even}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&n\\text{ odd}:\\ n+1\\text{ even and }n\\text{ odd, so both terms are odd}\\\\ &\\text{odd}-\\text{odd}=\\text{odd}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Test }n=1:\\ 2^{1}-1^{2}=1\\text{ (odd)}\\ \\Rightarrow\\ \\text{true for all }n\\\\ &\\text{(a single example is a proof)}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&n\\text{ odd}\\Rightarrow n+1\\text{ even}:\\ (n+1)^{n}\\text{ even},\\ n^{n+1}\\text{ odd}\\Rightarrow\\text{even}-\\text{odd}=\\text{odd}\\\\ &n\\text{ even}\\Rightarrow n+1\\text{ odd}:\\ (n+1)^{n}\\text{ odd},\\ n^{n+1}\\text{ even}\\Rightarrow\\text{odd}-\\text{even}=\\text{odd}\\end{aligned}\\)",
           "hint": "Split into TWO cases by parity of \\(n\\). Use: an even number to any positive power is even; an odd number to any power is odd; even \\(-\\) odd \\(=\\) odd and odd \\(-\\) even \\(=\\) odd.",
           "steps": [
             {
@@ -2736,14 +2714,6 @@
             {
               "explain": "In both cases the difference is odd. Since every positive integer is odd or even, \\((n+1)^{n}-n^{n+1}\\) is odd for all positive integers \\(n\\). ∎",
               "work": "\\(\\forall n\\in\\mathbb{Z}^{+}:\\ (n+1)^{n}-n^{n+1}\\ \\text{odd}\\)"
-            },
-            {
-              "explain": "Why not the others: B concludes “even” (wrong parity rule: even \\(-\\) odd is odd); C wrongly says \\(n+1\\) is odd when \\(n\\) is odd; D tests one value only, which is NOT a proof (it proves nothing for other \\(n\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -3867,16 +3837,10 @@
         },
         {
           "id": "girr2020-y12e2-q13b",
-          "type": "mc",
-          "stem": "Prove \\(\\textit{by contradiction}\\) that \\(\\log_{3}11\\) is irrational. Which is the correct way to start and finish the proof?",
+          "type": "review",
+          "stem": "Prove \\(\\textit{by contradiction}\\) that \\(\\log_{3}11\\) is irrational.",
           "difficulty": "hard",
-          "options": [
-            "Assume \\(\\log_{3}11=\\dfrac{p}{q}\\). Then \\(3^{p}=11^{q}\\), which is true when \\(p=q\\)",
-            "Assume \\(\\log_{3}11=\\dfrac{p}{q}\\) with \\(p,q\\) integers. Then \\(3^{p}=11^{q}\\), impossible by unique prime factorisation (3 and 11 are different primes)",
-            "Assume \\(\\log_{3}11\\) is irrational. Then \\(3^{p}=11^{q}\\), which is impossible",
-            "Assume \\(\\log_{3}11=\\dfrac{p}{q}\\). Then \\(3^{q}=11^{p}\\), which is always true"
-          ],
-          "answer": 1,
+          "answer": "Assume \\(\\log_{3}11=\\dfrac{p}{q}\\) with \\(p,q\\) integers. Then \\(3^{p}=11^{q}\\), impossible by unique prime factorisation (3 and 11 are different primes)",
           "hint": "Assume the OPPOSITE of what you want to prove (that it is rational), write it as \\(\\dfrac{p}{q}\\), convert the logarithm to an index equation and find a contradiction.",
           "steps": [
             {
@@ -3897,10 +3861,6 @@
             },
             {
               "explain": "The assumption led to a contradiction, so \\(\\log_{3}11\\) is irrational.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -4706,16 +4666,10 @@
         },
         {
           "id": "y12e2-2D-q2",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Prove that for positive reals \\(x\\) and \\(y\\): \\(\\dfrac{x}{y} + \\dfrac{y}{x} \\geq 2\\). Which first step is correct?",
-          "options": [
-            "Assume \\(\\dfrac{x}{y} + \\dfrac{y}{x} < 2\\) and derive a contradiction",
-            "Note that \\(\\dfrac{x}{y} + \\dfrac{y}{x} - 2 = \\dfrac{(x-y)^2}{xy} \\geq 0\\)",
-            "Set \\(x = y\\) to verify equality",
-            "Apply the triangle inequality"
-          ],
-          "answer": 1,
+          "stem": "Prove that for positive reals \\(x\\) and \\(y\\): \\(\\dfrac{x}{y} + \\dfrac{y}{x} \\geq 2\\).",
+          "answer": "Note that \\(\\dfrac{x}{y} + \\dfrac{y}{x} - 2 = \\dfrac{(x-y)^2}{xy} \\geq 0\\)",
           "solution": "\\(\\dfrac{x}{y} + \\dfrac{y}{x} - 2 = \\dfrac{x^2 + y^2 - 2xy}{xy} = \\dfrac{(x-y)^2}{xy} \\geq 0\\) since \\((x-y)^2 \\geq 0\\) and \\(xy > 0\\).",
           "steps": [
             {
@@ -5399,16 +5353,10 @@
         },
         {
           "id": "girr2020-y12e2-q13ei",
-          "type": "mc",
-          "stem": "Prove \\(a^{2}+b^{2}\\ge2ab\\) for all \\(a,b\\in\\mathbb{R}\\). Which expression is always \\(\\ge0\\) and leads to this result?",
+          "type": "review",
+          "stem": "Prove \\(a^{2}+b^{2}\\ge2ab\\) for all \\(a,b\\in\\mathbb{R}\\).",
           "difficulty": "easy",
-          "options": [
-            "\\((a-b)^{2}\\ge0\\)",
-            "\\((a+b)^{2}\\ge0\\), so \\(a^{2}+b^{2}\\ge-2ab\\)",
-            "\\(a^{2}-b^{2}\\ge0\\)",
-            "\\((a-b)^{2}\\le0\\)"
-          ],
-          "answer": 0,
+          "answer": "\\((a-b)^{2}\\ge0\\)",
           "hint": "A real number squared is never negative. Which square, when expanded, contains \\(a^{2}+b^{2}-2ab\\)?",
           "steps": [
             {
@@ -5425,10 +5373,6 @@
             },
             {
               "explain": "Equality holds only when \\(a=b\\). (Using \\((a+b)^{2}\\) would give \\(a^{2}+b^{2}\\ge-2ab\\), a different inequality.)",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7596,16 +7540,10 @@
         },
         {
           "id": "y12e2-2E-q2",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "Prove by induction that \\(1 + 2 + 3 + \\cdots + n = \\dfrac{n(n+1)}{2}\\). In the inductive step, if the result holds for \\(n = k\\), what do we add to both sides?",
-          "options": [
-            "\\(k\\)",
-            "\\(k+1\\)",
-            "\\(k(k+1)\\)",
-            "\\(\\dfrac{1}{2}\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(k+1\\)",
           "solution": "Assume \\(1+2+\\cdots+k = \\dfrac{k(k+1)}{2}\\). Add \\((k+1)\\) to both sides to obtain the result for \\(n = k+1\\).",
           "steps": [
             {
@@ -8302,16 +8240,10 @@
         },
         {
           "id": "girr2020-y12e2-q13c",
-          "type": "mc",
+          "type": "review",
           "stem": "Prove by induction that \\(3^{n}\\ge n^{2}\\) for all positive integers \\(n\\ge1\\). In the inductive step, assuming \\(3^{k}\\ge k^{2}\\), \\(3^{k+1}\\ge 3k^{2}\\), and which condition on \\(k\\) makes \\(3k^{2}\\ge(k+1)^{2}\\) true?",
           "difficulty": "hard",
-          "options": [
-            "\\(k\\ge3\\) only",
-            "\\(k\\le2\\)",
-            "\\(k\\ge2\\) (so check \\(n=1\\) and \\(n=2\\) directly)",
-            "All \\(k\\ge1\\)"
-          ],
-          "answer": 2,
+          "answer": "\\(k\\ge2\\) (so check \\(n=1\\) and \\(n=2\\) directly)",
           "hint": "Solve \\(3k^{2}\\ge(k+1)^{2}\\), i.e. \\(2k^{2}-2k-1\\ge0\\), and see which integers \\(k\\) satisfy it. Check small cases separately.",
           "steps": [
             {
@@ -8336,10 +8268,6 @@
             },
             {
               "explain": "So the statement is true for \\(n=1\\) and \\(n=2\\), and if it is true for \\(n=k\\) (\\(k\\ge2\\)) it is true for \\(n=k+1\\). By induction it is true for all \\(n\\ge1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],
@@ -8594,16 +8522,10 @@
         },
         {
           "id": "hornsby2021e2-q15c",
-          "type": "mc",
+          "type": "review",
           "stem": "Prove by mathematical induction that for \\(n\\ge1\\): \\(1\\cdot\\ln\\dfrac{2}{1}+2\\cdot\\ln\\dfrac{3}{2}+\\cdots+n\\cdot\\ln\\left(\\dfrac{n+1}{n}\\right)=\\ln\\left(\\dfrac{(n+1)^{n}}{n!}\\right)\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=\\ln2=\\text{RHS}.\\quad\\text{Assume }S_{k}=\\ln\\dfrac{(k+1)^{k}}{k!}\\\\ &S_{k+1}=\\ln\\dfrac{(k+1)^{k}}{k!}+(k+1)\\ln\\dfrac{k+2}{k+1}=\\ln\\left[\\dfrac{(k+1)^{k}}{k!}\\cdot\\dfrac{(k+2)^{k+1}}{(k+1)^{k+1}}\\right]=\\ln\\dfrac{(k+2)^{k+1}}{(k+1)!}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=\\ln2=\\text{RHS}.\\quad\\text{Assume }S_{k}=\\ln\\dfrac{(k+1)^{k}}{k!}\\\\ &S_{k+1}=\\ln\\dfrac{(k+1)^{k}}{k!}+\\ln\\dfrac{k+2}{k+1}=\\ln\\dfrac{(k+1)^{k-1}(k+2)}{k!}\\ne\\ln\\dfrac{(k+2)^{k+1}}{(k+1)!}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=\\ln2=\\text{RHS}.\\quad\\text{Assume }S_{k}=\\ln\\dfrac{(k+1)^{k}}{k!}\\\\ &S_{k+1}=\\ln\\dfrac{(k+1)^{k}}{k!}+(k+1)\\ln\\dfrac{k+2}{k+1}=\\ln\\dfrac{(k+1)^{k}(k+2)^{k+1}}{k!\\,(k+1)^{k}}=\\ln\\dfrac{(k+2)^{k+1}}{k!}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=\\ln1=0\\ne\\ln2\\ \\text{so the statement is false}\\\\ &\\text{(base case fails)}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&n=1:\\ \\text{LHS}=\\ln2=\\text{RHS}.\\quad\\text{Assume }S_{k}=\\ln\\dfrac{(k+1)^{k}}{k!}\\\\ &S_{k+1}=\\ln\\dfrac{(k+1)^{k}}{k!}+(k+1)\\ln\\dfrac{k+2}{k+1}=\\ln\\left[\\dfrac{(k+1)^{k}}{k!}\\cdot\\dfrac{(k+2)^{k+1}}{(k+1)^{k+1}}\\right]=\\ln\\dfrac{(k+2)^{k+1}}{(k+1)!}\\end{aligned}\\)",
           "hint": "Three steps: (1) TEST \\(n=1\\); (2) ASSUME it is true for \\(n=k\\); (3) PROVE it for \\(n=k+1\\) by adding the NEXT term \\((k+1)\\ln\\dfrac{k+2}{k+1}\\) to the assumed sum. Use \\(a\\ln b=\\ln b^{a}\\) and \\(\\ln A+\\ln B=\\ln AB\\).",
           "steps": [
             {
@@ -8629,14 +8551,6 @@
             {
               "explain": "This is \\(P(k+1)\\). So \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so by mathematical induction \\(P(n)\\) holds for all \\(n\\ge1\\). ∎",
               "work": "\\(P(1)\\ \\text{and}\\ P(k)\\Rightarrow P(k+1)\\ \\Rightarrow\\ P(n)\\ \\forall n\\ge1\\)"
-            },
-            {
-              "explain": "Why not the others: B drops the multiplier \\((k+1)\\) on the new term; C cancels \\((k+1)^{k}\\) instead of \\((k+1)^{k+1}\\), leaving \\(k!\\) instead of \\((k+1)!\\); D wrongly evaluates \\(\\ln\\dfrac{2}{1}\\) as \\(\\ln1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -8718,16 +8632,10 @@
         },
         {
           "id": "hunters2020-e2-q12c",
-          "type": "mc",
-          "stem": "Prove that \\(\\displaystyle\\sum_{k=1}^{n}r2^{r}=(n-1)\\left(2^{n+1}\\right)+2\\). Which inductive step is correct?",
+          "type": "review",
+          "stem": "Prove that \\(\\displaystyle\\sum_{k=1}^{n}r2^{r}=(n-1)\\left(2^{n+1}\\right)+2\\).",
           "difficulty": "hard",
-          "options": [
-            "Assume \\(\\sum_{r=1}^{k}r2^{r}=(k-1)2^{k+1}+2\\). Then \\(\\sum_{r=1}^{k+1}=(k-1)2^{k+1}+2+(k+1)2^{k+1}=2k\\cdot2^{k+1}+2=k\\cdot2^{k+2}+2\\), which is the formula with \\(n=k+1\\)",
-            "Assume the result for \\(n=k\\); then the result for \\(n=k+1\\) is \\(k\\cdot2^{k+1}+2\\)",
-            "Check \\(n=1,2,3\\): all true, so the result is proved",
-            "\\(\\sum_{r=1}^{k+1}r2^{r}=(k+1)2^{k+1}\\) by the pattern"
-          ],
-          "answer": 0,
+          "answer": "Assume \\(\\sum_{r=1}^{k}r2^{r}=(k-1)2^{k+1}+2\\). Then \\(\\sum_{r=1}^{k+1}=(k-1)2^{k+1}+2+(k+1)2^{k+1}=2k\\cdot2^{k+1}+2=k\\cdot2^{k+2}+2\\), which is the formula with \\(n=k+1\\)",
           "hint": "MATHEMATICAL INDUCTION: (1) Prove true for \\(n=1\\). (2) ASSUME true for \\(n=k\\). (3) Prove true for \\(n=k+1\\): write the sum to \\(k+1\\) as (the sum to \\(k\\)) \\(+\\) (the \\((k+1)\\)th term), use the assumption, and simplify to the SAME form with \\(n=k+1\\): \\(k\\cdot2^{k+2}+2\\).",
           "steps": [
             {
@@ -8748,10 +8656,6 @@
             },
             {
               "explain": "So true for \\(n=k+1\\) whenever true for \\(n=k\\); with \\(n=1\\) true, true for all positive integers \\(n\\) by induction. Why not the others: B states the result without proving it; C checks examples only; D is a guess.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -8826,16 +8730,10 @@
         },
         {
           "id": "hunters2020-e2-q15a",
-          "type": "mc",
-          "stem": "Prove by the method of mathematical induction that for any positive integer \\(n>0\\), \\(\\dfrac{d}{dx}(x^{n})=nx^{n-1}\\). Which inductive step is correct?",
+          "type": "review",
+          "stem": "Prove by the method of mathematical induction that for any positive integer \\(n>0\\), \\(\\dfrac{d}{dx}(x^{n})=nx^{n-1}\\).",
           "difficulty": "hard",
-          "options": [
-            "Assume \\(\\dfrac{d}{dx}(x^{k})=kx^{k-1}\\). Then \\(\\dfrac{d}{dx}(x^{k+1})=\\dfrac{d}{dx}(x\\cdot x^{k})=1\\cdot x^{k}+x\\cdot kx^{k-1}=x^{k}+kx^{k}=(k+1)x^{k}\\) (product rule)",
-            "Assume \\(\\dfrac{d}{dx}(x^{k})=kx^{k-1}\\). Then \\(\\dfrac{d}{dx}(x^{k+1})=\\dfrac{d}{dx}(x)\\cdot\\dfrac{d}{dx}(x^{k})=kx^{k-1}\\)",
-            "\\(\\dfrac{d}{dx}(x^{k+1})=(k+1)x^{k}\\) because the pattern holds for \\(n=1,2,3\\)",
-            "Assume \\(\\dfrac{d}{dx}(x^{k+1})=(k+1)x^{k}\\) and show it for \\(n=k\\)"
-          ],
-          "answer": 0,
+          "answer": "Assume \\(\\dfrac{d}{dx}(x^{k})=kx^{k-1}\\). Then \\(\\dfrac{d}{dx}(x^{k+1})=\\dfrac{d}{dx}(x\\cdot x^{k})=1\\cdot x^{k}+x\\cdot kx^{k-1}=x^{k}+kx^{k}=(k+1)x^{k}\\) (product rule)",
           "hint": "INDUCTION: (1) true for \\(n=1\\); (2) assume true for \\(n=k\\); (3) prove for \\(n=k+1\\). Here the trick is to write \\(x^{k+1}=x\\cdot x^{k}\\) and use the PRODUCT rule \\((uv)'=u'v+uv'\\) together with the assumption for \\(\\dfrac{d}{dx}x^{k}\\).",
           "steps": [
             {
@@ -8856,10 +8754,6 @@
             },
             {
               "explain": "This is the result with \\(n=k+1\\). True for \\(n=1\\) and true for \\(k+1\\) whenever true for \\(k\\): true for all positive integers \\(n\\). ∎ Why not the others: B misuses the product rule (it is NOT the product of derivatives); C is not a proof; D assumes what is to be proved.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9358,16 +9252,10 @@
         },
         {
           "id": "killara2020-e2-q13a",
-          "type": "mc",
-          "stem": "Prove by mathematical induction that \\(\\forall n\\in Z^{+}\\), \\(\\displaystyle\\sum_{i=1}^{n}\\sqrt i>\\dfrac{2n\\sqrt n}{3}\\). Which inductive step is correct?",
+          "type": "review",
+          "stem": "Prove by mathematical induction that \\(\\forall n\\in Z^{+}\\), \\(\\displaystyle\\sum_{i=1}^{n}\\sqrt i>\\dfrac{2n\\sqrt n}{3}\\).",
           "difficulty": "hard",
-          "options": [
-            "BASE \\(n=1\\): LHS \\(=1>\\dfrac{2}{3}=\\) RHS ✓. ASSUME \\(\\displaystyle\\sum_{i=1}^{k}\\sqrt i>\\dfrac{2k\\sqrt k}{3}\\). Then \\(\\displaystyle\\sum_{i=1}^{k+1}\\sqrt i>\\dfrac{2k\\sqrt k}{3}+\\sqrt{k+1}\\). It is enough to show \\(\\dfrac{2k\\sqrt k}{3}+\\sqrt{k+1}\\ge\\dfrac{2(k+1)\\sqrt{k+1}}{3}\\), i.e. \\(2k\\sqrt k\\ge(2k-1)\\sqrt{k+1}\\). Squaring (both sides positive): \\(4k^{3}\\ge(2k-1)^{2}(k+1)=4k^{3}-3k+1\\), i.e. \\(3k\\ge1\\), true for \\(k\\ge1\\).",
-            "BASE \\(n=1\\): LHS \\(=1>\\dfrac{2}{3}\\) ✓. ASSUME true for \\(n=k\\). Then \\(\\displaystyle\\sum_{i=1}^{k+1}\\sqrt i>\\dfrac{2k\\sqrt k}{3}\\cdot\\sqrt{k+1}\\) (multiply by the new term).",
-            "BASE \\(n=0\\): LHS \\(=0\\), RHS \\(=0\\). ASSUME true for \\(n=k\\); then adding \\(\\sqrt{k+1}\\) to both sides gives the result immediately with no further work.",
-            "BASE \\(n=1\\) ✓. ASSUME true for \\(n=k\\). Then \\(\\displaystyle\\sum_{i=1}^{k+1}\\sqrt i>\\dfrac{2k\\sqrt k}{3}+\\sqrt{k+1}\\). It is enough to show \\(2k\\sqrt k\\ge(2k+1)\\sqrt{k+1}\\), which is true since \\(\\sqrt k\\ge\\sqrt{k+1}\\)."
-          ],
-          "answer": 0,
+          "answer": "BASE \\(n=1\\): LHS \\(=1>\\dfrac{2}{3}=\\) RHS ✓. ASSUME \\(\\displaystyle\\sum_{i=1}^{k}\\sqrt i>\\dfrac{2k\\sqrt k}{3}\\). Then \\(\\displaystyle\\sum_{i=1}^{k+1}\\sqrt i>\\dfrac{2k\\sqrt k}{3}+\\sqrt{k+1}\\). It is enough to show \\(\\dfrac{2k\\sqrt k}{3}+\\sqrt{k+1}\\ge\\dfrac{2(k+1)\\sqrt{k+1}}{3}\\), i.e. \\(2k\\sqrt k\\ge(2k-1)\\sqrt{k+1}\\). Squaring (both sides positive): \\(4k^{3}\\ge(2k-1)^{2}(k+1)=4k^{3}-3k+1\\), i.e. \\(3k\\ge1\\), true for \\(k\\ge1\\).",
           "hint": "Induction: (1) BASE case \\(n=1\\); (2) ASSUME \\(n=k\\); (3) ADD the new term \\(\\sqrt{k+1}\\) to both sides; (4) show the new right side is at least \\(\\dfrac{2(k+1)\\sqrt{k+1}}{3}\\) by rearranging and SQUARING (both sides positive).",
           "steps": [
             {
@@ -9389,14 +9277,6 @@
             {
               "explain": "\\(3k\\ge1\\) is true for \\(k\\ge1\\). So the new sum exceeds \\(\\dfrac{2(k+1)\\sqrt{k+1}}{3}\\). By induction the statement is true for all positive integers \\(n\\).",
               "work": ""
-            },
-            {
-              "explain": "Why not the others: B MULTIPLIES instead of adding; C uses the wrong base case (the statement is for positive integers) and skips the proof; D has \\((2k+1)\\) and a false justification (\\(\\sqrt k\\ge\\sqrt{k+1}\\) is false).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9416,16 +9296,10 @@
         },
         {
           "id": "knox2021-e2-q14c",
-          "type": "mc",
-          "stem": "Prove by mathematical induction \\((2n)!<(n!)^{2}\\times4^{n-1}\\) for all positive integers \\(n\\ge5\\). Which inductive step is correct?",
+          "type": "review",
+          "stem": "Prove by mathematical induction \\((2n)!<(n!)^{2}\\times4^{n-1}\\) for all positive integers \\(n\\ge5\\).",
           "difficulty": "hard",
-          "options": [
-            "BASE \\(n=5\\): \\(10!=3\\,628\\,800<(120)^{2}\\cdot4^{4}=3\\,686\\,400\\) ✓. ASSUME \\((2k)!<(k!)^{2}4^{k-1}\\), \\(k\\ge5\\). Then \\((2k+2)!=(2k+2)(2k+1)(2k)!<(2k+2)(2k+1)(k!)^{2}4^{k-1}\\). It is enough to show \\((2k+2)(2k+1)\\le4(k+1)^{2}\\): \\(2(k+1)(2k+1)\\le4(k+1)^{2}\\iff2k+1\\le2k+2\\), true. Then \\((2k+2)!<4(k+1)^{2}(k!)^{2}4^{k-1}=((k+1)!)^{2}4^{k}\\).",
-            "BASE \\(n=1\\): \\(2!=2<1\\cdot1\\)… so true. ASSUME true for \\(k\\). Then \\((2k+2)!=(2k+2)(2k)!<(2k+2)(k!)^{2}4^{k-1}\\), which equals \\(((k+1)!)^{2}4^{k}\\).",
-            "BASE \\(n=5\\) ✓. ASSUME true for \\(k\\). Then \\((2k+2)!=(2k)!+(2k+2)!\\), so the result follows by adding.",
-            "BASE \\(n=5\\): \\(10!=3\\,628\\,800\\) and \\(120^{2}4^{4}=3\\,686\\,400\\), so \\(10!>120^{2}4^{4}\\). The inequality is then false for \\(n=5\\)."
-          ],
-          "answer": 0,
+          "answer": "BASE \\(n=5\\): \\(10!=3\\,628\\,800<(120)^{2}\\cdot4^{4}=3\\,686\\,400\\) ✓. ASSUME \\((2k)!<(k!)^{2}4^{k-1}\\), \\(k\\ge5\\). Then \\((2k+2)!=(2k+2)(2k+1)(2k)!<(2k+2)(2k+1)(k!)^{2}4^{k-1}\\). It is enough to show \\((2k+2)(2k+1)\\le4(k+1)^{2}\\): \\(2(k+1)(2k+1)\\le4(k+1)^{2}\\iff2k+1\\le2k+2\\), true. Then \\((2k+2)!<4(k+1)^{2}(k!)^{2}4^{k-1}=((k+1)!)^{2}4^{k}\\).",
           "hint": "Induction: BASE case \\(n=5\\) (the first value allowed); ASSUME for \\(n=k\\); for \\(n=k+1\\) write \\((2k+2)!=(2k+2)(2k+1)(2k)!\\) and use the assumption to replace \\((2k)!\\) by the BIGGER expression. Then show the result is at most \\(((k+1)!)^{2}4^{k}\\).",
           "steps": [
             {
@@ -9450,14 +9324,6 @@
             },
             {
               "explain": "CONCLUSION: true for \\(n=5\\); if true for \\(n=k\\) then true for \\(n=k+1\\); so true for all integers \\(n\\ge5\\).",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B uses a false base case and a wrong step (\\((2k+2)!=(2k+2)(2k+1)(2k)!\\), two factors); C writes a nonsense identity; D claims the base case is false (it is true).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10787,16 +10653,10 @@
         },
         {
           "id": "killara2020-e2-q16bi",
-          "type": "mc",
+          "type": "review",
           "stem": "By considering the sum to \\(n\\) terms of the series \\(1-t+t^{2}-t^{3}+\\cdots+(-1)^{n-1}t^{n-1}\\), \\(t\\ne-1\\): Show that \\(x-\\dfrac{x^{2}}{2}+\\dfrac{x^{3}}{3}+\\cdots+(-1)^{n}\\dfrac{x^{n}}{n}=\\log_{e}(1+x)-(-1)^{n}\\displaystyle\\int_{0}^{x}\\dfrac{t^{n}}{1+t}\\,dt\\) for \\(0<t<x\\). Which working is correct? (The last term on the left is \\((-1)^{n-1}\\dfrac{x^{n}}{n}\\) in the correct identity.)",
           "difficulty": "hard",
-          "options": [
-            "The series is a GP with first term 1 and ratio \\(-t\\): \\(S_{n}=\\dfrac{1-(-t)^{n}}{1+t}=\\dfrac{1}{1+t}-\\dfrac{(-1)^{n}t^{n}}{1+t}\\). Integrate from 0 to \\(x\\): \\(\\displaystyle\\int_{0}^{x}S_{n}\\,dt=x-\\dfrac{x^{2}}{2}+\\cdots+(-1)^{n-1}\\dfrac{x^{n}}{n}\\) (term by term) and \\(\\displaystyle\\int_{0}^{x}\\dfrac{dt}{1+t}=\\ln(1+x)\\). So the sum equals \\(\\ln(1+x)-(-1)^{n}\\displaystyle\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt\\).",
-            "The series is a GP with ratio \\(t\\): \\(S_{n}=\\dfrac{1-t^{n}}{1-t}\\). Integrating from 0 to \\(x\\) gives \\(-\\ln(1-x)\\), not \\(\\ln(1+x)\\).",
-            "The series is a GP with first term 1 and ratio \\(-t\\): \\(S_{n}=\\dfrac{1+(-t)^{n}}{1+t}\\). Integrating gives \\(\\ln(1+x)+(-1)^{n}\\displaystyle\\int\\dfrac{t^{n}}{1+t}dt\\).",
-            "Differentiate the left side term by term to get \\(1-x+x^{2}-\\cdots\\), which equals \\(\\dfrac{1}{1+x}\\) exactly (no remainder), so the integral term is not needed."
-          ],
-          "answer": 0,
+          "answer": "The series is a GP with first term 1 and ratio \\(-t\\): \\(S_{n}=\\dfrac{1-(-t)^{n}}{1+t}=\\dfrac{1}{1+t}-\\dfrac{(-1)^{n}t^{n}}{1+t}\\). Integrate from 0 to \\(x\\): \\(\\displaystyle\\int_{0}^{x}S_{n}\\,dt=x-\\dfrac{x^{2}}{2}+\\cdots+(-1)^{n-1}\\dfrac{x^{n}}{n}\\) (term by term) and \\(\\displaystyle\\int_{0}^{x}\\dfrac{dt}{1+t}=\\ln(1+x)\\). So the sum equals \\(\\ln(1+x)-(-1)^{n}\\displaystyle\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt\\).",
           "hint": "The series \\(1-t+t^{2}-\\cdots+(-1)^{n-1}t^{n-1}\\) is a finite GP with first term 1 and common ratio \\(-t\\), \\(n\\) terms: \\(S_{n}=\\dfrac{1-r^{n}}{1-r}\\). Write \\(S_{n}\\) as TWO fractions and integrate from 0 to \\(x\\). Each term \\((-1)^{k-1}t^{k-1}\\) integrates to \\((-1)^{k-1}\\dfrac{x^{k}}{k}\\).",
           "steps": [
             {
@@ -10814,14 +10674,6 @@
             {
               "explain": "Equate the two expressions for \\(\\int_{0}^{x}S_{n}dt\\).",
               "work": "\\(x-\\dfrac{x^{2}}{2}+\\cdots+(-1)^{n-1}\\dfrac{x^{n}}{n}=\\ln(1+x)-(-1)^{n}\\int_{0}^{x}\\dfrac{t^{n}}{1+t}dt\\)"
-            },
-            {
-              "explain": "Why not the others: B uses ratio \\(t\\) (the signs alternate, so the ratio is \\(-t\\)); C has a plus sign in the numerator of \\(S_{n}\\); D forgets the remainder: a FINITE GP does not equal \\(\\dfrac{1}{1+t}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

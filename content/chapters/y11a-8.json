@@ -6398,16 +6398,10 @@
         },
         {
           "id": "y11a-8-excel-expln-q9",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "Let \\(f(x)=1+e^x\\). Show that \\(f(x)f(-x)=f(x)+f(-x)\\).",
-          "options": [
-            "Both sides equal \\(2+e^x+e^{-x}\\).",
-            "Both sides equal \\(1+e^x+e^{-x}\\).",
-            "The left side is always 1.",
-            "The right side is always 2."
-          ],
-          "answer": 0,
+          "answer": "Both sides equal \\(2+e^x+e^{-x}\\).",
           "hint": "Write \\(f(-x)=1+e^{-x}\\), expand the product, and compare with the sum.",
           "steps": [
             {
@@ -9162,16 +9156,10 @@
           "parts": [
             {
               "id": "y11a-8-excel-loglaws-q18i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that two layers of the plastic let through \\(72.25\\%\\) of the light.",
-              "options": [
-                "\\(72.25\\%\\)",
-                "\\(85\\%\\)",
-                "\\(70\\%\\)",
-                "\\(15\\%\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(72.25\\%\\)",
               "hint": "Each layer transmits \\(85\\%\\) of the light reaching it. Multiply by \\(0.85\\) twice.",
               "steps": [
                 {
@@ -9657,16 +9645,10 @@
         },
         {
           "id": "kambala2020p-q31a",
-          "type": "mc",
+          "type": "review",
           "stem": "The energy, \\(E\\) Megajoules, radiated by an earthquake is given by the formula \\(E=k\\times10^{1.5M}\\) where \\(M\\) is the magnitude of the earthquake on the Richter scale and \\(k\\) is a constant. An earthquake of magnitude \\(1\\) radiates \\(2\\) Megajoules of energy. Show that \\(\\log_{10}E=\\log_{10}2+1.5(M-1)\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{-1.5}\\\\ &\\log_{10}E=\\log_{10}2-1.5+1.5M=\\log_{10}2+1.5(M-1)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{1.5}\\\\ &\\log_{10}E=\\log_{10}2+1.5+1.5M=\\log_{10}2+1.5(M+1)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=\\dfrac{10^{1.5}}{2}\\\\ &\\log_{10}E=-\\log_{10}2-1.5+1.5M\\end{aligned}\\)",
-            "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{-1.5}\\\\ &\\log_{10}E=\\log_{10}2\\times1.5(M-1)\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&2=k\\times10^{1.5}\\Rightarrow k=2\\times10^{-1.5}\\\\ &\\log_{10}E=\\log_{10}2-1.5+1.5M=\\log_{10}2+1.5(M-1)\\end{aligned}\\)",
           "hint": "First use the given information (\\(M=1\\), \\(E=2\\)) to find the constant \\(k\\). Then take \\(\\log_{10}\\) of \\(E=k\\times10^{1.5M}\\) using \\(\\log(ab)=\\log a+\\log b\\) and \\(\\log10^{n}=n\\). Finally factorise \\(1.5M-1.5\\) as \\(1.5(M-1)\\).",
           "steps": [
             {
@@ -9692,14 +9674,6 @@
             {
               "explain": "Factorise the last two terms: take out \\(1.5\\).",
               "work": "\\(\\log_{10}E=\\log_{10}2+1.5(M-1)\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(k=2\\times10^{1.5}\\) (wrong sign of the index) and ends with \\(M+1\\); C inverts \\(k\\); D multiplies instead of adding at the end.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

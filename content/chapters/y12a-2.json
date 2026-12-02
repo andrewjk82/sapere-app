@@ -9088,24 +9088,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q51-iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the acceleration of the particle is always negative.",
-              "options": [
-                {
-                  "text": "\\(a=-\\dfrac{14}{(t+4)^3}<0\\text{ for all }t\\ge0\\)"
-                },
-                {
-                  "text": "\\(a=\\dfrac{14}{(t+4)^3}>0\\text{ for all }t\\ge0\\)"
-                },
-                {
-                  "text": "\\(a=-\\dfrac{7}{(t+4)^2}<0\\)"
-                },
-                {
-                  "text": "\\(a=0\\text{ for all }t\\ge0\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(a=-\\dfrac{14}{(t+4)^3}<0\\text{ for all }t\\ge0\\)",
               "hint": "Differentiate velocity once more. Since \\(t+4\\) is positive for \\(t\\ge0\\), inspect the sign of the result.",
               "steps": [
                 {
@@ -10060,24 +10046,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q60-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the graph of \\(y=f(x)\\), where \\(f(x)=\\dfrac{\\ln x}{x}\\) for \\(x>0\\), has a stationary point at \\(x=e\\).",
-              "options": [
-                {
-                  "text": "\\(f'(x)=\\dfrac{1-\\ln x}{x^2}\\), so \\(f'(e)=0\\)"
-                },
-                {
-                  "text": "\\(f'(x)=\\dfrac{1}{x}\\), so \\(f'(e)=\\dfrac{1}{e}\\)"
-                },
-                {
-                  "text": "\\(f'(x)=\\dfrac{\\ln x}{x^2}\\), so \\(f'(e)=1\\)"
-                },
-                {
-                  "text": "\\(f'(e)=-\\dfrac{1}{e}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(f'(x)=\\dfrac{1-\\ln x}{x^2}\\), so \\(f'(e)=0\\)",
               "hint": "Use the quotient rule for \\(\\ln x\\) divided by \\(x\\), then substitute \\(x=e\\).",
               "steps": [
                 {
@@ -10210,24 +10182,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q61-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "Show that \\(xy=\\dfrac{bc}{2}\\).",
-              "options": [
-                {
-                  "text": "\\(xy=\\frac{bc}{2}\\)"
-                },
-                {
-                  "text": "\\(xy=bc\\)"
-                },
-                {
-                  "text": "\\(xy=\\frac{ac}{2}\\)"
-                },
-                {
-                  "text": "\\(xy=\\frac{b+c}{2}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(xy=\\frac{bc}{2}\\)",
               "hint": "The two triangles have the same included angle \\(A\\). Write their area formulas and set them equal.",
               "steps": [
                 {
@@ -10300,24 +10258,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q61-iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "Show that the value of \\(z^2\\) is a minimum when \\(x=\\sqrt{\\dfrac{bc}{2}}\\).",
-              "options": [
-                {
-                  "text": "\\(x=\\sqrt{\\dfrac{bc}{2}}\\)"
-                },
-                {
-                  "text": "\\(x=\\dfrac{bc}{2}\\)"
-                },
-                {
-                  "text": "\\(x=\\sqrt{bc}\\)"
-                },
-                {
-                  "text": "\\(x=\\sqrt{\\dfrac{b}{c}}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(x=\\sqrt{\\dfrac{bc}{2}}\\)",
               "hint": "Differentiate \\(z^2(x)\\) from part (ii), set its derivative to zero, and verify the derivative changes from negative to positive.",
               "steps": [
                 {
@@ -10348,24 +10292,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q61-iv",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "Show that the minimum fence length is \\(\\sqrt{\\dfrac{(P-2b)(P-2c)}{2}}\\) metres, where \\(P=a+b+c\\).",
-              "options": [
-                {
-                  "text": "\\(\\sqrt{\\dfrac{(P-2b)(P-2c)}{2}}\\)"
-                },
-                {
-                  "text": "\\(\\dfrac12\\sqrt{(P-2b)(P-2c)}\\)"
-                },
-                {
-                  "text": "\\(\\sqrt{(P-2b)(P-2c)}\\)"
-                },
-                {
-                  "text": "\\(\\dfrac{P-b-c}{2}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(\\sqrt{\\dfrac{(P-2b)(P-2c)}{2}}\\)",
               "hint": "Substitute \\(x^2=\\frac{bc}{2}\\) into \\(z^2\\), then use the cosine rule for the original triangle to rewrite \\(\\cos A\\).",
               "steps": [
                 {
@@ -10416,24 +10346,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q63-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(f'(x)=4x^2(x-3)\\).",
-              "options": [
-                {
-                  "text": "\\(f'(x)=4x^2(x-3)\\)"
-                },
-                {
-                  "text": "\\(f'(x)=4x(x-3)\\)"
-                },
-                {
-                  "text": "\\(f'(x)=x^2(x-3)\\)"
-                },
-                {
-                  "text": "\\(f'(x)=4x^2(x+3)\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(f'(x)=4x^2(x-3)\\)",
               "hint": "Differentiate \\(x^4\\) and \\(-4x^3\\) separately, then factor the result.",
               "steps": [
                 {
@@ -10685,24 +10601,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q65-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "Show that the energy used to swim distance \\(L\\) is \\(E=\\dfrac{aLv^3}{v-u}\\).",
-              "options": [
-                {
-                  "text": "\\(E=\\dfrac{aLv^3}{v-u}\\)"
-                },
-                {
-                  "text": "\\(E=\\dfrac{aLv^2}{v-u}\\)"
-                },
-                {
-                  "text": "\\(E=\\dfrac{aLv^3}{u}\\)"
-                },
-                {
-                  "text": "\\(E=\\dfrac{aLv}{v-u}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(E=\\dfrac{aLv^3}{v-u}\\)",
               "hint": "Time equals distance divided by the ground speed \\(v-u\\). Multiply this time by the energy-use rate \\(av^3\\).",
               "steps": [
                 {
@@ -11260,24 +11162,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q70-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(x=1-\\dfrac{4}{t+2}\\). Hence find the velocity and acceleration.",
-              "options": [
-                {
-                  "text": "\\(v=\\dfrac{4}{(t+2)^2},\\ a=-\\dfrac{8}{(t+2)^3}\\)"
-                },
-                {
-                  "text": "\\(v=-\\dfrac{4}{(t+2)^2},\\ a=\\dfrac{8}{(t+2)^3}\\)"
-                },
-                {
-                  "text": "\\(v=1,\\ a=0\\)"
-                },
-                {
-                  "text": "\\(v=\\dfrac{4}{t+2},\\ a=-\\dfrac{4}{(t+2)^2}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(v=\\dfrac{4}{(t+2)^2},\\ a=-\\dfrac{8}{(t+2)^3}\\)",
               "hint": "Rewrite the numerator as \\((t+2)-4\\), then differentiate twice.",
               "steps": [
                 {
@@ -11945,24 +11833,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q76-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "Show that the shaded area is \\(A=117x-\\frac32x^2\\).",
-              "options": [
-                {
-                  "text": "\\(A=117x-\\frac32x^2\\)"
-                },
-                {
-                  "text": "\\(A=117x-\\frac12x^2\\)"
-                },
-                {
-                  "text": "\\(A=117x-3x^2\\)"
-                },
-                {
-                  "text": "\\(A=117x+\\frac32x^2\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(A=117x-\\frac32x^2\\)",
               "hint": "Use \\(x+y=117\\). The enclosure is a rectangle \\(x\\) by \\(y\\) with a right isosceles triangle (legs \\(x\\)) cut off by the barn wall, because the barn corner is \\(135^\\circ\\).",
               "steps": [
                 {
@@ -11996,24 +11870,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q76-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "Show that the largest area occurs when \\(y=2x\\).",
-              "options": [
-                {
-                  "text": "The maximum occurs when \\(y=2x\\)"
-                },
-                {
-                  "text": "The maximum occurs when \\(x=2y\\)"
-                },
-                {
-                  "text": "The maximum occurs when \\(x=y\\)"
-                },
-                {
-                  "text": "The maximum occurs when \\(y=117-2x\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "The maximum occurs when \\(y=2x\\)",
               "hint": "Differentiate \\(A(x)=117x-\\frac32x^2\\), find the stationary point, then use \\(x+y=117\\).",
               "steps": [
                 {
@@ -12780,24 +12640,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q81-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the area is \\(A=\\frac{32\\theta }{(\\theta +2)^{2}}\\) cm².",
-              "options": [
-                {
-                  "text": "\\(A=32θ/(θ+2)^2\\)"
-                },
-                {
-                  "text": "\\(A=16θ/(θ+2)^2\\)"
-                },
-                {
-                  "text": "\\(A=8θ/(θ+2)\\)"
-                },
-                {
-                  "text": "\\(A=32/(θ+2)^2\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(A=32θ/(θ+2)^2\\)",
               "hint": "Use sector area \\(A=\\frac12 r^{2}\\theta\\) and substitute r from part (i).",
               "steps": [
                 {
@@ -12922,24 +12768,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q82-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the triangle area is \\((\\frac{1}{2})x\\sqrt{25-10x}\\) square metres.",
-              "options": [
-                {
-                  "text": "\\(A=\\frac12x\\sqrt{25-10x}\\)"
-                },
-                {
-                  "text": "\\(A=\\frac12x\\sqrt{25-x^2}\\)"
-                },
-                {
-                  "text": "\\(A=x(5-x)\\)"
-                },
-                {
-                  "text": "\\(A=\\frac12x(5-x)\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(A=\\frac12x\\sqrt{25-10x}\\)",
               "hint": "Use Pythagoras to find the perpendicular height. The hypotenuse is \\(5-x\\) and the base is x.",
               "steps": [
                 {
@@ -13308,24 +13140,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q85-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that triangles TPQ and QRU are similar.",
-              "options": [
-                {
-                  "text": "They are right triangles and share the acute angle at \\(\\frac{Q}{U}\\) along the same straight line"
-                },
-                {
-                  "text": "They have equal sides TP and QR"
-                },
-                {
-                  "text": "They are congruent"
-                },
-                {
-                  "text": "They share all three vertices"
-                }
-              ],
-              "answer": 0,
+              "answer": "They are right triangles and share the acute angle at \\(\\frac{Q}{U}\\) along the same straight line",
               "hint": "Both triangles have a right angle, and T,Q,U are collinear while PQ is parallel to RU.",
               "steps": [
                 {
@@ -13359,24 +13177,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q85-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(xy=24\\).",
-              "options": [
-                {
-                  "text": "\\(xy=24\\)"
-                },
-                {
-                  "text": "\\(xy=10\\)"
-                },
-                {
-                  "text": "\\(xy=6\\)"
-                },
-                {
-                  "text": "\\(xy=4\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(xy=24\\)",
               "hint": "Use corresponding sides in the similar triangles. The matching legs are PT with QR and PQ with RU.",
               "steps": [
                 {
@@ -13400,24 +13204,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q85-iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the area A of triangle TSU is \\(A=24+3x+\\frac{48}{x}\\).",
-              "options": [
-                {
-                  "text": "\\(A=24+3x+48/x\\)"
-                },
-                {
-                  "text": "\\(A=24+6x+24/x\\)"
-                },
-                {
-                  "text": "\\(A=24+3x+24/x\\)"
-                },
-                {
-                  "text": "\\(A=48+3x+24/x\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(A=24+3x+48/x\\)",
               "hint": "The large triangle TSU has base \\(SU=6+y\\) and height \\(TS=x+4\\). Use \\(xy=24\\) to replace y.",
               "steps": [
                 {
@@ -13840,24 +13630,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-app-q88-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(S=k(225w-w^{3})\\), given \\(S=kd^{2}w\\).",
-              "options": [
-                {
-                  "text": "\\(S=k(225w-w^{3})\\)"
-                },
-                {
-                  "text": "\\(S=k(225-w^{2})\\)"
-                },
-                {
-                  "text": "\\(S=k(15w-w^{2})\\)"
-                },
-                {
-                  "text": "\\(S=k(225w+w^{3})\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(S=k(225w-w^{3})\\)",
               "hint": "Use the rectangle diagonal relation \\(w^{2}+d^{2}=15^{2}\\) to express \\(d^{2}\\), then apply the given strength relationship. Then substitute this into the given strength formula.",
               "steps": [
                 {
@@ -13940,24 +13716,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q88-iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "hard",
               "stem": "A square beam with diagonal \\(15\\) cm could have been cut from the log. Show that the maximum-strength rectangular beam is more than 8% stronger than this square beam.",
-              "options": [
-                {
-                  "text": "It is about 12.5% stronger"
-                },
-                {
-                  "text": "It is about 8% stronger"
-                },
-                {
-                  "text": "It is about 5% stronger"
-                },
-                {
-                  "text": "It is not stronger"
-                }
-              ],
-              "answer": 0,
+              "answer": "It is about 12.5% stronger",
               "hint": "Compare the strength factor \\(d^{2}w\\) for the optimal rectangle with the square beam, where \\(w=d=\\frac{15}{\\sqrt{2}}\\).",
               "steps": [
                 {
@@ -14045,24 +13807,10 @@
             },
             {
               "id": "y12a-advanced-003-app-q89-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the surface area is \\(S=2\\pi r^2+\\frac{1000}{r}\\).",
-              "options": [
-                {
-                  "text": "\\(S=2\\pi r^2+\\frac{1000}{r}\\)"
-                },
-                {
-                  "text": "\\(S=2\\pi r^2+\\frac{500}{r}\\)"
-                },
-                {
-                  "text": "\\(S=\\pi r^2+\\frac{1000}{r}\\)"
-                },
-                {
-                  "text": "\\(S=2\\pi r^2+\\frac{500\\pi}{r}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(S=2\\pi r^2+\\frac{1000}{r}\\)",
               "hint": "A closed cylinder has two circular ends and curved area \\(2\\pi rh\\). Substitute h from part (i).",
               "steps": [
                 {
@@ -17178,15 +16926,9 @@
             },
             {
               "id": "y12a-3e-q10b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that \\( y = f(x) \\) has a stationary point at \\( x = 0 \\). Determine its nature using a slope table. (Format: '(0,-2/9) is a maximum')",
-              "options": [
-                "\\( (0, -\\frac{2}{9}) \\) is a maximum",
-                "\\( (0, -\\frac{2}{9}) \\) is a minimum",
-                "\\( (0, \\frac{2}{9}) \\) is a maximum",
-                "\\( (0, -\\frac{2}{9}) \\) is a point of inflection"
-              ],
-              "answer": 0,
+              "answer": "\\( (0, -\\frac{2}{9}) \\) is a maximum",
               "steps": [
                 {
                   "explain": "Find stationary points by setting \\( f'(x) = 0 \\).",
@@ -17209,15 +16951,9 @@
             },
             {
               "id": "y12a-3e-q10c",
-              "type": "mc",
+              "type": "review",
               "stem": "c) Show that the function is even. What sort of symmetry does its graph have?",
-              "options": [
-                "The function is even because \\( f(-x) = -f(x) \\). It is symmetric about the x-axis.",
-                "The function is odd because \\( f(-x) = -f(x) \\). It has rotational point symmetry.",
-                "The function is even because \\( f(-x) = f(x) \\). It is symmetric about the y-axis.",
-                "The function is neither odd nor even."
-              ],
-              "answer": 2,
+              "answer": "The function is even because \\( f(-x) = f(x) \\). It is symmetric about the y-axis.",
               "steps": [
                 {
                   "explain": "Substitute \\( -x \\) into \\( f(x) \\).",
@@ -17345,15 +17081,9 @@
           "parts": [
             {
               "id": "y12a-3e-q11a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the derivative of \\( f(x) = \\frac{2x}{x^2 - 9} \\) is \\( f'(x) = -\\frac{2(x^2 + 9)}{(x^2 - 9)^2} \\).",
-              "options": [
-                "\\( f'(x) = -\\frac{2(x^2 - 9)}{(x^2 + 9)^2} \\)",
-                "\\( f'(x) = \\frac{2(x^2 + 9)}{(x^2 - 9)^2} \\)",
-                "\\( f'(x) = \\frac{2}{(x^2 - 9)^2} \\)",
-                "\\( f'(x) = -\\frac{2(x^2 + 9)}{(x^2 - 9)^2} \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( f'(x) = -\\frac{2(x^2 + 9)}{(x^2 - 9)^2} \\)",
               "steps": [
                 {
                   "explain": "Use the quotient rule.",
@@ -20695,24 +20425,10 @@
             },
             {
               "id": "y12a-advanced-003-app-y12a-advanced-003-app-q42-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(f(x)\\) is an even function.",
-              "options": [
-                {
-                  "text": "\\(f(-x)=f(x)\\)"
-                },
-                {
-                  "text": "\\(f(-x)=-f(x)\\)"
-                },
-                {
-                  "text": "\\(f(x)=0\\) for all \\(x\\)"
-                },
-                {
-                  "text": "The function is neither even nor odd."
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(f(-x)=f(x)\\)",
               "hint": "Replace x by −x and simplify the even powers.",
               "steps": [
                 {
@@ -21656,15 +21372,9 @@
           "parts": [
             {
               "id": "y12a-3g-q2a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that \\( P = 24x - 3x^2 \\).",
-              "options": [
-                "\\( P = 24x + 3x^2 \\)",
-                "\\( P = 3x^2 - 24x \\)",
-                "\\( P = 8x - x^2 \\)",
-                "\\( P = 24x - 3x^2 \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( P = 24x - 3x^2 \\)",
               "steps": [
                 {
                   "explain": "We are given the constraint \\(3x + y = 24\\). Rearrange this equation to make \\(y\\) the subject by subtracting \\(3x\\) from both sides.",
@@ -21750,15 +21460,9 @@
           "parts": [
             {
               "id": "y12a-3g-q3a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that \\( Q = 2x^2 - 20x + 100 \\).",
-              "options": [
-                "\\( Q = 2x^2 + 20x + 100 \\)",
-                "\\( Q = 2x^2 - 20x + 100 \\)",
-                "\\( Q = 2x^2 + 100 \\)",
-                "\\( Q = x^2 - 10x + 100 \\)"
-              ],
-              "answer": 1,
+              "answer": "\\( Q = 2x^2 - 20x + 100 \\)",
               "steps": [
                 {
                   "explain": "We are given the constraint \\(x + y = 10\\). To find an expression for \\(Q\\) entirely in terms of \\(x\\), we first need to make \\(y\\) the subject of this equation. We do this by subtracting \\(x\\) from both sides.",
@@ -21860,15 +21564,9 @@
           "parts": [
             {
               "id": "y12a-3g-q4a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the width of the rectangle is \\( 12 - x \\).",
-              "options": [
-                "\\( 12 - x \\)",
-                "\\( 24 - x \\)",
-                "\\( 12 - 2x \\)",
-                "\\( 24 - 2x \\)"
-              ],
-              "answer": 0,
+              "answer": "\\( 12 - x \\)",
               "steps": [
                 {
                   "explain": "The perimeter of a rectangle is the total distance around its four edges. This is calculated as 2 times the length plus 2 times the width.",
@@ -21993,15 +21691,9 @@
           "parts": [
             {
               "id": "y12a-3g-q5a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the side parallel to the wall has length \\( 60 - 2x \\).",
-              "options": [
-                "\\( 60 - x \\)",
-                "\\( 120 - 2x \\)",
-                "\\( 30 - x \\)",
-                "\\( 60 - 2x \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( 60 - 2x \\)",
               "steps": [
                 {
                   "explain": "A garden bed built against a wall only requires fencing on three sides. It has two sides perpendicular to the wall (each of length \\(x\\)) and one side parallel to the wall (let's call its length \\(L\\)).",
@@ -22020,15 +21712,9 @@
             },
             {
               "id": "y12a-3g-q5b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the area of the garden bed is given by \\( A = 60x - 2x^2 \\).",
-              "options": [
-                "\\( A = 30x - x^2 \\)",
-                "\\( A = 60x - x^2 \\)",
-                "\\( A = 60x - 2x^2 \\)",
-                "\\( A = 2x^2 - 60x \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( A = 60x - 2x^2 \\)",
               "steps": [
                 {
                   "explain": "The area \\(A\\) of a rectangle is its width multiplied by its length. Here, the perpendicular side \\(x\\) and the parallel side \\(L\\) are the dimensions of the garden.",
@@ -22194,15 +21880,9 @@
           "parts": [
             {
               "id": "y12a-3g-q7a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the width of the rectangle is \\( \\frac{64}{x} \\).",
-              "options": [
-                "\\( 64 - x \\)",
-                "\\( \\frac{32}{x} \\)",
-                "\\( \\frac{64}{x} \\)",
-                "\\( \\frac{128}{x} \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( \\frac{64}{x} \\)",
               "steps": [
                 {
                   "explain": "The area of a rectangle is found by multiplying its length by its width.",
@@ -22221,15 +21901,9 @@
             },
             {
               "id": "y12a-3g-q7b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the perimeter of the rectangle is given by \\( P = 2x + \\frac{128}{x} \\).",
-              "options": [
-                "\\( P = 4x + \\frac{128}{x} \\)",
-                "\\( P = 2x + \\frac{64}{x} \\)",
-                "\\( P = 2x + \\frac{128}{x} \\)",
-                "\\( P = x + \\frac{64}{x} \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( P = 2x + \\frac{128}{x} \\)",
               "steps": [
                 {
                   "explain": "The perimeter \\(P\\) of a rectangle is the total distance around its edges. This is calculated as 2 times the length plus 2 times the width.",
@@ -22248,15 +21922,9 @@
             },
             {
               "id": "y12a-3g-q7c",
-              "type": "mc",
+              "type": "review",
               "stem": "c) Show that \\( \\frac{dP}{dx} = 2 - \\frac{128}{x^2} \\) and hence that the minimum value of \\( P \\) occurs at \\( x = 8 \\).",
-              "options": [
-                "\\( \\frac{dP}{dx} = 1 - \\frac{128}{x^2} \\), min at \\( x = 8 \\)",
-                "\\( \\frac{dP}{dx} = 2 + \\frac{128}{x^2} \\), min at \\( x = 8 \\)",
-                "\\( \\frac{dP}{dx} = 2 - \\frac{64}{x^2} \\), min at \\( x = 4 \\)",
-                "\\( \\frac{dP}{dx} = 2 - \\frac{128}{x^2} \\), min at \\( x = 8 \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( \\frac{dP}{dx} = 2 - \\frac{128}{x^2} \\), min at \\( x = 8 \\)",
               "steps": [
                 {
                   "explain": "To find the value of \\(x\\) that minimises the perimeter, we must first find the derivative of \\(P\\). Rewrite the fraction using a negative index to make differentiating easier.",
@@ -22410,15 +22078,9 @@
           "parts": [
             {
               "id": "y12a-3g-q8a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the total length of fencing is \\( L = 2x + \\frac{450}{x} \\).",
-              "options": [
-                "\\( L = 2x + \\frac{300}{x} \\)",
-                "\\( L = 2x + \\frac{450}{x} \\)",
-                "\\( L = x + \\frac{450}{x} \\)",
-                "\\( L = 2x + \\frac{150}{x} \\)"
-              ],
-              "answer": 1,
+              "answer": "\\( L = 2x + \\frac{450}{x} \\)",
               "steps": [
                 {
                   "explain": "From the diagram, the total length of fencing \\(L\\) consists of 2 horizontal segments of length \\(x\\) and 3 vertical segments of length \\(y\\).",
@@ -22561,15 +22223,9 @@
             },
             {
               "id": "y12a-3g-q9b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the area of the window is \\( A = 6h - \\frac{3}{4}h^2 \\).",
-              "options": [
-                "\\( A = 6h - 3h^2 \\)",
-                "\\( A = 24h - 3h^2 \\)",
-                "\\( A = 8h - \\frac{4}{3}h^2 \\)",
-                "\\( A = 6h - \\frac{3}{4}h^2 \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( A = 6h - \\frac{3}{4}h^2 \\)",
               "steps": [
                 {
                   "explain": "The area \\(A\\) of the entire rectangular window is its overall height \\(h\\) multiplied by its overall width \\(w\\).",
@@ -22749,15 +22405,9 @@
           "parts": [
             {
               "id": "y12a-3g-q12a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that \\( h = 12 - 2\\pi r \\), where \\( r \\) is the radius of the cylinder.",
-              "options": [
-                "\\( h = 12 - 2\\pi r \\)",
-                "\\( h = 12 + 2\\pi r \\)",
-                "\\( h = 6 - \\pi r \\)",
-                "\\( h = 12 - \\pi r^2 \\)"
-              ],
-              "answer": 0,
+              "answer": "\\( h = 12 - 2\\pi r \\)",
               "steps": [
                 {
                   "explain": "We are told the **sum** of the height \\(h\\) and the circumference of the base is 12 m. The circumference of a circle with radius \\(r\\) is \\(2\\pi r\\). Write this as an equation.",
@@ -22772,15 +22422,9 @@
             },
             {
               "id": "y12a-3g-q12b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the volume of the cylinder is \\( V = \\pi r^2(12 - 2\\pi r) \\).",
-              "options": [
-                "\\( V = 2\\pi r(12 - 2\\pi r) \\)",
-                "\\( V = \\pi r^2(12 - \\pi r) \\)",
-                "\\( V = \\pi r(12 - \\pi r) \\)",
-                "\\( V = \\pi r^2(12 - 2\\pi r) \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( V = \\pi r^2(12 - 2\\pi r) \\)",
               "steps": [
                 {
                   "explain": "The volume of a cylinder is \\(V = \\pi r^2 h\\), where \\(r\\) is the base radius and \\(h\\) is the height.",
@@ -22870,15 +22514,9 @@
           "parts": [
             {
               "id": "y12a-3g-q13a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Let the cylinder have height \\( h \\) and radius \\( r \\). Show that \\( h = \\frac{12 - r^2}{r} \\).",
-              "options": [
-                "\\( h = \\frac{12}{r} - r^2 \\)",
-                "\\( h = \\frac{12 - 2r^2}{r} \\)",
-                "\\( h = \\frac{24 - r^2}{r} \\)",
-                "\\( h = \\frac{12 - r^2}{r} \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( h = \\frac{12 - r^2}{r} \\)",
               "steps": [
                 {
                   "explain": "Set up surface area equation.",
@@ -22897,15 +22535,9 @@
             },
             {
               "id": "y12a-3g-q13b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the volume of the can is \\( V = \\pi r(12 - r^2) \\).",
-              "options": [
-                "\\( V = \\pi r(12 - r^2) \\)",
-                "\\( V = \\pi r^2(12 - r^2) \\)",
-                "\\( V = \\pi(12r - r^3) \\)",
-                "Both A and C are correct formulations"
-              ],
-              "answer": 3,
+              "answer": "Both A and C are correct formulations",
               "steps": [
                 {
                   "explain": "Substitute \\( h \\) into volume.",
@@ -22956,15 +22588,9 @@
           "parts": [
             {
               "id": "y12a-3g-q14a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the surface area of the box is \\( S = x^2 + 4xh \\).",
-              "options": [
-                "\\( S = 2x^2 + 4xh \\)",
-                "\\( S = x^2 + 2xh \\)",
-                "\\( S = x^2 + 4xh \\)",
-                "\\( S = 4x + x^2h \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( S = x^2 + 4xh \\)",
               "steps": [
                 {
                   "explain": "A lidless box with a square base has: one square base of side \\(x\\) cm (no lid), and four rectangular side faces. Each side face has width \\(x\\) and height \\(h\\).",
@@ -22979,15 +22605,9 @@
             },
             {
               "id": "y12a-3g-q14b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that \\( h = \\frac{108}{x^2} \\) and hence that \\( S = x^2 + \\frac{432}{x} \\).",
-              "options": [
-                "\\( S = x^2 + \\frac{432}{x} \\)",
-                "\\( S = x^2 + \\frac{216}{x} \\)",
-                "\\( S = 2x^2 + \\frac{432}{x} \\)",
-                "\\( S = x^2 + \\frac{108}{x} \\)"
-              ],
-              "answer": 0,
+              "answer": "\\( S = x^2 + \\frac{432}{x} \\)",
               "steps": [
                 {
                   "explain": "The volume of the box is base area × height. The base is a square of side \\(x\\), so base area \\(= x^2\\). Set the volume equal to 108 cm³.",
@@ -23081,15 +22701,9 @@
           "parts": [
             {
               "id": "y12a-3g-q15a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the volume of the box is given by \\( V = 216x - 66x^2 + 4x^3 \\).",
-              "options": [
-                "\\( V = 108x - 66x^2 + 4x^3 \\)",
-                "\\( V = 216x - 33x^2 + 2x^3 \\)",
-                "\\( V = 216 - 66x + 4x^2 \\)",
-                "\\( V = 216x - 66x^2 + 4x^3 \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( V = 216x - 66x^2 + 4x^3 \\)",
               "steps": [
                 {
                   "explain": "When squares of side \\(x\\) cm are cut from each corner and the sides are folded up, the dimensions of the resulting box change. The original 24 cm length loses \\(x\\) from each end, and the 9 cm width loses \\(x\\) from each end. The height becomes \\(x\\).",
@@ -23329,15 +22943,9 @@
             },
             {
               "id": "y12a-3g-q16b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) The prism has a volume of \\( 162 \\text{ m}^3 \\). Show that \\( h = \\frac{54}{x^2} \\) and hence show that \\( S = 16x + \\frac{216}{x^2} \\).",
-              "options": [
-                "\\( h = \\frac{27}{x^2} \\); \\( S = 16x + \\frac{108}{x^2} \\)",
-                "\\( h = \\frac{162}{x^2} \\); \\( S = 16x + \\frac{162}{x^2} \\)",
-                "\\( h = \\frac{54}{x} \\); \\( S = 16x + \\frac{216}{x} \\)",
-                "\\( h = \\frac{54}{x^2} \\); \\( S = 16x + \\frac{216}{x^2} \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( h = \\frac{54}{x^2} \\); \\( S = 16x + \\frac{216}{x^2} \\)",
               "steps": [
                 {
                   "explain": "The volume of a rectangular prism is \\(V = \\text{length} \\times \\text{width} \\times \\text{height}\\). Substitute the given dimensions (length \\(= 3x\\), width \\(= x\\), height \\(= h\\)) and set equal to 162 m³.",
@@ -23360,15 +22968,9 @@
             },
             {
               "id": "y12a-3g-q16ci",
-              "type": "mc",
+              "type": "review",
               "stem": "c) i) Show that \\( \\frac{dS}{dx} = \\frac{16(x^3 - 27)}{x^3} \\) and hence find the width \\( x \\) that minimises the length of steel.",
-              "options": [
-                "6",
-                "2",
-                "3",
-                "4"
-              ],
-              "answer": 2,
+              "answer": "3",
               "steps": [
                 {
                   "explain": "Rewrite \\(S = 16x + \\dfrac{216}{x^2}\\) as \\(S = 16x + 216x^{-2}\\) to apply the power rule.",
@@ -23766,15 +23368,9 @@
             },
             {
               "id": "y12a-3g-q19c",
-              "type": "mc",
+              "type": "review",
               "stem": "c) Show that the volume of the cylinder is given by \\( V = 30\\pi r^2 - \\frac{10}{3}\\pi r^3 \\).",
-              "options": [
-                "\\( V = 10\\pi r^2 - 3\\pi r^3 \\)",
-                "\\( V = 30\\pi r^2 - \\frac{3}{10}\\pi r^3 \\)",
-                "\\( V = 30\\pi r^2 - \\frac{10}{3}\\pi r^3 \\)",
-                "\\( V = 30\\pi r^2 - 3\\pi r^3 \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( V = 30\\pi r^2 - \\frac{10}{3}\\pi r^3 \\)",
               "steps": [
                 {
                   "explain": "The volume of a cylinder is given by the formula \\(V = \\pi r^2 h\\).",
@@ -23916,15 +23512,9 @@
           "parts": [
             {
               "id": "y12a-3g-q20a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that \\( xy = 24 \\).",
-              "options": [
-                "\\( \\frac{y}{8} = \\frac{3}{x} \\implies xy = 24 \\)",
-                "\\( \\frac{x}{3} = \\frac{y}{8} \\implies 8x = 3y \\)",
-                "\\( \\frac{y}{3} = \\frac{8}{x} \\implies xy = 24 \\)",
-                "\\( x + y = 24 \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( \\frac{y}{3} = \\frac{8}{x} \\implies xy = 24 \\)",
               "steps": [
                 {
                   "explain": "Since \\(T, Q, \\text{ and } U\\) are collinear, the slope of the line segment \\(TQ\\) is the same as the slope of \\(QU\\). Let's set up a coordinate system with \\(S\\) at the origin \\((0,0)\\).",
@@ -23947,15 +23537,9 @@
             },
             {
               "id": "y12a-3g-q20b",
-              "type": "mc",
+              "type": "review",
               "stem": "b) Show that the area of \\( \\triangle TSU \\) is given by \\( A = 24 + 2x + \\frac{72}{x} \\).",
-              "options": [
-                "\\( A = 24 + 2x + \\frac{72}{x} \\)",
-                "\\( A = 12 + 1.5x + \\frac{96}{x} \\)",
-                "\\( A = 24 + 1.5x + \\frac{96}{x} \\)",
-                "\\( A = 48 + 3x + \\frac{96}{x} \\)"
-              ],
-              "answer": 2,
+              "answer": "\\( A = 24 + 1.5x + \\frac{96}{x} \\)",
               "steps": [
                 {
                   "explain": "The area of a triangle is \\(\\dfrac{1}{2} \\times \\text{base} \\times \\text{height}\\). For \\(\\triangle TSU\\), the base is \\(ST\\) and the height is \\(SU\\).",
@@ -24022,15 +23606,9 @@
           "parts": [
             {
               "id": "y12a-3g-q22a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the cost of the trip, in cents, is \\( C = 300\\left(\\frac{8100}{v} + v\\right) \\).",
-              "options": [
-                "\\( C = 300(8100 + v) \\)",
-                "\\( C = \\frac{300}{v} + 8100v \\)",
-                "\\( C = 300\\left(\\frac{8100}{v^2} + v\\right) \\)",
-                "\\( C = 300\\left(\\frac{8100}{v} + v\\right) \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( C = 300\\left(\\frac{8100}{v} + v\\right) \\)",
               "steps": [
                 {
                   "explain": "First, find the time taken for the journey. Time is distance divided by speed. The distance is 300 km and the speed is \\(v\\) km/h.",
@@ -24257,15 +23835,9 @@
           "parts": [
             {
               "id": "y12a-3g-q23a",
-              "type": "mc",
+              "type": "review",
               "stem": "a) Show that the time taken for the journey is \\( T = \\frac{1}{6}\\sqrt{64 + x^2} + \\frac{1}{10}(15 - x) \\).",
-              "options": [
-                "\\( T = \\frac{1}{6}\\sqrt{64 + x^2} + \\frac{1}{10}(15 + x) \\)",
-                "\\( T = 6\\sqrt{64 + x^2} + 10(15 - x) \\)",
-                "\\( T = \\frac{1}{10}\\sqrt{64 + x^2} + \\frac{1}{6}(15 - x) \\)",
-                "\\( T = \\frac{1}{6}\\sqrt{64 + x^2} + \\frac{1}{10}(15 - x) \\)"
-              ],
-              "answer": 3,
+              "answer": "\\( T = \\frac{1}{6}\\sqrt{64 + x^2} + \\frac{1}{10}(15 - x) \\)",
               "steps": [
                 {
                   "explain": "The man rows from his starting position (8 km from shore point \\(A\\)) to a point on the shore \\(x\\) km from \\(A\\). These paths form a right-angled triangle. Use Pythagoras' theorem to find the rowing distance.",
@@ -25474,24 +25046,10 @@
             },
             {
               "id": "y12a-advanced-003-app-y12a-advanced-003-app-q13-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(x = 2\\) gives the minimum value of \\(D^2\\).",
-              "options": [
-                {
-                  "text": "At \\(x=2\\), \\(D^2\\) is a minimum."
-                },
-                {
-                  "text": "At \\(x=2\\), \\(D^2\\) is a maximum."
-                },
-                {
-                  "text": "The minimum occurs at \\(x=8\\)."
-                },
-                {
-                  "text": "The minimum occurs at \\(x=1\\)."
-                }
-              ],
-              "answer": 0,
+              "answer": "At \\(x=2\\), \\(D^2\\) is a minimum.",
               "hint": "Differentiate D² with respect to x, show its derivative is zero at 2, then verify the second derivative is positive.",
               "steps": [
                 {
@@ -26275,24 +25833,10 @@
             },
             {
               "id": "y12a-advanced-003-app-y12a-advanced-003-app-q37-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that A has a minimum value and find the value of r for which the minimum occurs.",
-              "options": [
-                {
-                  "text": "\\(r=(5/\\pi)^{1/3}\\text{ m}\\)"
-                },
-                {
-                  "text": "\\(r=(10/\\pi)^{1/3}\\text{ m}\\)"
-                },
-                {
-                  "text": "\\(r=\\sqrt{5/\\pi}\\text{ m}\\)"
-                },
-                {
-                  "text": "\\(r=5/\\pi\\text{ m}\\)"
-                }
-              ],
-              "answer": 0,
+              "answer": "\\(r=(5/\\pi)^{1/3}\\text{ m}\\)",
               "hint": "Differentiate A(r), set A'=0, and use A''>0 to confirm a minimum.",
               "steps": [
                 {
@@ -30887,16 +30431,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-ant-q15-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the velocity of particle \\(P_1\\) is given by \\(v_1=3t^2+4-e^{-t}\\).",
-              "options": [
-                "\\(v_1=3t^2+4-e^{-t}\\)",
-                "\\(v_1=3t^2+2-e^{-t}\\)",
-                "\\(v_1=6t^2+4+e^{-t}\\)",
-                "\\(v_1=3t^2+4+e^{-t}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(v_1=3t^2+4-e^{-t}\\)",
               "hint": "Integrate the acceleration to get velocity, then use the initial velocity \\(v_1(0)=3\\) to determine the constant.",
               "steps": [
                 {
@@ -31385,16 +30923,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-ant-q25-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the acceleration of the particle is constant.",
-              "options": [
-                "\\(a=-2\\text{ m/s}^2\\)",
-                "\\(a=10-2t\\text{ m/s}^2\\)",
-                "\\(a=2\\text{ m/s}^2\\)",
-                "\\(a=10\\text{ m/s}^2\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(a=-2\\text{ m/s}^2\\)",
               "hint": "Acceleration is the rate of change of velocity. Differentiate \\(10-2t\\) with respect to time.",
               "steps": [
                 {
@@ -31437,16 +30969,10 @@
             },
             {
               "id": "y12a-advanced-003-ant-q25-iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the position of the particle after 7 seconds is 26 metres to the right of the origin.",
-              "options": [
-                "\\(x(7)=26\\text{ m}\\)",
-                "\\(x(7)=24\\text{ m}\\)",
-                "\\(x(7)=31\\text{ m}\\)",
-                "\\(x(7)=-26\\text{ m}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(x(7)=26\\text{ m}\\)",
               "hint": "Integrate velocity to get position, use the initial position \\(x(0)=5\\), then substitute \\(t=7\\).",
               "steps": [
                 {
@@ -31803,16 +31329,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-ant-q32-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the rate of flow of liquid A is greater than the rate of flow of liquid B by \\(t\\) litres per minute.",
-              "options": [
-                "\\(t\\text{ litres per minute}\\)",
-                "\\(t+1\\text{ litres per minute}\\)",
-                "\\(t^2\\text{ litres per minute}\\)",
-                "\\(1\\text{ litre per minute}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(t\\text{ litres per minute}\\)",
               "hint": "Subtract liquid B’s rate from liquid A’s rate and combine the two fractions over the common denominator \\(t+1\\).",
               "steps": [
                 {
@@ -31931,16 +31451,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-ant-q34-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the velocity of the particle is given by \\(\\dot{x}=2\\sin2t+1\\).",
-              "options": [
-                "\\(\\dot{x}=2\\sin2t+1\\)",
-                "\\(\\dot{x}=2\\cos2t+1\\)",
-                "\\(\\dot{x}=4\\sin2t+1\\)",
-                "\\(\\dot{x}=2\\sin2t-1\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(\\dot{x}=2\\sin2t+1\\)",
               "hint": "Integrate acceleration to get velocity. Use the initial velocity at \\(t=0\\) to find the constant.",
               "steps": [
                 {
@@ -32089,16 +31603,10 @@
           "parts": [
             {
               "id": "y12a-advanced-003-ant-q36-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the displacement of the particle is given by \\(x=2e^{-2t}+3e^{-t}+t\\).",
-              "options": [
-                "\\(x=2e^{-2t}+3e^{-t}+t\\)",
-                "\\(x=-4e^{-2t}-3e^{-t}+t+5\\)",
-                "\\(x=2e^{-2t}-3e^{-t}+t+5\\)",
-                "\\(x=4e^{-2t}+3e^{-t}+t\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(x=2e^{-2t}+3e^{-t}+t\\)",
               "hint": "Integrate acceleration to velocity and then to displacement. Apply both given initial conditions to determine the integration constants.",
               "steps": [
                 {
@@ -32976,16 +32484,10 @@
             },
             {
               "id": "y12a-advanced-003-ant-q53-iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that \\(2e^{2t}-3e^t-2=0\\) when \\(V=3\\).",
-              "options": [
-                "\\(2e^{2t}-3e^t-2=0\\)",
-                "\\(2e^{2t}+3e^t-2=0\\)",
-                "\\(2e^{2t}-3e^t+2=0\\)",
-                "\\(e^{2t}-3e^t-2=0\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(2e^{2t}-3e^t-2=0\\)",
               "hint": "Substitute \\(V=3\\) into the expression for volume, then multiply through by \\(e^t\\) to remove the negative exponent.",
               "steps": [
                 {

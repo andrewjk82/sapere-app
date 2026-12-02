@@ -1848,14 +1848,9 @@
           "parts": [
             {
               "id": "jrhy2008-q34b-i",
-              "type": "mc",
+              "type": "review",
               "stem": "Prove that \\(\\triangle LMN\\) is right-angled by finding the vertex where the right angle is located.",
-              "options": [
-                "Right angle at \\(L\\)",
-                "Right angle at \\(M\\)",
-                "Right angle at \\(N\\)"
-              ],
-              "answer": 1,
+              "answer": "Right angle at \\(M\\)",
               "hint": "Find the direction vectors of the sides and check which pair is perpendicular.",
               "steps": [
                 {

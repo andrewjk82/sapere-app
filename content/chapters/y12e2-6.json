@@ -453,7 +453,7 @@
             },
             {
               "id": "abbotsleigh2021-ext2-q14d-ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "timeLimit": 60,
               "stem": "Show that \\(f(x)\\) is a decreasing function and hence find its range.",
@@ -486,13 +486,7 @@
                 "year": 2021,
                 "number": "14(d)(ii)"
               },
-              "options": [
-                "\\(0\\le y\\le2\\)",
-                "\\(0\\le y\\le4\\)",
-                "\\(\\sqrt2\\le y\\le2\\)",
-                "\\(0\\le y\\le\\sqrt2\\)"
-              ],
-              "answer": 3,
+              "answer": "\\(0\\le y\\le\\sqrt2\\)",
               "keyPoints": [
                 {
                   "text": "decreasing function and hence find its range",
@@ -4184,16 +4178,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q11f2",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that \\(\\displaystyle\\int_{0}^{1}\\dfrac{x+7}{(x-2)(x+1)}\\,dx=-5\\ln2\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&\\int_{0}^{1}\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\Big[3\\ln|x-2|-2\\ln|x+1|\\Big]_{0}^{1}\\\\ &=(3\\ln1-2\\ln2)-(3\\ln2-2\\ln1)=-2\\ln2-3\\ln2=-5\\ln2\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\int_{0}^{1}\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\Big[3\\ln(x-2)-2\\ln(x+1)\\Big]_{0}^{1}\\\\ &=3\\ln(-1)-2\\ln2\\ \\text{(undefined)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\int_{0}^{1}\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\Big[3\\ln|x-2|-2\\ln|x+1|\\Big]_{0}^{1}\\\\ &=(3\\ln1-2\\ln2)-(3\\ln2-2\\ln1)=-2\\ln2+3\\ln2=\\ln2\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\int_{0}^{1}\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\Big[\\dfrac{3}{(x-2)^{2}}-\\dfrac{2}{(x+1)^{2}}\\Big]_{0}^{1}\\\\ &=\\ldots\\ne-5\\ln2\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\int_{0}^{1}\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\Big[3\\ln|x-2|-2\\ln|x+1|\\Big]_{0}^{1}\\\\ &=(3\\ln1-2\\ln2)-(3\\ln2-2\\ln1)=-2\\ln2-3\\ln2=-5\\ln2\\end{aligned}\\)",
           "hint": "Use the partial fractions from part (i): \\(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\). Each integrates to a LOG: \\(\\int\\dfrac{k}{x+c}dx=k\\ln|x+c|\\). Use absolute values because \\(x-2<0\\) on \\([0,1]\\).",
           "steps": [
             {
@@ -4211,14 +4199,6 @@
             {
               "explain": "Combine.",
               "work": "\\(=-5\\ln2\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B drops the modulus and gets \\(\\ln(-1)\\) (not defined); C subtracts the limits with the wrong sign; D integrates \\(\\dfrac{1}{x+c}\\) as a power (it is a log).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9463,16 +9443,10 @@
         },
         {
           "id": "girr2020-y12e2-q12di",
-          "type": "mc",
-          "stem": "Show that \\(\\dfrac{d}{dx}\\cot x=-\\operatorname{cosec}^{2}x\\). Which line completes the quotient rule correctly?",
+          "type": "review",
+          "stem": "Show that \\(\\dfrac{d}{dx}\\cot x=-\\operatorname{cosec}^{2}x\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\dfrac{-\\sin x\\cdot\\sin x-\\cos x\\cdot\\cos x}{\\sin^{2}x}=-\\dfrac{\\sin^{2}x+\\cos^{2}x}{\\sin^{2}x}\\)",
-            "\\(\\dfrac{-\\sin x\\cdot\\sin x+\\cos x\\cdot\\cos x}{\\sin^{2}x}=\\dfrac{\\cos 2x}{\\sin^{2}x}\\)",
-            "\\(\\dfrac{\\sin x\\cdot\\sin x-\\cos x\\cdot\\cos x}{\\sin^{2}x}=-\\dfrac{\\cos 2x}{\\sin^{2}x}\\)",
-            "\\(\\dfrac{-\\sin x\\cdot\\cos x-\\cos x\\cdot\\sin x}{\\sin^{2}x}=-\\dfrac{\\sin 2x}{\\sin^{2}x}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{-\\sin x\\cdot\\sin x-\\cos x\\cdot\\cos x}{\\sin^{2}x}=-\\dfrac{\\sin^{2}x+\\cos^{2}x}{\\sin^{2}x}\\)",
           "hint": "Write \\(\\cot x=\\dfrac{\\cos x}{\\sin x}\\) and use the quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\).",
           "steps": [
             {
@@ -9490,10 +9464,6 @@
             {
               "explain": "Since \\(\\operatorname{cosec}x=\\dfrac{1}{\\sin x}\\), this is \\(-\\operatorname{cosec}^{2}x\\).",
               "work": "\\(\\dfrac{d}{dx}\\cot x=-\\operatorname{cosec}^{2}x\\)"
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9513,16 +9483,10 @@
         },
         {
           "id": "girr2020-y12e2-q12dii",
-          "type": "mc",
+          "type": "review",
           "stem": "Let \\(I_{n}=\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\cot^{n}x\\,dx\\). Show that \\(I_{n}=\\dfrac{1}{n-1}-I_{n-2}\\). In the working, what does \\(\\left[-\\dfrac{\\cot^{n-1}x}{n-1}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\) equal?",
           "difficulty": "hard",
-          "options": [
-            "\\(\\dfrac{2}{n-1}\\)",
-            "\\(\\dfrac{1}{n-1}\\)",
-            "\\(-\\dfrac{1}{n-1}\\)",
-            "\\(0\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\dfrac{1}{n-1}\\)",
           "hint": "Write \\(\\cot^{n}x=\\cot^{n-2}x\\cdot\\cot^{2}x\\), replace \\(\\cot^{2}x=\\operatorname{cosec}^{2}x-1\\), then use part (i). Remember \\(\\cot\\dfrac{\\pi}{2}=0\\) and \\(\\cot\\dfrac{\\pi}{4}=1\\).",
           "steps": [
             {
@@ -9544,10 +9508,6 @@
             {
               "explain": "Put it together.",
               "work": "\\(I_{n}=\\dfrac{1}{n-1}-I_{n-2}\\)"
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9905,16 +9865,10 @@
         },
         {
           "id": "hornsby2021e2-q16b4",
-          "type": "mc",
+          "type": "review",
           "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n}x}{2+\\sin x}\\,dx\\), where \\(n=0,1,2,\\dots\\). Show that \\(I_{n+1}+2I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&I_{n+1}+2I_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^{n}x}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n}x\\,(\\sin x+2)}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx\\end{aligned}\\)",
-            "\\(\\begin{aligned}&I_{n+1}+2I_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^{n}x}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n}x\\,(\\sin x+2)}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n+1}x\\,dx\\end{aligned}\\)",
-            "\\(\\begin{aligned}&I_{n+1}+2I_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x\\cdot2\\sin^{n}x}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx\\end{aligned}\\)",
-            "\\(\\begin{aligned}&I_{n+1}+2I_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^{n}x}{(2+\\sin x)^{2}}dx=\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&I_{n+1}+2I_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^{n}x}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n}x\\,(\\sin x+2)}{2+\\sin x}dx=\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx\\end{aligned}\\)",
           "hint": "Both integrals have the same denominator \\(2+\\sin x\\), so ADD the numerators. Factor \\(\\sin^{n}x\\) out: \\(\\sin^{n+1}x+2\\sin^{n}x=\\sin^{n}x(\\sin x+2)\\) — it cancels the denominator.",
           "steps": [
             {
@@ -9928,14 +9882,6 @@
             {
               "explain": "Cancel \\(\\sin x+2=2+\\sin x\\).",
               "work": "\\(=\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B leaves the wrong power \\(\\sin^{n+1}x\\); C multiplies the two terms instead of adding; D squares the denominator.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -10009,16 +9955,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q16a1",
-          "type": "mc",
+          "type": "review",
           "stem": "Consider the integral \\(I_{n}=\\displaystyle\\int_{0}^{1}\\sqrt{x}\\,(1-x)^{n}\\,dx\\), \\(n=0,1,2,3,\\dots\\). Show that \\(I_{n}=\\dfrac{2n}{2n+3}I_{n-1}\\), \\(n=1,2,3,\\dots\\)",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&\\text{By parts: }u=(1-x)^{n},\\ dv=x^{\\frac12}dx\\ \\Rightarrow\\ I_{n}=\\left[\\dfrac23x^{\\frac32}(1-x)^{n}\\right]_{0}^{1}+\\dfrac{2n}{3}\\int_{0}^{1}x^{\\frac32}(1-x)^{n-1}dx\\\\ &=\\dfrac{2n}{3}\\int_{0}^{1}\\sqrt{x}\\,\\big(1-(1-x)\\big)(1-x)^{n-1}dx=\\dfrac{2n}{3}I_{n-1}-\\dfrac{2n}{3}I_{n}\\ \\Rightarrow\\ I_{n}=\\dfrac{2n}{2n+3}I_{n-1}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{By parts: }u=(1-x)^{n},\\ dv=x^{\\frac12}dx\\ \\Rightarrow\\ I_{n}=\\left[\\dfrac23x^{\\frac32}(1-x)^{n}\\right]_{0}^{1}-\\dfrac{2n}{3}\\int_{0}^{1}x^{\\frac32}(1-x)^{n-1}dx\\\\ &=-\\dfrac{2n}{3}I_{n-1}+\\dfrac{2n}{3}I_{n}\\ \\Rightarrow\\ I_{n}=\\dfrac{2n}{2n-3}I_{n-1}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{By parts: }u=x^{\\frac12},\\ dv=(1-x)^{n}dx\\ \\Rightarrow\\ I_{n}=\\ldots\\\\ &\\Rightarrow I_{n}=\\dfrac{2n}{2n+3}I_{n+1}\\ \\text{(wrong direction)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{By parts: }u=(1-x)^{n},\\ dv=x^{\\frac12}dx\\ \\Rightarrow\\ I_{n}=\\left[\\dfrac23x^{\\frac32}(1-x)^{n}\\right]_{0}^{1}+\\dfrac{2n}{3}\\int_{0}^{1}x^{\\frac32}(1-x)^{n-1}dx\\\\ &=\\dfrac{2n}{3}I_{n-1}\\ \\Rightarrow\\ I_{n}=\\dfrac{2n}{3}I_{n-1}\\ \\text{(forgot the split)}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\text{By parts: }u=(1-x)^{n},\\ dv=x^{\\frac12}dx\\ \\Rightarrow\\ I_{n}=\\left[\\dfrac23x^{\\frac32}(1-x)^{n}\\right]_{0}^{1}+\\dfrac{2n}{3}\\int_{0}^{1}x^{\\frac32}(1-x)^{n-1}dx\\\\ &=\\dfrac{2n}{3}\\int_{0}^{1}\\sqrt{x}\\,\\big(1-(1-x)\\big)(1-x)^{n-1}dx=\\dfrac{2n}{3}I_{n-1}-\\dfrac{2n}{3}I_{n}\\ \\Rightarrow\\ I_{n}=\\dfrac{2n}{2n+3}I_{n-1}\\end{aligned}\\)",
           "hint": "Integrate by parts with \\(u=(1-x)^{n}\\) (so the power drops to \\(n-1\\)) and \\(dv=\\sqrt x\\,dx\\). The new integrand contains \\(x^{\\frac{3}{2}}=x\\sqrt x\\): write \\(x=1-(1-x)\\) to split it into \\(I_{n-1}\\) and \\(I_{n}\\), then solve for \\(I_{n}\\).",
           "steps": [
             {
@@ -10040,14 +9980,6 @@
             {
               "explain": "Multiply by 3, collect the \\(I_{n}\\) terms: \\(3I_{n}+2nI_{n}=2nI_{n-1}\\), so \\((2n+3)I_{n}=2nI_{n-1}\\).",
               "work": "\\(I_{n}=\\dfrac{2n}{2n+3}I_{n-1}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B has a sign error (gives \\(2n-3\\)); C chooses the parts the other way round (it raises the power, giving \\(I_{n+1}\\)); D forgets the \\(-I_{n}\\) piece.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -10221,16 +10153,10 @@
         },
         {
           "id": "hurlstone2020-e2-q16di",
-          "type": "mc",
-          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}x^{n}\\tan^{-1}x\\,dx\\) where \\(n=0,1,2,\\dots\\). Show that \\((n+1)I_{n}=\\dfrac\\pi4-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\) for \\(n\\ge0\\). Which set-up and working is correct?",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}x^{n}\\tan^{-1}x\\,dx\\) where \\(n=0,1,2,\\dots\\). Show that \\((n+1)I_{n}=\\dfrac\\pi4-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\) for \\(n\\ge0\\).",
           "difficulty": "hard",
-          "options": [
-            "Use integration by parts with \\(u=\\tan^{-1}x\\), \\(v'=x^{n}\\): \\(u'=\\dfrac1{1+x^{2}}\\), \\(v=\\dfrac{x^{n+1}}{n+1}\\). Then \\(I_{n}=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_{0}^{1}-\\dfrac1{n+1}\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\) and \\(\\tan^{-1}1=\\dfrac\\pi4\\); multiply by \\(n+1\\).",
-            "Use integration by parts with \\(u=x^{n}\\), \\(v'=\\tan^{-1}x\\). Then \\(u'=nx^{n-1}\\) and \\(v=\\dfrac{1}{1+x^{2}}\\); this gives the required result.",
-            "Use integration by parts with \\(u=\\tan^{-1}x\\), \\(v'=x^{n}\\): \\(v=x^{n}\\) and \\(u'=\\dfrac1{1+x^{2}}\\). Then \\(I_{n}=\\left[x^{n}\\tan^{-1}x\\right]_{0}^{1}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n}}{1+x^{2}}dx\\).",
-            "Use integration by parts with \\(u=\\tan^{-1}x\\), \\(v'=x^{n}\\) but evaluate \\(\\tan^{-1}1=1\\); then \\((n+1)I_{n}=1-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\)."
-          ],
-          "answer": 0,
+          "answer": "Use integration by parts with \\(u=\\tan^{-1}x\\), \\(v'=x^{n}\\): \\(u'=\\dfrac1{1+x^{2}}\\), \\(v=\\dfrac{x^{n+1}}{n+1}\\). Then \\(I_{n}=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_{0}^{1}-\\dfrac1{n+1}\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\) and \\(\\tan^{-1}1=\\dfrac\\pi4\\); multiply by \\(n+1\\).",
           "hint": "\\(\\tan^{-1}x\\) is hard to integrate but easy to differentiate (\\(\\dfrac{1}{1+x^{2}}\\)), so let \\(u=\\tan^{-1}x\\) and \\(v'=x^{n}\\). Do NOT forget to divide by \\(n+1\\) when integrating \\(x^{n}\\).",
           "steps": [
             {
@@ -10252,14 +10178,6 @@
             {
               "explain": "Multiply both sides by \\((n+1)\\).",
               "work": "\\((n+1)I_{n}=\\dfrac\\pi4-\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\)"
-            },
-            {
-              "explain": "Why not the others: B’s choice does not work (\\(\\int\\tan^{-1}x\\,dx\\) is not \\(\\dfrac1{1+x^{2}}\\)); C integrates \\(x^{n}\\) to \\(x^{n}\\) (forgetting \\(\\dfrac{x^{n+1}}{n+1}\\)); D uses \\(\\tan^{-1}1=1\\) (it is \\(\\dfrac\\pi4\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11300,16 +11218,10 @@
         },
         {
           "id": "hornsby2021e2-q12e1",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that \\(\\displaystyle\\int_{0}^{a}f(x)\\,dx=\\int_{0}^{a}f(a-x)\\,dx\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&\\text{Let }u=a-x,\\ du=-dx;\\ x=0\\Rightarrow u=a,\\ x=a\\Rightarrow u=0\\\\ &\\int_{0}^{a}f(a-x)dx=-\\int_{a}^{0}f(u)\\,du=\\int_{0}^{a}f(u)\\,du=\\int_{0}^{a}f(x)\\,dx\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Let }u=a-x,\\ du=-dx;\\ x=0\\Rightarrow u=a,\\ x=a\\Rightarrow u=0\\\\ &\\int_{0}^{a}f(a-x)dx=\\int_{a}^{0}f(u)\\,du=-\\int_{0}^{a}f(x)\\,dx\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Let }u=a-x,\\ du=dx;\\ x=0\\Rightarrow u=a,\\ x=a\\Rightarrow u=0\\\\ &\\int_{0}^{a}f(a-x)dx=\\int_{a}^{0}f(u)\\,du=-\\int_{0}^{a}f(x)\\,dx\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Let }u=a-x,\\ du=-dx;\\ \\text{limits unchanged}\\\\ &\\int_{0}^{a}f(a-x)dx=-\\int_{0}^{a}f(u)\\,du=-\\int_{0}^{a}f(x)\\,dx\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\text{Let }u=a-x,\\ du=-dx;\\ x=0\\Rightarrow u=a,\\ x=a\\Rightarrow u=0\\\\ &\\int_{0}^{a}f(a-x)dx=-\\int_{a}^{0}f(u)\\,du=\\int_{0}^{a}f(u)\\,du=\\int_{0}^{a}f(x)\\,dx\\end{aligned}\\)",
           "hint": "Substitute \\(u=a-x\\) on the RIGHT-hand side. Change \\(dx\\) AND the limits. The minus sign from \\(du=-dx\\) is cancelled by reversing the limits.",
           "steps": [
             {
@@ -11334,10 +11246,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><text x=\"160.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">u = a − x reflects the interval [0, a]</text><line x1=\"30.0\" y1=\"70.0\" x2=\"290.0\" y2=\"70.0\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"70\" r=\"5\" fill=\"#3b4ea8\"/><circle cx=\"290\" cy=\"70\" r=\"5\" fill=\"#d97706\"/><text x=\"30.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = 0</text><text x=\"290.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = a</text><line x1=\"30.0\" y1=\"130.0\" x2=\"290.0\" y2=\"130.0\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"130\" r=\"5\" fill=\"#d97706\"/><circle cx=\"290\" cy=\"130\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"30.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">u = a</text><text x=\"290.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">u = 0</text><line x1=\"30.0\" y1=\"75.0\" x2=\"290.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"290.0\" y1=\"75.0\" x2=\"30.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg>"
               }
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11531,19 +11439,13 @@
         },
         {
           "id": "hillsgrammar-25-4u-q16d",
-          "type": "mc",
+          "type": "review",
           "stem": "Consider the curve \\(y=f(x)\\), where \\(f(x)=\\dfrac{1}{1+\\cos x+\\sin x}\\). The area of the region \\(R_{1}\\), bounded by the \\(x\\)-axis, the \\(y\\)-axis, the line \\(x=\\dfrac{\\pi}{2}\\) and the curve \\(y=f(x)\\), is \\(\\ln2\\) units\\(^{2}\\). The region \\(R_{2}\\) is bounded by the \\(x\\)-axis, the line \\(x=\\dfrac{\\pi}{2}\\) and the curve \\(y=xf(x)\\). Prove that the ratio of the area of \\(R_{1}\\) to the area of \\(R_{2}\\) is \\(4:\\pi\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 200\" width=\"100%\" height=\"auto\" style=\"max-width:500px;display:block;margin:0 auto\"><line x1=\"16.0\" y1=\"150.0\" x2=\"209.0\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"158.0\" x2=\"24.0\" y2=\"22.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"209.0\" y1=\"150.0\" x2=\"202.1\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"209.0\" y1=\"150.0\" x2=\"202.1\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"22.0\" x2=\"20.0\" y2=\"28.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"22.0\" x2=\"28.0\" y2=\"28.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"24,150 24.0,107.5 25.2,107.8 26.5,108.0 27.8,108.3 29.0,108.6 30.2,108.8 31.5,109.0 32.8,109.3 34.0,109.5 35.2,109.7 36.5,109.9 37.8,110.2 39.0,110.4 40.2,110.6 41.5,110.7 42.8,110.9 44.0,111.1 45.2,111.3 46.5,111.5 47.8,111.6 49.0,111.8 50.2,111.9 51.5,112.1 52.8,112.2 54.0,112.4 55.2,112.5 56.5,112.7 57.8,112.8 59.0,112.9 60.2,113.0 61.5,113.1 62.7,113.3 64.0,113.4 65.2,113.5 66.5,113.6 67.8,113.7 69.0,113.8 70.2,113.8 71.5,113.9 72.8,114.0 74.0,114.1 75.2,114.1 76.5,114.2 77.8,114.3 79.0,114.3 80.2,114.4 81.5,114.4 82.8,114.5 84.0,114.5 85.2,114.6 86.5,114.6 87.8,114.6 89.0,114.7 90.2,114.7 91.5,114.7 92.8,114.7 94.0,114.8 95.2,114.8 96.5,114.8 97.8,114.8 99.0,114.8 100.2,114.8 101.5,114.8 102.8,114.8 104.0,114.8 105.2,114.7 106.5,114.7 107.7,114.7 109.0,114.7 110.2,114.6 111.5,114.6 112.8,114.6 114.0,114.5 115.2,114.5 116.5,114.4 117.8,114.4 119.0,114.3 120.2,114.3 121.5,114.2 122.8,114.1 124.0,114.1 125.2,114.0 126.5,113.9 127.8,113.8 129.0,113.8 130.2,113.7 131.5,113.6 132.8,113.5 134.0,113.4 135.2,113.3 136.5,113.1 137.8,113.0 139.0,112.9 140.2,112.8 141.5,112.7 142.8,112.5 144.0,112.4 145.2,112.2 146.5,112.1 147.8,111.9 149.0,111.8 150.2,111.6 151.5,111.5 152.7,111.3 154.0,111.1 155.2,110.9 156.5,110.7 157.7,110.6 159.0,110.4 160.2,110.2 161.5,109.9 162.8,109.7 164.0,109.5 165.2,109.3 166.5,109.0 167.8,108.8 169.0,108.6 170.2,108.3 171.5,108.0 172.7,107.8 174.0,107.5 174,150\" fill=\"#d1d5db\"/><polyline points=\"24.0,107.5 25.2,107.8 26.5,108.0 27.8,108.3 29.0,108.6 30.2,108.8 31.5,109.0 32.8,109.3 34.0,109.5 35.2,109.7 36.5,109.9 37.8,110.2 39.0,110.4 40.2,110.6 41.5,110.7 42.8,110.9 44.0,111.1 45.2,111.3 46.5,111.5 47.8,111.6 49.0,111.8 50.2,111.9 51.5,112.1 52.8,112.2 54.0,112.4 55.2,112.5 56.5,112.7 57.8,112.8 59.0,112.9 60.2,113.0 61.5,113.1 62.7,113.3 64.0,113.4 65.2,113.5 66.5,113.6 67.8,113.7 69.0,113.8 70.2,113.8 71.5,113.9 72.8,114.0 74.0,114.1 75.2,114.1 76.5,114.2 77.8,114.3 79.0,114.3 80.2,114.4 81.5,114.4 82.8,114.5 84.0,114.5 85.2,114.6 86.5,114.6 87.8,114.6 89.0,114.7 90.2,114.7 91.5,114.7 92.8,114.7 94.0,114.8 95.2,114.8 96.5,114.8 97.8,114.8 99.0,114.8 100.2,114.8 101.5,114.8 102.8,114.8 104.0,114.8 105.2,114.7 106.5,114.7 107.7,114.7 109.0,114.7 110.2,114.6 111.5,114.6 112.8,114.6 114.0,114.5 115.2,114.5 116.5,114.4 117.8,114.4 119.0,114.3 120.2,114.3 121.5,114.2 122.8,114.1 124.0,114.1 125.2,114.0 126.5,113.9 127.8,113.8 129.0,113.8 130.2,113.7 131.5,113.6 132.8,113.5 134.0,113.4 135.2,113.3 136.5,113.1 137.8,113.0 139.0,112.9 140.2,112.8 141.5,112.7 142.8,112.5 144.0,112.4 145.2,112.2 146.5,112.1 147.8,111.9 149.0,111.8 150.2,111.6 151.5,111.5 152.7,111.3 154.0,111.1 155.2,110.9 156.5,110.7 157.7,110.6 159.0,110.4 160.2,110.2 161.5,109.9 162.8,109.7 164.0,109.5 165.2,109.3 166.5,109.0 167.8,108.8 169.0,108.6 170.2,108.3 171.5,108.0 172.7,107.8 174.0,107.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"174\" y1=\"150\" x2=\"174\" y2=\"107.5\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"174.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"167.9\" y1=\"173.0\" x2=\"180.1\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"174.0\" y=\"183.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"209.0\" y=\"142.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"32.0\" y=\"20.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><text x=\"40.0\" y=\"70.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y = f(x)</text><text x=\"100.0\" y=\"120.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">R1</text><line x1=\"262.0\" y1=\"150.0\" x2=\"455.0\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"158.0\" x2=\"270.0\" y2=\"22.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"150.0\" x2=\"448.1\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"455.0\" y1=\"150.0\" x2=\"448.1\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"22.0\" x2=\"266.0\" y2=\"28.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"22.0\" x2=\"274.0\" y2=\"28.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"270,150 270.0,150.0 271.2,149.4 272.5,148.9 273.8,148.4 275.0,147.8 276.2,147.3 277.5,146.8 278.8,146.3 280.0,145.8 281.2,145.3 282.5,144.8 283.8,144.3 285.0,143.8 286.2,143.3 287.5,142.8 288.8,142.3 290.0,141.9 291.2,141.4 292.5,140.9 293.8,140.5 295.0,140.0 296.2,139.5 297.5,139.1 298.8,138.6 300.0,138.2 301.2,137.7 302.5,137.3 303.8,136.8 305.0,136.4 306.2,136.0 307.5,135.5 308.8,135.1 310.0,134.7 311.2,134.2 312.5,133.8 313.8,133.4 315.0,132.9 316.2,132.5 317.5,132.1 318.8,131.6 320.0,131.2 321.2,130.8 322.5,130.3 323.8,129.9 325.0,129.5 326.2,129.0 327.5,128.6 328.8,128.2 330.0,127.7 331.2,127.3 332.5,126.8 333.8,126.4 335.0,126.0 336.2,125.5 337.5,125.1 338.8,124.6 340.0,124.2 341.2,123.7 342.5,123.3 343.8,122.8 345.0,122.3 346.2,121.9 347.5,121.4 348.8,121.0 350.0,120.5 351.2,120.0 352.5,119.5 353.8,119.0 355.0,118.6 356.2,118.1 357.5,117.6 358.8,117.1 360.0,116.6 361.2,116.1 362.5,115.6 363.8,115.0 365.0,114.5 366.2,114.0 367.5,113.5 368.8,112.9 370.0,112.4 371.2,111.8 372.5,111.3 373.8,110.7 375.0,110.1 376.2,109.6 377.5,109.0 378.8,108.4 380.0,107.8 381.2,107.2 382.5,106.6 383.8,106.0 385.0,105.3 386.2,104.7 387.5,104.1 388.8,103.4 390.0,102.7 391.2,102.1 392.5,101.4 393.8,100.7 395.0,100.0 396.2,99.3 397.5,98.5 398.8,97.8 400.0,97.1 401.2,96.3 402.5,95.5 403.8,94.8 405.0,94.0 406.2,93.1 407.5,92.3 408.8,91.5 410.0,90.6 411.2,89.8 412.5,88.9 413.8,88.0 415.0,87.1 416.2,86.1 417.5,85.2 418.8,84.2 420.0,83.2 420,150\" fill=\"#d1d5db\"/><polyline points=\"270.0,150.0 271.2,149.4 272.5,148.9 273.8,148.4 275.0,147.8 276.2,147.3 277.5,146.8 278.8,146.3 280.0,145.8 281.2,145.3 282.5,144.8 283.8,144.3 285.0,143.8 286.2,143.3 287.5,142.8 288.8,142.3 290.0,141.9 291.2,141.4 292.5,140.9 293.8,140.5 295.0,140.0 296.2,139.5 297.5,139.1 298.8,138.6 300.0,138.2 301.2,137.7 302.5,137.3 303.8,136.8 305.0,136.4 306.2,136.0 307.5,135.5 308.8,135.1 310.0,134.7 311.2,134.2 312.5,133.8 313.8,133.4 315.0,132.9 316.2,132.5 317.5,132.1 318.8,131.6 320.0,131.2 321.2,130.8 322.5,130.3 323.8,129.9 325.0,129.5 326.2,129.0 327.5,128.6 328.8,128.2 330.0,127.7 331.2,127.3 332.5,126.8 333.8,126.4 335.0,126.0 336.2,125.5 337.5,125.1 338.8,124.6 340.0,124.2 341.2,123.7 342.5,123.3 343.8,122.8 345.0,122.3 346.2,121.9 347.5,121.4 348.8,121.0 350.0,120.5 351.2,120.0 352.5,119.5 353.8,119.0 355.0,118.6 356.2,118.1 357.5,117.6 358.8,117.1 360.0,116.6 361.2,116.1 362.5,115.6 363.8,115.0 365.0,114.5 366.2,114.0 367.5,113.5 368.8,112.9 370.0,112.4 371.2,111.8 372.5,111.3 373.8,110.7 375.0,110.1 376.2,109.6 377.5,109.0 378.8,108.4 380.0,107.8 381.2,107.2 382.5,106.6 383.8,106.0 385.0,105.3 386.2,104.7 387.5,104.1 388.8,103.4 390.0,102.7 391.2,102.1 392.5,101.4 393.8,100.7 395.0,100.0 396.2,99.3 397.5,98.5 398.8,97.8 400.0,97.1 401.2,96.3 402.5,95.5 403.8,94.8 405.0,94.0 406.2,93.1 407.5,92.3 408.8,91.5 410.0,90.6 411.2,89.8 412.5,88.9 413.8,88.0 415.0,87.1 416.2,86.1 417.5,85.2 418.8,84.2 420.0,83.2\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"420\" y1=\"150\" x2=\"420\" y2=\"83.2\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"420.0\" y=\"169.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"413.9\" y1=\"173.0\" x2=\"426.1\" y2=\"173.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"420.0\" y=\"183.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"455.0\" y=\"142.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"278.0\" y=\"20.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><text x=\"290.0\" y=\"70.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y = x f(x)</text><text x=\"360.0\" y=\"135.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">R2</text><text x=\"494.0\" y=\"194.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(NOT TO SCALE)</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&A_{2}=\\int_{0}^{\\frac\\pi2}x f(x)dx=\\int_{0}^{\\frac\\pi2}\\left(\\dfrac\\pi2-x\\right)f\\!\\left(\\dfrac\\pi2-x\\right)dx=\\int_{0}^{\\frac\\pi2}\\dfrac{\\dfrac\\pi2-x}{1+\\sin x+\\cos x}dx\\\\ &\\Rightarrow2A_{2}=\\dfrac\\pi2\\int_{0}^{\\frac\\pi2}f(x)dx=\\dfrac\\pi2A_{1}\\Rightarrow A_{1}:A_{2}=\\pi A_{1}:\\ldots=4:\\pi\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_{2}=\\int_{0}^{\\frac\\pi2}x f(x)dx=\\int_{0}^{\\frac\\pi2}\\left(\\dfrac\\pi2-x\\right)f\\!\\left(\\dfrac\\pi2-x\\right)dx=\\int_{0}^{\\frac\\pi2}\\dfrac{\\dfrac\\pi2-x}{1+\\sin x+\\cos x}dx\\\\ &\\Rightarrow2A_{2}=\\dfrac\\pi2A_{1}\\Rightarrow A_{2}=\\dfrac\\pi2A_{1}\\Rightarrow A_{1}:A_{2}=2:\\pi\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_{2}=\\int_{0}^{\\frac\\pi2}x f(x)dx\\le\\dfrac\\pi2\\int_{0}^{\\frac\\pi2}f(x)dx=\\dfrac\\pi2A_{1}\\\\ &\\Rightarrow A_{1}:A_{2}\\ge2:\\pi\\ \\ (\\text{only an inequality})\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_{2}=\\int_{0}^{\\frac\\pi2}x f(x)dx=\\left[\\dfrac{x^{2}}{2}\\right]_{0}^{\\frac\\pi2}\\ln2=\\dfrac{\\pi^{2}}{8}\\ln2\\\\ &\\Rightarrow A_{1}:A_{2}=8:\\pi^{2}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&A_{2}=\\int_{0}^{\\frac\\pi2}x f(x)dx=\\int_{0}^{\\frac\\pi2}\\left(\\dfrac\\pi2-x\\right)f\\!\\left(\\dfrac\\pi2-x\\right)dx=\\int_{0}^{\\frac\\pi2}\\dfrac{\\dfrac\\pi2-x}{1+\\sin x+\\cos x}dx\\\\ &\\Rightarrow2A_{2}=\\dfrac\\pi2\\int_{0}^{\\frac\\pi2}f(x)dx=\\dfrac\\pi2A_{1}\\Rightarrow A_{1}:A_{2}=\\pi A_{1}:\\ldots=4:\\pi\\end{aligned}\\)",
           "hint": "\\(A_{2}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}xf(x)\\,dx\\) cannot be done directly. Use the KING PROPERTY \\(\\displaystyle\\int_{0}^{a}h(x)dx=\\int_{0}^{a}h(a-x)dx\\) with \\(a=\\dfrac{\\pi}{2}\\): \\(f\\) is symmetric because \\(f\\!\\left(\\dfrac\\pi2-x\\right)=\\dfrac{1}{1+\\sin x+\\cos x}=f(x)\\). Then ADD the two forms of \\(A_{2}\\).",
           "steps": [
             {
@@ -11568,14 +11470,6 @@
             {
               "explain": "So \\(A_{2}=\\dfrac\\pi4A_{1}\\). Ratio: \\(A_{1}:A_{2}=A_{1}:\\dfrac\\pi4A_{1}=1:\\dfrac\\pi4=4:\\pi\\). ∎ (\\(A_{2}=\\dfrac\\pi4\\ln2\\))",
               "work": "\\(A_{1}:A_{2}=\\ln2:\\dfrac\\pi4\\ln2=4:\\pi\\)"
-            },
-            {
-              "explain": "Why not the others: B stops at \\(2A_{2}=\\dfrac\\pi2A_{1}\\) without dividing by 2 (giving \\(2:\\pi\\)); C only proves an inequality; D wrongly integrates \\(x\\) alone and ignores \\(f\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

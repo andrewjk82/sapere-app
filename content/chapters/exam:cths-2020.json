@@ -863,16 +863,10 @@
         },
         {
           "id": "cths2020-q17",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Show that $(\\tan x + \\sec x)^2 = \\dfrac{1 + \\sin x}{1 - \\sin x}$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "Proof: expand LHS using \\(\\tan x = \\frac{\\sin x}{\\cos x}\\), \\(\\sec x = \\frac{1}{\\cos x}\\), and \\(\\cos^2 x = 1-\\sin^2 x\\)."
-          ],
-          "answer": 3,
+          "answer": "Proof: expand LHS using \\(\\tan x = \\frac{\\sin x}{\\cos x}\\), \\(\\sec x = \\frac{1}{\\cos x}\\), and \\(\\cos^2 x = 1-\\sin^2 x\\).",
           "hint": "Expand the LHS by writing $\\tan x$ and $\\sec x$ in terms of $\\sin x$ and $\\cos x$, then use $\\cos^2 x = 1-\\sin^2 x = (1-\\sin x)(1+\\sin x)$ to simplify.",
           "solution": "The correct answer is Proof: expand LHS using \\(\\tan x = \\frac{\\sin x}{\\cos x}\\), \\(\\sec x = \\frac{1}{\\cos x}\\), and \\(\\cos^2 x = 1-\\sin^2 x\\)..",
           "steps": [
@@ -1306,16 +1300,10 @@
         },
         {
           "id": "cths2020-q25",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "(a) Show that the derivative of $\\ln\\!\\left(\\dfrac{3+x}{3-x}\\right)$ is $\\dfrac{6}{9-x^2}$.\n\n(b) Hence or otherwise find $\\displaystyle\\int \\dfrac{1}{9-x^2}\\, dx$.",
-          "options": [
-            "(a) Proof shown.\n(b) \\(\\dfrac{1}{6}\\ln\\!\\left|\\dfrac{3+x}{3-x}\\right| + C\\)",
-            "(a) Proof shown.\n(b) \\(\\ln\\!\\left|\\dfrac{3+x}{3-x}\\right| + C\\)",
-            "(a) Proof shown.\n(b) \\(\\frac{6}{1}\\ln\\!\\left|\\dfrac{3+x}{3-x}\\right| + C\\)",
-            "(a) Proof shown.\n(b) \\(-\\dfrac{1}{6}\\ln\\!\\left|\\dfrac{3+x}{3-x}\\right| + C\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Proof shown.\n(b) \\(\\dfrac{1}{6}\\ln\\!\\left|\\dfrac{3+x}{3-x}\\right| + C\\)",
           "hint": "For (a): use $\\ln(A/B) = \\ln A - \\ln B$, then differentiate using $\\frac{d}{dx}\\ln(ax+b) = \\frac{a}{ax+b}$. For (b): reverse the result from (a).",
           "solution": "The correct answer is (a) Proof shown.\n(b) \\(\\dfrac{1}{6}\\ln\\!\\left|\\dfrac{3+x}{3-x}\\right| + C\\).",
           "steps": [
@@ -1673,16 +1661,10 @@
         },
         {
           "id": "cths2020-q32",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A probability density function is defined as $f(x) = ke^{-x}$ in the domain $[0, 3]$.\n\n(a) Show that $k = 1.0524$, correct to four decimal places.\n\n(b) Hence, find the median value of the probability density function, correct to three decimal places.",
-          "options": [
-            "\\\\(k \\\\approx 1.0524\\\\) and Median \\\\(\\\\approx 0.645\\\\)",
-            "\\\\(k \\\\approx 1.0524\\\\) and Median \\\\(\\\\approx 0.500\\\\)",
-            "\\\\(k \\\\approx 1.0000\\\\) and Median \\\\(\\\\approx 0.693\\\\)",
-            "\\\\(k \\\\approx 1.1524\\\\) and Median \\\\(\\\\approx 0.585\\\\)"
-          ],
-          "answer": 3,
+          "answer": "\\\\(k \\\\approx 1.1524\\\\) and Median \\\\(\\\\approx 0.585\\\\)",
           "hint": "For (a): use $\\int_0^3 ke^{-x}dx = 1$ to solve for $k$. For (b): solve $\\int_0^m ke^{-x}dx = 0.5$ for $m$.",
           "solution": "The correct answer is (a) \\(k = \\dfrac{1}{1-e^{-3}} \\approx 1.0524\\)\n(b) Median \\(\\approx 0.645\\).",
           "steps": [
@@ -1849,16 +1831,10 @@
         },
         {
           "id": "cths2020-q36",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A 100 centimetre length of wire is cut into two pieces at point P, where $x$ is the length of one of the two pieces of wire.\n\n(a) The piece that is length $x$ cm is used to form a circle and the other is used to form a square. Show that the total area of the circle and square can be given by:\n$$A = \\dfrac{x^2}{4\\pi} + \\dfrac{(100-x)^2}{16}$$\n\n(b) At what length should $x$ be cut to minimise the total area of the circle and square? Give your answer to the nearest centimetre.",
-          "options": [
-            "(a) Proof shown.\n(b) \\(x \\approx 44\\) cm",
-            "(a) Proof shown.\n(b) \\(x \\approx 44\\) cm + 1",
-            "\\(\\dfrac{12}{x + 2}\\)",
-            "\\(\\dfrac{13}{x + 3}\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Proof shown.\n(b) \\(x \\approx 44\\) cm",
           "hint": "For (a): circumference of circle $= x$, so $r = \\frac{x}{2\\pi}$; area $= \\pi r^2 = \\frac{x^2}{4\\pi}$. Square side $= \\frac{100-x}{4}$; area $= \\frac{(100-x)^2}{16}$. For (b): differentiate $A$, set $A'=0$.",
           "solution": "The correct answer is (a) Proof shown.\n(b) \\(x \\approx 44\\) cm.",
           "steps": [
@@ -2812,16 +2788,10 @@
         },
         {
           "id": "cths2020s-q17",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Show that $(\\cot x + \\csc x)^2 = \\dfrac{1 + \\cos x}{1 - \\cos x}$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "Proof: write \\(\\cot x = \\frac{\\cos x}{\\sin x}\\), \\(\\csc x = \\frac{1}{\\sin x}\\), then use \\(\\sin^2 x = 1-\\cos^2 x\\)."
-          ],
-          "answer": 3,
+          "answer": "Proof: write \\(\\cot x = \\frac{\\cos x}{\\sin x}\\), \\(\\csc x = \\frac{1}{\\sin x}\\), then use \\(\\sin^2 x = 1-\\cos^2 x\\).",
           "hint": "Express $\\cot x$ and $\\csc x$ in terms of $\\sin x$ and $\\cos x$, combine over a common denominator, then use $1-\\cos^2 x = (1-\\cos x)(1+\\cos x)$.",
           "solution": "The correct answer is Proof: write \\(\\cot x = \\frac{\\cos x}{\\sin x}\\), \\(\\csc x = \\frac{1}{\\sin x}\\), then use \\(\\sin^2 x = 1-\\cos^2 x\\)..",
           "steps": [
@@ -3267,16 +3237,10 @@
         },
         {
           "id": "cths2020s-q25",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "(a) Show that the derivative of $\\ln\\!\\left(\\dfrac{5+x}{5-x}\\right)$ is $\\dfrac{10}{25-x^2}$.\n\n(b) Hence or otherwise find $\\displaystyle\\int \\dfrac{1}{25-x^2}\\, dx$.",
-          "options": [
-            "(a) Proof shown.\n(b) \\(\\dfrac{1}{10}\\ln\\!\\left|\\dfrac{5+x}{5-x}\\right| + C\\)",
-            "(a) Proof shown.\n(b) \\(\\ln\\!\\left|\\dfrac{5+x}{5-x}\\right| + C\\)",
-            "(a) Proof shown.\n(b) \\(\\dfrac{1}{5}\\ln\\!\\left|\\dfrac{5+x}{5-x}\\right| + C\\)",
-            "(a) Proof shown.\n(b) \\(-\\dfrac{1}{10}\\ln\\!\\left|\\dfrac{5+x}{5-x}\\right| + C\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Proof shown.\n(b) \\(\\dfrac{1}{10}\\ln\\!\\left|\\dfrac{5+x}{5-x}\\right| + C\\)",
           "hint": "For (a): split the log using $\\ln(A/B)=\\ln A-\\ln B$, differentiate, and combine. For (b): reverse the result.",
           "solution": "The correct answer is (a) Proof shown.\n(b) \\(\\dfrac{1}{10}\\ln\\!\\left|\\dfrac{5+x}{5-x}\\right| + C\\).",
           "steps": [
@@ -3589,16 +3553,10 @@
         },
         {
           "id": "cths2020s-q32",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A probability density function is defined as $f(x) = ke^{-2x}$ in the domain $[0, 4]$.\n\n(a) Show that $k = \\dfrac{2}{1-e^{-8}}$, correct to four decimal places ($k \\approx 2.0007$).\n\n(b) Find the median value of the probability density function, correct to three decimal places.",
-          "options": [
-            "\\\\(k \\\\approx 2.0007\\\\) and Median \\\\(\\\\approx 0.347\\\\)",
-            "\\\\(k \\\\approx 2.0007\\\\) and Median \\\\(\\\\approx 0.500\\\\)",
-            "\\\\(k \\\\approx 2.0000\\\\) and Median \\\\(\\\\approx 0.347\\\\)",
-            "\\\\(k \\\\approx 1.0007\\\\) and Median \\\\(\\\\approx 0.693\\\\)"
-          ],
-          "answer": 3,
+          "answer": "\\\\(k \\\\approx 1.0007\\\\) and Median \\\\(\\\\approx 0.693\\\\)",
           "hint": "For (a): $\\int_0^4 ke^{-2x}dx=1$. For (b): solve $\\int_0^m ke^{-2x}dx=0.5$.",
           "solution": "The correct answer is (a) \\(k = \\dfrac{2}{1-e^{-8}} \\approx 2.0007\\)\n(b) Median \\(\\approx 0.347\\).",
           "steps": [
@@ -3727,16 +3685,10 @@
         },
         {
           "id": "cths2020s-q36",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A 120 centimetre length of wire is cut into two pieces at point $P$, where $x$ is the length of one piece.\n\n(a) The piece of length $x$ cm forms an equilateral triangle and the other forms a circle. Show that the total area is:\n$$A = \\dfrac{\\sqrt{3}\\,x^2}{36} + \\dfrac{(120-x)^2}{4\\pi}$$\n\n(b) At what length should $x$ be cut to minimise the total area? Give your answer to the nearest centimetre.",
-          "options": [
-            "(a) Proof shown.\n(b) \\(x \\approx 57\\) cm",
-            "(a) Proof shown.\n(b) \\(x \\approx 57\\) cm + 1",
-            "\\(\\dfrac{12}{x + 2}\\)",
-            "\\(\\dfrac{13}{x + 3}\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Proof shown.\n(b) \\(x \\approx 57\\) cm",
           "hint": "For (a): equilateral triangle with perimeter $x$ has side $\\frac{x}{3}$, area $= \\frac{\\sqrt{3}}{4}(\\frac{x}{3})^2$. Circle circumference $= 120-x$, so $r=\\frac{120-x}{2\\pi}$.",
           "solution": "The correct answer is (a) Proof shown.\n(b) \\(x \\approx 57\\) cm.",
           "steps": [

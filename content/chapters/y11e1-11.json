@@ -3924,16 +3924,10 @@
         },
         {
           "id": "gosford2020-e1-q12a1",
-          "type": "mc",
+          "type": "review",
           "stem": "The roots of \\(x^{3}-x^{2}-5x+2=0\\) are \\(\\alpha,\\beta,\\gamma\\). Show that \\(\\beta+\\gamma=1-\\alpha\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}=-\\dfrac{-1}{1}=1\\\\ &\\text{subtract }\\alpha\\text{ from both sides: }\\beta+\\gamma=1-\\alpha\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}=\\dfrac{-1}{1}=-1\\\\ &\\beta+\\gamma=-1-\\alpha\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\alpha+\\beta+\\gamma=\\dfrac{c}{a}=-5\\\\ &\\beta+\\gamma=-5-\\alpha\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\alpha\\beta\\gamma=-\\dfrac{d}{a}=-2\\\\ &\\beta+\\gamma=-2-\\alpha\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}=-\\dfrac{-1}{1}=1\\\\ &\\text{subtract }\\alpha\\text{ from both sides: }\\beta+\\gamma=1-\\alpha\\end{aligned}\\)",
           "hint": "For \\(ax^{3}+bx^{2}+cx+d=0\\): the SUM of the roots is \\(\\alpha+\\beta+\\gamma=-\\dfrac{b}{a}\\). Find it from the coefficients, then rearrange to isolate \\(\\beta+\\gamma\\).",
           "steps": [
             {
@@ -3947,14 +3941,6 @@
             {
               "explain": "Subtract \\(\\alpha\\) from both sides.",
               "work": "\\(\\beta+\\gamma=1-\\alpha\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets that \\(\\dfrac{-b}{a}\\) with \\(b=-1\\) is \\(+1\\); C uses \\(\\dfrac{c}{a}\\) (that is the sum of PRODUCTS of pairs); D uses the product \\(\\alpha\\beta\\gamma\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

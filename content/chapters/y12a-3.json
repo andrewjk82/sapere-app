@@ -2312,16 +2312,10 @@
           "parts": [
             {
               "id": "y12a-advanced-004-p203-q62-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(\\displaystyle\\frac{d}{dx}\\log_e(\\cos x)=-\\tan x\\).",
-              "options": [
-                "\\(-\\tan x\\)",
-                "\\(\\tan x\\)",
-                "\\(-\\cot x\\)",
-                "\\(\\sec x\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(-\\tan x\\)",
               "hint": "Apply the chain rule: the derivative of \\(\\ln u\\) is \\(\\frac{u'}{u}\\), with \\(u=\\cos x\\).",
               "steps": [
                 {
@@ -5863,16 +5857,10 @@
           "parts": [
             {
               "id": "y12a-advanced-004-p204-q73-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the coordinates of B are (4,8).",
-              "options": [
-                "\\((4,8)\\)",
-                "\\((2,4)\\)",
-                "\\((4,4)\\)",
-                "\\((8,4)\\)"
-              ],
-              "answer": 0,
+              "answer": "\\((4,8)\\)",
               "hint": "Set \\(2x=6x-x^2\\), solve for the nonzero root, then find \\(y\\).",
               "steps": [
                 {

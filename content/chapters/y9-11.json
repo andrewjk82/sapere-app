@@ -4166,16 +4166,10 @@
         },
         {
           "id": "y9-11b-q8c",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "The triangle \\(ABC\\) has vertices \\(A(-3, 2)\\), \\(B(-2, 5)\\) and \\(C(4, 3)\\). Let \\(M\\) be the midpoint of \\(AC\\). Complete the following tasks.\n\nShow that \\(M\\) is equidistant from \\(A\\), \\(B\\) and \\(C\\).",
-          "options": [
-            "\\(AM = BM = CM = \\sqrt{12.5}\\)",
-            "\\(AM = BM = CM = 12.5\\)",
-            "\\(AM = BM = CM = 5\\sqrt{2}\\)",
-            "\\(AM = BM = CM = 5\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(AM = BM = CM = \\sqrt{12.5}\\)",
           "hint": "Write a full structured solution for the teacher to mark.",
           "solution": "AM = BM = CM = \\sqrt{12.5}",
           "steps": [

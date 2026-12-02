@@ -3500,16 +3500,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p267-q41-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the total number of people living in Sumcity is \\(160 000\\).",
-              "options": [
-                "\\(160\\,000\\)",
-                "\\(120\\,000\\)",
-                "\\(240\\,000\\)",
-                "\\(360\\,000\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(160\\,000\\)",
               "hint": "The Eastern Suburbs are 15% of the total. Divide \\(24\\,000\\) by \\(0.15\\).",
               "steps": [
                 {
@@ -6936,10 +6930,10 @@
                 "sourceQuestion": 19
               },
               "id": "amity2020-ma-q19a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the value of \\(k\\) is \\(\\frac{2}{\\ln 7}\\).",
-              "answer": 1,
+              "answer": "\\(\\frac{2}{\\ln7}\\)",
               "hint": "A probability density has total area 1 over its support.",
               "keyPoints": [
                 {
@@ -6960,12 +6954,6 @@
                   "explain": "Solve for k.",
                   "work": "\\(\\frac{k}{2}\\ln7=1\\Rightarrow\\boxed{k=\\frac{2}{\\ln7}}\\)"
                 }
-              ],
-              "options": [
-                "\\(\\frac{1}{\\ln7}\\)",
-                "\\(\\frac{2}{\\ln7}\\)",
-                "\\(\\frac{\\ln7}{2}\\)",
-                "\\(\\frac{1}{2\\ln7}\\)"
               ]
             },
             {
@@ -7039,10 +7027,10 @@
                 "sourceQuestion": 25
               },
               "id": "amity2020-ma-q25a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(a=2\\).",
-              "answer": 0,
+              "answer": "\\(\\int_0^a\\frac{3x^2}{8}\\,dx=\\frac{a^3}{8}=1\\Rightarrow a=2\\)",
               "hint": "A probability density integrates to 1 over its entire interval. Integrate the given function from 0 to a, then solve the resulting equation.",
               "keyPoints": [
                 {
@@ -7067,12 +7055,6 @@
                   "explain": "Multiply both sides by 8 and take the positive cube root because a is an interval endpoint with a>0.",
                   "work": "\\(a^3=8\\quad\\Rightarrow\\quad a=\\sqrt[3]{8}=2\\)"
                 }
-              ],
-              "options": [
-                "\\(\\int_0^a\\frac{3x^2}{8}\\,dx=\\frac{a^3}{8}=1\\Rightarrow a=2\\)",
-                "\\(\\int_0^a\\frac{3x^2}{8}\\,dx=\\frac{3a^3}{8}=1\\Rightarrow a=\\sqrt[3]{\\frac83}\\)",
-                "\\(\\frac{3a^2}{8}=1\\Rightarrow a=\\sqrt{\\frac83}\\)",
-                "\\(\\int_0^a\\frac{3x^2}{8}\\,dx=\\frac{a^3}{8}=0\\Rightarrow a=0\\)"
               ]
             },
             {
@@ -7184,16 +7166,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p279-q02-a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(k = 3\\).",
-              "options": [
-                "\\(k=3\\)",
-                "\\(k=1\\)",
-                "\\(k=e^{3}\\)",
-                "\\(k=\\dfrac{1}{3}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(k=3\\)",
               "hint": "A cumulative distribution function must reach \\(1\\) at the upper end \\(x=e^{3}\\). Substitute that endpoint into the middle branch.",
               "steps": [
                 {
@@ -7352,16 +7328,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p279-q04-a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(A=\\dfrac{2}{\\ln 10}\\).",
-              "options": [
-                "\\(\\frac{2}{\\ln 10}\\)",
-                "\\(\\frac{\\ln 10}{2}\\)",
-                "\\(\\frac{1}{10}\\)",
-                "\\(2\\ln 10\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(\\frac{2}{\\ln 10}\\)",
               "hint": "The area under a probability density is \\(1\\). Integrate the given function from \\(0\\) to \\(6\\).",
               "steps": [
                 {
@@ -7401,16 +7371,10 @@
             },
             {
               "id": "y12a-advanced-005-p279-q04-b",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the mode of \\(X\\) is two hours.",
-              "options": [
-                "The density is maximised at \\(x=2\\)",
-                "The density is maximised at \\(x=4\\)",
-                "The mode is \\(x=0\\)",
-                "The density has no local maximum"
-              ],
-              "answer": 0,
+              "answer": "The density is maximised at \\(x=2\\)",
               "hint": "The mode occurs where \\(f'(x)=0\\) at an interior maximum. Differentiate \\(\\frac{x}{x^{2}+4}\\) and check the turning point.",
               "steps": [
                 {
@@ -7446,16 +7410,10 @@
             },
             {
               "id": "y12a-advanced-005-p279-q04-c",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(P(X<2)=\\log_{10}2\\).",
-              "options": [
-                "\\(\\log_{10}2\\)",
-                "\\(\\log_{10}8\\)",
-                "\\(\\frac{1}{2}\\)",
-                "\\(\\frac{2}{\\ln 10}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(\\log_{10}2\\)",
               "hint": "Integrate the density from \\(0\\) to \\(2\\) and substitute \\(A=\\dfrac{2}{\\ln 10}\\).",
               "steps": [
                 {
@@ -7802,16 +7760,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p280-q07-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(k=\\dfrac{1}{2}\\).",
-              "options": [
-                "\\(k=\\dfrac{1}{2}\\)",
-                "\\(k=1\\)",
-                "\\(k=2\\)",
-                "\\(k=\\dfrac{1}{4}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(k=\\dfrac{1}{2}\\)",
               "hint": "Set the triangular density’s total area, or its integral from \\(0\\) to \\(2\\), equal to \\(1\\).",
               "steps": [
                 {
@@ -7926,16 +7878,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p280-q11-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(k=16\\).",
-              "options": [
-                "\\(k=16\\)",
-                "\\(k=8\\)",
-                "\\(k=4\\)",
-                "\\(k=12\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(k=16\\)",
               "hint": "Set the integral from \\(0\\) to \\(4\\) equal to \\(1\\).",
               "steps": [
                 {
@@ -8046,16 +7992,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p280-q12-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(k=24\\).",
-              "options": [
-                "\\(k=24\\)",
-                "\\(k=12\\)",
-                "\\(k=27\\)",
-                "\\(k=8\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(k=24\\)",
               "hint": "The total area under the density from \\(0\\) to \\(3\\) is \\(1\\).",
               "steps": [
                 {
@@ -8162,16 +8102,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p280-q13-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(k=\\dfrac{3}{4}\\).",
-              "options": [
-                "\\(k=\\frac34\\)",
-                "\\(k=\\frac43\\)",
-                "\\(k=\\frac12\\)",
-                "\\(k=\\frac32\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(k=\\frac34\\)",
               "hint": "Set the total probability, the integral from \\(0\\) to \\(2\\), equal to \\(1\\).",
               "steps": [
                 {
@@ -9349,16 +9283,10 @@
         },
         {
           "id": "moriah2021-q30a",
-          "type": "mc",
+          "type": "review",
           "stem": "A probability density function is given by \\(f(x)=\\begin{cases}\\dfrac{1}{2\\sqrt{4-x}} & 0\\le x\\le3\\\\ 0 & \\text{otherwise}\\end{cases}\\). Prove that this is a valid probability density function (you may assume \\(f(x)\\ge0\\)). What must be shown, and what is the result?",
           "difficulty": "medium",
-          "options": [
-            "The total area \\(\\displaystyle\\int_{0}^{3}\\dfrac{1}{2\\sqrt{4-x}}dx\\) equals 1",
-            "The total area \\(\\displaystyle\\int_{0}^{3}\\dfrac{1}{2\\sqrt{4-x}}dx\\) equals \\(\\dfrac{1}{2}\\)",
-            "\\(f(x)\\) is increasing on \\([0,3]\\)",
-            "The total area \\(\\displaystyle\\int_{0}^{3}\\dfrac{1}{2\\sqrt{4-x}}dx\\) equals 3"
-          ],
-          "answer": 0,
+          "answer": "The total area \\(\\displaystyle\\int_{0}^{3}\\dfrac{1}{2\\sqrt{4-x}}dx\\) equals 1",
           "hint": "A valid PDF needs \\(f(x)\\ge0\\) (given) and TOTAL AREA \\(=\\displaystyle\\int f(x)\\,dx=1\\). Write \\(\\dfrac{1}{\\sqrt{4-x}}=(4-x)^{-\\frac12}\\) and integrate (the chain rule gives a MINUS from the \\(-x\\)).",
           "steps": [
             {
@@ -9379,14 +9307,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"42.0\" y1=\"190.0\" x2=\"338.0\" y2=\"190.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"198.0\" x2=\"50.0\" y2=\"79.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"338.0\" y1=\"190.0\" x2=\"331.1\" y2=\"186.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"338.0\" y1=\"190.0\" x2=\"331.1\" y2=\"194.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"79.5\" x2=\"46.0\" y2=\"86.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"79.5\" x2=\"54.0\" y2=\"86.4\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.0,190 50.0,157.5 51.6,157.4 53.2,157.3 54.8,157.3 56.4,157.2 58.0,157.1 59.6,157.0 61.2,156.9 62.8,156.8 64.4,156.7 66.0,156.7 67.6,156.6 69.2,156.5 70.8,156.4 72.4,156.3 74.0,156.2 75.6,156.1 77.2,156.0 78.8,155.9 80.4,155.8 82.0,155.7 83.6,155.6 85.2,155.6 86.8,155.5 88.4,155.4 90.0,155.3 91.6,155.2 93.2,155.1 94.8,155.0 96.4,154.9 98.0,154.7 99.6,154.6 101.2,154.5 102.8,154.4 104.4,154.3 106.0,154.2 107.6,154.1 109.2,154.0 110.8,153.9 112.4,153.8 114.0,153.7 115.6,153.5 117.2,153.4 118.8,153.3 120.4,153.2 122.0,153.1 123.6,153.0 125.2,152.8 126.8,152.7 128.4,152.6 130.0,152.5 131.6,152.3 133.2,152.2 134.8,152.1 136.4,152.0 138.0,151.8 139.6,151.7 141.2,151.6 142.8,151.4 144.4,151.3 146.0,151.2 147.6,151.0 149.2,150.9 150.8,150.7 152.4,150.6 154.0,150.4 155.6,150.3 157.2,150.1 158.8,150.0 160.4,149.8 162.0,149.7 163.6,149.5 165.2,149.4 166.8,149.2 168.4,149.1 170.0,148.9 171.6,148.7 173.2,148.6 174.8,148.4 176.4,148.2 178.0,148.0 179.6,147.9 181.2,147.7 182.8,147.5 184.4,147.3 186.0,147.1 187.6,147.0 189.2,146.8 190.8,146.6 192.4,146.4 194.0,146.2 195.6,146.0 197.2,145.8 198.8,145.6 200.4,145.4 202.0,145.1 203.6,144.9 205.2,144.7 206.8,144.5 208.4,144.3 210.0,144.0 211.6,143.8 213.2,143.6 214.8,143.3 216.4,143.1 218.0,142.8 219.6,142.6 221.2,142.3 222.8,142.1 224.4,141.8 226.0,141.6 227.6,141.3 229.2,141.0 230.8,140.7 232.4,140.4 234.0,140.1 235.6,139.9 237.2,139.6 238.8,139.2 240.4,138.9 242.0,138.6 243.6,138.3 245.2,138.0 246.8,137.6 248.4,137.3 250.0,136.9 251.6,136.6 253.2,136.2 254.8,135.8 256.4,135.5 258.0,135.1 259.6,134.7 261.2,134.3 262.8,133.8 264.4,133.4 266.0,133.0 267.6,132.5 269.2,132.1 270.8,131.6 272.4,131.2 274.0,130.7 275.6,130.2 277.2,129.6 278.8,129.1 280.4,128.6 282.0,128.0 283.6,127.5 285.2,126.9 286.8,126.3 288.4,125.6 290.0,125.0 290.0,190\" fill=\"#3b4ea8\" fill-opacity=\"0.25\" stroke=\"none\"/><polyline points=\"50.0,157.5 51.6,157.4 53.2,157.3 54.8,157.3 56.4,157.2 58.0,157.1 59.6,157.0 61.2,156.9 62.8,156.8 64.4,156.7 66.0,156.7 67.6,156.6 69.2,156.5 70.8,156.4 72.4,156.3 74.0,156.2 75.6,156.1 77.2,156.0 78.8,155.9 80.4,155.8 82.0,155.7 83.6,155.6 85.2,155.6 86.8,155.5 88.4,155.4 90.0,155.3 91.6,155.2 93.2,155.1 94.8,155.0 96.4,154.9 98.0,154.7 99.6,154.6 101.2,154.5 102.8,154.4 104.4,154.3 106.0,154.2 107.6,154.1 109.2,154.0 110.8,153.9 112.4,153.8 114.0,153.7 115.6,153.5 117.2,153.4 118.8,153.3 120.4,153.2 122.0,153.1 123.6,153.0 125.2,152.8 126.8,152.7 128.4,152.6 130.0,152.5 131.6,152.3 133.2,152.2 134.8,152.1 136.4,152.0 138.0,151.8 139.6,151.7 141.2,151.6 142.8,151.4 144.4,151.3 146.0,151.2 147.6,151.0 149.2,150.9 150.8,150.7 152.4,150.6 154.0,150.4 155.6,150.3 157.2,150.1 158.8,150.0 160.4,149.8 162.0,149.7 163.6,149.5 165.2,149.4 166.8,149.2 168.4,149.1 170.0,148.9 171.6,148.7 173.2,148.6 174.8,148.4 176.4,148.2 178.0,148.0 179.6,147.9 181.2,147.7 182.8,147.5 184.4,147.3 186.0,147.1 187.6,147.0 189.2,146.8 190.8,146.6 192.4,146.4 194.0,146.2 195.6,146.0 197.2,145.8 198.8,145.6 200.4,145.4 202.0,145.1 203.6,144.9 205.2,144.7 206.8,144.5 208.4,144.3 210.0,144.0 211.6,143.8 213.2,143.6 214.8,143.3 216.4,143.1 218.0,142.8 219.6,142.6 221.2,142.3 222.8,142.1 224.4,141.8 226.0,141.6 227.6,141.3 229.2,141.0 230.8,140.7 232.4,140.4 234.0,140.1 235.6,139.9 237.2,139.6 238.8,139.2 240.4,138.9 242.0,138.6 243.6,138.3 245.2,138.0 246.8,137.6 248.4,137.3 250.0,136.9 251.6,136.6 253.2,136.2 254.8,135.8 256.4,135.5 258.0,135.1 259.6,134.7 261.2,134.3 262.8,133.8 264.4,133.4 266.0,133.0 267.6,132.5 269.2,132.1 270.8,131.6 272.4,131.2 274.0,130.7 275.6,130.2 277.2,129.6 278.8,129.1 280.4,128.6 282.0,128.0 283.6,127.5 285.2,126.9 286.8,126.3 288.4,125.6 290.0,125.0\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"187.0\" x2=\"50.0\" y2=\"193.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0</text><line x1=\"130.0\" y1=\"187.0\" x2=\"130.0\" y2=\"193.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"130.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"210.0\" y1=\"187.0\" x2=\"210.0\" y2=\"193.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"290.0\" y1=\"187.0\" x2=\"290.0\" y2=\"193.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"146.0\" y=\"131.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">area = 1</text></svg>"
               }
-            },
-            {
-              "explain": "Why not the others: B, D give the wrong total; C: \\(f\\) IS increasing but that is not the test for a valid PDF.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -10543,16 +10463,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p280-q09-i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(k=4\\).",
-              "options": [
-                "\\(k=4\\)",
-                "\\(k=2\\)",
-                "\\(k=8\\)",
-                "\\(k=\\dfrac{32}{3}\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(k=4\\)",
               "hint": "Set the total area under the given density equal to \\(1\\), then solve for k.",
               "steps": [
                 {
@@ -13713,16 +13627,10 @@
         },
         {
           "id": "moriah2021-q18",
-          "type": "mc",
+          "type": "review",
           "stem": "In the city of Tangentia the average number of books in a residence is normally distributed with mean of 10 books and a variance of 9 books. If two households are chosen at random Show that the probability at least one of them has between 4 and 13 books is 0.97 (2 dp)",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&\\sigma=\\sqrt9=3;\\ \\ 4=\\mu-2\\sigma,\\ 13=\\mu+\\sigma\\ \\Rightarrow\\ P=47.5\\%+34\\%=81.5\\%\\\\ &P(\\text{at least one})=1-(1-0.815)^{2}=1-0.185^{2}=0.966\\approx0.97\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\sigma=\\sqrt9=3;\\ \\ 4=\\mu-2\\sigma,\\ 13=\\mu+\\sigma\\ \\Rightarrow\\ P=47.5\\%+34\\%=81.5\\%\\\\ &P(\\text{at least one})=0.815^{2}=0.664\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\sigma=9;\\ \\ 4=\\mu-\\sigma\\ (\\text{approx}),\\ 13=\\mu+\\sigma\\ \\Rightarrow\\ P=68\\%\\\\ &P(\\text{at least one})=1-0.32^{2}=0.90\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\sigma=3;\\ \\ P(4\\le X\\le13)=81.5\\%\\\\ &P(\\text{at least one})=0.815+0.815=1.63\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\sigma=\\sqrt9=3;\\ \\ 4=\\mu-2\\sigma,\\ 13=\\mu+\\sigma\\ \\Rightarrow\\ P=47.5\\%+34\\%=81.5\\%\\\\ &P(\\text{at least one})=1-(1-0.815)^{2}=1-0.185^{2}=0.966\\approx0.97\\end{aligned}\\)",
           "hint": "Variance \\(=\\sigma^{2}\\), so \\(\\sigma=\\sqrt{\\text{variance}}\\). Convert 4 and 13 to numbers of standard deviations from the mean and use the 68–95–99.7 rule. For “AT LEAST ONE” use the COMPLEMENT: \\(1-P(\\text{none})\\).",
           "steps": [
             {
@@ -13744,14 +13652,6 @@
             {
               "explain": "Two independent households: P(neither is in the range) \\(=0.185\\times0.185=0.185^{2}\\). “At least one is” is the complement.",
               "work": "\\(P(\\text{at least one})=1-0.185^{2}=1-0.0342=0.9658\\approx0.97\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B finds P(BOTH in range) instead of “at least one”; C takes \\(\\sigma=9\\) (the variance, not its root) and the wrong \\(z\\)-scores; D adds the two probabilities (a probability cannot exceed 1).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

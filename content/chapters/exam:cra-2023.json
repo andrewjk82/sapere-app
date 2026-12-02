@@ -1400,16 +1400,10 @@
         },
         {
           "id": "cra2023-q20",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "The relative level of a noise compared to a reference level is calculated by $R = 20\\log_{10}\\!\\left(\\dfrac{N}{N_0}\\right)$, where $R$ is the relative noise level in decibels (dB), $N$ is the level of a noise and $N_0$ is the maximum noise level permitted. The relative noise level at a construction site when operating machinery was found to be 8 dB higher than the maximum noise level permitted. Show that the level of noise produced by the machinery was approximately 2.5 times greater than the maximum noise level permitted.",
-          "options": [
-            "\\(-\\dfrac{N}{N_0} = 10^{0.4} \\approx 2.51 \\approx 2.5\\)",
-            "\\(\\dfrac{N}{N_0} = 10^{0.4} \\approx 2.51 \\approx 2.5\\)",
-            "\\(\\frac{1}{N_0} = 10^{0.4} \\approx 2.51 \\approx 2.5\\)",
-            "\\(\\frac{N_0}{N} = 10^{0.4} \\approx 2.51 \\approx 2.5\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\dfrac{N}{N_0} = 10^{0.4} \\approx 2.51 \\approx 2.5\\)",
           "hint": "Set $R = 8$ and solve for the ratio $\\dfrac{N}{N_0}$ by converting the logarithmic equation to index form.",
           "solution": "The correct answer is \\(\\dfrac{N}{N_0} = 10^{0.4} \\approx 2.51 \\approx 2.5\\).",
           "steps": [
@@ -1640,16 +1634,10 @@
         },
         {
           "id": "cra2023-q23a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A closed water tank in the shape of a half-cylinder with diameter $2r$ metres and length $h$ metres is made from sheet metal. The surface area of the tank is $A$ m² and the volume is $V$ m³, where $V = \\dfrac{1}{2}\\pi r^2 h$. Show that $A = \\pi r^2 + \\dfrac{2V}{\\pi}\\left(\\dfrac{2 + \\pi}{r}\\right)$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "&#8203;\\(A = \\pi r^2 + \\pi rh + 2rh\\); substituting \\(h = \\dfrac{2V}{\\pi r^2}\\) gives \\(A = \\pi r^2 + \\dfrac{2V}{\\pi}\\left(\\dfrac{2+\\pi}{r}\\right)\\)."
-          ],
-          "answer": 3,
+          "answer": "&#8203;\\(A = \\pi r^2 + \\pi rh + 2rh\\); substituting \\(h = \\dfrac{2V}{\\pi r^2}\\) gives \\(A = \\pi r^2 + \\dfrac{2V}{\\pi}\\left(\\dfrac{2+\\pi}{r}\\right)\\).",
           "hint": "The closed half-cylinder has two semicircular ends, a curved half-cylindrical surface, and a flat rectangular top. Express $h$ in terms of $V$ and substitute.",
           "solution": "The correct answer is \\(A = \\pi r^2 + \\pi rh + 2rh\\); substituting \\(h = \\dfrac{2V}{\\pi r^2}\\) gives \\(A = \\pi r^2 + \\dfrac{2V}{\\pi}\\left(\\dfrac{2+\\pi}{r}\\right)\\)..",
           "steps": [
@@ -2665,7 +2653,7 @@
         },
         {
           "id": "cra2023-q29b",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Show that the $x$-coordinates of the points of intersection of $y = 2\\cos x$ and $y = \\cot x$ are the solutions of the equation $\\cos x\\,(2\\sin x - 1) = 0$ for $0 \\leq x \\leq 2\\pi$, then solve this equation.",
           "figure": {
@@ -2684,13 +2672,7 @@
               "script": "board.suspendUpdate();\nboard.create('arrow', [[-0.4,0],[6.8,0]], {strokeColor:'black'});\nboard.create('arrow', [[0,-2.6],[0,2.6]], {strokeColor:'black'});\nvar PI=Math.PI;\nboard.create('functiongraph', [function(x){ return 2*Math.cos(x); }, 0, 2*PI], {strokeColor:'#1d4ed8',strokeWidth:2});\nvar cot=function(x){ return Math.cos(x)/Math.sin(x); };\nboard.create('functiongraph', [cot, 0.12, PI-0.05], {strokeColor:'#15803d',strokeWidth:2});\nboard.create('functiongraph', [cot, PI+0.05, 2*PI-0.12], {strokeColor:'#15803d',strokeWidth:2});\nvar marks=[[PI/2,'π/2'],[PI,'π'],[3*PI/2,'3π/2'],[2*PI,'2π']];\nfor(var i=0;i<marks.length;i++){ board.create('text',[marks[i][0]-0.12,-0.35,marks[i][1]],{fontSize:11}); }\nboard.create('text', [2.0, 2.3, 'y = 2cos x'], {fontSize:12, strokeColor:'#1d4ed8'});\nboard.create('text', [3.4, 2.3, 'y = cot x'], {fontSize:12, strokeColor:'#15803d'});\nboard.create('text', [0.22, 2.4, 'y'], {fontSize:13});\nboard.create('text', [6.6, 0.35, 'x'], {fontSize:13});\nboard.unsuspendUpdate();"
             }
           },
-          "options": [
-            "\\(x = \\dfrac{\\pi}{6}, \\dfrac{5\\pi}{6}\\)",
-            "\\(x = \\dfrac{\\pi}{2}, \\dfrac{3\\pi}{2}\\)",
-            "\\(x = \\dfrac{\\pi}{6}, \\dfrac{\\pi}{2}, \\dfrac{5\\pi}{6}, \\dfrac{3\\pi}{2}\\)",
-            "\\(x = \\dfrac{\\pi}{3}, \\dfrac{\\pi}{2}, \\dfrac{2\\pi}{3}, \\dfrac{3\\pi}{2}\\)"
-          ],
-          "answer": 2,
+          "answer": "\\(x = \\dfrac{\\pi}{6}, \\dfrac{\\pi}{2}, \\dfrac{5\\pi}{6}, \\dfrac{3\\pi}{2}\\)",
           "hint": "Set $2\\cos x = \\dfrac{\\cos x}{\\sin x}$, multiply both sides by $\\sin x$, and factor — the factored equation has TWO factors, each giving its own set of solutions, both of which belong in the final answer.",
           "solution": "The correct answer is \\(x = \\dfrac{\\pi}{6}, \\dfrac{\\pi}{2}, \\dfrac{5\\pi}{6}, \\dfrac{3\\pi}{2}\\).",
           "steps": [
@@ -2844,16 +2826,10 @@
         },
         {
           "id": "cra2023-q30a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The time taken, $t$ minutes, for a machine to produce car parts is modelled by a continuous random variable with pdf $f(t) = k(t-1)^2$ for $1 \\leq t \\leq 2$, $f(t) = k\\left(2 - \\dfrac{t}{2}\\right)$ for $2 \\leq t \\leq 4$, and $f(t) = 0$ otherwise. Show that the value of $k$ is $\\dfrac{3}{4}$.",
-          "options": [
-            "\\(k = \\dfrac{3}{4}\\)",
-            "\\(k = \\dfrac{1}{2}\\)",
-            "\\(k = \\dfrac{2}{3}\\)",
-            "\\(k = \\dfrac{4}{5}\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(k = \\dfrac{4}{5}\\)",
           "hint": "The total probability must equal 1: integrate both pieces and add.",
           "solution": "The correct answer is \\(\\dfrac{k}{3} + k = \\dfrac{4k}{3} = 1\\) gives \\(k = \\dfrac{3}{4}\\)..",
           "steps": [
@@ -4133,16 +4109,10 @@
         },
         {
           "id": "cra2023s-q20",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "The relative level of a noise compared to a reference level is calculated by $R = 20\\log_{10}\\!\\left(\\dfrac{N}{N_0}\\right)$, where $R$ is the relative noise level in decibels (dB), $N$ is the level of a noise and $N_0$ is the maximum noise level permitted. The relative noise level at a music festival was found to be 12 dB higher than the maximum noise level permitted. Show that the level of noise produced was approximately 4 times greater than the maximum noise level permitted.",
-          "options": [
-            "\\(-\\dfrac{N}{N_0} = 10^{0.6} \\approx 3.98 \\approx 4\\)",
-            "\\(\\dfrac{N}{N_0} = 10^{0.6} \\approx 3.98 \\approx 4\\)",
-            "\\(\\frac{1}{N_0} = 10^{0.6} \\approx 3.98 \\approx 4\\)",
-            "\\(\\frac{N_0}{N} = 10^{0.6} \\approx 3.98 \\approx 4\\)"
-          ],
-          "answer": 1,
+          "answer": "\\(\\dfrac{N}{N_0} = 10^{0.6} \\approx 3.98 \\approx 4\\)",
           "hint": "Set $R = 12$ and solve for the ratio $\\dfrac{N}{N_0}$ by converting to index form.",
           "solution": "The correct answer is \\(\\dfrac{N}{N_0} = 10^{0.6} \\approx 3.98 \\approx 4\\).",
           "steps": [
@@ -4356,16 +4326,10 @@
         },
         {
           "id": "cra2023s-q23a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A closed cylindrical water tank with radius $r$ metres and height $h$ metres is to be made from sheet metal. The surface area of the tank is $A$ m² and the volume is $V$ m³, where $V = \\pi r^2 h$. Show that $A = 2\\pi r^2 + \\dfrac{2V}{r}$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "&#8203;\\(A = 2\\pi r^2 + 2\\pi rh\\); substituting \\(h = \\dfrac{V}{\\pi r^2}\\) gives \\(A = 2\\pi r^2 + \\dfrac{2V}{r}\\)."
-          ],
-          "answer": 3,
+          "answer": "&#8203;\\(A = 2\\pi r^2 + 2\\pi rh\\); substituting \\(h = \\dfrac{V}{\\pi r^2}\\) gives \\(A = 2\\pi r^2 + \\dfrac{2V}{r}\\).",
           "hint": "The closed cylinder has two circular ends and a curved surface. Express $h$ in terms of $V$ and substitute.",
           "solution": "The correct answer is \\(A = 2\\pi r^2 + 2\\pi rh\\); substituting \\(h = \\dfrac{V}{\\pi r^2}\\) gives \\(A = 2\\pi r^2 + \\dfrac{2V}{r}\\)..",
           "steps": [
@@ -5317,7 +5281,7 @@
         },
         {
           "id": "cra2023s-q29b",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Show that the $x$-coordinates of the points of intersection of $y = 2\\sin x$ and $y = \\tan x$ are the solutions of the equation $\\sin x\\,(2\\cos x - 1) = 0$ for $0 \\leq x \\leq 2\\pi$, then solve this equation.",
           "figure": {
@@ -5336,13 +5300,7 @@
               "script": "board.suspendUpdate();\nboard.create('arrow', [[-0.4,0],[6.8,0]], {strokeColor:'black'});\nboard.create('arrow', [[0,-2.8],[0,2.8]], {strokeColor:'black'});\nvar PI=Math.PI;\nboard.create('functiongraph', [function(x){ return 2*Math.sin(x); }, 0, 2*PI], {strokeColor:'#1d4ed8',strokeWidth:2});\nvar tan=function(x){ return Math.tan(x); };\nboard.create('functiongraph', [tan, 0, PI/2-0.08], {strokeColor:'#15803d',strokeWidth:2});\nboard.create('functiongraph', [tan, PI/2+0.08, 3*PI/2-0.08], {strokeColor:'#15803d',strokeWidth:2});\nboard.create('functiongraph', [tan, 3*PI/2+0.08, 2*PI], {strokeColor:'#15803d',strokeWidth:2});\nvar marks=[[PI/2,'π/2'],[PI,'π'],[3*PI/2,'3π/2'],[2*PI,'2π']];\nfor(var i=0;i<marks.length;i++){ board.create('text',[marks[i][0]-0.12,-0.4,marks[i][1]],{fontSize:11}); }\nboard.create('text', [1.7, 2.5, 'y = 2sin x'], {fontSize:12, strokeColor:'#1d4ed8'});\nboard.create('text', [3.4, 2.5, 'y = tan x'], {fontSize:12, strokeColor:'#15803d'});\nboard.create('text', [0.22, 2.6, 'y'], {fontSize:13});\nboard.create('text', [6.6, 0.4, 'x'], {fontSize:13});\nboard.unsuspendUpdate();"
             }
           },
-          "options": [
-            "\\(x = \\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)",
-            "\\(x = 0,\\ \\pi,\\ 2\\pi\\)",
-            "\\(x = 0,\\ \\dfrac{\\pi}{3},\\ \\pi,\\ \\dfrac{5\\pi}{3},\\ 2\\pi\\)",
-            "\\(x = \\dfrac{\\pi}{6},\\ \\pi,\\ \\dfrac{11\\pi}{6}\\)"
-          ],
-          "answer": 2,
+          "answer": "\\(x = 0,\\ \\dfrac{\\pi}{3},\\ \\pi,\\ \\dfrac{5\\pi}{3},\\ 2\\pi\\)",
           "hint": "Set $2\\sin x = \\dfrac{\\sin x}{\\cos x}$, multiply by $\\cos x$, and factor — the factored equation has TWO factors, each giving its own set of solutions, both of which belong in the final answer.",
           "solution": "The correct answer is \\(x = 0, \\dfrac{\\pi}{3}, \\pi, \\dfrac{5\\pi}{3}, 2\\pi\\).",
           "steps": [
@@ -5455,16 +5413,10 @@
         },
         {
           "id": "cra2023s-q30a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The time taken, $t$ minutes, for a machine to package boxes is modelled by a continuous random variable with pdf $f(t) = k(t-2)^2$ for $2 \\leq t \\leq 3$, $f(t) = k\\left(\\dfrac{5}{2} - \\dfrac{t}{2}\\right)$ for $3 \\leq t \\leq 5$, and $f(t) = 0$ otherwise. Show that the value of $k$ is $\\dfrac{3}{4}$.",
-          "options": [
-            "\\(k = \\dfrac{2}{3}\\)",
-            "\\(k = \\dfrac{3}{4}\\)",
-            "\\(k = \\dfrac{1}{2}\\)",
-            "\\(k = \\dfrac{4}{5}\\)"
-          ],
-          "answer": 3,
+          "answer": "\\(k = \\dfrac{4}{5}\\)",
           "hint": "The total probability must equal 1: integrate both pieces and add.",
           "solution": "The correct answer is \\(\\dfrac{k}{3} + k = \\dfrac{4k}{3} = 1\\) gives \\(k = \\dfrac{3}{4}\\)..",
           "steps": [

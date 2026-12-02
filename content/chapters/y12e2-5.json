@@ -279,16 +279,10 @@
         },
         {
           "id": "hornsby2021e2-q16b1",
-          "type": "mc",
+          "type": "review",
           "stem": "Let \\(t=\\tan\\dfrac{x}{2}\\). Show that \\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^{2}}\\)",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&t=\\tan\\dfrac{x}{2}\\Rightarrow x=2\\tan^{-1}t\\\\ &\\dfrac{dx}{dt}=2\\cdot\\dfrac{1}{1+t^{2}}=\\dfrac{2}{1+t^{2}}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&t=\\tan\\dfrac{x}{2}\\Rightarrow x=\\tan^{-1}\\dfrac{t}{2}\\\\ &\\dfrac{dx}{dt}=\\dfrac{1}{1+t^{2}}\\cdot\\dfrac{1}{2}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{dt}{dx}=\\sec^{2}\\dfrac{x}{2}=1+t^{2}\\\\ &\\dfrac{dx}{dt}=\\dfrac{1}{1+t^{2}}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&x=2\\tan^{-1}t\\\\ &\\dfrac{dx}{dt}=2\\ln(1+t^{2})\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&t=\\tan\\dfrac{x}{2}\\Rightarrow x=2\\tan^{-1}t\\\\ &\\dfrac{dx}{dt}=2\\cdot\\dfrac{1}{1+t^{2}}=\\dfrac{2}{1+t^{2}}\\end{aligned}\\)",
           "hint": "Make \\(x\\) the subject first: \\(x=2\\tan^{-1}t\\). Then differentiate using \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\).",
           "steps": [
             {
@@ -301,10 +295,6 @@
             },
             {
               "explain": "(Alternatively \\(\\dfrac{dt}{dx}=\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}=\\dfrac{1}{2}(1+t^{2})\\), then flip.) Why not the others: B puts the 2 under \\(t\\); C forgets the factor 2 from \\(\\dfrac{1}{2}\\sec^{2}\\dfrac{x}{2}\\); D integrates instead of using the inverse-tan derivative.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

@@ -11923,16 +11923,10 @@
           "parts": [
             {
               "id": "y11a-3-excel-linear-q48i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that the equation of the line \\(AD\\) is \\(y=2x-12\\).",
-              "options": [
-                "\\(y=2x-12\\)",
-                "\\(y=\\dfrac12x-3\\)",
-                "\\(y=-2x+12\\)",
-                "\\(y=2x+12\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(y=2x-12\\)",
               "hint": "Find the gradient of BC. AD is parallel, so it has the same gradient and passes through A.",
               "steps": [
                 {
@@ -12753,16 +12747,10 @@
             },
             {
               "id": "y11a-4-excel-further-q6ii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the equation of line AC is \\(3x+y-6=0\\).",
-              "options": [
-                "\\(3x+y-6=0\\)",
-                "\\(3x-y-6=0\\)",
-                "\\(x+3y-6=0\\)",
-                "\\(3x+y+6=0\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(3x+y-6=0\\)",
               "hint": "Use A(4,−6) and C(0,6) to find the gradient, then form the line equation.",
               "steps": [
                 {
@@ -12796,16 +12784,10 @@
             },
             {
               "id": "y11a-4-excel-further-q6iii",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that line BC is perpendicular to line AC.",
-              "options": [
-                "Their gradients are \\(\\dfrac13\\) and \\(-3\\), whose product is \\(-1\\).",
-                "Their gradients are both \\(-3\\).",
-                "They share point C, so they are perpendicular.",
-                "Their gradients multiply to 1."
-              ],
-              "answer": 0,
+              "answer": "Their gradients are \\(\\dfrac13\\) and \\(-3\\), whose product is \\(-1\\).",
               "hint": "Calculate both gradients. Perpendicular non-vertical lines have gradients whose product is −1.",
               "steps": [
                 {
@@ -13126,16 +13108,10 @@
           "parts": [
             {
               "id": "y11a-4-excel-further-q41a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the gradient of \\(PQ\\) is \\(-\\dfrac12\\).",
-              "options": [
-                "\\(-\\dfrac12\\)",
-                "\\(\\dfrac12\\)",
-                "\\(-2\\)",
-                "\\(2\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(-\\dfrac12\\)",
               "hint": "Use rise over run with P(0,2) and Q(4,0).",
               "steps": [
                 {
@@ -13258,16 +13234,10 @@
             },
             {
               "id": "y11a-4-excel-further-q41d",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that \\(N\\) has coordinates \\((0,-3)\\).",
-              "options": [
-                "\\((0,-3)\\)",
-                "\\((0,3)\\)",
-                "\\((-3,0)\\)",
-                "\\((3,0)\\)"
-              ],
-              "answer": 0,
+              "answer": "\\((0,-3)\\)",
               "hint": "N lies on the y-axis, so set x=0 in the equation of MN.",
               "steps": [
                 {
@@ -13596,16 +13566,10 @@
             },
             {
               "id": "y11a-4-excel-further-q44b",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the point \\((16,15)\\) lies on line \\(l\\).",
-              "options": [
-                "It does, because substituting x=16 gives y=15.",
-                "It does not, because y=12.",
-                "It does, because 16+15=31.",
-                "It does not, because x must be negative."
-              ],
-              "answer": 0,
+              "answer": "It does, because substituting x=16 gives y=15.",
               "hint": "Substitute x=16 into the equation for l and compare the resulting y with 15.",
               "steps": [
                 {
@@ -13778,16 +13742,10 @@
             },
             {
               "id": "y11a-4-excel-further-q44f",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "Show that \\(\\angle NPL\\) is a right angle.",
-              "options": [
-                "The gradients of PN and PL multiply to −1.",
-                "The gradients of PN and PL are equal.",
-                "PN is horizontal and PL is vertical.",
-                "PN and PL have equal lengths."
-              ],
-              "answer": 0,
+              "answer": "The gradients of PN and PL multiply to −1.",
               "hint": "Find the gradients of PN and PL. Perpendicular lines have gradient product −1.",
               "steps": [
                 {

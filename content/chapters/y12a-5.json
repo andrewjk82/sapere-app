@@ -15873,16 +15873,10 @@
           "parts": [
             {
               "id": "y12a-5j-q1a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
-              "stem": "Show that \\(\\displaystyle\\int_{1}^{e}\\dfrac{1}{x}\\,dx = 1\\). Which evaluation is correct?",
-              "options": [
-                "\\([\\ln x]_{1}^{e} = \\ln e - \\ln 1 = 1\\)",
-                "\\([\\ln x]_{1}^{e} = e - 1\\)",
-                "\\([\\ln x]_{1}^{e} = \\ln e = e\\)",
-                "\\([x]_{1}^{e} = e - 1\\)"
-              ],
-              "answer": 0,
+              "stem": "Show that \\(\\displaystyle\\int_{1}^{e}\\dfrac{1}{x}\\,dx = 1\\).",
+              "answer": "\\([\\ln x]_{1}^{e} = \\ln e - \\ln 1 = 1\\)",
               "hint": "Area under \\(y=\\dfrac{1}{x}\\) uses \\(\\int\\dfrac{1}{x}\\,dx=\\ln|x|+C\\).",
               "solution": "\\(\\int_{1}^{e}\\dfrac{1}{x}\\,dx=[\\ln x]_{1}^{e}=\\ln e-\\ln 1=1\\).",
               "steps": [

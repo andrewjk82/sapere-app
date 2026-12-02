@@ -272,16 +272,10 @@
         },
         {
           "id": "aqUp4z7zrA7LOdkgRkF9",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "Show that the triangle $\\Delta XYZ$ with vertices $X(2, -2)$, $Y(6, 4)$ and $Z(0, 8)$ is a right-angled isosceles triangle.",
-          "options": [
-            "Yes, because $XY = YZ = \\sqrt{52}$ and $XY^2 + YZ^2 = XZ^2$ ($52 + 52 = 104$)",
-            "No, because $XY^2 + YZ^2 \\neq XZ^2$",
-            "Yes, but it is scalene, not isosceles.",
-            "Yes, because all sides are equilateral."
-          ],
-          "answer": 0,
+          "answer": "Yes, because $XY = YZ = \\sqrt{52}$ and $XY^2 + YZ^2 = XZ^2$ ($52 + 52 = 104$)",
           "solution": "### Step-by-Step Solution\n\n**Step 1:** Compute the three side lengths of \\(\\Delta XYZ\\) with \\(X(2,-2)\\), \\(Y(6,4)\\), \\(Z(0,8)\\).\n\\(XY = \\sqrt{52},\\; YZ = \\sqrt{52},\\; XZ = \\sqrt{104}\\)\n\n**Step 2:** Two equal sides show the triangle is isosceles with apex \\(Y\\).\n\\(XY = YZ = \\sqrt{52}\\)\n\n**Step 3:** Check Pythagoras with the equal sides as the legs.\n\\(XY^2 + YZ^2 = 52 + 52 = 104 = XZ^2\\)\n\n**Step 4:** Pythagoras holds, so the angle at \\(Y\\) is \\(90^\\circ\\). The triangle is right-angled isosceles.\nYes, because \\(XY = YZ = \\sqrt{52}\\) and \\(XY^2 + YZ^2 = XZ^2\\)",
           "steps": [
             {
@@ -1413,16 +1407,10 @@
         },
         {
           "id": "T7xvfMqwKZDjgYDUv8oT",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
           "stem": "Show that the triangle $\\Delta ABC$ with vertices $A(0, 0)$, $B(18, 24)$ and $C(50, 0)$ is right-angled.",
-          "options": [
-            "Yes, because $AB^2 + BC^2 = AC^2$ ($30^2 + 40^2 = 50^2$)",
-            "No, because $AB^2 + BC^2 \\neq AC^2$",
-            "Yes, because $AB = BC$",
-            "Yes, because angle $A$ is $90^\\circ$"
-          ],
-          "answer": 0,
+          "answer": "Yes, because $AB^2 + BC^2 = AC^2$ ($30^2 + 40^2 = 50^2$)",
           "solution": "### Step-by-Step Solution\n\n**Step 1:** From the side lengths (or by distance): \\(AB = 30\\), \\(BC = 40\\), \\(AC = 50\\).\n\\(AB = 30,\\; BC = 40,\\; AC = 50\\)\n\n**Step 2:** To test for a right angle, check Pythagoras: the square of the longest side should equal the sum of the squares of the other two.\nLongest side is \\(AC = 50\\)\n\n**Step 3:** Compute both sides of the Pythagorean relation.\n\\(AB^2 + BC^2 = 30^2 + 40^2 = 900 + 1600 = 2500 = 50^2 = AC^2\\)\n\n**Step 4:** Since equality holds, \\(\\Delta ABC\\) is right-angled at \\(B\\).\nYes, because \\(AB^2 + BC^2 = AC^2\\)",
           "steps": [
             {
@@ -4017,16 +4005,10 @@
         },
         {
           "id": "kambala2020p-q13",
-          "type": "mc",
+          "type": "review",
           "stem": "\\(A(-2,1)\\), \\(B(2,-1)\\) and \\(C(4,3)\\) are the vertices of a triangle. Show that \\(AB\\perp BC\\) .",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&m_{AB}=\\dfrac{-1-1}{2-(-2)}=-\\dfrac{1}{2},\\quad m_{BC}=\\dfrac{3-(-1)}{4-2}=2\\\\ &m_{AB}\\times m_{BC}=-1\\ \\Rightarrow\\ AB\\perp BC\\end{aligned}\\)",
-            "\\(\\begin{aligned}&m_{AB}=-\\dfrac{1}{2},\\quad m_{BC}=\\dfrac{1}{2}\\\\ &m_{AB}\\times m_{BC}=-\\dfrac{1}{4}\\ne-1\\end{aligned}\\)",
-            "\\(\\begin{aligned}&m_{AB}=2,\\quad m_{BC}=\\dfrac{1}{2}\\\\ &m_{AB}\\times m_{BC}=1\\ne-1\\end{aligned}\\)",
-            "\\(\\begin{aligned}&m_{AB}=-2,\\quad m_{BC}=2\\\\ &m_{AB}\\times m_{BC}=-4\\ne-1\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&m_{AB}=\\dfrac{-1-1}{2-(-2)}=-\\dfrac{1}{2},\\quad m_{BC}=\\dfrac{3-(-1)}{4-2}=2\\\\ &m_{AB}\\times m_{BC}=-1\\ \\Rightarrow\\ AB\\perp BC\\end{aligned}\\)",
           "hint": "Two lines are PERPENDICULAR when the PRODUCT of their gradients is \\(-1\\): \\(m_{1}m_{2}=-1\\). Use \\(m=\\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\\) for each side (rise over run, subtracting in the same order on top and bottom).",
           "steps": [
             {
@@ -4047,14 +4029,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" height=\"auto\" style=\"max-width:340px;display:block;margin:0 auto\"><line x1=\"30.7\" y1=\"225.0\" x2=\"30.7\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"225.0\" x2=\"65.1\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"99.5\" y1=\"225.0\" x2=\"99.5\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"133.9\" y1=\"225.0\" x2=\"133.9\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"168.3\" y1=\"225.0\" x2=\"168.3\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"202.7\" y1=\"225.0\" x2=\"202.7\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"237.1\" y1=\"225.0\" x2=\"237.1\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"271.5\" y1=\"225.0\" x2=\"271.5\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"305.9\" y1=\"225.0\" x2=\"305.9\" y2=\"25.0\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.8\" y1=\"205.6\" x2=\"316.2\" y2=\"205.6\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.8\" y1=\"173.4\" x2=\"316.2\" y2=\"173.4\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.8\" y1=\"141.1\" x2=\"316.2\" y2=\"141.1\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.8\" y1=\"108.9\" x2=\"316.2\" y2=\"108.9\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.8\" y1=\"76.6\" x2=\"316.2\" y2=\"76.6\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"23.8\" y1=\"44.4\" x2=\"316.2\" y2=\"44.4\" stroke=\"#eef2f7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"6.0\" y1=\"141.1\" x2=\"334.0\" y2=\"141.1\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"133.9\" y1=\"244.0\" x2=\"133.9\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"141.1\" x2=\"327.1\" y2=\"137.1\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"334.0\" y1=\"141.1\" x2=\"327.1\" y2=\"145.1\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"133.9\" y1=\"6.0\" x2=\"129.9\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"133.9\" y1=\"6.0\" x2=\"137.9\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"156.1\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"142.9\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><line x1=\"65.1\" y1=\"138.1\" x2=\"65.1\" y2=\"144.1\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"65.1\" y=\"155.1\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"202.7\" y1=\"138.1\" x2=\"202.7\" y2=\"144.1\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"202.7\" y=\"155.1\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"271.5\" y1=\"138.1\" x2=\"271.5\" y2=\"144.1\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"271.5\" y=\"155.1\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"130.9\" y1=\"173.4\" x2=\"136.9\" y2=\"173.4\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"126.9\" y=\"177.4\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"130.9\" y1=\"108.9\" x2=\"136.9\" y2=\"108.9\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"126.9\" y=\"112.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"130.9\" y1=\"76.6\" x2=\"136.9\" y2=\"76.6\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"126.9\" y=\"80.6\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"130.9\" y1=\"44.4\" x2=\"136.9\" y2=\"44.4\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"126.9\" y=\"48.4\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"65.1\" y1=\"108.9\" x2=\"202.7\" y2=\"173.4\" stroke=\"#d97706\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"202.7\" y1=\"173.4\" x2=\"271.5\" y2=\"44.4\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polyline points=\"190.9,167.9 197.0,156.4 208.8,161.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"65.1\" cy=\"108.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"57.1\" y=\"100.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A(−2, 1)</text><circle cx=\"202.7\" cy=\"173.4\" r=\"5\" fill=\"#dc2626\"/><text x=\"210.7\" y=\"190.4\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">B(2, −1)</text><circle cx=\"271.5\" cy=\"44.4\" r=\"5\" fill=\"#dc2626\"/><text x=\"279.5\" y=\"36.4\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">C(4, 3)</text><text x=\"34.1\" y=\"192.7\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">m(AB) = −</text><text x=\"98.8\" y=\"188.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"92.7\" y1=\"192.7\" x2=\"104.9\" y2=\"192.7\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"98.8\" y=\"202.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"252.2\" y=\"112.1\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">m(BC) = 2</text></svg>"
               }
-            },
-            {
-              "explain": "Why not the others: B and C and D contain gradient errors (wrong sign or inverted fraction), so their products are not \\(-1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9862,16 +9836,10 @@
           "parts": [
             {
               "id": "y11a-3-excel-linear-q28i",
-              "type": "mc",
+              "type": "review",
               "difficulty": "easy",
               "stem": "Show that the equation of the line \\(\\ell_1\\) is \\(y=3x-10\\).",
-              "options": [
-                "\\(y=3x-10\\)",
-                "\\(y=-3x+10\\)",
-                "\\(y=\\dfrac13x-10\\)",
-                "\\(y=3x+10\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(y=3x-10\\)",
               "hint": "The diagonals of a rhombus are perpendicular. Since \\(\\ell_2\\) has gradient \\(-1/3\\), find the perpendicular gradient and use A(7,11).",
               "steps": [
                 {

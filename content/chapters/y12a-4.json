@@ -10805,16 +10805,10 @@
         },
         {
           "id": "y12a-5c-q14c",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "Consider the curve \\( y = x e^{2x} \\).\n\nShow that there is one stationary point, and determine its nature.",
-          "options": [
-            "&#8203;\\((-\\dfrac{1}{2},-\\dfrac{1}{2e})\\), local minimum",
-            "&#8203;\\((-\\dfrac{1}{2},-\\dfrac{1}{2e})\\), local maximum",
-            "&#8203;\\((0,0)\\), local minimum",
-            "&#8203;\\((-1,-e^{-2})\\), local minimum"
-          ],
-          "answer": 0,
+          "answer": "&#8203;\\((-\\dfrac{1}{2},-\\dfrac{1}{2e})\\), local minimum",
           "hint": "Solve \\(y'=0\\); use \\(y''\\) test.",
           "solution": "2x+1=0 ⇒ x=-1/2, y=-1/(2e). y''(-1/2)>0 ⇒ local min.",
           "steps": [

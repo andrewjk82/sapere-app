@@ -561,19 +561,13 @@
         },
         {
           "id": "fortst2020-e1-q14ci",
-          "type": "mc",
-          "stem": "Sienna intends to row her boat from the south bank of a river to meet with her friends on the north bank. The river is 100 metres wide. Sienna's rowing speed is 5 metres per second when the water is still. The river is flowing east at a rate of 4 metres per second. Sienna's boat is also being impacted by a wind blowing from the south-west, which pushed the boat at 8 metres per second. She starts rowing across the river by steering the boat such that it is perpendicular to the south bank. Show that the velocity of Sienna's boat can be expressed as the component vector \\((4+4\\sqrt{2})\\underset{\\sim}{i}+(5+4\\sqrt{2})\\underset{\\sim}{j}\\). Which vector gives the contribution of the wind?",
+          "type": "review",
+          "stem": "Sienna intends to row her boat from the south bank of a river to meet with her friends on the north bank. The river is 100 metres wide. Sienna's rowing speed is 5 metres per second when the water is still. The river is flowing east at a rate of 4 metres per second. Sienna's boat is also being impacted by a wind blowing from the south-west, which pushed the boat at 8 metres per second. She starts rowing across the river by steering the boat such that it is perpendicular to the south bank. Show that the velocity of Sienna's boat can be expressed as the component vector \\((4+4\\sqrt{2})\\underset{\\sim}{i}+(5+4\\sqrt{2})\\underset{\\sim}{j}\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><rect x=\"20\" y=\"62\" width=\"320\" height=\"130\" fill=\"#dbeafe\" fill-opacity=\"0.6\"/><line x1=\"20.0\" y1=\"62.0\" x2=\"340.0\" y2=\"62.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"192.0\" x2=\"340.0\" y2=\"192.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">North bank</text><text x=\"80.0\" y=\"212.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">South bank</text><line x1=\"30.0\" y1=\"62.0\" x2=\"30.0\" y2=\"192.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"62.0\" x2=\"26.0\" y2=\"68.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"62.0\" x2=\"34.0\" y2=\"68.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"192.0\" x2=\"34.0\" y2=\"185.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"192.0\" x2=\"26.0\" y2=\"185.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">100 m</text><circle cx=\"160\" cy=\"192\" r=\"5.5\" fill=\"#1e293b\"/><text x=\"160.0\" y=\"216.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Boat starts here</text><line x1=\"160.0\" y1=\"192.0\" x2=\"160.0\" y2=\"112.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"112.0\" x2=\"154.5\" y2=\"121.5\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"112.0\" x2=\"165.5\" y2=\"121.5\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"148.0\" y=\"148.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">rowing 5 m/s</text><line x1=\"230.0\" y1=\"84.0\" x2=\"290.0\" y2=\"84.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"84.0\" x2=\"280.5\" y2=\"78.5\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"84.0\" x2=\"280.5\" y2=\"89.5\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"74.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">flow 4 m/s</text><line x1=\"204.0\" y1=\"162.0\" x2=\"246.4\" y2=\"119.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"246.4\" y1=\"119.6\" x2=\"235.8\" y2=\"122.4\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"246.4\" y1=\"119.6\" x2=\"243.6\" y2=\"130.2\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"256.4\" y=\"113.6\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">wind 8 m/s</text><line x1=\"372.0\" y1=\"60.0\" x2=\"372.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"372.0\" y1=\"60.0\" x2=\"368.0\" y2=\"66.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"372.0\" y1=\"60.0\" x2=\"376.0\" y2=\"66.9\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"372.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">N</text><line x1=\"352.0\" y1=\"80.0\" x2=\"392.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"400.0\" y=\"84.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">E</text><text x=\"344.0\" y=\"84.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">W</text><text x=\"372.0\" y=\"116.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">S</text></svg>"
           },
-          "options": [
-            "\\(\\left(8\\cos 45^{\\circ}\\right)\\underset{\\sim}{i}+\\left(8\\sin 45^{\\circ}\\right)\\underset{\\sim}{j}=4\\sqrt{2}\\,\\underset{\\sim}{i}+4\\sqrt{2}\\,\\underset{\\sim}{j}\\)",
-            "\\(-4\\sqrt{2}\\,\\underset{\\sim}{i}-4\\sqrt{2}\\,\\underset{\\sim}{j}\\)",
-            "\\(8\\,\\underset{\\sim}{i}+8\\,\\underset{\\sim}{j}\\)",
-            "\\(4\\sqrt{2}\\,\\underset{\\sim}{i}-4\\sqrt{2}\\,\\underset{\\sim}{j}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\left(8\\cos 45^{\\circ}\\right)\\underset{\\sim}{i}+\\left(8\\sin 45^{\\circ}\\right)\\underset{\\sim}{j}=4\\sqrt{2}\\,\\underset{\\sim}{i}+4\\sqrt{2}\\,\\underset{\\sim}{j}\\)",
           "hint": "Take \\(i\\) = east and \\(j\\) = north. A wind blowing FROM the south-west pushes the boat TOWARDS the north-east, at \\(45^{\\circ}\\) to both axes.",
           "steps": [
             {
@@ -597,10 +591,6 @@
             },
             {
               "explain": "Option B is the wind blowing TOWARDS the south-west (wrong direction); C forgets to resolve at \\(45^{\\circ}\\); D points south-east.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1495,16 +1485,10 @@
         },
         {
           "id": "fortst2020-e1-q13ci",
-          "type": "mc",
-          "stem": "A golf ball is hit at a velocity of \\(55\\ \\text{m s}^{-1}\\) at an angle \\(\\theta\\) to the horizontal, with an acceleration due to gravity of \\(9.8\\ \\text{m s}^{-2}\\) being applied to the ball. The position vector \\(\\underset{\\sim}{s}(t)\\), from the starting point, of the ball after \\(t\\) seconds is given by \\(\\underset{\\sim}{s}=55t\\cos\\theta\\,\\underset{\\sim}{i}+\\left(55t\\sin\\theta-4.9t^{2}\\right)\\underset{\\sim}{j}\\). Show that the ball travels \\(\\dfrac{3025\\sin 2\\theta}{9.8}\\) metres before hitting the ground. Which of the following is the time of flight \\(t>0\\) used in the working?",
+          "type": "review",
+          "stem": "A golf ball is hit at a velocity of \\(55\\ \\text{m s}^{-1}\\) at an angle \\(\\theta\\) to the horizontal, with an acceleration due to gravity of \\(9.8\\ \\text{m s}^{-2}\\) being applied to the ball. The position vector \\(\\underset{\\sim}{s}(t)\\), from the starting point, of the ball after \\(t\\) seconds is given by \\(\\underset{\\sim}{s}=55t\\cos\\theta\\,\\underset{\\sim}{i}+\\left(55t\\sin\\theta-4.9t^{2}\\right)\\underset{\\sim}{j}\\). Show that the ball travels \\(\\dfrac{3025\\sin 2\\theta}{9.8}\\) metres before hitting the ground.",
           "difficulty": "medium",
-          "options": [
-            "\\(t=\\dfrac{55\\sin\\theta}{4.9}\\)",
-            "\\(t=\\dfrac{55\\cos\\theta}{4.9}\\)",
-            "\\(t=\\dfrac{55\\sin\\theta}{9.8}\\)",
-            "\\(t=\\dfrac{4.9}{55\\sin\\theta}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(t=\\dfrac{55\\sin\\theta}{4.9}\\)",
           "hint": "The ball hits the ground when the vertical component is zero: \\(55t\\sin\\theta-4.9t^{2}=0\\). Factorise and ignore \\(t=0\\).",
           "steps": [
             {
@@ -1529,10 +1513,6 @@
             },
             {
               "explain": "Option B would use the horizontal speed; C forgets that the coefficient of \\(t^{2}\\) is already \\(4.9\\) (not \\(9.8\\)); D is upside-down.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -2195,16 +2175,10 @@
         },
         {
           "id": "gosford2020-e1-q12d4",
-          "type": "mc",
+          "type": "review",
           "stem": "A particle is projected across horizontal ground from the origin \\(O\\) with velocity \\(\\underset{\\sim}{v}=12\\underset{\\sim}{i}+(5-10t)\\underset{\\sim}{j}\\). Show that its displacement at time \\(t\\) is \\(\\underset{\\sim}{r}=(12t)\\underset{\\sim}{i}+\\left(5t-5t^{2}\\right)\\underset{\\sim}{j}\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&x=\\int12\\,dt=12t+c_{2},\\quad y=\\int(5-10t)\\,dt=5t-5t^{2}+c_{3}\\\\ &t=0:\\ x=0,\\ y=0\\Rightarrow c_{2}=c_{3}=0\\Rightarrow\\underset{\\sim}{r}=12t\\underset{\\sim}{i}+(5t-5t^{2})\\underset{\\sim}{j}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&x=\\int12\\,dt=12t+c_{2},\\quad y=\\int(5-10t)\\,dt=5t-10t^{2}+c_{3}\\\\ &\\underset{\\sim}{r}=12t\\underset{\\sim}{i}+(5t-10t^{2})\\underset{\\sim}{j}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&x=\\dfrac{d}{dt}(12)=0,\\quad y=\\dfrac{d}{dt}(5-10t)=-10\\\\ &\\underset{\\sim}{r}=0\\underset{\\sim}{i}-10\\underset{\\sim}{j}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&x=12t,\\quad y=5t-5t^{2}+5\\\\ &\\text{(starts at }y=5\\text{, not at the origin)}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&x=\\int12\\,dt=12t+c_{2},\\quad y=\\int(5-10t)\\,dt=5t-5t^{2}+c_{3}\\\\ &t=0:\\ x=0,\\ y=0\\Rightarrow c_{2}=c_{3}=0\\Rightarrow\\underset{\\sim}{r}=12t\\underset{\\sim}{i}+(5t-5t^{2})\\underset{\\sim}{j}\\end{aligned}\\)",
           "hint": "Displacement is the INTEGRAL of velocity. Integrate each component and use \\(\\underset{\\sim}{r}(0)=\\underset{\\sim}{0}\\) (the particle starts at the origin) to find the constants.",
           "steps": [
             {
@@ -2218,14 +2192,6 @@
             {
               "explain": "Write as a vector.",
               "work": "\\(\\underset{\\sim}{r}=(12t)\\underset{\\sim}{i}+\\left(5t-5t^{2}\\right)\\underset{\\sim}{j}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B integrates \\(-10t\\) as \\(-10t^{2}\\) (it should be \\(-5t^{2}\\), dividing by the new power 2); C DIFFERENTIATES instead of integrating; D chooses \\(c_{3}=5\\) (the particle starts at the origin, so \\(c_{3}=0\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

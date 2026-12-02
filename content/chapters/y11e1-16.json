@@ -3146,16 +3146,10 @@
         },
         {
           "id": "gosford2020-e1-q14a1",
-          "type": "mc",
+          "type": "review",
           "stem": "Given that \\(t=\\tan\\dfrac{\\theta}{2}\\), then \\(\\sin\\theta=\\dfrac{2t}{1+t^{2}}\\) and \\(\\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}}\\) for any angle \\(\\theta\\). (DO NOT PROVE THIS) Show that the equation \\(7\\cos\\theta+4\\sin\\theta+5=0\\) can be written as \\(t^{2}-4t-6=0\\)",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&7\\cdot\\dfrac{1-t^{2}}{1+t^{2}}+4\\cdot\\dfrac{2t}{1+t^{2}}+5=0\\ \\Rightarrow\\ 7(1-t^{2})+8t+5(1+t^{2})=0\\\\ &12+8t-2t^{2}=0\\ \\Rightarrow\\ -2\\left(t^{2}-4t-6\\right)=0\\ \\Rightarrow\\ t^{2}-4t-6=0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&7\\cdot\\dfrac{1-t^{2}}{1+t^{2}}+4\\cdot\\dfrac{2t}{1+t^{2}}+5=0\\ \\Rightarrow\\ 7(1-t^{2})+8t+5=0\\\\ &12+8t-7t^{2}=0\\ \\Rightarrow\\ 7t^{2}-8t-12=0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&7\\cdot\\dfrac{1-t^{2}}{1+t^{2}}+4\\cdot\\dfrac{2t}{1+t^{2}}+5=0\\ \\Rightarrow\\ 7(1-t^{2})+8t+5(1+t^{2})=0\\\\ &2-t^{2}+8t=0\\ \\Rightarrow\\ t^{2}-8t-2=0\\end{aligned}\\)",
-            "\\(\\begin{aligned}&7\\cdot\\dfrac{1-t^{2}}{1+t^{2}}+4\\cdot\\dfrac{2t}{1+t^{2}}+5=0\\ \\Rightarrow\\ 7(1+t^{2})+8t+5(1-t^{2})=0\\\\ &12+8t+2t^{2}=0\\ \\Rightarrow\\ t^{2}+4t+6=0\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&7\\cdot\\dfrac{1-t^{2}}{1+t^{2}}+4\\cdot\\dfrac{2t}{1+t^{2}}+5=0\\ \\Rightarrow\\ 7(1-t^{2})+8t+5(1+t^{2})=0\\\\ &12+8t-2t^{2}=0\\ \\Rightarrow\\ -2\\left(t^{2}-4t-6\\right)=0\\ \\Rightarrow\\ t^{2}-4t-6=0\\end{aligned}\\)",
           "hint": "Substitute the \\(t\\)-formulae for \\(\\cos\\theta\\) and \\(\\sin\\theta\\), then multiply EVERY term (including the constant 5) by \\((1+t^{2})\\) to clear the denominators. Expand, collect like terms and divide by \\(-2\\).",
           "steps": [
             {
@@ -3173,14 +3167,6 @@
             {
               "explain": "Divide by \\(-2\\) and write in standard order.",
               "work": "\\(t^{2}-4t-6=0\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B does not multiply the 5 by \\((1+t^{2})\\); C makes an arithmetic slip in collecting terms; D uses \\(1+t^{2}\\) with the \\(7\\) and \\(1-t^{2}\\) with the \\(5\\) (swapped).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

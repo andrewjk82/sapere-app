@@ -4227,16 +4227,10 @@
         },
         {
           "id": "hillsgrammar-25-4u-q16b1",
-          "type": "mc",
+          "type": "review",
           "stem": "The complex number \\(w\\) lies on the unit circle with \\(\\mathrm{Arg}(w)=\\theta\\). Show that \\(\\dfrac{1+w}{1-w}=i\\cot\\dfrac{\\theta}{2}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&w=\\cos\\theta+i\\sin\\theta,\\ \\ \\dfrac{1+w}{1-w}=\\dfrac{(1+\\cos\\theta)+i\\sin\\theta}{(1-\\cos\\theta)-i\\sin\\theta}=\\dfrac{2\\cos^{2}\\dfrac\\theta2+2i\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2}{2\\sin^{2}\\dfrac\\theta2-2i\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2}\\\\ &=\\dfrac{2\\cos\\dfrac\\theta2\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)}{-2i\\sin\\dfrac\\theta2\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)}=\\dfrac{\\cos\\dfrac\\theta2}{-i\\sin\\dfrac\\theta2}=i\\cot\\dfrac\\theta2\\end{aligned}\\)",
-            "\\(\\begin{aligned}&w=\\cos\\theta+i\\sin\\theta,\\ \\ \\dfrac{1+w}{1-w}=\\dfrac{(1+\\cos\\theta)+i\\sin\\theta}{(1-\\cos\\theta)-i\\sin\\theta}\\\\ &=\\tan\\dfrac\\theta2\\ \\ \\text{(a real number)}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&w=\\cos\\theta+i\\sin\\theta,\\ \\ \\dfrac{1+w}{1-w}=\\dfrac{(1+\\cos\\theta)+i\\sin\\theta}{(1-\\cos\\theta)-i\\sin\\theta}\\\\ &=-i\\cot\\dfrac\\theta2\\end{aligned}\\)",
-            "\\(\\begin{aligned}&w=\\cos\\theta+i\\sin\\theta,\\ \\ \\dfrac{1+w}{1-w}=\\dfrac{1+\\cos\\theta+i\\sin\\theta}{1-\\cos\\theta+i\\sin\\theta}\\\\ &=i\\tan\\dfrac\\theta2\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&w=\\cos\\theta+i\\sin\\theta,\\ \\ \\dfrac{1+w}{1-w}=\\dfrac{(1+\\cos\\theta)+i\\sin\\theta}{(1-\\cos\\theta)-i\\sin\\theta}=\\dfrac{2\\cos^{2}\\dfrac\\theta2+2i\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2}{2\\sin^{2}\\dfrac\\theta2-2i\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2}\\\\ &=\\dfrac{2\\cos\\dfrac\\theta2\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)}{-2i\\sin\\dfrac\\theta2\\left(\\cos\\dfrac\\theta2+i\\sin\\dfrac\\theta2\\right)}=\\dfrac{\\cos\\dfrac\\theta2}{-i\\sin\\dfrac\\theta2}=i\\cot\\dfrac\\theta2\\end{aligned}\\)",
           "hint": "Write \\(w=\\cos\\theta+i\\sin\\theta\\) and use the HALF-ANGLE identities: \\(1+\\cos\\theta=2\\cos^{2}\\dfrac\\theta2\\), \\(1-\\cos\\theta=2\\sin^{2}\\dfrac\\theta2\\), \\(\\sin\\theta=2\\sin\\dfrac\\theta2\\cos\\dfrac\\theta2\\). Then multiply top and bottom by \\(i\\) or by a conjugate.",
           "steps": [
             {
@@ -4261,14 +4255,6 @@
             {
               "explain": "\\(\\dfrac{1}{-i}=i\\) (multiply top and bottom by \\(i\\)).",
               "work": "\\(\\dfrac{c}{-is}=i\\cdot\\dfrac{c}{s}=i\\cot\\dfrac\\theta2\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B drops the \\(i\\) (the quotient is purely IMAGINARY: the vectors \\(1+w\\) and \\(1-w\\) are at right angles, as the diagram shows); C has the wrong sign; D has \\(\\tan\\) instead of \\(\\cot\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

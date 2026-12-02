@@ -949,19 +949,13 @@
         },
         {
           "id": "abbots2023y10-d3c",
-          "type": "mc",
+          "type": "review",
           "stem": "The cross-section through the centre of a diamond cut at The Klimes Perfect Diamond Company is of the shape shown in the diagram. Region \\(A\\) is a semi-circle and region \\(B\\) is an isosceles triangle. The semi-circle has radius \\(r\\) mm and the isosceles triangle has height \\(h\\) mm, slant height \\(s\\) mm and slant angle \\(\\theta\\), as shown. The Klimes Perfect Diamond Company's secret is to make sure that the cross-sectional areas of regions \\(A\\) and \\(B\\) are equal to each other. Show that this leads to an equation that can be simplified to \\(\\tan\\theta=\\dfrac{\\pi}{2}\\).",
           "difficulty": "medium",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><path d=\"M 70 120 A 95 95 0 0 0 260 120 Z\" fill=\"#dbeafe\" fill-opacity=\".8\" stroke=\"#3b4ea8\" stroke-width=\"1.8\"/><polygon points=\"70,120 260,120 165,35\" fill=\"#fef3c7\" fill-opacity=\".8\" stroke=\"#3b4ea8\" stroke-width=\"1.8\"/><line x1=\"165.0\" y1=\"35.0\" x2=\"165.0\" y2=\"120.0\" stroke=\"#3b4ea8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"173.0\" y=\"80.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">h mm</text><line x1=\"165.0\" y1=\"134.0\" x2=\"260.0\" y2=\"134.0\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"134.0\" x2=\"253.9\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"134.0\" x2=\"253.9\" y2=\"137.5\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"134.0\" x2=\"171.1\" y2=\"137.5\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"134.0\" x2=\"171.1\" y2=\"130.5\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"212.5\" y=\"150.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">r mm</text><circle cx=\"165.0\" cy=\"120.0\" r=\"4.4\" fill=\"#dc2626\"/><path d=\"M 100 120 A 30 30 0 0 0 92.4 100.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"112.0\" y=\"110.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">θ</text><text x=\"103.5\" y=\"69.5\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">s mm</text><text x=\"162.0\" y=\"182.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"139.0\" y=\"94.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"14.0\" y=\"24.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">A = ½πr²</text><text x=\"14.0\" y=\"42.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">B = ½ · 2r · h</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&\\text{Area }B=\\dfrac{1}{2}(2r)(h)=r\\,h=r\\cdot r\\tan\\theta=r^{2}\\tan\\theta\\\\ &r^{2}\\tan\\theta=\\dfrac{\\pi r^{2}}{2}\\Rightarrow\\tan\\theta=\\dfrac{\\pi}{2}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Area }B=\\dfrac{1}{2}(r)(h)=\\dfrac{r^{2}\\tan\\theta}{2}\\\\ &\\dfrac{r^{2}\\tan\\theta}{2}=\\dfrac{\\pi r^{2}}{2}\\Rightarrow\\tan\\theta=\\pi\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Area }B=\\dfrac{1}{2}(2r)(h)=r^{2}\\tan\\theta\\\\ &r^{2}\\tan\\theta=\\pi r^{2}\\Rightarrow\\tan\\theta=\\pi\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Area }B=\\dfrac{1}{2}(2r)(h)=r^{2}\\sin\\theta\\\\ &r^{2}\\sin\\theta=\\dfrac{\\pi r^{2}}{2}\\Rightarrow\\sin\\theta=\\dfrac{\\pi}{2}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\text{Area }B=\\dfrac{1}{2}(2r)(h)=r\\,h=r\\cdot r\\tan\\theta=r^{2}\\tan\\theta\\\\ &r^{2}\\tan\\theta=\\dfrac{\\pi r^{2}}{2}\\Rightarrow\\tan\\theta=\\dfrac{\\pi}{2}\\end{aligned}\\)",
           "hint": "Area of a triangle \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\). The BASE of region \\(B\\) is the whole diameter \\(2r\\) (not \\(r\\)). Use \\(h=r\\tan\\theta\\) from part (a), then set the area of \\(B\\) equal to the area of \\(A\\) and cancel \\(r^{2}\\).",
           "steps": [
             {
@@ -982,14 +976,6 @@
             {
               "explain": "Divide both sides by \\(r^{2}\\).",
               "work": "\\(\\tan\\theta=\\dfrac{\\pi}{2}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B uses base \\(r\\) (half of the true base) and gets \\(\\pi\\); C compares with \\(\\pi r^{2}\\) (the full circle); D uses \\(\\sin\\theta\\) instead of \\(\\tan\\theta\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

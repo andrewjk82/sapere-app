@@ -10764,16 +10764,10 @@
         },
         {
           "id": "kambala2020p-q26a",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that the function \\(f(x)=|x|-1\\) is even.",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&f(-x)=|-x|-1=|x|-1\\\\ &=f(x)\\ \\Rightarrow\\ \\text{even}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&f(-x)=|-x|-1=-|x|-1\\\\ &=-f(x)-2\\ \\Rightarrow\\ \\text{not even}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&f(-x)=-(|x|-1)=-|x|+1\\\\ &=-f(x)\\ \\Rightarrow\\ \\text{odd, not even}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&f(-x)=|x|+1\\\\ &\\ne f(x)\\ \\Rightarrow\\ \\text{not even}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&f(-x)=|-x|-1=|x|-1\\\\ &=f(x)\\ \\Rightarrow\\ \\text{even}\\end{aligned}\\)",
           "hint": "A function is EVEN when \\(f(-x)=f(x)\\) for every \\(x\\) (its graph is symmetric in the \\(y\\)-axis). Replace \\(x\\) by \\(-x\\) and simplify; remember the absolute value of a negative equals the absolute value of the positive: \\(|-x|=|x|\\).",
           "steps": [
             {
@@ -10791,14 +10785,6 @@
             {
               "explain": "This is exactly \\(f(x)\\).",
               "work": "\\(f(-x)=|x|-1=f(x)\\ \\Rightarrow\\ f\\ \\text{is even}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B changes \\(|-x|\\) into \\(-|x|\\) (wrong); C is the test for an ODD function (\\(f(-x)=-f(x)\\)) done incorrectly; D changes \\(-1\\) to \\(+1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -15836,16 +15822,10 @@
         },
         {
           "id": "y11a-5E-new-6a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|4x| = 4|x|\\) is true when \\(x = -4\\). Which evaluation is correct?",
-          "options": [
-            "LHS \\(= |4(-4)| = 16\\), RHS \\(= 4|-4| = 16\\); equal.",
-            "Both sides equal \\(-16\\).",
-            "LHS \\(= |4(-4)| = 16\\), RHS \\(= 4(-4) = -16\\); not equal.",
-            "LHS \\(= 4(-4) = -16\\), RHS \\(= 4|-4| = 16\\); not equal."
-          ],
-          "answer": 0,
+          "stem": "Show that \\(|4x| = 4|x|\\) is true when \\(x = -4\\).",
+          "answer": "LHS \\(= |4(-4)| = 16\\), RHS \\(= 4|-4| = 16\\); equal.",
           "solution": "The correct answer is LHS \\(= |4(-4)| = 16\\), RHS \\(= 4|-4| = 16\\); equal..",
           "steps": [
             {
@@ -15873,16 +15853,10 @@
         },
         {
           "id": "y11a-5E-new-6b",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|-x| = |x|\\) is true when \\(x = -4\\). Which evaluation is correct?",
-          "options": [
-            "LHS \\(= |-(-4)| = |4| = 4\\), RHS \\(= |-4| = 4\\); equal.",
-            "Both sides equal \\(-4\\).",
-            "LHS \\(= -(-4) = 4\\) without absolute value on the left structure.",
-            "LHS \\(= 4\\), RHS \\(= -4\\); not equal."
-          ],
-          "answer": 0,
+          "stem": "Show that \\(|-x| = |x|\\) is true when \\(x = -4\\).",
+          "answer": "LHS \\(= |-(-4)| = |4| = 4\\), RHS \\(= |-4| = 4\\); equal.",
           "solution": "The correct answer is LHS \\(= |-(-4)| = |4| = 4\\), RHS \\(= |-4| = 4\\); equal..",
           "steps": [
             {
@@ -15910,16 +15884,10 @@
         },
         {
           "id": "y11a-5E-new-6c",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x|^2 = x^2\\) is true when \\(x = -4\\). Which evaluation is correct?",
-          "options": [
-            "LHS \\(= |-4|^2 = 16\\), RHS \\(= -16\\); not equal.",
-            "Both sides equal \\(-16\\).",
-            "LHS \\(= -16\\), RHS \\(= 16\\); not equal.",
-            "LHS \\(= |-4|^2 = 4^2 = 16\\), RHS \\(= (-4)^2 = 16\\); equal."
-          ],
-          "answer": 3,
+          "stem": "Show that \\(|x|^2 = x^2\\) is true when \\(x = -4\\).",
+          "answer": "LHS \\(= |-4|^2 = 4^2 = 16\\), RHS \\(= (-4)^2 = 16\\); equal.",
           "solution": "The correct answer is LHS \\(= |-4|^2 = 4^2 = 16\\), RHS \\(= (-4)^2 = 16\\); equal..",
           "steps": [
             {
@@ -15947,16 +15915,10 @@
         },
         {
           "id": "y11a-5E-new-6d",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x - 5| = |5 - x|\\) is true when \\(x = -4\\). Which evaluation is correct?",
-          "options": [
-            "Both sides equal \\(-9\\).",
-            "LHS \\(= -9\\), RHS \\(= 9\\); not equal.",
-            "LHS \\(= 1\\), RHS \\(= 9\\).",
-            "LHS \\(= |-4-5| = 9\\), RHS \\(= |5-(-4)| = 9\\); equal."
-          ],
-          "answer": 3,
+          "stem": "Show that \\(|x - 5| = |5 - x|\\) is true when \\(x = -4\\).",
+          "answer": "LHS \\(= |-4-5| = 9\\), RHS \\(= |5-(-4)| = 9\\); equal.",
           "solution": "The correct answer is LHS \\(= |-4-5| = 9\\), RHS \\(= |5-(-4)| = 9\\); equal..",
           "steps": [
             {
@@ -15984,16 +15946,10 @@
         },
         {
           "id": "y11a-5E-new-6e",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(x \\le |x|\\) is true when \\(x = -4\\). Which evaluation is correct?",
-          "options": [
-            "&#8203;\\(-4 \\le |-4|\\) becomes \\(-4 \\le 4\\), which is true.",
-            "&#8203;\\(-4 \\le 4\\) is false.",
-            "&#8203;\\(-4 \\le |-4|\\) becomes \\(-4 \\le -4\\) only.",
-            "&#8203;\\(|-4| = -4\\), so the inequality fails."
-          ],
-          "answer": 0,
+          "stem": "Show that \\(x \\le |x|\\) is true when \\(x = -4\\).",
+          "answer": "&#8203;\\(-4 \\le |-4|\\) becomes \\(-4 \\le 4\\), which is true.",
           "solution": "The correct answer is \\(-4 \\le |-4|\\) becomes \\(-4 \\le 4\\), which is true..",
           "steps": [
             {
@@ -16021,16 +15977,10 @@
         },
         {
           "id": "y11a-5E-new-6f",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(-|x| \\le x\\) is true when \\(x = -4\\). Which evaluation is correct?",
-          "options": [
-            "The inequality never holds for negative \\(x\\).",
-            "&#8203;\\(-4 \\le -4\\) is false.",
-            "&#8203;\\(-|-4| \\le -4\\) becomes \\(-4 \\le -4\\), which is true.",
-            "LHS is \\(4\\), so \\(4 \\le -4\\)."
-          ],
-          "answer": 2,
+          "stem": "Show that \\(-|x| \\le x\\) is true when \\(x = -4\\).",
+          "answer": "&#8203;\\(-|-4| \\le -4\\) becomes \\(-4 \\le -4\\), which is true.",
           "solution": "The correct answer is \\(-|-4| \\le -4\\) becomes \\(-4 \\le -4\\), which is true..",
           "steps": [
             {
@@ -16058,16 +16008,10 @@
         },
         {
           "id": "y11a-5E-new-7a",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x| = x\\) is false when \\(x = -3\\). Which evaluation is correct?",
-          "options": [
-            "Both sides equal \\(-3\\).",
-            "The equation holds for all real \\(x\\).",
-            "Both sides equal \\(3\\).",
-            "LHS \\(= 3\\), RHS \\(= -3\\); \\(3 \\neq -3\\), so false."
-          ],
-          "answer": 3,
+          "stem": "Show that \\(|x| = x\\) is false when \\(x = -3\\).",
+          "answer": "LHS \\(= 3\\), RHS \\(= -3\\); \\(3 \\neq -3\\), so false.",
           "solution": "The correct answer is LHS \\(= 3\\), RHS \\(= -3\\); \\(3 \\neq -3\\), so false..",
           "steps": [
             {
@@ -16095,16 +16039,10 @@
         },
         {
           "id": "y11a-5E-new-7b",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|-x| = x\\) is false when \\(x = -3\\). Which evaluation is correct?",
-          "options": [
-            "LHS \\(= 3\\), RHS \\(= 3\\).",
-            "LHS \\(= |-(-3)| = 3\\), RHS \\(= -3\\); not equal.",
-            "LHS \\(= -3\\), RHS \\(= -3\\).",
-            "Always true for negative \\(x\\)."
-          ],
-          "answer": 1,
+          "stem": "Show that \\(|-x| = x\\) is false when \\(x = -3\\).",
+          "answer": "LHS \\(= |-(-3)| = 3\\), RHS \\(= -3\\); not equal.",
           "solution": "The correct answer is LHS \\(= |-(-3)| = 3\\), RHS \\(= -3\\); not equal..",
           "steps": [
             {
@@ -16132,16 +16070,10 @@
         },
         {
           "id": "y11a-5E-new-7c",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x + 2| = |x| + 2\\) is false when \\(x = -3\\). Which evaluation is correct?",
-          "options": [
-            "Both sides equal 5.",
-            "LHS \\(= |-3+2| = 1\\), RHS \\(= 3+2 = 5\\); \\(1 \\neq 5\\).",
-            "Both sides equal 1.",
-            "LHS \\(= 5\\), RHS \\(= 1\\)."
-          ],
-          "answer": 1,
+          "stem": "Show that \\(|x + 2| = |x| + 2\\) is false when \\(x = -3\\).",
+          "answer": "LHS \\(= |-3+2| = 1\\), RHS \\(= 3+2 = 5\\); \\(1 \\neq 5\\).",
           "solution": "The correct answer is LHS \\(= |-3+2| = 1\\), RHS \\(= 3+2 = 5\\); \\(1 \\neq 5\\)..",
           "steps": [
             {
@@ -16169,16 +16101,10 @@
         },
         {
           "id": "y11a-5E-new-7d",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x + 1| = x + 1\\) is false when \\(x = -3\\). Which evaluation is correct?",
-          "options": [
-            "Both sides equal \\(-2\\).",
-            "LHS \\(= -2\\), RHS \\(= 2\\).",
-            "Both sides equal 2.",
-            "LHS \\(= 2\\), RHS \\(= -2\\); not equal."
-          ],
-          "answer": 3,
+          "stem": "Show that \\(|x + 1| = x + 1\\) is false when \\(x = -3\\).",
+          "answer": "LHS \\(= 2\\), RHS \\(= -2\\); not equal.",
           "solution": "The correct answer is LHS \\(= 2\\), RHS \\(= -2\\); not equal..",
           "steps": [
             {
@@ -16206,16 +16132,10 @@
         },
         {
           "id": "y11a-5E-new-7e",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x - 1| < |x| - 1\\) is false when \\(x = -3\\). Which evaluation is correct?",
-          "options": [
-            "Both sides equal 4.",
-            "LHS \\(= 4\\), RHS \\(= 2\\); \\(4 \\not< 2\\), so the strict inequality is false.",
-            "&#8203;\\(4 < 2\\) is true.",
-            "Both sides equal 2."
-          ],
-          "answer": 1,
+          "stem": "Show that \\(|x - 1| < |x| - 1\\) is false when \\(x = -3\\).",
+          "answer": "LHS \\(= 4\\), RHS \\(= 2\\); \\(4 \\not< 2\\), so the strict inequality is false.",
           "solution": "The correct answer is LHS \\(= 4\\), RHS \\(= 2\\); \\(4 \\not< 2\\), so the strict inequality is false..",
           "steps": [
             {
@@ -16243,16 +16163,10 @@
         },
         {
           "id": "y11a-5E-new-7f",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
-          "stem": "Show that \\(|x|^3 = x^3\\) is false when \\(x = -3\\). Which evaluation is correct?",
-          "options": [
-            "LHS \\(= -27\\), RHS \\(= 27\\).",
-            "Both sides equal \\(-27\\).",
-            "LHS \\(= 27\\), RHS \\(= -27\\); not equal.",
-            "Both sides equal 27."
-          ],
-          "answer": 2,
+          "stem": "Show that \\(|x|^3 = x^3\\) is false when \\(x = -3\\).",
+          "answer": "LHS \\(= 27\\), RHS \\(= -27\\); not equal.",
           "solution": "The correct answer is LHS \\(= 27\\), RHS \\(= -27\\); not equal..",
           "steps": [
             {

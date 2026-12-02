@@ -817,16 +817,10 @@
         },
         {
           "id": "abbots2023y10-e4a",
-          "type": "mc",
+          "type": "review",
           "stem": "Show that \\((x+3)\\) is a factor of \\(P(x)=x^{3}-2x^{2}-9x+18\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\begin{aligned}&P(-3)=(-3)^{3}-2(-3)^{2}-9(-3)+18\\\\ &=-27-18+27+18=0\\Rightarrow(x+3)\\text{ is a factor}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&P(3)=3^{3}-2(3)^{2}-9(3)+18\\\\ &=27-18-27+18=0\\Rightarrow(x+3)\\text{ is a factor}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&P(-3)=-27-18+27+18=0\\\\ &\\text{so }(x-3)\\text{ is a factor}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&P(-3)=-27+18+27+18=36\\ne0\\\\ &\\text{so it is not a factor}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&P(-3)=(-3)^{3}-2(-3)^{2}-9(-3)+18\\\\ &=-27-18+27+18=0\\Rightarrow(x+3)\\text{ is a factor}\\end{aligned}\\)",
           "hint": "FACTOR THEOREM: \\((x-a)\\) is a factor of \\(P(x)\\) if and only if \\(P(a)=0\\). For \\((x+3)=(x-(-3))\\) test \\(a=-3\\) (the OPPOSITE sign) and use brackets with the negative number.",
           "steps": [
             {
@@ -843,10 +837,6 @@
             },
             {
               "explain": "The remainder is 0, so by the factor theorem \\((x+3)\\) IS a factor ✓. Why not the others: B tests \\(P(3)\\) (that shows \\(x-3\\)); C concludes the wrong factor; D makes a sign error (\\(-2(-3)^{2}\\) became \\(+18\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

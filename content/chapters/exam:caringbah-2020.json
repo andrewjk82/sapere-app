@@ -1436,16 +1436,10 @@
         },
         {
           "id": "car2020-q21",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "(a) Show that $\\log_x 2 = \\dfrac{1}{\\log_2 x}$.\n\n(b) Solve the equation $\\log_2 x = 4\\log_x 2$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "(a) Change of base proof.\n\n(b) \\(x = 4\\) or \\(x = \\dfrac{1}{4}\\)"
-          ],
-          "answer": 3,
+          "answer": "(a) Change of base proof.\n\n(b) \\(x = 4\\) or \\(x = \\dfrac{1}{4}\\)",
           "hint": "For (a), apply the change of base rule with base 2. For (b), substitute the result from (a) to create a quadratic in $\\log_2 x$.",
           "solution": "The correct answer is (a) Change of base proof.\n\n(b) \\(x = 4\\) or \\(x = \\dfrac{1}{4}\\).",
           "steps": [
@@ -1522,16 +1516,10 @@
         },
         {
           "id": "car2020-q23",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The discrete random variable $X$ has a mean of $2$ and probability distribution:\n\n| $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $p(x)$ | $0.3$ | $0.45$ | $a$ | $b$ |\n\n(a) Show that the two equations in terms of $a$ and $b$ are $a + b = 0.25$ and $3a + 4b = 0.8$.\n\n(b) Hence find the values of $a$ and $b$.",
-          "options": [
-            "(a) Shown using sum+to+one and mean conditions.\n\n(b) \\(a = 0.2,\\ b = 0.05\\)",
-            "(a) Shown using sum-to-one and mean conditions.\n\n(b) \\(a = 0.2,\\ b = 0.05\\)",
-            "(a) Shown using sum-to-one and mean conditions.\n\n(b) \\(a = 0.2,\\ b = 0.05\\) + 1",
-            "(a) Shown using sum-to-one and mean conditions.\n\n(b) \\(a = 0.4,\\ b = 0.05\\)"
-          ],
-          "answer": 1,
+          "answer": "(a) Shown using sum-to-one and mean conditions.\n\n(b) \\(a = 0.2,\\ b = 0.05\\)",
           "hint": "Use the two conditions: (1) all probabilities sum to 1, and (2) $E(X) = \\sum x \\cdot p(x) = 2$.",
           "solution": "The correct answer is (a) Shown using sum-to-one and mean conditions.\n\n(b) \\(a = 0.2,\\ b = 0.05\\).",
           "steps": [
@@ -2077,16 +2065,10 @@
         },
         {
           "id": "car2020-q30",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A metal crate of fixed volume $9\\text{ m}^3$ is to be made in the shape of a rectangular prism with length $2x$ metres, width $x$ metres and height $h$ metres.\n\n(a) Show that the area $A\\text{ m}^2$ of metal required is given by $A = 4x^2 + \\dfrac{27}{x}$.\n\n(b) Hence find the minimum area of metal required.",
-          "options": [
-            "(a) Shown.\n\n(b) \\(27\\text{ m}^2\\)",
-            "(a) Shown.\n\n(b) \\(27\\text{ m}^2\\) + 1",
-            "(a) Shown.\n\n(b) \\(47\\text{ m}^4\\)",
-            "\\(\\dfrac{13}{x + 3}\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Shown.\n\n(b) \\(27\\text{ m}^2\\)",
           "hint": "For (a), express $h$ from the volume constraint, then substitute into the total surface area formula. For (b), find $dA/dx = 0$ and verify it is a minimum.",
           "solution": "The correct answer is (a) Shown.\n\n(b) \\(27\\text{ m}^2\\).",
           "steps": [
@@ -2699,16 +2681,10 @@
         },
         {
           "id": "car2020-q40",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "The diagram shows the graph of the curve $y = \\dfrac{e^x - e^{-x}}{e^x + e^{-x}}$.\n\n(a) Show that the shaded region bounded by the curve, the $x$-axis and the line $x = k$, where $k > 0$, has area $\\ln\\!\\left(\\dfrac{e^k + e^{-k}}{2}\\right)$.\n\n(b) Find, in simplest exact form, the value of $k$ such that the shaded region has area $1$ square unit.",
-          "options": [
-            "(a) Shown by integrating and simplifying.\n\n(b) \\(k = \\ln\\!\\left(e + \\sqrt{e^2 - 1}\\right)\\)",
-            "(a) Shown by integrating and simplifying.\n\n(b) \\(k = \\ln\\!\\left(e + \\sqrt{e^4 - 1}\\right)\\)",
-            "(a) Shown by integrating and simplifying.\n\n(b) \\(k = \\ln\\!\\left(e - \\sqrt{e^2 + 1}\\right)\\)",
-            "(a) Shown by integrating and simplifying.\n\n(b) \\(k = \\log\\!\\left(e + \\sqrt{e^2 - 1}\\right)\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Shown by integrating and simplifying.\n\n(b) \\(k = \\ln\\!\\left(e + \\sqrt{e^2 - 1}\\right)\\)",
           "hint": "For (a), integrate the function and note the antiderivative of $\\frac{u'}{u}$ is $\\ln|u|$. For (b), set the area equal to 1 and solve using a quadratic substitution.",
           "solution": "The correct answer is (a) Shown by integrating and simplifying.\n\n(b) \\(k = \\ln\\!\\left(e + \\sqrt{e^2 - 1}\\right)\\).",
           "steps": [
@@ -3448,16 +3424,10 @@
         },
         {
           "id": "car2020s-q16",
-          "type": "mc",
+          "type": "review",
           "difficulty": "medium",
           "stem": "$PQR$ is a triangular park with $PQ = QR = 5.2$ km. The bearing of $Q$ from $P$ is $125°$ and the bearing of $R$ from $Q$ is $047°$.\n\n(a) Show that $\\angle PQR = 78°$.\n\n(b) Find the area of the park, correct to the nearest square kilometre.",
-          "options": [
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "(a) \\(\\angle PQR = 102°\\)\n\n(b) \\(\\approx 13\\) km²",
-            "\\(\\dfrac{13}{x + 3}\\)"
-          ],
-          "answer": 2,
+          "answer": "(a) \\(\\angle PQR = 102°\\)\n\n(b) \\(\\approx 13\\) km²",
           "hint": "Use alternate angles on parallel north lines to find $\\angle PQR$, then use $A = \\frac{1}{2}ab\\sin C$.",
           "solution": "The correct answer is (a) \\(\\angle PQR = 102°\\)\n\n(b) \\(\\approx 13\\) km².",
           "steps": [
@@ -3613,16 +3583,10 @@
         },
         {
           "id": "car2020s-q21",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "(a) Show that $\\log_x 3 = \\dfrac{1}{\\log_3 x}$.\n\n(b) Solve $\\log_3 x = 9\\log_x 3$.",
-          "options": [
-            "\\(\\dfrac{9}{5}\\)",
-            "\\(\\dfrac{8}{4}\\)",
-            "\\(\\dfrac{7}{3}\\)",
-            "(a) Change of base proof.\n\n(b) \\(x = 27\\) or \\(x = \\dfrac{1}{27}\\)"
-          ],
-          "answer": 3,
+          "answer": "(a) Change of base proof.\n\n(b) \\(x = 27\\) or \\(x = \\dfrac{1}{27}\\)",
           "hint": "For (a), use the change of base rule with base 3. For (b), let $u = \\log_3 x$ and form a quadratic.",
           "solution": "The correct answer is (a) Change of base proof.\n\n(b) \\(x = 27\\) or \\(x = \\dfrac{1}{27}\\).",
           "steps": [
@@ -4027,16 +3991,10 @@
         },
         {
           "id": "car2020s-q30",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "A metal box of fixed volume $16\\text{ m}^3$ is to be made in the shape of a rectangular prism with length $2x$ metres, width $x$ metres and height $h$ metres.\n\n(a) Show that the surface area is $A = 4x^2 + \\dfrac{48}{x}$.\n\n(b) Hence find the minimum surface area.",
-          "options": [
-            "(a) Shown.\n\n(b) \\(12\\sqrt[3]{36}\\text{ m}^2\\)",
-            "(a) Shown.\n\n(b) \\(12\\sqrt[3]{36}\\text{ m}^2\\) + 1",
-            "(a) Shown.\n\n(b) \\(14\\sqrt[4]{46}\\text{ m}^4\\)",
-            "\\(\\dfrac{13}{x + 3}\\)"
-          ],
-          "answer": 0,
+          "answer": "(a) Shown.\n\n(b) \\(12\\sqrt[3]{36}\\text{ m}^2\\)",
           "hint": "Express $h$ from the volume equation, substitute into surface area. Then minimise using calculus.",
           "solution": "The correct answer is (a) Shown.\n\n(b) \\(12\\sqrt[3]{36}\\text{ m}^2\\).",
           "steps": [
@@ -4466,16 +4424,10 @@
         },
         {
           "id": "car2020s-q40",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
           "stem": "Consider the curve $y = \\dfrac{2e^x}{e^x + 1}$.\n\n(a) Show that $\\displaystyle\\int_0^k \\dfrac{2e^x}{e^x+1}\\,dx = \\ln\\!\\left(\\dfrac{e^k+1}{2}\\right)$.\n\n(b) Find the exact value of $k$ such that this area equals $1$.",
-          "options": [
-            "(a) Shown.\n\n(b) \\(k = \\ln(2e + 1)\\)",
-            "(a) Shown.\n\n(b) \\(k = \\ln(2e - 1)\\)",
-            "(a) Shown.\n\n(b) \\(k = \\ln(4e - 1)\\)",
-            "(a) Shown.\n\n(b) \\(k = \\log(2e - 1)\\)"
-          ],
-          "answer": 1,
+          "answer": "(a) Shown.\n\n(b) \\(k = \\ln(2e - 1)\\)",
           "hint": "For (a), note the numerator is half the derivative of the denominator. For (b), set the area $= \\frac{1}{2}$ and solve.",
           "solution": "The correct answer is (a) Shown.\n\n(b) \\(k = \\ln(2e - 1)\\).",
           "steps": [

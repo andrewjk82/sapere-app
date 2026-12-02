@@ -15393,16 +15393,10 @@
           "parts": [
             {
               "id": "y12a-advanced-005-p243-q02-a",
-              "type": "mc",
+              "type": "review",
               "difficulty": "medium",
               "stem": "On the day Megan was born, her grandfather deposited \\(\\$5000\\) into an account earning 3% per annum compounded annually. On each birthday after this, he deposited \\(\\$1000\\). Show that \\(A_3=\\$8554.54\\).",
-              "options": [
-                "\\(\\$8554.54\\)",
-                "\\(\\$8654.54\\)",
-                "\\(\\$855.45\\)",
-                "\\(\\$30025.83\\)"
-              ],
-              "answer": 0,
+              "answer": "\\(\\$8554.54\\)",
               "hint": "Start with \\(\\$5000\\). Each birthday, grow the current balance by 1.03 and then add \\(\\$1000\\). Repeat for three birthdays.",
               "steps": [
                 {
