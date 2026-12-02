@@ -4416,10 +4416,10 @@
           "stem": "The velocity of a particle is given by \\(v(t)=-6\\cos2t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac\\pi2\\) seconds, the particle has a displacement of \\(4\\) metres. Show that the displacement of the particle is given by \\(x(t)=-3\\sin2t+4\\). Which working is correct?",
           "difficulty": "easy",
           "options": [
-            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\). At \\(t=\\dfrac\\pi2\\): \\(-3\\sin\\pi+C=4\\Rightarrow C=4\\), so \\(x(t)=-3\\sin2t+4\\).",
+            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\).\nAt \\(t=\\dfrac\\pi2\\):\n\\(-3\\sin\\pi+C=4\\)\n\\(\\Rightarrow C=4\\), so \\(x(t)=-3\\sin2t+4\\).",
             "\\(x=\\int-6\\cos2t\\,dt=-12\\sin2t+C\\), and \\(C=4\\).",
             "\\(x=\\int-6\\cos2t\\,dt=3\\sin2t+C\\); \\(C=4\\).",
-            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\); at \\(t=\\dfrac\\pi2\\), \\(\\sin\\pi=1\\) so \\(C=7\\)."
+            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\);\nat \\(t=\\dfrac\\pi2\\), \\(\\sin\\pi=1\\) so \\(C=7\\)."
           ],
           "answer": 0,
           "hint": "Displacement is the integral of velocity. \\(\\int\\cos kt\\,dt=\\dfrac{1}{k}\\sin kt\\) (DIVIDE by \\(k\\)). Then use the given condition \\(x\\left(\\dfrac\\pi2\\right)=4\\) to find \\(C\\).",

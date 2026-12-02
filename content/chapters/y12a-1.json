@@ -13028,9 +13028,9 @@
           "stem": "A sequence is given by \\(\\sqrt8,\\ \\sqrt{32},\\ \\sqrt{72},\\ \\cdots\\) Show that the terms form an arithmetic sequence. Which working is correct?",
           "difficulty": "easy",
           "options": [
-            "\\(\\sqrt8=2\\sqrt2,\\ \\sqrt{32}=4\\sqrt2,\\ \\sqrt{72}=6\\sqrt2\\). \\(T_{2}-T_{1}=2\\sqrt2\\) and \\(T_{3}-T_{2}=2\\sqrt2\\): the common difference is constant, so it is arithmetic.",
+            "\\(\\sqrt8=2\\sqrt2,\\ \\sqrt{32}=4\\sqrt2,\\ \\sqrt{72}=6\\sqrt2\\).\n\\(T_{2}-T_{1}=2\\sqrt2\\) and \\(T_{3}-T_{2}=2\\sqrt2\\): the common difference is constant, so it is arithmetic.",
             "\\(\\dfrac{T_{2}}{T_{1}}=\\dfrac{\\sqrt{32}}{\\sqrt8}=2\\) and \\(\\dfrac{T_{3}}{T_{2}}=\\dfrac{\\sqrt{72}}{\\sqrt{32}}=1.5\\), so it is geometric, not arithmetic.",
-            "\\(\\sqrt{32}-\\sqrt8=\\sqrt{24}\\) and \\(\\sqrt{72}-\\sqrt{32}=\\sqrt{40}\\); they are different so it is not arithmetic.",
+            "\\(\\sqrt{32}-\\sqrt8=\\sqrt{24}\\) and \\(\\sqrt{72}-\\sqrt{32}=\\sqrt{40}\\);\nthey are different so it is not arithmetic.",
             "The terms increase, so it is arithmetic."
           ],
           "answer": 0,
