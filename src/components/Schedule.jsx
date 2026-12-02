@@ -662,6 +662,59 @@ const Schedule = ({ students = [] }) => {
     }
   };
 
+  // ── Add a student to this group lesson: this lesson only, or every week from this date on. ──
+  const [addOpen, setAddOpen] = useState(false);
+  const [addId, setAddId] = useState('');
+  const [addMode, setAddMode] = useState('once');
+  const [addBusy, setAddBusy] = useState(false);
+  const studentLabel = (st) => st?.name || st?.displayName || `${st?.firstName || ''} ${st?.lastName || ''}`.trim() || 'Student';
+  const handleAddStudent = async () => {
+    const st = students.find((x) => x.id === addId);
+    const gid = selectedSession?.groupId;
+    if (!st || !gid) return;
+    setAddBusy(true);
+    try {
+      const snap = await getDocs(query(collection(db, 'sessions'), where('groupId', '==', gid)));
+      const from = selectedSession.date || '';
+      const all = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+      const wanted = all.filter((x) => (addMode === 'weekly' ? (x.date || '') >= from : x.date === from));
+      if (wanted.some((x) => x.studentId === st.id && x.date === from)) { showToast(`${studentLabel(st)} is already in this lesson.`, 'warning'); setAddBusy(false); return; }
+      const name = studentLabel(st);
+      const byDate = new Map();
+      wanted.forEach((x) => { if (!byDate.has(x.date)) byDate.set(x.date, x); });
+      const have = new Set(all.filter((x) => x.studentId === st.id).map((x) => x.date));
+      const ops = [];
+      wanted.forEach((x) => {
+        const names = Array.isArray(x.groupStudentNames) ? x.groupStudentNames : [];
+        if (!names.includes(name)) ops.push((b) => b.update(doc(db, 'sessions', x.id), { groupStudentNames: [...names, name] }));
+      });
+      byDate.forEach((t, date) => {
+        if (have.has(date)) return;
+        const names = Array.isArray(t.groupStudentNames) ? t.groupStudentNames : [];
+        const data = {
+          subject: t.subject || 'Maths', date, startTime: t.startTime || '', endTime: t.endTime || '',
+          groupId: gid, groupType: t.groupType || 'lesson', recurring: Boolean(t.recurring),
+          groupStudentNames: names.includes(name) ? names : [...names, name],
+          studentId: st.id, studentName: name, studentEmail: String(st.email || '').toLowerCase(),
+          notes: '', homework: '', learnedTopics: t.learnedTopics || [],
+          isHomeworkCompleted: false, reminderSent: false, createdAt: new Date().toISOString(),
+        };
+        ops.push((b) => b.set(doc(collection(db, 'sessions')), data));
+      });
+      for (let i = 0; i < ops.length; i += 400) {
+        const b = writeBatch(db);
+        ops.slice(i, i + 400).forEach((fn) => fn(b));
+        await b.commit();
+      }
+      showToast(`${name} added${addMode === 'weekly' ? ' every week' : ' for this lesson'}.`, 'success');
+      setAddOpen(false); setAddId('');
+      setSelectedSession(null);
+    } catch (err) {
+      console.error(err);
+      showToast('Could not add the student.', 'error');
+    } finally { setAddBusy(false); }
+  };
+
   // ── Add to the Make-up list (Class page). The lesson itself is left as it is. ──
   const handleMakeup = (session) => {
     if (!isAdmin) return;
@@ -1390,6 +1443,44 @@ const Schedule = ({ students = [] }) => {
                             <span key={i} style={{ padding: '6px 12px', background: 'rgba(255,255,255,0.2)', borderRadius: '10px', fontSize: '0.85rem', fontWeight: 700 }}>{name}</span>
                           ))}
                         </div>
+                        {isAdmin && selectedSession.isGroupedClass && selectedSession.groupId && (
+                          addOpen ? (
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', background: 'rgba(255,255,255,0.12)', border: '1px solid rgba(255,255,255,0.25)', borderRadius: '14px', padding: '14px' }}>
+                              <select value={addId} onChange={(e) => setAddId(e.target.value)}
+                                style={{ padding: '10px 12px', borderRadius: '10px', border: 'none', fontWeight: 700, fontSize: '0.9rem', color: '#1e1b4b' }}>
+                                <option value="">Choose a student…</option>
+                                {students
+                                  .filter((st) => !selectedSession.groupStudents.some((g) => g.studentId === st.id))
+                                  .sort((a, b) => studentLabel(a).localeCompare(studentLabel(b)))
+                                  .map((st) => <option key={st.id} value={st.id}>{studentLabel(st)}</option>)}
+                              </select>
+                              <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                                {[['once', 'Just this lesson'], ['weekly', 'Every week']].map(([v, label]) => (
+                                  <button key={v} type="button" onClick={() => setAddMode(v)}
+                                    style={{ padding: '8px 14px', borderRadius: '10px', border: 'none', cursor: 'pointer', fontWeight: 800, fontSize: '0.8rem',
+                                      background: addMode === v ? '#fff' : 'rgba(255,255,255,0.2)', color: addMode === v ? '#4f46e5' : '#fff' }}>
+                                    {label}
+                                  </button>
+                                ))}
+                              </div>
+                              <div style={{ display: 'flex', gap: '8px' }}>
+                                <button type="button" disabled={!addId || addBusy} onClick={handleAddStudent}
+                                  style={{ padding: '9px 16px', borderRadius: '10px', border: 'none', fontWeight: 800, fontSize: '0.85rem', cursor: !addId || addBusy ? 'not-allowed' : 'pointer', background: '#fff', color: '#4f46e5', opacity: !addId || addBusy ? 0.6 : 1 }}>
+                                  {addBusy ? 'Adding…' : 'Add student'}
+                                </button>
+                                <button type="button" onClick={() => { setAddOpen(false); setAddId(''); }}
+                                  style={{ padding: '9px 16px', borderRadius: '10px', border: 'none', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', background: 'rgba(255,255,255,0.2)', color: '#fff' }}>
+                                  Cancel
+                                </button>
+                              </div>
+                            </div>
+                          ) : (
+                            <button type="button" onClick={() => setAddOpen(true)}
+                              style={{ alignSelf: 'flex-start', padding: '8px 14px', borderRadius: '12px', border: '1px dashed rgba(255,255,255,0.6)', background: 'transparent', color: '#fff', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}>
+                              + Add student
+                            </button>
+                          )
+                        )}
                       </div>
                     )}
                   </div>
