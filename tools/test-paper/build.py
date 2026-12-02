@@ -4,7 +4,7 @@ Usage:  python3 tools/test-paper/build.py tools/test-paper/papers/<spec>.py
 Writes  tools/test-paper/out/<SLUG>_<code>.pdf and <SLUG>_<code>_Answers.pdf for every paper in the spec.
 See .agents/skills/sapere-test-paper/SKILL.md for the format and authoring rules.
 """
-import sys, os, base64, importlib.util, subprocess
+import re, sys, os, base64, importlib.util, subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -214,7 +214,9 @@ def paper_html(P, full=False):
         h.append(solutions_html(P))
         h.append(summary_html(P))
     h.append(TAIL)
-    return ''.join(h)
+    # '<' inside maths (e.g. x<y) would be parsed as an HTML tag: escape it inside every \( ... \) segment
+    html = re.sub(r'\\\((.*?)\\\)', lambda m: '\\(' + m.group(1).replace('<', '&lt;') + '\\)', ''.join(h), flags=re.S)
+    return html
 
 
 def strip_fig(t):

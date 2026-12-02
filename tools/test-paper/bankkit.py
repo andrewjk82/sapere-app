@@ -16,9 +16,14 @@ for _f in glob.glob(os.path.join(ROOT, 'content', 'chapters', '*.json')):
 def fix(s):
     s = (s or '').replace('&#8203;', '').replace('\u200b', '')
     s = re.sub(r'\\\\(?=[A-Za-z()\[\]])', r'\\', s)
+    s = re.sub(r'</?span[^>]*>', '', s)                          # styled answer spans inside maths
     s = re.sub(r'\$\$(.+?)\$\$', r'\\(\1\\)', s, flags=re.S)
     s = re.sub(r'(?<!\\)\$(.+?)(?<!\\)\$', r'\\(\1\\)', s, flags=re.S)
-    return s
+    # maths written in bare parentheses, e.g. "total (9\times7=63)": wrap it (only outside existing \( \) segments)
+    segs = re.split(r'(\\\(.*?\\\))', s, flags=re.S)
+    for k in range(0, len(segs), 2):
+        segs[k] = re.sub(r'(?<!\\)\(([^()]*\\[a-zA-Z][^()]*)\)', r'\\(\1\\)', segs[k])
+    return ''.join(segs)
 
 
 def stem(q):
@@ -42,6 +47,7 @@ def steps(q, written=False):
     for st in q.get('steps', []):
         ex, w = fix(st['explain']), fix(st.get('work', '')).replace('\n', '<br>')
         w = re.sub(r'(<br>\s*)*<svg.*?</svg>', '', w, flags=re.S)
+        w = re.sub(r'\\n(?=\\|\s)', r'\\)<br>\\(', w)              # literal "\n" line breaks written inside maths
         w = re.sub(r'\s*(→|->)\s*<span[^>]*>[A-D]</span>\s*$', '', w)
         if w.strip() and '\\(' not in w and '\\[' not in w:          # bank 'work' is LaTeX even without delimiters
             w = '<br>'.join(f'\\({ln}\\)' if ln.strip() else '' for ln in w.split('<br>'))
@@ -59,7 +65,7 @@ def figure(q):
         return None
     if f.startswith('fig:'):
         f = open(os.path.join(ROOT, 'content', 'figures', f[4:] + '.svg')).read()
-    return f
+    return f.replace(' height="auto"', '')
 
 
 def marks(q, default=1):
