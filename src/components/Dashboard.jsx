@@ -469,9 +469,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   }, [isAdmin, user?.uid]);
   const lastLessonTopicIds = useMemo(() => {
     if (isAdmin || !user?.uid) return [];
+    // The teacher's "Today covered" on the latest past lesson wins; the topics the student happened to write notes on
+    // (any year, any day) are only the fallback. Otherwise notes on an older-year topic send "This lesson" backwards.
+    const today = new Date().toLocaleDateString('en-CA');
+    const covered = studentSessions
+      .filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id && Array.isArray(s.learnedTopics) && s.learnedTopics.length > 0)
+      .sort((a, b) => b.date.localeCompare(a.date))[0];
+    const coveredIds = (covered?.learnedTopics || []).map((t) => t?.id).filter(Boolean);
+    if (coveredIds.length) return coveredIds;
     const picked = pickLastLessonTopics(mergeNoteDates(loadTopicWriting(user.uid), noteDates), lessonDates);
     return picked ? picked.topicIds : [];
-  }, [isAdmin, user?.uid, noteDates, lessonDates]);
+  }, [isAdmin, user?.uid, noteDates, lessonDates, studentSessions, nextLesson?.id]);
   // Captions only — from the curriculum Curriculum already saved on this device (no reads).
   const cachedChapters = useMemo(() => curriculumDocIdsForProfile(profile || {})
     .map((docId) => localCache.get(`curriculum-doc:v1:${docId}`)?.chapters)
