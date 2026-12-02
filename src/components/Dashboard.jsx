@@ -1,7 +1,7 @@
 import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, FileText, Award } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award } from 'lucide-react';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -33,7 +33,7 @@ import { getHomeworkItems, curriculumDocIdsForProfile } from '../utils/homework'
 import { findTopicAfter } from '../utils/lessonTopics';
 import { loadTopicWriting, mergeNoteDates, pickLastLessonTopics } from '../utils/lessonWriting';
 import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
-import { loadLastStudy, continueCaption, requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
+import { requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
 import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
 import { requestPlanStart } from '../utils/planStart';
 import DailyBingoCard from './DailyBingoCard';
@@ -240,7 +240,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   }, [user?.uid, isAdmin]);
 
   // Small "Continue" chip on the Next Lesson card: straight back to what was last studied (this browser only).
-  const continueLabel = useMemo(() => continueCaption(loadLastStudy(user?.uid)), [user?.uid]);
   const goContinueStudying = (e) => {
     e.stopPropagation();
     requestContinueStudy();
@@ -484,14 +483,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const cachedChapters = useMemo(() => curriculumDocIdsForProfile(profile || {})
     .map((docId) => localCache.get(`curriculum-doc:v1:${docId}`)?.chapters)
     .filter(Array.isArray), [profile]);
-  const lastLessonCaption = useMemo(() => {
-    if (lastLessonTopicIds.length === 0) return '';
-    const codes = new Map(cachedChapters.flat().flatMap((c) => c?.topics || []).map((t) => [t.id, t.code || t.title]));
-    const known = lastLessonTopicIds.map((id) => codes.get(id)).filter(Boolean);
-    return known.length === lastLessonTopicIds.length
-      ? known.join(', ')
-      : `${lastLessonTopicIds.length} topic${lastLessonTopicIds.length === 1 ? '' : 's'}`;
-  }, [lastLessonTopicIds, cachedChapters]);
   const thisLessonCaption = useMemo(() => {
     if (lastLessonTopicIds.length === 0) return '';
     for (const chapters of cachedChapters) {
@@ -603,31 +594,15 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   </div>
                 ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
                 {!isAdmin && setActiveTab && (
-                  <div style={{ position: 'relative', display: 'flex', gap: 8, marginTop: 12 }}>
-                    <button
-                      type="button"
-                      disabled={lastLessonTopicIds.length === 0}
-                      onClick={openLessonTopic('first')}
-                      aria-label="Last lesson notes and PDF"
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 8, minHeight: 44, padding: '6px 12px', borderRadius: 14, background: 'rgba(255,255,255,0.16)', border: '1px solid rgba(255,255,255,0.3)', color: '#fff', cursor: lastLessonTopicIds.length ? 'pointer' : 'default', opacity: lastLessonTopicIds.length ? 1 : 0.6, textAlign: 'left' }}
-                    >
-                      <FileText size={18} style={{ flexShrink: 0 }} />
-                      <span style={{ minWidth: 0 }}>
-                        <span style={{ display: 'block', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>Last lesson notes</span>
-                        <span style={{ display: 'block', fontSize: '0.66rem', fontWeight: 600, color: 'rgba(255,255,255,0.8)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{lastLessonTopicIds.length ? `${lastLessonCaption} · Notes + PDF` : 'No lesson yet'}</span>
-                      </span>
-                    </button>
+                  <div style={{ position: 'relative', display: 'flex', marginTop: 12 }}>
                     <button
                       type="button"
                       onClick={lastLessonTopicIds.length ? openLessonTopic('next') : goContinueStudying}
                       aria-label={thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum'}
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 8, minHeight: 44, padding: '6px 12px', borderRadius: 14, border: 0, background: 'rgba(255,255,255,0.95)', color: '#4f46e5', cursor: 'pointer', boxShadow: '0 2px 8px rgba(30,27,75,0.2)', textAlign: 'left' }}
+                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 46, padding: '6px 16px', borderRadius: 14, border: 0, background: 'rgba(255,255,255,0.95)', color: '#4f46e5', cursor: 'pointer', boxShadow: '0 2px 8px rgba(30,27,75,0.2)', fontWeight: 800, fontSize: '0.9rem' }}
                     >
                       <BookOpen size={18} style={{ flexShrink: 0 }} />
-                      <span style={{ minWidth: 0 }}>
-                        <span style={{ display: 'block', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>This lesson</span>
-                        <span style={{ display: 'block', fontSize: '0.66rem', fontWeight: 600, color: '#6366f1', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{lastLessonTopicIds.length ? thisLessonCaption : (continueLabel || 'Curriculum')}</span>
-                      </span>
+                      This lesson
                     </button>
                   </div>
                 )}
