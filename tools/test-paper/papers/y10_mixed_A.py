@@ -78,7 +78,11 @@ GROUPS = [
  # trigonometry
  (N, [('jrhy2008-q17', N, N, N, N)]),
  (N, [('sth2013-q19g', N, N, N, N)]),
- (N, [('wghs2015-y10-m4b', N, N, N, N)]),
+ (N, [('wghs2015-y10-m4b', r"In \(\triangle PQR\), \(PQ=14.2\) m, \(QR=16.1\) m and \(\angle QPR=28^\circ\). Find the size of \(\angle PQR\), correct to the nearest degree.", N,
+        [r"\(QR\) (\(16.1\) m) is opposite the known angle \(\angle QPR=28^\circ\). \(PQ\) (\(14.2\) m) is opposite the unknown angle \(\angle PRQ\).",
+         r"Sine rule: \(\dfrac{\sin\angle PRQ}{PQ}=\dfrac{\sin\angle QPR}{QR}\), so \(\sin\angle PRQ=\dfrac{14.2\sin28^\circ}{16.1}=0.4141\ldots\)",
+         r"\(\angle PRQ=\sin^{-1}(0.4141\ldots)=24.46^\circ\). The side opposite the known angle (\(16.1\)) is longer than \(14.2\), so \(\angle PRQ\) must be acute: there is only one answer.",
+         r"Angle sum of a triangle: \(\angle PQR=180^\circ-28^\circ-24.46^\circ=127.5^\circ\)."], r"\(128^\circ\)")]),
  (r"A triangle has an angle of \(100^\circ\). The side opposite that angle is \(5\) cm, and the side opposite the unknown angle \(\theta\) is \(3\) cm.",
   [('cgs-y10-2024-s2-q17a', r"Use the sine rule to find \(\theta\), correct to the nearest degree.", N, N, N),
    ('cgs-y10-2024-s2-q17b', r"Hence find the area of the triangle, correct to the nearest square centimetre.", N, N, N)]),
