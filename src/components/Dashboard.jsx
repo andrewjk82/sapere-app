@@ -1,7 +1,7 @@
 import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award } from 'lucide-react';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -497,6 +497,10 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     setActiveTab?.('Curriculum');
   };
 
+  // The whole Next Lesson card opens "this lesson": the topic after the last one covered, else the curriculum.
+  const studentLessonLink = !isAdmin && Boolean(setActiveTab);
+  const goThisLesson = (e) => (lastLessonTopicIds.length ? openLessonTopic('next')(e) : goContinueStudying(e));
+
   const getGreeting = () => {
     const hour = new Date().getHours();
     if (hour < 12) return "Good morning";
@@ -564,7 +568,11 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               <div
                 data-press
                 {...liftHover}
-                onClick={() => nextLesson && setSelectedViewSession(nextLesson)}
+                onClick={studentLessonLink ? goThisLesson : () => nextLesson && setSelectedViewSession(nextLesson)}
+                role={studentLessonLink ? 'button' : undefined}
+                tabIndex={studentLessonLink ? 0 : undefined}
+                aria-label={studentLessonLink ? (thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum') : undefined}
+                onKeyDown={studentLessonLink ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goThisLesson(e); } } : undefined}
                 style={{
                   flex: '0 0 auto',
                   height: 156,
@@ -578,7 +586,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   boxShadow: '0 15px 35px rgba(99,102,241,0.25)',
                   position: 'relative',
                   overflow: 'hidden',
-                  cursor: nextLesson ? 'pointer' : 'default',
+                  cursor: nextLesson || studentLessonLink ? 'pointer' : 'default',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'center',
@@ -593,19 +601,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}><Clock size={16} />{nextLesson.date} @ {nextLesson.startTime}</div>
                   </div>
                 ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
-                {!isAdmin && setActiveTab && (
-                  <div style={{ position: 'relative', display: 'flex', marginTop: 12 }}>
-                    <button
-                      type="button"
-                      onClick={lastLessonTopicIds.length ? openLessonTopic('next') : goContinueStudying}
-                      aria-label={thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum'}
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 46, padding: '6px 16px', borderRadius: 14, border: 0, background: 'rgba(255,255,255,0.95)', color: '#4f46e5', cursor: 'pointer', boxShadow: '0 2px 8px rgba(30,27,75,0.2)', fontWeight: 800, fontSize: '0.9rem' }}
-                    >
-                      <BookOpen size={18} style={{ flexShrink: 0 }} />
-                      This lesson
-                    </button>
-                  </div>
-                )}
               </div>
               {/* Daily Practice week bar chart */}
               <div
