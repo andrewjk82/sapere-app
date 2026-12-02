@@ -5635,6 +5635,56 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-adv-q17",
+          "type": "mc",
+          "stem": "Solve \\(4-8\\sin^{2}2\\theta=0\\) for \\(0\\le\\theta\\le2\\pi\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\theta=\\dfrac\\pi8,\\dfrac{3\\pi}8,\\dfrac{5\\pi}8,\\dfrac{7\\pi}8,\\dfrac{9\\pi}8,\\dfrac{11\\pi}8,\\dfrac{13\\pi}8,\\dfrac{15\\pi}8\\)",
+            "\\(\\theta=\\dfrac\\pi8,\\dfrac{3\\pi}8,\\dfrac{9\\pi}8,\\dfrac{11\\pi}8\\)",
+            "\\(\\theta=\\dfrac\\pi4,\\dfrac{3\\pi}4,\\dfrac{5\\pi}4,\\dfrac{7\\pi}4\\)",
+            "\\(\\theta=\\dfrac\\pi8,\\dfrac{7\\pi}8,\\dfrac{9\\pi}8,\\dfrac{15\\pi}8\\)"
+          ],
+          "answer": 0,
+          "hint": "Isolate \\(\\sin^{2}2\\theta\\), take \\(\\pm\\) square roots, solve for \\(2\\theta\\) over \\(0\\le2\\theta\\le4\\pi\\) (TWO turns, because of the double angle), then halve.",
+          "steps": [
+            {
+              "explain": "Rearrange.",
+              "work": "\\(\\begin{aligned}8\\sin^{2}2\\theta&=4\\\\ \\sin^{2}2\\theta&=\\dfrac12\\\\ \\sin2\\theta&=\\pm\\dfrac{1}{\\sqrt2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Domain for \\(2\\theta\\): \\(0\\le\\theta\\le2\\pi\\Rightarrow0\\le2\\theta\\le4\\pi\\) (two full turns). \\(\\sin=\\pm\\dfrac1{\\sqrt2}\\) at every odd multiple of \\(\\dfrac\\pi4\\): \\(2\\theta=\\dfrac\\pi4,\\dfrac{3\\pi}4,\\dots,\\dfrac{15\\pi}{4}\\) (8 values).",
+              "work": "\\(2\\theta=\\dfrac{(2k+1)\\pi}{4},\\quad k=0,\\dots,7\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\).",
+              "work": "\\(\\theta=\\dfrac{\\pi}{8},\\dfrac{3\\pi}{8},\\dfrac{5\\pi}{8},\\dfrac{7\\pi}{8},\\dfrac{9\\pi}{8},\\dfrac{11\\pi}{8},\\dfrac{13\\pi}{8},\\dfrac{15\\pi}{8}\\)"
+            },
+            {
+              "explain": "Why not the others: B and D stop after one turn of \\(2\\theta\\) or miss the negative root; C solves for \\(\\theta\\) as if it were \\(\\sin\\theta\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "\\(\\sin2\\theta=\\pm\\dfrac{1}{\\sqrt2}\\); \\(2\\theta\\) over \\([0,4\\pi]\\): 8 solutions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8991,6 +9041,128 @@
             "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
             "school": "Knox Grammar School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q7",
+          "type": "mc",
+          "stem": "What is the area of the shaded segment? (The circle has radius \\(8\\) cm and the angle at the centre \\(O\\) is \\(\\dfrac{\\pi}{4}\\).)",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M119.4,173.9 A80,80 0 0 0 180.6,173.9 Z\" fill=\"#94a3b8\" fill-opacity=\"0.55\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"119.4\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.4\" y1=\"173.9\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M140.1,124.0 A26,26 0 0 0 159.9,124.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"145.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"146.3\" y1=\"148.0\" x2=\"153.7\" y2=\"148.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"159.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"204.0\" y=\"124.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text><circle cx=\"150.0\" cy=\"100.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"90.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"111.4\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"188.6\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+          },
+          "options": [
+            "\\(32\\left(\\dfrac{1}{\\sqrt2}-\\dfrac{\\pi}{4}\\right)\\ \\text{cm}^{2}\\)",
+            "\\(32\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{\\sqrt2}\\right)\\ \\text{cm}^{2}\\)",
+            "\\(64\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{\\sqrt2}\\right)\\ \\text{cm}^{2}\\)",
+            "\\(16\\left(\\dfrac{\\pi}{4}+\\dfrac{1}{\\sqrt2}\\right)\\ \\text{cm}^{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Segment \\(=\\) SECTOR \\(-\\) TRIANGLE (cut the chord off the sector). Sector: \\(\\dfrac12r^{2}\\theta\\). Triangle \\(OPQ\\): \\(\\dfrac12r^{2}\\sin\\theta\\). Together: \\(\\dfrac12r^{2}(\\theta-\\sin\\theta)\\) with \\(\\theta\\) in RADIANS.",
+          "steps": [
+            {
+              "explain": "Sector \\(OPQ\\) (orange): \\(A_{\\text{sector}}=\\dfrac12r^{2}\\theta=\\dfrac12(8)^{2}\\cdot\\dfrac{\\pi}{4}=32\\cdot\\dfrac\\pi4\\).",
+              "work": "\\(A_{\\text{sector}}=32\\cdot\\dfrac{\\pi}{4}=8\\pi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M150,100 L119.4,173.9 A80,80 0 0 0 180.6,173.9 Z\" fill=\"#fde68a\" fill-opacity=\"0.8\" stroke=\"#d97706\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"119.4\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.4\" y1=\"173.9\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M140.1,124.0 A26,26 0 0 0 159.9,124.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"145.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"146.3\" y1=\"148.0\" x2=\"153.7\" y2=\"148.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"159.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"204.0\" y=\"124.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text><circle cx=\"150.0\" cy=\"100.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"90.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"111.4\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"188.6\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+              }
+            },
+            {
+              "explain": "Triangle \\(OPQ\\) (blue): two sides \\(r=8\\) with included angle \\(\\dfrac{\\pi}{4}\\): \\(\\dfrac12r^{2}\\sin\\dfrac\\pi4=32\\cdot\\dfrac{1}{\\sqrt2}\\).",
+              "work": "\\(A_{\\triangle}=32\\cdot\\dfrac{1}{\\sqrt2}=16\\sqrt2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M150,100 L119.4,173.9 A80,80 0 0 0 180.6,173.9 Z\" fill=\"#fde68a\" fill-opacity=\"0.3\" stroke=\"none\"/><polygon points=\"150,100 119.4,173.9 180.6,173.9\" fill=\"#bfdbfe\" fill-opacity=\"0.9\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"119.4\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.4\" y1=\"173.9\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M140.1,124.0 A26,26 0 0 0 159.9,124.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"145.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"146.3\" y1=\"148.0\" x2=\"153.7\" y2=\"148.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"159.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"204.0\" y=\"124.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text><circle cx=\"150.0\" cy=\"100.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"90.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"111.4\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"188.6\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+              }
+            },
+            {
+              "explain": "Segment (green) \\(=\\) sector \\(-\\) triangle. Factor out \\(32\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{\\text{seg}}&=32\\cdot\\dfrac{\\pi}{4}-32\\cdot\\dfrac{1}{\\sqrt2}\\\\ &=32\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{\\sqrt2}\\right)\\ \\text{cm}^{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 195\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M119.4,173.9 A80,80 0 0 0 180.6,173.9 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.9\" stroke=\"#047857\" stroke-width=\"2.4\"/><line x1=\"119.4\" y1=\"173.9\" x2=\"180.6\" y2=\"173.9\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"119.4\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"119.4\" y1=\"173.9\" x2=\"180.6\" y2=\"173.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M140.1,124.0 A26,26 0 0 0 159.9,124.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"150.0\" y=\"145.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"146.3\" y1=\"148.0\" x2=\"153.7\" y2=\"148.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"159.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"204.0\" y=\"124.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8 cm</text><circle cx=\"150.0\" cy=\"100.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"150.0\" y=\"90.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"111.4\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"188.6\" y=\"189.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text></svg>"
+              }
+            },
+            {
+              "explain": "Numerically \\(32(0.7854-0.7071)=2.51\\ \\text{cm}^{2}\\) (small and positive ✓). Why not the others: A is negative (triangle minus sector); C forgets the \\(\\dfrac12\\); D ADDS the triangle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the shaded segment",
+              "note": "Segment \\(=\\dfrac12r^{2}(\\theta-\\sin\\theta)\\), \\(\\theta\\) in radians."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q15",
+          "type": "mc",
+          "stem": "An annulus sector is made with an angle \\(\\theta\\) at its centre. Its inner and outer radii are \\(\\dfrac{1}{r}\\) metres and \\(r\\) metres respectively. The perimeter of this annulus sector is \\(6\\) metres. Show that \\(\\theta=\\dfrac{2\\left(-r^{2}+3r+1\\right)}{r^{2}+1}\\). Which working is correct?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M96.3,93.1 L214.1,38.2 A170,170 0 0 1 214.1,181.8 L96.3,126.9 A40,40 0 0 0 96.3,93.1 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"96.3\" y2=\"93.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"96.3\" y2=\"126.9\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><path d=\"M83.6,121.0 A26,26 0 0 0 83.6,99.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"114.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"156.0\" y=\"34.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"82.0\" y=\"147.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"78.3\" y1=\"150.0\" x2=\"85.7\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"161.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+          },
+          "options": [
+            "Perimeter \\(=\\) outer arc \\(+\\) inner arc \\(+\\) two straight edges \\(=r\\theta+\\dfrac{\\theta}{r}+2\\left(r-\\dfrac1r\\right)=6\\). Then \\(\\theta\\left(r+\\dfrac1r\\right)=6-2r+\\dfrac2r\\), \\(\\theta\\cdot\\dfrac{r^{2}+1}{r}=\\dfrac{6r-2r^{2}+2}{r}\\), so \\(\\theta=\\dfrac{2\\left(-r^{2}+3r+1\\right)}{r^{2}+1}\\).",
+            "Perimeter \\(=r\\theta+\\dfrac\\theta r=6\\), so \\(\\theta=\\dfrac{6r}{r^{2}+1}\\).",
+            "Perimeter \\(=r\\theta+\\dfrac{\\theta}{r}+2\\left(r+\\dfrac1r\\right)=6\\), which gives \\(\\theta=\\dfrac{2\\left(-r^{2}+3r-1\\right)}{r^{2}+1}\\).",
+            "Perimeter \\(=\\dfrac12r^{2}\\theta-\\dfrac{1}{2r^{2}}\\theta=6\\) (using areas)."
+          ],
+          "answer": 0,
+          "hint": "Perimeter has FOUR parts: outer arc \\(r\\theta\\), inner arc \\(\\dfrac1r\\theta\\) (arc \\(=\\) radius \\(\\times\\theta\\)), and TWO straight edges, each of length \\(r-\\dfrac1r\\) (outer radius minus inner radius).",
+          "steps": [
+            {
+              "explain": "Arc lengths \\(=\\) radius \\(\\times\\theta\\): outer \\(r\\theta\\), inner \\(\\dfrac{\\theta}{r}\\). Each straight edge is the DIFFERENCE of the radii: \\(r-\\dfrac1r\\).",
+              "work": "\\(P=r\\theta+\\dfrac{\\theta}{r}+2\\left(r-\\dfrac1r\\right)=6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M96.3,93.1 L214.1,38.2 A170,170 0 0 1 214.1,181.8 L96.3,126.9 A40,40 0 0 0 96.3,93.1 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"96.3\" y2=\"93.1\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"96.3\" y2=\"126.9\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><circle cx=\"60.0\" cy=\"110.0\" r=\"3\" fill=\"#1e293b\"/><path d=\"M83.6,121.0 A26,26 0 0 0 83.6,99.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"114.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"156.0\" y=\"34.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"82.0\" y=\"147.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"78.3\" y1=\"150.0\" x2=\"85.7\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"82.0\" y=\"161.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text></svg>"
+              }
+            },
+            {
+              "explain": "Collect the \\(\\theta\\) terms on the left.",
+              "work": "\\(\\begin{aligned}\\theta\\left(r+\\dfrac1r\\right)&=6-2r+\\dfrac2r\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\(r\\) on both sides: \\(r+\\dfrac1r=\\dfrac{r^{2}+1}{r}\\) and \\(6-2r+\\dfrac2r=\\dfrac{6r-2r^{2}+2}{r}\\).",
+              "work": "\\(\\theta\\cdot\\dfrac{r^{2}+1}{r}=\\dfrac{-2r^{2}+6r+2}{r}\\)"
+            },
+            {
+              "explain": "Multiply by \\(r\\), divide by \\(r^{2}+1\\), factor \\(2\\).",
+              "work": "\\(\\theta=\\dfrac{2\\left(-r^{2}+3r+1\\right)}{r^{2}+1}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the straight edges; C adds \\(\\dfrac1r\\) instead of subtracting; D uses area formulae.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\theta=\\dfrac{2\\left(-r^{2}+3r+1\\right)}{r^{2}+1}\\)",
+              "note": "Perimeter \\(=r\\theta+\\dfrac\\theta r+2(r-\\dfrac1r)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

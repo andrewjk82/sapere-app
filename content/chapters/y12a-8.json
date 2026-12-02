@@ -4855,6 +4855,68 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q29",
+          "type": "mc",
+          "stem": "A herb farmer produces herbs with an initial volume of \\(10\\) kg. The herbs immediately increase in volume at a rate of \\(15\\%\\) per week. She then harvests \\(500\\) grams of the herbs each week to sell at the local farmers' market. A supermarket chain then orders \\(50\\) kg of herbs. Find the minimum number of weeks the farmer can continue to sell at the local farmers' market and also be able to fulfil the order from the supermarket chain.",
+          "difficulty": "hard",
+          "options": [
+            "14",
+            "13",
+            "15",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Build a recurrence: each week the volume grows by \\(15\\%\\) (\\(\\times1.15\\)) and then \\(0.5\\) kg is taken: \\(V_{n}=1.15V_{n-1}-0.5\\), \\(V_{0}=10\\). Use the GP-with-withdrawals formula (or repeated substitution) and solve \\(V_{n}\\ge50\\) with LOGARITHMS.",
+          "steps": [
+            {
+              "explain": "Volumes in kg. After \\(1\\) week: grow, then harvest \\(0.5\\) kg.",
+              "work": "\\(\\begin{aligned}V_{1}&=10(1.15)-0.5\\\\ V_{2}&=(10(1.15)-0.5)(1.15)-0.5=10(1.15)^{2}-0.5(1.15)-0.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pattern after \\(n\\) weeks: \\(V_{n}=10(1.15)^{n}-0.5\\left(1+1.15+\\dots+1.15^{n-1}\\right)\\). The bracket is a GP with \\(a=1\\), \\(r=1.15\\): sum \\(=\\dfrac{1.15^{n}-1}{0.15}\\).",
+              "work": "\\(V_{n}=10(1.15)^{n}-0.5\\cdot\\dfrac{1.15^{n}-1}{0.15}\\)"
+            },
+            {
+              "explain": "Simplify: \\(\\dfrac{0.5}{0.15}=\\dfrac{10}{3}\\), so \\(V_{n}=10(1.15)^{n}-\\dfrac{10}{3}\\left(1.15^{n}-1\\right)=\\dfrac{20}{3}(1.15)^{n}+\\dfrac{10}{3}\\).",
+              "work": "\\(V_{n}=\\dfrac{20}{3}(1.15)^{n}+\\dfrac{10}{3}\\)"
+            },
+            {
+              "explain": "The supermarket needs at least \\(50\\) kg: \\(V_{n}\\ge50\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{20}{3}(1.15)^{n}+\\dfrac{10}{3}&\\ge50\\\\ (1.15)^{n}&\\ge\\dfrac{\\dfrac{140}{3}}{\\dfrac{20}{3}}=7\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take logs and divide by \\(\\ln1.15>0\\) (inequality direction unchanged).",
+              "work": "\\(\\begin{aligned}n\\ln1.15&\\ge\\ln7\\\\ n&\\ge\\dfrac{\\ln7}{\\ln1.15}=\\dfrac{1.9459}{0.13976}\\approx13.92\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n\\) must be a whole number of weeks: \\(n=14\\). Check: \\(V_{13}\\approx44.4<50\\); \\(V_{14}\\approx50.5\\ge50\\) ✓.",
+              "work": "\\(V_{13}\\approx44.4,\\quad V_{14}\\approx50.5\\)"
+            },
+            {
+              "explain": "Why not the others: \\(13\\) gives only \\(44.4\\) kg; \\(15\\) and \\(12\\) are not the first week with \\(\\ge50\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the minimum number of weeks",
+              "note": "\\(V_n=1.15V_{n-1}-0.5\\); \\(V_n=\\dfrac{20}{3}(1.15)^n+\\dfrac{10}{3}\\ge50\\Rightarrow\\)logs."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -16189,6 +16251,66 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q5",
+          "type": "mc",
+          "stem": "The table below shows the future value of an annuity of \\(\\$1\\). Angela deposits \\(\\$5500\\) into an annuity account every six months for \\(3\\) years. The annuity earns \\(4\\%\\) per annum, compounded every six months. What is the value of Angela's investment at the end of \\(3\\) years?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 258\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"175\" y=\"16\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Interest rate (per period)</text><rect x=\"10\" y=\"26\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Periods</text><rect x=\"70\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">2%</text><rect x=\"124\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">3%</text><rect x=\"178\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">4%</text><rect x=\"232\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">5%</text><rect x=\"286\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">6%</text><rect x=\"10\" y=\"53\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">2</text><rect x=\"70\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.020</text><rect x=\"124\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.030</text><rect x=\"178\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.040</text><rect x=\"232\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.050</text><rect x=\"286\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.060</text><rect x=\"10\" y=\"80\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">3</text><rect x=\"70\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.060</text><rect x=\"124\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.091</text><rect x=\"178\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.122</text><rect x=\"232\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.153</text><rect x=\"286\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.184</text><rect x=\"10\" y=\"107\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"70\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.122</text><rect x=\"124\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.184</text><rect x=\"178\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.246</text><rect x=\"232\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.310</text><rect x=\"286\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.375</text><rect x=\"10\" y=\"134\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"70\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.204</text><rect x=\"124\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.309</text><rect x=\"178\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.416</text><rect x=\"232\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.526</text><rect x=\"286\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.637</text><rect x=\"10\" y=\"161\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">6</text><rect x=\"70\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.308</text><rect x=\"124\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.468</text><rect x=\"178\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.633</text><rect x=\"232\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.802</text><rect x=\"286\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.975</text><rect x=\"10\" y=\"188\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">7</text><rect x=\"70\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">7.434</text><rect x=\"124\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">7.663</text><rect x=\"178\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">7.898</text><rect x=\"232\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.142</text><rect x=\"286\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.394</text><rect x=\"10\" y=\"215\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">8</text><rect x=\"70\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.583</text><rect x=\"124\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.892</text><rect x=\"178\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">9.214</text><rect x=\"232\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">9.549</text><rect x=\"286\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">9.898</text></svg>"
+          },
+          "options": [
+            "\\(\\$11\\,220\\)",
+            "\\(\\$16\\,830\\)",
+            "\\(\\$34\\,694\\)",
+            "\\(\\$36\\,482\\)"
+          ],
+          "answer": 2,
+          "hint": "Work out the NUMBER OF PERIODS and the RATE PER PERIOD first (the table is per period). Then read the table factor and multiply by the instalment: \\(FV=\\text{contribution}\\times\\text{factor}\\).",
+          "steps": [
+            {
+              "explain": "Number of periods: deposits every \\(6\\) months for \\(3\\) years: \\(3\\times2=6\\) periods (green).",
+              "work": "\\(N=3\\times2=6\\)"
+            },
+            {
+              "explain": "Rate per period: \\(4\\%\\) per annum compounded every six months: \\(\\dfrac{4\\%}{2}=2\\%\\) per period (green column).",
+              "work": "\\(r=2\\%\\ \\text{per period}\\)"
+            },
+            {
+              "explain": "Read the table at \\(6\\) periods and \\(2\\%\\): the factor is \\(6.308\\) (yellow).",
+              "work": "\\(\\text{factor}=6.308\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 258\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"175\" y=\"16\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1e293b\">Interest rate (per period)</text><rect x=\"10\" y=\"26\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Periods</text><rect x=\"70\" y=\"26\" width=\"54\" height=\"27\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">2%</text><rect x=\"124\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">3%</text><rect x=\"178\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">4%</text><rect x=\"232\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">5%</text><rect x=\"286\" y=\"26\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"44.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">6%</text><rect x=\"10\" y=\"53\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">2</text><rect x=\"70\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.020</text><rect x=\"124\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.030</text><rect x=\"178\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.040</text><rect x=\"232\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.050</text><rect x=\"286\" y=\"53\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2.060</text><rect x=\"10\" y=\"80\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">3</text><rect x=\"70\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.060</text><rect x=\"124\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.091</text><rect x=\"178\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.122</text><rect x=\"232\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.153</text><rect x=\"286\" y=\"80\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3.184</text><rect x=\"10\" y=\"107\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">4</text><rect x=\"70\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.122</text><rect x=\"124\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.184</text><rect x=\"178\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.246</text><rect x=\"232\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.310</text><rect x=\"286\" y=\"107\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4.375</text><rect x=\"10\" y=\"134\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">5</text><rect x=\"70\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.204</text><rect x=\"124\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.309</text><rect x=\"178\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.416</text><rect x=\"232\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.526</text><rect x=\"286\" y=\"134\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"152.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5.637</text><rect x=\"10\" y=\"161\" width=\"60\" height=\"27\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">6</text><rect x=\"70\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fef08a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.308</text><rect x=\"124\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.468</text><rect x=\"178\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.633</text><rect x=\"232\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.802</text><rect x=\"286\" y=\"161\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"179.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6.975</text><rect x=\"10\" y=\"188\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">7</text><rect x=\"70\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">7.434</text><rect x=\"124\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">7.663</text><rect x=\"178\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">7.898</text><rect x=\"232\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.142</text><rect x=\"286\" y=\"188\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"206.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.394</text><rect x=\"10\" y=\"215\" width=\"60\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"40.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">8</text><rect x=\"70\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"97.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.583</text><rect x=\"124\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"151.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8.892</text><rect x=\"178\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"205.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">9.214</text><rect x=\"232\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"259.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">9.549</text><rect x=\"286\" y=\"215\" width=\"54\" height=\"27\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"313.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">9.898</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by the deposit.",
+              "work": "\\(FV=5500\\times6.308=\\$34\\,694\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\$11\\,220\\approx5500\\times2.040\\) (used \\(2\\) periods and 4%); \\(\\$16\\,830\\approx5500\\times3.060\\) (used \\(3\\) periods); \\(\\$36\\,482\\) uses 4% per period (\\(6.633\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Angela deposits \\(\\$5500\\) into an annuity account every six months for \\(3\\) years",
+              "note": "Periods \\(=6\\), rate \\(=2\\%\\) per period: \\(5500\\times6.308\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20947,6 +21069,207 @@
           "meta": {
             "source": "Moriah College 2021 HSC Trial Examination Mathematics Advanced",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q25a",
+          "type": "mc",
+          "stem": "Noah purchases a home and takes out a reducing-balance loan of \\(\\$350\\,000\\) to be repaid over \\(25\\) years. The interest rate charged is \\(6\\%\\) per annum, compounding monthly. The table shows the present value interest factors for a loan of \\(\\$1\\) for various interest rates (\\(r\\)) and number of periods (\\(N\\)). How much should the monthly payment be in order to repay the loan in equal monthly repayments? Give your answer to the nearest cent.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 198\" width=\"100%\" style=\"max-width:370px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"185.0\" y=\"15.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Present value interest factors (rate per period)</text><rect x=\"10\" y=\"22\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">N</text><rect x=\"54\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.002</text><rect x=\"117\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.003</text><rect x=\"180\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.004</text><rect x=\"243\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.005</text><rect x=\"306\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.006</text><rect x=\"10\" y=\"46\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"54\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">90.5529</text><rect x=\"117\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">86.2830</text><rect x=\"180\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">82.2862</text><rect x=\"243\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">78.5426</text><rect x=\"306\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">75.0339</text><rect x=\"10\" y=\"70\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">150</text><rect x=\"54\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">129.4799</text><rect x=\"117\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">120.6474</text><rect x=\"180\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">112.6328</text><rect x=\"243\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">105.3500</text><rect x=\"306\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">98.7226</text><rect x=\"10\" y=\"94\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">200</text><rect x=\"54\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">164.7061</text><rect x=\"117\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">150.2317</text><rect x=\"180\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">137.4884</text><rect x=\"243\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">126.2406</text><rect x=\"306\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">116.2873</text><rect x=\"10\" y=\"118\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">250</text><rect x=\"54\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">196.5832</text><rect x=\"117\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">175.7009</text><rect x=\"180\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">157.8465</text><rect x=\"243\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">142.5203</text><rect x=\"306\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">129.3113</text><rect x=\"10\" y=\"142\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">300</text><rect x=\"54\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">225.4297</text><rect x=\"117\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">197.6274</text><rect x=\"180\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">174.5210</text><rect x=\"243\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">155.2069</text><rect x=\"306\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">138.9683</text><rect x=\"10\" y=\"166\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">350</text><rect x=\"54\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">251.5337</text><rect x=\"117\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">216.5039</text><rect x=\"180\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">188.1784</text><rect x=\"243\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">165.0933</text><rect x=\"306\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">146.1288</text></svg>"
+          },
+          "options": [
+            "\\(\\$2255.05\\)",
+            "\\(\\$2518.50\\)",
+            "\\(\\$2005.50\\)",
+            "\\(\\$2120.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Loan formula: \\(\\text{repayment}=\\dfrac{\\text{loan}}{\\text{PV factor}}\\). First work out \\(N\\) (number of payments) and \\(r\\) (rate PER MONTH), then read the factor from the table.",
+          "steps": [
+            {
+              "explain": "Number of payments: \\(25\\) years \\(\\times12=300\\) months. Rate per month: \\(\\dfrac{6\\%}{12}=0.5\\%=0.005\\).",
+              "work": "\\(\\begin{aligned}N&=25\\times12=300\\\\ r&=\\dfrac{0.06}{12}=0.005\\end{aligned}\\)"
+            },
+            {
+              "explain": "Table entry for \\(N=300\\), \\(r=0.005\\): \\(155.2069\\) (yellow).",
+              "work": "\\(\\text{factor}=155.2069\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 198\" width=\"100%\" style=\"max-width:370px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"185.0\" y=\"15.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Present value interest factors (rate per period)</text><rect x=\"10\" y=\"22\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">N</text><rect x=\"54\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.002</text><rect x=\"117\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.003</text><rect x=\"180\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.004</text><rect x=\"243\" y=\"22\" width=\"63\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.005</text><rect x=\"306\" y=\"22\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"38.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">0.006</text><rect x=\"10\" y=\"46\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">100</text><rect x=\"54\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">90.5529</text><rect x=\"117\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">86.2830</text><rect x=\"180\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">82.2862</text><rect x=\"243\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">78.5426</text><rect x=\"306\" y=\"46\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"62.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">75.0339</text><rect x=\"10\" y=\"70\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">150</text><rect x=\"54\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">129.4799</text><rect x=\"117\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">120.6474</text><rect x=\"180\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">112.6328</text><rect x=\"243\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">105.3500</text><rect x=\"306\" y=\"70\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"86.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">98.7226</text><rect x=\"10\" y=\"94\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">200</text><rect x=\"54\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">164.7061</text><rect x=\"117\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">150.2317</text><rect x=\"180\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">137.4884</text><rect x=\"243\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">126.2406</text><rect x=\"306\" y=\"94\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"110.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">116.2873</text><rect x=\"10\" y=\"118\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">250</text><rect x=\"54\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">196.5832</text><rect x=\"117\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">175.7009</text><rect x=\"180\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">157.8465</text><rect x=\"243\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">142.5203</text><rect x=\"306\" y=\"118\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">129.3113</text><rect x=\"10\" y=\"142\" width=\"44\" height=\"24\" fill=\"#bbf7d0\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">300</text><rect x=\"54\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">225.4297</text><rect x=\"117\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">197.6274</text><rect x=\"180\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">174.5210</text><rect x=\"243\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fef08a\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">155.2069</text><rect x=\"306\" y=\"142\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"158.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">138.9683</text><rect x=\"10\" y=\"166\" width=\"44\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"32.0\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">350</text><rect x=\"54\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"85.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">251.5337</text><rect x=\"117\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"148.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">216.5039</text><rect x=\"180\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"211.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">188.1784</text><rect x=\"243\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"274.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">165.0933</text><rect x=\"306\" y=\"166\" width=\"63\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"337.5\" y=\"182.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">146.1288</text></svg>"
+              }
+            },
+            {
+              "explain": "The present value of the loan equals the repayment times the factor: \\(350\\,000=M\\times155.2069\\).",
+              "work": "\\(M=\\dfrac{350\\,000}{155.2069}=\\$2255.05\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\$2518.50\\) uses \\(r=0.006\\) (factor \\(138.9683\\)); \\(\\$2005.50\\) uses \\(r=0.004\\); \\(\\$2120.00\\) uses \\(N=350\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How much should the monthly payment be",
+              "note": "\\(M=\\dfrac{350\\,000}{\\text{factor}}\\); \\(N=300\\), \\(r=0.005\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q25b",
+          "type": "mc",
+          "stem": "Noah purchases a home and takes out a reducing-balance loan of \\(\\$350\\,000\\) to be repaid over \\(25\\) years. The interest rate charged is \\(6\\%\\) per annum, compounding monthly. The interest charged and the balance owing for the first three months of the loan are shown in the spreadsheet. What is the value of \\(A\\) (the interest charged in month \\(1\\))?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 120\" width=\"100%\" style=\"max-width:390px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"10\" y=\"8\" width=\"52\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"36.0\" y=\"25.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Month</text><rect x=\"62\" y=\"8\" width=\"92\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"108.0\" y=\"25.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Starting Balance</text><rect x=\"154\" y=\"8\" width=\"88\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"198.0\" y=\"25.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Interest Charged</text><rect x=\"242\" y=\"8\" width=\"76\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"280.0\" y=\"25.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Repayment</text><rect x=\"318\" y=\"8\" width=\"82\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"359.0\" y=\"25.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">End Balance</text><rect x=\"10\" y=\"34\" width=\"52\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"36.0\" y=\"51.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"62\" y=\"34\" width=\"92\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"108.0\" y=\"51.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">350 000</text><rect x=\"154\" y=\"34\" width=\"88\" height=\"26\" fill=\"#fef08a\" stroke=\"#1e293b\"/><text x=\"198.0\" y=\"51.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">A</text><rect x=\"242\" y=\"34\" width=\"76\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"280.0\" y=\"51.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2255.05</text><rect x=\"318\" y=\"34\" width=\"82\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"359.0\" y=\"51.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">349494.95</text><rect x=\"10\" y=\"60\" width=\"52\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"36.0\" y=\"77.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"62\" y=\"60\" width=\"92\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"108.0\" y=\"77.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">349494.95</text><rect x=\"154\" y=\"60\" width=\"88\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"198.0\" y=\"77.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1747.47</text><rect x=\"242\" y=\"60\" width=\"76\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"280.0\" y=\"77.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2255.05</text><rect x=\"318\" y=\"60\" width=\"82\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"359.0\" y=\"77.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">348987.36</text><rect x=\"10\" y=\"86\" width=\"52\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"36.0\" y=\"103.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3</text><rect x=\"62\" y=\"86\" width=\"92\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"108.0\" y=\"103.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">348987.36</text><rect x=\"154\" y=\"86\" width=\"88\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"198.0\" y=\"103.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1744.94</text><rect x=\"242\" y=\"86\" width=\"76\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"280.0\" y=\"103.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2255.05</text><rect x=\"318\" y=\"86\" width=\"82\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"359.0\" y=\"103.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">348477.25</text></svg>"
+          },
+          "options": [
+            "\\(\\$1750.00\\)",
+            "\\(\\$1747.47\\)",
+            "\\(\\$2255.05\\)",
+            "\\(\\$21\\,000.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Monthly interest \\(=\\) starting balance \\(\\times\\) monthly rate. Month 1 starts with the full loan \\(\\$350\\,000\\); the monthly rate is \\(\\dfrac{6\\%}{12}=0.5\\%\\).",
+          "steps": [
+            {
+              "explain": "Month 1 starting balance \\(=\\$350\\,000\\); monthly rate \\(r=0.005\\).",
+              "work": "\\(A=350\\,000\\times0.005\\)"
+            },
+            {
+              "explain": "Calculate.",
+              "work": "\\(A=\\$1750.00\\)"
+            },
+            {
+              "explain": "Check with the table: month 2 interest \\(=349\\,494.95\\times0.005=1747.47\\) ✓ (same pattern). Why not the others: \\(1747.47\\) is MONTH 2's interest; \\(2255.05\\) is the repayment; \\(21\\,000\\) is a whole YEAR of interest at 6% on \\(350\\,000\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of \\(A\\)",
+              "note": "Interest \\(=\\) balance \\(\\times\\) monthly rate \\(=350\\,000\\times0.005\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q25c",
+          "type": "mc",
+          "stem": "Noah purchases a home and takes out a reducing-balance loan of \\(\\$350\\,000\\) to be repaid over \\(25\\) years. The interest rate charged is \\(6\\%\\) per annum, compounding monthly. The monthly repayment is \\(\\$2255.05\\). How much interest did Noah pay over the course of the \\(25\\) years?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\$326\\,515.00\\)",
+            "\\(\\$676\\,515.00\\)",
+            "\\(\\$350\\,000.00\\)",
+            "\\(\\$327\\,265.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Total INTEREST \\(=\\) total amount repaid \\(-\\) amount borrowed. Total repaid \\(=\\) number of payments \\(\\times\\) monthly repayment.",
+          "steps": [
+            {
+              "explain": "Number of payments \\(=25\\times12=300\\). Total repaid.",
+              "work": "\\(300\\times2255.05=\\$676\\,515.00\\)"
+            },
+            {
+              "explain": "Subtract the original loan (the principal).",
+              "work": "\\(\\begin{aligned}\\text{interest}&=676\\,515.00-350\\,000\\\\ &=\\$326\\,515.00\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\$676\\,515\\) is the total repaid (includes the principal); \\(\\$350\\,000\\) is the principal; \\(\\$327\\,265\\) uses a rounded payment.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How much interest did Noah pay",
+              "note": "Interest \\(=300\\times2255.05-350\\,000\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q25d",
+          "type": "mc",
+          "stem": "Noah purchases a home and takes out a reducing-balance loan of \\(\\$350\\,000\\) to be repaid over \\(25\\) years. The interest rate charged is \\(6\\%\\) per annum, compounding monthly. After \\(15\\) years, Noah decides to make a lump sum payment of \\(\\$50\\,000\\) and continues to make the same monthly repayments (\\(\\$2255.05\\)). The rest of the loan was then repaid over a further \\(86\\) months. How much interest did Noah save by making the lump sum payment?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\$26\\,671.70\\)",
+            "\\(\\$50\\,000.00\\)",
+            "\\(\\$76\\,671.70\\)",
+            "\\(\\$23\\,065.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Both plans repay the SAME balance (after 15 years), so the INTEREST saved equals the difference in what Noah pays in total from then on. Original plan: \\(120\\) more payments. New plan: the lump sum plus \\(86\\) payments.",
+          "steps": [
+            {
+              "explain": "After \\(15\\) years (\\(180\\) months) there are \\(300-180=120\\) payments left in the original plan.",
+              "work": "\\(\\text{original remaining total}=120\\times2255.05=\\$270\\,606.00\\)"
+            },
+            {
+              "explain": "New plan: the lump sum of \\(\\$50\\,000\\) plus \\(86\\) monthly repayments.",
+              "work": "\\(\\text{new total}=50\\,000+86\\times2255.05=50\\,000+193\\,934.30=\\$243\\,934.30\\)"
+            },
+            {
+              "explain": "Both plans clear the same balance, so the money saved is all interest.",
+              "work": "\\(\\begin{aligned}\\text{interest saved}&=270\\,606.00-243\\,934.30\\\\ &=\\$26\\,671.70\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\$50\\,000\\) is the lump sum itself (a repayment of capital, not interest saved); \\(\\$76\\,671.70\\) adds the lump sum to the saving. (Note: the problem's ‘86 months’ is slightly more than the \\(\\approx83\\) months an exact calculation needs; the answer follows the given data.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How much interest did Noah save",
+              "note": "Interest saved \\(=\\) (original total payments) \\(-\\) (lump sum \\(+\\) new payments)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
             "grade": "12",
             "origin": "teacher"
           }

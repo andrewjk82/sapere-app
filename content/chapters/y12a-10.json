@@ -9716,6 +9716,119 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q27a",
+          "type": "mc",
+          "stem": "A continuous random variable, \\(X\\), has a cumulative distribution function given by \\(F(x)=\\dfrac{1}{16}x^{2}\\left(5-2\\sqrt{x}\\right)\\) for \\(0\\le x\\le4\\). The graph of \\(y=F(x)\\) is shown below. Find \\(P(1\\le X\\le3)\\) correct to two decimal places.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"225.8\" x2=\"309.8\" y2=\"225.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,225.8 307.6,228.5 307.6,223.1\" fill=\"#1e293b\"/><line x1=\"59.7\" y1=\"246.0\" x2=\"59.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"59.7,16.0 62.4,22.4 56.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"240.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"69.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"264.9\" y1=\"222.8\" x2=\"264.9\" y2=\"228.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.9\" y=\"241.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"56.7\" y1=\"57.6\" x2=\"62.7\" y2=\"57.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.7\" y=\"61.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polyline points=\"59.7,225.8 60.9,225.8 62.2,225.7 63.5,225.6 64.8,225.4 66.1,225.1 67.4,224.8 68.6,224.5 69.9,224.1 71.2,223.7 72.5,223.2 73.8,222.7 75.1,222.1 76.3,221.5 77.6,220.9 78.9,220.2 80.2,219.5 81.5,218.8 82.8,218.0 84.0,217.2 85.3,216.4 86.6,215.5 87.9,214.6 89.2,213.7 90.5,212.8 91.7,211.8 93.0,210.8 94.3,209.7 95.6,208.7 96.9,207.6 98.2,206.5 99.4,205.4 100.7,204.2 102.0,203.0 103.3,201.8 104.6,200.6 105.8,199.4 107.1,198.1 108.4,196.9 109.7,195.6 111.0,194.3 112.3,193.0 113.5,191.6 114.8,190.3 116.1,188.9 117.4,187.5 118.7,186.1 120.0,184.7 121.2,183.3 122.5,181.9 123.8,180.4 125.1,179.0 126.4,177.5 127.7,176.0 128.9,174.6 130.2,173.1 131.5,171.6 132.8,170.1 134.1,168.5 135.4,167.0 136.6,165.5 137.9,164.0 139.2,162.4 140.5,160.9 141.8,159.3 143.1,157.8 144.3,156.3 145.6,154.7 146.9,153.1 148.2,151.6 149.5,150.0 150.8,148.5 152.0,146.9 153.3,145.4 154.6,143.8 155.9,142.3 157.2,140.7 158.5,139.1 159.7,137.6 161.0,136.1 162.3,134.5 163.6,133.0 164.9,131.4 166.2,129.9 167.4,128.4 168.7,126.9 170.0,125.4 171.3,123.9 172.6,122.4 173.8,120.9 175.1,119.4 176.4,117.9 177.7,116.5 179.0,115.0 180.3,113.5 181.5,112.1 182.8,110.7 184.1,109.3 185.4,107.9 186.7,106.5 188.0,105.1 189.2,103.7 190.5,102.4 191.8,101.0 193.1,99.7 194.4,98.4 195.7,97.1 196.9,95.8 198.2,94.5 199.5,93.2 200.8,92.0 202.1,90.8 203.4,89.6 204.6,88.4 205.9,87.2 207.2,86.0 208.5,84.9 209.8,83.8 211.1,82.7 212.3,81.6 213.6,80.5 214.9,79.5 216.2,78.4 217.5,77.4 218.8,76.5 220.0,75.5 221.3,74.5 222.6,73.6 223.9,72.7 225.2,71.9 226.5,71.0 227.7,70.2 229.0,69.4 230.3,68.6 231.6,67.8 232.9,67.1 234.2,66.4 235.4,65.7 236.7,65.0 238.0,64.4 239.3,63.8 240.6,63.2 241.8,62.7 243.1,62.1 244.4,61.6 245.7,61.2 247.0,60.7 248.3,60.3 249.5,59.9 250.8,59.6 252.1,59.2 253.4,58.9 254.7,58.7 256.0,58.4 257.2,58.2 258.5,58.0 259.8,57.9 261.1,57.8 262.4,57.7 263.7,57.7 264.9,57.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"264.9\" cy=\"57.6\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "0.68",
+            "0.86",
+            "0.19",
+            "0.50"
+          ],
+          "answer": 0,
+          "hint": "The CDF gives \\(F(x)=P(X\\le x)\\). So \\(P(a\\le X\\le b)=F(b)-F(a)\\): the probability between \\(1\\) and \\(3\\) is the HEIGHT difference on the graph.",
+          "steps": [
+            {
+              "explain": "\\(P(1\\le X\\le3)=P(X\\le3)-P(X\\le1)=F(3)-F(1)\\).",
+              "work": "\\(P(1\\le X\\le3)=F(3)-F(1)\\)"
+            },
+            {
+              "explain": "Evaluate the CDF: \\(F(3)=\\dfrac{9\\left(5-2\\sqrt3\\right)}{16}\\approx\\dfrac{9(1.5359)}{16}=0.8639\\) and \\(F(1)=\\dfrac{1\\cdot(5-2)}{16}=0.1875\\).",
+              "work": "\\(\\begin{aligned}F(3)&\\approx0.8639\\\\ F(1)&=0.1875\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"225.8\" x2=\"309.8\" y2=\"225.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,225.8 307.6,228.5 307.6,223.1\" fill=\"#1e293b\"/><line x1=\"59.7\" y1=\"246.0\" x2=\"59.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"59.7,16.0 62.4,22.4 56.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"240.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"69.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"264.9\" y1=\"222.8\" x2=\"264.9\" y2=\"228.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.9\" y=\"241.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"111.0\" y1=\"222.8\" x2=\"111.0\" y2=\"228.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"111.0\" y=\"241.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"213.6\" y1=\"222.8\" x2=\"213.6\" y2=\"228.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"213.6\" y=\"241.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"56.7\" y1=\"57.6\" x2=\"62.7\" y2=\"57.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.7\" y=\"61.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"59.7\" y1=\"80.5\" x2=\"213.6\" y2=\"80.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"213.6\" y1=\"80.5\" x2=\"213.6\" y2=\"225.8\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"59.7\" y1=\"194.3\" x2=\"111.0\" y2=\"194.3\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"111.0\" y1=\"194.3\" x2=\"111.0\" y2=\"225.8\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><circle cx=\"213.6\" cy=\"80.5\" r=\"5\" fill=\"#047857\"/><circle cx=\"111.0\" cy=\"194.3\" r=\"5\" fill=\"#dc2626\"/><text x=\"221.6\" y=\"96.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F(3) ≈ 0.864</text><text x=\"119.0\" y=\"210.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F(1) = 0.1875</text><polyline points=\"59.7,225.8 60.9,225.8 62.2,225.7 63.5,225.6 64.8,225.4 66.1,225.1 67.4,224.8 68.6,224.5 69.9,224.1 71.2,223.7 72.5,223.2 73.8,222.7 75.1,222.1 76.3,221.5 77.6,220.9 78.9,220.2 80.2,219.5 81.5,218.8 82.8,218.0 84.0,217.2 85.3,216.4 86.6,215.5 87.9,214.6 89.2,213.7 90.5,212.8 91.7,211.8 93.0,210.8 94.3,209.7 95.6,208.7 96.9,207.6 98.2,206.5 99.4,205.4 100.7,204.2 102.0,203.0 103.3,201.8 104.6,200.6 105.8,199.4 107.1,198.1 108.4,196.9 109.7,195.6 111.0,194.3 112.3,193.0 113.5,191.6 114.8,190.3 116.1,188.9 117.4,187.5 118.7,186.1 120.0,184.7 121.2,183.3 122.5,181.9 123.8,180.4 125.1,179.0 126.4,177.5 127.7,176.0 128.9,174.6 130.2,173.1 131.5,171.6 132.8,170.1 134.1,168.5 135.4,167.0 136.6,165.5 137.9,164.0 139.2,162.4 140.5,160.9 141.8,159.3 143.1,157.8 144.3,156.3 145.6,154.7 146.9,153.1 148.2,151.6 149.5,150.0 150.8,148.5 152.0,146.9 153.3,145.4 154.6,143.8 155.9,142.3 157.2,140.7 158.5,139.1 159.7,137.6 161.0,136.1 162.3,134.5 163.6,133.0 164.9,131.4 166.2,129.9 167.4,128.4 168.7,126.9 170.0,125.4 171.3,123.9 172.6,122.4 173.8,120.9 175.1,119.4 176.4,117.9 177.7,116.5 179.0,115.0 180.3,113.5 181.5,112.1 182.8,110.7 184.1,109.3 185.4,107.9 186.7,106.5 188.0,105.1 189.2,103.7 190.5,102.4 191.8,101.0 193.1,99.7 194.4,98.4 195.7,97.1 196.9,95.8 198.2,94.5 199.5,93.2 200.8,92.0 202.1,90.8 203.4,89.6 204.6,88.4 205.9,87.2 207.2,86.0 208.5,84.9 209.8,83.8 211.1,82.7 212.3,81.6 213.6,80.5 214.9,79.5 216.2,78.4 217.5,77.4 218.8,76.5 220.0,75.5 221.3,74.5 222.6,73.6 223.9,72.7 225.2,71.9 226.5,71.0 227.7,70.2 229.0,69.4 230.3,68.6 231.6,67.8 232.9,67.1 234.2,66.4 235.4,65.7 236.7,65.0 238.0,64.4 239.3,63.8 240.6,63.2 241.8,62.7 243.1,62.1 244.4,61.6 245.7,61.2 247.0,60.7 248.3,60.3 249.5,59.9 250.8,59.6 252.1,59.2 253.4,58.9 254.7,58.7 256.0,58.4 257.2,58.2 258.5,58.0 259.8,57.9 261.1,57.8 262.4,57.7 263.7,57.7 264.9,57.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"264.9\" cy=\"57.6\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(0.8639-0.1875=0.6764\\approx0.68\\)"
+            },
+            {
+              "explain": "Why not the others: \\(0.86\\) is \\(F(3)\\) alone; \\(0.19\\) is \\(F(1)\\) alone; \\(0.50\\) is a guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(P(1\\le X\\le3)\\)",
+              "note": "\\(P(a\\le X\\le b)=F(b)-F(a)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q27b",
+          "type": "mc",
+          "stem": "A continuous random variable, \\(X\\), has a cumulative distribution function given by \\(F(x)=\\dfrac{1}{16}x^{2}\\left(5-2\\sqrt{x}\\right)\\) for \\(0\\le x\\le4\\). The graph of \\(y=F(x)\\) is shown below. Find the mode of \\(X\\). Leave your answer in exact form.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{16}{9}\\)",
+            "\\(\\dfrac43\\)",
+            "2",
+            "\\(\\dfrac{4}{9}\\)"
+          ],
+          "answer": 0,
+          "hint": "The MODE of a continuous variable is where the PROBABILITY DENSITY FUNCTION \\(f(x)\\) is largest. \\(f(x)=F'(x)\\). Differentiate \\(F\\), then maximise \\(f\\) (solve \\(f'(x)=0\\)).",
+          "steps": [
+            {
+              "explain": "Expand \\(F(x)=\\dfrac{1}{16}\\left(5x^{2}-2x^{\\frac52}\\right)\\) and differentiate to get the pdf \\(f(x)=F'(x)\\).",
+              "work": "\\(f(x)=\\dfrac{1}{16}\\left(10x-5x^{\\frac32}\\right)=\\dfrac{5}{16}\\left(2x-x^{\\frac32}\\right)\\)"
+            },
+            {
+              "explain": "The mode maximises \\(f(x)\\): set \\(f'(x)=0\\).",
+              "work": "\\(f'(x)=\\dfrac{5}{16}\\left(2-\\dfrac32x^{\\frac12}\\right)=0\\)"
+            },
+            {
+              "explain": "Solve: \\(\\dfrac32\\sqrt x=2\\Rightarrow\\sqrt x=\\dfrac43\\Rightarrow x=\\dfrac{16}{9}\\).",
+              "work": "\\(x=\\dfrac{16}{9}\\)"
+            },
+            {
+              "explain": "Confirm it is a MAXIMUM: \\(f''(x)=\\dfrac{5}{16}\\left(-\\dfrac{3}{4}x^{-\\frac12}\\right)<0\\) for \\(x>0\\) ✓ (peak of the pdf, green).",
+              "work": "\\(f''(x)<0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"218.2\" x2=\"309.8\" y2=\"218.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,218.2 307.6,221.0 307.6,215.5\" fill=\"#1e293b\"/><line x1=\"59.7\" y1=\"246.0\" x2=\"59.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"59.7,16.0 62.4,22.4 56.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"233.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"69.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"264.9\" y1=\"215.2\" x2=\"264.9\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.9\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"150.9\" y1=\"215.2\" x2=\"150.9\" y2=\"221.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"150.9\" y=\"234.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><polyline points=\"59.7,218.2 60.9,214.3 62.2,210.5 63.5,207.0 64.8,203.6 66.1,200.4 67.4,197.3 68.6,194.2 69.9,191.3 71.2,188.5 72.5,185.7 73.8,183.1 75.1,180.5 76.3,177.9 77.6,175.5 78.9,173.1 80.2,170.8 81.5,168.6 82.8,166.4 84.0,164.3 85.3,162.2 86.6,160.2 87.9,158.2 89.2,156.3 90.5,154.5 91.7,152.7 93.0,151.0 94.3,149.3 95.6,147.6 96.9,146.0 98.2,144.5 99.4,143.0 100.7,141.6 102.0,140.1 103.3,138.8 104.6,137.5 105.8,136.2 107.1,135.0 108.4,133.8 109.7,132.6 111.0,131.5 112.3,130.5 113.5,129.4 114.8,128.5 116.1,127.5 117.4,126.6 118.7,125.7 120.0,124.9 121.2,124.1 122.5,123.4 123.8,122.6 125.1,122.0 126.4,121.3 127.7,120.7 128.9,120.1 130.2,119.6 131.5,119.1 132.8,118.6 134.1,118.2 135.4,117.8 136.6,117.4 137.9,117.1 139.2,116.8 140.5,116.5 141.8,116.3 143.1,116.0 144.3,115.9 145.6,115.7 146.9,115.6 148.2,115.5 149.5,115.5 150.8,115.5 152.0,115.5 153.3,115.5 154.6,115.6 155.9,115.7 157.2,115.8 158.5,116.0 159.7,116.2 161.0,116.4 162.3,116.7 163.6,116.9 164.9,117.2 166.2,117.6 167.4,117.9 168.7,118.3 170.0,118.7 171.3,119.2 172.6,119.7 173.8,120.2 175.1,120.7 176.4,121.2 177.7,121.8 179.0,122.4 180.3,123.1 181.5,123.7 182.8,124.4 184.1,125.1 185.4,125.9 186.7,126.6 188.0,127.4 189.2,128.3 190.5,129.1 191.8,130.0 193.1,130.9 194.4,131.8 195.7,132.7 196.9,133.7 198.2,134.7 199.5,135.7 200.8,136.8 202.1,137.8 203.4,138.9 204.6,140.0 205.9,141.2 207.2,142.4 208.5,143.5 209.8,144.8 211.1,146.0 212.3,147.3 213.6,148.5 214.9,149.8 216.2,151.2 217.5,152.5 218.8,153.9 220.0,155.3 221.3,156.7 222.6,158.2 223.9,159.7 225.2,161.1 226.5,162.7 227.7,164.2 229.0,165.8 230.3,167.3 231.6,169.0 232.9,170.6 234.2,172.2 235.4,173.9 236.7,175.6 238.0,177.3 239.3,179.0 240.6,180.8 241.8,182.6 243.1,184.4 244.4,186.2 245.7,188.1 247.0,189.9 248.3,191.8 249.5,193.7 250.8,195.6 252.1,197.6 253.4,199.6 254.7,201.6 256.0,203.6 257.2,205.6 258.5,207.7 259.8,209.7 261.1,211.8 262.4,214.0 263.7,216.1 264.9,218.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"150.9\" y1=\"115.5\" x2=\"150.9\" y2=\"218.2\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><circle cx=\"150.9\" cy=\"115.5\" r=\"5.5\" fill=\"#047857\"/><text x=\"150.9\" y=\"234.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16/9</text><text x=\"158.9\" y=\"107.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mode (peak of the pdf)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac43\\) is \\(\\sqrt x\\), not \\(x\\); \\(2\\) is not where \\(f'\\) vanishes; \\(\\dfrac49\\) is a slip.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the mode of \\(X\\)",
+              "note": "Mode \\(=\\) maximum of the pdf \\(f=F'\\): \\(f'(x)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

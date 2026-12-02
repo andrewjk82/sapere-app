@@ -4259,6 +4259,304 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q31a",
+          "type": "mc",
+          "stem": "A motorcycle stunt rider performs a stunt in which they must travel in a straight line. The motorcycle is initially travelling at a velocity of \\(70\\) km/h. The stunt requires the rider to accelerate to a final velocity of \\(275\\) km/h in two stages. In the first stage of the stunt, the motorcycle's acceleration, \\(\\ddot x\\) km/h\\(^{2}\\), at time, \\(t\\) hours, is given by \\(\\ddot x=120\\sin(2t)\\) for \\(0\\le t\\le k\\) where \\(k\\) is the first time the rider reaches a velocity of \\(160\\) km/h. Find an expression for the velocity of the motorcycle during the first stage.",
+          "difficulty": "medium",
+          "options": [
+            "\\(v=130-60\\cos2t\\)",
+            "\\(v=70-60\\cos2t\\)",
+            "\\(v=70+240\\cos2t\\)",
+            "\\(v=130+60\\cos2t\\)"
+          ],
+          "answer": 0,
+          "hint": "Velocity is the INTEGRAL of acceleration: \\(v=\\displaystyle\\int\\ddot x\\,dt\\). Integrate \\(120\\sin2t\\) (divide by the inner coefficient \\(2\\)). Don't forget the CONSTANT: use \\(v(0)=70\\).",
+          "steps": [
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int\\sin2t\\,dt=-\\dfrac12\\cos2t\\), so \\(\\displaystyle\\int120\\sin2t\\,dt=-60\\cos2t\\).",
+              "work": "\\(v=-60\\cos2t+C\\)"
+            },
+            {
+              "explain": "Initial velocity \\(70\\) km/h: \\(v(0)=70\\). \\(\\cos0=1\\).",
+              "work": "\\(\\begin{aligned}70&=-60(1)+C\\\\ C&=130\\end{aligned}\\)"
+            },
+            {
+              "explain": "The velocity in stage 1.",
+              "work": "\\(v=130-60\\cos2t\\)"
+            },
+            {
+              "explain": "Check: \\(v(0)=130-60=70\\) ✓. Why not the others: B forgets the constant is \\(130\\) (not \\(70\\)); C divides wrongly (\\(\\int\\sin2t=-\\dfrac12\\cos2t\\), not \\(+2\\cos\\)); D has the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find an expression for the velocity",
+              "note": "\\(v=\\int a\\,dt=-60\\cos2t+C\\); \\(v(0)=70\\Rightarrow C=130\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q31b",
+          "type": "mc",
+          "stem": "A motorcycle stunt rider performs a stunt in which they must travel in a straight line. The motorcycle is initially travelling at a velocity of \\(70\\) km/h. The stunt requires the rider to accelerate to a final velocity of \\(275\\) km/h in two stages. In the first stage of the stunt, the motorcycle's acceleration, \\(\\ddot x\\) km/h\\(^{2}\\), at time, \\(t\\) hours, is given by \\(\\ddot x=120\\sin(2t)\\) for \\(0\\le t\\le k\\) where \\(k\\) is the first time the rider reaches a velocity of \\(160\\) km/h. Find the distance travelled by the motorcycle after \\(k\\) seconds. Answer correct to two decimal places.",
+          "difficulty": "hard",
+          "options": [
+            "\\(110.15\\)",
+            "\\(136.14\\)",
+            "\\(25.98\\)",
+            "\\(160.00\\)"
+          ],
+          "answer": 0,
+          "hint": "First find \\(k\\): the first time \\(v=160\\) (solve \\(130-60\\cos2t=160\\)). Then the distance is \\(\\displaystyle\\int_{0}^{k}v\\,dt\\). (In the question \\(t\\) is measured in HOURS, so \\(k\\) is in hours and the distance is in km.)",
+          "steps": [
+            {
+              "explain": "Find \\(k\\): \\(v=160\\Rightarrow130-60\\cos2t=160\\Rightarrow\\cos2t=-\\dfrac12\\). The first positive solution: \\(2t=\\dfrac{2\\pi}{3}\\).",
+              "work": "\\(\\begin{aligned}\\cos2k&=-\\dfrac12\\\\ k&=\\dfrac{\\pi}{3}\\approx1.047\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distance \\(=\\displaystyle\\int_{0}^{k}v\\,dt=\\int_{0}^{\\frac\\pi3}(130-60\\cos2t)\\,dt\\).",
+              "work": "\\(x=\\left[130t-30\\sin2t\\right]_{0}^{\\frac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "Substitute \\(t=\\dfrac\\pi3\\): \\(130\\cdot\\dfrac{\\pi}{3}=136.136\\) and \\(30\\sin\\dfrac{2\\pi}{3}=30\\cdot0.8660=25.981\\).",
+              "work": "\\(\\begin{aligned}x&=136.136-25.981\\\\ &\\approx110.15\\ \\text{km}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(136.14\\) forgets the \\(-30\\sin2t\\) part; \\(25.98\\) is only the second part; \\(160\\) is the velocity, not a distance.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the distance travelled by the motorcycle after \\(k\\) seconds",
+              "note": "\\(k=\\dfrac\\pi3\\) (when \\(v=160\\)); distance \\(=\\int_0^k v\\,dt\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q31c",
+          "type": "mc",
+          "stem": "A motorcycle stunt rider performs a stunt in which they must travel in a straight line. The motorcycle is initially travelling at a velocity of \\(70\\) km/h. The stunt requires the rider to accelerate to a final velocity of \\(275\\) km/h in two stages. In the first stage of the stunt, the motorcycle's acceleration, \\(\\ddot x\\) km/h\\(^{2}\\), at time, \\(t\\) hours, is given by \\(\\ddot x=120\\sin(2t)\\) for \\(0\\le t\\le k\\) where \\(k\\) is the first time the rider reaches a velocity of \\(160\\) km/h. In the second stage of the stunt, the motorcyclist must accelerate to the required final velocity at a constant rate while covering the same distance as it did in the first stage. Find the total time taken to complete the stunt, correct to one decimal place.",
+          "difficulty": "hard",
+          "options": [
+            "1.6 hours",
+            "1.0 hours",
+            "0.5 hours",
+            "2.1 hours"
+          ],
+          "answer": 0,
+          "hint": "Stage 2 has CONSTANT acceleration from \\(160\\) km/h to \\(275\\) km/h over the same distance \\(s=110.15\\) km. For constant acceleration the distance is (average velocity) \\(\\times\\) time: \\(s=\\dfrac{u+v}{2}\\,T\\). Add \\(T\\) to the stage-1 time \\(k=\\dfrac\\pi3\\).",
+          "steps": [
+            {
+              "explain": "Stage 1 (from part (b)): time \\(k=\\dfrac\\pi3\\approx1.047\\) h, distance \\(s\\approx110.15\\) km, final velocity \\(160\\) km/h.",
+              "work": "\\(k=1.047\\ \\text{h},\\quad s=110.15\\ \\text{km}\\)"
+            },
+            {
+              "explain": "Stage 2: constant acceleration from \\(u=160\\) to \\(v=275\\) over the same distance \\(s\\). Use \\(s=\\dfrac{u+v}{2}T\\).",
+              "work": "\\(\\begin{aligned}110.15&=\\dfrac{160+275}{2}\\,T=217.5\\,T\\\\ T&=\\dfrac{110.15}{217.5}\\approx0.506\\ \\text{h}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Total time \\(=\\) stage 1 \\(+\\) stage 2.",
+              "work": "\\(1.047+0.506=1.553\\approx1.6\\ \\text{hours}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(1.0\\) is stage 1 only; \\(0.5\\) is stage 2 only; \\(2.1\\) uses the wrong average velocity.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the total time taken to complete the stunt",
+              "note": "Stage 2: \\(s=\\dfrac{u+v}{2}T\\); total \\(=\\dfrac\\pi3+T\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q32a",
+          "type": "mc",
+          "stem": "The velocity of a particle is given by \\(v(t)=-6\\cos2t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac\\pi2\\) seconds, the particle has a displacement of \\(4\\) metres. Show that the displacement of the particle is given by \\(x(t)=-3\\sin2t+4\\). Which working is correct?",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\). At \\(t=\\dfrac\\pi2\\): \\(-3\\sin\\pi+C=4\\Rightarrow C=4\\), so \\(x(t)=-3\\sin2t+4\\).",
+            "\\(x=\\int-6\\cos2t\\,dt=-12\\sin2t+C\\), and \\(C=4\\).",
+            "\\(x=\\int-6\\cos2t\\,dt=3\\sin2t+C\\); \\(C=4\\).",
+            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\); at \\(t=\\dfrac\\pi2\\), \\(\\sin\\pi=1\\) so \\(C=7\\)."
+          ],
+          "answer": 0,
+          "hint": "Displacement is the integral of velocity. \\(\\int\\cos kt\\,dt=\\dfrac{1}{k}\\sin kt\\) (DIVIDE by \\(k\\)). Then use the given condition \\(x\\left(\\dfrac\\pi2\\right)=4\\) to find \\(C\\).",
+          "steps": [
+            {
+              "explain": "Integrate: \\(\\int-6\\cos2t\\,dt=-6\\cdot\\dfrac12\\sin2t+C\\).",
+              "work": "\\(x(t)=-3\\sin2t+C\\)"
+            },
+            {
+              "explain": "\\(x\\left(\\dfrac\\pi2\\right)=4\\): \\(\\sin\\left(2\\cdot\\dfrac\\pi2\\right)=\\sin\\pi=0\\).",
+              "work": "\\(\\begin{aligned}-3(0)+C&=4\\\\ C&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(x(t)=-3\\sin2t+4\\). Why not the others: B multiplies by \\(2\\); C has the wrong sign; D uses \\(\\sin\\pi=1\\).",
+              "work": "\\(x(t)=-3\\sin2t+4\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the displacement of the particle is given by",
+              "note": "\\(\\int\\cos2t=\\dfrac12\\sin2t\\); use \\(x(\\dfrac\\pi2)=4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q32c",
+          "type": "mc",
+          "stem": "The velocity of a particle is given by \\(v(t)=-6\\cos2t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac\\pi2\\) seconds, the particle has a displacement of \\(4\\) metres. Find the acceleration of the particle in terms of \\(t\\), and hence state the maximum magnitude of acceleration.",
+          "difficulty": "easy",
+          "options": [
+            "\\(a=12\\sin2t\\); maximum magnitude \\(12\\) m/s\\(^2\\)",
+            "\\(a=-12\\sin2t\\); maximum magnitude \\(-12\\) m/s\\(^2\\)",
+            "\\(a=12\\sin2t\\); maximum magnitude \\(6\\) m/s\\(^2\\)",
+            "\\(a=-6\\sin2t\\); maximum magnitude \\(6\\) m/s\\(^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Acceleration \\(=\\dfrac{dv}{dt}\\). \\(\\dfrac{d}{dt}\\cos2t=-2\\sin2t\\). MAGNITUDE means the size \\(|a|\\): the largest value of \\(|\\sin2t|\\) is \\(1\\).",
+          "steps": [
+            {
+              "explain": "Differentiate \\(v=-6\\cos2t\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=\\dfrac{dv}{dt}=-6\\cdot(-2\\sin2t)=12\\sin2t\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(-1\\le\\sin2t\\le1\\), so \\(-12\\le a\\le12\\) and \\(|a|\\le12\\), reached when \\(\\sin2t=\\pm1\\).",
+              "work": "\\(|a|_{\\max}=12\\ \\text{m/s}^{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B has a negative magnitude (a magnitude is never negative); C and D forget the factor \\(2\\) from the chain rule.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the acceleration of the particle",
+              "note": "\\(a=\\dfrac{dv}{dt}=12\\sin2t\\); magnitude \\(=12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q32d",
+          "type": "mc",
+          "stem": "The velocity of a particle is given by \\(v(t)=-6\\cos2t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac\\pi2\\) seconds, the particle has a displacement of \\(4\\) metres. State the values of \\(t\\) for which the displacement of the particle is increasing at an increasing rate.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"214.8\" x2=\"329.8\" y2=\"214.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,214.8 327.6,217.5 327.6,212.1\" fill=\"#1e293b\"/><line x1=\"54.3\" y1=\"236.0\" x2=\"54.3\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"54.3,16.0 57.0,22.4 51.6,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"229.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"64.3\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"118.0\" y1=\"211.8\" x2=\"118.0\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"118.0\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/2</text><line x1=\"181.7\" y1=\"211.8\" x2=\"181.7\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"181.7\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"245.4\" y1=\"211.8\" x2=\"245.4\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"245.4\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π/2</text><line x1=\"309.1\" y1=\"211.8\" x2=\"309.1\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"309.1\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"51.3\" y1=\"193.6\" x2=\"57.3\" y2=\"193.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.3\" y=\"197.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"51.3\" y1=\"130.0\" x2=\"57.3\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.3\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"51.3\" y1=\"66.4\" x2=\"57.3\" y2=\"66.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.3\" y=\"70.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><polyline points=\"54.3,130.0 55.9,135.0 57.5,139.9 59.1,144.8 60.6,149.7 62.2,154.3 63.8,158.9 65.4,163.2 67.0,167.4 68.6,171.3 70.2,175.0 71.8,178.4 73.4,181.5 75.0,184.2 76.6,186.7 78.2,188.8 79.8,190.5 81.4,191.8 82.9,192.8 84.5,193.4 86.1,193.6 87.7,193.4 89.3,192.8 90.9,191.8 92.5,190.5 94.1,188.8 95.7,186.7 97.3,184.2 98.9,181.5 100.5,178.4 102.1,175.0 103.6,171.3 105.2,167.4 106.8,163.2 108.4,158.9 110.0,154.3 111.6,149.7 113.2,144.8 114.8,139.9 116.4,135.0 118.0,130.0 119.6,125.0 121.2,120.1 122.8,115.2 124.4,110.3 125.9,105.7 127.5,101.1 129.1,96.8 130.7,92.6 132.3,88.7 133.9,85.0 135.5,81.6 137.1,78.5 138.7,75.8 140.3,73.3 141.9,71.2 143.5,69.5 145.1,68.2 146.6,67.2 148.2,66.6 149.8,66.4 151.4,66.6 153.0,67.2 154.6,68.2 156.2,69.5 157.8,71.2 159.4,73.3 161.0,75.8 162.6,78.5 164.2,81.6 165.8,85.0 167.4,88.7 168.9,92.6 170.5,96.8 172.1,101.1 173.7,105.7 175.3,110.3 176.9,115.2 178.5,120.1 180.1,125.0 181.7,130.0 183.3,135.0 184.9,139.9 186.5,144.8 188.1,149.7 189.6,154.3 191.2,158.9 192.8,163.2 194.4,167.4 196.0,171.3 197.6,175.0 199.2,178.4 200.8,181.5 202.4,184.2 204.0,186.7 205.6,188.8 207.2,190.5 208.8,191.8 210.4,192.8 211.9,193.4 213.5,193.6 215.1,193.4 216.7,192.8 218.3,191.8 219.9,190.5 221.5,188.8 223.1,186.7 224.7,184.2 226.3,181.5 227.9,178.4 229.5,175.0 231.1,171.3 232.7,167.4 234.2,163.2 235.8,158.9 237.4,154.3 239.0,149.7 240.6,144.8 242.2,139.9 243.8,135.0 245.4,130.0 247.0,125.0 248.6,120.1 250.2,115.2 251.8,110.3 253.4,105.7 254.9,101.1 256.5,96.8 258.1,92.6 259.7,88.7 261.3,85.0 262.9,81.6 264.5,78.5 266.1,75.8 267.7,73.3 269.3,71.2 270.9,69.5 272.5,68.2 274.1,67.2 275.7,66.6 277.2,66.4 278.8,66.6 280.4,67.2 282.0,68.2 283.6,69.5 285.2,71.2 286.8,73.3 288.4,75.8 290.0,78.5 291.6,81.6 293.2,85.0 294.8,88.7 296.4,92.6 297.9,96.8 299.5,101.1 301.1,105.7 302.7,110.3 304.3,115.2 305.9,120.1 307.5,125.0 309.1,130.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"86.1\" cy=\"193.6\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"149.8\" cy=\"66.4\" r=\"4.5\" fill=\"#047857\"/><circle cx=\"213.5\" cy=\"193.6\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"277.2\" cy=\"66.4\" r=\"4.5\" fill=\"#047857\"/><circle cx=\"54.3\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"118.0\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"181.7\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"245.4\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"309.1\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac\\pi4<t<\\dfrac\\pi2\\) and \\(\\dfrac{5\\pi}4<t<\\dfrac{3\\pi}2\\)",
+            "\\(\\dfrac\\pi4<t<\\dfrac{3\\pi}4\\) and \\(\\dfrac{5\\pi}4<t<\\dfrac{7\\pi}4\\)",
+            "\\(0<t<\\dfrac\\pi2\\) and \\(\\pi<t<\\dfrac{3\\pi}2\\)",
+            "\\(\\dfrac\\pi2<t<\\dfrac{3\\pi}{4}\\) and \\(\\dfrac{3\\pi}2<t<\\dfrac{7\\pi}4\\)"
+          ],
+          "answer": 0,
+          "hint": "Increasing: \\(x'(t)=v>0\\). Increasing at an INCREASING rate: also \\(x''(t)=a>0\\). Find where BOTH hold: \\(v>0\\) and \\(a>0\\).",
+          "steps": [
+            {
+              "explain": "\\(v=-6\\cos2t>0\\Leftrightarrow\\cos2t<0\\): \\(\\dfrac\\pi2<2t<\\dfrac{3\\pi}2\\) or \\(\\dfrac{5\\pi}2<2t<\\dfrac{7\\pi}2\\).",
+              "work": "\\(\\dfrac\\pi4<t<\\dfrac{3\\pi}4\\quad\\text{or}\\quad\\dfrac{5\\pi}4<t<\\dfrac{7\\pi}4\\)"
+            },
+            {
+              "explain": "\\(a=12\\sin2t>0\\Leftrightarrow\\sin2t>0\\): \\(0<2t<\\pi\\) or \\(2\\pi<2t<3\\pi\\).",
+              "work": "\\(0<t<\\dfrac\\pi2\\quad\\text{or}\\quad\\pi<t<\\dfrac{3\\pi}2\\)"
+            },
+            {
+              "explain": "Both conditions (overlap):",
+              "work": "\\(\\dfrac\\pi4<t<\\dfrac\\pi2\\quad\\text{or}\\quad\\dfrac{5\\pi}4<t<\\dfrac{3\\pi}2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"214.8\" x2=\"329.8\" y2=\"214.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,214.8 327.6,217.5 327.6,212.1\" fill=\"#1e293b\"/><line x1=\"54.3\" y1=\"236.0\" x2=\"54.3\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"54.3,16.0 57.0,22.4 51.6,22.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"229.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"64.3\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"118.0\" y1=\"211.8\" x2=\"118.0\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"118.0\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/2</text><line x1=\"181.7\" y1=\"211.8\" x2=\"181.7\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"181.7\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"245.4\" y1=\"211.8\" x2=\"245.4\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"245.4\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π/2</text><line x1=\"309.1\" y1=\"211.8\" x2=\"309.1\" y2=\"217.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"309.1\" y=\"230.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"51.3\" y1=\"193.6\" x2=\"57.3\" y2=\"193.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.3\" y=\"197.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"51.3\" y1=\"130.0\" x2=\"57.3\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.3\" y=\"134.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"51.3\" y1=\"66.4\" x2=\"57.3\" y2=\"66.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.3\" y=\"70.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">7</text><polyline points=\"54.3,130.0 55.9,135.0 57.5,139.9 59.1,144.8 60.6,149.7 62.2,154.3 63.8,158.9 65.4,163.2 67.0,167.4 68.6,171.3 70.2,175.0 71.8,178.4 73.4,181.5 75.0,184.2 76.6,186.7 78.2,188.8 79.8,190.5 81.4,191.8 82.9,192.8 84.5,193.4 86.1,193.6 87.7,193.4 89.3,192.8 90.9,191.8 92.5,190.5 94.1,188.8 95.7,186.7 97.3,184.2 98.9,181.5 100.5,178.4 102.1,175.0 103.6,171.3 105.2,167.4 106.8,163.2 108.4,158.9 110.0,154.3 111.6,149.7 113.2,144.8 114.8,139.9 116.4,135.0 118.0,130.0 119.6,125.0 121.2,120.1 122.8,115.2 124.4,110.3 125.9,105.7 127.5,101.1 129.1,96.8 130.7,92.6 132.3,88.7 133.9,85.0 135.5,81.6 137.1,78.5 138.7,75.8 140.3,73.3 141.9,71.2 143.5,69.5 145.1,68.2 146.6,67.2 148.2,66.6 149.8,66.4 151.4,66.6 153.0,67.2 154.6,68.2 156.2,69.5 157.8,71.2 159.4,73.3 161.0,75.8 162.6,78.5 164.2,81.6 165.8,85.0 167.4,88.7 168.9,92.6 170.5,96.8 172.1,101.1 173.7,105.7 175.3,110.3 176.9,115.2 178.5,120.1 180.1,125.0 181.7,130.0 183.3,135.0 184.9,139.9 186.5,144.8 188.1,149.7 189.6,154.3 191.2,158.9 192.8,163.2 194.4,167.4 196.0,171.3 197.6,175.0 199.2,178.4 200.8,181.5 202.4,184.2 204.0,186.7 205.6,188.8 207.2,190.5 208.8,191.8 210.4,192.8 211.9,193.4 213.5,193.6 215.1,193.4 216.7,192.8 218.3,191.8 219.9,190.5 221.5,188.8 223.1,186.7 224.7,184.2 226.3,181.5 227.9,178.4 229.5,175.0 231.1,171.3 232.7,167.4 234.2,163.2 235.8,158.9 237.4,154.3 239.0,149.7 240.6,144.8 242.2,139.9 243.8,135.0 245.4,130.0 247.0,125.0 248.6,120.1 250.2,115.2 251.8,110.3 253.4,105.7 254.9,101.1 256.5,96.8 258.1,92.6 259.7,88.7 261.3,85.0 262.9,81.6 264.5,78.5 266.1,75.8 267.7,73.3 269.3,71.2 270.9,69.5 272.5,68.2 274.1,67.2 275.7,66.6 277.2,66.4 278.8,66.6 280.4,67.2 282.0,68.2 283.6,69.5 285.2,71.2 286.8,73.3 288.4,75.8 290.0,78.5 291.6,81.6 293.2,85.0 294.8,88.7 296.4,92.6 297.9,96.8 299.5,101.1 301.1,105.7 302.7,110.3 304.3,115.2 305.9,120.1 307.5,125.0 309.1,130.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"86.1\" cy=\"193.6\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"149.8\" cy=\"66.4\" r=\"4.5\" fill=\"#047857\"/><circle cx=\"213.5\" cy=\"193.6\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"277.2\" cy=\"66.4\" r=\"4.5\" fill=\"#047857\"/><circle cx=\"54.3\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"118.0\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"181.7\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"245.4\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"309.1\" cy=\"130.0\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is only \\(v>0\\) (increasing); C is only \\(a>0\\); D mixes the endpoints.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "increasing at an increasing rate",
+              "note": "\\(v>0\\) AND \\(a>0\\) (first and second derivatives)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

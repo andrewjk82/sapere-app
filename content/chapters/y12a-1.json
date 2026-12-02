@@ -13021,6 +13021,106 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-adv-q14a",
+          "type": "mc",
+          "stem": "A sequence is given by \\(\\sqrt8,\\ \\sqrt{32},\\ \\sqrt{72},\\ \\cdots\\) Show that the terms form an arithmetic sequence. Which working is correct?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\sqrt8=2\\sqrt2,\\ \\sqrt{32}=4\\sqrt2,\\ \\sqrt{72}=6\\sqrt2\\). \\(T_{2}-T_{1}=2\\sqrt2\\) and \\(T_{3}-T_{2}=2\\sqrt2\\): the common difference is constant, so it is arithmetic.",
+            "\\(\\dfrac{T_{2}}{T_{1}}=\\dfrac{\\sqrt{32}}{\\sqrt8}=2\\) and \\(\\dfrac{T_{3}}{T_{2}}=\\dfrac{\\sqrt{72}}{\\sqrt{32}}=1.5\\), so it is geometric, not arithmetic.",
+            "\\(\\sqrt{32}-\\sqrt8=\\sqrt{24}\\) and \\(\\sqrt{72}-\\sqrt{32}=\\sqrt{40}\\); they are different so it is not arithmetic.",
+            "The terms increase, so it is arithmetic."
+          ],
+          "answer": 0,
+          "hint": "Arithmetic means a CONSTANT difference. Simplify each surd (\\(\\sqrt{8}=\\sqrt{4\\cdot2}\\), etc.) so the terms can be compared; then subtract consecutive terms.",
+          "steps": [
+            {
+              "explain": "Simplify: \\(\\sqrt8=2\\sqrt2\\), \\(\\sqrt{32}=\\sqrt{16\\cdot2}=4\\sqrt2\\), \\(\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt2\\).",
+              "work": "\\(2\\sqrt2,\\ 4\\sqrt2,\\ 6\\sqrt2,\\ \\dots\\)"
+            },
+            {
+              "explain": "Differences.",
+              "work": "\\(\\begin{aligned}T_{2}-T_{1}&=4\\sqrt2-2\\sqrt2=2\\sqrt2\\\\ T_{3}-T_{2}&=6\\sqrt2-4\\sqrt2=2\\sqrt2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equal differences \\(\\Rightarrow\\) arithmetic with \\(a=2\\sqrt2\\), \\(d=2\\sqrt2\\).",
+              "work": "\\(d=2\\sqrt2\\)"
+            },
+            {
+              "explain": "Why not the others: B tests a RATIO (and it is not constant either); C subtracts under the root (\\(\\sqrt a-\\sqrt b\\ne\\sqrt{a-b}\\)); D: increasing alone does not prove it.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the terms form an arithmetic sequence",
+              "note": "Simplify surds; constant difference \\(2\\sqrt2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q14b",
+          "type": "mc",
+          "stem": "A sequence is given by \\(\\sqrt8,\\ \\sqrt{32},\\ \\sqrt{72},\\ \\cdots\\) The sum of the first \\(n\\) terms is \\(132\\sqrt2\\). Find the value of \\(n\\).",
+          "difficulty": "medium",
+          "options": [
+            "11",
+            "12",
+            "10",
+            "66"
+          ],
+          "answer": 0,
+          "hint": "Use \\(S_{n}=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]\\) with \\(a=d=2\\sqrt2\\). Simplify to \\(\\sqrt2\\,n(n+1)\\), set equal to \\(132\\sqrt2\\), and solve a quadratic (positive \\(n\\)).",
+          "steps": [
+            {
+              "explain": "\\(a=2\\sqrt2\\), \\(d=2\\sqrt2\\).",
+              "work": "\\(S_{n}=\\dfrac{n}{2}\\left[2(2\\sqrt2)+(n-1)(2\\sqrt2)\\right]\\)"
+            },
+            {
+              "explain": "Factor \\(2\\sqrt2\\) from the bracket: \\(2\\sqrt2\\,(1+n-1+1)\\)\\(=2\\sqrt2(n+1)\\).",
+              "work": "\\(S_{n}=\\dfrac n2\\cdot2\\sqrt2(n+1)=\\sqrt2\\,n(n+1)\\)"
+            },
+            {
+              "explain": "Set \\(=132\\sqrt2\\) and divide by \\(\\sqrt2\\).",
+              "work": "\\(\\begin{aligned}n(n+1)&=132\\\\ n^{2}+n-132&=0\\\\ (n+12)(n-11)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n>0\\) so \\(n=11\\). Check: \\(11\\times12=132\\) ✓. Why not the others: \\(12\\) comes from the rejected factor; \\(10\\) and \\(66\\) are slips.",
+              "work": "\\(n=11\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(n\\)",
+              "note": "\\(S_n=\\sqrt2\\,n(n+1)=132\\sqrt2\\Rightarrow n(n+1)=132\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25541,6 +25641,52 @@
             }
           ],
           "xp": 3
+        },
+        {
+          "id": "newington2024-adv-q4",
+          "type": "mc",
+          "stem": "The \\(n^{th}\\) term in a sequence is denoted by \\(T_{n}\\) and the sum of the first \\(n\\) terms in a sequence is denoted as \\(S_{n}\\). For a particular sequence, \\(S_{8}=50\\) and \\(S_{9}=92\\). What is the value of \\(T_{9}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "25",
+            "42",
+            "76",
+            "93"
+          ],
+          "answer": 1,
+          "hint": "\\(S_{9}\\) is the sum of the first \\(9\\) terms, \\(S_{8}\\) the sum of the first \\(8\\). Their DIFFERENCE is the \\(9^{th}\\) term: \\(T_{n}=S_{n}-S_{n-1}\\).",
+          "steps": [
+            {
+              "explain": "\\(S_{9}=T_{1}+T_{2}+\\dots+T_{8}+T_{9}\\) and \\(S_{8}=T_{1}+T_{2}+\\dots+T_{8}\\).",
+              "work": "\\(\\begin{aligned}S_{9}&=S_{8}+T_{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange: \\(T_{9}=S_{9}-S_{8}\\).",
+              "work": "\\(T_{9}=92-50=42\\)"
+            },
+            {
+              "explain": "Why not the others: \\(50\\) and \\(92\\) are sums, not a single term; \\(25\\) halves \\(50\\); \\(93\\) is \\(92+1\\); \\(76\\) is not related.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of \\(T_{9}\\)",
+              "note": "\\(T_{n}=S_{n}-S_{n-1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -31226,6 +31372,56 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q13",
+          "type": "mc",
+          "stem": "Evaluate \\(17+14+11+\\dots-106\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-1869\\)",
+            "\\(-1824.5\\)",
+            "\\(-1913.5\\)",
+            "\\(1869\\)"
+          ],
+          "answer": 0,
+          "hint": "This is an arithmetic series: first term \\(a=17\\), common difference \\(d=14-17=-3\\), last term \\(l=-106\\). First find the NUMBER of terms \\(n\\) from \\(T_{n}=a+(n-1)d\\), then use \\(S_{n}=\\dfrac n2(a+l)\\).",
+          "steps": [
+            {
+              "explain": "Identify the series: \\(17,14,11,\\dots\\) decreases by \\(3\\) each time.",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=17\\\\ d&=-3\\\\ l&=-106\\end{aligned}\\)"
+            },
+            {
+              "explain": "Number of terms: \\(T_{n}=a+(n-1)d=-106\\).",
+              "work": "\\(\\begin{aligned}17+(n-1)(-3)&=-106\\\\ -3(n-1)&=-123\\\\ n-1&=41\\Rightarrow n=42\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sum of an arithmetic series: \\(S_{n}=\\dfrac{n}{2}(a+l)\\).",
+              "work": "\\(\\begin{aligned}S_{42}&=\\dfrac{42}{2}(17+(-106))\\\\ &=21\\times(-89)=-1869\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(-1824.5\\) uses \\(n=41\\); \\(-1913.5\\) uses \\(n=43\\); \\(1869\\) has the wrong sign (the terms are mostly negative).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Find \\(n\\) from \\(l=a+(n-1)d\\); then \\(S_n=\\dfrac n2(a+l)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -39972,6 +40168,102 @@
           "meta": {
             "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Advanced",
             "school": "Northern Beaches Secondary College, Manly Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q22a",
+          "type": "mc",
+          "stem": "An ice cream company launches a promotion in which customers have a chance of winning a limited edition item. The probability of winning this prize is \\(0.07\\) with each individual purchase. Each person can only win the prize once. Benjamin decides to purchase one ice block each day until he wins the prize. Find the probability that he wins the item on the first or second day, correct to two decimal places.",
+          "difficulty": "easy",
+          "options": [
+            "0.14",
+            "0.07",
+            "0.13",
+            "0.0049"
+          ],
+          "answer": 0,
+          "hint": "Win on day 1: \\(0.07\\). Win on day 2 means LOSE day 1 (\\(0.93\\)) then win (\\(0.07\\)). Add the two (mutually exclusive) cases.",
+          "steps": [
+            {
+              "explain": "Day 1 win \\(=0.07\\). Day 2 win \\(=0.93\\times0.07=0.0651\\).",
+              "work": "\\(P=0.07+0.93(0.07)\\)"
+            },
+            {
+              "explain": "Add: \\(0.07+0.0651=0.1351\\approx0.14\\). Check: \\(1-0.93^{2}=0.1351\\) ✓.",
+              "work": "\\(P\\approx0.14\\)"
+            },
+            {
+              "explain": "Why not the others: \\(0.07\\) is day 1 only; \\(0.13\\) is rounding \\(0.07+0.06\\); \\(0.0049=0.07^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first or second day",
+              "note": "Win day 2 \\(=0.93\\times0.07\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q22b",
+          "type": "mc",
+          "stem": "An ice cream company launches a promotion in which customers have a chance of winning a limited edition item. The probability of winning this prize is \\(0.07\\) with each individual purchase. Each person can only win the prize once. Benjamin decides to purchase one ice block each day until he wins the prize. Hence find the smallest number of days for which the probability that Benjamin will win the limited edition item, is greater than \\(80\\%\\).",
+          "difficulty": "hard",
+          "options": [
+            "23",
+            "22",
+            "24",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "\\(P(\\text{win within }n\\text{ days})=1-0.93^{n}\\). Set \\(>0.8\\), isolate \\(0.93^{n}<0.2\\), take logs (dividing by \\(\\ln0.93<0\\) FLIPS the inequality), then round UP.",
+          "steps": [
+            {
+              "explain": "Win within \\(n\\) days \\(=1-\\) (lose all \\(n\\)) \\(=1-0.93^{n}\\).",
+              "work": "\\(\\begin{aligned}1-0.93^{n}&>0.8\\\\ 0.93^{n}&<0.2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\): \\(n\\ln0.93<\\ln0.2\\). \\(\\ln0.93<0\\), so dividing flips the inequality.",
+              "work": "\\(\\begin{aligned}n&>\\dfrac{\\ln0.2}{\\ln0.93}\\approx22.18\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n\\) is a whole number of days, so the smallest is \\(n=23\\). Check: \\(1-0.93^{22}=0.7981<0.8\\); \\(1-0.93^{23}=0.8142>0.8\\) ✓.",
+              "work": "\\(n=23\\)"
+            },
+            {
+              "explain": "Why not the others: \\(22\\) gives only \\(79.8\\%\\); \\(24\\) is not the smallest; \\(12\\) is a rough halving guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "smallest number of days",
+              "note": "\\(1-0.93^n>0.8\\); flip the sign when dividing by \\(\\ln0.93\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }

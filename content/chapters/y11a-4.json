@@ -6223,6 +6223,59 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-adv-q4",
+          "type": "mc",
+          "stem": "Which one of the following is the set of all solutions to \\(2x^{2}-5x+2\\ge0\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\left[\\dfrac12,2\\right]\\)",
+            "\\(\\left(\\dfrac12,2\\right)\\)",
+            "\\(\\left(-\\infty,\\dfrac12\\right)\\cup(2,\\infty)\\)",
+            "\\(\\left(-\\infty,\\dfrac12\\right]\\cup[2,\\infty)\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise to find the roots, picture the upward parabola, and take the parts ABOVE (or on) the \\(x\\)-axis. Because of \\(\\ge\\) the roots are INCLUDED (square brackets).",
+          "steps": [
+            {
+              "explain": "Factorise \\(2x^{2}-5x+2\\): find two numbers multiplying to \\(2\\times2=4\\) and adding to \\(-5\\): \\(-1,-4\\).",
+              "work": "\\(\\begin{aligned}2x^{2}-5x+2&=2x^{2}-4x-x+2\\\\ &=(2x-1)(x-2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Roots: \\(x=\\dfrac12\\) and \\(x=2\\). The parabola opens UP (coefficient \\(2>0\\)), so it is \\(\\ge0\\) OUTSIDE the roots (including them).",
+              "work": "\\(x\\le\\dfrac12\\quad\\text{or}\\quad x\\ge2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 70\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"40.0\" x2=\"320.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"118.9\" y2=\"40.0\" stroke=\"#047857\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"217.7\" y1=\"40.0\" x2=\"310.0\" y2=\"40.0\" stroke=\"#047857\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"118.9\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"118.9\" y=\"62.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/2</text><circle cx=\"217.7\" cy=\"40.0\" r=\"5\" fill=\"#1e293b\"/><text x=\"217.7\" y=\"62.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "Interval notation: \\(\\left(-\\infty,\\dfrac12\\right]\\cup[2,\\infty)\\). Check \\(x=1\\): \\(2-5+2=-1<0\\) (rejected ✓).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A and B are the BETWEEN-roots intervals (that is \\(\\le0\\)); C uses open brackets (it would be for \\(>0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "set of all solutions",
+              "note": "\\((2x-1)(x-2)\\ge0\\): outside the roots, roots included."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

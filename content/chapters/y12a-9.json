@@ -2173,6 +2173,59 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q22a",
+          "type": "mc",
+          "stem": "Let \\(X\\) represent the non-negative difference between the numbers on their uppermost faces when two dice are tossed. Find the probability that \\(X=3\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac16\\)",
+            "\\(\\dfrac1{12}\\)",
+            "\\(\\dfrac19\\)",
+            "\\(\\dfrac13\\)"
+          ],
+          "answer": 0,
+          "hint": "Make a \\(6\\times6\\) table of all \\(36\\) equally likely outcomes showing the difference \\(|a-b|\\), then COUNT the cells equal to \\(3\\). \\(P(X=3)=\\dfrac{\\text{favourable}}{36}\\).",
+          "steps": [
+            {
+              "explain": "There are \\(6\\times6=36\\) equally likely outcomes. The table shows the non-negative difference \\(|a-b|\\) for each (rows: first die, columns: second die). The cells with difference \\(3\\) are shaded green.",
+              "work": "\\(|S|=36\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"86.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">1</text><text x=\"26.0\" y=\"64.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">1</text><text x=\"124.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">2</text><text x=\"26.0\" y=\"102.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">2</text><text x=\"162.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">3</text><text x=\"26.0\" y=\"140.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">3</text><text x=\"200.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">4</text><text x=\"26.0\" y=\"178.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">4</text><text x=\"238.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">5</text><text x=\"26.0\" y=\"216.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">5</text><text x=\"276.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">6</text><text x=\"26.0\" y=\"254.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">6</text><rect x=\"49\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"87\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"125\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"163\" y=\"44\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"66.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"201\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"239\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5</text><rect x=\"49\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"87\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"125\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"163\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"201\" y=\"82\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"104.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"239\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"49\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"87\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"125\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"163\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"201\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"239\" y=\"120\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"142.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"49\" y=\"158\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"180.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"87\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"125\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"163\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"201\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"239\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"49\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"87\" y=\"196\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"218.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"125\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"163\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"201\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"239\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"49\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5</text><rect x=\"87\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"125\" y=\"234\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"256.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"163\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"201\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"239\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><text x=\"165.0\" y=\"16.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">second die</text><text x=\"10.0\" y=\"180.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first die</text></svg>"
+              }
+            },
+            {
+              "explain": "Pairs with difference \\(3\\): \\((1,4),(2,5),(3,6),(4,1),(5,2),(6,3)\\): \\(6\\) outcomes.",
+              "work": "\\(n(X=3)=6\\)"
+            },
+            {
+              "explain": "Probability.",
+              "work": "\\(P(X=3)=\\dfrac{6}{36}=\\dfrac16\\)"
+            },
+            {
+              "explain": "Why not the others: \\(\\dfrac{1}{12}\\) counts only the 3 pairs with the larger number second (forgets order); \\(\\dfrac19\\) and \\(\\dfrac13\\) are miscounts.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the probability that \\(X=3\\)",
+              "note": "Table of \\(|a-b|\\); count the 6 cells equal to 3 out of 36."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3885,6 +3938,112 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q22b",
+          "type": "mc",
+          "stem": "Let \\(X\\) represent the non-negative difference between the numbers on their uppermost faces when two dice are tossed. Find \\(E(X)\\) correct to two decimal places.",
+          "difficulty": "medium",
+          "options": [
+            "1.94",
+            "2.33",
+            "1.17",
+            "2.92"
+          ],
+          "answer": 0,
+          "hint": "\\(E(X)=\\sum x\\,P(X=x)\\): multiply each value by its probability and ADD. Use the distribution from part (a)'s table (counts out of \\(36\\)).",
+          "steps": [
+            {
+              "explain": "First list the distribution from the \\(6\\times6\\) table of differences (green shows \\(X=3\\); count each value): \\(X=0\\): \\(6\\), \\(1\\): \\(10\\), \\(2\\): \\(8\\), \\(3\\): \\(6\\), \\(4\\): \\(4\\), \\(5\\): \\(2\\) (total \\(36\\)).",
+              "work": "\\(P(X=x)=\\dfrac{6}{36},\\dfrac{10}{36},\\dfrac{8}{36},\\dfrac{6}{36},\\dfrac{4}{36},\\dfrac{2}{36}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"86.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">1</text><text x=\"26.0\" y=\"64.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">1</text><text x=\"124.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">2</text><text x=\"26.0\" y=\"102.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">2</text><text x=\"162.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">3</text><text x=\"26.0\" y=\"140.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">3</text><text x=\"200.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">4</text><text x=\"26.0\" y=\"178.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">4</text><text x=\"238.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">5</text><text x=\"26.0\" y=\"216.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">5</text><text x=\"276.0\" y=\"38.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">6</text><text x=\"26.0\" y=\"254.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">6</text><rect x=\"49\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"87\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"125\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"163\" y=\"44\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"66.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"201\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"239\" y=\"44\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"66.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5</text><rect x=\"49\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"87\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"125\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"163\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"201\" y=\"82\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"104.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"239\" y=\"82\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"104.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"49\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"87\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"125\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"163\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"201\" y=\"120\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"142.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"239\" y=\"120\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"142.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"49\" y=\"158\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"180.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"87\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"125\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"163\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"201\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"239\" y=\"158\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"180.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"49\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"87\" y=\"196\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"218.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"125\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"163\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"201\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"239\" y=\"196\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"218.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"49\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"68.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5</text><rect x=\"87\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"106.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"125\" y=\"234\" width=\"36\" height=\"36\" fill=\"#bbf7d0\" stroke=\"#94a3b8\"/><text x=\"144.0\" y=\"256.0\" font-size=\"14\" fill=\"#14532d\" font-weight=\"800\" text-anchor=\"middle\">3</text><rect x=\"163\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"182.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"201\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"220.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"239\" y=\"234\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#94a3b8\"/><text x=\"258.0\" y=\"256.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><text x=\"165.0\" y=\"16.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">second die</text><text x=\"10.0\" y=\"180.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">first die</text></svg>"
+              }
+            },
+            {
+              "explain": "Add a row \\(x\\cdot P(X=x)\\) (yellow): \\(0\\cdot6,\\ 1\\cdot10,\\ 2\\cdot8,\\ 3\\cdot6,\\ 4\\cdot4,\\ 5\\cdot2\\) all over \\(36\\).",
+              "work": "\\(x\\cdot p:\\ \\dfrac{0}{36},\\dfrac{10}{36},\\dfrac{16}{36},\\dfrac{18}{36},\\dfrac{16}{36},\\dfrac{10}{36}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 110\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"8\" y=\"10\" width=\"62\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"39.0\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">x</text><rect x=\"70\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"93.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"117\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"140.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"164\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"187.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"211\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"234.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3</text><rect x=\"258\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"281.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"305\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"328.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5</text><rect x=\"8\" y=\"40\" width=\"62\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"39.0\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">P(X=x)</text><rect x=\"70\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"93.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6/36</text><rect x=\"117\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"140.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">10/36</text><rect x=\"164\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"187.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8/36</text><rect x=\"211\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"234.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6/36</text><rect x=\"258\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"281.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4/36</text><rect x=\"305\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"328.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2/36</text><rect x=\"8\" y=\"70\" width=\"62\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"39.0\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">x·P</text><rect x=\"70\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"93.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0/36</text><rect x=\"117\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"140.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">10/36</text><rect x=\"164\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"187.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">16/36</text><rect x=\"211\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"234.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">18/36</text><rect x=\"258\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"281.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">16/36</text><rect x=\"305\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"328.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">10/36</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum.",
+              "work": "\\(\\begin{aligned}E(X)&=\\dfrac{0+10+16+18+16+10}{36}\\\\ &=\\dfrac{70}{36}\\approx1.94\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: \\(2.33\\) is \\(\\dfrac{7}{3}\\) (a slip); \\(1.17\\) uses \\(\\dfrac{42}{36}\\); \\(2.92\\) is \\(\\dfrac{105}{36}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(E(X)\\)",
+              "note": "\\(\\sum x\\,p(x)=\\dfrac{70}{36}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q19",
+          "type": "mc",
+          "stem": "A discrete random variable \\(X\\) has the probability distribution table shown (\\(x=1,2,3,4\\) with \\(P(X=x)=0.35,\\ a,\\ 0.2,\\ b\\)). Find the value of \\(a\\) and \\(b\\) given that \\(E(X)=2.15\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=0.3,\\ b=0.15\\)",
+            "\\(a=0.15,\\ b=0.3\\)",
+            "\\(a=0.25,\\ b=0.2\\)",
+            "\\(a=0.45,\\ b=0\\)"
+          ],
+          "answer": 0,
+          "hint": "Two unknowns, two equations: probabilities add to \\(1\\), and \\(E(X)=\\sum xP(X=x)=2.15\\). Solve simultaneously.",
+          "steps": [
+            {
+              "explain": "Probabilities sum to \\(1\\).",
+              "work": "\\(\\begin{aligned}0.35+\\mathit{a}+0.2+b&=1\\\\ \\mathit{a}+b&=0.45\\quad(1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expected value.",
+              "work": "\\(\\begin{aligned}E(X)&=1(0.35)+2\\mathit{a}+3(0.2)+4b=2.15\\\\ 2\\mathit{a}+4b&=2.15-0.35-0.6=1.2\\quad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From (1) \\(a=0.45-b\\). Substitute into (2).",
+              "work": "\\(\\begin{aligned}2(0.45-b)+4b&=1.2\\\\ 0.9+2b&=1.2\\Rightarrow b=0.15\\\\ \\mathit{a}&=0.45-0.15=0.3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(0.35+0.3+0.2+0.15=1\\) ✓; \\(0.35+0.6+0.6+0.6=2.15\\) ✓. Why not the others: B swaps \\(a,b\\); C and D fail one equation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(a\\) and \\(b\\)",
+              "note": "Equations: \\(\\sum P=1\\) and \\(\\sum xP=2.15\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5503,6 +5662,113 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2024-adv-q22c",
+          "type": "mc",
+          "stem": "Let \\(X\\) represent the non-negative difference between the numbers on their uppermost faces when two dice are tossed. Calculate the standard deviation of \\(X\\), correct to two decimal places.",
+          "difficulty": "medium",
+          "options": [
+            "1.43",
+            "2.05",
+            "1.94",
+            "1.19"
+          ],
+          "answer": 0,
+          "hint": "\\(\\operatorname{Var}(X)=E(X^{2})-[E(X)]^{2}\\) and \\(\\sigma=\\sqrt{\\operatorname{Var}(X)}\\). Find \\(E(X^{2})=\\sum x^{2}P(X=x)\\) with a new row.",
+          "steps": [
+            {
+              "explain": "Use the same distribution as in part (b): \\(P(X=x)=\\dfrac{6,10,8,6,4,2}{36}\\) for \\(x=0,\\dots,5\\), and \\(E(X)=\\dfrac{70}{36}\\approx1.944\\). Add a row \\(x^{2}P(X=x)\\).",
+              "work": "\\(0,\\ \\dfrac{10}{36},\\ \\dfrac{32}{36},\\ \\dfrac{54}{36},\\ \\dfrac{64}{36},\\ \\dfrac{50}{36}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 110\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"8\" y=\"10\" width=\"62\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"39.0\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">x</text><rect x=\"70\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"93.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0</text><rect x=\"117\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"140.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">1</text><rect x=\"164\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"187.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2</text><rect x=\"211\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"234.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">3</text><rect x=\"258\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"281.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4</text><rect x=\"305\" y=\"10\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"328.5\" y=\"30.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">5</text><rect x=\"8\" y=\"40\" width=\"62\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"39.0\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">P(X=x)</text><rect x=\"70\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"93.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6/36</text><rect x=\"117\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"140.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">10/36</text><rect x=\"164\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"187.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">8/36</text><rect x=\"211\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"234.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6/36</text><rect x=\"258\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"281.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">4/36</text><rect x=\"305\" y=\"40\" width=\"47\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"328.5\" y=\"60.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">2/36</text><rect x=\"8\" y=\"70\" width=\"62\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\"/><text x=\"39.0\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">x²·P</text><rect x=\"70\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"93.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">0/36</text><rect x=\"117\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"140.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">10/36</text><rect x=\"164\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"187.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">32/36</text><rect x=\"211\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"234.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">54/36</text><rect x=\"258\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"281.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">64/36</text><rect x=\"305\" y=\"70\" width=\"47\" height=\"30\" fill=\"#fef9c3\" stroke=\"#1e293b\"/><text x=\"328.5\" y=\"90.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">50/36</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(E(X^{2})=\\dfrac{0+10+32+54+64+50}{36}=\\dfrac{210}{36}\\approx5.8333\\).",
+              "work": "\\(E(X^{2})=\\dfrac{210}{36}\\)"
+            },
+            {
+              "explain": "Variance: subtract the SQUARE of the mean \\(\\left(\\dfrac{70}{36}\\right)^{2}\\approx3.7809\\).",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(X)&=5.8333-3.7809=2.0525\\end{aligned}\\)"
+            },
+            {
+              "explain": "Standard deviation \\(=\\sqrt{2.0525}\\approx1.4326\\approx1.43\\).",
+              "work": "\\(\\sigma\\approx1.43\\)"
+            },
+            {
+              "explain": "Why not the others: \\(2.05\\) is the VARIANCE (forgot the square root); \\(1.94\\) is the mean; \\(1.19\\) forgets to square the mean correctly.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate the standard deviation of \\(X\\)",
+              "note": "\\(\\sigma=\\sqrt{E(X^{2})-[E(X)]^{2}}\\); don't forget the square root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q21",
+          "type": "mc",
+          "stem": "Let the random variable \\(S\\) be the number of sales made by Linda per day, with \\(P(S=s)=0.05,\\ 0.1,\\ 0.15,\\ 0.35,\\ 0.15,\\ 0.2\\) for \\(s=2,3,4,5,6,7\\). Linda is expected to make \\(5.05\\) sales per day. Find Linda's variance and standard deviation, correct to two decimal places.",
+          "difficulty": "medium",
+          "options": [
+            "Variance \\(1.95\\), standard deviation \\(1.40\\)",
+            "Variance \\(27.45\\), standard deviation \\(5.24\\)",
+            "Variance \\(1.40\\), standard deviation \\(1.18\\)",
+            "Variance \\(2.45\\), standard deviation \\(1.57\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\operatorname{Var}(S)=E(S^{2})-[E(S)]^{2}\\). Add a row \\(s^{2}P(S=s)\\), sum it, subtract \\(5.05^{2}\\); the standard deviation is its square root.",
+          "steps": [
+            {
+              "explain": "Add the row \\(s^{2}P(S=s)\\).",
+              "work": "\\(\\begin{aligned}4(0.05)&=0.2,\\ 9(0.1)=0.9,\\ 16(0.15)=2.4\\\\ 25(0.35)&=8.75,\\ 36(0.15)=5.4,\\ 49(0.2)=9.8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sum: \\(E(S^{2})=0.2+0.9+2.4+8.75+5.4+9.8=27.45\\).",
+              "work": "\\(E(S^{2})=27.45\\)"
+            },
+            {
+              "explain": "Variance.",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(S)&=27.45-5.05^{2}=27.45-25.5025\\\\ &=1.9475\\approx1.95\\end{aligned}\\)"
+            },
+            {
+              "explain": "Standard deviation \\(=\\sqrt{1.9475}\\approx1.40\\). Why not the others: B stops at \\(E(S^{2})\\) and square-roots it; C and D slip in the subtraction.",
+              "work": "\\(\\sigma\\approx1.40\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find Linda's variance and standard deviation",
+              "note": "\\(\\operatorname{Var}=E(S^2)-\\mu^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }

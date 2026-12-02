@@ -7963,6 +7963,110 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2024-adv-q17",
+          "type": "mc",
+          "stem": "Find the exact value(s) of \\(x\\) such that \\(9\\log_{5}x=25\\log_{x}5\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=5^{\\frac53}\\) or \\(x=5^{-\\frac53}\\)",
+            "\\(x=5^{\\frac35}\\) or \\(x=5^{-\\frac35}\\)",
+            "\\(x=5^{\\frac53}\\) only",
+            "\\(x=25\\) or \\(x=\\dfrac{1}{25}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(\\log_{x}5\\) to base \\(5\\): \\(\\log_{x}5=\\dfrac{1}{\\log_{5}x}\\). Let \\(t=\\log_{5}x\\) to get an equation in \\(t\\), solve (two answers: \\(\\pm\\)), then \\(x=5^{t}\\).",
+          "steps": [
+            {
+              "explain": "Change of base: \\(\\log_{x}5=\\dfrac{\\log_{5}5}{\\log_{5}x}=\\dfrac{1}{\\log_{5}x}\\).",
+              "work": "\\(\\log_{x}5=\\dfrac{1}{\\log_{5}x}\\)"
+            },
+            {
+              "explain": "Let \\(t=\\log_{5}x\\). Then the equation becomes \\(9t=\\dfrac{25}{t}\\).",
+              "work": "\\(9t=\\dfrac{25}{t}\\)"
+            },
+            {
+              "explain": "Multiply by \\(t\\) (\\(t\\ne0\\)) and solve (square root has TWO signs).",
+              "work": "\\(\\begin{aligned}9t^{2}&=25\\\\ t^{2}&=\\dfrac{25}{9}\\Rightarrow t=\\pm\\dfrac53\\end{aligned}\\)"
+            },
+            {
+              "explain": "Back to \\(x\\): \\(t=\\log_{5}x\\Leftrightarrow x=5^{t}\\).",
+              "work": "\\(x=5^{\\frac53}\\quad\\text{or}\\quad x=5^{-\\frac53}\\)"
+            },
+            {
+              "explain": "Check \\(x=5^{\\frac53}\\): \\(\\log_{5}x=\\dfrac53\\) so LHS \\(=9\\cdot\\dfrac53=15\\); \\(\\log_{x}5=\\dfrac35\\) so RHS \\(=25\\cdot\\dfrac35=15\\) ✓. Why not the others: B inverts \\(t\\); C drops the negative root; D uses \\(t=\\pm2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(9\\log_{5}x=25\\log_{x}5\\)",
+              "note": "\\(\\log_x5=\\dfrac1{\\log_5x}\\); let \\(t=\\log_5x\\Rightarrow9t^{2}=25\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2024 Trial HSC Examination Mathematics Advanced",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-adv-q2",
+          "type": "mc",
+          "stem": "What is the value of \\(x\\) for which \\(4^{3-5x}=8^{2x}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac13\\)",
+            "\\(\\dfrac38\\)",
+            "\\(-\\dfrac37\\)",
+            "\\(-\\dfrac38\\)"
+          ],
+          "answer": 1,
+          "hint": "Write both sides with the SAME base: \\(4=2^{2}\\) and \\(8=2^{3}\\). Use \\((a^{m})^{n}=a^{mn}\\), then equate the indices.",
+          "steps": [
+            {
+              "explain": "Rewrite the bases as powers of \\(2\\).",
+              "work": "\\(\\left(2^{2}\\right)^{3-5x}=\\left(2^{3}\\right)^{2x}\\)"
+            },
+            {
+              "explain": "Multiply the indices.",
+              "work": "\\(2^{2(3-5x)}=2^{3\\cdot2x}\\ \\Rightarrow\\ 2^{6-10x}=2^{6x}\\)"
+            },
+            {
+              "explain": "Same base, so the indices are equal.",
+              "work": "\\(\\begin{aligned}6-10x&=6x\\\\ 6&=16x\\\\ x&=\\dfrac{6}{16}=\\dfrac38\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(4^{3-\\frac{15}{8}}=4^{\\frac98}=2^{\\frac94}\\) and \\(8^{\\frac34}=2^{\\frac94}\\) ✓. Why not the others: \\(\\dfrac13\\) and \\(-\\dfrac37\\), \\(-\\dfrac38\\) come from sign or division slips.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of \\(x\\)",
+              "note": "Same base \\(2\\): \\(2^{6-10x}=2^{6x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
