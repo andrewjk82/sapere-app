@@ -11,6 +11,7 @@ import { AlertCircle, CheckCircle, ExternalLink, X, BookOpen, Trash2, ClipboardC
 import QuestionBankModal from './QuestionBankModal';
 import AnnotationModal from './AnnotationModal';
 import MathView from './MathView';
+import SolveTogether from './SolveTogether';
 import InteractiveFractionGrid from './challenge/InteractiveFractionGrid';
 import WorkedSolutionSteps from './challenge/WorkedSolutionSteps';
 import { parseSolutionSteps } from '../utils/solutionSteps';
@@ -1138,7 +1139,10 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
                 return (
                   <>
               <div style={{ marginBottom: '24px' }}>
-                <span style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Question</span>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 900, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Question</span>
+                  <SolveTogether item={item} />
+                </div>
                 <div style={{ marginTop: '10px', padding: '16px', background: '#f1f5f9', borderRadius: '16px' }}>
                   {(() => {
                     const isSketchQuestion = item.type === 'graph_sketch' || item.type === 'teacher_review' || (item.requiresManualGrading && /(draw|sketch|construct)/i.test(item.questionText || ''));
