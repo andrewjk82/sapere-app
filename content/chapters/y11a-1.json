@@ -8852,16 +8852,10 @@
         },
         {
           "id": "knox2021-y12a-q16a1",
-          "type": "mc",
-          "stem": "Nick chooses an integer, \\(x\\), between 1 and 20 at random. He reduces this number by 1, 4 and 9 in turn and then multiplies to find the product, \\(P\\). Show that \\(P=x^{3}-14x^{2}+49x-36\\). Which working is correct?",
+          "type": "review",
+          "stem": "Nick chooses an integer, \\(x\\), between 1 and 20 at random. He reduces this number by 1, 4 and 9 in turn and then multiplies to find the product, \\(P\\). Show that \\(P=x^{3}-14x^{2}+49x-36\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(P=(x-1)(x-4)(x-9)=(x-1)\\left(x^{2}-13x+36\\right)=x^{3}-13x^{2}+36x-x^{2}+13x-36=x^{3}-14x^{2}+49x-36\\)",
-            "\\(P=(x-1)(x-4)(x-9)=(x-1)\\left(x^{2}-13x+36\\right)=x^{3}-13x^{2}+36x-x^{2}-13x-36=x^{3}-14x^{2}+23x-36\\)",
-            "\\(P=(x-1)(x-4)(x-9)=x^{3}-14x^{2}-36\\) (add the numbers: \\(1+4+9=14\\) and multiply: \\(1\\times4\\times9=36\\))",
-            "\\(P=(x+1)(x+4)(x+9)=x^{3}+14x^{2}+49x+36\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(P=(x-1)(x-4)(x-9)=(x-1)\\left(x^{2}-13x+36\\right)=x^{3}-13x^{2}+36x-x^{2}+13x-36=x^{3}-14x^{2}+49x-36\\)",
           "hint": "\\\"Reduce by 1, 4 and 9\\\" gives the factors \\((x-1)\\), \\((x-4)\\), \\((x-9)\\). Expand two brackets first, then multiply the result by the third. Take care with the signs of \\(-1\\times-13x\\).",
           "steps": [
             {
@@ -8879,14 +8873,6 @@
             {
               "explain": "Collect like terms: \\(-13x^{2}-x^{2}=-14x^{2}\\) and \\(36x+13x=49x\\).",
               "work": "\\(P=x^{3}-14x^{2}+49x-36\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B has a sign error (\\(-1\\times-13x=+13x\\)); C only adds and multiplies the constants (not an expansion); D uses plus signs (\\(x+1\\), etc.).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

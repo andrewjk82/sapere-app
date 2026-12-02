@@ -10670,16 +10670,10 @@
         },
         {
           "id": "hornsby2020-y11a-q25",
-          "type": "mc",
-          "stem": "Prove that \\(f(x)=\\dfrac{6x^{3}}{x^{4}+x^{2}}\\) is an odd function. Which working correctly proves this?",
+          "type": "review",
+          "stem": "Prove that \\(f(x)=\\dfrac{6x^{3}}{x^{4}+x^{2}}\\) is an odd function.",
           "difficulty": "medium",
-          "options": [
-            "\\(f(-x)=\\dfrac{6(-x)^{3}}{(-x)^{4}+(-x)^{2}}=\\dfrac{-6x^{3}}{x^{4}+x^{2}}=-f(x)\\), so \\(f\\) is odd.",
-            "\\(f(-x)=\\dfrac{6(-x)^{3}}{(-x)^{4}+(-x)^{2}}=\\dfrac{6x^{3}}{x^{4}+x^{2}}=f(x)\\), so \\(f\\) is odd.",
-            "\\(f(-x)=\\dfrac{-6x^{3}}{-x^{4}-x^{2}}=f(x)\\), so \\(f\\) is even.",
-            "\\(f(-x)=-\\dfrac{6x^{3}}{x^{4}+x^{2}}\\), so \\(f\\) is odd (no working needed)."
-          ],
-          "answer": 0,
+          "answer": "\\(f(-x)=\\dfrac{6(-x)^{3}}{(-x)^{4}+(-x)^{2}}=\\dfrac{-6x^{3}}{x^{4}+x^{2}}=-f(x)\\), so \\(f\\) is odd.",
           "hint": "Replace EVERY \\(x\\) by \\((-x)\\) and simplify: odd powers keep the minus sign, even powers lose it. If \\(f(-x)=-f(x)\\) it is odd.",
           "steps": [
             {
@@ -10696,10 +10690,6 @@
             },
             {
               "explain": "So \\(f\\) is an odd function ✓. (Marks are lost if the substitution of \\(-x\\) is not shown fully. Option B claims \\(f(-x)=f(x)\\), which would make it even.)",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10888,16 +10878,10 @@
         },
         {
           "id": "merewether2025-q15a",
-          "type": "mc",
-          "stem": "Consider the function \\(f(x)=\\dfrac{x}{x^{2}+1}\\). Show that \\(f(x)\\) is odd. Which working proves it?",
+          "type": "review",
+          "stem": "Consider the function \\(f(x)=\\dfrac{x}{x^{2}+1}\\). Show that \\(f(x)\\) is odd.",
           "difficulty": "easy",
-          "options": [
-            "\\(f(-x)=\\dfrac{-x}{(-x)^{2}+1}=-\\dfrac{x}{x^{2}+1}=-f(x)\\)",
-            "\\(f(-x)=\\dfrac{-x}{(-x)^{2}+1}=\\dfrac{x}{x^{2}+1}=f(x)\\)",
-            "\\(f(-x)=\\dfrac{x}{-x^{2}+1}=-f(x)\\)",
-            "\\(f(0)=0\\), so \\(f(x)\\) is odd"
-          ],
-          "answer": 0,
+          "answer": "\\(f(-x)=\\dfrac{-x}{(-x)^{2}+1}=-\\dfrac{x}{x^{2}+1}=-f(x)\\)",
           "hint": "A function is ODD if \\(f(-x)=-f(x)\\) for all \\(x\\) in the domain. Replace every \\(x\\) by \\(-x\\) and compare with \\(-f(x)\\). Remember \\((-x)^{2}=x^{2}\\).",
           "steps": [
             {
@@ -10911,14 +10895,6 @@
             {
               "explain": "Factor out the minus sign: this is \\(-f(x)\\).",
               "work": "\\(f(-x)=-\\dfrac{x}{x^{2}+1}=-f(x)\\ \\Rightarrow\\ f\\ \\text{is odd}\\)"
-            },
-            {
-              "explain": "Why not the others: B wrongly ends with \\(+f(x)\\) (that would be even); C mis-squares \\((-x)^{2}\\); D: \\(f(0)=0\\) alone does not prove oddness.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11034,16 +11010,10 @@
         },
         {
           "id": "knox2020-y11a-q12biii",
-          "type": "mc",
-          "stem": "A function is defined by the rule \\(f(x)=\\dfrac{x^{4}-1}{x}\\). Show that \\(f(x)\\) is an odd function. Which working proves it?",
+          "type": "review",
+          "stem": "A function is defined by the rule \\(f(x)=\\dfrac{x^{4}-1}{x}\\). Show that \\(f(x)\\) is an odd function.",
           "difficulty": "medium",
-          "options": [
-            "\\(f(-x)=\\dfrac{(-x)^{4}-1}{-x}=\\dfrac{x^{4}-1}{-x}=-\\dfrac{x^{4}-1}{x}=-f(x)\\)",
-            "\\(f(-x)=\\dfrac{(-x)^{4}-1}{-x}=\\dfrac{x^{4}-1}{x}=f(x)\\)",
-            "\\(f(-x)=\\dfrac{-x^{4}-1}{-x}=\\dfrac{x^{4}+1}{x}\\)",
-            "\\(f(0)=0\\), so \\(f\\) is odd"
-          ],
-          "answer": 0,
+          "answer": "\\(f(-x)=\\dfrac{(-x)^{4}-1}{-x}=\\dfrac{x^{4}-1}{-x}=-\\dfrac{x^{4}-1}{x}=-f(x)\\)",
           "hint": "ODD: \\(f(-x)=-f(x)\\). Replace \\(x\\) by \\(-x\\) and compare. \\((-x)^{4}=x^{4}\\) (even power loses the sign) but the denominator becomes \\(-x\\).",
           "steps": [
             {
@@ -11057,14 +11027,6 @@
             {
               "explain": "Move the minus sign to the front: this is \\(-f(x)\\).",
               "work": "\\(=-\\dfrac{x^{4}-1}{x}=-f(x)\\ \\Rightarrow\\ f\\ \\text{is odd}\\)"
-            },
-            {
-              "explain": "Why not the others: B drops the minus from \\(-x\\) (that would be EVEN); C wrongly writes \\((-x)^{4}=-x^{4}\\); D is not a proof (\\(f(0)\\) is undefined).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -14901,16 +14863,10 @@
         },
         {
           "id": "y11a-5E-new-2a-i",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|x| = |-x|\\) for \\(x = 5\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(|5| = 5\\) and \\(|-5| = 5\\), so both sides equal 5.",
-            "&#8203;\\(|5| = 5\\) and \\(|-5| = -5\\), so both sides equal 5.",
-            "&#8203;\\(|5| = 5\\) but \\(|-5| = -5\\), so the sides differ.",
-            "The identity only holds when \\(x \\ge 0\\)."
-          ],
-          "answer": 0,
+          "stem": "Verify that \\(|x| = |-x|\\) for \\(x = 5\\).",
+          "answer": "&#8203;\\(|5| = 5\\) and \\(|-5| = 5\\), so both sides equal 5.",
           "solution": "The correct answer is \\(|5| = 5\\) and \\(|-5| = 5\\), so both sides equal 5..",
           "steps": [
             {
@@ -14938,16 +14894,10 @@
         },
         {
           "id": "y11a-5E-new-2a-ii",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|x - y| = |y - x|\\) for \\(x = 5,\\; y = -3\\). Which statement is correct?",
-          "options": [
-            "Both sides equal -8.",
-            "&#8203;\\(|5 - (-3)| = 8\\) and \\(|-3 - (5)| = 8\\), so both sides equal 8.",
-            "The two sides are always opposite in sign, so they cannot be equal.",
-            "&#8203;\\(|5 - (-3)| = 8\\) without absolute value."
-          ],
-          "answer": 1,
+          "stem": "Verify that \\(|x - y| = |y - x|\\) for \\(x = 5,\\; y = -3\\).",
+          "answer": "&#8203;\\(|5 - (-3)| = 8\\) and \\(|-3 - (5)| = 8\\), so both sides equal 8.",
           "solution": "The correct answer is \\(|5 - (-3)| = 8\\) and \\(|-3 - (5)| = 8\\), so both sides equal 8..",
           "steps": [
             {
@@ -14975,16 +14925,10 @@
         },
         {
           "id": "y11a-5E-new-2a-iii",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|xy| = |x||y|\\) for \\(x = 5,\\; y = -3\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(|xy| = -15\\) (absolute value forgotten).",
-            "\\(|5\\times(-3)| = 15\\) and \\(|5|\\,|-3| = 5\\times3 = 15\\).",
-            "The product rule for absolute values is false when both factors are negative.",
-            "&#8203;\\(|x||y| = 15\\) (absolute value only on \\(y\\))."
-          ],
-          "answer": 1,
+          "stem": "Verify that \\(|xy| = |x||y|\\) for \\(x = 5,\\; y = -3\\).",
+          "answer": "\\(|5\\times(-3)| = 15\\) and \\(|5|\\,|-3| = 5\\times3 = 15\\).",
           "solution": "The correct answer is \\(|5\\times(-3)| = 15\\) and \\(|5|\\,|-3| = 5\\times3 = 15\\)..",
           "steps": [
             {
@@ -15012,16 +14956,10 @@
         },
         {
           "id": "y11a-5E-new-2a-iv",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(\\left|\\dfrac{x}{y}\\right| = \\dfrac{|x|}{|y|}\\) for \\(x = 5,\\; y = -3\\). Which statement is correct?",
-          "options": [
-            "The quotient rule fails whenever \\(y < 0\\).",
-            "&#8203;\\(\\left|\\dfrac{5}{-3}\\right| = \\dfrac{5}{-3}\\) without taking absolute value.",
-            "&#8203;\\(\\left|\\dfrac{5}{-3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|5|}{|-3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\).",
-            "&#8203;\\(\\dfrac{|5|}{|-3|} = \\dfrac{5}{-3}\\) (signs left on the fraction)."
-          ],
-          "answer": 2,
+          "stem": "Verify that \\(\\left|\\dfrac{x}{y}\\right| = \\dfrac{|x|}{|y|}\\) for \\(x = 5,\\; y = -3\\).",
+          "answer": "&#8203;\\(\\left|\\dfrac{5}{-3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|5|}{|-3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\).",
           "solution": "The correct answer is \\(\\left|\\dfrac{5}{-3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|5|}{|-3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\)..",
           "steps": [
             {
@@ -15045,16 +14983,10 @@
         },
         {
           "id": "y11a-5E-new-2b-i",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|x| = |-x|\\) for \\(x = -5\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(|-5| = 5\\) and \\(|--5| = 5\\), so both sides equal 5.",
-            "&#8203;\\(|-5| = 5\\) but \\(|--5| = -5\\), so the sides differ.",
-            "&#8203;\\(|-5| = -5\\) and \\(|--5| = 5\\), so both sides equal -5.",
-            "The identity only holds when \\(x \\ge 0\\)."
-          ],
-          "answer": 0,
+          "stem": "Verify that \\(|x| = |-x|\\) for \\(x = -5\\).",
+          "answer": "&#8203;\\(|-5| = 5\\) and \\(|--5| = 5\\), so both sides equal 5.",
           "solution": "The correct answer is \\(|-5| = 5\\) and \\(|--5| = 5\\), so both sides equal 5..",
           "steps": [
             {
@@ -15082,16 +15014,10 @@
         },
         {
           "id": "y11a-5E-new-2b-ii",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|x - y| = |y - x|\\) for \\(x = -5,\\; y = 3\\). Which statement is correct?",
-          "options": [
-            "The two sides are always opposite in sign, so they cannot be equal.",
-            "&#8203;\\(|-5 - (3)| = 8\\) and \\(|3 - (-5)| = 8\\), so both sides equal 8.",
-            "&#8203;\\(|-5 - (3)| = -8\\) without absolute value.",
-            "Both sides equal -8."
-          ],
-          "answer": 1,
+          "stem": "Verify that \\(|x - y| = |y - x|\\) for \\(x = -5,\\; y = 3\\).",
+          "answer": "&#8203;\\(|-5 - (3)| = 8\\) and \\(|3 - (-5)| = 8\\), so both sides equal 8.",
           "solution": "The correct answer is \\(|-5 - (3)| = 8\\) and \\(|3 - (-5)| = 8\\), so both sides equal 8..",
           "steps": [
             {
@@ -15119,16 +15045,10 @@
         },
         {
           "id": "y11a-5E-new-2b-iii",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|xy| = |x||y|\\) for \\(x = -5,\\; y = 3\\). Which statement is correct?",
-          "options": [
-            "\\(|-5\\times(3)| = 15\\) and \\(|-5|\\,|3| = 5\\times3 = 15\\).",
-            "The product rule for absolute values is false when both factors are negative.",
-            "&#8203;\\(|xy| = -15\\) (absolute value forgotten).",
-            "&#8203;\\(|x||y| = -15\\) (absolute value only on \\(y\\))."
-          ],
-          "answer": 0,
+          "stem": "Verify that \\(|xy| = |x||y|\\) for \\(x = -5,\\; y = 3\\).",
+          "answer": "\\(|-5\\times(3)| = 15\\) and \\(|-5|\\,|3| = 5\\times3 = 15\\).",
           "solution": "The correct answer is \\(|-5\\times(3)| = 15\\) and \\(|-5|\\,|3| = 5\\times3 = 15\\)..",
           "steps": [
             {
@@ -15156,16 +15076,10 @@
         },
         {
           "id": "y11a-5E-new-2b-iv",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(\\left|\\dfrac{x}{y}\\right| = \\dfrac{|x|}{|y|}\\) for \\(x = -5,\\; y = 3\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(\\dfrac{|-5|}{|3|} = \\dfrac{-5}{3}\\) (signs left on the fraction).",
-            "The quotient rule fails whenever \\(y < 0\\).",
-            "&#8203;\\(\\left|\\dfrac{-5}{3}\\right| = \\dfrac{-5}{3}\\) without taking absolute value.",
-            "&#8203;\\(\\left|\\dfrac{-5}{3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|-5|}{|3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\)."
-          ],
-          "answer": 3,
+          "stem": "Verify that \\(\\left|\\dfrac{x}{y}\\right| = \\dfrac{|x|}{|y|}\\) for \\(x = -5,\\; y = 3\\).",
+          "answer": "&#8203;\\(\\left|\\dfrac{-5}{3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|-5|}{|3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\).",
           "solution": "The correct answer is \\(\\left|\\dfrac{-5}{3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|-5|}{|3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\)..",
           "steps": [
             {
@@ -15189,16 +15103,10 @@
         },
         {
           "id": "y11a-5E-new-2c-i",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|x| = |-x|\\) for \\(x = -5\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(|-5| = -5\\) and \\(|--5| = 5\\), so both sides equal -5.",
-            "&#8203;\\(|-5| = 5\\) and \\(|--5| = 5\\), so both sides equal 5.",
-            "The identity only holds when \\(x \\ge 0\\).",
-            "&#8203;\\(|-5| = 5\\) but \\(|--5| = -5\\), so the sides differ."
-          ],
-          "answer": 1,
+          "stem": "Verify that \\(|x| = |-x|\\) for \\(x = -5\\).",
+          "answer": "&#8203;\\(|-5| = 5\\) and \\(|--5| = 5\\), so both sides equal 5.",
           "solution": "The correct answer is \\(|-5| = 5\\) and \\(|--5| = 5\\), so both sides equal 5..",
           "steps": [
             {
@@ -15226,16 +15134,10 @@
         },
         {
           "id": "y11a-5E-new-2c-ii",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|x - y| = |y - x|\\) for \\(x = -5,\\; y = -3\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(|-5 - (-3)| = -2\\) without absolute value.",
-            "The two sides are always opposite in sign, so they cannot be equal.",
-            "&#8203;\\(|-5 - (-3)| = 2\\) and \\(|-3 - (-5)| = 2\\), so both sides equal 2.",
-            "Both sides equal -2."
-          ],
-          "answer": 2,
+          "stem": "Verify that \\(|x - y| = |y - x|\\) for \\(x = -5,\\; y = -3\\).",
+          "answer": "&#8203;\\(|-5 - (-3)| = 2\\) and \\(|-3 - (-5)| = 2\\), so both sides equal 2.",
           "solution": "The correct answer is \\(|-5 - (-3)| = 2\\) and \\(|-3 - (-5)| = 2\\), so both sides equal 2..",
           "steps": [
             {
@@ -15263,16 +15165,10 @@
         },
         {
           "id": "y11a-5E-new-2c-iii",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(|xy| = |x||y|\\) for \\(x = -5,\\; y = -3\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(|xy| = 15\\) (absolute value forgotten).",
-            "&#8203;\\(|x||y| = -15\\) (absolute value only on \\(y\\)).",
-            "\\(|-5\\times(-3)| = 15\\) and \\(|-5|\\,|-3| = 5\\times3 = 15\\).",
-            "The product rule for absolute values is false when both factors are negative."
-          ],
-          "answer": 2,
+          "stem": "Verify that \\(|xy| = |x||y|\\) for \\(x = -5,\\; y = -3\\).",
+          "answer": "\\(|-5\\times(-3)| = 15\\) and \\(|-5|\\,|-3| = 5\\times3 = 15\\).",
           "solution": "The correct answer is \\(|-5\\times(-3)| = 15\\) and \\(|-5|\\,|-3| = 5\\times3 = 15\\)..",
           "steps": [
             {
@@ -15300,16 +15196,10 @@
         },
         {
           "id": "y11a-5E-new-2c-iv",
-          "type": "mc",
+          "type": "review",
           "difficulty": "easy",
-          "stem": "Verify that \\(\\left|\\dfrac{x}{y}\\right| = \\dfrac{|x|}{|y|}\\) for \\(x = -5,\\; y = -3\\). Which statement is correct?",
-          "options": [
-            "&#8203;\\(\\left|\\dfrac{-5}{-3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|-5|}{|-3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\).",
-            "&#8203;\\(\\dfrac{|-5|}{|-3|} = \\dfrac{-5}{-3}\\) (signs left on the fraction).",
-            "&#8203;\\(\\left|\\dfrac{-5}{-3}\\right| = \\dfrac{-5}{-3}\\) without taking absolute value.",
-            "The quotient rule fails whenever \\(y < 0\\)."
-          ],
-          "answer": 0,
+          "stem": "Verify that \\(\\left|\\dfrac{x}{y}\\right| = \\dfrac{|x|}{|y|}\\) for \\(x = -5,\\; y = -3\\).",
+          "answer": "&#8203;\\(\\left|\\dfrac{-5}{-3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|-5|}{|-3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\).",
           "solution": "The correct answer is \\(\\left|\\dfrac{-5}{-3}\\right| = \\dfrac{5}{3}\\) and \\(\\dfrac{|-5|}{|-3|} = \\dfrac{5}{3}\\). Both sides equal \\(\\dfrac{5}{3}\\)..",
           "steps": [
             {
@@ -21083,16 +20973,10 @@
         },
         {
           "id": "hurlstone2020-y11a-q9b",
-          "type": "mc",
-          "stem": "Let \\(h(x)=3x+7\\) and \\(g(x)=x^{2}-2\\). Show that \\(g(h(x))=9x^{2}+42x+47\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let \\(h(x)=3x+7\\) and \\(g(x)=x^{2}-2\\). Show that \\(g(h(x))=9x^{2}+42x+47\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(g(h(x))=\\left(h(x)\\right)^{2}-2=(3x+7)^{2}-2=9x^{2}+42x+49-2=9x^{2}+42x+47\\)",
-            "\\(g(h(x))=3(x^{2}-2)+7=3x^{2}+1\\)",
-            "\\(g(h(x))=(3x+7)^{2}-2=9x^{2}+49-2=9x^{2}+47\\)",
-            "\\(g(h(x))=(3x+7)^{2}-2=9x^{2}+21x+49-2=9x^{2}+21x+47\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(g(h(x))=\\left(h(x)\\right)^{2}-2=(3x+7)^{2}-2=9x^{2}+42x+49-2=9x^{2}+42x+47\\)",
           "hint": "\\(g(h(x))\\) means put \\(h(x)\\) INTO \\(g\\): wherever \\(g\\) has \\(x\\), write \\(3x+7\\). Then expand the square carefully: \\((a+b)^{2}=a^{2}+2ab+b^{2}\\).",
           "steps": [
             {
@@ -21106,14 +20990,6 @@
             {
               "explain": "Subtract 2.",
               "work": "\\(=9x^{2}+42x+47\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B computes \\(h(g(x))\\) (wrong order); C forgets the middle term \\(2ab\\); D has a wrong middle term (\\(21x\\) instead of \\(2\\times3\\times7=42\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

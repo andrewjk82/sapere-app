@@ -1227,16 +1227,10 @@
         },
         {
           "id": "kinross2022-e2-q15di",
-          "type": "mc",
-          "stem": "A particle moves in a straight line. At time \\(t\\) seconds the particle has a displacement of \\(x\\) m, a velocity of \\(v\\ \\text{ms}^{-1}\\) and acceleration \\(a\\ \\text{ms}^{-2}\\). Initially the particle has displacement 0 m and velocity \\(2\\ \\text{ms}^{-1}\\). The acceleration is given by \\(a=-2e^{-x}\\). The velocity of the particle is always positive. Show that \\(v=2e^{-\\frac x2}\\). Which working is correct?",
+          "type": "review",
+          "stem": "A particle moves in a straight line. At time \\(t\\) seconds the particle has a displacement of \\(x\\) m, a velocity of \\(v\\ \\text{ms}^{-1}\\) and acceleration \\(a\\ \\text{ms}^{-2}\\). Initially the particle has displacement 0 m and velocity \\(2\\ \\text{ms}^{-1}\\). The acceleration is given by \\(a=-2e^{-x}\\). The velocity of the particle is always positive. Show that \\(v=2e^{-\\frac x2}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(v\\dfrac{dv}{dx}=-2e^{-x}\\Rightarrow\\dfrac12v^{2}=2e^{-x}+C\\). At \\(x=0\\), \\(v=2\\): \\(2=2+C\\Rightarrow C=0\\). So \\(v^{2}=4e^{-x}\\) and (\\(v>0\\)) \\(v=2e^{-\\frac x2}\\).",
-            "\\(\\dfrac{dv}{dt}=-2e^{-x}\\Rightarrow v=2e^{-x}+C\\). At \\(x=0\\), \\(v=2\\): \\(C=0\\), so \\(v=2e^{-x}\\).",
-            "\\(v\\dfrac{dv}{dx}=-2e^{-x}\\Rightarrow\\dfrac12v^{2}=-2e^{-x}+C\\). At \\(x=0\\), \\(v=2\\): \\(2=-2+C\\), \\(C=4\\). So \\(v^{2}=8-4e^{-x}\\).",
-            "\\(v\\dfrac{dv}{dx}=-2e^{-x}\\Rightarrow\\dfrac12v^{2}=2e^{-x}+C\\). At \\(x=0\\), \\(v=2\\): \\(2=2+C\\), \\(C=0\\), so \\(v=\\pm2e^{-\\frac x2}\\) (both signs are allowed)."
-          ],
-          "answer": 0,
+          "answer": "\\(v\\dfrac{dv}{dx}=-2e^{-x}\\Rightarrow\\dfrac12v^{2}=2e^{-x}+C\\). At \\(x=0\\), \\(v=2\\): \\(2=2+C\\Rightarrow C=0\\). So \\(v^{2}=4e^{-x}\\) and (\\(v>0\\)) \\(v=2e^{-\\frac x2}\\).",
           "hint": "The acceleration is given in terms of \\(x\\), so use \\(a=v\\dfrac{dv}{dx}=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\). Integrate with respect to \\(x\\), use the initial condition to find the constant, then take the POSITIVE square root (the velocity is always positive).",
           "steps": [
             {
@@ -1254,14 +1248,6 @@
             {
               "explain": "Take the square root; \\(v>0\\) always, so only the positive root.",
               "work": "\\(v=2e^{-\\frac x2}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(\\dfrac{dv}{dt}\\) as if it were \\(\\dfrac{dv}{dx}\\); C integrates \\(-2e^{-x}\\) to \\(-2e^{-x}\\) (wrong sign); D allows \\(\\pm\\), but the question says \\(v\\) is always positive.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -2237,16 +2223,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q11d1",
-          "type": "mc",
-          "stem": "A particle travels along the \\(x\\)-axis so that the relationship between its velocity \\(v\\) cm/s and displacement \\(x\\) cm is given by \\(v=-0.3x\\). Show that the particle does not exhibit simple harmonic motion. Which argument is correct?",
+          "type": "review",
+          "stem": "A particle travels along the \\(x\\)-axis so that the relationship between its velocity \\(v\\) cm/s and displacement \\(x\\) cm is given by \\(v=-0.3x\\). Show that the particle does not exhibit simple harmonic motion.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\ddot{x}=v\\dfrac{dv}{dx}=(-0.3x)(-0.3)=0.09x\\), which is not of the form \\(\\ddot{x}=-n^{2}x\\) (it has the wrong sign), so it is not SHM",
-            "\\(\\ddot{x}=\\dfrac{dv}{dt}=-0.3\\), a constant acceleration, so it is not SHM",
-            "\\(v=-0.3x\\) has the form \\(v=-nx\\), so \\(n=0.3\\) and the motion is SHM",
-            "\\(\\ddot{x}=0.09x\\) is proportional to \\(x\\), so it is SHM"
-          ],
-          "answer": 0,
+          "answer": "\\(\\ddot{x}=v\\dfrac{dv}{dx}=(-0.3x)(-0.3)=0.09x\\), which is not of the form \\(\\ddot{x}=-n^{2}x\\) (it has the wrong sign), so it is not SHM",
           "hint": "SHM means \\(\\ddot{x}=-n^{2}(x-c)\\) with \\(n^{2}>0\\). Find the acceleration from \\(v\\) using \\(\\ddot{x}=v\\dfrac{dv}{dx}\\) and compare.",
           "steps": [
             {
@@ -2264,14 +2244,6 @@
             {
               "explain": "So the motion is not SHM.",
               "work": "\\(\\text{Not SHM}\\)"
-            },
-            {
-              "explain": "Why not the others: B treats \\(\\dfrac{dv}{dt}\\) as \\(\\dfrac{dv}{dx}\\); C and D ignore the required NEGATIVE sign.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4463,19 +4435,13 @@
         },
         {
           "id": "jamesruse2020-e2-q13aiv",
-          "type": "mc",
-          "stem": "Assume that the tides rise and fall in simple harmonic motion. At low tide, the channel in a harbour is 8 m deep and at high tide, it is 12 m deep. Low tide is at 9 AM and high tide is at 4 PM. Show that the depth \\(y\\) m of the water in the channel is given by \\(y=10-2\\cos\\left(\\dfrac\\pi7t\\right)\\), where \\(t\\) is the number of hours after low tide. Which working is correct?",
+          "type": "review",
+          "stem": "Assume that the tides rise and fall in simple harmonic motion. At low tide, the channel in a harbour is 8 m deep and at high tide, it is 12 m deep. Low tide is at 9 AM and high tide is at 4 PM. Show that the depth \\(y\\) m of the water in the channel is given by \\(y=10-2\\cos\\left(\\dfrac\\pi7t\\right)\\), where \\(t\\) is the number of hours after low tide.",
           "difficulty": "medium",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"8.0\" y1=\"102.7\" x2=\"412.0\" y2=\"102.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"6.0\" y1=\"252.0\" x2=\"414.0\" y2=\"252.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"274.0\" x2=\"52.0\" y2=\"6.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"252.0\" x2=\"407.1\" y2=\"248.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"414.0\" y1=\"252.0\" x2=\"407.1\" y2=\"256.0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"6.0\" x2=\"48.0\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"52.0\" y1=\"6.0\" x2=\"56.0\" y2=\"12.9\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"416.0\" y=\"267.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">t</text><text x=\"61.0\" y=\"16.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"52.0,119.3 52.6,119.3 53.2,119.2 53.9,119.2 54.5,119.2 55.1,119.2 55.8,119.2 56.4,119.1 57.0,119.1 57.7,119.0 58.3,119.0 58.9,118.9 59.6,118.9 60.2,118.8 60.8,118.7 61.5,118.7 62.1,118.6 62.7,118.5 63.4,118.4 64.0,118.3 64.6,118.2 65.2,118.1 65.9,118.0 66.5,117.9 67.1,117.8 67.8,117.6 68.4,117.5 69.0,117.4 69.7,117.2 70.3,117.1 70.9,116.9 71.6,116.8 72.2,116.6 72.8,116.4 73.5,116.3 74.1,116.1 74.7,115.9 75.4,115.7 76.0,115.5 76.6,115.4 77.3,115.2 77.9,115.0 78.5,114.7 79.2,114.5 79.8,114.3 80.4,114.1 81.1,113.9 81.7,113.6 82.3,113.4 82.9,113.2 83.6,112.9 84.2,112.7 84.8,112.4 85.5,112.2 86.1,111.9 86.7,111.6 87.4,111.4 88.0,111.1 88.6,110.8 89.3,110.5 89.9,110.3 90.5,110.0 91.2,109.7 91.8,109.4 92.4,109.1 93.1,108.8 93.7,108.5 94.3,108.2 95.0,107.9 95.6,107.5 96.2,107.2 96.9,106.9 97.5,106.6 98.1,106.2 98.8,105.9 99.4,105.6 100.0,105.2 100.6,104.9 101.3,104.6 101.9,104.2 102.5,103.9 103.2,103.5 103.8,103.1 104.4,102.8 105.1,102.4 105.7,102.1 106.3,101.7 107.0,101.3 107.6,101.0 108.2,100.6 108.9,100.2 109.5,99.8 110.1,99.4 110.8,99.1 111.4,98.7 112.0,98.3 112.7,97.9 113.3,97.5 113.9,97.1 114.6,96.7 115.2,96.3 115.8,95.9 116.4,95.5 117.1,95.1 117.7,94.7 118.3,94.3 119.0,93.9 119.6,93.5 120.2,93.1 120.9,92.7 121.5,92.3 122.1,91.9 122.8,91.5 123.4,91.1 124.0,90.6 124.7,90.2 125.3,89.8 125.9,89.4 126.6,89.0 127.2,88.6 127.8,88.2 128.5,87.7 129.1,87.3 129.7,86.9 130.4,86.5 131.0,86.1 131.6,85.7 132.3,85.2 132.9,84.8 133.5,84.4 134.1,84.0 134.8,83.6 135.4,83.2 136.0,82.7 136.7,82.3 137.3,81.9 137.9,81.5 138.6,81.1 139.2,80.7 139.8,80.3 140.5,79.9 141.1,79.4 141.7,79.0 142.4,78.6 143.0,78.2 143.6,77.8 144.3,77.4 144.9,77.0 145.5,76.6 146.2,76.2 146.8,75.8 147.4,75.4 148.1,75.0 148.7,74.6 149.3,74.2 150.0,73.9 150.6,73.5 151.2,73.1 151.8,72.7 152.5,72.3 153.1,71.9 153.7,71.6 154.4,71.2 155.0,70.8 155.6,70.5 156.3,70.1 156.9,69.7 157.5,69.4 158.2,69.0 158.8,68.6 159.4,68.3 160.1,67.9 160.7,67.6 161.3,67.2 162.0,66.9 162.6,66.6 163.2,66.2 163.9,65.9 164.5,65.6 165.1,65.2 165.8,64.9 166.4,64.6 167.0,64.3 167.6,64.0 168.3,63.7 168.9,63.4 169.5,63.1 170.2,62.8 170.8,62.5 171.4,62.2 172.1,61.9 172.7,61.6 173.3,61.3 174.0,61.0 174.6,60.8 175.2,60.5 175.9,60.2 176.5,60.0 177.1,59.7 177.8,59.5 178.4,59.2 179.0,59.0 179.7,58.7 180.3,58.5 180.9,58.3 181.6,58.1 182.2,57.8 182.8,57.6 183.5,57.4 184.1,57.2 184.7,57.0 185.3,56.8 186.0,56.6 186.6,56.4 187.2,56.2 187.9,56.0 188.5,55.9 189.1,55.7 189.8,55.5 190.4,55.4 191.0,55.2 191.7,55.1 192.3,54.9 192.9,54.8 193.6,54.6 194.2,54.5 194.8,54.4 195.5,54.3 196.1,54.1 196.7,54.0 197.4,53.9 198.0,53.8 198.6,53.7 199.3,53.6 199.9,53.6 200.5,53.5 201.2,53.4 201.8,53.3 202.4,53.3 203.0,53.2 203.7,53.2 204.3,53.1 204.9,53.1 205.6,53.0 206.2,53.0 206.8,53.0 207.5,52.9 208.1,52.9 208.7,52.9 209.4,52.9 210.0,52.9 210.6,52.9 211.3,52.9 211.9,52.9 212.5,52.9 213.2,53.0 213.8,53.0 214.4,53.0 215.1,53.1 215.7,53.1 216.3,53.2 217.0,53.2 217.6,53.3 218.2,53.3 218.8,53.4 219.5,53.5 220.1,53.6 220.7,53.6 221.4,53.7 222.0,53.8 222.6,53.9 223.3,54.0 223.9,54.1 224.5,54.3 225.2,54.4 225.8,54.5 226.4,54.6 227.1,54.8 227.7,54.9 228.3,55.1 229.0,55.2 229.6,55.4 230.2,55.5 230.9,55.7 231.5,55.9 232.1,56.0 232.8,56.2 233.4,56.4 234.0,56.6 234.7,56.8 235.3,57.0 235.9,57.2 236.5,57.4 237.2,57.6 237.8,57.8 238.4,58.1 239.1,58.3 239.7,58.5 240.3,58.7 241.0,59.0 241.6,59.2 242.2,59.5 242.9,59.7 243.5,60.0 244.1,60.2 244.8,60.5 245.4,60.8 246.0,61.0 246.7,61.3 247.3,61.6 247.9,61.9 248.6,62.2 249.2,62.5 249.8,62.8 250.5,63.1 251.1,63.4 251.7,63.7 252.4,64.0 253.0,64.3 253.6,64.6 254.2,64.9 254.9,65.2 255.5,65.6 256.1,65.9 256.8,66.2 257.4,66.6 258.0,66.9 258.7,67.2 259.3,67.6 259.9,67.9 260.6,68.3 261.2,68.6 261.8,69.0 262.5,69.4 263.1,69.7 263.7,70.1 264.4,70.5 265.0,70.8 265.6,71.2 266.3,71.6 266.9,71.9 267.5,72.3 268.2,72.7 268.8,73.1 269.4,73.5 270.0,73.9 270.7,74.2 271.3,74.6 271.9,75.0 272.6,75.4 273.2,75.8 273.8,76.2 274.5,76.6 275.1,77.0 275.7,77.4 276.4,77.8 277.0,78.2 277.6,78.6 278.3,79.0 278.9,79.4 279.5,79.9 280.2,80.3 280.8,80.7 281.4,81.1 282.1,81.5 282.7,81.9 283.3,82.3 284.0,82.7 284.6,83.2 285.2,83.6 285.9,84.0 286.5,84.4 287.1,84.8 287.7,85.2 288.4,85.7 289.0,86.1 289.6,86.5 290.3,86.9 290.9,87.3 291.5,87.7 292.2,88.2 292.8,88.6 293.4,89.0 294.1,89.4 294.7,89.8 295.3,90.2 296.0,90.6 296.6,91.1 297.2,91.5 297.9,91.9 298.5,92.3 299.1,92.7 299.8,93.1 300.4,93.5 301.0,93.9 301.7,94.3 302.3,94.7 302.9,95.1 303.6,95.5 304.2,95.9 304.8,96.3 305.4,96.7 306.1,97.1 306.7,97.5 307.3,97.9 308.0,98.3 308.6,98.7 309.2,99.1 309.9,99.4 310.5,99.8 311.1,100.2 311.8,100.6 312.4,101.0 313.0,101.3 313.7,101.7 314.3,102.1 314.9,102.4 315.6,102.8 316.2,103.1 316.8,103.5 317.5,103.9 318.1,104.2 318.7,104.6 319.4,104.9 320.0,105.2 320.6,105.6 321.2,105.9 321.9,106.2 322.5,106.6 323.1,106.9 323.8,107.2 324.4,107.5 325.0,107.9 325.7,108.2 326.3,108.5 326.9,108.8 327.6,109.1 328.2,109.4 328.8,109.7 329.5,110.0 330.1,110.3 330.7,110.5 331.4,110.8 332.0,111.1 332.6,111.4 333.3,111.6 333.9,111.9 334.5,112.2 335.2,112.4 335.8,112.7 336.4,112.9 337.1,113.2 337.7,113.4 338.3,113.6 338.9,113.9 339.6,114.1 340.2,114.3 340.8,114.5 341.5,114.7 342.1,115.0 342.7,115.2 343.4,115.4 344.0,115.5 344.6,115.7 345.3,115.9 345.9,116.1 346.5,116.3 347.2,116.4 347.8,116.6 348.4,116.8 349.1,116.9 349.7,117.1 350.3,117.2 351.0,117.4 351.6,117.5 352.2,117.6 352.9,117.8 353.5,117.9 354.1,118.0 354.8,118.1 355.4,118.2 356.0,118.3 356.6,118.4 357.3,118.5 357.9,118.6 358.5,118.7 359.2,118.7 359.8,118.8 360.4,118.9 361.1,118.9 361.7,119.0 362.3,119.0 363.0,119.1 363.6,119.1 364.2,119.2 364.9,119.2 365.5,119.2 366.1,119.2 366.8,119.2 367.4,119.3 368.0,119.3\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><line x1=\"210.0\" y1=\"249.0\" x2=\"210.0\" y2=\"255.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"266.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"368.0\" y1=\"249.0\" x2=\"368.0\" y2=\"255.0\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"368.0\" y=\"266.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">14</text><line x1=\"49.0\" y1=\"119.3\" x2=\"55.0\" y2=\"119.3\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"123.3\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"49.0\" y1=\"86.1\" x2=\"55.0\" y2=\"86.1\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"90.1\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"49.0\" y1=\"52.9\" x2=\"55.0\" y2=\"52.9\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.0\" y=\"56.9\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"58.0\" y=\"135.3\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">low tide</text><text x=\"210.0\" y=\"44.9\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">high tide</text></svg>"
           },
-          "options": [
-            "SHM: \\(y=c+a\\cos(nt+\\alpha)\\). Centre \\(c=10\\), amplitude \\(a=2\\), \\(n=\\dfrac{2\\pi}{14}=\\dfrac\\pi7\\). Low tide at \\(t=0\\) means \\(y\\) is at its MINIMUM, so use \\(-2\\cos\\): \\(y=10-2\\cos\\dfrac{\\pi t}{7}\\).",
-            "SHM: \\(y=10+2\\cos\\dfrac{\\pi t}{7}\\). At \\(t=0\\) this gives \\(y=12\\), which is high tide, so we take the opposite sign (without any change to the equation).",
-            "SHM: \\(c=10\\), \\(a=2\\), \\(n=\\dfrac{2\\pi}{7}\\) (using the 7 hours from low to high tide as the period), so \\(y=10-2\\cos\\dfrac{2\\pi t}{7}\\).",
-            "SHM: \\(c=10\\), \\(a=4\\), \\(n=\\dfrac\\pi7\\), so \\(y=10-4\\cos\\dfrac{\\pi t}{7}\\)."
-          ],
-          "answer": 0,
+          "answer": "SHM: \\(y=c+a\\cos(nt+\\alpha)\\). Centre \\(c=10\\), amplitude \\(a=2\\), \\(n=\\dfrac{2\\pi}{14}=\\dfrac\\pi7\\). Low tide at \\(t=0\\) means \\(y\\) is at its MINIMUM, so use \\(-2\\cos\\): \\(y=10-2\\cos\\dfrac{\\pi t}{7}\\).",
           "hint": "Use \\(y=c+a\\cos(nt)\\) form. Find \\(c\\) (centre), \\(a\\) (amplitude with the sign that makes \\(t=0\\) the LOW point) and \\(n=\\dfrac{2\\pi}{T}\\).",
           "steps": [
             {
@@ -4492,14 +4458,6 @@
             },
             {
               "explain": "Check: \\(t=0\\): \\(y=10-2(1)=8\\) (low tide) ✓; \\(t=7\\): \\(y=10-2\\cos\\pi=12\\) (high tide) ✓.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B starts at HIGH tide, not low tide; C uses \\(T=7\\) (half a period), so \\(n\\) is doubled; D has the wrong amplitude (the range 4, not half of it).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4855,16 +4813,10 @@
         },
         {
           "id": "knox2021-e2-q13di",
-          "type": "mc",
-          "stem": "A particle is travelling in a straight line. Its displacement, \\(x\\) cm, from \\(O\\) at a given time \\(t\\) seconds after the start of its motion is given by \\(x=3+\\sin^{2}t\\). Prove that the particle is undergoing simple harmonic motion. Which proof is correct?",
+          "type": "review",
+          "stem": "A particle is travelling in a straight line. Its displacement, \\(x\\) cm, from \\(O\\) at a given time \\(t\\) seconds after the start of its motion is given by \\(x=3+\\sin^{2}t\\). Prove that the particle is undergoing simple harmonic motion.",
           "difficulty": "hard",
-          "options": [
-            "\\(x=3+\\dfrac{1-\\cos2t}{2}=\\dfrac{7}{2}-\\dfrac{1}{2}\\cos2t\\). Then \\(\\dot x=\\sin2t\\) and \\(\\ddot x=2\\cos2t\\). Since \\(-\\dfrac{1}{2}\\cos2t=x-\\dfrac{7}{2}\\), we have \\(\\cos2t=-2\\left(x-\\dfrac{7}{2}\\right)\\), so \\(\\ddot x=-4\\left(x-\\dfrac{7}{2}\\right)\\), of the form \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=2\\), \\(c=\\dfrac{7}{2}\\). So the motion is SHM.",
-            "\\(\\dot x=2\\sin t\\cos t\\) and \\(\\ddot x=2\\cos2t\\). Since \\(\\ddot x\\) is a trigonometric function, the motion is SHM.",
-            "\\(x=3+\\sin^{2}t\\), so \\(\\ddot x=2\\cos^{2}t-2\\sin^{2}t=-4\\sin^{2}t=-4(x-3)\\), which is of SHM form with centre 3.",
-            "\\(x=3+\\sin^{2}t\\) oscillates between 3 and 4, and oscillation is the definition of SHM."
-          ],
-          "answer": 0,
+          "answer": "\\(x=3+\\dfrac{1-\\cos2t}{2}=\\dfrac{7}{2}-\\dfrac{1}{2}\\cos2t\\). Then \\(\\dot x=\\sin2t\\) and \\(\\ddot x=2\\cos2t\\). Since \\(-\\dfrac{1}{2}\\cos2t=x-\\dfrac{7}{2}\\), we have \\(\\cos2t=-2\\left(x-\\dfrac{7}{2}\\right)\\), so \\(\\ddot x=-4\\left(x-\\dfrac{7}{2}\\right)\\), of the form \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=2\\), \\(c=\\dfrac{7}{2}\\). So the motion is SHM.",
           "hint": "SHM means \\(\\ddot x=-n^{2}(x-c)\\) (acceleration proportional to the displacement from a centre). Rewrite \\(\\sin^{2}t=\\dfrac{1-\\cos2t}{2}\\) so that \\(x\\) is a single cosine plus a constant. Differentiate twice and compare with \\(x-c\\).",
           "steps": [
             {
@@ -4881,14 +4833,6 @@
             },
             {
               "explain": "This is \\(\\ddot x=-n^{2}(x-c)\\) with \\(n^{2}=4\\) (\\(n=2\\)) and centre \\(c=\\dfrac{7}{2}\\). Therefore the motion is simple harmonic.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B is not a proof (a trig acceleration alone is not enough); C makes an algebra slip (\\(2\\cos^{2}t-2\\sin^{2}t=2\\cos2t\\), not \\(-4\\sin^{2}t\\)); D confuses oscillation with SHM.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -5022,16 +4966,10 @@
         },
         {
           "id": "manly2020-e2-q12bi",
-          "type": "mc",
-          "stem": "The displacement \\(x\\) of a particle \\(P\\) moving along a straight line with respect to a fixed point \\(O\\) is given by \\(x=6\\sin\\left(2t+\\dfrac\\pi4\\right)+\\sin2t\\). Show that \\(P\\) is moving in simple harmonic motion about \\(O\\). Which working is correct?",
+          "type": "review",
+          "stem": "The displacement \\(x\\) of a particle \\(P\\) moving along a straight line with respect to a fixed point \\(O\\) is given by \\(x=6\\sin\\left(2t+\\dfrac\\pi4\\right)+\\sin2t\\). Show that \\(P\\) is moving in simple harmonic motion about \\(O\\).",
           "difficulty": "medium",
-          "options": [
-            "Differentiate twice (the derivative of each sine term gives \\(-4\\) times that term): \\(\\dot x=12\\cos\\left(2t+\\dfrac\\pi4\\right)+2\\cos2t\\); \\(\\ddot x=-24\\sin\\left(2t+\\dfrac\\pi4\\right)-4\\sin2t=-4\\left[6\\sin\\left(2t+\\dfrac\\pi4\\right)+\\sin2t\\right]=-4x\\). This is \\(\\ddot x=-n^{2}x\\) with \\(n=2\\): SHM about \\(O\\).",
-            "\\(\\dot x=12\\cos\\left(2t+\\dfrac\\pi4\\right)+2\\cos2t\\); \\(\\ddot x=-12\\sin\\left(2t+\\dfrac\\pi4\\right)-2\\sin2t=-2x\\), so SHM.",
-            "\\(\\ddot x=-24\\sin\\left(2t+\\dfrac\\pi4\\right)-4\\sin2t\\), which is not a multiple of \\(x\\) because the two terms have different phases, so it is not SHM.",
-            "\\(\\dot x=12\\cos\\left(2t+\\dfrac\\pi4\\right)+2\\cos2t\\) is bounded, so the motion is SHM."
-          ],
-          "answer": 0,
+          "answer": "Differentiate twice (the derivative of each sine term gives \\(-4\\) times that term): \\(\\dot x=12\\cos\\left(2t+\\dfrac\\pi4\\right)+2\\cos2t\\); \\(\\ddot x=-24\\sin\\left(2t+\\dfrac\\pi4\\right)-4\\sin2t=-4\\left[6\\sin\\left(2t+\\dfrac\\pi4\\right)+\\sin2t\\right]=-4x\\). This is \\(\\ddot x=-n^{2}x\\) with \\(n=2\\): SHM about \\(O\\).",
           "hint": "SHM means \\(\\ddot x=-n^{2}x\\) (about \\(O\\)). Differentiate \\(x\\) twice with the chain rule: \\(\\dfrac{d}{dt}\\sin(2t+\\alpha)=2\\cos(2t+\\alpha)\\), \\(\\dfrac{d}{dt}\\cos(2t+\\alpha)=-2\\sin(2t+\\alpha)\\). Each differentiation multiplies by 2; twice gives \\(-4\\).",
           "steps": [
             {
@@ -5048,14 +4986,6 @@
             },
             {
               "explain": "\\(\\ddot x=-4x\\) has the SHM form \\(\\ddot x=-n^{2}x\\) with \\(n=2\\) and centre \\(x=0\\) (the fixed point \\(O\\)).",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B uses factor 2 for the second derivative (it is \\(2^{2}=4\\)); C is wrong (both terms have the same angular frequency 2 so the factor is the same); D: boundedness does not imply SHM.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -5134,16 +5064,10 @@
         },
         {
           "id": "manly2020-e2-q13bi",
-          "type": "mc",
-          "stem": "A particle is moving in such a way that its speed \\(v\\ \\text{ms}^{-1}\\) is given by \\(v^{2}=2-x-x^{2}\\) where \\(x\\) is the displacement of the particle from a fixed point \\(O\\). Show that the particle is moving in simple harmonic motion. Which working is correct?",
+          "type": "review",
+          "stem": "A particle is moving in such a way that its speed \\(v\\ \\text{ms}^{-1}\\) is given by \\(v^{2}=2-x-x^{2}\\) where \\(x\\) is the displacement of the particle from a fixed point \\(O\\). Show that the particle is moving in simple harmonic motion.",
           "difficulty": "medium",
-          "options": [
-            "Acceleration from \\(v^{2}\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=\\dfrac{1}{2}(-1-2x)=-x-\\dfrac{1}{2}=-1\\cdot\\left(x+\\dfrac{1}{2}\\right)\\). This is \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=1\\), \\(c=-\\dfrac{1}{2}\\): simple harmonic motion about \\(x=-\\dfrac{1}{2}\\).",
-            "\\(\\ddot x=\\dfrac{d}{dx}\\left(v^{2}\\right)=-1-2x\\); this is linear in \\(x\\), so SHM with \\(n^{2}=2\\).",
-            "\\(v^{2}=2-x-x^{2}\\) is a quadratic in \\(x\\), and any quadratic velocity-squared is SHM. No further work is needed.",
-            "\\(\\ddot x=\\dfrac{d}{dt}\\left(v^{2}\\right)=-1-2x\\); since the speed is bounded, the motion is SHM."
-          ],
-          "answer": 0,
+          "answer": "Acceleration from \\(v^{2}\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=\\dfrac{1}{2}(-1-2x)=-x-\\dfrac{1}{2}=-1\\cdot\\left(x+\\dfrac{1}{2}\\right)\\). This is \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=1\\), \\(c=-\\dfrac{1}{2}\\): simple harmonic motion about \\(x=-\\dfrac{1}{2}\\).",
           "hint": "When \\(v^{2}\\) is given as a function of \\(x\\), the acceleration is \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) (do not forget the \\(\\dfrac{1}{2}\\)). Then write it as \\(-n^{2}(x-c)\\): factor out the coefficient of \\(x\\).",
           "steps": [
             {
@@ -5157,14 +5081,6 @@
             {
               "explain": "Compare with the SHM form \\(\\ddot x=-n^{2}(x-c)\\): \\(n^{2}=1\\), \\(c=-\\dfrac{1}{2}\\). The acceleration is proportional to the displacement from the centre \\(x=-\\dfrac{1}{2}\\) and directed towards it: simple harmonic motion.",
               "work": "\\(n=1,\\qquad c=-\\dfrac{1}{2}\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (then \\(n^{2}=2\\)); C is not a proof (we must show \\(\\ddot x=-n^{2}(x-c)\\)); D differentiates with respect to \\(t\\) (wrong variable).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -5746,16 +5662,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q13a1",
-          "type": "mc",
-          "stem": "A particle is projected along the \\(x\\)-axis with speed \\(u\\) and has acceleration given by \\(a=-kv^{3},\\ k>0\\). Show that the particle’s velocity is given by \\(v=\\dfrac{u}{1+kux}\\) where \\(x\\) is the displacement from the starting point. Which working is correct?",
+          "type": "review",
+          "stem": "A particle is projected along the \\(x\\)-axis with speed \\(u\\) and has acceleration given by \\(a=-kv^{3},\\ k>0\\). Show that the particle’s velocity is given by \\(v=\\dfrac{u}{1+kux}\\) where \\(x\\) is the displacement from the starting point.",
           "difficulty": "hard",
-          "options": [
-            "\\(v\\dfrac{dv}{dx}=-kv^{3}\\Rightarrow\\dfrac{dv}{dx}=-kv^{2}\\Rightarrow\\int_{u}^{v}\\dfrac{1}{v^{2}}dv=\\int_{0}^{x}-k\\,dx\\Rightarrow\\left[-\\dfrac{1}{v}\\right]_{u}^{v}=-kx\\Rightarrow-\\dfrac{1}{v}+\\dfrac{1}{u}=-kx\\Rightarrow\\dfrac{1}{v}=\\dfrac{1}{u}+kx=\\dfrac{1+kux}{u}\\Rightarrow v=\\dfrac{u}{1+kux}\\)",
-            "\\(v\\dfrac{dv}{dx}=-kv^{3}\\Rightarrow\\dfrac{dv}{dx}=-kv^{2}\\Rightarrow\\left[-\\dfrac{1}{v}\\right]_{u}^{v}=-kx\\Rightarrow-\\dfrac{1}{v}-\\dfrac{1}{u}=-kx\\Rightarrow\\dfrac{1}{v}=kx-\\dfrac{1}{u}\\Rightarrow v=\\dfrac{u}{kux-1}\\)",
-            "\\(\\dfrac{dv}{dt}=-kv^{3}\\Rightarrow\\left[-\\dfrac{1}{2v^{2}}\\right]_{u}^{v}=-kt\\Rightarrow v=\\dfrac{u}{\\sqrt{1+2ku^{2}t}}\\), which is velocity in terms of \\(t\\), so it matches the required formula",
-            "\\(\\dfrac{d^{2}x}{dt^{2}}=-kv^{3}\\Rightarrow\\dfrac{dx}{dt}=-kv^{3}t\\Rightarrow v=\\dfrac{u}{1+kux}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(v\\dfrac{dv}{dx}=-kv^{3}\\Rightarrow\\dfrac{dv}{dx}=-kv^{2}\\Rightarrow\\int_{u}^{v}\\dfrac{1}{v^{2}}dv=\\int_{0}^{x}-k\\,dx\\Rightarrow\\left[-\\dfrac{1}{v}\\right]_{u}^{v}=-kx\\Rightarrow-\\dfrac{1}{v}+\\dfrac{1}{u}=-kx\\Rightarrow\\dfrac{1}{v}=\\dfrac{1}{u}+kx=\\dfrac{1+kux}{u}\\Rightarrow v=\\dfrac{u}{1+kux}\\)",
           "hint": "Because the acceleration is given as a function of \\(v\\) and the answer needs \\(x\\), use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\). Separate variables, integrate from the starting values (\\(x=0,\\ v=u\\)).",
           "steps": [
             {
@@ -5777,14 +5687,6 @@
             {
               "explain": "Combine the right side into one fraction and invert.",
               "work": "\\(\\dfrac{1}{v}=\\dfrac{1+kux}{u}\\ \\Rightarrow\\ v=\\dfrac{u}{1+kux}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B subtracts the limits incorrectly; C is a velocity-time formula, not velocity-displacement; D invents an integration of \\(v^{3}\\) with respect to \\(t\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6146,16 +6048,10 @@
         },
         {
           "id": "killara2020-e2-q16ai",
-          "type": "mc",
-          "stem": "When a jet aircraft touches down, two different retarding forces combine to bring it to rest. If the jet has a mass of \\(M\\) kg and a speed of \\(v\\) m/s, there is a constant frictional force of \\(\\dfrac14M\\) newtons and a force of \\(\\dfrac{1}{108}Mv^{2}\\) newtons due to the reverse thrust of the engines. The reverse thrust of the engines do not take into effect until 20 seconds after touch down. Show that \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{4}\\) for \\(0<t\\le20\\), and that for \\(t>20\\), and until after the jet stops, \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\). Which working is correct?",
+          "type": "review",
+          "stem": "When a jet aircraft touches down, two different retarding forces combine to bring it to rest. If the jet has a mass of \\(M\\) kg and a speed of \\(v\\) m/s, there is a constant frictional force of \\(\\dfrac14M\\) newtons and a force of \\(\\dfrac{1}{108}Mv^{2}\\) newtons due to the reverse thrust of the engines. The reverse thrust of the engines do not take into effect until 20 seconds after touch down. Show that \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{4}\\) for \\(0<t\\le20\\), and that for \\(t>20\\), and until after the jet stops, \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\).",
           "difficulty": "medium",
-          "options": [
-            "Newton's second law \\(M\\ddot x=\\)(total force). \\(0<t\\le20\\): only friction, opposing motion: \\(M\\ddot x=-\\dfrac14M\\), so \\(\\ddot x=-\\dfrac{1}{4}\\). \\(t>20\\): friction plus thrust, both opposing: \\(M\\ddot x=-\\dfrac14M-\\dfrac{1}{108}Mv^{2}\\), so \\(\\ddot x=-\\dfrac{27}{108}-\\dfrac{v^{2}}{108}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\).",
-            "\\(0<t\\le20\\): \\(M\\ddot x=+\\dfrac14M\\), so \\(\\ddot x=\\dfrac{1}{4}\\). \\(t>20\\): \\(M\\ddot x=\\dfrac14M+\\dfrac{1}{108}Mv^{2}\\), so \\(\\ddot x=\\dfrac{1}{108}\\left(27+v^{2}\\right)\\).",
-            "\\(0<t\\le20\\): \\(\\ddot x=-\\dfrac14M\\) (the mass is not cancelled). \\(t>20\\): \\(\\ddot x=-\\dfrac14M-\\dfrac{1}{108}Mv^{2}\\).",
-            "\\(0<t\\le20\\): \\(M\\ddot x=-\\dfrac14M\\), so \\(\\ddot x=-\\dfrac{1}{4}\\). \\(t>20\\): \\(M\\ddot x=-\\dfrac14M+\\dfrac{1}{108}Mv^{2}\\) (the thrust helps), so \\(\\ddot x=-\\dfrac{1}{108}\\left(27-v^{2}\\right)\\)."
-          ],
-          "answer": 0,
+          "answer": "Newton's second law \\(M\\ddot x=\\)(total force). \\(0<t\\le20\\): only friction, opposing motion: \\(M\\ddot x=-\\dfrac14M\\), so \\(\\ddot x=-\\dfrac{1}{4}\\). \\(t>20\\): friction plus thrust, both opposing: \\(M\\ddot x=-\\dfrac14M-\\dfrac{1}{108}Mv^{2}\\), so \\(\\ddot x=-\\dfrac{27}{108}-\\dfrac{v^{2}}{108}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\).",
           "hint": "Newton's second law: mass \\(\\times\\) acceleration \\(=\\) net force. BOTH forces RETARD the jet, so they act in the NEGATIVE direction. Divide by \\(M\\). Remember \\(\\dfrac{1}{4}=\\dfrac{27}{108}\\).",
           "steps": [
             {
@@ -6173,14 +6069,6 @@
             {
               "explain": "Common denominator 108: \\(\\dfrac{1}{4}=\\dfrac{27}{108}\\).",
               "work": "\\(\\ddot x=-\\dfrac{27}{108}-\\dfrac{v^{2}}{108}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\)"
-            },
-            {
-              "explain": "Why not the others: B takes the forces as positive (the jet would speed up); C does not divide by \\(M\\); D makes the thrust help the motion (it is a REVERSE thrust).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6200,16 +6088,10 @@
         },
         {
           "id": "killara2020-e2-q16aii",
-          "type": "mc",
-          "stem": "A jet touches down at \\(60\\) m/s and, for \\(0<t\\le20\\), \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{4}\\). Show that \\(v=55\\) and \\(x=1150\\) at the instant the reverse thrust of the engines takes effect (\\(t=20\\)). Which working is correct?",
+          "type": "review",
+          "stem": "A jet touches down at \\(60\\) m/s and, for \\(0<t\\le20\\), \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{4}\\). Show that \\(v=55\\) and \\(x=1150\\) at the instant the reverse thrust of the engines takes effect (\\(t=20\\)).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\dot x=-\\dfrac{t}{4}+C\\); \\(t=0\\), \\(v=60\\): \\(C=60\\), so \\(v=60-\\dfrac{t}{4}\\). \\(x=60t-\\dfrac{t^{2}}{8}+D\\), \\(x(0)=0\\Rightarrow D=0\\). At \\(t=20\\): \\(v=60-5=55\\) and \\(x=1200-50=1150\\).",
-            "\\(\\dot x=-\\dfrac{t}{4}+C\\); \\(C=60\\), so \\(v=60-\\dfrac{t}{4}\\). \\(x=60t-\\dfrac{t^{2}}{4}\\) (integrating \\(\\dfrac{t}{4}\\) to \\(\\dfrac{t^{2}}{4}\\)). At \\(t=20\\): \\(x=1200-100=1100\\).",
-            "\\(\\dot x=-\\dfrac{1}{4}+C\\); \\(C=60\\), so \\(v=59.75\\) (constant). \\(x=59.75t\\), so at \\(t=20\\), \\(x=1195\\).",
-            "\\(\\dot x=\\dfrac{t}{4}+60\\); at \\(t=20\\): \\(v=65\\) and \\(x=60t+\\dfrac{t^{2}}{8}=1250\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\dot x=-\\dfrac{t}{4}+C\\); \\(t=0\\), \\(v=60\\): \\(C=60\\), so \\(v=60-\\dfrac{t}{4}\\). \\(x=60t-\\dfrac{t^{2}}{8}+D\\), \\(x(0)=0\\Rightarrow D=0\\). At \\(t=20\\): \\(v=60-5=55\\) and \\(x=1200-50=1150\\).",
           "hint": "Constant acceleration: integrate once for velocity (use \\(v(0)=60\\)), integrate again for displacement (use \\(x(0)=0\\) at the touchdown point). Then substitute \\(t=20\\).",
           "steps": [
             {
@@ -6227,14 +6109,6 @@
             {
               "explain": "At \\(t=20\\): \\(60(20)=1200\\) and \\(\\dfrac{20^{2}}{8}=50\\).",
               "work": "\\(x(20)=1200-50=1150\\ \\text{m}\\)"
-            },
-            {
-              "explain": "Why not the others: B integrates \\(\\dfrac{t}{4}\\) to \\(\\dfrac{t^{2}}{4}\\) (it is \\(\\dfrac{t^{2}}{8}\\)); C treats the velocity as constant (the acceleration is not zero); D uses \\(+\\dfrac{t}{4}\\) (the jet is slowing, not speeding up).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6254,16 +6128,10 @@
         },
         {
           "id": "killara2020-e2-q16aiii",
-          "type": "mc",
-          "stem": "For \\(t>20\\), \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), and at \\(t=20\\): \\(v=55\\), \\(x=1150\\). Show that when \\(t>20\\), \\(x=1150+54\\left\\{\\ln\\left(27+55^{2}\\right)-\\ln\\left(27+v^{2}\\right)\\right\\}\\). Which working is correct?",
+          "type": "review",
+          "stem": "For \\(t>20\\), \\(\\dfrac{d^{2}x}{dt^{2}}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), and at \\(t=20\\): \\(v=55\\), \\(x=1150\\). Show that when \\(t>20\\), \\(x=1150+54\\left\\{\\ln\\left(27+55^{2}\\right)-\\ln\\left(27+v^{2}\\right)\\right\\}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(v\\dfrac{dv}{dx}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), so \\(\\dfrac{dx}{dv}=-\\dfrac{108v}{27+v^{2}}\\). Then \\(x=-54\\ln\\left(27+v^{2}\\right)+C\\) (since \\(\\dfrac{d}{dv}\\ln(27+v^{2})=\\dfrac{2v}{27+v^{2}}\\)). At \\(v=55\\), \\(x=1150\\): \\(C=1150+54\\ln\\left(27+55^{2}\\right)\\). So \\(x=1150+54\\left\\{\\ln\\left(27+55^{2}\\right)-\\ln\\left(27+v^{2}\\right)\\right\\}\\).",
-            "\\(\\dfrac{dv}{dt}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), so \\(t=-108\\displaystyle\\int\\dfrac{dv}{27+v^{2}}\\), which gives a \\(\\tan^{-1}\\) and not a logarithm.",
-            "\\(v\\dfrac{dv}{dx}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), so \\(x=-108\\ln\\left(27+v^{2}\\right)+C\\) (forgetting the \\(\\dfrac{1}{2}\\) from \\(\\dfrac{d}{dv}v^{2}\\)). With \\(C\\) found from \\(v=55\\), \\(x=1150\\), the result has 108 in place of 54.",
-            "\\(v\\dfrac{dv}{dx}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), so \\(x=+54\\ln\\left(27+v^{2}\\right)+C\\), which gives \\(x=1150+54\\left\\{\\ln\\left(27+v^{2}\\right)-\\ln\\left(27+55^{2}\\right)\\right\\}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(v\\dfrac{dv}{dx}=-\\dfrac{1}{108}\\left(27+v^{2}\\right)\\), so \\(\\dfrac{dx}{dv}=-\\dfrac{108v}{27+v^{2}}\\). Then \\(x=-54\\ln\\left(27+v^{2}\\right)+C\\) (since \\(\\dfrac{d}{dv}\\ln(27+v^{2})=\\dfrac{2v}{27+v^{2}}\\)). At \\(v=55\\), \\(x=1150\\): \\(C=1150+54\\ln\\left(27+55^{2}\\right)\\). So \\(x=1150+54\\left\\{\\ln\\left(27+55^{2}\\right)-\\ln\\left(27+v^{2}\\right)\\right\\}\\).",
           "hint": "The acceleration is given in terms of \\(v\\), and we want \\(x\\) in terms of \\(v\\), so use \\(\\ddot x=v\\dfrac{dv}{dx}\\). Separate: \\(dx=-\\dfrac{108\\,v}{27+v^{2}}dv\\). The numerator \\(v\\) is half the derivative of \\(27+v^{2}\\), so the integral is a LOGARITHM. Use \\(x=1150\\) at \\(v=55\\) to find the constant.",
           "steps": [
             {
@@ -6281,14 +6149,6 @@
             {
               "explain": "Substitute \\(C\\) and combine the logs.",
               "work": "\\(x=1150+54\\left\\{\\ln\\left(27+55^{2}\\right)-\\ln\\left(27+v^{2}\\right)\\right\\}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(\\dfrac{dv}{dt}\\) (gives a different integral); C forgets that \\(\\int\\dfrac{v}{27+v^{2}}dv\\) has a \\(\\dfrac{1}{2}\\); D has the wrong sign (the distance must INCREASE as \\(v\\) decreases).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6362,16 +6222,10 @@
         },
         {
           "id": "merewether2025-e2-q14bi",
-          "type": "mc",
-          "stem": "A submarine of mass \\(m\\) is travelling underwater at maximum power. At maximum power, its engines deliver a force \\(F\\) on the submarine. The water exerts a resistive force proportional to the square of the submarine’s speed \\(v\\). Explain why \\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\) where \\(k\\) is a positive constant. Which explanation is correct?",
+          "type": "review",
+          "stem": "A submarine of mass \\(m\\) is travelling underwater at maximum power. At maximum power, its engines deliver a force \\(F\\) on the submarine. The water exerts a resistive force proportional to the square of the submarine’s speed \\(v\\). Explain why \\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\) where \\(k\\) is a positive constant.",
           "difficulty": "easy",
-          "options": [
-            "By Newton’s second law, net force \\(=\\) mass \\(\\times\\) acceleration. The engines push FORWARD with \\(F\\); the water resists with a force \\(kv^{2}\\) acting BACKWARDS (opposite the motion). So \\(m\\dfrac{dv}{dt}=F-kv^{2}\\), and dividing by \\(m\\) gives the result.",
-            "The engines push forward with \\(F\\) and the water also pushes forward with \\(kv^{2}\\), so \\(m\\dfrac{dv}{dt}=F+kv^{2}\\).",
-            "Resistance is proportional to \\(v^{2}\\) so \\(F=kv^{2}\\) at all times; hence \\(\\dfrac{dv}{dt}=0\\).",
-            "By Newton’s second law \\(F-kv^{2}=\\dfrac{dv}{dt}\\); mass does not appear because the submarine is underwater."
-          ],
-          "answer": 0,
+          "answer": "By Newton’s second law, net force \\(=\\) mass \\(\\times\\) acceleration. The engines push FORWARD with \\(F\\); the water resists with a force \\(kv^{2}\\) acting BACKWARDS (opposite the motion). So \\(m\\dfrac{dv}{dt}=F-kv^{2}\\), and dividing by \\(m\\) gives the result.",
           "hint": "Newton’s second law: net force \\(=m\\times\\) acceleration, with acceleration \\(=\\dfrac{dv}{dt}\\). Identify the forces along the direction of motion and their SIGNS: resistance always opposes motion.",
           "steps": [
             {
@@ -6385,14 +6239,6 @@
             {
               "explain": "Divide by \\(m\\).",
               "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1}{m}\\left(F-kv^{2}\\right)\\)"
-            },
-            {
-              "explain": "Why not the others: B gives the resistance the wrong direction; C only holds at terminal speed (\\(v^{2}=\\dfrac{F}{k}\\)), not at all times; D forgets the mass in Newton’s second law.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6412,16 +6258,10 @@
         },
         {
           "id": "merewether2025-e2-q14bii",
-          "type": "mc",
-          "stem": "A submarine of mass \\(m\\) is travelling underwater at maximum power. At maximum power, its engines deliver a force \\(F\\) on the submarine. The water exerts a resistive force proportional to the square of the submarine’s speed \\(v\\). The submarine increases its speed from \\(v_{1}\\) to \\(v_{2}\\). Show that the distance travelled during this time is \\(\\dfrac{m}{2k}\\log_{e}\\left(\\dfrac{F-kv_{1}^{2}}{F-kv_{2}^{2}}\\right)\\). Which working is correct?",
+          "type": "review",
+          "stem": "A submarine of mass \\(m\\) is travelling underwater at maximum power. At maximum power, its engines deliver a force \\(F\\) on the submarine. The water exerts a resistive force proportional to the square of the submarine’s speed \\(v\\). The submarine increases its speed from \\(v_{1}\\) to \\(v_{2}\\). Show that the distance travelled during this time is \\(\\dfrac{m}{2k}\\log_{e}\\left(\\dfrac{F-kv_{1}^{2}}{F-kv_{2}^{2}}\\right)\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}dv=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\)",
-            "\\(\\dfrac{dv}{dt}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dt}{dv}=\\dfrac{m}{F-kv^{2}}\\). Integrating gives the TIME taken, \\(\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\), which equals the distance.",
-            "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}dv=\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_2^{2}}{F-kv_1^{2}}\\right)\\)",
-            "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{m}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{m}{F-kv^{2}}dv=\\dfrac{m}{k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(v\\dfrac{dv}{dx}=\\dfrac{1}{m}(F-kv^{2})\\Rightarrow\\dfrac{dx}{dv}=\\dfrac{mv}{F-kv^{2}}\\). \\(\\displaystyle x=\\int_{v_1}^{v_2}\\dfrac{mv}{F-kv^{2}}dv=-\\dfrac{m}{2k}\\left[\\ln\\left(F-kv^{2}\\right)\\right]_{v_1}^{v_2}=\\dfrac{m}{2k}\\ln\\left(\\dfrac{F-kv_1^{2}}{F-kv_2^{2}}\\right)\\)",
           "hint": "The question asks for DISTANCE as the speed changes, so use acceleration in terms of \\(x\\): \\(a=v\\dfrac{dv}{dx}\\). Separate variables, integrate \\(\\displaystyle\\int\\dfrac{v}{F-kv^{2}}dv\\) (numerator \\(\\propto\\) derivative of the denominator \\(\\Rightarrow\\) logarithm), then substitute the limits.",
           "steps": [
             {
@@ -6442,10 +6282,6 @@
             },
             {
               "explain": "Sense check: the submarine speeds up (\\(v_2>v_1\\)) so \\(F-kv_2^{2}<F-kv_1^{2}\\) and the fraction is \\(>1\\); its log is positive: a positive distance ✓. B finds TIME (uses \\(\\dfrac{dt}{dv}\\)); C loses the minus sign (negative distance); D forgets the factor \\(v\\) from \\(v\\dfrac{dv}{dx}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7704,16 +7540,10 @@
         },
         {
           "id": "knox2021-e2-q15dii",
-          "type": "mc",
-          "stem": "Prove that the time taken, \\(T\\), for the particle to fall from \\(O\\) to when its velocity is half of its terminal velocity, \\(U\\), is given by \\(T=\\dfrac{U}{2g}\\ln3\\). (The acceleration is \\(\\ddot x=g-kv^{2}\\) and \\(U\\) is the terminal velocity.) Which working is correct?",
+          "type": "review",
+          "stem": "Prove that the time taken, \\(T\\), for the particle to fall from \\(O\\) to when its velocity is half of its terminal velocity, \\(U\\), is given by \\(T=\\dfrac{U}{2g}\\ln3\\). (The acceleration is \\(\\ddot x=g-kv^{2}\\) and \\(U\\) is the terminal velocity.)",
           "difficulty": "hard",
-          "options": [
-            "Terminal velocity: \\(g-kU^{2}=0\\), so \\(k=\\dfrac{g}{U^{2}}\\). \\(\\dfrac{dv}{dt}=g-kv^{2}=k\\left(U^{2}-v^{2}\\right)\\), so \\(T=\\dfrac{1}{k}\\displaystyle\\int_{0}^{\\frac{U}{2}}\\dfrac{dv}{U^{2}-v^{2}}=\\dfrac{1}{k}\\cdot\\dfrac{1}{2U}\\left[\\ln\\dfrac{U+v}{U-v}\\right]_{0}^{\\frac{U}{2}}=\\dfrac{1}{2kU}\\ln\\dfrac{3U}{2}{\\dfrac{U}{2}}=\\dfrac{1}{2kU}\\ln3\\). Substitute \\(\\dfrac{1}{2kU}=\\dfrac{U^{2}}{2gU}=\\dfrac{U}{2g}\\).",
-            "Terminal velocity: \\(g+kU^{2}=0\\), so \\(k=-\\dfrac{g}{U^{2}}\\). Then \\(T=\\dfrac{U}{2g}\\ln3\\) follows directly.",
-            "\\(\\dfrac{dv}{dt}=g-kv^{2}\\), so \\(T=\\displaystyle\\int_{0}^{\\frac{U}{2}}\\dfrac{dv}{g-kv^{2}}=\\dfrac{1}{k}\\ln\\dfrac{U+v}{U-v}\\) (forgetting the \\(\\dfrac{1}{2U}\\) from the partial fractions), which gives \\(\\dfrac{U^{2}}{g}\\ln3\\).",
-            "\\(T=\\displaystyle\\int_{0}^{\\frac{U}{2}}\\dfrac{v\\,dv}{g-kv^{2}}=\\dfrac{1}{2k}\\ln\\dfrac{g}{g-\\dfrac{kU^{2}}{4}}\\), which is the DISTANCE formula, not the time."
-          ],
-          "answer": 0,
+          "answer": "Terminal velocity: \\(g-kU^{2}=0\\), so \\(k=\\dfrac{g}{U^{2}}\\). \\(\\dfrac{dv}{dt}=g-kv^{2}=k\\left(U^{2}-v^{2}\\right)\\), so \\(T=\\dfrac{1}{k}\\displaystyle\\int_{0}^{\\frac{U}{2}}\\dfrac{dv}{U^{2}-v^{2}}=\\dfrac{1}{k}\\cdot\\dfrac{1}{2U}\\left[\\ln\\dfrac{U+v}{U-v}\\right]_{0}^{\\frac{U}{2}}=\\dfrac{1}{2kU}\\ln\\dfrac{3U}{2}{\\dfrac{U}{2}}=\\dfrac{1}{2kU}\\ln3\\). Substitute \\(\\dfrac{1}{2kU}=\\dfrac{U^{2}}{2gU}=\\dfrac{U}{2g}\\).",
           "hint": "Time: \\(\\dfrac{dv}{dt}=g-kv^{2}\\), so \\(t=\\int\\dfrac{dv}{g-kv^{2}}\\). Terminal velocity means \\(\\dfrac{dv}{dt}=0\\), so \\(g=kU^{2}\\). Write \\(g-kv^{2}=k\\left(U^{2}-v^{2}\\right)\\) and use partial fractions: \\(\\dfrac{1}{U^{2}-v^{2}}=\\dfrac{1}{2U}\\left(\\dfrac1{U-v}+\\dfrac1{U+v}\\right)\\).",
           "steps": [
             {
@@ -7735,14 +7565,6 @@
             {
               "explain": "Substitute \\(k=\\dfrac{g}{U^{2}}\\): \\(\\dfrac{1}{2kU}=\\dfrac{U^{2}}{2gU}=\\dfrac{U}{2g}\\).",
               "work": "\\(T=\\dfrac{U}{2g}\\ln3\\)"
-            },
-            {
-              "explain": "Why not the others: B uses a wrong sign for terminal velocity; C forgets the \\(\\dfrac{1}{2U}\\); D computes the distance integral, not time.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7822,16 +7644,10 @@
         },
         {
           "id": "moriah2023-e2-q16ci",
-          "type": "mc",
-          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. Show that the equation of motion of \\(P_{1}\\) is given by \\(\\ddot x=-\\dfrac{100+v^{2}}{10}\\). Which working is correct?",
+          "type": "review",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. Show that the equation of motion of \\(P_{1}\\) is given by \\(\\ddot x=-\\dfrac{100+v^{2}}{10}\\).",
           "difficulty": "easy",
-          "options": [
-            "Take UP as positive. Forces on the unit mass (\\(m=1\\)): weight \\(mg=10\\) DOWN and resistance \\(0.1v^{2}\\) which opposes the upward motion, so also DOWN. \\(m\\ddot x=-mg-0.1v^{2}\\), so \\(\\ddot x=-10-0.1v^{2}=-\\dfrac{100+v^{2}}{10}\\).",
-            "Take UP as positive. The resistance acts upwards (against gravity): \\(m\\ddot x=-mg+0.1v^{2}\\), so \\(\\ddot x=-10+0.1v^{2}=-\\dfrac{100-v^{2}}{10}\\).",
-            "Take UP as positive. \\(m\\ddot x=-mg-0.1v^{2}\\) with \\(m=10\\): \\(\\ddot x=-1-0.01v^{2}\\).",
-            "Take UP as positive. \\(m\\ddot x=mg+0.1v^{2}\\), so \\(\\ddot x=10+0.1v^{2}=\\dfrac{100+v^{2}}{10}\\)."
-          ],
-          "answer": 0,
+          "answer": "Take UP as positive. Forces on the unit mass (\\(m=1\\)): weight \\(mg=10\\) DOWN and resistance \\(0.1v^{2}\\) which opposes the upward motion, so also DOWN. \\(m\\ddot x=-mg-0.1v^{2}\\), so \\(\\ddot x=-10-0.1v^{2}=-\\dfrac{100+v^{2}}{10}\\).",
           "hint": "Choose a positive direction (UP). List the forces and their signs: gravity ALWAYS acts down; resistance ALWAYS opposes the motion, and while the mass is moving UP it acts DOWN. Then \\(F=ma\\) with \\(m=1\\).",
           "steps": [
             {
@@ -7845,14 +7661,6 @@
             {
               "explain": "Put over a common denominator of \\(10\\): \\(10=\\dfrac{100}{10}\\) and \\(0.1v^{2}=\\dfrac{v^{2}}{10}\\).",
               "work": "\\(\\ddot x=-\\dfrac{100}{10}-\\dfrac{v^{2}}{10}=-\\dfrac{100+v^{2}}{10}\\)"
-            },
-            {
-              "explain": "Why not the others: B gives the resistance the wrong direction (it would then reduce the deceleration); C uses \\(m=10\\) (the mass is a UNIT mass \\(=1\\)); D has the wrong overall sign (the mass decelerates while going up).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7872,16 +7680,10 @@
         },
         {
           "id": "moriah2023-e2-q16cii",
-          "type": "mc",
-          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. It is shown that \\(\\ddot x=-\\dfrac{100+v^{2}}{10}\\). Show that the time \\(T\\) taken for \\(P_{1}\\) to reach its maximum height is \\(T=\\dfrac{\\pi}{4}\\). Which working is correct?",
+          "type": "review",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. It is shown that \\(\\ddot x=-\\dfrac{100+v^{2}}{10}\\). Show that the time \\(T\\) taken for \\(P_{1}\\) to reach its maximum height is \\(T=\\dfrac{\\pi}{4}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\ddot x=\\dfrac{dv}{dt}=-\\dfrac{100+v^{2}}{10}\\Rightarrow\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=-\\dfrac{1}{10}\\int_{0}^{T}dt\\). LHS \\(=\\dfrac{1}{10}\\left[\\tan^{-1}\\dfrac{v}{10}\\right]_{10}^{0}=-\\dfrac{1}{10}\\tan^{-1}1=-\\dfrac{\\pi}{40}\\). So \\(-\\dfrac{T}{10}=-\\dfrac{\\pi}{40}\\) and \\(T=\\dfrac\\pi4\\).",
-            "\\(\\ddot x=v\\dfrac{dv}{dx}\\), so \\(\\displaystyle\\int\\dfrac{v\\,dv}{100+v^{2}}=-\\dfrac{1}{10}\\int dx\\), giving \\(\\ln\\left(100+v^{2}\\right)\\). Hence \\(T=\\dfrac{\\pi}{4}\\).",
-            "\\(\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=\\left[\\ln\\left(100+v^{2}\\right)\\right]_{10}^{0}=\\ln\\dfrac12\\), so \\(T=10\\ln2\\).",
-            "\\(\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=\\left[\\tan^{-1}v\\right]_{10}^{0}=-\\tan^{-1}10\\), so \\(T=10\\tan^{-1}10\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\ddot x=\\dfrac{dv}{dt}=-\\dfrac{100+v^{2}}{10}\\Rightarrow\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=-\\dfrac{1}{10}\\int_{0}^{T}dt\\). LHS \\(=\\dfrac{1}{10}\\left[\\tan^{-1}\\dfrac{v}{10}\\right]_{10}^{0}=-\\dfrac{1}{10}\\tan^{-1}1=-\\dfrac{\\pi}{40}\\). So \\(-\\dfrac{T}{10}=-\\dfrac{\\pi}{40}\\) and \\(T=\\dfrac\\pi4\\).",
           "hint": "TIME is wanted, so write the acceleration as \\(\\dfrac{dv}{dt}\\). Separate variables, integrate with \\(\\displaystyle\\int\\dfrac{dv}{a^{2}+v^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{v}{a}\\), using the limits \\(v=10\\) at \\(t=0\\) and \\(v=0\\) at \\(t=T\\) (maximum height: the velocity is zero).",
           "steps": [
             {
@@ -7899,14 +7701,6 @@
             {
               "explain": "Right side: \\(-\\dfrac{T}{10}\\). Equate.",
               "work": "\\(\\begin{aligned}-\\dfrac{\\pi}{40}&=-\\dfrac{T}{10}\\\\ T&=\\dfrac{\\pi}{4}\\ \\text{seconds}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(v\\dfrac{dv}{dx}\\) which gives DISTANCE, not time; C integrates \\(\\dfrac1{100+v^2}\\) as a logarithm (that is for \\(\\dfrac{v}{100+v^{2}}\\)); D forgets the factor \\(\\dfrac1{10}\\) from \\(\\int\\dfrac{dv}{a^{2}+v^{2}}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7926,16 +7720,10 @@
         },
         {
           "id": "moriah2023-e2-q16ciii",
-          "type": "mc",
-          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. A second identical unit mass, \\(P_{2}\\), is projected vertically downwards at \\(10\\) m/s in the same medium as \\(P_{1}\\). Show that this initial speed of projection of \\(P_{2}\\) is in fact its terminal velocity. Which working is correct?",
+          "type": "review",
+          "stem": "A unit mass, \\(P_{1}\\), is projected vertically upwards in a medium at \\(10\\) m/s. The mass is subject to the force due to gravity (use \\(g=10\\ \\text{ms}^{-2}\\)) and a resistance force of \\(0.1v^{2}\\) where \\(v\\) is its velocity. A second identical unit mass, \\(P_{2}\\), is projected vertically downwards at \\(10\\) m/s in the same medium as \\(P_{1}\\). Show that this initial speed of projection of \\(P_{2}\\) is in fact its terminal velocity.",
           "difficulty": "medium",
-          "options": [
-            "Take DOWN as positive for \\(P_2\\). Weight \\(10\\) acts down \\((+)\\), resistance \\(0.1v^{2}\\) acts UP \\((-)\\) opposing the downward motion: \\(\\ddot x=10-0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=10-0.1(100)=0\\). With no acceleration the speed stays \\(10\\) m/s: it is the terminal velocity (\\(v_T^{2}=100\\)).",
-            "Take DOWN as positive. \\(\\ddot x=10+0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=20\\), so the speed keeps increasing and there is no terminal velocity.",
-            "Take DOWN as positive. \\(\\ddot x=10-0.1v^{2}\\), and terminal velocity occurs when \\(v=0\\): \\(10-0=10\\ne0\\).",
-            "Take DOWN as positive. \\(\\ddot x=-10-0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=-20\\), so the mass slows down and stops."
-          ],
-          "answer": 0,
+          "answer": "Take DOWN as positive for \\(P_2\\). Weight \\(10\\) acts down \\((+)\\), resistance \\(0.1v^{2}\\) acts UP \\((-)\\) opposing the downward motion: \\(\\ddot x=10-0.1v^{2}\\). At \\(v=10\\): \\(\\ddot x=10-0.1(100)=0\\). With no acceleration the speed stays \\(10\\) m/s: it is the terminal velocity (\\(v_T^{2}=100\\)).",
           "hint": "TERMINAL VELOCITY means the acceleration is ZERO (weight balances resistance). For \\(P_2\\) moving DOWN: weight is down, resistance is UP. Set \\(\\ddot x=0\\) (or substitute \\(v=10\\) and check the acceleration is \\(0\\)).",
           "steps": [
             {
@@ -7949,14 +7737,6 @@
             {
               "explain": "Alternatively substitute \\(v=10\\) directly: \\(\\ddot x=10-0.1(10)^{2}=10-10=0\\). The acceleration is zero from the very start, so the speed stays \\(10\\) m/s: the projection speed is already the terminal velocity.",
               "work": "\\(\\ddot x=0\\ \\text{at}\\ v=10\\)"
-            },
-            {
-              "explain": "Why not the others: B has the resistance in the wrong direction (it would not oppose the motion); C says terminal velocity is at \\(v=0\\) (it is where \\(\\ddot x=0\\)); D uses the equation for the upward-moving mass \\(P_{1}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9729,16 +9509,10 @@
         },
         {
           "id": "merewether2025-e2-q13ci",
-          "type": "mc",
-          "stem": "A particle is moving horizontally. Initially the particle is at the origin \\(O\\) moving with velocity \\(1\\ \\text{ms}^{-1}\\). The acceleration of the particle is given by \\(\\ddot x=x-1\\), where \\(x\\) is its displacement at time \\(t\\). Show that the velocity of the particle is given by \\(\\dot x=1-x\\). Which working is correct?",
+          "type": "review",
+          "stem": "A particle is moving horizontally. Initially the particle is at the origin \\(O\\) moving with velocity \\(1\\ \\text{ms}^{-1}\\). The acceleration of the particle is given by \\(\\ddot x=x-1\\), where \\(x\\) is its displacement at time \\(t\\). Show that the velocity of the particle is given by \\(\\dot x=1-x\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x+c\\). At \\(x=0,\\ v=1\\): \\(c=\\dfrac12\\). So \\(v^{2}=x^{2}-2x+1=(1-x)^{2}\\), \\(v=\\pm(1-x)\\). Initially \\(v=1>0\\) and \\(1-0=1\\), so \\(v=1-x\\) (the other sign gives \\(-1\\)).",
-            "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x\\). At \\(x=0\\), \\(v=1\\) gives no condition needed, so \\(v=\\sqrt{x^{2}-2x}\\).",
-            "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow v^{2}=x^{2}-2x+c\\). At \\(x=0,\\ v=1\\): \\(c=1\\). So \\(v^{2}=(x-1)^{2}\\), \\(v=x-1\\).",
-            "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x+1\\). At \\(x=0\\): \\(v=\\sqrt2\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\ddot x=v\\dfrac{dv}{dx}=x-1\\Rightarrow\\dfrac12v^{2}=\\dfrac12x^{2}-x+c\\). At \\(x=0,\\ v=1\\): \\(c=\\dfrac12\\). So \\(v^{2}=x^{2}-2x+1=(1-x)^{2}\\), \\(v=\\pm(1-x)\\). Initially \\(v=1>0\\) and \\(1-0=1\\), so \\(v=1-x\\) (the other sign gives \\(-1\\)).",
           "hint": "Acceleration as a function of \\(x\\): use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\), integrate with respect to \\(x\\), find the constant from \\(x=0,v=1\\), then choose the correct SIGN of the square root using the initial velocity.",
           "steps": [
             {
@@ -9756,14 +9530,6 @@
             {
               "explain": "Take the square root: \\(v=\\pm(1-x)\\). Decide the sign using the initial condition: at \\(x=0\\) we need \\(v=+1\\). \\(+(1-x)=1\\) ✓ while \\(-(1-x)=-1\\) ✗.",
               "work": "\\(\\dot x=1-x\\)"
-            },
-            {
-              "explain": "Why not the others: B drops the constant (it contradicts \\(v(0)=1\\)); C has the wrong sign choice (\\(v=x-1\\) gives \\(v(0)=-1\\)); D has the wrong constant.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

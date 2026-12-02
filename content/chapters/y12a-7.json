@@ -3621,16 +3621,10 @@
         },
         {
           "id": "kings2022-y12a-q28c",
-          "type": "mc",
-          "stem": "A particle is moving in a straight line. After time \\(t\\) seconds its displacement \\(x\\) metres from a fixed point \\(O\\) on the line is given by \\(x=t-3\\ln(t+1)\\). The particle returns to its starting point after \\(T\\) seconds. Show that \\(e^{T}=(T+1)^{3}\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "A particle is moving in a straight line. After time \\(t\\) seconds its displacement \\(x\\) metres from a fixed point \\(O\\) on the line is given by \\(x=t-3\\ln(t+1)\\). The particle returns to its starting point after \\(T\\) seconds. Show that \\(e^{T}=(T+1)^{3}\\).",
           "difficulty": "hard",
-          "options": [
-            "At \\(t=T\\), \\(x=0\\): \\(0=T-3\\ln(T+1)\\Rightarrow T=3\\ln(T+1)=\\ln(T+1)^{3}\\Rightarrow e^{T}=(T+1)^{3}\\)",
-            "At \\(t=T\\), \\(x=0\\): \\(0=T-3\\ln(T+1)\\Rightarrow T=\\dfrac{\\ln(T+1)}{3}\\Rightarrow e^{T}=(T+1)^{\\frac{1}{3}}\\)",
-            "At \\(t=T\\), \\(v=0\\): \\(0=1-\\dfrac{3}{T+1}\\Rightarrow T=2\\Rightarrow e^{2}=3^{3}\\)",
-            "At \\(t=T\\), \\(x=0\\): \\(0=T-3\\ln(T+1)\\Rightarrow T=\\ln(3(T+1))\\Rightarrow e^{T}=3(T+1)\\)"
-          ],
-          "answer": 0,
+          "answer": "At \\(t=T\\), \\(x=0\\): \\(0=T-3\\ln(T+1)\\Rightarrow T=3\\ln(T+1)=\\ln(T+1)^{3}\\Rightarrow e^{T}=(T+1)^{3}\\)",
           "hint": "\\\"Returns to its starting point\\\" means \\(x=0\\). Substitute \\(t=T\\), rearrange for \\(T\\), turn \\(3\\ln(T+1)\\) into a single log with the power law, then undo the \\(\\ln\\) with \\(e\\).",
           "steps": [
             {
@@ -3651,14 +3645,6 @@
             {
               "explain": "Take \\(e\\) of both sides (\\(e^{\\ln a}=a\\)).",
               "work": "\\(e^{T}=(T+1)^{3}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B divides by 3 instead of multiplying; C uses \\(v=0\\) (that is \\(t=2\\), not \\(t=T\\)); D wrongly writes \\(3\\ln a=\\ln3a\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4412,16 +4398,10 @@
         },
         {
           "id": "normanhurst2020-adv-q32a",
-          "type": "mc",
-          "stem": "The velocity of a particle is given by \\(v(t)=-6\\cos2t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac\\pi2\\) seconds, the particle has a displacement of \\(4\\) metres. Show that the displacement of the particle is given by \\(x(t)=-3\\sin2t+4\\). Which working is correct?",
+          "type": "review",
+          "stem": "The velocity of a particle is given by \\(v(t)=-6\\cos2t\\) for \\(0\\le t\\le2\\pi\\), where \\(v\\) is measured in metres per second and time is measured in seconds. After \\(\\dfrac\\pi2\\) seconds, the particle has a displacement of \\(4\\) metres. Show that the displacement of the particle is given by \\(x(t)=-3\\sin2t+4\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\).\nAt \\(t=\\dfrac\\pi2\\):\n\\(-3\\sin\\pi+C=4\\)\n\\(\\Rightarrow C=4\\), so \\(x(t)=-3\\sin2t+4\\).",
-            "\\(x=\\int-6\\cos2t\\,dt=-12\\sin2t+C\\), and \\(C=4\\).",
-            "\\(x=\\int-6\\cos2t\\,dt=3\\sin2t+C\\); \\(C=4\\).",
-            "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\);\nat \\(t=\\dfrac\\pi2\\), \\(\\sin\\pi=1\\) so \\(C=7\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(x=\\int-6\\cos2t\\,dt=-3\\sin2t+C\\).\nAt \\(t=\\dfrac\\pi2\\):\n\\(-3\\sin\\pi+C=4\\)\n\\(\\Rightarrow C=4\\), so \\(x(t)=-3\\sin2t+4\\).",
           "hint": "Displacement is the integral of velocity. \\(\\int\\cos kt\\,dt=\\dfrac{1}{k}\\sin kt\\) (DIVIDE by \\(k\\)). Then use the given condition \\(x\\left(\\dfrac\\pi2\\right)=4\\) to find \\(C\\).",
           "steps": [
             {
@@ -4435,10 +4415,6 @@
             {
               "explain": "So \\(x(t)=-3\\sin2t+4\\). Why not the others: B multiplies by \\(2\\); C has the wrong sign; D uses \\(\\sin\\pi=1\\).",
               "work": "\\(x(t)=-3\\sin2t+4\\)"
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -5315,16 +5291,10 @@
         },
         {
           "id": "merewether2025-q27a",
-          "type": "mc",
-          "stem": "Zenthralium is a rare radioactive substance that decays with a highly toxic residue. The rate of change is given by \\(\\dfrac{dM}{dt}=-kM\\), where \\(k\\) is a positive constant and \\(M\\) is the mass present. Show that \\(M=M_{0}e^{-kt}\\) satisfies \\(\\dfrac{dM}{dt}=-kM\\). Which working is correct?",
+          "type": "review",
+          "stem": "Zenthralium is a rare radioactive substance that decays with a highly toxic residue. The rate of change is given by \\(\\dfrac{dM}{dt}=-kM\\), where \\(k\\) is a positive constant and \\(M\\) is the mass present. Show that \\(M=M_{0}e^{-kt}\\) satisfies \\(\\dfrac{dM}{dt}=-kM\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\dfrac{dM}{dt}=M_{0}\\times(-k)e^{-kt}=-k\\left(M_{0}e^{-kt}\\right)=-kM\\)",
-            "\\(\\dfrac{dM}{dt}=M_{0}e^{-kt}=M\\)",
-            "\\(\\dfrac{dM}{dt}=-kM_{0}t\\,e^{-kt}\\)",
-            "\\(\\dfrac{dM}{dt}=kM_{0}e^{-kt}=kM\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{dM}{dt}=M_{0}\\times(-k)e^{-kt}=-k\\left(M_{0}e^{-kt}\\right)=-kM\\)",
           "hint": "Differentiate \\(M=M_{0}e^{-kt}\\) with respect to \\(t\\): \\(\\dfrac{d}{dt}e^{at}=ae^{at}\\). Here \\(a=-k\\). \\(M_{0}\\) is a constant. Then recognise \\(M_{0}e^{-kt}\\) as \\(M\\).",
           "steps": [
             {
@@ -5334,14 +5304,6 @@
             {
               "explain": "Regroup: \\(M_{0}e^{-kt}\\) is just \\(M\\).",
               "work": "\\(=-k\\left(M_{0}e^{-kt}\\right)=-kM\\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the chain-rule factor \\(-k\\); C wrongly uses the product rule with \\(t\\); D has the wrong sign (that would be growth).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -5515,16 +5477,10 @@
         },
         {
           "id": "knox2020-y11a-q14cii",
-          "type": "mc",
-          "stem": "The number of parrots is \\(P=2500e^{-0.036t}\\), where \\(t\\) is the number of years after 1950. Show that the parrot population was declining at a rate of approximately 44 parrots per year in 1970. Which working is correct?",
+          "type": "review",
+          "stem": "The number of parrots is \\(P=2500e^{-0.036t}\\), where \\(t\\) is the number of years after 1950. Show that the parrot population was declining at a rate of approximately 44 parrots per year in 1970.",
           "difficulty": "medium",
-          "options": [
-            "\\(\\dfrac{dP}{dt}=-0.036\\times2500e^{-0.036t}=-0.036P\\); at \\(t=20\\): \\(-0.036\\times1217\\approx-44\\) parrots per year",
-            "\\(\\dfrac{dP}{dt}=2500e^{-0.036t}\\); at \\(t=20\\): \\(1217\\)",
-            "\\(\\dfrac{dP}{dt}=-0.036\\times2500=-90\\)",
-            "\\(\\dfrac{dP}{dt}=\\dfrac{P(20)-P(0)}{20}=\\dfrac{1217-2500}{20}\\approx-64\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{dP}{dt}=-0.036\\times2500e^{-0.036t}=-0.036P\\); at \\(t=20\\): \\(-0.036\\times1217\\approx-44\\) parrots per year",
           "hint": "“Rate of change” \\(=\\) the DERIVATIVE \\(\\dfrac{dP}{dt}\\) at \\(t=20\\). For \\(e^{kt}\\): \\(\\dfrac{d}{dt}e^{kt}=ke^{kt}\\) (the constant \\(k\\) comes down). Negative rate \\(=\\) declining.",
           "steps": [
             {
@@ -5538,14 +5494,6 @@
             {
               "explain": "\\(-43.8\\approx-44\\): the population is DECREASING by about 44 parrots per year.",
               "work": "\\(\\dfrac{dP}{dt}\\approx-44\\ \\text{parrots per year}\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the constant \\(-0.036\\); C forgets the exponential; D is the AVERAGE rate over 20 years (not the rate at 1970).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

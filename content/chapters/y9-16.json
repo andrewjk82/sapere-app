@@ -5032,19 +5032,13 @@
         },
         {
           "id": "killara2022-y9-4b-q25b",
-          "type": "mc",
-          "stem": "A can of baked beans is in the shape of a closed cylinder with height \\(h\\ \\text{cm}\\) and radius \\(r\\ \\text{cm}\\), with \\(h=\\dfrac{500}{\\pi r^{2}}\\). Show that the area of metal used to make the can, \\(S\\ \\text{cm}^{2}\\), is \\(S=2\\pi r^{2}+\\dfrac{1000}{r}\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "A can of baked beans is in the shape of a closed cylinder with height \\(h\\ \\text{cm}\\) and radius \\(r\\ \\text{cm}\\), with \\(h=\\dfrac{500}{\\pi r^{2}}\\). Show that the area of metal used to make the can, \\(S\\ \\text{cm}^{2}\\), is \\(S=2\\pi r^{2}+\\dfrac{1000}{r}\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 330\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><ellipse cx=\"170\" cy=\"270\" rx=\"90\" ry=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"80\" y=\"70\" width=\"180\" height=\"200\" fill=\"#f1f5f9\" stroke=\"none\"/><line x1=\"80.0\" y1=\"70.0\" x2=\"80.0\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"260.0\" y1=\"70.0\" x2=\"260.0\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"270\" rx=\"90\" ry=\"26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><ellipse cx=\"170\" cy=\"70\" rx=\"90\" ry=\"26\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><rect x=\"100\" y=\"130\" width=\"140\" height=\"80\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"170.0\" y=\"165.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">BAKED</text><text x=\"170.0\" y=\"195.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"22\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">BEANS</text><line x1=\"170.0\" y1=\"70.0\" x2=\"260.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"56.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">r</text><line x1=\"276.0\" y1=\"70.0\" x2=\"276.0\" y2=\"270.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"276.0\" y1=\"70.0\" x2=\"273.0\" y2=\"75.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"276.0\" y1=\"70.0\" x2=\"279.0\" y2=\"75.2\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"276.0\" y1=\"270.0\" x2=\"279.0\" y2=\"264.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"276.0\" y1=\"270.0\" x2=\"273.0\" y2=\"264.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"284.0\" y=\"170.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">h</text></svg>"
           },
-          "options": [
-            "\\(S=2\\pi r^{2}+2\\pi rh=2\\pi r^{2}+2\\pi r\\times\\dfrac{500}{\\pi r^{2}}=2\\pi r^{2}+\\dfrac{1000}{r}\\)",
-            "\\(S=\\pi r^{2}+2\\pi rh=\\pi r^{2}+\\dfrac{1000}{r}\\)",
-            "\\(S=2\\pi r^{2}+\\pi rh=2\\pi r^{2}+\\dfrac{500}{r}\\)",
-            "\\(S=2\\pi r^{2}h=2\\pi r^{2}\\times\\dfrac{500}{\\pi r^{2}}=1000\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(S=2\\pi r^{2}+2\\pi rh=2\\pi r^{2}+2\\pi r\\times\\dfrac{500}{\\pi r^{2}}=2\\pi r^{2}+\\dfrac{1000}{r}\\)",
           "hint": "Closed cylinder = 2 circular ends \\(+\\) curved side. Surface area \\(=2\\pi r^{2}+2\\pi rh\\). Then substitute \\(h\\) and cancel.",
           "steps": [
             {
@@ -5061,14 +5055,6 @@
             {
               "explain": "Cancel: \\(\\pi\\) cancels with \\(\\pi\\), and one \\(r\\) cancels with one \\(r\\) from \\(r^{2}\\): \\(\\dfrac{2\\pi r\\times 500}{\\pi r^{2}}=\\dfrac{1000}{r}\\).",
               "work": "\\(S=2\\pi r^{2}+\\dfrac{2\\times 500\\cdot\\pi r}{\\pi r^{2}}=2\\pi r^{2}+\\dfrac{1000}{r}\\quad\\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B has only ONE circle; C uses \\(\\pi rh\\) instead of \\(2\\pi rh\\) for the side; D multiplies by \\(h\\) incorrectly and loses the side.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

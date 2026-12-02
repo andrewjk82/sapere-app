@@ -994,16 +994,10 @@
         },
         {
           "id": "gosford2020-pre-q9ei",
-          "type": "mc",
-          "stem": "Consider the polynomial \\(P(x)=k^{2}x^{3}-k^{3}x^{2}-x+k\\) where \\(k\\ne0\\). Show that \\((x-k)\\) is a factor of \\(P(x)\\). Which working is correct?",
+          "type": "review",
+          "stem": "Consider the polynomial \\(P(x)=k^{2}x^{3}-k^{3}x^{2}-x+k\\) where \\(k\\ne0\\). Show that \\((x-k)\\) is a factor of \\(P(x)\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(P(k)=k^{2}k^{3}-k^{3}k^{2}-k+k=k^{5}-k^{5}-k+k=0\\)",
-            "\\(P(-k)=-k^{5}-k^{5}+k+k=-2k^{5}+2k\\)",
-            "\\(P(k)=k^{5}-k^{5}-k+k=2k\\)",
-            "\\(P(0)=k\\ne0\\), so \\((x-k)\\) is not a factor"
-          ],
-          "answer": 0,
+          "answer": "\\(P(k)=k^{2}k^{3}-k^{3}k^{2}-k+k=k^{5}-k^{5}-k+k=0\\)",
           "hint": "Factor theorem: \\((x-k)\\) is a factor iff \\(P(k)=0\\). Substitute \\(x=k\\) (NOT \\(-k\\)) into every \\(x\\).",
           "steps": [
             {
@@ -1017,14 +1011,6 @@
             {
               "explain": "Everything cancels.",
               "work": "\\(P(k)=0\\ \\Rightarrow\\ (x-k)\\ \\text{is a factor}\\)"
-            },
-            {
-              "explain": "Why not the others: B tests \\(-k\\) (the wrong sign for the factor \\((x-k)\\)); C makes an arithmetic error (\\(-k+k=0\\), not \\(2k\\)); D tests \\(x=0\\) (irrelevant).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -1624,16 +1610,10 @@
         },
         {
           "id": "blacktown2020-y11e1-q11ci",
-          "type": "mc",
-          "stem": "Consider the polynomial \\(P(x)=4x^{3}-13x^{2}+4x+12\\). Show that \\(P(x)\\) has a double root at \\(x=2\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "Consider the polynomial \\(P(x)=4x^{3}-13x^{2}+4x+12\\). Show that \\(P(x)\\) has a double root at \\(x=2\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(P(2)=32-52+8+12=0\\) and \\(P'(x)=12x^{2}-26x+4\\) so \\(P'(2)=48-52+4=0\\). Both are zero, so \\(x=2\\) is a double root.",
-            "\\(P(2)=32-52+8+12=0\\), so \\(x=2\\) is a root. That is enough to show it is a double root.",
-            "\\(P'(2)=48-52+4=0\\) only, so \\(x=2\\) is a double root.",
-            "\\(P(2)=0\\) and \\(P''(2)=24(2)-26=22\\ne 0\\), so \\(x=2\\) is a double root."
-          ],
-          "answer": 0,
+          "answer": "\\(P(2)=32-52+8+12=0\\) and \\(P'(x)=12x^{2}-26x+4\\) so \\(P'(2)=48-52+4=0\\). Both are zero, so \\(x=2\\) is a double root.",
           "hint": "A double root at \\(x=a\\) means BOTH \\(P(a)=0\\) AND \\(P'(a)=0\\) (the graph touches the axis there). Show both.",
           "steps": [
             {
@@ -1654,14 +1634,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><line x1=\"66.0\" y1=\"200.0\" x2=\"254.0\" y2=\"200.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"270.0\" x2=\"120.0\" y2=\"-28.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"200.0\" x2=\"247.1\" y2=\"196.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"254.0\" y1=\"200.0\" x2=\"247.1\" y2=\"204.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"-28.0\" x2=\"116.0\" y2=\"-21.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"-28.0\" x2=\"124.0\" y2=\"-21.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"252.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"130.0\" y=\"-22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polyline points=\"83.2,264.0 83.6,259.5 84.0,255.1 84.5,250.7 84.9,246.5 85.3,242.2 85.8,238.0 86.2,233.9 86.6,229.9 87.0,225.9 87.5,221.9 87.9,218.1 88.3,214.2 88.8,210.5 89.2,206.8 89.6,203.1 90.1,199.5 90.5,196.0 90.9,192.5 91.3,189.0 91.8,185.7 92.2,182.3 92.6,179.1 93.1,175.9 93.5,172.7 93.9,169.6 94.4,166.5 94.8,163.5 95.2,160.6 95.7,157.7 96.1,154.9 96.5,152.1 96.9,149.3 97.4,146.6 97.8,144.0 98.2,141.4 98.7,138.9 99.1,136.4 99.5,133.9 100.0,131.5 100.4,129.2 100.8,126.9 101.2,124.6 101.7,122.4 102.1,120.3 102.5,118.2 103.0,116.1 103.4,114.1 103.8,112.1 104.2,110.2 104.7,108.3 105.1,106.5 105.5,104.7 106.0,102.9 106.4,101.2 106.8,99.6 107.3,97.9 107.7,96.4 108.1,94.8 108.5,93.3 109.0,91.9 109.4,90.5 109.8,89.1 110.3,87.8 110.7,86.5 111.1,85.3 111.6,84.1 112.0,82.9 112.4,81.8 112.8,80.7 113.3,79.6 113.7,78.6 114.1,77.7 114.6,76.7 115.0,75.8 115.4,75.0 115.9,74.1 116.3,73.3 116.7,72.6 117.2,71.9 117.6,71.2 118.0,70.5 118.4,69.9 118.9,69.4 119.3,68.8 119.7,68.3 120.2,67.8 120.6,67.4 121.0,67.0 121.5,66.6 121.9,66.2 122.3,65.9 122.7,65.6 123.2,65.4 123.6,65.2 124.0,65.0 124.5,64.8 124.9,64.7 125.3,64.6 125.8,64.5 126.2,64.5 126.6,64.4 127.0,64.4 127.5,64.5 127.9,64.5 128.3,64.6 128.8,64.8 129.2,64.9 129.6,65.1 130.1,65.3 130.5,65.5 130.9,65.7 131.3,66.0 131.8,66.3 132.2,66.6 132.6,67.0 133.1,67.3 133.5,67.7 133.9,68.2 134.3,68.6 134.8,69.0 135.2,69.5 135.6,70.0 136.1,70.6 136.5,71.1 136.9,71.7 137.4,72.2 137.8,72.8 138.2,73.5 138.7,74.1 139.1,74.8 139.5,75.5 139.9,76.2 140.4,76.9 140.8,77.6 141.2,78.4 141.7,79.1 142.1,79.9 142.5,80.7 142.9,81.5 143.4,82.4 143.8,83.2 144.2,84.1 144.7,84.9 145.1,85.8 145.5,86.7 146.0,87.6 146.4,88.6 146.8,89.5 147.2,90.5 147.7,91.4 148.1,92.4 148.5,93.4 149.0,94.4 149.4,95.4 149.8,96.5 150.3,97.5 150.7,98.5 151.1,99.6 151.6,100.7 152.0,101.7 152.4,102.8 152.8,103.9 153.3,105.0 153.7,106.1 154.1,107.2 154.6,108.4 155.0,109.5 155.4,110.6 155.8,111.8 156.3,112.9 156.7,114.1 157.1,115.2 157.6,116.4 158.0,117.5 158.4,118.7 158.9,119.9 159.3,121.1 159.7,122.2 160.2,123.4 160.6,124.6 161.0,125.8 161.4,127.0 161.9,128.2 162.3,129.4 162.7,130.5 163.2,131.7 163.6,132.9 164.0,134.1 164.4,135.3 164.9,136.5 165.3,137.7 165.7,138.9 166.2,140.1 166.6,141.3 167.0,142.4 167.5,143.6 167.9,144.8 168.3,146.0 168.8,147.1 169.2,148.3 169.6,149.5 170.0,150.6 170.5,151.8 170.9,152.9 171.3,154.0 171.8,155.2 172.2,156.3 172.6,157.4 173.1,158.5 173.5,159.6 173.9,160.7 174.3,161.8 174.8,162.9 175.2,164.0 175.6,165.0 176.1,166.1 176.5,167.1 176.9,168.2 177.3,169.2 177.8,170.2 178.2,171.2 178.6,172.2 179.1,173.2 179.5,174.1 179.9,175.1 180.4,176.0 180.8,177.0 181.2,177.9 181.7,178.8 182.1,179.7 182.5,180.5 182.9,181.4 183.4,182.2 183.8,183.1 184.2,183.9 184.7,184.7 185.1,185.5 185.5,186.2 185.9,187.0 186.4,187.7 186.8,188.4 187.2,189.1 187.7,189.8 188.1,190.4 188.5,191.1 189.0,191.7 189.4,192.3 189.8,192.9 190.2,193.4 190.7,194.0 191.1,194.5 191.5,195.0 192.0,195.5 192.4,195.9 192.8,196.4 193.3,196.8 193.7,197.2 194.1,197.5 194.6,197.9 195.0,198.2 195.4,198.5 195.8,198.7 196.3,199.0 196.7,199.2 197.1,199.4 197.6,199.6 198.0,199.7 198.4,199.8 198.9,199.9 199.3,200.0 199.7,200.0 200.1,200.0 200.6,200.0 201.0,199.9 201.4,199.8 201.9,199.7 202.3,199.6 202.7,199.4 203.2,199.2 203.6,199.0 204.0,198.7 204.4,198.4 204.9,198.1 205.3,197.8 205.7,197.4 206.2,197.0 206.6,196.5 207.0,196.0 207.5,195.5 207.9,195.0 208.3,194.4 208.7,193.8 209.2,193.1 209.6,192.4 210.0,191.7 210.5,190.9 210.9,190.1 211.3,189.3 211.8,188.4 212.2,187.5 212.6,186.6 213.0,185.6 213.5,184.6 213.9,183.5 214.3,182.4 214.8,181.3 215.2,180.1 215.6,178.9 216.1,177.7 216.5,176.4 216.9,175.1 217.3,173.7 217.8,172.3 218.2,170.8 218.6,169.3 219.1,167.8 219.5,166.2 219.9,164.6 220.3,162.9 220.8,161.2 221.2,159.4 221.6,157.6 222.1,155.8 222.5,153.9 222.9,151.9 223.4,150.0 223.8,147.9 224.2,145.9 224.7,143.8 225.1,141.6 225.5,139.4 225.9,137.1 226.4,134.8 226.8,132.4 227.2,130.0 227.7,127.6 228.1,125.1 228.5,122.5 228.9,119.9 229.4,117.3 229.8,114.6 230.2,111.8 230.7,109.0 231.1,106.2 231.5,103.3 232.0,100.3 232.4,97.3 232.8,94.2 233.2,91.1 233.7,87.9 234.1,84.7 234.5,81.4 235.0,78.1 235.4,74.7 235.8,71.3 236.3,67.8 236.7,64.2 237.1,60.6 237.5,57.0 238.0,53.2 238.4,49.5 238.8,45.6 239.3,41.7 239.7,37.8 240.1,33.8 240.6,29.7 241.0,25.6 241.4,21.4 241.8,17.2 242.3,12.9 242.7,8.5 243.1,4.1 243.6,-0.4 244.0,-5.0\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"80.0\" y1=\"196.0\" x2=\"80.0\" y2=\"204.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"80.0\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"160.0\" y1=\"196.0\" x2=\"160.0\" y2=\"204.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"200.0\" y1=\"196.0\" x2=\"200.0\" y2=\"204.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"200.0\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"240.0\" y1=\"196.0\" x2=\"240.0\" y2=\"204.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"240.0\" y=\"217.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"116.0\" y1=\"68.0\" x2=\"124.0\" y2=\"68.0\" stroke=\"#334155\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"111.0\" y=\"72.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><circle cx=\"200\" cy=\"200\" r=\"6\" fill=\"#fff\" stroke=\"#047857\" stroke-width=\"3\"/><text x=\"200.0\" y=\"224.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = 2: touches</text><line x1=\"166.0\" y1=\"200.0\" x2=\"234.0\" y2=\"200.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
               }
-            },
-            {
-              "explain": "Why not the others: B only checks \\(P(2)=0\\) (that proves a root, not a double root); C only checks \\(P'(2)\\); D uses the second derivative, which would show a turning-point TYPE, not a double root.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -3210,16 +3182,10 @@
         },
         {
           "id": "frensham2021-y12e1-q11c1",
-          "type": "mc",
-          "stem": "Consider the polynomial \\(P(x)=x^{3}-2px+q\\) where \\(p\\) and \\(q\\) are constants and \\(p\\ne0\\). It is given that \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\) are roots of the equation \\(P(x)=0\\). Prove that \\(\\alpha=-\\beta\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Consider the polynomial \\(P(x)=x^{3}-2px+q\\) where \\(p\\) and \\(q\\) are constants and \\(p\\ne0\\). It is given that \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\) are roots of the equation \\(P(x)=0\\). Prove that \\(\\alpha=-\\beta\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(P(x)=x^{3}+0x^{2}-2px+q\\), so the sum of the roots is \\(-\\dfrac{0}{1}=0\\). Hence \\(\\alpha+\\beta+(\\alpha+\\beta)=0\\), so \\(2\\alpha+2\\beta=0\\) and \\(\\alpha=-\\beta\\).",
-            "The product of the roots is \\(-q\\), so \\(\\alpha\\beta(\\alpha+\\beta)=-q\\), which gives \\(\\alpha=-\\beta\\).",
-            "The sum of the roots is \\(-2p\\), so \\(\\alpha+\\beta+(\\alpha+\\beta)=-2p\\), and therefore \\(\\alpha=-\\beta\\).",
-            "The roots are \\(\\alpha,\\beta\\) and \\(\\alpha+\\beta\\), so \\(\\alpha=\\beta\\) and each root is repeated."
-          ],
-          "answer": 0,
+          "answer": "\\(P(x)=x^{3}+0x^{2}-2px+q\\), so the sum of the roots is \\(-\\dfrac{0}{1}=0\\). Hence \\(\\alpha+\\beta+(\\alpha+\\beta)=0\\), so \\(2\\alpha+2\\beta=0\\) and \\(\\alpha=-\\beta\\).",
           "hint": "For \\(ax^{3}+bx^{2}+cx+d\\) the sum of the roots is \\(-\\dfrac{b}{a}\\). The \\(x^{2}\\) term is MISSING (coefficient 0), so the sum of the roots is 0.",
           "steps": [
             {
@@ -3233,14 +3199,6 @@
             {
               "explain": "Simplify and divide by 2.",
               "work": "\\(2\\alpha+2\\beta=0\\ \\Rightarrow\\ \\alpha=-\\beta\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B uses the product of roots (which involves \\(q\\), but that does not give \\(\\alpha=-\\beta\\)); C uses \\(-2p\\), which is the coefficient of \\(x\\) (sum of pairs of roots), not the sum of the roots; D is not a valid deduction.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4624,16 +4582,10 @@
         },
         {
           "id": "hunters2020-e1-q11diii",
-          "type": "mc",
-          "stem": "The cubic equation \\(x^{3}+3Ax^{2}-4A=0\\), where \\(A>0\\), has roots \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\). It is shown that \\(\\alpha+\\beta=-\\dfrac32A\\) and \\(\\alpha\\beta=-\\dfrac94A^{2}\\). Show that \\(A=\\dfrac{2}{\\sqrt3}\\). Which statement about this is correct?",
+          "type": "review",
+          "stem": "The cubic equation \\(x^{3}+3Ax^{2}-4A=0\\), where \\(A>0\\), has roots \\(\\alpha,\\ \\beta\\) and \\(\\alpha+\\beta\\). It is shown that \\(\\alpha+\\beta=-\\dfrac32A\\) and \\(\\alpha\\beta=-\\dfrac94A^{2}\\). Show that \\(A=\\dfrac{2}{\\sqrt3}\\).",
           "difficulty": "hard",
-          "options": [
-            "The product of the roots is \\(-\\dfrac{d}{a}=4A\\). So \\(\\alpha\\beta(\\alpha+\\beta)=\\left(-\\dfrac94A^{2}\\right)\\left(-\\dfrac32A\\right)=\\dfrac{27}{8}A^{3}=4A\\), giving \\(A^{2}=\\dfrac{32}{27}\\) and \\(A=\\dfrac{4\\sqrt6}{9}\\approx1.09\\). This is NOT \\(\\dfrac{2}{\\sqrt3}\\approx1.15\\): the printed result cannot be shown.",
-            "The product of the roots is \\(\\dfrac da=-4A\\). So \\(-\\dfrac{27}{8}A^{3}=-4A\\), giving \\(A^{2}=\\dfrac{36}{27}=\\dfrac43\\) and \\(A=\\dfrac{2}{\\sqrt3}\\). So the result is shown.",
-            "The product of the roots is \\(4A\\). So \\(\\dfrac{27}{8}A^{3}=4A\\), giving \\(A=\\dfrac{32}{27}\\).",
-            "The product of the roots is \\(-4A\\), so \\(\\dfrac{27}{8}A^{3}=-4A\\), which has no solution for \\(A>0\\)."
-          ],
-          "answer": 0,
+          "answer": "The product of the roots is \\(-\\dfrac{d}{a}=4A\\). So \\(\\alpha\\beta(\\alpha+\\beta)=\\left(-\\dfrac94A^{2}\\right)\\left(-\\dfrac32A\\right)=\\dfrac{27}{8}A^{3}=4A\\), giving \\(A^{2}=\\dfrac{32}{27}\\) and \\(A=\\dfrac{4\\sqrt6}{9}\\approx1.09\\). This is NOT \\(\\dfrac{2}{\\sqrt3}\\approx1.15\\): the printed result cannot be shown.",
           "hint": "For \\(x^{3}+px^{2}+qx+r=0\\) the product of the three roots is \\(-r\\) (here \\(r=-4A\\), so the product is \\(+4A\\)). Multiply \\(\\alpha\\beta\\) by the third root \\(\\alpha+\\beta\\), set equal to \\(4A\\), and solve for \\(A>0\\). CHECK the final value against the one you are asked to show.",
           "steps": [
             {
@@ -4654,10 +4606,6 @@
             },
             {
               "explain": "Where the printed solution goes wrong: it writes the product as \\(-4A\\) (sign slip) and then evaluates \\(36\\) instead of \\(32\\) (arithmetic slip); the two errors accidentally give \\(\\dfrac{2}{\\sqrt3}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

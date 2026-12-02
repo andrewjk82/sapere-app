@@ -6638,16 +6638,10 @@
         },
         {
           "id": "jamesruse2020-e2-q14aiii",
-          "type": "mc",
-          "stem": "Complex numbers \\(z_{1},z_{2},z_{3}\\) are the vertices of an equilateral triangle, with \\(\\left(z_{3}-z_{1}\\right)^{2}-\\left(z_{3}-z_{1}\\right)\\left(z_{2}-z_{1}\\right)+\\left(z_{2}-z_{1}\\right)^{2}=0\\). Show that \\(\\dfrac{1}{z_{2}-z_{1}}+\\dfrac{1}{z_{1}-z_{3}}+\\dfrac{1}{z_{3}-z_{2}}=0\\). Which working is correct?",
+          "type": "review",
+          "stem": "Complex numbers \\(z_{1},z_{2},z_{3}\\) are the vertices of an equilateral triangle, with \\(\\left(z_{3}-z_{1}\\right)^{2}-\\left(z_{3}-z_{1}\\right)\\left(z_{2}-z_{1}\\right)+\\left(z_{2}-z_{1}\\right)^{2}=0\\). Show that \\(\\dfrac{1}{z_{2}-z_{1}}+\\dfrac{1}{z_{1}-z_{3}}+\\dfrac{1}{z_{3}-z_{2}}=0\\).",
           "difficulty": "hard",
-          "options": [
-            "Let \\(a=z_{2}-z_{1}\\) and \\(b=z_{3}-z_{1}\\). Then \\(z_{1}-z_{3}=-b\\) and \\(z_{3}-z_{2}=b-a\\). The sum is \\(\\dfrac{1}{a}-\\dfrac{1}{b}+\\dfrac{1}{b-a}=\\dfrac{b(b-a)-a(b-a)+ab}{ab(b-a)}=\\dfrac{a^{2}-ab+b^{2}}{ab(b-a)}=0\\), since \\(a^{2}-ab+b^{2}=0\\) is the given condition.",
-            "Let \\(a=z_{2}-z_{1}\\) and \\(b=z_{3}-z_{1}\\). The sum is \\(\\dfrac{1}{a}-\\dfrac{1}{b}+\\dfrac{1}{b-a}=\\dfrac{b(b-a)-a(b-a)+ab}{ab(b-a)}=\\dfrac{a^{2}+ab+b^{2}}{ab(b-a)}=0\\).",
-            "Since \\(\\left(z_{2}-z_{1}\\right)+\\left(z_{1}-z_{3}\\right)+\\left(z_{3}-z_{2}\\right)=0\\), the reciprocals of the three numbers also add up to 0.",
-            "Let \\(a=z_{2}-z_{1}\\) and \\(b=z_{3}-z_{1}\\). The sum is \\(\\dfrac{1}{a}-\\dfrac{1}{b}+\\dfrac1{b-a}=\\dfrac{a^{2}-2ab+b^{2}}{ab(b-a)}=0\\) because \\((a-b)^{2}\\ge0\\)."
-          ],
-          "answer": 0,
+          "answer": "Let \\(a=z_{2}-z_{1}\\) and \\(b=z_{3}-z_{1}\\). Then \\(z_{1}-z_{3}=-b\\) and \\(z_{3}-z_{2}=b-a\\). The sum is \\(\\dfrac{1}{a}-\\dfrac{1}{b}+\\dfrac{1}{b-a}=\\dfrac{b(b-a)-a(b-a)+ab}{ab(b-a)}=\\dfrac{a^{2}-ab+b^{2}}{ab(b-a)}=0\\), since \\(a^{2}-ab+b^{2}=0\\) is the given condition.",
           "hint": "Set \\(a=z_{2}-z_{1}\\), \\(b=z_{3}-z_{1}\\); then write the other difference \\(z_{3}-z_{2}=b-a\\). Combine the three fractions over a common denominator and compare the numerator with the given equation \\(b^{2}-ab+a^{2}=0\\).",
           "steps": [
             {
@@ -6665,14 +6659,6 @@
             {
               "explain": "The numerator is exactly the left side of the given condition, which equals 0.",
               "work": "\\(=\\dfrac{0}{ab(b-a)}=0\\)"
-            },
-            {
-              "explain": "Why not the others: B has \\(+ab\\) in the numerator (the middle term is \\(-2ab+ab=-ab\\)); C is false reasoning (the sum of numbers being 0 says nothing about their reciprocals); D has \\(-2ab\\) (an arithmetic slip) and \\((a-b)^{2}\\ge0\\) is not equal to 0 in general.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6692,19 +6678,13 @@
         },
         {
           "id": "manly2020-e2-q15di",
-          "type": "mc",
-          "stem": "Let the complex numbers \\(W(w)\\), \\(Z(z)\\) and the origin form a triangle of area \\(1\\ \\text{u}^{2}\\) on the Argand diagram. \\(M\\) is the midpoint of \\(WZ\\). Let \\(\\angle ZMO=\\theta\\). Show that \\(|z+w||z-w|\\sin\\theta=4\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let the complex numbers \\(W(w)\\), \\(Z(z)\\) and the origin form a triangle of area \\(1\\ \\text{u}^{2}\\) on the Argand diagram. \\(M\\) is the midpoint of \\(WZ\\). Let \\(\\angle ZMO=\\theta\\). Show that \\(|z+w||z-w|\\sin\\theta=4\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><line x1=\"10.0\" y1=\"240.0\" x2=\"370.0\" y2=\"240.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"272.0\" x2=\"70.0\" y2=\"10.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"240.0\" x2=\"363.9\" y2=\"236.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"370.0\" y1=\"240.0\" x2=\"363.9\" y2=\"243.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"10.0\" x2=\"66.5\" y2=\"16.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"10.0\" x2=\"73.5\" y2=\"16.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"368.0\" y=\"255.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"78.0\" y=\"18.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><polygon points=\"70,240 150,60 340,170\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#475569\" stroke-width=\"2.4\"/><line x1=\"70.0\" y1=\"240.0\" x2=\"245.0\" y2=\"115.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"149.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">θ</text><circle cx=\"70.0\" cy=\"240.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"60.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"150.0\" cy=\"60.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"144.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">W (w)</text><circle cx=\"340.0\" cy=\"170.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"350.0\" y=\"180.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Z (z)</text><circle cx=\"245.0\" cy=\"115.0\" r=\"4.6\" fill=\"#1e293b\"/><text x=\"257.0\" y=\"107.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text></svg>"
           },
-          "options": [
-            "\\(M=\\dfrac{z+w}{2}\\), so \\(OM=\\dfrac{|z+w|}{2}\\). \\(\\overrightarrow{WZ}=z-w\\), so \\(MZ=\\dfrac{|z-w|}{2}\\). The median \\(OM\\) splits \\(\\triangle OWZ\\) into two triangles of EQUAL area, so \\(\\text{Area}(OMZ)=\\dfrac{1}{2}\\). Also \\(\\text{Area}(OMZ)=\\dfrac{1}{2}\\cdot OM\\cdot MZ\\cdot\\sin\\theta=\\dfrac{|z+w||z-w|\\sin\\theta}{8}\\). Equate: \\(\\dfrac{|z+w||z-w|\\sin\\theta}{8}=\\dfrac{1}{2}\\), so \\(|z+w||z-w|\\sin\\theta=4\\).",
-            "\\(OM=|z+w|\\) and \\(MZ=|z-w|\\). Area of \\(\\triangle OMZ=\\dfrac{1}{2}\\cdot OM\\cdot MZ\\cdot\\sin\\theta=1\\), so \\(|z+w||z-w|\\sin\\theta=2\\).",
-            "\\(OM=\\dfrac{|z+w|}{2}\\) and \\(MZ=\\dfrac{|z-w|}{2}\\). Area of \\(\\triangle OMZ=\\dfrac{1}{2}\\cdot OM\\cdot MZ\\cdot\\sin\\theta=1\\) (the whole triangle's area), giving \\(|z+w||z-w|\\sin\\theta=8\\).",
-            "\\(M\\) is the midpoint, so \\(OM=MZ\\). Hence the area is \\(OM^{2}\\sin\\theta\\), and \\(|z+w||z-w|\\sin\\theta=4\\) follows."
-          ],
-          "answer": 0,
+          "answer": "\\(M=\\dfrac{z+w}{2}\\), so \\(OM=\\dfrac{|z+w|}{2}\\). \\(\\overrightarrow{WZ}=z-w\\), so \\(MZ=\\dfrac{|z-w|}{2}\\). The median \\(OM\\) splits \\(\\triangle OWZ\\) into two triangles of EQUAL area, so \\(\\text{Area}(OMZ)=\\dfrac{1}{2}\\). Also \\(\\text{Area}(OMZ)=\\dfrac{1}{2}\\cdot OM\\cdot MZ\\cdot\\sin\\theta=\\dfrac{|z+w||z-w|\\sin\\theta}{8}\\). Equate: \\(\\dfrac{|z+w||z-w|\\sin\\theta}{8}=\\dfrac{1}{2}\\), so \\(|z+w||z-w|\\sin\\theta=4\\).",
           "hint": "Two facts: (1) \\(M=\\dfrac{z+w}{2}\\) (midpoint), so \\(OM=\\dfrac{1}{2}|z+w|\\); \\(MZ=\\dfrac{1}{2}|z-w|\\) (half of \\(WZ\\)). (2) A MEDIAN divides a triangle into two triangles of equal area. Use Area \\(=\\dfrac12ab\\sin C\\) on \\(\\triangle OMZ\\).",
           "steps": [
             {
@@ -6725,14 +6705,6 @@
             {
               "explain": "Equate to \\(\\dfrac{1}{2}\\) and multiply by 8.",
               "work": "\\(\\dfrac{|z+w||z-w|\\sin\\theta}{8}=\\dfrac{1}{2}\\ \\Rightarrow\\ |z+w||z-w|\\sin\\theta=4\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the halves in \\(OM\\) and \\(MZ\\) (and the \\(\\dfrac{1}{2}\\) area); C uses the whole area 1 for the small triangle; D claims \\(OM=MZ\\) (not true in general).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6752,16 +6724,10 @@
         },
         {
           "id": "manly2020-e2-q15dii",
-          "type": "mc",
-          "stem": "Prove that \\(|z|^{2}+|w|^{2}=\\dfrac{|z+w|^{2}+|z-w|^{2}}{2}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(|z|^{2}+|w|^{2}=\\dfrac{|z+w|^{2}+|z-w|^{2}}{2}\\).",
           "difficulty": "hard",
-          "options": [
-            "Use \\(|u|^{2}=u\\bar u\\). \\(|z+w|^{2}=(z+w)(\\bar z+\\bar w)=|z|^{2}+z\\bar w+\\bar zw+|w|^{2}\\). \\(|z-w|^{2}=(z-w)(\\bar z-\\bar w)=|z|^{2}-z\\bar w-\\bar zw+|w|^{2}\\). Add: the cross terms \\(\\pm(z\\bar w+\\bar zw)\\) cancel, leaving \\(2|z|^{2}+2|w|^{2}\\). Divide by 2.",
-            "\\(|z+w|^{2}=|z|^{2}+|w|^{2}\\) and \\(|z-w|^{2}=|z|^{2}+|w|^{2}\\). Their average is \\(|z|^{2}+|w|^{2}\\).",
-            "\\(|z+w|^{2}=|z|^{2}+2z\\bar w+|w|^{2}\\) and \\(|z-w|^{2}=|z|^{2}-2z\\bar w+|w|^{2}\\); adding gives \\(2|z|^{2}+2|w|^{2}\\), which divided by 2 gives the result.",
-            "\\(|z+w|+|z-w|=|z|+|w|\\) (triangle equality), so squaring both sides gives the result."
-          ],
-          "answer": 0,
+          "answer": "Use \\(|u|^{2}=u\\bar u\\). \\(|z+w|^{2}=(z+w)(\\bar z+\\bar w)=|z|^{2}+z\\bar w+\\bar zw+|w|^{2}\\). \\(|z-w|^{2}=(z-w)(\\bar z-\\bar w)=|z|^{2}-z\\bar w-\\bar zw+|w|^{2}\\). Add: the cross terms \\(\\pm(z\\bar w+\\bar zw)\\) cancel, leaving \\(2|z|^{2}+2|w|^{2}\\). Divide by 2.",
           "hint": "Expand each squared modulus with \\(|u|^{2}=u\\,\\bar u\\) and the conjugate of a sum. The two expansions have the SAME squared terms and OPPOSITE cross terms; add them so the cross terms cancel.",
           "steps": [
             {
@@ -6782,14 +6748,6 @@
             },
             {
               "explain": "(This is the PARALLELOGRAM LAW: sum of the squares of the diagonals \\(=2\\times\\) sum of the squares of two adjacent sides.)",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B and C drop or mis-handle the cross terms (\\(z\\bar w+\\bar zw\\ne2z\\bar w\\) in general); D uses a false “triangle equality”.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

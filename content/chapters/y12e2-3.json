@@ -1520,16 +1520,10 @@
         },
         {
           "id": "merewether2025-e2-q15ci",
-          "type": "mc",
-          "stem": "Let \\(P(z)=z^{8}-\\dfrac52z^{4}+1\\). The complex number \\(w\\) is a root of \\(P(z)=0\\). Show that \\(iw\\) and \\(\\dfrac{1}{w}\\) are also roots of \\(P(z)=0\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let \\(P(z)=z^{8}-\\dfrac52z^{4}+1\\). The complex number \\(w\\) is a root of \\(P(z)=0\\). Show that \\(iw\\) and \\(\\dfrac{1}{w}\\) are also roots of \\(P(z)=0\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(P(iw)=(iw)^{8}-\\dfrac52(iw)^{4}+1=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1=w^{8}-\\dfrac52w^{4}+1=P(w)=0\\) (as \\(i^{4}=i^{8}=1\\)). \\(w\\ne0\\) since \\(P(0)=1\\). \\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1=\\dfrac{1}{w^{8}}\\left(1-\\dfrac52w^{4}+w^{8}\\right)=\\dfrac{P(w)}{w^{8}}=0\\).",
-            "\\(P(iw)=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1\\). Since \\(i^{4}=-1\\) and \\(i^{8}=1\\), \\(P(iw)=w^{8}+\\dfrac52w^{4}+1\\), which is not \\(P(w)\\). So \\(iw\\) is not a root.",
-            "\\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1=\\dfrac{1}{P(w)}=\\dfrac10\\), undefined, so \\(\\dfrac1w\\) is not a root.",
-            "\\(P(iw)=iP(w)=0\\) and \\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{P(w)}=0\\), so both are roots."
-          ],
-          "answer": 0,
+          "answer": "\\(P(iw)=(iw)^{8}-\\dfrac52(iw)^{4}+1=i^{8}w^{8}-\\dfrac52i^{4}w^{4}+1=w^{8}-\\dfrac52w^{4}+1=P(w)=0\\) (as \\(i^{4}=i^{8}=1\\)). \\(w\\ne0\\) since \\(P(0)=1\\). \\(P\\left(\\dfrac1w\\right)=\\dfrac{1}{w^{8}}-\\dfrac{5}{2w^{4}}+1=\\dfrac{1}{w^{8}}\\left(1-\\dfrac52w^{4}+w^{8}\\right)=\\dfrac{P(w)}{w^{8}}=0\\).",
           "hint": "To show a number is a root, SUBSTITUTE it into \\(P(z)\\) and reduce to \\(P(w)=0\\). For \\(iw\\): powers of \\(i\\) are \\(i^{4}=1\\), \\(i^{8}=1\\). For \\(\\dfrac1w\\): factor out \\(w^{-8}\\).",
           "steps": [
             {
@@ -1546,10 +1540,6 @@
             },
             {
               "explain": "Both substitutions give \\(0\\), so \\(iw\\) and \\(\\dfrac1w\\) are roots. Why not the others: B uses \\(i^{4}=-1\\) (it is \\(+1\\)); C divides by zero wrongly ; D claims \\(P(iw)=iP(w)\\) (false).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -3777,16 +3767,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q15b3",
-          "type": "mc",
-          "stem": "Show that, when \\(z\\ne0\\), \\(1+2z+3z^{2}+\\cdots+nz^{n-1}=\\dfrac{z^{-1}-(n+1)z^{n-1}+nz^{n}}{z^{-1}-2+z}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that, when \\(z\\ne0\\), \\(1+2z+3z^{2}+\\cdots+nz^{n-1}=\\dfrac{z^{-1}-(n+1)z^{n-1}+nz^{n}}{z^{-1}-2+z}\\).",
           "difficulty": "medium",
-          "options": [
-            "From (i): \\(\\dfrac{1-(n+1)z^{n}+nz^{n+1}}{(1-z)^{2}}\\). Divide the numerator and the denominator by \\(z\\): numerator \\(\\to z^{-1}-(n+1)z^{n-1}+nz^{n}\\); denominator \\(\\dfrac{(1-z)^{2}}{z}=\\dfrac{1-2z+z^{2}}{z}=z^{-1}-2+z\\).",
-            "From (i): divide only the numerator by \\(z\\), giving \\(z^{-1}-(n+1)z^{n-1}+nz^{n}\\), and leave the denominator \\((1-z)^{2}\\) unchanged.",
-            "From (i): multiply the numerator and the denominator by \\(z\\): numerator \\(\\to z-(n+1)z^{n+1}+nz^{n+2}\\); denominator \\(\\to z(1-z)^{2}=z-2z^{2}+z^{3}\\).",
-            "From (i): divide by \\(z^{2}\\): numerator \\(\\to z^{-2}-(n+1)z^{n-2}+nz^{n-1}\\); denominator \\(\\to z^{-2}-2z^{-1}+1\\)."
-          ],
-          "answer": 0,
+          "answer": "From (i): \\(\\dfrac{1-(n+1)z^{n}+nz^{n+1}}{(1-z)^{2}}\\). Divide the numerator and the denominator by \\(z\\): numerator \\(\\to z^{-1}-(n+1)z^{n-1}+nz^{n}\\); denominator \\(\\dfrac{(1-z)^{2}}{z}=\\dfrac{1-2z+z^{2}}{z}=z^{-1}-2+z\\).",
           "hint": "Take the result of (i) and divide the TOP and the BOTTOM of the fraction by \\(z\\) (allowed because \\(z\\ne0\\); this multiplies the fraction by \\(\\dfrac{1}{1}=1\\)).",
           "steps": [
             {
@@ -3804,14 +3788,6 @@
             {
               "explain": "Put the two together (we divided top and bottom by the same non-zero \\(z\\), so the value is unchanged).",
               "work": "\\(1+2z+\\cdots+nz^{n-1}=\\dfrac{z^{-1}-(n+1)z^{n-1}+nz^{n}}{z^{-1}-2+z}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B divides only the top (changing the value); C multiplies instead of dividing; D divides by \\(z^{2}\\) (wrong powers).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -5296,16 +5272,10 @@
         },
         {
           "id": "moriah2023-e2-q14bi",
-          "type": "mc",
-          "stem": "Show that for any integer \\(n\\), \\(e^{in\\theta}-e^{-in\\theta}=2i\\sin(n\\theta)\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that for any integer \\(n\\), \\(e^{in\\theta}-e^{-in\\theta}=2i\\sin(n\\theta)\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\) (cosine is even, sine is odd). Subtracting: \\(e^{in\\theta}-e^{-in\\theta}=2i\\sin n\\theta\\).",
-            "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=-\\cos n\\theta-i\\sin n\\theta\\). Subtracting: \\(e^{in\\theta}-e^{-in\\theta}=2\\cos n\\theta+2i\\sin n\\theta\\).",
-            "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) (the sign of the exponent does not matter). Subtracting gives \\(0\\).",
-            "Since \\(e^{-in\\theta}\\) is the complex conjugate of \\(e^{in\\theta}\\), \\(e^{in\\theta}-e^{-in\\theta}=2\\operatorname{Re}\\left(e^{in\\theta}\\right)=2\\cos n\\theta\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\) and \\(e^{-in\\theta}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\) (cosine is even, sine is odd). Subtracting: \\(e^{in\\theta}-e^{-in\\theta}=2i\\sin n\\theta\\).",
           "hint": "Use Euler’s formula \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) with \\(\\phi=n\\theta\\) and \\(\\phi=-n\\theta\\), then use \\(\\cos(-x)=\\cos x\\) and \\(\\sin(-x)=-\\sin x\\).",
           "steps": [
             {
@@ -5319,14 +5289,6 @@
             {
               "explain": "Subtract: the cosines cancel and the sines double.",
               "work": "\\(\\begin{aligned}e^{in\\theta}-e^{-in\\theta}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\end{aligned}\\)"
-            },
-            {
-              "explain": "Why not the others: B takes \\(\\cos(-n\\theta)=-\\cos n\\theta\\) (cosine is EVEN); C ignores the sign in the exponent (that is false); D confuses the real part with the imaginary part: a number minus its conjugate is \\(2i\\operatorname{Im}\\), not \\(2\\operatorname{Re}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6994,16 +6956,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q13d1",
-          "type": "mc",
-          "stem": "Let \\(\\omega\\) be a non-real fifth root of unity. Show that \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\). Which argument is correct?",
+          "type": "review",
+          "stem": "Let \\(\\omega\\) be a non-real fifth root of unity. Show that \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\omega^{5}=1\\Rightarrow\\omega^{5}-1=0\\Rightarrow(\\omega-1)\\left(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1\\right)=0\\). Since \\(\\omega\\) is non-real, \\(\\omega\\ne1\\), so \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\).",
-            "\\(\\omega^{5}=1\\Rightarrow\\omega^{5}-1=0\\Rightarrow(\\omega-1)\\left(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1\\right)=0\\Rightarrow\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\) (divide both sides by \\(\\omega-1\\)).",
-            "\\(\\omega^{5}=1\\), so \\(\\omega^{4}=\\dfrac{1}{\\omega},\\ \\omega^{3}=\\dfrac{1}{\\omega^{2}}\\), and the five terms add to \\(\\omega^{5}=1\\ne0\\).",
-            "Let \\(\\omega=\\text{cis}\\dfrac{2\\pi}{5}\\). Then \\(\\omega+\\omega^{4}=2\\cos\\dfrac{2\\pi}{5}\\) and the sum equals \\(0\\) for this one root only."
-          ],
-          "answer": 0,
+          "answer": "\\(\\omega^{5}=1\\Rightarrow\\omega^{5}-1=0\\Rightarrow(\\omega-1)\\left(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1\\right)=0\\). Since \\(\\omega\\) is non-real, \\(\\omega\\ne1\\), so \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\).",
           "hint": "Start from \\(\\omega^{5}=1\\), move everything to one side and FACTORISE \\(\\omega^{5}-1=(\\omega-1)(\\cdots)\\). State why you may divide by \\(\\omega-1\\).",
           "steps": [
             {
@@ -7021,14 +6977,6 @@
             {
               "explain": "Therefore the other factor is zero.",
               "work": "\\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B never justifies dividing by \\(\\omega-1\\); C is not a valid algebraic argument; D proves it for one specific root only (the question says ANY non-real fifth root).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7048,16 +6996,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q13d2",
-          "type": "mc",
-          "stem": "Let \\(\\omega\\) be a non-real fifth root of unity, so \\(\\omega^{5}=1\\) and \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\). Prove that \\(\\omega-\\omega^{4}\\) is a root of the equation \\(z^{4}+5z^{2}+5=0\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Let \\(\\omega\\) be a non-real fifth root of unity, so \\(\\omega^{5}=1\\) and \\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\). Prove that \\(\\omega-\\omega^{4}\\) is a root of the equation \\(z^{4}+5z^{2}+5=0\\).",
           "difficulty": "hard",
-          "options": [
-            "\\((\\omega-\\omega^{4})^{2}=\\omega^{2}-2\\omega^{5}+\\omega^{8}=\\omega^{2}+\\omega^{3}-2\\). Then \\(z^{4}+5z^{2}+5=(\\omega^{2}+\\omega^{3}-2)^{2}+5(\\omega^{2}+\\omega^{3}-2)+5=\\omega^{4}+\\omega+6-4\\omega^{2}-4\\omega^{3}+5\\omega^{2}+5\\omega^{3}-5=\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\).",
-            "\\((\\omega-\\omega^{4})^{2}=\\omega^{2}-\\omega^{8}=\\omega^{2}-\\omega^{3}\\). Then \\(z^{4}+5z^{2}+5=(\\omega^{2}-\\omega^{3})^{2}+5(\\omega^{2}-\\omega^{3})+5=\\omega^{4}-2\\omega^{5}+\\omega^{6}+5\\omega^{2}-5\\omega^{3}+5\\), which does not simplify to 0.",
-            "Let \\(\\omega=\\text{cis}\\dfrac{2\\pi}{5}\\). Substituting numerically gives a value near 0, so \\(\\omega-\\omega^{4}\\) is a root.",
-            "Since \\(\\omega^{5}=0\\): \\((\\omega-\\omega^{4})^{2}=\\omega^{2}+\\omega^{3}\\), and so \\(z^{4}+5z^{2}+5=\\omega^{4}+2\\omega^{5}+\\omega^{6}+5\\omega^{2}+5\\omega^{3}+5=\\omega^{4}+\\omega^{6}+5\\), which is 0."
-          ],
-          "answer": 0,
+          "answer": "\\((\\omega-\\omega^{4})^{2}=\\omega^{2}-2\\omega^{5}+\\omega^{8}=\\omega^{2}+\\omega^{3}-2\\). Then \\(z^{4}+5z^{2}+5=(\\omega^{2}+\\omega^{3}-2)^{2}+5(\\omega^{2}+\\omega^{3}-2)+5=\\omega^{4}+\\omega+6-4\\omega^{2}-4\\omega^{3}+5\\omega^{2}+5\\omega^{3}-5=\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\).",
           "hint": "Square \\(z=\\omega-\\omega^{4}\\) first, reducing powers with \\(\\omega^{5}=1\\) (so \\(\\omega^{6}=\\omega,\\ \\omega^{8}=\\omega^{3}\\)). Then substitute into \\(z^{4}+5z^{2}+5\\) and use part (i).",
           "steps": [
             {
@@ -7079,14 +7021,6 @@
             {
               "explain": "By part (i) this is 0, so \\(z=\\omega-\\omega^{4}\\) satisfies \\(z^{4}+5z^{2}+5=0\\).",
               "work": "\\(=0\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the cross-term \\(-2\\omega^{5}\\); C is numerical, not a proof, and only for one root; D wrongly uses \\(\\omega^{5}=0\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7808,16 +7742,10 @@
         },
         {
           "id": "killara2020-e2-q12di",
-          "type": "mc",
-          "stem": "Show that if \\(1,\\omega_{1},\\omega_{2}\\) are the cube roots of 1, then \\(1+\\omega_{1}+\\omega_{1}^{2}=0\\) and \\(1+\\omega_{2}+\\omega_{2}^{2}=0\\). Which argument is correct?",
+          "type": "review",
+          "stem": "Show that if \\(1,\\omega_{1},\\omega_{2}\\) are the cube roots of 1, then \\(1+\\omega_{1}+\\omega_{1}^{2}=0\\) and \\(1+\\omega_{2}+\\omega_{2}^{2}=0\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\omega\\) is a root of \\(z^{3}-1=0\\), and \\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)\\). \\(\\omega_{1}\\ne1\\), so \\(\\omega_{1}-1\\ne0\\), hence \\(\\omega_{1}^{2}+\\omega_{1}+1=0\\). The same argument applies to \\(\\omega_{2}\\).",
-            "\\(\\omega^{3}=1\\), so \\(\\omega=1\\); then \\(1+1+1=3\\), which must be 0, so we divide by 3.",
-            "The three cube roots sum to \\(1+\\omega_{1}+\\omega_{2}=0\\), so \\(1+\\omega_{1}+\\omega_{1}^{2}\\) is also 0 automatically.",
-            "\\(z^{3}-1=(z-1)^{3}\\), so the roots are all 1 and the sums are 3."
-          ],
-          "answer": 0,
+          "answer": "\\(\\omega\\) is a root of \\(z^{3}-1=0\\), and \\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)\\). \\(\\omega_{1}\\ne1\\), so \\(\\omega_{1}-1\\ne0\\), hence \\(\\omega_{1}^{2}+\\omega_{1}+1=0\\). The same argument applies to \\(\\omega_{2}\\).",
           "hint": "The cube roots of 1 satisfy \\(z^{3}=1\\), i.e. \\(z^{3}-1=0\\). Factorise the difference of two cubes: \\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)\\). A non-real root is NOT a root of the factor \\((z-1)\\), so it must be a root of the other factor.",
           "steps": [
             {
@@ -7831,14 +7759,6 @@
             {
               "explain": "The same reasoning for \\(\\omega_{2}\\ne1\\).",
               "work": "\\(\\omega_{2}^{2}+\\omega_{2}+1=0\\)"
-            },
-            {
-              "explain": "Why not the others: B wrongly says \\(\\omega=1\\) (the other two roots are complex); C assumes the result (the sum of the three roots is a different identity); D is false: \\(z^{3}-1\\ne(z-1)^{3}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

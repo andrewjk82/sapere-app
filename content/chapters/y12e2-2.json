@@ -1854,16 +1854,10 @@
         },
         {
           "id": "manly2020-e2-q11aii",
-          "type": "mc",
-          "stem": "Consider the statement: \\(\\forall m\\in\\mathbb Z^{+},\\ \\exists n\\in\\mathbb Z^{+}\\) such that \\(\\dfrac{1}{n}-\\dfrac{1}{n+1}<\\dfrac{1}{m}\\). Prove that the original statement is true. Which proof is correct?",
+          "type": "review",
+          "stem": "Consider the statement: \\(\\forall m\\in\\mathbb Z^{+},\\ \\exists n\\in\\mathbb Z^{+}\\) such that \\(\\dfrac{1}{n}-\\dfrac{1}{n+1}<\\dfrac{1}{m}\\). Prove that the original statement is true.",
           "difficulty": "medium",
-          "options": [
-            "Given any positive integer \\(m\\), CHOOSE \\(n=m\\). Then \\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{m}-\\dfrac1{m+1}=\\dfrac{1}{m(m+1)}\\). Since \\(m+1>1\\), \\(m(m+1)>m\\), so \\(\\dfrac{1}{m(m+1)}<\\dfrac{1}{m}\\). Hence the statement is true.",
-            "Take \\(m=1\\) and \\(n=1\\): \\(\\dfrac{1}{1}-\\dfrac{1}{2}=\\dfrac{1}{2}<1\\). Hence the statement is true for all \\(m\\).",
-            "Choose \\(n=1\\) for every \\(m\\): \\(\\dfrac{1}{1}-\\dfrac{1}{2}=\\dfrac{1}{2}<\\dfrac{1}{m}\\) for all \\(m\\).",
-            "Choose \\(n=m\\). Then \\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{m(m+1)}\\), which is greater than \\(\\dfrac{1}{m}\\) because \\(m(m+1)>m\\)."
-          ],
-          "answer": 0,
+          "answer": "Given any positive integer \\(m\\), CHOOSE \\(n=m\\). Then \\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{m}-\\dfrac1{m+1}=\\dfrac{1}{m(m+1)}\\). Since \\(m+1>1\\), \\(m(m+1)>m\\), so \\(\\dfrac{1}{m(m+1)}<\\dfrac{1}{m}\\). Hence the statement is true.",
           "hint": "For a “\\(\\forall m\\ \\exists n\\)” statement: take an ARBITRARY \\(m\\), then EXHIBIT a suitable \\(n\\) (it may depend on \\(m\\)). Try \\(n=m\\) and simplify \\(\\dfrac{1}{n}-\\dfrac1{n+1}=\\dfrac{1}{n(n+1)}\\).",
           "steps": [
             {
@@ -1880,14 +1874,6 @@
             },
             {
               "explain": "So for every \\(m\\) there is an \\(n\\) (namely \\(n=m\\)) that works: the statement is TRUE. (Its negation from part (i) is therefore false.)",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B checks one value of \\(m\\) (not a proof); C uses \\(n=1\\), which fails for \\(m\\ge2\\) (e.g. \\(m=3\\): \\(\\dfrac{1}{2}<\\dfrac{1}{3}\\) is false); D reverses the inequality.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -2635,16 +2621,10 @@
         },
         {
           "id": "gosford2020-e2-q15c1",
-          "type": "mc",
-          "stem": "Show that \\(k^{2}+k\\) is always even. Which proof is correct?",
+          "type": "review",
+          "stem": "Show that \\(k^{2}+k\\) is always even.",
           "difficulty": "medium",
-          "options": [
-            "If \\(k=2x\\): \\(k^{2}+k=4x^{2}+2x=2(2x^{2}+x)\\), even. If \\(k=2x+1\\): \\(k^{2}+k=4x^{2}+4x+1+2x+1=2(2x^{2}+3x+1)\\), even. Every integer is even or odd, so \\(k^{2}+k\\) is always even.",
-            "If \\(k=2x\\): \\(k^{2}+k=4x^{2}+2x=2(2x^{2}+x)\\), even. Hence \\(k^{2}+k\\) is always even.",
-            "Test \\(k=1\\): \\(2\\); \\(k=2\\): \\(6\\); \\(k=3\\): \\(12\\). All are even, so it is always even.",
-            "Let \\(k^{2}+k=2y\\). Then \\(k^{2}+k\\) is even, because it equals \\(2y\\)."
-          ],
-          "answer": 0,
+          "answer": "If \\(k=2x\\): \\(k^{2}+k=4x^{2}+2x=2(2x^{2}+x)\\), even. If \\(k=2x+1\\): \\(k^{2}+k=4x^{2}+4x+1+2x+1=2(2x^{2}+3x+1)\\), even. Every integer is even or odd, so \\(k^{2}+k\\) is always even.",
           "hint": "Every integer is EVEN or ODD. Treat the two cases separately: write an even \\(k\\) as \\(2x\\) and an odd \\(k\\) as \\(2x+1\\), then show each time that \\(k^{2}+k\\) is a multiple of 2.",
           "steps": [
             {
@@ -2666,14 +2646,6 @@
             {
               "explain": "Both cases give an even number, and every integer is in one of the two cases, so \\(k^{2}+k\\) is always even.",
               "work": ""
-            },
-            {
-              "explain": "Why not the others: B covers only the even case; C tests three values (not a proof); D assumes the conclusion (circular).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -2693,16 +2665,10 @@
         },
         {
           "id": "gosford2020-e2-q16c",
-          "type": "mc",
-          "stem": "Prove that \\(33^{n}-16^{n}-28^{n}+11^{n}\\) is divisible by \\(85\\) for all positive integers \\(n\\ge2\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(33^{n}-16^{n}-28^{n}+11^{n}\\) is divisible by \\(85\\) for all positive integers \\(n\\ge2\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\left(33^{n}-16^{n}\\right)-\\left(28^{n}-11^{n}\\right)\\): each bracket is divisible by \\(33-16=17\\) and \\(28-11=17\\), so the expression is divisible by 17. Also \\(\\left(33^{n}-28^{n}\\right)-\\left(16^{n}-11^{n}\\right)\\): each bracket is divisible by \\(33-28=5\\) and \\(16-11=5\\), so it is divisible by 5. 17 and 5 are different primes, so it is divisible by \\(17\\times5=85\\).",
-            "For \\(n=2\\): \\(1089-256-784+121=170=2\\times85\\). So it is divisible by 85 for all \\(n\\ge2\\).",
-            "It is divisible by 17 and by 5, so it is divisible by \\(17+5=22\\), and hence by 85.",
-            "Assume it is divisible by 85 for \\(n=k+1\\); then it is divisible by 85 for \\(n=k\\), so it is true for all \\(n\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\left(33^{n}-16^{n}\\right)-\\left(28^{n}-11^{n}\\right)\\): each bracket is divisible by \\(33-16=17\\) and \\(28-11=17\\), so the expression is divisible by 17. Also \\(\\left(33^{n}-28^{n}\\right)-\\left(16^{n}-11^{n}\\right)\\): each bracket is divisible by \\(33-28=5\\) and \\(16-11=5\\), so it is divisible by 5. 17 and 5 are different primes, so it is divisible by \\(17\\times5=85\\).",
           "hint": "\\(85=17\\times5\\) where 17 and 5 are DIFFERENT primes. Show it is divisible by 17 and by 5 separately using \\(a^{n}-b^{n}\\) is divisible by \\(a-b\\), then combine. Group the four terms in two different ways.",
           "steps": [
             {
@@ -2723,10 +2689,6 @@
             },
             {
               "explain": "Check with \\(n=2\\): \\(1089-256-784+121=170=2\\times85\\) ✓. Why not the others: B only checks \\(n=2\\) (an example); C wrongly adds the divisors (it should multiply coprime factors); D uses an invalid form of induction.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -2801,16 +2763,10 @@
         },
         {
           "id": "hunters2020-e2-q11c",
-          "type": "mc",
-          "stem": "Prove that the product of two consecutive even counting numbers is a multiple of 4. Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that the product of two consecutive even counting numbers is a multiple of 4.",
           "difficulty": "medium",
-          "options": [
-            "Let the numbers be \\(2n\\) and \\(2n+2\\) (\\(n\\) a counting number). Product \\(=2n(2n+2)=4n(n+1)\\), which is \\(4\\times\\) an integer, so a multiple of 4",
-            "Let the numbers be \\(n\\) and \\(n+2\\). Product \\(=n(n+2)\\), which is even, so a multiple of 4",
-            "Take \\(2\\times4=8\\), which is a multiple of 4, so it is always true",
-            "Let the numbers be \\(2n\\) and \\(2n+1\\). Product \\(=2n(2n+1)=2\\left(2n^{2}+n\\right)\\), a multiple of 2"
-          ],
-          "answer": 0,
+          "answer": "Let the numbers be \\(2n\\) and \\(2n+2\\) (\\(n\\) a counting number). Product \\(=2n(2n+2)=4n(n+1)\\), which is \\(4\\times\\) an integer, so a multiple of 4",
           "hint": "A PROOF must work for ALL cases (an example is not a proof). Represent an EVEN number as \\(2n\\); the NEXT even number is \\(2n+2\\) (not \\(2n+1\\)). Multiply and FACTORISE to show a factor of 4.",
           "steps": [
             {
@@ -2824,14 +2780,6 @@
             {
               "explain": "\\(n(n+1)\\) is an INTEGER, so the product is 4 times an integer: a multiple of 4. ∎",
               "work": "\\(4\\times n(n+1)\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(n\\) and \\(n+2\\) without making them even; C is one example (not a proof); D uses \\(2n+1\\) (odd, not the next even number).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -2909,16 +2857,10 @@
         },
         {
           "id": "kinross2022-e2-q14ci",
-          "type": "mc",
-          "stem": "Show that \\(\\dfrac{n}{n+1}\\,{}^{2n}C_{n}={}^{2n}C_{n-1}\\) for \\(n\\ge1\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that \\(\\dfrac{n}{n+1}\\,{}^{2n}C_{n}={}^{2n}C_{n-1}\\) for \\(n\\ge1\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\dfrac{n}{n+1}\\,{}^{2n}C_{n}=\\dfrac{n}{n+1}\\cdot\\dfrac{(2n)!}{n!\\,n!}=\\dfrac{(2n)!}{(n+1)\\,(n-1)!\\,n!}=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}={}^{2n}C_{n-1}\\).",
-            "\\(\\dfrac{n}{n+1}\\,{}^{2n}C_{n}=\\dfrac{n}{n+1}\\cdot\\dfrac{(2n)!}{n!\\,n!}=\\dfrac{(2n)!}{(n-1)!\\,n!\\,(n+1)}\\); since \\((n+1)\\cdot n!=(n+2)!\\), this equals \\({}^{2n}C_{n-1}\\).",
-            "\\({}^{2n}C_{n-1}=\\dfrac{(2n)!}{(n-1)!\\,n!}\\) (the factorial lower indices add to \\(2n-1\\)), and dividing by \\(\\dfrac{n+1}{n}\\) gives \\({}^{2n}C_{n}\\).",
-            "\\(\\dfrac{n}{n+1}\\,{}^{2n}C_{n}=\\dfrac{n}{n+1}\\cdot\\dfrac{2n}{n}=\\dfrac{2n}{n+1}={}^{2n}C_{n-1}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{n}{n+1}\\,{}^{2n}C_{n}=\\dfrac{n}{n+1}\\cdot\\dfrac{(2n)!}{n!\\,n!}=\\dfrac{(2n)!}{(n+1)\\,(n-1)!\\,n!}=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}={}^{2n}C_{n-1}\\).",
           "hint": "Use \\({}^{N}C_{k}=\\dfrac{N!}{k!\\,(N-k)!}\\) with \\(N=2n\\). Write both sides in factorials and use \\(n!=n\\cdot(n-1)!\\) and \\((n+1)!=(n+1)\\cdot n!\\).",
           "steps": [
             {
@@ -2936,14 +2878,6 @@
             {
               "explain": "Right side: \\(^{2n}C_{n-1}=\\dfrac{(2n)!}{(n-1)!\\,(2n-(n-1))!}=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}\\). Same as the left side.",
               "work": "\\({}^{2n}C_{n-1}=\\dfrac{(2n)!}{(n-1)!\\,(n+1)!}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\((n+1)n!=(n+2)!\\) (it equals \\((n+1)!\\)); C has wrong factorials for \\({}^{2n}C_{n-1}\\); D replaces \\({}^{2n}C_{n}\\) by a wrong number.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -3075,16 +3009,10 @@
         },
         {
           "id": "knox2021-e2-q13ai",
-          "type": "mc",
-          "stem": "Suppose \\(a\\) and \\(b\\) are positive integers, where \\(a\\) is even and \\(b\\) is odd. Show that the sum of \\(a\\) and \\(b\\) is odd. Which proof is correct?",
+          "type": "review",
+          "stem": "Suppose \\(a\\) and \\(b\\) are positive integers, where \\(a\\) is even and \\(b\\) is odd. Show that the sum of \\(a\\) and \\(b\\) is odd.",
           "difficulty": "medium",
-          "options": [
-            "Write \\(a=2k\\) and \\(b=2m+1\\) for integers \\(k,m\\) (any even number is \\(2\\times\\)integer; any odd number is \\(2\\times\\)integer \\(+1\\)). Then \\(a+b=2k+2m+1=2(k+m)+1\\), which is of the form \\(2\\times\\)integer \\(+1\\), so it is odd.",
-            "Write \\(a=2k\\) and \\(b=2k+1\\) (using the SAME \\(k\\)). Then \\(a+b=4k+1\\), which is odd.",
-            "Take \\(a=2\\), \\(b=3\\): \\(a+b=5\\), which is odd. Hence the sum is always odd.",
-            "Even \\(+\\) odd \\(=\\) even, because even numbers dominate."
-          ],
-          "answer": 0,
+          "answer": "Write \\(a=2k\\) and \\(b=2m+1\\) for integers \\(k,m\\) (any even number is \\(2\\times\\)integer; any odd number is \\(2\\times\\)integer \\(+1\\)). Then \\(a+b=2k+2m+1=2(k+m)+1\\), which is of the form \\(2\\times\\)integer \\(+1\\), so it is odd.",
           "hint": "Use the definitions: even \\(=2k\\); odd \\(=2m+1\\) with DIFFERENT integers \\(k\\) and \\(m\\) (two unrelated numbers need two different letters). Add and factor out 2.",
           "steps": [
             {
@@ -3098,14 +3026,6 @@
             {
               "explain": "Factor 2 from the first two terms: \\(2(k+m)+1\\), and \\(k+m\\) is an integer. A number of the form \\(2n+1\\) is odd.",
               "work": "\\(a+b=2(k+m)+1\\quad\\text{(odd)}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses the same \\(k\\) for both (that only covers consecutive numbers); C is one example (not a proof); D is false.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -3179,16 +3099,10 @@
         },
         {
           "id": "manly2020-e2-q13di",
-          "type": "mc",
-          "stem": "Let \\(n\\) be a natural number. Show that if \\(n\\) is composite, then there exists a factor of \\(n\\) not equal to 1, and at most equal to \\(\\sqrt n\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Let \\(n\\) be a natural number. Show that if \\(n\\) is composite, then there exists a factor of \\(n\\) not equal to 1, and at most equal to \\(\\sqrt n\\).",
           "difficulty": "medium",
-          "options": [
-            "Since \\(n\\) is composite, \\(n=pq\\) with \\(1<p\\le q<n\\) (choose \\(p\\) to be the SMALLER factor). If \\(p>\\sqrt n\\), then \\(q\\ge p>\\sqrt n\\), so \\(pq>\\sqrt n\\cdot\\sqrt n=n\\), contradicting \\(pq=n\\). Hence \\(p\\le\\sqrt n\\): \\(p\\) is a factor of \\(n\\), not equal to 1, and at most \\(\\sqrt n\\).",
-            "Since \\(n\\) is composite, \\(n=pq\\). Take \\(p=\\sqrt n\\). Then \\(p\\) is a factor at most \\(\\sqrt n\\).",
-            "Since \\(n\\) is composite, \\(n=pq\\) with \\(p>\\sqrt n\\) and \\(q>\\sqrt n\\); this gives a factor at most \\(\\sqrt n\\).",
-            "Since \\(n\\) is composite, it has the factor \\(n\\) itself, which is at most \\(\\sqrt n\\) because \\(n\\le\\sqrt n\\)."
-          ],
-          "answer": 0,
+          "answer": "Since \\(n\\) is composite, \\(n=pq\\) with \\(1<p\\le q<n\\) (choose \\(p\\) to be the SMALLER factor). If \\(p>\\sqrt n\\), then \\(q\\ge p>\\sqrt n\\), so \\(pq>\\sqrt n\\cdot\\sqrt n=n\\), contradicting \\(pq=n\\). Hence \\(p\\le\\sqrt n\\): \\(p\\) is a factor of \\(n\\), not equal to 1, and at most \\(\\sqrt n\\).",
           "hint": "Composite means \\(n=pq\\) with \\(1<p\\le q<n\\) (two factors, both bigger than 1). Take the SMALLER one \\(p\\). If BOTH factors were bigger than \\(\\sqrt n\\), their product would exceed \\(n\\) — impossible. So the smaller factor is \\(\\le\\sqrt n\\).",
           "steps": [
             {
@@ -3205,14 +3119,6 @@
             },
             {
               "explain": "So \\(p\\) is a factor of \\(n\\), different from 1, and at most \\(\\sqrt n\\).",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B assumes \\(p=\\sqrt n\\) (not always an integer); C claims both factors exceed \\(\\sqrt n\\) (impossible); D uses \\(n\\le\\sqrt n\\) (false for \\(n>1\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -3287,16 +3193,10 @@
         },
         {
           "id": "merewether2025-e2-q12a",
-          "type": "mc",
-          "stem": "Prove that, if \\(n\\) is an even integer, then \\(n^{3}-n\\) is divisible by \\(6\\). Which proof is correct and complete?",
+          "type": "review",
+          "stem": "Prove that, if \\(n\\) is an even integer, then \\(n^{3}-n\\) is divisible by \\(6\\).",
           "difficulty": "medium",
-          "options": [
-            "Let \\(n=2k\\), \\(k\\) an integer. Then \\(n^{3}-n=n(n-1)(n+1)=2k(2k-1)(2k+1)\\). It has the factor \\(2\\), so it is even. Also \\(2k-1,\\ 2k,\\ 2k+1\\) are three consecutive integers, so one of them is a multiple of \\(3\\). The product is divisible by both \\(2\\) and \\(3\\) (coprime), hence by \\(6\\).",
-            "Test \\(n=2,4,6\\): \\(n^{3}-n=6,\\ 60,\\ 210\\), all divisible by \\(6\\). Since it works for these even values it works for all even \\(n\\).",
-            "Let \\(n=2k\\). Then \\(n^{3}-n=8k^{3}-2k=2k(4k^{2}-1)\\). The factor \\(2k\\) is divisible by \\(2\\) and the factor \\(4k^{2}-1\\) is divisible by \\(3\\), so the whole expression is divisible by \\(6\\).",
-            "Let \\(n=2k\\). Then \\(n^{3}-n=2k(4k^{2}-1)\\). Both \\(n^{3}\\) and \\(n\\) are even, so their difference is even. Hence it is divisible by \\(2\\), and therefore by \\(6\\)."
-          ],
-          "answer": 0,
+          "answer": "Let \\(n=2k\\), \\(k\\) an integer. Then \\(n^{3}-n=n(n-1)(n+1)=2k(2k-1)(2k+1)\\). It has the factor \\(2\\), so it is even. Also \\(2k-1,\\ 2k,\\ 2k+1\\) are three consecutive integers, so one of them is a multiple of \\(3\\). The product is divisible by both \\(2\\) and \\(3\\) (coprime), hence by \\(6\\).",
           "hint": "Factorise \\(n^{3}-n=(n-1)n(n+1)\\): three CONSECUTIVE integers. Show divisibility by \\(2\\) (using \\(n\\) even) and by \\(3\\) (one of three consecutive integers is a multiple of 3), and combine since \\(2\\) and \\(3\\) are coprime.",
           "steps": [
             {
@@ -3314,14 +3214,6 @@
             {
               "explain": "\\(2\\) and \\(3\\) are coprime and both divide \\(n^{3}-n\\), so \\(2\\times3=6\\) divides it.",
               "work": "\\(2\\mid(n^{3}-n)\\ \\text{and}\\ 3\\mid(n^{3}-n)\\Rightarrow6\\mid(n^{3}-n)\\)"
-            },
-            {
-              "explain": "Why not the others: B tests examples only (not a proof). C is false: \\(4k^{2}-1\\) is NOT always a multiple of 3 (e.g. \\(k=3\\): \\(35\\)). D only shows divisibility by 2 and never proves divisibility by 3.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -3927,16 +3819,10 @@
         },
         {
           "id": "girr2020-y12e2-q13a",
-          "type": "mc",
-          "stem": "Prove \\(\\textit{by contraposition}\\) that if \\(n^{2}+6n\\) is even, then \\(n\\) is even. Which statement must be proved, and what does it show?",
+          "type": "review",
+          "stem": "Prove \\(\\textit{by contraposition}\\) that if \\(n^{2}+6n\\) is even, then \\(n\\) is even.",
           "difficulty": "medium",
-          "options": [
-            "Prove: if \\(n\\) is odd then \\(n^{2}+6n\\) is odd; with \\(n=2k-1\\), \\(n^{2}+6n=2\\left(2k^{2}+4k-2\\right)-1\\), which is odd",
-            "Prove: if \\(n\\) is odd then \\(n^{2}+6n\\) is even; with \\(n=2k+1\\), \\(n^{2}+6n=2\\left(2k^{2}+5k+3\\right)\\), which is even",
-            "Prove: if \\(n^{2}+6n\\) is odd then \\(n\\) is even, by letting \\(n=2k\\)",
-            "Prove: if \\(n\\) is even then \\(n^{2}+6n\\) is even; with \\(n=2k\\), \\(n^{2}+6n=2\\left(2k^{2}+6k\\right)\\)"
-          ],
-          "answer": 0,
+          "answer": "Prove: if \\(n\\) is odd then \\(n^{2}+6n\\) is odd; with \\(n=2k-1\\), \\(n^{2}+6n=2\\left(2k^{2}+4k-2\\right)-1\\), which is odd",
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\). Here \\(\\neg Q\\) is '\\(n\\) is odd' and \\(\\neg P\\) is '\\(n^{2}+6n\\) is odd'.",
           "steps": [
             {
@@ -3961,10 +3847,6 @@
             },
             {
               "explain": "So if \\(n\\) is odd then \\(n^{2}+6n\\) is odd. By contraposition, if \\(n^{2}+6n\\) is even then \\(n\\) is even.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4093,16 +3975,10 @@
         },
         {
           "id": "gosford2020-e2-q12c2",
-          "type": "mc",
-          "stem": "Consider this statement: If \\(mn\\) and \\(m+n\\) are even, then \\(m\\) and \\(n\\) are even, for \\(m,n\\in\\mathbb{Z}\\). Prove the contrapositive. Which proof is correct?",
+          "type": "review",
+          "stem": "Consider this statement: If \\(mn\\) and \\(m+n\\) are even, then \\(m\\) and \\(n\\) are even, for \\(m,n\\in\\mathbb{Z}\\). Prove the contrapositive.",
           "difficulty": "hard",
-          "options": [
-            "Case 1: \\(m\\) odd, \\(n\\) even: \\(m=2j+1,\\ n=2k\\), so \\(m+n=2(j+k)+1\\) is odd. Case 2: \\(m\\) even, \\(n\\) odd: same by symmetry. Case 3: both odd: \\(m=2j+1,\\ n=2k+1\\), so \\(mn=2(2jk+j+k)+1\\) is odd. In every case \\(mn\\) or \\(m+n\\) is odd.",
-            "Test \\(m=1,\\ n=2\\): \\(m+n=3\\) is odd. Test \\(m=3,\\ n=5\\): \\(mn=15\\) is odd. So it is always true.",
-            "Assume \\(mn\\) and \\(m+n\\) are even. Then \\(m\\) and \\(n\\) must both be even, which is what we wanted.",
-            "Let \\(m=2j+1\\) be odd and \\(n=2k\\) be even. Then \\(m+n=2(j+k)+1\\) is odd. Hence the statement is proved."
-          ],
-          "answer": 0,
+          "answer": "Case 1: \\(m\\) odd, \\(n\\) even: \\(m=2j+1,\\ n=2k\\), so \\(m+n=2(j+k)+1\\) is odd. Case 2: \\(m\\) even, \\(n\\) odd: same by symmetry. Case 3: both odd: \\(m=2j+1,\\ n=2k+1\\), so \\(mn=2(2jk+j+k)+1\\) is odd. In every case \\(mn\\) or \\(m+n\\) is odd.",
           "hint": "To prove \\(\\neg Q\\Rightarrow\\neg P\\) assume \\(m\\) or \\(n\\) is odd and split into ALL the possible cases: (odd, even), (even, odd), (odd, odd). Write odd as \\(2j+1\\) and even as \\(2k\\).",
           "steps": [
             {
@@ -4119,14 +3995,6 @@
             },
             {
               "explain": "These cases cover every situation where at least one of \\(m,n\\) is odd, and in each case \\(mn\\) is odd or \\(m+n\\) is odd. So the contrapositive is proved (and so is the original statement).",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B only tests examples (examples are not a proof); C assumes the ORIGINAL statement instead of proving the contrapositive (circular); D covers only one of the three cases.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4147,16 +4015,10 @@
         },
         {
           "id": "gosford2020-e2-q12d",
-          "type": "mc",
-          "stem": "Suppose \\(c^{2}-b^{2}=4\\). Prove that \\(b\\) and \\(c\\) cannot both be positive integers. Which proof is correct?",
+          "type": "review",
+          "stem": "Suppose \\(c^{2}-b^{2}=4\\). Prove that \\(b\\) and \\(c\\) cannot both be positive integers.",
           "difficulty": "hard",
-          "options": [
-            "Suppose \\(b,c\\) are positive integers. \\((c-b)(c+b)=4\\), and \\(c-b\\), \\(c+b\\) are positive integer factors of 4 with \\(c-b<c+b\\) or equal: \\((1,4)\\) or \\((2,2)\\). If \\(c-b=1,\\ c+b=4\\) then \\(c=\\dfrac{5}{2}\\), not an integer. If \\(c-b=2,\\ c+b=2\\) then \\(b=0\\), not positive. Contradiction.",
-            "Suppose \\(b,c\\) are positive integers. \\((c-b)(c+b)=4\\), so \\(c-b=1\\) and \\(c+b=4\\). Then \\(c=\\dfrac{5}{2}\\), not an integer. Contradiction.",
-            "Suppose \\(b,c\\) are positive integers. \\((c-b)(c+b)=4\\), so \\(c-b=2\\) and \\(c+b=2\\). Then \\(b=0\\), not positive. Contradiction.",
-            "Try \\(b=1\\): \\(c^{2}=5\\); try \\(b=2\\): \\(c^{2}=8\\). Neither \\(c\\) is an integer, so \\(b\\) and \\(c\\) cannot both be positive integers."
-          ],
-          "answer": 0,
+          "answer": "Suppose \\(b,c\\) are positive integers. \\((c-b)(c+b)=4\\), and \\(c-b\\), \\(c+b\\) are positive integer factors of 4 with \\(c-b<c+b\\) or equal: \\((1,4)\\) or \\((2,2)\\). If \\(c-b=1,\\ c+b=4\\) then \\(c=\\dfrac{5}{2}\\), not an integer. If \\(c-b=2,\\ c+b=2\\) then \\(b=0\\), not positive. Contradiction.",
           "hint": "PROOF BY CONTRADICTION: assume \\(b\\) and \\(c\\) ARE both positive integers. Factorise \\(c^{2}-b^{2}=(c-b)(c+b)\\) and list ALL the ways to write 4 as a product of two positive integers.",
           "steps": [
             {
@@ -4177,10 +4039,6 @@
             },
             {
               "explain": "Both cases contradict the assumption, so \\(b\\) and \\(c\\) cannot both be positive integers. Why not the others: B and C check only ONE factor pair (they miss the other); D tests only two values of \\(b\\), which is not a proof.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4259,16 +4117,10 @@
         },
         {
           "id": "hunters2020-e2-q14a",
-          "type": "mc",
-          "stem": "Prove by contradiction that \\(\\log_{3}4\\) is irrational. Which proof is correct?",
+          "type": "review",
+          "stem": "Prove by contradiction that \\(\\log_{3}4\\) is irrational.",
           "difficulty": "hard",
-          "options": [
-            "Assume \\(\\log_{3}4=\\dfrac{p}{q}\\) with integers \\(p,q>0\\). Then \\(3^{\\frac{p}{q}}=4\\), so \\(3^{p}=4^{q}\\). The left side is ODD and the right side is EVEN: a contradiction, so \\(\\log_{3}4\\) is irrational",
-            "Assume \\(\\log_{3}4\\) is irrational and show it equals a fraction",
-            "\\(\\log_{3}4=1.26\\ldots\\) never repeats, so it is irrational",
-            "\\(3^{1}=3\\) and \\(3^{2}=9\\), so \\(\\log_{3}4\\) is between 1 and 2"
-          ],
-          "answer": 0,
+          "answer": "Assume \\(\\log_{3}4=\\dfrac{p}{q}\\) with integers \\(p,q>0\\). Then \\(3^{\\frac{p}{q}}=4\\), so \\(3^{p}=4^{q}\\). The left side is ODD and the right side is EVEN: a contradiction, so \\(\\log_{3}4\\) is irrational",
           "hint": "PROOF BY CONTRADICTION: ASSUME the OPPOSITE (that \\(\\log_{3}4\\) IS rational, \\(=\\dfrac{p}{q}\\)), then DERIVE something impossible. Convert the log to an exponential equation and compare PARITY (odd/even).",
           "steps": [
             {
@@ -4285,10 +4137,6 @@
             },
             {
               "explain": "So the assumption is false: \\(\\log_{3}4\\) is irrational. ∎ Why not the others: B assumes the wrong thing; C is not a proof (decimals do not show irrationality); D only locates the number.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4417,16 +4265,10 @@
         },
         {
           "id": "kinross2022-e2-q15c",
-          "type": "mc",
-          "stem": "Prove by contradiction that \\(\\log_{5}7\\) is irrational. Which proof is correct?",
+          "type": "review",
+          "stem": "Prove by contradiction that \\(\\log_{5}7\\) is irrational.",
           "difficulty": "medium",
-          "options": [
-            "Assume \\(\\log_{5}7\\) is rational: \\(\\log_{5}7=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers. Then \\(5^{\\frac ab}=7\\), so \\(5^{a}=7^{b}\\). The left side is divisible by 5 but the right side is not (7 and 5 are distinct primes, and by unique factorisation \\(7^{b}\\) has no factor 5). This is a contradiction, so \\(\\log_{5}7\\) is irrational.",
-            "Assume \\(\\log_{5}7\\) is irrational. Then \\(5^{a}=7^{b}\\) for integers \\(a,b\\), a contradiction, so it is rational.",
-            "\\(\\log_{5}7\\approx1.209\\), which does not terminate or repeat in a calculator, so it is irrational.",
-            "Assume \\(\\log_{5}7=\\dfrac{a}{b}\\) in lowest terms. Then \\(5^{a}=7^{b}\\), so both \\(a\\) and \\(b\\) are even, contradicting lowest terms."
-          ],
-          "answer": 0,
+          "answer": "Assume \\(\\log_{5}7\\) is rational: \\(\\log_{5}7=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers. Then \\(5^{\\frac ab}=7\\), so \\(5^{a}=7^{b}\\). The left side is divisible by 5 but the right side is not (7 and 5 are distinct primes, and by unique factorisation \\(7^{b}\\) has no factor 5). This is a contradiction, so \\(\\log_{5}7\\) is irrational.",
           "hint": "Proof by contradiction: assume the OPPOSITE (that \\(\\log_{5}7\\) is rational, \\(=\\dfrac{a}{b}\\)), convert the logarithm to an index equation \\(5^{a}=7^{b}\\) and find a statement that cannot be true (divisibility by 5).",
           "steps": [
             {
@@ -4443,14 +4285,6 @@
             },
             {
               "explain": "A number cannot be both divisible and not divisible by 5, so we have a CONTRADICTION. Hence the assumption is false and \\(\\log_{5}7\\) is irrational.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B assumes the wrong thing (irrational); C uses a calculator decimal (not a proof); D invents an “even” argument (5 and 7 are odd).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4471,16 +4305,10 @@
         },
         {
           "id": "killara2020-e2-q12a",
-          "type": "mc",
-          "stem": "Prove the following statement using a proof by contradiction. “For each irrational number \\(s\\), the number \\(2s+1\\) is also irrational”. Which proof is correct?",
+          "type": "review",
+          "stem": "Prove the following statement using a proof by contradiction. “For each irrational number \\(s\\), the number \\(2s+1\\) is also irrational”.",
           "difficulty": "medium",
-          "options": [
-            "Assume the statement is false: there is an irrational \\(s\\) with \\(2s+1\\) RATIONAL, say \\(2s+1=\\dfrac{p}{q}\\) (\\(p,q\\) integers, \\(q\\ne0\\)). Then \\(s=\\dfrac{1}{2}\\left(\\dfrac{p}{q}-1\\right)=\\dfrac{p-q}{2q}\\), a ratio of integers, so \\(s\\) is rational. This contradicts \\(s\\) irrational, so \\(2s+1\\) must be irrational.",
-            "Assume \\(s\\) is RATIONAL, \\(s=\\dfrac{p}{q}\\). Then \\(2s+1=\\dfrac{2p+q}{q}\\) is rational. This contradicts the statement, so the statement is false.",
-            "Assume \\(2s+1\\) is IRRATIONAL. Then \\(s=\\dfrac{(2s+1)-1}{2}\\) is irrational, which is what we wanted to prove. Hence the statement is true.",
-            "Take \\(s=\\sqrt2\\). Then \\(2\\sqrt2+1\\) is irrational. Hence the statement is true for all irrational \\(s\\)."
-          ],
-          "answer": 0,
+          "answer": "Assume the statement is false: there is an irrational \\(s\\) with \\(2s+1\\) RATIONAL, say \\(2s+1=\\dfrac{p}{q}\\) (\\(p,q\\) integers, \\(q\\ne0\\)). Then \\(s=\\dfrac{1}{2}\\left(\\dfrac{p}{q}-1\\right)=\\dfrac{p-q}{2q}\\), a ratio of integers, so \\(s\\) is rational. This contradicts \\(s\\) irrational, so \\(2s+1\\) must be irrational.",
           "hint": "Proof by contradiction: assume the NEGATION of the statement. The statement is “for all irrational \\(s\\), \\(2s+1\\) is irrational”, so its negation is “there EXISTS an irrational \\(s\\) such that \\(2s+1\\) is RATIONAL”. Write \\(2s+1=\\dfrac{p}{q}\\) and solve for \\(s\\) to show \\(s\\) would be rational: a contradiction.",
           "steps": [
             {
@@ -4497,14 +4325,6 @@
             },
             {
               "explain": "Hence the assumption is false, and for every irrational \\(s\\), \\(2s+1\\) is irrational.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B assumes \\(s\\) rational (not the negation); C assumes the conclusion is false but then derives something that is not a contradiction; D checks one example (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4575,16 +4395,10 @@
         },
         {
           "id": "knox2021-e2-q14a",
-          "type": "mc",
-          "stem": "Prove \\(\\log_{3}7\\) is irrational. Which proof is correct?",
+          "type": "review",
+          "stem": "Prove \\(\\log_{3}7\\) is irrational.",
           "difficulty": "medium",
-          "options": [
-            "Assume \\(\\log_{3}7\\) is rational: \\(\\log_{3}7=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers. Then \\(3^{\\frac ab}=7\\), so \\(3^{a}=7^{b}\\). The left side is divisible by 3, but \\(7^{b}\\) is a power of the prime 7 and is not divisible by 3. Contradiction, so \\(\\log_{3}7\\) is irrational.",
-            "Assume \\(\\log_{3}7\\) is irrational. Then \\(3^{a}=7^{b}\\) for some integers, which is a contradiction, so it is rational.",
-            "\\(\\log_{3}7\\approx1.77124\\ldots\\), a non-terminating decimal, so it is irrational.",
-            "Assume \\(\\log_{3}7=\\dfrac{a}{b}\\). Then \\(3^{a}=7^{b}\\); since 3 and 7 are both odd, both sides are odd, which is consistent, so \\(\\log_{3}7\\) is rational."
-          ],
-          "answer": 0,
+          "answer": "Assume \\(\\log_{3}7\\) is rational: \\(\\log_{3}7=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers. Then \\(3^{\\frac ab}=7\\), so \\(3^{a}=7^{b}\\). The left side is divisible by 3, but \\(7^{b}\\) is a power of the prime 7 and is not divisible by 3. Contradiction, so \\(\\log_{3}7\\) is irrational.",
           "hint": "Proof by contradiction: assume the OPPOSITE (\\(\\log_{3}7=\\dfrac{a}{b}\\)), convert to the index form \\(3^{a}=7^{b}\\), then compare which primes divide each side.",
           "steps": [
             {
@@ -4601,14 +4415,6 @@
             },
             {
               "explain": "Contradiction: the assumption is false, so \\(\\log_{3}7\\) is irrational.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B assumes the wrong thing; C is a decimal (not a proof); D gets no contradiction (both sides being odd proves nothing).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -4729,16 +4535,10 @@
         },
         {
           "id": "merewether2025-e2-q15b",
-          "type": "mc",
-          "stem": "Prove by contradiction that if \\(x\\) is a rational number \\((x\\in\\mathbb{Q})\\), then \\(x^{2}\\ne2\\). Which proof is correct and complete?",
+          "type": "review",
+          "stem": "Prove by contradiction that if \\(x\\) is a rational number \\((x\\in\\mathbb{Q})\\), then \\(x^{2}\\ne2\\).",
           "difficulty": "medium",
-          "options": [
-            "Assume \\(x\\in\\mathbb{Q}\\) and \\(x^{2}=2\\). Write \\(x=\\dfrac{p}{q}\\) with integers \\(p,q\\), \\(q\\ne0\\), in LOWEST terms (\\(p,q\\) have no common factor). Then \\(p^{2}=2q^{2}\\), so \\(p^{2}\\) is even, so \\(p\\) is even: \\(p=2m\\). Then \\(4m^{2}=2q^{2}\\), so \\(q^{2}=2m^{2}\\) is even, so \\(q\\) is even. Both \\(p\\) and \\(q\\) are even: contradiction with lowest terms. Hence \\(x^{2}\\ne2\\).",
-            "Assume \\(x^{2}=2\\). Then \\(x=\\sqrt2\\). Since \\(\\sqrt2=1.41421356\\ldots\\) never terminates or repeats, \\(x\\) is not rational. So \\(x^{2}\\ne2\\).",
-            "Assume \\(x=\\dfrac{p}{q}\\) with \\(p,q\\) odd and \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\), so \\(p^{2}\\) is even, but \\(p\\) is odd: contradiction.",
-            "Assume \\(x=\\dfrac{p}{q}\\) in lowest terms and \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\), so \\(p\\) is even. Therefore \\(x\\) is irrational, which contradicts the assumption."
-          ],
-          "answer": 0,
+          "answer": "Assume \\(x\\in\\mathbb{Q}\\) and \\(x^{2}=2\\). Write \\(x=\\dfrac{p}{q}\\) with integers \\(p,q\\), \\(q\\ne0\\), in LOWEST terms (\\(p,q\\) have no common factor). Then \\(p^{2}=2q^{2}\\), so \\(p^{2}\\) is even, so \\(p\\) is even: \\(p=2m\\). Then \\(4m^{2}=2q^{2}\\), so \\(q^{2}=2m^{2}\\) is even, so \\(q\\) is even. Both \\(p\\) and \\(q\\) are even: contradiction with lowest terms. Hence \\(x^{2}\\ne2\\).",
           "hint": "Assume the OPPOSITE: \\(x=\\dfrac{p}{q}\\) in LOWEST terms with \\(x^{2}=2\\). Then \\(p^{2}=2q^{2}\\). Show BOTH \\(p\\) and \\(q\\) are even (using ‘\\(n^{2}\\) even \\(\\Rightarrow n\\) even’): that contradicts ‘lowest terms’.",
           "steps": [
             {
@@ -4760,14 +4560,6 @@
             {
               "explain": "Now \\(p\\) and \\(q\\) are BOTH even, so they have the common factor \\(2\\): this contradicts ‘lowest terms’. So the assumption was false.",
               "work": "\\(\\therefore\\ x^{2}\\ne2\\ \\text{for every rational }x\\)"
-            },
-            {
-              "explain": "Why not the others: B assumes \\(\\sqrt2\\) is irrational — that is what we are proving (circular); C assumes \\(p,q\\) are both odd, which is not how a fraction is reduced; D never reaches a contradiction (and never shows \\(q\\) is even).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4787,16 +4579,10 @@
         },
         {
           "id": "moriah2023-e2-q12d",
-          "type": "mc",
-          "stem": "Let \\(p\\) and \\(q\\) both be positive integers. Prove that there does not exist values of \\(p\\) and \\(q\\) such that \\(4p^{2}-q^{2}=25\\). Which proof is correct and complete?",
+          "type": "review",
+          "stem": "Let \\(p\\) and \\(q\\) both be positive integers. Prove that there does not exist values of \\(p\\) and \\(q\\) such that \\(4p^{2}-q^{2}=25\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(4p^{2}-q^{2}=(2p+q)(2p-q)=25\\). Both factors are integers and \\(2p+q>2p-q\\) (as \\(q>0\\)) and \\(2p+q>0\\), so \\(2p-q>0\\) too. The only factor pairs of \\(25\\) are \\(1\\times25\\) and \\(5\\times5\\). Since \\(2p+q\\ne2p-q\\) we need \\(2p+q=25\\), \\(2p-q=1\\). Adding: \\(4p=26\\), \\(p=\\dfrac{13}{2}\\), not an integer. (The pair \\(5\\times5\\) gives \\(q=0\\), not positive.) Contradiction.",
-            "\\(4p^{2}-q^{2}=(2p+q)(2p-q)=25\\). Since \\(25=5\\times5\\), \\(2p+q=5\\) and \\(2p-q=5\\), so \\(q=0\\), which is not positive. Contradiction.",
-            "Test \\(p=1,2,3\\) and \\(q=1,2,3\\): \\(4p^{2}-q^{2}\\) is never \\(25\\). So there are no solutions.",
-            "\\(4p^{2}\\) is even and \\(25\\) is odd, so \\(q^{2}=4p^{2}-25\\) is odd. This is a contradiction, so there are no solutions."
-          ],
-          "answer": 0,
+          "answer": "\\(4p^{2}-q^{2}=(2p+q)(2p-q)=25\\). Both factors are integers and \\(2p+q>2p-q\\) (as \\(q>0\\)) and \\(2p+q>0\\), so \\(2p-q>0\\) too. The only factor pairs of \\(25\\) are \\(1\\times25\\) and \\(5\\times5\\). Since \\(2p+q\\ne2p-q\\) we need \\(2p+q=25\\), \\(2p-q=1\\). Adding: \\(4p=26\\), \\(p=\\dfrac{13}{2}\\), not an integer. (The pair \\(5\\times5\\) gives \\(q=0\\), not positive.) Contradiction.",
           "hint": "Factorise the difference of squares: \\(4p^{2}-q^{2}=(2p+q)(2p-q)\\). Because \\(p,q\\) are positive integers, the two factors are integers whose product is \\(25\\): list the factor pairs and test each.",
           "steps": [
             {
@@ -4814,14 +4600,6 @@
             {
               "explain": "Add the two equations: \\(4p=26\\), so \\(p=\\dfrac{13}{2}\\) — not an integer. (The pair \\(5\\times5\\) would need \\(q=0\\), but \\(q\\) is positive.) So no positive integers satisfy the equation.",
               "work": "\\(p=\\dfrac{13}{2}\\notin\\mathbb{Z}\\ \\Rightarrow\\ \\text{contradiction}\\)"
-            },
-            {
-              "explain": "Why not the others: B ignores the pair \\(1\\times25\\); C only tests a few values (not a proof); D finds no contradiction at all: \\(q^{2}\\) odd just means \\(q\\) is odd, which is perfectly possible.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4841,16 +4619,10 @@
         },
         {
           "id": "moriah2023-e2-q13c",
-          "type": "mc",
-          "stem": "Prove that \\(\\log_{2}n\\) is irrational when \\(n\\) is an odd integer greater than or equal to \\(3\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(\\log_{2}n\\) is irrational when \\(n\\) is an odd integer greater than or equal to \\(3\\).",
           "difficulty": "medium",
-          "options": [
-            "Suppose \\(\\log_2n=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers (positive since \\(n\\ge3\\) gives \\(\\log_2n>1\\)). Then \\(2^{\\frac ab}=n\\), so \\(2^{a}=n^{b}\\). The left side is even (\\(a\\ge1\\)). The right side is odd, since \\(n\\) is odd and every power of an odd number is odd. An even number cannot equal an odd number: contradiction. So \\(\\log_2n\\) is irrational.",
-            "Suppose \\(\\log_2n=\\dfrac{a}{b}\\). Then \\(2^{a}=n^{b}\\), so \\(a=b\\) and \\(n=2\\). But \\(n\\ge3\\), contradiction.",
-            "\\(\\log_2 3=1.58496\\ldots\\), which does not terminate or repeat, so it is irrational. The same holds for every odd \\(n\\ge3\\).",
-            "Suppose \\(\\log_2n\\) is rational. Then \\(n=2^{\\log_2n}\\) is a power of \\(2\\), so \\(n\\) is even. But \\(n\\) is odd, contradiction."
-          ],
-          "answer": 0,
+          "answer": "Suppose \\(\\log_2n=\\dfrac{a}{b}\\) with \\(a,b\\) positive integers (positive since \\(n\\ge3\\) gives \\(\\log_2n>1\\)). Then \\(2^{\\frac ab}=n\\), so \\(2^{a}=n^{b}\\). The left side is even (\\(a\\ge1\\)). The right side is odd, since \\(n\\) is odd and every power of an odd number is odd. An even number cannot equal an odd number: contradiction. So \\(\\log_2n\\) is irrational.",
           "hint": "Assume \\(\\log_{2}n=\\dfrac ab\\) (rational, positive integers \\(a,b\\)). Rewrite as \\(2^{a}=n^{b}\\) and compare PARITY (even/odd) of both sides.",
           "steps": [
             {
@@ -4871,14 +4643,6 @@
             },
             {
               "explain": "An even number cannot equal an odd number: CONTRADICTION. So \\(\\log_2n\\) is not rational, i.e. it is irrational.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B wrongly concludes \\(a=b\\) from \\(2^{a}=n^{b}\\); C is only a decimal for one value (a calculator shows digits, it does not prove irrationality); D is false (\\(2^{\\log_2 n}=n\\) says nothing like ‘\\(n\\) is a power of 2’ unless the exponent is an integer).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -5889,16 +5653,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q16a3",
-          "type": "mc",
-          "stem": "Prove that, for all integers \\(n\\ge0\\) and \\(x\\in\\left(0,\\dfrac{\\pi}{2}\\right)\\), \\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n+1}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that, for all integers \\(n\\ge0\\) and \\(x\\in\\left(0,\\dfrac{\\pi}{2}\\right)\\), \\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n+1}\\).",
           "difficulty": "hard",
-          "options": [
-            "From (ii): \\(\\sec^{2}x\\ge2\\tan x\\) and (by the same working with \\(\\cot x\\)) \\(\\operatorname{cosec}^{2}x\\ge2\\cot x\\). All terms are positive for \\(x\\in\\left(0,\\dfrac{\\pi}{2}\\right)\\), so raise to the power \\(n\\): \\(\\sec^{2n}x\\ge2^{n}\\tan^{n}x\\) and \\(\\operatorname{cosec}^{2n}x\\ge2^{n}\\cot^{n}x\\). Add: \\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n}\\left(\\tan^{n}x+\\cot^{n}x\\right)\\ge2^{n}\\cdot2\\sqrt{\\tan^{n}x\\cot^{n}x}=2^{n}\\cdot2=2^{n+1}\\).",
-            "Since \\(\\sec x\\ge1\\) and \\(\\operatorname{cosec}x\\ge1\\), we get \\(\\sec^{2n}x\\ge1\\) and \\(\\operatorname{cosec}^{2n}x\\ge1\\). Adding, \\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2\\), which is at least \\(2^{n+1}\\) for all \\(n\\).",
-            "By part (ii) with \\(n=1\\): \\(\\sec^{2}x+\\operatorname{cosec}^{2}x\\ge2\\tan x+2\\cot x\\ge4=2^{2}\\). So the statement is true for all \\(n\\).",
-            "Using AM-GM only: \\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2\\sqrt{\\sec^{2n}x\\operatorname{cosec}^{2n}x}\\). This is always at least \\(2^{n+1}\\)."
-          ],
-          "answer": 0,
+          "answer": "From (ii): \\(\\sec^{2}x\\ge2\\tan x\\) and (by the same working with \\(\\cot x\\)) \\(\\operatorname{cosec}^{2}x\\ge2\\cot x\\). All terms are positive for \\(x\\in\\left(0,\\dfrac{\\pi}{2}\\right)\\), so raise to the power \\(n\\): \\(\\sec^{2n}x\\ge2^{n}\\tan^{n}x\\) and \\(\\operatorname{cosec}^{2n}x\\ge2^{n}\\cot^{n}x\\). Add: \\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n}\\left(\\tan^{n}x+\\cot^{n}x\\right)\\ge2^{n}\\cdot2\\sqrt{\\tan^{n}x\\cot^{n}x}=2^{n}\\cdot2=2^{n+1}\\).",
           "hint": "Use part (ii) twice (once for \\(\\sec^{2}x\\) and once for \\(\\operatorname{cosec}^{2}x\\) with \\(\\cot x\\)), raise the inequalities to the power \\(n\\), add them, and use part (i) (AM-GM) on \\(\\tan^{n}x+\\cot^{n}x\\). Note \\(\\tan x\\cot x=1\\).",
           "steps": [
             {
@@ -5920,14 +5678,6 @@
             {
               "explain": "Combine.",
               "work": "\\(\\sec^{2n}x+\\operatorname{cosec}^{2n}x\\ge2^{n}\\times2=2^{n+1}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B proves only \\(\\ge2\\) (too weak for \\(n\\ge1\\)); C covers only \\(n=1\\); D does not give the power of 2.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6001,16 +5751,10 @@
         },
         {
           "id": "gosford2020-e2-q12b1",
-          "type": "mc",
-          "stem": "Prove that \\(\\dfrac{1}{10}-\\dfrac{1}{11}<\\dfrac{1}{100}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Prove that \\(\\dfrac{1}{10}-\\dfrac{1}{11}<\\dfrac{1}{100}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\dfrac{1}{10}-\\dfrac{1}{11}=\\dfrac{110}{1100}-\\dfrac{100}{1100}=\\dfrac{10}{1100}<\\dfrac{11}{1100}=\\dfrac{1}{100}\\)",
-            "\\(\\dfrac{1}{10}-\\dfrac{1}{11}=\\dfrac{1}{10-11}=-1<\\dfrac{1}{100}\\)",
-            "\\(\\dfrac{1}{10}-\\dfrac{1}{11}=\\dfrac{1}{110}\\) and \\(110<100\\), so \\(\\dfrac{1}{110}<\\dfrac{1}{100}\\)",
-            "\\(\\dfrac{1}{10}<\\dfrac{1}{100}\\) and \\(\\dfrac{1}{11}>0\\), so \\(\\dfrac{1}{10}-\\dfrac{1}{11}<\\dfrac{1}{100}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{1}{10}-\\dfrac{1}{11}=\\dfrac{110}{1100}-\\dfrac{100}{1100}=\\dfrac{10}{1100}<\\dfrac{11}{1100}=\\dfrac{1}{100}\\)",
           "hint": "To subtract fractions use a COMMON DENOMINATOR (here 1100, which is a multiple of 10, 11 and 100). Then compare the two numerators.",
           "steps": [
             {
@@ -6027,10 +5771,6 @@
             },
             {
               "explain": "Conclusion: \\(\\dfrac{1}{10}-\\dfrac{1}{11}<\\dfrac{1}{100}\\). Why not the others: B subtracts denominators (not allowed; \\(\\dfrac{1}{a}-\\dfrac{1}{b}\\ne\\dfrac{1}{a-b}\\)); C claims \\(110<100\\) (false); D is not valid reasoning (a difference of two numbers is not bounded this way).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -6051,16 +5791,10 @@
         },
         {
           "id": "gosford2020-e2-q12b2",
-          "type": "mc",
-          "stem": "Let \\(n>0\\). Prove that \\(\\dfrac{1}{n}-\\dfrac{1}{n+1}<\\dfrac{1}{n^{2}}\\). Which argument is correct?",
+          "type": "review",
+          "stem": "Let \\(n>0\\). Prove that \\(\\dfrac{1}{n}-\\dfrac{1}{n+1}<\\dfrac{1}{n^{2}}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\dfrac{1}{n}-\\dfrac{1}{n+1}=\\dfrac{(n+1)-n}{n(n+1)}=\\dfrac{1}{n^{2}+n}\\). Since \\(n>0\\), \\(n^{2}+n>n^{2}\\), so \\(\\dfrac{1}{n^{2}+n}<\\dfrac{1}{n^{2}}\\)",
-            "\\(\\dfrac{1}{n}-\\dfrac{1}{n+1}=\\dfrac{1}{n-(n+1)}=-1<\\dfrac{1}{n^{2}}\\)",
-            "\\(\\dfrac{1}{n}-\\dfrac{1}{n+1}=\\dfrac{1}{n^{2}+n}\\). Since \\(n^{2}+n<n^{2}\\), \\(\\dfrac{1}{n^{2}+n}<\\dfrac{1}{n^{2}}\\)",
-            "\\(\\dfrac{1}{n}-\\dfrac{1}{n+1}=\\dfrac{1}{n^{2}+n}\\). Since \\(n^{2}+n>n^{2}\\), \\(\\dfrac{1}{n^{2}+n}>\\dfrac{1}{n^{2}}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{1}{n}-\\dfrac{1}{n+1}=\\dfrac{(n+1)-n}{n(n+1)}=\\dfrac{1}{n^{2}+n}\\). Since \\(n>0\\), \\(n^{2}+n>n^{2}\\), so \\(\\dfrac{1}{n^{2}+n}<\\dfrac{1}{n^{2}}\\)",
           "hint": "Combine the left side into ONE fraction. Then compare \\(\\dfrac{1}{n^{2}+n}\\) with \\(\\dfrac{1}{n^{2}}\\): a BIGGER denominator gives a SMALLER fraction (for positive numbers).",
           "steps": [
             {
@@ -6074,14 +5808,6 @@
             {
               "explain": "For positive numbers, a bigger denominator makes a smaller fraction: if \\(n^{2}+n>n^{2}\\) then \\(\\dfrac{1}{n^{2}+n}<\\dfrac{1}{n^{2}}\\).",
               "work": "\\(\\dfrac{1}{n}-\\dfrac{1}{n+1}=\\dfrac{1}{n^{2}+n}<\\dfrac{1}{n^{2}}\\)"
-            },
-            {
-              "explain": "Why not the others: B subtracts denominators (invalid); C claims \\(n^{2}+n<n^{2}\\) (false for \\(n>0\\)); D reverses the inequality sign (the bigger denominator makes the SMALLER fraction).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6101,16 +5827,10 @@
         },
         {
           "id": "gosford2020-e2-q15a1",
-          "type": "mc",
-          "stem": "Show that \\((a^{2}-b^{2})(c^{2}-d^{2})\\le(ac-bd)^{2}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that \\((a^{2}-b^{2})(c^{2}-d^{2})\\le(ac-bd)^{2}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\((ac-bd)^{2}-(a^{2}-b^{2})(c^{2}-d^{2})=a^{2}c^{2}-2abcd+b^{2}d^{2}-a^{2}c^{2}+a^{2}d^{2}+b^{2}c^{2}-b^{2}d^{2}=a^{2}d^{2}-2abcd+b^{2}c^{2}=(ad-bc)^{2}\\ge0\\)",
-            "\\((ac-bd)^{2}-(a^{2}-b^{2})(c^{2}-d^{2})=a^{2}c^{2}+b^{2}d^{2}-a^{2}c^{2}+a^{2}d^{2}+b^{2}c^{2}-b^{2}d^{2}=a^{2}d^{2}+b^{2}c^{2}\\ge0\\) (forgetting the middle term)",
-            "Let \\(a=2,\\ b=1,\\ c=3,\\ d=1\\): \\(3\\times8=24\\) and \\((6-1)^{2}=25\\), and \\(24\\le25\\). So it is true.",
-            "Squares are non-negative, so \\((a^{2}-b^{2})(c^{2}-d^{2})\\le(ac-bd)^{2}\\) is always true."
-          ],
-          "answer": 0,
+          "answer": "\\((ac-bd)^{2}-(a^{2}-b^{2})(c^{2}-d^{2})=a^{2}c^{2}-2abcd+b^{2}d^{2}-a^{2}c^{2}+a^{2}d^{2}+b^{2}c^{2}-b^{2}d^{2}=a^{2}d^{2}-2abcd+b^{2}c^{2}=(ad-bc)^{2}\\ge0\\)",
           "hint": "Move everything to one side: show \\((ac-bd)^{2}-(a^{2}-b^{2})(c^{2}-d^{2})\\ge0\\). Expand both products carefully (watch the middle term \\(-2abcd\\)) and look for a perfect square.",
           "steps": [
             {
@@ -6135,10 +5855,6 @@
             },
             {
               "explain": "A square is never negative, so \\((ac-bd)^{2}-(a^{2}-b^{2})(c^{2}-d^{2})\\ge0\\), i.e. \\((a^{2}-b^{2})(c^{2}-d^{2})\\le(ac-bd)^{2}\\). Why not the others: B forgets the middle term \\(-2abcd\\); C tests one example only (not a proof); D asserts the result without any algebra.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -6471,16 +6187,10 @@
         },
         {
           "id": "hunters2020-e2-q12ai",
-          "type": "mc",
-          "stem": "Prove that \\(a^{2}+b^{2}\\ge2ab\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(a^{2}+b^{2}\\ge2ab\\).",
           "difficulty": "easy",
-          "options": [
-            "\\((a-b)^{2}\\ge0\\Rightarrow a^{2}-2ab+b^{2}\\ge0\\Rightarrow a^{2}+b^{2}\\ge2ab\\)",
-            "\\((a+b)^{2}\\ge0\\Rightarrow a^{2}+2ab+b^{2}\\ge0\\Rightarrow a^{2}+b^{2}\\ge-2ab\\)",
-            "\\(a^{2}\\ge a\\) and \\(b^{2}\\ge b\\), so \\(a^{2}+b^{2}\\ge a+b\\)",
-            "Try \\(a=1,\\ b=1\\): \\(2\\ge2\\), so it is true"
-          ],
-          "answer": 0,
+          "answer": "\\((a-b)^{2}\\ge0\\Rightarrow a^{2}-2ab+b^{2}\\ge0\\Rightarrow a^{2}+b^{2}\\ge2ab\\)",
           "hint": "Start from something that is ALWAYS true: a SQUARE of a real number is never negative. Choose the square \\((a-b)^{2}\\) so that expanding gives \\(-2ab\\); then move \\(-2ab\\) to the other side.",
           "steps": [
             {
@@ -6494,14 +6204,6 @@
             {
               "explain": "Add \\(2ab\\) to both sides.",
               "work": "\\(a^{2}+b^{2}\\ge2ab\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\((a+b)^{2}\\) (this gives \\(-2ab\\)); C is not related; D is a single example (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6621,16 +6323,10 @@
         },
         {
           "id": "hunters2020-e2-q14ci",
-          "type": "mc",
-          "stem": "Show that for \\(k>0\\), \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac{1}{k+1}<0\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that for \\(k>0\\), \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac{1}{k+1}<0\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\dfrac1{(k+1)^{2}}-\\left(\\dfrac{1}{k}-\\dfrac1{k+1}\\right)=\\dfrac1{(k+1)^{2}}-\\dfrac{1}{k(k+1)}\\). Since \\(k(k+1)<(k+1)^{2}\\), \\(\\dfrac{1}{k(k+1)}>\\dfrac1{(k+1)^{2}}\\), so the expression is negative",
-            "\\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k}\\), so the expression is positive",
-            "\\(\\dfrac{1}{k}-\\dfrac1{k+1}=\\dfrac{1}{k+1}\\), so it is \\(\\dfrac{1}{(k+1)^{2}}-\\dfrac1{k+1}\\)",
-            "Substitute \\(k=1\\): \\(\\dfrac{1}{4}-1+\\dfrac{1}{2}=-\\dfrac{1}{4}<0\\), so it is true for all \\(k\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac1{(k+1)^{2}}-\\left(\\dfrac{1}{k}-\\dfrac1{k+1}\\right)=\\dfrac1{(k+1)^{2}}-\\dfrac{1}{k(k+1)}\\). Since \\(k(k+1)<(k+1)^{2}\\), \\(\\dfrac{1}{k(k+1)}>\\dfrac1{(k+1)^{2}}\\), so the expression is negative",
           "hint": "Combine \\(-\\dfrac{1}{k}+\\dfrac1{k+1}\\) into ONE fraction: \\(-\\left(\\dfrac{1}{k}-\\dfrac{1}{k+1}\\right)=-\\dfrac{(k+1)-k}{k(k+1)}=-\\dfrac1{k(k+1)}\\). Then compare denominators.",
           "steps": [
             {
@@ -6644,14 +6340,6 @@
             {
               "explain": "So we subtract a bigger number from a smaller one: the result is NEGATIVE. ∎",
               "work": "\\(\\dfrac1{(k+1)^{2}}-\\dfrac1{k(k+1)}<0\\)"
-            },
-            {
-              "explain": "Why not the others: B has the wrong conclusion; C mis-simplifies \\(\\dfrac{1}{k}-\\dfrac1{k+1}\\); D is one example (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -6945,16 +6633,10 @@
         },
         {
           "id": "kinross2022-e2-q16ai",
-          "type": "mc",
-          "stem": "Show that, for all positive values of \\(x\\) and \\(y\\), \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Show that, for all positive values of \\(x\\) and \\(y\\), \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
           "difficulty": "medium",
-          "options": [
-            "Since \\(x,y>0\\), \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\). Expanding: \\(x-2\\sqrt{xy}+y\\ge0\\), so \\(x+y\\ge2\\sqrt{xy}\\). Dividing by 2: \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
-            "Since \\((x-y)^{2}\\ge0\\), \\(x^{2}+y^{2}\\ge2xy\\). Dividing by 2: \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
-            "Take \\(x=y=1\\): \\(\\dfrac{1+1}{2}=1=\\sqrt{1\\cdot1}\\). Hence true for all positive \\(x,y\\).",
-            "Since \\(\\left(\\sqrt x+\\sqrt y\\right)^{2}\\ge0\\): \\(x+2\\sqrt{xy}+y\\ge0\\), so \\(\\dfrac{x+y}{2}\\ge-\\sqrt{xy}\\)."
-          ],
-          "answer": 0,
+          "answer": "Since \\(x,y>0\\), \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\). Expanding: \\(x-2\\sqrt{xy}+y\\ge0\\), so \\(x+y\\ge2\\sqrt{xy}\\). Dividing by 2: \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
           "hint": "Start from a TRUE fact: the square of a real number is never negative. Use \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\) (it needs \\(x,y\\ge0\\)), expand, and rearrange.",
           "steps": [
             {
@@ -6968,14 +6650,6 @@
             {
               "explain": "Divide by 2.",
               "work": "\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\)"
-            },
-            {
-              "explain": "Why not the others: B proves a different inequality (\\(x^{2}+y^{2}\\ge2xy\\)); C tests one example only; D uses a plus sign (that gives a weaker statement with \\(-\\sqrt{xy}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7095,16 +6769,10 @@
         },
         {
           "id": "killara2020-e2-q14ai",
-          "type": "mc",
-          "stem": "Show that \\(a^{2}+b^{2}>2ab\\), where \\(a\\) and \\(b\\) are distinct positive real numbers. Which proof is correct?",
+          "type": "review",
+          "stem": "Show that \\(a^{2}+b^{2}>2ab\\), where \\(a\\) and \\(b\\) are distinct positive real numbers.",
           "difficulty": "medium",
-          "options": [
-            "Since \\(a\\ne b\\), \\(a-b\\ne0\\), so \\((a-b)^{2}>0\\). Expanding: \\(a^{2}-2ab+b^{2}>0\\), so \\(a^{2}+b^{2}>2ab\\).",
-            "Since \\((a+b)^{2}>0\\): \\(a^{2}+2ab+b^{2}>0\\), so \\(a^{2}+b^{2}>-2ab\\).",
-            "Since \\((a-b)^{2}\\ge0\\), \\(a^{2}+b^{2}\\ge2ab\\). The inequality is therefore strict.",
-            "Take \\(a=1\\), \\(b=2\\): \\(1+4=5>4=2ab\\). Hence \\(a^{2}+b^{2}>2ab\\) for all distinct positive \\(a,b\\)."
-          ],
-          "answer": 0,
+          "answer": "Since \\(a\\ne b\\), \\(a-b\\ne0\\), so \\((a-b)^{2}>0\\). Expanding: \\(a^{2}-2ab+b^{2}>0\\), so \\(a^{2}+b^{2}>2ab\\).",
           "hint": "The square of a NON-ZERO real number is strictly positive. \\(a\\) and \\(b\\) are DISTINCT, so \\(a-b\\ne0\\). Use \\((a-b)^{2}>0\\) and expand.",
           "steps": [
             {
@@ -7118,14 +6786,6 @@
             {
               "explain": "Add \\(2ab\\) to both sides.",
               "work": "\\(a^{2}+b^{2}>2ab\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(a+b\\) (that gives the weaker \\(a^{2}+b^{2}>-2ab\\)); C gives only \\(\\ge\\) and then asserts strictness without a reason (the reason is \\(a\\ne b\\)); D checks one example (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7245,16 +6905,10 @@
         },
         {
           "id": "knox2021-e2-q15ci",
-          "type": "mc",
-          "stem": "It is given that \\(\\dfrac{1}{k(k+1)}=\\dfrac{1}{k}-\\dfrac{1}{k+1}\\) for \\(k\\in\\mathbb N\\). Prove that \\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k(k+1)}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "It is given that \\(\\dfrac{1}{k(k+1)}=\\dfrac{1}{k}-\\dfrac{1}{k+1}\\) for \\(k\\in\\mathbb N\\). Prove that \\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k(k+1)}\\).",
           "difficulty": "medium",
-          "options": [
-            "For \\(k\\ge1\\): \\((k+1)^{2}=(k+1)(k+1)>k(k+1)>0\\) (since \\(k+1>k>0\\)). Taking RECIPROCALS of positive numbers reverses the inequality: \\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k(k+1)}\\).",
-            "\\((k+1)^{2}<k(k+1)\\), so taking reciprocals, \\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k(k+1)}\\).",
-            "\\(\\dfrac{1}{k+1}<\\dfrac{1}{k}\\), so squaring both sides gives \\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k^{2}}\\), which is what we want.",
-            "\\((k+1)^{2}>k(k+1)\\), so taking reciprocals keeps the direction: \\(\\dfrac{1}{(k+1)^{2}}>\\dfrac{1}{k(k+1)}\\)."
-          ],
-          "answer": 0,
+          "answer": "For \\(k\\ge1\\): \\((k+1)^{2}=(k+1)(k+1)>k(k+1)>0\\) (since \\(k+1>k>0\\)). Taking RECIPROCALS of positive numbers reverses the inequality: \\(\\dfrac{1}{(k+1)^{2}}<\\dfrac{1}{k(k+1)}\\).",
           "hint": "Compare the DENOMINATORS: \\((k+1)^{2}=(k+1)\\cdot(k+1)\\) versus \\(k(k+1)=k\\cdot(k+1)\\). They share the factor \\(k+1\\): compare \\(k+1\\) with \\(k\\). A BIGGER positive denominator gives a SMALLER fraction.",
           "steps": [
             {
@@ -7267,14 +6921,6 @@
             },
             {
               "explain": "Test \\(k=2\\): \\(\\dfrac{1}{9}\\approx0.111<\\dfrac{1}{6}\\approx0.167\\) ✓.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B has the false inequality \\((k+1)^{2}<k(k+1)\\); C proves a different inequality (\\(k^{2}\\) in the denominator); D forgets to reverse.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7349,16 +6995,10 @@
         },
         {
           "id": "knox2021-e2-q16b",
-          "type": "mc",
-          "stem": "The lengths of the sides of a right triangle are \\(a\\), \\(b\\) and \\(c\\), where \\(c\\) is the length of the hypotenuse. Prove the Pythagorean Inequality Theorem: \\(a^{3}+b^{3}<c^{3}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "The lengths of the sides of a right triangle are \\(a\\), \\(b\\) and \\(c\\), where \\(c\\) is the length of the hypotenuse. Prove the Pythagorean Inequality Theorem: \\(a^{3}+b^{3}<c^{3}\\).",
           "difficulty": "medium",
-          "options": [
-            "By Pythagoras, \\(a^{2}+b^{2}=c^{2}\\). The hypotenuse is the longest side, so \\(a<c\\) and \\(b<c\\). Then \\(a^{3}+b^{3}=a\\cdot a^{2}+b\\cdot b^{2}<c\\cdot a^{2}+c\\cdot b^{2}=c\\left(a^{2}+b^{2}\\right)=c\\cdot c^{2}=c^{3}\\).",
-            "By Pythagoras, \\(a^{2}+b^{2}=c^{2}\\). Cubing both sides gives \\(a^{6}+b^{6}=c^{6}\\), and \\(a^{3}+b^{3}<c^{3}\\) follows.",
-            "By Pythagoras, \\(a^{3}+b^{3}=c^{3}\\) (the same rule holds for cubes).",
-            "Since \\(a<c\\) and \\(b<c\\), \\(a^{3}<c^{3}\\) and \\(b^{3}<c^{3}\\), so \\(a^{3}+b^{3}<2c^{3}\\)."
-          ],
-          "answer": 0,
+          "answer": "By Pythagoras, \\(a^{2}+b^{2}=c^{2}\\). The hypotenuse is the longest side, so \\(a<c\\) and \\(b<c\\). Then \\(a^{3}+b^{3}=a\\cdot a^{2}+b\\cdot b^{2}<c\\cdot a^{2}+c\\cdot b^{2}=c\\left(a^{2}+b^{2}\\right)=c\\cdot c^{2}=c^{3}\\).",
           "hint": "Start from Pythagoras \\(a^{2}+b^{2}=c^{2}\\). Write \\(a^{3}=a\\cdot a^{2}\\) and \\(b^{3}=b\\cdot b^{2}\\), and replace the FACTORS \\(a\\) and \\(b\\) by the bigger \\(c\\) (the hypotenuse is the longest side). Then factor and use Pythagoras again.",
           "steps": [
             {
@@ -7375,14 +7015,6 @@
             },
             {
               "explain": "So \\(a^{3}+b^{3}<c^{3}\\).",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: B cubes incorrectly (\\(\\left(a^{2}+b^{2}\\right)^{3}\\ne a^{6}+b^{6}\\)); C claims equality (false: e.g. \\(3^{3}+4^{3}=91<125=5^{3}\\)); D proves only the weaker \\(a^{3}+b^{3}<2c^{3}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7403,16 +7035,10 @@
         },
         {
           "id": "manly2020-e2-q14bi",
-          "type": "mc",
-          "stem": "Prove that \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\) where \\(x,y>0\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\) where \\(x,y>0\\).",
           "difficulty": "medium",
-          "options": [
-            "Since \\(x,y>0\\), \\(\\dfrac{x}{y}+\\dfrac{y}{x}-2=\\dfrac{x^{2}+y^{2}-2xy}{xy}=\\dfrac{(x-y)^{2}}{xy}\\ge0\\) (a square over a positive number). Hence \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
-            "\\(\\dfrac{x}{y}+\\dfrac{y}{x}=\\dfrac{x+y}{xy}\\ge2\\) because \\(x+y\\ge2\\).",
-            "\\(\\dfrac{x}{y}+\\dfrac{y}{x}-2=\\dfrac{(x+y)^{2}}{xy}\\ge0\\), so the result follows.",
-            "Take \\(x=y=1\\): \\(1+1=2\\ge2\\). Hence true for all \\(x,y>0\\)."
-          ],
-          "answer": 0,
+          "answer": "Since \\(x,y>0\\), \\(\\dfrac{x}{y}+\\dfrac{y}{x}-2=\\dfrac{x^{2}+y^{2}-2xy}{xy}=\\dfrac{(x-y)^{2}}{xy}\\ge0\\) (a square over a positive number). Hence \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
           "hint": "Move 2 to the left side, combine over the common denominator \\(xy\\), and recognise a PERFECT SQUARE: \\(x^{2}-2xy+y^{2}=(x-y)^{2}\\ge0\\). The denominator \\(xy>0\\) (both positive).",
           "steps": [
             {
@@ -7426,14 +7052,6 @@
             {
               "explain": "\\((x-y)^{2}\\ge0\\) and \\(xy>0\\), so the fraction is \\(\\ge0\\). Hence \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
               "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\)"
-            },
-            {
-              "explain": "Why not the others: B has the wrong combination (\\(\\dfrac{x^{2}+y^{2}}{xy}\\), not \\(\\dfrac{x+y}{xy}\\)); C uses \\((x+y)^{2}\\) (it is \\((x-y)^{2}\\)); D is one example (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7553,16 +7171,10 @@
         },
         {
           "id": "merewether2025-e2-q14ai",
-          "type": "mc",
-          "stem": "Let \\(x\\) and \\(y\\) be real numbers such that \\(x\\ge0\\) and \\(y\\ge0\\). Prove that \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Let \\(x\\) and \\(y\\) be real numbers such that \\(x\\ge0\\) and \\(y\\ge0\\). Prove that \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
           "difficulty": "easy",
-          "options": [
-            "Since \\(x,y\\ge0\\), \\(\\sqrt x\\) and \\(\\sqrt y\\) are real and \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\). Expanding: \\(x-2\\sqrt{xy}+y\\ge0\\), so \\(x+y\\ge2\\sqrt{xy}\\), i.e. \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
-            "\\((x-y)^{2}\\ge0\\Rightarrow x^{2}+y^{2}\\ge2xy\\). Dividing by \\(2\\) and taking square roots gives \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
-            "\\(\\left(\\sqrt x+\\sqrt y\\right)^{2}\\ge0\\Rightarrow x+2\\sqrt{xy}+y\\ge0\\), so \\(\\dfrac{x+y}{2}\\ge-\\sqrt{xy}\\), which proves the result.",
-            "Test \\(x=4,\\ y=9\\): \\(\\dfrac{4+9}{2}=6.5\\ge\\sqrt{36}=6\\). It holds, so it is true for all \\(x,y\\ge0\\)."
-          ],
-          "answer": 0,
+          "answer": "Since \\(x,y\\ge0\\), \\(\\sqrt x\\) and \\(\\sqrt y\\) are real and \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\ge0\\). Expanding: \\(x-2\\sqrt{xy}+y\\ge0\\), so \\(x+y\\ge2\\sqrt{xy}\\), i.e. \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\).",
           "hint": "Start from something that is ALWAYS true — a perfect square is \\(\\ge0\\) — and rearrange. Here the right square to use is \\(\\left(\\sqrt x-\\sqrt y\\right)^{2}\\) (needs \\(x,y\\ge0\\) so the square roots exist).",
           "steps": [
             {
@@ -7579,10 +7191,6 @@
             },
             {
               "explain": "Equality holds exactly when \\(\\sqrt x=\\sqrt y\\), i.e. \\(x=y\\). Why not the others: B proves a different inequality (\\(x^{2}+y^{2}\\ge2xy\\)) and the ‘square root’ step does not follow; C uses a plus sign so the conclusion is the weaker (trivial) \\(\\ge-\\sqrt{xy}\\); D is only one example, not a proof.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7603,16 +7211,10 @@
         },
         {
           "id": "merewether2025-e2-q14aii",
-          "type": "mc",
-          "stem": "Suppose that \\(a\\), \\(b\\), \\(c\\) are real numbers. Prove that \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Suppose that \\(a\\), \\(b\\), \\(c\\) are real numbers. Prove that \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\left(a^{2}-b^{2}\\right)^{2}+\\left(a^{2}-c^{2}\\right)^{2}+\\left(b^{2}-c^{2}\\right)^{2}\\ge0\\) (sum of squares). Expanding: \\(2a^{4}+2b^{4}+2c^{4}-2a^{2}b^{2}-2a^{2}c^{2}-2b^{2}c^{2}\\ge0\\). Divide by \\(2\\) and rearrange.",
-            "\\(\\left(a^{2}+b^{2}+c^{2}\\right)^{2}\\ge0\\). Expanding gives \\(a^{4}+b^{4}+c^{4}+2\\left(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\right)\\ge0\\), and the result follows.",
-            "Test \\(a=b=c=1\\): \\(3\\ge3\\). It holds, so it is true for all real \\(a,b,c\\).",
-            "\\((a-b)^{2}+(b-c)^{2}+(a-c)^{2}\\ge0\\) gives \\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\). Squaring both sides gives \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\left(a^{2}-b^{2}\\right)^{2}+\\left(a^{2}-c^{2}\\right)^{2}+\\left(b^{2}-c^{2}\\right)^{2}\\ge0\\) (sum of squares). Expanding: \\(2a^{4}+2b^{4}+2c^{4}-2a^{2}b^{2}-2a^{2}c^{2}-2b^{2}c^{2}\\ge0\\). Divide by \\(2\\) and rearrange.",
           "hint": "Look for squares of DIFFERENCES that, when added, produce all the terms. Use \\(p=a^{2},\\ q=b^{2},\\ r=c^{2}\\): show \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) by summing \\((p-q)^{2},(p-r)^{2},(q-r)^{2}\\).",
           "steps": [
             {
@@ -7626,14 +7228,6 @@
             {
               "explain": "Divide by \\(2\\) and move the cross terms to the right.",
               "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)"
-            },
-            {
-              "explain": "Why not the others: B expands a square but the result (\\(\\ge0\\)) is true trivially and does not give the inequality; C is one example; D squares an inequality (you cannot square both sides of \\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\) and get these terms — \\((ab+bc+ca)^{2}\\ne a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7653,16 +7247,10 @@
         },
         {
           "id": "merewether2025-e2-q14aiii",
-          "type": "mc",
-          "stem": "Suppose that \\(a,b,c\\) are real numbers. Show that \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\). Which working is correct?",
+          "type": "review",
+          "stem": "Suppose that \\(a,b,c\\) are real numbers. Show that \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\).",
           "difficulty": "medium",
-          "options": [
-            "Apply the result of part (ii) in the form \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) with \\(p=ab,\\ q=ac,\\ r=bc\\). Then \\(p^{2}+q^{2}+r^{2}=a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\) and \\(pq+pr+qr=a^{2}bc+ab^{2}c+abc^{2}\\).",
-            "Apply part (ii) with \\(a,b,c\\) replaced by \\(a^{2},b^{2},c^{2}\\). This gives \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\), which is the required statement.",
-            "Apply part (ii) with \\(p=a,\\ q=b,\\ r=c\\) to get \\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\) and multiply by \\(abc\\).",
-            "Take \\(p=a^{2},\\ q=b^{2},\\ r=c^{2}\\): then \\(pq+pr+qr=a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\), which is the right-hand side."
-          ],
-          "answer": 0,
+          "answer": "Apply the result of part (ii) in the form \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) with \\(p=ab,\\ q=ac,\\ r=bc\\). Then \\(p^{2}+q^{2}+r^{2}=a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\) and \\(pq+pr+qr=a^{2}bc+ab^{2}c+abc^{2}\\).",
           "hint": "The inequality has the shape \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\) (squares on the left, products on the right). Find \\(p,q,r\\) so that \\(p^{2},q^{2},r^{2}\\) are the three terms on the LEFT.",
           "steps": [
             {
@@ -7680,14 +7268,6 @@
             {
               "explain": "Substitute into \\(p^{2}+q^{2}+r^{2}\\ge pq+pr+qr\\).",
               "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
-            },
-            {
-              "explain": "Why not the others: B just restates part (ii) (it has \\(a^{4}\\), not the product terms); C multiplies a wrong inequality by \\(abc\\) (the sign of \\(abc\\) is unknown); D substitutes into the wrong side.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -8842,16 +8422,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q15b1",
-          "type": "mc",
-          "stem": "Prove by mathematical induction, for \\(z\\ne1\\), that \\(1+2z+3z^{2}+\\cdots+nz^{n-1}=\\dfrac{1-(n+1)z^{n}+nz^{n+1}}{(1-z)^{2}}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove by mathematical induction, for \\(z\\ne1\\), that \\(1+2z+3z^{2}+\\cdots+nz^{n-1}=\\dfrac{1-(n+1)z^{n}+nz^{n+1}}{(1-z)^{2}}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(n=1\\): RHS \\(=\\dfrac{1-2z+z^{2}}{(1-z)^{2}}=\\dfrac{(1-z)^{2}}{(1-z)^{2}}=1=\\) LHS ✓. Assume true for \\(n=k\\). For \\(n=k+1\\): LHS \\(=\\dfrac{1-(k+1)z^{k}+kz^{k+1}}{(1-z)^{2}}+(k+1)z^{k}=\\dfrac{1-(k+1)z^{k}+kz^{k+1}+(k+1)z^{k}(1-2z+z^{2})}{(1-z)^{2}}=\\dfrac{1-(k+2)z^{k+1}+(k+1)z^{k+2}}{(1-z)^{2}}\\), which is the RHS for \\(n=k+1\\). So true for all \\(n\\ge1\\) by induction.",
-            "\\(n=0\\): LHS \\(=0\\) and RHS \\(=\\dfrac{1-z^{0}+0}{(1-z)^{2}}=0\\) ✓. The inductive step as in the other proof. True for all \\(n\\ge0\\).",
-            "\\(n=1\\) ✓. Assume true for \\(n=k\\). For \\(n=k+1\\): LHS \\(=\\dfrac{1-(k+1)z^{k}+kz^{k+1}}{(1-z)^{2}}+(k+1)z^{k}=\\dfrac{1-(k+1)z^{k}+kz^{k+1}+(k+1)z^{k}(1-z)^{2}}{(1-z)^{2}}\\). This is the required result.",
-            "\\(n=1\\) ✓. Assume true for \\(n=k+1\\): \\(1+2z+\\cdots+(k+1)z^{k}=\\dfrac{1-(k+2)z^{k+1}+(k+1)z^{k+2}}{(1-z)^{2}}\\). Remove the last term to get the case \\(n=k\\). So true for all \\(n\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(n=1\\): RHS \\(=\\dfrac{1-2z+z^{2}}{(1-z)^{2}}=\\dfrac{(1-z)^{2}}{(1-z)^{2}}=1=\\) LHS ✓. Assume true for \\(n=k\\). For \\(n=k+1\\): LHS \\(=\\dfrac{1-(k+1)z^{k}+kz^{k+1}}{(1-z)^{2}}+(k+1)z^{k}=\\dfrac{1-(k+1)z^{k}+kz^{k+1}+(k+1)z^{k}(1-2z+z^{2})}{(1-z)^{2}}=\\dfrac{1-(k+2)z^{k+1}+(k+1)z^{k+2}}{(1-z)^{2}}\\), which is the RHS for \\(n=k+1\\). So true for all \\(n\\ge1\\) by induction.",
           "hint": "Base case \\(n=1\\) (the sum starts at 1 term). Assume for \\(n=k\\); for \\(n=k+1\\) ADD the next term \\((k+1)z^{k}\\) to the left side, put everything over \\((1-z)^{2}\\), expand \\((1-z)^{2}=1-2z+z^{2}\\), and simplify to the required form.",
           "steps": [
             {
@@ -8880,10 +8454,6 @@
             },
             {
               "explain": "Conclusion: true for \\(n=1\\) and \\(k\\Rightarrow k+1\\), so true for all integers \\(n\\ge1\\) by mathematical induction. Why not the others: B uses the wrong base case; C stops before simplifying; D assumes the \\(k+1\\) case.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9376,16 +8946,10 @@
         },
         {
           "id": "hurlstone2020-e2-q16b",
-          "type": "mc",
-          "stem": "Prove that \\(33^{n}-16^{n}-28^{n}+11^{n}\\) is divisible by 85 for all positive integers \\(n\\ge2\\). Which argument proves it?",
+          "type": "review",
+          "stem": "Prove that \\(33^{n}-16^{n}-28^{n}+11^{n}\\) is divisible by 85 for all positive integers \\(n\\ge2\\).",
           "difficulty": "hard",
-          "options": [
-            "Use \\(a^{n}-b^{n}=(a-b)\\left(a^{n-1}+\\cdots+b^{n-1}\\right)\\). Pair \\(\\left(33^{n}-16^{n}\\right)-\\left(28^{n}-11^{n}\\right)\\): each bracket has a factor \\(33-16=17=28-11\\), so the whole expression is divisible by 17. Pair \\(\\left(33^{n}-28^{n}\\right)-\\left(16^{n}-11^{n}\\right)\\): each has a factor \\(33-28=5=16-11\\), so divisible by 5. Since \\(85=5\\times17\\) with 5 and 17 coprime, it is divisible by 85.",
-            "Use \\(a^{n}-b^{n}=(a-b)\\left(a^{n-1}+\\cdots+b^{n-1}\\right)\\). Pair \\(\\left(33^{n}-16^{n}\\right)-\\left(28^{n}-11^{n}\\right)\\): divisible by 17. Pair \\(\\left(33^{n}-28^{n}\\right)-\\left(16^{n}-11^{n}\\right)\\): divisible by 5. Since \\(5+17=22\\), the expression is divisible by 22.",
-            "Test \\(n=2\\): \\(33^{2}-16^{2}-28^{2}+11^{2}=170=85\\times2\\). Since it works for \\(n=2\\), it is divisible by 85 for all \\(n\\ge2\\).",
-            "Use \\(a^{n}-b^{n}=(a-b)\\left(a^{n-1}+\\cdots+b^{n-1}\\right)\\). Pair \\(\\left(33^{n}-16^{n}\\right)-\\left(28^{n}-11^{n}\\right)\\): divisible by 17 and also by 5, so it is divisible by \\(17+5=85\\)."
-          ],
-          "answer": 0,
+          "answer": "Use \\(a^{n}-b^{n}=(a-b)\\left(a^{n-1}+\\cdots+b^{n-1}\\right)\\). Pair \\(\\left(33^{n}-16^{n}\\right)-\\left(28^{n}-11^{n}\\right)\\): each bracket has a factor \\(33-16=17=28-11\\), so the whole expression is divisible by 17. Pair \\(\\left(33^{n}-28^{n}\\right)-\\left(16^{n}-11^{n}\\right)\\): each has a factor \\(33-28=5=16-11\\), so divisible by 5. Since \\(85=5\\times17\\) with 5 and 17 coprime, it is divisible by 85.",
           "hint": "\\(85=5\\times17\\) and 5, 17 are coprime. Show the expression is divisible by 17 and by 5 SEPARATELY using \\(a^{n}-b^{n}\\) which always has the factor \\((a-b)\\). Choose the pairing so the differences are 17 (for 17) and 5 (for 5).",
           "steps": [
             {
@@ -9411,14 +8975,6 @@
             {
               "explain": "Check: \\(n=2\\): \\(1089-256-784+121=170=85\\times2\\) ✓.",
               "work": ""
-            },
-            {
-              "explain": "Why not the others: C only tests one value, which is not a proof; B adds the divisors (divisible by 17 and 5 means divisible by their PRODUCT, not the sum); D claims divisible by \\(17+5\\), not by \\(17\\times5\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9438,16 +8994,10 @@
         },
         {
           "id": "jamesruse2020-e2-q16i",
-          "type": "mc",
-          "stem": "A sequence of polynomials \\(T_{k}(x)\\) is defined by the recurrence formula \\(T_{0}(x)=1\\), \\(T_{1}(x)=2x\\), \\(T_{2}(x)=8x^{2}-1\\) and \\(T_{k}(x)=4xT_{k-1}(x)-T_{k-2}(x)\\) for \\(k\\ge2\\) and \\(x>1\\). Show that \\(T_{3}(x)\\) and \\(T_{4}(x)\\) are \\(T_{3}(x)=32x^{3}-6x\\) and \\(T_{4}(x)=128x^{4}-32x^{2}+1\\). Which working is correct?",
+          "type": "review",
+          "stem": "A sequence of polynomials \\(T_{k}(x)\\) is defined by the recurrence formula \\(T_{0}(x)=1\\), \\(T_{1}(x)=2x\\), \\(T_{2}(x)=8x^{2}-1\\) and \\(T_{k}(x)=4xT_{k-1}(x)-T_{k-2}(x)\\) for \\(k\\ge2\\) and \\(x>1\\). Show that \\(T_{3}(x)\\) and \\(T_{4}(x)\\) are \\(T_{3}(x)=32x^{3}-6x\\) and \\(T_{4}(x)=128x^{4}-32x^{2}+1\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(T_{3}=4xT_{2}-T_{1}=4x\\left(8x^{2}-1\\right)-2x=32x^{3}-4x-2x=32x^{3}-6x\\); \\(T_{4}=4xT_{3}-T_{2}=4x\\left(32x^{3}-6x\\right)-\\left(8x^{2}-1\\right)=128x^{4}-24x^{2}-8x^{2}+1=128x^{4}-32x^{2}+1\\).",
-            "\\(T_{3}=4xT_{2}-T_{1}=4x\\left(8x^{2}-1\\right)+2x=32x^{3}-2x\\); \\(T_{4}=4xT_{3}-T_{2}=128x^{4}-8x^{2}-8x^{2}+1\\).",
-            "\\(T_{3}=4xT_{2}-T_{1}=4x\\left(8x^{2}-1\\right)-2x=32x^{3}-6x\\); \\(T_{4}=4xT_{3}-T_{2}=128x^{4}-24x^{2}-8x^{2}-1\\).",
-            "\\(T_{3}=4T_{2}-T_{1}=4\\left(8x^{2}-1\\right)-2x=32x^{2}-2x-4\\); \\(T_{4}=4T_{3}-T_{2}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(T_{3}=4xT_{2}-T_{1}=4x\\left(8x^{2}-1\\right)-2x=32x^{3}-4x-2x=32x^{3}-6x\\); \\(T_{4}=4xT_{3}-T_{2}=4x\\left(32x^{3}-6x\\right)-\\left(8x^{2}-1\\right)=128x^{4}-24x^{2}-8x^{2}+1=128x^{4}-32x^{2}+1\\).",
           "hint": "Use the recurrence \\(T_{k}=4xT_{k-1}-T_{k-2}\\) with \\(k=3\\) and then \\(k=4\\). Be careful with the minus sign: subtracting \\((8x^{2}-1)\\) changes the sign of BOTH terms.",
           "steps": [
             {
@@ -9465,14 +9015,6 @@
             {
               "explain": "Expand: \\(4x\\cdot32x^{3}=128x^{4}\\), \\(4x\\cdot(-6x)=-24x^{2}\\). The minus bracket gives \\(-8x^{2}+1\\) (two sign changes).",
               "work": "\\(T_{4}=128x^{4}-24x^{2}-8x^{2}+1=128x^{4}-32x^{2}+1\\)"
-            },
-            {
-              "explain": "Why not the others: B has \\(+2x\\) (the \\(-T_{1}\\) was added); C forgets that \\(-\\left(8x^{2}-1\\right)=-8x^{2}+1\\); D drops the \\(x\\) in \\(4x\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -10110,16 +9652,10 @@
         },
         {
           "id": "merewether2025-e2-q15aii",
-          "type": "mc",
-          "stem": "Prove by mathematical induction that \\(2^{n}>n^{2}\\) for all integers \\(n\\ge5\\). Which proof is correct and complete?",
+          "type": "review",
+          "stem": "Prove by mathematical induction that \\(2^{n}>n^{2}\\) for all integers \\(n\\ge5\\).",
           "difficulty": "hard",
-          "options": [
-            "BASE CASE \\(n=5\\): \\(2^{5}=32>25=5^{2}\\) ✓. ASSUME \\(2^{k}>k^{2}\\) for some integer \\(k\\ge5\\). Then \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\). By part (i), for \\(k\\ge5\\) we have \\(k^{2}>2k+1\\), so \\(2k^{2}=k^{2}+k^{2}>k^{2}+2k+1=(k+1)^{2}\\). Hence \\(2^{k+1}>(k+1)^{2}\\). True for \\(n=5\\) and true for \\(k+1\\) whenever true for \\(k\\): by induction true for all \\(n\\ge5\\).",
-            "BASE CASE \\(n=1\\): \\(2^{1}=2>1\\) ✓. ASSUME \\(2^{k}>k^{2}\\). Then \\(2^{k+1}=2\\cdot2^{k}>2k^{2}>(k+1)^{2}\\). By induction true for all \\(n\\ge5\\).",
-            "BASE CASE \\(n=5\\): \\(2^{5}=32>25\\) ✓. ASSUME \\(2^{k}>k^{2}\\). Then \\(2^{k+1}=2^{k}+2^{k}>k^{2}+k^{2}=2k^{2}\\). So \\(2^{k+1}>(k+1)^{2}\\). By induction true for all \\(n\\ge5\\).",
-            "BASE CASE \\(n=5\\): \\(32>25\\) ✓. ASSUME it is true for \\(n=k+1\\), then show it is true for \\(n=k\\): \\(2^{k}>k^{2}\\)."
-          ],
-          "answer": 0,
+          "answer": "BASE CASE \\(n=5\\): \\(2^{5}=32>25=5^{2}\\) ✓. ASSUME \\(2^{k}>k^{2}\\) for some integer \\(k\\ge5\\). Then \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\). By part (i), for \\(k\\ge5\\) we have \\(k^{2}>2k+1\\), so \\(2k^{2}=k^{2}+k^{2}>k^{2}+2k+1=(k+1)^{2}\\). Hence \\(2^{k+1}>(k+1)^{2}\\). True for \\(n=5\\) and true for \\(k+1\\) whenever true for \\(k\\): by induction true for all \\(n\\ge5\\).",
           "hint": "Induction needs a BASE CASE (here \\(n=5\\)), an ASSUMPTION for \\(n=k\\) (\\(k\\ge5\\)), and a STEP showing \\(n=k+1\\). In the step: \\(2^{k+1}=2\\cdot2^{k}>2k^{2}\\), then compare \\(2k^{2}\\) with \\((k+1)^{2}\\) using part (i).",
           "steps": [
             {
@@ -10141,14 +9677,6 @@
             {
               "explain": "Hence \\(2^{k+1}>2k^{2}>(k+1)^{2}\\). If true for \\(n=k\\), it is true for \\(n=k+1\\). With the base case, true for all integers \\(n\\ge5\\) by induction.",
               "work": "\\(2^{k+1}>(k+1)^{2}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses a base case \\(n=1\\) (the claim is false for \\(n=2,3,4\\): \\(2^{4}=16=4^{2}\\)), and skips why \\(2k^{2}>(k+1)^{2}\\); C claims \\(2k^{2}>(k+1)^{2}\\) without justification (it is false for small \\(k\\)); D proves the converse of the induction step.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11575,16 +11103,10 @@
         },
         {
           "id": "merewether2025-e2-q14ci",
-          "type": "mc",
-          "stem": "Prove that \\(1-x\\le e^{-x}\\) for \\(x\\ge0\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(1-x\\le e^{-x}\\) for \\(x\\ge0\\).",
           "difficulty": "medium",
-          "options": [
-            "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f(0)=0\\) and \\(f'(x)=1-e^{-x}\\ge0\\) for \\(x\\ge0\\) (since \\(e^{-x}\\le1\\)). So \\(f\\) is non-decreasing on \\(x\\ge0\\) and \\(f(x)\\ge f(0)=0\\), i.e. \\(e^{-x}\\ge1-x\\).",
-            "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f(0)=0\\) and \\(f'(0)=1-e^{0}=0\\). Since \\(f(0)=0\\) and the gradient is \\(0\\) there, \\(f(x)\\ge0\\) for \\(x\\ge0\\).",
-            "Test \\(x=0\\): \\(1-0=1=e^{0}\\). Test \\(x=1\\): \\(0\\le e^{-1}\\). It holds for these values, so it holds for all \\(x\\ge0\\).",
-            "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f'(x)=e^{-x}+1>0\\) for all \\(x\\), so \\(f\\) is increasing and \\(f(x)\\ge f(0)=0\\)."
-          ],
-          "answer": 0,
+          "answer": "Let \\(f(x)=e^{-x}-1+x\\). Then \\(f(0)=0\\) and \\(f'(x)=1-e^{-x}\\ge0\\) for \\(x\\ge0\\) (since \\(e^{-x}\\le1\\)). So \\(f\\) is non-decreasing on \\(x\\ge0\\) and \\(f(x)\\ge f(0)=0\\), i.e. \\(e^{-x}\\ge1-x\\).",
           "hint": "Define \\(f(x)=e^{-x}-(1-x)\\). Show \\(f(0)=0\\) and that \\(f\\) is increasing for \\(x\\ge0\\) (look at the sign of \\(f'(x)\\)).",
           "steps": [
             {
@@ -11606,14 +11128,6 @@
             {
               "explain": "A non-decreasing function starting at \\(f(0)=0\\) stays \\(\\ge0\\): \\(f(x)\\ge0\\Rightarrow e^{-x}-1+x\\ge0\\Rightarrow1-x\\le e^{-x}\\).",
               "work": "\\(1-x\\le e^{-x}\\)"
-            },
-            {
-              "explain": "Why not the others: B only uses \\(f'(0)=0\\), which says nothing about the SIGN of \\(f'(x)\\) for \\(x>0\\) (you must show \\(f\\) is non-decreasing on the whole interval); C is only checking values; D has the wrong derivative (\\(+e^{-x}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11633,16 +11147,10 @@
         },
         {
           "id": "merewether2025-e2-q14cii",
-          "type": "mc",
-          "stem": "\\(X_{1},X_{2},X_{3},\\dots,X_{n}\\) are independent Bernoulli random variables with parameters \\(p_{1},p_{2},p_{3},\\dots,p_{n}\\) respectively. The random variable \\(T\\) is given by \\(T=X_{1}+X_{2}+X_{3}+\\dots+X_{n}\\) and \\(E(T)=\\mu\\) denotes the mean of \\(T\\). Prove that \\(P(T=0)\\le e^{-\\mu}\\). Which proof is correct?",
+          "type": "review",
+          "stem": "\\(X_{1},X_{2},X_{3},\\dots,X_{n}\\) are independent Bernoulli random variables with parameters \\(p_{1},p_{2},p_{3},\\dots,p_{n}\\) respectively. The random variable \\(T\\) is given by \\(T=X_{1}+X_{2}+X_{3}+\\dots+X_{n}\\) and \\(E(T)=\\mu\\) denotes the mean of \\(T\\). Prove that \\(P(T=0)\\le e^{-\\mu}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(T=0\\) means every \\(X_i=0\\). By independence \\(P(T=0)=\\prod_{i=1}^{n}(1-p_i)\\). By part (i), \\(1-p_i\\le e^{-p_i}\\) and every factor is non-negative, so \\(\\prod(1-p_i)\\le\\prod e^{-p_i}=e^{-(p_1+\\dots+p_n)}=e^{-\\mu}\\), since \\(E(T)=\\sum p_i=\\mu\\).",
-            "\\(P(T=0)=\\sum_{i=1}^{n}(1-p_i)\\) (add the probabilities). By part (i) each term \\(1-p_i\\le e^{-p_i}\\), so the sum is \\(\\le\\sum e^{-p_i}=e^{-\\mu}\\).",
-            "\\(P(T=0)=\\prod_{i=1}^{n}p_i\\). By part (i), \\(p_i\\le e^{-p_i}\\) hence \\(\\prod p_i\\le e^{-\\mu}\\).",
-            "\\(P(T=0)=\\prod_{i=1}^{n}(1-p_i)\\) and by part (i) \\(1-p_i\\ge e^{-p_i}\\), so \\(P(T=0)\\ge e^{-\\mu}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(T=0\\) means every \\(X_i=0\\). By independence \\(P(T=0)=\\prod_{i=1}^{n}(1-p_i)\\). By part (i), \\(1-p_i\\le e^{-p_i}\\) and every factor is non-negative, so \\(\\prod(1-p_i)\\le\\prod e^{-p_i}=e^{-(p_1+\\dots+p_n)}=e^{-\\mu}\\), since \\(E(T)=\\sum p_i=\\mu\\).",
           "hint": "\\(T\\) is a sum of non-negative values (each \\(X_i\\) is 0 or 1), so \\(T=0\\) only if EVERY \\(X_i=0\\). Independence turns the probability of ‘all zero’ into a PRODUCT. Then use part (i) with \\(x=p_i\\) and \\(E(T)=\\sum p_i\\).",
           "steps": [
             {
@@ -11664,14 +11172,6 @@
             {
               "explain": "Expected value of a sum (linearity): \\(E(T)=\\sum E(X_i)=\\sum p_i=\\mu\\). Therefore \\(P(T=0)\\le e^{-\\mu}\\).",
               "work": "\\(E(T)=p_1+\\dots+p_n=\\mu\\ \\Rightarrow\\ P(T=0)\\le e^{-\\mu}\\)"
-            },
-            {
-              "explain": "Why not the others: B adds probabilities (should multiply independent events); C uses \\(P(X_i=0)=p_i\\) (that is \\(P(X_i=1)\\)); D reverses the inequality from part (i).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

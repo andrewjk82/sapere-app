@@ -2069,19 +2069,13 @@
         },
         {
           "id": "bhhs2010-y10-q2v",
-          "type": "mc",
-          "stem": "Given \\(A(5,0)\\), \\(B(8,4)\\) and \\(C(0,10)\\), with \\(\\angle ABC=90^{\\circ}\\) (from part iv) and \\(\\angle COA=90^{\\circ}\\). Show that \\(\\triangle OAC\\equiv\\triangle ABC\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "Given \\(A(5,0)\\), \\(B(8,4)\\) and \\(C(0,10)\\), with \\(\\angle ABC=90^{\\circ}\\) (from part iv) and \\(\\angle COA=90^{\\circ}\\). Show that \\(\\triangle OAC\\equiv\\triangle ABC\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"290.0\" x2=\"360.0\" y2=\"290.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"320.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"290.0\" x2=\"353.1\" y2=\"286.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"360.0\" y1=\"290.0\" x2=\"353.1\" y2=\"294.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"30.0\" x2=\"66.0\" y2=\"36.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"30.0\" x2=\"74.0\" y2=\"36.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"368.0\" y=\"304.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"82.0\" y=\"34.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y</text><text x=\"60.0\" y=\"306.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"200\" cy=\"290\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"312.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A(5, 0)</text><circle cx=\"278\" cy=\"186\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"288.0\" y=\"180.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B(8, 4)</text><circle cx=\"70\" cy=\"30\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"80.0\" y=\"26.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C(0, 10)</text></svg>"
           },
-          "options": [
-            "\\(\\angle COA=\\angle ABC=90^{\\circ}\\) (given/proved), \\(AC\\) is common (hypotenuse), \\(OA=AB=5\\). So \\(\\triangle OAC\\equiv\\triangle ABC\\) (RHS).",
-            "\\(OA=AB=5\\), \\(AC\\) is common, so \\(\\triangle OAC\\equiv\\triangle ABC\\) (SS only, enough).",
-            "\\(\\angle COA=\\angle ABC=90^{\\circ}\\) and \\(AC\\) is common. So \\(\\triangle OAC\\equiv\\triangle ABC\\) (AA).",
-            "\\(AB=BC\\) and \\(AC\\) is common, so \\(\\triangle OAC\\equiv\\triangle ABC\\) (SSS)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\angle COA=\\angle ABC=90^{\\circ}\\) (given/proved), \\(AC\\) is common (hypotenuse), \\(OA=AB=5\\). So \\(\\triangle OAC\\equiv\\triangle ABC\\) (RHS).",
           "hint": "Look for a RIGHT angle in each triangle, the hypotenuse (common side \\(AC\\)) and one more equal side: this is the RHS test.",
           "steps": [
             {
@@ -2102,14 +2096,6 @@
             {
               "explain": "Right angle, Hypotenuse, Side are equal in both, so the triangles are congruent by the RHS test.",
               "work": "\\(\\triangle OAC\\equiv\\triangle ABC\\ \\ (\\text{RHS})\\)"
-            },
-            {
-              "explain": "Why not the others: B has only two pieces of information (not enough to prove congruence); C (AA) can never prove congruence (it only gives similar triangles); D claims \\(AB=BC\\), which is false (\\(AB=5\\) but \\(BC=10\\)), and SSS needs three pairs of equal sides.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

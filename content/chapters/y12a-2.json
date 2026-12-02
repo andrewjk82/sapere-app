@@ -16816,16 +16816,10 @@
         },
         {
           "id": "normanhurst2020-adv-q24b",
-          "type": "mc",
-          "stem": "A function is given by \\(f(x)=-\\dfrac12x^{4}+2x^{3}+\\dfrac32\\). Show that there is another point of inflexion at \\(x=2\\). Which working is correct?",
+          "type": "review",
+          "stem": "A function is given by \\(f(x)=-\\dfrac12x^{4}+2x^{3}+\\dfrac32\\). Show that there is another point of inflexion at \\(x=2\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(f''(x)=-6x^{2}+12x=-6x(x-2)\\).\n\\(f''(1)=6>0\\) and \\(f''(3)=-18<0\\): concavity changes at \\(x=2\\), so it is a point of inflexion.",
-            "\\(f''(2)=0\\), so \\(x=2\\) is a point of inflexion (no further check needed).",
-            "\\(f'(2)=8\\ne0\\), so \\(x=2\\) is not stationary and hence not an inflexion.",
-            "\\(f''(x)=-6x^{2}+12x\\), \\(f''(1)=6>0\\) and \\(f''(3)=-18<0\\): the sign change shows \\(x=2\\) is a MAXIMUM."
-          ],
-          "answer": 0,
+          "answer": "\\(f''(x)=-6x^{2}+12x=-6x(x-2)\\).\n\\(f''(1)=6>0\\) and \\(f''(3)=-18<0\\): concavity changes at \\(x=2\\), so it is a point of inflexion.",
           "hint": "Inflexion needs \\(f''=0\\) AND a change of concavity (sign of \\(f''\\) changes either side). Check both sides.",
           "steps": [
             {
@@ -16839,14 +16833,6 @@
             {
               "explain": "Concavity changes at \\(x=2\\), so it is a point of inflexion; \\(f(2)=-8+16+\\dfrac32=\\dfrac{19}{2}\\), i.e. \\(\\left(2,\\dfrac{19}{2}\\right)\\).",
               "work": "\\(\\left(2,\\dfrac{19}{2}\\right)\\)"
-            },
-            {
-              "explain": "Why not the others: B skips the sign test (\\(f''=0\\) alone is not enough); C wrongly needs \\(f'=0\\); D confuses \\(f''\\) sign change with a maximum.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -27013,19 +26999,13 @@
         },
         {
           "id": "killara2020-y12a-q31a",
-          "type": "mc",
-          "stem": "An isosceles triangle \\(ABC\\), where \\(AB=BC\\), is inscribed in a circle of radius 10 cm. \\(OP=x\\) and \\(OP\\) bisects \\(AC\\), such that \\(AC\\perp OP\\). Show that the area, \\(A\\), of \\(\\triangle ABC\\) is given by \\(A=(10+x)\\sqrt{100-x^{2}}\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "An isosceles triangle \\(ABC\\), where \\(AB=BC\\), is inscribed in a circle of radius 10 cm. \\(OP=x\\) and \\(OP\\) bisects \\(AC\\), such that \\(AC\\perp OP\\). Show that the area, \\(A\\), of \\(\\triangle ABC\\) is given by \\(A=(10+x)\\sqrt{100-x^{2}}\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><circle cx=\"190\" cy=\"170\" r=\"120\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"75.5\" y1=\"206.0\" x2=\"190.0\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"50.0\" x2=\"304.5\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"75.5\" y1=\"206.0\" x2=\"304.5\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"190.0\" y2=\"206.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"126.2\" y1=\"126.9\" x2=\"135.8\" y2=\"134.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"129.7\" y1=\"122.0\" x2=\"139.4\" y2=\"129.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"250.3\" y1=\"122.0\" x2=\"240.6\" y2=\"129.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"253.8\" y1=\"126.9\" x2=\"244.2\" y2=\"134.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polyline points=\"178,206 178,194 190,194\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"170\" r=\"3\" fill=\"#1e293b\"/><text x=\"190.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><text x=\"67.5\" y=\"224.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"312.5\" y=\"224.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><text x=\"194.0\" y=\"226.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"200.0\" y=\"162.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><text x=\"198.0\" y=\"192.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"340.0\" y=\"30.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Not to Scale</text></svg>"
           },
-          "options": [
-            "\\(BP=10+x\\). In \\(\\triangle OPC\\): \\(PC^{2}=10^{2}-x^{2}\\), so \\(PC=\\sqrt{100-x^{2}}\\) and \\(AC=2\\sqrt{100-x^{2}}\\). Area \\(=\\dfrac{1}{2}\\times AC\\times BP=\\dfrac{1}{2}\\times 2\\sqrt{100-x^{2}}\\times(10+x)=(10+x)\\sqrt{100-x^{2}}\\).",
-            "\\(BP=10-x\\). In \\(\\triangle OPC\\): \\(PC=\\sqrt{100-x^{2}}\\), \\(AC=2PC\\). Area \\(=\\dfrac{1}{2}\\times AC\\times BP=(10-x)\\sqrt{100-x^{2}}\\).",
-            "\\(BP=10+x\\). In \\(\\triangle OPC\\): \\(PC^{2}=10^{2}+x^{2}\\), so \\(PC=\\sqrt{100+x^{2}}\\). Area \\(=\\dfrac{1}{2}\\times AC\\times BP\\).",
-            "\\(BP=10+x\\), \\(PC=\\sqrt{100-x^{2}}\\). Area \\(=\\dfrac{1}{2}\\times PC\\times BP=\\dfrac{1}{2}(10+x)\\sqrt{100-x^{2}}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(BP=10+x\\). In \\(\\triangle OPC\\): \\(PC^{2}=10^{2}-x^{2}\\), so \\(PC=\\sqrt{100-x^{2}}\\) and \\(AC=2\\sqrt{100-x^{2}}\\). Area \\(=\\dfrac{1}{2}\\times AC\\times BP=\\dfrac{1}{2}\\times 2\\sqrt{100-x^{2}}\\times(10+x)=(10+x)\\sqrt{100-x^{2}}\\).",
           "hint": "Area \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\) with base \\(AC\\) and height \\(BP\\). Find \\(BP\\) from the picture (\\(BO\\) is a radius plus \\(OP=x\\)) and \\(PC\\) by Pythagoras in the right triangle \\(OPC\\).",
           "steps": [
             {
@@ -27053,14 +27033,6 @@
             {
               "explain": "Substitute into the area formula: the 2 cancels with the \\(\\dfrac{1}{2}\\).",
               "work": "\\(A=\\dfrac{1}{2}\\times 2\\sqrt{100-x^{2}}\\times(10+x)=(10+x)\\sqrt{100-x^{2}}\\quad\\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B takes \\(BP=10-x\\) (that is \\(PB'\\) if \\(O\\) were above); C writes \\(PC^{2}=100+x^{2}\\) (it is a MINUS since \\(10\\) is the hypotenuse); D forgets that the base is \\(AC=2PC\\), not \\(PC\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -27213,19 +27185,13 @@
         },
         {
           "id": "kings2022-y12a-q22a",
-          "type": "mc",
-          "stem": "A cylindrical container closed at both ends is to be made from thin sheet metal. The container is to have a radius of \\(r\\) cm and height of \\(h\\) cm such that the volume is \\(2000\\pi\\ \\text{cm}^{3}\\). Show that the area of sheet metal required to make the container is \\(2\\pi r^{2}+\\dfrac{4000\\pi}{r}\\ \\text{cm}^{2}\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "A cylindrical container closed at both ends is to be made from thin sheet metal. The container is to have a radius of \\(r\\) cm and height of \\(h\\) cm such that the volume is \\(2000\\pi\\ \\text{cm}^{3}\\). Show that the area of sheet metal required to make the container is \\(2\\pi r^{2}+\\dfrac{4000\\pi}{r}\\ \\text{cm}^{2}\\).",
           "difficulty": "medium",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><ellipse cx=\"170\" cy=\"210\" rx=\"80\" ry=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><rect x=\"90\" y=\"60\" width=\"160\" height=\"150\" fill=\"#f1f5f9\"/><line x1=\"90.0\" y1=\"60.0\" x2=\"90.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"60.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M90,210 A80,24 0 0 0 250,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><path d=\"M90,210 A80,24 0 0 1 250,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><ellipse cx=\"170\" cy=\"60\" rx=\"80\" ry=\"24\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"170.0\" y1=\"60.0\" x2=\"250.0\" y2=\"60.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"52.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">r</text><line x1=\"264.0\" y1=\"60.0\" x2=\"264.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"135.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">h</text></svg>"
           },
-          "options": [
-            "\\(V=\\pi r^{2}h=2000\\pi\\Rightarrow h=\\dfrac{2000}{r^{2}}\\); \\(A=2\\pi r^{2}+2\\pi rh=2\\pi r^{2}+2\\pi r\\cdot\\dfrac{2000}{r^{2}}=2\\pi r^{2}+\\dfrac{4000\\pi}{r}\\)",
-            "\\(V=\\pi r^{2}h=2000\\pi\\Rightarrow h=\\dfrac{2000}{r^{2}}\\); \\(A=\\pi r^{2}+2\\pi rh=\\pi r^{2}+\\dfrac{4000\\pi}{r}\\)",
-            "\\(V=\\pi r^{2}h=2000\\pi\\Rightarrow h=\\dfrac{2000}{r}\\); \\(A=2\\pi r^{2}+2\\pi rh=2\\pi r^{2}+4000\\pi\\)",
-            "\\(V=2\\pi rh=2000\\pi\\Rightarrow h=\\dfrac{1000}{r}\\); \\(A=2\\pi r^{2}+\\dfrac{2000\\pi}{r}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(V=\\pi r^{2}h=2000\\pi\\Rightarrow h=\\dfrac{2000}{r^{2}}\\); \\(A=2\\pi r^{2}+2\\pi rh=2\\pi r^{2}+2\\pi r\\cdot\\dfrac{2000}{r^{2}}=2\\pi r^{2}+\\dfrac{4000\\pi}{r}\\)",
           "hint": "Surface area of a CLOSED cylinder \\(=\\) two circles \\(+\\) curved side \\(=2\\pi r^{2}+2\\pi rh\\). Use the volume to write \\(h\\) in terms of \\(r\\), then substitute.",
           "steps": [
             {
@@ -27246,14 +27212,6 @@
             {
               "explain": "Simplify: \\(2\\pi r\\times\\dfrac{2000}{r^{2}}=\\dfrac{4000\\pi r}{r^{2}}=\\dfrac{4000\\pi}{r}\\) (one \\(r\\) cancels).",
               "work": "\\(A=2\\pi r^{2}+\\dfrac{4000\\pi}{r}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B has only ONE circle; C mis-cancels \\(r^{2}\\); D uses the curved-side area as the volume.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -27381,19 +27339,13 @@
         },
         {
           "id": "loreto2024-q32a",
-          "type": "mc",
-          "stem": "The diagram shows two 10 m poles, with bases \\(A\\) and \\(B\\), that are 30 metres apart. The ends of a single length of wire are attached to the top of each pole. The length of wire is then staked to the ground between them at a movable point, \\(P\\). Let \\(x\\) be the distance between \\(A\\) and \\(P\\). Show that the length of the wire, \\(L\\), is given by \\(L=\\sqrt{x^{2}+100}+\\sqrt{x^{2}-60x+1000}\\). Which working is correct?",
+          "type": "review",
+          "stem": "The diagram shows two 10 m poles, with bases \\(A\\) and \\(B\\), that are 30 metres apart. The ends of a single length of wire are attached to the top of each pole. The length of wire is then staked to the ground between them at a movable point, \\(P\\). Let \\(x\\) be the distance between \\(A\\) and \\(P\\). Show that the length of the wire, \\(L\\), is given by \\(L=\\sqrt{x^{2}+100}+\\sqrt{x^{2}-60x+1000}\\).",
           "difficulty": "medium",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><rect x=\"34\" y=\"30\" width=\"8\" height=\"140\" fill=\"#1e293b\"/><rect x=\"248\" y=\"30\" width=\"8\" height=\"140\" fill=\"#1e293b\"/><line x1=\"42.0\" y1=\"170.0\" x2=\"248.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"42.0\" y1=\"30.0\" x2=\"130.0\" y2=\"170.0\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"248.0\" y1=\"30.0\" x2=\"130.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"130.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"252.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><line x1=\"42.0\" y1=\"14.0\" x2=\"130.0\" y2=\"14.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"86.0\" y=\"10.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><line x1=\"42.0\" y1=\"205.0\" x2=\"248.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"145.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30 m</text><text x=\"14.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 m</text><text x=\"284.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 m</text><text x=\"300.0\" y=\"100.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">NOT TO</text><text x=\"300.0\" y=\"114.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">SCALE</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&\\text{Left piece:}\\\\ &\\text{right-angled triangle with legs}\\ x\\ \\text{and 10, length}\\ \\sqrt{x^{2}+10^{2}}=\\sqrt{x^{2}+100}\\text{.}\\\\ &\\text{Right piece:}\\\\ &\\text{legs}\\ 30-x\\ \\text{and 10, length}\\ \\sqrt{(30-x)^{2}+100}=\\sqrt{x^{2}-60x+900+100}=\\sqrt{x^{2}-60x+1000}\\text{.}\\\\ &L\\ \\text{= sum of the two pieces}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Left piece:}\\\\ &\\sqrt{x^{2}+100}\\text{.}\\\\ &\\text{Right piece:}\\\\ &\\text{legs 30 and 10, length}\\ \\sqrt{30^{2}+10^{2}}=\\sqrt{1000}\\text{.}\\\\ &L=\\sqrt{x^{2}+100}+\\sqrt{1000}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Left piece:}\\\\ &\\sqrt{x^{2}+100}\\text{.}\\\\ &\\text{Right piece:}\\\\ &\\sqrt{(30-x)^{2}+100}=\\sqrt{x^{2}+900+100}=\\sqrt{x^{2}+1000}\\text{.}\\\\ &L=\\sqrt{x^{2}+100}+\\sqrt{x^{2}+1000}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\text{Left piece:}\\\\ &\\sqrt{x^{2}+100}\\text{.}\\\\ &\\text{Right piece:}\\\\ &\\sqrt{(30-x)^{2}-100}=\\sqrt{x^{2}-60x+800}\\text{.}\\\\ &L=\\sqrt{x^{2}+100}+\\sqrt{x^{2}-60x+800}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\text{Left piece:}\\\\ &\\text{right-angled triangle with legs}\\ x\\ \\text{and 10, length}\\ \\sqrt{x^{2}+10^{2}}=\\sqrt{x^{2}+100}\\text{.}\\\\ &\\text{Right piece:}\\\\ &\\text{legs}\\ 30-x\\ \\text{and 10, length}\\ \\sqrt{(30-x)^{2}+100}=\\sqrt{x^{2}-60x+900+100}=\\sqrt{x^{2}-60x+1000}\\text{.}\\\\ &L\\ \\text{= sum of the two pieces}\\end{aligned}\\)",
           "hint": "Each piece of wire is the hypotenuse of a right-angled triangle (pole of height 10 and the ground distance). Use Pythagoras. The right-hand ground distance is the REMAINDER \\(30-x\\). Expand \\((30-x)^{2}=900-60x+x^{2}\\).",
           "steps": [
             {
@@ -27414,14 +27366,6 @@
             {
               "explain": "Total length of wire.",
               "work": "\\(L=\\ell_1+\\ell_2=\\sqrt{x^{2}+100}+\\sqrt{x^{2}-60x+1000}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses 30 (not \\(30-x\\)); C forgets the \\(-60x\\) term; D subtracts 100 instead of adding (Pythagoras needs a SUM of squares).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -27441,19 +27385,13 @@
         },
         {
           "id": "loreto2024-q32b",
-          "type": "mc",
-          "stem": "The diagram shows two 10 m poles, with bases \\(A\\) and \\(B\\), that are 30 metres apart. The ends of a single length of wire are attached to the top of each pole. The length of wire is then staked to the ground between them at a movable point, \\(P\\). Let \\(x\\) be the distance between \\(A\\) and \\(P\\). Show that \\(\\dfrac{dL}{dx}=\\dfrac{x}{\\sqrt{x^{2}+100}}+\\dfrac{x-30}{\\sqrt{x^{2}-60x+1000}}\\). Which working is correct?",
+          "type": "review",
+          "stem": "The diagram shows two 10 m poles, with bases \\(A\\) and \\(B\\), that are 30 metres apart. The ends of a single length of wire are attached to the top of each pole. The length of wire is then staked to the ground between them at a movable point, \\(P\\). Let \\(x\\) be the distance between \\(A\\) and \\(P\\). Show that \\(\\dfrac{dL}{dx}=\\dfrac{x}{\\sqrt{x^{2}+100}}+\\dfrac{x-30}{\\sqrt{x^{2}-60x+1000}}\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 228\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\"><rect x=\"34\" y=\"30\" width=\"8\" height=\"140\" fill=\"#1e293b\"/><rect x=\"248\" y=\"30\" width=\"8\" height=\"140\" fill=\"#1e293b\"/><line x1=\"42.0\" y1=\"170.0\" x2=\"248.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"42.0\" y1=\"30.0\" x2=\"130.0\" y2=\"170.0\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"248.0\" y1=\"30.0\" x2=\"130.0\" y2=\"170.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"38.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"130.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"252.0\" y=\"190.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><line x1=\"42.0\" y1=\"14.0\" x2=\"130.0\" y2=\"14.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"86.0\" y=\"10.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><line x1=\"42.0\" y1=\"205.0\" x2=\"248.0\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"145.0\" y=\"220.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30 m</text><text x=\"14.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 m</text><text x=\"284.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 m</text><text x=\"300.0\" y=\"100.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">NOT TO</text><text x=\"300.0\" y=\"114.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">SCALE</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&\\dfrac{d}{dx}\\sqrt{u}=\\dfrac{u'}{2\\sqrt{u}}\\text{.}\\\\ &\\text{First root:}\\\\ &u=x^{2}+100\\text{,}\\\\ &u'=2x\\text{,}\\\\ &\\text{giving}\\ \\dfrac{2x}{2\\sqrt{x^{2}+100}}=\\dfrac{x}{\\sqrt{x^{2}+100}}\\text{.}\\\\ &\\text{Second root:}\\\\ &u=x^{2}-60x+1000\\text{,}\\\\ &u'=2x-60\\text{,}\\\\ &\\text{giving}\\ \\dfrac{2x-60}{2\\sqrt{\\cdots}}=\\dfrac{x-30}{\\sqrt{x^{2}-60x+1000}}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{d}{dx}\\sqrt{u}=\\dfrac{u'}{\\sqrt{u}}\\text{.}\\\\ &\\text{First root:}\\\\ &\\dfrac{2x}{\\sqrt{x^{2}+100}}\\text{.}\\\\ &\\text{Second root:}\\\\ &\\dfrac{2x-60}{\\sqrt{x^{2}-60x+1000}}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{d}{dx}\\sqrt{u}=\\dfrac{1}{2\\sqrt{u}}\\text{.}\\\\ &\\text{First root:}\\\\ &\\dfrac{1}{2\\sqrt{x^{2}+100}}\\text{.}\\\\ &\\text{Second root:}\\\\ &\\dfrac{1}{2\\sqrt{x^{2}-60x+1000}}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&\\dfrac{d}{dx}\\sqrt{u}=\\dfrac{u'}{2\\sqrt{u}}\\text{.}\\\\ &\\text{First root:}\\\\ &\\dfrac{x}{\\sqrt{x^{2}+100}}\\text{.}\\\\ &\\text{Second root:}\\\\ &\\dfrac{2x+60}{2\\sqrt{x^{2}-60x+1000}}=\\dfrac{x+30}{\\sqrt{x^{2}-60x+1000}}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&\\dfrac{d}{dx}\\sqrt{u}=\\dfrac{u'}{2\\sqrt{u}}\\text{.}\\\\ &\\text{First root:}\\\\ &u=x^{2}+100\\text{,}\\\\ &u'=2x\\text{,}\\\\ &\\text{giving}\\ \\dfrac{2x}{2\\sqrt{x^{2}+100}}=\\dfrac{x}{\\sqrt{x^{2}+100}}\\text{.}\\\\ &\\text{Second root:}\\\\ &u=x^{2}-60x+1000\\text{,}\\\\ &u'=2x-60\\text{,}\\\\ &\\text{giving}\\ \\dfrac{2x-60}{2\\sqrt{\\cdots}}=\\dfrac{x-30}{\\sqrt{x^{2}-60x+1000}}\\end{aligned}\\)",
           "hint": "Write \\(L=(x^{2}+100)^{\\frac{1}{2}}+(x^{2}-60x+1000)^{\\frac{1}{2}}\\) and use the chain rule on each term: \\(\\dfrac{d}{dx}u^{\\frac{1}{2}}=\\dfrac{1}{2}u^{-\\frac{1}{2}}u'\\). Cancel the 2.",
           "steps": [
             {
@@ -27474,14 +27412,6 @@
             {
               "explain": "Add the two derivatives.",
               "work": "\\(\\dfrac{dL}{dx}=\\dfrac{x}{\\sqrt{x^{2}+100}}+\\dfrac{x-30}{\\sqrt{x^{2}-60x+1000}}\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the 2 in the denominator; C forgets the inside derivative \\(u'\\); D has the sign of \\(-60x\\) wrong in \\(u'\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -27561,19 +27491,13 @@
         },
         {
           "id": "manly2020-q32a",
-          "type": "mc",
-          "stem": "The diagram shows a rectangular piece of metal, which is bent to form a gutter for the flow of water. The cross-section of a gutter is a trapezium with a base of 10 cm and two sloping sides of 10 cm, each at angle \\(\\theta\\) to the horizontal. Show that the cross-sectional area \\(A(\\theta)\\), as a function of \\(\\theta\\), is given by \\(A(\\theta)=100\\sin\\theta\\,(1+\\cos\\theta)\\). Which working is correct?",
+          "type": "review",
+          "stem": "The diagram shows a rectangular piece of metal, which is bent to form a gutter for the flow of water. The cross-section of a gutter is a trapezium with a base of 10 cm and two sloping sides of 10 cm, each at angle \\(\\theta\\) to the horizontal. Show that the cross-sectional area \\(A(\\theta)\\), as a function of \\(\\theta\\), is given by \\(A(\\theta)=100\\sin\\theta\\,(1+\\cos\\theta)\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 205\" width=\"100%\" height=\"auto\" style=\"max-width:430px;display:block;margin:0 auto\"><polygon points=\"143.5,150.0 293.5,150.0 373.0,22.8 64.0,22.8\" fill=\"#fef3c7\" fill-opacity=\".8\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"34.0\" y1=\"150.0\" x2=\"403.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"218.5\" y=\"168.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><text x=\"89.7\" y=\"82.4\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><text x=\"347.2\" y=\"82.4\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">10 cm</text><path d=\"M 109.5 150 A 34 34 0 0 1 125.5 121.2\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"107.2\" y=\"142.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">θ</text><path d=\"M 311.5 121.2 A 34 34 0 0 1 327.5 150\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"329.8\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">θ</text><text x=\"215.0\" y=\"16.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Cross-section</text></svg>"
           },
-          "options": [
-            "\\(\\begin{aligned}&h=10\\sin\\theta\\text{;}\\\\ &\\text{top}\\ =10+2(10\\cos\\theta)=10+20\\cos\\theta\\text{.}\\\\ &A=\\dfrac{1}{2}h(a+b)=\\dfrac{1}{2}(10\\sin\\theta)\\left(10+10+20\\cos\\theta\\right)=5\\sin\\theta\\,(20+20\\cos\\theta)=100\\sin\\theta(1+\\cos\\theta)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&h=10\\cos\\theta\\text{;}\\\\ &\\text{top}\\ =10+20\\sin\\theta\\text{.}\\\\ &A=\\dfrac{1}{2}(10\\cos\\theta)\\left(20+20\\sin\\theta\\right)=100\\cos\\theta(1+\\sin\\theta)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&h=10\\sin\\theta\\text{;}\\\\ &\\text{top}\\ =10+10\\cos\\theta\\ \\text{(one side only).}\\\\ &A=\\dfrac{1}{2}(10\\sin\\theta)\\left(20+10\\cos\\theta\\right)=50\\sin\\theta(2+\\cos\\theta)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&h=10\\sin\\theta\\text{;}\\\\ &\\text{top}\\ =10+20\\cos\\theta\\text{.}\\\\ &A=(10\\sin\\theta)\\left(20+20\\cos\\theta\\right)=200\\sin\\theta(1+\\cos\\theta)\\ \\text{(no}\\ \\dfrac{1}{2}\\ \\text{)}\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&h=10\\sin\\theta\\text{;}\\\\ &\\text{top}\\ =10+2(10\\cos\\theta)=10+20\\cos\\theta\\text{.}\\\\ &A=\\dfrac{1}{2}h(a+b)=\\dfrac{1}{2}(10\\sin\\theta)\\left(10+10+20\\cos\\theta\\right)=5\\sin\\theta\\,(20+20\\cos\\theta)=100\\sin\\theta(1+\\cos\\theta)\\end{aligned}\\)",
           "hint": "Area of a trapezium \\(=\\dfrac{1}{2}h(a+b)\\) where \\(a,b\\) are the parallel sides. Use right-angled triangles at each end: the HEIGHT is \\(10\\sin\\theta\\) (opposite \\(\\theta\\)) and each horizontal overhang is \\(10\\cos\\theta\\) (adjacent to \\(\\theta\\)).",
           "steps": [
             {
@@ -27594,14 +27518,6 @@
             {
               "explain": "Simplify: \\(\\dfrac{1}{2}\\times10=5\\), then \\(5\\times20=100\\).",
               "work": "\\(A=5\\sin\\theta\\,(20+20\\cos\\theta)=100\\sin\\theta\\,(1+\\cos\\theta)\\)"
-            },
-            {
-              "explain": "Why not the others: B swaps sine and cosine; C counts only ONE overhang; D forgets the \\(\\dfrac{1}{2}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -27790,19 +27706,13 @@
         },
         {
           "id": "newington2024-adv-q30a",
-          "type": "mc",
-          "stem": "The diagram below shows the ellipse \\(\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{9}=1\\). The point \\(A\\) has coordinates \\((-2,0)\\). Points \\(B\\) and \\(C\\) both lie on the ellipse such that the interval \\(BC\\) is vertical. Triangle \\(ABC\\) is shaded. Show that for points in the top half of the ellipse, \\(y=\\sqrt{9-\\dfrac94x^{2}}\\). Which working is correct?",
+          "type": "review",
+          "stem": "The diagram below shows the ellipse \\(\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{9}=1\\). The point \\(A\\) has coordinates \\((-2,0)\\). Points \\(B\\) and \\(C\\) both lie on the ellipse such that the interval \\(BC\\) is vertical. Triangle \\(ABC\\) is shaded. Show that for points in the top half of the ellipse, \\(y=\\sqrt{9-\\dfrac94x^{2}}\\).",
           "difficulty": "easy",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 330\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"165.0\" x2=\"269.8\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,165.0 267.6,167.7 267.6,162.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"306.0\" x2=\"150.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.7,22.4 147.3,22.4\" fill=\"#1e293b\"/><text x=\"274.0\" y=\"180.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"160.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"72.7\" y1=\"162.0\" x2=\"72.7\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"72.7\" y=\"181.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"227.3\" y1=\"162.0\" x2=\"227.3\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"227.3\" y=\"181.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.0\" y1=\"47.5\" x2=\"153.0\" y2=\"47.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"51.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"147.0\" y1=\"282.5\" x2=\"153.0\" y2=\"282.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"286.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><polygon points=\"72.7,165.0 180.9,57.3 180.9,272.7\" fill=\"#c4cae5\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"150.0\" cy=\"165.0\" rx=\"77.3\" ry=\"117.5\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.4\"/><circle cx=\"72.7\" cy=\"165.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"66.7\" y=\"157.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"180.9\" cy=\"57.3\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"188.9\" y=\"53.3\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"180.9\" cy=\"272.7\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"188.9\" y=\"286.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
           },
-          "options": [
-            "\\(\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{9}=1\\)\n\\(\\Rightarrow \\dfrac{y^{2}}{9}=1-\\dfrac{x^{2}}{4}\\)\n\\(\\Rightarrow y^{2}=9-\\dfrac94x^{2}\\).\nFor the top half \\(y\\ge0\\), so \\(y=+\\sqrt{9-\\dfrac94x^{2}}\\).",
-            "\\(\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{9}=1\\)\n\\(\\Rightarrow y^{2}=1-\\dfrac{x^{2}}{4}\\), so \\(y=\\sqrt{1-\\dfrac{x^{2}}{4}}\\).",
-            "\\(\\dfrac{y^{2}}{9}=1-\\dfrac{x^{2}}{4}\\)\n\\(\\Rightarrow y^{2}=9+\\dfrac94x^{2}\\), so \\(y=\\sqrt{9+\\dfrac94x^{2}}\\).",
-            "\\(\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{9}=1\\)\n\\(\\Rightarrow y^{2}=9-\\dfrac{9}{4}x^{2}\\), so \\(y=-\\sqrt{9-\\dfrac94x^{2}}\\) for the top half."
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{9}=1\\)\n\\(\\Rightarrow \\dfrac{y^{2}}{9}=1-\\dfrac{x^{2}}{4}\\)\n\\(\\Rightarrow y^{2}=9-\\dfrac94x^{2}\\).\nFor the top half \\(y\\ge0\\), so \\(y=+\\sqrt{9-\\dfrac94x^{2}}\\).",
           "hint": "Make \\(y^{2}\\) the subject: subtract \\(\\dfrac{x^{2}}{4}\\) from both sides, then MULTIPLY by \\(9\\). Take the square root, and choose the sign: the top half has \\(y\\ge0\\).",
           "steps": [
             {
@@ -27819,14 +27729,6 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 330\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"165.0\" x2=\"269.8\" y2=\"165.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"274.0,165.0 267.6,167.7 267.6,162.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"306.0\" x2=\"150.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,16.0 152.7,22.4 147.3,22.4\" fill=\"#1e293b\"/><text x=\"274.0\" y=\"180.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"160.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"72.7\" y1=\"162.0\" x2=\"72.7\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"72.7\" y=\"181.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"227.3\" y1=\"162.0\" x2=\"227.3\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"227.3\" y=\"181.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"147.0\" y1=\"47.5\" x2=\"153.0\" y2=\"47.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"51.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"147.0\" y1=\"282.5\" x2=\"153.0\" y2=\"282.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"286.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><polygon points=\"72.7,165.0 188.7,63.2 188.7,266.8\" fill=\"#c4cae5\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"150.0\" cy=\"165.0\" rx=\"77.3\" ry=\"117.5\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.4\"/><circle cx=\"72.7\" cy=\"165.0\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"66.7\" y=\"157.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"188.7\" cy=\"63.2\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"196.7\" y=\"59.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"188.7\" cy=\"266.8\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"196.7\" y=\"280.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><polyline points=\"72.7,165.0 73.6,146.5 74.6,138.9 75.6,133.1 76.5,128.3 77.5,124.1 78.5,120.4 79.4,116.9 80.4,113.8 81.4,110.9 82.3,108.1 83.3,105.5 84.3,103.1 85.2,100.8 86.2,98.6 87.2,96.5 88.1,94.5 89.1,92.6 90.1,90.7 91.0,89.0 92.0,87.3 93.0,85.6 93.9,84.1 94.9,82.6 95.9,81.1 96.8,79.7 97.8,78.3 98.8,77.0 99.7,75.7 100.7,74.5 101.7,73.3 102.6,72.1 103.6,71.0 104.6,69.9 105.5,68.9 106.5,67.9 107.5,66.9 108.4,65.9 109.4,65.0 110.4,64.1 111.3,63.2 112.3,62.4 113.3,61.6 114.2,60.8 115.2,60.1 116.2,59.3 117.1,58.6 118.1,58.0 119.1,57.3 120.0,56.7 121.0,56.1 122.0,55.5 122.9,54.9 123.9,54.4 124.9,53.9 125.8,53.4 126.8,52.9 127.8,52.5 128.7,52.0 129.7,51.6 130.7,51.2 131.6,50.9 132.6,50.5 133.6,50.2 134.5,49.9 135.5,49.6 136.5,49.3 137.4,49.1 138.4,48.8 139.4,48.6 140.3,48.4 141.3,48.2 142.3,48.1 143.2,48.0 144.2,47.8 145.2,47.7 146.1,47.6 147.1,47.6 148.1,47.5 149.0,47.5 150.0,47.5 151.0,47.5 151.9,47.5 152.9,47.6 153.9,47.6 154.8,47.7 155.8,47.8 156.8,48.0 157.7,48.1 158.7,48.2 159.7,48.4 160.6,48.6 161.6,48.8 162.6,49.1 163.5,49.3 164.5,49.6 165.5,49.9 166.4,50.2 167.4,50.5 168.4,50.9 169.3,51.2 170.3,51.6 171.3,52.0 172.2,52.5 173.2,52.9 174.2,53.4 175.1,53.9 176.1,54.4 177.1,54.9 178.0,55.5 179.0,56.1 180.0,56.7 180.9,57.3 181.9,58.0 182.9,58.6 183.8,59.3 184.8,60.1 185.8,60.8 186.7,61.6 187.7,62.4 188.7,63.2 189.6,64.1 190.6,65.0 191.6,65.9 192.5,66.9 193.5,67.9 194.5,68.9 195.4,69.9 196.4,71.0 197.4,72.1 198.3,73.3 199.3,74.5 200.3,75.7 201.2,77.0 202.2,78.3 203.2,79.7 204.1,81.1 205.1,82.6 206.1,84.1 207.0,85.6 208.0,87.3 209.0,89.0 209.9,90.7 210.9,92.6 211.9,94.5 212.8,96.5 213.8,98.6 214.8,100.8 215.7,103.1 216.7,105.5 217.7,108.1 218.6,110.9 219.6,113.8 220.6,116.9 221.5,120.4 222.5,124.1 223.5,128.3 224.4,133.1 225.4,138.9 226.4,146.5 227.3,165.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"4.2\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"61.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">top half: y ≥ 0</text></svg>"
               }
-            },
-            {
-              "explain": "Why not the others: B forgets to multiply by \\(9\\); C has a sign error (\\(+\\)); D takes the negative root (that is the bottom half).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -33891,16 +33793,10 @@
         },
         {
           "id": "loreto2024-q25a",
-          "type": "mc",
-          "stem": "The function \\(f(x)\\) has an \\(x\\)-intercept of \\((2,0)\\). The derivative of the function is \\(f'(x)=4(x-1)^{3}-9(x-1)^{2}\\). Show that \\(f(x)=(x-1)^{4}-3(x-1)^{3}+2\\). Which working is correct?",
+          "type": "review",
+          "stem": "The function \\(f(x)\\) has an \\(x\\)-intercept of \\((2,0)\\). The derivative of the function is \\(f'(x)=4(x-1)^{3}-9(x-1)^{2}\\). Show that \\(f(x)=(x-1)^{4}-3(x-1)^{3}+2\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&f(x)=\\int f'(x)\\,dx=(x-1)^{4}-3(x-1)^{3}+c\\text{.}\\\\ &\\text{Using}\\ (2,0)\\ \\text{:}\\\\ &0=1-3+c\\text{,}\\\\ &\\text{so}\\ c=2\\end{aligned}\\)",
-            "\\(\\begin{aligned}&f(x)=\\int f'(x)\\,dx=4(x-1)^{4}-9(x-1)^{3}+c\\text{.}\\\\ &\\text{Using}\\ (2,0)\\ \\text{:}\\\\ &0=4-9+c\\text{,}\\\\ &\\text{so}\\ c=5\\end{aligned}\\)",
-            "\\(\\begin{aligned}&f(x)=\\int f'(x)\\,dx=(x-1)^{4}-3(x-1)^{3}+c\\text{.}\\\\ &\\text{Using}\\ (2,0)\\ \\text{:}\\\\ &0=1-3+c\\text{,}\\\\ &\\text{so}\\ c=-2\\end{aligned}\\)",
-            "\\(\\begin{aligned}&f'(2)=4(1)^{3}-9(1)^{2}=-5\\text{,}\\\\ &\\text{so}\\ c=-5\\ \\text{and}\\ f(x)=(x-1)^{4}-3(x-1)^{3}-5\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&f(x)=\\int f'(x)\\,dx=(x-1)^{4}-3(x-1)^{3}+c\\text{.}\\\\ &\\text{Using}\\ (2,0)\\ \\text{:}\\\\ &0=1-3+c\\text{,}\\\\ &\\text{so}\\ c=2\\end{aligned}\\)",
           "hint": "Integrate \\(f'\\) with the reverse chain rule (divide by the new power; the inside derivative of \\(x-1\\) is 1), add \\(+c\\), then use the point \\((2,0)\\) to find \\(c\\).",
           "steps": [
             {
@@ -33918,14 +33814,6 @@
             {
               "explain": "Solve for \\(c\\).",
               "work": "\\(c=2\\ \\Rightarrow\\ f(x)=(x-1)^{4}-3(x-1)^{3}+2\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets to divide by the new power; C solves \\(-2+c=0\\) wrongly (\\(c=-2\\)); D substitutes into \\(f'\\) instead of \\(f\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

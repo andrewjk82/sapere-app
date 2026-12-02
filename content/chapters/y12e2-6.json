@@ -2729,16 +2729,10 @@
         },
         {
           "id": "merewether2025-e2-q12bi",
-          "type": "mc",
-          "stem": "Show that the derivative of \\(\\sec\\theta\\) is \\(\\sec\\theta\\tan\\theta\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that the derivative of \\(\\sec\\theta\\) is \\(\\sec\\theta\\tan\\theta\\).",
           "difficulty": "easy",
-          "options": [
-            "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot(-\\sin\\theta)=\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\cdot\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\)",
-            "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot\\sin\\theta=-\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=-\\sec\\theta\\tan\\theta\\)",
-            "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-1}\\cdot(-\\sin\\theta)=\\tan\\theta\\)",
-            "\\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\Rightarrow\\dfrac{d}{d\\theta}\\left(\\dfrac{1}{\\cos\\theta}\\right)=\\dfrac{1}{-\\sin\\theta}=-\\csc\\theta\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\Rightarrow\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}\\cdot(-\\sin\\theta)=\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\cdot\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\)",
           "hint": "Write \\(\\sec\\theta=(\\cos\\theta)^{-1}\\) and use the chain rule: \\(\\dfrac{d}{d\\theta}u^{-1}=-u^{-2}\\dfrac{du}{d\\theta}\\) with \\(u=\\cos\\theta\\), \\(\\dfrac{du}{d\\theta}=-\\sin\\theta\\).",
           "steps": [
             {
@@ -2752,14 +2746,6 @@
             {
               "explain": "Split \\(\\cos^{2}\\theta=\\cos\\theta\\cdot\\cos\\theta\\) to recognise \\(\\sec\\theta\\) and \\(\\tan\\theta\\).",
               "work": "\\(\\dfrac{\\sin\\theta}{\\cos^{2}\\theta}=\\dfrac{1}{\\cos\\theta}\\cdot\\dfrac{\\sin\\theta}{\\cos\\theta}=\\sec\\theta\\tan\\theta\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets that \\(\\dfrac{d}{d\\theta}\\cos\\theta=-\\sin\\theta\\) (the two minus signs cancel); C drops the power; D differentiates numerator and denominator separately (not a rule).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4414,16 +4400,10 @@
         },
         {
           "id": "hurlstone2020-e2-q15bi",
-          "type": "mc",
-          "stem": "Show that \\(f(x)=\\dfrac{2+x^{2}}{4-x^{2}}\\) can be written as \\(f(x)=-1+\\dfrac{6}{4-x^{2}}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that \\(f(x)=\\dfrac{2+x^{2}}{4-x^{2}}\\) can be written as \\(f(x)=-1+\\dfrac{6}{4-x^{2}}\\).",
           "difficulty": "medium",
-          "options": [
-            "Write the numerator as \\(2+x^{2}=-\\left(4-x^{2}\\right)+6\\). Then \\(f(x)=\\dfrac{-(4-x^{2})+6}{4-x^{2}}=-1+\\dfrac{6}{4-x^{2}}\\).",
-            "Write the numerator as \\(2+x^{2}=\\left(4-x^{2}\\right)-2\\). Then \\(f(x)=1-\\dfrac{2}{4-x^{2}}\\), which equals \\(-1+\\dfrac{6}{4-x^{2}}\\).",
-            "Write the numerator as \\(2+x^{2}=-\\left(4-x^{2}\\right)-6\\). Then \\(f(x)=-1-\\dfrac{6}{4-x^{2}}\\).",
-            "Cancel the \\(x^{2}\\) terms top and bottom: \\(\\dfrac{2+x^{2}}{4-x^{2}}=\\dfrac{2}{4}\\), which equals \\(-1+\\dfrac{6}{4-x^{2}}\\)."
-          ],
-          "answer": 0,
+          "answer": "Write the numerator as \\(2+x^{2}=-\\left(4-x^{2}\\right)+6\\). Then \\(f(x)=\\dfrac{-(4-x^{2})+6}{4-x^{2}}=-1+\\dfrac{6}{4-x^{2}}\\).",
           "hint": "Make the numerator look like the denominator: the denominator is \\(4-x^{2}\\), so write the numerator as \\(-\\left(4-x^{2}\\right)+(\\text{a constant})\\) and split the fraction. Check by expanding.",
           "steps": [
             {
@@ -4437,14 +4417,6 @@
             {
               "explain": "Divide each part by \\(4-x^{2}\\).",
               "work": "\\(f(x)=\\dfrac{-(4-x^{2})}{4-x^{2}}+\\dfrac{6}{4-x^{2}}=-1+\\dfrac{6}{4-x^{2}}\\)"
-            },
-            {
-              "explain": "Why not the others: B’s expression \\(1-\\dfrac{2}{4-x^{2}}\\) is a different function: at \\(x=1\\), \\(f(1)=\\dfrac{3}{3}=1\\) but \\(1-\\dfrac{2}{3}=\\dfrac{1}{3}\\); C has the wrong constant sign; D cancels terms that are not factors, which is never allowed.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -4630,16 +4602,10 @@
         },
         {
           "id": "killara2020-e2-q12b",
-          "type": "mc",
-          "stem": "Show that \\(\\displaystyle\\int_{1}^{3}\\dfrac{6t+23}{(2t-1)(t+6)}\\,dt=\\ln\\dfrac{225}{7}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that \\(\\displaystyle\\int_{1}^{3}\\dfrac{6t+23}{(2t-1)(t+6)}\\,dt=\\ln\\dfrac{225}{7}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{4}{2t-1}+\\dfrac{1}{t+6}\\) (from \\(6t+23=A(t+6)+B(2t-1)\\): \\(t=-6\\Rightarrow B=1\\); \\(t=\\dfrac{1}{2}\\Rightarrow A=4\\)). Then \\(\\displaystyle\\int=\\left[2\\ln(2t-1)+\\ln(t+6)\\right]_{1}^{3}=(2\\ln5+\\ln9)-(0+\\ln7)=\\ln\\dfrac{25\\cdot9}{7}=\\ln\\dfrac{225}{7}\\).",
-            "\\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{4}{2t-1}+\\dfrac{1}{t+6}\\). Then \\(\\displaystyle\\int=\\left[4\\ln(2t-1)+\\ln(t+6)\\right]_{1}^{3}=(4\\ln5+\\ln9)-\\ln7=\\ln\\dfrac{625\\cdot9}{7}\\).",
-            "\\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{1}{2t-1}+\\dfrac{4}{t+6}\\). Then \\(\\displaystyle\\int=\\left[\\dfrac{1}{2}\\ln(2t-1)+4\\ln(t+6)\\right]_{1}^{3}=\\ln\\dfrac{\\sqrt5\\cdot9^{4}}{7^{4}}\\).",
-            "\\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{4}{2t-1}-\\dfrac{1}{t+6}\\). Then \\(\\displaystyle\\int=\\left[2\\ln(2t-1)-\\ln(t+6)\\right]_{1}^{3}=\\ln\\dfrac{25\\cdot7}{9}\\)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{4}{2t-1}+\\dfrac{1}{t+6}\\) (from \\(6t+23=A(t+6)+B(2t-1)\\): \\(t=-6\\Rightarrow B=1\\); \\(t=\\dfrac{1}{2}\\Rightarrow A=4\\)). Then \\(\\displaystyle\\int=\\left[2\\ln(2t-1)+\\ln(t+6)\\right]_{1}^{3}=(2\\ln5+\\ln9)-(0+\\ln7)=\\ln\\dfrac{25\\cdot9}{7}=\\ln\\dfrac{225}{7}\\).",
           "hint": "Partial fractions: \\(\\dfrac{6t+23}{(2t-1)(t+6)}=\\dfrac{A}{2t-1}+\\dfrac{B}{t+6}\\). Substitute \\(t=-6\\) (kills \\(A\\)) and \\(t=\\dfrac{1}{2}\\) (kills \\(B\\)). Remember \\(\\int\\dfrac{dt}{2t-1}=\\dfrac{1}{2}\\ln(2t-1)\\) (chain rule factor).",
           "steps": [
             {
@@ -4661,14 +4627,6 @@
             {
               "explain": "Combine with log laws: \\(2\\ln5=\\ln25\\); \\(\\ln25+\\ln9=\\ln225\\); subtract \\(\\ln7\\).",
               "work": "\\(=\\ln\\dfrac{225}{7}\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) from \\(\\int\\dfrac{dt}{2t-1}\\); C swaps \\(A\\) and \\(B\\); D has the wrong sign on \\(B\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9713,16 +9671,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q16b1",
-          "type": "mc",
-          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{a}x^{n}\\sqrt{a^{2}-x^{2}}\\,dx,\\ a\\in\\mathbb{R}^{+}\\) and \\(n=0,1,2,\\dots\\) Prove that, for \\(n=2,3,4,\\dots\\), \\(I_{n}=\\dfrac{a^{2}(n-1)}{n+2}I_{n-2}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{a}x^{n}\\sqrt{a^{2}-x^{2}}\\,dx,\\ a\\in\\mathbb{R}^{+}\\) and \\(n=0,1,2,\\dots\\) Prove that, for \\(n=2,3,4,\\dots\\), \\(I_{n}=\\dfrac{a^{2}(n-1)}{n+2}I_{n-2}\\).",
           "difficulty": "hard",
-          "options": [
-            "By parts: \\(u=x^{n-1},\\ v'=x\\sqrt{a^{2}-x^{2}}\\), so \\(u'=(n-1)x^{n-2}\\) and \\(v=-\\dfrac{1}{3}\\left(a^{2}-x^{2}\\right)^{\\frac{3}{2}}\\). \\(I_{n}=\\left[-\\dfrac{x^{n-1}}{3}\\left(a^{2}-x^{2}\\right)^{\\frac{3}{2}}\\right]_{0}^{a}+\\dfrac{n-1}{3}\\int_{0}^{a}x^{n-2}\\left(a^{2}-x^{2}\\right)\\sqrt{a^{2}-x^{2}}\\,dx\\). The bracket is 0 at both limits. So \\(I_{n}=\\dfrac{n-1}{3}\\left[a^{2}I_{n-2}-I_{n}\\right]\\Rightarrow(n+2)I_{n}=a^{2}(n-1)I_{n-2}\\).",
-            "By parts with \\(u=\\sqrt{a^{2}-x^{2}},\\ v'=x^{n}\\): \\(I_{n}=\\left[\\dfrac{x^{n+1}}{n+1}\\sqrt{a^{2}-x^{2}}\\right]_{0}^{a}+\\dfrac{1}{n+1}\\int_{0}^{a}\\dfrac{x^{n+2}}{\\sqrt{a^{2}-x^{2}}}dx\\), which is not in terms of \\(I_{n-2}\\), so the method fails.",
-            "By parts: \\(u=x^{n-1},\\ v=-\\dfrac{1}{3}\\left(a^{2}-x^{2}\\right)^{\\frac{3}{2}}\\). \\(I_{n}=\\dfrac{n-1}{3}\\left[a^{2}I_{n-2}-I_{n}\\right]\\), so \\(\\dfrac{n+2}{3}I_{n}=\\dfrac{n-1}{3}a^{2}I_{n-2}\\) and \\(I_{n}=\\dfrac{a^{2}(n-1)}{n-2}I_{n-2}\\).",
-            "By parts: \\(u=x^{n-1},\\ v=-\\dfrac{1}{3}\\left(a^{2}-x^{2}\\right)^{\\frac{3}{2}}\\). Ignoring the boundary term (it is not zero): \\(I_{n}=\\dfrac{n-1}{3}\\left[a^{2}I_{n-2}-I_{n}\\right]\\) and the result follows."
-          ],
-          "answer": 0,
+          "answer": "By parts: \\(u=x^{n-1},\\ v'=x\\sqrt{a^{2}-x^{2}}\\), so \\(u'=(n-1)x^{n-2}\\) and \\(v=-\\dfrac{1}{3}\\left(a^{2}-x^{2}\\right)^{\\frac{3}{2}}\\). \\(I_{n}=\\left[-\\dfrac{x^{n-1}}{3}\\left(a^{2}-x^{2}\\right)^{\\frac{3}{2}}\\right]_{0}^{a}+\\dfrac{n-1}{3}\\int_{0}^{a}x^{n-2}\\left(a^{2}-x^{2}\\right)\\sqrt{a^{2}-x^{2}}\\,dx\\). The bracket is 0 at both limits. So \\(I_{n}=\\dfrac{n-1}{3}\\left[a^{2}I_{n-2}-I_{n}\\right]\\Rightarrow(n+2)I_{n}=a^{2}(n-1)I_{n-2}\\).",
           "hint": "Split \\(x^{n}\\sqrt{a^{2}-x^{2}}=x^{n-1}\\cdot x\\sqrt{a^{2}-x^{2}}\\). Integrate \\(x\\sqrt{a^{2}-x^{2}}\\) (reverse chain rule) and differentiate \\(x^{n-1}\\). Show the boundary term is zero, then rewrite \\(a^{2}-x^{2}\\) using \\(a^{2}-x^{2}\\) times \\(\\sqrt{\\cdot}\\).",
           "steps": [
             {
@@ -9744,14 +9696,6 @@
             {
               "explain": "Solve for \\(I_{n}\\): multiply by 3 and bring the \\(I_{n}\\) terms together: \\(3I_{n}+(n-1)I_{n}=(n-1)a^{2}I_{n-2}\\).",
               "work": "\\((n+2)I_{n}=a^{2}(n-1)I_{n-2}\\ \\Rightarrow\\ I_{n}=\\dfrac{a^{2}(n-1)}{n+2}I_{n-2}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B picks the wrong \\(u\\) and \\(v'\\); C gets \\(n-2\\) (a slip: \\(3+(n-1)=n+2\\)); D claims the boundary term is not zero (it is).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9771,16 +9715,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q16b2",
-          "type": "mc",
-          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{a}x^{n}\\sqrt{a^{2}-x^{2}}\\,dx,\\ a\\in\\mathbb{R}^{+}\\) and \\(n=0,1,2,\\dots\\) Prove that, for \\(n=0,1,2,\\dots\\), \\(I_{2n}=\\pi\\left(\\dfrac{a}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!\\,(n+1)!}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{a}x^{n}\\sqrt{a^{2}-x^{2}}\\,dx,\\ a\\in\\mathbb{R}^{+}\\) and \\(n=0,1,2,\\dots\\) Prove that, for \\(n=0,1,2,\\dots\\), \\(I_{2n}=\\pi\\left(\\dfrac{a}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!\\,(n+1)!}\\).",
           "difficulty": "hard",
-          "options": [
-            "Apply \\(I_{2n}=\\dfrac{a^{2}(2n-1)}{2n+2}I_{2n-2}\\) repeatedly down to \\(I_{0}\\): \\(I_{2n}=\\dfrac{a^{2n}(2n-1)(2n-3)\\cdots1}{(2n+2)(2n)\\cdots4}I_{0}\\), with \\(I_{0}=\\dfrac{1}{4}\\pi a^{2}\\) (a quarter circle). \\((2n-1)(2n-3)\\cdots1=\\dfrac{(2n)!}{2^{n}n!}\\) and \\((2n+2)(2n)\\cdots4=2^{n}(n+1)!\\). So \\(I_{2n}=\\dfrac{a^{2n}(2n)!}{2^{n}n!\\cdot2^{n}(n+1)!}\\cdot\\dfrac{\\pi a^{2}}{4}=\\pi\\dfrac{a^{2n+2}}{2^{2n+2}}\\dfrac{(2n)!}{n!(n+1)!}=\\pi\\left(\\dfrac{a}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}\\).",
-            "Apply the recurrence down to \\(I_{0}\\) as before but use \\(I_{0}=\\dfrac{1}{2}\\pi a^{2}\\) (a semicircle). The result is \\(I_{2n}=2\\pi\\left(\\dfrac{a}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}\\), which is twice the required value.",
-            "Apply \\(I_{n}=\\dfrac{a^{2}(n-1)}{n+2}I_{n-2}\\) with \\(n\\) instead of \\(2n\\): \\(I_{2n}=\\dfrac{a^{2}(n-1)}{n+2}I_{2n-2}\\), and continue until \\(I_{0}\\).",
-            "Work out \\(I_{0},I_{2},I_{4}\\) by integration by parts and notice the pattern; this proves the formula for all \\(n\\)."
-          ],
-          "answer": 0,
+          "answer": "Apply \\(I_{2n}=\\dfrac{a^{2}(2n-1)}{2n+2}I_{2n-2}\\) repeatedly down to \\(I_{0}\\): \\(I_{2n}=\\dfrac{a^{2n}(2n-1)(2n-3)\\cdots1}{(2n+2)(2n)\\cdots4}I_{0}\\), with \\(I_{0}=\\dfrac{1}{4}\\pi a^{2}\\) (a quarter circle). \\((2n-1)(2n-3)\\cdots1=\\dfrac{(2n)!}{2^{n}n!}\\) and \\((2n+2)(2n)\\cdots4=2^{n}(n+1)!\\). So \\(I_{2n}=\\dfrac{a^{2n}(2n)!}{2^{n}n!\\cdot2^{n}(n+1)!}\\cdot\\dfrac{\\pi a^{2}}{4}=\\pi\\dfrac{a^{2n+2}}{2^{2n+2}}\\dfrac{(2n)!}{n!(n+1)!}=\\pi\\left(\\dfrac{a}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}\\).",
           "hint": "Use the reduction formula from (i) repeatedly: \\(I_{2n}\\to I_{2n-2}\\to\\cdots\\to I_{0}\\). Evaluate \\(I_{0}=\\int_{0}^{a}\\sqrt{a^{2}-x^{2}}dx\\) as a geometric area (a quarter circle). Then turn the products of odd and even numbers into factorials.",
           "steps": [
             {
@@ -9802,14 +9740,6 @@
             {
               "explain": "Combine the powers: \\(2^{n}\\cdot2^{n}\\cdot4=2^{2n+2}\\) and \\(a^{2n}\\cdot a^{2}=a^{2n+2}\\).",
               "work": "\\(I_{2n}=\\pi\\,\\dfrac{a^{2n+2}}{2^{2n+2}}\\cdot\\dfrac{(2n)!}{n!(n+1)!}=\\pi\\left(\\dfrac{a}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B uses a semicircle for \\(I_{0}\\); C does not replace \\(n\\) by \\(2n\\) consistently; D checks a few cases (not a proof).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9829,16 +9759,10 @@
         },
         {
           "id": "glenwood2023-y12e2-q16b3",
-          "type": "mc",
-          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{a}x^{n}\\sqrt{a^{2}-x^{2}}\\,dx,\\ a\\in\\mathbb{R}^{+}\\) and \\(n=0,1,2,\\dots\\) \\(C_{n}=\\dfrac{1}{n+1}\\dbinom{2n}{n}\\) denotes the Catalan numbers. Prove that \\(C_{n}=\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{2}x^{2n}\\sqrt{4-x^{2}}\\,dx\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{a}x^{n}\\sqrt{a^{2}-x^{2}}\\,dx,\\ a\\in\\mathbb{R}^{+}\\) and \\(n=0,1,2,\\dots\\) \\(C_{n}=\\dfrac{1}{n+1}\\dbinom{2n}{n}\\) denotes the Catalan numbers. Prove that \\(C_{n}=\\dfrac{1}{\\pi}\\displaystyle\\int_{0}^{2}x^{2n}\\sqrt{4-x^{2}}\\,dx\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(C_{n}=\\dfrac{1}{n+1}\\cdot\\dfrac{(2n)!}{n!\\,(2n-n)!}=\\dfrac{(2n)!}{n!\\,(n+1)!}\\). From (ii) with \\(a=2\\): \\(I_{2n}=\\pi\\left(\\dfrac{2}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}=\\pi\\dfrac{(2n)!}{n!(n+1)!}\\). So \\(\\dfrac{1}{\\pi}\\int_{0}^{2}x^{2n}\\sqrt{4-x^{2}}dx=\\dfrac{1}{\\pi}I_{2n}=\\dfrac{(2n)!}{n!(n+1)!}=C_{n}\\).",
-            "From (ii) with \\(a=2\\): \\(I_{2n}=\\pi\\dfrac{(2n)!}{n!(n+1)!}\\). Since \\(\\dbinom{2n}{n}=\\dfrac{(2n)!}{n!\\,n!}\\), \\(C_{n}=\\dfrac{1}{\\pi}I_{2n}\\) follows immediately with no further working.",
-            "From (ii) with \\(a=4\\): \\(I_{2n}=\\pi\\left(\\dfrac{4}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}\\), so \\(\\dfrac{1}{\\pi}I_{2n}=2^{2n+2}C_{n}\\).",
-            "\\(C_{n}=\\dfrac{1}{n+1}\\dbinom{2n}{n}=\\dfrac{(2n)!}{(n+1)!\\,(n+1)!}\\). With \\(a=2\\) in (ii), \\(\\dfrac{1}{\\pi}I_{2n}=\\dfrac{(2n)!}{n!(n+1)!}\\), so these are equal."
-          ],
-          "answer": 0,
+          "answer": "\\(C_{n}=\\dfrac{1}{n+1}\\cdot\\dfrac{(2n)!}{n!\\,(2n-n)!}=\\dfrac{(2n)!}{n!\\,(n+1)!}\\). From (ii) with \\(a=2\\): \\(I_{2n}=\\pi\\left(\\dfrac{2}{2}\\right)^{2n+2}\\dfrac{(2n)!}{n!(n+1)!}=\\pi\\dfrac{(2n)!}{n!(n+1)!}\\). So \\(\\dfrac{1}{\\pi}\\int_{0}^{2}x^{2n}\\sqrt{4-x^{2}}dx=\\dfrac{1}{\\pi}I_{2n}=\\dfrac{(2n)!}{n!(n+1)!}=C_{n}\\).",
           "hint": "Write \\(C_{n}\\) with factorials: \\(\\dbinom{2n}{n}=\\dfrac{(2n)!}{n!\\,n!}\\), then combine \\(\\dfrac{1}{n+1}\\) with one \\(n!\\) to get \\((n+1)!\\). Compare with part (ii) where \\(a=2\\) (since \\(\\sqrt{4-x^{2}}=\\sqrt{2^{2}-x^{2}}\\)).",
           "steps": [
             {
@@ -9856,14 +9780,6 @@
             {
               "explain": "Divide by \\(\\pi\\) and compare.",
               "work": "\\(\\dfrac{1}{\\pi}\\int_{0}^{2}x^{2n}\\sqrt{4-x^{2}}\\,dx=\\dfrac{(2n)!}{n!\\,(n+1)!}=C_{n}\\ \\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B skips the factorial manipulation; C uses \\(a=4\\) (the integral has \\(\\sqrt{4-x^{2}}\\), so \\(a=2\\)); D simplifies \\(C_{n}\\) incorrectly.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -9883,16 +9799,10 @@
         },
         {
           "id": "gosford2020-e2-q16a1",
-          "type": "mc",
-          "stem": "Show that for \\(I_{n}=\\displaystyle\\int x^{n}e^{-3x}dx\\), \\(I_{n}=\\dfrac{-x^{n}e^{-3x}}{3}+\\dfrac{n}{3}I_{n-1}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that for \\(I_{n}=\\displaystyle\\int x^{n}e^{-3x}dx\\), \\(I_{n}=\\dfrac{-x^{n}e^{-3x}}{3}+\\dfrac{n}{3}I_{n-1}\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(u=x^{n},\\ v'=e^{-3x}\\Rightarrow u'=nx^{n-1},\\ v=-\\dfrac{1}{3}e^{-3x}\\). \\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}\\displaystyle\\int x^{n-1}e^{-3x}dx=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}I_{n-1}\\)",
-            "\\(u=x^{n},\\ v'=e^{-3x}\\Rightarrow u'=nx^{n-1},\\ v=-3e^{-3x}\\). \\(I_{n}=-3x^{n}e^{-3x}+3nI_{n-1}\\)",
-            "\\(u=x^{n},\\ v'=e^{-3x}\\Rightarrow u'=nx^{n-1},\\ v=-\\dfrac{1}{3}e^{-3x}\\). \\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}-\\dfrac{n}{3}I_{n-1}\\)",
-            "\\(u=x^{n},\\ v'=e^{-3x}\\Rightarrow u'=x^{n-1},\\ v=-\\dfrac{1}{3}e^{-3x}\\). \\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{1}{3}I_{n-1}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(u=x^{n},\\ v'=e^{-3x}\\Rightarrow u'=nx^{n-1},\\ v=-\\dfrac{1}{3}e^{-3x}\\). \\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}\\displaystyle\\int x^{n-1}e^{-3x}dx=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}I_{n-1}\\)",
           "hint": "Integration by parts: \\(\\displaystyle\\int u\\,v'dx=uv-\\displaystyle\\int u'v\\,dx\\). Choose \\(u=x^{n}\\) (power goes down when differentiated) and \\(v'=e^{-3x}\\). Watch the signs and the constant \\(-\\dfrac{1}{3}\\).",
           "steps": [
             {
@@ -9910,14 +9820,6 @@
             {
               "explain": "The remaining integral is exactly \\(I_{n-1}\\).",
               "work": "\\(I_{n}=-\\dfrac{x^{n}e^{-3x}}{3}+\\dfrac{n}{3}I_{n-1}\\ \\ \\blacksquare\\)"
-            },
-            {
-              "explain": "Why not the others: B integrates \\(e^{-3x}\\) wrongly (\\(-3\\) instead of \\(-\\dfrac{1}{3}\\)); C has a sign error (\\(-\\) instead of \\(+\\)); D loses the factor \\(n\\) from \\(u'\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -10659,16 +10561,10 @@
         },
         {
           "id": "jamesruse2020-e2-q14biii",
-          "type": "mc",
-          "stem": "Consider the integral \\(I_{n}=\\displaystyle\\int_{0}^{1}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx\\) for \\(n\\ge1\\). Show that \\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Consider the integral \\(I_{n}=\\displaystyle\\int_{0}^{1}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx\\) for \\(n\\ge1\\). Show that \\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\).",
           "difficulty": "hard",
-          "options": [
-            "From (ii), \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\), so \\(\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\). Substitute in (i): \\(I_{n}=\\dfrac1{2^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\), so \\(2nI_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\). Divide by \\(2n\\).",
-            "From (ii), \\(\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n+1}-I_{n}\\). Substitute in (i): \\(I_{n}=\\dfrac1{2^{n}}+2n\\left(I_{n+1}-I_{n}\\right)\\), so \\(2nI_{n+1}=(2n+1)I_{n}-\\dfrac1{2^{n}}\\).",
-            "From (ii), \\(\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\). Substitute in (i): \\(I_{n}=\\dfrac1{2^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\), so \\(I_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\) (without dividing).",
-            "From (i) alone: \\(I_{n+1}=\\dfrac{1}{2^{n+1}}+2(n+1)\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+2}}dx\\), and the result follows by cancelling."
-          ],
-          "answer": 0,
+          "answer": "From (ii), \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\), so \\(\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\). Substitute in (i): \\(I_{n}=\\dfrac1{2^{n}}+2n\\left(I_{n}-I_{n+1}\\right)\\), so \\(2nI_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\). Divide by \\(2n\\).",
           "hint": "Use \\(A=1,B=-1\\) from (ii) to rewrite \\(\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\) as a DIFFERENCE of two terms whose integrals are \\(I_{n}\\) and \\(I_{n+1}\\). Substitute that into the formula in (i) and solve for \\(I_{n+1}\\).",
           "steps": [
             {
@@ -10686,14 +10582,6 @@
             {
               "explain": "Divide by \\(2n\\): \\(\\dfrac{1}{2n\\cdot2^{n}}=\\dfrac{1}{n\\,2^{n+1}}\\).",
               "work": "\\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\)"
-            },
-            {
-              "explain": "Why not the others: B reverses \\(I_{n}-I_{n+1}\\); C forgets to divide by \\(2n\\); D starts from the wrong equation (the formula in (i) for \\(n+1\\) involves \\(I_{n+1}\\) and \\(I_{n+2}\\), so it does not link \\(I_{n+1}\\) with \\(I_{n}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -10879,16 +10767,10 @@
         },
         {
           "id": "killara2020-e2-q15bii",
-          "type": "mc",
-          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}dt\\) with \\(nI_{n}=(n-1)I_{n-2}\\) for \\(n\\ge2\\), and let \\(J_{n}=nI_{n}I_{n-1}\\), \\(n\\ge1\\). Show that \\(J_{n}=\\dfrac\\pi2\\), \\(\\forall n\\ge1\\). Which argument is correct?",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\left(1-t^{2}\\right)^{\\frac{n-1}{2}}dt\\) with \\(nI_{n}=(n-1)I_{n-2}\\) for \\(n\\ge2\\), and let \\(J_{n}=nI_{n}I_{n-1}\\), \\(n\\ge1\\). Show that \\(J_{n}=\\dfrac\\pi2\\), \\(\\forall n\\ge1\\).",
           "difficulty": "hard",
-          "options": [
-            "For \\(n\\ge2\\): \\(J_{n}=nI_{n}I_{n-1}=(n-1)I_{n-2}I_{n-1}=(n-1)I_{n-1}I_{n-2}=J_{n-1}\\). So all \\(J_{n}\\) are equal to \\(J_{1}\\). \\(J_{1}=1\\cdot I_{1}I_{0}\\), where \\(I_{1}=\\displaystyle\\int_{0}^{1}1\\,dt=1\\) and \\(I_{0}=\\displaystyle\\int_{0}^{1}\\dfrac{dt}{\\sqrt{1-t^{2}}}=\\sin^{-1}1=\\dfrac\\pi2\\). So \\(J_{n}=\\dfrac\\pi2\\) for all \\(n\\ge1\\).",
-            "For \\(n\\ge2\\): \\(J_{n}=nI_{n}I_{n-1}=(n-1)I_{n-2}I_{n-1}=J_{n-1}\\). \\(J_{1}=I_{1}I_{0}\\) where \\(I_{1}=\\displaystyle\\int_{0}^{1}1\\,dt=1\\) and \\(I_{0}=\\sin^{-1}1=\\dfrac\\pi2\\), but then \\(J_{n}=\\pi\\) by doubling.",
-            "For \\(n\\ge2\\): \\(J_{n}=nI_{n}I_{n-1}=(n-1)I_{n}I_{n-1}\\), so \\(J_{n}=\\dfrac{n-1}{n}J_{n}\\), which means \\(J_{n}\\) is not constant.",
-            "\\(J_{1}=I_{1}I_{0}=1\\cdot1=1\\), so \\(J_{n}=1\\) for all \\(n\\)."
-          ],
-          "answer": 0,
+          "answer": "For \\(n\\ge2\\): \\(J_{n}=nI_{n}I_{n-1}=(n-1)I_{n-2}I_{n-1}=(n-1)I_{n-1}I_{n-2}=J_{n-1}\\). So all \\(J_{n}\\) are equal to \\(J_{1}\\). \\(J_{1}=1\\cdot I_{1}I_{0}\\), where \\(I_{1}=\\displaystyle\\int_{0}^{1}1\\,dt=1\\) and \\(I_{0}=\\displaystyle\\int_{0}^{1}\\dfrac{dt}{\\sqrt{1-t^{2}}}=\\sin^{-1}1=\\dfrac\\pi2\\). So \\(J_{n}=\\dfrac\\pi2\\) for all \\(n\\ge1\\).",
           "hint": "Show \\(J_{n}=J_{n-1}\\) using \\(nI_{n}=(n-1)I_{n-2}\\) (substitute for \\(nI_{n}\\)). Then every \\(J_{n}\\) equals \\(J_{1}\\); compute \\(J_{1}=I_{1}I_{0}\\) from the definitions (\\(I_{1}=\\int1\\,dt\\); \\(I_{0}\\) is a \\(\\sin^{-1}\\) integral).",
           "steps": [
             {
@@ -10906,14 +10788,6 @@
             {
               "explain": "Therefore \\(J_{1}=1\\times\\dfrac\\pi2\\), and all \\(J_{n}\\) equal it.",
               "work": "\\(J_{n}=\\dfrac\\pi2\\quad(\\forall n\\ge1)\\)"
-            },
-            {
-              "explain": "Why not the others: B doubles for no reason; C misapplies the recurrence (\\(nI_{n}\\to(n-1)I_{n}\\) is wrong, it is \\((n-1)I_{n-2}\\)); D takes \\(I_{0}=1\\) (it is \\(\\dfrac\\pi2\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11041,16 +10915,10 @@
         },
         {
           "id": "merewether2025-e2-q13bi",
-          "type": "mc",
-          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\tan^{n}x\\,dx\\), where \\(n\\) is an integer and \\(n\\ge3\\). Show that \\(I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\tan^{n}x\\,dx\\), where \\(n\\) is an integer and \\(n\\ge3\\). Show that \\(I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x+1)\\,dx=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{n-1}\\)",
-            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x-1)\\,dx=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\dfrac{1}{n-1}\\)",
-            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x+1)\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}\\) and \\(\\tan\\dfrac{\\pi}{4}=0\\), so the result is \\(0\\)",
-            "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n}x}{n}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac1n\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(I_n+I_{n-2}=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x+1)\\,dx=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{n-1}\\)",
           "hint": "Factor out \\(\\tan^{n-2}x\\) from both terms. Then use \\(\\tan^{2}x+1=\\sec^{2}x\\) and note \\(\\sec^{2}x\\) is the derivative of \\(\\tan x\\): \\(\\displaystyle\\int\\tan^{k}x\\sec^{2}x\\,dx=\\dfrac{\\tan^{k+1}x}{k+1}\\).",
           "steps": [
             {
@@ -11068,14 +10936,6 @@
             {
               "explain": "Substitute the limits: \\(\\tan\\dfrac{\\pi}{4}=1\\) and \\(\\tan0=0\\) (and \\(n-1\\ge2>0\\), so \\(0^{n-1}=0\\)).",
               "work": "\\(=\\dfrac{1^{n-1}-0^{n-1}}{n-1}=\\dfrac{1}{n-1}\\)"
-            },
-            {
-              "explain": "Why not the others: B uses \\(\\tan^{2}x-1\\) (wrong identity, not \\(\\sec^{2}x\\)); C says \\(\\tan\\dfrac{\\pi}{4}=0\\) (it is \\(1\\)); D integrates to \\(\\dfrac{\\tan^{n}x}{n}\\) (the power after integrating is \\(n-1\\), not \\(n\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -11839,16 +11699,10 @@
         },
         {
           "id": "jamesruse2020-e2-q11di",
-          "type": "mc",
-          "stem": "Prove that \\(\\displaystyle\\int_{a}^{b}f(x)\\,dx=\\dfrac{1}{2}\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\). Which proof is correct?",
+          "type": "review",
+          "stem": "Prove that \\(\\displaystyle\\int_{a}^{b}f(x)\\,dx=\\dfrac{1}{2}\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\).",
           "difficulty": "hard",
-          "options": [
-            "Let \\(u=a+b-x\\), so \\(du=-dx\\); when \\(x=a\\), \\(u=b\\), and when \\(x=b\\), \\(u=a\\). Then \\(\\displaystyle\\int_{a}^{b}f(x)dx=-\\int_{b}^{a}f(a+b-u)du=\\int_{a}^{b}f(a+b-u)du\\). Adding this to the original gives \\(2\\displaystyle\\int_{a}^{b}f(x)dx=\\int_{a}^{b}\\{f(x)+f(a+b-x)\\}dx\\); divide by 2.",
-            "Let \\(u=a+b-x\\), so \\(du=dx\\); the limits stay \\(a\\) and \\(b\\). Then \\(\\displaystyle\\int_{a}^{b}f(x)dx=\\int_{a}^{b}f(a+b-u)du\\). Adding gives the result.",
-            "Let \\(u=a-b-x\\), so \\(du=-dx\\), \\(x=a\\Rightarrow u=-b\\) and \\(x=b\\Rightarrow u=-a\\). The result follows by adding.",
-            "Since \\(f(a+b-x)=f(x)\\) for every function \\(f\\), the two integrals are equal and the result follows."
-          ],
-          "answer": 0,
+          "answer": "Let \\(u=a+b-x\\), so \\(du=-dx\\); when \\(x=a\\), \\(u=b\\), and when \\(x=b\\), \\(u=a\\). Then \\(\\displaystyle\\int_{a}^{b}f(x)dx=-\\int_{b}^{a}f(a+b-u)du=\\int_{a}^{b}f(a+b-u)du\\). Adding this to the original gives \\(2\\displaystyle\\int_{a}^{b}f(x)dx=\\int_{a}^{b}\\{f(x)+f(a+b-x)\\}dx\\); divide by 2.",
           "hint": "Use the substitution \\(u=a+b-x\\). It maps the interval \\([a,b]\\) onto itself in REVERSE (a becomes b, b becomes a). Then add the new integral to the original.",
           "steps": [
             {
@@ -11866,14 +11720,6 @@
             {
               "explain": "Divide by 2.",
               "work": "\\(\\int_{a}^{b}f(x)\\,dx=\\dfrac{1}{2}\\int_{a}^{b}\\left\\{f(x)+f(a+b-x)\\right\\}dx\\)"
-            },
-            {
-              "explain": "Why not the others: B has \\(du=dx\\) and unchanged limits (wrong); C uses \\(a-b-x\\) (that is not a reflection of \\([a,b]\\)); D is false in general (e.g. \\(f(x)=x\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

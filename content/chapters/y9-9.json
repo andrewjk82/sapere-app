@@ -368,19 +368,13 @@
         },
         {
           "id": "killara2022-y9-4b-q15a",
-          "type": "mc",
-          "stem": "In the following diagram, \\(PQ\\parallel XY\\). Prove that \\(\\triangle POQ\\) is similar to \\(\\triangle XOY\\). Which proof is correct?",
+          "type": "review",
+          "stem": "In the following diagram, \\(PQ\\parallel XY\\). Prove that \\(\\triangle POQ\\) is similar to \\(\\triangle XOY\\).",
           "difficulty": "medium",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"100%\" height=\"auto\" style=\"max-width:440px;display:block;margin:0 auto\"><polygon points=\"210,30 90,260 330,260\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"162.0\" y1=\"122.0\" x2=\"258.0\" y2=\"122.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"122.0\" x2=\"205.3\" y2=\"117.0\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"122.0\" x2=\"205.3\" y2=\"127.0\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"260.0\" x2=\"205.3\" y2=\"255.0\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"260.0\" x2=\"205.3\" y2=\"265.0\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"210.0\" y=\"20.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><text x=\"152.0\" y=\"126.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"268.0\" y=\"126.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Q</text><text x=\"82.0\" y=\"274.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">X</text><text x=\"338.0\" y=\"274.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">Y</text></svg>"
           },
-          "options": [
-            "\\(\\angle OPQ=\\angle OXY\\) (corresponding angles, \\(PQ\\parallel XY\\)); \\(\\angle OQP=\\angle OYX\\) (corresponding angles, \\(PQ\\parallel XY\\)); \\(\\angle POQ\\) is common. So \\(\\triangle POQ\\sim\\triangle XOY\\) (AAA: three pairs of equal angles).",
-            "\\(PQ=XY\\) (parallel lines are equal). So \\(\\triangle POQ\\sim\\triangle XOY\\).",
-            "\\(\\angle POQ\\) is common. So the triangles are similar.",
-            "\\(OP=OX\\) and \\(OQ=OY\\). So \\(\\triangle POQ\\sim\\triangle XOY\\) (SSS)."
-          ],
-          "answer": 0,
+          "answer": "\\(\\angle OPQ=\\angle OXY\\) (corresponding angles, \\(PQ\\parallel XY\\)); \\(\\angle OQP=\\angle OYX\\) (corresponding angles, \\(PQ\\parallel XY\\)); \\(\\angle POQ\\) is common. So \\(\\triangle POQ\\sim\\triangle XOY\\) (AAA: three pairs of equal angles).",
           "hint": "Use the parallel lines \\(PQ\\parallel XY\\) to find equal angles (corresponding angles), and the shared angle at \\(O\\). Three pairs of equal angles prove similarity.",
           "steps": [
             {
@@ -404,10 +398,6 @@
             },
             {
               "explain": "Note: the angle pair at \\(P\\) and \\(X\\) is a pair of CORRESPONDING angles (the printed school solution calls them 'alternate', which is not the right name). Why not the others: B claims \\(PQ=XY\\) (false: \\(PQ=3\\), \\(XY=4.5\\)); C has only one pair; D claims \\(OP=OX\\) (false).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

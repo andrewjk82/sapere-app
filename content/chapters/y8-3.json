@@ -1635,16 +1635,10 @@
         },
         {
           "id": "y8-3a-q15",
-          "type": "mc",
+          "type": "review",
           "difficulty": "hard",
-          "stem": "Explain why a square number has an odd number of factors, and a non-square number has an even number of factors. Which explanation is correct?",
-          "options": [
-            "Factors always pair up so that \\(a \\times b = N\\). For a non-square \\(N\\), every factor \\(a\\) has a distinct partner \\(b \\ne a\\), so factors come in complete pairs (an even total). For a square \\(N\\), the factor \\(s=\\sqrt{N}\\) pairs with itself, contributing only 1 factor instead of 2 — making the total odd.",
-            "Square numbers always have exactly 3 factors (1, the square root, and the number itself), which is why the count is odd.",
-            "Every number's factors come in pairs, and squares simply have one extra factor added on at the end for no particular reason — it's a coincidence that this makes the count odd.",
-            "Non-square numbers have an odd number of factors because their square roots are irrational, while square numbers have an even number of factors because their square roots are whole numbers."
-          ],
-          "answer": 0,
+          "stem": "Explain why a square number has an odd number of factors, and a non-square number has an even number of factors.",
+          "answer": "Factors always pair up so that \\(a \\times b = N\\). For a non-square \\(N\\), every factor \\(a\\) has a distinct partner \\(b \\ne a\\), so factors come in complete pairs (an even total). For a square \\(N\\), the factor \\(s=\\sqrt{N}\\) pairs with itself, contributing only 1 factor instead of 2 — making the total odd.",
           "hint": "Consider how factors are paired up.",
           "solution": "Factors always occur in pairs that multiply to the number.\nFor a non-square number, each factor has a distinct partner, so the total count is even.\nFor a square number, the square root pairs with itself, which only contributes one distinct number, making the total count odd.",
           "steps": [

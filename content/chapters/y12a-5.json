@@ -2340,16 +2340,10 @@
         },
         {
           "id": "merewether2025-q20",
-          "type": "mc",
-          "stem": "Show that \\(\\log_{e}(\\sec\\theta+\\tan\\theta)+\\log_{e}(\\sec\\theta-\\tan\\theta)=\\log_{e}(1)\\) for \\(0<\\theta<\\dfrac\\pi2\\). Which working proves it?",
+          "type": "review",
+          "stem": "Show that \\(\\log_{e}(\\sec\\theta+\\tan\\theta)+\\log_{e}(\\sec\\theta-\\tan\\theta)=\\log_{e}(1)\\) for \\(0<\\theta<\\dfrac\\pi2\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\log_{e}\\left[(\\sec\\theta+\\tan\\theta)(\\sec\\theta-\\tan\\theta)\\right]=\\log_{e}\\left(\\sec^{2}\\theta-\\tan^{2}\\theta\\right)=\\log_{e}1\\)",
-            "\\(\\log_{e}\\left[\\dfrac{\\sec\\theta+\\tan\\theta}{\\sec\\theta-\\tan\\theta}\\right]=\\log_{e}1\\)",
-            "\\(\\log_{e}\\left(\\sec^{2}\\theta+\\tan^{2}\\theta\\right)=\\log_{e}1\\)",
-            "\\(\\log_{e}(2\\sec\\theta)=\\log_{e}1\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\log_{e}\\left[(\\sec\\theta+\\tan\\theta)(\\sec\\theta-\\tan\\theta)\\right]=\\log_{e}\\left(\\sec^{2}\\theta-\\tan^{2}\\theta\\right)=\\log_{e}1\\)",
           "hint": "Log law: \\(\\log A+\\log B=\\log(AB)\\). Then the difference of two squares \\((a+b)(a-b)=a^{2}-b^{2}\\), and the Pythagorean identity \\(1+\\tan^{2}\\theta=\\sec^{2}\\theta\\).",
           "steps": [
             {
@@ -2363,14 +2357,6 @@
             {
               "explain": "Pythagorean identity: \\(1+\\tan^{2}\\theta=\\sec^{2}\\theta\\), so \\(\\sec^{2}\\theta-\\tan^{2}\\theta=1\\).",
               "work": "\\(=\\log_{e}(1)\\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B divides (that is the log SUBTRACTION law); C adds the squares; D is not equal to \\(\\log 1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -7007,16 +6993,10 @@
         },
         {
           "id": "killara2020-y12a-q30a",
-          "type": "mc",
-          "stem": "Show that the derivative of \\(\\ln\\left(\\dfrac{3+x}{3-x}\\right)\\) is \\(\\dfrac{6}{9-x^{2}}\\). Which working correctly shows this?",
+          "type": "review",
+          "stem": "Show that the derivative of \\(\\ln\\left(\\dfrac{3+x}{3-x}\\right)\\) is \\(\\dfrac{6}{9-x^{2}}\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\dfrac{d}{dx}\\left[\\ln(3+x)-\\ln(3-x)\\right]=\\dfrac{1}{3+x}-\\dfrac{-1}{3-x}=\\dfrac{1}{3+x}+\\dfrac{1}{3-x}=\\dfrac{(3-x)+(3+x)}{9-x^{2}}=\\dfrac{6}{9-x^{2}}\\)",
-            "\\(\\dfrac{d}{dx}\\left[\\ln(3+x)-\\ln(3-x)\\right]=\\dfrac{1}{3+x}-\\dfrac{1}{3-x}=\\dfrac{(3-x)-(3+x)}{9-x^{2}}=\\dfrac{-2x}{9-x^{2}}\\)",
-            "\\(\\dfrac{d}{dx}\\ln u=\\dfrac{1}{u}\\), so the derivative is \\(\\dfrac{1}{\\left(\\dfrac{3+x}{3-x}\\right)}=\\dfrac{3-x}{3+x}\\)",
-            "\\(\\dfrac{d}{dx}\\left[\\ln(3+x)-\\ln(3-x)\\right]=\\dfrac{1}{3+x}+\\dfrac{1}{3-x}=\\dfrac{2}{6}=\\dfrac{1}{3}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\dfrac{d}{dx}\\left[\\ln(3+x)-\\ln(3-x)\\right]=\\dfrac{1}{3+x}-\\dfrac{-1}{3-x}=\\dfrac{1}{3+x}+\\dfrac{1}{3-x}=\\dfrac{(3-x)+(3+x)}{9-x^{2}}=\\dfrac{6}{9-x^{2}}\\)",
           "hint": "Use the log law \\(\\ln\\dfrac{a}{b}=\\ln a-\\ln b\\) first, then \\(\\dfrac{d}{dx}\\ln f(x)=\\dfrac{f'(x)}{f(x)}\\). The derivative of \\((3-x)\\) is \\(-1\\).",
           "steps": [
             {
@@ -7038,14 +7018,6 @@
             {
               "explain": "Numerator: \\(-x+x=0\\), leaving 6. Denominator: difference of two squares, \\((3+x)(3-x)=9-x^{2}\\).",
               "work": "\\(=\\dfrac{6}{9-x^{2}}\\quad\\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B forgets that \\(\\dfrac{d}{dx}(3-x)=-1\\); C differentiates \\(\\ln u\\) without multiplying by \\(u'\\) (and its answer is not even close); D adds the fractions' tops and bottoms separately.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

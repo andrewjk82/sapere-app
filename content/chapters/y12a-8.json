@@ -15925,16 +15925,10 @@
         },
         {
           "id": "loreto2024-q30b",
-          "type": "mc",
-          "stem": "Amy decides to invest money in a bank account to start saving for a house deposit. She invests an initial amount of 1000 dollars. At the beginning of each month, Amy invests an amount that is 0.5% more than the amount invested in the previous month. At the end of each month, the bank pays interest of 0.4% per month, compounding monthly. Let \\(A_n\\) be the balance at the end of the \\(n\\)th month. Show that \\(A_n=1\\,004\\,000\\left(1.005^{n}-1.004^{n}\\right)\\). Which working is correct?",
+          "type": "review",
+          "stem": "Amy decides to invest money in a bank account to start saving for a house deposit. She invests an initial amount of 1000 dollars. At the beginning of each month, Amy invests an amount that is 0.5% more than the amount invested in the previous month. At the end of each month, the bank pays interest of 0.4% per month, compounding monthly. Let \\(A_n\\) be the balance at the end of the \\(n\\)th month. Show that \\(A_n=1\\,004\\,000\\left(1.005^{n}-1.004^{n}\\right)\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&A_n=1000\\left[1.004^{n}+1.005\\cdot1.004^{n-1}+\\dots+1.005^{n-1}\\cdot1.004\\right]\\text{,}\\\\ &\\text{a GP with}\\ a=1000(1.004)^{n}\\text{,}\\\\ &r=\\dfrac{1.005}{1.004}\\text{,}\\\\ &n\\ \\text{terms.}\\\\ &A_n=1000(1.004)^{n}\\dfrac{\\left(\\dfrac{1.005}{1.004}\\right)^{n}-1}{\\dfrac{1.005}{1.004}-1}=\\dfrac{1000\\left(1.005^{n}-1.004^{n}\\right)}{\\dfrac{0.001}{1.004}}=1\\,004\\,000\\left(1.005^{n}-1.004^{n}\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_n\\ \\text{is a GP with}\\ a=1000(1.004)^{n}\\ \\text{and}\\ r=1.005\\times1.004\\text{.}\\\\ &A_n=1000(1.004)^{n}\\dfrac{(1.005\\times1.004)^{n}-1}{1.005\\times1.004-1}\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_n\\ \\text{is a GP with}\\ a=1000(1.004)^{n}\\ \\text{and}\\ r=\\dfrac{1.004}{1.005}\\text{.}\\\\ &A_n=1000(1.004)^{n}\\dfrac{1-r^{n}}{1-r}\\text{,}\\\\ &\\text{which gives}\\ 1\\,004\\,000\\left(1.004^{n}-1.005^{n}\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_n\\ \\text{is a GP with}\\ a=1000\\ \\text{and}\\ r=\\dfrac{1.005}{1.004}\\text{.}\\\\ &A_n=1000\\dfrac{\\left(\\dfrac{1.005}{1.004}\\right)^{n}-1}{\\dfrac{1.005}{1.004}-1}=1\\,004\\,000\\left(\\dfrac{1.005^{n}}{1.004^{n}}-1\\right)\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&A_n=1000\\left[1.004^{n}+1.005\\cdot1.004^{n-1}+\\dots+1.005^{n-1}\\cdot1.004\\right]\\text{,}\\\\ &\\text{a GP with}\\ a=1000(1.004)^{n}\\text{,}\\\\ &r=\\dfrac{1.005}{1.004}\\text{,}\\\\ &n\\ \\text{terms.}\\\\ &A_n=1000(1.004)^{n}\\dfrac{\\left(\\dfrac{1.005}{1.004}\\right)^{n}-1}{\\dfrac{1.005}{1.004}-1}=\\dfrac{1000\\left(1.005^{n}-1.004^{n}\\right)}{\\dfrac{0.001}{1.004}}=1\\,004\\,000\\left(1.005^{n}-1.004^{n}\\right)\\end{aligned}\\)",
           "hint": "Extend part (a) to \\(n\\) months: the deposit made at the start of month \\(k\\) is \\(1000(1.005)^{k-1}\\) and earns \\(n-k+1\\) months of interest. Write the terms, spot the GP, then use \\(S_n=\\dfrac{a\\left(r^{n}-1\\right)}{r-1}\\).",
           "steps": [
             {
@@ -15956,14 +15950,6 @@
             {
               "explain": "Divide by \\(\\dfrac{0.001}{1.004}\\) = multiply by \\(\\dfrac{1.004}{0.001}=1004\\).",
               "work": "\\(A_n=1000\\times1004\\left(1.005^{n}-1.004^{n}\\right)=1\\,004\\,000\\left(1.005^{n}-1.004^{n}\\right)\\)"
-            },
-            {
-              "explain": "Why not the others: B has the ratio \\(1.005\\times1.004\\); C inverts the ratio (a negative result); D uses \\(a=1000\\) (the first term is \\(1000(1.004)^{n}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -16043,16 +16029,10 @@
         },
         {
           "id": "manly2020-q37a",
-          "type": "mc",
-          "stem": "Sam invests \\(M\\) dollars into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly. Show that the total amount in the account at the end of the second month, \\(A_2\\), is given by \\(A_2=M\\times\\left(1.0025+1.0025^{2}\\right)\\). Which working is correct?",
+          "type": "review",
+          "stem": "Sam invests \\(M\\) dollars into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly. Show that the total amount in the account at the end of the second month, \\(A_2\\), is given by \\(A_2=M\\times\\left(1.0025+1.0025^{2}\\right)\\).",
           "difficulty": "medium",
-          "options": [
-            "\\(\\begin{aligned}&A_1=M\\times\\left(1+\\dfrac{3}{1200}\\right)=M\\times1.0025\\text{.}\\\\ &A_2=A_1\\times1.0025+M\\times1.0025=M\\times1.0025^{2}+M\\times1.0025=M\\left(1.0025+1.0025^{2}\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_1=M\\times1.0025\\text{.}\\\\ &A_2=A_1\\times1.0025+M=M\\times1.0025^{2}+M=M\\left(1+1.0025^{2}\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_1=M\\times1.03\\text{.}\\\\ &A_2=A_1\\times1.03+M\\times1.03=M\\left(1.03+1.03^{2}\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_1=M\\times1.0025\\text{.}\\\\ &A_2=A_1+M\\times1.0025=M\\times1.0025+M\\times1.0025=2M\\times1.0025\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&A_1=M\\times\\left(1+\\dfrac{3}{1200}\\right)=M\\times1.0025\\text{.}\\\\ &A_2=A_1\\times1.0025+M\\times1.0025=M\\times1.0025^{2}+M\\times1.0025=M\\left(1.0025+1.0025^{2}\\right)\\end{aligned}\\)",
           "hint": "Payments are at the BEGINNING of each month, so each payment earns a full month of interest. Monthly rate \\(=\\dfrac{3\\%}{12}=0.25\\%\\): multiplier \\(1.0025\\). Track the balance month by month.",
           "steps": [
             {
@@ -16070,14 +16050,6 @@
             {
               "explain": "Substitute \\(A_1\\) and take the common factor \\(M\\).",
               "work": "\\(A_2=M\\times1.0025^{2}+M\\times1.0025=M\\left(1.0025+1.0025^{2}\\right)\\)"
-            },
-            {
-              "explain": "Why not the others: B gives the second payment NO interest; C uses 3% per month; D does not add the interest on \\(A_1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -16097,16 +16069,10 @@
         },
         {
           "id": "manly2020-q37b",
-          "type": "mc",
-          "stem": "Sam invests \\(M\\) dollars into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly. Show that the amount in the account after \\(n\\) months, \\(A_n\\), is given by \\(A_n=401M\\left(1.0025^{n}-1\\right)\\). Which working is correct?",
+          "type": "review",
+          "stem": "Sam invests \\(M\\) dollars into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly. Show that the amount in the account after \\(n\\) months, \\(A_n\\), is given by \\(A_n=401M\\left(1.0025^{n}-1\\right)\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(\\begin{aligned}&A_n=M\\left(1.0025+1.0025^{2}+\\dots+1.0025^{n}\\right)\\\\ &\\text{GP: }a=1.0025,\\ r=1.0025,\\ n\\text{ terms}\\\\ &A_n=M\\times\\dfrac{1.0025\\left(1.0025^{n}-1\\right)}{1.0025-1}\\\\ &\\phantom{A_n}=M\\times\\dfrac{1.0025}{0.0025}\\left(1.0025^{n}-1\\right)\\\\ &\\phantom{A_n}=401M\\left(1.0025^{n}-1\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_n=M\\left(1+1.0025+\\dots+1.0025^{n-1}\\right)\\\\ &\\text{GP: }a=1\\\\ &A_n=M\\times\\dfrac{1.0025^{n}-1}{0.0025}\\\\ &\\phantom{A_n}=400M\\left(1.0025^{n}-1\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_n=M\\left(1.0025+\\dots+1.0025^{n}\\right),\\ a=1.0025\\\\ &A_n=M\\times\\dfrac{1.0025\\left(1.0025^{n}-1\\right)}{1-1.0025}\\\\ &\\phantom{A_n}=-401M\\left(1.0025^{n}-1\\right)\\end{aligned}\\)",
-            "\\(\\begin{aligned}&A_n=M\\left(1.0025+\\dots+1.0025^{n}\\right),\\ a=1.0025\\\\ &A_n=M\\times\\dfrac{1.0025\\left(1.0025^{n}-1\\right)}{1.0025}\\\\ &\\phantom{A_n}=M\\left(1.0025^{n}-1\\right)\\end{aligned}\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(\\begin{aligned}&A_n=M\\left(1.0025+1.0025^{2}+\\dots+1.0025^{n}\\right)\\\\ &\\text{GP: }a=1.0025,\\ r=1.0025,\\ n\\text{ terms}\\\\ &A_n=M\\times\\dfrac{1.0025\\left(1.0025^{n}-1\\right)}{1.0025-1}\\\\ &\\phantom{A_n}=M\\times\\dfrac{1.0025}{0.0025}\\left(1.0025^{n}-1\\right)\\\\ &\\phantom{A_n}=401M\\left(1.0025^{n}-1\\right)\\end{aligned}\\)",
           "hint": "Extend the pattern of part (i): the payment made at the start of month \\(k\\) has earned \\(n-k+1\\) months of interest. Write \\(A_n\\) as a sum, spot the geometric series (first term \\(1.0025\\), ratio \\(1.0025\\)), and use \\(S_n=\\dfrac{a\\left(r^{n}-1\\right)}{r-1}\\) with \\(r>1\\).",
           "steps": [
             {
@@ -16124,14 +16090,6 @@
             {
               "explain": "\\(\\dfrac{1.0025}{0.0025}=401\\).",
               "work": "\\(A_n=401M\\left(1.0025^{n}-1\\right)\\)"
-            },
-            {
-              "explain": "Why not the others: B starts the GP at 1 (the first payment would earn no interest); C uses \\(1-r\\) (negative amount); D drops the factor \\(0.0025\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -20967,16 +20925,10 @@
         },
         {
           "id": "moriah2021-q29a",
-          "type": "mc",
-          "stem": "Albert borrows \\(\\text{\\textdollar}200\\,000\\) at \\(6\\%\\) per annum compounded monthly. He makes monthly payments of \\(\\text{\\textdollar}2000\\) at the end of each month. \\(B_n\\) is the balance owing after \\(n\\) months. Show that the amount owing after 2 years is given by \\(B_{24}=\\text{\\textdollar}174\\,568.04\\). Which working is correct?",
+          "type": "review",
+          "stem": "Albert borrows \\(\\text{\\textdollar}200\\,000\\) at \\(6\\%\\) per annum compounded monthly. He makes monthly payments of \\(\\text{\\textdollar}2000\\) at the end of each month. \\(B_n\\) is the balance owing after \\(n\\) months. Show that the amount owing after 2 years is given by \\(B_{24}=\\text{\\textdollar}174\\,568.04\\).",
           "difficulty": "hard",
-          "options": [
-            "\\(B_{24}=200000(1.005)^{24}-2000\\left[\\dfrac{1.005^{24}-1}{1.005-1}\\right]\\)",
-            "\\(B_{24}=200000(1.06)^{24}-2000\\left[\\dfrac{1.06^{24}-1}{1.06-1}\\right]\\)",
-            "\\(B_{24}=200000(1.005)^{2}-2000\\left[\\dfrac{1.005^{2}-1}{1.005-1}\\right]\\)",
-            "\\(B_{24}=200000(1.005)^{24}-2000(24)\\)"
-          ],
-          "answer": 0,
+          "answer": "\\(B_{24}=200000(1.005)^{24}-2000\\left[\\dfrac{1.005^{24}-1}{1.005-1}\\right]\\)",
           "hint": "Monthly rate: \\(\\dfrac{6\\%}{12}=0.5\\%=0.005\\), so each month multiplies by \\(1.005\\). \\(B_1=200000(1.005)-2000\\), then repeat. The payments form a GEOMETRIC series \\(1+1.005+1.005^{2}+\\dots\\) (24 terms).",
           "steps": [
             {
@@ -20998,14 +20950,6 @@
             {
               "explain": "Calculate: \\(200000(1.005)^{24}=225\\,435.9\\ldots\\) and \\(2000\\times25.4320\\ldots=50\\,864.0\\ldots\\).",
               "work": "\\(B_{24}=\\text{\\textdollar}174\\,568.04\\)"
-            },
-            {
-              "explain": "Why not the others: B uses 6% per month; C uses 2 months (not 24); D treats the payments as simple (no interest on the amount paid).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

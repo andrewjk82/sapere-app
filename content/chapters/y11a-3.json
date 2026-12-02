@@ -27869,16 +27869,10 @@
         },
         {
           "id": "knox2020-y11a-q15ci",
-          "type": "mc",
-          "stem": "Show that \\(\\dfrac{x}{x+1}=1-\\dfrac{1}{x+1}\\). Which working is correct?",
+          "type": "review",
+          "stem": "Show that \\(\\dfrac{x}{x+1}=1-\\dfrac{1}{x+1}\\).",
           "difficulty": "easy",
-          "options": [
-            "RHS \\(=\\dfrac{x+1}{x+1}-\\dfrac{1}{x+1}=\\dfrac{x+1-1}{x+1}=\\dfrac{x}{x+1}=\\) LHS",
-            "RHS \\(=\\dfrac{1-1}{x+1}=0\\)",
-            "RHS \\(=\\dfrac{x+1}{x+1}-\\dfrac{1}{x+1}=\\dfrac{x+1}{x}\\)",
-            "RHS \\(=\\dfrac{1}{1}-\\dfrac{1}{x+1}=\\dfrac{1}{x}\\)"
-          ],
-          "answer": 0,
+          "answer": "RHS \\(=\\dfrac{x+1}{x+1}-\\dfrac{1}{x+1}=\\dfrac{x+1-1}{x+1}=\\dfrac{x}{x+1}=\\) LHS",
           "hint": "Write the “1” as \\(\\dfrac{x+1}{x+1}\\) so both fractions have the SAME denominator. Then subtract the numerators (bracket the \\(x+1\\)).",
           "steps": [
             {
@@ -27892,10 +27886,6 @@
             {
               "explain": "This equals the left side. ✓ Why not the others: B subtracts \\(1-1\\) incorrectly; C and D change the denominator.",
               "work": "\\(\\text{RHS}=\\text{LHS}\\)"
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

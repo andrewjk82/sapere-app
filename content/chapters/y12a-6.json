@@ -3638,16 +3638,10 @@
         },
         {
           "id": "moriah2021-q27a",
-          "type": "mc",
-          "stem": "Two functions are given by \\(y=4\\cos\\left(\\dfrac{\\pi}{16}x\\right)\\) and \\(y=-\\dfrac12x+4\\). Show that the functions have a point of intersection at \\((8,0)\\). Which statement completes the proof?",
+          "type": "review",
+          "stem": "Two functions are given by \\(y=4\\cos\\left(\\dfrac{\\pi}{16}x\\right)\\) and \\(y=-\\dfrac12x+4\\). Show that the functions have a point of intersection at \\((8,0)\\).",
           "difficulty": "easy",
-          "options": [
-            "Both functions equal 0 when \\(x=8\\): \\(4\\cos\\dfrac\\pi2=0\\) and \\(-\\dfrac{1}{2}(8)+4=0\\)",
-            "Only the cosine function equals 0 at \\(x=8\\)",
-            "Both functions equal 4 when \\(x=8\\)",
-            "Both functions equal 0 only if \\(x=16\\)"
-          ],
-          "answer": 0,
+          "answer": "Both functions equal 0 when \\(x=8\\): \\(4\\cos\\dfrac\\pi2=0\\) and \\(-\\dfrac{1}{2}(8)+4=0\\)",
           "hint": "To show a point lies on BOTH curves, substitute \\(x=8\\) into each and check they give the same \\(y\\) (here 0). Use radians: \\(\\dfrac{\\pi}{16}\\times8=\\dfrac\\pi2\\).",
           "steps": [
             {
@@ -3661,14 +3655,6 @@
             {
               "explain": "Both give \\(y=0\\), so \\((8,0)\\) lies on both: it is a point of intersection.",
               "work": "\\((8,0)\\ \\checkmark\\)"
-            },
-            {
-              "explain": "Why not the others: B ignores the line; C is the value at \\(x=0\\); D is false (\\(4\\cos\\pi=-4\\) at \\(x=16\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [

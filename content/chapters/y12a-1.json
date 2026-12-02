@@ -13024,16 +13024,10 @@
         },
         {
           "id": "normanhurst2020-adv-q14a",
-          "type": "mc",
-          "stem": "A sequence is given by \\(\\sqrt8,\\ \\sqrt{32},\\ \\sqrt{72},\\ \\cdots\\) Show that the terms form an arithmetic sequence. Which working is correct?",
+          "type": "review",
+          "stem": "A sequence is given by \\(\\sqrt8,\\ \\sqrt{32},\\ \\sqrt{72},\\ \\cdots\\) Show that the terms form an arithmetic sequence.",
           "difficulty": "easy",
-          "options": [
-            "\\(\\sqrt8=2\\sqrt2,\\ \\sqrt{32}=4\\sqrt2,\\ \\sqrt{72}=6\\sqrt2\\).\n\\(T_{2}-T_{1}=2\\sqrt2\\) and \\(T_{3}-T_{2}=2\\sqrt2\\): the common difference is constant, so it is arithmetic.",
-            "\\(\\dfrac{T_{2}}{T_{1}}=\\dfrac{\\sqrt{32}}{\\sqrt8}=2\\) and \\(\\dfrac{T_{3}}{T_{2}}=\\dfrac{\\sqrt{72}}{\\sqrt{32}}=1.5\\), so it is geometric, not arithmetic.",
-            "\\(\\sqrt{32}-\\sqrt8=\\sqrt{24}\\) and \\(\\sqrt{72}-\\sqrt{32}=\\sqrt{40}\\);\nthey are different so it is not arithmetic.",
-            "The terms increase, so it is arithmetic."
-          ],
-          "answer": 0,
+          "answer": "\\(\\sqrt8=2\\sqrt2,\\ \\sqrt{32}=4\\sqrt2,\\ \\sqrt{72}=6\\sqrt2\\).\n\\(T_{2}-T_{1}=2\\sqrt2\\) and \\(T_{3}-T_{2}=2\\sqrt2\\): the common difference is constant, so it is arithmetic.",
           "hint": "Arithmetic means a CONSTANT difference. Simplify each surd (\\(\\sqrt{8}=\\sqrt{4\\cdot2}\\), etc.) so the terms can be compared; then subtract consecutive terms.",
           "steps": [
             {
@@ -13047,14 +13041,6 @@
             {
               "explain": "Equal differences \\(\\Rightarrow\\) arithmetic with \\(a=2\\sqrt2\\), \\(d=2\\sqrt2\\).",
               "work": "\\(d=2\\sqrt2\\)"
-            },
-            {
-              "explain": "Why not the others: B tests a RATIO (and it is not constant either); C subtracts under the root (\\(\\sqrt a-\\sqrt b\\ne\\sqrt{a-b}\\)); D: increasing alone does not prove it.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -31061,19 +31047,13 @@
         },
         {
           "id": "knox2021-y12a-q15c2",
-          "type": "mc",
-          "stem": "The diagram shows the beginning of a series of concentric circles. The radius of the inner most circle is 1 unit. The radius of each circle moving outwards, is 1 more than the previous circle. The area between two concentric circles is called an annulus. The area of the annulus marked \\(A\\) is \\(3\\pi\\) square units. The area of the annulus marked \\(B\\) is \\(5\\pi\\) square units. The area of the annulus marked \\(C\\) is \\(7\\pi\\) square units and so on. Show that the sum of the first \\(n\\) annuli is found by \\(S_{n}=\\pi n^{2}+2n\\pi\\). Which working is correct?",
+          "type": "review",
+          "stem": "The diagram shows the beginning of a series of concentric circles. The radius of the inner most circle is 1 unit. The radius of each circle moving outwards, is 1 more than the previous circle. The area between two concentric circles is called an annulus. The area of the annulus marked \\(A\\) is \\(3\\pi\\) square units. The area of the annulus marked \\(B\\) is \\(5\\pi\\) square units. The area of the annulus marked \\(C\\) is \\(7\\pi\\) square units and so on. Show that the sum of the first \\(n\\) annuli is found by \\(S_{n}=\\pi n^{2}+2n\\pi\\).",
           "difficulty": "hard",
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 330\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><circle cx=\"165\" cy=\"165\" r=\"136\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"165\" cy=\"165\" r=\"102\" fill=\"#9ca3af\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"165\" cy=\"165\" r=\"68\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"165\" cy=\"165\" r=\"34\" fill=\"#9ca3af\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"165\" cy=\"165\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"205.1\" y=\"125.1\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><text x=\"227.9\" y=\"99.8\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><text x=\"250.6\" y=\"74.6\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text></svg>"
           },
-          "options": [
-            "\\(S_{n}=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]=\\dfrac{n}{2}\\left[2(3\\pi)+(n-1)2\\pi\\right]=n\\left[3\\pi+(n-1)\\pi\\right]=n\\left[n\\pi+2\\pi\\right]=\\pi n^{2}+2n\\pi\\)",
-            "\\(S_{n}=\\dfrac{n}{2}\\left[a+(n-1)d\\right]=\\dfrac{n}{2}\\left[3\\pi+(n-1)2\\pi\\right]=\\dfrac{n}{2}(2n\\pi+\\pi)=\\pi n^{2}+\\dfrac{n\\pi}{2}\\)",
-            "\\(S_{n}=\\dfrac{n}{2}\\left[2a+nd\\right]=\\dfrac{n}{2}\\left[6\\pi+2n\\pi\\right]=3n\\pi+\\pi n^{2}\\)",
-            "\\(S_{n}=a\\dfrac{r^{n}-1}{r-1}\\) with \\(a=3\\pi\\) and \\(r=\\dfrac{5}{3}\\), which gives a different formula."
-          ],
-          "answer": 0,
+          "answer": "\\(S_{n}=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]=\\dfrac{n}{2}\\left[2(3\\pi)+(n-1)2\\pi\\right]=n\\left[3\\pi+(n-1)\\pi\\right]=n\\left[n\\pi+2\\pi\\right]=\\pi n^{2}+2n\\pi\\)",
           "hint": "Sum of an arithmetic series: \\(S_{n}=\\dfrac{n}{2}\\left[2a+(n-1)d\\right]\\) with \\(a=3\\pi\\) and \\(d=2\\pi\\). Expand carefully.",
           "steps": [
             {
@@ -31093,10 +31073,6 @@
             },
             {
               "explain": "Check geometrically: total area of the \\(n\\) annuli \\(=\\pi(n+1)^{2}-\\pi(1)^{2}=\\pi n^{2}+2n\\pi\\) ✓. Why not the others: B uses the wrong formula (missing the 2); C forgets that \\(n-1\\) multiplies \\(d\\); D treats it as geometric (the ratio is not constant).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
