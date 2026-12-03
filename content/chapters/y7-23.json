@@ -16766,6 +16766,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q2a",
+          "type": "mc",
+          "stem": "Write an expression for the total cost of buying \\(x\\) milkshakes and \\(y\\) ice creams, where each milkshake costs \\(\\$5\\) and each ice cream costs \\(\\$3\\).",
+          "options": [
+            "\\(\\$(5x + 3y)\\)",
+            "\\(\\$(3x + 5y)\\)",
+            "\\(\\$8(x + y)\\)",
+            "\\(\\$15xy\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the quantity of each item by its price, then add the two costs together.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\) milkshakes",
+              "note": "At $5 each, milkshakes cost 5x dollars."
+            },
+            {
+              "text": "\\(y\\) ice creams",
+              "note": "At $3 each, ice creams cost 3y dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the cost of \\(x\\) milkshakes at \\(\\$5\\) each.",
+              "work": "\\(5 \\times x = 5x\\text{ dollars}\\)"
+            },
+            {
+              "explain": "Find the cost of \\(y\\) ice creams at \\(\\$3\\) each.",
+              "work": "\\(3 \\times y = 3y\\text{ dollars}\\)"
+            },
+            {
+              "explain": "Add the two costs together to find the total cost.",
+              "work": "\\(5x + 3y\\)"
+            },
+            {
+              "explain": "Include the dollar unit around the expression.",
+              "work": "\\(\\$(5x + 3y)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q2b",
+          "type": "mc",
+          "stem": "A room is measured \\(2a\\) metres long and \\(3b\\) metres wide. Find an expression for the difference between its length and width in metres.",
+          "options": [
+            "\\((2a - 3b)\\text{ metres}\\)",
+            "\\((2a + 3b)\\text{ metres}\\)",
+            "\\(6ab\\text{ metres}\\)",
+            "\\((3b + 2a)\\text{ metres}\\)"
+          ],
+          "answer": 0,
+          "hint": "\"Difference between length and width\" means subtract the width (\\(3b\\)) from the length (\\(2a\\)).",
+          "keyPoints": [
+            {
+              "text": "2a",
+              "note": "Length of the room in metres."
+            },
+            {
+              "text": "3b",
+              "note": "Width of the room in metres."
+            },
+            {
+              "text": "difference",
+              "note": "Subtract width from length: 2a - 3b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the expression for the length of the room.",
+              "work": "\\(\\text{Length} = 2a\\text{ m}\\)"
+            },
+            {
+              "explain": "Identify the expression for the width of the room.",
+              "work": "\\(\\text{Width} = 3b\\text{ m}\\)"
+            },
+            {
+              "explain": "Subtract the width from the length to express the difference.",
+              "work": "\\(2a - 3b\\)"
+            },
+            {
+              "explain": "Note that \\(2a\\) and \\(3b\\) are unlike terms and cannot be combined, so write with units.",
+              "work": "\\((2a - 3b)\\text{ metres}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

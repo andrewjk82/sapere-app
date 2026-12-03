@@ -1966,6 +1966,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4a",
+          "type": "mc",
+          "stem": "Solve the equation \\(x - 20 = 32\\).",
+          "options": [
+            "\\(x = 52\\)",
+            "\\(x = 12\\)",
+            "\\(x = -12\\)",
+            "\\(x = 640\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo subtracting \\(20\\) by adding \\(20\\) to both sides of the equation.",
+          "keyPoints": [
+            {
+              "text": "x - 20 = 32",
+              "note": "Add 20 to both sides to isolate x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "\\(x - 20 = 32\\)"
+            },
+            {
+              "explain": "Add \\(20\\) to both sides to undo \\(-20\\).",
+              "work": "\\(x - 20 + 20 = 32 + 20\\)"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "\\(x = 52\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = 52\\): \\(52 - 20 = 32\\).",
+              "work": "\\(x = 52\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4b",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{m}{12} = 12\\).",
+          "options": [
+            "\\(m = 144\\)",
+            "\\(m = 1\\)",
+            "\\(m = 24\\)",
+            "\\(m = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo dividing by \\(12\\) by multiplying both sides of the equation by \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{m}{12} = 12",
+              "note": "Multiply both sides by 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "\\(\\frac{m}{12} = 12\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(12\\) to undo dividing by \\(12\\).",
+              "work": "\\(\\frac{m}{12} \\times 12 = 12 \\times 12\\)"
+            },
+            {
+              "explain": "Evaluate \\(12 \\times 12\\).",
+              "work": "\\(m = 144\\)"
+            },
+            {
+              "explain": "Check by substituting \\(m = 144\\): \\(\\frac{144}{12} = 12\\).",
+              "work": "\\(m = 144\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3945,6 +4023,123 @@
             {
               "explain": "Check: \\(\\frac{2(6)}{3} + 5 = 4 + 5 = 9\\) (true).",
               "work": "\\(x = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{h}{7} - 6 = -2\\).",
+          "options": [
+            "\\(h = 28\\)",
+            "\\(h = -56\\)",
+            "\\(h = 4\\)",
+            "\\(h = -28\\)"
+          ],
+          "answer": 0,
+          "hint": "First add \\(6\\) to both sides to get \\(\\frac{h}{7} = 4\\), then multiply both sides by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{h}{7} - 6 = -2",
+              "note": "Undo -6 first, then undo ÷7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(6\\) to both sides to isolate the fraction term \\(\\frac{h}{7}\\).",
+              "work": "\\(\\frac{h}{7} = -2 + 6\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(\\frac{h}{7} = 4\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(7\\) to solve for \\(h\\).",
+              "work": "\\(h = 4 \\times 7 = 28\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{28}{7} - 6 = 4 - 6 = -2\\).",
+              "work": "\\(h = 28\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4d",
+          "type": "mc",
+          "stem": "Solve the equation \\(85 - y = 46\\).",
+          "options": [
+            "\\(y = 39\\)",
+            "\\(y = -39\\)",
+            "\\(y = 131\\)",
+            "\\(y = 49\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(85\\) from both sides to get \\(-y = -39\\) (or add \\(y\\) to both sides and subtract \\(46\\)).",
+          "keyPoints": [
+            {
+              "text": "85 - y = 46",
+              "note": "Watch the minus sign in front of y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(85\\) from both sides of the equation.",
+              "work": "\\(-y = 46 - 85\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(-y = -39\\)"
+            },
+            {
+              "explain": "Divide (or multiply) both sides by \\(-1\\) to find \\(y\\).",
+              "work": "\\(y = 39\\)"
+            },
+            {
+              "explain": "Check: \\(85 - 39 = 46\\).",
+              "work": "\\(y = 39\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4e",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{k + 12}{4} = 9\\).",
+          "options": [
+            "\\(k = 24\\)",
+            "\\(k = 48\\)",
+            "\\(k = 6\\)",
+            "\\(k = 36\\)"
+          ],
+          "answer": 0,
+          "hint": "Because the entire numerator \\(k + 12\\) is divided by \\(4\\), multiply both sides by \\(4\\) first, then subtract \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{k + 12}{4} = 9",
+              "note": "Multiply by 4 first to clear the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(4\\) to clear the denominator.",
+              "work": "\\(k + 12 = 9 \\times 4\\)"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "\\(k + 12 = 36\\)"
+            },
+            {
+              "explain": "Subtract \\(12\\) from both sides to isolate \\(k\\).",
+              "work": "\\(k = 36 - 12 = 24\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{24 + 12}{4} = \\frac{36}{4} = 9\\).",
+              "work": "\\(k = 24\\)"
             }
           ],
           "timeLimit": 60,
@@ -6126,6 +6321,96 @@
             {
               "explain": "Add \\(5\\) to find Catherine's age and verify the sum.",
               "work": "Catherine \\(= 13 + 5 = 18\\text{ years old}\\). Check: \\(13 + 18 = 31\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q5",
+          "type": "mc",
+          "stem": "If \\(7\\) is subtracted from the product of \\(3\\) and a number, the result is \\(23\\). What is the number?",
+          "options": [
+            "\\(10\\)",
+            "\\(30\\)",
+            "\\(\\dfrac{16}{3}\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the number be \\(x\\). \"7 subtracted from the product of 3 and \\(x\\)\" translates to \\(3x - 7 = 23\\).",
+          "keyPoints": [
+            {
+              "text": "7\\) is subtracted from the product of \\(3\\) and a number",
+              "note": "Writes as 3x - 7 (not 7 - 3x)."
+            },
+            {
+              "text": "result is \\(23\\)",
+              "note": "Set 3x - 7 = 23 and solve."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the unknown number be \\(x\\). Write an equation matching the sentence.",
+              "work": "\\(3x - 7 = 23\\)"
+            },
+            {
+              "explain": "Add \\(7\\) to both sides to undo \\(-7\\).",
+              "work": "\\(3x = 23 + 7 \\implies 3x = 30\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{30}{3} = 10\\)"
+            },
+            {
+              "explain": "Check: \\(3 \\times 10 - 7 = 30 - 7 = 23\\).",
+              "work": "\\(10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q6",
+          "type": "mc",
+          "stem": "Four pens and five pencils cost a total of \\(\\$3.70\\). If a pen costs \\(25\\text{ cents}\\) more than a pencil, find the cost of each item.",
+          "options": [
+            "Pencil: \\(\\$0.30\\), Pen: \\(\\$0.55\\)",
+            "Pencil: \\(\\$0.35\\), Pen: \\(\\$0.60\\)",
+            "Pencil: \\(\\$0.55\\), Pen: \\(\\$0.30\\)",
+            "Pencil: \\(\\$0.25\\), Pen: \\(\\$0.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the cost of a pencil be \\(x\\) dollars, so a pen costs \\((x + 0.25)\\) dollars. Write \\(4(x + 0.25) + 5x = 3.70\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "Four pens and five pencils",
+              "note": "Total cost = 4(x + 0.25) + 5x."
+            },
+            {
+              "text": "\\$3.70",
+              "note": "Keep all amounts in dollars (25 cents = $0.25)."
+            },
+            {
+              "text": "25\\text{ cents}",
+              "note": "Pen costs x + 0.25 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the cost of \\(1\\) pencil be \\(x\\) dollars, so the cost of \\(1\\) pen is \\(x + 0.25\\) dollars.",
+              "work": "\\(\\text{Pencil} = x, \\quad \\text{Pen} = x + 0.25\\)"
+            },
+            {
+              "explain": "Write an equation for the total cost of \\(4\\) pens and \\(5\\) pencils.",
+              "work": "\\(4(x + 0.25) + 5x = 3.70\\)"
+            },
+            {
+              "explain": "Expand the bracket and collect like terms.",
+              "work": "\\(4x + 1.00 + 5x = 3.70 \\implies 9x + 1 = 3.70\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\) and divide by \\(9\\) to find the pencil price, then add \\(\\$0.25\\) for the pen price.",
+              "work": "\\(9x = 2.70 \\implies x = \\$0.30 \\quad (\\text{pencil}), \\quad \\text{pen} = \\$0.30 + \\$0.25 = \\$0.55\\)"
             }
           ],
           "timeLimit": 60,

@@ -3454,6 +3454,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q1a",
+          "type": "mc",
+          "stem": "Simplify the expression \\(k \\div 5 + m\\).",
+          "options": [
+            "\\(\\dfrac{k}{5} + m\\)",
+            "\\(\\dfrac{k + m}{5}\\)",
+            "\\(5k + m\\)",
+            "\\(\\dfrac{5}{k} + m\\)"
+          ],
+          "answer": 0,
+          "hint": "By order of operations, division happens before addition, so only \\(k\\) is divided by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "k \\div 5 + m",
+              "note": "Write k ÷ 5 as the fraction k/5, then add m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: evaluate the division \\(k \\div 5\\) before adding \\(m\\).",
+              "work": "\\((k \\div 5) + m\\)"
+            },
+            {
+              "explain": "Write the division \\(k \\div 5\\) in algebraic fraction notation.",
+              "work": "\\(k \\div 5 = \\frac{k}{5}\\)"
+            },
+            {
+              "explain": "Add \\(m\\) to the fraction (note that \\(m\\) is not divided by \\(5\\)).",
+              "work": "\\(\\frac{k}{5} + m\\)"
+            },
+            {
+              "explain": "Confirm no further simplification is possible since \\(\\frac{k}{5}\\) and \\(m\\) are unlike terms.",
+              "work": "\\(\\frac{k}{5} + m\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10176,6 +10215,45 @@
             {
               "explain": "Combine in alphabetical order (\\(6v^2w\\), also equivalent to \\(6wv^2\\)).",
               "work": "\\(6v^2w\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q1b",
+          "type": "mc",
+          "stem": "Simplify the expression \\(3 \\times m \\times m \\times 3 \\times m \\times m\\).",
+          "options": [
+            "\\(9m^4\\)",
+            "\\(6m^4\\)",
+            "\\(9m^2\\)",
+            "\\(3m^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numbers together (\\(3 \\times 3\\)) and count how many times \\(m\\) is multiplied by itself.",
+          "keyPoints": [
+            {
+              "text": "3 \\times m \\times m \\times 3 \\times m \\times m",
+              "note": "Group numbers together and m factors together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the product so the numbers are grouped together and the pronumerals are grouped together.",
+              "work": "\\((3 \\times 3) \\times (m \\times m \\times m \\times m)\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(3 \\times 3 = 9\\)"
+            },
+            {
+              "explain": "Write \\(m\\) multiplied by itself \\(4\\) times using index notation.",
+              "work": "\\(m \\times m \\times m \\times m = m^4\\)"
+            },
+            {
+              "explain": "Combine the coefficient and power without a multiplication sign.",
+              "work": "\\(9m^4\\)"
             }
           ],
           "timeLimit": 60,
