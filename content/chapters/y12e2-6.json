@@ -111,6 +111,60 @@
               "answer": "At \\(\\lambda=2\\), the line gives \\(x=10,y=5,z=-1\\). This matches B, so B lies on \\(\\ell\\)."
             }
           ]
+        },
+        {
+          "id": "northsydneygirls2020-e2-q12a",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{2-x}{\\sqrt{4-x^{2}}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(2\\sin^{-1}\\dfrac{x}{2}+\\sqrt{4-x^{2}}+c\\)",
+            "\\(2\\sin^{-1}\\dfrac{x}{2}-\\sqrt{4-x^{2}}+c\\)",
+            "\\(\\sin^{-1}\\dfrac{x}{2}+\\sqrt{4-x^{2}}+c\\)",
+            "\\(2\\cos^{-1}\\dfrac{x}{2}+\\sqrt{4-x^{2}}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "SPLIT the fraction into two integrals: \\(\\dfrac{2}{\\sqrt{4-x^{2}}}\\) is a standard inverse-sine form, and \\(\\dfrac{-x}{\\sqrt{4-x^{2}}}\\) is (a multiple of) the derivative of \\(\\sqrt{4-x^{2}}\\).",
+          "steps": [
+            {
+              "explain": "Split the numerator.",
+              "work": "\\(\\int\\dfrac{2-x}{\\sqrt{4-x^{2}}}\\,dx=2\\int\\dfrac{1}{\\sqrt{4-x^{2}}}\\,dx-\\int\\dfrac{x}{\\sqrt{4-x^{2}}}\\,dx\\)"
+            },
+            {
+              "explain": "First integral: standard form \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}-x^{2}}}=\\sin^{-1}\\dfrac{x}{a}\\) with \\(a=2\\).",
+              "work": "\\(2\\int\\dfrac{dx}{\\sqrt{4-x^{2}}}=2\\sin^{-1}\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "Second integral: \\(\\dfrac{d}{dx}\\sqrt{4-x^{2}}=\\dfrac{-x}{\\sqrt{4-x^{2}}}\\). So \\(\\displaystyle\\int\\dfrac{-x}{\\sqrt{4-x^{2}}}\\,dx=\\sqrt{4-x^{2}}\\).",
+              "work": "\\(-\\int\\dfrac{x}{\\sqrt{4-x^{2}}}\\,dx=+\\sqrt{4-x^{2}}\\)"
+            },
+            {
+              "explain": "Add the two results.",
+              "work": "\\(2\\sin^{-1}\\dfrac{x}{2}+\\sqrt{4-x^{2}}+c\\)"
+            },
+            {
+              "explain": "Why not the others: B gets the sign of the second part wrong (the minus in \\(2-x\\) makes it positive after integrating). C loses the factor \\(2\\) on the inverse sine. D uses \\(\\cos^{-1}\\) (which would give \\(-\\sin^{-1}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2-x}{\\sqrt{4-x^{2}}}",
+              "note": "Split into \\(\\dfrac{2}{\\sqrt{4-x^{2}}}\\) (inverse sine) and \\(\\dfrac{-x}{\\sqrt{4-x^{2}}}\\) (derivative of the root)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3338,6 +3392,98 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q13ci",
+          "type": "review",
+          "stem": "Use a suitable substitution to show that \\(\\displaystyle\\int_{0}^{a}f(x)\\,dx=\\int_{0}^{a}f(a-x)\\,dx\\).",
+          "difficulty": "medium",
+          "answer": "Let \\(u=a-x\\). Then \\(x=a-u\\), \\(dx=-du\\); when \\(x=0,\\ u=a\\) and when \\(x=a,\\ u=0\\). \\(\\displaystyle\\int_{0}^{a}f(x)\\,dx=\\int_{a}^{0}f(a-u)(-du)=\\int_{0}^{a}f(a-u)\\,du=\\int_{0}^{a}f(a-x)\\,dx\\) (the variable name does not matter).",
+          "hint": "Let \\(u=a-x\\) and change BOTH the \\(dx\\) and the limits. Swapping the limits cancels the minus sign from \\(dx=-du\\).",
+          "steps": [
+            {
+              "explain": "Substitution \\(u=a-x\\): then \\(x=a-u\\) and \\(dx=-du\\).",
+              "work": "\\(\\begin{aligned}u&=\\mathit{a}-x\\\\ dx&=-du\\end{aligned}\\)"
+            },
+            {
+              "explain": "New limits: \\(x=0\\Rightarrow u=a\\); \\(x=a\\Rightarrow u=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Substitute (note \\(f(x)=f(a-u)\\)).",
+              "work": "\\(\\int_{0}^{a}f(x)\\,dx=\\int_{a}^{0}f(a-u)\\,(-du)\\)"
+            },
+            {
+              "explain": "The minus sign lets us swap the limits \\(a\\) and \\(0\\).",
+              "work": "\\(=\\int_{0}^{a}f(a-u)\\,du\\)"
+            },
+            {
+              "explain": "\\(u\\) is a dummy variable: rename it \\(x\\).",
+              "work": "\\(=\\int_{0}^{a}f(a-x)\\,dx\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use a suitable substitution",
+              "note": "\\(u=a-x\\): change \\(dx\\) and the limits; the minus sign swaps the limits back."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q13cii",
+          "type": "review",
+          "stem": "Hence, or otherwise, show that \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\sin x}{\\cos x+\\sin x}\\,dx=\\dfrac{\\pi}{8}-\\dfrac14\\ln2\\).",
+          "difficulty": "hard",
+          "answer": "By (i) with \\(a=\\dfrac{\\pi}{4}\\): \\(I=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\sin\\left(\\dfrac{\\pi}{4}-x\\right)}{\\cos\\left(\\dfrac{\\pi}{4}-x\\right)+\\sin\\left(\\dfrac{\\pi}{4}-x\\right)}dx\\). Using \\(\\sin\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1}{\\sqrt2}(\\cos x-\\sin x)\\) and \\(\\cos\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{1}{\\sqrt2}(\\cos x+\\sin x)\\): \\(I=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\cos x-\\sin x}{2\\cos x}dx=\\dfrac12\\int_{0}^{\\frac{\\pi}{4}}(1-\\tan x)\\,dx=\\dfrac12\\left[x+\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}=\\dfrac12\\left(\\dfrac{\\pi}{4}+\\ln\\dfrac{1}{\\sqrt2}\\right)=\\dfrac{\\pi}{8}-\\dfrac14\\ln2\\).",
+          "hint": "Use part (i) with \\(a=\\dfrac{\\pi}{4}\\): replace \\(x\\) by \\(\\dfrac{\\pi}{4}-x\\). Expand with the compound angle formulas \\(\\sin(A-B)\\), \\(\\cos(A-B)\\); \\(\\sin\\dfrac{\\pi}{4}=\\cos\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}\\). The integrand simplifies a lot.",
+          "steps": [
+            {
+              "explain": "Apply (i) with \\(a=\\dfrac{\\pi}{4}\\): replace every \\(x\\) by \\(\\dfrac{\\pi}{4}-x\\).",
+              "work": "\\(\\begin{aligned}I&=\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\sin\\left(\\dfrac{\\pi}{4}-x\\right)}{\\cos\\left(\\dfrac{\\pi}{4}-x\\right)+\\sin\\left(\\dfrac{\\pi}{4}-x\\right)}\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand using \\(\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B\\), \\(\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B\\) with \\(A=\\dfrac{\\pi}{4}\\) and \\(\\sin\\dfrac{\\pi}{4}=\\cos\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}\\).",
+              "work": "\\(\\begin{aligned}\\sin\\left(\\dfrac{\\pi}{4}-x\\right)&=\\dfrac{1}{\\sqrt2}(\\cos x-\\sin x)\\\\ \\cos\\left(\\dfrac{\\pi}{4}-x\\right)&=\\dfrac{1}{\\sqrt2}(\\cos x+\\sin x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute. The sum in the denominator is \\(\\dfrac{1}{\\sqrt2}\\left[(\\cos x+\\sin x)+(\\cos x-\\sin x)\\right]=\\dfrac{2\\cos x}{\\sqrt2}\\); the \\(\\dfrac1{\\sqrt2}\\) cancels.",
+              "work": "\\(\\begin{aligned}I&=\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\cos x-\\sin x}{2\\cos x}\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split: \\(\\dfrac{\\cos x-\\sin x}{2\\cos x}=\\dfrac12\\left(1-\\tan x\\right)\\).",
+              "work": "\\(I=\\dfrac12\\int_{0}^{\\frac{\\pi}{4}}\\left(1-\\tan x\\right)dx\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\int\\tan x\\,dx=-\\ln\\cos x\\), so \\(\\displaystyle\\int(1-\\tan x)\\,dx=x+\\ln\\cos x\\).",
+              "work": "\\(\\begin{aligned}I&=\\dfrac12\\Big[x+\\ln\\cos x\\Big]_{0}^{\\frac{\\pi}{4}}\\\\ &=\\dfrac12\\left[\\left(\\dfrac{\\pi}{4}+\\ln\\dfrac{1}{\\sqrt2}\\right)-(0+\\ln1)\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\ln\\dfrac{1}{\\sqrt2}=-\\dfrac12\\ln2\\) and \\(\\ln1=0\\).",
+              "work": "\\(\\begin{aligned}I&=\\dfrac12\\left(\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\right)=\\dfrac{\\pi}{8}-\\dfrac14\\ln2\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, or otherwise",
+              "note": "Use (i) with \\(a=\\dfrac\\pi4\\) and expand \\(\\sin\\left(\\dfrac\\pi4-x\\right)\\), \\(\\cos\\left(\\dfrac\\pi4-x\\right)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5418,6 +5564,56 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q11e",
+          "type": "mc",
+          "stem": "By first writing \\(\\dfrac{5x^{2}+2}{x(x^{2}+1)}\\) in the form \\(\\dfrac{A}{x}+\\dfrac{Bx+C}{x^{2}+1}\\), find \\(\\displaystyle\\int\\dfrac{5x^{2}+2}{x(x^{2}+1)}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(2\\ln|x|+\\dfrac32\\ln(x^{2}+1)+c\\)",
+            "\\(2\\ln|x|+3\\ln(x^{2}+1)+c\\)",
+            "\\(2\\ln|x|+3\\tan^{-1}x+c\\)",
+            "\\(5\\ln|x|+\\dfrac12\\ln(x^{2}+1)+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(x(x^{2}+1)\\) and match coefficients of \\(x^{2}\\), \\(x\\) and the constant to find \\(A,B,C\\). Integrate \\(\\dfrac{A}{x}\\) to a log; for \\(\\dfrac{Bx}{x^{2}+1}\\) the numerator is \\(\\dfrac{B}{2}\\) times the derivative of the denominator.",
+          "steps": [
+            {
+              "explain": "Clear the denominators.",
+              "work": "\\(5x^{2}+2=A(x^{2}+1)+(Bx+C)x\\)"
+            },
+            {
+              "explain": "Compare coefficients: \\(x^{2}\\): \\(5=A+B\\); \\(x\\): \\(0=C\\); constant: \\(2=A\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=2,\\quad C=0,\\quad B=5-2=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the integrand is \\(\\dfrac{2}{x}+\\dfrac{3x}{x^{2}+1}\\). Integrate: \\(\\displaystyle\\int\\dfrac{2}{x}\\,dx=2\\ln|x|\\). Since \\(\\dfrac{d}{dx}(x^{2}+1)=2x\\), \\(\\displaystyle\\int\\dfrac{3x}{x^{2}+1}\\,dx=\\dfrac32\\int\\dfrac{2x}{x^{2}+1}\\,dx=\\dfrac32\\ln(x^{2}+1)\\).",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{5x^{2}+2}{x(x^{2}+1)}\\,dx&=2\\ln|x|+\\dfrac32\\ln(x^{2}+1)+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(\\dfrac12\\) from \\(\\dfrac{d}{dx}(x^{2}+1)=2x\\). C integrates \\(\\dfrac{3x}{x^{2}+1}\\) as an arctangent (that needs a constant numerator). D mixes up the coefficients \\(A\\) and \\(B\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By first writing",
+              "note": "Match coefficients to find \\(A,B,C\\), then integrate each fraction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8489,6 +8685,100 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q1",
+          "type": "mc",
+          "stem": "Which of the following is a primitive of \\(x\\sin x\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(-x\\cos x+\\sin x\\)",
+            "\\(x\\cos x-\\sin x\\)",
+            "\\(-x\\cos x-\\sin x\\)",
+            "\\(x\\cos x+\\sin x\\)"
+          ],
+          "answer": 0,
+          "hint": "A product of two different types (\\(x\\) and \\(\\sin x\\)) suggests INTEGRATION BY PARTS: \\(\\int u\\,dv=uv-\\int v\\,du\\). Or test each option by DIFFERENTIATING it.",
+          "steps": [
+            {
+              "explain": "Choose \\(u=x\\) (it gets simpler when differentiated) and \\(dv=\\sin x\\,dx\\).",
+              "work": "\\(\\begin{aligned}u&=x\\ \\Rightarrow\\ du=dx\\\\ dv&=\\sin x\\,dx\\ \\Rightarrow\\ v=-\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(\\begin{aligned}\\int x\\sin x\\,dx&=-x\\cos x-\\int(-\\cos x)\\,dx\\\\ &=-x\\cos x+\\int\\cos x\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate \\(\\cos x\\).",
+              "work": "\\(\\int x\\sin x\\,dx=-x\\cos x+\\sin x+c\\)"
+            },
+            {
+              "explain": "Check by differentiating option A (product rule): \\(\\dfrac{d}{dx}\\left(-x\\cos x+\\sin x\\right)=-\\cos x+x\\sin x+\\cos x=x\\sin x\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B, C and D differentiate to \\(\\dfrac{d}{dx}(x\\cos x-\\sin x)=-x\\sin x\\), \\(\\dfrac{d}{dx}(-x\\cos x-\\sin x)=x\\sin x-2\\cos x\\), \\(\\dfrac{d}{dx}(x\\cos x+\\sin x)=2\\cos x-x\\sin x\\); none equals \\(x\\sin x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "primitive",
+              "note": "A primitive is an antiderivative: check by differentiating."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q15bi",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx,\\ n\\ge1\\). Use integration by parts to show that \\(I_{n}=\\dfrac{1}{2^{n}}+2n\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{\\left(1+x^{2}\\right)^{n+1}}\\,dx\\).",
+          "difficulty": "hard",
+          "answer": "Take \\(u=(1+x^{2})^{-n}\\), \\(dv=dx\\): \\(du=-n(1+x^{2})^{-n-1}\\cdot2x\\,dx=\\dfrac{-2nx}{(1+x^{2})^{n+1}}dx\\), \\(v=x\\). \\(I_n=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_0^1+2n\\displaystyle\\int_0^1\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=\\dfrac{1}{2^{n}}-0+2n\\int_0^1\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\).",
+          "hint": "Choose \\(u=\\dfrac{1}{(1+x^{2})^{n}}\\) and \\(dv=dx\\) (so \\(v=x\\)). Differentiate \\(u\\) with the chain rule: \\(\\dfrac{d}{dx}(1+x^{2})^{-n}=-n(1+x^{2})^{-n-1}\\cdot2x\\). Then \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u\\) and \\(dv\\), and find \\(du\\) (chain rule) and \\(v\\).",
+              "work": "\\(\\begin{aligned}u&=(1+x^{2})^{-n}\\ \\Rightarrow\\ du=-n(1+x^{2})^{-n-1}(2x)\\,dx=\\dfrac{-2nx}{(1+x^{2})^{n+1}}\\,dx\\\\ dv&=dx\\ \\Rightarrow\\ v=x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\) (the minus from \\(du\\) makes the integral positive).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{1}-\\int_{0}^{1}x\\cdot\\dfrac{-2nx}{(1+x^{2})^{n+1}}\\,dx\\\\ &=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{1}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate the boundary term: at \\(x=1\\): \\(\\dfrac{1}{2^{n}}\\); at \\(x=0\\): \\(0\\).",
+              "work": "\\(\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{1}=\\dfrac{1}{2^{n}}-0=\\dfrac1{2^{n}}\\)"
+            },
+            {
+              "explain": "Therefore \\(I_{n}=\\dfrac{1}{2^{n}}+2n\\displaystyle\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\,dx\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use integration by parts",
+              "note": "\\(u=(1+x^{2})^{-n},\\ dv=dx\\); chain rule for \\(du\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -12261,6 +12551,100 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q15bii",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx,\\ n\\ge1\\). Hence, or otherwise, show that \\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\).",
+          "difficulty": "hard",
+          "answer": "Write \\(x^{2}=(1+x^{2})-1\\): \\(\\displaystyle\\int_0^1\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=\\int_0^1\\dfrac{1}{(1+x^{2})^{n}}dx-\\int_0^1\\dfrac{1}{(1+x^{2})^{n+1}}dx=I_n-I_{n+1}\\). Substituting in (i): \\(I_n=\\dfrac1{2^{n}}+2n(I_n-I_{n+1})\\Rightarrow2nI_{n+1}=\\dfrac1{2^{n}}+(2n-1)I_n\\Rightarrow I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_n\\).",
+          "hint": "In the result of (i) rewrite the numerator \\(x^{2}\\) as \\((1+x^{2})-1\\). The integral then splits into \\(I_n\\) and \\(I_{n+1}\\). Then rearrange for \\(I_{n+1}\\).",
+          "steps": [
+            {
+              "explain": "Rewrite \\(x^{2}=(1+x^{2})-1\\) inside the integral from (i).",
+              "work": "\\(\\begin{aligned}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}&=\\dfrac{(1+x^{2})-1}{(1+x^{2})^{n+1}}=\\dfrac{1}{(1+x^{2})^{n}}-\\dfrac{1}{(1+x^{2})^{n+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate from \\(0\\) to \\(1\\): the two pieces are \\(I_n\\) and \\(I_{n+1}\\).",
+              "work": "\\(\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}\\,dx=I_{n}-I_{n+1}\\)"
+            },
+            {
+              "explain": "Substitute into (i).",
+              "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\left(I_{n}-I_{n+1}\\right)=\\dfrac{1}{2^{n}}+2nI_{n}-2nI_{n+1}\\)"
+            },
+            {
+              "explain": "Collect \\(I_{n+1}\\) on one side.",
+              "work": "\\(\\begin{aligned}2nI_{n+1}&=\\dfrac{1}{2^{n}}+2nI_{n}-I_{n}=\\dfrac1{2^{n}}+(2n-1)I_{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2n\\): \\(\\dfrac{1}{2n\\cdot2^{n}}=\\dfrac{1}{n\\cdot2^{n+1}}\\).",
+              "work": "\\(\\begin{aligned}I_{n+1}&=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, or otherwise",
+              "note": "Use \\(x^{2}=(1+x^{2})-1\\) in (i) to produce \\(I_n-I_{n+1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q15biii",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\dfrac{1}{\\left(1+x^{2}\\right)^{n}}\\,dx,\\ n\\ge1\\),. Evaluate \\(\\displaystyle\\int_{0}^{1}\\dfrac{1}{\\left(1+x^{2}\\right)^{2}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac14+\\dfrac{\\pi}{8}\\)",
+            "\\(\\dfrac14+\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac18+\\dfrac{\\pi}{8}\\)",
+            "\\(\\dfrac{1}{16}+\\dfrac{3\\pi}{32}\\)"
+          ],
+          "answer": 0,
+          "hint": "The integral is \\(I_{2}\\). The result of (ii), \\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\), gives \\(I_{n+1}\\) from \\(I_{n}\\), so use \\(n=1\\) (NOT \\(n=2\\)). \\(I_{1}=\\displaystyle\\int_0^1\\dfrac{1}{1+x^{2}}\\,dx\\) is a standard integral.",
+          "steps": [
+            {
+              "explain": "\\(\\displaystyle\\int_{0}^{1}\\dfrac{dx}{(1+x^{2})^{2}}=I_{2}\\). Since the formula is for \\(I_{n+1}\\), put \\(n=1\\).",
+              "work": "\\(I_{2}=\\dfrac{1}{1\\cdot2^{2}}+\\dfrac{2(1)-1}{2(1)}I_{1}=\\dfrac14+\\dfrac12I_{1}\\)"
+            },
+            {
+              "explain": "Find \\(I_{1}\\) (standard integral \\(\\displaystyle\\int\\dfrac{dx}{1+x^{2}}=\\tan^{-1}x\\)).",
+              "work": "\\(\\begin{aligned}I_{1}&=\\Big[\\tan^{-1}x\\Big]_{0}^{1}=\\tan^{-1}1-\\tan^{-1}0=\\dfrac{\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}I_{2}&=\\dfrac14+\\dfrac12\\cdot\\dfrac{\\pi}{4}=\\dfrac14+\\dfrac{\\pi}{8}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(\\dfrac12\\) on \\(I_{1}\\). C uses \\(\\dfrac{1}{2\\cdot2^{2}}\\) (wrong first term). D comes from using \\(n=2\\) (that formula gives \\(I_{3}\\), not \\(I_{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(I_{n+1}\\) formula: for \\(I_2\\) take \\(n=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

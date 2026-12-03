@@ -816,6 +816,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q12d",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{1}{\\cos x+2\\sin x+3}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\tan^{-1}2-\\dfrac{\\pi}{4}\\)",
+            "\\(\\tan^{-1}3-\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(2\\tan^{-1}2-\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(t\\)-formulae: with \\(t=\\tan\\dfrac x2\\): \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ \\sin x=\\dfrac{2t}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Change the LIMITS too. Then complete the square.",
+          "steps": [
+            {
+              "explain": "Substitution and its derivative. \\(dt=\\dfrac12\\sec^{2}\\dfrac x2\\,dx=\\dfrac12(1+t^{2})\\,dx\\).",
+              "work": "\\(\\begin{aligned}dx&=\\dfrac{2\\,dt}{1+t^{2}}\\\\ \\cos x&=\\dfrac{1-t^{2}}{1+t^{2}},\\quad\\sin x=\\dfrac{2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "New limits: \\(x=0\\Rightarrow t=\\tan0=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "Denominator over \\(1+t^{2}\\).",
+              "work": "\\(\\begin{aligned}\\cos x+2\\sin x+3&=\\dfrac{1-t^{2}+4t+3(1+t^{2})}{1+t^{2}}=\\dfrac{2t^{2}+4t+4}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute: the factor \\(1+t^{2}\\) cancels.",
+              "work": "\\(\\begin{aligned}\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{\\cos x+2\\sin x+3}&=\\int_{0}^{1}\\dfrac{1+t^{2}}{2t^{2}+4t+4}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\int_{0}^{1}\\dfrac{dt}{t^{2}+2t+2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Complete the square: \\(t^{2}+2t+2=(t+1)^{2}+1\\). Standard form \\(\\displaystyle\\int\\dfrac{du}{u^{2}+1}=\\tan^{-1}u\\).",
+              "work": "\\(\\begin{aligned}&=\\Big[\\tan^{-1}(t+1)\\Big]_{0}^{1}=\\tan^{-1}2-\\tan^{-1}1=\\tan^{-1}2-\\dfrac{\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the wrong upper value (\\(\\tan^{-1}3\\)); C takes the upper limit \\(t=\\infty\\) (\\(\\tan\\dfrac{\\pi}{2}\\) instead of \\(\\tan\\dfrac{\\pi}{4}\\)); D forgets that \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\) already contains the factor \\(2\\) and doubles the result.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\)",
+              "note": "\\(t\\)-formulae: also change the limits (\\(t=0\\) to \\(t=1\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

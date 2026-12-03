@@ -2141,6 +2141,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q8",
+          "type": "mc",
+          "stem": "What is the contrapositive of the following statement? “If both \\(m\\) and \\(n\\) are divisible by \\(d\\) then \\(m-n\\) is divisible by \\(d\\).”",
+          "difficulty": "medium",
+          "options": [
+            "If \\(m-n\\) is divisible by \\(d\\), then both \\(m\\) and \\(n\\) are divisible by \\(d\\)",
+            "If \\(m-n\\) is not divisible by \\(d\\), then both \\(m\\) and \\(n\\) are not divisible by \\(d\\)",
+            "If \\(m-n\\) is not divisible by \\(d\\), then \\(m\\) or \\(n\\) is not divisible by \\(d\\)",
+            "If both \\(m\\) and \\(n\\) are not divisible by \\(d\\) then \\(m-n\\) is not divisible by \\(d\\)"
+          ],
+          "answer": 2,
+          "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): SWAP the two parts and NEGATE both. Negating 'both \\(m\\) and \\(n\\)' gives '\\(m\\) OR \\(n\\) is not' (De Morgan).",
+          "steps": [
+            {
+              "explain": "Identify the parts: \\(P\\): both \\(m\\) and \\(n\\) are divisible by \\(d\\); \\(Q\\): \\(m-n\\) is divisible by \\(d\\).",
+              "work": ""
+            },
+            {
+              "explain": "Contrapositive \\(\\neg Q\\Rightarrow\\neg P\\). \\(\\neg Q\\): \\(m-n\\) is NOT divisible by \\(d\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\neg P\\): NOT (\\(m\\) divisible AND \\(n\\) divisible) \\(\\equiv\\) (\\(m\\) not divisible) OR (\\(n\\) not divisible) (De Morgan).",
+              "work": ""
+            },
+            {
+              "explain": "Combine: if \\(m-n\\) is not divisible by \\(d\\), then \\(m\\) or \\(n\\) is not divisible by \\(d\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is the converse. B negates both parts but wrongly turns 'both' into 'both not' (it should be 'or'). D is the inverse (negates but does not swap).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "\\(P\\Rightarrow Q\\) has contrapositive \\(\\neg Q\\Rightarrow\\neg P\\); \\(\\neg(A\\text{ and }B)=\\neg A\\text{ or }\\neg B\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2531,6 +2585,52 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q9",
+          "type": "mc",
+          "stem": "Consider the statement “There is no integer which is the largest integer”. Which of the following statements is equivalent to this statement?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\exists y:(\\forall x,\\ y>x)\\)",
+            "\\(\\forall x,(\\exists y:\\ y>x)\\)",
+            "\\(\\exists x:(\\forall y,\\ y>x)\\)",
+            "\\(\\forall y,(\\exists x:\\ y>x)\\)"
+          ],
+          "answer": 1,
+          "hint": "'No largest integer' means: whatever integer \\(x\\) you pick, there is a BIGGER one \\(y\\). The order of quantifiers matters: \\(\\forall x\\) first, then \\(\\exists y\\) that may depend on \\(x\\).",
+          "steps": [
+            {
+              "explain": "Say it as a sentence: for EVERY integer \\(x\\), there EXISTS an integer \\(y\\) with \\(y>x\\).",
+              "work": ""
+            },
+            {
+              "explain": "Write in symbols (\\(\\forall x\\) first, then \\(\\exists y\\)).",
+              "work": "\\(\\forall x,\\ (\\exists y:\\ y>x)\\)"
+            },
+            {
+              "explain": "Why not the others: A says there is ONE integer \\(y\\) larger than every \\(x\\), i.e. there IS a largest integer (the opposite). C says there is a smallest integer (some \\(x\\) is below every \\(y\\)). D says every \\(y\\) has some \\(x<y\\), i.e. there is no smallest integer, a different statement.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "There is no integer which is the largest integer",
+              "note": "'No largest' \\(=\\ \\forall x\\ \\exists y\\ (y>x)\\): quantifier order matters."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5087,6 +5187,50 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q16a",
+          "type": "review",
+          "stem": "Construct a proof by contradiction to prove the following statement. \\(\\forall a,b\\in\\mathbb{Z}^{+},\\ a^{2}-4b\\neq2\\)",
+          "difficulty": "medium",
+          "answer": "Assume the OPPOSITE: there exist \\(a,b\\in\\mathbb Z^{+}\\) with \\(a^{2}-4b=2\\). Then \\(a^{2}=4b+2=2(2b+1)\\) is even, so \\(a\\) is even: \\(a=2k\\). Then \\(4k^{2}=4b+2\\Rightarrow2k^{2}=2b+1\\). The left side is even and the right side is odd: a contradiction. So the assumption is false and \\(a^{2}-4b\\neq2\\) for all positive integers \\(a,b\\).",
+          "hint": "Proof by contradiction: ASSUME the negation (\\(\\exists a,b\\) with \\(a^{2}-4b=2\\)), and derive something impossible. Show \\(a\\) must be even (square even \\(\\Rightarrow\\) number even), substitute \\(a=2k\\) and compare PARITY (even/odd).",
+          "steps": [
+            {
+              "explain": "NEGATE the statement: \\(\\neg\\left(\\forall a,b,\\ a^{2}-4b\\neq2\\right)\\equiv\\exists a,b\\in\\mathbb Z^{+}:\\ a^{2}-4b=2\\). Assume this for contradiction.",
+              "work": "\\(\\text{Assume }\\exists\\,a,b\\in\\mathbb Z^{+}:\\ a^{2}-4b=2\\)"
+            },
+            {
+              "explain": "Then \\(a^{2}=4b+2=2(2b+1)\\), so \\(a^{2}\\) is EVEN. If \\(a\\) were odd, \\(a^{2}\\) would be odd; hence \\(a\\) is even.",
+              "work": "\\(a^{2}=2(2b+1)\\Rightarrow a\\text{ is even}\\)"
+            },
+            {
+              "explain": "Write \\(a=2k\\) for some \\(k\\in\\mathbb Z^{+}\\) and substitute.",
+              "work": "\\(\\begin{aligned}(2k)^{2}&=4b+2\\\\ 4k^{2}&=4b+2\\\\ 2k^{2}&=2b+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Parity check: \\(2k^{2}\\) is EVEN, but \\(2b+1\\) is ODD. An even number cannot equal an odd number: CONTRADICTION.",
+              "work": ""
+            },
+            {
+              "explain": "So the assumption is false. Therefore \\(\\forall a,b\\in\\mathbb Z^{+},\\ a^{2}-4b\\neq2\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Construct a proof by contradiction",
+              "note": "Assume the negation \\(\\exists a,b:\\ a^{2}-4b=2\\); get a parity contradiction."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8212,6 +8356,100 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q10",
+          "type": "mc",
+          "stem": "If \\(a,\\ b\\) and \\(c\\) are real numbers such that \\(0<a<b<c\\) which of the following is NOT necessarily true?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{a}+\\dfrac{1}{b}-\\dfrac{1}{c}>0\\)",
+            "\\(\\dfrac{1}{c+a}+\\dfrac{1}{b+c}-\\dfrac{1}{a+b}>0\\)",
+            "\\(\\dfrac{1}{ab}-\\dfrac{1}{bc}>0\\)",
+            "\\(\\dfrac{c}{ab}+\\dfrac{a}{bc}-\\dfrac{b}{ac}>0\\)"
+          ],
+          "answer": 1,
+          "hint": "For each option test whether it must hold, or find ONE counter-example with \\(0<a<b<c\\). Try a very large \\(c\\): the fractions with \\(c\\) in the denominator become tiny.",
+          "steps": [
+            {
+              "explain": "A: \\(c>a\\) so \\(\\dfrac1a>\\dfrac1c\\); and \\(\\dfrac1b>0\\). So \\(\\dfrac1a+\\dfrac1b-\\dfrac1c>0\\) always ✓.",
+              "work": ""
+            },
+            {
+              "explain": "C: \\(\\dfrac{1}{ab}-\\dfrac{1}{bc}=\\dfrac{c-a}{abc}>0\\) since \\(c>a\\) ✓. D: common denominator \\(abc\\): \\(\\dfrac{c^{2}+a^{2}-b^{2}}{abc}>0\\) since \\(c>b\\Rightarrow c^{2}>b^{2}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "B: try \\(a=1,\\ b=2,\\ c=100\\) (a large \\(c\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{101}+\\dfrac{1}{102}-\\dfrac{1}{3}&\\approx0.0099+0.0098-0.3333\\\\ &\\approx-0.31<0\\end{aligned}\\)"
+            },
+            {
+              "explain": "One counter-example is enough: B is NOT necessarily true.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A, C and D are proved true for ALL \\(0<a<b<c\\) above, so they are necessarily true.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "NOT necessarily true",
+              "note": "To show a statement is not always true, ONE counter-example is enough."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q12e",
+          "type": "review",
+          "stem": "Prove that \\(x+y<1+xy\\), given that \\(0<x<1\\) and \\(0<y<1\\).",
+          "difficulty": "medium",
+          "answer": "\\(1+xy-x-y=(1-x)(1-y)\\). Since \\(0<x<1\\) and \\(0<y<1\\), both \\(1-x>0\\) and \\(1-y>0\\), so the product is positive: \\(1+xy-x-y>0\\), i.e. \\(x+y<1+xy\\).",
+          "hint": "Move everything to one side and compare with \\(0\\): look at \\(1+xy-x-y\\). Can it be FACTORISED (try grouping)?",
+          "steps": [
+            {
+              "explain": "Consider the difference \\(1+xy-(x+y)\\) and show it is positive.",
+              "work": "\\(1+xy-x-y\\)"
+            },
+            {
+              "explain": "Factorise by grouping: \\((1-x)-y(1-x)=(1-x)(1-y)\\).",
+              "work": "\\(\\begin{aligned}1+xy-x-y&=(1-x)-y(1-x)\\\\ &=(1-x)(1-y)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(0<x<1\\Rightarrow 1-x>0\\) and \\(0<y<1\\Rightarrow1-y>0\\), so the product of two positive numbers is positive.",
+              "work": "\\((1-x)(1-y)>0\\)"
+            },
+            {
+              "explain": "Therefore \\(1+xy-x-y>0\\), so \\(x+y<1+xy\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Show \\(1+xy-x-y=(1-x)(1-y)>0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10662,6 +10900,222 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q13a",
+          "type": "review",
+          "stem": "Given that \\(u_{k+1}=2u_{k}+(-1)^{k+1}\\) and \\(u_{1}=1\\), use mathematical induction to prove that \\(u_{n}=\\dfrac{1}{3}\\left(2^{n+1}+(-1)^{n}\\right)\\), where \\(n\\in\\mathbb{Z}^{+}\\).",
+          "difficulty": "medium",
+          "answer": "Base case \\(n=1\\): \\(u_1=1\\) and \\(\\dfrac13\\left(2^{2}+(-1)\\right)=\\dfrac13\\times3=1\\) ✓. Assume \\(u_k=\\dfrac13\\left(2^{k+1}+(-1)^{k}\\right)\\). Then \\(u_{k+1}=2u_k+(-1)^{k+1}=\\dfrac23\\left(2^{k+1}+(-1)^{k}\\right)+(-1)^{k+1}=\\dfrac13\\left(2^{k+2}+2(-1)^{k}+3(-1)^{k+1}\\right)=\\dfrac13\\left(2^{k+2}+(-1)^{k}(2-3)\\right)=\\dfrac13\\left(2^{k+2}+(-1)^{k+1}\\right)\\). True for \\(n=k+1\\); by induction true for all \\(n\\in\\mathbb Z^{+}\\).",
+          "hint": "Three parts: (1) test \\(n=1\\); (2) ASSUME it is true for \\(n=k\\); (3) use the recurrence \\(u_{k+1}=2u_k+(-1)^{k+1}\\) and your assumption to show it for \\(n=k+1\\). Only ONE earlier term is involved, so one base case is enough.",
+          "steps": [
+            {
+              "explain": "BASE CASE \\(n=1\\): compare both sides.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=u_{1}=1\\\\ \\text{RHS}&=\\dfrac13\\left(2^{2}+(-1)^{1}\\right)=\\dfrac13(4-1)=1\\\\ \\text{LHS}&=\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "ASSUME true for \\(n=k\\), \\(k\\in\\mathbb Z^{+}\\).",
+              "work": "\\(u_{k}=\\dfrac13\\left(2^{k+1}+(-1)^{k}\\right)\\)"
+            },
+            {
+              "explain": "PROVE for \\(n=k+1\\). We must show \\(u_{k+1}=\\dfrac13\\left(2^{k+2}+(-1)^{k+1}\\right)\\). Start from the recurrence relation and replace \\(u_k\\) using the assumption.",
+              "work": "\\(\\begin{aligned}u_{k+1}&=2u_{k}+(-1)^{k+1}\\\\ &=2\\cdot\\dfrac13\\left(2^{k+1}+(-1)^{k}\\right)+(-1)^{k+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write over a common denominator \\(3\\) (\\(3(-1)^{k+1}\\) is the last term).",
+              "work": "\\(\\begin{aligned}&=\\dfrac13\\left(2^{k+2}+2(-1)^{k}+3(-1)^{k+1}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite \\((-1)^{k+1}=-(-1)^{k}\\) so every term has \\((-1)^{k}\\).",
+              "work": "\\(\\begin{aligned}2(-1)^{k}+3(-1)^{k+1}&=2(-1)^{k}-3(-1)^{k}=-(-1)^{k}=(-1)^{k+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore \\(u_{k+1}=\\dfrac13\\left(2^{k+2}+(-1)^{k+1}\\right)\\), the statement for \\(n=k+1\\).",
+              "work": ""
+            },
+            {
+              "explain": "CONCLUSION: true for \\(n=1\\); and true for \\(n=k\\) implies true for \\(n=k+1\\). By mathematical induction, \\(u_n=\\dfrac13\\left(2^{n+1}+(-1)^{n}\\right)\\) for all \\(n\\in\\mathbb Z^{+}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "use mathematical induction",
+              "note": "Induction: base case, assumption for \\(k\\), prove for \\(k+1\\) using the recurrence."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q15ai",
+          "type": "review",
+          "stem": "Use mathematical induction to prove that \\(\\dfrac{1}{n!}<\\dfrac{1}{e^{n}}\\) for \\(n\\ge6,\\ n\\in\\mathbb{Z}^{+}\\).",
+          "difficulty": "medium",
+          "answer": "Base case \\(n=6\\): \\(\\dfrac{1}{6!}=\\dfrac1{720}\\approx0.0014<\\dfrac{1}{e^{6}}\\approx0.0025\\) ✓. Assume \\(\\dfrac1{k!}<\\dfrac1{e^{k}}\\) for some \\(k\\ge6\\). Then \\(\\dfrac{1}{(k+1)!}=\\dfrac{1}{k+1}\\cdot\\dfrac{1}{k!}<\\dfrac{1}{k+1}\\cdot\\dfrac1{e^{k}}<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac1{e^{k+1}}\\), because \\(k+1\\ge7>e\\) gives \\(\\dfrac1{k+1}<\\dfrac1e\\). By induction the inequality holds for all \\(n\\ge6\\).",
+          "hint": "Start the induction at \\(n=6\\) (not \\(1\\)). In the step, split \\((k+1)!=(k+1)\\cdot k!\\), apply the assumption, then compare \\(\\dfrac{1}{k+1}\\) with \\(\\dfrac1e\\) (note \\(e\\approx2.718\\) and \\(k+1\\ge7\\)).",
+          "steps": [
+            {
+              "explain": "BASE CASE \\(n=6\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{6!}=\\dfrac{1}{720}\\approx0.0014\\\\ \\text{RHS}&=\\dfrac{1}{e^{6}}\\approx0.0025\\\\ \\text{LHS}&<\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "ASSUME true for \\(n=k\\), \\(k\\ge6\\).",
+              "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{e^{k}}\\)"
+            },
+            {
+              "explain": "PROVE for \\(n=k+1\\): show \\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{e^{k+1}}\\). Use \\((k+1)!=(k+1)\\,k!\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)!}&=\\dfrac{1}{(k+1)}\\cdot\\dfrac{1}{k!}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the assumption \\(\\dfrac{1}{k!}<\\dfrac1{e^{k}}\\) (multiplying by the positive \\(\\dfrac1{k+1}\\) keeps the inequality).",
+              "work": "\\(\\begin{aligned}&<\\dfrac{1}{k+1}\\cdot\\dfrac{1}{e^{k}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since \\(k\\ge6\\), \\(k+1\\ge7>e\\), so \\(\\dfrac{1}{k+1}<\\dfrac{1}{e}\\).",
+              "work": "\\(\\begin{aligned}&<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac{1}{e^{k+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "CONCLUSION: true for \\(n=6\\); true for \\(n=k\\Rightarrow\\) true for \\(n=k+1\\). By induction, \\(\\dfrac1{n!}<\\dfrac1{e^{n}}\\) for all integers \\(n\\ge6\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction",
+              "note": "Base case \\(n=6\\); in the step use \\((k+1)!=(k+1)k!\\) and \\(k+1>e\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q15aii",
+          "type": "review",
+          "stem": "Hence or otherwise show that \\(\\dfrac{1}{6!}+\\dfrac{1}{7!}+\\dfrac{1}{8!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\).",
+          "difficulty": "medium",
+          "answer": "By (i), \\(\\dfrac1{6!}<\\dfrac1{e^{6}},\\ \\dfrac1{7!}<\\dfrac1{e^{7}},\\ \\dfrac1{8!}<\\dfrac1{e^{8}},\\ldots\\) Adding: \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\cdots\\). The right side is a geometric series with \\(a=\\dfrac1{e^{6}}\\), \\(r=\\dfrac1e\\), \\(|r|<1\\), so \\(S_\\infty=\\dfrac{e^{-6}}{1-e^{-1}}=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac1{e^{6}-e^{5}}\\).",
+          "hint": "Write out the inequality from (i) for \\(n=6,7,8,\\ldots\\) and ADD them. The right-hand side is a GEOMETRIC series: find \\(a\\) and \\(r\\), check \\(|r|<1\\), then use \\(S_\\infty=\\dfrac{a}{1-r}\\).",
+          "steps": [
+            {
+              "explain": "Apply (i) for each \\(n\\ge6\\).",
+              "work": "\\(\\begin{aligned}\\dfrac1{6!}&<\\dfrac1{e^{6}}\\\\ \\dfrac1{7!}&<\\dfrac1{e^{7}}\\\\ \\dfrac1{8!}&<\\dfrac1{e^{8}}\\ \\ \\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add all of them.",
+              "work": "\\(\\dfrac1{6!}+\\dfrac1{7!}+\\dfrac1{8!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\dfrac1{e^{8}}+\\cdots\\)"
+            },
+            {
+              "explain": "The right side is geometric: first term \\(a=\\dfrac1{e^{6}}\\), ratio \\(r=\\dfrac{1}{e}\\). Since \\(0<\\dfrac1e<1\\), the sum to infinity exists.",
+              "work": "\\(S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{\\dfrac{1}{e^{6}}}{1-\\dfrac1e}\\)"
+            },
+            {
+              "explain": "Simplify: \\(1-\\dfrac1e=\\dfrac{e-1}{e}\\), and dividing by it means multiplying by \\(\\dfrac{e}{e-1}\\).",
+              "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac{1}{e^{6}-e^{5}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence or otherwise",
+              "note": "Add the inequalities of (i); the RHS is a geometric series \\(a=e^{-6},\\ r=e^{-1}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q16bi",
+          "type": "review",
+          "stem": "Show that \\(\\displaystyle\\sum_{k=1}^{n}\\dfrac{1}{k(k+1)}=\\dfrac{n}{n+1}\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dfrac{1}{k(k+1)}=\\dfrac1k-\\dfrac1{k+1}\\) (partial fractions). So \\(\\displaystyle\\sum_{k=1}^{n}\\left(\\dfrac1k-\\dfrac1{k+1}\\right)=\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)=1-\\dfrac{1}{n+1}=\\dfrac{n}{n+1}\\) (telescoping).",
+          "hint": "Split \\(\\dfrac{1}{k(k+1)}\\) with PARTIAL FRACTIONS into \\(\\dfrac{A}{k}+\\dfrac{B}{k+1}\\). Write out the first few terms: most of them CANCEL (a telescoping sum).",
+          "steps": [
+            {
+              "explain": "Partial fractions: \\(\\dfrac{1}{k(k+1)}=\\dfrac{A}{k}+\\dfrac{B}{k+1}\\). Then \\(1=A(k+1)+Bk\\): \\(k=0\\Rightarrow A=1\\), \\(k=-1\\Rightarrow B=-1\\).",
+              "work": "\\(\\dfrac{1}{k(k+1)}=\\dfrac{1}{k}-\\dfrac{1}{k+1}\\)"
+            },
+            {
+              "explain": "Write out the sum term by term.",
+              "work": "\\(\\begin{aligned}\\sum_{k=1}^{n}\\dfrac{1}{k(k+1)}&=\\left(\\dfrac11-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\left(\\dfrac13-\\dfrac14\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Every middle term cancels with its neighbour (\\(-\\dfrac12+\\dfrac12\\), \\(-\\dfrac13+\\dfrac13\\), …). Only the first and last remain.",
+              "work": "\\(\\begin{aligned}&=1-\\dfrac{1}{n+1}=\\dfrac{n+1-1}{n+1}=\\dfrac{n}{n+1}\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Partial fractions \\(\\dfrac1k-\\dfrac1{k+1}\\) make the sum telescope."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q16bii",
+          "type": "review",
+          "stem": "Hence or otherwise prove that \\(\\dfrac{1}{1^{2}}+\\dfrac{1}{2^{2}}+\\cdots+\\dfrac{1}{n^{2}}<2\\ \\ \\forall n\\in\\mathbb{Z}^{+}\\).",
+          "difficulty": "hard",
+          "answer": "For \\(k\\ge2\\): \\(k^{2}>k(k-1)\\), so \\(\\dfrac{1}{k^{2}}<\\dfrac{1}{(k-1)k}\\). Hence \\(\\displaystyle\\sum_{k=1}^{n}\\dfrac1{k^{2}}<1+\\sum_{k=2}^{n}\\dfrac1{(k-1)k}=1+\\sum_{j=1}^{n-1}\\dfrac{1}{j(j+1)}=1+\\dfrac{n-1}{n}\\) by (i) with \\(n-1\\). Since \\(\\dfrac{n-1}{n}<1\\), the total is \\(<1+1=2\\).",
+          "hint": "Keep the FIRST term \\(1\\). Compare each other term \\(\\dfrac{1}{k^{2}}\\) with the larger \\(\\dfrac{1}{(k-1)k}\\) (smaller denominator \\(\\Rightarrow\\) bigger fraction) so you can use part (i) with \\(n-1\\).",
+          "steps": [
+            {
+              "explain": "Keep the first term and bound the rest: for \\(k\\ge2\\), \\(k^{2}=k\\cdot k>(k-1)k\\), so \\(\\dfrac{1}{k^{2}}<\\dfrac{1}{(k-1)k}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{1^{2}}+\\dfrac{1}{2\\cdot2}+\\dfrac{1}{3\\cdot3}+\\cdots+\\dfrac{1}{n\\cdot n}&<1+\\dfrac{1}{1\\cdot2}+\\dfrac{1}{2\\cdot3}+\\cdots+\\dfrac{1}{(n-1)n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The terms \\(\\dfrac{1}{1\\cdot2}+\\dfrac1{2\\cdot3}+\\cdots+\\dfrac{1}{(n-1)n}\\) are the sum in (i) with \\(n-1\\) in place of \\(n\\): \\(\\dfrac{n-1}{n}\\).",
+              "work": "\\(<1+\\dfrac{n-1}{n}\\)"
+            },
+            {
+              "explain": "Since \\(\\dfrac{n-1}{n}<1\\) for every positive integer \\(n\\), the total is less than \\(1+1=2\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{1^{2}}+\\dfrac{1}{2^{2}}+\\cdots+\\dfrac{1}{n^{2}}&<1+1=2\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence or otherwise prove that",
+              "note": "Compare \\(\\dfrac1{k^{2}}<\\dfrac1{k(k-1)}\\) for \\(k\\ge2\\); use (i) with \\(n-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

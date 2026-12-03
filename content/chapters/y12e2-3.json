@@ -1959,6 +1959,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q11c",
+          "type": "mc",
+          "stem": "Consider \\(f(x)=x^{4}+2x^{3}+2x^{2}+26x+169\\). Given \\(f(2+3i)=0\\), fully factorise \\(f(x)\\) over the set of complex numbers.",
+          "difficulty": "medium",
+          "options": [
+            "\\((x-2-3i)(x-2+3i)(x+3-2i)(x+3+2i)\\)",
+            "\\((x-2-3i)(x-2+3i)(x-3-2i)(x-3+2i)\\)",
+            "\\((x+2+3i)(x+2-3i)(x+3-2i)(x+3+2i)\\)",
+            "\\((x-2-3i)(x-2+3i)(x^{2}+6x+13)\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(f\\) has REAL coefficients, so non-real roots come in CONJUGATE pairs: \\(2-3i\\) is also a root. The pair gives a real quadratic factor \\(x^{2}-(\\text{sum})x+(\\text{product})\\). Divide it out to find the other factor.",
+          "steps": [
+            {
+              "explain": "Real coefficients \\(\\Rightarrow\\) the conjugate \\(2-3i\\) is also a root.",
+              "work": ""
+            },
+            {
+              "explain": "Quadratic factor from the pair: sum \\(=4\\), product \\(=2^{2}+3^{2}=13\\).",
+              "work": "\\((x-(2+3i))(x-(2-3i))=x^{2}-4x+13\\)"
+            },
+            {
+              "explain": "Divide \\(f(x)\\) by \\(x^{2}-4x+13\\) (long division).",
+              "work": "\\(\\begin{aligned}x^{4}+2x^{3}+2x^{2}+26x+169&=(x^{2}-4x+13)(x^{2}+6x+13)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the expansion: \\(x^{4}+6x^{3}+13x^{2}-4x^{3}-24x^{2}-52x+13x^{2}+78x+169=x^{4}+2x^{3}+2x^{2}+26x+169\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Solve \\(x^{2}+6x+13=0\\): \\(x=\\dfrac{-6\\pm\\sqrt{36-52}}{2}=-3\\pm2i\\). So all four linear factors are:",
+              "work": "\\((x-2-3i)(x-2+3i)(x+3-2i)(x+3+2i)\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong roots \\(3\\pm2i\\) (sign slip). C uses \\(-2\\pm3i\\) instead of \\(2\\pm3i\\). D is only partly factorised (the quadratic \\(x^{2}+6x+13\\) still splits over the complex numbers).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "fully factorise",
+              "note": "Over \\(\\mathbb C\\) every factor must be linear. Conjugate pair of roots gives a real quadratic."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5855,6 +5913,206 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q12cii",
+          "type": "review",
+          "stem": "Consider the complex number \\(z=e^{i\\theta}\\). Show that \\(\\cos\\theta=\\dfrac{1}{2}\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\) and find a similar result for \\(\\sin\\theta\\).",
+          "difficulty": "easy",
+          "answer": "\\(e^{i\\theta}=\\cos\\theta+i\\sin\\theta\\) and \\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\). Adding: \\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\), so \\(\\cos\\theta=\\dfrac12\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\). Subtracting: \\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\), so \\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\).",
+          "hint": "Write \\(e^{i\\theta}\\) and \\(e^{-i\\theta}\\) using Euler's formula (\\(\\cos(-\\theta)=\\cos\\theta\\), \\(\\sin(-\\theta)=-\\sin\\theta\\)). ADD them to get \\(\\cos\\), SUBTRACT them to get \\(\\sin\\).",
+          "steps": [
+            {
+              "explain": "Euler's formula for \\(\\theta\\) and \\(-\\theta\\).",
+              "work": "\\(\\begin{aligned}e^{i\\theta}&=\\cos\\theta+i\\sin\\theta\\\\ e^{-i\\theta}&=\\cos(-\\theta)+i\\sin(-\\theta)=\\cos\\theta-i\\sin\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "ADD the two equations: the \\(i\\sin\\theta\\) terms cancel.",
+              "work": "\\(\\begin{aligned}e^{i\\theta}+e^{-i\\theta}&=2\\cos\\theta\\\\ \\cos\\theta&=\\dfrac12\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "SUBTRACT: the \\(\\cos\\theta\\) terms cancel and we get \\(2i\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}e^{i\\theta}-e^{-i\\theta}&=2i\\sin\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2i\\).",
+              "work": "\\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Add \\(e^{i\\theta}\\) and \\(e^{-i\\theta}\\) for \\(\\cos\\), subtract for \\(\\sin\\) (then divide by \\(2i\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q12ciii",
+          "type": "review",
+          "stem": "Consider the complex number \\(z=e^{i\\theta}\\). Use the results from (ii) to show that \\(\\dfrac{z-1}{z+1}=i\\tan\\dfrac{\\theta}{2}\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dfrac{z-1}{z+1}=\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}\\). Multiply top and bottom by \\(e^{-\\dfrac{i\\theta}{2}}\\): \\(=\\dfrac{e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}=\\dfrac{2i\\sin\\dfrac{\\theta}{2}}{2\\cos\\dfrac{\\theta}{2}}=i\\tan\\dfrac{\\theta}{2}\\), using (ii) with \\(\\dfrac\\theta2\\) in place of \\(\\theta\\).",
+          "hint": "Replace \\(z\\) by \\(e^{i\\theta}\\). Multiply top and bottom by \\(e^{-\\dfrac{i\\theta}{2}}\\) so each side becomes \\(e^{\\frac{i\\theta}{2}}\\pm e^{-\\dfrac{i\\theta}{2}}\\), which are the sine and cosine forms from (ii) with angle \\(\\dfrac{\\theta}{2}\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(z=e^{i\\theta}\\).",
+              "work": "\\(\\dfrac{z-1}{z+1}=\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}\\)"
+            },
+            {
+              "explain": "Multiply numerator and denominator by \\(e^{-\\dfrac{i\\theta}{2}}\\) (half the exponent).",
+              "work": "\\(\\begin{aligned}\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}&=\\dfrac{e^{i\\theta}e^{-\\dfrac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{i\\theta}e^{-\\dfrac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}\\\\ &=\\dfrac{e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use (ii) with angle \\(\\dfrac\\theta2\\): \\(e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}=2i\\sin\\dfrac\\theta2\\) and \\(e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}=2\\cos\\dfrac\\theta2\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2i\\sin\\dfrac{\\theta}{2}}{2\\cos\\dfrac{\\theta}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel the \\(2\\) and use \\(\\dfrac{\\sin}{\\cos}=\\tan\\).",
+              "work": "\\(=i\\tan\\dfrac{\\theta}{2}\\ \\checkmark\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the results from (ii)",
+              "note": "Multiply by \\(e^{-i\\theta/2}\\) to get \\(e^{i\\theta/2}\\pm e^{-i\\theta/2}\\); apply (ii) with \\(\\dfrac\\theta2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q16ci",
+          "type": "review",
+          "stem": "Use De Moivre's theorem to show that, if \\(\\sin\\theta\\neq0\\), then \\(\\dfrac{(\\cot\\theta+i)^{2n+1}-(\\cot\\theta-i)^{2n+1}}{2i}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\), where \\(n\\) is a positive integer.",
+          "difficulty": "hard",
+          "answer": "\\(\\cot\\theta\\pm i=\\dfrac{\\cos\\theta\\pm i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}(\\pm\\theta)}{\\sin\\theta}\\). By De Moivre, \\((\\cot\\theta\\pm i)^{2n+1}=\\dfrac{\\operatorname{cis}(\\pm(2n+1)\\theta)}{\\sin^{2n+1}\\theta}\\). LHS \\(=\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\left[\\operatorname{cis}(2n+1)\\theta-\\operatorname{cis}(-(2n+1)\\theta)\\right]=\\dfrac{2i\\sin(2n+1)\\theta}{2i\\sin^{2n+1}\\theta}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}=\\)RHS.",
+          "hint": "First write \\(\\cot\\theta\\pm i\\) over \\(\\sin\\theta\\) in terms of \\(\\cos\\theta\\pm i\\sin\\theta=\\operatorname{cis}(\\pm\\theta)\\). Then raise to the power \\(2n+1\\) using De Moivre: \\((\\operatorname{cis}\\theta)^{m}=\\operatorname{cis}m\\theta\\). Finally \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=2i\\sin\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Write \\(\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\) and put over a common denominator.",
+              "work": "\\(\\begin{aligned}\\cot\\theta+i&=\\dfrac{\\cos\\theta+i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}\\theta}{\\sin\\theta}\\\\ \\cot\\theta-i&=\\dfrac{\\cos\\theta-i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}(-\\theta)}{\\sin\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Raise to the power \\(2n+1\\). De Moivre's theorem: \\((\\operatorname{cis}\\theta)^{m}=\\operatorname{cis}(m\\theta)\\).",
+              "work": "\\(\\begin{aligned}(\\cot\\theta+i)^{2n+1}&=\\dfrac{\\operatorname{cis}(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\\\ (\\cot\\theta-i)^{2n+1}&=\\dfrac{\\operatorname{cis}\\left(-(2n+1)\\theta\\right)}{\\sin^{2n+1}\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the left side and take out the common factor \\(\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\left[\\operatorname{cis}(2n+1)\\theta-\\operatorname{cis}\\left(-(2n+1)\\theta\\right)\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=(\\cos\\alpha+i\\sin\\alpha)-(\\cos\\alpha-i\\sin\\alpha)=2i\\sin\\alpha\\) with \\(\\alpha=(2n+1)\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{2i\\sin(2n+1)\\theta}{2i\\sin^{2n+1}\\theta}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}=\\text{RHS}\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use De Moivre's theorem",
+              "note": "\\(\\cot\\theta\\pm i=\\dfrac{\\operatorname{cis}(\\pm\\theta)}{\\sin\\theta}\\); then \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=2i\\sin\\alpha\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q16cii",
+          "type": "review",
+          "stem": "Deduce that the solutions to the equation \\(\\dbinom{2n+1}{1}x^{n}-\\dbinom{2n+1}{3}x^{n-1}+\\dbinom{2n+1}{5}x^{n-2}-\\cdots+(-1)^{n}=0\\) are \\(x=\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right),\\ m=1,2,3,\\ldots,n\\).",
+          "difficulty": "hard",
+          "answer": "Expanding \\((\\cot\\theta\\pm i)^{2n+1}\\) binomially, the even powers of \\(i\\) cancel in the difference and the odd ones double: the left side of (i) equals \\(\\dbinom{2n+1}{1}\\cot^{2n}\\theta-\\dbinom{2n+1}{3}\\cot^{2n-2}\\theta+\\cdots+(-1)^{n}\\). With \\(x=\\cot^{2}\\theta\\) this is the given polynomial, so the polynomial \\(=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\). It is \\(0\\) when \\(\\sin(2n+1)\\theta=0\\), i.e. \\(\\theta=\\dfrac{m\\pi}{2n+1}\\). Take \\(m=1,\\ldots,n\\) (\\(m\\neq0\\) since \\(\\cot0\\) is undefined): these give \\(n\\) distinct values of \\(x=\\cot^{2}\\theta\\) (cot is one-to-one on \\(\\left(0,\\dfrac\\pi2\\right)\\)), and a degree-\\(n\\) polynomial has at most \\(n\\) roots, so they are all the roots.",
+          "hint": "Expand \\((\\cot\\theta+i)^{2n+1}-(\\cot\\theta-i)^{2n+1}\\) with the BINOMIAL theorem (even powers of \\(i\\) cancel). Let \\(x=\\cot^{2}\\theta\\) to match the given polynomial, then set \\(\\sin(2n+1)\\theta=0\\). Count the roots: a degree \\(n\\) polynomial has \\(n\\) roots.",
+          "steps": [
+            {
+              "explain": "Binomial expansion of both brackets (with \\(c=\\cot\\theta\\)). Terms with even powers of \\(i\\) are the same in both and cancel in the difference; terms with odd powers of \\(i\\) double.",
+              "work": "\\(\\begin{aligned}(c+i)^{2n+1}-(c-i)^{2n+1}&=2\\left[\\dbinom{2n+1}{1}c^{2n}i+\\dbinom{2n+1}{3}c^{2n-2}i^{3}+\\cdots+i^{2n+1}\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(i^{3}=-i,\\ i^{5}=i,\\ \\ldots\\) so the signs alternate. Factor out \\(2i\\) and divide by \\(2i\\): \\(\\dfrac{\\left(c+i\\right)^{2n+1}-\\left(c-i\\right)^{2n+1}}{2i}=\\dbinom{2n+1}{1}c^{2n}-\\dbinom{2n+1}{3}c^{2n-2}+\\cdots+(-1)^{n}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Combine with part (i) and write \\(x=\\cot^{2}\\theta\\) (so \\(c^{2n}=x^{n}\\), \\(c^{2n-2}=x^{n-1}\\), …).",
+              "work": "\\(\\dbinom{2n+1}{1}x^{n}-\\dbinom{2n+1}{3}x^{n-1}+\\dbinom{2n+1}{5}x^{n-2}-\\cdots+(-1)^{n}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\)"
+            },
+            {
+              "explain": "The polynomial equals \\(0\\) when \\(\\sin(2n+1)\\theta=0\\) (and \\(\\sin\\theta\\neq0\\)): \\((2n+1)\\theta=m\\pi\\).",
+              "work": "\\(\\theta=\\dfrac{m\\pi}{2n+1},\\quad m\\in\\mathbb Z,\\ m\\neq0\\ (\\cot0\\text{ undefined})\\)"
+            },
+            {
+              "explain": "For \\(m=1,2,\\ldots,n\\): \\(0<\\dfrac{m\\pi}{2n+1}<\\dfrac{\\pi}{2}\\), where \\(\\cot\\theta\\) is one-to-one, so \\(x=\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right)\\) are \\(n\\) DISTINCT values. The equation has degree \\(n\\), so there are at most \\(n\\) roots: these are all of them.",
+              "work": "\\(x=\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right),\\ m=1,2,\\ldots,n\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Deduce that",
+              "note": "Binomial expansion + \\(x=\\cot^{2}\\theta\\); roots where \\(\\sin(2n+1)\\theta=0\\); count \\(n\\) distinct roots."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q16ciii",
+          "type": "review",
+          "stem": "Hence find an expression for \\(\\displaystyle\\sum_{m=1}^{n}\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right)\\) and show that \\(\\cot^{2}\\left(\\dfrac{\\pi}{17}\\right)+\\cot^{2}\\left(\\dfrac{2\\pi}{17}\\right)+\\cdots+\\cot^{2}\\left(\\dfrac{8\\pi}{17}\\right)=40\\).",
+          "difficulty": "hard",
+          "answer": "The sum of the roots is \\(-\\dfrac{\\text{coefficient of }x^{n-1}}{\\text{coefficient of }x^{n}}=\\dfrac{\\binom{2n+1}{3}}{\\binom{2n+1}{1}}=\\dfrac{(2n+1)(2n)(2n-1)/6}{2n+1}=\\dfrac{n(2n-1)}{3}\\). So \\(\\displaystyle\\sum_{m=1}^{n}\\cot^{2}\\left(\\dfrac{m\\pi}{2n+1}\\right)=\\dfrac{n(2n-1)}{3}\\). For \\(2n+1=17\\), \\(n=8\\): sum \\(=\\dfrac{8\\times15}{3}=40\\).",
+          "hint": "The \\(\\cot^{2}\\) values are the ROOTS of the polynomial in (ii). Use the SUM OF ROOTS \\(=-\\dfrac{b}{a}\\) (coefficient of \\(x^{n-1}\\) over coefficient of \\(x^{n}\\)), then put \\(2n+1=17\\).",
+          "steps": [
+            {
+              "explain": "The \\(n\\) roots of the degree-\\(n\\) polynomial \\(a_{n}x^{n}+a_{n-1}x^{n-1}+\\cdots\\) have sum \\(-\\dfrac{a_{n-1}}{a_{n}}\\). Here \\(a_{n}=\\dbinom{2n+1}{1}\\) and \\(a_{n-1}=-\\dbinom{2n+1}{3}\\).",
+              "work": "\\(\\sum_{m=1}^{n}\\cot^{2}\\dfrac{m\\pi}{2n+1}=-\\dfrac{-\\binom{2n+1}{3}}{\\binom{2n+1}{1}}=\\dfrac{\\binom{2n+1}{3}}{\\binom{2n+1}{1}}\\)"
+            },
+            {
+              "explain": "Evaluate the binomial coefficients: \\(\\dbinom{2n+1}{1}=2n+1\\), \\(\\dbinom{2n+1}{3}=\\dfrac{(2n+1)(2n)(2n-1)}{3\\cdot2\\cdot1}\\).",
+              "work": "\\(\\begin{aligned}\\sum&=\\dfrac{(2n+1)(2n)(2n-1)}{6(2n+1)}=\\dfrac{2n(2n-1)}{6}=\\dfrac{n(2n-1)}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Now \\(2n+1=17\\Rightarrow n=8\\). The sum \\(\\cot^{2}\\dfrac{\\pi}{17}+\\cdots+\\cot^{2}\\dfrac{8\\pi}{17}\\) has \\(m=1,\\ldots,8\\).",
+              "work": "\\(\\begin{aligned}\\sum&=\\dfrac{8(2\\cdot8-1)}{3}=\\dfrac{8\\times15}{3}=40\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find an expression for",
+              "note": "Sum of roots \\(=-\\dfrac{a_{n-1}}{a_{n}}\\); then \\(n=8\\) for \\(2n+1=17\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8744,6 +9002,64 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q11d",
+          "type": "mc",
+          "stem": "By first writing \\(\\sqrt{3}-i\\) in exponential form, find the roots of the equation \\(z^{4}=\\sqrt{3}-i\\). Give your answers in exponential form using principal arguments.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sqrt[4]{2}\\,e^{-\\dfrac{i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{-\\dfrac{13i\\pi}{24}}\\)",
+            "\\(\\sqrt[4]{2}\\,e^{\\frac{i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{13i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{-\\dfrac{23i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{-\\dfrac{11i\\pi}{24}}\\)",
+            "\\(\\sqrt{2}\\,e^{-\\dfrac{i\\pi}{24}},\\ \\sqrt{2}\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt{2}\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt{2}\\,e^{-\\dfrac{13i\\pi}{24}}\\)",
+            "\\(\\sqrt[4]{2}\\,e^{-\\dfrac{i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{35i\\pi}{24}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\sqrt3-i=re^{i\\theta}\\) first. For \\(z^{4}\\) take the 4th root of \\(r\\) and DIVIDE the argument by 4, adding \\(\\dfrac{2\\pi k}{4}\\) for \\(k=0,1,2,3\\). Finally bring every argument into \\(-\\pi<\\theta\\le\\pi\\).",
+          "steps": [
+            {
+              "explain": "Modulus and argument of \\(\\sqrt3-i\\) (fourth quadrant, \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{6}\\)).",
+              "work": "\\(\\begin{aligned}r&=\\sqrt{3+1}=2\\\\ \\theta&=-\\dfrac{\\pi}{6}\\\\ \\sqrt3-i&=2e^{-\\dfrac{i\\pi}{6}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve \\(z^{4}=2e^{i\\left(-\\dfrac{\\pi}{6}+2\\pi k\\right)}\\). Fourth root of the modulus and divide the argument by \\(4\\).",
+              "work": "\\(z=\\sqrt[4]{2}\\,e^{i\\left(-\\dfrac{\\pi}{24}+\\dfrac{\\pi k}{2}\\right)},\\ k=0,1,2,3\\)"
+            },
+            {
+              "explain": "Compute the four arguments.",
+              "work": "\\(\\begin{aligned}k=0:&\\ -\\dfrac{\\pi}{24}\\\\ k=1:&\\ -\\dfrac{\\pi}{24}+\\dfrac{12\\pi}{24}=\\dfrac{11\\pi}{24}\\\\ k=2:&\\ -\\dfrac{\\pi}{24}+\\dfrac{24\\pi}{24}=\\dfrac{23\\pi}{24}\\\\ k=3:&\\ -\\dfrac{\\pi}{24}+\\dfrac{36\\pi}{24}=\\dfrac{35\\pi}{24}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Principal argument must lie in \\((-\\pi,\\pi]\\). \\(\\dfrac{35\\pi}{24}>\\pi\\), so subtract \\(2\\pi=\\dfrac{48\\pi}{24}\\).",
+              "work": "\\(\\dfrac{35\\pi}{24}-\\dfrac{48\\pi}{24}=-\\dfrac{13\\pi}{24}\\)"
+            },
+            {
+              "explain": "Roots: \\(\\sqrt[4]{2}\\,e^{-\\dfrac{i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{-\\dfrac{13i\\pi}{24}}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses the argument \\(+\\dfrac{\\pi}{6}\\) (wrong quadrant). C uses modulus \\(\\sqrt2\\) (took a square root instead of a fourth root). D leaves \\(\\dfrac{35\\pi}{24}\\) which is not a principal argument.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "principal arguments",
+              "note": "Principal argument lies in \\(-\\pi<\\theta\\le\\pi\\): subtract \\(2\\pi\\) if larger."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

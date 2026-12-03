@@ -143,6 +143,69 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q14a",
+          "type": "mc",
+          "stem": "An object with a mass of 2 kg is acted on by forces of 10 N and \\(F\\) N at \\(60^{\\circ}\\) and \\(30^{\\circ}\\) respectively to the direction of motion as shown in the diagram below. Find the acceleration of the object.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"100.0\" x2=\"310.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"292.0\" y1=\"100.0\" x2=\"317.2\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,100.0 314.6,103.1 314.6,96.9\" fill=\"#94a3b8\"/><text x=\"250.0\" y=\"92.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">direction of motion</text><line x1=\"60.0\" y1=\"100.0\" x2=\"150.8\" y2=\"47.6\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"156.0,44.6 150.0,52.6 146.1,45.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"89.0\" y2=\"150.2\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"92.0,155.4 84.0,149.4 90.8,145.5\" fill=\"#1e293b\"/><circle cx=\"60.0\" cy=\"100.0\" r=\"4.2\" fill=\"#1e293b\"/><path d=\"M98.0,100.0 A38,38 0 0 0 92.9,81.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><path d=\"M75.0,126.0 A30,30 0 0 0 90.0,100.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"110.2\" y=\"90.5\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"99.8\" y=\"127.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"166.0\" y=\"38.6\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"102.0\" y=\"169.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 N</text></svg>"
+          },
+          "options": [
+            "\\(10\\ \\text{ms}^{-2}\\)",
+            "\\(20\\ \\text{ms}^{-2}\\)",
+            "\\(5\\ \\text{ms}^{-2}\\)",
+            "\\(10\\sqrt3\\ \\text{ms}^{-2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The object moves along the direction of motion, so the forces PERPENDICULAR to it cancel (no vertical acceleration). Use the vertical balance to find \\(F\\); then add the HORIZONTAL components and use \\(F_{\\text{net}}=ma\\) with \\(m=2\\).",
+          "steps": [
+            {
+              "explain": "Resolve each force into components along the direction of motion (horizontal) and perpendicular to it (vertical). Sines are the vertical parts, cosines the horizontal parts (angles measured from the direction of motion).",
+              "work": ""
+            },
+            {
+              "explain": "VERTICALLY (no motion perpendicular to the direction of motion): the vertical parts are equal and opposite.",
+              "work": "\\(\\begin{aligned}F\\sin30^{\\circ}&=10\\sin60^{\\circ}\\\\ F\\cdot\\dfrac12&=10\\cdot\\dfrac{\\sqrt3}{2}\\\\ F&=10\\sqrt3\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"100.0\" x2=\"310.0\" y2=\"100.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"150.8\" y2=\"47.6\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"156.0,44.6 150.0,52.6 146.1,45.8\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"100.0\" x2=\"89.0\" y2=\"150.2\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"92.0,155.4 84.0,149.4 90.8,145.5\" fill=\"#dc2626\"/><circle cx=\"60.0\" cy=\"100.0\" r=\"4.2\" fill=\"#1e293b\"/><line x1=\"156.0\" y1=\"100.0\" x2=\"156.0\" y2=\"44.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"156.0\" y1=\"100.0\" x2=\"156.0\" y2=\"51.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"156.0,46.6 159.1,53.9 152.9,53.9\" fill=\"#2563eb\"/><line x1=\"92.0\" y1=\"100.0\" x2=\"92.0\" y2=\"155.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"100.0\" x2=\"92.0\" y2=\"148.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,153.4 88.9,146.1 95.1,146.1\" fill=\"#dc2626\"/><text x=\"164.0\" y=\"76.3\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F sin 30°</text><text x=\"100.0\" y=\"137.7\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 sin 60°</text><text x=\"166.0\" y=\"38.6\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"86.0\" y=\"171.4\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 N</text><text x=\"230.0\" y=\"162.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">equal and opposite: no net vertical force</text></svg>"
+              }
+            },
+            {
+              "explain": "HORIZONTALLY: both forces push forward. Add the cosine components.",
+              "work": "\\(\\begin{aligned}F_{\\text{net}}&=F\\cos30^{\\circ}+10\\cos60^{\\circ}\\\\ &=10\\sqrt3\\cdot\\dfrac{\\sqrt3}{2}+10\\cdot\\dfrac12=15+5=20\\ \\text{N}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"80.0\" x2=\"258.2\" y2=\"80.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"264.8,80.0 254.7,84.3 254.7,75.7\" fill=\"#047857\"/><text x=\"162.4\" y=\"70.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">net force = 20 N</text><line x1=\"60.0\" y1=\"130.0\" x2=\"105.2\" y2=\"130.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"111.2,130.0 102.0,133.9 102.0,126.1\" fill=\"#dc2626\"/><line x1=\"111.2\" y1=\"130.0\" x2=\"258.8\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"264.8,130.0 255.6,133.9 255.6,126.1\" fill=\"#2563eb\"/><line x1=\"60.0\" y1=\"80.0\" x2=\"60.0\" y2=\"144.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"111.2\" y1=\"130.0\" x2=\"111.2\" y2=\"144.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"264.8\" y1=\"80.0\" x2=\"264.8\" y2=\"144.0\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"85.6\" y=\"158.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10 cos 60° = 5</text><text x=\"188.0\" y=\"158.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F cos 30° = 15</text></svg>"
+              }
+            },
+            {
+              "explain": "Newton's second law \\(F_{\\text{net}}=ma\\) with \\(m=2\\) kg.",
+              "work": "\\(\\begin{aligned}2\\ddot x&=20\\\\ \\ddot x&=10\\ \\text{ms}^{-2}\\ \\text{in the direction of motion}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(20\\)) forgets to divide by the mass. C (\\(5\\)) uses only the \\(10\\ \\text{N}\\) force's horizontal part. D (\\(10\\sqrt3\\)) is the value of \\(F\\), not the acceleration.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mass of 2 kg",
+              "note": "\\(F_{\\text{net}}=ma\\): divide the net force by the mass."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1655,6 +1718,72 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q13d",
+          "type": "mc",
+          "stem": "A particle of mass 2 kg moving in a straight line is acted on by a force \\(F=4x^{3}+16x\\), where \\(x\\) is the displacement of the particle in metres, measured from a fixed origin, and \\(F\\) is measured in Newtons. If the particle is initially two metres to the left of the origin moving at a velocity of 8 m/s, find the displacement function \\(x(t)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=2\\tan\\left(2t-\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(x=2\\tan\\left(2t+\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(x=2\\tan\\left(t-\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(x=2\\tan2t\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(F=m\\ddot x\\) with \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) (force depends on \\(x\\)). Integrate to get \\(v^{2}\\) in terms of \\(x\\); the initial conditions give the constant. Then \\(v=\\dfrac{dx}{dt}\\) and separate variables.",
+          "steps": [
+            {
+              "explain": "Newton's second law with \\(m=2\\).",
+              "work": "\\(\\begin{aligned}2\\ddot x&=4x^{3}+16x\\\\ \\ddot x&=2x^{3}+8x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) and integrate with respect to \\(x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=\\dfrac{x^{4}}{2}+4x^{2}+C\\\\ v^{2}&=x^{4}+8x^{2}+C_{1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(t=0\\): \\(x=-2\\), \\(v=8\\).",
+              "work": "\\(\\begin{aligned}64&=16+32+C_{1}\\ \\Rightarrow\\ C_{1}=16\\\\ v^{2}&=x^{4}+8x^{2}+16=(x^{2}+4)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the root: \\(v=\\pm(x^{2}+4)\\). Initially \\(v=8>0\\) so \\(v=x^{2}+4\\) at first. Since \\(x^{2}+4\\ge4>0\\), \\(v\\) is NEVER \\(0\\); a continuous velocity cannot change sign without passing through \\(0\\), so the particle never turns and \\(v=x^{2}+4\\) for all time (we reject the negative root).",
+              "work": "\\(v=\\dfrac{dx}{dt}=x^{2}+4\\)"
+            },
+            {
+              "explain": "Separate variables and integrate from \\(t=0\\) (\\(x=-2\\)) to \\(t\\) (\\(x\\)). \\(\\displaystyle\\int\\dfrac{dx}{x^{2}+4}=\\dfrac12\\tan^{-1}\\dfrac x2\\).",
+              "work": "\\(\\begin{aligned}\\int_{-2}^{x}\\dfrac{dx}{x^{2}+4}&=\\int_{0}^{t}dt\\\\ \\dfrac12\\tan^{-1}\\dfrac{x}{2}-\\dfrac12\\tan^{-1}(-1)&=t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\tan^{-1}(-1)=-\\dfrac{\\pi}{4}\\) and solve for \\(x\\).",
+              "work": "\\(\\begin{aligned}\\tan^{-1}\\dfrac{x}{2}+\\dfrac{\\pi}{4}&=2t\\\\ \\tan^{-1}\\dfrac{x}{2}&=2t-\\dfrac{\\pi}{4}\\\\ x&=2\\tan\\left(2t-\\dfrac{\\pi}{4}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(x(0)=2\\tan\\left(-\\dfrac{\\pi}{4}\\right)=-2\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B gives \\(x(0)=+2\\) (wrong sign of the phase). C has \\(t\\) instead of \\(2t\\) (it comes from \\(\\dfrac12\\tan^{-1}\\dfrac x2=t\\) solved without clearing the \\(\\dfrac12\\)). D gives \\(x(0)=0\\), not \\(-2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(F=4x^{3}+16x\\)",
+              "note": "Force in terms of \\(x\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3200,6 +3329,121 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q6",
+          "type": "mc",
+          "stem": "A particle is undergoing simple harmonic motion and takes 3 seconds to travel between the extremes of the motion at \\(x=-4\\) and \\(x=4\\). Which of the following is a possible equation for the velocity of the particle?",
+          "difficulty": "medium",
+          "options": [
+            "\\(v=4\\sin\\left(\\dfrac{2\\pi t}{3}\\right)\\)",
+            "\\(v=\\dfrac{8\\pi}{3}\\sin\\left(\\dfrac{2\\pi t}{3}\\right)\\)",
+            "\\(v=4\\sin\\left(\\dfrac{\\pi t}{3}\\right)\\)",
+            "\\(v=\\dfrac{4\\pi}{3}\\sin\\left(\\dfrac{\\pi t}{3}\\right)\\)"
+          ],
+          "answer": 3,
+          "hint": "For SHM \\(x=a\\cos(nt+\\alpha)\\) the velocity is \\(v=-an\\sin(nt+\\alpha)\\): its amplitude is \\(an\\), NOT just \\(a\\). Travel from one extreme to the other takes HALF a period, so \\(\\dfrac{T}{2}=3\\).",
+          "steps": [
+            {
+              "explain": "Centre \\(x=0\\) and extremes \\(\\pm4\\), so the amplitude is \\(a=4\\).",
+              "work": "\\(a=4\\)"
+            },
+            {
+              "explain": "Going from one extreme to the other is half a period.",
+              "work": "\\(\\begin{aligned}\\dfrac{T}{2}&=3\\ \\Rightarrow\\ T=6\\\\ n&=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Velocity: \\(v=\\pm an\\sin(nt+\\alpha)\\). Its coefficient is \\(an=4\\times\\dfrac{\\pi}{3}=\\dfrac{4\\pi}{3}\\).",
+              "work": "\\(v=\\dfrac{4\\pi}{3}\\sin\\left(\\dfrac{\\pi t}{3}\\right)\\ \\ (\\text{e.g. for }x=-4\\cos\\dfrac{\\pi t}{3})\\)"
+            },
+            {
+              "explain": "Why not the others: A and B use \\(n=\\dfrac{2\\pi}{3}\\) (treating the 3 seconds as the FULL period). C has the right \\(n=\\dfrac{\\pi}{3}\\) but the coefficient of the velocity is \\(4\\) (forgetting to multiply by \\(n\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "takes 3 seconds to travel between the extremes",
+              "note": "Extreme to extreme is HALF a period: \\(T=6\\), \\(n=\\dfrac{2\\pi}{T}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q14ciii",
+          "type": "mc",
+          "stem": "A particle moves in a straight line in simple harmonic motion about the origin \\(O\\). Its displacement is \\(x\\) metres and its acceleration is given by \\(\\ddot{x}=-n^{2}x\\). The point \\(P\\) is 1.6 m to the left of \\(O\\) and \\(Q\\) is 1.2 m to the right of \\(O\\). The ratio of the speed of the particle at \\(P\\) to its speed at \\(Q\\) is 3:4. Given that the particle's maximum speed during the motion is \\(\\dfrac{\\pi}{3}\\ \\text{ms}^{-1}\\), find the time taken to travel directly from \\(P\\) to \\(Q\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(3\\) seconds",
+            "\\(6\\) seconds",
+            "\\(1.2\\) seconds",
+            "\\(4.23\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "From part (ii) the amplitude is \\(A=2\\) (use \\(\\dot x^{2}=n^{2}(A^{2}-x^{2})\\)). Maximum speed occurs at the CENTRE (\\(x=0\\)): \\(v_{max}=nA\\), so find \\(n\\). Then write the displacement as \\(x=-A\\cos nt\\) and solve \\(x=-1.6\\) and \\(x=1.2\\) for \\(t\\). Ask for the TIME DIFFERENCE (use radians!).",
+          "steps": [
+            {
+              "explain": "Maximum speed is at the centre \\(x=0\\): \\(v^{2}=n^{2}A^{2}\\), so \\(v_{max}=nA\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\pi}{3}&=n\\times2\\\\ n&=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the displacement \\(x=-2\\cos\\dfrac{\\pi t}{6}\\) (the particle starts at the left extreme). Only the time DIFFERENCE matters, so the starting position does not change the answer.",
+              "work": ""
+            },
+            {
+              "explain": "At \\(P\\) (\\(x=-1.6\\)): solve for \\(t_P\\) (calculator in RADIAN mode).",
+              "work": "\\(\\begin{aligned}-2\\cos\\dfrac{\\pi t}{6}&=-1.6\\\\ \\cos\\dfrac{\\pi t}{6}&=0.8\\\\ \\dfrac{\\pi t}{6}&=0.6435\\ \\Rightarrow\\ t_{P}\\approx1.229\\ \\text{s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(Q\\) (\\(x=1.2\\)): the first time it reaches \\(Q\\), after \\(P\\).",
+              "work": "\\(\\begin{aligned}-2\\cos\\dfrac{\\pi t}{6}&=1.2\\\\ \\cos\\dfrac{\\pi t}{6}&=-0.6\\\\ \\dfrac{\\pi t}{6}&=2.2143\\ \\Rightarrow\\ t_{Q}\\approx4.229\\ \\text{s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Time taken directly from \\(P\\) to \\(Q\\) is the difference (orange on the time axis).",
+              "work": "\\(\\begin{aligned}t_{Q}-t_{P}&=4.229-1.229=3\\ \\text{s}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"125.0\" x2=\"309.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,125.0 307.6,127.7 307.6,122.3\" fill=\"#1e293b\"/><line x1=\"59.1\" y1=\"226.0\" x2=\"59.1\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"59.1,16.0 61.8,22.4 56.3,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"69.1\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"56.1\" y1=\"50.2\" x2=\"62.1\" y2=\"50.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.1\" y=\"54.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"56.1\" y1=\"199.8\" x2=\"62.1\" y2=\"199.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.1\" y=\"203.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><polyline points=\"59.1,199.8 60.2,199.8 61.3,199.8 62.4,199.7 63.5,199.7 64.6,199.6 65.7,199.5 66.8,199.3 67.9,199.2 69.0,199.0 70.1,198.8 71.3,198.6 72.4,198.4 73.5,198.2 74.6,197.9 75.7,197.6 76.8,197.3 77.9,197.0 79.0,196.6 80.1,196.3 81.2,195.9 82.4,195.5 83.5,195.1 84.6,194.7 85.7,194.2 86.8,193.7 87.9,193.3 89.0,192.7 90.1,192.2 91.2,191.7 92.3,191.1 93.4,190.5 94.6,189.9 95.7,189.3 96.8,188.7 97.9,188.1 99.0,187.4 100.1,186.7 101.2,186.0 102.3,185.3 103.4,184.6 104.5,183.9 105.7,183.1 106.8,182.3 107.9,181.5 109.0,180.7 110.1,179.9 111.2,179.1 112.3,178.2 113.4,177.4 114.5,176.5 115.6,175.6 116.7,174.7 117.9,173.8 119.0,172.9 120.1,171.9 121.2,171.0 122.3,170.0 123.4,169.0 124.5,168.1 125.6,167.1 126.7,166.0 127.8,165.0 128.9,164.0 130.1,162.9 131.2,161.9 132.3,160.8 133.4,159.8 134.5,158.7 135.6,157.6 136.7,156.5 137.8,155.4 138.9,154.3 140.0,153.2 141.2,152.0 142.3,150.9 143.4,149.8 144.5,148.6 145.6,147.4 146.7,146.3 147.8,145.1 148.9,143.9 150.0,142.8 151.1,141.6 152.2,140.4 153.4,139.2 154.5,138.0 155.6,136.8 156.7,135.6 157.8,134.4 158.9,133.2 160.0,132.0 161.1,130.8 162.2,129.6 163.3,128.4 164.5,127.2 165.6,125.9 166.7,124.7 167.8,123.5 168.9,122.3 170.0,121.1 171.1,119.9 172.2,118.7 173.3,117.5 174.4,116.2 175.5,115.0 176.7,113.8 177.8,112.6 178.9,111.4 180.0,110.3 181.1,109.1 182.2,107.9 183.3,106.7 184.4,105.5 185.5,104.4 186.6,103.2 187.8,102.0 188.9,100.9 190.0,99.7 191.1,98.6 192.2,97.5 193.3,96.3 194.4,95.2 195.5,94.1 196.6,93.0 197.7,91.9 198.8,90.8 200.0,89.7 201.1,88.7 202.2,87.6 203.3,86.6 204.4,85.5 205.5,84.5 206.6,83.5 207.7,82.5 208.8,81.5 209.9,80.5 211.1,79.5 212.2,78.6 213.3,77.6 214.4,76.7 215.5,75.8 216.6,74.9 217.7,74.0 218.8,73.1 219.9,72.2 221.0,71.4 222.1,70.5 223.3,69.7 224.4,68.9 225.5,68.1 226.6,67.3 227.7,66.6 228.8,65.8 229.9,65.1 231.0,64.4 232.1,63.7 233.2,63.0 234.3,62.3 235.5,61.6 236.6,61.0 237.7,60.4 238.8,59.8 239.9,59.2 241.0,58.6 242.1,58.1 243.2,57.5 244.3,57.0 245.4,56.5 246.6,56.0 247.7,55.6 248.8,55.1 249.9,54.7 251.0,54.3 252.1,53.9 253.2,53.6 254.3,53.2 255.4,52.9 256.5,52.6 257.6,52.3 258.8,52.0 259.9,51.7 261.0,51.5 262.1,51.3 263.2,51.1 264.3,50.9 265.4,50.7 266.5,50.6 267.6,50.5 268.7,50.4 269.9,50.3 271.0,50.2 272.1,50.2 273.2,50.2 274.3,50.2 275.4,50.2 276.5,50.2 277.6,50.3 278.7,50.4 279.8,50.5 280.9,50.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"59.1\" y1=\"184.9\" x2=\"103.0\" y2=\"184.9\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"103.0\" y1=\"184.9\" x2=\"103.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"59.1\" y1=\"80.1\" x2=\"210.4\" y2=\"80.1\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"210.4\" y1=\"80.1\" x2=\"210.4\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"103.0\" y1=\"125.0\" x2=\"210.4\" y2=\"125.0\" stroke=\"#d97706\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"103.0\" cy=\"184.9\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"210.4\" cy=\"80.1\" r=\"5\" fill=\"#dc2626\"/><text x=\"93.0\" y=\"176.9\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"222.4\" y=\"98.1\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"51.1\" y=\"188.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1.6</text><text x=\"51.1\" y=\"84.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.2</text><text x=\"103.0\" y=\"142.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.23</text><text x=\"216.4\" y=\"117.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4.23</text><text x=\"156.7\" y=\"159.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3 s</text></svg>"
+              }
+            },
+            {
+              "explain": "Exact check: \\(\\cos^{-1}0.6+\\cos^{-1}0.8=\\dfrac{\\pi}{2}\\), so \\(t_Q-t_P=\\dfrac{6}{\\pi}\\left(\\pi-\\cos^{-1}0.6-\\cos^{-1}0.8\\right)=\\dfrac{6}{\\pi}\\cdot\\dfrac{\\pi}{2}=3\\) exactly.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(6\\)) is the time between the two extremes (half the period \\(\\dfrac{T}{2}=\\dfrac{\\pi}{n}=6\\)), not the time from \\(P\\) to \\(Q\\). C comes from solving the inverse cosine wrongly. D (\\(4.23\\)) is \\(t_{Q}\\) alone, not the difference \\(t_{Q}-t_{P}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the time taken to travel directly from \\(P\\) to \\(Q\\)",
+              "note": "Use \\(x=-A\\cos nt\\); solve for both times, then SUBTRACT. Calculator in radians."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5928,6 +6172,90 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q14ci",
+          "type": "review",
+          "stem": "A particle moves in a straight line in simple harmonic motion about the origin \\(O\\). Its displacement is \\(x\\) metres and its acceleration is given by \\(\\ddot{x}=-n^{2}x\\). Show that \\(\\dot{x}^{2}=n^{2}\\left(A^{2}-x^{2}\\right)\\), where \\(A\\) is the amplitude of the motion.",
+          "difficulty": "medium",
+          "answer": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-n^{2}x\\). Integrate: \\(\\dfrac12v^{2}=-\\dfrac{n^{2}x^{2}}{2}+C\\), so \\(v^{2}=-n^{2}x^{2}+C_1\\). At the extreme \\(x=A\\) the particle is momentarily at rest (\\(v=0\\)): \\(0=-n^{2}A^{2}+C_1\\Rightarrow C_1=n^{2}A^{2}\\). So \\(v^{2}=\\dot x^{2}=n^{2}\\left(A^{2}-x^{2}\\right)\\).",
+          "hint": "Write \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) and integrate with respect to \\(x\\). Find the constant using the fact that at the amplitude (\\(x=A\\)) the particle is momentarily AT REST.",
+          "steps": [
+            {
+              "explain": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) with \\(\\ddot x=-n^{2}x\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-n^{2}x\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(x\\) (do NOT differentiate or introduce a cosine function).",
+              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=-\\dfrac{n^{2}x^{2}}{2}+C\\\\ v^{2}&=-n^{2}x^{2}+C_{1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "At the extreme positions \\(x=\\pm A\\) the particle is momentarily at rest: \\(v=0\\) when \\(x=A\\).",
+              "work": "\\(\\begin{aligned}0&=-n^{2}\\mathit{A}^{2}+C_{1}\\\\ C_{1}&=n^{2}\\mathit{A}^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(C_1\\) and factorise. Since \\(v=\\dot x\\):",
+              "work": "\\(\\begin{aligned}\\dot x^{2}&=-n^{2}x^{2}+n^{2}\\mathit{A}^{2}=n^{2}\\left(\\mathit{A}^{2}-x^{2}\\right)\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\dot{x}^{2}=n^{2}\\left(A^{2}-x^{2}\\right)\\)",
+              "note": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=\\ddot x\\); constant from \\(v=0\\) at \\(x=A\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-e2-q14cii",
+          "type": "review",
+          "stem": "A particle moves in a straight line in simple harmonic motion about the origin \\(O\\). Its displacement is \\(x\\) metres and its acceleration is given by \\(\\ddot{x}=-n^{2}x\\). The point \\(P\\) is 1.6 m to the left of \\(O\\) and \\(Q\\) is 1.2 m to the right of \\(O\\). The ratio of the speed of the particle at \\(P\\) to its speed at \\(Q\\) is 3:4. Show that the amplitude of the motion is 2.",
+          "difficulty": "hard",
+          "answer": "Speeds are \\(v_P=n\\sqrt{A^{2}-1.6^{2}}\\) and \\(v_Q=n\\sqrt{A^{2}-1.2^{2}}\\) with \\(v_P:v_Q=3:4\\), so \\(\\dfrac{v_P^{2}}{v_Q^{2}}=\\dfrac{9}{16}\\), i.e. \\(\\dfrac{A^{2}-2.56}{A^{2}-1.44}=\\dfrac{9}{16}\\). Then \\(16A^{2}-40.96=9A^{2}-12.96\\), \\(7A^{2}=28\\), \\(A^{2}=4\\), \\(A=2\\) (\\(A>0\\)).",
+          "hint": "The ratio is of SPEEDS, so square it: \\(\\dfrac{v_P^{2}}{v_Q^{2}}=\\dfrac{9}{16}\\). Both \\(v^{2}\\) values come from the formula in (i), and \\(n^{2}\\) cancels. Then cross-multiply and solve for \\(A^{2}\\).",
+          "steps": [
+            {
+              "explain": "Speed squared at each point from \\(v^{2}=n^{2}\\left(A^{2}-x^{2}\\right)\\).",
+              "work": "\\(\\begin{aligned}v_{P}^{2}&=n^{2}\\left(\\mathit{A}^{2}-1.6^{2}\\right)=n^{2}\\left(\\mathit{A}^{2}-2.56\\right)\\\\ v_{Q}^{2}&=n^{2}\\left(\\mathit{A}^{2}-1.2^{2}\\right)=n^{2}\\left(\\mathit{A}^{2}-1.44\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "The speeds are in the ratio \\(3:4\\), so the SQUARES are in the ratio \\(9:16\\). (Do not put \\(\\dfrac37\\) or \\(\\dfrac47\\) into the formula: the ratio compares the speeds, not the values of \\(x\\).) \\(n^{2}\\) cancels.",
+              "work": "\\(\\dfrac{n^{2}\\left(A^{2}-2.56\\right)}{n^{2}\\left(A^{2}-1.44\\right)}=\\dfrac{9}{16}\\)"
+            },
+            {
+              "explain": "Cross-multiply and expand.",
+              "work": "\\(\\begin{aligned}16\\left(\\mathit{A}^{2}-2.56\\right)&=9\\left(\\mathit{A}^{2}-1.44\\right)\\\\ 16\\mathit{A}^{2}-40.96&=9\\mathit{A}^{2}-12.96\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect \\(A^{2}\\) terms.",
+              "work": "\\(\\begin{aligned}7\\mathit{A}^{2}&=28\\\\ \\mathit{A}^{2}&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "The amplitude is positive: \\(A=2\\) m. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "ratio of the speed of the particle at \\(P\\) to its speed at \\(Q\\) is 3:4",
+              "note": "Ratio of speeds \\(3:4\\) means ratio of \\(v^{2}\\) is \\(9:16\\); \\(n^{2}\\) cancels."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
