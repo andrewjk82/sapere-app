@@ -1,7 +1,7 @@
 import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle } from 'lucide-react';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -27,7 +27,6 @@ import { upcomingExams, formatExamDate, formatExamTime } from '../utils/examCoun
 import { seedLeaderboardFromExistingData } from '../services/leaderboardService';
 import JourneyMapSnapshot from './JourneyMapSnapshot';
 import MedalShelf from './MedalShelf';
-import SprintDashboardCard from './sprint/SprintDashboardCard';
 import OnlineStudySessionCard from './OnlineStudySessionCard';
 import { getHomeworkItems, curriculumDocIdsForProfile } from '../utils/homework';
 import { findTopicAfter } from '../utils/lessonTopics';
@@ -689,11 +688,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   })}
                 </div>
               </div>
-              {/* Weekly Times Table Sprint — leader's time + reset countdown */}
-              <SprintDashboardCard
-                uid={user?.uid}
-                onClick={() => setActiveTab?.('TimesTableSprint')}
-              />
+              {/* Teacher Feedback: only when there is something unread; same size as the cards above. */}
+              {Number(profile?.unreadFeedbackCount) > 0 && (
+                <button type="button" onClick={() => setActiveTab?.('Feedback')} style={{ flex: '0 0 auto', width: '100%', height: 156, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start', padding: '16px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
+                  <span style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.15, display: 'block' }}><MessageCircle size={120} /></span>
+                  <span style={{ fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.75)', marginBottom: '4px' }}>Teacher Feedback</span>
+                  <span style={{ position: 'relative', fontSize: '1.1rem', fontWeight: 800, lineHeight: 1.4 }}>
+                    {Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''} from your teacher
+                  </span>
+                  <ArrowRight size={18} style={{ marginTop: 8 }} />
+                </button>
+              )}
             </div>
           </div>
         )}
@@ -774,22 +779,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
             </div>
           );
         })()}
-
-        {!isAdmin && Number(profile?.unreadFeedbackCount) > 0 && (
-          <button type="button" onClick={() => setActiveTab('Feedback')} style={{ display: 'flex', alignItems: 'center', gap: '16px', width: '100%', margin: isMobile ? '0 0 16px' : '0 0 24px', maxWidth: '100%', padding: '20px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
-            <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '100px', height: '100px', borderRadius: '50%', background: 'rgba(255,255,255,0.08)' }} />
-            <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: 'rgba(255,255,255,0.2)', display: 'grid', placeItems: 'center', fontSize: '1.4rem', flexShrink: 0 }}>💬</div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: '3px' }}>Teacher Feedback</div>
-              <div style={{ fontSize: '0.97rem', fontWeight: 700, lineHeight: 1.4, color: '#fff' }}>
-                You have <strong style={{ fontWeight: 900 }}>{Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''}</strong> from your teacher.
-              </div>
-            </div>
-            <div style={{ width: '36px', height: '36px', borderRadius: '12px', background: 'rgba(255,255,255,0.2)', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
-              <ArrowRight size={18} />
-            </div>
-          </button>
-        )}
 
         {isAdmin && (
           <AdminDashboard
