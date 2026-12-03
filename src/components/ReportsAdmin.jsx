@@ -1041,7 +1041,17 @@ const ReportsAdmin = ({ initialViewMode = 'reports', setInitialViewMode, onOpenI
             <div style={{ background: '#f8fafc', padding: '16px', borderRadius: '12px', color: '#475569', fontStyle: 'italic', fontSize: '1.05rem' }}>"{report.message}"</div>
             {report.questionData && (
               <div style={{ marginTop: '16px', borderTop: '1px solid #f1f5f9', paddingTop: '16px' }}>
-                <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>Reported Question</span>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                  <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>Reported Question</span>
+                  <SolveTogether item={{
+                    questionText: report.questionData.question || report.questionData.text || '',
+                    graphData: report.questionData.graphData,
+                    questionImage: report.questionData.questionImage,
+                    options: report.questionData.options,
+                    // As below: top-level options mean stale subQuestions are ignored.
+                    subQuestions: report.questionData.options?.length ? [] : report.questionData.subQuestions,
+                  }} />
+                </div>
                 <div style={{ margin: '8px 0 0' }}>
                   <MathView content={report.questionData.question || report.questionData.text || 'No question text'} graphData={report.questionData.graphData} style={{ fontWeight: 600, color: '#1e293b' }} />
                 </div>
