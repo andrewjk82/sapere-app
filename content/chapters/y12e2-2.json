@@ -2091,6 +2091,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q10",
+          "type": "mc",
+          "stem": "The negation of the following statement: \\(\\forall p\\in P\\ (p\\text{ is of the form }4m+1\\Rightarrow p\\text{ can be written as a sum of two squares})\\) is",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\forall p\\in P,\\ p\\) is of the form \\(4m+1\\) and \\(p\\) can not be written as a sum of two squares.",
+            "\\(\\exists p\\in P,\\ p\\) is not of the form \\(4m+1\\) and \\(p\\) can not be written as a sum of two squares.",
+            "\\(\\forall p\\in P,\\ p\\) is not of the form \\(4m+1\\) or \\(p\\) can not be written as a sum of two squares.",
+            "\\(\\exists p\\in P,\\ p\\) is of the form \\(4m+1\\) and \\(p\\) can not be written as a sum of two squares."
+          ],
+          "answer": 3,
+          "hint": "Negate step by step: \\(\\neg(\\forall)\\) becomes \\(\\exists\\), and \\(\\neg(A\\Rightarrow B)\\) becomes \\(A\\) AND \\(\\neg B\\) (an implication fails only when the 'if' is true and the 'then' is false).",
+          "steps": [
+            {
+              "explain": "Negating \\(\\forall p\\) turns it into \\(\\exists p\\) (there exists at least one counter-example).",
+              "work": "\\(\\neg\\left(\\forall p\\ (A\\Rightarrow B)\\right)\\equiv\\exists p\\ \\neg(A\\Rightarrow B)\\)"
+            },
+            {
+              "explain": "\\(\\neg(A\\Rightarrow B)\\equiv A\\wedge\\neg B\\). Here \\(A\\): \\(p\\) is of the form \\(4m+1\\); \\(B\\): \\(p\\) can be written as a sum of two squares.",
+              "work": "\\(\\neg(A\\Rightarrow B)\\equiv A\\text{ and not }B\\)"
+            },
+            {
+              "explain": "Combine: there is a prime of the form \\(4m+1\\) which can NOT be written as a sum of two squares.",
+              "work": "\\(\\exists p\\in P,\\ p=4m+1\\ \\text{and}\\ p\\ \\text{is not a sum of two squares}\\)"
+            },
+            {
+              "explain": "Why not the others: A keeps \\(\\forall\\). B negates the 'if' part instead of keeping it. C keeps \\(\\forall\\) and uses 'or' (that is the contrapositive style, not the negation).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "\\(\\neg\\forall\\to\\exists\\); \\(\\neg(A\\Rightarrow B)\\) is \\(A\\wedge\\neg B\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4943,6 +4993,100 @@
           "meta": {
             "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
             "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12ai",
+          "type": "mc",
+          "stem": "Given that \\(m\\) and \\(n\\) are integers. Statement: \\(\\text{“If }mn\\text{ is odd, then }m\\text{ and }n\\text{ are odd”}\\). Write down the contrapositive of the statement.",
+          "difficulty": "medium",
+          "options": [
+            "If \\(m\\) and \\(n\\) are even, then \\(mn\\) is even.",
+            "If \\(m\\) or \\(n\\) is even, then \\(mn\\) is even.",
+            "If \\(mn\\) is even, then \\(m\\) or \\(n\\) is even.",
+            "If \\(mn\\) is even, then \\(m\\) and \\(n\\) are even."
+          ],
+          "answer": 1,
+          "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): NEGATE both parts and SWAP them. Remember \\(\\neg(\\text{odd})=\\text{even}\\) and \\(\\neg(A\\text{ and }B)=\\neg A\\text{ or }\\neg B\\).",
+          "steps": [
+            {
+              "explain": "Identify \\(P\\) and \\(Q\\).",
+              "work": "\\(\\begin{aligned}P&:\\ mn\\ \\text{is odd}\\\\ Q&:\\ m\\ \\text{and}\\ n\\ \\text{are odd}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Negate each part. \\(\\neg P\\): \\(mn\\) is even. \\(\\neg Q\\): NOT(\\(m\\) odd AND \\(n\\) odd), i.e. \\(m\\) is even OR \\(n\\) is even (De Morgan).",
+              "work": "\\(\\begin{aligned}\\neg P&:\\ mn\\ \\text{is even}\\\\ \\neg Q&:\\ m\\ \\text{is even or}\\ n\\ \\text{is even}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Swap: \\(\\neg Q\\Rightarrow\\neg P\\).",
+              "work": "\\(\\text{If }m\\text{ or }n\\text{ is even, then }mn\\text{ is even.}\\)"
+            },
+            {
+              "explain": "Why not the others: A uses 'and' (a failed De Morgan; it is a weaker statement). C is the CONVERSE of the contrapositive (not equivalent). D is the converse-type with 'and'.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "\\(P\\Rightarrow Q\\) becomes \\(\\neg Q\\Rightarrow\\neg P\\); De Morgan turns 'and' into 'or'."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12aii",
+          "type": "review",
+          "stem": "Given that \\(m\\) and \\(n\\) are integers. Statement: \\(\\text{“If }mn\\text{ is odd, then }m\\text{ and }n\\text{ are odd”}\\). Proving the statement by proving its contrapositive.",
+          "difficulty": "medium",
+          "answer": "The contrapositive is: if \\(m\\) or \\(n\\) is even then \\(mn\\) is even. Case 1: \\(m\\) even, \\(n\\) even: \\(mn\\) is a product of evens, so even. Case 2: \\(m=2k\\) even, \\(n=2p+1\\) odd: \\(mn=2k(2p+1)=2(2kp+k)=2q\\), even. The case \\(m\\) odd, \\(n\\) even is the same by symmetry. Hence the contrapositive is true, so the original statement is true.",
+          "hint": "State the contrapositive, then prove it by CASES (\\(m\\) even / \\(n\\) even / both). Write an even number as \\(2k\\) and an odd one as \\(2p+1\\), and show the product has the form \\(2q\\).",
+          "steps": [
+            {
+              "explain": "Contrapositive (from part (i)): if \\(m\\) or \\(n\\) is even, then \\(mn\\) is even.",
+              "work": ""
+            },
+            {
+              "explain": "Case 1: both even, \\(m=2k,\\ n=2l\\).",
+              "work": "\\(mn=4kl=2(2kl)\\ \\text{ is even}\\)"
+            },
+            {
+              "explain": "Case 2: \\(m\\) even and \\(n\\) odd, \\(m=2k,\\ n=2p+1\\).",
+              "work": "\\(\\begin{aligned}mn&=2k(2p+1)=2(2kp+k)=2q\\end{aligned}\\)"
+            },
+            {
+              "explain": "Case 3: \\(m\\) odd, \\(n\\) even is the same as Case 2 with the roles swapped.",
+              "work": ""
+            },
+            {
+              "explain": "In every case \\(mn\\) is even, so the contrapositive is TRUE. A statement and its contrapositive are logically equivalent, so the original statement is true.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Proving the statement by proving its contrapositive",
+              "note": "Cases: \\(2k\\cdot2l\\) and \\(2k(2p+1)\\) are both \\(2q\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7944,6 +8088,130 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15bi",
+          "type": "review",
+          "stem": "Let \\(x=\\dfrac{a}{a-b}\\), \\(y=\\dfrac{b}{b-c}\\) and \\(z=\\dfrac{c}{c-a}\\), where \\(a,b\\) and \\(c\\) are real numbers. Show that \\((x-1)(y-1)(z-1)=xyz\\).",
+          "difficulty": "medium",
+          "answer": "\\(x-1=\\dfrac{a}{a-b}-1=\\dfrac{b}{a-b}\\), \\(y-1=\\dfrac{c}{b-c}\\), \\(z-1=\\dfrac{a}{c-a}\\). So \\((x-1)(y-1)(z-1)=\\dfrac{b}{a-b}\\cdot\\dfrac{c}{b-c}\\cdot\\dfrac{a}{c-a}=\\dfrac{abc}{(a-b)(b-c)(c-a)}=\\dfrac{a}{a-b}\\cdot\\dfrac{b}{b-c}\\cdot\\dfrac{c}{c-a}=xyz\\).",
+          "hint": "Simplify each bracket \\(x-1\\), \\(y-1\\), \\(z-1\\) with a common denominator, then multiply the three results. Compare with \\(xyz\\): both should become \\(\\dfrac{abc}{(a-b)(b-c)(c-a)}\\).",
+          "steps": [
+            {
+              "explain": "Write \\(1=\\dfrac{a-b}{a-b}\\) and subtract.",
+              "work": "\\(\\begin{aligned}x-1&=\\dfrac{\\mathit{a}-(\\mathit{a}-b)}{\\mathit{a}-b}=\\dfrac{b}{\\mathit{a}-b}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Same for \\(y\\) and \\(z\\) (cyclic: \\(a\\to b\\to c\\to a\\)).",
+              "work": "\\(\\begin{aligned}y-1&=\\dfrac{b-(b-c)}{b-c}=\\dfrac{c}{b-c}\\\\ z-1&=\\dfrac{c-(c-\\mathit{a})}{c-\\mathit{a}}=\\dfrac{\\mathit{a}}{c-\\mathit{a}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply the three brackets.",
+              "work": "\\(\\begin{aligned}(x-1)(y-1)(z-1)&=\\dfrac{b}{\\mathit{a}-b}\\cdot\\dfrac{c}{b-c}\\cdot\\dfrac{\\mathit{a}}{c-\\mathit{a}}=\\dfrac{abc}{(\\mathit{a}-b)(b-c)(c-\\mathit{a})}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply \\(x,y,z\\) directly.",
+              "work": "\\(\\begin{aligned}xyz&=\\dfrac{\\mathit{a}}{\\mathit{a}-b}\\cdot\\dfrac{b}{b-c}\\cdot\\dfrac{c}{c-\\mathit{a}}=\\dfrac{abc}{(\\mathit{a}-b)(b-c)(c-\\mathit{a})}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The two results are identical.",
+              "work": "\\((x-1)(y-1)(z-1)=xyz\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\((x-1)(y-1)(z-1)=xyz\\)",
+              "note": "\\(x-1=\\dfrac{b}{a-b}\\) etc.; both sides equal \\(\\dfrac{abc}{(a-b)(b-c)(c-a)}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15bii",
+          "type": "review",
+          "stem": "Let \\(x=\\dfrac{a}{a-b}\\), \\(y=\\dfrac{b}{b-c}\\) and \\(z=\\dfrac{c}{c-a}\\), where \\(a,b\\) and \\(c\\) are real numbers. Hence or otherwise, show that \\(x+y+z=xy+yz+zx+1\\).",
+          "difficulty": "medium",
+          "answer": "Expand \\((x-1)(y-1)(z-1)=xyz-xy-yz-zx+x+y+z-1\\). By (i) this equals \\(xyz\\), so \\(-xy-yz-zx+x+y+z-1=0\\), i.e. \\(x+y+z=xy+yz+zx+1\\).",
+          "hint": "Expand the LEFT side of part (i), \\((x-1)(y-1)(z-1)\\), fully. It equals \\(xyz\\) by (i), so the \\(xyz\\) terms cancel. Rearrange what is left.",
+          "steps": [
+            {
+              "explain": "Expand \\((x-1)(y-1)(z-1)\\): first \\((x-1)(y-1)=xy-x-y+1\\), then multiply by \\((z-1)\\).",
+              "work": "\\(\\begin{aligned}(x-1)(y-1)(z-1)&=(xy-x-y+1)(z-1)\\\\ &=xyz-xy-xz+x-yz+y+z-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect: \\(xyz-(xy+yz+zx)+(x+y+z)-1\\).",
+              "work": "\\((x-1)(y-1)(z-1)=xyz-(xy+yz+zx)+(x+y+z)-1\\)"
+            },
+            {
+              "explain": "By part (i) this equals \\(xyz\\). The \\(xyz\\) terms cancel.",
+              "work": "\\(\\begin{aligned}xyz-(xy+yz+zx)+(x+y+z)-1&=xyz\\\\ (x+y+z)&=(xy+yz+zx)+1\\ \\text{ as required}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that \\(x+y+z=xy+yz+zx+1\\)",
+              "note": "Expand \\((x-1)(y-1)(z-1)\\) and use (i)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15biii",
+          "type": "review",
+          "stem": "Let \\(x=\\dfrac{a}{a-b}\\), \\(y=\\dfrac{b}{b-c}\\) and \\(z=\\dfrac{c}{c-a}\\), where \\(a,b\\) and \\(c\\) are real numbers. Use (i) and (ii) to show that \\(\\left(\\dfrac{2a-b}{a-b}\\right)^{2}+\\left(\\dfrac{2b-c}{b-c}\\right)^{2}+\\left(\\dfrac{2c-a}{c-a}\\right)^{2}\\ge5\\).",
+          "difficulty": "hard",
+          "answer": "\\(\\dfrac{2a-b}{a-b}=\\dfrac{a}{a-b}+\\dfrac{a-b}{a-b}=x+1\\), similarly \\(\\dfrac{2b-c}{b-c}=y+1\\), \\(\\dfrac{2c-a}{c-a}=z+1\\). So the sum is \\((x+1)^{2}+(y+1)^{2}+(z+1)^{2}=x^{2}+y^{2}+z^{2}+2(x+y+z)+3\\). Let \\(S=x+y+z\\), \\(P=xy+yz+zx\\); by (ii) \\(S=P+1\\). Then \\(x^{2}+y^{2}+z^{2}=S^{2}-2P=S^{2}-2(S-1)\\), so the sum \\(=S^{2}-2S+2+2S+3=S^{2}+5\\ge5\\) since \\(S^{2}\\ge0\\).",
+          "hint": "Rewrite each fraction as \\(x+1\\), \\(y+1\\), \\(z+1\\). Expand the squares, then use \\(x^{2}+y^{2}+z^{2}=(x+y+z)^{2}-2(xy+yz+zx)\\) and the identity from (ii) to eliminate \\(xy+yz+zx\\). A square is never negative.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{2a-b}{a-b}=\\dfrac{a+(a-b)}{a-b}=\\dfrac{a}{a-b}+1=x+1\\). Likewise for the other two.",
+              "work": "\\(\\begin{aligned}\\dfrac{2\\mathit{a}-b}{\\mathit{a}-b}&=x+1,\\ \\ \\dfrac{2b-c}{b-c}=y+1,\\ \\ \\dfrac{2c-\\mathit{a}}{c-\\mathit{a}}=z+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=(x+1)^{2}+(y+1)^{2}+(z+1)^{2}\\\\ &=x^{2}+y^{2}+z^{2}+2(x+y+z)+3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Let \\(S=x+y+z\\) and \\(P=xy+yz+zx\\). Then \\(x^{2}+y^{2}+z^{2}=S^{2}-2P\\). By part (ii), \\(S=P+1\\), so \\(P=S-1\\).",
+              "work": "\\(\\begin{aligned}x^{2}+y^{2}+z^{2}&=S^{2}-2(S-1)=S^{2}-2S+2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the expansion.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=S^{2}-2S+2+2S+3=S^{2}+5\\end{aligned}\\)"
+            },
+            {
+              "explain": "A real square is non-negative: \\(S^{2}\\ge0\\) (\\(x,y,z\\) are real).",
+              "work": "\\(\\text{LHS}=S^{2}+5\\ge5\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use (i) and (ii) to show that",
+              "note": "\\(\\dfrac{2a-b}{a-b}=x+1\\); use \\(S=P+1\\) to get \\(S^2+5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -10302,6 +10570,98 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q14bi",
+          "type": "review",
+          "stem": "A sequence is defined by \\(y_{0}=2,\\ y_{1}=2\\cos x-i\\sin x\\), \\(y_{n+1}=2\\cos x\\,y_{n}-y_{n-1}\\), \\(n\\ge1\\) and \\(0\\le x\\le\\dfrac{\\pi}{2}\\). Use mathematical induction to prove that \\(y_{n}=\\dfrac12(\\cos x+i\\sin x)^{n}+\\dfrac32(\\cos x-i\\sin x)^{n}\\), \\(n\\ge0\\).",
+          "difficulty": "hard",
+          "answer": "Let \\(\\alpha=\\cos x+i\\sin x=e^{ix}\\), \\(\\beta=\\cos x-i\\sin x=e^{-ix}\\) (so \\(\\alpha\\beta=1\\), \\(\\alpha+\\beta=2\\cos x\\)). Base cases: \\(n=0\\): \\(\\dfrac12+\\dfrac32=2=y_{0}\\); \\(n=1\\): \\(\\dfrac12\\alpha+\\dfrac32\\beta=2\\cos x-i\\sin x=y_{1}\\). Assume true for \\(n=k\\) and \\(n=k-1\\) (\\(k\\ge1\\)). Then \\(y_{k+1}=(\\alpha+\\beta)\\left(\\dfrac12\\alpha^{k}+\\dfrac32\\beta^{k}\\right)-\\left(\\dfrac12\\alpha^{k-1}+\\dfrac32\\beta^{k-1}\\right)=\\dfrac12\\alpha^{k+1}+\\dfrac12\\alpha^{k-1}+\\dfrac32\\beta^{k-1}+\\dfrac32\\beta^{k+1}-\\dfrac12\\alpha^{k-1}-\\dfrac32\\beta^{k-1}=\\dfrac12\\alpha^{k+1}+\\dfrac32\\beta^{k+1}\\). True for \\(n=k+1\\), so true for all \\(n\\ge0\\) by (strong) induction.",
+          "hint": "The recurrence uses TWO previous terms, so use STRONG induction: prove two base cases (\\(n=0\\) and \\(n=1\\)), assume the formula for \\(n=k\\) AND \\(n=k-1\\), and prove \\(n=k+1\\). Write \\(\\cos x\\pm i\\sin x=e^{\\pm ix}\\) so that \\(2\\cos x=e^{ix}+e^{-ix}\\) and \\(e^{ix}e^{-ix}=1\\).",
+          "steps": [
+            {
+              "explain": "Notation: \\(\\alpha=\\cos x+i\\sin x=e^{ix}\\) and \\(\\beta=\\cos x-i\\sin x=e^{-ix}\\). Then \\(\\alpha\\beta=1\\) and \\(\\alpha+\\beta=2\\cos x\\); by De Moivre \\(\\alpha^{n}=\\cos nx+i\\sin nx\\).",
+              "work": "\\(2\\cos x=e^{ix}+e^{-ix}\\)"
+            },
+            {
+              "explain": "Base case \\(n=0\\).",
+              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac12\\alpha^{0}+\\dfrac32\\beta^{0}=\\dfrac12+\\dfrac32=2=y_{0}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Base case \\(n=1\\).",
+              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac12(\\cos x+i\\sin x)+\\dfrac32(\\cos x-i\\sin x)=2\\cos x-i\\sin x=y_{1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Inductive hypothesis: assume true for \\(n=k\\) and \\(n=k-1\\) where \\(k\\ge1\\).",
+              "work": "\\(\\begin{aligned}y_{k}&=\\dfrac12\\alpha^{k}+\\dfrac32\\beta^{k},\\quad y_{k-1}=\\dfrac12\\alpha^{k-1}+\\dfrac32\\beta^{k-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Prove for \\(n=k+1\\): use the recurrence and \\(2\\cos x=\\alpha+\\beta\\).",
+              "work": "\\(\\begin{aligned}y_{k+1}&=2\\cos x\\,y_{k}-y_{k-1}\\\\ &=(\\alpha+\\beta)\\left(\\dfrac12\\alpha^{k}+\\dfrac32\\beta^{k}\\right)-\\dfrac12\\alpha^{k-1}-\\dfrac32\\beta^{k-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand. Use \\(\\alpha\\beta=1\\): \\(\\beta\\alpha^{k}=\\alpha^{k-1}\\) and \\(\\alpha\\beta^{k}=\\beta^{k-1}\\).",
+              "work": "\\(\\begin{aligned}y_{k+1}&=\\dfrac12\\alpha^{k+1}+\\dfrac12\\alpha^{k-1}+\\dfrac32\\beta^{k-1}+\\dfrac32\\beta^{k+1}-\\dfrac12\\alpha^{k-1}-\\dfrac32\\beta^{k-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The \\(\\alpha^{k-1}\\) terms and the \\(\\beta^{k-1}\\) terms cancel.",
+              "work": "\\(\\begin{aligned}y_{k+1}&=\\dfrac12\\alpha^{k+1}+\\dfrac32\\beta^{k+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is the formula for \\(n=k+1\\). Since it is true for \\(n=0,1\\) and true for \\(k+1\\) whenever true for \\(k\\) and \\(k-1\\), it is true for all integers \\(n\\ge0\\) by (strong) mathematical induction.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use mathematical induction to prove",
+              "note": "Strong induction: 2 base cases; \\(2\\cos x=e^{ix}+e^{-ix}\\), \\(e^{ix}e^{-ix}=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q14bii",
+          "type": "review",
+          "stem": "A sequence is defined by \\(y_{0}=2,\\ y_{1}=2\\cos x-i\\sin x\\), \\(y_{n+1}=2\\cos x\\,y_{n}-y_{n-1}\\), \\(n\\ge1\\) and \\(0\\le x\\le\\dfrac{\\pi}{2}\\). Hence or otherwise, show that \\(\\displaystyle\\lim_{n\\to\\infty}\\dfrac{y_{n+1}}{y_{n}}=e^{ix}\\).",
+          "difficulty": "hard",
+          "answer": "By (i), \\(\\dfrac{y_{n+1}}{y_{n}}=\\dfrac{\\dfrac12e^{i(n+1)x}+\\dfrac32e^{-i(n+1)x}}{\\dfrac12e^{inx}+\\dfrac32e^{-inx}}=e^{ix}\\cdot\\dfrac{\\dfrac12+\\dfrac32e^{-2i(n+1)x}}{\\dfrac12+\\dfrac32e^{-2inx}}\\). The official solution treats the last fraction as tending to \\(1\\). Note: this is only certain for \\(x=0\\), because for \\(0<x\\le\\dfrac\\pi2\\) the terms \\(e^{-2inx}\\) have modulus \\(1\\) and do not converge as \\(n\\to\\infty\\); the limit statement in the paper is questionable.",
+          "hint": "Substitute the formula from (i) for \\(y_{n+1}\\) and \\(y_{n}\\), then factor \\(e^{i(n+1)x}\\) from the top and \\(e^{inx}\\) from the bottom. Check what happens to the remaining fraction as \\(n\\to\\infty\\).",
+          "steps": [
+            {
+              "explain": "Substitute part (i) for \\(y_{n+1}\\) and \\(y_{n}\\) (with \\(\\alpha^{n}=e^{inx}\\)).",
+              "work": "\\(\\dfrac{y_{n+1}}{y_{n}}=\\dfrac{\\dfrac12e^{i(n+1)x}+\\dfrac32e^{-i(n+1)x}}{\\dfrac12e^{inx}+\\dfrac32e^{-inx}}\\)"
+            },
+            {
+              "explain": "Factor \\(e^{i(n+1)x}\\) out of the numerator and \\(e^{inx}\\) out of the denominator.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{e^{i(n+1)x}\\left[\\dfrac12+\\dfrac32e^{-2i(n+1)x}\\right]}{e^{inx}\\left[\\dfrac12+\\dfrac32e^{-2inx}\\right]}\\\\ &=e^{ix}\\cdot\\dfrac{\\dfrac12+\\dfrac32e^{-2i(n+1)x}}{\\dfrac12+\\dfrac32e^{-2inx}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The official solution says the fraction tends to \\(1\\) as \\(n\\to\\infty\\), giving \\(e^{ix}\\). Caution: \\(\\left|e^{-2inx}\\right|=1\\) for real \\(x\\), so these terms do not tend to \\(0\\); the two fractions are equal only if \\(e^{-2ix}=1\\), i.e. \\(x=0\\). So the stated limit is justified for \\(x=0\\) only; for other \\(x\\) the ratio keeps oscillating. (Doubt about the paper's question, not about your working.)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that \\(\\displaystyle\\lim_{n\\to\\infty}\\dfrac{y_{n+1}}{y_{n}}=e^{ix}\\)",
+              "note": "Factor out \\(e^{i(n+1)x}\\) and \\(e^{inx}\\); caution: \\(|e^{-2inx}|=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

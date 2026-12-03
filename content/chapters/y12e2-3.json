@@ -1859,6 +1859,106 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15aiiiA",
+          "type": "mc",
+          "stem": "Consider \\(\\omega\\) is an \\(n\\)-th root of unity. Let \\(P(z)=(z-\\omega)(z-\\omega^{2})(z-\\omega^{3})\\cdots(z-\\omega^{n-1})\\). Find \\(\\dfrac{P'(z)}{P(z)}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{z-\\omega}+\\dfrac{1}{z-\\omega^{2}}+\\cdots+\\dfrac{1}{z-\\omega^{n-1}}\\)",
+            "\\(\\dfrac{1}{z-\\omega}\\times\\dfrac{1}{z-\\omega^{2}}\\times\\cdots\\times\\dfrac{1}{z-\\omega^{n-1}}\\)",
+            "\\(-\\left(\\dfrac{1}{z-\\omega}+\\cdots+\\dfrac{1}{z-\\omega^{n-1}}\\right)\\)",
+            "\\(\\dfrac{n-1}{z-\\omega}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\dfrac{P'}{P}=\\dfrac{d}{dz}\\ln P\\). Take the logarithm of the product so that it becomes a SUM, then differentiate each term (or use the product rule repeatedly).",
+          "steps": [
+            {
+              "explain": "Take \\(\\ln\\) of the product \\(P(z)=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\): the product becomes a sum.",
+              "work": "\\(\\ln P(z)=\\ln(z-\\omega)+\\ln(z-\\omega^{2})+\\cdots+\\ln(z-\\omega^{n-1})\\)"
+            },
+            {
+              "explain": "Differentiate both sides w.r.t. \\(z\\): \\(\\dfrac{d}{dz}\\ln P=\\dfrac{P'}{P}\\) and \\(\\dfrac{d}{dz}\\ln(z-a)=\\dfrac{1}{z-a}\\).",
+              "work": "\\(\\dfrac{P'(z)}{P(z)}=\\dfrac{1}{z-\\omega}+\\dfrac{1}{z-\\omega^{2}}+\\cdots+\\dfrac{1}{z-\\omega^{n-1}}\\)"
+            },
+            {
+              "explain": "Why not the others: B multiplies the reciprocals (product rule for logs would add, not multiply). C has an extra minus sign. D assumes all the factors equal \\(z-\\omega\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(\\dfrac{P'(z)}{P(z)}\\)",
+              "note": "Logarithmic differentiation: a product becomes a sum of \\(\\dfrac{1}{z-\\omega^k}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15aiiiB",
+          "type": "mc",
+          "stem": "Consider \\(\\omega\\) is an \\(n\\)-th root of unity. Let \\(P(z)=(z-\\omega)(z-\\omega^{2})(z-\\omega^{3})\\cdots(z-\\omega^{n-1})\\). Hence, find \\(\\dfrac{1}{1-\\omega}+\\dfrac{1}{1-\\omega^{2}}+\\cdots+\\dfrac{1}{1-\\omega^{n-1}}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{n-1}{2}\\)",
+            "\\(\\dfrac{n}{2}\\)",
+            "\\(n-1\\)",
+            "\\(\\dfrac{n+1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Put \\(z=1\\) in \\(\\dfrac{P'(z)}{P(z)}=\\sum\\dfrac{1}{z-\\omega^{k}}\\): the right side becomes exactly the required sum. Then evaluate \\(P(1)\\) and \\(P'(1)\\) using \\(P(z)=1+z+z^{2}+\\cdots+z^{n-1}\\) (part (ii)).",
+          "steps": [
+            {
+              "explain": "Put \\(z=1\\) in the result of part A.",
+              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{1}{1-\\omega}+\\dfrac{1}{1-\\omega^{2}}+\\cdots+\\dfrac{1}{1-\\omega^{n-1}}\\)"
+            },
+            {
+              "explain": "From (ii): \\(P(z)=\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\cdots+z^{n-1}\\). So \\(P(1)\\) is the sum of \\(n\\) ones, and differentiate to get \\(P'\\).",
+              "work": "\\(\\begin{aligned}P(1)&=n\\\\ P'(z)&=1+2z+3z^{2}+\\cdots+(n-1)z^{n-2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(P'(1)=1+2+3+\\cdots+(n-1)=\\dfrac{(n-1)n}{2}\\) (sum of the first \\(n-1\\) integers).",
+              "work": "\\(P'(1)=\\dfrac{n(n-1)}{2}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{n(n-1)}{2n}=\\dfrac{n-1}{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\dfrac n2\\) (using \\(n\\) terms instead of \\(n-1\\)). C is \\(n-1\\), the NUMBER of terms, not their sum. D is \\(\\dfrac{n+1}{2}\\) (sum to \\(n\\) instead of \\(n-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, find",
+              "note": "Put \\(z=1\\): \\(\\dfrac{P'(1)}{P(1)}=\\dfrac{n(n-1)/2}{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8518,6 +8618,132 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q5",
+          "type": "mc",
+          "stem": "If \\(\\omega\\) is a complex cube root of unity and \\(\\omega\\neq1\\). What is the value of \\(\\left(1+\\dfrac{1}{\\omega}\\right)^{2020}\\left(1+\\dfrac{1}{\\omega^{2}}\\right)^{2021}\\)?",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\dfrac{1}{\\omega}\\)",
+            "\\(\\omega\\)",
+            "\\(0\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the facts for a non-real cube root of unity: \\(1+\\omega+\\omega^{2}=0\\) and \\(\\omega^{3}=1\\). Combine each bracket into one fraction, then group the two brackets so the big power becomes \\(1\\).",
+          "steps": [
+            {
+              "explain": "Combine each bracket: \\(1+\\dfrac1\\omega=\\dfrac{1+\\omega}{\\omega}\\) and \\(1+\\dfrac{1}{\\omega^{2}}=\\dfrac{1+\\omega^{2}}{\\omega^{2}}\\). From \\(1+\\omega+\\omega^{2}=0\\): \\(1+\\omega=-\\omega^{2}\\) and \\(1+\\omega^{2}=-\\omega\\).",
+              "work": "\\(\\begin{aligned}1+\\dfrac1\\omega&=\\dfrac{-\\omega^{2}}{\\omega}=-\\omega\\\\ 1+\\dfrac{1}{\\omega^{2}}&=\\dfrac{-\\omega}{\\omega^{2}}=-\\dfrac{1}{\\omega}=-\\omega^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(2021=2020+1\\) to pair the brackets.",
+              "work": "\\(\\begin{aligned}&\\left[(-\\omega)(-\\omega^{2})\\right]^{2020}\\cdot\\left(-\\omega^{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\((-\\omega)(-\\omega^{2})=\\omega^{3}=1\\), so the first part is \\(1^{2020}=1\\).",
+              "work": "\\(\\begin{aligned}&=1\\times\\left(-\\omega^{2}\\right)=-\\omega^{2}=-\\dfrac{1}{\\omega}\\ \\ (\\text{since }\\omega^{3}=1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and D come from slips with the signs; C would need a bracket equal to \\(0\\) (it is not: \\(1+\\dfrac1\\omega=-\\omega\\neq0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "complex cube root of unity",
+              "note": "\\(\\omega^{3}=1\\) and \\(1+\\omega+\\omega^{2}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15ai",
+          "type": "review",
+          "stem": "Consider \\(\\omega\\) is an \\(n\\)-th root of unity. You may assume that \\(1+\\omega+\\omega^{2}+\\cdots+\\omega^{n-1}=0\\). Hence, or otherwise, show that \\(1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}=\\dfrac{n}{\\omega-1}\\).",
+          "difficulty": "hard",
+          "answer": "Let \\(S=1+2\\omega+\\cdots+n\\omega^{n-1}\\). Then \\(\\omega S=\\omega+2\\omega^{2}+\\cdots+n\\omega^{n}\\). Subtract: \\(S-\\omega S=1+\\omega+\\omega^{2}+\\cdots+\\omega^{n-1}-n\\omega^{n}=0-n\\omega^{n}=-n\\) (since \\(\\omega^{n}=1\\)). So \\(S(1-\\omega)=-n\\), \\(S=\\dfrac{-n}{1-\\omega}=\\dfrac{n}{\\omega-1}\\).",
+          "hint": "This is an arithmetico-geometric series. Multiply it by \\(\\omega\\) and SUBTRACT: the coefficients \\(1,2,3,\\ldots\\) turn into \\(1,1,1,\\ldots\\), which sum to \\(0\\) by the given fact. Don't forget \\(\\omega^{n}=1\\) and \\(\\omega\\neq1\\).",
+          "steps": [
+            {
+              "explain": "Let \\(S=1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}\\). Multiply by \\(\\omega\\) (each power goes up by one).",
+              "work": "\\(\\begin{aligned}S&=1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}\\\\ \\omega S&=\\ \\ \\ \\ \\omega+2\\omega^{2}+\\cdots+(n-1)\\omega^{n-1}+n\\omega^{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract: matching powers have coefficient differences \\(1\\).",
+              "work": "\\(\\begin{aligned}S-\\omega S&=1+\\omega+\\omega^{2}+\\cdots+\\omega^{n-1}-n\\omega^{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The sum \\(1+\\omega+\\cdots+\\omega^{n-1}=0\\) (given) and \\(\\omega^{n}=1\\) (\\(\\omega\\) is an \\(n\\)-th root of unity).",
+              "work": "\\(\\begin{aligned}S(1-\\omega)&=0-n\\cdot1=-n\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(1-\\omega\\) (\\(\\omega\\neq1\\), so non-zero).",
+              "work": "\\(S=\\dfrac{-n}{1-\\omega}=\\dfrac{n}{\\omega-1}\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Multiply \\(S\\) by \\(\\omega\\) and subtract; use \\(\\omega^n=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q15aii",
+          "type": "review",
+          "stem": "Consider \\(\\omega\\) is an \\(n\\)-th root of unity. You may assume that \\(1+\\omega+\\omega^{2}+\\cdots+\\omega^{n-1}=0\\). By expressing \\(z^{n}-1\\) as a product of its factors, deduce that \\((1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})=n\\).",
+          "difficulty": "medium",
+          "answer": "The \\(n\\) roots of \\(z^{n}-1=0\\) are \\(1,\\omega,\\omega^{2},\\ldots,\\omega^{n-1}\\), so \\(z^{n}-1=(z-1)(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\). Divide by \\(z-1\\): \\(1+z+z^{2}+\\cdots+z^{n-1}=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\). Put \\(z=1\\): \\(n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\).",
+          "hint": "A polynomial with roots \\(r_{1},\\ldots,r_{n}\\) factorises as a product of \\((z-r_{k})\\). The \\(n\\) roots of \\(z^{n}-1\\) are the \\(n\\)-th roots of unity \\(1,\\omega,\\omega^{2},\\ldots,\\omega^{n-1}\\). Divide off \\((z-1)\\), then substitute \\(z=1\\).",
+          "steps": [
+            {
+              "explain": "\\(z^{n}-1=0\\) has the \\(n\\) roots \\(1,\\omega,\\ldots,\\omega^{n-1}\\), so it factorises into \\(n\\) linear factors (monic polynomial).",
+              "work": "\\(z^{n}-1=(z-1)(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(z-1\\). The left side is a geometric series: \\(\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\cdots+z^{n-1}\\).",
+              "work": "\\(1+z+z^{2}+\\cdots+z^{n-1}=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\)"
+            },
+            {
+              "explain": "Substitute \\(z=1\\): the left side is \\(n\\) ones.",
+              "work": "\\(n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By expressing \\(z^{n}-1\\) as a product of its factors",
+              "note": "\\(z^n-1=(z-1)(z-\\omega)\\cdots(z-\\omega^{n-1})\\); divide by \\(z-1\\) and put \\(z=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

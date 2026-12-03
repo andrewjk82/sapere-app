@@ -3059,6 +3059,150 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12bi",
+          "type": "review",
+          "stem": "The velocity of a particle moving in a straight line is given by \\(v^{2}=-9x^{2}+18x+27\\). Prove that the motion is simple harmonic.",
+          "difficulty": "medium",
+          "answer": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=\\dfrac12(-18x+18)=-9x+9=-3^{2}(x-1)\\). This has the form \\(\\ddot x=-n^{2}(x-x_{0})\\) with \\(n=3\\) and centre \\(x_{0}=1\\), so the motion is simple harmonic.",
+          "hint": "Simple harmonic motion means \\(\\ddot x=-n^{2}(x-x_{0})\\). To get acceleration from \\(v^{2}\\) as a function of \\(x\\), use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+          "steps": [
+            {
+              "explain": "Acceleration in terms of \\(x\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+              "work": "\\(\\dfrac12v^{2}=\\dfrac12\\left(-9x^{2}+18x+27\\right)\\)"
+            },
+            {
+              "explain": "Differentiate with respect to \\(x\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=\\dfrac12(-18x+18)=-9x+9\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor to match \\(-n^{2}(x-x_{0})\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=-9(x-1)=-3^{2}(x-1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is \\(\\ddot x=-n^{2}(x-x_{0})\\) with \\(n=3\\) and \\(x_{0}=1\\): simple harmonic motion about \\(x=1\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that the motion is simple harmonic",
+              "note": "\\(\\ddot x=\\dfrac{d}{dx}(\\dfrac12v^2)=-9(x-1)\\), the SHM form."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12bii",
+          "type": "mc",
+          "stem": "The velocity of a particle moving in a straight line is given by \\(v^{2}=-9x^{2}+18x+27\\). Hence, find the amplitude and the centre of the motion.",
+          "difficulty": "easy",
+          "options": [
+            "Centre \\(x=1\\), amplitude \\(2\\)",
+            "Centre \\(x=1\\), amplitude \\(4\\)",
+            "Centre \\(x=3\\), amplitude \\(2\\)",
+            "Centre \\(x=2\\), amplitude \\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Centre: where \\(\\ddot x=0\\). The particle momentarily stops at the extremes, so solve \\(v^{2}=0\\); the amplitude is HALF the distance between the two extremes (or the distance from the centre to an extreme).",
+          "steps": [
+            {
+              "explain": "From \\(\\ddot x=-9(x-1)\\): the centre is where \\(\\ddot x=0\\), so \\(x=1\\).",
+              "work": "\\(x_{0}=1\\)"
+            },
+            {
+              "explain": "Extremes: set \\(v^{2}=0\\) and factor.",
+              "work": "\\(\\begin{aligned}-9x^{2}+18x+27&=0\\\\ x^{2}-2x-3&=0\\Rightarrow(x-3)(x+1)=0\\\\ x&=-1\\ \\text{or}\\ x=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Amplitude = distance from the centre to an extreme, i.e. half the total range.",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=3-1=2\\ \\ \\left(=\\dfrac{3-(-1)}{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the full range \\(4\\). C takes an extreme as the centre. D uses the midpoint of the wrong values.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the amplitude and the centre",
+              "note": "Extremes at \\(v=0\\): \\(x=-1,3\\); centre is the midpoint \\(1\\); amplitude \\(2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12biii",
+          "type": "mc",
+          "stem": "The velocity of a particle moving in a straight line is given by \\(v^{2}=-9x^{2}+18x+27\\). Find the maximum acceleration of the particle and state where if occurs.",
+          "difficulty": "medium",
+          "options": [
+            "\\(18\\ ms^{-2}\\) at \\(x=-1\\)",
+            "\\(18\\ ms^{-2}\\) at \\(x=3\\)",
+            "\\(9\\ ms^{-2}\\) at \\(x=1\\)",
+            "\\(27\\ ms^{-2}\\) at \\(x=-1\\)"
+          ],
+          "answer": 0,
+          "hint": "For SHM the acceleration \\(\\ddot x=-9(x-1)\\) is largest at the EXTREMES of the motion (where \\(v=0\\)), and zero at the centre. Evaluate \\(\\ddot x\\) at \\(x=-1\\) and \\(x=3\\).",
+          "steps": [
+            {
+              "explain": "Acceleration formula (part (i)): \\(\\ddot x=-9(x-1)\\). Extremes are \\(x=-1\\) and \\(x=3\\) (part (ii)).",
+              "work": ""
+            },
+            {
+              "explain": "At \\(x=-1\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=-9(-1-1)=18\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(x=3\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=-9(3-1)=-18\\end{aligned}\\)"
+            },
+            {
+              "explain": "The largest value (maximum, taking direction into account) is \\(+18\\), at \\(x=-1\\). (The greatest MAGNITUDE \\(18\\) occurs at both ends; at \\(x=3\\) it points the other way.)",
+              "work": "\\(\\ddot x_{\\max}=18\\ ms^{-2}\\ \\text{at}\\ x=-1\\)"
+            },
+            {
+              "explain": "Why not the others: B gives the magnitude at the wrong end (there \\(\\ddot x=-18\\)). C is the value of \\(n^{2}\\) at the centre (but \\(\\ddot x=0\\) there). D uses \\(9\\times3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "maximum acceleration",
+              "note": "\\(\\ddot x=-9(x-1)\\) is greatest at the extremes: \\(+18\\) at \\(x=-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7224,6 +7368,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q8",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) is moving horizontally in a straight line. It experiences a resistive force of magnitude \\(3m(v+v^{2})\\) \\(N\\) when its speed is \\(v\\) metres per second. At time \\(t\\) seconds, the particle has a displacement of \\(x\\) metres from a fixed point \\(O\\). Which of the following is the correct expression for \\(x\\) in terms of \\(v\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=-\\dfrac13\\displaystyle\\int\\dfrac{1}{1+v}\\,dv\\)",
+            "\\(x=\\dfrac13\\displaystyle\\int\\dfrac{1}{1+v}\\,dv\\)",
+            "\\(x=-\\dfrac13\\displaystyle\\int\\dfrac{1}{v(1+v)}\\,dv\\)",
+            "\\(x=\\dfrac13\\displaystyle\\int\\dfrac{1}{v(1+v)}\\,dv\\)"
+          ],
+          "answer": 0,
+          "hint": "For motion in terms of \\(x\\) and \\(v\\) use \\(\\ddot x=v\\dfrac{dv}{dx}\\). The resistance ACTS AGAINST the motion, so the force is NEGATIVE: \\(m\\ddot x=-3m(v+v^{2})\\). Then separate variables (\\(v\\) on one side, \\(x\\) on the other).",
+          "steps": [
+            {
+              "explain": "Newton's second law; resistance opposes motion (negative).",
+              "work": "\\(m\\ddot x=-3m(v+v^{2})\\ \\Rightarrow\\ \\ddot x=-3v(1+v)\\)"
+            },
+            {
+              "explain": "Replace \\(\\ddot x\\) by \\(v\\dfrac{dv}{dx}\\) (we want \\(x\\) in terms of \\(v\\)).",
+              "work": "\\(v\\dfrac{dv}{dx}=-3v(1+v)\\)"
+            },
+            {
+              "explain": "Cancel \\(v\\) (\\(v\\neq0\\)) and separate the variables.",
+              "work": "\\(\\begin{aligned}\\dfrac{dv}{dx}&=-3(1+v)\\\\ dx&=-\\dfrac{1}{3}\\cdot\\dfrac{1}{1+v}\\,dv\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate both sides.",
+              "work": "\\(x=-\\dfrac13\\displaystyle\\int\\dfrac{1}{1+v}\\,dv\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the minus sign (resistance is negative). C and D keep the factor \\(v\\) in the denominator, which only happens if you forget to cancel \\(v\\) (the left side \\(v\\dfrac{dv}{dx}\\) already contained it).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "resistive force of magnitude",
+              "note": "Resistance is NEGATIVE: \\(\\ddot x=-3(v+v^{2})\\); use \\(\\ddot x=v\\dfrac{dv}{dx}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8783,6 +8981,200 @@
           "meta": {
             "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
             "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q4",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) falls vertically from rest under gravity in a medium in which the resistance to motion has magnitude \\(\\dfrac{1}{40}mv^{2}\\) where \\(v\\ ms^{-1}\\) is the speed of the particle and \\(g=9.8\\ ms^{-2}\\) is the acceleration due to gravity. What is the terminal velocity of the particle?",
+          "difficulty": "easy",
+          "options": [
+            "\\(19.8\\ ms^{-1}\\)",
+            "\\(28\\ ms^{-1}\\)",
+            "\\(9.8\\ ms^{-1}\\)",
+            "\\(40\\ ms^{-1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Terminal velocity means the acceleration is \\(0\\): the resistance force EQUALS the weight. Write \\(mg-\\dfrac{1}{40}mv^{2}=m\\ddot x\\), set \\(\\ddot x=0\\), and solve for \\(v\\).",
+          "steps": [
+            {
+              "explain": "Forces (down positive): weight \\(mg\\) down, resistance \\(\\dfrac{1}{40}mv^{2}\\) up.",
+              "work": "\\(m\\ddot x=mg-\\dfrac{1}{40}mv^{2}\\)"
+            },
+            {
+              "explain": "Terminal velocity: \\(\\ddot x=0\\).",
+              "work": "\\(\\begin{aligned}0&=mg-\\dfrac{1}{40}mv^{2}\\\\ v^{2}&=40g=40\\times9.8=392\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the positive root (speed).",
+              "work": "\\(v_T=\\sqrt{392}=14\\sqrt2\\approx19.8\\ ms^{-1}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\sqrt{784}\\) (forgetting the \\(\\dfrac{1}{40}\\)). C is just \\(g\\) (the numerical value of the acceleration, not a speed). D is the constant \\(40\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "terminal velocity",
+              "note": "Terminal: \\(\\ddot x=0\\) so \\(g=kv^{2}\\), \\(v_T=\\sqrt{g/k}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q14ai",
+          "type": "review",
+          "stem": "A particle \\(A\\) is dropped from a weather balloon. The equation of motion of particle \\(A\\) is \\(\\ddot{x}=g-kv_{A}\\) where \\(g\\) is the acceleration due to gravity, \\(k\\) is a positive constant and \\(v_{A}\\) is the velocity of particle \\(A\\). \\(T\\) seconds later, an identical particle \\(B\\) is projected downwards from the same weather balloon with initial velocity \\(u\\ ms^{-1}\\). The equation of motion of particle \\(B\\) is \\(\\ddot{x}=g-kv_{B}\\) where \\(v_{B}\\) is the velocity of particle \\(B\\). Show that \\(T=-\\dfrac{1}{k}\\ln\\left(\\dfrac{g-ku}{g}\\times\\dfrac{g-kv_{A}}{g-kv_{B}}\\right)\\).",
+          "difficulty": "hard",
+          "answer": "For \\(A\\): \\(\\dot v_{A}=g-kv_{A}\\), \\(v_{A}(0)=0\\). \\(\\displaystyle\\int\\dfrac{-k\\,dv_{A}}{g-kv_{A}}=\\int-k\\,dt\\Rightarrow\\ln(g-kv_{A})=-kt+\\ln g\\), so the time for \\(A\\) to reach \\(v_{A}\\) is \\(t_{A}=-\\dfrac1k\\ln\\dfrac{g-kv_{A}}{g}\\). For \\(B\\): \\(v_{B}(0)=u\\): \\(\\ln(g-kv_{B})=-kt+\\ln(g-ku)\\), so \\(t_{B}=\\dfrac1k\\ln\\dfrac{g-ku}{g-kv_{B}}\\). \\(B\\) is released \\(T\\) seconds after \\(A\\), so \\(T=t_{A}-t_{B}=-\\dfrac1k\\ln\\dfrac{g-kv_{A}}{g}-\\dfrac1k\\ln\\dfrac{g-ku}{g-kv_{B}}=-\\dfrac1k\\ln\\left(\\dfrac{g-ku}{g}\\times\\dfrac{g-kv_{A}}{g-kv_{B}}\\right)\\).",
+          "hint": "Find the TIME for each particle separately by integrating \\(\\dot v=g-kv\\) with respect to \\(t\\) (separate variables, include the right initial condition). Then use the fact that B starts \\(T\\) seconds later: \\(t_{A}=T+t_{B}\\) at the instant we compare the velocities.",
+          "steps": [
+            {
+              "explain": "Particle \\(A\\): \\(\\dot v_{A}=g-kv_{A}\\), with \\(v_{A}=0\\) at \\(t=0\\). Separate variables and multiply by \\(-k\\) so the numerator is the derivative of the denominator.",
+              "work": "\\(\\begin{aligned}\\dfrac{-k\\,\\dot v_{\\mathit{A}}}{g-kv_{\\mathit{A}}}&=-k\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(t\\) (the left side is \\(\\dfrac{f'}{f}\\) for \\(f=g-kv_{A}\\)).",
+              "work": "\\(\\begin{aligned}\\ln(g-kv_{\\mathit{A}})&=-kt+C_{1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition \\(t=0,\\ v_{A}=0\\) gives \\(C_{1}=\\ln g\\). Solve for the time \\(t_{A}\\) taken by \\(A\\) to reach speed \\(v_{A}\\).",
+              "work": "\\(\\begin{aligned}\\ln\\left(\\dfrac{g-kv_{\\mathit{A}}}{g}\\right)&=-kt_{\\mathit{A}}\\\\ t_{\\mathit{A}}&=-\\dfrac1k\\ln\\left(\\dfrac{g-kv_{\\mathit{A}}}{g}\\right)\\quad(1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Particle \\(B\\): \\(\\dot v_{B}=g-kv_{B}\\) with \\(v_{B}=u\\) at its own time \\(t=0\\). Same integration: \\(\\ln(g-kv_{B})=-kt+C_{2}\\) and \\(C_{2}=\\ln(g-ku)\\).",
+              "work": "\\(\\begin{aligned}kt_{B}&=\\ln(g-ku)-\\ln(g-kv_{B})\\\\ t_{B}&=\\dfrac1k\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\quad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(B\\) is released \\(T\\) seconds AFTER \\(A\\), so when both have these velocities: \\(t_{A}=T+t_{B}\\), i.e. \\(T=(1)-(2)\\).",
+              "work": "\\(\\begin{aligned}T&=-\\dfrac1k\\ln\\left(\\dfrac{g-kv_{\\mathit{A}}}{g}\\right)-\\dfrac1k\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\ln a+\\ln b=\\ln(ab)\\) to combine.",
+              "work": "\\(T=-\\dfrac1k\\ln\\left(\\dfrac{g-ku}{g}\\times\\dfrac{g-kv_{A}}{g-kv_{B}}\\right)\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Time for A: \\(t_A=-\\dfrac1k\\ln\\dfrac{g-kv_A}{g}\\); time for B: \\(t_B=\\dfrac1k\\ln\\dfrac{g-ku}{g-kv_B}\\); \\(T=t_A-t_B\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q14aii",
+          "type": "review",
+          "stem": "A particle \\(A\\) is dropped from a weather balloon. The equation of motion of particle \\(A\\) is \\(\\ddot{x}=g-kv_{A}\\) where \\(g\\) is the acceleration due to gravity, \\(k\\) is a positive constant and \\(v_{A}\\) is the velocity of particle \\(A\\). \\(T\\) seconds later, an identical particle \\(B\\) is projected downwards from the same weather balloon with initial velocity \\(u\\ ms^{-1}\\). The equation of motion of particle \\(B\\) is \\(\\ddot{x}=g-kv_{B}\\) where \\(v_{B}\\) is the velocity of particle \\(B\\). Show that particle \\(B\\)'s displacement \\(x_{B}\\) is given by \\(x_{B}=\\dfrac1k\\left[u-v_{B}+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\right]\\).",
+          "difficulty": "hard",
+          "answer": "Use \\(\\ddot x=v\\dfrac{dv}{dx}\\): \\(v_{B}\\dfrac{dv_{B}}{dx}=g-kv_{B}\\Rightarrow dx=\\dfrac{v_{B}\\,dv_{B}}{g-kv_{B}}\\). Write \\(\\dfrac{-kv_{B}}{g-kv_{B}}=1-\\dfrac{g}{g-kv_{B}}\\), so \\(-k\\,dx=\\left(1-\\dfrac{g}{g-kv_{B}}\\right)dv_{B}\\). Integrating: \\(-kx=v_{B}+\\dfrac gk\\ln(g-kv_{B})+C\\). At \\(x=0,\\ v_{B}=u\\): \\(C=-u-\\dfrac gk\\ln(g-ku)\\). Hence \\(kx=u-v_{B}+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\).",
+          "hint": "The answer is in terms of the DISPLACEMENT \\(x_{B}\\) and the VELOCITY \\(v_{B}\\) (not time), so use \\(\\ddot x=v\\dfrac{dv}{dx}\\). Separate variables, then use the trick \\(\\dfrac{-kv}{g-kv}=\\dfrac{(g-kv)-g}{g-kv}=1-\\dfrac{g}{g-kv}\\) to make the integral easy.",
+          "steps": [
+            {
+              "explain": "Replace \\(\\ddot x\\) by \\(v_{B}\\dfrac{dv_{B}}{dx}\\) and separate the variables.",
+              "work": "\\(\\begin{aligned}v_{B}\\dfrac{dv_{B}}{dx}&=g-kv_{B}\\\\ \\dfrac{v_{B}\\,dv_{B}}{g-kv_{B}}&=dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(-k\\) so the numerator becomes \\(-kv_{B}=(g-kv_{B})-g\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{-kv_{B}\\,dv_{B}}{g-kv_{B}}&=-k\\,dx\\\\ \\dfrac{(g-kv_{B})-g}{g-kv_{B}}\\,dv_{B}&=-k\\,dx\\\\ \\left(1-\\dfrac{g}{g-kv_{B}}\\right)dv_{B}&=-k\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate. \\(\\displaystyle\\int\\dfrac{g}{g-kv_{B}}dv_{B}=-\\dfrac gk\\ln(g-kv_{B})\\), so subtracting it adds \\(\\dfrac gk\\ln(g-kv_{B})\\).",
+              "work": "\\(\\begin{aligned}v_{B}+\\dfrac gk\\ln(g-kv_{B})&=-kx+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition: \\(x=0\\) when \\(v_{B}=u\\).",
+              "work": "\\(\\begin{aligned}C&=u+\\dfrac gk\\ln(g-ku)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(C\\) and rearrange so that the \\(x\\) term is alone.",
+              "work": "\\(\\begin{aligned}kx&=u-v_{B}+\\dfrac gk\\ln(g-ku)-\\dfrac gk\\ln(g-kv_{B})\\\\ kx&=u-v_{B}+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(k\\).",
+              "work": "\\(x_{B}=\\dfrac1k\\left[u-v_{B}+\\dfrac gk\\ln\\left(\\dfrac{g-ku}{g-kv_{B}}\\right)\\right]\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that particle \\(B\\)'s displacement \\(x_{B}\\) is given by",
+              "note": "\\(\\ddot x=v\\dfrac{dv}{dx}\\); \\(\\dfrac{-kv}{g-kv}=1-\\dfrac{g}{g-kv}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q14aiii",
+          "type": "review",
+          "stem": "A particle \\(A\\) is dropped from a weather balloon. The equation of motion of particle \\(A\\) is \\(\\ddot{x}=g-kv_{A}\\) where \\(g\\) is the acceleration due to gravity, \\(k\\) is a positive constant and \\(v_{A}\\) is the velocity of particle \\(A\\). \\(T\\) seconds later, an identical particle \\(B\\) is projected downwards from the same weather balloon with initial velocity \\(u\\ ms^{-1}\\). The equation of motion of particle \\(B\\) is \\(\\ddot{x}=g-kv_{B}\\) where \\(v_{B}\\) is the velocity of particle \\(B\\). Deduce that if particle \\(B\\) catches up with particle \\(A\\), then particle \\(B\\) must have been released no more than \\(\\dfrac{u}{g}\\) seconds after particle \\(A\\).",
+          "difficulty": "hard",
+          "answer": "Part (ii) with \\(u=0\\) gives \\(x_{A}=\\dfrac1k\\left[-v_{A}+\\dfrac gk\\ln\\dfrac{g}{g-kv_{A}}\\right]\\). If \\(B\\) catches \\(A\\), \\(x_{A}=x_{B}\\): \\(u-v_{B}+\\dfrac gk\\ln\\dfrac{g-ku}{g-kv_{B}}=-v_{A}+\\dfrac gk\\ln\\dfrac{g}{g-kv_{A}}\\). Rearranging, \\(u-v_{B}+v_{A}=\\dfrac gk\\ln\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{A})}\\), and by part (i) the right side is \\(\\dfrac gk\\cdot kT=gT\\). So \\(gT=u-(v_{B}-v_{A})\\). When \\(B\\) catches up, it is moving at least as fast as \\(A\\): \\(v_{B}\\ge v_{A}\\), so \\(gT\\le u\\), i.e. \\(T\\le\\dfrac ug\\).",
+          "hint": "When \\(B\\) catches \\(A\\) they are at the SAME position: \\(x_{A}=x_{B}\\). Use the formula from (ii) for both particles (for \\(A\\) use \\(u=0\\)), then substitute the result of (i). When \\(B\\) overtakes from behind, B is travelling at least as fast as A at that moment.",
+          "steps": [
+            {
+              "explain": "Displacement of \\(A\\): same formula as (ii) with \\(u=0\\) (\\(A\\) is dropped from rest) and \\(v_{A}\\) in place of \\(v_{B}\\).",
+              "work": "\\(x_{A}=\\dfrac1k\\left[-v_{A}+\\dfrac gk\\ln\\dfrac{g}{g-kv_{A}}\\right]\\)"
+            },
+            {
+              "explain": "\\(B\\) catches \\(A\\): \\(x_{A}=x_{B}\\) (same position, both measured from the balloon). Multiply by \\(k\\).",
+              "work": "\\(\\begin{aligned}-v_{\\mathit{A}}+\\dfrac gk\\ln\\dfrac{g}{g-kv_{\\mathit{A}}}&=u-v_{B}+\\dfrac gk\\ln\\dfrac{g-ku}{g-kv_{B}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect the logarithms on one side and the velocities on the other.",
+              "work": "\\(\\begin{aligned}u-v_{B}+v_{\\mathit{A}}&=\\dfrac gk\\left[\\ln\\dfrac{g}{g-kv_{\\mathit{A}}}-\\ln\\dfrac{g-ku}{g-kv_{B}}\\right]=\\dfrac gk\\ln\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{\\mathit{A}})}\\end{aligned}\\)"
+            },
+            {
+              "explain": "From part (i): \\(kT=-\\ln\\left(\\dfrac{(g-ku)(g-kv_{A})}{g(g-kv_{B})}\\right)=\\ln\\dfrac{g(g-kv_{B})}{(g-ku)(g-kv_{A})}\\). So the right side is \\(\\dfrac gk\\cdot kT=gT\\).",
+              "work": "\\(u-(v_{B}-v_{A})=gT\\)"
+            },
+            {
+              "explain": "At the moment \\(B\\) catches \\(A\\) from behind, \\(B\\) is moving at least as fast: \\(v_{B}\\ge v_{A}\\) (if \\(B\\) were slower it would be falling back). So \\(v_{B}-v_{A}\\ge0\\).",
+              "work": "\\(\\begin{aligned}gT&=u-(v_{B}-v_{\\mathit{A}})\\le u\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(g>0\\).",
+              "work": "\\(T\\le\\dfrac{u}{g}\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Deduce that if particle \\(B\\) catches up with particle \\(A\\)",
+              "note": "Catch-up: \\(x_A=x_B\\) and \\(v_B\\ge v_A\\); (i) and (ii) give \\(gT=u-(v_B-v_A)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

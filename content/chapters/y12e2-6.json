@@ -208,6 +208,56 @@
               "note": "Rewrite the numerator as \\(x^2+1-1\\), so the fraction separates into an easy constant term and the standard arctangent integral."
             }
           ]
+        },
+        {
+          "id": "northsydneyboys2020-e2-q3",
+          "type": "mc",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\dfrac{\\cos^{3}x-\\sin^{3}x}{\\cos x-\\sin x}\\,dx\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(x+\\dfrac12\\cos2x+c\\)",
+            "\\(x-\\dfrac12\\cos2x+c\\)",
+            "\\(x+\\dfrac12\\sin^{2}x+c\\)",
+            "\\(x-\\dfrac12\\sin^{2}x+c\\)"
+          ],
+          "answer": 2,
+          "hint": "The numerator is a DIFFERENCE OF CUBES: \\(a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2})\\). Cancel the common factor \\(\\cos x-\\sin x\\), then use \\(\\sin^{2}x+\\cos^{2}x=1\\).",
+          "steps": [
+            {
+              "explain": "Factorise the numerator with \\(a=\\cos x,\\ b=\\sin x\\).",
+              "work": "\\(\\begin{aligned}\\cos^{3}x-\\sin^{3}x&=(\\cos x-\\sin x)(\\cos^{2}x+\\cos x\\sin x+\\sin^{2}x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel \\(\\cos x-\\sin x\\) and use \\(\\cos^{2}x+\\sin^{2}x=1\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\cos^{3}x-\\sin^{3}x}{\\cos x-\\sin x}&=\\cos^{2}x+\\sin^{2}x+\\sin x\\cos x=1+\\sin x\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate. \\(\\displaystyle\\int\\sin x\\cos x\\,dx=\\dfrac{\\sin^{2}x}{2}\\) (since \\(\\dfrac{d}{dx}\\sin^{2}x=2\\sin x\\cos x\\)).",
+              "work": "\\(\\begin{aligned}\\int(1+\\sin x\\cos x)\\,dx&=x+\\dfrac12\\sin^{2}x+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A and B fail the check by differentiating: \\(\\dfrac{d}{dx}\\left(x\\pm\\dfrac12\\cos2x\\right)=1\\mp\\sin2x=1\\mp2\\sin x\\cos x\\), but we need \\(1+\\sin x\\cos x\\). D has the wrong sign: \\(\\dfrac{d}{dx}\\left(x-\\dfrac12\\sin^{2}x\\right)=1-\\sin x\\cos x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\cos^{3}x-\\sin^{3}x",
+              "note": "Difference of cubes: factor and cancel \\(\\cos x-\\sin x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3190,6 +3240,104 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q11b",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{x}{\\sqrt{1-x}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac23(x+2)\\sqrt{1-x}+C\\)",
+            "\\(\\dfrac23(x+2)\\sqrt{1-x}+C\\)",
+            "\\(-\\dfrac23(x-2)\\sqrt{1-x}+C\\)",
+            "\\(2\\sqrt{1-x}\\left(\\dfrac{1-x}{3}-1\\right)\\cdot x+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite the numerator in terms of the denominator's inside: \\(x=-(1-x)+1\\) (or use the substitution \\(u=1-x\\)). Then split into two powers of \\((1-x)\\) and integrate each with the reverse chain rule (remember the factor \\(-1\\)).",
+          "steps": [
+            {
+              "explain": "Write \\(x=(x-1)+1\\) and split the fraction.",
+              "work": "\\(\\begin{aligned}\\dfrac{x}{\\sqrt{1-x}}&=\\dfrac{x-1}{\\sqrt{1-x}}+\\dfrac{1}{\\sqrt{1-x}}=-\\sqrt{1-x}+(1-x)^{-\\dfrac12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate each term (\\(\\dfrac{d}{dx}(1-x)=-1\\), so each integral gets a factor \\(-1\\)).",
+              "work": "\\(\\begin{aligned}\\int-(1-x)^{\\frac12}dx&=+\\dfrac23(1-x)^{\\frac32}\\\\ \\int(1-x)^{-\\dfrac12}dx&=-2(1-x)^{\\frac12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the results.",
+              "work": "\\(\\dfrac23(1-x)^{\\frac32}-2(1-x)^{\\frac12}+C\\)"
+            },
+            {
+              "explain": "Factor out \\(2\\sqrt{1-x}\\) to simplify.",
+              "work": "\\(\\begin{aligned}&=2\\sqrt{1-x}\\left(\\dfrac{1-x}{3}-1\\right)+C=2\\sqrt{1-x}\\cdot\\dfrac{1-x-3}{3}+C\\\\ &=-\\dfrac23(x+2)\\sqrt{1-x}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B loses the overall minus sign. C writes \\((x-2)\\) (sign slip inside). D multiplies by \\(x\\) at the end (wrong).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\displaystyle\\int\\dfrac{x}{\\sqrt{1-x}}\\,dx\\)",
+              "note": "Split: \\(\\dfrac{x}{\\sqrt{1-x}}=-\\sqrt{1-x}+\\dfrac{1}{\\sqrt{1-x}}\\); reverse chain rule."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q16v",
+          "type": "review",
+          "stem": "Given that \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)^{n}\\,dx\\). Use the substitution \\(u=\\dfrac{\\pi}{4}-x\\) to show that \\(I_{n}=2^{n}\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\left(\\dfrac{1}{1+\\tan x}\\right)^{n}dx\\).",
+          "difficulty": "hard",
+          "answer": "\\(u=\\dfrac\\pi4-x\\), \\(du=-dx\\); \\(x=0\\Rightarrow u=\\dfrac\\pi4\\), \\(x=\\dfrac\\pi4\\Rightarrow u=0\\). \\(\\tan x=\\tan\\left(\\dfrac\\pi4-u\\right)=\\dfrac{1-\\tan u}{1+\\tan u}\\), so \\(1+\\tan x=\\dfrac{2}{1+\\tan u}\\). Then \\(I_{n}=\\displaystyle\\int_{\\frac\\pi4}^{0}\\left(\\dfrac{2}{1+\\tan u}\\right)^{n}(-du)=2^{n}\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan u}\\right)^{n}du\\). Replace the dummy variable \\(u\\) by \\(x\\).",
+          "hint": "Substitute \\(x=\\dfrac\\pi4-u\\) (so \\(dx=-du\\)) and swap the limits. Use the subtraction formula \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\) with \\(\\tan\\dfrac\\pi4=1\\) to express \\(1+\\tan x\\) in terms of \\(\\tan u\\).",
+          "steps": [
+            {
+              "explain": "Substitution \\(u=\\dfrac\\pi4-x\\). Limits: \\(x=0\\to u=\\dfrac\\pi4\\); \\(x=\\dfrac\\pi4\\to u=0\\). \\(du=-dx\\).",
+              "work": "\\(x=\\dfrac\\pi4-u,\\quad dx=-du\\)"
+            },
+            {
+              "explain": "Subtraction formula with \\(\\tan\\dfrac\\pi4=1\\).",
+              "work": "\\(\\begin{aligned}\\tan x&=\\tan\\left(\\dfrac\\pi4-u\\right)=\\dfrac{1-\\tan u}{1+\\tan u}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add \\(1\\).",
+              "work": "\\(\\begin{aligned}1+\\tan x&=\\dfrac{(1+\\tan u)+(1-\\tan u)}{1+\\tan u}=\\dfrac{2}{1+\\tan u}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the integral; the minus from \\(dx=-du\\) flips the limits back to \\(0\\to\\dfrac\\pi4\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\int_{\\frac\\pi4}^{0}\\left(\\dfrac{2}{1+\\tan u}\\right)^{n}(-du)=2^{n}\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan u}\\right)^{n}du\\end{aligned}\\)"
+            },
+            {
+              "explain": "The variable of a definite integral is a dummy: rename \\(u\\) as \\(x\\).",
+              "work": "\\(I_{n}=2^{n}\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan x}\\right)^{n}dx\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(u=\\dfrac{\\pi}{4}-x\\)",
+              "note": "\\(\\tan(\\dfrac\\pi4-u)=\\dfrac{1-\\tan u}{1+\\tan u}\\Rightarrow 1+\\tan x=\\dfrac{2}{1+\\tan u}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5215,6 +5363,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q11di",
+          "type": "mc",
+          "stem": "Find \\(a,b\\) and \\(c\\) such that \\(\\dfrac{16}{(x^{2}+4)(2-x)}=\\dfrac{ax+b}{x^{2}+4}+\\dfrac{c}{2-x}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=2,\\ b=4,\\ c=2\\)",
+            "\\(a=4,\\ b=2,\\ c=2\\)",
+            "\\(a=2,\\ b=2,\\ c=4\\)",
+            "\\(a=-2,\\ b=4,\\ c=2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\((x^{2}+4)(2-x)\\), expand, and EQUATE COEFFICIENTS of \\(x^{2},\\ x,\\) and the constant term. (Or substitute \\(x=2\\) to get \\(c\\) quickly.)",
+          "steps": [
+            {
+              "explain": "Clear the denominators.",
+              "work": "\\(16=(ax+b)(2-x)+c(x^{2}+4)\\)"
+            },
+            {
+              "explain": "Expand and collect by powers of \\(x\\).",
+              "work": "\\(\\begin{aligned}16&=2ax-ax^{2}+2b-bx+cx^{2}+4c\\\\ &=(c-\\mathit{a})x^{2}+(2\\mathit{a}-b)x+(2b+4c)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equate coefficients (LHS is the constant \\(16\\)).",
+              "work": "\\(\\begin{aligned}x^{2}:&\\ c-\\mathit{a}=0\\Rightarrow c=\\mathit{a}\\\\ x:&\\ 2\\mathit{a}-b=0\\Rightarrow b=2\\mathit{a}\\\\ \\text{const}:&\\ 2b+4c=16\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(b=2a,\\ c=a\\) into the constant equation.",
+              "work": "\\(\\begin{aligned}4\\mathit{a}+4\\mathit{a}&=16\\Rightarrow \\mathit{a}=2\\\\ b&=4,\\ c=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(x=2\\): LHS \\(\\dfrac{16}{8\\cdot0}\\) is undefined, so use the cover-up on \\(c\\): \\(c=\\dfrac{16}{2^{2}+4}=2\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps \\(a\\) and \\(b\\). C swaps \\(b\\) and \\(c\\) values. D has the wrong sign for \\(a\\) (then \\(c-a\\neq0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(a,b\\) and \\(c\\)",
+              "note": "Equate coefficients: \\(c-a=0,\\ 2a-b=0,\\ 2b+4c=16\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6532,6 +6738,64 @@
           "meta": {
             "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q11dii",
+          "type": "mc",
+          "stem": "Hence, find \\(\\displaystyle\\int\\dfrac{1}{(x^{2}+4)(2-x)}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{16}\\ln(x^{2}+4)+\\dfrac18\\tan^{-1}\\dfrac{x}{2}-\\dfrac18\\ln|2-x|+C\\)",
+            "\\(\\dfrac{1}{16}\\ln(x^{2}+4)+\\dfrac18\\tan^{-1}\\dfrac{x}{2}+\\dfrac18\\ln|2-x|+C\\)",
+            "\\(\\dfrac{1}{16}\\ln(x^{2}+4)+\\dfrac12\\tan^{-1}\\dfrac{x}{2}-\\dfrac18\\ln|2-x|+C\\)",
+            "\\(\\ln(x^{2}+4)+2\\tan^{-1}\\dfrac{x}{2}-2\\ln|2-x|+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide by \\(16\\) and integrate the three pieces: \\(\\dfrac{2x}{x^{2}+4}\\to\\ln(x^{2}+4)\\); \\(\\dfrac{4}{x^{2}+4}\\to\\) arctan; \\(\\dfrac{2}{2-x}\\to-2\\ln|2-x|\\) (the inner derivative is \\(-1\\)).",
+          "steps": [
+            {
+              "explain": "Split \\(\\dfrac{2x+4}{x^{2}+4}\\) into the two standard forms and factor out \\(\\dfrac{1}{16}\\).",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{dx}{(x^{2}+4)(2-x)}&=\\dfrac{1}{16}\\left[\\int\\dfrac{2x}{x^{2}+4}dx+\\int\\dfrac{4}{x^{2}+4}dx+2\\int\\dfrac{dx}{2-x}\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{2x}{x^{2}+4}=\\dfrac{f'}{f}\\) gives a logarithm (no modulus needed: \\(x^{2}+4>0\\)).",
+              "work": "\\(\\int\\dfrac{2x}{x^{2}+4}dx=\\ln(x^{2}+4)\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\int\\dfrac{a}{x^{2}+a^{2}}dx=\\tan^{-1}\\dfrac{x}{a}\\) with \\(\\dfrac{4}{x^{2}+4}=2\\cdot\\dfrac{2}{x^{2}+4}\\).",
+              "work": "\\(\\int\\dfrac{4}{x^{2}+4}dx=2\\tan^{-1}\\dfrac{x}{2}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{d}{dx}(2-x)=-1\\), so \\(\\displaystyle\\int\\dfrac{2}{2-x}dx=-2\\ln|2-x|\\).",
+              "work": "\\(2\\int\\dfrac{dx}{2-x}=-2\\ln|2-x|\\)"
+            },
+            {
+              "explain": "Combine and multiply by \\(\\dfrac{1}{16}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{1}{16}\\left[\\ln(x^{2}+4)+2\\tan^{-1}\\dfrac{x}{2}-2\\ln|2-x|\\right]+C\\\\ &=\\dfrac{1}{16}\\ln(x^{2}+4)+\\dfrac18\\tan^{-1}\\dfrac{x}{2}-\\dfrac18\\ln|2-x|+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign on the last log (forgot \\(-1\\) from the inner derivative). C leaves out the factor \\(\\dfrac{1}{16}\\) on the arctan term (should be \\(\\dfrac{2}{16}\\)). D forgets to divide by \\(16\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find \\(\\displaystyle\\int\\dfrac{1}{(x^{2}+4)(2-x)}\\,dx\\)",
+              "note": "\\(\\dfrac{1}{16}[\\ln(x^2+4)+2\\tan^{-1}\\dfrac x2-2\\ln|2-x|]\\); \\(\\dfrac{d}{dx}(2-x)=-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -11746,6 +12010,260 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q16i",
+          "type": "review",
+          "stem": "Given that \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)^{n}\\,dx\\). Show that \\(I_{n}=\\dfrac{2^{n-1}-1}{n-1}+2I_{n-1}-2I_{n-2}\\), \\(n\\ge2\\).",
+          "difficulty": "hard",
+          "answer": "\\((1+\\tan x)^{2}=1+2\\tan x+\\tan^{2}x=\\sec^{2}x+2\\tan x=\\sec^{2}x+2(1+\\tan x)-2\\). So \\((1+\\tan x)^{n}=(1+\\tan x)^{n-2}\\left[\\sec^{2}x+2(1+\\tan x)-2\\right]\\) and \\(I_{n}=\\displaystyle\\int_{0}^{\\frac\\pi4}(1+\\tan x)^{n-2}\\sec^{2}x\\,dx+2I_{n-1}-2I_{n-2}\\). The first integral is \\(\\left[\\dfrac{(1+\\tan x)^{n-1}}{n-1}\\right]_{0}^{\\frac\\pi4}=\\dfrac{2^{n-1}-1}{n-1}\\). Hence the result.",
+          "hint": "Split \\((1+\\tan x)^{n}\\) as \\((1+\\tan x)^{n-2}\\times(1+\\tan x)^{2}\\) and expand \\((1+\\tan x)^{2}\\). Use \\(1+\\tan^{2}x=\\sec^{2}x\\) so that a \\(\\sec^{2}x\\) (the derivative of \\(\\tan x\\)) appears: it can be integrated by the reverse chain rule.",
+          "steps": [
+            {
+              "explain": "Factor out two powers: \\(I_{n}=\\displaystyle\\int(1+\\tan x)^{n-2}(1+\\tan x)^{2}dx\\) (for \\(n\\ge2\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Expand \\((1+\\tan x)^{2}\\) and use \\(1+\\tan^{2}x=\\sec^{2}x\\).",
+              "work": "\\(\\begin{aligned}(1+\\tan x)^{2}&=1+2\\tan x+\\tan^{2}x=\\sec^{2}x+2\\tan x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(2\\tan x=2(1+\\tan x)-2\\) so the result can be expressed with \\((1+\\tan x)\\) again.",
+              "work": "\\(\\begin{aligned}(1+\\tan x)^{2}&=\\sec^{2}x+2(1+\\tan x)-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by \\((1+\\tan x)^{n-2}\\) and integrate over \\(\\left[0,\\dfrac\\pi4\\right]\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\int_{0}^{\\frac\\pi4}(1+\\tan x)^{n-2}\\sec^{2}x\\,dx+2\\int_{0}^{\\frac\\pi4}(1+\\tan x)^{n-1}dx-2\\int_{0}^{\\frac\\pi4}(1+\\tan x)^{n-2}dx\\\\ &=\\int_{0}^{\\frac\\pi4}(1+\\tan x)^{n-2}\\sec^{2}x\\,dx+2I_{n-1}-2I_{n-2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "First integral: \\(\\dfrac{d}{dx}(1+\\tan x)=\\sec^{2}x\\), so by the reverse chain rule. At \\(x=\\dfrac\\pi4\\), \\(\\tan=1\\) so \\(1+\\tan=2\\); at \\(x=0\\), \\(1+\\tan=1\\).",
+              "work": "\\(\\begin{aligned}\\int_{0}^{\\frac\\pi4}(1+\\tan x)^{n-2}\\sec^{2}x\\,dx&=\\left[\\dfrac{(1+\\tan x)^{n-1}}{n-1}\\right]_{0}^{\\frac\\pi4}=\\dfrac{2^{n-1}-1^{n-1}}{n-1}=\\dfrac{2^{n-1}-1}{n-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(I_{n}=\\dfrac{2^{n-1}-1}{n-1}+2I_{n-1}-2I_{n-2}\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\((1+\\tan x)^2=\\sec^2x+2(1+\\tan x)-2\\); reverse chain rule for \\(\\sec^2x\\) term."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q16ii",
+          "type": "mc",
+          "stem": "Given that \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)^{n}\\,dx\\). Hence or otherwise, evaluate \\(I_{5}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{137}{12}-\\pi-2\\ln2\\)",
+            "\\(\\dfrac{137}{12}-\\pi+2\\ln2\\)",
+            "\\(\\dfrac{22}{3}-\\pi\\)",
+            "\\(\\dfrac{137}{12}-2\\pi-2\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Build up with the recurrence from part (i): you need \\(I_{0}=\\dfrac\\pi4\\) and \\(I_{1}=\\dfrac\\pi4+\\dfrac12\\ln2\\) (integrate directly), then compute \\(I_{2},I_{3},I_{4},I_{5}\\) in turn.",
+          "steps": [
+            {
+              "explain": "Start values (integrate directly). \\(I_{0}=\\displaystyle\\int_{0}^{\\frac\\pi4}1\\,dx=\\dfrac\\pi4\\). \\(I_{1}=\\displaystyle\\int_{0}^{\\frac\\pi4}(1+\\tan x)dx=\\left[x+\\ln\\sec x\\right]_{0}^{\\frac\\pi4}=\\dfrac\\pi4+\\ln\\sqrt2=\\dfrac\\pi4+\\dfrac12\\ln2\\).",
+              "work": "\\(\\begin{aligned}I_{0}&=\\dfrac\\pi4,\\qquad I_{1}=\\dfrac\\pi4+\\dfrac12\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=2\\): \\(I_{2}=\\dfrac{2^{1}-1}{1}+2I_{1}-2I_{0}\\).",
+              "work": "\\(\\begin{aligned}I_{2}&=1+\\dfrac\\pi2+\\ln2-\\dfrac\\pi2=1+\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=3\\): \\(I_{3}=\\dfrac{2^{2}-1}{2}+2I_{2}-2I_{1}\\).",
+              "work": "\\(\\begin{aligned}I_{3}&=\\dfrac32+2+2\\ln2-\\dfrac\\pi2-\\ln2=\\dfrac72-\\dfrac\\pi2+\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=4\\): \\(I_{4}=\\dfrac{2^{3}-1}{3}+2I_{3}-2I_{2}\\).",
+              "work": "\\(\\begin{aligned}I_{4}&=\\dfrac73+7-\\pi+2\\ln2-2-2\\ln2=\\dfrac{22}{3}-\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(n=5\\): \\(I_{5}=\\dfrac{2^{4}-1}{4}+2I_{4}-2I_{3}\\).",
+              "work": "\\(\\begin{aligned}I_{5}&=\\dfrac{15}{4}+\\dfrac{44}{3}-2\\pi-7+\\pi-2\\ln2\\\\ &=\\dfrac{45+176-84}{12}-\\pi-2\\ln2=\\dfrac{137}{12}-\\pi-2\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(\\dfrac{137}{12}-\\pi-2\\ln2\\approx11.417-3.142-1.386=6.889\\), a sensible positive value (the integrand rises from \\(1\\) to \\(32\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign for \\(2\\ln2\\) (the \\(\\ln2\\) terms do not add). C is \\(I_{4}\\). D doubles the \\(\\pi\\) term (a slip when combining \\(-2\\pi+\\pi\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate \\(I_{5}\\)",
+              "note": "Use \\(I_0=\\dfrac\\pi4\\), \\(I_1=\\dfrac\\pi4+\\dfrac12\\ln2\\) and the recurrence up to \\(I_5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q16iii",
+          "type": "review",
+          "stem": "Given that \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)^{n}\\,dx\\). Show that \\(I_{n}=\\dfrac{2^{n-1}-1}{n-1}+2\\,\\dfrac{2^{n-2}-1}{n-2}+2\\,\\dfrac{2^{n-3}-1}{n-3}-4I_{n-4}\\), \\(n\\ge4\\).",
+          "difficulty": "hard",
+          "answer": "Apply the recurrence of (i) three times. Let \\(A=\\dfrac{2^{n-1}-1}{n-1},\\ B=\\dfrac{2^{n-2}-1}{n-2},\\ C=\\dfrac{2^{n-3}-1}{n-3}\\). \\(I_{n}=A+2I_{n-1}-2I_{n-2}\\); \\(I_{n-1}=B+2I_{n-2}-2I_{n-3}\\); \\(I_{n-2}=C+2I_{n-3}-2I_{n-4}\\). Substituting \\(I_{n-1}\\): \\(I_{n}=A+2B+2I_{n-2}-4I_{n-3}\\). Substituting \\(I_{n-2}\\): \\(I_{n}=A+2B+2C+4I_{n-3}-4I_{n-4}-4I_{n-3}=A+2B+2C-4I_{n-4}\\).",
+          "hint": "Use the recurrence from (i) repeatedly to reduce the index: \\(I_{n}\\to I_{n-1},I_{n-2}\\), then replace \\(I_{n-1}\\), then \\(I_{n-2}\\). Name the three constants \\(A,B,C\\) to keep the algebra tidy. The \\(I_{n-3}\\) terms should cancel.",
+          "steps": [
+            {
+              "explain": "Write the recurrence of (i) for \\(n\\), \\(n-1\\) and \\(n-2\\) (each needs \\(n-2\\ge2\\), i.e. \\(n\\ge4\\)). \\(A=\\dfrac{2^{n-1}-1}{n-1}\\), \\(B=\\dfrac{2^{n-2}-1}{n-2}\\), \\(C=\\dfrac{2^{n-3}-1}{n-3}\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\mathit{A}+2I_{n-1}-2I_{n-2}\\quad(1)\\\\ I_{n-1}&=B+2I_{n-2}-2I_{n-3}\\quad(2)\\\\ I_{n-2}&=C+2I_{n-3}-2I_{n-4}\\quad(3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute (2) into (1).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\mathit{A}+2\\left[B+2I_{n-2}-2I_{n-3}\\right]-2I_{n-2}\\\\ &=\\mathit{A}+2B+2I_{n-2}-4I_{n-3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute (3) for \\(I_{n-2}\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\mathit{A}+2B+2\\left[C+2I_{n-3}-2I_{n-4}\\right]-4I_{n-3}\\\\ &=\\mathit{A}+2B+2C+4I_{n-3}-4I_{n-4}-4I_{n-3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The \\(I_{n-3}\\) terms cancel (\\(4-4=0\\)).",
+              "work": "\\(I_{n}=\\dfrac{2^{n-1}-1}{n-1}+2\\,\\dfrac{2^{n-2}-1}{n-2}+2\\,\\dfrac{2^{n-3}-1}{n-3}-4I_{n-4}\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Substitute the recurrence three times; the \\(I_{n-3}\\) terms cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q16iv",
+          "type": "mc",
+          "stem": "Given that \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)^{n}\\,dx\\). Use (iii) to find \\(I_{5}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{137}{12}-\\pi-2\\ln2\\)",
+            "\\(\\dfrac{137}{12}-\\pi+2\\ln2\\)",
+            "\\(\\dfrac{137}{12}-4\\pi-2\\ln2\\)",
+            "\\(\\dfrac{22}{3}-\\pi-2\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Put \\(n=5\\) in the result of (iii): it needs only \\(I_{1}=\\dfrac\\pi4+\\dfrac12\\ln2\\) (found by direct integration), not \\(I_{2},I_{3},I_{4}\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(n=5\\) in (iii): \\(\\dfrac{2^{4}-1}{4}+2\\,\\dfrac{2^{3}-1}{3}+2\\,\\dfrac{2^{2}-1}{2}-4I_{1}\\).",
+              "work": "\\(\\begin{aligned}I_{5}&=\\dfrac{15}{4}+2\\cdot\\dfrac73+2\\cdot\\dfrac32-4I_{1}=\\dfrac{15}{4}+\\dfrac{14}{3}+3-4I_{1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the fractions (common denominator \\(12\\)): \\(\\dfrac{45}{12}+\\dfrac{56}{12}+\\dfrac{36}{12}=\\dfrac{137}{12}\\).",
+              "work": "\\(I_{5}=\\dfrac{137}{12}-4I_{1}\\)"
+            },
+            {
+              "explain": "\\(I_{1}=\\dfrac\\pi4+\\dfrac12\\ln2\\) (direct integration: \\(\\int(1+\\tan x)dx=x+\\ln\\sec x\\)).",
+              "work": "\\(\\begin{aligned}4I_{1}&=\\pi+2\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(I_{5}=\\dfrac{137}{12}-\\pi-2\\ln2\\)"
+            },
+            {
+              "explain": "Why not the others: B has \\(+2\\ln2\\) (sign of \\(\\ln\\) term wrong). C uses \\(4\\pi\\) (forgot to divide \\(I_{1}\\) by \\(4\\) properly: \\(4\\times\\dfrac\\pi4=\\pi\\)). D is \\(I_{4}\\) minus \\(2\\ln2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use (iii) to find \\(I_{5}\\)",
+              "note": "\\(I_5=\\dfrac{137}{12}-4I_1\\) with \\(I_1=\\dfrac\\pi4+\\dfrac12\\ln2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q16vi",
+          "type": "mc",
+          "stem": "Given that \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}(1+\\tan x)^{n}\\,dx\\). Hence or otherwise evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\left(\\dfrac{1}{1+\\tan x}\\right)^{5}dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{32}\\left(\\dfrac{137}{12}-\\pi-2\\ln2\\right)\\)",
+            "\\(\\dfrac{137}{12}-\\pi-2\\ln2\\)",
+            "\\(32\\left(\\dfrac{137}{12}-\\pi-2\\ln2\\right)\\)",
+            "\\(\\dfrac{1}{5}\\left(\\dfrac{137}{12}-\\pi-2\\ln2\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "From part (v) with \\(n=5\\): \\(I_{5}=2^{5}\\displaystyle\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan x}\\right)^{5}dx\\). Rearrange to make the required integral the subject and use \\(I_{5}\\) from (ii) or (iv).",
+          "steps": [
+            {
+              "explain": "Part (v) with \\(n=5\\).",
+              "work": "\\(I_{5}=2^{5}\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan x}\\right)^{5}dx=32\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan x}\\right)^{5}dx\\)"
+            },
+            {
+              "explain": "Divide by \\(32\\).",
+              "work": "\\(\\int_{0}^{\\frac\\pi4}\\left(\\dfrac{1}{1+\\tan x}\\right)^{5}dx=\\dfrac{I_{5}}{32}\\)"
+            },
+            {
+              "explain": "Substitute \\(I_{5}=\\dfrac{137}{12}-\\pi-2\\ln2\\) from (ii)/(iv).",
+              "work": "\\(=\\dfrac{1}{32}\\left(\\dfrac{137}{12}-\\pi-2\\ln2\\right)\\approx0.215\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets to divide by \\(32\\) (that is \\(I_{5}\\)). C multiplies by \\(32\\) instead of dividing. D divides by \\(n=5\\) instead of \\(2^{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence or otherwise evaluate",
+              "note": "\\(\\int(\\dfrac{1}{1+\\tan x})^5dx=\\dfrac{I_5}{2^5}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12934,6 +13452,274 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q9",
+          "type": "mc",
+          "stem": "The value of \\(\\dfrac{d}{dx}\\left(\\displaystyle\\int_{x}^{x^{2}}\\dfrac{1}{t-1}\\,dt\\right)\\) is",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{-x}{x^{2}-1}\\)",
+            "\\(\\dfrac{1}{x-1}\\)",
+            "\\(\\dfrac{1}{x+1}\\)",
+            "\\(\\dfrac{x}{x+1}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the Fundamental Theorem with variable limits: \\(\\dfrac{d}{dx}\\displaystyle\\int_{g(x)}^{h(x)}f(t)\\,dt=f(h)\\,h'-f(g)\\,g'\\). (Upper limit contributes \\(+\\), lower limit contributes \\(-\\).)",
+          "steps": [
+            {
+              "explain": "Here \\(f(t)=\\dfrac{1}{t-1}\\), upper limit \\(h=x^{2}\\) with \\(h'=2x\\); lower limit \\(g=x\\) with \\(g'=1\\).",
+              "work": "\\(f(h)h'-f(g)g'=\\dfrac{1}{x^{2}-1}\\cdot2x-\\dfrac{1}{x-1}\\cdot1\\)"
+            },
+            {
+              "explain": "Common denominator \\(x^{2}-1=(x-1)(x+1)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2x}{(x-1)(x+1)}-\\dfrac{x+1}{(x-1)(x+1)}\\\\ &=\\dfrac{2x-x-1}{(x-1)(x+1)}=\\dfrac{x-1}{(x-1)(x+1)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel \\(x-1\\).",
+              "work": "\\(=\\dfrac{1}{x+1}\\)"
+            },
+            {
+              "explain": "Why not the others: A forgets the lower-limit term or the chain-rule factor. B is \\(f(x)\\) (just the lower limit's integrand). D is wrong algebra when combining the fractions.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{d}{dx}",
+              "note": "\\(\\dfrac{d}{dx}\\int_{g}^{h}f=f(h)h'-f(g)g'\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q13ci",
+          "type": "mc",
+          "stem": "Consider the function \\(f(x)=\\sqrt{x(2-x)}\\), see diagram. Evaluate \\(\\displaystyle\\int_{0}^{2}f(x)\\,dx\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"184.6\" y=\"46.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = √(x(2−x))</text><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(\\pi\\)",
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Square both sides of \\(y=\\sqrt{x(2-x)}\\) to see the shape: \\(y^{2}=2x-x^{2}\\Rightarrow(x-1)^{2}+y^{2}=1\\), a CIRCLE. The integral is the AREA of the upper half of that circle (a semicircle).",
+          "steps": [
+            {
+              "explain": "Square: \\(y^{2}=x(2-x)=2x-x^{2}\\). Complete the square.",
+              "work": "\\(\\begin{aligned}x^{2}-2x+y^{2}&=0\\\\ (x-1)^{2}+y^{2}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is a circle with centre \\((1,0)\\) and radius \\(1\\); \\(y=\\sqrt{\\ldots}\\ge0\\) is its UPPER half, from \\(x=0\\) to \\(x=2\\).",
+              "work": "\\(\\text{semicircle, radius }1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><path d=\"M70.4,189.2 A126.9,126.9 0 0 1 324.2,189.2 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"197.3\" y1=\"189.2\" x2=\"197.3\" y2=\"72.5\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"197.3\" cy=\"189.2\" r=\"4\" fill=\"#dc2626\"/><text x=\"205.3\" y=\"134.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 1</text><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "\\(\\displaystyle\\int_{0}^{2}f(x)dx\\) is the area under the curve, i.e. the area of the semicircle.",
+              "work": "\\(\\dfrac12\\pi r^{2}=\\dfrac12\\pi(1)^{2}=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the full circle. C is a quarter circle. D is the area of the \\(2\\times1\\) rectangle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate \\(\\displaystyle\\int_{0}^{2}f(x)\\,dx\\)",
+              "note": "Semicircle of radius \\(1\\): area \\(\\dfrac12\\pi r^2=\\dfrac{\\pi}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q13cii",
+          "type": "mc",
+          "stem": "Consider the function \\(f(x)=\\sqrt{x(2-x)}\\), see diagram. In the diagram, the interval \\([0,2]\\) is divided into \\(n\\) equal parts. Find the sum of the area of the shaded region.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><rect x=\"95.8\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"121.2\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"146.6\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"171.9\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"248.1\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"273.4\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><text x=\"229.0\" y=\"136.7\" font-size=\"16\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">· · ·</text><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"184.6\" y=\"46.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = √(x(2−x))</text><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"95.8\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/n</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac{2}{n}\\)",
+            "\\(4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}+\\dfrac{2}{n}\\)",
+            "\\(2\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n}-\\dfrac{2}{n}\\)",
+            "\\(4\\displaystyle\\sum_{k=1}^{n}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Each rectangle has WIDTH \\(\\dfrac{2}{n}\\) and height \\(f(\\text{endpoint})\\). Add up \\(\\dfrac{2}{n}f\\left(\\dfrac{2k}{n}\\right)\\) over the heights drawn. The list \\(k=1,\\ldots,n-1\\) includes the middle value \\(f(1)\\), but NO bar of that height is drawn (the lower bars use the left end on the left half and the right end on the right half), so subtract it.",
+          "steps": [
+            {
+              "explain": "Width of each strip: \\(\\dfrac{2-0}{n}=\\dfrac{2}{n}\\). The \\(x\\)-values at the strip ends are \\(x_{k}=\\dfrac{2k}{n}\\).",
+              "work": "\\(\\text{width}=\\dfrac2n,\\quad x_{k}=\\dfrac{2k}{n}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><rect x=\"95.8\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"121.2\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"146.6\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"171.9\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"248.1\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"273.4\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><text x=\"229.0\" y=\"136.7\" font-size=\"16\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">· · ·</text><rect x=\"146.6\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#bbf7d0\" fill-opacity=\"0.9\" stroke=\"#047857\" stroke-width=\"2.4\"/><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"184.6\" y=\"46.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = √(x(2−x))</text><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"95.8\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/n</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "In the diagram the rectangles lie INSIDE the curve: on the left half the height is the LEFT end value, on the right half it is the RIGHT end value. So the heights are \\(f\\left(\\dfrac2n\\right),f\\left(\\dfrac4n\\right),\\ldots,f\\left(\\dfrac{2n-2}{n}\\right)\\) with the middle value \\(f(1)\\) (the maximum) MISSING. Take the full list and subtract \\(\\dfrac2nf(1)\\).",
+              "work": "\\(\\begin{aligned}S&=\\dfrac2n\\left[f\\left(\\dfrac2n\\right)+f\\left(\\dfrac4n\\right)+\\cdots+f\\left(\\dfrac{2n-2}{n}\\right)\\right]-\\dfrac2nf(1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the sum with \\(k\\): \\(f\\left(\\dfrac{2k}{n}\\right)=\\sqrt{\\dfrac{2k}{n}\\left(2-\\dfrac{2k}{n}\\right)}=\\sqrt{\\dfrac{4k(n-k)}{n^{2}}}=\\dfrac{2\\sqrt{k(n-k)}}{n}\\). Also \\(f(1)=\\sqrt{1\\cdot1}=1\\).",
+              "work": "\\(\\begin{aligned}S&=\\dfrac2n\\sum_{k=1}^{n-1}\\dfrac{2\\sqrt{k(n-k)}}{n}-\\dfrac2n\\cdot1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine the factors \\(\\dfrac2n\\cdot\\dfrac2n=\\dfrac{4}{n^{2}}\\).",
+              "work": "\\(S=4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac{2}{n}\\)"
+            },
+            {
+              "explain": "Why not the others: B adds \\(\\dfrac2n\\) (that is the UPPER sum, part (iii)). C leaves out a factor \\(\\dfrac2n\\) per term. D sums to \\(k=n\\) and does not subtract the missing middle bar.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the sum of the area of the shaded region",
+              "note": "Strip width \\(\\dfrac2n\\), heights \\(f(\\dfrac{2k}{n})=\\dfrac{2\\sqrt{k(n-k)}}{n}\\); subtract the missing \\(f(1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q13ciii",
+          "type": "mc",
+          "stem": "Consider the function \\(f(x)=\\sqrt{x(2-x)}\\), see diagram. In the diagram, the interval \\([0,2]\\) is divided into \\(n\\) equal parts. Find the sum of the area of the shaded region in the diagram below (rectangles that cover the curve).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><rect x=\"70.4\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"95.8\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"121.2\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"146.6\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"171.9\" y=\"72.5\" width=\"25.4\" height=\"116.7\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"248.1\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"273.4\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"298.8\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><text x=\"235.4\" y=\"130.8\" font-size=\"16\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">· · ·</text><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"184.6\" y=\"46.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = √(x(2−x))</text><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"95.8\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/n</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}+\\dfrac{2}{n}\\)",
+            "\\(4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac{2}{n}\\)",
+            "\\(4\\displaystyle\\sum_{k=1}^{n}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}+\\dfrac{2}{n}\\)",
+            "\\(2\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n}+\\dfrac{2}{n}\\)"
+          ],
+          "answer": 0,
+          "hint": "Now the rectangles COVER the curve: on the left half use the RIGHT end height, on the right half the LEFT end height. Every value \\(f\\left(\\dfrac{2k}{n}\\right)\\) \\((k=1,\\ldots,n-1)\\) is used once, and the tallest value \\(f(1)\\) appears one EXTRA time.",
+          "steps": [
+            {
+              "explain": "Width \\(\\dfrac2n\\); heights are \\(f\\left(\\dfrac2n\\right),\\ldots,f\\left(\\dfrac{2n-2}{n}\\right)\\) once each, plus an extra bar of height \\(f(1)\\) in the middle (green bar, two bars of the maximum height).",
+              "work": "\\(\\begin{aligned}S&=\\dfrac2n\\left[f\\left(\\dfrac2n\\right)+f\\left(\\dfrac4n\\right)+\\cdots+f\\left(\\dfrac{2n-2}{n}\\right)\\right]+\\dfrac2nf(1)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><rect x=\"70.4\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"95.8\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"121.2\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"146.6\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"171.9\" y=\"72.5\" width=\"25.4\" height=\"116.7\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"248.1\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"273.4\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><rect x=\"298.8\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#f1ddd5\" fill-opacity=\"0.8\" stroke=\"#b45309\" stroke-width=\"1.6\"/><text x=\"235.4\" y=\"130.8\" font-size=\"16\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">· · ·</text><rect x=\"171.9\" y=\"72.5\" width=\"25.4\" height=\"116.7\" fill=\"#bbf7d0\" fill-opacity=\"0.9\" stroke=\"#047857\" stroke-width=\"2.4\"/><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"184.6\" y=\"46.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = √(x(2−x))</text><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"95.8\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2/n</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Use \\(f\\left(\\dfrac{2k}{n}\\right)=\\dfrac{2\\sqrt{k(n-k)}}{n}\\) and \\(f(1)=1\\).",
+              "work": "\\(\\begin{aligned}S&=\\dfrac2n\\sum_{k=1}^{n-1}\\dfrac{2\\sqrt{k(n-k)}}{n}+\\dfrac2n\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(S=4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}+\\dfrac{2}{n}\\)"
+            },
+            {
+              "explain": "Why not the others: B subtracts \\(\\dfrac2n\\) (that is the LOWER sum of (ii)). C sums to \\(k=n\\) (an extra zero term but the wrong count). D misses a factor \\(\\dfrac2n\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the sum of the area of the shaded region in the diagram below",
+              "note": "Upper sum \\(=\\) lower sum \\(+\\ \\dfrac{4}{n}\\): the extra \\(\\dfrac2n f(1)\\) twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q13civ",
+          "type": "review",
+          "stem": "Consider \\(f(x)=\\sqrt{x(2-x)}\\). Hence or otherwise, show that \\(\\displaystyle\\lim_{n\\to\\infty}\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}=\\dfrac{\\pi}{8}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"184.6\" y=\"46.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = √(x(2−x))</text><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+          },
+          "answer": "The lower sum \\(\\le\\) area of the semicircle \\(\\le\\) upper sum: \\(4\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac2n\\le\\dfrac{\\pi}{2}\\le4\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}+\\dfrac2n\\). As \\(n\\to\\infty\\), \\(\\dfrac2n\\to0\\) (and the term \\(r=n\\) is \\(0\\), so the sum can run to \\(n\\)). Squeeze: \\(4\\displaystyle\\lim_{n\\to\\infty}\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}=\\dfrac{\\pi}{2}\\), so the limit is \\(\\dfrac{\\pi}{8}\\).",
+          "hint": "The semicircle's area (part (i), \\(\\dfrac\\pi2\\)) lies BETWEEN the lower rectangle sum (ii) and the upper rectangle sum (iii). Let \\(n\\to\\infty\\): both bounds have the same limit, so by the SQUEEZE theorem that limit equals the area.",
+          "steps": [
+            {
+              "explain": "Lower rectangles are inside the semicircle and upper rectangles cover it, so for every \\(n\\):",
+              "work": "\\(\\begin{aligned}4\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}-\\dfrac2n&\\le\\dfrac\\pi2\\le4\\sum_{k=1}^{n-1}\\dfrac{\\sqrt{k(n-k)}}{n^{2}}+\\dfrac2n\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"189.2\" x2=\"397.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"402.0,189.2 395.6,191.9 395.6,186.4\" fill=\"#1e293b\"/><line x1=\"70.4\" y1=\"230.0\" x2=\"70.4\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.4,12.0 73.1,18.4 67.7,18.4\" fill=\"#1e293b\"/><text x=\"402.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"80.4\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><rect x=\"70.4\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"95.8\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"121.2\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"146.6\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"171.9\" y=\"72.5\" width=\"25.4\" height=\"116.7\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"197.3\" y=\"72.5\" width=\"25.4\" height=\"116.7\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"222.7\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"248.1\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"273.4\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"298.8\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#b45309\" stroke-width=\"1.2\"/><rect x=\"70.4\" y=\"189.2\" width=\"25.4\" height=\"0.0\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"95.8\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"121.2\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"146.6\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"171.9\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"197.3\" y=\"74.9\" width=\"25.4\" height=\"114.3\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"222.7\" y=\"82.2\" width=\"25.4\" height=\"106.9\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"248.1\" y=\"95.8\" width=\"25.4\" height=\"93.3\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"273.4\" y=\"119.2\" width=\"25.4\" height=\"70.0\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"298.8\" y=\"189.2\" width=\"25.4\" height=\"0.0\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><polyline points=\"70.4,189.2 71.3,175.7 72.1,170.2 73.0,166.0 73.8,162.4 74.6,159.3 75.5,156.5 76.3,153.9 77.2,151.6 78.0,149.4 78.9,147.3 79.7,145.3 80.6,143.4 81.4,141.7 82.3,140.0 83.1,138.3 83.9,136.7 84.8,135.2 85.6,133.8 86.5,132.3 87.3,131.0 88.2,129.6 89.0,128.3 89.9,127.1 90.7,125.9 91.6,124.7 92.4,123.5 93.3,122.4 94.1,121.3 94.9,120.2 95.8,119.2 96.6,118.1 97.5,117.1 98.3,116.2 99.2,115.2 100.0,114.3 100.9,113.3 101.7,112.4 102.6,111.6 103.4,110.7 104.3,109.8 105.1,109.0 105.9,108.2 106.8,107.4 107.6,106.6 108.5,105.9 109.3,105.1 110.2,104.4 111.0,103.6 111.9,102.9 112.7,102.2 113.6,101.5 114.4,100.8 115.3,100.2 116.1,99.5 116.9,98.9 117.8,98.2 118.6,97.6 119.5,97.0 120.3,96.4 121.2,95.8 122.0,95.3 122.9,94.7 123.7,94.1 124.6,93.6 125.4,93.0 126.2,92.5 127.1,92.0 127.9,91.5 128.8,91.0 129.6,90.5 130.5,90.0 131.3,89.5 132.2,89.0 133.0,88.6 133.9,88.1 134.7,87.7 135.6,87.2 136.4,86.8 137.2,86.4 138.1,86.0 138.9,85.6 139.8,85.2 140.6,84.8 141.5,84.4 142.3,84.0 143.2,83.7 144.0,83.3 144.9,82.9 145.7,82.6 146.6,82.2 147.4,81.9 148.2,81.6 149.1,81.3 149.9,80.9 150.8,80.6 151.6,80.3 152.5,80.0 153.3,79.7 154.2,79.5 155.0,79.2 155.9,78.9 156.7,78.6 157.5,78.4 158.4,78.1 159.2,77.9 160.1,77.6 160.9,77.4 161.8,77.2 162.6,76.9 163.5,76.7 164.3,76.5 165.2,76.3 166.0,76.1 166.9,75.9 167.7,75.7 168.5,75.5 169.4,75.4 170.2,75.2 171.1,75.0 171.9,74.9 172.8,74.7 173.6,74.6 174.5,74.4 175.3,74.3 176.2,74.1 177.0,74.0 177.9,73.9 178.7,73.8 179.5,73.6 180.4,73.5 181.2,73.4 182.1,73.3 182.9,73.3 183.8,73.2 184.6,73.1 185.5,73.0 186.3,72.9 187.2,72.9 188.0,72.8 188.9,72.8 189.7,72.7 190.5,72.7 191.4,72.6 192.2,72.6 193.1,72.6 193.9,72.5 194.8,72.5 195.6,72.5 196.5,72.5 197.3,72.5 198.2,72.5 199.0,72.5 199.8,72.5 200.7,72.5 201.5,72.6 202.4,72.6 203.2,72.6 204.1,72.7 204.9,72.7 205.8,72.8 206.6,72.8 207.5,72.9 208.3,72.9 209.2,73.0 210.0,73.1 210.8,73.2 211.7,73.3 212.5,73.3 213.4,73.4 214.2,73.5 215.1,73.6 215.9,73.8 216.8,73.9 217.6,74.0 218.5,74.1 219.3,74.3 220.2,74.4 221.0,74.6 221.8,74.7 222.7,74.9 223.5,75.0 224.4,75.2 225.2,75.4 226.1,75.5 226.9,75.7 227.8,75.9 228.6,76.1 229.5,76.3 230.3,76.5 231.1,76.7 232.0,76.9 232.8,77.2 233.7,77.4 234.5,77.6 235.4,77.9 236.2,78.1 237.1,78.4 237.9,78.6 238.8,78.9 239.6,79.2 240.5,79.5 241.3,79.7 242.1,80.0 243.0,80.3 243.8,80.6 244.7,80.9 245.5,81.3 246.4,81.6 247.2,81.9 248.1,82.2 248.9,82.6 249.8,82.9 250.6,83.3 251.5,83.7 252.3,84.0 253.1,84.4 254.0,84.8 254.8,85.2 255.7,85.6 256.5,86.0 257.4,86.4 258.2,86.8 259.1,87.2 259.9,87.7 260.8,88.1 261.6,88.6 262.5,89.0 263.3,89.5 264.1,90.0 265.0,90.5 265.8,91.0 266.7,91.5 267.5,92.0 268.4,92.5 269.2,93.0 270.1,93.6 270.9,94.1 271.8,94.7 272.6,95.3 273.4,95.8 274.3,96.4 275.1,97.0 276.0,97.6 276.8,98.2 277.7,98.9 278.5,99.5 279.4,100.2 280.2,100.8 281.1,101.5 281.9,102.2 282.8,102.9 283.6,103.6 284.4,104.4 285.3,105.1 286.1,105.9 287.0,106.6 287.8,107.4 288.7,108.2 289.5,109.0 290.4,109.8 291.2,110.7 292.1,111.6 292.9,112.4 293.8,113.3 294.6,114.3 295.4,115.2 296.3,116.2 297.1,117.1 298.0,118.1 298.8,119.2 299.7,120.2 300.5,121.3 301.4,122.4 302.2,123.5 303.1,124.7 303.9,125.9 304.7,127.1 305.6,128.3 306.4,129.6 307.3,131.0 308.1,132.3 309.0,133.8 309.8,135.2 310.7,136.7 311.5,138.3 312.4,140.0 313.2,141.7 314.1,143.4 314.9,145.3 315.7,147.3 316.6,149.4 317.4,151.6 318.3,153.9 319.1,156.5 320.0,159.3 320.8,162.4 321.7,166.0 322.5,170.2 323.4,175.7 324.2,189.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"324.2\" y=\"206.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"60.4\" y=\"203.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"60.4\" y=\"76.5\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"67.4\" y1=\"72.5\" x2=\"73.4\" y2=\"72.5\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "As \\(n\\to\\infty\\), \\(\\dfrac2n\\to0\\). The sum may be taken up to \\(r=n\\) because the \\(r=n\\) term is \\(\\dfrac{\\sqrt{n\\cdot0}}{n^{2}}=0\\). Rename \\(k\\) as \\(r\\).",
+              "work": "\\(\\lim_{n\\to\\infty}4\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}\\le\\dfrac\\pi2\\le\\lim_{n\\to\\infty}4\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}\\)"
+            },
+            {
+              "explain": "Both outer limits are the same, so the middle value equals them (squeeze theorem).",
+              "work": "\\(4\\lim_{n\\to\\infty}\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}=\\dfrac\\pi2\\)"
+            },
+            {
+              "explain": "Divide by \\(4\\).",
+              "work": "\\(\\lim_{n\\to\\infty}\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}=\\dfrac{\\pi}{8}\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that \\(\\displaystyle\\lim_{n\\to\\infty}\\sum_{r=1}^{n}\\dfrac{\\sqrt{r(n-r)}}{n^{2}}=\\dfrac{\\pi}{8}\\)",
+              "note": "Squeeze: lower sum \\(\\le\\dfrac\\pi2\\le\\) upper sum; \\(\\dfrac2n\\to0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

@@ -3585,6 +3585,62 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12ciii",
+          "type": "mc",
+          "stem": "A molecule of methane \\(CH_{4}\\), is structured with the four hydrogen atoms at the vertices of a regular tetrahedron and the carbon atom at the centroid. The bond angle is the angle formed by the \\(H-C-H\\) combination; It is the angle between the lines that join the carbon atom to two of the hydrogen atoms. Consider the vertices of the tetrahedron to be the points \\(A(1,0,0)\\), \\(B(0,1,0)\\), \\(D(0,0,1)\\) and \\(E(1,1,1)\\) where, \\(A,B,D\\) and \\(E\\) representing the hydrogen atoms as shown in the figure. The carbon atom is represented by point \\(C\\). Find the equation of the line passing through the point \\(C\\) and perpendicular to both \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AD}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 390\" width=\"100%\" style=\"max-width:728px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"scale(1.3)\"><line x1=\"215.0\" y1=\"151.0\" x2=\"45.1\" y2=\"244.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"39.8,247.0 46.0,239.2 49.7,246.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"524.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"530.0,208.5 520.2,210.7 521.6,203.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"215.0\" y2=\"21.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,15.2 218.9,24.4 211.1,24.4\" fill=\"#1e293b\"/><text x=\"23.8\" y=\"255.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"538.0\" y=\"224.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"201.0\" y=\"21.2\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"78.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"142.0\" y2=\"191.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><circle cx=\"142.0\" cy=\"191.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"341.0\" cy=\"174.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"215.0\" cy=\"78.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"268.0\" cy=\"141.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"241.5\" cy=\"146.0\" r=\"6\" fill=\"#1d4ed8\"/><text x=\"225.0\" y=\"74.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"130.0\" y=\"199.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"351.0\" y=\"174.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"280.0\" y=\"135.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"227.5\" y=\"142.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></g></svg>"
+          },
+          "options": [
+            "\\(\\underset{\\sim}{r}=\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}+t\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix},\\ t\\in\\mathbb{R}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}+t\\begin{bmatrix}-1\\\\ 1\\\\ 0\\end{bmatrix},\\ t\\in\\mathbb{R}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{bmatrix}1\\\\ 0\\\\ 0\\end{bmatrix}+t\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix},\\ t\\in\\mathbb{R}\\)",
+            "\\(\\underset{\\sim}{r}=\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}+t\\begin{bmatrix}1\\\\ 1\\\\-1\\end{bmatrix},\\ t\\in\\mathbb{R}\\)"
+          ],
+          "answer": 0,
+          "hint": "A line has a point and a DIRECTION. The direction must be perpendicular to BOTH \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AD}\\): use the dot product \\(=0\\) for each, or the cross product \\(\\overrightarrow{AB}\\times\\overrightarrow{AD}\\). Here \\(\\overrightarrow{CE}\\) is a quick candidate: test it.",
+          "steps": [
+            {
+              "explain": "Find \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AD}\\) (blue and green in the figure).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{AB}&=\\begin{bmatrix}0\\\\ 1\\\\ 0\\end{bmatrix}-\\begin{bmatrix}1\\\\ 0\\\\ 0\\end{bmatrix}=\\begin{bmatrix}-1\\\\ 1\\\\ 0\\end{bmatrix}\\\\ \\overrightarrow{AD}&=\\begin{bmatrix}-1\\\\ 0\\\\ 1\\end{bmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 390\" width=\"100%\" style=\"max-width:728px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"scale(1.3)\"><line x1=\"215.0\" y1=\"151.0\" x2=\"45.1\" y2=\"244.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"39.8,247.0 46.0,239.2 49.7,246.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"524.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"530.0,208.5 520.2,210.7 521.6,203.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"215.0\" y2=\"21.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,15.2 218.9,24.4 211.1,24.4\" fill=\"#1e293b\"/><text x=\"23.8\" y=\"255.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"538.0\" y=\"224.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"201.0\" y=\"21.2\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"78.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#2563eb\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"261.5\" y2=\"142.2\" stroke=\"#dc2626\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><polygon points=\"268.0,141.0 258.8,147.1 257.2,138.7\" fill=\"#dc2626\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><circle cx=\"142.0\" cy=\"191.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"341.0\" cy=\"174.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"215.0\" cy=\"78.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"268.0\" cy=\"141.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"241.5\" cy=\"146.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"227.0\" y=\"72.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"130.0\" y=\"203.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"353.0\" y=\"178.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"280.0\" y=\"135.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"229.5\" y=\"138.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></g></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\overrightarrow{CE}\\) (red arrow) and test it with the dot product (\\(=0\\) means perpendicular).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{CE}&=\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}-\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}=\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}\\\\ \\overrightarrow{AB}\\cdot\\overrightarrow{CE}&=-\\dfrac12+\\dfrac12+0=0\\\\ \\overrightarrow{AD}\\cdot\\overrightarrow{CE}&=-\\dfrac12+0+\\dfrac12=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(\\overrightarrow{CE}\\) is perpendicular to both. It is parallel to \\(\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}\\) (also \\(\\overrightarrow{AB}\\times\\overrightarrow{AD}=\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}\\)). The line passes through \\(C\\).",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}+t\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}=\\dfrac12\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}(1+2t)\\)"
+            },
+            {
+              "explain": "Why not the others: B has direction \\(\\overrightarrow{AB}\\) itself (not perpendicular to \\(\\overrightarrow{AB}\\)). C is perpendicular but passes through \\(A\\), not \\(C\\). D is perpendicular to \\(\\overrightarrow{AB}\\) (\\((1,1,-1)\\cdot(-1,1,0)=0\\)) but not to \\(\\overrightarrow{AD}\\) (\\((1,1,-1)\\cdot(-1,0,1)=-2\\neq0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "perpendicular to both \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AD}\\)",
+              "note": "Direction \\(=\\overrightarrow{AB}\\times\\overrightarrow{AD}=(1,1,1)\\); line through \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8184,6 +8240,192 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q2",
+          "type": "mc",
+          "stem": "The unit vector in the same direction as \\(\\vec{u}=4\\vec{i}+4\\vec{j}-2\\vec{k}\\) is",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{-1}{36}\\begin{bmatrix}-4\\\\-4\\\\ 2\\end{bmatrix}\\)",
+            "\\(\\dfrac13\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\)",
+            "\\(\\dfrac15\\begin{bmatrix}4\\\\ 4\\\\-2\\end{bmatrix}\\)",
+            "\\(\\dfrac16\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\)"
+          ],
+          "answer": 1,
+          "hint": "A unit vector in the direction of \\(\\vec u\\) is \\(\\hat u=\\dfrac{\\vec u}{|\\vec u|}\\). Find \\(|\\vec u|\\) first (square root of the sum of squares), then divide EVERY component by it.",
+          "steps": [
+            {
+              "explain": "Magnitude: \\(|\\vec u|=\\sqrt{4^{2}+4^{2}+(-2)^{2}}\\).",
+              "work": "\\(\\begin{aligned}|\\vec u|&=\\sqrt{16+16+4}=\\sqrt{36}=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide each component by \\(6\\).",
+              "work": "\\(\\begin{aligned}\\hat u&=\\dfrac16\\begin{bmatrix}4\\\\ 4\\\\-2\\end{bmatrix}=\\dfrac16\\cdot2\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}=\\dfrac13\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: the new vector has length \\(1\\): \\(\\dfrac13\\sqrt{4+4+1}=\\dfrac33=1\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A points in the OPPOSITE direction (negative sign) and uses \\(36\\) (the square of the length) instead of \\(6\\). C divides by \\(5\\) (wrong length). D has the right direction but \\(\\dfrac16\\begin{bmatrix}2\\\\ 2\\\\-1\\end{bmatrix}\\) has length \\(\\dfrac12\\), not \\(1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "unit vector",
+              "note": "\\(\\hat u=\\dfrac{\\vec u}{|\\vec u|}\\); check its length is \\(1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q6",
+          "type": "mc",
+          "stem": "The projection of \\(\\overrightarrow{OA}\\) onto \\(\\overrightarrow{OB}\\) for \\(A(4,2,-3)\\) and \\(B(-1,1,1)\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac53\\begin{bmatrix}1\\\\-1\\\\-1\\end{bmatrix}\\)",
+            "\\(\\dfrac53\\begin{bmatrix}-1\\\\ 1\\\\ 1\\end{bmatrix}\\)",
+            "\\(\\dfrac53\\begin{bmatrix}4\\\\ 2\\\\-3\\end{bmatrix}\\)",
+            "\\(-\\dfrac53\\begin{bmatrix}4\\\\ 2\\\\-3\\end{bmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "The projection of \\(\\vec a\\) onto \\(\\vec b\\) is the VECTOR \\(\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|^{2}}\\,\\vec b\\) (a multiple of \\(\\vec b\\), the vector you project ONTO).",
+          "steps": [
+            {
+              "explain": "Dot product \\(\\overrightarrow{OA}\\cdot\\overrightarrow{OB}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OA}\\cdot\\overrightarrow{OB}&=4(-1)+2(1)+(-3)(1)=-4+2-3=-5\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(|\\overrightarrow{OB}|^{2}\\).",
+              "work": "\\(|\\overrightarrow{OB}|^{2}=(-1)^{2}+1^{2}+1^{2}=3\\)"
+            },
+            {
+              "explain": "Substitute into the projection formula (a multiple of \\(\\overrightarrow{OB}\\)).",
+              "work": "\\(\\begin{aligned}\\text{proj}&=\\dfrac{-5}{3}\\begin{bmatrix}-1\\\\ 1\\\\ 1\\end{bmatrix}=\\dfrac53\\begin{bmatrix}1\\\\-1\\\\-1\\end{bmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign (it ignores that the dot product is negative). C and D are multiples of \\(\\overrightarrow{OA}\\), but the projection must be parallel to \\(\\overrightarrow{OB}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "projection of \\(\\overrightarrow{OA}\\) onto \\(\\overrightarrow{OB}\\)",
+              "note": "\\(\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|^{2}}\\vec b\\): result is parallel to \\(\\vec b=\\overrightarrow{OB}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q11ei",
+          "type": "review",
+          "stem": "Given that \\(\\overrightarrow{u}=2\\vec{i}+2\\vec{j}-3\\vec{k}\\) and \\(\\overrightarrow{v}=\\vec{i}+2\\vec{j}+2\\vec{k}\\). Show that \\(\\overrightarrow{u}\\) and \\(\\overrightarrow{v}\\) are perpendicular.",
+          "difficulty": "easy",
+          "answer": "\\(\\vec u\\cdot\\vec v=2(1)+2(2)+(-3)(2)=2+4-6=0\\). Since the dot product is \\(0\\) (and neither vector is zero), \\(\\vec u\\perp\\vec v\\).",
+          "hint": "Two non-zero vectors are perpendicular exactly when their DOT PRODUCT is \\(0\\). Multiply matching components and add.",
+          "steps": [
+            {
+              "explain": "Write the components: \\(\\vec u=(2,2,-3)\\), \\(\\vec v=(1,2,2)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Dot product: multiply matching components and add.",
+              "work": "\\(\\begin{aligned}\\vec u\\cdot\\vec v&=2\\times1+2\\times2+(-3)\\times2\\\\ &=2+4-6=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\vec u\\cdot\\vec v=0\\) with both vectors non-zero, so they are perpendicular.",
+              "work": "\\(\\vec u\\perp\\vec v\\ \\text{ as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\overrightarrow{u}\\) and \\(\\overrightarrow{v}\\) are perpendicular",
+              "note": "\\(\\vec u\\cdot\\vec v=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q11eii",
+          "type": "mc",
+          "stem": "Given that \\(\\overrightarrow{u}=2\\vec{i}+2\\vec{j}-3\\vec{k}\\) and \\(\\overrightarrow{v}=\\vec{i}+2\\vec{j}+2\\vec{k}\\). Hence, or otherwise find \\(\\overrightarrow{w}\\) such that \\(|\\overrightarrow{w}|^{2}=|\\overrightarrow{u}|^{2}+|\\overrightarrow{v}|^{2}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\overrightarrow{w}=\\begin{bmatrix}3\\\\ 4\\\\-1\\end{bmatrix}\\)",
+            "\\(\\overrightarrow{w}=\\begin{bmatrix}1\\\\ 4\\\\-1\\end{bmatrix}\\)",
+            "\\(\\overrightarrow{w}=\\begin{bmatrix}3\\\\ 0\\\\-5\\end{bmatrix}\\)",
+            "\\(\\overrightarrow{w}=\\begin{bmatrix}-1\\\\ 2\\\\ 5\\end{bmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(|\\vec w|^{2}=|\\vec u|^{2}+|\\vec v|^{2}\\) is PYTHAGORAS: \\(\\vec u,\\vec v\\) are the legs of a right triangle (part (i)) and \\(\\vec w\\) the hypotenuse. So \\(\\vec w=\\vec u+\\vec v\\) (or \\(\\vec u-\\vec v\\), \\(\\vec v-\\vec u\\), and negatives).",
+          "steps": [
+            {
+              "explain": "Compute the required \\(|\\vec w|^{2}\\).",
+              "work": "\\(\\begin{aligned}|\\vec u|^{2}&=4+4+9=17,\\quad|\\vec v|^{2}=1+4+4=9\\\\ |\\vec w|^{2}&=17+9=26\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since \\(\\vec u\\perp\\vec v\\), the diagonal \\(\\vec u+\\vec v\\) of the rectangle (hypotenuse) has \\(|\\vec u+\\vec v|^{2}=|\\vec u|^{2}+|\\vec v|^{2}\\).",
+              "work": "\\(\\vec w=\\vec u+\\vec v=\\begin{bmatrix}3\\\\ 4\\\\-1\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Check: \\(|\\vec w|^{2}=9+16+1=26\\) ✓. (Other valid answers: \\(\\vec u-\\vec v=(1,0,-5)\\), \\(\\vec v-\\vec u=(-1,0,5)\\), \\(-(\\vec u+\\vec v)\\). The paper gives \\(\\pm(1,0,-5)\\) and \\(\\pm(3,4,-1)\\).)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has \\(|\\vec w|^{2}=1+16+1=18\\). C has \\(9+0+25=34\\). D has \\(1+4+25=30\\). None equals \\(26\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(|\\overrightarrow{w}|^{2}=|\\overrightarrow{u}|^{2}+|\\overrightarrow{v}|^{2}\\)",
+              "note": "Pythagoras: \\(\\vec w=\\vec u+\\vec v\\) because \\(\\vec u\\perp\\vec v\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11629,6 +11871,102 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12ci",
+          "type": "review",
+          "stem": "A molecule of methane \\(CH_{4}\\), is structured with the four hydrogen atoms at the vertices of a regular tetrahedron and the carbon atom at the centroid. The bond angle is the angle formed by the \\(H-C-H\\) combination; It is the angle between the lines that join the carbon atom to two of the hydrogen atoms. Consider the vertices of the tetrahedron to be the points \\(A(1,0,0)\\), \\(B(0,1,0)\\), \\(D(0,0,1)\\) and \\(E(1,1,1)\\) where, \\(A,B,D\\) and \\(E\\) representing the hydrogen atoms as shown in the figure. The carbon atom is represented by point \\(C\\). Given that \\(\\overrightarrow{CA}+\\overrightarrow{CB}+\\overrightarrow{CD}+\\overrightarrow{CE}=0\\). Show that the centroid is given by \\(C\\left(\\dfrac12,\\dfrac12,\\dfrac12\\right)\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 390\" width=\"100%\" style=\"max-width:728px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"scale(1.3)\"><line x1=\"215.0\" y1=\"151.0\" x2=\"45.1\" y2=\"244.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"39.8,247.0 46.0,239.2 49.7,246.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"524.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"530.0,208.5 520.2,210.7 521.6,203.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"215.0\" y2=\"21.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,15.2 218.9,24.4 211.1,24.4\" fill=\"#1e293b\"/><text x=\"23.8\" y=\"255.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"538.0\" y=\"224.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"201.0\" y=\"21.2\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"78.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"142.0\" y2=\"191.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><circle cx=\"142.0\" cy=\"191.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"341.0\" cy=\"174.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"215.0\" cy=\"78.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"268.0\" cy=\"141.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"241.5\" cy=\"146.0\" r=\"6\" fill=\"#1d4ed8\"/><text x=\"225.0\" y=\"74.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"130.0\" y=\"199.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"351.0\" y=\"174.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"280.0\" y=\"135.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"227.5\" y=\"142.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></g></svg>"
+          },
+          "answer": "Write each \\(\\overrightarrow{CX}=\\overrightarrow{OX}-\\overrightarrow{OC}\\). Then \\(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OD}+\\overrightarrow{OE}-4\\overrightarrow{OC}=0\\), so \\(\\overrightarrow{OC}=\\dfrac14\\left[(1,0,0)+(0,1,0)+(0,0,1)+(1,1,1)\\right]=\\dfrac14(2,2,2)=\\left(\\dfrac12,\\dfrac12,\\dfrac12\\right)\\).",
+          "hint": "Rewrite each vector from \\(C\\) as (position of the point) \\(-\\) (position of \\(C\\)): \\(\\overrightarrow{CX}=\\overrightarrow{OX}-\\overrightarrow{OC}\\). Then add and solve for \\(\\overrightarrow{OC}\\).",
+          "steps": [
+            {
+              "explain": "Use \\(\\overrightarrow{CX}=\\overrightarrow{OX}-\\overrightarrow{OC}\\) for each vertex.",
+              "work": "\\((\\overrightarrow{OA}-\\overrightarrow{OC})+(\\overrightarrow{OB}-\\overrightarrow{OC})+(\\overrightarrow{OD}-\\overrightarrow{OC})+(\\overrightarrow{OE}-\\overrightarrow{OC})=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 390\" width=\"100%\" style=\"max-width:728px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"scale(1.3)\"><line x1=\"215.0\" y1=\"151.0\" x2=\"45.1\" y2=\"244.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"39.8,247.0 46.0,239.2 49.7,246.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"524.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"530.0,208.5 520.2,210.7 521.6,203.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"215.0\" y2=\"21.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,15.2 218.9,24.4 211.1,24.4\" fill=\"#1e293b\"/><text x=\"23.8\" y=\"255.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"538.0\" y=\"224.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"201.0\" y=\"21.2\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"78.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"146.9\" y2=\"188.8\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"142.0,191.0 148.1,184.4 151.0,190.8\" fill=\"#dc2626\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"335.8\" y2=\"172.5\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"341.0,174.0 332.1,175.1 334.0,168.4\" fill=\"#dc2626\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"217.0\" y2=\"83.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"215.0,78.0 221.3,84.5 214.7,87.0\" fill=\"#dc2626\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"262.7\" y2=\"142.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"268.0,141.0 260.5,146.0 259.2,139.1\" fill=\"#dc2626\"/><circle cx=\"142.0\" cy=\"191.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"341.0\" cy=\"174.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"215.0\" cy=\"78.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"268.0\" cy=\"141.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"241.5\" cy=\"146.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"227.0\" y=\"72.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"130.0\" y=\"203.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"353.0\" y=\"178.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"280.0\" y=\"135.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"229.5\" y=\"138.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></g></svg>"
+              }
+            },
+            {
+              "explain": "Collect the four \\(\\overrightarrow{OC}\\) terms.",
+              "work": "\\(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OD}+\\overrightarrow{OE}=4\\overrightarrow{OC}\\)"
+            },
+            {
+              "explain": "Substitute the coordinates.",
+              "work": "\\(\\begin{aligned}\\begin{bmatrix}1\\\\ 0\\\\ 0\\end{bmatrix}+\\begin{bmatrix}0\\\\ 1\\\\ 0\\end{bmatrix}+\\begin{bmatrix}0\\\\ 0\\\\ 1\\end{bmatrix}+\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}&=\\begin{bmatrix}2\\\\ 2\\\\ 2\\end{bmatrix}=4\\overrightarrow{OC}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(4\\).",
+              "work": "\\(\\overrightarrow{OC}=\\dfrac14\\begin{bmatrix}2\\\\ 2\\\\ 2\\end{bmatrix}=\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}\\Rightarrow C\\left(\\dfrac12,\\dfrac12,\\dfrac12\\right)\\ \\text{as required}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the centroid is given by",
+              "note": "\\(\\overrightarrow{CX}=\\overrightarrow{OX}-\\overrightarrow{OC}\\); sum the four and solve for \\(\\overrightarrow{OC}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-e2-q12cii",
+          "type": "review",
+          "stem": "A molecule of methane \\(CH_{4}\\), is structured with the four hydrogen atoms at the vertices of a regular tetrahedron and the carbon atom at the centroid. The bond angle is the angle formed by the \\(H-C-H\\) combination; It is the angle between the lines that join the carbon atom to two of the hydrogen atoms. Consider the vertices of the tetrahedron to be the points \\(A(1,0,0)\\), \\(B(0,1,0)\\), \\(D(0,0,1)\\) and \\(E(1,1,1)\\) where, \\(A,B,D\\) and \\(E\\) representing the hydrogen atoms as shown in the figure. The carbon atom is represented by point \\(C\\). Show that the bond angle is about \\(109.5^{\\circ}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 390\" width=\"100%\" style=\"max-width:728px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"scale(1.3)\"><line x1=\"215.0\" y1=\"151.0\" x2=\"45.1\" y2=\"244.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"39.8,247.0 46.0,239.2 49.7,246.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"524.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"530.0,208.5 520.2,210.7 521.6,203.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"215.0\" y2=\"21.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,15.2 218.9,24.4 211.1,24.4\" fill=\"#1e293b\"/><text x=\"23.8\" y=\"255.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"538.0\" y=\"224.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"201.0\" y=\"21.2\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"78.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"142.0\" y2=\"191.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><circle cx=\"142.0\" cy=\"191.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"341.0\" cy=\"174.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"215.0\" cy=\"78.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"268.0\" cy=\"141.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"241.5\" cy=\"146.0\" r=\"6\" fill=\"#1d4ed8\"/><text x=\"225.0\" y=\"74.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"130.0\" y=\"199.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"351.0\" y=\"174.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"280.0\" y=\"135.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text><text x=\"227.5\" y=\"142.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></g></svg>"
+          },
+          "answer": "\\(\\overrightarrow{CA}=\\left(\\dfrac12,-\\dfrac12,-\\dfrac12\\right)\\), \\(\\overrightarrow{CB}=\\left(-\\dfrac12,\\dfrac12,-\\dfrac12\\right)\\), \\(|\\overrightarrow{CA}|=|\\overrightarrow{CB}|=\\dfrac{\\sqrt3}{2}\\), \\(\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=-\\dfrac14-\\dfrac14+\\dfrac14=-\\dfrac14\\). So \\(\\cos\\angle ACB=\\dfrac{-\\dfrac14}{\\dfrac34}=-\\dfrac13\\) and \\(\\angle ACB=\\cos^{-1}\\left(-\\dfrac13\\right)\\approx109.47^{\\circ}\\approx109.5^{\\circ}\\).",
+          "hint": "The bond angle is \\(\\angle ACB\\) (between \\(\\overrightarrow{CA}\\) and \\(\\overrightarrow{CB}\\)). Use \\(\\cos\\theta=\\dfrac{\\overrightarrow{CA}\\cdot\\overrightarrow{CB}}{|\\overrightarrow{CA}||\\overrightarrow{CB}|}\\) with \\(\\overrightarrow{CX}=\\overrightarrow{OX}-\\overrightarrow{OC}\\).",
+          "steps": [
+            {
+              "explain": "Vectors from the centre \\(C\\left(\\dfrac12,\\dfrac12,\\dfrac12\\right)\\) to the two atoms: \\(\\overrightarrow{CA}=\\overrightarrow{OA}-\\overrightarrow{OC}\\), \\(\\overrightarrow{CB}=\\overrightarrow{OB}-\\overrightarrow{OC}\\) (blue and green in the figure).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{CA}&=\\begin{bmatrix}1\\\\ 0\\\\ 0\\end{bmatrix}-\\begin{bmatrix}\\dfrac12\\\\ \\dfrac12\\\\ \\dfrac12\\end{bmatrix}=\\begin{bmatrix}\\dfrac12\\\\-\\dfrac12\\\\-\\dfrac12\\end{bmatrix}\\\\ \\overrightarrow{CB}&=\\begin{bmatrix}-\\dfrac12\\\\ \\dfrac12\\\\-\\dfrac12\\end{bmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 390\" width=\"100%\" style=\"max-width:728px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"scale(1.3)\"><line x1=\"215.0\" y1=\"151.0\" x2=\"45.1\" y2=\"244.1\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"39.8,247.0 46.0,239.2 49.7,246.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"524.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"530.0,208.5 520.2,210.7 521.6,203.0\" fill=\"#1e293b\"/><line x1=\"215.0\" y1=\"151.0\" x2=\"215.0\" y2=\"21.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"215.0,15.2 218.9,24.4 211.1,24.4\" fill=\"#1e293b\"/><text x=\"23.8\" y=\"255.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"538.0\" y=\"224.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"201.0\" y=\"21.2\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><line x1=\"142.0\" y1=\"191.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"191.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"341.0\" y1=\"174.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"78.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#1e293b\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"142.0\" y2=\"191.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"341.0\" y2=\"174.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M217.8,156.7 A26,26 0 0 0 266.5,153.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"215.0\" y2=\"78.0\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><line x1=\"241.5\" y1=\"146.0\" x2=\"268.0\" y2=\"141.0\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4 5\" stroke-linecap=\"round\"/><circle cx=\"142.0\" cy=\"191.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"341.0\" cy=\"174.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"215.0\" cy=\"78.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"268.0\" cy=\"141.0\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"241.5\" cy=\"146.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"227.0\" y=\"72.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"130.0\" y=\"203.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"353.0\" y=\"178.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"280.0\" y=\"135.0\" font-size=\"15\" fill=\"#1d4ed8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"229.5\" y=\"138.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><line x1=\"239.5\" y1=\"173.0\" x2=\"227.5\" y2=\"201.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"227.5\" y=\"214.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∠ACB ≈ 109.5°</text></g></svg>"
+              }
+            },
+            {
+              "explain": "Lengths.",
+              "work": "\\(\\begin{aligned}|\\overrightarrow{CA}|&=\\sqrt{\\dfrac14+\\dfrac14+\\dfrac14}=\\dfrac{\\sqrt3}{2}=|\\overrightarrow{CB}|\\end{aligned}\\)"
+            },
+            {
+              "explain": "Dot product.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{CA}\\cdot\\overrightarrow{CB}&=\\dfrac12\\left(-\\dfrac12\\right)+\\left(-\\dfrac12\\right)\\dfrac12+\\left(-\\dfrac12\\right)\\left(-\\dfrac12\\right)\\\\ &=-\\dfrac14-\\dfrac14+\\dfrac14=-\\dfrac14\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cosine of the angle: \\(|\\overrightarrow{CA}||\\overrightarrow{CB}|=\\dfrac34\\).",
+              "work": "\\(\\begin{aligned}\\cos\\angle ACB&=\\dfrac{-\\dfrac14}{\\dfrac{\\sqrt3}{2}\\cdot\\dfrac{\\sqrt3}{2}}=\\dfrac{-\\dfrac14}{\\dfrac34}=-\\dfrac13\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the inverse cosine (calculator in degrees).",
+              "work": "\\(\\begin{aligned}\\angle ACB&=\\cos^{-1}\\left(-\\dfrac13\\right)\\approx109.47^{\\circ}\\approx109.5^{\\circ}\\ \\text{ as required}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the bond angle is about \\(109.5^{\\circ}\\)",
+              "note": "\\(\\cos\\theta=\\dfrac{\\overrightarrow{CA}\\cdot\\overrightarrow{CB}}{|\\overrightarrow{CA}||\\overrightarrow{CB}|}=-\\dfrac13\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }
