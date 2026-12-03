@@ -5596,6 +5596,149 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 180\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"180\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,24 156,90 110,156 64,90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"64\" y1=\"90\" x2=\"156\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">C</text><text x=\"166\" y=\"94\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">I</text><text x=\"110\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">R</text><text x=\"54\" y=\"94\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">E</text><text x=\"103\" y=\"102\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"11.5\">O</text><text x=\"118\" y=\"62\" text-anchor=\"start\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">12</text><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">5</text><text x=\"118\" y=\"126\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\">y</text><text x=\"144\" y=\"132\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\" fill=\"#dc2626\">z</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2d1",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a parallelogram with \\(AD\\) extended to \\(E\\) and \\(\\angle EDC = 112^\\circ\\). Find \\(\\angle DAB\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    \n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(68^\\circ\\) (co-interior angles)",
+            "\\(112^\\circ\\) (corresponding angles, \\(AB \\parallel DC\\))",
+            "\\(112^\\circ\\) (vertically opposite angles)",
+            "\\(78^\\circ\\) (angles on a straight line)"
+          ],
+          "answer": 1,
+          "hint": "Follow the parallel lines \\(AB \\parallel DC\\) (double arrows) cut by the transversal \\(EA\\). Angles \\(\\angle EDC\\) and \\(\\angle DAB\\) sit in matching positions.",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Opposite sides are parallel: \\(AB \\parallel DC\\) and \\(AD \\parallel BC\\)."
+            },
+            {
+              "text": "\\angle EDC = 112^\\circ",
+              "note": "Look for an F-shape (corresponding angles) along transversal \\(EA\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the parallel sides \\(AB \\parallel DC\\) in blue and the transversal line \\(EDA\\) in red.",
+              "work": "\\(AB \\parallel DC\\) (opposite sides of parallelogram \\(ABCD\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"278\" y2=\"72\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"60\" y1=\"104\" x2=\"206\" y2=\"144\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"18\" y1=\"146\" x2=\"132\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 60.0 104.0 L 83.1 110.3 A 24 24 0 0 1 43.0 121.0 Z\" fill=\"#fde047\" fill-opacity=\"0.75\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 132.0 32.0 L 155.1 38.3 A 24 24 0 0 1 115.0 49.0 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Compare the positions of the yellow angle \\(\\angle EDC = 112^\\circ\\) and the green angle \\(\\angle DAB\\) relative to the blue parallel lines and red transversal.",
+              "work": "Both angles lie on the same side of transversal \\(EA\\) and below their respective parallel lines — they are corresponding angles."
+            },
+            {
+              "explain": "Apply the corresponding angles theorem on parallel lines.",
+              "work": "\\(\\angle DAB = \\angle EDC = 112^\\circ\\) (corresponding angles on parallel lines \\(AB \\parallel DC\\) are equal)."
+            },
+            {
+              "explain": "Check by an alternative route: \\(\\angle ADC = 180^\\circ - 112^\\circ = 68^\\circ\\) (straight line), then \\(\\angle DAB = 180^\\circ - 68^\\circ = 112^\\circ\\) (co-interior angles).",
+              "work": "\\(\\angle DAB = 112^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2d2",
+          "type": "mc",
+          "stem": "In the parallelogram \\(ABCD\\) shown, \\(AD\\) is extended to \\(E\\) and \\(\\angle EDC = 112^\\circ\\). Find \\(\\angle BCD\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    \n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(68^\\circ\\) (co-interior angles, \\(AD \\parallel BC\\))",
+            "\\(56^\\circ\\) (diagonals bisect angles)",
+            "\\(112^\\circ\\) (alternate angles, \\(AD \\parallel BC\\))",
+            "\\(122^\\circ\\) (exterior angle rule)"
+          ],
+          "answer": 2,
+          "hint": "Follow the parallel lines \\(EA \\parallel CB\\) (single arrows) cut by the transversal \\(DC\\) — this forms a Z-shape of alternate angles.",
+          "keyPoints": [
+            {
+              "text": "parallelogram \\(ABCD\\)",
+              "note": "Opposite sides \\(AD \\parallel BC\\) give alternate angles with transversal \\(DC\\)."
+            },
+            {
+              "text": "\\angle BCD",
+              "note": "Also equals opposite angle \\(\\angle DAB = 112^\\circ\\) in a parallelogram."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the parallel lines \\(EA \\parallel BC\\) in blue and the transversal segment \\(DC\\) in red.",
+              "work": "\\(AD \\parallel BC\\), so the extended line \\(EA\\) is parallel to \\(BC\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"18\" y1=\"146\" x2=\"132\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"206\" y1=\"144\" x2=\"278\" y2=\"72\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"60\" y1=\"104\" x2=\"206\" y2=\"144\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 60.0 104.0 L 83.1 110.3 A 24 24 0 0 1 43.0 121.0 Z\" fill=\"#fde047\" fill-opacity=\"0.75\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 206.0 144.0 L 182.9 137.7 A 24 24 0 0 1 223.0 127.0 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Observe the yellow angle \\(\\angle EDC = 112^\\circ\\) and the green angle \\(\\angle BCD\\): they sit on opposite sides of transversal \\(DC\\) between the parallel lines (a Z-shape).",
+              "work": "\\(\\angle BCD\\) and \\(\\angle EDC\\) are alternate angles."
+            },
+            {
+              "explain": "Apply the alternate angles theorem on parallel lines.",
+              "work": "\\(\\angle BCD = \\angle EDC = 112^\\circ\\) (alternate angles on parallel lines \\(AD \\parallel BC\\) are equal)."
+            },
+            {
+              "explain": "Confirm using parallelogram properties: opposite angles of a parallelogram are equal, and \\(\\angle DAB = 112^\\circ\\), so \\(\\angle BCD = 112^\\circ\\).",
+              "work": "\\(\\angle BCD = 112^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2d3",
+          "type": "mc",
+          "stem": "In the parallelogram \\(ABCD\\) shown, the diagonals \\(AC\\) and \\(BD\\) intersect at \\(X\\). If \\(AX = 5\\text{ cm}\\) and \\(BX = 6\\text{ cm}\\), find \\(XC\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    \n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(XC = 6\\text{ cm}\\) (opposite diagonals are equal)",
+            "\\(XC = 5\\text{ cm}\\) (diagonals of a parallelogram bisect each other)",
+            "\\(XC = 10\\text{ cm}\\) (diagonals double at the centre)",
+            "\\(XC = 5.5\\text{ cm}\\) (midpoint average of \\(AX\\) and \\(BX\\))"
+          ],
+          "answer": 1,
+          "hint": "In any parallelogram, the diagonals bisect each other — meaning \\(X\\) is the midpoint of \\(AC\\) (and also of \\(BD\\)).",
+          "keyPoints": [
+            {
+              "text": "diagonals \\(AC\\) and \\(BD\\) intersect at \\(X\\)",
+              "note": "The intersection point \\(X\\) cuts each diagonal into two equal halves: \\(AX = XC\\) and \\(BX = XD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify which diagonal contains both the known segment \\(AX\\) and the unknown segment \\(XC\\).",
+              "work": "Points \\(A, X, C\\) all lie on diagonal \\(AC\\) (highlighted in blue and green).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\">\n    <polygon points=\"132,32 278,72 206,144 60,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n    <line x1=\"60\" y1=\"104\" x2=\"18\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.2\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"206\" y2=\"144\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"278\" y1=\"72\" x2=\"60\" y2=\"104\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"132\" y1=\"32\" x2=\"169\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"169\" y1=\"88\" x2=\"206\" y2=\"144\" stroke=\"#059669\" stroke-width=\"3.5\"/><circle cx=\"169\" cy=\"88\" r=\"3.5\" fill=\"#dc2626\"/><rect x=\"119.0\" y=\"54.0\" width=\"34\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"136.0\" y=\"66.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1d4ed8\">5 cm</text><rect x=\"192.0\" y=\"110.0\" width=\"24\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"204.0\" y=\"122.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#059669\">XC</text>\n    <!-- Single parallel arrows on AD and BC -->\n    <polyline points=\"90,66 101,63 98,74\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"236,106 247,103 244,114\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <!-- Double parallel arrows on AB and DC -->\n    <polyline points=\"196,44 205,52 194,54\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"204,46 213,54 202,56\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"126,116 135,124 124,126\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <polyline points=\"134,118 143,126 132,128\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"290\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"210\" y=\"164\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"51\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"12\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"176\" y=\"79\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">X</text>\n    <text x=\"72\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">112°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recall the diagonal property of a parallelogram.",
+              "work": "The diagonals of a parallelogram bisect each other, so \\(X\\) is the midpoint of \\(AC\\)."
+            },
+            {
+              "explain": "Set \\(XC\\) equal to \\(AX\\) (note that \\(BX = 6\\text{ cm}\\) is on the other diagonal \\(BD\\) and is not needed for \\(XC\\)).",
+              "work": "\\(XC = AX = 5\\text{ cm}\\)"
+            },
+            {
+              "explain": "State the answer together with its geometric reason.",
+              "work": "\\(XC = 5\\text{ cm}\\) (diagonals of a parallelogram bisect each other)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

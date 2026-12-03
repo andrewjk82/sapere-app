@@ -4488,6 +4488,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1b",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\frac{2x - 1}{4} = \\frac{x}{3} - 2\\).",
+          "options": [
+            "\\(x = -\\frac{21}{2}\\)",
+            "\\(x = \\frac{21}{2}\\)",
+            "\\(x = -\\frac{1}{2}\\)",
+            "\\(x = -\\frac{27}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term on both sides (including the \\(-2\\)!) by the lowest common multiple of \\(4\\) and \\(3\\), which is \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x - 1}{4} = \\frac{x}{3} - 2",
+              "note": "Multiply every term by \\(\\text{LCM}(4, 3) = 12\\) to clear both fractions at once."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every single term on both sides by \\(12\\) (the lowest common denominator of \\(4\\) and \\(3\\)). Do not forget to multiply \\(-2\\) by \\(12\\).",
+              "work": "\\(12 \\times \\frac{2x - 1}{4} = 12 \\times \\frac{x}{3} - 12 \\times 2\\)"
+            },
+            {
+              "explain": "Cancel the denominators and expand the bracket on the left-hand side.",
+              "work": "\\(3(2x - 1) = 4x - 24 \\implies 6x - 3 = 4x - 24\\)"
+            },
+            {
+              "explain": "Subtract \\(4x\\) from both sides, then add \\(3\\) to both sides to isolate the \\(x\\)-term.",
+              "work": "\\(6x - 4x = -24 + 3 \\implies 2x = -21\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to obtain the exact solution.",
+              "work": "\\(x = -\\frac{21}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1d",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(3x^2 - 1 = 8\\).",
+          "options": [
+            "\\(x = \\sqrt{3}\\)",
+            "\\(x = \\pm 3\\)",
+            "\\(x = \\pm\\sqrt{3}\\)",
+            "\\(x = \\pm\\sqrt{\\frac{7}{3}}\\)"
+          ],
+          "answer": 2,
+          "hint": "Isolate \\(x^2\\) first by adding \\(1\\) and dividing by \\(3\\), then take both the positive and negative square roots.",
+          "keyPoints": [
+            {
+              "text": "3x^2 - 1 = 8",
+              "note": "A quadratic equation of the form \\(x^2 = k\\) (with \\(k > 0\\)) always has two solutions: \\(x = \\pm\\sqrt{k}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(1\\) to both sides to isolate the \\(3x^2\\) term.",
+              "work": "\\(3x^2 = 8 + 1 = 9\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to isolate \\(x^2\\).",
+              "work": "\\(x^2 = \\frac{9}{3} = 3\\)"
+            },
+            {
+              "explain": "Take the square root of both sides, remembering to include both the positive and negative roots.",
+              "work": "\\(x = \\pm\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Check both solutions in the original equation.",
+              "work": "\\(3(\\sqrt{3})^2 - 1 = 3(3) - 1 = 8\\) and \\(3(-\\sqrt{3})^2 - 1 = 3(3) - 1 = 8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5167,6 +5245,45 @@
             {
               "explain": "Divide by \\(21\\)",
               "work": "\\(g = -1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1a",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(x - 2 = 3x + 8\\).",
+          "options": [
+            "\\(x = -5\\)",
+            "\\(x = 5\\)",
+            "\\(x = -3\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Collect the \\(x\\)-terms on one side by subtracting \\(x\\) from both sides, then isolate \\(x\\) by subtracting \\(8\\) and dividing by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "x - 2 = 3x + 8",
+              "note": "Linear equation with the unknown on both sides — gather all variable terms together first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the given equation and decide which side will hold the \\(x\\)-terms (moving \\(x\\) to the right keeps its coefficient positive).",
+              "work": "\\(x - 2 = 3x + 8\\)"
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides to collect the \\(x\\)-terms on the right-hand side.",
+              "work": "\\(x - 2 - x = 3x + 8 - x \\implies -2 = 2x + 8\\)"
+            },
+            {
+              "explain": "Subtract \\(8\\) from both sides to isolate the term \\(2x\\).",
+              "work": "\\(-2 - 8 = 2x \\implies -10 = 2x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(x\\), then check by substituting back.",
+              "work": "\\(x = \\frac{-10}{2} = -5\\). Check: \\((-5) - 2 = -7\\) and \\(3(-5) + 8 = -7\\)."
             }
           ],
           "timeLimit": 60,
@@ -5934,6 +6051,49 @@
             {
               "explain": "Find \\(n\\) and verify",
               "work": "\\(n = 12 - 7 = 5\\), giving \\(\\frac{5}{7}\\). Check: \\(\\frac{5}{7 + 3} = \\frac{5}{10} = \\frac{1}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q9c",
+          "type": "mc",
+          "stem": "Alice and Betty each want to buy the same kind of ruler. Alice is \\(22\\text{c}\\) short and Betty is \\(3\\text{c}\\) short. When they combine their money, they still do not have enough money to buy one ruler. What is the most the ruler could cost?",
+          "options": [
+            "\\(25\\text{c}\\)",
+            "\\(24\\text{c}\\)",
+            "\\(22\\text{c}\\)",
+            "\\(21\\text{c}\\)"
+          ],
+          "answer": 1,
+          "hint": "Let the ruler cost \\(x\\) cents. Then Alice has \\(x - 22\\) cents and Betty has \\(x - 3\\) cents. Write the inequality \\((x - 22) + (x - 3) < x\\) and solve for the largest integer \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "still do not have enough money",
+              "note": "Combined money is strictly less than the price: \\((x - 22) + (x - 3) < x\\)."
+            },
+            {
+              "text": "most the ruler could cost",
+              "note": "Prices are whole cents, so the largest integer satisfying \\(x < 25\\) is \\(24\\text{c}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the cost of the ruler be \\(x\\) cents, and express how much money Alice and Betty each have.",
+              "work": "Alice has \\(x - 22\\) cents; Betty has \\(x - 3\\) cents (with \\(x \\ge 22\\))."
+            },
+            {
+              "explain": "Translate \"when they combine their money, they still do not have enough\" into an inequality.",
+              "work": "\\((x - 22) + (x - 3) < x\\)"
+            },
+            {
+              "explain": "Simplify the left-hand side and solve for \\(x\\).",
+              "work": "\\(2x - 25 < x \\implies x < 25\\)"
+            },
+            {
+              "explain": "Find the greatest whole number of cents strictly less than \\(25\\), and check it.",
+              "work": "Maximum cost \\(= 24\\text{c}\\). Check: Alice has \\(2\\text{c}\\), Betty has \\(21\\text{c}\\), total \\(= 23\\text{c} < 24\\text{c}\\)."
             }
           ],
           "timeLimit": 60,
@@ -7033,6 +7193,84 @@
             {
               "explain": "Multiply the remaining constants",
               "work": "\\(\\frac{1}{4(x + 3)}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3f",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 - 1}{x^2 + x}\\).",
+          "options": [
+            "\\(\\frac{x - 1}{x}\\)",
+            "\\(\\frac{x + 1}{x}\\)",
+            "\\(-\\frac{1}{x}\\)",
+            "\\(x - 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the numerator as a difference of two squares and factor out \\(x\\) from the denominator, then cancel the common factor \\((x + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x^2 - 1}{x^2 + x}",
+              "note": "Never cancel individual terms across a plus or minus sign — always factorise first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(x^2 - 1\\) using the difference of two squares.",
+              "work": "\\(x^2 - 1 = (x - 1)(x + 1)\\)"
+            },
+            {
+              "explain": "Factorise the denominator \\(x^2 + x\\) by taking out the common factor \\(x\\).",
+              "work": "\\(x^2 + x = x(x + 1)\\)"
+            },
+            {
+              "explain": "Rewrite the fraction in fully factorised form.",
+              "work": "\\(\\frac{(x - 1)(x + 1)}{x(x + 1)}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 1)\\) from numerator and denominator (for \\(x \\neq -1\\)).",
+              "work": "\\(\\frac{x - 1}{x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3g",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x + 2}{x - 1} - \\frac{x}{x + 1}\\).",
+          "options": [
+            "\\(\\frac{2x + 2}{(x - 1)(x + 1)}\\)",
+            "\\(\\frac{4x + 2}{(x - 1)(x + 1)}\\)",
+            "\\(\\frac{2}{(x - 1)(x + 1)}\\)",
+            "\\(\\frac{4x - 2}{(x - 1)(x + 1)}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\((x - 1)(x + 1)\\). Watch the negative sign when expanding \\(-x(x - 1) = -x^2 + x\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{x + 2}{x - 1} - \\frac{x}{x + 1}",
+              "note": "Put both fractions over \\((x - 1)(x + 1)\\) and carefully expand the subtraction in the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two algebraic fractions over the common denominator \\((x - 1)(x + 1)\\).",
+              "work": "\\(\\frac{(x + 2)(x + 1) - x(x - 1)}{(x - 1)(x + 1)}\\)"
+            },
+            {
+              "explain": "Expand both products in the numerator carefully, paying close attention to \\(-x(-1) = +x\\).",
+              "work": "\\((x + 2)(x + 1) = x^2 + 3x + 2\\) and \\(-x(x - 1) = -x^2 + x\\)"
+            },
+            {
+              "explain": "Combine like terms in the numerator: the \\(x^2\\) and \\(-x^2\\) terms cancel.",
+              "work": "\\(\\frac{x^2 + 3x + 2 - x^2 + x}{(x - 1)(x + 1)} = \\frac{4x + 2}{(x - 1)(x + 1)}\\)"
+            },
+            {
+              "explain": "Check whether the numerator shares a factor with the denominator: \\(4x + 2 = 2(2x + 1)\\), so no further cancellation is possible.",
+              "work": "Final answer: \\(\\frac{4x + 2}{(x - 1)(x + 1)}\\)."
             }
           ],
           "timeLimit": 60,
@@ -9746,6 +9984,45 @@
             {
               "explain": "Substitute \\(y = 4\\) into \\(x + y = 6\\)",
               "work": "\\(x + 4 = 6 \\implies x = 2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1c",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(5 - 2x < -4\\).",
+          "options": [
+            "\\(x < \\frac{9}{2}\\)",
+            "\\(x > \\frac{9}{2}\\)",
+            "\\(x > -\\frac{1}{2}\\)",
+            "\\(x < -\\frac{9}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract \\(5\\) from both sides first, then remember to reverse the inequality sign when dividing by the negative number \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "5 - 2x < -4",
+              "note": "Dividing or multiplying an inequality by a negative number reverses the inequality sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides of the inequality.",
+              "work": "\\(5 - 2x - 5 < -4 - 5 \\implies -2x < -9\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\). Because we are dividing by a negative number, the inequality sign \\(<\\) must flip to \\(>\\).",
+              "work": "\\(\\frac{-2x}{-2} > \\frac{-9}{-2}\\)"
+            },
+            {
+              "explain": "Simplify the fraction on the right-hand side (a negative divided by a negative is positive).",
+              "work": "\\(x > \\frac{9}{2}\\)"
+            },
+            {
+              "explain": "Verify with a test value such as \\(x = 5\\) (which is greater than \\(4.5\\)).",
+              "work": "\\(5 - 2(5) = 5 - 10 = -5 < -4\\) (true)."
             }
           ],
           "timeLimit": 60,

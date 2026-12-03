@@ -3674,6 +3674,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3c",
+          "type": "mc",
+          "stem": "Factorise \\(6mn^2 - 9mn\\).",
+          "options": [
+            "\\(3m(2n^2 - 3n)\\)",
+            "\\(3mn(2n - 3)\\)",
+            "\\(3mn(2n - 9)\\)",
+            "\\(6mn(n - 3)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor (HCF) of both the numbers (\\(6\\) and \\(9\\)) and the variables (\\(mn^2\\) and \\(mn\\)).",
+          "keyPoints": [
+            {
+              "text": "6mn^2 - 9mn",
+              "note": "The HCF is \\(3mn\\); divide each term by \\(3mn\\) to find what remains inside the brackets."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the numerical coefficients \\(6\\) and \\(9\\).",
+              "work": "\\(\\text{HCF}(6, 9) = 3\\)"
+            },
+            {
+              "explain": "Find the highest common variable factors in \\(mn^2\\) and \\(mn\\).",
+              "work": "Both terms contain \\(m\\) and at least one factor of \\(n\\), so the common variable factor is \\(mn\\). Full HCF \\(= 3mn\\)."
+            },
+            {
+              "explain": "Divide each term by \\(3mn\\) to determine the expression inside the brackets.",
+              "work": "\\(\\frac{6mn^2}{3mn} = 2n\\) and \\(\\frac{-9mn}{3mn} = -3\\)"
+            },
+            {
+              "explain": "Write the factorised form and check by expanding.",
+              "work": "\\(3mn(2n - 3)\\). Check: \\(3mn(2n) - 3mn(3) = 6mn^2 - 9mn\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3d",
+          "type": "mc",
+          "stem": "Factorise \\(81 - 100p^2\\).",
+          "options": [
+            "\\((9 - 10p)^2\\)",
+            "\\((9 - 10p)(9 + 10p)\\)",
+            "\\((10p - 9)(10p + 9)\\)",
+            "\\((9 - 50p)(9 + 50p)\\)"
+          ],
+          "answer": 1,
+          "hint": "Write each term as a perfect square: \\(81 = 9^2\\) and \\(100p^2 = (10p)^2\\), then apply \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "81 - 100p^2",
+              "note": "Difference of two squares: \\(a^2 - b^2 = (a - b)(a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both terms as exact squares.",
+              "work": "\\(81 = 9^2\\) and \\(100p^2 = (10p)^2\\)"
+            },
+            {
+              "explain": "Rewrite the expression as a difference of two squares \\(a^2 - b^2\\) with \\(a = 9\\) and \\(b = 10p\\).",
+              "work": "\\(9^2 - (10p)^2\\)"
+            },
+            {
+              "explain": "Apply the identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "\\((9 - 10p)(9 + 10p)\\)"
+            },
+            {
+              "explain": "Verify by expanding.",
+              "work": "\\(9(9) + 9(10p) - 10p(9) - (10p)^2 = 81 - 100p^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3e",
+          "type": "mc",
+          "stem": "Factorise \\(m^2 - 2m - 15\\).",
+          "options": [
+            "\\((m + 5)(m - 3)\\)",
+            "\\((m - 5)(m - 3)\\)",
+            "\\((m - 5)(m + 3)\\)",
+            "\\((m - 15)(m + 1)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find two integers whose product is \\(-15\\) and whose sum is \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "m^2 - 2m - 15",
+              "note": "Monic quadratic \\(m^2 + bm + c\\): look for two numbers multiplying to \\(-15\\) and adding to \\(-2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the required product (constant term) and sum (coefficient of \\(m\\)).",
+              "work": "Product \\(= -15\\), Sum \\(= -2\\)."
+            },
+            {
+              "explain": "List factor pairs of \\(-15\\) whose signs are opposite (with the larger magnitude negative so the sum is negative).",
+              "work": "\\((-15, 1) \\to -14\\); \\((-5, 3) \\to -2\\) (match!)."
+            },
+            {
+              "explain": "Write the factorised form using \\(-5\\) and \\(+3\\).",
+              "work": "\\((m - 5)(m + 3)\\)"
+            },
+            {
+              "explain": "Expand to verify the middle and constant terms.",
+              "work": "\\(m^2 + 3m - 5m - 15 = m^2 - 2m - 15\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q9a",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 - y^2 - x - y\\).",
+          "options": [
+            "\\((x - y)(x + y - 1)\\)",
+            "\\((x + y)(x - y - 1)\\)",
+            "\\((x + y)(x - y + 1)\\)",
+            "\\((x - y)(x + y + 1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Group the first two terms as a difference of two squares and factor out \\(-1\\) from the last two terms: \\((x - y)(x + y) - (x + y)\\). Then factor out the common bracket \\((x + y)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - y^2 - x - y",
+              "note": "Factorise in two pairs: \\((x^2 - y^2) - (x + y)\\) reveals the common factor \\((x + y)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the expression into two pairs, factoring \\(-1\\) out of the last two terms.",
+              "work": "\\((x^2 - y^2) - (x + y)\\)"
+            },
+            {
+              "explain": "Factorise the first pair using the difference of two squares.",
+              "work": "\\((x - y)(x + y) - 1(x + y)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial factor \\((x + y)\\) from both terms.",
+              "work": "\\((x + y)(x - y - 1)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\((x + y)(x - y) - (x + y)(1) = x^2 - y^2 - x - y\\).",
+              "work": "Final answer: \\((x + y)(x - y - 1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

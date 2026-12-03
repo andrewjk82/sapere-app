@@ -2785,6 +2785,54 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2c",
+          "type": "mc",
+          "stem": "In the diagram below, \\(B, C, D, E\\) lie on a straight line. Find the values of \\(x\\) and \\(y\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"95,38 45,148 215,87\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    \n    <line x1=\"95\" y1=\"38\" x2=\"142\" y2=\"113\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"215\" y1=\"87\" x2=\"280\" y2=\"64\" stroke=\"#111827\" stroke-width=\"2\"/>\n    <text x=\"92\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"38\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"148\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"223\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"288\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"77\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">40°</text>\n    <text x=\"97\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n    <text x=\"118\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n    <text x=\"154\" y=\"101\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">y</text>\n    <text x=\"220\" y=\"69\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">110°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 35^\\circ,\\ y = 75^\\circ\\)",
+            "\\(x = 35^\\circ,\\ y = 105^\\circ\\)",
+            "\\(x = 70^\\circ,\\ y = 40^\\circ\\)",
+            "\\(x = 40^\\circ,\\ y = 70^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the exterior angle of a triangle theorem twice: first in the large triangle \\(\\triangle ABD\\) to get \\(2x + 40^\\circ = 110^\\circ\\), then in \\(\\triangle ACD\\) to get \\(x + y = 110^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "straight line",
+              "note": "Because \\(BDE\\) is straight, \\(\\angle ADE = 110^\\circ\\) is an exterior angle to both \\(\\triangle ABD\\) and \\(\\triangle ACD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Look at the large blue triangle \\(\\triangle ABD\\). The red angle \\(\\angle ADE = 110^\\circ\\) is its exterior angle, which equals the sum of the two opposite interior angles \\(\\angle BAD = 2x\\) and \\(\\angle ABD = 40^\\circ\\).",
+              "work": "\\(2x + 40^\\circ = 110^\\circ\\) (exterior angle of a triangle equals the sum of the two opposite interior angles).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"95,38 45,148 215,87\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"95,38 45,148 215,87\" fill=\"#eff6ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 95.0 38.0 L 122.8 49.3 A 30 30 0 0 1 82.6 65.3 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 45.0 148.0 L 56.6 122.5 A 28 28 0 0 1 71.4 138.5 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 215.0 87.0 L 189.1 76.4 A 28 28 0 0 1 241.4 77.7 Z\" fill=\"#fecaca\" fill-opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <line x1=\"95\" y1=\"38\" x2=\"142\" y2=\"113\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"215\" y1=\"87\" x2=\"280\" y2=\"64\" stroke=\"#111827\" stroke-width=\"2\"/>\n    <text x=\"92\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"38\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"148\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"223\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"288\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"77\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">40°</text>\n    <text x=\"97\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#1d4ed8\">x</text>\n    <text x=\"118\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#1d4ed8\">x</text>\n    <text x=\"154\" y=\"101\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">y</text>\n    <text x=\"220\" y=\"69\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">110°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Solve the equation for \\(x\\).",
+              "work": "\\(2x = 110^\\circ - 40^\\circ = 70^\\circ \\implies x = \\frac{70^\\circ}{2} = 35^\\circ\\)"
+            },
+            {
+              "explain": "Now look at the smaller green triangle \\(\\triangle ACD\\). The same red angle \\(\\angle ADE = 110^\\circ\\) is also its exterior angle, equal to the sum of the two opposite interior angles \\(\\angle CAD = x\\) and \\(\\angle ACD = y\\).",
+              "work": "\\(x + y = 110^\\circ\\) (exterior angle of \\(\\triangle ACD\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"95,38 45,148 215,87\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"95,38 142,113 215,87\" fill=\"#ecfdf5\" fill-opacity=\"0.75\" stroke=\"#059669\" stroke-width=\"2.8\"/><path d=\"M 95.0 38.0 L 122.8 49.3 A 30 30 0 0 1 110.9 63.4 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"1.5\"/><path d=\"M 142.0 113.0 L 128.2 91.0 A 26 26 0 0 1 166.5 104.3 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"1.5\"/><path d=\"M 215.0 87.0 L 189.1 76.4 A 28 28 0 0 1 241.4 77.7 Z\" fill=\"#fecaca\" fill-opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <line x1=\"95\" y1=\"38\" x2=\"142\" y2=\"113\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"215\" y1=\"87\" x2=\"280\" y2=\"64\" stroke=\"#111827\" stroke-width=\"2\"/>\n    <text x=\"92\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"38\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"148\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"223\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"288\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">E</text>\n    <text x=\"77\" y=\"131\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">40°</text>\n    <text x=\"97\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n    <text x=\"118\" y=\"65\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#059669\">x</text>\n    <text x=\"154\" y=\"101\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#059669\">y</text>\n    <text x=\"220\" y=\"69\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">110°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(x = 35^\\circ\\) and solve for \\(y\\).",
+              "work": "\\(35^\\circ + y = 110^\\circ \\implies y = 110^\\circ - 35^\\circ = 75^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3067,6 +3115,99 @@
             {
               "explain": "Verify",
               "work": "\\(2(37) + 1 = 75^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2b",
+          "type": "mc",
+          "stem": "In the diagram below, find the value of \\(m\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,35 215,35 130,182\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    \n    <line x1=\"79\" y1=\"114\" x2=\"96\" y2=\"104\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"164\" y1=\"104\" x2=\"181\" y2=\"114\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <text x=\"32\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">A</text>\n    <text x=\"228\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">B</text>\n    <text x=\"130\" y=\"201\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">C</text>\n    <text x=\"79\" y=\"57\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">75°</text>\n    <text x=\"130\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111827\">m</text>\n  </svg>"
+          },
+          "options": [
+            "\\(m = 75^\\circ\\)",
+            "\\(m = 30^\\circ\\)",
+            "\\(m = 105^\\circ\\)",
+            "\\(m = 52.5^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "The tick marks show \\(AC = BC\\), so \\(\\triangle ABC\\) is isosceles with equal base angles \\(\\angle CAB = \\angle ABC = 75^\\circ\\). Then use the angle sum of a triangle.",
+          "keyPoints": [
+            {
+              "text": "find the value of \\(m\\)",
+              "note": "Base angles opposite equal sides are equal, and the three interior angles of a triangle sum to \\(180^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice the single tick marks on the blue sides \\(AC\\) and \\(BC\\): \\(AC = BC\\), so \\(\\triangle ABC\\) is isosceles. Therefore the base angles opposite those equal sides (highlighted in yellow) are equal.",
+              "work": "\\(\\angle ABC = \\angle CAB = 75^\\circ\\) (base angles of an isosceles triangle are equal).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,35 215,35 130,182\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"45\" y1=\"35\" x2=\"130\" y2=\"182\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"215\" y1=\"35\" x2=\"130\" y2=\"182\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><path d=\"M 45.0 35.0 L 73.0 35.0 A 28 28 0 0 1 59.0 59.2 Z\" fill=\"#fde047\" fill-opacity=\"0.65\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 215.0 35.0 L 201.0 59.2 A 28 28 0 0 1 187.0 35.0 Z\" fill=\"#fde047\" fill-opacity=\"0.65\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#b45309\">75°</text>\n    <line x1=\"79\" y1=\"114\" x2=\"96\" y2=\"104\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"164\" y1=\"104\" x2=\"181\" y2=\"114\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <text x=\"32\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">A</text>\n    <text x=\"228\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">B</text>\n    <text x=\"130\" y=\"201\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">C</text>\n    <text x=\"79\" y=\"57\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">75°</text>\n    <text x=\"130\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111827\">m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the angle sum of a triangle to all three interior angles of \\(\\triangle ABC\\) (two blue \\(75^\\circ\\) angles plus the green apex angle \\(m\\)).",
+              "work": "\\(m + 75^\\circ + 75^\\circ = 180^\\circ\\) (angle sum of a triangle is \\(180^\\circ\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,35 215,35 130,182\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <path d=\"M 45.0 35.0 L 71.0 35.0 A 26 26 0 0 1 58.0 57.5 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 215.0 35.0 L 202.0 57.5 A 26 26 0 0 1 189.0 35.0 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 130.0 182.0 L 115.0 156.0 A 30 30 0 0 1 145.0 156.0 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">75°</text>\n    <line x1=\"79\" y1=\"114\" x2=\"96\" y2=\"104\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"164\" y1=\"104\" x2=\"181\" y2=\"114\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <text x=\"32\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">A</text>\n    <text x=\"228\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">B</text>\n    <text x=\"130\" y=\"201\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">C</text>\n    <text x=\"79\" y=\"57\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">75°</text>\n    <text x=\"130\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#059669\">m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the two known base angles together.",
+              "work": "\\(m + 150^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Subtract \\(150^\\circ\\) from \\(180^\\circ\\) to find \\(m\\).",
+              "work": "\\(m = 180^\\circ - 150^\\circ = 30^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q8b1",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is isosceles with \\(AM = AN = MB = NC\\). Why is \\(\\angle ABC = \\angle ACB\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"125,24 48,192 202,192\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"163.5\" y2=\"108\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"202\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"163.5\" y1=\"108\" x2=\"48\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    \n    <!-- Equal segment ticks on AM, MB, AN, NC -->\n    <line x1=\"99\" y1=\"68\" x2=\"113\" y2=\"63\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"60\" y1=\"152\" x2=\"74\" y2=\"147\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"137\" y1=\"63\" x2=\"151\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"176\" y1=\"147\" x2=\"190\" y2=\"152\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"125\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"36\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"214\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"73\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">M</text>\n    <text x=\"177\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">N</text>\n  </svg>"
+          },
+          "options": [
+            "Because \\(MN \\parallel BC\\), so they are alternate angles.",
+            "Because \\(AB = AM + MB = AN + NC = AC\\), and base angles opposite equal sides in an isosceles triangle are equal.",
+            "Because \\(\\angle ABC\\) and \\(\\angle ACB\\) are vertically opposite angles.",
+            "Because every triangle has two equal base angles."
+          ],
+          "answer": 1,
+          "hint": "Add the equal segments along each side: \\(AB = AM + MB\\) and \\(AC = AN + NC\\). Equal sides in a triangle have equal opposite angles.",
+          "keyPoints": [
+            {
+              "text": "AM = AN = MB = NC",
+              "note": "Combining equal halves shows \\(AB = AC\\), making \\(\\angle ABC\\) and \\(\\angle ACB\\) the base angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the full lengths of the blue sides \\(AB\\) and \\(AC\\) using the given equal segments.",
+              "work": "\\(AB = AM + MB\\) and \\(AC = AN + NC\\). Since \\(AM = AN = MB = NC\\), we have \\(AB = AC\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"125,24 48,192 202,192\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"163.5\" y2=\"108\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"202\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"163.5\" y1=\"108\" x2=\"48\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"125\" y1=\"24\" x2=\"48\" y2=\"192\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"125\" y1=\"24\" x2=\"202\" y2=\"192\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 48.0 192.0 L 58.0 170.2 A 24 24 0 0 1 72.0 192.0 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><path d=\"M 202.0 192.0 L 178.0 192.0 A 24 24 0 0 1 192.0 170.2 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/>\n    <!-- Equal segment ticks on AM, MB, AN, NC -->\n    <line x1=\"99\" y1=\"68\" x2=\"113\" y2=\"63\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"60\" y1=\"152\" x2=\"74\" y2=\"147\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"137\" y1=\"63\" x2=\"151\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"176\" y1=\"147\" x2=\"190\" y2=\"152\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"125\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"36\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"214\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"73\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">M</text>\n    <text x=\"177\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">N</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the angles opposite these two equal sides (highlighted in yellow).",
+              "work": "Opposite \\(AC\\) is \\(\\angle ABC\\), and opposite \\(AB\\) is \\(\\angle ACB\\)."
+            },
+            {
+              "explain": "Apply the isosceles triangle theorem.",
+              "work": "In an isosceles triangle, the base angles opposite the equal sides are equal."
+            },
+            {
+              "explain": "Conclude the equality.",
+              "work": "\\(\\angle ABC = \\angle ACB\\) (base angles opposite equal sides of isosceles \\(\\triangle ABC\\))."
             }
           ],
           "timeLimit": 60,

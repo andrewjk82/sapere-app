@@ -4722,6 +4722,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b3",
+          "type": "mc",
+          "stem": "Marty invests \\(\\$255\\) with a bank for \\(13\\) years at a fixed simple interest rate. After the \\(13\\) years his investment has grown to \\(\\$565\\). Calculate the simple rate of interest per annum (correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(9.35\\%\\text{ p.a.}\\)",
+            "\\(17.04\\%\\text{ p.a.}\\)",
+            "\\(7.69\\%\\text{ p.a.}\\)",
+            "\\(12.16\\%\\text{ p.a.}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the interest earned \\(I = \\$565 - \\$255 = \\$310\\), then rearrange \\(I = Prt\\) to get \\(r = \\frac{I}{Pt}\\).",
+          "keyPoints": [
+            {
+              "text": "grown to \\(\\$565\\)",
+              "note": "\\(\\$565\\) is the final amount \\(A = P + I\\), so subtract \\(P = \\$255\\) first to get \\(I\\)."
+            },
+            {
+              "text": "simple rate of interest",
+              "note": "Use \\(I = Prt\\) with \\(P = 255\\), \\(t = 13\\), and \\(I = 310\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the simple interest earned \\(I\\) by subtracting the principal from the final amount.",
+              "work": "\\(I = \\$565 - \\$255 = \\$310\\)"
+            },
+            {
+              "explain": "Substitute \\(I = 310\\), \\(P = 255\\), and \\(t = 13\\) into the simple interest formula \\(I = Prt\\).",
+              "work": "\\(310 = 255 \\times r \\times 13\\)"
+            },
+            {
+              "explain": "Rearrange to solve for the annual rate \\(r\\) as a decimal.",
+              "work": "\\(r = \\frac{310}{255 \\times 13} = \\frac{310}{3315} = 0.093514\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) and round to \\(2\\) decimal places.",
+              "work": "\\(r \\approx 9.35\\%\\text{ p.a.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6283,6 +6326,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b2",
+          "type": "mc",
+          "stem": "Marie bought an old car for \\(\\$7500\\). She gave it a good clean and then sold it for \\(\\$12\\,800\\). Find the percentage profit made on the car.",
+          "options": [
+            "\\(41.4\\%\\)",
+            "\\(58.6\\%\\)",
+            "\\(70.\\dot{6}\\%\\)",
+            "\\(170.\\dot{6}\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "First calculate the dollar profit (\\(\\text{selling price} - \\text{cost price}\\)), then divide by the original cost price (\\(\\$7500\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "percentage profit",
+              "note": "\\(\\%\\text{ Profit} = \\frac{\\text{Profit}}{\\text{Cost price}} \\times 100\\%\\) — always divide by the cost price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar profit by subtracting the cost price from the selling price.",
+              "work": "\\(\\text{Profit} = \\$12\\,800 - \\$7500 = \\$5300\\)"
+            },
+            {
+              "explain": "Write the percentage profit formula using the original cost price of \\(\\$7500\\) in the denominator.",
+              "work": "\\(\\%\\text{ Profit} = \\frac{5300}{7500} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(100\\).",
+              "work": "\\(\\frac{53}{75} \\times 100\\% = \\frac{5300}{75}\\% = \\frac{212}{3}\\%\\)"
+            },
+            {
+              "explain": "Convert to a recurring decimal (or mixed number).",
+              "work": "\\(\\frac{212}{3}\\% = 70\\frac{2}{3}\\% = 70.\\dot{6}\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6631,6 +6713,45 @@
             {
               "explain": "Therefore, Sven initially paid \\(\\$120\\) for the book.",
               "work": "\\(\\text{Answer: } \\$120\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b1",
+          "type": "mc",
+          "stem": "A coffee table is marked at \\(\\$249\\). This includes a \\(10\\%\\) GST charge. Find the price before GST (to the nearest cent).",
+          "options": [
+            "\\(\\$224.10\\)",
+            "\\(\\$226.36\\)",
+            "\\(\\$273.90\\)",
+            "\\(\\$229.00\\)"
+          ],
+          "answer": 1,
+          "hint": "The marked price of \\(\\$249\\) represents \\(110\\%\\) of the pre-GST price (not \\(100\\%\\)!). Divide by \\(1.1\\) — do NOT simply subtract \\(10\\%\\) of \\(\\$249\\).",
+          "keyPoints": [
+            {
+              "text": "includes a \\(10\\%\\) GST charge",
+              "note": "Marked price \\(= 110\\%\\) of original price, so divide by \\(1.1\\) (or divide by \\(110\\) and multiply by \\(100\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that adding \\(10\\%\\) GST to the original \\(100\\%\\) price gives \\(110\\%\\) of the pre-GST price.",
+              "work": "\\(110\\%\\text{ of original price} = \\$249\\)"
+            },
+            {
+              "explain": "Find \\(1\\%\\) of the original price by dividing by \\(110\\).",
+              "work": "\\(1\\%\\text{ of original price} = \\frac{\\$249}{110}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\) (the price before GST).",
+              "work": "\\(\\text{Original price} = \\frac{249}{110} \\times 100 = \\frac{249}{1.1} = 226.3636\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\$226.36\\)"
             }
           ],
           "timeLimit": 60,
@@ -8792,6 +8913,49 @@
             {
               "explain": "State the interest earned",
               "work": "\\(\\$633.62\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b4",
+          "type": "mc",
+          "stem": "Alice invests \\(\\$255\\) for \\(13\\) years where interest is compounded annually at \\(9.4\\%\\text{ p.a.}\\) Calculate the interest earned (to the nearest cent).",
+          "options": [
+            "\\(\\$819.91\\)",
+            "\\(\\$564.91\\)",
+            "\\(\\$311.61\\)",
+            "\\(\\$540.32\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) to find the final balance first, then subtract the principal \\(\\$255\\) to get the interest earned.",
+          "keyPoints": [
+            {
+              "text": "compounded annually",
+              "note": "Use \\(A = P(1 + r)^n\\) with \\(P = 255\\), \\(r = 0.094\\), and \\(n = 13\\)."
+            },
+            {
+              "text": "interest earned",
+              "note": "Do not stop at \\(A\\) — subtract the initial \\(\\$255\\) principal: \\(I = A - P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parameters for the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "\\(P = 255\\), \\(r = 9.4\\% = 0.094\\), \\(n = 13\\)."
+            },
+            {
+              "explain": "Substitute into \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 255(1 + 0.094)^{13} = 255(1.094)^{13}\\)"
+            },
+            {
+              "explain": "Evaluate the final balance \\(A\\) on a calculator.",
+              "work": "\\(A = 255 \\times 3.215327\\ldots = \\$819.9085\\ldots \\approx \\$819.91\\)"
+            },
+            {
+              "explain": "Subtract the original principal \\(\\$255\\) to find the compound interest earned.",
+              "work": "\\(I = \\$819.91 - \\$255 = \\$564.91\\)"
             }
           ],
           "timeLimit": 60,

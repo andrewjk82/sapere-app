@@ -3982,6 +3982,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7a3",
+          "type": "mc",
+          "stem": "A snail crawls \\(20\\text{ metres}\\) in \\(90\\text{ minutes}\\). Calculate its speed in \\(\\text{cm/s}\\) (correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(0.22\\text{ cm/s}\\)",
+            "\\(0.37\\text{ cm/s}\\)",
+            "\\(3.70\\text{ cm/s}\\)",
+            "\\(37.04\\text{ cm/s}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(20\\text{ m}\\) into centimetres (\\(\\times 100\\)) and \\(90\\text{ min}\\) into seconds (\\(\\times 60\\)), then divide distance by time.",
+          "keyPoints": [
+            {
+              "text": "20\\text{ metres}",
+              "note": "Convert metres to centimetres: \\(20 \\times 100 = 2000\\text{ cm}\\)."
+            },
+            {
+              "text": "90\\text{ minutes}",
+              "note": "Convert minutes to seconds: \\(90 \\times 60 = 5400\\text{ s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the distance from metres to centimetres using \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "\\(\\text{Distance} = 20 \\times 100 = 2000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Convert the time from minutes to seconds using \\(1\\text{ min} = 60\\text{ s}\\).",
+              "work": "\\(\\text{Time} = 90 \\times 60 = 5400\\text{ s}\\)"
+            },
+            {
+              "explain": "Use the speed formula \\(\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "\\(\\text{Speed} = \\frac{2000}{5400} = \\frac{10}{27}\\text{ cm/s}\\)"
+            },
+            {
+              "explain": "Convert to a decimal and round to \\(2\\) decimal places.",
+              "work": "\\(\\frac{10}{27} = 0.37037\\ldots \\approx 0.37\\text{ cm/s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5434,6 +5477,45 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7a1",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(0.006 : 1.2\\).",
+          "options": [
+            "\\(1 : 20\\)",
+            "\\(1 : 200\\)",
+            "\\(1 : 2000\\)",
+            "\\(3 : 60\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides of the ratio by \\(1000\\) to remove all decimal places, then divide both numbers by their HCF (\\(6\\)).",
+          "keyPoints": [
+            {
+              "text": "0.006 : 1.2",
+              "note": "Multiply both terms by \\(1000\\) first to make them whole numbers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Clear the decimals by multiplying both sides of the ratio by \\(1000\\) (since \\(0.006\\) has \\(3\\) decimal places).",
+              "work": "\\((0.006 \\times 1000) : (1.2 \\times 1000) = 6 : 1200\\)"
+            },
+            {
+              "explain": "Find the highest common factor of \\(6\\) and \\(1200\\).",
+              "work": "\\(\\text{HCF}(6, 1200) = 6\\)"
+            },
+            {
+              "explain": "Divide both sides of the ratio by \\(6\\).",
+              "work": "\\(\\frac{6}{6} : \\frac{1200}{6} = 1 : 200\\)"
+            },
+            {
+              "explain": "Verify that \\(1\\) and \\(200\\) share no common factor greater than \\(1\\).",
+              "work": "Simplest form: \\(1 : 200\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6639,6 +6721,49 @@
             {
               "explain": "Verify via accountant's full salary",
               "work": "Accountant earns \\(7 \\times \\$5{,}600 = \\$39{,}200\\); \\(\\$39{,}200 - \\$28{,}000 = \\$11{,}200\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7a2",
+          "type": "mc",
+          "stem": "The ratio of adults to boys to girls at the theatre was \\(3 : 4 : 2\\). If there were \\(96\\) adults, how many boys and girls were there altogether?",
+          "options": [
+            "\\(128\\)",
+            "\\(192\\)",
+            "\\(288\\)",
+            "\\(64\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the unitary method: \\(3\\) parts \\(= 96\\) adults, so find \\(1\\) part first, then multiply by the total number of parts for boys and girls combined (\\(4 + 2 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "3 : 4 : 2",
+              "note": "Adults \\(= 3\\) parts, boys \\(= 4\\) parts, girls \\(= 2\\) parts."
+            },
+            {
+              "text": "boys and girls were there altogether",
+              "note": "Boys and girls together make \\(4 + 2 = 6\\) parts (not the whole \\(9\\) parts!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the known number of adults to the adults share in the ratio.",
+              "work": "\\(3\\text{ parts} = 96\\text{ adults}\\)"
+            },
+            {
+              "explain": "Divide by \\(3\\) to find the value of \\(1\\) part.",
+              "work": "\\(1\\text{ part} = \\frac{96}{3} = 32\\text{ people}\\)"
+            },
+            {
+              "explain": "Add the ratio parts for boys and girls together.",
+              "work": "Boys and girls \\(= 4 + 2 = 6\\text{ parts}\\)."
+            },
+            {
+              "explain": "Multiply \\(6\\) parts by \\(32\\) people per part.",
+              "work": "\\(6 \\times 32 = 192\\) boys and girls altogether."
             }
           ],
           "timeLimit": 60,

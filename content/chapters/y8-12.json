@@ -5122,6 +5122,103 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q8a",
+          "type": "mc",
+          "stem": "In the diagram below, \\(PT \\perp QR\\) and \\(\\angle QPT = \\angle RPT\\). Which congruence test and set of conditions proves \\(\\triangle PTQ \\equiv \\triangle PTR\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"120,26 42,174 198,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"174\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    \n    <rect x=\"120\" y=\"162\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n    <circle cx=\"114\" cy=\"54\" r=\"2.8\" fill=\"#111827\"/>\n    <circle cx=\"126\" cy=\"54\" r=\"2.8\" fill=\"#111827\"/>\n    <text x=\"120\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">P</text>\n    <text x=\"31\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">Q</text>\n    <text x=\"209\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">R</text>\n    <text x=\"120\" y=\"191\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">T</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\text{RHS}\\): \\(PQ = PR\\), \\(\\angle PTQ = \\angle PTR = 90^\\circ\\), and \\(PT\\) is common.",
+            "\\(\\text{SAS}\\): \\(QT = TR\\), \\(\\angle PTQ = \\angle PTR = 90^\\circ\\), and \\(PT\\) is common.",
+            "\\(\\text{AAS}\\) (or \\(\\text{ASA}\\)): \\(PT\\) is common, \\(\\angle PTQ = \\angle PTR = 90^\\circ\\) (given \\(PT \\perp QR\\)), and \\(\\angle QPT = \\angle RPT\\) (given).",
+            "\\(\\text{SSS}\\): \\(PQ = PR\\), \\(QT = TR\\), and \\(PT\\) is common."
+          ],
+          "answer": 2,
+          "hint": "Only use facts marked on the diagram! We are NOT told \\(PQ = PR\\) or \\(QT = TR\\); we only know \\(PT\\) is common, the right angles at \\(T\\), and the equal dot angles at \\(P\\).",
+          "keyPoints": [
+            {
+              "text": "PT \\perp QR",
+              "note": "Gives \\(\\angle PTQ = \\angle PTR = 90^\\circ\\)."
+            },
+            {
+              "text": "\\angle QPT = \\angle RPT",
+              "note": "Together with the right angles at \\(T\\) and common side \\(PT\\), we have two angles and a corresponding side (\\(\\text{AAS}\\)/\\(\\text{ASA}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First identify the shared side between \\(\\triangle PTQ\\) and \\(\\triangle PTR\\) (highlighted in blue).",
+              "work": "\\(PT\\) is a common side in both triangles.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"120,26 42,174 198,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"174\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"174\" stroke=\"#2563eb\" stroke-width=\"4\"/><rect x=\"127.0\" y=\"94.5\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"152.0\" y=\"105.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">common</text>\n    <rect x=\"120\" y=\"162\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n    <circle cx=\"114\" cy=\"54\" r=\"2.8\" fill=\"#111827\"/>\n    <circle cx=\"126\" cy=\"54\" r=\"2.8\" fill=\"#111827\"/>\n    <text x=\"120\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">P</text>\n    <text x=\"31\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">Q</text>\n    <text x=\"209\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">R</text>\n    <text x=\"120\" y=\"191\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">T</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the two pairs of equal angles marked on the diagram: the green right angles at \\(T\\) (since \\(PT \\perp QR\\) on a straight line) and the yellow dot angles at \\(P\\).",
+              "work": "\\(\\angle PTQ = \\angle PTR = 90^\\circ\\) (given \\(PT \\perp QR\\)) and \\(\\angle QPT = \\angle RPT\\) (given).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"120,26 42,174 198,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"174\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"174\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 120.0 26.0 L 120.0 58.0 A 32 32 0 0 1 105.0 54.3 Z\" fill=\"#fde047\" fill-opacity=\"0.75\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 120.0 26.0 L 135.0 54.3 A 32 32 0 0 1 120.0 58.0 Z\" fill=\"#fde047\" fill-opacity=\"0.75\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><rect x=\"108\" y=\"162\" width=\"12\" height=\"12\" fill=\"#bbf7d0\" stroke=\"#059669\" stroke-width=\"1.6\"/><rect x=\"120\" y=\"162\" width=\"12\" height=\"12\" fill=\"#bbf7d0\" stroke=\"#059669\" stroke-width=\"1.6\"/>\n    <rect x=\"120\" y=\"162\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n    <circle cx=\"114\" cy=\"54\" r=\"2.8\" fill=\"#111827\"/>\n    <circle cx=\"126\" cy=\"54\" r=\"2.8\" fill=\"#111827\"/>\n    <text x=\"120\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">P</text>\n    <text x=\"31\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">Q</text>\n    <text x=\"209\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">R</text>\n    <text x=\"120\" y=\"191\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">T</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Match the three conditions (two angles and the included/corresponding side \\(PT\\)) to the valid congruence test.",
+              "work": "Two angles and a corresponding side \\(\\implies \\text{AAS}\\) (also written \\(\\text{ASA}\\))."
+            },
+            {
+              "explain": "Note why \\(\\text{RHS}\\), \\(\\text{SAS}\\), and \\(\\text{SSS}\\) cannot be used here: neither \\(PQ = PR\\) nor \\(QT = TR\\) is given beforehand.",
+              "work": "Therefore \\(\\triangle PTQ \\equiv \\triangle PTR\\) (\\(\\text{AAS}\\)/\\(\\text{ASA}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q8b2",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is isosceles with \\(AM = AN = MB = NC\\). Which congruence test and conditions prove \\(\\triangle MCB \\equiv \\triangle NBC\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"125,24 48,192 202,192\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"163.5\" y2=\"108\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"202\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"163.5\" y1=\"108\" x2=\"48\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    \n    <!-- Equal segment ticks on AM, MB, AN, NC -->\n    <line x1=\"99\" y1=\"68\" x2=\"113\" y2=\"63\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"60\" y1=\"152\" x2=\"74\" y2=\"147\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"137\" y1=\"63\" x2=\"151\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"176\" y1=\"147\" x2=\"190\" y2=\"152\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"125\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"36\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"214\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"73\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">M</text>\n    <text x=\"177\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">N</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\text{SAS}\\): \\(MB = NC\\) (given), \\(\\angle MBC = \\angle NCB\\) (base angles of isosceles \\(\\triangle ABC\\)), and \\(BC\\) is common.",
+            "\\(\\text{SSS}\\): \\(MB = NC\\), \\(MC = NB\\), and \\(BC\\) is common.",
+            "\\(\\text{AAS}\\): \\(\\angle MBC = \\angle NCB\\), \\(\\angle BMC = \\angle CNB\\), and \\(BC\\) is common.",
+            "\\(\\text{RHS}\\): \\(\\angle BMC = \\angle CNB = 90^\\circ\\), \\(BC\\) is common, and \\(MB = NC\\)."
+          ],
+          "answer": 0,
+          "hint": "Highlight the overlapping triangles \\(\\triangle MCB\\) and \\(\\triangle NBC\\). They share base \\(BC\\), have equal sides \\(MB = NC\\), and have equal included angles at \\(B\\) and \\(C\\).",
+          "keyPoints": [
+            {
+              "text": "\\triangle MCB \\equiv \\triangle NBC",
+              "note": "Match side \\(MB = NC\\), included angle \\(\\angle MBC = \\angle NCB\\), and common side \\(BC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Shade \\(\\triangle MCB\\) (blue) and \\(\\triangle NBC\\) (green) so their overlapping sides and angles are clear.",
+              "work": "We compare corresponding parts of \\(\\triangle MCB\\) and \\(\\triangle NBC\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"125,24 48,192 202,192\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"163.5\" y2=\"108\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"202\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"163.5\" y1=\"108\" x2=\"48\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <polygon points=\"86.5,108 202,192 48,192\" fill=\"#bfdbfe\" fill-opacity=\"0.45\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"163.5,108 48,192 202,192\" fill=\"#bbf7d0\" fill-opacity=\"0.45\" stroke=\"#059669\" stroke-width=\"2.6\"/><line x1=\"48\" y1=\"192\" x2=\"202\" y2=\"192\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <!-- Equal segment ticks on AM, MB, AN, NC -->\n    <line x1=\"99\" y1=\"68\" x2=\"113\" y2=\"63\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"60\" y1=\"152\" x2=\"74\" y2=\"147\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"137\" y1=\"63\" x2=\"151\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"176\" y1=\"147\" x2=\"190\" y2=\"152\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"125\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"36\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"214\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"73\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">M</text>\n    <text x=\"177\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">N</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "List the first pair of equal sides (given by the tick marks) and the shared red base.",
+              "work": "1. \\(MB = NC\\) (given). 2. \\(BC\\) is common to both triangles."
+            },
+            {
+              "explain": "Identify the equal included angles between those pairs of sides.",
+              "work": "3. \\(\\angle MBC = \\angle NCB\\) (base angles of isosceles \\(\\triangle ABC\\))."
+            },
+            {
+              "explain": "Conclude the congruence test: two pairs of equal sides and the equal angle included between them gives \\(\\text{SAS}\\).",
+              "work": "\\(\\therefore \\triangle MCB \\equiv \\triangle NBC\\) (\\(\\text{SAS}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10996,6 +11093,51 @@
             {
               "explain": "Simplify to find \\(\\angle QTR\\)",
               "work": "\\(90^\\circ + \\angle QTR = 180^\\circ \\implies \\angle QTR = 90^\\circ\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q8b3",
+          "type": "mc",
+          "stem": "In the diagram below, once it has been proved that \\(\\triangle MCB \\equiv \\triangle NBC\\), why is \\(\\angle BMC = \\angle CNB\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"125,24 48,192 202,192\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"163.5\" y2=\"108\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"202\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"163.5\" y1=\"108\" x2=\"48\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    \n    <!-- Equal segment ticks on AM, MB, AN, NC -->\n    <line x1=\"99\" y1=\"68\" x2=\"113\" y2=\"63\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"60\" y1=\"152\" x2=\"74\" y2=\"147\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"137\" y1=\"63\" x2=\"151\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"176\" y1=\"147\" x2=\"190\" y2=\"152\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"125\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"36\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"214\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"73\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">M</text>\n    <text x=\"177\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">N</text>\n  </svg>"
+          },
+          "options": [
+            "They are alternate angles on parallel lines.",
+            "They are corresponding angles of congruent triangles.",
+            "They are vertically opposite angles.",
+            "They are supplementary angles on a straight line."
+          ],
+          "answer": 1,
+          "hint": "In the congruence statement \\(\\triangle MCB \\equiv \\triangle NBC\\), vertex \\(M\\) corresponds directly to vertex \\(N\\), \\(C\\) to \\(B\\), and \\(B\\) to \\(C\\).",
+          "keyPoints": [
+            {
+              "text": "\\triangle MCB \\equiv \\triangle NBC",
+              "note": "Matching vertices in order: \\(M \\leftrightarrow N\\), \\(C \\leftrightarrow B\\), \\(B \\leftrightarrow C\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the corresponding vertices from the congruence statement \\(\\triangle MCB \\equiv \\triangle NBC\\).",
+              "work": "\\(M \\leftrightarrow N\\), \\(C \\leftrightarrow B\\), and \\(B \\leftrightarrow C\\)."
+            },
+            {
+              "explain": "Locate the two yellow angles \\(\\angle BMC\\) and \\(\\angle CNB\\) on the diagram.",
+              "work": "\\(\\angle BMC\\) is opposite common side \\(BC\\) in \\(\\triangle MCB\\), and \\(\\angle CNB\\) is opposite common side \\(BC\\) in \\(\\triangle NBC\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 215\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"125,24 48,192 202,192\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"163.5\" y2=\"108\" stroke=\"#60a5fa\" stroke-width=\"1.4\"/>\n    <line x1=\"86.5\" y1=\"108\" x2=\"202\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <line x1=\"163.5\" y1=\"108\" x2=\"48\" y2=\"192\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n    <path d=\"M 86.5 108.0 L 102.7 119.8 A 20 20 0 0 1 78.2 126.2 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><path d=\"M 163.5 108.0 L 171.8 126.2 A 20 20 0 0 1 147.3 119.8 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/>\n    <!-- Equal segment ticks on AM, MB, AN, NC -->\n    <line x1=\"99\" y1=\"68\" x2=\"113\" y2=\"63\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"60\" y1=\"152\" x2=\"74\" y2=\"147\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"137\" y1=\"63\" x2=\"151\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"176\" y1=\"147\" x2=\"190\" y2=\"152\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"125\" y=\"16\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"36\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"214\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"73\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">M</text>\n    <text x=\"177\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">N</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recall the key property of congruent triangles.",
+              "work": "All corresponding sides and corresponding angles of congruent triangles are equal."
+            },
+            {
+              "explain": "State the geometric reason.",
+              "work": "\\(\\angle BMC = \\angle CNB\\) (corresponding angles of congruent triangles)."
             }
           ],
           "timeLimit": 60,

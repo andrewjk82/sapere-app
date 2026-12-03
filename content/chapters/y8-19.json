@@ -4015,6 +4015,303 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6a1",
+          "type": "mc",
+          "stem": "Ten students did a Maths test and their results were \\(8, 8, 6, 7, 5, 7, 9, 7, 1, 5\\). Find the mode.",
+          "options": [
+            "\\(8\\)",
+            "\\(5\\)",
+            "\\(7\\)",
+            "\\(6.3\\)"
+          ],
+          "answer": 2,
+          "hint": "The mode is the score that appears most frequently in the data set. Count how many times each number appears.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "The most frequently occurring value in the data set."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort the ten test results in ascending order so repeated scores are grouped together.",
+              "work": "\\(1, 5, 5, 6, 7, 7, 7, 8, 8, 9\\)"
+            },
+            {
+              "explain": "Count the frequency of each distinct score.",
+              "work": "\\(1\\) (1 time), \\(5\\) (2 times), \\(6\\) (1 time), \\(7\\) (3 times), \\(8\\) (2 times), \\(9\\) (1 time)."
+            },
+            {
+              "explain": "Identify the score with the highest frequency.",
+              "work": "\\(7\\) appears \\(3\\) times, more than any other score."
+            },
+            {
+              "explain": "State the mode.",
+              "work": "Mode \\(= 7\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6a2",
+          "type": "mc",
+          "stem": "Ten students did a Maths test and their results were \\(8, 8, 6, 7, 5, 7, 9, 7, 1, 5\\). Find the mean.",
+          "options": [
+            "\\(6.3\\)",
+            "\\(7\\)",
+            "\\(6.5\\)",
+            "\\(6.0\\)"
+          ],
+          "answer": 0,
+          "hint": "Add all \\(10\\) test scores together and divide the total by \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "\\(\\text{Mean} = \\frac{\\text{sum of all scores}}{\\text{number of scores}}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the formula for the mean of the \\(10\\) scores.",
+              "work": "\\(\\text{Mean} = \\frac{\\sum x}{n}\\), where \\(n = 10\\)."
+            },
+            {
+              "explain": "Add all \\(10\\) test results carefully.",
+              "work": "\\(8 + 8 + 6 + 7 + 5 + 7 + 9 + 7 + 1 + 5 = 63\\)"
+            },
+            {
+              "explain": "Divide the sum by the number of students (\\(10\\)).",
+              "work": "\\(\\text{Mean} = \\frac{63}{10}\\)"
+            },
+            {
+              "explain": "Write the answer as a decimal.",
+              "work": "\\(\\text{Mean} = 6.3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6b1",
+          "type": "mc",
+          "stem": "The results of a test out of \\(50\\) are shown in the stem-and-leaf plot below. How many students did the test?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    \n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+          },
+          "options": [
+            "\\(18\\)",
+            "\\(19\\)",
+            "\\(20\\)",
+            "\\(23\\)"
+          ],
+          "answer": 1,
+          "hint": "Each individual leaf digit represents one student's test score. Count the leaves in every row and add them up (do not count the stem digits!).",
+          "keyPoints": [
+            {
+              "text": "How many students",
+              "note": "Count the total number of leaves across all four rows."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the leaves in Stem 1 (scores in the 10s: \\(16, 19, 19\\)).",
+              "work": "Stem 1 has \\(3\\) leaves.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"218\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\">(3)</text><text x=\"218\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\">(5)</text><text x=\"218\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\">(9)</text><text x=\"218\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\">(2)</text>\n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Count the leaves in Stem 2 (\\(21, 22, 24, 25, 28\\)) and Stem 3 (\\(30, 31, 33, 34, 34, 34, 36, 37, 39\\)).",
+              "work": "Stem 2 has \\(5\\) leaves; Stem 3 has \\(9\\) leaves."
+            },
+            {
+              "explain": "Count the leaves in Stem 4 (\\(41, 49\\)).",
+              "work": "Stem 4 has \\(2\\) leaves."
+            },
+            {
+              "explain": "Add the row counts to get the total number of students.",
+              "work": "\\(3 + 5 + 9 + 2 = 19\\) students."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6b2",
+          "type": "mc",
+          "stem": "The results of a test out of \\(50\\) are shown in the stem-and-leaf plot below. What is the median mark?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    \n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+          },
+          "options": [
+            "\\(30\\)",
+            "\\(31\\)",
+            "\\(33\\)",
+            "\\(34\\)"
+          ],
+          "answer": 1,
+          "hint": "There are \\(n = 19\\) ordered scores, so the median is the \\(\\frac{19 + 1}{2} = 10\\text{th}\\) score. Count \\(10\\) leaves in order from the smallest score.",
+          "keyPoints": [
+            {
+              "text": "median mark",
+              "note": "For \\(n = 19\\) scores, the middle position is \\(\\frac{19 + 1}{2} = 10\\text{th}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of scores \\(n\\) by counting all leaves.",
+              "work": "\\(n = 3 + 5 + 9 + 2 = 19\\)."
+            },
+            {
+              "explain": "Calculate the position of the median.",
+              "work": "Position \\(= \\frac{n + 1}{2} = \\frac{19 + 1}{2} = 10\\text{th}\\) score."
+            },
+            {
+              "explain": "Count through the ordered leaves: Stem 1 has \\(3\\) scores, Stem 2 adds \\(5\\) (total \\(8\\)), so the \\(9\\text{th}\\) score is \\(30\\) and the \\(10\\text{th}\\) score (highlighted in yellow) is \\(31\\).",
+              "work": "9th score \\(= 30\\), 10th score \\(= 31\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <rect x=\"97\" y=\"96\" width=\"16\" height=\"18\" rx=\"4\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><text x=\"215\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#b45309\">10th = 31</text>\n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "State the median mark.",
+              "work": "Median \\(= 31\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6b3",
+          "type": "mc",
+          "stem": "The results of a test out of \\(50\\) are shown in the stem-and-leaf plot below. What is the range?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    \n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+          },
+          "options": [
+            "\\(33\\)",
+            "\\(34\\)",
+            "\\(25\\)",
+            "\\(31\\)"
+          ],
+          "answer": 0,
+          "hint": "The range is the highest score minus the lowest score: read the very first leaf (\\(16\\)) and the very last leaf (\\(49\\)).",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "\\(\\text{Range} = \\text{maximum} - \\text{minimum}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the smallest score from the first stem and first leaf (highlighted in blue).",
+              "work": "Minimum \\(= 16\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <rect x=\"82\" y=\"48\" width=\"16\" height=\"18\" rx=\"4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"97\" y=\"120\" width=\"16\" height=\"18\" rx=\"4\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"195\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">min = 16</text><text x=\"195\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">max = 49</text>\n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the largest score from the last stem and last leaf (highlighted in red).",
+              "work": "Maximum \\(= 49\\)."
+            },
+            {
+              "explain": "Subtract the minimum from the maximum.",
+              "work": "\\(\\text{Range} = 49 - 16\\)"
+            },
+            {
+              "explain": "Evaluate the difference.",
+              "work": "\\(\\text{Range} = 33\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6b4",
+          "type": "mc",
+          "stem": "In the stem-and-leaf plot below, if the mark of \\(41\\) were changed to \\(49\\), which of the following would change: the mean, the median, the range, or the mode?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    \n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+          },
+          "options": [
+            "The mean",
+            "The median",
+            "The range",
+            "The mode"
+          ],
+          "answer": 0,
+          "hint": "Check each measure one by one: the total sum increases by \\(8\\), the 10th score stays \\(31\\), the min/max stay \\(16\\) and \\(49\\), and \\(34\\) still occurs \\(3\\) times.",
+          "keyPoints": [
+            {
+              "text": "mark of \\(41\\) were changed to \\(49\\)",
+              "note": "Increasing one score by \\(8\\) always increases the sum, so the mean must increase."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the mean: replacing \\(41\\) with \\(49\\) (highlighted in red) increases the total sum of the \\(19\\) scores by \\(8\\), so the mean increases by \\(\\frac{8}{19}\\).",
+              "work": "New sum \\(= \\text{old sum} + 8 \\implies\\) mean changes!",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <rect x=\"10\" y=\"10\" width=\"240\" height=\"132\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n    <text x=\"45\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Stem</text>\n    <text x=\"125\" y=\"33\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"bold\">Leaf</text>\n    <line x1=\"20\" y1=\"41\" x2=\"235\" y2=\"41\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"74\" y1=\"16\" x2=\"74\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <rect x=\"82\" y=\"120\" width=\"16\" height=\"18\" rx=\"4\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"180\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">41 → 49 (+8)</text>\n    <text x=\"45\" y=\"61\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">1</text>\n    <text x=\"86\" y=\"61\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">6 9 9</text>\n    <text x=\"45\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">2</text>\n    <text x=\"86\" y=\"85\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 2 4 5 8</text>\n    <text x=\"45\" y=\"109\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">3</text>\n    <text x=\"86\" y=\"109\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">0 1 3 4 4 4 6 7 9</text>\n    <text x=\"45\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">4</text>\n    <text x=\"86\" y=\"133\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" letter-spacing=\"4\">1 9</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Check the median: both \\(41\\) and \\(49\\) lie above the middle (10th) score of \\(31\\), so the 10th score does not move.",
+              "work": "Median stays \\(31\\) (unchanged)."
+            },
+            {
+              "explain": "Check the range: the minimum is still \\(16\\) and the maximum is still \\(49\\).",
+              "work": "Range stays \\(49 - 16 = 33\\) (unchanged)."
+            },
+            {
+              "explain": "Check the mode: \\(49\\) would now appear \\(2\\) times, which is still fewer than \\(34\\) (which appears \\(3\\) times).",
+              "work": "Mode stays \\(34\\) (unchanged). Only the mean changes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6d",
+          "type": "mc",
+          "stem": "Which of the following sets of at least \\(4\\) numbers has a mean, mode, and median that are all the same value?",
+          "options": [
+            "\\(\\{1, 3, 5, 7\\}\\)",
+            "\\(\\{2, 3, 3, 4\\}\\)",
+            "\\(\\{2, 3, 3, 6\\}\\)",
+            "\\(\\{1, 2, 4, 4\\}\\)"
+          ],
+          "answer": 1,
+          "hint": "A symmetric data set whose middle repeated value is the centre has equal mean, median, and mode. Check each option's mean, median, and mode.",
+          "keyPoints": [
+            {
+              "text": "mean, mode, and median that are all the same value",
+              "note": "Verify all three statistics for the candidate set."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test \\(\\{2, 3, 3, 4\\}\\): find the mode (most frequent score).",
+              "work": "\\(3\\) appears twice while \\(2\\) and \\(4\\) appear once, so \\(\\text{Mode} = 3\\)."
+            },
+            {
+              "explain": "Find the median of the ordered set \\(\\{2, 3, 3, 4\\}\\).",
+              "work": "Average of the 2nd and 3rd values: \\(\\text{Median} = \\frac{3 + 3}{2} = 3\\)."
+            },
+            {
+              "explain": "Find the mean of \\(\\{2, 3, 3, 4\\}\\).",
+              "work": "\\(\\text{Mean} = \\frac{2 + 3 + 3 + 4}{4} = \\frac{12}{4} = 3\\)."
+            },
+            {
+              "explain": "Confirm why the other sets fail: \\(\\{1,3,5,7\\}\\) has no mode; \\(\\{2,3,3,6\\}\\) has mean \\(3.5 \\neq 3\\); \\(\\{1,2,4,4\\}\\) has mean \\(2.75\\), median \\(3\\), mode \\(4\\).",
+              "work": "Only \\(\\{2, 3, 3, 4\\}\\) has \\(\\text{Mean} = \\text{Median} = \\text{Mode} = 3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4285,6 +4582,123 @@
             {
               "explain": "Verify net change in \\(\\sum fx\\) and new mode",
               "work": "Score sum change: \\(3(18) - 6(19) + 3(20) = 54 - 114 + 60 = 0\\). Mode is now \\(18\\) (frequency \\(17 > 15\\)), while mean and median remain \\(17.5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6c1",
+          "type": "mc",
+          "stem": "State whether the following data is discrete, continuous, or categorical: \"Favourite pets\".",
+          "options": [
+            "Discrete",
+            "Continuous",
+            "Categorical",
+            "Bivariate numerical"
+          ],
+          "answer": 2,
+          "hint": "Answers to \"Favourite pets\" are words/labels (such as dog, cat, fish), not numbers.",
+          "keyPoints": [
+            {
+              "text": "Favourite pets",
+              "note": "Non-numerical labels/names belong to categorical data."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider what values a student records for \"Favourite pets\".",
+              "work": "Responses are categories such as dog, cat, rabbit, or fish."
+            },
+            {
+              "explain": "Check whether the responses are numerical or non-numerical.",
+              "work": "They are non-numerical labels, not counts or measurements."
+            },
+            {
+              "explain": "Match this to the three standard data types (discrete = counted numbers, continuous = measured numbers, categorical = categories/labels).",
+              "work": "Non-numerical labels are classified as categorical data."
+            },
+            {
+              "explain": "State the classification.",
+              "work": "Categorical."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6c2",
+          "type": "mc",
+          "stem": "State whether the following data is discrete, continuous, or categorical: \"Heights of Year 8 boys\".",
+          "options": [
+            "Discrete",
+            "Continuous",
+            "Categorical",
+            "Nominal"
+          ],
+          "answer": 1,
+          "hint": "Height is measured on a continuous scale and can take any real value within a range (e.g. \\(162.4\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "Heights of Year 8 boys",
+              "note": "Measured quantities (height, mass, time, length) are continuous numerical data."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider how \"Heights of Year 8 boys\" is obtained.",
+              "work": "Heights are measured using a ruler or tape measure (e.g. \\(158.3\\text{ cm}, 164.75\\text{ cm}\\))."
+            },
+            {
+              "explain": "Check whether values are restricted to exact whole counts or can take any value in an interval.",
+              "work": "Between any two heights there are infinitely many possible values."
+            },
+            {
+              "explain": "Match this to the numerical data subtypes.",
+              "work": "Measured numerical data that can take any value in a range is continuous."
+            },
+            {
+              "explain": "State the classification.",
+              "work": "Continuous."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q6c3",
+          "type": "mc",
+          "stem": "State whether the following data is discrete, continuous, or categorical: \"The number of children in Chess Club\".",
+          "options": [
+            "Discrete",
+            "Continuous",
+            "Categorical",
+            "Qualitative"
+          ],
+          "answer": 0,
+          "hint": "The number of children is found by counting whole people (\\(0, 1, 2, 3, \\ldots\\)) — you cannot have \\(14.3\\) children.",
+          "keyPoints": [
+            {
+              "text": "number of children",
+              "note": "Counted whole-number quantities are discrete numerical data."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider how \"The number of children in Chess Club\" is obtained.",
+              "work": "We count the children: \\(0, 1, 2, 3, \\ldots\\)"
+            },
+            {
+              "explain": "Check whether fractional values between consecutive integers are possible.",
+              "work": "No — counts of people can only take distinct, separated whole-number values."
+            },
+            {
+              "explain": "Match this to the numerical data subtypes.",
+              "work": "Counted numerical data with distinct separated values is discrete."
+            },
+            {
+              "explain": "State the classification.",
+              "work": "Discrete."
             }
           ],
           "timeLimit": 60,

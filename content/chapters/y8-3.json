@@ -3940,6 +3940,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1e",
+          "type": "mc",
+          "stem": "Simplify \\(4a^7 \\times 3a\\).",
+          "options": [
+            "\\(12a^7\\)",
+            "\\(7a^8\\)",
+            "\\(12a^8\\)",
+            "\\(12a^{14}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the numerical coefficients \\(4 \\times 3\\) and add the indices on the same base \\(a\\), remembering that \\(a = a^1\\).",
+          "keyPoints": [
+            {
+              "text": "4a^7 \\times 3a",
+              "note": "Write \\(a\\) as \\(a^1\\), multiply coefficients, and use \\(a^m \\times a^n = a^{m+n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the bare variable \\(a\\) with its implied exponent of \\(1\\).",
+              "work": "\\(4a^7 \\times 3a^1\\)"
+            },
+            {
+              "explain": "Group the numerical coefficients together and the powers of \\(a\\) together.",
+              "work": "\\((4 \\times 3) \\times (a^7 \\times a^1)\\)"
+            },
+            {
+              "explain": "Multiply the coefficients and apply the index law \\(a^m \\times a^n = a^{m+n}\\).",
+              "work": "\\(12 \\times a^{7 + 1}\\)"
+            },
+            {
+              "explain": "Write the simplified result.",
+              "work": "\\(12a^8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1f",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{3m^3}{4a}\\right)^{-2}\\).",
+          "options": [
+            "\\(\\frac{16a^2}{9m^6}\\)",
+            "\\(\\frac{9m^6}{16a^2}\\)",
+            "\\(\\frac{8a^2}{6m^5}\\)",
+            "\\(-\\frac{9m^6}{16a^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative index flips the fraction: \\(\\left(\\frac{p}{q}\\right)^{-n} = \\left(\\frac{q}{p}\\right)^{n}\\). Then square every factor inside.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{3m^3}{4a}\\right)^{-2}",
+              "note": "Take the reciprocal first to make the outer index positive, then raise every factor to the power \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index rule \\(\\left(\\frac{p}{q}\\right)^{-n} = \\left(\\frac{q}{p}\\right)^n\\) by taking the reciprocal of the fraction inside the brackets.",
+              "work": "\\(\\left(\\frac{3m^3}{4a}\\right)^{-2} = \\left(\\frac{4a}{3m^3}\\right)^2\\)"
+            },
+            {
+              "explain": "Apply the outer power of \\(2\\) to every factor in both the numerator and the denominator.",
+              "work": "\\(\\frac{4^2 \\cdot a^2}{3^2 \\cdot (m^3)^2}\\)"
+            },
+            {
+              "explain": "Evaluate the numerical squares and apply the power-of-a-power law \\((m^3)^2 = m^{3 \\times 2} = m^6\\).",
+              "work": "\\(\\frac{16a^2}{9m^6}\\)"
+            },
+            {
+              "explain": "Confirm that \\(16\\) and \\(9\\) share no common factor and that all indices are positive.",
+              "work": "Final answer: \\(\\frac{16a^2}{9m^6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5946,6 +6024,45 @@
             {
               "explain": "Simplify each root",
               "work": "\\(\\frac{2x^2}{5y^3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1g",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{125a^3}{27m^9}\\right)^{\\frac{1}{3}}\\).",
+          "options": [
+            "\\(\\frac{5a}{3m^6}\\)",
+            "\\(\\frac{5a}{3m^3}\\)",
+            "\\(\\frac{25a}{9m^3}\\)",
+            "\\(\\frac{5a^3}{3m^3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Raising to the power \\(\\frac{1}{3}\\) means taking the cube root of the numbers and multiplying each variable index by \\(\\frac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{125a^3}{27m^9}\\right)^{\\frac{1}{3}}",
+              "note": "Recognise \\(125 = 5^3\\) and \\(27 = 3^3\\), and apply \\((x^n)^{1/3} = x^{n/3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the fractional index \\(\\frac{1}{3}\\) to each factor in the numerator and the denominator.",
+              "work": "\\(\\frac{125^{1/3} \\cdot (a^3)^{1/3}}{27^{1/3} \\cdot (m^9)^{1/3}}\\)"
+            },
+            {
+              "explain": "Evaluate the cube roots of the numerical coefficients using \\(5^3 = 125\\) and \\(3^3 = 27\\).",
+              "work": "\\(125^{1/3} = \\sqrt[3]{125} = 5\\) and \\(27^{1/3} = \\sqrt[3]{27} = 3\\)"
+            },
+            {
+              "explain": "Multiply the exponents of \\(a\\) and \\(m\\) by \\(\\frac{1}{3}\\).",
+              "work": "\\((a^3)^{1/3} = a^{3 \\times 1/3} = a^1 = a\\) and \\((m^9)^{1/3} = m^{9 \\times 1/3} = m^3\\)"
+            },
+            {
+              "explain": "Combine the simplified numerator and denominator.",
+              "work": "\\(\\frac{5a}{3m^3}\\)"
             }
           ],
           "timeLimit": 60,
