@@ -3960,6 +3960,123 @@
               "note": "Calculate the gain or loss for each buy-and-sell pair, then combine them."
             }
           ]
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3e",
+          "type": "mc",
+          "stem": "Evaluate \\(6 \\times (-1)\\).",
+          "options": [
+            "\\(-6\\)",
+            "\\(6\\)",
+            "\\(5\\)",
+            "\\(-5\\)"
+          ],
+          "answer": 0,
+          "hint": "A positive number multiplied by a negative number gives a negative answer.",
+          "keyPoints": [
+            {
+              "text": "6 \\times (-1)",
+              "note": "Positive × negative = negative."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign: positive times negative is negative.",
+              "work": "\\((+) \\times (-) = (-)\\)"
+            },
+            {
+              "explain": "Multiply the magnitudes \\(6 \\times 1\\).",
+              "work": "\\(6 \\times 1 = 6\\)"
+            },
+            {
+              "explain": "Attach the negative sign.",
+              "work": "\\(-6\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3f",
+          "type": "mc",
+          "stem": "Evaluate \\(-12 \\div (-4)\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(-3\\)",
+            "\\(48\\)",
+            "\\(-8\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative number divided by a negative number gives a positive answer.",
+          "keyPoints": [
+            {
+              "text": "-12 \\div (-4)",
+              "note": "Negative ÷ negative = positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign: negative divided by negative is positive.",
+              "work": "\\((-) \\div (-) = (+)\\)"
+            },
+            {
+              "explain": "Divide the magnitudes \\(12 \\div 4\\).",
+              "work": "\\(12 \\div 4 = 3\\)"
+            },
+            {
+              "explain": "Attach the positive sign.",
+              "work": "\\(+3\\)"
+            },
+            {
+              "explain": "Check: \\((-4) \\times 3 = -12\\).",
+              "work": "\\(3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3g",
+          "type": "mc",
+          "stem": "Evaluate \\(-\\dfrac{48}{8}\\).",
+          "options": [
+            "\\(-6\\)",
+            "\\(6\\)",
+            "\\(-8\\)",
+            "\\(-4\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(48\\) by \\(8\\) and keep the negative sign in front.",
+          "keyPoints": [
+            {
+              "text": "-\\dfrac{48}{8}",
+              "note": "48 ÷ 8 = 6, with a negative sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the fraction bar means division: \\(-(48 \\div 8)\\).",
+              "work": "\\(-\\frac{48}{8} = -(48 \\div 8)\\)"
+            },
+            {
+              "explain": "Divide \\(48\\) by \\(8\\) (since \\(6 \\times 8 = 48\\)).",
+              "work": "\\(48 \\div 8 = 6\\)"
+            },
+            {
+              "explain": "Keep the negative sign in front.",
+              "work": "\\(-6\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -24270,6 +24387,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3h",
+          "type": "mc",
+          "stem": "Evaluate \\(71 \\times 100\\).",
+          "options": [
+            "\\(7100\\)",
+            "\\(710\\)",
+            "\\(71\\,000\\)",
+            "\\(171\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiplying a whole number by \\(100\\) appends two zeros.",
+          "keyPoints": [
+            {
+              "text": "71 \\times 100",
+              "note": "Shift digits 2 places left (append two zeros)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that multiplying a whole number by \\(100\\) shifts every digit two places to the left.",
+              "work": "\\(71 \\times 100\\)"
+            },
+            {
+              "explain": "Append two zeros to \\(71\\).",
+              "work": "\\(7100\\)"
+            },
+            {
+              "explain": "Check place value: \\(7\\) thousands and \\(1\\) hundred.",
+              "work": "\\(7000 + 100 = 7100\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(7100\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -39179,6 +39335,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q5",
+          "type": "mc",
+          "stem": "Evaluate \\(23 \\times 38\\).",
+          "options": [
+            "\\(874\\)",
+            "\\(864\\)",
+            "\\(774\\)",
+            "\\(884\\)"
+          ],
+          "answer": 0,
+          "hint": "Split \\(38 = 30 + 8\\): multiply \\(23 \\times 8 = 184\\) and \\(23 \\times 30 = 690\\), then add them.",
+          "keyPoints": [
+            {
+              "text": "23 \\times 38",
+              "note": "Use standard long multiplication: 23×8 + 23×30."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(38\\) into \\(30 + 8\\) using place value.",
+              "work": "\\(23 \\times 38 = 23 \\times 8 + 23 \\times 30\\)"
+            },
+            {
+              "explain": "Compute the units partial product \\(23 \\times 8\\).",
+              "work": "\\(23 \\times 8 = 184\\)"
+            },
+            {
+              "explain": "Compute the tens partial product \\(23 \\times 30\\).",
+              "work": "\\(23 \\times 30 = 690\\)"
+            },
+            {
+              "explain": "Add the two partial products together.",
+              "work": "\\(184 + 690 = 874\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -47983,6 +48178,45 @@
             {
               "explain": "Therefore, there are \\(3\\text{ cards}\\) leftover.",
               "work": "\\(\\text{Answer: } 3\\text{ cards}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q6",
+          "type": "mc",
+          "stem": "Evaluate \\(826 \\div 7\\).",
+          "options": [
+            "\\(118\\)",
+            "\\(128\\)",
+            "\\(116\\)",
+            "\\(108\\)"
+          ],
+          "answer": 0,
+          "hint": "Use short division: \\(7\\) goes into \\(8\\) once (rem \\(1\\)), into \\(12\\) once (rem \\(5\\)), and into \\(56\\) eight times.",
+          "keyPoints": [
+            {
+              "text": "826 \\div 7",
+              "note": "Divide digit by digit, carrying remainders."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(8\\) hundreds by \\(7\\): \\(1\\) with remainder \\(1\\).",
+              "work": "\\(8 \\div 7 = 1\\text{ remainder } 1\\)"
+            },
+            {
+              "explain": "Bring down \\(2\\) to make \\(12\\) tens and divide by \\(7\\): \\(1\\) with remainder \\(5\\).",
+              "work": "\\(12 \\div 7 = 1\\text{ remainder } 5\\)"
+            },
+            {
+              "explain": "Bring down \\(6\\) to make \\(56\\) units and divide by \\(7\\): \\(8\\) with remainder \\(0\\).",
+              "work": "\\(56 \\div 7 = 8\\)"
+            },
+            {
+              "explain": "Combine the quotient digits (check: \\(118 \\times 7 = 826\\)).",
+              "work": "\\(118\\)"
             }
           ],
           "timeLimit": 60,
@@ -57484,6 +57718,84 @@
             {
               "explain": "Subtract \\(2\\) to get the final answer.",
               "work": "\\(8 - 2 = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q4a",
+          "type": "mc",
+          "stem": "Evaluate \\(3 - 6 \\times 2\\).",
+          "options": [
+            "\\(-9\\)",
+            "\\(-6\\)",
+            "\\(9\\)",
+            "\\(-15\\)"
+          ],
+          "answer": 0,
+          "hint": "Follow order of operations (BIDMAS): multiply \\(6 \\times 2\\) BEFORE subtracting from \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3 - 6 \\times 2",
+              "note": "Multiply 6 × 2 = 12 first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: perform multiplication before subtraction.",
+              "work": "\\(6 \\times 2 = 12\\)"
+            },
+            {
+              "explain": "Substitute \\(12\\) back into the expression.",
+              "work": "\\(3 - 12\\)"
+            },
+            {
+              "explain": "Subtract \\(12\\) from \\(3\\).",
+              "work": "\\(3 - 12 = -9\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q10",
+          "type": "mc",
+          "stem": "Insert grouping symbols (brackets) to make the equation \\(1 - 2 \\times 3 - 5 = 5\\) true.",
+          "options": [
+            "\\(1 - 2 \\times (3 - 5) = 5\\)",
+            "\\((1 - 2) \\times 3 - 5 = 5\\)",
+            "\\((1 - 2) \\times (3 - 5) = 5\\)",
+            "\\(1 - (2 \\times 3) - 5 = 5\\)"
+          ],
+          "answer": 0,
+          "hint": "To get \\(+5\\) from \\(1 - 2 \\times (\\text{something})\\), we need \\(2 \\times (\\text{something}) = -4\\), so \\(\\text{something} = -2\\)!",
+          "keyPoints": [
+            {
+              "text": "1 - 2 \\times 3 - 5 = 5",
+              "note": "Check where brackets turn 3 - 5 into -2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Without brackets, \\(1 - 6 - 5 = -10\\), which is not \\(5\\).",
+              "work": "\\(1 - 2 \\times 3 - 5 = -10\\)"
+            },
+            {
+              "explain": "Test placing brackets around \\((3 - 5)\\).",
+              "work": "\\(1 - 2 \\times (3 - 5)\\)"
+            },
+            {
+              "explain": "Evaluate the bracket first: \\(3 - 5 = -2\\), then multiply \\(-2 \\times (-2) = +4\\).",
+              "work": "\\(1 - 2 \\times (-2) = 1 + 4\\)"
+            },
+            {
+              "explain": "Confirm the result equals \\(5\\).",
+              "work": "\\(1 + 4 = 5 \\implies 1 - 2 \\times (3 - 5) = 5\\)"
             }
           ],
           "timeLimit": 60,

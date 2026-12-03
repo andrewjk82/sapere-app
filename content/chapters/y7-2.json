@@ -8701,6 +8701,48 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q7",
+          "type": "mc",
+          "stem": "Write \\(60\\) as a product of its prime factors.",
+          "options": [
+            "\\(2^2 \\times 3 \\times 5\\)",
+            "\\(2 \\times 3 \\times 5\\)",
+            "\\(4 \\times 3 \\times 5\\)",
+            "\\(2^3 \\times 3 \\times 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Break \\(60\\) down using a factor tree until every branch ends in a prime number.",
+          "keyPoints": [
+            {
+              "text": "product of its prime factors",
+              "note": "Every base must be a prime number (4 is not prime)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split \\(60\\) into two factors, such as \\(6 \\times 10\\).",
+              "work": "\\(60 = 6 \\times 10\\)"
+            },
+            {
+              "explain": "Factorise \\(6 = 2 \\times 3\\) and \\(10 = 2 \\times 5\\) until all leaves are prime (green circles in the factor tree).",
+              "work": "\\(60 = 2 \\times 3 \\times 2 \\times 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 172\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><line x1=\"140\" y1=\"30\" x2=\"90\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"30\" x2=\"190\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"94\" x2=\"58\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"94\" x2=\"122\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"94\" x2=\"158\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"94\" x2=\"222\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.8\"/><circle cx=\"140\" cy=\"24\" r=\"14\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"140\" y=\"29\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">60</text><circle cx=\"90\" cy=\"86\" r=\"14\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"90\" y=\"91\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">6</text><circle cx=\"190\" cy=\"86\" r=\"14\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"190\" y=\"91\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">10</text><circle cx=\"58\" cy=\"146\" r=\"14\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"58\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><circle cx=\"122\" cy=\"146\" r=\"14\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"122\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">3</text><circle cx=\"158\" cy=\"146\" r=\"14\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"158\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2</text><circle cx=\"222\" cy=\"146\" r=\"14\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"222\" y=\"151\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Group repeated prime factors using index notation.",
+              "work": "\\(2 \\times 2 \\times 3 \\times 5 = 2^2 \\times 3 \\times 5\\)"
+            },
+            {
+              "explain": "Verify: \\(4 \\times 3 \\times 5 = 60\\).",
+              "work": "\\(2^2 \\times 3 \\times 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -10261,6 +10303,45 @@
             {
               "explain": "State the two consecutive whole numbers.",
               "work": "\\(5\\) and \\(6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3j",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{16}\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(8\\)",
+            "\\(2\\)",
+            "\\(256\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the positive number that multiplies by itself to give \\(16\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16}",
+              "note": "4 × 4 = 16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Ask: which positive number squared equals \\(16\\)?",
+              "work": "\\(?^2 = 16\\)"
+            },
+            {
+              "explain": "Check \\(4 \\times 4 = 16\\).",
+              "work": "\\(4^2 = 16\\)"
+            },
+            {
+              "explain": "Take the principal (positive) square root.",
+              "work": "\\(\\sqrt{16} = 4\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(4\\)"
             }
           ],
           "timeLimit": 60,
@@ -12230,6 +12311,84 @@
             {
               "explain": "Note that \\(200\\text{ seconds} = 3\\text{ minutes } 20\\text{ seconds}\\) (Ruby has done \\(5\\) laps and Anais has done \\(4\\) laps).",
               "work": "\\(200\\text{ seconds}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q8a",
+          "type": "mc",
+          "stem": "Find the highest common factor (HCF) of \\(60\\) and \\(24\\).",
+          "options": [
+            "\\(12\\)",
+            "\\(6\\)",
+            "\\(24\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "List the factors of \\(24\\) (\\(1, 2, 3, 4, 6, 8, 12, 24\\)) and find the largest one that also divides \\(60\\).",
+          "keyPoints": [
+            {
+              "text": "highest common factor (HCF)",
+              "note": "Largest whole number that divides both 60 and 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List all factors of \\(60\\).",
+              "work": "\\(1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60\\)"
+            },
+            {
+              "explain": "List all factors of \\(24\\).",
+              "work": "\\(1, 2, 3, 4, 6, 8, 12, 24\\)"
+            },
+            {
+              "explain": "Identify the common factors: \\(1, 2, 3, 4, 6, 12\\).",
+              "work": "\\(\\text{Common factors} = 1, 2, 3, 4, 6, 12\\)"
+            },
+            {
+              "explain": "Select the largest common factor.",
+              "work": "\\(\\text{HCF}(60, 24) = 12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q8b",
+          "type": "mc",
+          "stem": "Find the lowest common multiple (LCM) of \\(60\\) and \\(24\\).",
+          "options": [
+            "\\(120\\)",
+            "\\(60\\)",
+            "\\(240\\)",
+            "\\(1440\\)"
+          ],
+          "answer": 0,
+          "hint": "List multiples of the larger number \\(60\\) (\\(60, 120, 180, \\ldots\\)) and stop at the first one divisible by \\(24\\).",
+          "keyPoints": [
+            {
+              "text": "lowest common multiple (LCM)",
+              "note": "Smallest positive multiple shared by 60 and 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the first few multiples of \\(60\\).",
+              "work": "\\(60, \\; 120, \\; 180, \\; 240, \\ldots\\)"
+            },
+            {
+              "explain": "List the first few multiples of \\(24\\).",
+              "work": "\\(24, \\; 48, \\; 72, \\; 96, \\; 120, \\ldots\\)"
+            },
+            {
+              "explain": "Identify the smallest number appearing in both lists.",
+              "work": "\\(120\\)"
+            },
+            {
+              "explain": "Confirm: \\(120 = 60 \\times 2 = 24 \\times 5\\).",
+              "work": "\\(\\text{LCM}(60, 24) = 120\\)"
             }
           ],
           "timeLimit": 60,

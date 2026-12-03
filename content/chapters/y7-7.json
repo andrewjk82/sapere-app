@@ -4656,6 +4656,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q5a",
+          "type": "mc",
+          "stem": "Evaluate \\(0.67 + 2.087\\).",
+          "options": [
+            "\\(2.757\\)",
+            "\\(2.154\\)",
+            "\\(2.657\\)",
+            "\\(2.747\\)"
+          ],
+          "answer": 0,
+          "hint": "Line up the decimal points and write \\(0.67\\) as \\(0.670\\) before adding column by column.",
+          "keyPoints": [
+            {
+              "text": "0.67 + 2.087",
+              "note": "Align decimal points: 0.670 + 2.087."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Pad \\(0.67\\) with a trailing zero so both numbers have \\(3\\) decimal places.",
+              "work": "\\(0.670 + 2.087\\)"
+            },
+            {
+              "explain": "Add the thousandths (\\(0 + 7 = 7\\)) and hundredths (\\(7 + 8 = 15\\), write \\(5\\), carry \\(1\\)).",
+              "work": "\\(0.070 + 0.087 = 0.157\\)"
+            },
+            {
+              "explain": "Add the tenths including the carried \\(1\\) (\\(6 + 0 + 1 = 7\\)) and the units (\\(0 + 2 = 2\\)).",
+              "work": "\\(2.757\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(2.757\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q5b",
+          "type": "mc",
+          "stem": "Evaluate \\(3.2 - 2.013\\).",
+          "options": [
+            "\\(1.187\\)",
+            "\\(1.213\\)",
+            "\\(1.197\\)",
+            "\\(1.087\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(3.2\\) as \\(3.200\\), align the decimal points, and borrow carefully across the zeros.",
+          "keyPoints": [
+            {
+              "text": "3.2 - 2.013",
+              "note": "Rewrite 3.2 as 3.200 before subtracting."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(3.2\\) as \\(3.200\\) so both numbers have \\(3\\) decimal places.",
+              "work": "\\(3.200 - 2.013\\)"
+            },
+            {
+              "explain": "Regroup \\(0.200\\) as \\(0.190 + 0.010\\) to subtract thousandths (\\(10 - 3 = 7\\)) and hundredths (\\(9 - 1 = 8\\)).",
+              "work": "\\(0.200 - 0.013 = 0.187\\)"
+            },
+            {
+              "explain": "Subtract the whole numbers: \\(3 - 2 = 1\\).",
+              "work": "\\(1 + 0.187 = 1.187\\)"
+            },
+            {
+              "explain": "Check by adding back: \\(1.187 + 2.013 = 3.200\\).",
+              "work": "\\(1.187\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4941,6 +5019,45 @@
             {
               "explain": "Therefore, \\(5.43 \\times 1000 = 5430\\).",
               "work": "\\(\\text{Answer: } 5430\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q5c",
+          "type": "mc",
+          "stem": "Evaluate \\(8.2 \\times 100\\).",
+          "options": [
+            "\\(820\\)",
+            "\\(82\\)",
+            "\\(8200\\)",
+            "\\(0.082\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiplying by \\(100\\) moves the decimal point two places to the right.",
+          "keyPoints": [
+            {
+              "text": "8.2 \\times 100",
+              "note": "Move decimal point 2 places right."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move the decimal point in \\(8.2\\) one place right for \\(\\times 10\\).",
+              "work": "\\(8.2 \\times 10 = 82\\)"
+            },
+            {
+              "explain": "Move one more place right (appending a zero) for \\(\\times 100\\).",
+              "work": "\\(82 \\times 10 = 820\\)"
+            },
+            {
+              "explain": "Check magnitude: \\(8 \\times 100 = 800\\), so \\(820\\) is reasonable.",
+              "work": "\\(820\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(820\\)"
             }
           ],
           "timeLimit": 60,
@@ -5804,6 +5921,45 @@
             {
               "explain": "Therefore, \\(0.23 \\times 0.32 = 0.0736\\).",
               "work": "\\(\\text{Answer: } 0.0736\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q5d",
+          "type": "mc",
+          "stem": "Evaluate \\(0.5 \\times 0.03\\).",
+          "options": [
+            "\\(0.015\\)",
+            "\\(0.15\\)",
+            "\\(0.0015\\)",
+            "\\(1.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(5 \\times 3 = 15\\), then count the total decimal places (\\(1 + 2 = 3\\)) to place the decimal point.",
+          "keyPoints": [
+            {
+              "text": "0.5 \\times 0.03",
+              "note": "1 d.p. + 2 d.p. = 3 decimal places in the product."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Ignore the decimal points temporarily and multiply \\(5 \\times 3\\).",
+              "work": "\\(5 \\times 3 = 15\\)"
+            },
+            {
+              "explain": "Count the total number of decimal places in both factors: \\(0.5\\) has \\(1\\) and \\(0.03\\) has \\(2\\).",
+              "work": "\\(1 + 2 = 3\\text{ decimal places}\\)"
+            },
+            {
+              "explain": "Place the decimal point \\(3\\) digits from the right of \\(15\\).",
+              "work": "\\(0.015\\)"
+            },
+            {
+              "explain": "Check: half of \\(0.03\\) is \\(0.015\\).",
+              "work": "\\(0.015\\)"
             }
           ],
           "timeLimit": 60,
