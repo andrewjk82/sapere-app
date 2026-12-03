@@ -4426,6 +4426,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5b",
+          "type": "mc",
+          "stem": "Change the subject of the formula \\(S = \\frac{n}{2}(2a + (n - 1)d)\\) to \\(d\\).",
+          "options": [
+            "\\(d = \\frac{2S - 2an}{n(n - 1)}\\)",
+            "\\(d = \\frac{2S - 2a}{n(n - 1)}\\)",
+            "\\(d = \\frac{S - 2an}{n - 1}\\)",
+            "\\(d = \\frac{2S + 2an}{n(n - 1)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(2\\) and divide by \\(n\\) to get \\(\\frac{2S}{n} = 2a + (n - 1)d\\), then subtract \\(2a\\) and divide by \\(n - 1\\).",
+          "keyPoints": [
+            {
+              "text": "Change the subject",
+              "note": "Peel away outer operations around \\(d\\) in reverse order: \\(\\times \\frac{2}{n}\\), then \\(- 2a\\), then \\(\\div (n - 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(2\\) and divide by \\(n\\) to isolate the bracket.",
+              "work": "\\(\\frac{2S}{n} = 2a + (n - 1)d\\)"
+            },
+            {
+              "explain": "Subtract \\(2a\\) from both sides and combine over common denominator \\(n\\).",
+              "work": "\\((n - 1)d = \\frac{2S}{n} - 2a = \\frac{2S - 2an}{n}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((n - 1)\\) to isolate \\(d\\).",
+              "work": "\\(d = \\frac{2S - 2an}{n(n - 1)}\\)"
+            },
+            {
+              "explain": "Check by substituting \\(n = 2, a = 1, d = 3\\): \\(S = 5\\), and \\(\\frac{2(5) - 2(1)(2)}{2(1)} = \\frac{6}{2} = 3\\).",
+              "work": "\\(d = \\frac{2S - 2an}{n(n - 1)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

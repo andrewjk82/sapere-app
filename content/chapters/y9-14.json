@@ -7017,6 +7017,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5c",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(3x - 2y = 4\\) and \\(2x + 3y = 10\\).",
+          "options": [
+            "\\(x = \\frac{32}{13},\\ y = \\frac{22}{13}\\)",
+            "\\(x = \\frac{22}{13},\\ y = \\frac{32}{13}\\)",
+            "\\(x = 2,\\ y = 1\\)",
+            "\\(x = \\frac{32}{13},\\ y = -\\frac{22}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply equation (1) by \\(2\\) and equation (2) by \\(3\\) so both have \\(6x\\), then subtract to find \\(13y = 22\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 2y = 4",
+              "note": "Multiply by \\(2\\) to get \\(6x - 4y = 8\\)."
+            },
+            {
+              "text": "2x + 3y = 10",
+              "note": "Multiply by \\(3\\) to get \\(6x + 9y = 30\\), then subtract."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply (1) by \\(2\\) and (2) by \\(3\\) to match the \\(x\\)-coefficients at \\(6x\\).",
+              "work": "(3) \\(6x - 4y = 8\\); (4) \\(6x + 9y = 30\\)."
+            },
+            {
+              "explain": "Subtract equation (3) from equation (4) to eliminate \\(x\\).",
+              "work": "\\((6x + 9y) - (6x - 4y) = 30 - 8 \\implies 13y = 22 \\implies y = \\frac{22}{13}\\)"
+            },
+            {
+              "explain": "Substitute \\(y = \\frac{22}{13}\\) back into equation (1) to solve for \\(x\\).",
+              "work": "\\(3x - 2\\left(\\frac{22}{13}\\right) = 4 \\implies 3x = 4 + \\frac{44}{13} = \\frac{52 + 44}{13} = \\frac{96}{13}\\)"
+            },
+            {
+              "explain": "Divide by \\(3\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{96}{3 \\times 13} = \\frac{32}{13}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8172,6 +8215,49 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5d",
+          "type": "mc",
+          "stem": "A mathematics test had \\(20\\) questions. Some questions are worth \\(2\\) marks, whilst others were worth \\(3\\) marks. The test had a total of \\(52\\) marks. How many of each type of question were in the test?",
+          "options": [
+            "\\(8\\) two-mark questions and \\(12\\) three-mark questions",
+            "\\(12\\) two-mark questions and \\(8\\) three-mark questions",
+            "\\(10\\) two-mark questions and \\(10\\) three-mark questions",
+            "\\(6\\) two-mark questions and \\(14\\) three-mark questions"
+          ],
+          "answer": 0,
+          "hint": "Let \\(x\\) be the number of \\(2\\)-mark questions and \\(y\\) be the number of \\(3\\)-mark questions: \\(x + y = 20\\) and \\(2x + 3y = 52\\).",
+          "keyPoints": [
+            {
+              "text": "20\\) questions",
+              "note": "First equation: \\(x + y = 20\\)."
+            },
+            {
+              "text": "total of \\(52\\) marks",
+              "note": "Second equation: \\(2x + 3y = 52\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define variables and write the two simultaneous equations.",
+              "work": "Let \\(x =\\) number of 2-mark questions, \\(y =\\) number of 3-mark questions. (1) \\(x + y = 20\\); (2) \\(2x + 3y = 52\\)."
+            },
+            {
+              "explain": "Multiply equation (1) by \\(2\\) to match the \\(2x\\) term.",
+              "work": "(3) \\(2x + 2y = 40\\)."
+            },
+            {
+              "explain": "Subtract equation (3) from equation (2) to find \\(y\\).",
+              "work": "\\((2x + 3y) - (2x + 2y) = 52 - 40 \\implies y = 12\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 12\\) into (1) to find \\(x\\), and verify the total marks.",
+              "work": "\\(x = 20 - 12 = 8\\). Check: \\(8(2) + 12(3) = 16 + 36 = 52\\) marks."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

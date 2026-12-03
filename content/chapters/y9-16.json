@@ -2978,6 +2978,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q7a1",
+          "type": "mc",
+          "stem": "For the right-angled trapezium shown below, find its area.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,32 145,32 205,112 45,112\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"45\" y=\"32\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <rect x=\"45\" y=\"101\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"95\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"31\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n    <text x=\"125\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8</text>\n  </svg>"
+          },
+          "options": [
+            "\\(26\\)",
+            "\\(52\\)",
+            "\\(32\\)",
+            "\\(20\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the trapezium area formula \\(A = \\frac{1}{2}h(a + b)\\) with parallel sides \\(a = 5\\), \\(b = 8\\) and perpendicular height \\(h = 4\\).",
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "\\(A = \\frac{1}{2}h(a + b)\\) where \\(a, b\\) are the horizontal parallel sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two blue parallel sides \\(a = 5\\) and \\(b = 8\\), and the red perpendicular height \\(h = 4\\).",
+              "work": "\\(a = 5,\\ b = 8,\\ h = 4\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,32 145,32 205,112 45,112\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"45\" y1=\"32\" x2=\"145\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"45\" y1=\"112\" x2=\"205\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"45\" y1=\"32\" x2=\"45\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"3.5\"/>\n    <rect x=\"45\" y=\"32\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <rect x=\"45\" y=\"101\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"95\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">5</text>\n    <text x=\"31\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">4</text>\n    <text x=\"125\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">8</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the trapezium area formula.",
+              "work": "\\(A = \\frac{1}{2} \\times 4 \\times (5 + 8)\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{1}{2} \\times 4 = 2\\) and \\(5 + 8 = 13\\).",
+              "work": "\\(A = 2 \\times 13\\)"
+            },
+            {
+              "explain": "Compute the area.",
+              "work": "\\(A = 26\\text{ units}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q7a2",
+          "type": "mc",
+          "stem": "For the right-angled trapezium shown below, find its perimeter.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,32 145,32 205,112 45,112\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"45\" y=\"32\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <rect x=\"45\" y=\"101\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"95\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"31\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n    <text x=\"125\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8</text>\n  </svg>"
+          },
+          "options": [
+            "\\(17\\)",
+            "\\(21\\)",
+            "\\(22\\)",
+            "\\(25\\)"
+          ],
+          "answer": 2,
+          "hint": "Drop a vertical line from the top-right corner to form a right-angled triangle of height \\(4\\) and base \\(8 - 5 = 3\\). Use Pythagoras' theorem to find the slanted side (\\(5\\)), then add all four sides.",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Find the missing slanted side first using the \\(3\\text{–}4\\text{–}5\\) right triangle, then sum all four outer edges."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Drop a dashed red vertical altitude from the top-right corner to split off the yellow right-angled triangle.",
+              "work": "Height \\(= 4\\), horizontal base \\(= 8 - 5 = 3\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <polygon points=\"45,32 145,32 205,112 45,112\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"145,32 145,112 205,112\" fill=\"#fef08a\" fill-opacity=\"0.65\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"145\" y1=\"32\" x2=\"145\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"126.0\" y=\"64.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"134.0\" y=\"76.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">4</text><rect x=\"167.0\" y=\"94.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"175.0\" y=\"106.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">3</text><rect x=\"179.0\" y=\"58.5\" width=\"18\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"188.0\" y=\"70.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#059669\">5</text>\n    <rect x=\"45\" y=\"32\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <rect x=\"45\" y=\"101\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"95\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"31\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n    <text x=\"125\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to find the green slanted side \\(s\\).",
+              "work": "\\(s = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5\\)"
+            },
+            {
+              "explain": "Add all four outer side lengths of the trapezium.",
+              "work": "\\(P = 4 + 5 + 8 + 5\\)"
+            },
+            {
+              "explain": "Evaluate the perimeter.",
+              "work": "\\(P = 22\\text{ units}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4173,6 +4263,51 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs14-y9-yr-q7b2",
+          "type": "mc",
+          "stem": "For the square pyramid shown below (base side \\(10\\), perpendicular height \\(8\\)), find its exact total surface area.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <!-- Base -->\n    <polygon points=\"45,155 145,155 205,108 105,108\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <!-- Edges -->\n    <line x1=\"125\" y1=\"22\" x2=\"45\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"145\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"205\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"105\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Vertical height -->\n    <line x1=\"125\" y1=\"22\" x2=\"125\" y2=\"131.5\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/>\n    <rect x=\"125\" y=\"121.5\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    \n    <text x=\"112\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8</text>\n    <text x=\"192\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">10</text>\n    <text x=\"95\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#475569\">10</text>\n  </svg>"
+          },
+          "options": [
+            "\\(20\\sqrt{89} + 100\\)",
+            "\\(40\\sqrt{89} + 100\\)",
+            "\\(260\\)",
+            "\\(20\\sqrt{89}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the slant height \\(s\\) of each triangular face using the interior right triangle with legs \\(8\\) and half the base (\\(5\\)): \\(s = \\sqrt{8^2 + 5^2} = \\sqrt{89}\\). Then add the \\(4\\) triangles and the square base.",
+          "keyPoints": [
+            {
+              "text": "exact total surface area",
+              "note": "Use the slant height \\(s = \\sqrt{89}\\) (NOT vertical height \\(8\\)) for the four triangular faces, and include the \\(10 \\times 10\\) base."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the yellow right-angled triangle from the apex to the centre of the base and to the midpoint of a base edge. Its legs are the height \\(8\\) and half the base \\(\\frac{10}{2} = 5\\).",
+              "work": "\\(s = \\sqrt{8^2 + 5^2} = \\sqrt{64 + 25} = \\sqrt{89}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <!-- Base -->\n    <polygon points=\"45,155 145,155 205,108 105,108\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <!-- Edges -->\n    <line x1=\"125\" y1=\"22\" x2=\"45\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"145\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"205\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"105\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Vertical height -->\n    <line x1=\"125\" y1=\"22\" x2=\"125\" y2=\"131.5\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/>\n    <rect x=\"125\" y=\"121.5\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <polygon points=\"125,22 125,131.5 175,131.5\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"142.0\" y=\"136.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"150.0\" y=\"148.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\">5</text><rect x=\"153.0\" y=\"60.5\" width=\"18\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"162.0\" y=\"72.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">s</text>\n    <text x=\"112\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">8</text>\n    <text x=\"192\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">10</text>\n    <text x=\"95\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#475569\">10</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the area of one triangular lateral face (base \\(10\\), slant height \\(\\sqrt{89}\\)).",
+              "work": "\\(A_{\\text{triangle}} = \\frac{1}{2} \\times 10 \\times \\sqrt{89} = 5\\sqrt{89}\\)"
+            },
+            {
+              "explain": "Multiply by \\(4\\) for the four identical triangular faces, and find the square base area.",
+              "work": "\\(4 \\times 5\\sqrt{89} = 20\\sqrt{89}\\) and \\(A_{\\text{base}} = 10^2 = 100\\)."
+            },
+            {
+              "explain": "Add the lateral area and base area for the exact total surface area.",
+              "work": "\\(\\text{SA} = 20\\sqrt{89} + 100\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12378,6 +12513,51 @@
             {
               "explain": "State the exact volume",
               "work": "\\(V = 375\\pi\\text{ cm}^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q7b1",
+          "type": "mc",
+          "stem": "For the square pyramid shown below (base side \\(10\\), perpendicular height \\(8\\)), find its exact volume.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <!-- Base -->\n    <polygon points=\"45,155 145,155 205,108 105,108\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <!-- Edges -->\n    <line x1=\"125\" y1=\"22\" x2=\"45\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"145\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"205\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"105\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Vertical height -->\n    <line x1=\"125\" y1=\"22\" x2=\"125\" y2=\"131.5\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/>\n    <rect x=\"125\" y=\"121.5\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    \n    <text x=\"112\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8</text>\n    <text x=\"192\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">10</text>\n    <text x=\"95\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#475569\">10</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\frac{800}{3}\\)",
+            "\\(800\\)",
+            "\\(\\frac{400}{3}\\)",
+            "\\(400\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the pyramid volume formula \\(V = \\frac{1}{3}Ah\\), where the square base has area \\(A = 10^2 = 100\\) and height \\(h = 8\\).",
+          "keyPoints": [
+            {
+              "text": "square pyramid",
+              "note": "Pyramid volume is ONE-THIRD of the corresponding prism: \\(V = \\frac{1}{3}Ah\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the blue square base.",
+              "work": "\\(A_{\\text{base}} = 10 \\times 10 = 100\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <!-- Base -->\n    <polygon points=\"45,155 145,155 205,108 105,108\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <!-- Edges -->\n    <line x1=\"125\" y1=\"22\" x2=\"45\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"145\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"205\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"125\" y1=\"22\" x2=\"105\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Vertical height -->\n    <line x1=\"125\" y1=\"22\" x2=\"125\" y2=\"131.5\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/>\n    <rect x=\"125\" y=\"121.5\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <polygon points=\"45,155 145,155 205,108 105,108\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"125\" y1=\"22\" x2=\"125\" y2=\"131.5\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <text x=\"112\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">8</text>\n    <text x=\"192\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">10</text>\n    <text x=\"95\" y=\"172\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#475569\">10</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the red perpendicular height \\(h = 8\\) and write the pyramid volume formula.",
+              "work": "\\(V = \\frac{1}{3}Ah\\)"
+            },
+            {
+              "explain": "Substitute \\(A = 100\\) and \\(h = 8\\).",
+              "work": "\\(V = \\frac{1}{3} \\times 100 \\times 8\\)"
+            },
+            {
+              "explain": "Write the exact volume.",
+              "work": "\\(V = \\frac{800}{3}\\text{ units}^3\\)"
             }
           ],
           "timeLimit": 60,

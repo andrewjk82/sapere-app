@@ -20338,6 +20338,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4b1",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x + 3)(x - 8)\\).",
+          "options": [
+            "\\(x^2 - 5x - 24\\)",
+            "\\(x^2 + 5x - 24\\)",
+            "\\(x^2 - 11x - 24\\)",
+            "\\(x^2 - 5x + 24\\)"
+          ],
+          "answer": 0,
+          "hint": "Use FOIL: \\(x \\cdot x + x(-8) + 3(x) + 3(-8)\\), then collect the \\(x\\)-terms.",
+          "keyPoints": [
+            {
+              "text": "(x + 3)(x - 8)",
+              "note": "Middle coefficient is \\(3 + (-8) = -5\\); constant term is \\(3 \\times (-8) = -24\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL (First, Outer, Inner, Last).",
+              "work": "\\(x(x) + x(-8) + 3(x) + 3(-8)\\)"
+            },
+            {
+              "explain": "Simplify each of the four products.",
+              "work": "\\(x^2 - 8x + 3x - 24\\)"
+            },
+            {
+              "explain": "Collect the like terms \\(-8x + 3x = -5x\\).",
+              "work": "\\(x^2 - 5x - 24\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = 1\\): \\((4)(-7) = -28\\) and \\(1 - 5 - 24 = -28\\).",
+              "work": "Final answer: \\(x^2 - 5x - 24\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -23463,6 +23502,45 @@
             {
               "explain": "Write the expanded quadratic",
               "work": "\\(25x^2 - 10x + 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4b2",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x - y)^2 - (x + y)^2\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(-4xy\\)",
+            "\\(4xy\\)",
+            "\\(2x^2 + 2y^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand both perfect squares inside brackets first, then distribute the minus sign across all three terms of \\((x^2 + 2xy + y^2)\\).",
+          "keyPoints": [
+            {
+              "text": "(x - y)^2 - (x + y)^2",
+              "note": "Keep brackets around the second expansion so every sign flips when subtracting."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both perfect squares separately.",
+              "work": "\\((x^2 - 2xy + y^2) - (x^2 + 2xy + y^2)\\)"
+            },
+            {
+              "explain": "Distribute the minus sign across the second bracket.",
+              "work": "\\(x^2 - 2xy + y^2 - x^2 - 2xy - y^2\\)"
+            },
+            {
+              "explain": "Cancel \\(x^2 - x^2 = 0\\) and \\(y^2 - y^2 = 0\\).",
+              "work": "\\(-2xy - 2xy\\)"
+            },
+            {
+              "explain": "Combine the remaining like terms.",
+              "work": "\\(-4xy\\)"
             }
           ],
           "timeLimit": 60,

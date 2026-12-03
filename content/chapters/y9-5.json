@@ -7962,6 +7962,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5a1",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\frac{3x + 2}{5} - \\frac{x - 4}{3} = 6\\).",
+          "options": [
+            "\\(x = 16\\)",
+            "\\(x = 26\\)",
+            "\\(x = 14\\)",
+            "\\(x = 18\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by \\(15\\) (the LCM of \\(5\\) and \\(3\\)) to get \\(3(3x + 2) - 5(x - 4) = 90\\), watching \\(-5(-4) = +20\\)!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{x - 4}{3}",
+              "note": "When clearing denominators, \\(-5(x - 4) = -5x + 20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(\\text{LCM}(5, 3) = 15\\).",
+              "work": "\\(3(3x + 2) - 5(x - 4) = 6 \\times 15 = 90\\)"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting \\(-5(-4) = +20\\).",
+              "work": "\\(9x + 6 - 5x + 20 = 90\\)"
+            },
+            {
+              "explain": "Collect like terms on the left-hand side.",
+              "work": "\\(4x + 26 = 90\\)"
+            },
+            {
+              "explain": "Subtract \\(26\\) and divide by \\(4\\), then check in the original equation.",
+              "work": "\\(4x = 64 \\implies x = 16\\). Check: \\(\\frac{50}{5} - \\frac{12}{3} = 10 - 4 = 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15008,6 +15047,45 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 84\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"84\" fill=\"#ffffff\"/><line x1=\"18\" y1=\"53\" x2=\"262\" y2=\"53\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"48\" x2=\"38\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"38\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">0</text><line x1=\"80\" y1=\"48\" x2=\"80\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"80\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">1</text><line x1=\"122\" y1=\"48\" x2=\"122\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"122\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">2</text><line x1=\"164\" y1=\"48\" x2=\"164\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"164\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#dc2626\">3</text><line x1=\"206\" y1=\"48\" x2=\"206\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"206\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">4</text><line x1=\"248\" y1=\"48\" x2=\"248\" y2=\"58\" stroke=\"#111827\" stroke-width=\"1.3\"/><text x=\"248\" y=\"73\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"12.5\" fill=\"#111827\">5</text><line x1=\"158\" y1=\"28\" x2=\"24\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polygon points=\"18,28 28,23 28,33\" fill=\"#dc2626\"/><circle cx=\"164\" cy=\"28\" r=\"5.2\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"94\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x &lt; 3</text></svg>"
               }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5a2",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\frac{5 - 2x}{3} < 4\\).",
+          "options": [
+            "\\(x < -\\frac{7}{2}\\)",
+            "\\(x > -\\frac{7}{2}\\)",
+            "\\(x > \\frac{7}{2}\\)",
+            "\\(x > -\\frac{17}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply by \\(3\\) first, subtract \\(5\\), then remember to flip the inequality sign when dividing by \\(-2\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{5 - 2x}{3} < 4",
+              "note": "Dividing by \\(-2\\) reverses \\(<\\) to \\(>\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(3\\) (positive, so the inequality sign stays \\(<\\)).",
+              "work": "\\(5 - 2x < 12\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) from both sides.",
+              "work": "\\(-2x < 12 - 5 \\implies -2x < 7\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\) and flip the inequality sign because we divided by a negative number.",
+              "work": "\\(x > -\\frac{7}{2}\\)"
+            },
+            {
+              "explain": "Verify with \\(x = 0 > -3.5\\): \\(\\frac{5 - 0}{3} = \\frac{5}{3} < 4\\) (true).",
+              "work": "Final answer: \\(x > -\\frac{7}{2}\\)."
             }
           ],
           "timeLimit": 60,

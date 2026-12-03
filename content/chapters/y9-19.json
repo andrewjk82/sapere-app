@@ -2480,6 +2480,522 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9a1",
+          "type": "mc",
+          "stem": "For the set of scores \\(2,\\ 7,\\ 5,\\ 5,\\ 7,\\ 3,\\ 6,\\ 7\\), find the mean.",
+          "options": [
+            "\\(5.25\\)",
+            "\\(5.5\\)",
+            "\\(6\\)",
+            "\\(7\\)"
+          ],
+          "answer": 0,
+          "hint": "Add all \\(8\\) scores together and divide by \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "\\(\\bar{x} = \\frac{\\sum x}{n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the number of scores.",
+              "work": "\\(n = 8\\)"
+            },
+            {
+              "explain": "Sum all \\(8\\) scores.",
+              "work": "\\(2 + 7 + 5 + 5 + 7 + 3 + 6 + 7 = 42\\)"
+            },
+            {
+              "explain": "Divide the sum by \\(8\\) and simplify the fraction.",
+              "work": "\\(\\bar{x} = \\frac{42}{8} = \\frac{21}{4}\\)"
+            },
+            {
+              "explain": "Convert to a decimal.",
+              "work": "\\(\\frac{21}{4} = 5.25\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9a2",
+          "type": "mc",
+          "stem": "For the set of scores \\(2,\\ 7,\\ 5,\\ 5,\\ 7,\\ 3,\\ 6,\\ 7\\), find the median.",
+          "options": [
+            "\\(5\\)",
+            "\\(5.25\\)",
+            "\\(5.5\\)",
+            "\\(6\\)"
+          ],
+          "answer": 2,
+          "hint": "First sort the \\(8\\) scores in ascending order, then average the 4th and 5th scores.",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "Always sort the scores first; for \\(n = 8\\) (even), average the 4th and 5th values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Arrange the \\(8\\) scores in ascending order.",
+              "work": "\\(2,\\ 3,\\ 5,\\ 5,\\ 6,\\ 7,\\ 7,\\ 7\\)"
+            },
+            {
+              "explain": "Locate the two middle scores (the 4th and 5th values since \\(n = 8\\) is even).",
+              "work": "4th score \\(= 5\\), 5th score \\(= 6\\)."
+            },
+            {
+              "explain": "Average the two middle scores.",
+              "work": "\\(\\text{Median} = \\frac{5 + 6}{2} = \\frac{11}{2}\\)"
+            },
+            {
+              "explain": "Write as a decimal.",
+              "work": "\\(5.5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9a3",
+          "type": "mc",
+          "stem": "For the set of scores \\(2,\\ 7,\\ 5,\\ 5,\\ 7,\\ 3,\\ 6,\\ 7\\), find the mode.",
+          "options": [
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(5.5\\)"
+          ],
+          "answer": 2,
+          "hint": "Count how many times each score occurs; the mode is the most frequent score.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Most frequently occurring score in the list."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort the scores to group repeated values.",
+              "work": "\\(2,\\ 3,\\ 5,\\ 5,\\ 6,\\ 7,\\ 7,\\ 7\\)"
+            },
+            {
+              "explain": "Count each score's frequency.",
+              "work": "\\(2\\) (1), \\(3\\) (1), \\(5\\) (2), \\(6\\) (1), \\(7\\) (3)."
+            },
+            {
+              "explain": "Identify the highest frequency.",
+              "work": "\\(7\\) occurs \\(3\\) times, more than any other score."
+            },
+            {
+              "explain": "State the mode.",
+              "work": "\\(\\text{Mode} = 7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9a4",
+          "type": "mc",
+          "stem": "For the set of scores \\(2,\\ 7,\\ 5,\\ 5,\\ 7,\\ 3,\\ 6,\\ 7\\), find the range.",
+          "options": [
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(6\\)",
+            "\\(7\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the smallest score (\\(2\\)) from the largest score (\\(7\\)).",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "\\(\\text{Range} = \\text{maximum} - \\text{minimum}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the maximum score in the list.",
+              "work": "Maximum \\(= 7\\)."
+            },
+            {
+              "explain": "Find the minimum score in the list.",
+              "work": "Minimum \\(= 2\\)."
+            },
+            {
+              "explain": "Subtract the minimum from the maximum.",
+              "work": "\\(\\text{Range} = 7 - 2\\)"
+            },
+            {
+              "explain": "Evaluate the difference.",
+              "work": "\\(\\text{Range} = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9b1",
+          "type": "mc",
+          "stem": "The box-and-whisker plots below show examination results in four subjects. Which subject had the largest range?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+          },
+          "options": [
+            "Art",
+            "Geography",
+            "Music",
+            "Maths"
+          ],
+          "answer": 1,
+          "hint": "Range is the full vertical span from the bottom whisker (minimum) to the top whisker (maximum). Compare the tallest whisker-to-whisker span.",
+          "keyPoints": [
+            {
+              "text": "largest range",
+              "note": "Total height from the bottom whisker to the top whisker (\\(\\max - \\min\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the minimum and maximum (whisker endpoints) for each subject.",
+              "work": "Art: \\(80 - 30 = 50\\); Geography: \\(95 - 20 = 75\\); Music: \\(70 - 35 = 35\\); Maths: \\(90 - 20 = 70\\)."
+            },
+            {
+              "explain": "Highlight the subject with the tallest overall whisker-to-whisker span (Geography in red/yellow).",
+              "work": "Geography spans \\(75\\) marks, beating Maths (\\(70\\)), Art (\\(50\\)), and Music (\\(35\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#fef08a\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Double-check the top whisker of Geography (\\(95\\)) vs Maths (\\(90\\)), since both start at \\(20\\).",
+              "work": "\\(95 - 20 = 75 > 90 - 20 = 70\\)."
+            },
+            {
+              "explain": "State the subject with the largest range.",
+              "work": "Geography."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9b2",
+          "type": "mc",
+          "stem": "The box-and-whisker plots below show examination results in four subjects. Which subject has the highest median?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+          },
+          "options": [
+            "Art",
+            "Geography",
+            "Music",
+            "Maths"
+          ],
+          "answer": 1,
+          "hint": "The median is the horizontal line drawn INSIDE each box. Find which box has its inside line highest up the Marks axis.",
+          "keyPoints": [
+            {
+              "text": "highest median",
+              "note": "Compare the horizontal line inside each box."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the median line inside each box.",
+              "work": "Art \\(= 60\\), Geography \\(\\approx 78\\), Music \\(= 55\\), Maths \\(= 70\\)."
+            },
+            {
+              "explain": "Highlight Geography (red/yellow), whose median line sits clearly above \\(70\\) near \\(78\\).",
+              "work": "\\(78 > 70 > 60 > 55\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#fef08a\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Confirm no other subject's median line reaches \\(78\\).",
+              "work": "Next highest is Maths at \\(70\\)."
+            },
+            {
+              "explain": "State the subject with the highest median.",
+              "work": "Geography."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9b3",
+          "type": "mc",
+          "stem": "The box-and-whisker plots below show examination results in four subjects. Which subject has an upper quartile of \\(80\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+          },
+          "options": [
+            "Art",
+            "Geography",
+            "Music",
+            "Maths"
+          ],
+          "answer": 3,
+          "hint": "The upper quartile (\\(Q_3\\)) is the TOP edge of the rectangular box. Follow the dotted grid line at \\(80\\) across to see which box's top edge sits directly on \\(80\\).",
+          "keyPoints": [
+            {
+              "text": "upper quartile of \\(80\\)",
+              "note": "Upper quartile \\(Q_3\\) = top edge of the box (not the top whisker!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the upper quartile \\(Q_3\\) is the top horizontal edge of the box.",
+              "work": "Follow the horizontal grid line at \\(80\\) across all four plots."
+            },
+            {
+              "explain": "Read \\(Q_3\\) for each subject: Art \\(= 70\\), Geography \\(= 90\\), Music \\(\\approx 62\\), Maths \\(= 80\\).",
+              "work": "Maths (highlighted in red/yellow) has its box top directly on \\(80\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#fef08a\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Maths</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Note the common trap: Art's top WHISKER is at \\(80\\) (its maximum), not its upper quartile.",
+              "work": "Maths has \\(Q_3 = 80\\)."
+            },
+            {
+              "explain": "State the subject.",
+              "work": "Maths."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9b4",
+          "type": "mc",
+          "stem": "The box-and-whisker plots below show examination results in four subjects. Which subject has an interquartile range of \\(20\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+          },
+          "options": [
+            "Art",
+            "Geography",
+            "Music",
+            "Maths"
+          ],
+          "answer": 2,
+          "hint": "Interquartile range (\\(\\text{IQR} = Q_3 - Q_1\\)) is the vertical height of the rectangular box itself. Compare the box heights of all four subjects.",
+          "keyPoints": [
+            {
+              "text": "interquartile range of \\(20\\)",
+              "note": "\\(\\text{IQR} = Q_3 - Q_1\\) = height of the box."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the IQR (height of the box, \\(Q_3 - Q_1\\)) for each subject.",
+              "work": "Art: \\(70 - 40 = 30\\); Geography: \\(90 - 50 = 40\\); Music: \\(62 - 42 = 20\\); Maths: \\(80 - 50 = 30\\)."
+            },
+            {
+              "explain": "Highlight Music (red/yellow), which has the shortest box height of \\(20\\) marks.",
+              "work": "Music: \\(\\text{IQR} = 62 - 42 = 20\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"55\" y1=\"129.0\" x2=\"292\" y2=\"129.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"133.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"55\" y1=\"103.0\" x2=\"292\" y2=\"103.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"107.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"55\" y1=\"77.0\" x2=\"292\" y2=\"77.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"81.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text><line x1=\"55\" y1=\"51.0\" x2=\"292\" y2=\"51.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"55.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">80</text><line x1=\"55\" y1=\"25.0\" x2=\"292\" y2=\"25.0\" stroke=\"#cbd5e1\" stroke-width=\"0.9\" stroke-dasharray=\"2,3\"/><text x=\"46\" y=\"29.0\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">100</text>\n    <line x1=\"55\" y1=\"155\" x2=\"295\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"16\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" transform=\"rotate(-90 16 92)\">Marks</text>\n    <line x1=\"92\" y1=\"116.0\" x2=\"92\" y2=\"103.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"92\" y1=\"64.0\" x2=\"92\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"116.0\" x2=\"101\" y2=\"116.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"83\" y1=\"51.0\" x2=\"101\" y2=\"51.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"81\" y=\"64.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"81\" y1=\"77.0\" x2=\"103\" y2=\"77.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"92\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Art</text><line x1=\"148\" y1=\"129.0\" x2=\"148\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"38.0\" x2=\"148\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"129.0\" x2=\"157\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"31.5\" x2=\"157\" y2=\"31.5\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"38.0\" width=\"22\" height=\"52.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"137\" y1=\"53.6\" x2=\"159\" y2=\"53.6\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"148\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Geography</text><line x1=\"204\" y1=\"109.5\" x2=\"204\" y2=\"100.4\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"204\" y1=\"74.4\" x2=\"204\" y2=\"64.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"195\" y1=\"109.5\" x2=\"213\" y2=\"109.5\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"195\" y1=\"64.0\" x2=\"213\" y2=\"64.0\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><rect x=\"193\" y=\"74.4\" width=\"22\" height=\"26.0\" fill=\"#fef08a\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"193\" y1=\"83.5\" x2=\"215\" y2=\"83.5\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><text x=\"204\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Music</text><line x1=\"260\" y1=\"129.0\" x2=\"260\" y2=\"90.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"51.0\" x2=\"260\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"129.0\" x2=\"269\" y2=\"129.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"251\" y1=\"38.0\" x2=\"269\" y2=\"38.0\" stroke=\"#111827\" stroke-width=\"1.4\"/><rect x=\"249\" y=\"51.0\" width=\"22\" height=\"39.0\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.4\"/><line x1=\"249\" y1=\"64.0\" x2=\"271\" y2=\"64.0\" stroke=\"#111827\" stroke-width=\"2.2\"/><text x=\"260\" y=\"176\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111827\">Maths</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Verify that Art (\\(30\\)), Maths (\\(30\\)), and Geography (\\(40\\)) all have larger IQRs.",
+              "work": "Only Music has \\(\\text{IQR} = 20\\)."
+            },
+            {
+              "explain": "State the subject.",
+              "work": "Music."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9c1",
+          "type": "mc",
+          "stem": "In an epidemic, the duration of a rash from onset to cure is recorded in the grouped frequency table below. What are the seven class centres from top to bottom?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+          },
+          "options": [
+            "\\(7,\\ 12,\\ 17,\\ 22,\\ 27,\\ 32,\\ 37\\)",
+            "\\(7.5,\\ 12.5,\\ 17.5,\\ 22.5,\\ 27.5,\\ 32.5,\\ 37.5\\)",
+            "\\(6,\\ 11,\\ 16,\\ 21,\\ 26,\\ 31,\\ 36\\)",
+            "\\(5,\\ 10,\\ 15,\\ 20,\\ 25,\\ 30,\\ 35\\)"
+          ],
+          "answer": 0,
+          "hint": "Each class centre is the average of its lower and upper endpoints: for \\(5\\text{–}9\\), \\(\\frac{5 + 9}{2} = 7\\), and then add the class width \\(5\\) each row.",
+          "keyPoints": [
+            {
+              "text": "class centres",
+              "note": "\\(\\text{Class centre} = \\frac{\\text{lower limit} + \\text{upper limit}}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the first class centre for the interval \\(5\\text{–}9\\).",
+              "work": "\\(\\frac{5 + 9}{2} = \\frac{14}{2} = 7\\)"
+            },
+            {
+              "explain": "Calculate the second class centre for \\(10\\text{–}14\\) and notice the constant step of \\(5\\).",
+              "work": "\\(\\frac{10 + 14}{2} = 12\\) (increases by \\(5\\) each row)."
+            },
+            {
+              "explain": "Fill in all seven class centres down the red column of the table.",
+              "work": "\\(7,\\ 12,\\ 17,\\ 22,\\ 27,\\ 32,\\ 37\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">7</text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">12</text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">17</text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">22</text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">27</text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">32</text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">37</text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check the last row \\(35\\text{–}39\\): \\(\\frac{35 + 39}{2} = \\frac{74}{2} = 37\\).",
+              "work": "\\(7,\\ 12,\\ 17,\\ 22,\\ 27,\\ 32,\\ 37\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9c2",
+          "type": "mc",
+          "stem": "Using the grouped frequency table below, calculate the mean duration of the rash (correct to \\(1\\) decimal place).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+          },
+          "options": [
+            "\\(14.9\\text{ days}\\)",
+            "\\(12.0\\text{ days}\\)",
+            "\\(22.0\\text{ days}\\)",
+            "\\(16.4\\text{ days}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply each class centre \\(x\\) by its frequency \\(f\\), sum all \\(fx\\) products (\\(2085\\)), and divide by the total number of patients \\(\\sum f = 140\\).",
+          "keyPoints": [
+            {
+              "text": "mean duration",
+              "note": "Grouped mean \\(\\bar{x} = \\frac{\\sum fx}{\\sum f}\\), using the class centres \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Complete the red class centre column: \\(7, 12, 17, 22, 27, 32, 37\\).",
+              "work": "Total patients \\(\\sum f = 20 + 60 + 35 + 14 + 8 + 1 + 2 = 140\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">7</text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">12</text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">17</text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">22</text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">27</text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">32</text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#dc2626\">37</text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Compute each product \\(f \\times x\\) and add them all together.",
+              "work": "\\(\\sum fx = 20(7) + 60(12) + 35(17) + 14(22) + 8(27) + 1(32) + 2(37) = 140 + 720 + 595 + 308 + 216 + 32 + 74 = 2085\\)"
+            },
+            {
+              "explain": "Divide \\(\\sum fx\\) by \\(\\sum f\\).",
+              "work": "\\(\\bar{x} = \\frac{2085}{140} = 14.8928\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(\\bar{x} \\approx 14.9\\text{ days}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9c3",
+          "type": "mc",
+          "stem": "What is the modal class for the rash duration data shown in the table below?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+          },
+          "options": [
+            "\\(5\\text{–}9\\text{ days}\\)",
+            "\\(10\\text{–}14\\text{ days}\\)",
+            "\\(15\\text{–}19\\text{ days}\\)",
+            "\\(35\\text{–}39\\text{ days}\\)"
+          ],
+          "answer": 1,
+          "hint": "The modal class is simply the class interval with the highest frequency (largest number of patients).",
+          "keyPoints": [
+            {
+              "text": "modal class",
+              "note": "Find the row with the largest frequency in the \"# of patients\" column."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan the \"# of patients\" column to find the largest frequency.",
+              "work": "Frequencies: \\(20, 60, 35, 14, 8, 1, 2\\). Highest frequency is \\(60\\)."
+            },
+            {
+              "explain": "Read the corresponding duration interval from the yellow highlighted row.",
+              "work": "The row with \\(60\\) patients is \\(10\\text{–}14\\) days.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">7</text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#fef08a\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">12</text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#b45309\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">17</text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">22</text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">27</text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">32</text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">37</text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Confirm that no other interval has more than \\(60\\) patients.",
+              "work": "Next highest is \\(15\\text{–}19\\) days with \\(35\\) patients."
+            },
+            {
+              "explain": "State the modal class.",
+              "work": "\\(10\\text{–}14\\text{ days}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q9c4",
+          "type": "mc",
+          "stem": "Based on the rash duration table below, if you were a doctor and a new patient asked how long the rash would last, which reply is best justified by the data?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\"></text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+          },
+          "options": [
+            "About \\(10\\text{–}14\\) days, because this modal class accounts for nearly half (\\(60\\) out of \\(140\\)) of all patients.",
+            "Exactly \\(37\\) days, because that is the highest class centre in the table.",
+            "About \\(30\\text{–}34\\) days, because it has the lowest frequency.",
+            "About \\(5\\text{–}9\\) days, because it is the first row of the table."
+          ],
+          "answer": 0,
+          "hint": "A doctor should give the most typical expected duration — compare the modal class (\\(10\\text{–}14\\) days, \\(60/140 \\approx 43\\%\\) of patients) and the mean (\\(14.9\\) days).",
+          "keyPoints": [
+            {
+              "text": "best justified by the data",
+              "note": "Use the modal class (\\(10\\text{–}14\\) days) where the largest concentration of patients recovered."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the modal class (highlighted in yellow): \\(10\\text{–}14\\) days has \\(60\\) patients.",
+              "work": "Out of \\(140\\) total patients, \\(\\frac{60}{140} \\approx 42.9\\%\\) recovered in \\(10\\text{–}14\\) days.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 195\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"274\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"58\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Duration (days)</text>\n    <text x=\"148\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\">Class centre</text>\n    <text x=\"234\" y=\"27\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"bold\"># of patients</text>\n  <rect x=\"8\" y=\"38\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">5–9</text><text x=\"148\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">7</text><text x=\"234\" y=\"53\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">20</text><rect x=\"8\" y=\"59\" width=\"274\" height=\"21\" fill=\"#fef08a\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">10–14</text><text x=\"148\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">12</text><text x=\"234\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#b45309\">60</text><rect x=\"8\" y=\"80\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">15–19</text><text x=\"148\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">17</text><text x=\"234\" y=\"95\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">35</text><rect x=\"8\" y=\"101\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">20–24</text><text x=\"148\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">22</text><text x=\"234\" y=\"116\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">14</text><rect x=\"8\" y=\"122\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">25–29</text><text x=\"148\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">27</text><text x=\"234\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">8</text><rect x=\"8\" y=\"143\" width=\"274\" height=\"21\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">30–34</text><text x=\"148\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">32</text><text x=\"234\" y=\"158\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">1</text><rect x=\"8\" y=\"164\" width=\"274\" height=\"21\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><text x=\"58\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\">35–39</text><text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">37</text><text x=\"234\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#111827\">2</text><line x1=\"108\" y1=\"8\" x2=\"108\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><line x1=\"188\" y1=\"8\" x2=\"188\" y2=\"185\" stroke=\"#111827\" stroke-width=\"1.1\"/><rect x=\"8\" y=\"8\" width=\"274\" height=\"177\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/></svg>"
+              }
+            },
+            {
+              "explain": "Notice that the mean duration (\\(14.9\\) days) is pulled slightly upward by the few long-tail cases (\\(25\\text{–}39\\) days), while the bulk of patients recover in \\(10\\text{–}14\\) days.",
+              "work": "Nearly half of all patients recover in \\(10\\text{–}14\\) days."
+            },
+            {
+              "explain": "Eliminate the misleading options that quote extreme tail values (\\(37\\) days or \\(30\\text{–}34\\) days) or merely the first row.",
+              "work": "Typical patient outcome is best represented by the modal class \\(10\\text{–}14\\) days."
+            },
+            {
+              "explain": "State the doctor's best reply and justification.",
+              "work": "About \\(10\\text{–}14\\) days, since this timeframe accounts for nearly half of all patients."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

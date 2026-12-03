@@ -2371,6 +2371,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q2a",
+          "type": "mc",
+          "stem": "Find the exact distance between the points \\((-1, 0)\\) and \\((2, 5)\\).",
+          "options": [
+            "\\(\\sqrt{26}\\)",
+            "\\(\\sqrt{34}\\)",
+            "\\(8\\)",
+            "\\(2\\sqrt{17}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the distance formula \\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\), watching the double negative in \\(2 - (-1) = 3\\).",
+          "keyPoints": [
+            {
+              "text": "exact distance",
+              "note": "Leave the answer as an exact surd \\(\\sqrt{34}\\), not a rounded decimal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the coordinates \\((x_1, y_1) = (-1, 0)\\) and \\((x_2, y_2) = (2, 5)\\).",
+              "work": "\\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\)"
+            },
+            {
+              "explain": "Substitute the coordinates into the distance formula.",
+              "work": "\\(d = \\sqrt{(2 - (-1))^2 + (5 - 0)^2}\\)"
+            },
+            {
+              "explain": "Simplify inside the brackets and square each difference.",
+              "work": "\\(d = \\sqrt{3^2 + 5^2} = \\sqrt{9 + 25}\\)"
+            },
+            {
+              "explain": "Add under the square root (\\(34 = 2 \\times 17\\) has no square factors).",
+              "work": "\\(d = \\sqrt{34}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7435,6 +7474,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q2b",
+          "type": "mc",
+          "stem": "Find the gradient of the line joining the points \\((-2, 4)\\) and \\((-1, -4)\\).",
+          "options": [
+            "\\(-8\\)",
+            "\\(8\\)",
+            "\\(0\\)",
+            "\\(-\\frac{1}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply \\(m = \\frac{y_2 - y_1}{x_2 - x_1}\\) carefully with the negative coordinates: \\(\\frac{-4 - 4}{-1 - (-2)}\\).",
+          "keyPoints": [
+            {
+              "text": "gradient of the line",
+              "note": "Use \\(m = \\frac{y_2 - y_1}{x_2 - x_1}\\), keeping the same point order in numerator and denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the gradient formula with \\((x_1, y_1) = (-2, 4)\\) and \\((x_2, y_2) = (-1, -4)\\).",
+              "work": "\\(m = \\frac{y_2 - y_1}{x_2 - x_1}\\)"
+            },
+            {
+              "explain": "Substitute the coordinates carefully.",
+              "work": "\\(m = \\frac{-4 - 4}{-1 - (-2)}\\)"
+            },
+            {
+              "explain": "Simplify numerator and denominator (noting \\(-1 - (-2) = -1 + 2 = 1\\)).",
+              "work": "\\(m = \\frac{-8}{1}\\)"
+            },
+            {
+              "explain": "State the gradient.",
+              "work": "\\(m = -8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11144,6 +11222,129 @@
             {
               "explain": "Divide by \\(2\\)",
               "work": "\\(a = -\\frac{1}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q2c",
+          "type": "mc",
+          "stem": "Find the equation of the line in general form, with gradient of \\(3\\) and \\(y\\)-intercept of \\(2\\).",
+          "options": [
+            "\\(y = 3x + 2\\)",
+            "\\(3x - y + 2 = 0\\)",
+            "\\(3x + y - 2 = 0\\)",
+            "\\(2x - y + 3 = 0\\)"
+          ],
+          "answer": 1,
+          "hint": "First write gradient-intercept form \\(y = 3x + 2\\), then rearrange all terms to one side so it matches \\(ax + by + c = 0\\) with \\(a > 0\\).",
+          "keyPoints": [
+            {
+              "text": "general form",
+              "note": "General form is \\(ax + by + c = 0\\) with integer coefficients and \\(a > 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute gradient \\(m = 3\\) and \\(y\\)-intercept \\(b = 2\\) into \\(y = mx + b\\).",
+              "work": "\\(y = 3x + 2\\)"
+            },
+            {
+              "explain": "Move \\(y\\) to the right-hand side by subtracting \\(y\\) from both sides so the \\(x\\)-coefficient stays positive.",
+              "work": "\\(0 = 3x - y + 2\\)"
+            },
+            {
+              "explain": "Rewrite in standard general form \\(ax + by + c = 0\\).",
+              "work": "\\(3x - y + 2 = 0\\)"
+            },
+            {
+              "explain": "Check: setting \\(x = 0\\) gives \\(-y + 2 = 0 \\implies y = 2\\), matching the \\(y\\)-intercept.",
+              "work": "Final answer: \\(3x - y + 2 = 0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q2d",
+          "type": "mc",
+          "stem": "Which algebraic working correctly shows that \\((-3, -10)\\) lies on the line \\(y = 3x - 1\\)?",
+          "options": [
+            "Substitute \\(x = -3\\): \\(y = 3(-3) - 1 = -9 - 1 = -10\\), which matches the \\(y\\)-coordinate of \\((-3, -10)\\).",
+            "Substitute \\(x = -10\\): \\(y = 3(-10) - 1 = -31\\), so it lies on the line.",
+            "Substitute \\(x = 3\\): \\(y = 3(3) - 1 = 8\\), so \\(\\text{LHS} = \\text{RHS}\\).",
+            "The gradient is \\(3\\), which equals \\(\\frac{-10}{-3}\\)."
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(x = -3\\) into \\(y = 3x - 1\\) and show that the resulting \\(y\\)-value is exactly \\(-10\\).",
+          "keyPoints": [
+            {
+              "text": "(-3, -10)",
+              "note": "Test \\(x = -3\\) and confirm the equation produces \\(y = -10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the coordinates of the point: \\(x = -3\\) and \\(y = -10\\).",
+              "work": "Equation: \\(y = 3x - 1\\)."
+            },
+            {
+              "explain": "Substitute \\(x = -3\\) into the right-hand side.",
+              "work": "\\(\\text{RHS} = 3(-3) - 1\\)"
+            },
+            {
+              "explain": "Evaluate the expression.",
+              "work": "\\(-9 - 1 = -10\\)"
+            },
+            {
+              "explain": "Compare with the given \\(y\\)-coordinate (\\(\\text{LHS} = -10\\)).",
+              "work": "Since \\(\\text{LHS} = \\text{RHS} = -10\\), the point \\((-3, -10)\\) lies on \\(y = 3x - 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q2e",
+          "type": "mc",
+          "stem": "Write the general form of the equation of the line shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <!-- Axes -->\n    <line x1=\"17\" y1=\"115\" x2=\"241.39999999999998\" y2=\"115\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"68\" y1=\"142.2\" x2=\"68\" y2=\"16.400000000000006\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polygon points=\"248.2,115 238,111 238,119\" fill=\"#111827\"/>\n    <polygon points=\"68,9.599999999999994 64,19.80000000000001 72,19.80000000000001\" fill=\"#111827\"/>\n    <text x=\"255\" y=\"119\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text>\n    <text x=\"68\" y=\"4.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">y</text>\n    <!-- Ticks -->\n    <line x1=\"34\" y1=\"111\" x2=\"34\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"34\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">-1</text><line x1=\"102\" y1=\"111\" x2=\"102\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"102\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><line x1=\"136\" y1=\"111\" x2=\"136\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"136\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><line x1=\"170\" y1=\"111\" x2=\"170\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"170\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><line x1=\"204\" y1=\"111\" x2=\"204\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"204\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text>\n    <line x1=\"64\" y1=\"81\" x2=\"72\" y2=\"81\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"54\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><line x1=\"64\" y1=\"47\" x2=\"72\" y2=\"47\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"54\" y=\"51\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text>\n    <!-- Line y = -1/4 x + 1 -->\n    <line x1=\"30.599999999999994\" y1=\"71.65\" x2=\"238\" y2=\"123.5\" stroke=\"#1e40af\" stroke-width=\"2.2\"/>\n    \n  </svg>"
+          },
+          "options": [
+            "\\(x + 4y - 4 = 0\\)",
+            "\\(4x + y - 4 = 0\\)",
+            "\\(x - 4y + 4 = 0\\)",
+            "\\(x + 4y - 1 = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Read the two intercepts \\((0, 1)\\) and \\((4, 0)\\) to find \\(m = -\\frac{1}{4}\\) and \\(b = 1\\). Write \\(y = -\\frac{1}{4}x + 1\\), multiply through by \\(4\\), and rearrange to \\(ax + by + c = 0\\).",
+          "keyPoints": [
+            {
+              "text": "general form",
+              "note": "Clear the fraction by multiplying by \\(4\\), then move all terms to one side with positive \\(x\\)-coefficient."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the red \\(y\\)-intercept \\((0, 1)\\) and green \\(x\\)-intercept \\((4, 0)\\) from the graph, and calculate the gradient.",
+              "work": "\\(b = 1\\) and \\(m = \\frac{\\text{rise}}{\\text{run}} = \\frac{0 - 1}{4 - 0} = -\\frac{1}{4}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <!-- Axes -->\n    <line x1=\"17\" y1=\"115\" x2=\"241.39999999999998\" y2=\"115\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"68\" y1=\"142.2\" x2=\"68\" y2=\"16.400000000000006\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polygon points=\"248.2,115 238,111 238,119\" fill=\"#111827\"/>\n    <polygon points=\"68,9.599999999999994 64,19.80000000000001 72,19.80000000000001\" fill=\"#111827\"/>\n    <text x=\"255\" y=\"119\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text>\n    <text x=\"68\" y=\"4.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">y</text>\n    <!-- Ticks -->\n    <line x1=\"34\" y1=\"111\" x2=\"34\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"34\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">-1</text><line x1=\"102\" y1=\"111\" x2=\"102\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"102\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><line x1=\"136\" y1=\"111\" x2=\"136\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"136\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><line x1=\"170\" y1=\"111\" x2=\"170\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"170\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><line x1=\"204\" y1=\"111\" x2=\"204\" y2=\"119\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"204\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text>\n    <line x1=\"64\" y1=\"81\" x2=\"72\" y2=\"81\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"54\" y=\"85\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><line x1=\"64\" y1=\"47\" x2=\"72\" y2=\"47\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"54\" y=\"51\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text>\n    <!-- Line y = -1/4 x + 1 -->\n    <line x1=\"30.599999999999994\" y1=\"71.65\" x2=\"238\" y2=\"123.5\" stroke=\"#1e40af\" stroke-width=\"2.2\"/>\n    <line x1=\"68\" y1=\"81\" x2=\"68\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4,2\"/><line x1=\"68\" y1=\"115\" x2=\"204\" y2=\"115\" stroke=\"#059669\" stroke-width=\"3\" stroke-dasharray=\"4,2\"/><circle cx=\"68\" cy=\"81\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"204\" cy=\"115\" r=\"4.5\" fill=\"#059669\"/><rect x=\"12.4\" y=\"90.5\" width=\"50\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"37.4\" y=\"101.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">rise = -1</text><rect x=\"113.0\" y=\"126.2\" width=\"46\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"136.0\" y=\"137.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#059669\">run = 4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the equation in gradient-intercept form \\(y = mx + b\\).",
+              "work": "\\(y = -\\frac{1}{4}x + 1\\)"
+            },
+            {
+              "explain": "Multiply every term by \\(4\\) to eliminate the fraction.",
+              "work": "\\(4y = -x + 4\\)"
+            },
+            {
+              "explain": "Move all terms to the left-hand side so the \\(x\\)-coefficient is positive.",
+              "work": "\\(x + 4y - 4 = 0\\)"
             }
           ],
           "timeLimit": 60,

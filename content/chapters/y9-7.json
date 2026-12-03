@@ -2943,6 +2943,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8c",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the parallel-line diagram shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"25\" x2=\"195\" y2=\"25\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"75\" y1=\"25\" x2=\"145\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"145\" y1=\"72\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"45\" y1=\"145\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"130,21 138,25 130,29\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"72,141 80,145 72,149\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"108\" y=\"40\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">40°</text>\n    <text x=\"118\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">100°</text>\n    <text x=\"102\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 60^\\circ\\)",
+            "\\(x = 100^\\circ\\)",
+            "\\(x = 120^\\circ\\)",
+            "\\(x = 140^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Draw a dashed horizontal line parallel to the top and bottom lines through the \\(100^\\circ\\) vertex. It splits \\(100^\\circ\\) into \\(40^\\circ\\) (alternate) and \\(60^\\circ\\), which is co-interior with \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "parallel-line diagram",
+              "note": "Always add a parallel auxiliary line through any \"bend\" vertex between two parallel lines."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a dashed red line through the \\(100^\\circ\\) bend parallel to both horizontal lines.",
+              "work": "The dashed line splits the \\(100^\\circ\\) angle into an upper part and a lower part.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"25\" x2=\"195\" y2=\"25\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"75\" y1=\"25\" x2=\"145\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"145\" y1=\"72\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"45\" y1=\"145\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"130,21 138,25 130,29\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"72,141 80,145 72,149\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"65\" y1=\"72\" x2=\"145\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"110.0\" y=\"55.0\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"122.0\" y=\"65.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#2563eb\">40°</text><rect x=\"112.0\" y=\"77.0\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"124.0\" y=\"87.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">60°</text>\n    <text x=\"108\" y=\"40\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">40°</text>\n    \n    <text x=\"102\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#059669\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the upper blue part using alternate angles with the top \\(40^\\circ\\) angle.",
+              "work": "Upper part \\(= 40^\\circ\\) (alternate angles on parallel lines)."
+            },
+            {
+              "explain": "Subtract from \\(100^\\circ\\) to find the lower red part.",
+              "work": "Lower part \\(= 100^\\circ - 40^\\circ = 60^\\circ\\)."
+            },
+            {
+              "explain": "Use co-interior angles with the bottom parallel line to find the green angle \\(x\\).",
+              "work": "\\(x = 180^\\circ - 60^\\circ = 120^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3876,6 +3921,106 @@
             {
               "explain": "State the conclusion and reason",
               "work": "It is a rectangle because the diagonals bisect each other and are equal in length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the parallelogram diagram shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"78,24 228,24 194,134 44,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"134\" x2=\"115.0\" y2=\"59.1\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    \n    <!-- Right angle at F -->\n    <polyline points=\"107.0,67.1 116.0,75.1 124.0,67.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"146,20 153,24 146,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"152,20 159,24 152,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"116,130 123,134 116,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"122,130 129,134 122,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"57,82 62,74 65,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"207,82 212,74 215,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"206\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">80°</text>\n    <text x=\"184\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">60°</text>\n    <text x=\"65\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 20^\\circ\\)",
+            "\\(x = 30^\\circ\\)",
+            "\\(x = 40^\\circ\\)",
+            "\\(x = 60^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use alternate angles on the left and right parallel sides of the parallelogram to transfer \\(60^\\circ\\) into the right-angled triangle containing \\(x\\). (The \\(80^\\circ\\) angle is extra information!)",
+          "keyPoints": [
+            {
+              "text": "parallelogram diagram",
+              "note": "Opposite sides are parallel, giving alternate angles along the diagonal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the blue parallel left and right sides cut by the red diagonal. The yellow angles are alternate angles and therefore equal.",
+              "work": "The top-left angle between the left side and diagonal equals \\(60^\\circ\\) (alternate angles on parallel sides).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"78,24 228,24 194,134 44,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"134\" x2=\"115.0\" y2=\"59.1\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"44\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"228\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 78.0 24.0 L 95.4 40.5 A 24 24 0 0 1 70.9 46.9 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 194.0 134.0 L 176.6 117.5 A 24 24 0 0 1 201.1 111.1 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><rect x=\"71.0\" y=\"56.5\" width=\"24\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"83.0\" y=\"68.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">60°</text>\n    <!-- Right angle at F -->\n    <polyline points=\"107.0,67.1 116.0,75.1 124.0,67.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"146,20 153,24 146,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"152,20 159,24 152,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"116,130 123,134 116,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"122,130 129,134 122,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"57,82 62,74 65,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"207,82 212,74 215,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"206\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">80°</text>\n    <text x=\"184\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">60°</text>\n    <text x=\"65\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Focus on the green right-angled triangle containing \\(x\\), the \\(90^\\circ\\) right angle, and the \\(60^\\circ\\) angle we just found.",
+              "work": "Interior angles of the green right-angled triangle are \\(x,\\ 60^\\circ,\\) and \\(90^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"78,24 228,24 194,134 44,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"134\" x2=\"115.0\" y2=\"59.1\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"78,24 115.0,59.1 44,134\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.5\"/><rect x=\"71.0\" y=\"56.5\" width=\"24\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"83.0\" y=\"68.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">60°</text>\n    <!-- Right angle at F -->\n    <polyline points=\"107.0,67.1 116.0,75.1 124.0,67.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"146,20 153,24 146,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"152,20 159,24 152,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"116,130 123,134 116,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"122,130 129,134 122,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"57,82 62,74 65,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"207,82 212,74 215,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"206\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">80°</text>\n    <text x=\"184\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">60°</text>\n    <text x=\"65\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#059669\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of a triangle (\\(180^\\circ\\)).",
+              "work": "\\(x + 60^\\circ + 90^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\).",
+              "work": "\\(x = 180^\\circ - 150^\\circ = 30^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a rhombus with \\(DC = EC\\), \\(\\angle ADC = 68^\\circ\\), and \\(\\angle ACE = 90^\\circ\\). Find the value of \\(\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"92.5,27.3 192.5,27.3 155,120 55,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"92.5\" y1=\"27.3\" x2=\"155\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    \n    <!-- Right angle at C between CA and CE -->\n    <polyline points=\"148,111 139,117 146,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Double ticks on DC and EC -->\n    <line x1=\"103\" y1=\"115\" x2=\"103\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"107\" y1=\"115\" x2=\"107\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"143\" x2=\"117\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"114\" y1=\"140\" x2=\"121\" y2=\"149\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"84\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"204\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"169\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"41\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n    <text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"78\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">68°</text>\n    <text x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">θ</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\theta = 56^\\circ\\)",
+            "\\(\\theta = 68^\\circ\\)",
+            "\\(\\theta = 73^\\circ\\)",
+            "\\(\\theta = 34^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "In rhombus \\(ABCD\\), \\(AD = DC\\), so \\(\\triangle ADC\\) is isosceles giving \\(\\angle DCA = 56^\\circ\\). Subtract from \\(\\angle ACE = 90^\\circ\\) to get \\(\\angle DCE = 34^\\circ\\), then use isosceles \\(\\triangle DCE\\).",
+          "keyPoints": [
+            {
+              "text": "ABCD\\) is a rhombus",
+              "note": "All four sides of a rhombus are equal, so \\(AD = DC\\) makes \\(\\triangle ADC\\) isosceles."
+            },
+            {
+              "text": "\\angle ACE = 90^\\circ",
+              "note": "\\(\\angle DCA + \\angle DCE = 90^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(ABCD\\) is a rhombus, \\(AD = DC\\), so the blue triangle \\(\\triangle ADC\\) is isosceles with equal base angles \\(\\angle DAC = \\angle DCA\\) (yellow).",
+              "work": "\\(\\angle DCA = \\frac{180^\\circ - 68^\\circ}{2} = \\frac{112^\\circ}{2} = 56^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"92.5,27.3 192.5,27.3 155,120 55,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"92.5\" y1=\"27.3\" x2=\"155\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"92.5,27.3 55,120 155,120\" fill=\"#dbeafe\" fill-opacity=\"0.65\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 155.0 120.0 L 131.0 120.0 A 24 24 0 0 1 141.6 100.1 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><rect x=\"113.0\" y=\"101.0\" width=\"22\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"124.0\" y=\"111.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">56°</text>\n    <!-- Right angle at C between CA and CE -->\n    <polyline points=\"148,111 139,117 146,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Double ticks on DC and EC -->\n    <line x1=\"103\" y1=\"115\" x2=\"103\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"107\" y1=\"115\" x2=\"107\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"143\" x2=\"117\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"114\" y1=\"140\" x2=\"121\" y2=\"149\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"84\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"204\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"169\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"41\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n    <text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"78\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">68°</text>\n    <text x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">θ</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the right angle \\(\\angle ACE = 90^\\circ\\) to find the red angle \\(\\angle DCE\\).",
+              "work": "\\(\\angle DCE = 90^\\circ - \\angle DCA = 90^\\circ - 56^\\circ = 34^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"92.5,27.3 192.5,27.3 155,120 55,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"92.5\" y1=\"27.3\" x2=\"155\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.4\"/><path d=\"M 155.0 120.0 L 135.1 133.4 A 24 24 0 0 1 131.0 120.0 Z\" fill=\"#fecaca\" fill-opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"111.0\" y=\"127.0\" width=\"22\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"122.0\" y=\"137.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">34°</text>\n    <!-- Right angle at C between CA and CE -->\n    <polyline points=\"148,111 139,117 146,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Double ticks on DC and EC -->\n    <line x1=\"103\" y1=\"115\" x2=\"103\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"107\" y1=\"115\" x2=\"107\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"143\" x2=\"117\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"114\" y1=\"140\" x2=\"121\" y2=\"149\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"84\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"204\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"169\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"41\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n    <text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"78\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">68°</text>\n    <text x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#059669\">θ</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Look at the green triangle \\(\\triangle DCE\\): we are given \\(DC = EC\\), so it is also isosceles with equal base angles \\(\\angle CDE = \\angle DEC = \\theta\\).",
+              "work": "\\(2\\theta + 34^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Solve for \\(\\theta\\).",
+              "work": "\\(\\theta = \\frac{180^\\circ - 34^\\circ}{2} = \\frac{146^\\circ}{2} = 73^\\circ\\)"
             }
           ],
           "timeLimit": 60,
