@@ -5,7 +5,9 @@
 .hub { display: grid; grid-template-columns: minmax(260px, 360px) minmax(0, 1fr); gap: 16px; align-items: stretch; margin-bottom: 16px; }
 .hub-list { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .hub-pane { display: flex; min-width: 0; }
-.hub--side { grid-template-columns: minmax(240px, 300px) minmax(0, 380px) minmax(330px, 1fr); }
+.hub--side { grid-template-columns: minmax(240px, 24fr) minmax(0, 46fr) minmax(300px, 30fr); }
+/* The cards share the centre pane's height, however many the student has. */
+.hub--side .hub-list > .hub-row { flex: 1 0 auto; }
 .hub-side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .hub-side .cs__panel { flex: 1 1 auto; min-width: 0; }
 
