@@ -4543,6 +4543,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q4",
+          "type": "mc",
+          "stem": "Make \\(x\\) the subject, given that \\(m = \\dfrac{x + yz}{xz}\\).",
+          "options": [
+            "\\(x = \\dfrac{yz}{mz - 1}\\)",
+            "\\(x = \\dfrac{yz}{1 - mz}\\)",
+            "\\(x = \\dfrac{mz - 1}{yz}\\)",
+            "\\(x = \\dfrac{yz}{mz + 1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(xz\\), move all \\(x\\) terms to one side, factor out \\(x\\), and divide.",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "Collect all terms containing x on one side and factorise x out."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(xz\\) to clear the fraction.",
+              "work": "\\(mxz = x + yz\\)"
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides so every term with \\(x\\) is on the left.",
+              "work": "\\(mxz - x = yz\\)"
+            },
+            {
+              "explain": "Factor out \\(x\\) on the left-hand side.",
+              "work": "\\(x(mz - 1) = yz\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((mz - 1)\\) to isolate \\(x\\).",
+              "work": "\\(x = \\frac{yz}{mz - 1}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

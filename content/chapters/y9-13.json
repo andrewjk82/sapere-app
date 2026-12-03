@@ -1963,6 +1963,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sg-q1b",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the diagram, rounding to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 175\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><polygon points=\"75,32 75,152 255,152\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 87.0 152.0 L 87.0 140.0 L 75.0 140.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 75.0 32.0 L 101.6 49.8 A 32 32 0 0 1 75.0 64.0 Z\" fill=\"rgba(0,0,0,0.06)\" stroke=\"none\"/><path d=\"M 101.6 49.8 A 32 32 0 0 1 75.0 64.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"48\" y=\"96\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">x cm</text><text x=\"178\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">9 cm</text><text x=\"97\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">25°</text></svg>"
+          },
+          "options": [
+            "\\(8.2\\text{ cm}\\)",
+            "\\(3.8\\text{ cm}\\)",
+            "\\(9.9\\text{ cm}\\)",
+            "\\(4.2\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Relative to \\(25^\\circ\\), \\(x\\) is the Adjacent side and \\(9\\text{ cm}\\) is the Hypotenuse, so use \\(\\cos 25^\\circ = \\frac{x}{9}\\).",
+          "keyPoints": [
+            {
+              "text": "1\\) decimal place",
+              "note": "Round the final length to 1 d.p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the sides relative to \\(25^\\circ\\): \\(x\\) (blue) is Adjacent and \\(9\\text{ cm}\\) (green) is the Hypotenuse.",
+              "work": "\\(\\text{Adj} = x, \\quad \\text{Hyp} = 9\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 175\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><polygon points=\"75,32 75,152 255,152\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 87.0 152.0 L 87.0 140.0 L 75.0 140.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 75.0 32.0 L 101.6 49.8 A 32 32 0 0 1 75.0 64.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 101.6 49.8 A 32 32 0 0 1 75.0 64.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"75\" y1=\"32\" x2=\"75\" y2=\"152\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"75\" y1=\"32\" x2=\"255\" y2=\"152\" stroke=\"#16a34a\" stroke-width=\"3.6\"/><rect x=\"10.5\" y=\"83.9\" width=\"59.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"40\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">Adj = x</text><rect x=\"144.6\" y=\"63.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"185\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">Hyp = 9 cm</text><text x=\"97\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">25°</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the cosine ratio \\(\\cos 25^\\circ = \\frac{\\text{Adj}}{\\text{Hyp}}\\).",
+              "work": "\\(\\cos 25^\\circ = \\frac{x}{9}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(9\\).",
+              "work": "\\(x = 9\\cos 25^\\circ \\approx 8.1568\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(x = 8.2\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sg-q3",
+          "type": "mc",
+          "stem": "Find the acute value of \\(x\\) if \\(\\cos x^\\circ = \\sin 35^\\circ\\).",
+          "options": [
+            "\\(55\\)",
+            "\\(35\\)",
+            "\\(145\\)",
+            "\\(65\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the complementary angle identity: \\(\\cos(90^\\circ - \\theta) = \\sin\\theta\\).",
+          "keyPoints": [
+            {
+              "text": "\\cos x^\\circ = \\sin 35^\\circ",
+              "note": "Complementary angles sum to 90°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the complementary angle relationship between sine and cosine.",
+              "work": "\\(\\sin\\theta = \\cos(90^\\circ - \\theta)\\)"
+            },
+            {
+              "explain": "Apply this to \\(\\sin 35^\\circ\\).",
+              "work": "\\(\\sin 35^\\circ = \\cos(90^\\circ - 35^\\circ) = \\cos 55^\\circ\\)"
+            },
+            {
+              "explain": "Compare \\(\\cos x^\\circ = \\cos 55^\\circ\\).",
+              "work": "\\(x = 55\\)"
+            },
+            {
+              "explain": "Verify: \\(55^\\circ + 35^\\circ = 90^\\circ\\).",
+              "work": "\\(x = 55\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2658,6 +2742,51 @@
             {
               "explain": "Round to the nearest degree.",
               "work": "\\(\\theta \\approx 29^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sg-q1a",
+          "type": "mc",
+          "stem": "Find the value of \\(\\theta\\) in the diagram, rounding to the nearest minute.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 315 168\" width=\"65%\" height=\"auto\" style=\"max-width:410px;display:block;margin:0 auto;\"><polygon points=\"45,145 260,145 230.7,70.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 220.5 74.8 L 224.5 85.0 L 234.7 80.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 260.0 145.0 L 232.0 145.0 A 28 28 0 0 1 249.7 119.0 Z\" fill=\"rgba(0,0,0,0.06)\" stroke=\"none\"/><path d=\"M 232.0 145.0 A 28 28 0 0 1 249.7 119.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"130\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">20 m</text><text x=\"262\" y=\"108\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">8 m</text><text x=\"236\" y=\"135\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">θ</text></svg>"
+          },
+          "options": [
+            "\\(68^\\circ 12'\\)",
+            "\\(21^\\circ 48'\\)",
+            "\\(68^\\circ 20'\\)",
+            "\\(23^\\circ 35'\\)"
+          ],
+          "answer": 0,
+          "hint": "Relative to \\(\\theta\\), \\(20\\text{ m}\\) is the Opposite side and \\(8\\text{ m}\\) is the Adjacent side, so use \\(\\tan\\theta = \\frac{20}{8}\\).",
+          "keyPoints": [
+            {
+              "text": "nearest minute",
+              "note": "Convert the decimal part of degrees to minutes by multiplying by 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the sides relative to \\(\\theta\\): \\(20\\text{ m}\\) (blue) is Opposite and \\(8\\text{ m}\\) (green) is Adjacent.",
+              "work": "\\(\\text{Opp} = 20, \\quad \\text{Adj} = 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 315 168\" width=\"65%\" height=\"auto\" style=\"max-width:410px;display:block;margin:0 auto;\"><polygon points=\"45,145 260,145 230.7,70.7\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 220.5 74.8 L 224.5 85.0 L 234.7 80.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 260.0 145.0 L 232.0 145.0 A 28 28 0 0 1 249.7 119.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 232.0 145.0 A 28 28 0 0 1 249.7 119.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"45\" y1=\"145\" x2=\"230.7\" y2=\"70.7\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"260\" y1=\"145\" x2=\"230.7\" y2=\"70.7\" stroke=\"#16a34a\" stroke-width=\"3.6\"/><rect x=\"85.6\" y=\"75.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"126\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">Opp = 20 m</text><rect x=\"237.2\" y=\"95.9\" width=\"73.5\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"274\" y=\"108\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">Adj = 8 m</text><text x=\"236\" y=\"135\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the tangent ratio \\(\\tan\\theta = \\frac{\\text{Opp}}{\\text{Adj}}\\).",
+              "work": "\\(\\tan\\theta = \\frac{20}{8} = 2.5\\)"
+            },
+            {
+              "explain": "Take the inverse tangent on a calculator.",
+              "work": "\\(\\theta = \\tan^{-1}(2.5) \\approx 68.1986^\\circ\\)"
+            },
+            {
+              "explain": "Convert \\(0.1986^\\circ\\) to minutes (\\(0.1986 \\times 60 \\approx 11.92'\\)) and round to the nearest minute.",
+              "work": "\\(\\theta = 68^\\circ 12'\\)"
             }
           ],
           "timeLimit": 60,
@@ -3530,6 +3659,54 @@
             {
               "explain": "Round both values to \\(2\\) decimal places.",
               "work": "\\(y = 635.18\\text{ m}\\) and \\(x = 430.43\\text{ m}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sg-q5",
+          "type": "mc",
+          "stem": "Calculate the value of \\(x\\) in the diagram. Give your answer correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 188\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"45,155 265,155 195,35\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"195\" y1=\"35\" x2=\"195\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 206.0 155.0 L 206.0 144.0 L 195.0 144.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 45.0 155.0 L 66.9 137.5 A 28 28 0 0 1 73.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 66.9 137.5 A 28 28 0 0 1 73.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 265.0 155.0 L 241.0 155.0 A 24 24 0 0 1 252.9 134.3 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 241.0 155.0 A 24 24 0 0 1 252.9 134.3\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"92\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">40°</text><text x=\"234\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">60°</text><text x=\"252\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 cm</text><text x=\"120\" y=\"174\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x cm</text></svg>"
+          },
+          "options": [
+            "\\(8.3\\text{ cm}\\)",
+            "\\(6.9\\text{ cm}\\)",
+            "\\(5.8\\text{ cm}\\)",
+            "\\(10.8\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the shared vertical height \\(h = 8\\sin 60^\\circ\\) from the right triangle, then use \\(\\tan 40^\\circ = \\frac{h}{x}\\) in the left triangle.",
+          "keyPoints": [
+            {
+              "text": "1\\) decimal place",
+              "note": "Keep full calculator precision for h until the final rounding."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the right-hand right-angled triangle (shaded blue) to find the shared vertical height \\(h\\) (green).",
+              "work": "\\(\\sin 60^\\circ = \\frac{h}{8} \\implies h = 8\\sin 60^\\circ \\approx 6.9282\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 188\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"195,155 265,155 195,35\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"45,155 265,155 195,35\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"195\" y1=\"35\" x2=\"195\" y2=\"155\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><path d=\"M 206.0 155.0 L 206.0 144.0 L 195.0 144.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 45.0 155.0 L 66.9 137.5 A 28 28 0 0 1 73.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 66.9 137.5 A 28 28 0 0 1 73.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 265.0 155.0 L 241.0 155.0 A 24 24 0 0 1 252.9 134.3 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 241.0 155.0 A 24 24 0 0 1 252.9 134.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><line x1=\"195\" y1=\"35\" x2=\"265\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><rect x=\"171.0\" y=\"84.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"182\" y=\"98\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">h</text><text x=\"92\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">40°</text><text x=\"234\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">60°</text><text x=\"252\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">8 cm</text><text x=\"120\" y=\"174\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Now focus on the left-hand right-angled triangle (shaded red): \\(h\\) is Opposite to \\(40^\\circ\\) and \\(x\\) is Adjacent.",
+              "work": "\\(\\tan 40^\\circ = \\frac{h}{x}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 188\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"45,155 195,155 195,35\" fill=\"#fee2e2\" fill-opacity=\"0.65\" stroke=\"none\"/><polygon points=\"45,155 265,155 195,35\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"195\" y1=\"35\" x2=\"195\" y2=\"155\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><path d=\"M 206.0 155.0 L 206.0 144.0 L 195.0 144.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 45.0 155.0 L 66.9 137.5 A 28 28 0 0 1 73.0 155.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 66.9 137.5 A 28 28 0 0 1 73.0 155.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 265.0 155.0 L 241.0 155.0 A 24 24 0 0 1 252.9 134.3 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 241.0 155.0 A 24 24 0 0 1 252.9 134.3\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><line x1=\"45\" y1=\"155\" x2=\"195\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><rect x=\"140.9\" y=\"85.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"174\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">h ≈ 6.93</text><text x=\"92\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">40°</text><text x=\"234\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">60°</text><text x=\"252\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 cm</text><text x=\"120\" y=\"174\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to solve for \\(x\\) using the exact expression for \\(h\\).",
+              "work": "\\(x = \\frac{8\\sin 60^\\circ}{\\tan 40^\\circ} \\approx 8.2567\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(x = 8.3\\text{ cm}\\)"
             }
           ],
           "timeLimit": 60,
@@ -4420,6 +4597,91 @@
             {
               "explain": "Round to the nearest kilometre.",
               "work": "\\(96\\text{ km}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sg-q2",
+          "type": "mc",
+          "stem": "If the bearing of Pete from Mike is \\(070^\\circ\\), what is the bearing of Mike from Pete?",
+          "options": [
+            "\\(250^\\circ\\)",
+            "\\(110^\\circ\\)",
+            "\\(290^\\circ\\)",
+            "\\(160^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "To find the reverse (back) bearing, add \\(180^\\circ\\) to \\(070^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "070^\\circ",
+              "note": "Since 070° < 180°, add 180° for the opposite bearing."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Note that the bearing of Pete from Mike is \\(070^\\circ\\) (less than \\(180^\\circ\\)).",
+              "work": "\\(\\text{Forward bearing} = 070^\\circ\\)"
+            },
+            {
+              "explain": "For the opposite direction (Mike from Pete), add \\(180^\\circ\\) using parallel North lines.",
+              "work": "\\(\\text{Back bearing} = 070^\\circ + 180^\\circ\\)"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "\\(070^\\circ + 180^\\circ = 250^\\circ\\)"
+            },
+            {
+              "explain": "Check that \\(250^\\circ\\) is a valid 3-digit true bearing between \\(000^\\circ\\) and \\(360^\\circ\\).",
+              "work": "\\(250^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sg-q4",
+          "type": "mc",
+          "stem": "An atoll is \\(9.6\\text{ km}\\) from a ship which bears \\(156^\\circ\\) from the atoll. Calculate, correct to \\(1\\) decimal place, how far east of the atoll the ship is.",
+          "options": [
+            "\\(3.9\\text{ km}\\)",
+            "\\(8.8\\text{ km}\\)",
+            "\\(4.3\\text{ km}\\)",
+            "\\(2.5\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "A bearing of \\(156^\\circ\\) is \\(66^\\circ\\) south of due East (since \\(156^\\circ - 90^\\circ = 66^\\circ\\)), so East distance \\(= 9.6\\cos 66^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "156^\\circ",
+              "note": "156° - 90° = 66° south of East (or 24° east of South)."
+            },
+            {
+              "text": "how far east",
+              "note": "East distance = 9.6 cos 66° (or 9.6 sin 24°)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a bearing diagram from the atoll \\(A\\) to the ship \\(S\\): bearing \\(156^\\circ\\) from North puts \\(AS\\) at \\(156^\\circ - 90^\\circ = 66^\\circ\\) below due East.",
+              "work": "\\(\\angle EAS = 156^\\circ - 90^\\circ = 66^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 198\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><polygon points=\"100,68 165,68 165,175\" fill=\"#dbeafe\" fill-opacity=\"0.65\" stroke=\"none\"/><line x1=\"100\" y1=\"18\" x2=\"100\" y2=\"178\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 103.3 24.0 L 100.0 18.0 L 96.7 24.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"45\" y1=\"68\" x2=\"235\" y2=\"68\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"68\" x2=\"165\" y2=\"175\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"100\" y1=\"68\" x2=\"165\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"165\" y1=\"68\" x2=\"165\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><path d=\"M 155.0 68.0 L 155.0 78.0 L 165.0 78.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 100.0 68.0 L 100.0 44.0 A 24 24 0 0 1 112.7 88.4 Z\" fill=\"rgba(37,99,235,0.18)\" stroke=\"none\"/><path d=\"M 100.0 44.0 A 24 24 0 0 1 112.7 88.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M 100.0 68.0 L 132.0 68.0 A 32 32 0 0 1 117.0 95.1 Z\" fill=\"rgba(220,38,38,0.22)\" stroke=\"none\"/><path d=\"M 132.0 68.0 A 32 32 0 0 1 117.0 95.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><text x=\"112\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#111\">N</text><text x=\"86\" y=\"84\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">A</text><text x=\"173\" y=\"189\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text><rect x=\"100.9\" y=\"41.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"134\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">x (East)</text><rect x=\"96.2\" y=\"121.9\" width=\"51.7\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"122\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">9.6 km</text><rect x=\"111.1\" y=\"73.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"126\" y=\"86\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">66°</text><rect x=\"189.4\" y=\"107.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"208\" y=\"120\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">156°</text></svg>"
+              }
+            },
+            {
+              "explain": "In right-angled triangle \\(\\triangle AES\\), the East distance \\(x\\) (red) is Adjacent to \\(66^\\circ\\) and \\(9.6\\text{ km}\\) (green) is the Hypotenuse.",
+              "work": "\\(\\cos 66^\\circ = \\frac{x}{9.6}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(9.6\\).",
+              "work": "\\(x = 9.6 \\cos 66^\\circ \\approx 3.9047\\text{ km}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(3.9\\text{ km}\\)"
             }
           ],
           "timeLimit": 60,

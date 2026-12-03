@@ -4434,6 +4434,52 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q5",
+          "type": "mc",
+          "stem": "The base of a right square pyramid is a square of side \\(10\\text{ cm}\\). The perpendicular height of the pyramid is \\(12\\text{ cm}\\). Calculate the total surface area of the pyramid.",
+          "options": [
+            "\\(360\\text{ cm}^2\\)",
+            "\\(340\\text{ cm}^2\\)",
+            "\\(260\\text{ cm}^2\\)",
+            "\\(400\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the slant height of each triangular face using Pythagoras's theorem on half the base (\\(5\\text{ cm}\\)) and the height (\\(12\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "square of side \\(10\\text{ cm}\\)",
+              "note": "Base area = 10^2 = 100 cm^2, and half-base = 5 cm."
+            },
+            {
+              "text": "perpendicular height of the pyramid is \\(12\\text{ cm}\\)",
+              "note": "Use 5-12-13 right triangle to find slant height s = 13 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the internal right-angled triangle (shaded blue) using perpendicular height \\(12\\text{ cm}\\) and half the base side \\(5\\text{ cm}\\) to find the slant height \\(s\\) (red).",
+              "work": "\\(s = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 185\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><polygon points=\"145,22 155,138 215,138\" fill=\"#dbeafe\" fill-opacity=\"0.75\" stroke=\"none\"/><line x1=\"75\" y1=\"155\" x2=\"115\" y2=\"122\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"115\" y1=\"122\" x2=\"235\" y2=\"122\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"145\" y1=\"22\" x2=\"115\" y2=\"122\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polyline points=\"75,155 195,155 235,122\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"75\" y2=\"155\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"195\" y2=\"155\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"235\" y2=\"122\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"155\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"155\" y1=\"138\" x2=\"215\" y2=\"138\" stroke=\"#16a34a\" stroke-width=\"2.6\"/><line x1=\"145\" y1=\"22\" x2=\"215\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M 164.0 138.0 L 164.0 129.0 L 155.0 129.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"122.2\" y=\"79.1\" width=\"23.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"134\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">12</text><rect x=\"174.0\" y=\"121.1\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"185\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5</text><rect x=\"168.5\" y=\"65.1\" width=\"55.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"196\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">s = 13</text><rect x=\"111.4\" y=\"161.1\" width=\"47.2\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"135\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of one triangular face with base \\(10\\text{ cm}\\) and slant height \\(13\\text{ cm}\\).",
+              "work": "\\(A_{\\text{triangle}} = \\frac{1}{2} \\times 10 \\times 13 = 65\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Multiply by \\(4\\) for all four identical triangular faces, and add the square base area (\\(10^2 = 100\\text{ cm}^2\\)).",
+              "work": "\\(\\text{SA} = 4 \\times 65 + 10^2 = 260 + 100\\)"
+            },
+            {
+              "explain": "Sum to get the total surface area.",
+              "work": "\\(\\text{SA} = 360\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12775,6 +12821,156 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q2i",
+          "type": "mc",
+          "stem": "A solid cone has base diameter \\(12\\text{ cm}\\) and vertical height \\(8\\text{ cm}\\), as shown. Find its exact volume.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><ellipse cx=\"145\" cy=\"148\" rx=\"56\" ry=\"17\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"145\" y1=\"22\" x2=\"89\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"201\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/><line x1=\"89\" y1=\"148\" x2=\"201\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><rect x=\"133.2\" y=\"150.1\" width=\"23.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"145\" y=\"163\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">12</text><rect x=\"120.0\" y=\"73.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"131\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">8</text></svg>"
+          },
+          "options": [
+            "\\(96\\pi\\text{ cm}^3\\)",
+            "\\(288\\pi\\text{ cm}^3\\)",
+            "\\(384\\pi\\text{ cm}^3\\)",
+            "\\(48\\pi\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "First halve the diameter to get the radius \\(r = 6\\text{ cm}\\), then use \\(V = \\frac{1}{3}\\pi r^2 h\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(12\\text{ cm}\\)",
+              "note": "Radius r = 12 / 2 = 6 cm."
+            },
+            {
+              "text": "vertical height \\(8\\text{ cm}\\)",
+              "note": "h = 8 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the base diameter (highlighted in green) to find the radius \\(r\\).",
+              "work": "\\(r = \\frac{12}{2} = 6\\text{ cm}, \\quad h = 8\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><ellipse cx=\"145\" cy=\"148\" rx=\"56\" ry=\"17\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"145\" y1=\"22\" x2=\"89\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"201\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"5,4\"/><line x1=\"89\" y1=\"148\" x2=\"201\" y2=\"148\" stroke=\"#16a34a\" stroke-width=\"2.6\" stroke-dasharray=\"4,3\"/><rect x=\"86.1\" y=\"150.1\" width=\"117.8\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"145\" y=\"163\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">r = 6 (d = 12)</text><rect x=\"120.0\" y=\"73.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"131\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula for a cone.",
+              "work": "\\(V = \\frac{1}{3}\\pi r^2 h\\)"
+            },
+            {
+              "explain": "Substitute \\(r = 6\\) and \\(h = 8\\) into the formula.",
+              "work": "\\(V = \\frac{1}{3} \\times \\pi \\times 6^2 \\times 8 = \\frac{1}{3} \\times \\pi \\times 36 \\times 8\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{36}{3} = 12\\) and multiply \\(12 \\times 8 = 96\\) (\\(\\approx 301.6\\text{ cm}^3\\)).",
+              "work": "\\(V = 96\\pi\\text{ cm}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q3",
+          "type": "mc",
+          "stem": "A cylindrical can with radius \\(4\\text{ cm}\\) and height \\(10\\text{ cm}\\) is half full of water. A metal sphere of radius \\(3\\text{ cm}\\) is dropped into the can (as illustrated). How many centimetres does the water rise?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><rect x=\"97\" y=\"102\" width=\"76\" height=\"73\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"none\"/><ellipse cx=\"135\" cy=\"22\" rx=\"38\" ry=\"10\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><ellipse cx=\"135\" cy=\"102\" rx=\"38\" ry=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><ellipse cx=\"135\" cy=\"175\" rx=\"38\" ry=\"10\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"97\" y1=\"22\" x2=\"97\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"173\" y1=\"22\" x2=\"173\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"135\" cy=\"153\" r=\"22\" fill=\"#475569\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"128\" cy=\"146\" r=\"6\" fill=\"#94a3b8\" fill-opacity=\"0.7\"/></svg>"
+          },
+          "options": [
+            "\\(2.25\\text{ cm}\\)",
+            "\\(3\\text{ cm}\\)",
+            "\\(1.5\\text{ cm}\\)",
+            "\\(4.5\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The volume of water displaced (a cylinder of radius \\(4\\text{ cm}\\) and height \\(h\\)) equals the volume of the submerged sphere (\\(\\frac{4}{3}\\pi r^3\\)).",
+          "keyPoints": [
+            {
+              "text": "radius \\(4\\text{ cm}\\)",
+              "note": "Displaced water cylinder has volume π × 4^2 × h."
+            },
+            {
+              "text": "sphere of radius \\(3\\text{ cm}\\)",
+              "note": "Volume of sphere = (4/3)π(3^3) = 36π cm^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the volume of the submerged metal sphere using \\(V = \\frac{4}{3}\\pi r^3\\).",
+              "work": "\\(V_{\\text{sphere}} = \\frac{4}{3}\\pi (3)^3 = \\frac{4}{3}\\pi(27) = 36\\pi\\text{ cm}^3\\)"
+            },
+            {
+              "explain": "Let \\(h\\) be the rise in water level (yellow cylindrical slice of radius \\(4\\text{ cm}\\)). Its volume equals the sphere's volume.",
+              "work": "\\(\\pi (4)^2 h = 36\\pi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><rect x=\"97\" y=\"84\" width=\"76\" height=\"91\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"none\"/><rect x=\"97\" y=\"84\" width=\"76\" height=\"18\" fill=\"#fef08a\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"97\" y1=\"102\" x2=\"173\" y2=\"102\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"185\" y1=\"84\" x2=\"185\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"171.0\" y=\"84.9\" width=\"88.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"215\" y=\"97\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">h = 2.25 cm</text><ellipse cx=\"135\" cy=\"22\" rx=\"38\" ry=\"10\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><ellipse cx=\"135\" cy=\"84\" rx=\"38\" ry=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><ellipse cx=\"135\" cy=\"175\" rx=\"38\" ry=\"10\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"97\" y1=\"22\" x2=\"97\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"173\" y1=\"22\" x2=\"173\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"135\" cy=\"153\" r=\"22\" fill=\"#475569\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"128\" cy=\"146\" r=\"6\" fill=\"#94a3b8\" fill-opacity=\"0.7\"/><rect x=\"31.9\" y=\"15.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"65\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">r = 4 cm</text><rect x=\"29.9\" y=\"144.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"63\" y=\"157\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">r = 3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Cancel \\(\\pi\\) from both sides and evaluate \\(4^2 = 16\\).",
+              "work": "\\(16h = 36\\)"
+            },
+            {
+              "explain": "Divide by \\(16\\) to find the height rise \\(h\\).",
+              "work": "\\(h = \\frac{36}{16} = \\frac{9}{4} = 2.25\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q4i",
+          "type": "mc",
+          "stem": "The diagram shows an in-ground pool, length \\(25\\text{ m}\\) and width \\(8\\text{ m}\\), that is \\(1.2\\text{ m}\\) deep at the shallow end and \\(2.5\\text{ m}\\) deep at the other end. Find the volume of the pool in \\(\\text{m}^3\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2.5 m</text></svg>"
+          },
+          "options": [
+            "\\(370\\text{ m}^3\\)",
+            "\\(740\\text{ m}^3\\)",
+            "\\(400\\text{ m}^3\\)",
+            "\\(320\\text{ m}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the area of the front trapezoidal cross-section (\\(\\frac{1.2 + 2.5}{2} \\times 25\\)), then multiply by the width \\(8\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "length \\(25\\text{ m}\\)",
+              "note": "Height of the trapezium between parallel depths 1.2 m and 2.5 m."
+            },
+            {
+              "text": "width \\(8\\text{ m}\\)",
+              "note": "Multiply cross-sectional area by 8 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the trapezoidal cross-section (shaded blue) with parallel sides \\(1.2\\text{ m}\\) and \\(2.5\\text{ m}\\) and length \\(25\\text{ m}\\).",
+              "work": "\\(A = \\frac{1.2 + 2.5}{2} \\times 25 = 1.85 \\times 25 = 46.25\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">2.5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the cross-sectional area by the width of the pool (\\(8\\text{ m}\\), highlighted in green).",
+              "work": "\\(V = A \\times \\text{width} = 46.25 \\times 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"none\"/><polygon points=\"55,65 95,35 280,35 240,65\" fill=\"#dcfce7\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"65\" x2=\"95\" y2=\"35\" stroke=\"#16a34a\" stroke-width=\"3.4\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2.5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute the product.",
+              "work": "\\(46.25 \\times 8 = 370\\)"
+            },
+            {
+              "explain": "State the volume with units.",
+              "work": "\\(370\\text{ m}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -14549,6 +14745,93 @@
             {
               "explain": "Write the capacity in litres.",
               "work": "\\(40\\,800\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q1",
+          "type": "mc",
+          "stem": "Convert \\(0.64\\text{ m}^3\\) into \\(\\text{cm}^3\\).",
+          "options": [
+            "\\(640\\,000\\text{ cm}^3\\)",
+            "\\(6\\,400\\text{ cm}^3\\)",
+            "\\(64\\,000\\text{ cm}^3\\)",
+            "\\(64\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(1\\text{ m} = 100\\text{ cm}\\), \\(1\\text{ m}^3 = 100^3\\text{ cm}^3 = 1\\,000\\,000\\text{ cm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "0.64\\text{ m}^3",
+              "note": "Multiply by 100^3 = 1 000 000."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "\\(1\\text{ m} = 100\\text{ cm}\\)"
+            },
+            {
+              "explain": "Cube both sides to find the volume conversion factor.",
+              "work": "\\(1\\text{ m}^3 = 100^3\\text{ cm}^3 = 1\\,000\\,000\\text{ cm}^3\\)"
+            },
+            {
+              "explain": "Multiply \\(0.64\\) by \\(1\\,000\\,000\\).",
+              "work": "\\(0.64 \\times 1\\,000\\,000 = 640\\,000\\)"
+            },
+            {
+              "explain": "State the answer in cubic centimetres.",
+              "work": "\\(640\\,000\\text{ cm}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q4ii",
+          "type": "mc",
+          "stem": "The diagram shows an in-ground pool, length \\(25\\text{ m}\\) and width \\(8\\text{ m}\\), that is \\(1.2\\text{ m}\\) deep at the shallow end and \\(2.5\\text{ m}\\) deep at the other end. Give the capacity of the pool in litres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2.5 m</text></svg>"
+          },
+          "options": [
+            "\\(370\\,000\\text{ L}\\)",
+            "\\(37\\,000\\text{ L}\\)",
+            "\\(3\\,700\\,000\\text{ L}\\)",
+            "\\(370\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the volume in cubic metres (\\(370\\text{ m}^3\\)) and multiply by \\(1000\\), since \\(1\\text{ m}^3 = 1000\\text{ L}\\).",
+          "keyPoints": [
+            {
+              "text": "capacity of the pool in litres",
+              "note": "1 m^3 = 1000 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the trapezoidal cross-sectional area (shaded blue).",
+              "work": "\\(A = \\frac{1.2 + 2.5}{2} \\times 25 = 46.25\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">2.5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by the width (\\(8\\text{ m}\\), green) to get volume in \\(\\text{m}^3\\).",
+              "work": "\\(V = 46.25 \\times 8 = 370\\text{ m}^3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 178\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"none\"/><polygon points=\"55,65 95,35 280,35 240,65\" fill=\"#dcfce7\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"95\" y1=\"35\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"118\" x2=\"95\" y2=\"88\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"95\" y1=\"88\" x2=\"280\" y2=\"130\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 240,65 240,160 55,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 95,35 280,35 240,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"280,35 280,130 240,160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"65\" x2=\"95\" y2=\"35\" stroke=\"#16a34a\" stroke-width=\"3.4\"/><path d=\"M 64.0 65.0 L 64.0 74.0 L 55.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 231.0 65.0 L 231.0 74.0 L 240.0 74.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"188\" y=\"25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">25 m</text><text x=\"64\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">8 m</text><text x=\"30\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">1.2 m</text><text x=\"304\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2.5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert cubic metres to litres using \\(1\\text{ m}^3 = 1000\\text{ L}\\).",
+              "work": "\\(370 \\times 1000 = 370\\,000\\text{ L}\\)"
+            },
+            {
+              "explain": "State the capacity in litres.",
+              "work": "\\(370\\,000\\text{ L}\\)"
             }
           ],
           "timeLimit": 60,
@@ -17217,6 +17500,55 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 260\" width=\"320\" height=\"260\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"260\" rx=\"8\" fill=\"white\"/><path d=\"M70 60L150 230L230 60\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\" fill-opacity=\"0.6\"/><ellipse cx=\"150\" cy=\"60\" rx=\"80\" ry=\"20\" fill=\"#e0e7ff\" fill-opacity=\"0.75\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"22.0\" x2=\"230.0\" y2=\"22.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"230.0\" y1=\"22.0\" x2=\"70.0\" y2=\"22.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"150.0\" y=\"16.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><line x1=\"260.0\" y1=\"60.0\" x2=\"260.0\" y2=\"230.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"260.0\" y1=\"230.0\" x2=\"260.0\" y2=\"60.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"268.0\" y=\"149.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">12 cm</text><line x1=\"54.0\" y1=\"54.0\" x2=\"134.0\" y2=\"224.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"134.0\" y1=\"224.0\" x2=\"54.0\" y2=\"54.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"84.0\" y=\"149.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">13 cm</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs12-y9-yr-se-q2ii",
+          "type": "mc",
+          "stem": "A solid cone has base diameter \\(12\\text{ cm}\\) and vertical height \\(8\\text{ cm}\\), as shown. Find its exact total surface area.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><ellipse cx=\"145\" cy=\"148\" rx=\"56\" ry=\"17\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"145\" y1=\"22\" x2=\"89\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"201\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/><line x1=\"89\" y1=\"148\" x2=\"201\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><rect x=\"133.2\" y=\"150.1\" width=\"23.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"145\" y=\"163\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">12</text><rect x=\"120.0\" y=\"73.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"131\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">8</text></svg>"
+          },
+          "options": [
+            "\\(96\\pi\\text{ cm}^2\\)",
+            "\\(60\\pi\\text{ cm}^2\\)",
+            "\\(84\\pi\\text{ cm}^2\\)",
+            "\\(120\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the slant height \\(l = \\sqrt{6^2 + 8^2} = 10\\text{ cm}\\) using Pythagoras's theorem, then add the circular base area and curved surface area: \\(\\text{SA} = \\pi r^2 + \\pi rl\\).",
+          "keyPoints": [
+            {
+              "text": "solid cone",
+              "note": "Includes the circular base: SA = πr^2 + πrl."
+            },
+            {
+              "text": "diameter \\(12\\text{ cm}\\)",
+              "note": "r = 6 cm, h = 8 cm -> slant height l = 10 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Form the internal right-angled triangle (shaded blue) with radius \\(r = 6\\text{ cm}\\) and vertical height \\(h = 8\\text{ cm}\\) to find slant height \\(l\\) (red).",
+              "work": "\\(l = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 180\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><polygon points=\"145,22 145,148 201,148\" fill=\"#dbeafe\" fill-opacity=\"0.75\" stroke=\"none\"/><ellipse cx=\"145\" cy=\"148\" rx=\"56\" ry=\"17\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"145\" y1=\"22\" x2=\"89\" y2=\"148\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"145\" y1=\"22\" x2=\"201\" y2=\"148\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"145\" y1=\"22\" x2=\"145\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"5,4\"/><line x1=\"89\" y1=\"148\" x2=\"201\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"145\" y1=\"148\" x2=\"201\" y2=\"148\" stroke=\"#16a34a\" stroke-width=\"3\"/><path d=\"M 155.0 148.0 L 155.0 138.0 L 145.0 138.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"150.8\" y=\"149.9\" width=\"44.4\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"173\" y=\"162\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">r = 6</text><rect x=\"161.5\" y=\"68.1\" width=\"55.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"189\" y=\"81\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">l = 10</text><rect x=\"120.0\" y=\"73.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"131\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the total surface area formula for a solid cone (base + curved surface).",
+              "work": "\\(\\text{SA} = \\pi r^2 + \\pi r l\\)"
+            },
+            {
+              "explain": "Substitute \\(r = 6\\) and \\(l = 10\\).",
+              "work": "\\(\\text{SA} = \\pi(6^2) + \\pi(6)(10) = 36\\pi + 60\\pi\\)"
+            },
+            {
+              "explain": "Add the like terms (\\(\\approx 301.6\\text{ cm}^2\\)).",
+              "work": "\\(\\text{SA} = 96\\pi\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

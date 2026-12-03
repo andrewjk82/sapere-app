@@ -7099,6 +7099,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q3",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(x + 2y = 4\\) and \\(3x + 14y = 36\\).",
+          "options": [
+            "\\(x = -2, \\; y = 3\\)",
+            "\\(x = 2, \\; y = 1\\)",
+            "\\(x = -4, \\; y = 4\\)",
+            "\\(x = 3, \\; y = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(3\\) to get \\(3x + 6y = 12\\), then subtract it from the second equation to eliminate \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "x + 2y = 4",
+              "note": "Multiply by 3 to match the 3x in the second equation."
+            },
+            {
+              "text": "3x + 14y = 36",
+              "note": "Subtract 3x + 6y = 12 to get 8y = 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply equation (1) by \\(3\\) so the \\(x\\)-coefficients match.",
+              "work": "\\(3(x + 2y) = 3(4) \\implies 3x + 6y = 12\\)"
+            },
+            {
+              "explain": "Subtract \\(3x + 6y = 12\\) from \\(3x + 14y = 36\\) to eliminate \\(x\\).",
+              "work": "\\((3x + 14y) - (3x + 6y) = 36 - 12 \\implies 8y = 24\\)"
+            },
+            {
+              "explain": "Divide by \\(8\\) to find \\(y\\).",
+              "work": "\\(y = \\frac{24}{8} = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 3\\) into \\(x + 2y = 4\\) to find \\(x\\).",
+              "work": "\\(x + 2(3) = 4 \\implies x = 4 - 6 = -2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sj-q2",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(\\dfrac{1}{x} + \\dfrac{1}{y} = 10\\) and \\(\\dfrac{1}{x} - \\dfrac{1}{y} = -6\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{2}, \\; y = \\dfrac{1}{8}\\)",
+            "\\(x = 2, \\; y = 8\\)",
+            "\\(x = \\dfrac{1}{8}, \\; y = \\dfrac{1}{2}\\)",
+            "\\(x = -\\dfrac{1}{2}, \\; y = \\dfrac{1}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the two equations directly to eliminate \\(\\frac{1}{y}\\) and find \\(\\frac{1}{x}\\), then take reciprocals.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{x} + \\dfrac{1}{y} = 10",
+              "note": "Treat 1/x and 1/y as the two unknowns."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(\\frac{1}{y}\\).",
+              "work": "\\(\\left(\\frac{1}{x} + \\frac{1}{y}\\right) + \\left(\\frac{1}{x} - \\frac{1}{y}\\right) = 10 + (-6)\\)"
+            },
+            {
+              "explain": "Simplify and solve for \\(x\\).",
+              "work": "\\(\\frac{2}{x} = 4 \\implies x = \\frac{2}{4} = \\frac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\frac{1}{x} = 2\\) into equation (1) to find \\(\\frac{1}{y}\\).",
+              "work": "\\(2 + \\frac{1}{y} = 10 \\implies \\frac{1}{y} = 8\\)"
+            },
+            {
+              "explain": "Take the reciprocal to find \\(y\\).",
+              "work": "\\(x = \\frac{1}{2}, \\quad y = \\frac{1}{8}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8332,6 +8414,92 @@
             {
               "explain": "Write the fraction and check both conditions.",
               "work": "\\(\\frac{2}{15}\\). Check: \\(\\frac{2+1}{15} = \\frac{3}{15} = \\frac{1}{5}\\) and \\(\\frac{2}{15-1} = \\frac{2}{14} = \\frac{1}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q4i",
+          "type": "mc",
+          "stem": "Tickets for a castle tour cost \\(\\$15\\) for an adult and \\(\\$8\\) for a child. On a particular tour, \\(46\\) tickets were sold and the money received was \\(\\$438\\). Letting \\(x\\) be the number of adult tickets and \\(y\\) be the number of child tickets, which pair of equations represents this information?",
+          "options": [
+            "\\(x + y = 46\\) and \\(15x + 8y = 438\\)",
+            "\\(x + y = 438\\) and \\(15x + 8y = 46\\)",
+            "\\(x + y = 46\\) and \\(8x + 15y = 438\\)",
+            "\\(15x - 8y = 438\\) and \\(x + y = 46\\)"
+          ],
+          "answer": 0,
+          "hint": "Write one equation for the total number of tickets (\\(46\\)) and a second equation for the total money received (\\(\\$438\\)).",
+          "keyPoints": [
+            {
+              "text": "46\\) tickets",
+              "note": "Total tickets: x + y = 46."
+            },
+            {
+              "text": "\\$438",
+              "note": "Total cost: 15x + 8y = 438."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define the variables: \\(x =\\) number of adult tickets and \\(y =\\) number of child tickets.",
+              "work": "\\(x = \\text{adult tickets}, \\quad y = \\text{child tickets}\\)"
+            },
+            {
+              "explain": "Form the first equation from the total number of tickets sold (\\(46\\)).",
+              "work": "\\(x + y = 46\\)"
+            },
+            {
+              "explain": "Form the second equation from the ticket prices (\\(\\$15\\) per adult, \\(\\$8\\) per child) totalling \\(\\$438\\).",
+              "work": "\\(15x + 8y = 438\\)"
+            },
+            {
+              "explain": "State the pair of simultaneous equations.",
+              "work": "\\(x + y = 46 \\quad \\text{and} \\quad 15x + 8y = 438\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q4ii",
+          "type": "mc",
+          "stem": "Tickets for a castle tour cost \\(\\$15\\) for an adult and \\(\\$8\\) for a child. On a particular tour, \\(46\\) tickets were sold and the money received was \\(\\$438\\). How many adult tickets were sold for the tour?",
+          "options": [
+            "\\(10\\)",
+            "\\(36\\)",
+            "\\(12\\)",
+            "\\(14\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(y = 46 - x\\) into \\(15x + 8y = 438\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "46\\) tickets",
+              "note": "y = 46 - x."
+            },
+            {
+              "text": "\\$438",
+              "note": "15x + 8(46 - x) = 438."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(x + y = 46\\) to express \\(y\\) in terms of \\(x\\).",
+              "work": "\\(y = 46 - x\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 46 - x\\) into \\(15x + 8y = 438\\).",
+              "work": "\\(15x + 8(46 - x) = 438\\)"
+            },
+            {
+              "explain": "Expand the bracket and combine like terms.",
+              "work": "\\(15x + 368 - 8x = 438 \\implies 7x + 368 = 438\\)"
+            },
+            {
+              "explain": "Subtract \\(368\\) from both sides and divide by \\(7\\).",
+              "work": "\\(7x = 70 \\implies x = 10\\text{ adult tickets}\\)"
             }
           ],
           "timeLimit": 60,

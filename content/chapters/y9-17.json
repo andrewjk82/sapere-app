@@ -863,6 +863,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q2iii",
+          "type": "mc",
+          "stem": "Solve \\(x^2 = 5x\\).",
+          "options": [
+            "\\(x = 0 \\text{ or } x = 5\\)",
+            "\\(x = 5\\)",
+            "\\(x = 0 \\text{ or } x = -5\\)",
+            "\\(x = \\pm\\sqrt{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Do NOT divide by \\(x\\) (you would lose the solution \\(x = 0\\)!). Move \\(5x\\) to the left and factorise.",
+          "keyPoints": [
+            {
+              "text": "x^2 = 5x",
+              "note": "Rearrange to x^2 - 5x = 0 and factor out x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5x\\) from both sides so the right-hand side is \\(0\\).",
+              "work": "\\(x^2 - 5x = 0\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(x\\).",
+              "work": "\\(x(x - 5) = 0\\)"
+            },
+            {
+              "explain": "Apply the null factor law: set each factor equal to \\(0\\).",
+              "work": "\\(x = 0 \\quad \\text{or} \\quad x - 5 = 0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x = 0 \\text{ or } x = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q2iv",
+          "type": "mc",
+          "stem": "Solve \\(x^2 - 5x + 4 = 0\\).",
+          "options": [
+            "\\(x = 1 \\text{ or } x = 4\\)",
+            "\\(x = -1 \\text{ or } x = -4\\)",
+            "\\(x = -1 \\text{ or } x = 4\\)",
+            "\\(x = 1 \\text{ or } x = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the quadratic by finding two numbers that multiply to \\(+4\\) and add to \\(-5\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 5x + 4 = 0",
+              "note": "(-4) × (-1) = +4 and (-4) + (-1) = -5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers that multiply to \\(+4\\) and add to \\(-5\\): \\(-4\\) and \\(-1\\).",
+              "work": "\\((-4)(-1) = 4, \\quad (-4) + (-1) = -5\\)"
+            },
+            {
+              "explain": "Factorise the quadratic.",
+              "work": "\\((x - 4)(x - 1) = 0\\)"
+            },
+            {
+              "explain": "Use the null factor law.",
+              "work": "\\(x - 4 = 0 \\quad \\text{or} \\quad x - 1 = 0\\)"
+            },
+            {
+              "explain": "Solve each linear equation.",
+              "work": "\\(x = 1 \\text{ or } x = 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

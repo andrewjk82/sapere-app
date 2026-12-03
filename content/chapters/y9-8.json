@@ -7855,6 +7855,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q2v",
+          "type": "mc",
+          "stem": "Solve \\(27^{x+1} = 81^{2x}\\).",
+          "options": [
+            "\\(x = \\dfrac{3}{5}\\)",
+            "\\(x = \\dfrac{1}{5}\\)",
+            "\\(x = \\dfrac{3}{11}\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Express both \\(27\\) and \\(81\\) as powers of \\(3\\) (\\(27 = 3^3\\), \\(81 = 3^4\\)), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "27^{x+1} = 81^{2x}",
+              "note": "Rewrite both bases as powers of 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite both \\(27\\) and \\(81\\) with base \\(3\\).",
+              "work": "\\((3^3)^{x+1} = (3^4)^{2x}\\)"
+            },
+            {
+              "explain": "Apply the power of a power law \\((a^m)^n = a^{mn}\\).",
+              "work": "\\(3^{3(x+1)} = 3^{8x} \\implies 3^{3x+3} = 3^{8x}\\)"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents.",
+              "work": "\\(3x + 3 = 8x\\)"
+            },
+            {
+              "explain": "Subtract \\(3x\\) from both sides and divide by \\(5\\).",
+              "work": "\\(3 = 5x \\implies x = \\frac{3}{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8773,6 +8812,84 @@
             {
               "explain": "Confirm all indices are positive.",
               "work": "\\(\\frac{3}{x^2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q6",
+          "type": "mc",
+          "stem": "Express \\(\\dfrac{1}{8^x}\\) as a power of \\(2\\).",
+          "options": [
+            "\\(2^{-3x}\\)",
+            "\\(2^{3x}\\)",
+            "\\(2^{-x-3}\\)",
+            "\\(2^{-8x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Replace \\(8\\) with \\(2^3\\) and use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{8^x}",
+              "note": "8 = 2^3, and reciprocal negates the exponent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(8\\) as a power of \\(2\\).",
+              "work": "\\(8 = 2^3\\)"
+            },
+            {
+              "explain": "Substitute into the denominator and apply \\((a^m)^n = a^{mn}\\).",
+              "work": "\\(\\frac{1}{(2^3)^x} = \\frac{1}{2^{3x}}\\)"
+            },
+            {
+              "explain": "Use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\).",
+              "work": "\\(2^{-3x}\\)"
+            },
+            {
+              "explain": "Confirm the result is a single power of \\(2\\).",
+              "work": "\\(2^{-3x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q2",
+          "type": "mc",
+          "stem": "Write \\(\\left(\\dfrac{1}{x} + \\dfrac{y}{x}\\right)^{-1}\\) as the simplest fraction.",
+          "options": [
+            "\\(\\dfrac{x}{1 + y}\\)",
+            "\\(x + \\dfrac{x}{y}\\)",
+            "\\(\\dfrac{1 + y}{x}\\)",
+            "\\(\\dfrac{x}{y}\\)"
+          ],
+          "answer": 0,
+          "hint": "First combine the two fractions inside the bracket over their common denominator \\(x\\), then flip the resulting fraction.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\dfrac{1}{x} + \\dfrac{y}{x}\\right)^{-1}",
+              "note": "Combine inside the brackets first before taking the reciprocal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions inside the bracket (they already share the denominator \\(x\\)).",
+              "work": "\\(\\frac{1}{x} + \\frac{y}{x} = \\frac{1 + y}{x}\\)"
+            },
+            {
+              "explain": "Rewrite the expression with the combined fraction.",
+              "work": "\\(\\left(\\frac{1 + y}{x}\\right)^{-1}\\)"
+            },
+            {
+              "explain": "Apply the negative index law \\(\\left(\\frac{A}{B}\\right)^{-1} = \\frac{B}{A}\\) to take the reciprocal.",
+              "work": "\\(\\frac{x}{1 + y}\\)"
+            },
+            {
+              "explain": "Confirm the fraction cannot be simplified further.",
+              "work": "\\(\\frac{x}{1 + y}\\)"
             }
           ],
           "timeLimit": 60,
@@ -11568,6 +11685,49 @@
             {
               "explain": "Check that \\(170\\) has \\(2\\) significant figures and is close to \\(173.69\\).",
               "work": "\\(170\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q1",
+          "type": "mc",
+          "stem": "Calculate \\(2.057 \\times 10^{12} - 5.57 \\times 10^{11}\\), giving your answer in scientific notation.",
+          "options": [
+            "\\(1.5 \\times 10^{12}\\)",
+            "\\(1.5 \\times 10^{11}\\)",
+            "\\(1.507 \\times 10^{12}\\)",
+            "\\(2.614 \\times 10^{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite both terms with the same power of \\(10\\) (for example, \\(5.57 \\times 10^{11} = 0.557 \\times 10^{12}\\)), then subtract the decimals.",
+          "keyPoints": [
+            {
+              "text": "2.057 \\times 10^{12} - 5.57 \\times 10^{11}",
+              "note": "Match the powers of 10 before subtracting."
+            },
+            {
+              "text": "scientific notation",
+              "note": "Write the final answer as a × 10^n with 1 ≤ a < 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the second term using \\(10^{12}\\) so both terms share the same power of \\(10\\).",
+              "work": "\\(5.57 \\times 10^{11} = 0.557 \\times 10^{12}\\)"
+            },
+            {
+              "explain": "Factor out \\(10^{12}\\) and subtract the decimal parts.",
+              "work": "\\((2.057 - 0.557) \\times 10^{12}\\)"
+            },
+            {
+              "explain": "Compute \\(2.057 - 0.557\\).",
+              "work": "\\(2.057 - 0.557 = 1.5\\)"
+            },
+            {
+              "explain": "Confirm \\(1.5\\) lies between \\(1\\) and \\(10\\), so it is already in scientific notation.",
+              "work": "\\(1.5 \\times 10^{12}\\)"
             }
           ],
           "timeLimit": 60,

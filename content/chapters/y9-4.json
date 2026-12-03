@@ -4158,6 +4158,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q1ii",
+          "type": "mc",
+          "stem": "Fully factorise \\(1 - x^4y^4\\).",
+          "options": [
+            "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)",
+            "\\((1 - x^2y^2)(1 + x^2y^2)\\)",
+            "\\((1 - xy)^2(1 + xy)^2\\)",
+            "\\((1 - x^2y^2)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the difference of two squares twice: first to \\(1 - x^4y^4\\), then again to \\(1 - x^2y^2\\).",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Do not stop after one step — factorise (1 - x^2 y^2) as well!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(1 - x^4y^4\\) as a difference of two squares: \\(1^2 - (x^2y^2)^2\\).",
+              "work": "\\(1 - x^4y^4 = (1 - x^2y^2)(1 + x^2y^2)\\)"
+            },
+            {
+              "explain": "Notice that the first factor \\(1 - x^2y^2\\) is itself a difference of two squares: \\(1^2 - (xy)^2\\).",
+              "work": "\\(1 - x^2y^2 = (1 - xy)(1 + xy)\\)"
+            },
+            {
+              "explain": "Substitute this back into the product.",
+              "work": "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)"
+            },
+            {
+              "explain": "Check that \\(1 + x^2y^2\\) is a sum of squares and cannot be factorised further over the reals.",
+              "work": "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

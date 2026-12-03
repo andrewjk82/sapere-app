@@ -4999,6 +4999,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sb-q5",
+          "type": "mc",
+          "stem": "\\(L(-4, 0)\\) and \\(N(x, y)\\) are the endpoints of the interval \\(LN\\). If \\(M(0, 3)\\) is the midpoint of \\(LN\\), find the coordinates of \\(N\\).",
+          "options": [
+            "\\((4, 6)\\)",
+            "\\((-2, 1.5)\\)",
+            "\\((4, 3)\\)",
+            "\\((-4, 6)\\)"
+          ],
+          "answer": 0,
+          "hint": "Set up \\(\\frac{-4 + x}{2} = 0\\) and \\(\\frac{0 + y}{2} = 3\\) and solve for \\(x\\) and \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "L(-4, 0)",
+              "note": "First endpoint."
+            },
+            {
+              "text": "M(0, 3)",
+              "note": "Midpoint of LN."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the midpoint formula to \\(L(-4, 0)\\) and \\(N(x, y)\\).",
+              "work": "\\(\\left(\\frac{-4 + x}{2}, \\frac{0 + y}{2}\\right) = (0, 3)\\)"
+            },
+            {
+              "explain": "Solve the \\(x\\)-coordinate equation by multiplying both sides by \\(2\\).",
+              "work": "\\(\\frac{-4 + x}{2} = 0 \\implies -4 + x = 0 \\implies x = 4\\)"
+            },
+            {
+              "explain": "Solve the \\(y\\)-coordinate equation by multiplying both sides by \\(2\\).",
+              "work": "\\(\\frac{0 + y}{2} = 3 \\implies y = 6\\)"
+            },
+            {
+              "explain": "Write the coordinates of \\(N\\).",
+              "work": "\\(N = (4, 6)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7626,6 +7669,84 @@
             {
               "explain": "Simplify to obtain the gradient.",
               "work": "\\(m_{CD} = 0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sb-q2i",
+          "type": "mc",
+          "stem": "Write down the gradient of the line \\(3x + 4y + 5 = 0\\).",
+          "options": [
+            "\\(-\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(-\\dfrac{4}{3}\\)",
+            "\\(3\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange \\(3x + 4y + 5 = 0\\) into gradient-intercept form \\(y = mx + b\\) and read the coefficient \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "3x + 4y + 5 = 0",
+              "note": "Solve for y to find m in y = mx + b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Isolate the \\(4y\\) term by moving \\(3x\\) and \\(5\\) to the right-hand side.",
+              "work": "\\(4y = -3x - 5\\)"
+            },
+            {
+              "explain": "Divide every term by \\(4\\) to get \\(y = mx + b\\) form.",
+              "work": "\\(y = -\\frac{3}{4}x - \\frac{5}{4}\\)"
+            },
+            {
+              "explain": "Read off the gradient \\(m\\), which is the coefficient of \\(x\\).",
+              "work": "\\(m = -\\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Double-check using the shortcut \\(m = -\\frac{A}{B}\\) for \\(Ax + By + C = 0\\).",
+              "work": "\\(m = -\\frac{3}{4}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sb-q3",
+          "type": "mc",
+          "stem": "Which calculation and reason correctly proves that the points \\(A(-1, 1)\\), \\(B(0, 4)\\), and \\(C(2, 10)\\) are collinear?",
+          "options": [
+            "\\(m_{AB} = 3\\) and \\(m_{BC} = 3\\); since the gradients are equal and point \\(B\\) is common, \\(A\\), \\(B\\), and \\(C\\) are collinear.",
+            "\\(m_{AB} = 3\\) and \\(m_{BC} = -3\\); since the gradients are opposite, \\(A\\), \\(B\\), and \\(C\\) are collinear.",
+            "\\(AB = BC\\); since the two distances are equal, \\(A\\), \\(B\\), and \\(C\\) must lie on the same straight line.",
+            "\\(m_{AB} = \\frac{1}{3}\\) and \\(m_{BC} = \\frac{1}{3}\\); since the gradients are equal and \\(B\\) is common, they are collinear."
+          ],
+          "answer": 0,
+          "hint": "Compute the gradient \\(m_{AB}\\) and the gradient \\(m_{BC}\\) using \\(m = \\frac{y_2 - y_1}{x_2 - x_1}\\). Equal gradients with a shared point prove collinearity.",
+          "keyPoints": [
+            {
+              "text": "collinear",
+              "note": "Points lie on the same straight line if m_AB = m_BC and they share point B."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the gradient of interval \\(AB\\) from \\(A(-1, 1)\\) to \\(B(0, 4)\\).",
+              "work": "\\(m_{AB} = \\frac{4 - 1}{0 - (-1)} = \\frac{3}{1} = 3\\)"
+            },
+            {
+              "explain": "Calculate the gradient of interval \\(BC\\) from \\(B(0, 4)\\) to \\(C(2, 10)\\).",
+              "work": "\\(m_{BC} = \\frac{10 - 4}{2 - 0} = \\frac{6}{2} = 3\\)"
+            },
+            {
+              "explain": "Compare the two gradients: \\(m_{AB} = m_{BC} = 3\\), so \\(AB\\) and \\(BC\\) have the same direction.",
+              "work": "\\(m_{AB} = m_{BC} = 3\\)"
+            },
+            {
+              "explain": "Since \\(AB\\) and \\(BC\\) also share the common point \\(B\\), all three points lie on the same straight line (collinear).",
+              "work": "\\(A, B, C \\text{ are collinear.}\\)"
             }
           ],
           "timeLimit": 60,
@@ -11544,6 +11665,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sb-q1",
+          "type": "mc",
+          "stem": "Write down the equation of the horizontal line through the point \\((-7, 2)\\).",
+          "options": [
+            "\\(y = 2\\)",
+            "\\(x = -7\\)",
+            "\\(y = -7\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Every point on a horizontal line has the same \\(y\\)-coordinate.",
+          "keyPoints": [
+            {
+              "text": "horizontal line",
+              "note": "Horizontal lines always have the form y = c."
+            },
+            {
+              "text": "(-7, 2)",
+              "note": "The y-coordinate of this point is 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that a horizontal line has gradient \\(m = 0\\) and constant \\(y\\)-value.",
+              "work": "\\(y = c\\)"
+            },
+            {
+              "explain": "Read the \\(y\\)-coordinate of the point \\((-7, 2)\\).",
+              "work": "\\(y = 2\\)"
+            },
+            {
+              "explain": "Verify: \\(x = -7\\) would be a vertical line, not horizontal.",
+              "work": "\\(y = 2\\text{ passes through } (-7, 2)\\)"
+            },
+            {
+              "explain": "State the equation of the horizontal line.",
+              "work": "\\(y = 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13401,6 +13565,52 @@
             {
               "explain": "Therefore, it is a solid line through \\((0, 1)\\) and \\(\\left(\\dfrac{1}{3}, 0\\right)\\), shaded above.",
               "work": "\\(\\text{Answer: Solid line, shaded above}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sb-q4",
+          "type": "mc",
+          "stem": "Which description accurately describes the region defined by the intersection of \\(x \\ge 0\\), \\(y \\ge 0\\), and \\(2x + 3y - 6 < 0\\)?",
+          "options": [
+            "The first-quadrant right triangle bounded by solid axes from \\((0, 0)\\) to \\((3, 0)\\) and \\((0, 2)\\), and a dashed line \\(2x + 3y - 6 = 0\\) (below the line).",
+            "The first-quadrant right triangle bounded by solid axes from \\((0, 0)\\) to \\((2, 0)\\) and \\((0, 3)\\), and a solid line \\(2x + 3y - 6 = 0\\).",
+            "The unbounded region in the first quadrant above the dashed line passing through \\((3, 0)\\) and \\((0, 2)\\).",
+            "The first-quadrant right triangle bounded by dashed axes and a solid line through \\((3, 0)\\) and \\((0, 2)\\)."
+          ],
+          "answer": 0,
+          "hint": "Find the \\(x\\)- and \\(y\\)-intercepts of \\(2x + 3y - 6 = 0\\), note that \\(<\\) gives a dashed boundary, and test \\((0, 0)\\) to see which side to shade.",
+          "keyPoints": [
+            {
+              "text": "x \\ge 0\\), \\(y \\ge 0",
+              "note": "Restricts the region to the first quadrant, including solid axes."
+            },
+            {
+              "text": "2x + 3y - 6 < 0",
+              "note": "Strict inequality means a dashed boundary line."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the intercepts of the boundary line \\(2x + 3y - 6 = 0\\) (i.e. \\(2x + 3y = 6\\)).",
+              "work": "\\(y = 0 \\implies x = 3 \\; (3, 0); \\quad x = 0 \\implies y = 2 \\; (0, 2)\\)"
+            },
+            {
+              "explain": "Determine boundary styles: \\(x \\ge 0\\) and \\(y \\ge 0\\) are solid (green), while \\(2x + 3y - 6 < 0\\) is dashed (red) with open circles at \\((3, 0)\\) and \\((0, 2)\\).",
+              "work": "\\(\\ge \\to \\text{solid}, \\quad < \\to \\text{dashed}\\)"
+            },
+            {
+              "explain": "Test the origin \\((0, 0)\\) in \\(2x + 3y - 6 < 0\\): \\(0 + 0 - 6 = -6 < 0\\) (True!), so shade the side containing the origin.",
+              "work": "\\(2(0) + 3(0) - 6 = -6 < 0 \\quad (\\text{True})\\)"
+            },
+            {
+              "explain": "Combine with \\(x \\ge 0\\) and \\(y \\ge 0\\) to obtain the shaded first-quadrant triangle shown.",
+              "work": "\\(\\text{Triangle with vertices } (0,0), (3,0), (0,2)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"85,145 220,145 85,55\" fill=\"#dbeafe\" fill-opacity=\"0.75\" stroke=\"none\"/><line x1=\"30\" y1=\"145\" x2=\"280\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"180\" x2=\"85\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 274.0 148.3 L 280.0 145.0 L 274.0 141.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 88.3 24.0 L 85.0 18.0 L 81.7 24.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"85\" y1=\"145\" x2=\"220\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"85\" y1=\"145\" x2=\"85\" y2=\"55\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"49\" y1=\"31.015\" x2=\"260.5\" y2=\"172\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"6,4\"/><circle cx=\"220\" cy=\"145\" r=\"4\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"55\" r=\"4\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"287\" y=\"150\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">x</text><text x=\"95\" y=\"26\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">y</text><rect x=\"209.0\" y=\"151.9\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"220\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">3</text><rect x=\"58.0\" y=\"46.9\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"69\" y=\"59\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">2</text><rect x=\"125.1\" y=\"72.9\" width=\"108.8\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"179.5\" y=\"84.25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">2x + 3y - 6 = 0</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,
@@ -19944,6 +20154,49 @@
             {
               "explain": "Conclude perpendicularity",
               "work": "Since the product of the gradients is \\(-1\\), \\(DB \\perp AC\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sb-q2ii",
+          "type": "mc",
+          "stem": "Find the equation of the line passing through the point \\((1, 2)\\) that is perpendicular to the line \\(3x + 4y + 5 = 0\\).",
+          "options": [
+            "\\(4x - 3y + 2 = 0\\)",
+            "\\(3x + 4y - 11 = 0\\)",
+            "\\(4x + 3y - 10 = 0\\)",
+            "\\(4x - 3y - 2 = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "The original line has gradient \\(m_1 = -\\frac{3}{4}\\), so the perpendicular gradient is its negative reciprocal \\(m_2 = \\frac{4}{3}\\). Then use \\(y - y_1 = m(x - x_1)\\).",
+          "keyPoints": [
+            {
+              "text": "(1, 2)",
+              "note": "Point (x1, y1) on the required line."
+            },
+            {
+              "text": "perpendicular",
+              "note": "m1 × m2 = -1, so m2 = 4/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the gradient of \\(3x + 4y + 5 = 0\\).",
+              "work": "\\(y = -\\frac{3}{4}x - \\frac{5}{4} \\implies m_1 = -\\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Take the negative reciprocal to find the perpendicular gradient \\(m_2\\).",
+              "work": "\\(m_2 = -\\frac{1}{m_1} = \\frac{4}{3}\\)"
+            },
+            {
+              "explain": "Substitute \\(m = \\frac{4}{3}\\) and \\((1, 2)\\) into the point-gradient formula \\(y - y_1 = m(x - x_1)\\).",
+              "work": "\\(y - 2 = \\frac{4}{3}(x - 1)\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\) and rearrange into general form.",
+              "work": "\\(3y - 6 = 4x - 4 \\implies 4x - 3y + 2 = 0\\)"
             }
           ],
           "timeLimit": 60,

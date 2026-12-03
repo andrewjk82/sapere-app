@@ -7629,6 +7629,309 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q1",
+          "type": "mc",
+          "stem": "Sheriden buys a sound system for \\(\\$1\\,210\\), including \\(10\\%\\) GST. What is the value of the GST component?",
+          "options": [
+            "\\(\\$110\\)",
+            "\\(\\$121\\)",
+            "\\(\\$1\\,100\\)",
+            "\\(\\$100\\)"
+          ],
+          "answer": 0,
+          "hint": "A price including \\(10\\%\\) GST is \\(110\\%\\) of the pre-GST price, so the GST component is \\(\\frac{1}{11}\\) of the total price.",
+          "keyPoints": [
+            {
+              "text": "including \\(10\\%\\) GST",
+              "note": "Divide the GST-inclusive price by 11 to find the GST component."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that the GST-inclusive price of \\(\\$1\\,210\\) represents \\(110\\%\\) of the pre-GST price.",
+              "work": "\\(110\\% = \\$1\\,210\\)"
+            },
+            {
+              "explain": "Since GST is \\(10\\%\\), it is \\(\\frac{10}{110} = \\frac{1}{11}\\) of the GST-inclusive price.",
+              "work": "\\(\\text{GST} = \\frac{\\$1\\,210}{11}\\)"
+            },
+            {
+              "explain": "Divide \\(1210\\) by \\(11\\).",
+              "work": "\\(\\frac{1210}{11} = 110\\)"
+            },
+            {
+              "explain": "Check: pre-GST price \\(\\$1\\,100 + 10\\%\\) GST (\\(\\$110\\)) \\(= \\$1\\,210\\).",
+              "work": "\\(\\$110\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q3i",
+          "type": "mc",
+          "stem": "Andrew has a gross annual salary of \\(\\$84\\,000\\). He earned \\(\\$3\\,600\\) in dividends and had allowable deductions of \\(\\$1\\,580\\). Calculate Andrew's taxable income.",
+          "options": [
+            "\\(\\$86\\,020\\)",
+            "\\(\\$89\\,180\\)",
+            "\\(\\$82\\,420\\)",
+            "\\(\\$87\\,600\\)"
+          ],
+          "answer": 0,
+          "hint": "Taxable income \\(=\\) total assessable income (salary \\(+\\) dividends) \\(-\\) allowable deductions.",
+          "keyPoints": [
+            {
+              "text": "\\$84\\,000",
+              "note": "Gross salary."
+            },
+            {
+              "text": "\\$3\\,600",
+              "note": "Add dividends to gross income."
+            },
+            {
+              "text": "\\$1\\,580",
+              "note": "Subtract allowable deductions."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the formula for taxable income.",
+              "work": "\\(\\text{Taxable income} = \\text{Gross income} - \\text{Allowable deductions}\\)"
+            },
+            {
+              "explain": "Add Andrew's salary and dividends to get his total assessable income.",
+              "work": "\\(84\\,000 + 3\\,600 = 87\\,600\\)"
+            },
+            {
+              "explain": "Subtract his allowable deductions of \\(\\$1\\,580\\).",
+              "work": "\\(87\\,600 - 1\\,580 = 86\\,020\\)"
+            },
+            {
+              "explain": "State Andrew's taxable income.",
+              "work": "\\(\\$86\\,020\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q3ii",
+          "type": "mc",
+          "stem": "Using the 2012–2013 personal income tax table shown, how much income tax is Andrew obliged to pay if his taxable income is \\(\\$86\\,020\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 174\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"8\" width=\"420\" height=\"26\" fill=\"#f1f5f9\"/><line x1=\"10\" y1=\"8\" x2=\"430\" y2=\"8\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"34\" x2=\"430\" y2=\"34\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"60\" x2=\"430\" y2=\"60\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"430\" y2=\"86\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"430\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"430\" y2=\"138\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"8\" x2=\"10\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"155\" y1=\"8\" x2=\"155\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"430\" y1=\"8\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"18\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Taxable income</text><text x=\"163\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Tax on this income</text><text x=\"18\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">0 — $18,200</text><text x=\"163\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">Nil</text><text x=\"18\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$18,201 — $37,000</text><text x=\"163\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">19c for each $1 over $18,200</text><text x=\"18\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$37,001 — $80,000</text><text x=\"163\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$3,572 plus 32.5c for each $1 over $37,000</text><text x=\"18\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$80,001 — $180,000</text><text x=\"163\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$17,547 plus 37c for each $1 over $80,000</text><text x=\"18\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$180,001 and over</text><text x=\"163\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$54,547 plus 45c for each $1 over $180,000</text></svg>"
+          },
+          "options": [
+            "\\(\\$19\\,774.40\\)",
+            "\\(\\$17\\,547.00\\)",
+            "\\(\\$31\\,827.40\\)",
+            "\\(\\$19\\,500.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Locate \\(\\$86\\,020\\) in the \\(\\$80\\,001\\text{–}\\$180\\,000\\) bracket: \\(\\$17\\,547 + 0.37 \\times (86\\,020 - 80\\,000)\\).",
+          "keyPoints": [
+            {
+              "text": "\\$86\\,020",
+              "note": "Falls in the $80,001 — $180,000 bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(\\$86\\,020\\) in the fourth tax bracket (highlighted in blue): \\(\\$80\\,001\\text{–}\\$180\\,000\\).",
+              "work": "\\(\\text{Tax} = \\$17\\,547 + 37\\text{c for each } \\$1 \\text{ over } \\$80\\,000\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 174\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"8\" width=\"420\" height=\"26\" fill=\"#f1f5f9\"/><rect x=\"10\" y=\"112\" width=\"420\" height=\"26\" fill=\"#dbeafe\"/><line x1=\"10\" y1=\"8\" x2=\"430\" y2=\"8\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"34\" x2=\"430\" y2=\"34\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"60\" x2=\"430\" y2=\"60\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"430\" y2=\"86\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"430\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"430\" y2=\"138\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"8\" x2=\"10\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"155\" y1=\"8\" x2=\"155\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"430\" y1=\"8\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"18\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Taxable income</text><text x=\"163\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Tax on this income</text><text x=\"18\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">0 — $18,200</text><text x=\"163\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">Nil</text><text x=\"18\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$18,201 — $37,000</text><text x=\"163\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">19c for each $1 over $18,200</text><text x=\"18\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$37,001 — $80,000</text><text x=\"163\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$3,572 plus 32.5c for each $1 over $37,000</text><text x=\"18\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1d4ed8\" font-weight=\"700\">$80,001 — $180,000</text><text x=\"163\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1d4ed8\" font-weight=\"700\">$17,547 plus 37c for each $1 over $80,000</text><text x=\"18\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$180,001 and over</text><text x=\"163\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$54,547 plus 45c for each $1 over $180,000</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the amount of income over \\(\\$80\\,000\\).",
+              "work": "\\(86\\,020 - 80\\,000 = 6\\,020\\)"
+            },
+            {
+              "explain": "Multiply \\(6\\,020\\) by \\(0.37\\) (37 cents per dollar).",
+              "work": "\\(0.37 \\times 6\\,020 = 2\\,227.40\\)"
+            },
+            {
+              "explain": "Add the base tax of \\(\\$17\\,547\\).",
+              "work": "\\(17\\,547 + 2\\,227.40 = \\$19\\,774.40\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q3iii",
+          "type": "mc",
+          "stem": "Andrew's annual income tax payable is \\(\\$19\\,774.40\\). If his employer deducted \\(\\$375\\) in PAYG tax instalments each week (\\(52\\) weeks) from his gross pay, will Andrew receive a tax refund or have to pay more tax, and how much?",
+          "options": [
+            "Owe \\(\\$274.40\\)",
+            "Receive a refund of \\(\\$274.40\\)",
+            "Owe \\(\\$524.40\\)",
+            "Receive a refund of \\(\\$524.40\\)"
+          ],
+          "answer": 0,
+          "hint": "Calculate total PAYG tax paid (\\(52 \\times \\$375\\)) and compare it with the tax payable (\\(\\$19\\,774.40\\)).",
+          "keyPoints": [
+            {
+              "text": "\\$375",
+              "note": "Total PAYG = 52 × $375 = $19,500."
+            },
+            {
+              "text": "\\$19\\,774.40",
+              "note": "Compare with PAYG deducted to see if he paid too little or too much."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total PAYG tax deducted over \\(52\\) weeks.",
+              "work": "\\(\\text{PAYG paid} = 52 \\times \\$375 = \\$19\\,500\\)"
+            },
+            {
+              "explain": "Compare the PAYG paid (\\(\\$19\\,500\\)) with the tax owed (\\(\\$19\\,774.40\\)): he paid less than required, so he must pay more tax.",
+              "work": "\\(\\$19\\,500 < \\$19\\,774.40 \\implies \\text{owes tax}\\)"
+            },
+            {
+              "explain": "Subtract the PAYG paid from the tax payable.",
+              "work": "\\(19\\,774.40 - 19\\,500 = 274.40\\)"
+            },
+            {
+              "explain": "State the result clearly.",
+              "work": "\\(\\text{Andrew owes } \\$274.40\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q4",
+          "type": "mc",
+          "stem": "A salesperson earns a \\(\\$250\\) per week base salary, plus \\(2\\%\\) commission on the first \\(\\$10\\,000\\) of sales and \\(1.5\\%\\) on the remainder. What is his total income for a week where his sales total \\(\\$18\\,000\\)?",
+          "options": [
+            "\\(\\$570\\)",
+            "\\(\\$610\\)",
+            "\\(\\$520\\)",
+            "\\(\\$320\\)"
+          ],
+          "answer": 0,
+          "hint": "Split \\(\\$18\\,000\\) into \\(\\$10\\,000\\) (at \\(2\\%\\)) and \\(\\$8\\,000\\) (at \\(1.5\\%\\)), then add both commissions to the \\(\\$250\\) base salary.",
+          "keyPoints": [
+            {
+              "text": "\\$250",
+              "note": "Weekly base retainer."
+            },
+            {
+              "text": "first \\(\\$10\\,000\\)",
+              "note": "2% of $10,000 = $200."
+            },
+            {
+              "text": "\\$18\\,000",
+              "note": "Remainder is $18,000 - $10,000 = $8,000 at 1.5%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(2\\%\\) commission on the first \\(\\$10\\,000\\) of sales.",
+              "work": "\\(0.02 \\times 10\\,000 = \\$200\\)"
+            },
+            {
+              "explain": "Find the remainder of sales above \\(\\$10\\,000\\).",
+              "work": "\\(18\\,000 - 10\\,000 = \\$8\\,000\\)"
+            },
+            {
+              "explain": "Calculate the \\(1.5\\%\\) commission on the \\(\\$8\\,000\\) remainder.",
+              "work": "\\(0.015 \\times 8\\,000 = \\$120\\)"
+            },
+            {
+              "explain": "Add the base salary and both commission amounts.",
+              "work": "\\(250 + 200 + 120 = \\$570\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q5i",
+          "type": "mc",
+          "stem": "A furniture store offers a discount of \\(15\\%\\) during a sale. A further \\(5\\%\\) discount is given for paying by cash. Find the price paid by Emil if he pays cash for a sofa priced at \\(\\$2\\,500\\).",
+          "options": [
+            "\\(\\$2\\,018.75\\)",
+            "\\(\\$2\\,000.00\\)",
+            "\\(\\$2\\,125.00\\)",
+            "\\(\\$1\\,987.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the discounts one after the other: multiply \\(\\$2\\,500\\) by \\(0.85\\), then multiply the reduced price by \\(0.95\\).",
+          "keyPoints": [
+            {
+              "text": "15\\%",
+              "note": "Paying 85% = 0.85 after the first discount."
+            },
+            {
+              "text": "further \\(5\\%\\) discount",
+              "note": "Multiply the discounted price by 0.95 (do not simply add 15% + 5%)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the price after the \\(15\\%\\) sale discount (multiply by \\(1 - 0.15 = 0.85\\)).",
+              "work": "\\(2\\,500 \\times 0.85 = \\$2\\,125\\)"
+            },
+            {
+              "explain": "Apply the further \\(5\\%\\) cash discount to \\(\\$2\\,125\\) (multiply by \\(1 - 0.05 = 0.95\\)).",
+              "work": "\\(2\\,125 \\times 0.95\\)"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "\\(2\\,125 \\times 0.95 = 2\\,018.75\\)"
+            },
+            {
+              "explain": "State the final price paid by Emil.",
+              "work": "\\(\\$2\\,018.75\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q5ii",
+          "type": "mc",
+          "stem": "A furniture store offers a discount of \\(15\\%\\) during a sale, followed by a further \\(5\\%\\) discount for paying by cash. What single percentage discount is equivalent to these two successive discounts?",
+          "options": [
+            "\\(19.25\\%\\)",
+            "\\(20\\%\\)",
+            "\\(18.75\\%\\)",
+            "\\(19.5\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the two remaining-price factors: \\(0.85 \\times 0.95 = 0.8075\\), then subtract from \\(1\\) (\\(100\\%\\)).",
+          "keyPoints": [
+            {
+              "text": "two successive discounts",
+              "note": "Combined price multiplier = 0.85 × 0.95."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the combined multiplier for the final price paid.",
+              "work": "\\(0.85 \\times 0.95 = 0.8075\\)"
+            },
+            {
+              "explain": "Convert \\(0.8075\\) to a percentage of the original price.",
+              "work": "\\(0.8075 \\times 100\\% = 80.75\\%\\)"
+            },
+            {
+              "explain": "Subtract from \\(100\\%\\) to find the single equivalent percentage discount.",
+              "work": "\\(100\\% - 80.75\\% = 19.25\\%\\)"
+            },
+            {
+              "explain": "Verify with \\(\\$2\\,500\\): \\(\\frac{2500 - 2018.75}{2500} \\times 100\\% = 19.25\\%\\).",
+              "work": "\\(19.25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8807,6 +9110,45 @@
             {
               "explain": "State the interest earned",
               "work": "Amy earned \\(\\$231.95\\) in interest."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-si-q2",
+          "type": "mc",
+          "stem": "Joey invests \\(\\$1000\\) at \\(8\\%\\) per year compound interest, compounded quarterly. Calculate the value of her investment after \\(5\\) years (to the nearest cent).",
+          "options": [
+            "\\(\\$1\\,485.95\\)",
+            "\\(\\$1\\,469.33\\)",
+            "\\(\\$1\\,400.00\\)",
+            "\\(\\$1\\,500.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the annual rate by \\(4\\) (\\(2\\%\\) per quarter) and multiply the years by \\(4\\) (\\(20\\) quarters), then use \\(A = P(1 + r)^n\\).",
+          "keyPoints": [
+            {
+              "text": "compounded quarterly",
+              "note": "4 quarters per year: r = 8%/4 = 2% and n = 5 × 4 = 20."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the interest rate per quarter by dividing \\(8\\%\\) by \\(4\\).",
+              "work": "\\(r = \\frac{8\\%}{4} = 2\\% = 0.02\\)"
+            },
+            {
+              "explain": "Find the total number of compounding quarters in \\(5\\) years.",
+              "work": "\\(n = 5 \\times 4 = 20\\)"
+            },
+            {
+              "explain": "Substitute into the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 1000(1.02)^{20}\\)"
+            },
+            {
+              "explain": "Evaluate and round to the nearest cent.",
+              "work": "\\(A \\approx 1000 \\times 1.4859474 = \\$1\\,485.95\\)"
             }
           ],
           "timeLimit": 60,
