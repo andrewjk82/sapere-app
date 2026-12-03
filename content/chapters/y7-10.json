@@ -4829,6 +4829,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q1",
+          "type": "mc",
+          "stem": "Complete the three statements using \\(>\\) or \\(<\\): (a) \\(-5 \\;\\underline{\\quad}\\; 3\\), (b) \\(0 \\;\\underline{\\quad}\\; -2\\), and (c) \\(-55 \\;\\underline{\\quad}\\; -54\\).",
+          "options": [
+            "\\(<, \\; >, \\; <\\)",
+            "\\(<, \\; <, \\; <\\)",
+            "\\(<, \\; >, \\; >\\)",
+            "\\(>, \\; >, \\; <\\)"
+          ],
+          "answer": 0,
+          "hint": "On a number line, numbers further to the right are larger — so \\(0\\) is greater than any negative number, and \\(-55\\) lies to the left of \\(-54\\).",
+          "keyPoints": [
+            {
+              "text": "-55 \\;\\underline{\\quad}\\; -54",
+              "note": "For negative numbers, a larger magnitude means further left (smaller)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare \\(-5\\) and \\(3\\): any negative number is less than any positive number.",
+              "work": "\\(-5 < 3\\)"
+            },
+            {
+              "explain": "Compare \\(0\\) and \\(-2\\): zero lies to the right of all negative numbers on the number line.",
+              "work": "\\(0 > -2\\)"
+            },
+            {
+              "explain": "Compare \\(-55\\) and \\(-54\\): \\(-55\\) is further left on the number line than \\(-54\\).",
+              "work": "\\(-55 < -54\\)"
+            },
+            {
+              "explain": "Combine the three symbols in order.",
+              "work": "\\(<, \\; >, \\; <\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q2",
+          "type": "mc",
+          "stem": "Write the numbers \\(-2, \\; 4, \\; 0, \\; -32\\) in ascending order.",
+          "options": [
+            "\\(-32, \\; -2, \\; 0, \\; 4\\)",
+            "\\(-2, \\; -32, \\; 0, \\; 4\\)",
+            "\\(4, \\; 0, \\; -2, \\; -32\\)",
+            "\\(0, \\; -2, \\; 4, \\; -32\\)"
+          ],
+          "answer": 0,
+          "hint": "Ascending order means smallest to largest (left to right on the number line).",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Smallest (most negative) to largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the negative numbers (\\(-32, -2\\)), zero (\\(0\\)), and positive numbers (\\(4\\)).",
+              "work": "\\(\\text{Negatives: } -32, -2; \\quad \\text{Zero: } 0; \\quad \\text{Positive: } 4\\)"
+            },
+            {
+              "explain": "Order the negative numbers from smallest to largest: \\(-32\\) is further left than \\(-2\\).",
+              "work": "\\(-32 < -2\\)"
+            },
+            {
+              "explain": "Place \\(0\\) next, followed by the positive number \\(4\\).",
+              "work": "\\(-32 < -2 < 0 < 4\\)"
+            },
+            {
+              "explain": "Write the final ascending list.",
+              "work": "\\(-32, \\; -2, \\; 0, \\; 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5709,6 +5787,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3i",
+          "type": "mc",
+          "stem": "Evaluate \\((-2)^4\\).",
+          "options": [
+            "\\(16\\)",
+            "\\(-16\\)",
+            "\\(-8\\)",
+            "\\(8\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(-2\\) by itself \\(4\\) times. An even power of a negative number is positive!",
+          "keyPoints": [
+            {
+              "text": "(-2)^4",
+              "note": "Brackets include the minus sign, and 4 is even -> positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\((-2)^4\\) as repeated multiplication of \\(-2\\).",
+              "work": "\\((-2) \\times (-2) \\times (-2) \\times (-2)\\)"
+            },
+            {
+              "explain": "Group into two pairs: each \\((-2) \\times (-2) = +4\\).",
+              "work": "\\(4 \\times 4\\)"
+            },
+            {
+              "explain": "Multiply \\(4 \\times 4\\).",
+              "work": "\\(16\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(16\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3k",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt[3]{-27}\\).",
+          "options": [
+            "\\(-3\\)",
+            "\\(3\\)",
+            "\\(-9\\)",
+            "\\(-27\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the number that multiplies by itself three times to give \\(-27\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt[3]{-27}",
+              "note": "(-3) × (-3) × (-3) = -27."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(\\sqrt[3]{-27}\\) asks for the number whose cube is \\(-27\\).",
+              "work": "\\(?^3 = -27\\)"
+            },
+            {
+              "explain": "Since \\(3^3 = 27\\) and an odd power keeps the negative sign, test \\(-3\\).",
+              "work": "\\((-3) \\times (-3) \\times (-3) = 9 \\times (-3) = -27\\)"
+            },
+            {
+              "explain": "Therefore the cube root of \\(-27\\) is \\(-3\\).",
+              "work": "\\(\\sqrt[3]{-27} = -3\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q4b",
+          "type": "mc",
+          "stem": "Evaluate \\(20 \\div (-4 + 2) + 1\\).",
+          "options": [
+            "\\(-9\\)",
+            "\\(-11\\)",
+            "\\(11\\)",
+            "\\(-3\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate inside the brackets first (\\(-4 + 2 = -2\\)), then divide \\(20\\) by \\(-2\\), then add \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "(-4 + 2)",
+              "note": "Brackets first: -4 + 2 = -2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the expression inside the brackets first.",
+              "work": "\\(-4 + 2 = -2\\)"
+            },
+            {
+              "explain": "Perform the division \\(20 \\div (-2)\\) before addition.",
+              "work": "\\(20 \\div (-2) = -10\\)"
+            },
+            {
+              "explain": "Add \\(1\\) to \\(-10\\).",
+              "work": "\\(-10 + 1 = -9\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(-9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6262,6 +6457,244 @@
             {
               "explain": "Verify by multiplying back.",
               "work": "\\(-10 \\times (-2) = 20\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3a",
+          "type": "mc",
+          "stem": "Evaluate \\(-1 + (-8)\\).",
+          "options": [
+            "\\(-9\\)",
+            "\\(7\\)",
+            "\\(-7\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Adding a negative number moves further left on the number line: \\(-1 - 8\\).",
+          "keyPoints": [
+            {
+              "text": "-1 + (-8)",
+              "note": "+(-8) simplifies to -8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace adding a negative number \\(+(-8)\\) with subtracting \\(8\\).",
+              "work": "\\(-1 + (-8) = -1 - 8\\)"
+            },
+            {
+              "explain": "Start at \\(-1\\) on the number line and move \\(8\\) units to the left.",
+              "work": "\\(-1 - 8\\)"
+            },
+            {
+              "explain": "Combine the two negative movements: \\(-(1 + 8) = -9\\).",
+              "work": "\\(-9\\)"
+            },
+            {
+              "explain": "State the result.",
+              "work": "\\(-9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3b",
+          "type": "mc",
+          "stem": "Evaluate \\(13 - 17\\).",
+          "options": [
+            "\\(-4\\)",
+            "\\(4\\)",
+            "\\(-30\\)",
+            "\\(30\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtracting a larger number from a smaller number gives a negative result: find \\(17 - 13 = 4\\) and attach a minus sign.",
+          "keyPoints": [
+            {
+              "text": "13 - 17",
+              "note": "Result is negative since 17 > 13."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Notice that \\(17 > 13\\), so the result will be negative.",
+              "work": "\\(13 - 17 < 0\\)"
+            },
+            {
+              "explain": "Find the difference between \\(17\\) and \\(13\\).",
+              "work": "\\(17 - 13 = 4\\)"
+            },
+            {
+              "explain": "Apply the negative sign.",
+              "work": "\\(13 - 17 = -4\\)"
+            },
+            {
+              "explain": "Check: \\(-4 + 17 = 13\\).",
+              "work": "\\(-4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3c",
+          "type": "mc",
+          "stem": "Evaluate \\(2 - (-7)\\).",
+          "options": [
+            "\\(9\\)",
+            "\\(-5\\)",
+            "\\(5\\)",
+            "\\(-9\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtracting a negative number is the same as adding a positive number.",
+          "keyPoints": [
+            {
+              "text": "2 - (-7)",
+              "note": "-(-7) becomes +7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the rule that subtracting a negative equals adding a positive.",
+              "work": "\\(2 - (-7) = 2 + 7\\)"
+            },
+            {
+              "explain": "Add \\(2\\) and \\(7\\).",
+              "work": "\\(2 + 7 = 9\\)"
+            },
+            {
+              "explain": "Confirm moving \\(7\\) units right from \\(2\\) lands on \\(9\\).",
+              "work": "\\(9\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p1-q3d",
+          "type": "mc",
+          "stem": "Evaluate \\(-5 - (-12)\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(-17\\)",
+            "\\(-7\\)",
+            "\\(17\\)"
+          ],
+          "answer": 0,
+          "hint": "Change \\(-(-12)\\) into \\(+12\\), then compute \\(-5 + 12\\).",
+          "keyPoints": [
+            {
+              "text": "-5 - (-12)",
+              "note": "Becomes -5 + 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace \\(-(-12)\\) with \\(+12\\).",
+              "work": "\\(-5 - (-12) = -5 + 12\\)"
+            },
+            {
+              "explain": "Reorder using commutativity of addition.",
+              "work": "\\(12 - 5\\)"
+            },
+            {
+              "explain": "Subtract \\(5\\) from \\(12\\).",
+              "work": "\\(7\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q9",
+          "type": "mc",
+          "stem": "Fill in the blank to make the equation true: \\(\\underline{\\qquad} + (-9) = 4\\).",
+          "options": [
+            "\\(13\\)",
+            "\\(-5\\)",
+            "\\(5\\)",
+            "\\(-13\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(\\square + (-9) = 4\\) as \\(\\square - 9 = 4\\), then add \\(9\\) to \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "+ (-9) = 4",
+              "note": "Adding -9 is subtracting 9, so add 9 to 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the missing number be \\(x\\) and rewrite \\(+(-9)\\) as \\(-9\\).",
+              "work": "\\(x - 9 = 4\\)"
+            },
+            {
+              "explain": "Add \\(9\\) to both sides to undo subtracting \\(9\\).",
+              "work": "\\(x = 4 + 9\\)"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "\\(x = 13\\)"
+            },
+            {
+              "explain": "Check: \\(13 + (-9) = 13 - 9 = 4\\).",
+              "work": "\\(13\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q11",
+          "type": "mc",
+          "stem": "The temperature was \\(36^\\circ\\text{C}\\) and it dropped to \\(-12^\\circ\\text{C}\\). Find the drop in temperature.",
+          "options": [
+            "\\(48^\\circ\\text{C}\\)",
+            "\\(24^\\circ\\text{C}\\)",
+            "\\(12^\\circ\\text{C}\\)",
+            "\\(36^\\circ\\text{C}\\)"
+          ],
+          "answer": 0,
+          "hint": "To go from \\(36^\\circ\\text{C}\\) down to \\(0^\\circ\\text{C}\\) is a drop of \\(36^\\circ\\text{C}\\), and down to \\(-12^\\circ\\text{C}\\) is another \\(12^\\circ\\text{C}\\).",
+          "keyPoints": [
+            {
+              "text": "36^\\circ\\text{C}",
+              "note": "Starting temperature."
+            },
+            {
+              "text": "-12^\\circ\\text{C}",
+              "note": "Subtract: 36 - (-12) = 48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the temperature drop as starting temperature minus final temperature.",
+              "work": "\\(\\text{Drop} = 36 - (-12)\\)"
+            },
+            {
+              "explain": "Change subtracting a negative into adding a positive.",
+              "work": "\\(36 + 12\\)"
+            },
+            {
+              "explain": "Add \\(36\\) and \\(12\\).",
+              "work": "\\(48\\)"
+            },
+            {
+              "explain": "State the drop in temperature with units.",
+              "work": "\\(48^\\circ\\text{C}\\)"
             }
           ],
           "timeLimit": 60,

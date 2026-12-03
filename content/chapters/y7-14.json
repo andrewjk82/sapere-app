@@ -4571,6 +4571,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q2a",
+          "type": "mc",
+          "stem": "In the equivalence table shown, complete the second row for the decimal \\(0.6\\) (giving the simplest fraction and percentage).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"78\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{3}{5}\\) and \\(60\\%\\)",
+            "\\(\\dfrac{6}{100}\\) and \\(6\\%\\)",
+            "\\(\\dfrac{3}{5}\\) and \\(6\\%\\)",
+            "\\(\\dfrac{2}{3}\\) and \\(60\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(0.6 = \\frac{6}{10}\\) and simplify by dividing by \\(2\\); multiply \\(0.6\\) by \\(100\\%\\) for the percentage.",
+          "keyPoints": [
+            {
+              "text": "0.6",
+              "note": "6/10 simplifies to 3/5; 0.6 × 100% = 60%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.6\\) as a fraction with denominator \\(10\\).",
+              "work": "\\(0.6 = \\frac{6}{10}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{6}{10}\\) by dividing top and bottom by \\(2\\).",
+              "work": "\\(\\frac{6 \\div 2}{10 \\div 2} = \\frac{3}{5}\\)"
+            },
+            {
+              "explain": "Multiply \\(0.6\\) by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\(0.6 \\times 100\\% = 60\\%\\)"
+            },
+            {
+              "explain": "Confirm the completed second row (highlighted in green).",
+              "work": "\\(\\frac{3}{5} \\text{ and } 60\\%\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"78\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"65\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">3/5</text><text x=\"165\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">60%</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q2b",
+          "type": "mc",
+          "stem": "In the equivalence table shown, complete the third row for the percentage \\(4\\%\\) (giving the simplest fraction and decimal).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"112\" width=\"300\" height=\"34\" fill=\"#dbeafe\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{25}\\) and \\(0.04\\)",
+            "\\(\\dfrac{2}{5}\\) and \\(0.4\\)",
+            "\\(\\dfrac{1}{25}\\) and \\(0.4\\)",
+            "\\(\\dfrac{1}{4}\\) and \\(0.04\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(4\\% = \\frac{4}{100}\\), simplify by dividing by \\(4\\), and divide \\(4\\) by \\(100\\) to get \\(0.04\\).",
+          "keyPoints": [
+            {
+              "text": "4\\%",
+              "note": "4/100 = 1/25 = 0.04 (not 0.4!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(4\\% = \\frac{4}{100}\\)"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(4\\).",
+              "work": "\\(\\frac{4 \\div 4}{100 \\div 4} = \\frac{1}{25}\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{4}{100}\\) to a decimal by moving the decimal point \\(2\\) places left.",
+              "work": "\\(4 \\div 100 = 0.04\\)"
+            },
+            {
+              "explain": "Confirm the completed third row (highlighted in green).",
+              "work": "\\(\\frac{1}{25} \\text{ and } 0.04\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 158\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"15\" y=\"10\" width=\"300\" height=\"34\" fill=\"#f1f5f9\"/><rect x=\"15\" y=\"112\" width=\"300\" height=\"34\" fill=\"#dcfce7\"/><line x1=\"15\" y1=\"10\" x2=\"315\" y2=\"10\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"44\" x2=\"315\" y2=\"44\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"78\" x2=\"315\" y2=\"78\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"112\" x2=\"315\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"15\" y1=\"146\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"15\" y1=\"10\" x2=\"15\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"115\" y1=\"10\" x2=\"115\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"215\" y1=\"10\" x2=\"215\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"10\" x2=\"315\" y2=\"146\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"65\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Fraction</text><text x=\"165\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Percentage</text><text x=\"265\" y=\"32\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">Decimal</text><text x=\"65\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">11/20</text><text x=\"165\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">55%</text><text x=\"265\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.55</text><text x=\"265\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.6</text><text x=\"65\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">1/25</text><text x=\"165\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">4%</text><text x=\"265\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">0.04</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4868,6 +4958,88 @@
             {
               "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
               "work": "\\(\\frac{1}{4} \\times 100\\% = 25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q8",
+          "type": "mc",
+          "stem": "Express \\(40\\text{ g}\\) out of \\(2\\text{ kg}\\) as a percentage.",
+          "options": [
+            "\\(2\\%\\)",
+            "\\(20\\%\\)",
+            "\\(0.2\\%\\)",
+            "\\(5\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(2\\text{ kg}\\) into grams (\\(2000\\text{ g}\\)) first, then compute \\(\\frac{40}{2000} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "2\\text{ kg}",
+              "note": "2 kg = 2000 g."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\text{ kg}\\) to grams so both masses have the same unit.",
+              "work": "\\(2\\text{ kg} = 2 \\times 1000 = 2000\\text{ g}\\)"
+            },
+            {
+              "explain": "Write \\(40\\text{ g}\\) as a fraction of \\(2000\\text{ g}\\).",
+              "work": "\\(\\frac{40}{2000}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\(\\frac{40}{2000} \\times 100\\% = \\frac{40}{20}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(40\\) by \\(20\\).",
+              "work": "\\(2\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q12",
+          "type": "mc",
+          "stem": "Sam has \\(\\dfrac{2}{3}\\) of his cake left from the day before. If he eats \\(\\dfrac{1}{3}\\) of this today, what percentage of the original cake would he have left?",
+          "options": [
+            "\\(44.\\dot{4}\\%\\)",
+            "\\(33.\\dot{3}\\%\\)",
+            "\\(22.\\dot{2}\\%\\)",
+            "\\(66.\\dot{6}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "If Sam eats \\(\\frac{1}{3}\\) of what he has, he keeps \\(\\frac{2}{3}\\) of his \\(\\frac{2}{3}\\) cake — multiply \\(\\frac{2}{3} \\times \\frac{2}{3}\\), then convert to a percentage.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2}{3}\\) of his cake left",
+              "note": "Starting fraction of the original cake."
+            },
+            {
+              "text": "eats \\(\\dfrac{1}{3}\\) of this",
+              "note": "Fraction remaining of this piece is 1 - 1/3 = 2/3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since Sam eats \\(\\frac{1}{3}\\) of the leftover cake, he still has \\(1 - \\frac{1}{3} = \\frac{2}{3}\\) of the leftover piece.",
+              "work": "\\(1 - \\frac{1}{3} = \\frac{2}{3}\\)"
+            },
+            {
+              "explain": "Find the fraction of the original cake left by multiplying \\(\\frac{2}{3}\\) by \\(\\frac{2}{3}\\).",
+              "work": "\\(\\frac{2}{3} \\times \\frac{2}{3} = \\frac{4}{9}\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{4}{9}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(\\frac{4}{9} \\times 100\\% = \\frac{400}{9}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(400\\) by \\(9\\) to get the recurring percentage (\\(44\\frac{4}{9}\\%\\)).",
+              "work": "\\(44.\\dot{4}\\%\\)"
             }
           ],
           "timeLimit": 60,
@@ -6208,6 +6380,49 @@
             {
               "explain": "Check: winning \\(22\\) of the remaining \\(45\\) games gives \\(\\frac{50 + 22}{120} = \\frac{72}{120} = 60\\%\\).",
               "work": "\\(22\\text{ games}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs22-y7-t1-p2-q7",
+          "type": "mc",
+          "stem": "Find \\(75\\%\\) of a day, in hours.",
+          "options": [
+            "\\(18\\text{ hours}\\)",
+            "\\(16\\text{ hours}\\)",
+            "\\(12\\text{ hours}\\)",
+            "\\(20\\text{ hours}\\)"
+          ],
+          "answer": 0,
+          "hint": "A day has \\(24\\text{ hours}\\), and \\(75\\% = \\frac{3}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "75\\%",
+              "note": "75% = 3/4."
+            },
+            {
+              "text": "day",
+              "note": "1 day = 24 hours."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ day}\\) into hours.",
+              "work": "\\(1\\text{ day} = 24\\text{ hours}\\)"
+            },
+            {
+              "explain": "Write \\(75\\%\\) as a simplified fraction.",
+              "work": "\\(75\\% = \\frac{75}{100} = \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{3}{4}\\) by \\(24\\) (divide \\(24 \\div 4 = 6\\), then \\(3 \\times 6\\)).",
+              "work": "\\(\\frac{3}{4} \\times 24 = 3 \\times 6 = 18\\)"
+            },
+            {
+              "explain": "Include units.",
+              "work": "\\(18\\text{ hours}\\)"
             }
           ],
           "timeLimit": 60,
