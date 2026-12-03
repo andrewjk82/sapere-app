@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { doc, getDoc, writeBatch, updateDoc, serverTimestamp } from 'firebase/firestore';
 import { db } from '../firebase/config';
 import useLiveDoc from '../hooks/useLiveDoc';
+import SmsModal from './class/SmsModal';
 import { useLessonNote, useNoteFlush, saveNoteLocal, deleteNoteLocal, flushNotes } from '../utils/classNotes';
 import { localCache } from '../services/localCacheService';
 import ClassMonthCalendar from './ClassMonthCalendar';
@@ -397,6 +398,7 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
   const [picked, setPicked] = useState({ key: '', auto: '' });
   const unit = (picked.auto === autoPick?.key && dayUnits.find((u) => u.key === picked.key)) || autoPick;
   const [padOpen, setPadOpen] = useState(false);
+  const [smsOpen, setSmsOpen] = useState(false);
   const [lessonOpen, setLessonOpen] = useState(false);
   // A lesson that was open when the app reloaded comes straight back (also one opened from the Schedule).
   const [resume, setResume] = useState(readLessonResume);
@@ -559,10 +561,14 @@ export default function ClassPage({ students = [], onSelectStudent, onOpenReport
         <button type="button" className={`cls-pad-btn${padOpen ? ' is-on' : ''}${note.exists ? ' has-notes' : ''}`} onClick={() => setPadOpen((v) => !v)}>
           Notes
         </button>
+        <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setSmsOpen(true)}>Message</button>
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setMakeupOpen(true)}>Make-up</button>
         <button type="button" className="cls-pad-btn cls-makeup-btn" onClick={() => setWaitingOpen(true)}>Waiting list</button>
       </header>
 
+      {smsOpen && (
+        <SmsModal students={students} preselected={unit.sessions.map(sessionStudentId)} onClose={() => setSmsOpen(false)} />
+      )}
       {padOpen && <NotePad key={`pad:${unit.key}`} unit={unit} onClose={() => setPadOpen(false)} />}
 
       {unit.isGroup && groupType === 'paper' && (
