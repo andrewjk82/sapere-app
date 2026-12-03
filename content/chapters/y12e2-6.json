@@ -2930,6 +2930,266 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q11b",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\) to find \\(\\displaystyle\\int\\dfrac{1+\\tan\\frac{x}{2}}{1+\\sin x}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(2\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)",
+            "\\(\\dfrac{2}{1+\\tan\\frac{x}{2}}+c\\)",
+            "\\(-\\dfrac{2}{1+\\tan\\frac{x}{2}}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "t-formulae: \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Put everything over \\(1+t^{2}\\); \\(1+\\sin x\\) becomes \\((1+t)^{2}\\) over \\(1+t^{2}\\), so most factors cancel.",
+          "steps": [
+            {
+              "explain": "With \\(t=\\tan\\dfrac x2\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dt=\\dfrac12\\left(1+t^{2}\\right)dx\\Rightarrow dx=\\dfrac{2}{1+t^{2}}dt\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\qquad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Denominator: \\(1+\\sin x=1+\\dfrac{2t}{1+t^{2}}=\\dfrac{1+t^{2}+2t}{1+t^{2}}=\\dfrac{(1+t)^{2}}{1+t^{2}}\\).",
+              "work": "\\(1+\\sin x=\\dfrac{(1+t)^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Substitute and simplify (dividing by a fraction = multiplying by its reciprocal).",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{1+t}{\\frac{(1+t)^{2}}{1+t^{2}}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt&=\\int(1+t)\\cdot\\dfrac{1+t^{2}}{(1+t)^{2}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\int\\dfrac{2}{1+t}\\,dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate and substitute back \\(t=\\tan\\dfrac x2\\).",
+              "work": "\\(=2\\ln|1+t|+c=2\\ln\\left|1+\\tan\\dfrac{x}{2}\\right|+c\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(2\\) in \\(dx\\); C and D integrate \\(\\dfrac{2}{(1+t)}\\) as a power (wrong rule).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution",
+              "note": "\\(\\sin x=\\dfrac{2t}{1+t^2}\\), \\(dx=\\dfrac{2\\,dt}{1+t^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q12b",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=1+xe^{-x}\\) to find \\(\\displaystyle\\int\\dfrac{1-x}{e^{x}+x}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\ln\\left|1+xe^{-x}\\right|+c\\)",
+            "\\(\\ln\\left|e^{x}+x\\right|+c\\)",
+            "\\(-\\ln\\left|1+xe^{-x}\\right|+c\\)",
+            "\\(\\dfrac{1}{1+xe^{-x}}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Differentiate \\(u=1+xe^{-x}\\) (product rule) and compare \\(du\\) with the numerator. You may need to divide top and bottom by \\(e^{x}\\) to make the denominator look like \\(u\\).",
+          "steps": [
+            {
+              "explain": "Differentiate \\(u=1+xe^{-x}\\) with the product rule: \\(\\dfrac{d}{dx}(xe^{-x})=e^{-x}-xe^{-x}=(1-x)e^{-x}\\).",
+              "work": "\\(du=(1-x)e^{-x}\\,dx\\)"
+            },
+            {
+              "explain": "Rewrite the integrand: divide top and bottom by \\(e^{x}\\) (multiply by \\(e^{-x}/e^{-x}\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{1-x}{e^{x}+x}&=\\dfrac{(1-x)e^{-x}}{1+xe^{-x}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Now numerator \\(\\times dx\\) is exactly \\(du\\), and the denominator is \\(u\\).",
+              "work": "\\(\\int\\dfrac{(1-x)e^{-x}}{1+xe^{-x}}\\,dx=\\int\\dfrac{du}{u}\\)"
+            },
+            {
+              "explain": "Integrate and substitute back.",
+              "work": "\\(=\\ln|u|+c=\\ln\\left|1+xe^{-x}\\right|+c\\)"
+            },
+            {
+              "explain": "Why not the others: B leaves the integrand's denominator unchanged; C has the wrong sign; D integrates \\(\\dfrac1u\\) as a power.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(u=1+xe^{-x}\\)",
+              "note": "\\(du=(1-x)e^{-x}dx\\); divide top and bottom by \\(e^x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q14a1",
+          "type": "review",
+          "stem": "Use the substitution \\(u=\\dfrac{\\pi}{2}-x\\) to show that \\(\\displaystyle\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\sin x}\\,dx=\\pi-2\\).",
+          "difficulty": "hard",
+          "answer": "\\(u=\\tfrac\\pi2-x\\): \\(\\sin x=\\cos u\\), \\(dx=-du\\), \\(x=0\\to u=\\tfrac\\pi2\\), \\(x=\\pi\\to u=-\\tfrac\\pi2\\). \\(I=\\displaystyle\\int_{-\\pi/2}^{\\pi/2}\\dfrac{\\cos u}{1+\\cos u}du=\\int_{-\\pi/2}^{\\pi/2}\\left(1-\\dfrac{1}{1+\\cos u}\\right)du\\). With \\(1+\\cos u=2\\cos^{2}\\tfrac u2\\): \\(\\int\\dfrac{du}{1+\\cos u}=\\tan\\tfrac u2\\). So \\(I=\\pi-\\left[\\tan\\tfrac u2\\right]_{-\\pi/2}^{\\pi/2}=\\pi-(1-(-1))=\\pi-2\\).",
+          "hint": "Change EVERYTHING: the integrand (\\(\\sin(\\dfrac\\pi2-u)=\\cos u\\)), \\(dx\\to-du\\) and the limits. The minus from \\(dx=-du\\) is absorbed by swapping the limits. Then write \\(\\dfrac{\\cos u}{1+\\cos u}=1-\\dfrac{1}{1+\\cos u}\\) and use \\(1+\\cos u=2\\cos^{2}\\dfrac u2\\).",
+          "steps": [
+            {
+              "explain": "From \\(u=\\dfrac{\\pi}{2}-x\\): \\(x=\\dfrac\\pi2-u\\), \\(dx=-du\\), and \\(\\sin x=\\sin\\left(\\dfrac\\pi2-u\\right)=\\cos u\\).",
+              "work": "\\(\\sin x=\\cos u,\\qquad dx=-du\\)"
+            },
+            {
+              "explain": "New limits: \\(x=0\\Rightarrow u=\\dfrac\\pi2\\); \\(x=\\pi\\Rightarrow u=\\dfrac\\pi2-\\pi=-\\dfrac\\pi2\\).",
+              "work": "\\(I=\\int_{u=\\pi/2}^{-\\pi/2}\\dfrac{\\cos u}{1+\\cos u}(-du)=\\int_{-\\pi/2}^{\\pi/2}\\dfrac{\\cos u}{1+\\cos u}\\,du\\)"
+            },
+            {
+              "explain": "The \\(-du\\) flips the limits back (\\(-\\int_{\\pi/2}^{-\\pi/2}=\\int_{-\\pi/2}^{\\pi/2}\\)). Split the fraction: \\(\\dfrac{\\cos u}{1+\\cos u}=\\dfrac{(1+\\cos u)-1}{1+\\cos u}=1-\\dfrac{1}{1+\\cos u}\\).",
+              "work": "\\(I=\\int_{-\\pi/2}^{\\pi/2}\\left(1-\\dfrac{1}{1+\\cos u}\\right)du\\)"
+            },
+            {
+              "explain": "Use \\(1+\\cos u=2\\cos^{2}\\dfrac u2\\), so \\(\\dfrac{1}{1+\\cos u}=\\dfrac12\\sec^{2}\\dfrac u2\\), whose integral is \\(\\tan\\dfrac u2\\).",
+              "work": "\\(\\begin{aligned}I&=\\left[u-\\tan\\dfrac u2\\right]_{-\\pi/2}^{\\pi/2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(\\tan\\dfrac\\pi4=1\\) and \\(\\tan\\left(-\\dfrac\\pi4\\right)=-1\\).",
+              "work": "\\(\\begin{aligned}I&=\\left(\\dfrac\\pi2-1\\right)-\\left(-\\dfrac\\pi2-(-1)\\right)\\\\ &=\\pi-2\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution",
+              "note": "Limits \\(0,\\pi\\to\\dfrac\\pi2,-\\dfrac\\pi2\\); \\(1+\\cos u=2\\cos^2\\dfrac u2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q14a2",
+          "type": "mc",
+          "stem": "Given that \\(\\displaystyle\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\sin x}\\,dx=\\pi-2\\), use the substitution \\(u=\\pi-x\\) to evaluate, in simplest exact form, \\(\\displaystyle\\int_{0}^{\\pi}\\dfrac{x\\sin x}{1+\\sin x}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi(\\pi-2)}{2}\\)",
+            "\\(\\pi(\\pi-2)\\)",
+            "\\(\\dfrac{\\pi(\\pi+2)}{2}\\)",
+            "\\(\\dfrac{\\pi-2}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(I=\\int_{0}^{\\pi}\\dfrac{x\\sin x}{1+\\sin x}dx\\). Under \\(u=\\pi-x\\): \\(\\sin(\\pi-u)=\\sin u\\), and the limits just swap back. You will get \\(I\\) in terms of the given integral and \\(I\\) itself: solve for \\(I\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(u=\\pi-x\\): \\(x=\\pi-u\\), \\(dx=-du\\), \\(\\sin x=\\sin(\\pi-u)=\\sin u\\). Limits: \\(x=0\\to u=\\pi\\), \\(x=\\pi\\to u=0\\).",
+              "work": "\\(\\begin{aligned}I&=\\int_{u=\\pi}^{0}\\dfrac{(\\pi-u)\\sin u}{1+\\sin u}(-du)\\\\ &=\\int_{0}^{\\pi}\\dfrac{(\\pi-u)\\sin u}{1+\\sin u}\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split \\((\\pi-u)\\sin u\\) into \\(\\pi\\sin u-u\\sin u\\). The second part is exactly \\(I\\) again (the variable name does not matter).",
+              "work": "\\(\\begin{aligned}I&=\\pi\\int_{0}^{\\pi}\\dfrac{\\sin u}{1+\\sin u}\\,du-\\int_{0}^{\\pi}\\dfrac{u\\sin u}{1+\\sin u}\\,du\\\\ I&=\\pi(\\pi-2)-I\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the given result \\(\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\sin x}dx=\\pi-2\\). Now solve for \\(I\\).",
+              "work": "\\(\\begin{aligned}2I&=\\pi(\\pi-2)\\\\ I&=\\dfrac{\\pi(\\pi-2)}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets to divide by \\(2\\); C has the wrong sign; D drops the factor \\(\\pi\\).",
+              "work": "\\(I=\\dfrac{\\pi(\\pi-2)}{2}=\\dfrac{\\pi^{2}}{2}-\\pi\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "use the substitution \\(u=\\pi-x\\)",
+              "note": "\\(I=\\pi(\\pi-2)-I\\Rightarrow2I=\\pi(\\pi-2)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15a",
+          "type": "mc",
+          "stem": "Using the substitution \\(u=1-\\sin2x\\), evaluate \\(\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\sqrt{1-\\sin2x}\\,\\left(1-2\\cos^{2}x\\right)dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{3}\\)",
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(-\\dfrac{1}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(1-2\\cos^{2}x=-\\cos2x\\), which is (a multiple of) \\(du\\) when \\(u=1-\\sin2x\\) (\\(du=-2\\cos2x\\,dx\\)). Change the limits to \\(u\\)-values, then integrate \\(\\sqrt{u}\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution.",
+              "work": "\\(\\begin{aligned}u&=1-\\sin2x\\\\ du&=-2\\cos2x\\,dx\\ \\Rightarrow\\ -\\cos2x\\,dx=\\dfrac{1}{2}du\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite \\(1-2\\cos^{2}x\\) with the double-angle formula \\(\\cos2x=2\\cos^{2}x-1\\): \\(1-2\\cos^{2}x=-\\cos2x\\).",
+              "work": "\\(\\left(1-2\\cos^{2}x\\right)dx=-\\cos2x\\,dx=\\dfrac{1}{2}du\\)"
+            },
+            {
+              "explain": "Change the limits: \\(x=\\dfrac{\\pi}{4}\\Rightarrow u=1-\\sin\\dfrac{\\pi}{2}=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow u=1-\\sin\\pi=1\\).",
+              "work": "\\(x:\\dfrac{\\pi}{4}\\to\\dfrac{\\pi}{2}\\ \\Longrightarrow\\ u:0\\to1\\)"
+            },
+            {
+              "explain": "Substitute: \\(\\sqrt{1-\\sin2x}=\\sqrt{u}\\) and the rest is \\(\\dfrac{1}{2}du\\).",
+              "work": "\\(\\displaystyle\\int_{0}^{1}\\sqrt{u}\\cdot\\dfrac{1}{2}\\,du=\\dfrac{1}{2}\\int_{0}^{1}u^{\\frac{1}{2}}\\,du\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int u^{\\frac{1}{2}}du=\\dfrac{u^{\\frac{3}{2}}}{\\frac{3}{2}}=\\dfrac{2}{3}u^{\\frac{3}{2}}\\), then substitute the limits.",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}\\cdot\\dfrac{2}{3}\\Big[u^{\\frac{3}{2}}\\Big]_{0}^{1}&=\\dfrac{1}{3}\\left(1-0\\right)\\\\ &=\\dfrac{1}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(\\dfrac{1}{2}\\) from \\(du\\); C is \\(\\dfrac{1}{2}\\cdot\\dfrac{1}{3}\\) (halved twice); D has the wrong sign (forgets \\(1-2\\cos^{2}x=-\\cos2x\\), the minus sign).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Using the substitution \\(u=1-\\sin2x\\), evaluate",
+              "note": "\\(1-2\\cos^2x=-\\cos2x\\); \\(du=-2\\cos2x\\,dx\\); limits \\(0\\to1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4848,6 +5108,110 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15b1",
+          "type": "mc",
+          "stem": "Find the value of \\(A\\), \\(B\\) and \\(C\\) such that \\(\\dfrac{1}{x(1+x^{2})}\\equiv\\dfrac{A}{x}+\\dfrac{Bx+C}{1+x^{2}}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(A=1,\\ B=-1,\\ C=0\\)",
+            "\\(A=1,\\ B=1,\\ C=0\\)",
+            "\\(A=1,\\ B=-1,\\ C=1\\)",
+            "\\(A=-1,\\ B=1,\\ C=0\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(x(1+x^{2})\\) to clear the denominators, then use \\(x=0\\) to get \\(A\\) and compare coefficients of \\(x^{2}\\) and \\(x\\) for \\(B\\) and \\(C\\).",
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(x(1+x^{2})\\).",
+              "work": "\\(1\\equiv A\\left(1+x^{2}\\right)+(Bx+C)\\,x\\)"
+            },
+            {
+              "explain": "Substitute \\(x=0\\): the second term disappears.",
+              "work": "\\(\\begin{aligned}1&=\\mathit{A}(1+0)+0\\\\ \\mathit{A}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand and collect powers of \\(x\\): \\(1\\equiv A+Ax^{2}+Bx^{2}+Cx=(A+B)x^{2}+Cx+A\\). Compare coefficients with the left side \\(0x^{2}+0x+1\\).",
+              "work": "\\(\\begin{aligned}x^{2}:\\ \\mathit{A}+B&=0\\ \\Rightarrow\\ B=-1\\\\ x^{1}:\\ C&=0\\\\ x^{0}:\\ \\mathit{A}&=1\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Result: \\(\\dfrac{1}{x(1+x^{2})}=\\dfrac{1}{x}-\\dfrac{x}{1+x^{2}}\\). Check at \\(x=1\\): LHS \\(=\\dfrac{1}{2}\\); RHS \\(=1-\\dfrac{1}{2}=\\dfrac{1}{2}\\) ✓. Why not the others: B/D have the wrong sign of \\(B\\); C has \\(C=1\\) (but the coefficient of \\(x\\) must be \\(0\\)).",
+              "work": "\\(A=1,\\ B=-1,\\ C=0\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(A\\), \\(B\\) and \\(C\\)",
+              "note": "Multiply out: \\(1=A(1+x^2)+(Bx+C)x\\); \\(x=0\\Rightarrow A=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15b2",
+          "type": "mc",
+          "stem": "Hence evaluate \\(\\displaystyle\\int_{1}^{\\sqrt{3}}\\dfrac{1}{x(1+x^{2})}\\,dx\\), using \\(\\dfrac{1}{x(1+x^{2})}\\equiv\\dfrac{1}{x}-\\dfrac{x}{1+x^{2}}\\). Express your answer in the form \\(\\log_{e}\\left(\\sqrt{\\dfrac{a}{b}}\\right)\\) where \\(a,b\\in\\mathbb{R}^{+}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\log_{e}\\left(\\sqrt{\\dfrac{3}{2}}\\right)\\)",
+            "\\(\\log_{e}\\left(\\sqrt{\\dfrac{2}{3}}\\right)\\)",
+            "\\(\\log_{e}\\left(\\sqrt{\\dfrac{3}{4}}\\right)\\)",
+            "\\(\\log_{e}\\left(\\sqrt{6}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Integrate term by term: \\(\\displaystyle\\int\\dfrac{1}{x}dx=\\ln x\\) and \\(\\displaystyle\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln(1+x^{2})\\) (the top is half the derivative of the bottom). Substitute the limits and combine the logs.",
+          "steps": [
+            {
+              "explain": "Integrate: \\(\\dfrac{d}{dx}\\ln(1+x^{2})=\\dfrac{2x}{1+x^{2}}\\), so \\(\\displaystyle\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln(1+x^{2})\\).",
+              "work": "\\(\\displaystyle\\int_{1}^{\\sqrt{3}}\\left(\\dfrac{1}{x}-\\dfrac{x}{1+x^{2}}\\right)dx=\\Big[\\ln x-\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\Big]_{1}^{\\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit \\(x=\\sqrt{3}\\) (\\(1+x^{2}=4\\)) and lower limit \\(x=1\\) (\\(1+x^{2}=2\\)).",
+              "work": "\\(\\begin{aligned}\\text{upper}&=\\ln\\sqrt{3}-\\dfrac{1}{2}\\ln4=\\dfrac{1}{2}\\ln3-\\ln2\\\\ \\text{lower}&=\\ln1-\\dfrac{1}{2}\\ln2=-\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract: upper \\(-\\) lower.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{1}{2}\\ln3-\\ln2+\\dfrac{1}{2}\\ln2\\\\ &=\\dfrac{1}{2}\\ln3-\\dfrac{1}{2}\\ln2=\\dfrac{1}{2}\\ln\\dfrac{3}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put the \\(\\dfrac{1}{2}\\) back inside the log as a square root: \\(\\dfrac{1}{2}\\ln A=\\ln\\sqrt{A}\\).",
+              "work": "\\(=\\log_{e}\\left(\\sqrt{\\dfrac{3}{2}}\\right)\\ \\ (a=3,\\ b=2)\\)"
+            },
+            {
+              "explain": "Why not the others: B inverts the fraction; C forgets that \\(\\ln\\sqrt{3}=\\dfrac{1}{2}\\ln3\\) when combining; D adds instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express your answer in the form",
+              "note": "\\(\\int\\dfrac{x}{1+x^2}=\\dfrac12\\ln(1+x^2)\\); answer \\(\\dfrac12\\ln\\dfrac32=\\ln\\sqrt{\\dfrac32}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7693,6 +8057,174 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q3",
+          "type": "mc",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int\\sin^{-1}x\\,dx\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(x\\sin^{-1}x-\\dfrac{1}{2}\\sqrt{1-x^{2}}+c\\)",
+            "\\(x\\sin^{-1}x+\\dfrac{1}{2}\\sqrt{1-x^{2}}+c\\)",
+            "\\(x\\sin^{-1}x-\\sqrt{1-x^{2}}+c\\)",
+            "\\(x\\sin^{-1}x+\\sqrt{1-x^{2}}+c\\)"
+          ],
+          "answer": 3,
+          "hint": "Integrate by parts with \\(u=\\sin^{-1}x\\) and \\(dv=dx\\). The leftover integral \\(\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx\\) is a reverse chain rule (let \\(w=1-x^{2}\\)).",
+          "steps": [
+            {
+              "explain": "Parts: \\(\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=\\sin^{-1}x\\), \\(dv=dx\\); then \\(du=\\dfrac{1}{\\sqrt{1-x^{2}}}dx\\), \\(v=x\\).",
+              "work": "\\(\\int\\sin^{-1}x\\,dx=x\\sin^{-1}x-\\int\\dfrac{x}{\\sqrt{1-x^{2}}}\\,dx\\)"
+            },
+            {
+              "explain": "Substitute \\(w=1-x^{2}\\), \\(dw=-2x\\,dx\\Rightarrow x\\,dx=-\\dfrac12dw\\).",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx&=-\\dfrac12\\int w^{-\\frac12}dw\\\\ &=-\\dfrac12\\cdot2w^{\\frac12}=-\\sqrt{1-x^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put it back: the minus in front of the integral CHANGES the sign again.",
+              "work": "\\(\\int\\sin^{-1}x\\,dx=x\\sin^{-1}x-\\left(-\\sqrt{1-x^{2}}\\right)+c=x\\sin^{-1}x+\\sqrt{1-x^{2}}+c\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[x\\sin^{-1}x+\\sqrt{1-x^{2}}\\right]=\\sin^{-1}x+\\dfrac{x}{\\sqrt{1-x^{2}}}-\\dfrac{x}{\\sqrt{1-x^{2}}}=\\sin^{-1}x\\) ✓. Why not the others: A/B have a spurious \\(\\dfrac12\\); C has the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following is an expression for",
+              "note": "Parts with \\(u=\\sin^{-1}x\\), \\(dv=dx\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q12d",
+          "type": "mc",
+          "stem": "Use integration by parts to find \\(\\displaystyle\\int\\cos(\\ln x)\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{x}{2}\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]+c\\)",
+            "\\(\\dfrac{x}{2}\\left[\\cos(\\ln x)-\\sin(\\ln x)\\right]+c\\)",
+            "\\(x\\cos(\\ln x)+c\\)",
+            "\\(\\dfrac{1}{2}\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Parts TWICE with \\(dv=dx\\) both times (\\(v=x\\)). The original integral reappears on the right with a minus sign: solve like an equation \\(I=\\ldots-I\\).",
+          "steps": [
+            {
+              "explain": "Let \\(I=\\int\\cos(\\ln x)\\,dx\\). First parts: \\(u=\\cos(\\ln x)\\), \\(dv=dx\\), so \\(du=-\\sin(\\ln x)\\cdot\\dfrac1x\\,dx\\), \\(v=x\\).",
+              "work": "\\(I=x\\cos(\\ln x)+\\int\\sin(\\ln x)\\,dx\\)"
+            },
+            {
+              "explain": "Second parts on \\(\\int\\sin(\\ln x)\\,dx\\): \\(u=\\sin(\\ln x)\\), \\(dv=dx\\), so \\(du=\\cos(\\ln x)\\cdot\\dfrac1x\\,dx\\), \\(v=x\\).",
+              "work": "\\(\\int\\sin(\\ln x)\\,dx=x\\sin(\\ln x)-\\int\\cos(\\ln x)\\,dx=x\\sin(\\ln x)-I\\)"
+            },
+            {
+              "explain": "Substitute: the original integral \\(I\\) reappears on the right.",
+              "work": "\\(\\begin{aligned}I&=x\\cos(\\ln x)+x\\sin(\\ln x)-I\\\\ 2I&=x\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) and add the constant.",
+              "work": "\\(I=\\dfrac{x}{2}\\left[\\cos(\\ln x)+\\sin(\\ln x)\\right]+c\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign on \\(\\sin\\); C stops after one step; D forgets the factor \\(x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use integration by parts to find",
+              "note": "Parts twice with \\(dv=dx\\); \\(I\\) reappears: \\(2I=\\ldots\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q16a",
+          "type": "mc",
+          "stem": "The region enclosed by the curve \\(y=\\ln x\\), the line \\(x=e\\) and the \\(x\\) axis is shown in the diagram. Find the volume of the solid formed by rotating the shaded region about the \\(x\\) axis.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"22.0\" y1=\"150.0\" x2=\"311.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"316.0,150.0 309.6,152.7 309.6,147.3\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"180.0\" x2=\"40.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,14.0 42.7,20.4 37.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"70.0,150 70.0,150.0 71.7,148.3 73.3,146.7 75.0,145.1 76.6,143.5 78.3,142.0 80.0,140.5 81.6,139.0 83.3,137.6 84.9,136.2 86.6,134.9 88.3,133.6 89.9,132.3 91.6,131.0 93.3,129.8 94.9,128.6 96.6,127.4 98.2,126.2 99.9,125.1 101.6,123.9 103.2,122.8 104.9,121.7 106.5,120.7 108.2,119.6 109.9,118.6 111.5,117.6 113.2,116.6 114.8,115.6 116.5,114.7 118.2,113.7 119.8,112.8 121.5,111.9 123.2,111.0 124.8,110.1 126.5,109.2 128.1,108.3 129.8,107.5 131.5,106.6 133.1,105.8 134.8,105.0 136.4,104.2 138.1,103.4 139.8,102.6 141.4,101.8 143.1,101.1 144.7,100.3 146.4,99.6 148.1,98.8 149.7,98.1 151.4,97.4 153.1,96.7 154.7,96.0 156.4,95.3 158.0,94.6 159.7,93.9 161.4,93.2 163.0,92.6 164.7,91.9 166.3,91.3 168.0,90.6 169.7,90.0 169.7,150\" fill=\"#94a3b8\" fill-opacity=\"0.45\"/><polyline points=\"45.8,182.3 47.8,179.0 49.7,175.8 51.6,172.8 53.6,170.0 55.5,167.3 57.4,164.7 59.4,162.2 61.3,159.8 63.2,157.4 65.2,155.2 67.1,153.1 69.0,151.0 71.0,149.0 72.9,147.1 74.8,145.2 76.8,143.4 78.7,141.6 80.6,139.9 82.6,138.2 84.5,136.6 86.4,135.0 88.4,133.5 90.3,132.0 92.2,130.5 94.2,129.1 96.1,127.7 98.0,126.3 100.0,125.0 101.9,123.7 103.8,122.4 105.8,121.2 107.7,120.0 109.6,118.8 111.6,117.6 113.5,116.4 115.4,115.3 117.4,114.2 119.3,113.1 121.2,112.0 123.2,111.0 125.1,109.9 127.0,108.9 129.0,107.9 130.9,106.9 132.8,106.0 134.8,105.0 136.7,104.1 138.6,103.1 140.6,102.2 142.5,101.3 144.4,100.5 146.4,99.6 148.3,98.7 150.2,97.9 152.2,97.1 154.1,96.2 156.0,95.4 158.0,94.6 159.9,93.8 161.8,93.1 163.8,92.3 165.7,91.5 167.6,90.8 169.6,90.0 171.5,89.3 173.4,88.6 175.4,87.9 177.3,87.2 179.2,86.5 181.2,85.8 183.1,85.1 185.0,84.4 187.0,83.8 188.9,83.1 190.8,82.4 192.8,81.8 194.7,81.2 196.6,80.5 198.6,79.9 200.5,79.3 202.4,78.7 204.4,78.1 206.3,77.5 208.2,76.9 210.2,76.3 212.1,75.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"169.7\" y1=\"158.0\" x2=\"169.7\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"163.7\" y=\"62.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = e</text><text x=\"214.1\" y=\"63.7\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text><text x=\"68.0\" y=\"166.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"169.7\" y=\"166.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><ellipse cx=\"200.5\" cy=\"150\" rx=\"7\" ry=\"14\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"203.5\" y1=\"136.0\" x2=\"201.1\" y2=\"136.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"197.5,136.0 203.0,133.7 203.0,138.3\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "\\(\\pi(e-2)\\)",
+            "\\(\\pi(e-1)\\)",
+            "\\(\\pi(e+2)\\)",
+            "\\(2\\pi(e-2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Volume about the \\(x\\) axis: \\(V=\\pi\\displaystyle\\int y^{2}dx=\\pi\\int_{1}^{e}(\\ln x)^{2}dx\\). Integrate by parts twice: first with \\(u=(\\ln x)^{2}\\), \\(dv=dx\\); the leftover \\(\\displaystyle\\int\\ln x\\,dx\\) is also done by parts (or use \\(\\displaystyle\\int_{1}^{e}\\ln x\\,dx=1\\)).",
+          "steps": [
+            {
+              "explain": "Each thin slice, rotated about the \\(x\\) axis, is a DISC of radius \\(y=\\ln x\\) and thickness \\(dx\\): \\(dV=\\pi y^{2}dx\\). Add the discs from \\(x=1\\) to \\(x=e\\).",
+              "work": "\\(V=\\pi\\displaystyle\\int_{1}^{e}(\\ln x)^{2}\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"22.0\" y1=\"150.0\" x2=\"311.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"316.0,150.0 309.6,152.7 309.6,147.3\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"225.0\" x2=\"40.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,14.0 42.7,20.4 37.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"166.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"70.0,150 70.0,150.0 71.2,148.7 72.5,147.5 73.7,146.3 75.0,145.1 76.2,143.9 77.5,142.7 78.7,141.6 80.0,140.5 81.2,139.4 82.5,138.3 83.7,137.3 84.9,136.2 86.2,135.2 87.4,134.2 88.7,133.2 89.9,132.3 91.2,131.3 92.4,130.4 93.7,129.5 94.9,128.6 96.2,127.7 97.4,126.8 98.7,125.9 99.9,125.1 101.1,124.2 102.4,123.4 103.6,122.6 104.9,121.7 106.1,120.9 107.4,120.2 108.6,119.4 109.9,118.6 111.1,117.9 112.4,117.1 113.6,116.4 114.8,115.6 116.1,114.9 117.3,114.2 118.6,113.5 119.8,112.8 121.1,112.1 122.3,111.4 123.6,110.7 124.8,110.1 126.1,109.4 127.3,108.8 128.6,108.1 129.8,107.5 131.0,106.9 132.3,106.2 133.5,105.6 134.8,105.0 136.0,104.4 137.3,103.8 138.5,103.2 139.8,102.6 141.0,102.0 142.3,101.5 143.5,100.9 144.7,100.3 146.0,99.8 147.2,99.2 148.5,98.7 149.7,98.1 151.0,97.6 152.2,97.0 153.5,96.5 154.7,96.0 156.0,95.5 157.2,94.9 158.4,94.4 159.7,93.9 160.9,93.4 162.2,92.9 163.4,92.4 164.7,91.9 165.9,91.4 167.2,91.0 168.4,90.5 169.7,90.0 169.7,150 70.0,150.0 71.2,151.3 72.5,152.5 73.7,153.7 75.0,154.9 76.2,156.1 77.5,157.3 78.7,158.4 80.0,159.5 81.2,160.6 82.5,161.7 83.7,162.7 84.9,163.8 86.2,164.8 87.4,165.8 88.7,166.8 89.9,167.7 91.2,168.7 92.4,169.6 93.7,170.5 94.9,171.4 96.2,172.3 97.4,173.2 98.7,174.1 99.9,174.9 101.1,175.8 102.4,176.6 103.6,177.4 104.9,178.3 106.1,179.1 107.4,179.8 108.6,180.6 109.9,181.4 111.1,182.1 112.4,182.9 113.6,183.6 114.8,184.4 116.1,185.1 117.3,185.8 118.6,186.5 119.8,187.2 121.1,187.9 122.3,188.6 123.6,189.3 124.8,189.9 126.1,190.6 127.3,191.2 128.6,191.9 129.8,192.5 131.0,193.1 132.3,193.8 133.5,194.4 134.8,195.0 136.0,195.6 137.3,196.2 138.5,196.8 139.8,197.4 141.0,198.0 142.3,198.5 143.5,199.1 144.7,199.7 146.0,200.2 147.2,200.8 148.5,201.3 149.7,201.9 151.0,202.4 152.2,203.0 153.5,203.5 154.7,204.0 156.0,204.5 157.2,205.1 158.4,205.6 159.7,206.1 160.9,206.6 162.2,207.1 163.4,207.6 164.7,208.1 165.9,208.6 167.2,209.0 168.4,209.5 169.7,210.0\" fill=\"#bfdbfe\" fill-opacity=\"0.55\"/><polyline points=\"70.0,150.0 71.2,148.7 72.5,147.5 73.7,146.3 75.0,145.1 76.2,143.9 77.5,142.7 78.7,141.6 80.0,140.5 81.2,139.4 82.5,138.3 83.7,137.3 84.9,136.2 86.2,135.2 87.4,134.2 88.7,133.2 89.9,132.3 91.2,131.3 92.4,130.4 93.7,129.5 94.9,128.6 96.2,127.7 97.4,126.8 98.7,125.9 99.9,125.1 101.1,124.2 102.4,123.4 103.6,122.6 104.9,121.7 106.1,120.9 107.4,120.2 108.6,119.4 109.9,118.6 111.1,117.9 112.4,117.1 113.6,116.4 114.8,115.6 116.1,114.9 117.3,114.2 118.6,113.5 119.8,112.8 121.1,112.1 122.3,111.4 123.6,110.7 124.8,110.1 126.1,109.4 127.3,108.8 128.6,108.1 129.8,107.5 131.0,106.9 132.3,106.2 133.5,105.6 134.8,105.0 136.0,104.4 137.3,103.8 138.5,103.2 139.8,102.6 141.0,102.0 142.3,101.5 143.5,100.9 144.7,100.3 146.0,99.8 147.2,99.2 148.5,98.7 149.7,98.1 151.0,97.6 152.2,97.0 153.5,96.5 154.7,96.0 156.0,95.5 157.2,94.9 158.4,94.4 159.7,93.9 160.9,93.4 162.2,92.9 163.4,92.4 164.7,91.9 165.9,91.4 167.2,91.0 168.4,90.5 169.7,90.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polyline points=\"70.0,150.0 71.2,151.3 72.5,152.5 73.7,153.7 75.0,154.9 76.2,156.1 77.5,157.3 78.7,158.4 80.0,159.5 81.2,160.6 82.5,161.7 83.7,162.7 84.9,163.8 86.2,164.8 87.4,165.8 88.7,166.8 89.9,167.7 91.2,168.7 92.4,169.6 93.7,170.5 94.9,171.4 96.2,172.3 97.4,173.2 98.7,174.1 99.9,174.9 101.1,175.8 102.4,176.6 103.6,177.4 104.9,178.3 106.1,179.1 107.4,179.8 108.6,180.6 109.9,181.4 111.1,182.1 112.4,182.9 113.6,183.6 114.8,184.4 116.1,185.1 117.3,185.8 118.6,186.5 119.8,187.2 121.1,187.9 122.3,188.6 123.6,189.3 124.8,189.9 126.1,190.6 127.3,191.2 128.6,191.9 129.8,192.5 131.0,193.1 132.3,193.8 133.5,194.4 134.8,195.0 136.0,195.6 137.3,196.2 138.5,196.8 139.8,197.4 141.0,198.0 142.3,198.5 143.5,199.1 144.7,199.7 146.0,200.2 147.2,200.8 148.5,201.3 149.7,201.9 151.0,202.4 152.2,203.0 153.5,203.5 154.7,204.0 156.0,204.5 157.2,205.1 158.4,205.6 159.7,206.1 160.9,206.6 162.2,207.1 163.4,207.6 164.7,208.1 165.9,208.6 167.2,209.0 168.4,209.5 169.7,210.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"5 4\"/><line x1=\"169.7\" y1=\"90.0\" x2=\"169.7\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"128.0\" y1=\"108.4\" x2=\"128.0\" y2=\"191.6\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"128.0\" cy=\"108.4\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"128.0\" cy=\"150.0\" r=\"3\" fill=\"#1e293b\"/><ellipse cx=\"128.0\" cy=\"150\" rx=\"9.0\" ry=\"41.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"126.0\" y=\"82.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">radius y = ln x</text><text x=\"68.0\" y=\"166.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"169.7\" y=\"166.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e</text><text x=\"176.7\" y=\"128.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = e</text><text x=\"81.6\" y=\"224.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">one thin disc: dV = πy² dx</text></svg>"
+              }
+            },
+            {
+              "explain": "Integrate by parts: \\(u=(\\ln x)^{2}\\), \\(dv=dx\\) \\(\\Rightarrow\\) \\(du=2\\ln x\\cdot\\dfrac{1}{x}dx\\), \\(v=x\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{1}^{e}(\\ln x)^{2}dx&=\\Big[x(\\ln x)^{2}\\Big]_{1}^{e}-\\int_{1}^{e}x\\cdot\\dfrac{2\\ln x}{x}\\,dx\\\\ &=\\Big[x(\\ln x)^{2}\\Big]_{1}^{e}-2\\displaystyle\\int_{1}^{e}\\ln x\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Boundary term: at \\(x=e\\): \\(e(\\ln e)^{2}=e\\cdot1=e\\); at \\(x=1\\): \\(1\\cdot(\\ln1)^{2}=0\\).",
+              "work": "\\(\\Big[x(\\ln x)^{2}\\Big]_{1}^{e}=e-0=e\\)"
+            },
+            {
+              "explain": "Second integral, by parts again with \\(u=\\ln x\\), \\(dv=dx\\): \\(\\displaystyle\\int\\ln x\\,dx=x\\ln x-x\\).",
+              "work": "\\(\\displaystyle\\int_{1}^{e}\\ln x\\,dx=\\Big[x\\ln x-x\\Big]_{1}^{e}=(e-e)-(0-1)=1\\)"
+            },
+            {
+              "explain": "Put the pieces together and multiply by \\(\\pi\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{1}^{e}(\\ln x)^{2}dx&=e-2(1)=e-2\\\\ V&=\\pi(e-2)\\ \\text{units}^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the size: \\(e-2\\approx0.718\\), so \\(V\\approx2.26\\); the area under \\(\\ln x\\) is \\(1\\) and the radius is at most \\(1\\), so \\(\\pi\\times(\\text{something}<1)\\) is sensible. Why not the others: B uses \\(\\displaystyle\\int\\ln x=1\\) without the \\(-2\\); C has a sign error; D doubles the answer.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the volume of the solid formed by rotating the shaded region about the \\(x\\) axis.",
+              "note": "Discs: \\(V=\\pi\\int_1^e(\\ln x)^2dx\\); parts twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -10928,6 +11460,292 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q14c1",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{\\pi}x^{n}\\sin x\\,dx\\) for \\(n=0,1,2,\\dots\\). Show that \\(I_{n}=\\pi^{n}-n(n-1)I_{n-2}\\) for \\(n=2,3,4,\\dots\\).",
+          "difficulty": "hard",
+          "answer": "By parts (\\(u=x^{n},dv=\\sin x\\,dx\\)): \\(I_{n}=\\left[-x^{n}\\cos x\\right]_{0}^{\\pi}+n\\int_{0}^{\\pi}x^{n-1}\\cos x\\,dx=\\pi^{n}+n\\,J\\) (since \\(-\\pi^{n}\\cos\\pi=\\pi^{n}\\) and \\(0^{n}=0\\) for \\(n\\ge2\\)). By parts again on \\(J\\) (\\(u=x^{n-1},dv=\\cos x\\,dx\\)): \\(J=\\left[x^{n-1}\\sin x\\right]_{0}^{\\pi}-(n-1)\\int_{0}^{\\pi}x^{n-2}\\sin x\\,dx=0-(n-1)I_{n-2}\\). Hence \\(I_{n}=\\pi^{n}-n(n-1)I_{n-2}\\).",
+          "hint": "Integrate by parts TWICE. First \\(u=x^{n}\\), \\(dv=\\sin x\\,dx\\) (so \\(v=-\\cos x\\)). Then again on the new \\(\\int x^{n-1}\\cos x\\,dx\\). Evaluate the boundary terms at \\(0\\) and \\(\\pi\\): \\(\\sin\\pi=0\\), \\(\\cos\\pi=-1\\), \\(0^{n}=0\\) for \\(n\\ge2\\).",
+          "steps": [
+            {
+              "explain": "First parts: \\(u=x^{n}\\Rightarrow du=nx^{n-1}dx\\); \\(dv=\\sin x\\,dx\\Rightarrow v=-\\cos x\\).",
+              "work": "\\(I_{n}=\\left[-x^{n}\\cos x\\right]_{0}^{\\pi}+n\\int_{0}^{\\pi}x^{n-1}\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Boundary term: at \\(\\pi\\): \\(-\\pi^{n}\\cos\\pi=-\\pi^{n}(-1)=\\pi^{n}\\); at \\(0\\): \\(0\\) (since \\(n\\ge2\\)).",
+              "work": "\\(\\left[-x^{n}\\cos x\\right]_{0}^{\\pi}=\\pi^{n}\\)"
+            },
+            {
+              "explain": "Second parts on \\(J=\\int_{0}^{\\pi}x^{n-1}\\cos x\\,dx\\): \\(u=x^{n-1}\\Rightarrow du=(n-1)x^{n-2}dx\\); \\(dv=\\cos x\\,dx\\Rightarrow v=\\sin x\\).",
+              "work": "\\(J=\\left[x^{n-1}\\sin x\\right]_{0}^{\\pi}-(n-1)\\int_{0}^{\\pi}x^{n-2}\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "\\(\\sin\\pi=0\\) and \\(\\sin0=0\\), so the boundary term vanishes, and the remaining integral is \\(I_{n-2}\\).",
+              "work": "\\(J=-(n-1)I_{n-2}\\)"
+            },
+            {
+              "explain": "Combine: \\(I_{n}=\\pi^{n}+nJ=\\pi^{n}-n(n-1)I_{n-2}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Parts twice: \\(\\left[-x^n\\cos x\\right]_0^\\pi=\\pi^n\\); \\(\\sin\\pi=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q14c2",
+          "type": "mc",
+          "stem": "Given \\(I_{n}=\\displaystyle\\int_{0}^{\\pi}x^{n}\\sin x\\,dx\\) and \\(I_{n}=\\pi^{n}-n(n-1)I_{n-2}\\) for \\(n=2,3,4,\\dots\\), evaluate \\(\\displaystyle\\int_{0}^{\\pi}x^{4}\\sin x\\,dx\\) in simplest exact form.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\pi^{4}-12\\pi^{2}+48\\)",
+            "\\(\\pi^{4}-12\\pi^{2}-48\\)",
+            "\\(\\pi^{4}-12\\pi^{2}\\)",
+            "\\(\\pi^{4}-6\\pi^{2}+12\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the reduction formula repeatedly: \\(I_{4}\\to I_{2}\\to I_{0}\\), then compute \\(I_{0}=\\int_{0}^{\\pi}\\sin x\\,dx\\) directly. Substitute back up.",
+          "steps": [
+            {
+              "explain": "Start at the bottom: \\(I_{0}=\\int_{0}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{0}^{\\pi}=1+1=2\\).",
+              "work": "\\(I_{0}=2\\)"
+            },
+            {
+              "explain": "\\(n=2\\): \\(I_{2}=\\pi^{2}-2(1)I_{0}=\\pi^{2}-4\\).",
+              "work": "\\(I_{2}=\\pi^{2}-2\\cdot1\\cdot2=\\pi^{2}-4\\)"
+            },
+            {
+              "explain": "\\(n=4\\): \\(I_{4}=\\pi^{4}-4(3)I_{2}=\\pi^{4}-12I_{2}\\).",
+              "work": "\\(\\begin{aligned}I_{4}&=\\pi^{4}-12\\left(\\pi^{2}-4\\right)\\\\ &=\\pi^{4}-12\\pi^{2}+48\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(-48\\) (forgot \\(-12\\times-4=+48\\)); C drops the constant; D uses \\(6\\) instead of \\(12=4\\times3\\).",
+              "work": "\\(\\int_{0}^{\\pi}x^{4}\\sin x\\,dx=\\pi^{4}-12\\pi^{2}+48\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "evaluate",
+              "note": "\\(I_4\\to I_2\\to I_0=2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15c1",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}x^{n}\\tan^{-1}x\\,dx\\) where \\(n=0,1,2,\\ldots\\). Show that \\((n+1)I_{n}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\) for \\(n\\ge0\\).",
+          "difficulty": "medium",
+          "answer": "Integrate by parts with \\(u=\\tan^{-1}x\\), \\(dv=x^{n}dx\\); \\(du=\\dfrac{1}{1+x^{2}}dx\\), \\(v=\\dfrac{x^{n+1}}{n+1}\\). Then \\(I_{n}=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_{0}^{1}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{n+1}\\cdot\\dfrac{1}{1+x^{2}}dx=\\dfrac{1}{n+1}\\cdot\\dfrac{\\pi}{4}-\\dfrac{1}{n+1}\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\). Multiply by \\(n+1\\): \\((n+1)I_{n}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\). \\(\\blacksquare\\)",
+          "hint": "\\(\\tan^{-1}x\\) is easy to differentiate but hard to integrate, so make it \\(u\\) and let \\(dv=x^{n}dx\\). The boundary term uses \\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\) and \\(\\tan^{-1}0=0\\).",
+          "steps": [
+            {
+              "explain": "Integration by parts: \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=\\tan^{-1}x\\) (derivative is simple) and \\(dv=x^{n}dx\\).",
+              "work": "\\(\\begin{aligned}u&=\\tan^{-1}x,\\quad du=\\dfrac{1}{1+x^{2}}\\,dx\\\\ dv&=x^{n}\\,dx,\\quad v=\\dfrac{x^{n+1}}{n+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply the formula.",
+              "work": "\\(I_{n}=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_{0}^{1}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{n+1}\\cdot\\dfrac{1}{1+x^{2}}\\,dx\\)"
+            },
+            {
+              "explain": "Evaluate the boundary term: at \\(x=1\\): \\(\\dfrac{1}{n+1}\\tan^{-1}1=\\dfrac{1}{n+1}\\cdot\\dfrac{\\pi}{4}\\); at \\(x=0\\): \\(0\\).",
+              "work": "\\(I_{n}=\\dfrac{1}{n+1}\\cdot\\dfrac{\\pi}{4}-\\dfrac{1}{n+1}\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(n+1\\) (valid for \\(n\\ge0\\) since \\(n+1\\ne0\\)).",
+              "work": "\\((n+1)I_{n}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Parts: \\(u=\\tan^{-1}x\\), \\(dv=x^n dx\\); \\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15c2",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}x^{n}\\tan^{-1}x\\,dx\\) where \\(n=0,1,2,\\ldots\\), and \\((n+1)I_{n}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\) for \\(n\\ge0\\). Hence or otherwise, find the value of \\(I_{0}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\)",
+            "\\(\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\)",
+            "\\(\\dfrac{\\pi}{4}-\\ln2\\)",
+            "\\(\\dfrac{\\pi}{2}-\\dfrac{1}{2}\\ln2\\)"
+          ],
+          "answer": 0,
+          "hint": "Put \\(n=0\\) in the reduction formula. The remaining integral \\(\\displaystyle\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\) is a reverse chain rule: the top is half the derivative of the bottom.",
+          "steps": [
+            {
+              "explain": "Substitute \\(n=0\\) (\\(n+1=1\\), \\(x^{n+1}=x\\)).",
+              "work": "\\(I_{0}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x}{1+x^{2}}\\,dx\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{d}{dx}\\ln(1+x^{2})=\\dfrac{2x}{1+x^{2}}\\), so \\(\\displaystyle\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\).",
+              "work": "\\(\\displaystyle\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\Big[\\ln\\left(1+x^{2}\\right)\\Big]_{0}^{1}=\\dfrac{1}{2}\\left(\\ln2-\\ln1\\right)=\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "Combine.",
+              "work": "\\(I_{0}=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\)"
+            },
+            {
+              "explain": "Why not the others: B adds instead of subtracts; C forgets the factor \\(\\dfrac{1}{2}\\); D uses \\(\\dfrac{\\pi}{2}\\) (forgets \\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of \\(I_{0}\\)",
+              "note": "\\(n=0\\): \\(I_0=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x}{1+x^2}dx\\), \\(=\\dfrac12\\ln2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15c3",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}x^{n}\\tan^{-1}x\\,dx\\) where \\(n=0,1,2,\\ldots\\), and \\((n+1)I_{n}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\) for \\(n\\ge0\\). Show that \\((n+3)I_{n+2}+(n+1)I_{n}=\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\).",
+          "difficulty": "hard",
+          "answer": "Replace \\(n\\) by \\(n+2\\): \\((n+3)I_{n+2}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+3}}{1+x^{2}}dx\\). Add this to \\((n+1)I_{n}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\): \\((n+3)I_{n+2}+(n+1)I_{n}=\\dfrac{\\pi}{2}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+3}+x^{n+1}}{1+x^{2}}dx=\\dfrac{\\pi}{2}-\\int_{0}^{1}\\dfrac{x^{n+1}\\left(x^{2}+1\\right)}{1+x^{2}}dx=\\dfrac{\\pi}{2}-\\int_{0}^{1}x^{n+1}dx=\\dfrac{\\pi}{2}-\\left[\\dfrac{x^{n+2}}{n+2}\\right]_{0}^{1}=\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\). \\(\\blacksquare\\)",
+          "hint": "Write the reduction formula for \\(n+2\\) and add it to the formula for \\(n\\). The two integrals combine into \\(\\displaystyle\\int\\dfrac{x^{n+1}(x^{2}+1)}{1+x^{2}}dx\\): the denominator cancels completely.",
+          "steps": [
+            {
+              "explain": "The formula holds for every \\(n\\ge0\\), so replace \\(n\\) by \\(n+2\\) (then \\(n+1\\to n+3\\) and \\(x^{n+1}\\to x^{n+3}\\)).",
+              "work": "\\((n+3)I_{n+2}=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+3}}{1+x^{2}}\\,dx\\)"
+            },
+            {
+              "explain": "Write the original formula beside it and ADD the two equations (the \\(\\dfrac{\\pi}{4}\\)'s make \\(\\dfrac{\\pi}{2}\\)).",
+              "work": "\\(\\begin{aligned}(n+1)I_{n}&=\\dfrac{\\pi}{4}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\\\ (n+3)I_{n+2}+(n+1)I_{n}&=\\dfrac{\\pi}{2}-\\displaystyle\\int_{0}^{1}\\dfrac{x^{n+3}+x^{n+1}}{1+x^{2}}\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor \\(x^{n+1}\\) from the numerator: \\(x^{n+3}+x^{n+1}=x^{n+1}\\left(x^{2}+1\\right)\\). The factor \\(1+x^{2}\\) CANCELS with the denominator.",
+              "work": "\\(\\dfrac{x^{n+1}\\left(x^{2}+1\\right)}{1+x^{2}}=x^{n+1}\\)"
+            },
+            {
+              "explain": "Integrate the power.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{1}x^{n+1}dx&=\\left[\\dfrac{x^{n+2}}{n+2}\\right]_{0}^{1}=\\dfrac{1}{n+2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute back.",
+              "work": "\\((n+3)I_{n+2}+(n+1)I_{n}=\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Write the formula for \\(n+2\\), add to the one for \\(n\\): \\(x^{n+3}+x^{n+1}=x^{n+1}(1+x^2)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q15c4",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}x^{n}\\tan^{-1}x\\,dx\\). Given \\(I_{0}=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\) and \\((n+3)I_{n+2}+(n+1)I_{n}=\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\), hence find the value of \\(I_{4}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi+1}{20}-\\dfrac{\\ln2}{10}\\)",
+            "\\(\\dfrac{\\pi-1}{20}-\\dfrac{\\ln2}{10}\\)",
+            "\\(\\dfrac{\\pi+1}{20}+\\dfrac{\\ln2}{10}\\)",
+            "\\(\\dfrac{\\pi}{20}-\\dfrac{\\ln2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the recurrence twice: \\(n=0\\) links \\(I_{2}\\) and \\(I_{0}\\); then \\(n=2\\) links \\(I_{4}\\) and \\(I_{2}\\). Work out \\(3I_{2}\\) first and keep it as \\(3I_{2}\\) so that it can be substituted straight into the second equation.",
+          "steps": [
+            {
+              "explain": "Put \\(n=0\\) in the recurrence.",
+              "work": "\\(3I_{2}+I_{0}=\\dfrac{\\pi}{2}-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(I_{0}=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\) and solve for \\(3I_{2}\\).",
+              "work": "\\(\\begin{aligned}3I_{2}&=\\dfrac{\\pi}{2}-\\dfrac{1}{2}-\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\\\ &=\\dfrac{\\pi}{4}-\\dfrac{1}{2}+\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(n=2\\) in the recurrence: \\((2+3)I_{4}+(2+1)I_{2}=\\dfrac{\\pi}{2}-\\dfrac{1}{4}\\).",
+              "work": "\\(5I_{4}+3I_{2}=\\dfrac{\\pi}{2}-\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "Substitute the value of \\(3I_{2}\\) and solve for \\(5I_{4}\\).",
+              "work": "\\(\\begin{aligned}5I_{4}&=\\dfrac{\\pi}{2}-\\dfrac{1}{4}-\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}+\\dfrac{1}{2}\\ln2\\right)\\\\ &=\\dfrac{\\pi}{4}+\\dfrac{1}{4}-\\dfrac{1}{2}\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(5\\).",
+              "work": "\\(I_{4}=\\dfrac{\\pi}{20}+\\dfrac{1}{20}-\\dfrac{1}{10}\\ln2=\\dfrac{\\pi+1}{20}-\\dfrac{\\ln2}{10}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(\\dfrac{3.1416+1}{20}-\\dfrac{0.6931}{10}=0.2071-0.0693\\approx0.138\\), a sensible value for \\(\\int_{0}^{1}x^{4}\\tan^{-1}x\\,dx\\) (about \\(0.2\\times0.7\\)). Why not the others: B has \\(-1\\) (sign slip); C adds \\(\\dfrac{\\ln2}{10}\\); D uses \\(\\dfrac{\\ln2}{5}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence find the value of \\(I_{4}\\)",
+              "note": "\\(n=0\\): get \\(3I_2\\); \\(n=2\\): \\(5I_4+3I_2=\\dfrac{\\pi}{2}-\\dfrac14\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12005,6 +12823,117 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q8",
+          "type": "mc",
+          "stem": "Which one of the following is NOT equal to \\(\\displaystyle\\int_{a-b}^{a+b}f(x)\\,dx\\)?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\displaystyle\\int_{-b}^{b}f(x+a)\\,dx\\)",
+            "\\(\\displaystyle\\int_{-b}^{b}f(a-x)\\,dx\\)",
+            "\\(\\displaystyle\\int_{2b}^{0}f(a+b-x)\\,dx\\)",
+            "\\(\\displaystyle\\int_{-2b}^{0}f(a+b+x)\\,dx\\)"
+          ],
+          "answer": 2,
+          "hint": "For each option make the substitution that turns the INSIDE of \\(f\\) into a single variable \\(u\\); change the limits and \\(dx\\), then see whether you land on \\(\\int_{a-b}^{a+b}f(u)\\,du\\). Watch for a flipped sign when \\(u=\\text{const}-x\\).",
+          "steps": [
+            {
+              "explain": "A: let \\(u=x+a\\): \\(du=dx\\); \\(x=-b\\to u=a-b\\), \\(x=b\\to u=a+b\\). Equal.",
+              "work": "\\(\\int_{-b}^{b}f(x+a)dx=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
+            },
+            {
+              "explain": "B: let \\(u=a-x\\): \\(du=-dx\\); \\(x=-b\\to u=a+b\\), \\(x=b\\to u=a-b\\). The minus sign from \\(du\\) FLIPS the limits back: equal.",
+              "work": "\\(\\int_{-b}^{b}f(a-x)dx=-\\int_{a+b}^{a-b}f(u)du=\\int_{a-b}^{a+b}f(u)\\,du\\ \\checkmark\\)"
+            },
+            {
+              "explain": "C: let \\(u=a+b-x\\): \\(du=-dx\\); \\(x=2b\\to u=a-b\\), \\(x=0\\to u=a+b\\).",
+              "work": "\\(\\begin{aligned}\\int_{2b}^{0}f(\\mathit{a}+b-x)dx&=-\\int_{\\mathit{a}-b}^{\\mathit{a}+b}f(u)\\,du\\end{aligned}\\)"
+            },
+            {
+              "explain": "In \\(u\\) the limits already run \\(a-b\\to a+b\\) (the right way round) so the minus sign from \\(du=-dx\\) is NOT cancelled: \\(\\text{C}=-\\int_{a-b}^{a+b}f(u)\\,du\\), which is NOT equal to the original.",
+              "work": "\\(\\text{C}=-\\displaystyle\\int_{a-b}^{a+b}f(x)\\,dx\\ne\\int_{a-b}^{a+b}f(x)\\,dx\\)"
+            },
+            {
+              "explain": "D: let \\(u=a+b+x\\): \\(du=dx\\); \\(x=-2b\\to u=a-b\\), \\(x=0\\to u=a+b\\): equal. So C is the odd one out.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which one of the following is NOT equal to",
+              "note": "Substitute in each; a sign from \\(du=-dx\\) flips the integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q10",
+          "type": "mc",
+          "stem": "Which integral is necessarily equal to \\(\\displaystyle\\int_{-a}^{a}f(x)\\,dx\\)?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\displaystyle\\int_{0}^{a}\\left(f(x)-f(-x)\\right)dx\\)",
+            "\\(\\displaystyle\\int_{0}^{a}\\left(f(x)-f(a-x)\\right)dx\\)",
+            "\\(\\displaystyle\\int_{0}^{a}\\left(f(x-a)-f(-x)\\right)dx\\)",
+            "\\(\\displaystyle\\int_{0}^{a}\\left(f(x-a)+f(a-x)\\right)dx\\)"
+          ],
+          "answer": 3,
+          "hint": "For every option split into two integrals and use a substitution (\\(u=x-a\\), \\(u=a-x\\) or \\(u=-x\\)) to turn each into \\(\\int f(u)\\,du\\) over a fixed interval. The target is \\(\\int_{-a}^{0}f+\\int_{0}^{a}f\\) — a SUM of the two halves.",
+          "steps": [
+            {
+              "explain": "Target: split at \\(0\\): \\(\\displaystyle\\int_{-a}^{a}f(x)\\,dx=\\int_{-a}^{0}f(x)\\,dx+\\int_{0}^{a}f(x)\\,dx\\) (blue + orange in the figure).",
+              "work": "\\(\\int_{-a}^{a}f=\\int_{-a}^{0}f+\\int_{0}^{a}f\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 120\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"64.0\" x2=\"320.0\" y2=\"64.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"41.0\" y=\"52\" width=\"124.0\" height=\"12\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><rect x=\"165.0\" y=\"52\" width=\"124.0\" height=\"12\" fill=\"#fde68a\" fill-opacity=\"0.9\"/><line x1=\"41.0\" y1=\"48.0\" x2=\"41.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"48.0\" x2=\"165.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"289.0\" y1=\"48.0\" x2=\"289.0\" y2=\"80.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"41.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−a</text><text x=\"165.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"289.0\" y=\"98.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"103.0\" y=\"40.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∫ from −a to 0</text><text x=\"227.0\" y=\"40.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∫ from 0 to a</text></svg>"
+              }
+            },
+            {
+              "explain": "Option D, first piece: \\(u=x-a\\), \\(du=dx\\); \\(x=0\\to u=-a\\), \\(x=a\\to u=0\\).",
+              "work": "\\(\\int_{0}^{a}f(x-a)\\,dx=\\int_{-a}^{0}f(u)\\,du\\ \\ (\\text{blue half})\\)"
+            },
+            {
+              "explain": "Option D, second piece: \\(u=a-x\\), \\(du=-dx\\); \\(x=0\\to u=a\\), \\(x=a\\to u=0\\). The minus sign flips the limits back.",
+              "work": "\\(\\int_{0}^{a}f(a-x)\\,dx=-\\int_{a}^{0}f(u)\\,du=\\int_{0}^{a}f(u)\\,du\\ \\ (\\text{orange half})\\)"
+            },
+            {
+              "explain": "Add: D \\(=\\displaystyle\\int_{-a}^{0}f+\\int_{0}^{a}f=\\int_{-a}^{a}f(x)\\,dx\\) ✓.",
+              "work": "\\(\\text{D}=\\int_{-a}^{a}f(x)\\,dx\\)"
+            },
+            {
+              "explain": "Why not the others: A \\(=\\displaystyle\\int_{0}^{a}f(x)dx-\\int_{-a}^{0}f(u)du\\) (a DIFFERENCE). B \\(=\\int_{0}^{a}f(x)dx-\\int_{0}^{a}f(u)du=0\\). C \\(=\\int_{-a}^{0}f-\\int_{-a}^{0}f=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which integral is necessarily equal to",
+              "note": "Aim for \\(\\int_{-a}^{0}f+\\int_{0}^{a}f\\); \\(u=x-a\\) and \\(u=a-x\\) give those two halves."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }

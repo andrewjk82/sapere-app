@@ -762,6 +762,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-e2-q7",
+          "type": "mc",
+          "stem": "Which of the following is an expression for \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{1}{1+\\sin x}\\,dx\\) after using the substitution \\(t=\\tan\\dfrac{x}{2}\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{1}{1+2t}\\,dt\\)",
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{2}{1+2t}\\,dt\\)",
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{1}{(1+t)^{2}}\\,dt\\)",
+            "\\(\\displaystyle\\int_{0}^{1}\\dfrac{2}{(1+t)^{2}}\\,dt\\)"
+          ],
+          "answer": 3,
+          "hint": "With \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{2}{1+t^{2}}dt\\). Put BOTH into the integral, simplify \\(1+\\sin x\\) over a common denominator, and convert the limits \\(x=0,\\dfrac{\\pi}{2}\\) into \\(t\\).",
+          "steps": [
+            {
+              "explain": "Write down the three \\(t\\)-formula conversions.",
+              "work": "\\(\\begin{aligned}\\sin x&=\\dfrac{2t}{1+t^{2}}\\\\ dx&=\\dfrac{2}{1+t^{2}}\\,dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Limits: \\(x=0\\Rightarrow t=\\tan0=0\\); \\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\).",
+              "work": "\\(x:0\\to\\dfrac{\\pi}{2}\\ \\Longrightarrow\\ t:0\\to1\\)"
+            },
+            {
+              "explain": "Simplify the denominator: common denominator \\(1+t^{2}\\), and \\(1+t^{2}+2t=(1+t)^{2}\\).",
+              "work": "\\(1+\\sin x=1+\\dfrac{2t}{1+t^{2}}=\\dfrac{1+t^{2}+2t}{1+t^{2}}=\\dfrac{(1+t)^{2}}{1+t^{2}}\\)"
+            },
+            {
+              "explain": "Assemble the integrand: \\(\\dfrac{1}{1+\\sin x}\\,dx=\\dfrac{1+t^{2}}{(1+t)^{2}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\). The factor \\(1+t^{2}\\) cancels.",
+              "work": "\\(\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{1+\\sin x}=\\int_{0}^{1}\\dfrac{2}{(1+t)^{2}}\\,dt\\)"
+            },
+            {
+              "explain": "Why not the others: A/B forget that \\(1+t^{2}+2t\\) is a perfect square (they write \\(1+2t\\)); A/C forget the factor \\(2\\) from \\(dx\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "after using the substitution",
+              "note": "\\(\\sin x=\\dfrac{2t}{1+t^2}\\), \\(dx=\\dfrac{2\\,dt}{1+t^2}\\), limits \\(0\\to1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

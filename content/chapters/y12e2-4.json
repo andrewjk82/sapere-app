@@ -1830,6 +1830,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "normanhurst2020-e2-q6",
+          "type": "mc",
+          "stem": "The points \\(A\\), \\(B\\) and \\(C\\) are collinear where \\(\\overrightarrow{OA}=\\underset{\\sim}{i}+\\underset{\\sim}{j}\\), \\(\\overrightarrow{OB}=2\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\) and \\(\\overrightarrow{OC}=3\\underset{\\sim}{i}+a\\underset{\\sim}{j}+b\\underset{\\sim}{k}\\). What are the values of \\(a\\) and \\(b\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=-3,\\ b=-2\\)",
+            "\\(a=3,\\ b=-2\\)",
+            "\\(a=-3,\\ b=2\\)",
+            "\\(a=3,\\ b=2\\)"
+          ],
+          "answer": 2,
+          "hint": "If \\(A,B,C\\) are collinear, then \\(C\\) lies on line \\(AB\\): \\(\\overrightarrow{OC}=\\overrightarrow{OA}+t\\,\\overrightarrow{AB}\\). Find \\(\\overrightarrow{AB}\\), use the \\(i\\)-component (the only one with no unknown) to find \\(t\\), then read off \\(a\\) and \\(b\\).",
+          "steps": [
+            {
+              "explain": "Direction of the line: \\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\).",
+              "work": "\\(\\overrightarrow{AB}=(2,-1,1)-(1,1,0)=(1,-2,1)\\)"
+            },
+            {
+              "explain": "Every point of line \\(AB\\) is \\(\\overrightarrow{OA}+t\\,\\overrightarrow{AB}\\). Write \\(C\\) in this form.",
+              "work": "\\(\\overrightarrow{OC}=(1,1,0)+t(1,-2,1)=(1+t,\\ 1-2t,\\ t)\\)"
+            },
+            {
+              "explain": "Match with \\(\\overrightarrow{OC}=(3,a,b)\\). The \\(i\\)-component has no unknown: \\(1+t=3\\Rightarrow t=2\\).",
+              "work": "\\(t=2\\)"
+            },
+            {
+              "explain": "Use \\(t=2\\) in the \\(j\\)- and \\(k\\)-components.",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=1-2t=1-4=-3\\\\ b&=t=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(\\overrightarrow{AC}=(2,\\,-4,\\,2)=2\\,\\overrightarrow{AB}\\) ✓ (parallel to \\(\\overrightarrow{AB}\\)). Why not the others: A, B, D have a wrong sign of \\(a\\) or \\(b\\) and so \\(\\overrightarrow{AC}\\) is not a multiple of \\(\\overrightarrow{AB}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What are the values of",
+              "note": "Collinear: \\(\\overrightarrow{OC}=\\overrightarrow{OA}+t\\overrightarrow{AB}\\); use the known \\(i\\)-component first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3006,6 +3060,58 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q13b2",
+          "type": "review",
+          "stem": "With respect to a fixed origin \\(O\\), two lines have equations \\(L_{1}:\\ \\underset{\\sim}{r}=\\left(3\\underset{\\sim}{i}-2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)+\\lambda\\left((2-a)\\underset{\\sim}{i}+2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)\\) and \\(L_{2}:\\ \\underset{\\sim}{r}=\\left(4\\underset{\\sim}{i}+4\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\right)+\\mu\\left(a\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\) for some constant \\(a\\), where \\(\\lambda\\) and \\(\\mu\\) are scalar parameters. The lines \\(L_{1}\\) and \\(L_{2}\\) are perpendicular to each other. Show that for one of these values of \\(a\\), the lines \\(L_{1}\\) and \\(L_{2}\\) are skew and for the other value of \\(a\\), the lines \\(L_{1}\\) and \\(L_{2}\\) intersect each other.",
+          "difficulty": "hard",
+          "answer": "\\(a=3\\): \\(L_{1}=(3-\\lambda,\\,-2+2\\lambda,\\,1+\\lambda)\\), \\(L_{2}=(4+3\\mu,\\,4+2\\mu,\\,2-\\mu)\\). Third coordinate: \\(1+\\lambda=2-\\mu\\Rightarrow\\mu=1-\\lambda\\). First: \\(3-\\lambda=4+3(1-\\lambda)\\Rightarrow\\lambda=2,\\ \\mu=-1\\). Second: \\(-2+4=2\\) and \\(4-2=2\\) ✓ consistent: the lines INTERSECT at \\((1,2,3)\\). \\(a=-1\\): \\(L_{1}=(3+3\\lambda,-2+2\\lambda,1+\\lambda)\\), \\(L_{2}=(4-\\mu,4+2\\mu,2-\\mu)\\). Third: \\(\\mu=1-\\lambda\\). First: \\(3+3\\lambda=3+\\lambda\\Rightarrow\\lambda=0,\\mu=1\\). Second: \\(-2\\) vs \\(4+2=6\\): inconsistent: no intersection and not parallel (not perpendicular-parallel): SKEW.",
+          "hint": "Equate the position vectors of \\(L_{1}\\) and \\(L_{2}\\): three equations, two unknowns \\(\\lambda,\\mu\\). Solve two of them, then TEST the third. Consistent \\(\\Rightarrow\\) intersect; inconsistent (and not parallel) \\(\\Rightarrow\\) skew. Do each value of \\(a\\) separately.",
+          "steps": [
+            {
+              "explain": "Case \\(a=3\\): write each line as coordinates. \\(L_{1}=(3-\\lambda,\\ -2+2\\lambda,\\ 1+\\lambda)\\), \\(L_{2}=(4+3\\mu,\\ 4+2\\mu,\\ 2-\\mu)\\). Equate coordinates.",
+              "work": "\\(\\begin{aligned}3-\\lambda&=4+3\\mu\\quad(1)\\\\ -2+2\\lambda&=4+2\\mu\\quad(2)\\\\ 1+\\lambda&=2-\\mu\\quad(3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From (3): \\(\\mu=1-\\lambda\\). Put into (1): \\(3-\\lambda=4+3-3\\lambda\\Rightarrow2\\lambda=4\\Rightarrow\\lambda=2\\), \\(\\mu=-1\\).",
+              "work": "\\(\\lambda=2,\\ \\mu=-1\\)"
+            },
+            {
+              "explain": "TEST in (2): LHS \\(=-2+4=2\\); RHS \\(=4+2(-1)=2\\). ✓ All three equations hold, so for \\(a=3\\) the lines INTERSECT, at \\(L_{1}(2)=(1,\\,2,\\,3)\\).",
+              "work": "\\(\\text{intersect at }(1,2,3)\\)"
+            },
+            {
+              "explain": "Case \\(a=-1\\): \\(L_{1}=(3+3\\lambda,\\ -2+2\\lambda,\\ 1+\\lambda)\\), \\(L_{2}=(4-\\mu,\\ 4+2\\mu,\\ 2-\\mu)\\).",
+              "work": "\\(\\begin{aligned}3+3\\lambda&=4-\\mu\\quad(1)\\\\ -2+2\\lambda&=4+2\\mu\\quad(2)\\\\ 1+\\lambda&=2-\\mu\\quad(3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From (3): \\(\\mu=1-\\lambda\\). Into (1): \\(3+3\\lambda=3+\\lambda\\Rightarrow\\lambda=0\\), \\(\\mu=1\\).",
+              "work": "\\(\\lambda=0,\\ \\mu=1\\)"
+            },
+            {
+              "explain": "TEST in (2): LHS \\(=-2+0=-2\\); RHS \\(=4+2(1)=6\\). \\(-2\\ne6\\): INCONSISTENT, so the lines do not meet. The directions \\((3,2,1)\\) and \\((-1,2,-1)\\) are not parallel, so the lines are SKEW.",
+              "work": "\\(-2\\ne6\\ \\Rightarrow\\ \\text{skew}\\)"
+            },
+            {
+              "explain": "Conclusion: \\(a=3\\Rightarrow\\) intersect; \\(a=-1\\Rightarrow\\) skew. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that for one of these values of \\(a\\)",
+              "note": "Equate coordinates; solve two equations, TEST the third."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3376,6 +3482,106 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q13b1",
+          "type": "mc",
+          "stem": "With respect to a fixed origin \\(O\\), two lines have equations \\(L_{1}:\\ \\underset{\\sim}{r}=\\left(3\\underset{\\sim}{i}-2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)+\\lambda\\left((2-a)\\underset{\\sim}{i}+2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\right)\\) and \\(L_{2}:\\ \\underset{\\sim}{r}=\\left(4\\underset{\\sim}{i}+4\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\right)+\\mu\\left(a\\underset{\\sim}{i}+2\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\) for some constant \\(a\\), where \\(\\lambda\\) and \\(\\mu\\) are scalar parameters. The lines \\(L_{1}\\) and \\(L_{2}\\) are perpendicular to each other. Find the two possible values of \\(a\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=3\\) or \\(a=-1\\)",
+            "\\(a=-3\\) or \\(a=1\\)",
+            "\\(a=3\\) or \\(a=1\\)",
+            "\\(a=-3\\) or \\(a=-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Perpendicular lines \\(\\Leftrightarrow\\) their DIRECTION vectors have dot product \\(0\\). Only the \\(\\lambda\\) and \\(\\mu\\) coefficients matter (not the fixed points).",
+          "steps": [
+            {
+              "explain": "Direction vectors: \\(\\underset{\\sim}{d}_{1}=(2-a,\\,2,\\,1)\\) and \\(\\underset{\\sim}{d}_{2}=(a,\\,2,\\,-1)\\).",
+              "work": "\\(\\underset{\\sim}{d}_{1}\\cdot\\underset{\\sim}{d}_{2}=0\\)"
+            },
+            {
+              "explain": "Dot product: multiply matching components and add.",
+              "work": "\\(\\begin{aligned}(2-\\mathit{a})\\mathit{a}+2(2)+(1)(-1)&=0\\\\ 2\\mathit{a}-\\mathit{a}^{2}+4-1&=0\\\\ -\\mathit{a}^{2}+2\\mathit{a}+3&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by \\(-1\\) and factorise: \\(a^{2}-2a-3=(a-3)(a+1)=0\\).",
+              "work": "\\(a=3\\quad\\text{or}\\quad a=-1\\)"
+            },
+            {
+              "explain": "Check \\(a=3\\): \\(d_{1}=(-1,2,1)\\), \\(d_{2}=(3,2,-1)\\): \\(-3+4-1=0\\) ✓. \\(a=-1\\): \\(d_{1}=(3,2,1)\\), \\(d_{2}=(-1,2,-1)\\): \\(-3+4-1=0\\) ✓. Why not the others: B, C, D have the wrong signs after factorising.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The lines \\(L_{1}\\) and \\(L_{2}\\) are perpendicular to each other",
+              "note": "Direction vectors dot to \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q13a",
+          "type": "mc",
+          "stem": "The equations of lines \\(\\ell_{1}\\) and \\(\\ell_{2}\\) are given with respect to a fixed origin: \\(\\ell_{1}:\\ \\underset{\\sim}{r}_{1}=\\begin{pmatrix}11\\\\ 2\\\\ 17\\end{pmatrix}+\\lambda\\begin{pmatrix}-2\\\\ 1\\\\ -4\\end{pmatrix}\\) and \\(\\ell_{2}:\\ \\underset{\\sim}{r}_{2}=\\begin{pmatrix}-5\\\\ 11\\\\ 1\\end{pmatrix}+\\mu\\begin{pmatrix}p\\\\ 2\\\\ 2\\end{pmatrix}\\), where \\(\\lambda\\) and \\(\\mu\\) are parameters, and \\(p\\) is a constant. What is the value of \\(p\\) if \\(\\ell_{1}\\perp\\ell_{2}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(p=-3\\)",
+            "\\(p=3\\)",
+            "\\(p=5\\)",
+            "\\(p=-5\\)"
+          ],
+          "answer": 0,
+          "hint": "Two lines are perpendicular when their DIRECTION vectors (the vectors multiplied by \\(\\lambda\\) and \\(\\mu\\)) have dot product \\(0\\). The fixed points \\((11,2,17)\\) and \\((-5,11,1)\\) play no part.",
+          "steps": [
+            {
+              "explain": "Read the direction vectors: the one multiplied by the parameter.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{d}_{1}&=(-2,\\ 1,\\ -4)\\\\ \\underset{\\sim}{d}_{2}&=(p,\\ 2,\\ 2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Perpendicular lines \\(\\Rightarrow\\) \\(\\underset{\\sim}{d}_{1}\\cdot\\underset{\\sim}{d}_{2}=0\\). Multiply matching components and add.",
+              "work": "\\((-2)(p)+(1)(2)+(-4)(2)=0\\)"
+            },
+            {
+              "explain": "Simplify and solve.",
+              "work": "\\(\\begin{aligned}-2p+2-8&=0\\\\ -2p&=6\\\\ p&=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\((-2,1,-4)\\cdot(-3,2,2)=6+2-8=0\\) ✓. Why not the others: B has a sign error (\\(-2p+2-8=0\\) solved as \\(p=3\\)); C and D come from \\(+8\\) instead of \\(-8\\) (giving \\(\\pm5\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of \\(p\\) if",
+              "note": "Perpendicular: \\(d_1\\cdot d_2=0\\) (ignore the fixed points)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4496,6 +4702,160 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q7",
+          "type": "mc",
+          "stem": "The point \\(P\\) with position vector \\(\\overrightarrow{OP}=4\\underset{\\sim}{i}+5\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\) lies on a sphere with centre \\(O\\). Which one of the following points also lies on the sphere?",
+          "difficulty": "easy",
+          "options": [
+            "\\(A\\) with position vector \\(\\overrightarrow{OA}=2\\underset{\\sim}{i}+5\\underset{\\sim}{j}+7\\underset{\\sim}{k}\\)",
+            "\\(B\\) with position vector \\(\\overrightarrow{OB}=5\\underset{\\sim}{i}+5\\underset{\\sim}{j}+5\\underset{\\sim}{k}\\)",
+            "\\(C\\) with position vector \\(\\overrightarrow{OC}=2\\underset{\\sim}{i}+3\\underset{\\sim}{j}+8\\underset{\\sim}{k}\\)",
+            "\\(D\\) with position vector \\(\\overrightarrow{OD}=2\\underset{\\sim}{i}+6\\underset{\\sim}{j}+6\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 2,
+          "hint": "A sphere centred at \\(O\\) is all points at the SAME distance from \\(O\\). Find \\(|OP|^{2}\\) then compute \\(x^{2}+y^{2}+z^{2}\\) for each option.",
+          "steps": [
+            {
+              "explain": "Radius squared from \\(P=(4,5,6)\\).",
+              "work": "\\(|OP|^{2}=4^{2}+5^{2}+6^{2}=16+25+36=77\\)"
+            },
+            {
+              "explain": "Compute \\(|O\\,\\cdot|^{2}\\) for each candidate and compare with \\(77\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}:&\\ 2^{2}+5^{2}+7^{2}=4+25+49=78\\\\ B:&\\ 5^{2}+5^{2}+5^{2}=75\\\\ C:&\\ 2^{2}+3^{2}+8^{2}=4+9+64=77\\ \\checkmark\\\\ D:&\\ 2^{2}+6^{2}+6^{2}=4+36+36=76\\end{aligned}\\)"
+            },
+            {
+              "explain": "Only \\(C\\) has distance \\(\\sqrt{77}\\) from \\(O\\), so \\(C\\) lies on the sphere \\(x^{2}+y^{2}+z^{2}=77\\).",
+              "work": "\\(x^{2}+y^{2}+z^{2}=77\\)"
+            },
+            {
+              "explain": "Why not the others: A, B, D are each \\(1\\) or \\(2\\) away from \\(77\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which one of the following points also lies on the sphere?",
+              "note": "Sphere centre \\(O\\): \\(x^2+y^2+z^2=77\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q16b1",
+          "type": "mc",
+          "stem": "Sphere \\(S\\) has vector equation \\(\\left|\\underset{\\sim}{r}-\\left(3\\underset{\\sim}{i}+\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\right)\\right|=\\sqrt{35}\\). Write the Cartesian equation of this sphere.",
+          "difficulty": "easy",
+          "options": [
+            "\\((x-3)^{2}+(y-1)^{2}+(z-4)^{2}=35\\)",
+            "\\((x+3)^{2}+(y+1)^{2}+(z+4)^{2}=35\\)",
+            "\\((x-3)^{2}+(y-1)^{2}+(z-4)^{2}=\\sqrt{35}\\)",
+            "\\(x^{2}+y^{2}+z^{2}=35\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(|\\underset{\\sim}{r}-\\underset{\\sim}{c}|=R\\) is the set of points at distance \\(R\\) from the centre \\(\\underset{\\sim}{c}\\). Put \\(\\underset{\\sim}{r}=(x,y,z)\\), subtract the centre, and square both sides to remove the square root.",
+          "steps": [
+            {
+              "explain": "Write \\(\\underset{\\sim}{r}=x\\underset{\\sim}{i}+y\\underset{\\sim}{j}+z\\underset{\\sim}{k}\\). The centre is \\(C=(3,1,4)\\) and the radius is \\(\\sqrt{35}\\).",
+              "work": "\\(\\left|(x-3)\\underset{\\sim}{i}+(y-1)\\underset{\\sim}{j}+(z-4)\\underset{\\sim}{k}\\right|=\\sqrt{35}\\)"
+            },
+            {
+              "explain": "Length of a vector: \\(\\sqrt{(x-3)^{2}+(y-1)^{2}+(z-4)^{2}}\\). Square both sides: \\(\\left(\\sqrt{35}\\right)^{2}=35\\).",
+              "work": "\\((x-3)^{2}+(y-1)^{2}+(z-4)^{2}=35\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong signs of the centre; C does not square \\(\\sqrt{35}\\); D puts the centre at the origin.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Write the Cartesian equation of this sphere.",
+              "note": "Centre \\((3,1,4)\\), radius \\(\\sqrt{35}\\): square the radius."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q16b2",
+          "type": "mc",
+          "stem": "Sphere \\(S\\) has Cartesian equation \\((x-3)^{2}+(y-1)^{2}+(z-4)^{2}=35\\). The line \\(\\ell\\) has equation \\(\\underset{\\sim}{r}=\\begin{pmatrix}2\\\\ 0\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\ 2\\\\ -1\\end{pmatrix}\\), \\(\\lambda\\in\\mathbb{R}\\). Determine whether this line is a tangent to the sphere \\(S\\) or not.",
+          "difficulty": "hard",
+          "options": [
+            "Not a tangent: it meets the sphere at two points (\\(\\lambda=-2\\) and \\(\\lambda=\\dfrac{8}{3}\\)).",
+            "A tangent: it meets the sphere at exactly one point.",
+            "Not a tangent: it never meets the sphere.",
+            "A tangent: its direction is perpendicular to the radius to \\((2,0,3)\\)."
+          ],
+          "answer": 0,
+          "hint": "A line is a TANGENT only if it touches the sphere at exactly ONE point. Substitute the point \\((2+\\lambda,\\,2\\lambda,\\,3-\\lambda)\\) on the line into the sphere's equation, get a quadratic in \\(\\lambda\\), and look at how many solutions it has (its discriminant).",
+          "steps": [
+            {
+              "explain": "Points on the line: \\(x=2+\\lambda\\), \\(y=2\\lambda\\), \\(z=3-\\lambda\\). A general point's position relative to the centre \\((3,1,4)\\):",
+              "work": "\\(\\underset{\\sim}{r}-\\begin{pmatrix}3\\\\ 1\\\\ 4\\end{pmatrix}=\\begin{pmatrix}\\lambda-1\\\\ 2\\lambda-1\\\\ -1-\\lambda\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "The point is ON the sphere when its squared distance from the centre is \\(35\\).",
+              "work": "\\(\\begin{aligned}(\\lambda-1)^{2}+(2\\lambda-1)^{2}+(-1-\\lambda)^{2}&=35\\\\ \\left(\\lambda^{2}-2\\lambda+1\\right)+\\left(4\\lambda^{2}-4\\lambda+1\\right)+\\left(\\lambda^{2}+2\\lambda+1\\right)&=35\\\\ 6\\lambda^{2}-4\\lambda+3&=35\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange to a quadratic in \\(\\lambda\\) and divide by \\(2\\).",
+              "work": "\\(6\\lambda^{2}-4\\lambda-32=0\\ \\Longrightarrow\\ 3\\lambda^{2}-2\\lambda-16=0\\)"
+            },
+            {
+              "explain": "A tangent needs exactly ONE solution, i.e. discriminant \\(\\Delta=0\\). Here:",
+              "work": "\\(\\begin{aligned}\\Delta&=(-2)^{2}-4(3)(-16)=4+192=196>0\\\\ \\lambda&=\\dfrac{2\\pm14}{6}=\\dfrac{8}{3}\\ \\text{or}\\ -2\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\Delta>0\\): TWO different points of intersection (\\(\\lambda=-2\\) gives \\((0,-4,5)\\); \\(\\lambda=\\dfrac{8}{3}\\) gives \\(\\left(\\dfrac{14}{3},\\dfrac{16}{3},\\dfrac{1}{3}\\right)\\)), so the line cuts through the sphere: it is NOT a tangent.",
+              "work": "\\(\\ell\\ \\text{is a secant, not a tangent}\\)"
+            },
+            {
+              "explain": "Second check: the distance from the centre \\((3,1,4)\\) to the line is \\(\\sqrt{\\dfrac{14}{6}}=\\sqrt{\\dfrac{7}{3}}\\approx1.53\\), much less than the radius \\(\\sqrt{35}\\approx5.92\\). A tangent needs distance \\(=\\) radius. Why not the others: B/D need \\(\\Delta=0\\); C needs \\(\\Delta<0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Determine whether this line is a tangent to the sphere",
+              "note": "Substitute the line into the sphere: quadratic in \\(\\lambda\\); tangent \\(\\Leftrightarrow\\Delta=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5017,6 +5377,60 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q12d",
+          "type": "mc",
+          "stem": "The velocity of a particle at time \\(t\\) seconds is given by \\(\\dot{\\underset{\\sim}{r}}(t)=(4t-3)\\underset{\\sim}{i}+2t\\,\\underset{\\sim}{j}-5\\underset{\\sim}{k}\\), where components are measured in metres per second. Find the distance of the particle from the origin in metres when \\(t=2\\), given that \\(\\underset{\\sim}{r}(0)=\\underset{\\sim}{i}-2\\underset{\\sim}{j}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sqrt{113}\\)",
+            "\\(2\\sqrt{30}\\)",
+            "\\(\\sqrt{66}\\)",
+            "\\(\\sqrt{145}\\)"
+          ],
+          "answer": 0,
+          "hint": "Velocity is the derivative of position, so integrate each component of \\(\\dot{\\underset{\\sim}{r}}\\) and use \\(\\underset{\\sim}{r}(0)=(1,-2,0)\\) to find the three constants. Then find \\(\\underset{\\sim}{r}(2)\\) and its length.",
+          "steps": [
+            {
+              "explain": "Integrate each component of the velocity with respect to \\(t\\) (add a constant to each).",
+              "work": "\\(\\begin{aligned}x&=\\displaystyle\\int(4t-3)\\,dt=2t^{2}-3t+C_{1}\\\\ y&=\\displaystyle\\int2t\\,dt=t^{2}+C_{2}\\\\ z&=\\displaystyle\\int(-5)\\,dt=-5t+C_{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\underset{\\sim}{r}(0)=\\underset{\\sim}{i}-2\\underset{\\sim}{j}+0\\underset{\\sim}{k}=(1,-2,0)\\): put \\(t=0\\).",
+              "work": "\\(\\begin{aligned}C_{1}&=1\\\\ C_{2}&=-2\\\\ C_{3}&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Position vector: \\(\\underset{\\sim}{r}(t)=\\left(2t^{2}-3t+1\\right)\\underset{\\sim}{i}+\\left(t^{2}-2\\right)\\underset{\\sim}{j}-5t\\,\\underset{\\sim}{k}\\). Substitute \\(t=2\\).",
+              "work": "\\(\\begin{aligned}x(2)&=8-6+1=3\\\\ y(2)&=4-2=2\\\\ z(2)&=-10\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distance from the origin = length of \\(\\underset{\\sim}{r}(2)=(3,2,-10)\\).",
+              "work": "\\(|\\underset{\\sim}{r}(2)|=\\sqrt{3^{2}+2^{2}+(-10)^{2}}=\\sqrt{9+4+100}=\\sqrt{113}\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the constants (gives \\((2,4,-10)\\)); C uses the velocity \\((5,4,-5)\\) instead of the position; D takes the wrong sign of the constant in \\(y\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the distance of the particle from the origin in metres when \\(t=2\\)",
+              "note": "Integrate each component, use \\(r(0)=(1,-2,0)\\), then \\(|r(2)|\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7456,6 +7870,320 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q2",
+          "type": "mc",
+          "stem": "\\(OABC\\) is a square with \\(\\overrightarrow{OA}=a\\,\\underset{\\sim}{i}-2\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\) and \\(\\overrightarrow{OC}=6\\underset{\\sim}{i}-4\\underset{\\sim}{j}+a\\underset{\\sim}{k}\\) for some constant \\(a\\). What is the value of \\(a\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-2\\)",
+            "\\(-1\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Adjacent sides of a square meet at a RIGHT angle at \\(O\\), so \\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=0\\). Expand the dot product and solve for \\(a\\).",
+          "steps": [
+            {
+              "explain": "Adjacent sides \\(OA\\) and \\(OC\\) are perpendicular, so their dot product is \\(0\\).",
+              "work": "\\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=(a,-2,-2)\\cdot(6,-4,a)=0\\)"
+            },
+            {
+              "explain": "Multiply matching components: \\(i\\)-parts, \\(j\\)-parts, \\(k\\)-parts, then add.",
+              "work": "\\(\\begin{aligned}\\mathit{a}(6)+(-2)(-4)+(-2)(\\mathit{a})&=0\\\\ 6\\mathit{a}+8-2\\mathit{a}&=0\\\\ 4\\mathit{a}&=-8\\\\ \\mathit{a}&=-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: with \\(a=-2\\), \\(\\overrightarrow{OA}=(-2,-2,-2)\\) and \\(\\overrightarrow{OC}=(6,-4,-2)\\), and \\((-2)(6)+(-2)(-4)+(-2)(-2)=-12+8+4=0\\) ✓.",
+              "work": "\\(a=-2\\)"
+            },
+            {
+              "explain": "Why not the others: B, C, D do not make the dot product \\(4a+8\\) equal to zero (\\(a=-1\\to4\\), \\(a=1\\to12\\), \\(a=2\\to16\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the value of",
+              "note": "Perpendicular sides: dot product \\(=0\\Rightarrow4a+8=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q11e1",
+          "type": "mc",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{u}=2\\sqrt2\\,\\underset{\\sim}{i}+2\\sqrt2\\,\\underset{\\sim}{j}+8\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=6\\underset{\\sim}{i}+6\\underset{\\sim}{j}+2\\sqrt2\\,\\underset{\\sim}{k}\\). Find the angle between the vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}||\\underset{\\sim}{v}|}\\). Find the dot product and both lengths (squares first: \\((2\\sqrt2)^{2}=8\\)).",
+          "steps": [
+            {
+              "explain": "Dot product (multiply matching components and add).",
+              "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=2\\sqrt2(6)+2\\sqrt2(6)+8(2\\sqrt2)=12\\sqrt2+12\\sqrt2+16\\sqrt2=40\\sqrt2\\)"
+            },
+            {
+              "explain": "Lengths: square each component, add, root.",
+              "work": "\\(\\begin{aligned}|\\underset{\\sim}{u}|^{2}&=8+8+64=80\\Rightarrow|\\underset{\\sim}{u}|=4\\sqrt5\\\\ |\\underset{\\sim}{v}|^{2}&=36+36+8=80\\Rightarrow|\\underset{\\sim}{v}|=4\\sqrt5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the angle formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{40\\sqrt2}{(4\\sqrt5)(4\\sqrt5)}=\\dfrac{40\\sqrt2}{80}=\\dfrac{\\sqrt2}{2}=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt2}\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\) (\\(45^{\\circ}\\)). Why not the others: \\(\\dfrac\\pi6,\\dfrac\\pi3,\\dfrac\\pi2\\) have \\(\\cos=\\dfrac{\\sqrt3}{2},\\dfrac12,0\\).",
+              "work": "\\(\\theta=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the angle between the vectors",
+              "note": "\\(\\cos\\theta=\\dfrac{u\\cdot v}{|u||v|}=\\dfrac{40\\sqrt2}{80}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q11e2",
+          "type": "mc",
+          "stem": "Consider the vectors \\(\\underset{\\sim}{u}=2\\sqrt2\\,\\underset{\\sim}{i}+2\\sqrt2\\,\\underset{\\sim}{j}+8\\underset{\\sim}{k}\\) and \\(\\underset{\\sim}{v}=6\\underset{\\sim}{i}+6\\underset{\\sim}{j}+2\\sqrt2\\,\\underset{\\sim}{k}\\). Find the projection of the vector \\(\\underset{\\sim}{u}\\) onto the vector \\(\\underset{\\sim}{v}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(3\\sqrt2\\,\\underset{\\sim}{i}+3\\sqrt2\\,\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)",
+            "\\(6\\underset{\\sim}{i}+6\\underset{\\sim}{j}+2\\sqrt2\\,\\underset{\\sim}{k}\\)",
+            "\\(\\dfrac{\\sqrt2}{2}\\)",
+            "\\(2\\sqrt2\\,\\underset{\\sim}{i}+2\\sqrt2\\,\\underset{\\sim}{j}+4\\underset{\\sim}{k}\\)"
+          ],
+          "answer": 0,
+          "hint": "Vector projection of \\(\\underset{\\sim}{u}\\) onto \\(\\underset{\\sim}{v}\\): \\(\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{v}|^{2}}\\,\\underset{\\sim}{v}\\). You already have \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=40\\sqrt2\\) and \\(|\\underset{\\sim}{v}|^{2}=80\\) from part (i).",
+          "steps": [
+            {
+              "explain": "Formula for the projection (a VECTOR in the direction of \\(\\underset{\\sim}{v}\\)).",
+              "work": "\\(\\operatorname{proj}_{\\underset{\\sim}{v}}\\underset{\\sim}{u}=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{v}|^{2}}\\,\\underset{\\sim}{v}\\)"
+            },
+            {
+              "explain": "Use \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=40\\sqrt2\\) and \\(|\\underset{\\sim}{v}|^{2}=80\\): the scalar multiplier is \\(\\dfrac{40\\sqrt2}{80}=\\dfrac{\\sqrt2}{2}\\).",
+              "work": "\\(\\dfrac{40\\sqrt2}{80}=\\dfrac{\\sqrt2}{2}\\)"
+            },
+            {
+              "explain": "Multiply \\(\\underset{\\sim}{v}=(6,6,2\\sqrt2)\\) by \\(\\dfrac{\\sqrt2}{2}\\): \\(6\\cdot\\dfrac{\\sqrt2}{2}=3\\sqrt2\\) and \\(2\\sqrt2\\cdot\\dfrac{\\sqrt2}{2}=2\\).",
+              "work": "\\(\\operatorname{proj}_{\\underset{\\sim}{v}}\\underset{\\sim}{u}=3\\sqrt2\\,\\underset{\\sim}{i}+3\\sqrt2\\,\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\underset{\\sim}{v}\\) itself (multiplier \\(1\\)); C is a number, not a vector; D is a multiple of \\(\\underset{\\sim}{u}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the projection of the vector",
+              "note": "\\(\\dfrac{u\\cdot v}{|v|^2}v\\); reuse \\(u\\cdot v=40\\sqrt2\\), \\(|v|^2=80\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q15a1",
+          "type": "review",
+          "stem": "Vectors \\(\\underset{\\sim}{u}\\) and \\(\\underset{\\sim}{v}\\) are inclined at an acute angle of \\(\\theta\\) to each other. Show that \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}=|\\underset{\\sim}{u}|^{2}+|\\underset{\\sim}{v}|^{2}+2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\), and hence that \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|\\le|\\underset{\\sim}{u}|+|\\underset{\\sim}{v}|\\).",
+          "difficulty": "medium",
+          "answer": "\\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}=(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\cdot(\\underset{\\sim}{u}+\\underset{\\sim}{v})=|\\underset{\\sim}{u}|^{2}+2\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}+|\\underset{\\sim}{v}|^{2}=|\\underset{\\sim}{u}|^{2}+|\\underset{\\sim}{v}|^{2}+2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\). Since \\(\\cos\\theta\\le1\\): \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}\\le|\\underset{\\sim}{u}|^{2}+2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|+|\\underset{\\sim}{v}|^{2}=\\left(|\\underset{\\sim}{u}|+|\\underset{\\sim}{v}|\\right)^{2}\\). Both sides are \\(\\ge0\\), so taking square roots: \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|\\le|\\underset{\\sim}{u}|+|\\underset{\\sim}{v}|\\).",
+          "hint": "Use \\(|\\underset{\\sim}{w}|^{2}=\\underset{\\sim}{w}\\cdot\\underset{\\sim}{w}\\) with \\(\\underset{\\sim}{w}=\\underset{\\sim}{u}+\\underset{\\sim}{v}\\), expand the dot product, and use \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\). For the inequality, replace \\(\\cos\\theta\\) by its maximum value \\(1\\).",
+          "steps": [
+            {
+              "explain": "The square of a length is the dot product of the vector with itself.",
+              "work": "\\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}=(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\cdot(\\underset{\\sim}{u}+\\underset{\\sim}{v})\\)"
+            },
+            {
+              "explain": "Expand (the dot product is distributive and commutative): \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{u}=|\\underset{\\sim}{u}|^{2}\\), \\(\\underset{\\sim}{v}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{v}|^{2}\\), \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=\\underset{\\sim}{v}\\cdot\\underset{\\sim}{u}\\).",
+              "work": "\\(=|\\underset{\\sim}{u}|^{2}+2\\,\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}+|\\underset{\\sim}{v}|^{2}\\)"
+            },
+            {
+              "explain": "Use \\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\).",
+              "work": "\\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}=|\\underset{\\sim}{u}|^{2}+|\\underset{\\sim}{v}|^{2}+2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Since \\(\\cos\\theta\\le1\\) and \\(|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\ge0\\): \\(2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\le2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\).",
+              "work": "\\(\\begin{aligned}|\\underset{\\sim}{u}+\\underset{\\sim}{v}|^{2}&\\le|\\underset{\\sim}{u}|^{2}+|\\underset{\\sim}{v}|^{2}+2|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\\\ &=\\left(|\\underset{\\sim}{u}|+|\\underset{\\sim}{v}|\\right)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Both sides are non-negative, so taking the positive square root keeps the inequality: \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|\\le|\\underset{\\sim}{u}|+|\\underset{\\sim}{v}|\\) (the TRIANGLE INEQUALITY). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(|w|^2=w\\cdot w\\); \\(\\cos\\theta\\le1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q8",
+          "type": "mc",
+          "stem": "In the following diagram, the vectors \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) are related such that \\(\\left|\\underset{\\sim}{a}\\right|=\\left|\\underset{\\sim}{b}\\right|\\). Given \\(\\left|\\underset{\\sim}{a}\\right|=a\\), which of the following expressions is equal to \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\)?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 235\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"240.0\" y1=\"10.0\" x2=\"124.7\" y2=\"77.3\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,80.0 125.4,72.8 128.9,78.9\" fill=\"#1e293b\"/><line x1=\"120.0\" y1=\"80.0\" x2=\"120.0\" y2=\"209.6\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"120.0,215.0 116.5,206.7 123.5,206.7\" fill=\"#1e293b\"/><path d=\"M120.0,102.0 A22,22 0 0 0 139.1,69.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"160.0\" y=\"106.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π/3</text><text x=\"186.0\" y=\"34.0\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"103.0\" y=\"150.0\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+          },
+          "options": [
+            "\\(-\\dfrac{\\sqrt{3}}{2}a^{2}\\)",
+            "\\(-\\dfrac{1}{2}a^{2}\\)",
+            "\\(\\dfrac{1}{2}a^{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}a^{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|a||b|\\cos\\theta\\) needs the angle between the vectors when their TAILS are together. In the diagram \\(\\underset{\\sim}{a}\\) points INTO the vertex and \\(\\underset{\\sim}{b}\\) points OUT of it, so \\(\\dfrac{2\\pi}{3}\\) is NOT the angle between them.",
+          "steps": [
+            {
+              "explain": "The dot product formula uses the angle between the two vectors placed tail-to-tail: \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos\\theta\\).",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|a||b|\\cos\\theta\\)"
+            },
+            {
+              "explain": "In the diagram \\(\\underset{\\sim}{a}\\) ARRIVES at the vertex, while \\(\\underset{\\sim}{b}\\) LEAVES it. The marked angle \\(\\dfrac{2\\pi}{3}\\) is between the dashed extension of the line of \\(\\underset{\\sim}{a}\\) (the ray behind the arrow) and \\(\\underset{\\sim}{b}\\). Move \\(\\underset{\\sim}{a}\\) so that its tail is at the vertex: it points the OPPOSITE way along the same line.",
+              "work": "\\(\\theta=\\pi-\\dfrac{2\\pi}{3}=\\dfrac{\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 235\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"120.0\" y1=\"80.0\" x2=\"240.0\" y2=\"10.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><path d=\"M120.0,102.0 A22,22 0 0 0 139.1,69.0\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><text x=\"160.0\" y=\"100.0\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π/3</text><line x1=\"120.0\" y1=\"80.0\" x2=\"24.7\" y2=\"135.3\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"20.0,138.0 25.4,130.8 28.9,136.9\" fill=\"#2563eb\"/><line x1=\"120.0\" y1=\"80.0\" x2=\"120.0\" y2=\"209.6\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"120.0,215.0 116.5,206.7 123.5,206.7\" fill=\"#047857\"/><path d=\"M90.6,97.0 A34,34 0 0 0 120.0,114.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"68.0\" y=\"134.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/3</text><text x=\"50.0\" y=\"106.0\" font-size=\"14\" fill=\"#2563eb\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"136.0\" y=\"170.0\" font-size=\"14\" fill=\"#047857\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><circle cx=\"120.0\" cy=\"80.0\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"198.0\" y=\"120.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"start\">tails together</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(|\\underset{\\sim}{a}|=|\\underset{\\sim}{b}|=a\\) and \\(\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}\\).",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=a\\cdot a\\cdot\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}a^{2}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}\\) (the trap: the marked angle is not the angle between the vectors); A and D use \\(\\sin\\) / \\(\\dfrac{\\sqrt{3}}{2}\\) values.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "which of the following expressions is equal to",
+              "note": "Place tails together first: angle between \\(a\\) and \\(b\\) is \\(\\pi-\\dfrac{2\\pi}{3}=\\dfrac{\\pi}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q13c3",
+          "type": "mc",
+          "stem": "A ball is projected in the uphill direction from the base of the hill with velocity vector \\(\\dot{\\underset{\\sim}{r}}(t)=\\begin{pmatrix}10\\\\ 10\\sqrt{3}-10t\\end{pmatrix}\\) m s\\(^{-1}\\) and the hill is the line \\(\\underset{\\sim}{h}=\\lambda\\begin{pmatrix}10\\sqrt{3}\\\\ 10\\end{pmatrix}\\) metres where \\(\\lambda\\in\\mathbb{R}^{+}\\). Find the instantaneous velocity of the shadow which the ball casts on the uphill slope, \\(2\\) seconds after the ball has been launched, in the form \\(k\\begin{pmatrix}a\\\\ b\\end{pmatrix}\\) metres per second. For simplicity, you may assume that the direction of the sunlight is perpendicular to the hill.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"28.0\" y1=\"200.0\" x2=\"300.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"305.0,200.0 298.6,202.7 298.6,197.3\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"40.0\" y2=\"30.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,26.0 42.7,32.4 37.3,32.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"204.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"200.0\" x2=\"215.0\" y2=\"99.0\" stroke=\"#1e293b\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><polygon points=\"219.7,96.3 214.3,103.4 210.8,97.4\" fill=\"#1e293b\"/><polyline points=\"40.0,200.0 41.8,196.8 43.7,193.7 45.5,190.6 47.4,187.6 49.2,184.7 51.1,181.8 52.9,178.9 54.8,176.1 56.6,173.4 58.5,170.7 60.3,168.0 62.2,165.5 64.0,162.9 65.8,160.5 67.7,158.0 69.5,155.7 71.4,153.3 73.2,151.1 75.1,148.9 76.9,146.7 78.8,144.6 80.6,142.5 82.5,140.5 84.3,138.6 86.2,136.7 88.0,134.9 89.9,133.1 91.7,131.3 93.5,129.7 95.4,128.0 97.2,126.5 99.1,125.0 100.9,123.5 102.8,122.1 104.6,120.7 106.5,119.4 108.3,118.2 110.2,117.0 112.0,115.8 113.9,114.7 115.7,113.7 117.5,112.7 119.4,111.8 121.2,110.9 123.1,110.1 124.9,109.3 126.8,108.6 128.6,107.9 130.5,107.3 132.3,106.7 134.2,106.2 136.0,105.8 137.9,105.4 139.7,105.0 141.6,104.7 143.4,104.5 145.2,104.3 147.1,104.2 148.9,104.1 150.8,104.1 152.6,104.1 154.5,104.2 156.3,104.3 158.2,104.5 160.0,104.7 161.9,105.0 163.7,105.4 165.6,105.8 167.4,106.2 169.2,106.7 171.1,107.3 172.9,107.9 174.8,108.6 176.6,109.3 178.5,110.1 180.3,110.9 182.2,111.8 184.0,112.7 185.9,113.7 187.7,114.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/><text x=\"55.8\" y=\"138.0\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">ṙ(t)</text><text x=\"139.1\" y=\"164.8\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"167.9\" y1=\"106.4\" x2=\"176.5\" y2=\"121.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"167.9\" cy=\"106.4\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"176.5\" cy=\"121.2\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"163.9\" y=\"97.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"188.5\" y=\"135.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><polyline points=\"168.7,125.7 164.2,117.9 172.0,113.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/></svg>"
+          },
+          "options": [
+            "\\(5\\left(\\sqrt{3}-1\\right)\\begin{pmatrix}\\sqrt{3}\\\\ 1\\end{pmatrix}\\)",
+            "\\(10\\left(\\sqrt{3}-1\\right)\\begin{pmatrix}\\sqrt{3}\\\\ 1\\end{pmatrix}\\)",
+            "\\(5\\left(\\sqrt{3}-1\\right)\\begin{pmatrix}1\\\\\\sqrt{3}\\end{pmatrix}\\)",
+            "\\(\\left(\\sqrt{3}-1\\right)\\begin{pmatrix}\\sqrt{3}\\\\ 1\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "Light perpendicular to the hill means the shadow \\(P\\) of the ball \\(T\\) is the foot of the perpendicular from \\(T\\) to the hill, so the shadow's velocity is the PROJECTION of the ball's velocity \\(\\dot{\\underset{\\sim}{r}}(2)\\) onto the hill direction \\(\\underset{\\sim}{h}\\): \\(\\operatorname{proj}_{\\underset{\\sim}{h}}\\underset{\\sim}{u}=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{h}}{\\underset{\\sim}{h}\\cdot\\underset{\\sim}{h}}\\underset{\\sim}{h}\\).",
+          "steps": [
+            {
+              "explain": "Velocity of the ball at \\(t=2\\): substitute into the given velocity vector.",
+              "work": "\\(\\underset{\\sim}{u}=\\dot{\\underset{\\sim}{r}}(2)=\\begin{pmatrix}10\\\\ 10\\sqrt{3}-20\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "The shadow \\(P\\) is the foot of the perpendicular from the ball \\(T\\) to the hill (sunlight \\(\\perp\\) hill). As \\(T\\) moves, \\(P\\) slides along the hill with the COMPONENT of \\(T\\)'s velocity along the hill (blue vector projected to the green vector in the figure). Use \\(\\underset{\\sim}{h}=\\begin{pmatrix}10\\sqrt{3}\\\\ 10\\end{pmatrix}\\).",
+              "work": "\\(\\underset{\\sim}{v}_{\\text{shadow}}=\\operatorname{proj}_{\\underset{\\sim}{h}}\\underset{\\sim}{u}=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{h}}{\\underset{\\sim}{h}\\cdot\\underset{\\sim}{h}}\\,\\underset{\\sim}{h}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"28.0\" y1=\"200.0\" x2=\"300.8\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"305.0,200.0 298.6,202.7 298.6,197.3\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"210.0\" x2=\"40.0\" y2=\"30.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,26.0 42.7,32.4 37.3,32.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"204.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"40.0\" y1=\"200.0\" x2=\"215.0\" y2=\"99.0\" stroke=\"#1e293b\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><polygon points=\"219.7,96.3 214.3,103.4 210.8,97.4\" fill=\"#1e293b\"/><polyline points=\"40.0,200.0 41.8,196.8 43.7,193.7 45.5,190.6 47.4,187.6 49.2,184.7 51.1,181.8 52.9,178.9 54.8,176.1 56.6,173.4 58.5,170.7 60.3,168.0 62.2,165.5 64.0,162.9 65.8,160.5 67.7,158.0 69.5,155.7 71.4,153.3 73.2,151.1 75.1,148.9 76.9,146.7 78.8,144.6 80.6,142.5 82.5,140.5 84.3,138.6 86.2,136.7 88.0,134.9 89.9,133.1 91.7,131.3 93.5,129.7 95.4,128.0 97.2,126.5 99.1,125.0 100.9,123.5 102.8,122.1 104.6,120.7 106.5,119.4 108.3,118.2 110.2,117.0 112.0,115.8 113.9,114.7 115.7,113.7 117.5,112.7 119.4,111.8 121.2,110.9 123.1,110.1 124.9,109.3 126.8,108.6 128.6,107.9 130.5,107.3 132.3,106.7 134.2,106.2 136.0,105.8 137.9,105.4 139.7,105.0 141.6,104.7 143.4,104.5 145.2,104.3 147.1,104.2 148.9,104.1 150.8,104.1 152.6,104.1 154.5,104.2 156.3,104.3 158.2,104.5 160.0,104.7 161.9,105.0 163.7,105.4 165.6,105.8 167.4,106.2 169.2,106.7 171.1,107.3 172.9,107.9 174.8,108.6 176.6,109.3 178.5,110.1 180.3,110.9 182.2,111.8 184.0,112.7 185.9,113.7 187.7,114.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/><text x=\"55.8\" y=\"138.0\" font-size=\"13\" font-style=\"italic\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\">ṙ(t)</text><text x=\"139.1\" y=\"164.8\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><line x1=\"167.9\" y1=\"106.4\" x2=\"176.5\" y2=\"121.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"167.9\" cy=\"106.4\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"176.5\" cy=\"121.2\" r=\"3.4\" fill=\"#1e293b\"/><text x=\"163.9\" y=\"97.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"188.5\" y=\"135.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><polyline points=\"168.7,125.7 164.2,117.9 172.0,113.4\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"167.9\" y1=\"106.4\" x2=\"295.1\" y2=\"140.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"300.3,141.8 291.4,143.1 293.2,136.3\" fill=\"#2563eb\"/><line x1=\"167.9\" y1=\"106.4\" x2=\"247.2\" y2=\"60.6\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"251.9,57.9 246.4,65.1 242.9,59.0\" fill=\"#047857\"/><line x1=\"300.3\" y1=\"141.8\" x2=\"251.9\" y2=\"57.9\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"306.3\" y=\"153.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ṙ(2)</text><text x=\"249.9\" y=\"47.9\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">shadow velocity</text></svg>"
+              }
+            },
+            {
+              "explain": "Dot products.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{u}\\cdot\\underset{\\sim}{h}&=10\\left(10\\sqrt{3}\\right)+\\left(10\\sqrt{3}-20\\right)(10)=200\\sqrt{3}-200\\\\ \\underset{\\sim}{h}\\cdot\\underset{\\sim}{h}&=\\left(10\\sqrt{3}\\right)^{2}+10^{2}=300+100=400\\end{aligned}\\)"
+            },
+            {
+              "explain": "Scale factor and result.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{h}}{\\underset{\\sim}{h}\\cdot\\underset{\\sim}{h}}&=\\dfrac{200\\left(\\sqrt{3}-1\\right)}{400}=\\dfrac{\\sqrt{3}-1}{2}\\\\ \\underset{\\sim}{v}_{\\text{shadow}}&=\\dfrac{\\sqrt{3}-1}{2}\\begin{pmatrix}10\\sqrt{3}\\\\ 10\\end{pmatrix}=\\left(\\sqrt{3}-1\\right)\\begin{pmatrix}5\\sqrt{3}\\\\ 5\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the common factor \\(5\\) outside to reach the form \\(k\\begin{pmatrix}a\\\\ b\\end{pmatrix}\\).",
+              "work": "\\(\\underset{\\sim}{v}_{\\text{shadow}}=5\\left(\\sqrt{3}-1\\right)\\begin{pmatrix}\\sqrt{3}\\\\ 1\\end{pmatrix}\\ \\text{m s}^{-1}\\)"
+            },
+            {
+              "explain": "Why not the others: B doubles the factor; C swaps the components (the direction would then NOT be along the hill); D omits the factor \\(5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the instantaneous velocity of the shadow",
+              "note": "Shadow velocity \\(=\\) projection of \\(\\dot r(2)\\) onto \\(h\\): \\(\\dfrac{u\\cdot h}{h\\cdot h}h\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9434,6 +10162,224 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q16a1",
+          "type": "review",
+          "stem": "In the diagram, \\(OABC\\) is a trapezium in which \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\) and \\(\\overrightarrow{CB}=k\\overrightarrow{OA}\\) for some constant \\(0<k<1\\). The points \\(M\\), \\(N\\), \\(P\\) and \\(Q\\) are the midpoints of \\(OA\\), \\(AB\\), \\(BC\\) and \\(CO\\) respectively. Use vector methods to show that \\(MP\\) and \\(QN\\) bisect each other.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"32.8,28.8 196.0,28.8 236.8,124.8 140.2,124.8\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"117.2\" y2=\"28.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"122.6,28.8 114.3,32.3 114.3,25.3\" fill=\"#2563eb\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"87.8\" y2=\"78.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"91.9,81.6 83.4,78.7 88.0,73.5\" fill=\"#047857\"/><line x1=\"140.2\" y1=\"124.8\" x2=\"187.9\" y2=\"124.8\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"193.3,124.8 185.0,128.3 185.0,121.3\" fill=\"#d97706\"/><line x1=\"114.4\" y1=\"28.8\" x2=\"188.2\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"76.8\" x2=\"216.4\" y2=\"76.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"32.8\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"20.8\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"196.0\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"208.0\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"236.8\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"248.8\" y=\"140.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"136.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"114.4\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"114.4\" y=\"20.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"216.4\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"230.4\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"188.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"188.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"86.2\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"72.2\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"84.4\" y=\"20.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"82.8\" y=\"94.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"188.5\" y=\"140.8\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ka</text></svg>"
+          },
+          "answer": "\\(\\overrightarrow{OB}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\). \\(\\overrightarrow{OM}=\\dfrac12\\underset{\\sim}{a}\\), \\(\\overrightarrow{OP}=\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{a}\\), \\(\\overrightarrow{OQ}=\\dfrac12\\underset{\\sim}{c}\\), \\(\\overrightarrow{ON}=\\dfrac12(\\underset{\\sim}{a}+\\underset{\\sim}{c}+k\\underset{\\sim}{a})\\). Midpoint of \\(MP\\): \\(\\dfrac12\\left(\\dfrac{1+k}{2}\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)\\). Midpoint of \\(QN\\): \\(\\dfrac12\\left(\\dfrac12\\underset{\\sim}{c}+\\dfrac{1+k}{2}\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{c}\\right)=\\dfrac12\\left(\\dfrac{1+k}{2}\\underset{\\sim}{a}+\\underset{\\sim}{c}\\right)\\). They are the SAME point, so \\(MP\\) and \\(QN\\) bisect each other.",
+          "hint": "Write every point as a position vector from \\(O\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{c}\\) (find \\(B\\) first). The midpoint of a segment is the AVERAGE of its end position vectors. Show the midpoint of \\(MP\\) equals the midpoint of \\(QN\\).",
+          "steps": [
+            {
+              "explain": "Find \\(B\\): \\(\\overrightarrow{OB}=\\overrightarrow{OC}+\\overrightarrow{CB}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\). Also \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\).",
+              "work": "\\(\\overrightarrow{OB}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"32.8,28.8 196.0,28.8 236.8,124.8 140.2,124.8\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"117.2\" y2=\"28.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"122.6,28.8 114.3,32.3 114.3,25.3\" fill=\"#2563eb\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"87.8\" y2=\"78.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"91.9,81.6 83.4,78.7 88.0,73.5\" fill=\"#047857\"/><line x1=\"140.2\" y1=\"124.8\" x2=\"187.9\" y2=\"124.8\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"193.3,124.8 185.0,128.3 185.0,121.3\" fill=\"#d97706\"/><line x1=\"114.4\" y1=\"28.8\" x2=\"188.2\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"76.8\" x2=\"216.4\" y2=\"76.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"32.8\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"20.8\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"196.0\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"208.0\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"236.8\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"248.8\" y=\"140.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"136.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"114.4\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"114.4\" y=\"20.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"216.4\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"230.4\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"188.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"188.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"86.2\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"72.2\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"84.4\" y=\"20.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"82.8\" y=\"94.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"188.5\" y=\"140.8\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ka</text></svg>"
+              }
+            },
+            {
+              "explain": "Midpoints are averages of the end points' position vectors.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OM}&=\\dfrac12\\underset{\\sim}{\\mathit{a}}\\qquad\\overrightarrow{OQ}=\\dfrac12\\underset{\\sim}{c}\\\\ \\overrightarrow{OP}&=\\dfrac12\\left(\\underset{\\sim}{c}+\\underset{\\sim}{c}+k\\underset{\\sim}{\\mathit{a}}\\right)=\\underset{\\sim}{c}+\\dfrac{k}{2}\\underset{\\sim}{\\mathit{a}}\\\\ \\overrightarrow{ON}&=\\dfrac12\\left(\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{c}+k\\underset{\\sim}{\\mathit{a}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Midpoint of \\(MP\\): average of \\(\\overrightarrow{OM}\\) and \\(\\overrightarrow{OP}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12\\left(\\dfrac12\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{\\mathit{a}}\\right)&=\\dfrac12\\left(\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{c}\\right)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"32.8,28.8 196.0,28.8 236.8,124.8 140.2,124.8\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"117.2\" y2=\"28.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"122.6,28.8 114.3,32.3 114.3,25.3\" fill=\"#2563eb\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"87.8\" y2=\"78.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"91.9,81.6 83.4,78.7 88.0,73.5\" fill=\"#047857\"/><line x1=\"140.2\" y1=\"124.8\" x2=\"187.9\" y2=\"124.8\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"193.3,124.8 185.0,128.3 185.0,121.3\" fill=\"#d97706\"/><line x1=\"114.4\" y1=\"28.8\" x2=\"188.2\" y2=\"124.8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"76.8\" x2=\"216.4\" y2=\"76.8\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"32.8\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"20.8\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"196.0\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"208.0\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"236.8\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"248.8\" y=\"140.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"136.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"114.4\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"114.4\" y=\"20.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"216.4\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"230.4\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"188.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"188.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"86.2\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"72.2\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"84.4\" y=\"20.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"82.8\" y=\"94.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"188.5\" y=\"140.8\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ka</text><circle cx=\"151.3\" cy=\"76.8\" r=\"5.5\" fill=\"#047857\"/><text x=\"165.3\" y=\"68.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text></svg>"
+              }
+            },
+            {
+              "explain": "Midpoint of \\(QN\\): average of \\(\\overrightarrow{OQ}\\) and \\(\\overrightarrow{ON}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12\\left(\\dfrac12\\underset{\\sim}{c}+\\dfrac12\\underset{\\sim}{\\mathit{a}}+\\dfrac12\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{\\mathit{a}}\\right)&=\\dfrac12\\left(\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{c}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Both midpoints have the same position vector, so \\(MP\\) and \\(QN\\) have the same midpoint \\(X\\): they BISECT each other. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use vector methods to show that \\(MP\\) and \\(QN\\) bisect each other",
+              "note": "Same midpoint: average the end position vectors."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q16a2",
+          "type": "review",
+          "stem": "In the diagram, \\(OABC\\) is a trapezium in which \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{OC}=\\underset{\\sim}{c}\\) and \\(\\overrightarrow{CB}=k\\overrightarrow{OA}\\) for some constant \\(0<k<1\\). The points \\(M\\), \\(N\\), \\(P\\) and \\(Q\\) are the midpoints of \\(OA\\), \\(AB\\), \\(BC\\) and \\(CO\\) respectively. If \\(MP\\perp QN\\), use vector methods to show that \\(\\left|\\overrightarrow{OC}\\right|^{2}=\\left|\\overrightarrow{AB}\\right|^{2}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"32.8,28.8 196.0,28.8 236.8,124.8 140.2,124.8\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"117.2\" y2=\"28.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"122.6,28.8 114.3,32.3 114.3,25.3\" fill=\"#2563eb\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"87.8\" y2=\"78.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"91.9,81.6 83.4,78.7 88.0,73.5\" fill=\"#047857\"/><line x1=\"140.2\" y1=\"124.8\" x2=\"187.9\" y2=\"124.8\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"193.3,124.8 185.0,128.3 185.0,121.3\" fill=\"#d97706\"/><line x1=\"114.4\" y1=\"28.8\" x2=\"188.2\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"76.8\" x2=\"216.4\" y2=\"76.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"32.8\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"20.8\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"196.0\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"208.0\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"236.8\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"248.8\" y=\"140.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"136.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"114.4\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"114.4\" y=\"20.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"216.4\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"230.4\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"188.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"188.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"86.2\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"72.2\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"84.4\" y=\"20.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"82.8\" y=\"94.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"188.5\" y=\"140.8\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ka</text></svg>"
+          },
+          "answer": "\\(\\overrightarrow{MP}=\\underset{\\sim}{c}-\\dfrac{1-k}{2}\\underset{\\sim}{a}\\), \\(\\overrightarrow{QN}=\\dfrac{1+k}{2}\\underset{\\sim}{a}\\). \\(MP\\perp QN\\Rightarrow\\overrightarrow{MP}\\cdot\\overrightarrow{QN}=0\\Rightarrow\\dfrac{1+k}{2}\\left(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}-\\dfrac{1-k}{2}|\\underset{\\sim}{a}|^{2}\\right)=0\\); \\(k\\ne-1\\), so \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=\\dfrac{1-k}{2}|\\underset{\\sim}{a}|^{2}\\). \\(\\overrightarrow{AB}=\\underset{\\sim}{c}-(1-k)\\underset{\\sim}{a}\\): \\(|\\overrightarrow{AB}|^{2}=|\\underset{\\sim}{c}|^{2}-2(1-k)\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}+(1-k)^{2}|\\underset{\\sim}{a}|^{2}=|\\underset{\\sim}{c}|^{2}-(1-k)^{2}|\\underset{\\sim}{a}|^{2}+(1-k)^{2}|\\underset{\\sim}{a}|^{2}=|\\underset{\\sim}{c}|^{2}=|\\overrightarrow{OC}|^{2}\\).",
+          "hint": "Find \\(\\overrightarrow{MP}\\) and \\(\\overrightarrow{QN}\\) (end minus start). Perpendicular \\(\\Leftrightarrow\\) dot product \\(0\\): this gives \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}\\) in terms of \\(|\\underset{\\sim}{a}|^{2}\\). Then expand \\(|\\overrightarrow{AB}|^{2}=\\overrightarrow{AB}\\cdot\\overrightarrow{AB}\\) with \\(\\overrightarrow{AB}=\\underset{\\sim}{c}-(1-k)\\underset{\\sim}{a}\\).",
+          "steps": [
+            {
+              "explain": "Vectors: \\(\\overrightarrow{MP}=\\overrightarrow{OP}-\\overrightarrow{OM}\\) and \\(\\overrightarrow{QN}=\\overrightarrow{ON}-\\overrightarrow{OQ}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{MP}&=\\left(\\underset{\\sim}{c}+\\dfrac k2\\underset{\\sim}{\\mathit{a}}\\right)-\\dfrac12\\underset{\\sim}{\\mathit{a}}=\\underset{\\sim}{c}-\\dfrac{1-k}{2}\\underset{\\sim}{\\mathit{a}}\\\\ \\overrightarrow{QN}&=\\dfrac12\\left(\\underset{\\sim}{\\mathit{a}}+\\underset{\\sim}{c}+k\\underset{\\sim}{\\mathit{a}}\\right)-\\dfrac12\\underset{\\sim}{c}=\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"32.8,28.8 196.0,28.8 236.8,124.8 140.2,124.8\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"117.2\" y2=\"28.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"122.6,28.8 114.3,32.3 114.3,25.3\" fill=\"#2563eb\"/><line x1=\"32.8\" y1=\"28.8\" x2=\"87.8\" y2=\"78.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"91.9,81.6 83.4,78.7 88.0,73.5\" fill=\"#047857\"/><line x1=\"140.2\" y1=\"124.8\" x2=\"187.9\" y2=\"124.8\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"193.3,124.8 185.0,128.3 185.0,121.3\" fill=\"#d97706\"/><line x1=\"114.4\" y1=\"28.8\" x2=\"188.2\" y2=\"124.8\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"86.2\" y1=\"76.8\" x2=\"216.4\" y2=\"76.8\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"32.8\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"20.8\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><circle cx=\"196.0\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"208.0\" y=\"22.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"236.8\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"248.8\" y=\"140.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"140.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"136.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><circle cx=\"114.4\" cy=\"28.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"114.4\" y=\"20.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"216.4\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"230.4\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"188.2\" cy=\"124.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"188.2\" y=\"142.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"86.2\" cy=\"76.8\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"72.2\" y=\"80.8\" font-size=\"13.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"84.4\" y=\"20.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"82.8\" y=\"94.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c</text><text x=\"188.5\" y=\"140.8\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ka</text><circle cx=\"151.3\" cy=\"76.8\" r=\"5.5\" fill=\"#047857\"/><text x=\"165.3\" y=\"68.8\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(MP\\perp QN\\) means the dot product is zero.",
+              "work": "\\(\\begin{aligned}\\left(\\underset{\\sim}{c}-\\dfrac{1-k}{2}\\underset{\\sim}{\\mathit{a}}\\right)\\cdot\\dfrac{1+k}{2}\\underset{\\sim}{\\mathit{a}}&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since \\(0<k<1\\), \\(\\dfrac{1+k}{2}\\ne0\\), so divide it out and expand.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{c}-\\dfrac{1-k}{2}|\\underset{\\sim}{\\mathit{a}}|^{2}&=0\\\\ \\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{c}&=\\dfrac{1-k}{2}|\\underset{\\sim}{\\mathit{a}}|^{2}\\quad(*)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Now \\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=\\underset{\\sim}{c}+k\\underset{\\sim}{a}-\\underset{\\sim}{a}=\\underset{\\sim}{c}-(1-k)\\underset{\\sim}{a}\\). Expand \\(|\\overrightarrow{AB}|^{2}\\).",
+              "work": "\\(\\begin{aligned}|\\overrightarrow{AB}|^{2}&=|\\underset{\\sim}{c}|^{2}-2(1-k)\\,\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{c}+(1-k)^{2}|\\underset{\\sim}{\\mathit{a}}|^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\((*)\\): \\(2(1-k)\\underset{\\sim}{a}\\cdot\\underset{\\sim}{c}=2(1-k)\\dfrac{1-k}{2}|\\underset{\\sim}{a}|^{2}=(1-k)^{2}|\\underset{\\sim}{a}|^{2}\\), which CANCELS the last term.",
+              "work": "\\(\\begin{aligned}|\\overrightarrow{AB}|^{2}&=|\\underset{\\sim}{c}|^{2}-(1-k)^{2}|\\underset{\\sim}{\\mathit{a}}|^{2}+(1-k)^{2}|\\underset{\\sim}{\\mathit{a}}|^{2}=|\\underset{\\sim}{c}|^{2}=\\left|\\overrightarrow{OC}\\right|^{2}\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "If \\(MP\\perp QN\\), use vector methods to show that",
+              "note": "Dot \\(=0\\Rightarrow a\\cdot c=\\dfrac{1-k}{2}|a|^2\\); expand \\(|AB|^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q13b1",
+          "type": "review",
+          "stem": "The diagram shows the parallelogram \\(OABC\\) where \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{OC}=\\underset{\\sim}{b}\\) and \\(\\left|\\overrightarrow{OC}\\right|=2\\left|\\overrightarrow{OA}\\right|\\). The angle between \\(\\overrightarrow{OA}\\) and \\(\\overrightarrow{OC}\\) is \\(\\alpha\\). \\(M\\) is a point on \\(AB\\) such that \\(\\overrightarrow{AM}=k\\overrightarrow{AB}\\), \\(k\\in[0,1]\\) and \\(OM\\perp MC\\). Use a vector method to show that \\(\\left|\\underset{\\sim}{a}\\right|^{2}(1-2k)\\left(2\\cos\\alpha-(1-2k)\\right)=0\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"128.0\" y1=\"45.0\" x2=\"338.0\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"338.0\" y1=\"45.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"125.4\" y2=\"49.7\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"128.0,45.0 127.1,54.0 120.9,50.6\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"274.6\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"280.0,150.0 271.7,153.5 271.7,146.5\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"251.9\" y2=\"45.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"251.9\" y1=\"45.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"251.9\" cy=\"45.0\" r=\"3\" fill=\"#1e293b\"/><polyline points=\"243.2,50.0 245.8,59.7 254.5,54.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M94.0,150.0 A24,24 0 0 0 81.6,129.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"106.0\" y=\"138.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"118.0\" y=\"39.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"348.0\" y=\"39.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"292.0\" y=\"164.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"58.0\" y=\"166.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"251.9\" y=\"36.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"79.0\" y=\"98.0\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"190.0\" y=\"169.0\" font-size=\"14\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
+          },
+          "answer": "\\(\\overrightarrow{AB}=\\overrightarrow{OC}=\\underset{\\sim}{b}\\), so \\(\\overrightarrow{OM}=\\underset{\\sim}{a}+k\\underset{\\sim}{b}\\) and \\(\\overrightarrow{MC}=\\overrightarrow{OC}-\\overrightarrow{OM}=(1-k)\\underset{\\sim}{b}-\\underset{\\sim}{a}\\). Also \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}=|a|^{2}\\), \\(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}=4|a|^{2}\\), \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=2|a|^{2}\\cos\\alpha\\). \\(OM\\perp MC\\Rightarrow\\overrightarrow{OM}\\cdot\\overrightarrow{MC}=0\\): \\(\\left(\\underset{\\sim}{a}+k\\underset{\\sim}{b}\\right)\\cdot\\left((1-k)\\underset{\\sim}{b}-\\underset{\\sim}{a}\\right)=(1-2k)\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}-\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}+k(1-k)\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}=2(1-2k)|a|^{2}\\cos\\alpha-|a|^{2}+4k(1-k)|a|^{2}\\). Since \\(1-4k+4k^{2}=(1-2k)^{2}\\): \\(0=|a|^{2}\\left[2(1-2k)\\cos\\alpha-(1-2k)^{2}\\right]=|a|^{2}(1-2k)\\left(2\\cos\\alpha-(1-2k)\\right)\\). \\(\\blacksquare\\)",
+          "hint": "Express both \\(\\overrightarrow{OM}\\) and \\(\\overrightarrow{MC}\\) in terms of \\(\\underset{\\sim}{a}\\) and \\(\\underset{\\sim}{b}\\) (use \\(\\overrightarrow{AB}=\\underset{\\sim}{b}\\) because \\(OABC\\) is a parallelogram). Perpendicular \\(\\Rightarrow\\) dot product \\(=0\\). You need three facts: \\(a\\cdot a=|a|^{2}\\), \\(b\\cdot b=4|a|^{2}\\), \\(a\\cdot b=2|a|^{2}\\cos\\alpha\\).",
+          "steps": [
+            {
+              "explain": "In a parallelogram \\(\\overrightarrow{AB}=\\overrightarrow{OC}=\\underset{\\sim}{b}\\). So \\(\\overrightarrow{AM}=k\\overrightarrow{AB}=k\\underset{\\sim}{b}\\) and (path \\(O\\to A\\to M\\)):",
+              "work": "\\(\\overrightarrow{OM}=\\overrightarrow{OA}+\\overrightarrow{AM}=\\underset{\\sim}{a}+k\\underset{\\sim}{b}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 185\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"70,150 251.9,45.0 280,150\" fill=\"#fef3c7\" fill-opacity=\"0.55\"/><line x1=\"128.0\" y1=\"45.0\" x2=\"338.0\" y2=\"45.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"338.0\" y1=\"45.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"125.4\" y2=\"49.7\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"128.0,45.0 127.1,54.0 120.9,50.6\" fill=\"#2563eb\"/><line x1=\"128.0\" y1=\"45.0\" x2=\"246.5\" y2=\"45.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"251.9,45.0 243.6,48.5 243.6,41.5\" fill=\"#047857\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"274.6\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"280.0,150.0 271.7,153.5 271.7,146.5\" fill=\"#047857\"/><line x1=\"70.0\" y1=\"150.0\" x2=\"247.2\" y2=\"47.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"251.9,45.0 246.5,52.2 243.0,46.1\" fill=\"#2563eb\"/><line x1=\"251.9\" y1=\"45.0\" x2=\"278.6\" y2=\"144.8\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><polygon points=\"280.0,150.0 274.5,142.9 281.2,141.1\" fill=\"#dc2626\"/><circle cx=\"251.9\" cy=\"45.0\" r=\"3.2\" fill=\"#1e293b\"/><polyline points=\"243.2,50.0 245.8,59.7 254.5,54.7\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M94.0,150.0 A24,24 0 0 0 81.6,129.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"106.0\" y=\"138.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"118.0\" y=\"39.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"348.0\" y=\"39.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"292.0\" y=\"164.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"58.0\" y=\"166.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"251.9\" y=\"36.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"79.0\" y=\"98.0\" font-size=\"14\" fill=\"#2563eb\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"190.0\" y=\"169.0\" font-size=\"14\" fill=\"#047857\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"144.9\" y=\"75.5\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OM = a + kb</text><text x=\"294.0\" y=\"101.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">MC = (1−k)b − a</text><text x=\"189.9\" y=\"36.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">AM = kb</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(\\overrightarrow{OM}+\\overrightarrow{MC}=\\overrightarrow{OC}\\), so \\(\\overrightarrow{MC}=\\overrightarrow{OC}-\\overrightarrow{OM}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{MC}&=\\underset{\\sim}{b}-\\left(\\underset{\\sim}{\\mathit{a}}+k\\underset{\\sim}{b}\\right)\\\\ &=(1-k)\\underset{\\sim}{b}-\\underset{\\sim}{\\mathit{a}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Dot-product facts: \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}=|a|^{2}\\); \\(|b|=2|a|\\Rightarrow\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}=4|a|^{2}\\); \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|a||b|\\cos\\alpha=|a|(2|a|)\\cos\\alpha\\).",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{\\mathit{a}}&=|\\mathit{a}|^{2}\\\\ \\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}&=4|\\mathit{a}|^{2}\\\\ \\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{b}&=2|\\mathit{a}|^{2}\\cos\\alpha\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(OM\\perp MC\\) (the right angle at \\(M\\)): \\(\\overrightarrow{OM}\\cdot\\overrightarrow{MC}=0\\). Expand term by term (first\\(\\times\\)first, first\\(\\times\\)second, ...).",
+              "work": "\\(\\begin{aligned}0&=\\left(\\underset{\\sim}{\\mathit{a}}+k\\underset{\\sim}{b}\\right)\\cdot\\left((1-k)\\underset{\\sim}{b}-\\underset{\\sim}{\\mathit{a}}\\right)\\\\ &=(1-k)\\,\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{b}-\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{\\mathit{a}}+k(1-k)\\,\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}-k\\,\\underset{\\sim}{\\mathit{a}}\\cdot\\underset{\\sim}{b}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect the \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\) terms: \\((1-k)-k=1-2k\\). Substitute the three facts.",
+              "work": "\\(\\begin{aligned}0&=(1-2k)\\left(2|\\mathit{a}|^{2}\\cos\\alpha\\right)-|\\mathit{a}|^{2}+4k(1-k)|\\mathit{a}|^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out \\(|a|^{2}\\) and expand \\(4k(1-k)-1=-4k^{2}+4k-1=-(1-2k)^{2}\\).",
+              "work": "\\(\\begin{aligned}0&=|\\mathit{a}|^{2}\\left[2(1-2k)\\cos\\alpha-(1-4k+4k^{2})\\right]\\\\ &=|\\mathit{a}|^{2}\\left[2(1-2k)\\cos\\alpha-(1-2k)^{2}\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take out the common factor \\((1-2k)\\).",
+              "work": "\\(|a|^{2}(1-2k)\\left(2\\cos\\alpha-(1-2k)\\right)=0\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use a vector method to show that",
+              "note": "\\(\\overrightarrow{OM}=a+kb\\); \\(\\overrightarrow{MC}=(1-k)b-a\\); \\(\\overrightarrow{OM}\\cdot\\overrightarrow{MC}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q13b2",
+          "type": "mc",
+          "stem": "In the parallelogram \\(OABC\\) with \\(\\overrightarrow{OA}=\\underset{\\sim}{a}\\), \\(\\overrightarrow{OC}=\\underset{\\sim}{b}\\), \\(\\left|\\overrightarrow{OC}\\right|=2\\left|\\overrightarrow{OA}\\right|\\) and angle \\(\\alpha\\) between \\(\\overrightarrow{OA}\\) and \\(\\overrightarrow{OC}\\), \\(M\\) is a point on \\(AB\\) such that \\(\\overrightarrow{AM}=k\\overrightarrow{AB}\\), \\(k\\in[0,1]\\) and \\(OM\\perp MC\\), and it is given that \\(\\left|\\underset{\\sim}{a}\\right|^{2}(1-2k)\\left(2\\cos\\alpha-(1-2k)\\right)=0\\). Find the possible values of \\(\\alpha\\) for point \\(M\\) to satisfy the given conditions.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{\\pi}{3}\\le\\alpha\\le\\dfrac{2\\pi}{3}\\)",
+            "\\(0<\\alpha\\le\\dfrac{\\pi}{3}\\)",
+            "\\(\\dfrac{\\pi}{3}\\le\\alpha\\le\\dfrac{\\pi}{2}\\)",
+            "\\(\\dfrac{2\\pi}{3}\\le\\alpha<\\pi\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the null factor law: either \\(1-2k=0\\) or \\(2\\cos\\alpha-(1-2k)=0\\). Solve the second for \\(k=\\dfrac{1}{2}-\\cos\\alpha\\) and apply the restriction \\(0\\le k\\le1\\) (M is on the segment \\(AB\\)) to get a range for \\(\\cos\\alpha\\).",
+          "steps": [
+            {
+              "explain": "Null factor law (a product is \\(0\\) only if one factor is \\(0\\)); \\(|a|^{2}\\ne0\\).",
+              "work": "\\(\\begin{aligned}1-2k&=0\\ \\Rightarrow\\ k=\\dfrac{1}{2}\\\\ 2\\cos\\alpha-(1-2k)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The first factor gives the midpoint \\(k=\\dfrac{1}{2}\\), which does not restrict \\(\\alpha\\). Solve the second factor for \\(k\\).",
+              "work": "\\(\\begin{aligned}2k&=1-2\\cos\\alpha\\\\ k&=\\dfrac{1}{2}-\\cos\\alpha\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(M\\) lies on segment \\(AB\\), so \\(0\\le k\\le1\\). Solve the double inequality for \\(\\cos\\alpha\\) (multiplying by \\(-1\\) reverses the inequalities).",
+              "work": "\\(\\begin{aligned}0&\\le\\dfrac{1}{2}-\\cos\\alpha\\le1\\\\ -\\dfrac{1}{2}&\\le-\\cos\\alpha\\le\\dfrac{1}{2}\\quad(\\text{subtract }\\dfrac{1}{2})\\\\ -\\dfrac{1}{2}&\\le\\cos\\alpha\\le\\dfrac{1}{2}\\quad(\\text{multiply by }-1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\alpha\\) is the angle between two vectors, so \\(0<\\alpha<\\pi\\), where \\(\\cos\\) is decreasing. \\(\\cos\\alpha=\\dfrac{1}{2}\\) at \\(\\alpha=\\dfrac{\\pi}{3}\\) and \\(\\cos\\alpha=-\\dfrac{1}{2}\\) at \\(\\alpha=\\dfrac{2\\pi}{3}\\). The figure shows \\(k=\\dfrac{1}{2}-\\cos\\alpha\\) between \\(0\\) and \\(1\\) exactly for these \\(\\alpha\\).",
+              "work": "\\(\\dfrac{\\pi}{3}\\le\\alpha\\le\\dfrac{2\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"38.0\" y1=\"151.1\" x2=\"295.8\" y2=\"151.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,151.1 293.6,153.8 293.6,148.4\" fill=\"#1e293b\"/><line x1=\"38.0\" y1=\"188.0\" x2=\"38.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"38.0,14.0 40.7,20.4 35.3,20.4\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"166.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"48.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><line x1=\"116.2\" y1=\"148.1\" x2=\"116.2\" y2=\"154.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116.2\" y=\"167.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/3</text><line x1=\"155.3\" y1=\"148.1\" x2=\"155.3\" y2=\"154.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"155.3\" y=\"167.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π/2</text><line x1=\"194.5\" y1=\"148.1\" x2=\"194.5\" y2=\"154.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.5\" y=\"167.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π/3</text><line x1=\"272.7\" y1=\"148.1\" x2=\"272.7\" y2=\"154.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"272.7\" y=\"167.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"35.0\" y1=\"58.9\" x2=\"41.0\" y2=\"58.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"62.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"116.2\" y=\"22.0\" width=\"78.2\" height=\"166.0\" fill=\"#bbf7d0\" fill-opacity=\"0.45\"/><line x1=\"38.0\" y1=\"58.9\" x2=\"292.0\" y2=\"58.9\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><polyline points=\"61.5,192.7 62.9,192.1 64.4,191.5 65.9,190.9 67.3,190.2 68.8,189.5 70.3,188.8 71.7,188.0 73.2,187.2 74.7,186.3 76.1,185.5 77.6,184.6 79.1,183.6 80.5,182.7 82.0,181.7 83.5,180.7 84.9,179.6 86.4,178.5 87.9,177.4 89.3,176.3 90.8,175.1 92.3,173.9 93.7,172.7 95.2,171.5 96.7,170.2 98.1,168.9 99.6,167.6 101.1,166.3 102.5,164.9 104.0,163.5 105.5,162.1 106.9,160.7 108.4,159.2 109.9,157.7 111.3,156.2 112.8,154.7 114.3,153.2 115.7,151.6 117.2,150.1 118.7,148.5 120.1,146.9 121.6,145.2 123.1,143.6 124.5,142.0 126.0,140.3 127.5,138.6 128.9,136.9 130.4,135.2 131.9,133.5 133.3,131.8 134.8,130.0 136.3,128.3 137.7,126.5 139.2,124.8 140.7,123.0 142.1,121.2 143.6,119.4 145.1,117.6 146.5,115.8 148.0,114.0 149.5,112.2 150.9,110.4 152.4,108.6 153.9,106.8 155.3,105.0 156.8,103.2 158.3,101.4 159.7,99.6 161.2,97.8 162.7,96.0 164.1,94.2 165.6,92.4 167.1,90.6 168.5,88.8 170.0,87.0 171.5,85.2 172.9,83.5 174.4,81.7 175.9,80.0 177.4,78.2 178.8,76.5 180.3,74.8 181.8,73.1 183.2,71.4 184.7,69.7 186.2,68.0 187.6,66.4 189.1,64.8 190.6,63.1 192.0,61.5 193.5,59.9 195.0,58.4 196.4,56.8 197.9,55.3 199.4,53.8 200.8,52.3 202.3,50.8 203.8,49.3 205.2,47.9 206.7,46.5 208.2,45.1 209.6,43.7 211.1,42.4 212.6,41.1 214.0,39.8 215.5,38.5 217.0,37.3 218.4,36.1 219.9,34.9 221.4,33.7 222.8,32.6 224.3,31.5 225.8,30.4 227.2,29.3 228.7,28.3 230.2,27.3 231.6,26.4 233.1,25.4 234.6,24.5 236.0,23.7 237.5,22.8 239.0,22.0 240.4,21.2 241.9,20.5 243.4,19.8 244.8,19.1 246.3,18.5 247.8,17.9 249.2,17.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"116.2\" cy=\"151.1\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"194.5\" cy=\"58.9\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"110.2\" y=\"141.1\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k = 0</text><text x=\"186.5\" y=\"49.9\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k = 1</text><text x=\"71.6\" y=\"103.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k = ½ − cos α</text><text x=\"155.3\" y=\"182.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0 ≤ k ≤ 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B, C, D use only part of the range (a wrong quadrant or one-sided bound). Note: \\(k=\\dfrac{1}{2}\\) (the midpoint) also gives a right angle at \\(M\\) for every \\(\\alpha\\) because then \\(M\\) lies on the circle with diameter \\(OC\\); the question is asking for the range in which the SECOND solution exists.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the possible values of \\(\\alpha\\)",
+              "note": "\\(k=\\dfrac12-\\cos\\alpha\\) and \\(0\\le k\\le1\\Rightarrow-\\dfrac12\\le\\cos\\alpha\\le\\dfrac12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }

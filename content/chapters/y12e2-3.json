@@ -1697,6 +1697,168 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q11d1",
+          "type": "mc",
+          "stem": "\\(1+3i\\) is a root of the equation \\(z^{3}+bz^{2}+d=0\\) where \\(b\\) and \\(d\\) are real. Find the other two roots of the equation in the form \\(x+iy\\) where \\(x\\) and \\(y\\) are real.",
+          "difficulty": "medium",
+          "options": [
+            "\\(1-3i\\) and \\(-5\\)",
+            "\\(1-3i\\) and \\(5\\)",
+            "\\(-1-3i\\) and \\(-5\\)",
+            "\\(1-3i\\) and \\(-3\\)"
+          ],
+          "answer": 0,
+          "hint": "Real coefficients \\(\\Rightarrow\\) complex roots come in CONJUGATE pairs. The \\(z\\)-coefficient is \\(0\\), so the sum of products of roots two at a time is \\(0\\): that gives the third root.",
+          "steps": [
+            {
+              "explain": "The polynomial has real coefficients, so the conjugate \\(1-3i\\) is also a root.",
+              "work": "\\(\\text{roots}:\\ 1+3i,\\ 1-3i,\\ \\beta\\)"
+            },
+            {
+              "explain": "The equation is \\(z^{3}+bz^{2}+0\\cdot z+d=0\\): the sum of the products of the roots taken two at a time equals the coefficient of \\(z\\), which is \\(0\\).",
+              "work": "\\(\\alpha\\bar\\alpha+\\beta(\\alpha+\\bar\\alpha)=0\\)"
+            },
+            {
+              "explain": "\\(\\alpha\\bar\\alpha=|1+3i|^{2}=10\\) and \\(\\alpha+\\bar\\alpha=2\\).",
+              "work": "\\(\\begin{aligned}10+2\\beta&=0\\\\ \\beta&=-5\\end{aligned}\\)"
+            },
+            {
+              "explain": "The other two roots are \\(1-3i\\) and \\(-5\\). Check: \\(\\beta=-5\\) is real, as it should be for a cubic with real coefficients.",
+              "work": "\\(1-3i,\\ \\ -5\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign of \\(\\beta\\); C uses \\(-1-3i\\) (not a conjugate); D guesses \\(-3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the other two roots",
+              "note": "Conjugate pair; \\(z\\)-coefficient \\(0\\Rightarrow\\) sum of pair products \\(=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q11d2",
+          "type": "mc",
+          "stem": "\\(1+3i\\) is a root of the equation \\(z^{3}+bz^{2}+d=0\\) where \\(b\\) and \\(d\\) are real. Given the other two roots are \\(1-3i\\) and \\(-5\\), find the values of \\(b\\) and \\(d\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(b=3,\\ d=50\\)",
+            "\\(b=-3,\\ d=50\\)",
+            "\\(b=3,\\ d=-50\\)",
+            "\\(b=-3,\\ d=-50\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(z^{3}+bz^{2}+cz+d=0\\): sum of roots \\(=-b\\) and product of roots \\(=-d\\).",
+          "steps": [
+            {
+              "explain": "Sum of the roots equals \\(-b\\) (coefficient of \\(z^{2}\\), sign changed).",
+              "work": "\\(\\begin{aligned}(1+3i)+(1-3i)+(-5)&=-3\\\\ -b&=-3\\Rightarrow b=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Product of the roots equals \\(-d\\) (for a cubic, \\(-\\dfrac{d}{1}\\)).",
+              "work": "\\(\\begin{aligned}(1+3i)(1-3i)(-5)&=10\\times(-5)=-50\\\\ -d&=-50\\Rightarrow d=50\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with \\(z=-5\\): \\((-5)^{3}+3(-5)^{2}+50=-125+75+50=0\\) ✓.",
+              "work": "\\(b=3,\\ d=50\\)"
+            },
+            {
+              "explain": "Why not the others: B, C, D lose or flip the sign from \\(-b\\) and \\(-d\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the values of \\(b\\) and \\(d\\)",
+              "note": "Sum \\(=-b\\); product \\(=-d\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q14a",
+          "type": "mc",
+          "stem": "The polynomial \\(P(x)=x^{4}-4x^{3}+11x^{2}-14x+10\\) has roots \\(a+bi\\) and \\(a+2bi\\) where \\(a\\) and \\(b\\in\\mathbb{R}\\) and \\(b\\ne0\\). By evaluating \\(a\\) and \\(b\\), find all the roots of \\(P(x)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(1\\pm i\\) and \\(1\\pm2i\\)",
+            "\\(-1\\pm i\\) and \\(-1\\pm2i\\)",
+            "\\(1\\pm i\\) and \\(2\\pm2i\\)",
+            "\\(1\\pm2i\\) and \\(1\\pm4i\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(P(x)\\) has REAL coefficients, so the conjugates \\(a-bi\\) and \\(a-2bi\\) are also roots. Use the sum of roots \\(=-\\dfrac{\\text{coefficient of }x^{3}}{\\text{coefficient of }x^{4}}\\) to get \\(a\\), and the product of roots \\(=\\dfrac{\\text{constant}}{\\text{leading}}\\) to get \\(b\\).",
+          "steps": [
+            {
+              "explain": "Real coefficients \\(\\Rightarrow\\) complex roots come in conjugate pairs. The four roots are:",
+              "work": "\\(a\\pm bi,\\qquad a\\pm2bi\\)"
+            },
+            {
+              "explain": "Sum of roots \\(=-\\dfrac{-4}{1}=4\\). In each conjugate pair the imaginary parts cancel.",
+              "work": "\\(\\begin{aligned}(\\mathit{a}+bi)+(\\mathit{a}-bi)+(\\mathit{a}+2bi)+(\\mathit{a}-2bi)&=4\\\\ 4\\mathit{a}&=4\\ \\Rightarrow\\ \\mathit{a}=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Product of roots \\(=\\dfrac{10}{1}=10\\) (four roots, so the sign is \\(+\\)). Use \\((p+qi)(p-qi)=p^{2}+q^{2}\\) on each pair.",
+              "work": "\\(\\left(a^{2}+b^{2}\\right)\\left(a^{2}+4b^{2}\\right)=10\\)"
+            },
+            {
+              "explain": "Put \\(a=1\\) and expand; treat \\(b^{2}\\) as the unknown (a quadratic in \\(b^{2}\\)).",
+              "work": "\\(\\begin{aligned}(1+b^{2})(1+4b^{2})&=10\\\\ 1+5b^{2}+4b^{4}&=10\\\\ 4b^{4}+5b^{2}-9&=0\\\\ \\left(4b^{2}+9\\right)\\left(b^{2}-1\\right)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(4b^{2}+9>0\\) always, so \\(b^{2}=1\\), \\(b=\\pm1\\). Either sign gives the same four roots.",
+              "work": "\\(\\text{roots: }1\\pm i\\ \\text{and}\\ 1\\pm2i\\)"
+            },
+            {
+              "explain": "Check: \\(\\left(x^{2}-2x+2\\right)\\left(x^{2}-2x+5\\right)=x^{4}-4x^{3}+11x^{2}-14x+10\\) ✓. Why not the others: B has the wrong sign of \\(a\\) (sum would be \\(-4\\)); C has sum \\(\\ne4\\); D has product \\(85\\ne10\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By evaluating \\(a\\) and \\(b\\), find all the roots of \\(P(x)\\).",
+              "note": "Conjugate pairs; sum of roots \\(=4\\Rightarrow a=1\\); product \\(=10\\Rightarrow b^2=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2721,6 +2883,96 @@
           "meta": {
             "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q14b1",
+          "type": "review",
+          "stem": "If \\(z=\\cos\\theta+i\\sin\\theta\\), show that \\(z^{n}+z^{-n}=2\\cos n\\theta\\).",
+          "difficulty": "easy",
+          "answer": "By de Moivre's theorem \\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\) and \\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\) (cos is even, sin is odd). Adding, the imaginary parts cancel: \\(z^{n}+z^{-n}=2\\cos n\\theta\\). \\(\\blacksquare\\)",
+          "hint": "Use de Moivre's theorem for \\(z^{n}\\) and then for \\(z^{-n}\\) (replace \\(n\\) by \\(-n\\)). Remember that cosine is EVEN and sine is ODD.",
+          "steps": [
+            {
+              "explain": "de Moivre's theorem for the \\(n\\)-th power.",
+              "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "Same theorem with exponent \\(-n\\); then use \\(\\cos(-A)=\\cos A\\) (even) and \\(\\sin(-A)=-\\sin A\\) (odd).",
+              "work": "\\(\\begin{aligned}z^{-n}&=\\cos(-n\\theta)+i\\sin(-n\\theta)\\\\ &=\\cos n\\theta-i\\sin n\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add: the \\(i\\sin n\\theta\\) terms cancel and the cosines double.",
+              "work": "\\(\\begin{aligned}z^{n}+z^{-n}&=(\\cos n\\theta+i\\sin n\\theta)+(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2\\cos n\\theta\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "de Moivre for \\(z^n\\) and \\(z^{-n}\\); cos even, sin odd."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q14b2",
+          "type": "mc",
+          "stem": "If \\(z+\\dfrac{1}{z}=u\\), find an expression for \\(z^{3}+\\dfrac{1}{z^{3}}\\) in terms of \\(u\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(u^{3}-3u\\)",
+            "\\(u^{3}+3u\\)",
+            "\\(u^{3}-3\\)",
+            "\\(u^{3}-u\\)"
+          ],
+          "answer": 0,
+          "hint": "Cube \\(u=z+\\dfrac{1}{z}\\) with the binomial theorem \\((p+q)^{3}=p^{3}+3p^{2}q+3pq^{2}+q^{3}\\). The middle terms simplify to \\(3z+\\dfrac{3}{z}=3u\\).",
+          "steps": [
+            {
+              "explain": "Cube both sides of \\(u=z+\\dfrac{1}{z}\\) and expand with \\((p+q)^{3}=p^{3}+3p^{2}q+3pq^{2}+q^{3}\\), \\(p=z\\), \\(q=\\dfrac{1}{z}\\).",
+              "work": "\\(\\begin{aligned}u^{3}&=z^{3}+3z^{2}\\cdot\\dfrac{1}{z}+3z\\cdot\\dfrac{1}{z^{2}}+\\dfrac{1}{z^{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the middle terms: \\(3z^{2}\\cdot\\dfrac{1}{z}=3z\\) and \\(3z\\cdot\\dfrac{1}{z^{2}}=\\dfrac{3}{z}\\).",
+              "work": "\\(u^{3}=z^{3}+\\dfrac{1}{z^{3}}+3\\left(z+\\dfrac{1}{z}\\right)\\)"
+            },
+            {
+              "explain": "Recognise \\(z+\\dfrac{1}{z}=u\\) inside the bracket.",
+              "work": "\\(u^{3}=z^{3}+\\dfrac{1}{z^{3}}+3u\\)"
+            },
+            {
+              "explain": "Make \\(z^{3}+\\dfrac{1}{z^{3}}\\) the subject.",
+              "work": "\\(z^{3}+\\dfrac{1}{z^{3}}=u^{3}-3u\\)"
+            },
+            {
+              "explain": "Check with \\(z=1\\): \\(u=2\\), \\(z^{3}+\\dfrac{1}{z^{3}}=2\\) and \\(u^{3}-3u=8-6=2\\) ✓. Why not the others: B has the wrong sign of the \\(3u\\) term; C drops the \\(u\\) from \\(3u\\); D has a coefficient \\(1\\) instead of \\(3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find an expression for",
+              "note": "\\((z+\\dfrac1z)^3=z^3+\\dfrac1{z^3}+3(z+\\dfrac1z)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5358,6 +5610,148 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q16c1",
+          "type": "review",
+          "stem": "Show that \\(1+\\displaystyle\\sum_{k=1}^{n}(-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta\\left(\\cos k\\theta+i\\sin k\\theta\\right)=(-i)^{n}\\sin^{n}\\theta\\left(\\cos n\\theta+i\\sin n\\theta\\right)\\).",
+          "difficulty": "hard",
+          "answer": "Using de Moivre, \\(\\cos k\\theta+i\\sin k\\theta=\\left(e^{i\\theta}\\right)^{k}\\). So LHS \\(=\\sum_{k=0}^{n}{}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}=\\left(1-\\cos\\theta\\,e^{i\\theta}\\right)^{n}\\) by the binomial theorem. \\(1-\\cos\\theta(\\cos\\theta+i\\sin\\theta)=\\sin^{2}\\theta-i\\sin\\theta\\cos\\theta=\\sin\\theta(\\sin\\theta-i\\cos\\theta)=-i\\sin\\theta(\\cos\\theta+i\\sin\\theta)\\). Raise to the power \\(n\\): \\((-i)^{n}\\sin^{n}\\theta\\,e^{in\\theta}=(-i)^{n}\\sin^{n}\\theta(\\cos n\\theta+i\\sin n\\theta)\\).",
+          "hint": "The sum looks like a binomial expansion \\((1+x)^{n}=\\sum{}^{n}C_{k}x^{k}\\) with \\(x=-\\cos\\theta\\,e^{i\\theta}\\) (since \\(\\cos k\\theta+i\\sin k\\theta=(e^{i\\theta})^{k}\\)). The \\(1\\) in front is the \\(k=0\\) term. Simplify \\(1-\\cos\\theta\\,e^{i\\theta}\\) using \\(1-\\cos^{2}\\theta=\\sin^{2}\\theta\\).",
+          "steps": [
+            {
+              "explain": "By de Moivre, \\(\\cos k\\theta+i\\sin k\\theta=\\left(\\cos\\theta+i\\sin\\theta\\right)^{k}=e^{ik\\theta}\\). So each term is \\({}^{n}C_{k}(-1)^{k}\\cos^{k}\\theta\\,e^{ik\\theta}={}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\).",
+              "work": "\\((-1)^{k}\\cos^{k}\\theta\\,e^{ik\\theta}=\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}\\)"
+            },
+            {
+              "explain": "The \\(1\\) in front is the \\(k=0\\) term (\\({}^{n}C_{0}(\\cdot)^{0}=1\\)), so the whole LHS is the binomial expansion of \\(\\left(1+x\\right)^{n}\\) with \\(x=-\\cos\\theta\\,e^{i\\theta}\\).",
+              "work": "\\(\\text{LHS}=\\sum_{k=0}^{n}{}^{n}C_{k}\\left(-\\cos\\theta\\,e^{i\\theta}\\right)^{k}=\\left(1-\\cos\\theta\\,e^{i\\theta}\\right)^{n}\\)"
+            },
+            {
+              "explain": "Simplify the bracket: \\(1-\\cos\\theta(\\cos\\theta+i\\sin\\theta)=1-\\cos^{2}\\theta-i\\sin\\theta\\cos\\theta=\\sin^{2}\\theta-i\\sin\\theta\\cos\\theta\\).",
+              "work": "\\(1-\\cos\\theta\\,e^{i\\theta}=\\sin\\theta\\left(\\sin\\theta-i\\cos\\theta\\right)\\)"
+            },
+            {
+              "explain": "Factor \\(-i\\): \\(\\sin\\theta-i\\cos\\theta=-i\\left(\\cos\\theta+i\\sin\\theta\\right)\\) (check: \\(-i\\cos\\theta-i^{2}\\sin\\theta=-i\\cos\\theta+\\sin\\theta\\) ✓).",
+              "work": "\\(1-\\cos\\theta\\,e^{i\\theta}=-i\\sin\\theta\\,e^{i\\theta}\\)"
+            },
+            {
+              "explain": "Raise to the power \\(n\\) and use de Moivre again \\(\\left(e^{i\\theta}\\right)^{n}=\\cos n\\theta+i\\sin n\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\left(-i\\sin\\theta\\,e^{i\\theta}\\right)^{n}=(-i)^{n}\\sin^{n}\\theta\\,e^{in\\theta}\\\\ &=(-i)^{n}\\sin^{n}\\theta\\left(\\cos n\\theta+i\\sin n\\theta\\right)\\ \\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(\\cos k\\theta+i\\sin k\\theta=(e^{i\\theta})^k\\); binomial theorem with \\(x=-\\cos\\theta\\,e^{i\\theta}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q16c2",
+          "type": "mc",
+          "stem": "If \\(S=1-{}^{n}C_{1}\\cos\\theta\\cos\\theta+{}^{n}C_{2}\\cos^{2}\\theta\\cos2\\theta-\\dots+(-1)^{n}\\,{}^{n}C_{n}\\cos^{n}\\theta\\cos n\\theta\\), find the value of \\(S\\) in terms of \\(n\\) and \\(\\theta\\) in each of the cases \\(n=4m+1\\) and \\(n=4m+2\\) for some integers \\(m=0,1,2,\\dots\\). (Use \\(1+\\sum(-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta(\\cos k\\theta+i\\sin k\\theta)=(-i)^{n}\\sin^{n}\\theta(\\cos n\\theta+i\\sin n\\theta)\\).)",
+          "difficulty": "hard",
+          "options": [
+            "\\(n=4m+1:\\ S=\\sin^{n}\\theta\\sin n\\theta;\\quad n=4m+2:\\ S=-\\sin^{n}\\theta\\cos n\\theta\\)",
+            "\\(n=4m+1:\\ S=\\sin^{n}\\theta\\cos n\\theta;\\quad n=4m+2:\\ S=\\sin^{n}\\theta\\sin n\\theta\\)",
+            "\\(n=4m+1:\\ S=-\\sin^{n}\\theta\\sin n\\theta;\\quad n=4m+2:\\ S=\\sin^{n}\\theta\\cos n\\theta\\)",
+            "\\(n=4m+1:\\ S=-\\sin^{n}\\theta\\cos n\\theta;\\quad n=4m+2:\\ S=-\\sin^{n}\\theta\\sin n\\theta\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(S\\) is the REAL PART of the left side of the identity (the real parts are the \\(\\cos k\\theta\\) terms). So \\(S=\\operatorname{Re}\\left[(-i)^{n}\\sin^{n}\\theta\\,(\\cos n\\theta+i\\sin n\\theta)\\right]\\). Work out \\((-i)^{n}\\) for \\(n=4m+1\\) and \\(4m+2\\) (powers of \\(-i\\) repeat every \\(4\\)).",
+          "steps": [
+            {
+              "explain": "Take real parts of the identity: the real part of \\((-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta(\\cos k\\theta+i\\sin k\\theta)\\) is \\((-1)^{k}\\,{}^{n}C_{k}\\cos^{k}\\theta\\cos k\\theta\\). So the real part of LHS is exactly \\(S\\).",
+              "work": "\\(S=\\operatorname{Re}\\left[(-i)^{n}\\sin^{n}\\theta\\left(\\cos n\\theta+i\\sin n\\theta\\right)\\right]\\)"
+            },
+            {
+              "explain": "Powers of \\(-i\\) cycle with period \\(4\\): \\((-i)^{1}=-i\\), \\((-i)^{2}=-1\\), \\((-i)^{3}=i\\), \\((-i)^{4}=1\\). So \\((-i)^{4m+1}=-i\\) and \\((-i)^{4m+2}=-1\\).",
+              "work": "\\((-i)^{4m+1}=-i,\\qquad(-i)^{4m+2}=-1\\)"
+            },
+            {
+              "explain": "Case \\(n=4m+1\\): \\((-i)(\\cos n\\theta+i\\sin n\\theta)=-i\\cos n\\theta+\\sin n\\theta\\); real part \\(=\\sin n\\theta\\).",
+              "work": "\\(S=\\sin^{n}\\theta\\,\\sin n\\theta\\)"
+            },
+            {
+              "explain": "Case \\(n=4m+2\\): \\((-1)(\\cos n\\theta+i\\sin n\\theta)=-\\cos n\\theta-i\\sin n\\theta\\); real part \\(=-\\cos n\\theta\\).",
+              "work": "\\(S=-\\sin^{n}\\theta\\,\\cos n\\theta\\)"
+            },
+            {
+              "explain": "Check \\(n=1\\) (\\(m=0\\)): \\(S=1-\\cos^{2}\\theta=\\sin^{2}\\theta=\\sin^{1}\\theta\\sin\\theta\\) ✓. Check \\(n=2\\) at \\(\\theta=\\dfrac\\pi2\\): \\(S=1\\); formula \\(-\\sin^{2}\\dfrac\\pi2\\cos\\pi=1\\) ✓. Why not the others: they swap \\(\\sin\\)/\\(\\cos\\) or drop the sign from \\((-i)^{4m+2}=-1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of \\(S\\) in terms of \\(n\\) and \\(\\theta\\)",
+              "note": "\\(S=\\operatorname{Re}[(-i)^n\\sin^n\\theta\\,e^{in\\theta}]\\); powers of \\(-i\\) cycle."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q14b3",
+          "type": "review",
+          "stem": "It can be shown that \\(z^{5}+\\dfrac{1}{z^{5}}=u^{5}-5u^{3}+5u\\) (Do NOT prove this), where \\(z=\\cos\\theta+i\\sin\\theta\\) and \\(u=z+\\dfrac{1}{z}\\). Show that \\(1+\\cos(10\\theta)=2\\left(16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\right)^{2}\\).",
+          "difficulty": "hard",
+          "answer": "With \\(z=\\cos\\theta+i\\sin\\theta\\): \\(u=z+z^{-1}=2\\cos\\theta\\) and \\(z^{5}+z^{-5}=2\\cos5\\theta\\) (by part (i)). Substitute into the given identity: \\(2\\cos5\\theta=(2\\cos\\theta)^{5}-5(2\\cos\\theta)^{3}+5(2\\cos\\theta)=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\), so \\(\\cos5\\theta=16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\). Then \\(1+\\cos10\\theta=1+\\left(2\\cos^{2}5\\theta-1\\right)=2\\cos^{2}5\\theta=2\\left(16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\right)^{2}\\). \\(\\blacksquare\\)",
+          "hint": "Part (i) gives \\(u=z+\\dfrac{1}{z}=2\\cos\\theta\\) and \\(z^{5}+\\dfrac{1}{z^{5}}=2\\cos5\\theta\\). Put these in the given identity to find \\(\\cos5\\theta\\). Then use the double-angle formula \\(\\cos10\\theta=2\\cos^{2}5\\theta-1\\).",
+          "steps": [
+            {
+              "explain": "From part (i) with \\(n=1\\) and \\(n=5\\): the two sides of the given identity become cosines.",
+              "work": "\\(\\begin{aligned}u&=z+\\dfrac{1}{z}=2\\cos\\theta\\\\ z^{5}+\\dfrac{1}{z^{5}}&=2\\cos5\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute these into \\(z^{5}+\\dfrac{1}{z^{5}}=u^{5}-5u^{3}+5u\\).",
+              "work": "\\(\\begin{aligned}2\\cos5\\theta&=(2\\cos\\theta)^{5}-5(2\\cos\\theta)^{3}+5(2\\cos\\theta)\\\\ &=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) to get \\(\\cos5\\theta\\).",
+              "work": "\\(\\cos5\\theta=16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\)"
+            },
+            {
+              "explain": "Now the left side: use \\(\\cos2A=2\\cos^{2}A-1\\) with \\(A=5\\theta\\), so \\(\\cos10\\theta=2\\cos^{2}5\\theta-1\\).",
+              "work": "\\(\\begin{aligned}1+\\cos10\\theta&=1+2\\cos^{2}5\\theta-1\\\\ &=2\\cos^{2}5\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Replace \\(\\cos5\\theta\\) using the result above.",
+              "work": "\\(1+\\cos10\\theta=2\\left(16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\right)^{2}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(u=2\\cos\\theta\\), \\(z^5+z^{-5}=2\\cos5\\theta\\); then \\(\\cos10\\theta=2\\cos^25\\theta-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8014,6 +8408,116 @@
           "meta": {
             "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q5",
+          "type": "mc",
+          "stem": "If \\(\\omega\\) is a complex cube root of unity of smallest positive argument, which of the following is the value of \\(\\left(1+\\dfrac{1}{\\omega}\\right)^{2020}\\)?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\omega\\)",
+            "\\(-\\omega\\)",
+            "\\(0\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\omega=e^{i\\frac{2\\pi}{3}}\\) satisfies \\(\\omega^{3}=1\\) and \\(1+\\omega+\\omega^{2}=0\\). First simplify \\(1+\\dfrac{1}{\\omega}\\) using \\(\\dfrac{1}{\\omega}=\\omega^{2}\\), then reduce the huge power using \\(\\omega^{3}=1\\).",
+          "steps": [
+            {
+              "explain": "The cube roots of unity are \\(1,\\ \\omega,\\ \\omega^{2}\\). The one with the smallest positive argument is \\(\\omega=e^{i\\frac{2\\pi}{3}}\\), and \\(\\omega^{3}=1\\), \\(1+\\omega+\\omega^{2}=0\\).",
+              "work": "\\(\\omega^{3}=1\\Rightarrow\\dfrac{1}{\\omega}=\\omega^{2}\\)"
+            },
+            {
+              "explain": "Simplify the bracket using \\(1+\\omega+\\omega^{2}=0\\Rightarrow1+\\omega^{2}=-\\omega\\). (Figure: the sum of the vectors \\(1\\) and \\(\\omega^{2}\\) is \\(-\\omega\\).)",
+              "work": "\\(1+\\dfrac{1}{\\omega}=1+\\omega^{2}=-\\omega\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"130\" r=\"84\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"55.0\" y1=\"130.0\" x2=\"272.8\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"277.0,130.0 270.6,132.7 270.6,127.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"235.0\" x2=\"165.0\" y2=\"22.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,18.0 167.7,24.4 162.3,24.4\" fill=\"#1e293b\"/><text x=\"279.0\" y=\"146.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"170.0\" y=\"16.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polygon points=\"165,130 249,130 207.0,202.7 123.0,202.7\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"none\"/><line x1=\"123.0\" y1=\"202.7\" x2=\"207.0\" y2=\"202.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"249.0\" y1=\"130.0\" x2=\"207.0\" y2=\"202.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"244.2\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"249.0,130.0 241.6,133.1 241.6,126.9\" fill=\"#2563eb\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"125.4\" y2=\"198.6\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"123.0,202.7 124.0,194.8 129.4,197.9\" fill=\"#d97706\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"204.3\" y2=\"198.1\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"207.0,202.7 199.8,197.3 205.9,193.8\" fill=\"#dc2626\"/><line x1=\"165.0\" y1=\"130.0\" x2=\"125.4\" y2=\"61.4\" stroke=\"#047857\" stroke-width=\"2.0\" stroke-linecap=\"round\"/><polygon points=\"123.0,57.3 129.4,62.1 124.0,65.2\" fill=\"#047857\"/><circle cx=\"249.0\" cy=\"130.0\" r=\"3.6\" fill=\"#2563eb\"/><circle cx=\"123.0\" cy=\"202.7\" r=\"3.6\" fill=\"#d97706\"/><circle cx=\"123.0\" cy=\"57.3\" r=\"3.6\" fill=\"#047857\"/><circle cx=\"207.0\" cy=\"202.7\" r=\"4\" fill=\"#dc2626\"/><text x=\"257.0\" y=\"122.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"119.0\" y=\"218.7\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω² = ω̄</text><text x=\"119.0\" y=\"49.3\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><text x=\"217.0\" y=\"216.7\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + ω² = −ω</text></svg>"
+              }
+            },
+            {
+              "explain": "Raise to the power \\(2020\\). An EVEN power removes the minus sign.",
+              "work": "\\((-\\omega)^{2020}=(-1)^{2020}\\omega^{2020}=\\omega^{2020}\\)"
+            },
+            {
+              "explain": "Reduce the exponent modulo \\(3\\) because \\(\\omega^{3}=1\\): \\(2020=3\\times673+1\\).",
+              "work": "\\(\\begin{aligned}\\omega^{2020}&=\\left(\\omega^{3}\\right)^{673}\\omega\\\\ &=1^{673}\\cdot\\omega=\\omega\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets that \\((-1)^{2020}=+1\\); C and D would need \\(1+\\dfrac{1}{\\omega}\\) to be \\(0\\) or \\(1\\), which it is not.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "complex cube root of unity of smallest positive argument",
+              "note": "\\(\\omega^3=1\\) and \\(1+\\omega+\\omega^2=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q9",
+          "type": "mc",
+          "stem": "Which of the following complex numbers is a \\(6\\)th root of \\(i\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{1}{\\sqrt{2}}+\\dfrac{1}{\\sqrt{2}}\\,i\\)",
+            "\\(-\\dfrac{1}{\\sqrt{2}}-\\dfrac{1}{\\sqrt{2}}\\,i\\)",
+            "\\(-\\sqrt{2}+\\sqrt{2}\\,i\\)",
+            "\\(-\\sqrt{2}-\\sqrt{2}\\,i\\)"
+          ],
+          "answer": 0,
+          "hint": "A \\(6\\)th root of \\(i\\) is a number \\(z\\) with \\(z^{6}=i\\). Its modulus must be \\(1\\) (since \\(|i|=1\\)). Convert each option to modulus–argument form and use De Moivre: \\(z^{6}\\) has argument \\(6\\arg z\\) — it must equal \\(\\dfrac{\\pi}{2}\\) (plus multiples of \\(2\\pi\\)).",
+          "steps": [
+            {
+              "explain": "Moduli: \\(\\left|-\\sqrt{2}\\pm\\sqrt{2}\\,i\\right|=\\sqrt{2+2}=2\\), so C and D would give \\(|z^{6}|=2^{6}=64\\ne1\\). Eliminate C and D.",
+              "work": "\\(|z|^{6}=|i|=1\\Rightarrow|z|=1\\)"
+            },
+            {
+              "explain": "A and B both have modulus \\(\\sqrt{\\dfrac{1}{2}+\\dfrac{1}{2}}=1\\). A is in the 2nd quadrant on the line \\(y=-x\\): argument \\(\\dfrac{3\\pi}{4}\\). B is in the 3rd quadrant: argument \\(-\\dfrac{3\\pi}{4}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=e^{i\\frac{3\\pi}{4}}\\\\ B&=e^{-i\\frac{3\\pi}{4}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Raise each to the \\(6\\)th power (De Moivre: multiply the argument by \\(6\\)).",
+              "work": "\\(\\begin{aligned}\\mathit{A}^{6}&=e^{i\\frac{18\\pi}{4}}=e^{i\\frac{9\\pi}{2}}=e^{i\\left(4\\pi+\\frac{\\pi}{2}\\right)}=e^{i\\frac{\\pi}{2}}=i\\ \\checkmark\\\\ B^{6}&=e^{-i\\frac{9\\pi}{2}}=e^{-i\\frac{\\pi}{2}}=-i\\end{aligned}\\)"
+            },
+            {
+              "explain": "So only A is a \\(6\\)th root of \\(i\\). (The six roots have arguments \\(\\dfrac{\\pi}{12}+\\dfrac{k\\pi}{3}\\), \\(k=0,\\dots,5\\); the figure shows them equally spaced on the unit circle, with A at \\(135^{\\circ}=\\dfrac{9\\pi}{12}\\).)",
+              "work": "\\(z=e^{i\\frac{3\\pi}{4}}=-\\dfrac{1}{\\sqrt{2}}+\\dfrac{1}{\\sqrt{2}}\\,i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"130\" r=\"88\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"53.0\" y1=\"130.0\" x2=\"274.8\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"279.0,130.0 272.6,132.7 272.6,127.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"238.0\" x2=\"165.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"165.0,16.0 167.7,22.4 162.3,22.4\" fill=\"#1e293b\"/><text x=\"281.0\" y=\"146.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"170.0\" y=\"14.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"130.0\" x2=\"250.0\" y2=\"107.2\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"250.0\" cy=\"107.2\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"271.3\" y=\"105.5\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15° (π/12)</text><line x1=\"165.0\" y1=\"130.0\" x2=\"187.8\" y2=\"45.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"187.8\" cy=\"45.0\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"193.5\" y=\"25.7\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75° (5π/12)</text><line x1=\"165.0\" y1=\"130.0\" x2=\"102.8\" y2=\"67.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"102.8\" cy=\"67.8\" r=\"5\" fill=\"#dc2626\"/><text x=\"85.8\" y=\"54.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">135° (3π/4)</text><line x1=\"165.0\" y1=\"130.0\" x2=\"80.0\" y2=\"152.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"152.8\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"58.7\" y=\"162.5\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">195°</text><line x1=\"165.0\" y1=\"130.0\" x2=\"142.2\" y2=\"215.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"142.2\" cy=\"215.0\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"136.5\" y=\"244.3\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">255°</text><line x1=\"165.0\" y1=\"130.0\" x2=\"227.2\" y2=\"192.2\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"227.2\" cy=\"192.2\" r=\"3.6\" fill=\"#2563eb\"/><text x=\"242.8\" y=\"211.8\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">315°</text><text x=\"163.0\" y=\"146.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following complex numbers is a \\(6\\)th root of \\(i\\)?",
+              "note": "\\(|z|=1\\); \\(\\arg z^{6}=6\\arg z\\equiv\\dfrac{\\pi}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }

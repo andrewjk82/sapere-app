@@ -2041,6 +2041,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q4",
+          "type": "mc",
+          "stem": "Consider the following statement: \\(\\forall x,y\\in\\mathbb{R},\\ xy\\le9\\Rightarrow x\\le3\\ \\text{or}\\ y\\le3\\). Which of the following is the negation of this statement?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\forall x,y\\in\\mathbb{R},\\ x\\le3\\ \\text{or}\\ y\\le3\\Rightarrow xy\\le9\\)",
+            "\\(\\forall x,y\\in\\mathbb{R},\\ x>3\\ \\text{and}\\ y>3\\Rightarrow xy>9\\)",
+            "\\(\\exists x,y\\in\\mathbb{R}:\\ x>3\\ \\text{or}\\ y>3\\ \\text{and}\\ xy\\le9\\)",
+            "\\(\\exists x,y\\in\\mathbb{R}:\\ xy\\le9\\ \\text{and}\\ x>3\\ \\text{and}\\ y>3\\)"
+          ],
+          "answer": 3,
+          "hint": "Negate in 3 moves: \\(\\forall\\to\\exists\\); the negation of \\(P\\Rightarrow Q\\) is \\(P\\) AND (not \\(Q\\)); and De Morgan: not (\\(A\\) or \\(B\\)) \\(=\\) (not \\(A\\)) AND (not \\(B\\)).",
+          "steps": [
+            {
+              "explain": "The statement is \\(\\forall x,y:\\ P\\Rightarrow Q\\) with \\(P:\\ xy\\le9\\) and \\(Q:\\ x\\le3\\ \\text{or}\\ y\\le3\\).",
+              "work": "\\(\\neg\\left(\\forall x,y:\\ P\\Rightarrow Q\\right)\\equiv\\exists x,y:\\ \\neg(P\\Rightarrow Q)\\)"
+            },
+            {
+              "explain": "\\(\\neg(P\\Rightarrow Q)\\) is true exactly when \\(P\\) holds but \\(Q\\) fails: \\(P\\wedge\\neg Q\\).",
+              "work": "\\(\\exists x,y:\\ xy\\le9\\ \\text{and}\\ \\neg(x\\le3\\ \\text{or}\\ y\\le3)\\)"
+            },
+            {
+              "explain": "De Morgan: \\(\\neg(A\\ \\text{or}\\ B)=\\neg A\\ \\text{and}\\ \\neg B\\). Here \\(\\neg(x\\le3)=x>3\\) and \\(\\neg(y\\le3)=y>3\\).",
+              "work": "\\(\\exists x,y\\in\\mathbb{R}:\\ xy\\le9\\ \\text{and}\\ x>3\\ \\text{and}\\ y>3\\)"
+            },
+            {
+              "explain": "Sanity check: this negation is actually FALSE (if \\(x>3\\) and \\(y>3\\) then \\(xy>9\\)), so the original statement is TRUE — consistent. Why not the others: A, B keep \\(\\forall\\) and an implication (that is not a negation); C leaves \\(or\\) instead of \\(and\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following is the negation of this statement?",
+              "note": "\\(\\forall\\to\\exists\\); \\(\\neg(P\\Rightarrow Q)=P\\wedge\\neg Q\\); De Morgan on the \\(or\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2287,6 +2337,150 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q6",
+          "type": "mc",
+          "stem": "Consider the following statement concerning positive integers \\(n>1\\): \\(\\textit{If }n\\textit{ is odd, then }n\\textit{ can be written as }x^{2}-y^{2}\\textit{ for positive integers }x\\textit{ and }y.\\) Which of the following is correct?",
+          "difficulty": "hard",
+          "options": [
+            "The contrapositive statement is false and the converse statement is false.",
+            "The contrapositive statement is true and the converse statement is false.",
+            "The contrapositive statement is false and the converse statement is true.",
+            "The contrapositive statement is true and the converse statement is true."
+          ],
+          "answer": 1,
+          "hint": "A statement and its contrapositive are logically equivalent, so first decide whether the ORIGINAL is true (try writing an odd \\(n\\) as a difference of squares). The converse is a separate statement: test it with a counter-example.",
+          "steps": [
+            {
+              "explain": "Original: for odd \\(n>1\\), \\(n=2m+1\\) with \\(m\\ge1\\). Then \\(\\left(\\dfrac{n+1}{2}\\right)^{2}-\\left(\\dfrac{n-1}{2}\\right)^{2}=\\dfrac{(n+1)^{2}-(n-1)^{2}}{4}=n\\), with \\(x=m+1\\) and \\(y=m\\) both positive integers.",
+              "work": "\\(n=(m+1)^{2}-m^{2}=2m+1\\)"
+            },
+            {
+              "explain": "So the original statement is TRUE. The contrapositive (\\(\\neg Q\\Rightarrow\\neg P\\): if \\(n\\) cannot be written as \\(x^{2}-y^{2}\\), then \\(n\\) is even) is equivalent, so it is also TRUE.",
+              "work": "\\(\\text{contrapositive: TRUE}\\)"
+            },
+            {
+              "explain": "Converse: \\(Q\\Rightarrow P\\): \\(\\textit{If }n=x^{2}-y^{2},\\textit{ then }n\\textit{ is odd}\\). Counter-example: \\(8=3^{2}-1^{2}\\) is even, so the converse is FALSE.",
+              "work": "\\(8=3^{2}-1^{2}\\ \\text{(even)}\\)"
+            },
+            {
+              "explain": "So: contrapositive TRUE, converse FALSE. Why not the others: A/C call the contrapositive false (it must match the true original); C/D call the converse true (8 is a counter-example).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following is correct?",
+              "note": "Contrapositive \\(\\equiv\\) original (true); converse: counter-example \\(8=3^2-1^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q1",
+          "type": "mc",
+          "stem": "Consider the following statement for \\(n\\in\\mathbb{Z}\\): \\(\\textit{If }n^{2}+4n+1\\textit{ is even, then }n\\textit{ is odd}\\). Which of the following statements is the contrapositive of this statement for \\(n\\in\\mathbb{Z}\\)?",
+          "difficulty": "easy",
+          "options": [
+            "If \\(n\\) is even, then \\(n^{2}+4n+1\\) is odd.",
+            "If \\(n^{2}+4n+1\\) is odd, then \\(n\\) is even.",
+            "If \\(n\\) is odd, then \\(n^{2}+4n+1\\) is even.",
+            "If \\(n^{2}+4n+1\\) is even, then \\(n\\) is even."
+          ],
+          "answer": 0,
+          "hint": "For \\(P\\Rightarrow Q\\) the contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two halves AND negate both. The negation of \\(\\textit{odd}\\) is \\(\\textit{even}\\) and of \\(\\textit{even}\\) is \\(\\textit{odd}\\).",
+          "steps": [
+            {
+              "explain": "Name the two halves: \\(P:\\ n^{2}+4n+1\\) is even, and \\(Q:\\ n\\) is odd. The statement is \\(P\\Rightarrow Q\\).",
+              "work": "\\(P\\Rightarrow Q\\)"
+            },
+            {
+              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\). Negate each half: \\(\\neg Q\\) = \\(n\\) is NOT odd = \\(n\\) is even; \\(\\neg P\\) = \\(n^{2}+4n+1\\) is NOT even = \\(n^{2}+4n+1\\) is odd.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P:\\ \\ n\\text{ even}\\Rightarrow n^{2}+4n+1\\text{ odd}\\)"
+            },
+            {
+              "explain": "Sanity check with \\(n=2\\) (even): \\(2^{2}+4(2)+1=13\\), which is odd ✓. A contrapositive is always logically equivalent to the original.",
+              "work": "\\(n=2\\Rightarrow4+8+1=13\\ \\text{(odd)}\\)"
+            },
+            {
+              "explain": "Why not the others: B negates both halves but does NOT swap them (the INVERSE). C swaps without negating (the CONVERSE). D keeps \\(P\\) and negates only \\(Q\\) (not a related statement at all).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following statements is the contrapositive",
+              "note": "Contrapositive: swap AND negate both parts \\(\\neg Q\\Rightarrow\\neg P\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q11d",
+          "type": "review",
+          "stem": "Consider the following statement: \\(\\forall a\\in\\mathbb{R}^{+},\\ \\forall b\\in\\mathbb{R}^{+},\\ \\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\log_{a}b\\). Either prove the statement is true, or give a counter example.",
+          "difficulty": "hard",
+          "answer": "Using the change-of-base rule with base \\(a\\) (valid for \\(a>0,\\ a\\ne1\\)): \\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\log_{a}\\frac{1}{b}}{\\log_{a}\\frac{1}{a}}=\\dfrac{\\log_{a}b^{-1}}{\\log_{a}a^{-1}}=\\dfrac{-\\log_{a}b}{-\\log_{a}a}=\\dfrac{-\\log_{a}b}{-1}=\\log_{a}b\\). So the statement is TRUE for every \\(a>0,\\ a\\ne1\\) and \\(b>0\\). The only exception is \\(a=1\\): then \\(\\dfrac{1}{a}=1\\) is not a valid base (and \\(\\log_{1}b\\) is undefined too), so neither side is defined — \\(a=1\\) is outside the domain rather than a counter-example. (The printed solution treats \\(a=1\\) as the exception that stops the statement being true for ALL \\(a\\in\\mathbb{R}^{+}\\).)",
+          "hint": "Change the base of the LEFT side to \\(a\\): \\(\\log_{c}d=\\dfrac{\\log_{a}d}{\\log_{a}c}\\). Then use \\(\\log_{a}b^{-1}=-\\log_{a}b\\). Finally ask: for which \\(a\\) are these logarithms actually defined?",
+          "steps": [
+            {
+              "explain": "Change of base: \\(\\log_{c}d=\\dfrac{\\log_{a}d}{\\log_{a}c}\\). Here \\(c=\\dfrac{1}{a}\\) and \\(d=\\dfrac{1}{b}\\).",
+              "work": "\\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\log_{a}\\left(\\frac{1}{b}\\right)}{\\log_{a}\\left(\\frac{1}{a}\\right)}\\)"
+            },
+            {
+              "explain": "Write the reciprocals as negative powers and bring the power down: \\(\\log_{a}x^{-1}=-\\log_{a}x\\).",
+              "work": "\\(\\begin{aligned}\\log_{\\mathit{a}}\\dfrac{1}{b}&=\\log_{\\mathit{a}}b^{-1}=-\\log_{\\mathit{a}}b\\\\ \\log_{\\mathit{a}}\\dfrac{1}{\\mathit{a}}&=\\log_{\\mathit{a}}\\mathit{a}^{-1}=-\\log_{\\mathit{a}}\\mathit{a}=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide: the two minus signs cancel.",
+              "work": "\\(\\dfrac{-\\log_{a}b}{-1}=\\log_{a}b\\)"
+            },
+            {
+              "explain": "So LHS \\(=\\) RHS for every \\(a>0\\) with \\(a\\ne1\\) and every \\(b>0\\). The statement is TRUE.",
+              "work": "\\(\\log_{\\frac{1}{a}}\\dfrac{1}{b}=\\log_{a}b\\ \\ (a>0,\\ a\\ne1)\\)"
+            },
+            {
+              "explain": "Domain check: a logarithm needs base \\(>0\\) and base \\(\\ne1\\). For \\(a=1\\) the base \\(\\dfrac{1}{a}=1\\), and \\(\\log_{1}\\) is undefined, so \\(a=1\\) gives no counter-example (neither side exists) — it is simply excluded.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Either prove the statement is true, or give a counter example",
+              "note": "Change base to \\(a\\): \\(\\dfrac{-\\log_a b}{-1}\\). Check the domain: base \\(\\ne1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3197,6 +3391,94 @@
           "meta": {
             "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q12a",
+          "type": "review",
+          "stem": "Prove that \\(8^{n}+1\\) is a composite number for all positive integers \\(n\\ge1\\).",
+          "difficulty": "medium",
+          "answer": "\\(8^{n}+1=\\left(2^{n}\\right)^{3}+1^{3}=\\left(2^{n}+1\\right)\\left(4^{n}-2^{n}+1\\right)\\). For \\(n\\ge1\\): \\(2^{n}+1\\ge3>1\\) and \\(4^{n}-2^{n}+1=2^{n}(2^{n}-1)+1\\ge3>1\\). Both factors are integers greater than \\(1\\), so \\(8^{n}+1\\) is composite.",
+          "hint": "Write \\(8^{n}\\) as a perfect CUBE: \\(8^{n}=(2^{n})^{3}\\). Then use the sum of two cubes \\(a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2})\\). A composite number is a product of two integers both bigger than \\(1\\) — check each factor.",
+          "steps": [
+            {
+              "explain": "Rewrite \\(8^{n}\\) as a cube: \\(8^{n}=(2^{3})^{n}=2^{3n}=(2^{n})^{3}\\).",
+              "work": "\\(8^{n}+1=\\left(2^{n}\\right)^{3}+1^{3}\\)"
+            },
+            {
+              "explain": "Sum of two cubes: \\(a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2})\\) with \\(a=2^{n}\\), \\(b=1\\).",
+              "work": "\\(\\begin{aligned}8^{n}+1&=\\left(2^{n}+1\\right)\\left(\\left(2^{n}\\right)^{2}-2^{n}+1\\right)\\\\ &=\\left(2^{n}+1\\right)\\left(4^{n}-2^{n}+1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "First factor: \\(n\\ge1\\Rightarrow2^{n}\\ge2\\Rightarrow2^{n}+1\\ge3>1\\).",
+              "work": "\\(2^{n}+1\\ge3\\)"
+            },
+            {
+              "explain": "Second factor: \\(4^{n}-2^{n}+1=2^{n}\\left(2^{n}-1\\right)+1\\). For \\(n\\ge1\\), \\(2^{n}\\ge2\\) and \\(2^{n}-1\\ge1\\), so this is \\(\\ge2+1=3>1\\).",
+              "work": "\\(4^{n}-2^{n}+1\\ge3\\)"
+            },
+            {
+              "explain": "Both factors are integers greater than \\(1\\), so \\(8^{n}+1\\) is a product of two integers each \\(>1\\): it is composite. (Example \\(n=1\\): \\(9=3\\times3\\); \\(n=2\\): \\(65=5\\times13\\).)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that \\(8^{n}+1\\) is a composite number",
+              "note": "\\(8^n=(2^n)^3\\); sum of cubes; each factor \\(>1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q11a",
+          "type": "review",
+          "stem": "A three digit numeral \\(n\\) has \\(x\\), \\(y\\) and \\(z\\) as its digits when writing from left to right respectively. For example, if \\(n=314\\), then \\(x=3\\), \\(y=1\\) and \\(z=4\\). Show that if \\(x+z=y\\), then the number is divisible by \\(11\\).",
+          "difficulty": "medium",
+          "answer": "Write \\(n=100x+10y+z\\). Substitute \\(y=x+z\\): \\(n=100x+10(x+z)+z=110x+11z=11(10x+z)\\). Since \\(10x+z\\) is an integer, \\(n\\) is a multiple of \\(11\\), so it is divisible by \\(11\\). \\(\\blacksquare\\)",
+          "hint": "A three-digit number is NOT \\(xyz\\) multiplied: it is \\(100x+10y+z\\) (place values). Replace \\(y\\) using the given condition \\(y=x+z\\), then try to factor out \\(11\\).",
+          "steps": [
+            {
+              "explain": "Place value: the digit \\(x\\) is in the hundreds column, \\(y\\) in the tens and \\(z\\) in the units. Check with \\(314\\): \\(100(3)+10(1)+4=314\\) ✓.",
+              "work": "\\(n=100x+10y+z\\)"
+            },
+            {
+              "explain": "Use the given condition \\(x+z=y\\): replace \\(y\\) everywhere by \\(x+z\\).",
+              "work": "\\(n=100x+10(x+z)+z\\)"
+            },
+            {
+              "explain": "Expand and collect like terms (the \\(x\\)'s together, the \\(z\\)'s together).",
+              "work": "\\(\\begin{aligned}n&=100x+10x+10z+z\\\\ &=110x+11z\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(11\\) (\\(110=11\\times10\\)).",
+              "work": "\\(n=11\\left(10x+z\\right)\\)"
+            },
+            {
+              "explain": "\\(x\\) and \\(z\\) are integers (digits), so \\(10x+z\\) is an integer. Hence \\(n\\) is \\(11\\) times an integer: divisible by \\(11\\). Example: \\(253\\) has \\(2+3=5\\) and \\(253=11\\times23\\) ✓. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(n=100x+10y+z\\); substitute \\(y=x+z\\) and factor \\(11\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4617,6 +4899,50 @@
           "meta": {
             "source": "Moriah College 2023 Trial HSC Examination Mathematics Extension 2",
             "school": "Moriah College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q16b",
+          "type": "review",
+          "stem": "Use proof by contradiction to prove that if \\(a^{2}+b^{2}=c^{2}\\) for positive integers \\(a\\), \\(b\\) and \\(c\\), then \\(a\\) and \\(b\\) cannot both be odd.",
+          "difficulty": "hard",
+          "answer": "Suppose, for contradiction, \\(a^{2}+b^{2}=c^{2}\\) with \\(a\\) and \\(b\\) both odd: \\(a=2m+1\\), \\(b=2n+1\\). Then \\(a^{2}+b^{2}=4m^{2}+4m+1+4n^{2}+4n+1=4\\left(m^{2}+m+n^{2}+n\\right)+2\\equiv2\\pmod4\\). So \\(c^{2}\\equiv2\\pmod4\\). But \\(c^{2}\\) is \\(0\\) (\\(c\\) even: \\((2p)^{2}=4p^{2}\\)) or \\(1\\) (\\(c\\) odd: \\((2p+1)^{2}=4(p^{2}+p)+1\\)) mod \\(4\\). Neither is \\(2\\): contradiction. Hence \\(a\\) and \\(b\\) cannot both be odd.",
+          "hint": "Assume the OPPOSITE: both \\(a,b\\) odd. Write \\(a=2m+1\\), \\(b=2n+1\\) and look at \\(a^{2}+b^{2}\\) ‘mod 4’ (the remainder on division by \\(4\\)). Then compare with the possible remainders of a perfect square \\(c^{2}\\).",
+          "steps": [
+            {
+              "explain": "Assume the opposite (for contradiction): \\(a^{2}+b^{2}=c^{2}\\) and BOTH \\(a\\) and \\(b\\) are odd. Write \\(a=2m+1\\), \\(b=2n+1\\) for integers \\(m,n\\ge0\\).",
+              "work": "\\(a=2m+1,\\quad b=2n+1\\)"
+            },
+            {
+              "explain": "Compute \\(a^{2}+b^{2}\\) and pull out a factor \\(4\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{2}+b^{2}&=(4m^{2}+4m+1)+(4n^{2}+4n+1)\\\\ &=4\\left(m^{2}+m+n^{2}+n\\right)+2\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(c^{2}=a^{2}+b^{2}\\) leaves remainder \\(2\\) when divided by \\(4\\) (i.e. \\(c^{2}\\equiv2\\pmod4\\)).",
+              "work": "\\(c^{2}\\equiv2\\pmod4\\)"
+            },
+            {
+              "explain": "Squares mod \\(4\\): if \\(c=2p\\) then \\(c^{2}=4p^{2}\\equiv0\\); if \\(c=2p+1\\) then \\(c^{2}=4(p^{2}+p)+1\\equiv1\\). A square is never \\(\\equiv2\\pmod4\\).",
+              "work": "\\(c^{2}\\equiv0\\ \\text{or}\\ 1\\pmod4,\\ \\text{never }2\\)"
+            },
+            {
+              "explain": "CONTRADICTION: \\(c^{2}\\equiv2\\) and \\(c^{2}\\in\\{0,1\\}\\pmod4\\) cannot both hold. So the assumption is false: \\(a\\) and \\(b\\) cannot both be odd. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use proof by contradiction",
+              "note": "Assume both odd; \\(a^2+b^2\\equiv2\\pmod4\\) but squares are \\(0,1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -7494,6 +7820,130 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q13a",
+          "type": "review",
+          "stem": "Prove that \\(\\log_{a}(ab)+\\log_{b}(ab)\\ge4\\) for all real numbers \\(a>1\\) and \\(b>1\\).",
+          "difficulty": "hard",
+          "answer": "\\(\\log_{a}(ab)+\\log_{b}(ab)=\\left(1+\\log_{a}b\\right)+\\left(1+\\log_{b}a\\right)=2+t+\\dfrac1t\\) where \\(t=\\log_{a}b>0\\) (since \\(a,b>1\\)). \\(t+\\dfrac1t-2=\\dfrac{(t-1)^{2}}{t}\\ge0\\), so \\(t+\\dfrac1t\\ge2\\) and the sum \\(\\ge4\\). Equality when \\(t=1\\), i.e. \\(a=b\\).",
+          "hint": "Split \\(\\log(ab)=\\log a+\\log b\\). Let \\(t=\\log_{a}b\\); then \\(\\log_{b}a=\\dfrac1t\\). You will meet \\(t+\\dfrac1t\\ge2\\) for \\(t>0\\) — prove it with \\((t-1)^{2}\\ge0\\). Say why \\(t>0\\).",
+          "steps": [
+            {
+              "explain": "Split each log of a product: \\(\\log_{a}(ab)=\\log_{a}a+\\log_{a}b=1+\\log_{a}b\\) and \\(\\log_{b}(ab)=\\log_{b}a+\\log_{b}b=\\log_{b}a+1\\).",
+              "work": "\\(\\log_{a}(ab)+\\log_{b}(ab)=2+\\log_{a}b+\\log_{b}a\\)"
+            },
+            {
+              "explain": "Let \\(t=\\log_{a}b\\). By the change-of-base rule \\(\\log_{b}a=\\dfrac{1}{\\log_{a}b}=\\dfrac1t\\).",
+              "work": "\\(\\text{LHS}=2+t+\\dfrac{1}{t}\\)"
+            },
+            {
+              "explain": "Since \\(a>1\\) and \\(b>1\\), both \\(\\log a\\) and \\(\\log b\\) are positive, so \\(t=\\dfrac{\\log b}{\\log a}>0\\).",
+              "work": "\\(t>0\\)"
+            },
+            {
+              "explain": "Show \\(t+\\dfrac1t\\ge2\\) for \\(t>0\\): \\(t+\\dfrac1t-2=\\dfrac{t^{2}-2t+1}{t}=\\dfrac{(t-1)^{2}}{t}\\). Numerator \\(\\ge0\\) (a square), denominator \\(>0\\), so the fraction is \\(\\ge0\\).",
+              "work": "\\(\\dfrac{(t-1)^{2}}{t}\\ge0\\Rightarrow t+\\dfrac1t\\ge2\\)"
+            },
+            {
+              "explain": "Therefore \\(\\text{LHS}=2+t+\\dfrac1t\\ge2+2=4\\). Equality when \\(t=1\\) (\\(a=b\\)). \\(\\blacksquare\\)",
+              "work": "\\(\\log_{a}(ab)+\\log_{b}(ab)\\ge4\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "\\(t=\\log_ab>0\\); \\(t+\\dfrac1t\\ge2\\) via \\((t-1)^2\\ge0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q11c1",
+          "type": "review",
+          "stem": "Prove that \\(\\forall a,b\\in\\mathbb{R},\\ a^{2}+b^{2}\\ge2ab\\).",
+          "difficulty": "easy",
+          "answer": "For all real \\(a,b\\): \\((a-b)^{2}\\ge0\\) because a real square is never negative. Expanding, \\(a^{2}-2ab+b^{2}\\ge0\\), and adding \\(2ab\\) to both sides gives \\(a^{2}+b^{2}\\ge2ab\\). \\(\\blacksquare\\)",
+          "hint": "Start from something that is ALWAYS true: a real number squared is \\(\\ge0\\). Which square expands to \\(a^{2}-2ab+b^{2}\\)?",
+          "steps": [
+            {
+              "explain": "A square of a real number is never negative. The square that produces the cross-term \\(-2ab\\) is \\((a-b)^{2}\\).",
+              "work": "\\((a-b)^{2}\\ge0\\quad\\forall a,b\\in\\mathbb{R}\\)"
+            },
+            {
+              "explain": "Expand the square.",
+              "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
+            },
+            {
+              "explain": "Add \\(2ab\\) to both sides (adding the same quantity keeps the inequality).",
+              "work": "\\(a^{2}+b^{2}\\ge2ab\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Equality holds exactly when \\((a-b)^{2}=0\\), i.e. \\(a=b\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Start with \\((a-b)^{2}\\ge0\\) and expand."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q11c2",
+          "type": "review",
+          "stem": "Prove that for \\(x,y\\in\\mathbb{R}^{+}\\), \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\).",
+          "difficulty": "medium",
+          "answer": "Since \\(x,y>0\\), multiply both sides by \\(xy>0\\) (inequality direction unchanged): \\(x^{2}+y^{2}\\ge2xy\\). This is true for all reals by part (i) because \\((x-y)^{2}\\ge0\\). Reversing the steps (all are equivalences for \\(xy>0\\)) gives \\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\). \\(\\blacksquare\\) (Alternatively: put \\(a=\\sqrt{\\dfrac{x}{y}}\\), \\(b=\\sqrt{\\dfrac{y}{x}}\\) into \\(a^{2}+b^{2}\\ge2ab\\) where \\(ab=1\\).)",
+          "hint": "Because \\(x\\) and \\(y\\) are POSITIVE you may multiply by \\(xy\\) without flipping the inequality. Then use part (i).",
+          "steps": [
+            {
+              "explain": "Because \\(x>0\\) and \\(y>0\\), we have \\(xy>0\\), so multiplying an inequality by \\(xy\\) does not reverse it.",
+              "work": "\\(\\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\iff x^{2}+y^{2}\\ge2xy\\)"
+            },
+            {
+              "explain": "Check the multiplication: \\(\\dfrac{x}{y}\\cdot xy=x^{2}\\), \\(\\dfrac{y}{x}\\cdot xy=y^{2}\\), \\(2\\cdot xy=2xy\\).",
+              "work": "\\(\\begin{aligned}xy\\left(\\dfrac{x}{y}+\\dfrac{y}{x}\\right)&=x^{2}+y^{2}\\\\ xy\\cdot2&=2xy\\end{aligned}\\)"
+            },
+            {
+              "explain": "The right-hand inequality is Part (i) with \\(a=x\\), \\(b=y\\): \\(x^{2}+y^{2}\\ge2xy\\) (it comes from \\((x-y)^{2}\\ge0\\)). It is true, so the equivalent inequality is true.",
+              "work": "\\(x^{2}+y^{2}\\ge2xy\\ \\Longrightarrow\\ \\dfrac{x}{y}+\\dfrac{y}{x}\\ge2\\ \\blacksquare\\)"
+            },
+            {
+              "explain": "Why positivity matters: if \\(xy<0\\) the inequality would flip; e.g. \\(x=1,y=-1\\) gives \\(\\dfrac{x}{y}+\\dfrac{y}{x}=-2<2\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that for",
+              "note": "\\(x,y>0\\Rightarrow xy>0\\): multiply through by \\(xy\\), then use (i)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9671,6 +10121,190 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "newington2025-e2-q15c1",
+          "type": "review",
+          "stem": "Consider the sequence of propositions \\(P_{n}\\), \\(n=1,2,3,\\dots\\) defined by \\(P_{n}\\): \\(14^{n}\\) can be expressed as the sum of the squares of three different positive integers. Show that \\(P_{1}\\) and \\(P_{2}\\) are true.",
+          "difficulty": "medium",
+          "answer": "\\(P_{1}\\): \\(14=1+4+9=1^{2}+2^{2}+3^{2}\\) (three different positive integers). \\(P_{2}\\): \\(14^{2}=196=144+36+16=12^{2}+6^{2}+4^{2}\\) (\\(12,6,4\\) are different positive integers). Both true.",
+          "hint": "Just EXHIBIT three different positive integers for each. \\(14=\\) small squares \\(1,4,9,\\dots\\); for \\(196\\) look for squares that add to \\(196\\) (e.g. start with \\(12^{2}=144\\)).",
+          "steps": [
+            {
+              "explain": "\\(P_{1}\\): need \\(14\\) as a sum of three different squares. Try \\(1+4+9\\).",
+              "work": "\\(14=1^{2}+2^{2}+3^{2}\\)"
+            },
+            {
+              "explain": "The numbers \\(1,2,3\\) are different positive integers, so \\(P_{1}\\) is true.",
+              "work": "\\(1+4+9=14\\ \\checkmark\\)"
+            },
+            {
+              "explain": "\\(P_{2}\\): \\(14^{2}=196\\). Try the biggest square below: \\(12^{2}=144\\); the remainder is \\(196-144=52\\). \\(52=36+16=6^{2}+4^{2}\\).",
+              "work": "\\(\\begin{aligned}196&=144+36+16\\\\ &=12^{2}+6^{2}+4^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(12,6,4\\) are different positive integers, so \\(P_{2}\\) is true. \\(\\blacksquare\\)",
+              "work": "\\(144+36+16=196\\ \\checkmark\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(P_{1}\\) and \\(P_{2}\\) are true",
+              "note": "\\(14=1+4+9\\); \\(196=12^2+6^2+4^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q15c2",
+          "type": "review",
+          "stem": "Consider the sequence of propositions \\(P_{n}\\), \\(n=1,2,3,\\dots\\) defined by \\(P_{n}\\): \\(14^{n}\\) can be expressed as the sum of the squares of three different positive integers. Use Mathematical Induction to prove that \\(P_{n}\\) is true for all positive integers \\(n\\ge1\\).",
+          "difficulty": "hard",
+          "answer": "Base cases: \\(P_{1}\\) (\\(14=1^{2}+2^{2}+3^{2}\\)) and \\(P_{2}\\) (\\(14^{2}=12^{2}+6^{2}+4^{2}\\)) are true. Step: assume \\(P_{k-1}\\) is true for some \\(k\\ge2\\): \\(14^{k-1}=a^{2}+b^{2}+c^{2}\\) with \\(a,b,c\\) different positive integers. Then \\(14^{k+1}=14^{2}\\cdot14^{k-1}=(14a)^{2}+(14b)^{2}+(14c)^{2}\\), and \\(14a,14b,14c\\) are different positive integers. So \\(P_{k-1}\\Rightarrow P_{k+1}\\). Since \\(P_{1}\\) and \\(P_{2}\\) are true, \\(P_{1}\\Rightarrow P_{3}\\Rightarrow P_{5}\\dots\\) and \\(P_{2}\\Rightarrow P_{4}\\Rightarrow\\dots\\): \\(P_{n}\\) is true for all \\(n\\ge1\\).",
+          "hint": "The step goes up by TWO: \\(14^{k+1}=14^{2}\\times14^{k-1}\\). So you need TWO base cases (\\(P_{1}\\) and \\(P_{2}\\)) and an inductive step \\(P_{k-1}\\Rightarrow P_{k+1}\\). Multiply each of the three squares by \\(14^{2}=196\\): \\(196a^{2}=(14a)^{2}\\).",
+          "steps": [
+            {
+              "explain": "Base cases (already shown): \\(P_{1}\\): \\(14=1^{2}+2^{2}+3^{2}\\); \\(P_{2}\\): \\(196=12^{2}+6^{2}+4^{2}\\). TWO cases are needed because the step jumps by \\(2\\).",
+              "work": "\\(P_{1},\\ P_{2}\\ \\text{true}\\)"
+            },
+            {
+              "explain": "Inductive hypothesis: assume \\(P_{k-1}\\) is true for some integer \\(k\\ge2\\): \\(14^{k-1}=a^{2}+b^{2}+c^{2}\\) for different positive integers \\(a,b,c\\).",
+              "work": "\\(14^{k-1}=a^{2}+b^{2}+c^{2}\\)"
+            },
+            {
+              "explain": "Inductive step: show \\(P_{k+1}\\). \\(14^{k+1}=14^{2}\\times14^{k-1}\\). Multiply the hypothesis by \\(14^{2}\\) and bring \\(14^{2}\\) inside each square.",
+              "work": "\\(\\begin{aligned}14^{k+1}&=14^{2}\\left(\\mathit{a}^{2}+b^{2}+c^{2}\\right)\\\\ &=(14\\mathit{a})^{2}+(14b)^{2}+(14c)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the conditions: \\(14a,14b,14c\\) are positive integers; and different (because \\(a,b,c\\) are different, multiplying by \\(14\\) keeps them different). So \\(P_{k+1}\\) is true.",
+              "work": "\\(P_{k-1}\\Rightarrow P_{k+1}\\)"
+            },
+            {
+              "explain": "Conclusion: \\(P_{1}\\Rightarrow P_{3}\\Rightarrow P_{5}\\Rightarrow\\dots\\) (all odd \\(n\\)) and \\(P_{2}\\Rightarrow P_{4}\\Rightarrow\\dots\\) (all even \\(n\\)). Hence \\(P_{n}\\) is true for all positive integers \\(n\\ge1\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use Mathematical Induction",
+              "note": "Step of 2: \\(14^{k+1}=14^2\\cdot14^{k-1}\\); two base cases."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q11b",
+          "type": "review",
+          "stem": "If \\(f^{(n)}(x)\\) denotes the \\(n\\)-th derivative of \\(f(x)=\\dfrac{1}{x}\\), prove by mathematical induction that \\(f^{(n)}(x)=\\dfrac{(-1)^{n}n!}{x^{n+1}}\\ \\ \\forall n\\in\\mathbb{Z}^{+}\\).",
+          "difficulty": "medium",
+          "answer": "Base case \\(n=1\\): \\(f'(x)=-x^{-2}=-\\dfrac{1}{x^{2}}\\) and RHS \\(=\\dfrac{(-1)^{1}1!}{x^{2}}=-\\dfrac{1}{x^{2}}\\) ✓. Assume \\(f^{(k)}(x)=\\dfrac{(-1)^{k}k!}{x^{k+1}}=(-1)^{k}k!\\,x^{-(k+1)}\\). Then \\(f^{(k+1)}(x)=\\dfrac{d}{dx}\\left[(-1)^{k}k!\\,x^{-(k+1)}\\right]=(-1)^{k}k!\\cdot\\left(-(k+1)\\right)x^{-(k+2)}=\\dfrac{(-1)^{k+1}(k+1)!}{x^{k+2}}\\), which is the statement for \\(n=k+1\\). By induction it is true for all \\(n\\in\\mathbb{Z}^{+}\\). \\(\\blacksquare\\)",
+          "hint": "Write \\(\\dfrac{1}{x}=x^{-1}\\) so the power rule applies. In the inductive step differentiate the assumed formula once more and keep track of the factors: \\((-1)^{k}\\cdot(-1)=(-1)^{k+1}\\) and \\(k!\\,(k+1)=(k+1)!\\).",
+          "steps": [
+            {
+              "explain": "Let \\(P(n)\\) be the statement \\(f^{(n)}(x)=\\dfrac{(-1)^{n}n!}{x^{n+1}}\\). Write \\(f(x)=x^{-1}\\).",
+              "work": "\\(P(n):\\ f^{(n)}(x)=\\dfrac{(-1)^{n}n!}{x^{n+1}}\\)"
+            },
+            {
+              "explain": "BASE CASE \\(n=1\\): differentiate once and compare with the formula.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{d}{dx}\\left(x^{-1}\\right)=-x^{-2}=-\\dfrac{1}{x^{2}}\\\\ \\text{RHS}&=\\dfrac{(-1)^{1}\\,1!}{x^{1+1}}=-\\dfrac{1}{x^{2}}\\\\ \\text{LHS}&=\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "INDUCTIVE HYPOTHESIS: assume \\(P(k)\\) is true for some integer \\(k\\ge1\\).",
+              "work": "\\(f^{(k)}(x)=\\dfrac{(-1)^{k}k!}{x^{k+1}}=(-1)^{k}k!\\,x^{-(k+1)}\\)"
+            },
+            {
+              "explain": "TO PROVE \\(P(k+1)\\): \\(f^{(k+1)}(x)=\\dfrac{(-1)^{k+1}(k+1)!}{x^{k+2}}\\). Differentiate the hypothesis once (the constants \\((-1)^{k}k!\\) stay; the power rule brings down \\(-(k+1)\\) and lowers the power by \\(1\\)).",
+              "work": "\\(\\begin{aligned}f^{(k+1)}(x)&=\\dfrac{d}{dx}\\left[(-1)^{k}k!\\,x^{-(k+1)}\\right]\\\\ &=(-1)^{k}k!\\cdot\\left(-(k+1)\\right)x^{-(k+1)-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Tidy up: \\((-1)^{k}\\cdot(-1)=(-1)^{k+1}\\) and \\(k!\\,(k+1)=(k+1)!\\), and \\(-(k+1)-1=-(k+2)\\).",
+              "work": "\\(\\begin{aligned}f^{(k+1)}(x)&=(-1)^{k+1}(k+1)!\\,x^{-(k+2)}\\\\ &=\\dfrac{(-1)^{k+1}(k+1)!}{x^{(k+1)+1}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is exactly \\(P(k+1)\\). Since \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), by mathematical induction \\(P(n)\\) is true for all \\(n\\in\\mathbb{Z}^{+}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "prove by mathematical induction",
+              "note": "Base \\(n=1\\); assume \\(P(k)\\); differentiate once: \\((-1)^k\\cdot(-1)=(-1)^{k+1}\\), \\(k!(k+1)=(k+1)!\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q11c3",
+          "type": "review",
+          "stem": "Prove by induction, or otherwise, that \\(\\left(x_{1}+x_{2}+x_{3}+\\cdots+x_{n-1}+x_{n}\\right)\\left(\\dfrac{1}{x_{1}}+\\dfrac{1}{x_{2}}+\\dfrac{1}{x_{3}}+\\cdots+\\dfrac{1}{x_{n-1}}+\\dfrac{1}{x_{n}}\\right)\\ge n^{2}\\), where \\(x_{i}\\in\\mathbb{R}^{+},\\ i\\in\\mathbb{Z}^{+}\\).",
+          "difficulty": "hard",
+          "answer": "Let \\(P(n)\\) be the statement. \\(P(1)\\): \\(x_{1}\\cdot\\dfrac{1}{x_{1}}=1\\ge1^{2}\\) ✓. Assume \\(P(k)\\): \\(XY\\ge k^{2}\\) where \\(X=x_{1}+\\cdots+x_{k}\\), \\(Y=\\dfrac{1}{x_{1}}+\\cdots+\\dfrac{1}{x_{k}}\\). Then \\((X+x_{k+1})\\left(Y+\\dfrac{1}{x_{k+1}}\\right)=XY+1+\\left(\\dfrac{X}{x_{k+1}}+Yx_{k+1}\\right)\\), and \\(\\dfrac{X}{x_{k+1}}+Yx_{k+1}=\\displaystyle\\sum_{i=1}^{k}\\left(\\dfrac{x_{i}}{x_{k+1}}+\\dfrac{x_{k+1}}{x_{i}}\\right)\\ge2k\\) by part (ii) (\\(k\\) pairs, each \\(\\ge2\\)). So \\(\\ge k^{2}+1+2k=(k+1)^{2}\\), i.e. \\(P(k+1)\\). By induction true \\(\\forall n\\in\\mathbb{Z}^{+}\\). \\(\\blacksquare\\)",
+          "hint": "Induction on \\(n\\). In the inductive step call the first \\(k\\) terms \\(X\\) and \\(Y\\) and expand \\((X+x_{k+1})\\left(Y+\\dfrac{1}{x_{k+1}}\\right)\\) — you get \\(XY+1\\) plus cross terms. Pair each \\(\\dfrac{x_{i}}{x_{k+1}}\\) with \\(\\dfrac{x_{k+1}}{x_{i}}\\) and use part (ii): every pair is at least \\(2\\).",
+          "steps": [
+            {
+              "explain": "Let \\(P(n)\\) be the statement. BASE CASE \\(n=1\\): the only term gives \\(x_{1}\\cdot\\dfrac{1}{x_{1}}=1\\).",
+              "work": "\\(\\text{LHS}=x_{1}\\cdot\\dfrac{1}{x_{1}}=1\\ \\ge\\ 1^{2}=\\text{RHS}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "INDUCTIVE HYPOTHESIS: assume \\(P(k)\\). Give the sums names to shorten the algebra: \\(X=x_{1}+\\cdots+x_{k}\\), \\(Y=\\dfrac{1}{x_{1}}+\\cdots+\\dfrac{1}{x_{k}}\\).",
+              "work": "\\(XY\\ge k^{2}\\)"
+            },
+            {
+              "explain": "TO PROVE \\(P(k+1)\\): \\(\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)\\ge(k+1)^{2}\\). Expand (FOIL: first, outer, inner, last).",
+              "work": "\\(\\begin{aligned}\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)&=XY+\\dfrac{X}{x_{k+1}}+Yx_{k+1}+\\dfrac{x_{k+1}}{x_{k+1}}\\\\ &=XY+1+\\left(\\dfrac{X}{x_{k+1}}+Yx_{k+1}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distribute inside the bracket: \\(\\dfrac{X}{x_{k+1}}=\\dfrac{x_{1}}{x_{k+1}}+\\dots+\\dfrac{x_{k}}{x_{k+1}}\\) and \\(Yx_{k+1}=\\dfrac{x_{k+1}}{x_{1}}+\\dots+\\dfrac{x_{k+1}}{x_{k}}\\). Regroup them as \\(k\\) PAIRS of the form \\(\\dfrac{x_{i}}{x_{k+1}}+\\dfrac{x_{k+1}}{x_{i}}\\).",
+              "work": "\\(\\dfrac{X}{x_{k+1}}+Yx_{k+1}=\\sum_{i=1}^{k}\\left(\\dfrac{x_{i}}{x_{k+1}}+\\dfrac{x_{k+1}}{x_{i}}\\right)\\)"
+            },
+            {
+              "explain": "By part (ii), each pair is \\(\\ge2\\) (all \\(x_{i}>0\\)). There are \\(k\\) pairs, so the sum is \\(\\ge2k\\).",
+              "work": "\\(\\dfrac{X}{x_{k+1}}+Yx_{k+1}\\ge\\underbrace{2+2+\\cdots+2}_{k\\ \\text{times}}=2k\\)"
+            },
+            {
+              "explain": "Combine with the hypothesis \\(XY\\ge k^{2}\\): total \\(\\ge k^{2}+1+2k=(k+1)^{2}\\). This is \\(P(k+1)\\).",
+              "work": "\\(\\begin{aligned}\\left(X+x_{k+1}\\right)\\left(Y+\\dfrac{1}{x_{k+1}}\\right)&\\ge k^{2}+1+2k\\\\ &=(k+1)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so by mathematical induction \\(P(n)\\) is true for all \\(n\\in\\mathbb{Z}^{+}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove by induction, or otherwise",
+              "note": "Let \\(X=\\sum_{i\\le k}x_i\\), \\(Y=\\sum_{i\\le k}\\dfrac{1}{x_i}\\); pair terms and use (ii): each pair \\(\\ge2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11037,6 +11671,144 @@
           "meta": {
             "source": "Merewether High School 2025 Trial HSC Examination Mathematics Extension 2",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "newington2025-e2-q15a2",
+          "type": "review",
+          "stem": "Using \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|\\le|\\underset{\\sim}{u}|+|\\underset{\\sim}{v}|\\), show that for all real numbers \\(a\\) and \\(b\\), \\(\\sqrt{a^{2}+b^{2}}\\le\\dfrac{\\sqrt{4a^{2}+b^{2}}+\\sqrt{a^{2}+4b^{2}}}{3}\\).",
+          "difficulty": "hard",
+          "answer": "Let \\(\\underset{\\sim}{u}=(2a,b)\\) and \\(\\underset{\\sim}{v}=(a,2b)\\). Then \\(\\underset{\\sim}{u}+\\underset{\\sim}{v}=(3a,3b)\\), so \\(|\\underset{\\sim}{u}+\\underset{\\sim}{v}|=3\\sqrt{a^{2}+b^{2}}\\), \\(|\\underset{\\sim}{u}|=\\sqrt{4a^{2}+b^{2}}\\), \\(|\\underset{\\sim}{v}|=\\sqrt{a^{2}+4b^{2}}\\). The triangle inequality gives \\(3\\sqrt{a^{2}+b^{2}}\\le\\sqrt{4a^{2}+b^{2}}+\\sqrt{a^{2}+4b^{2}}\\); divide by \\(3\\).",
+          "hint": "Look at the right-hand side: it contains \\(\\sqrt{4a^{2}+b^{2}}\\) and \\(\\sqrt{a^{2}+4b^{2}}\\) — these are the LENGTHS of two vectors \\((2a,b)\\) and \\((a,2b)\\). Add them and check that the sum has length \\(3\\sqrt{a^{2}+b^{2}}\\).",
+          "steps": [
+            {
+              "explain": "Choose vectors whose lengths are the two square roots on the right: \\(\\underset{\\sim}{u}=(2a,\\,b)\\), \\(\\underset{\\sim}{v}=(a,\\,2b)\\).",
+              "work": "\\(\\begin{aligned}|\\underset{\\sim}{u}|&=\\sqrt{(2\\mathit{a})^{2}+b^{2}}=\\sqrt{4\\mathit{a}^{2}+b^{2}}\\\\ |\\underset{\\sim}{v}|&=\\sqrt{\\mathit{a}^{2}+(2b)^{2}}=\\sqrt{\\mathit{a}^{2}+4b^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add them: the components add to \\((2a+a,\\ b+2b)=(3a,3b)\\).",
+              "work": "\\(\\begin{aligned}|\\underset{\\sim}{u}+\\underset{\\sim}{v}|&=\\sqrt{9\\mathit{a}^{2}+9b^{2}}=3\\sqrt{\\mathit{a}^{2}+b^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply the triangle inequality from part (i).",
+              "work": "\\(3\\sqrt{a^{2}+b^{2}}\\le\\sqrt{4a^{2}+b^{2}}+\\sqrt{a^{2}+4b^{2}}\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\): \\(\\sqrt{a^{2}+b^{2}}\\le\\dfrac{\\sqrt{4a^{2}+b^{2}}+\\sqrt{a^{2}+4b^{2}}}{3}\\). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that for all real numbers \\(a\\) and \\(b\\)",
+              "note": "Use \\((2a,b)+(a,2b)=(3a,3b)\\) in the triangle inequality."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
+            "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q16d1",
+          "type": "review",
+          "stem": "The diagram shows the graph of \\(y=\\ln x\\) and \\((n-1)\\) strips of equal width from \\(x=1\\) to \\(x=n\\). Show that \\(\\dfrac{\\ln1+\\ln2}{2}+\\dfrac{\\ln2+\\ln3}{2}+\\cdots+\\dfrac{\\ln(n-1)+\\ln n}{2}<\\displaystyle\\int_{1}^{n}\\ln x\\,dx\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"176.0\" x2=\"407.8\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"412.0,176.0 405.6,178.7 405.6,173.3\" fill=\"#1e293b\"/><line x1=\"32.0\" y1=\"196.0\" x2=\"32.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,14.0 34.7,20.4 29.3,20.4\" fill=\"#1e293b\"/><text x=\"412.0\" y=\"192.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"42.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"87.0\" y1=\"176.0\" x2=\"87.0\" y2=\"146.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"176.0\" x2=\"130.0\" y2=\"129.9\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"173.0\" y1=\"176.0\" x2=\"173.0\" y2=\"117.8\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"216.0\" y1=\"176.0\" x2=\"216.0\" y2=\"108.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"345.0\" y1=\"176.0\" x2=\"345.0\" y2=\"88.7\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"388.0\" y1=\"176.0\" x2=\"388.0\" y2=\"83.7\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"267.6\" y=\"133.4\" font-size=\"22\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">···</text><text x=\"44.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"87.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"173.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"216.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"345.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(n − 1)</text><text x=\"388.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">n</text><polyline points=\"44.0,176.0 46.8,173.3 49.7,170.8 52.5,168.4 55.4,166.1 58.2,164.0 61.1,161.9 63.9,160.0 66.8,158.1 69.6,156.4 72.5,154.7 75.3,153.0 78.2,151.4 81.0,149.9 83.9,148.4 86.7,147.0 89.6,145.6 92.4,144.3 95.3,143.0 98.1,141.8 101.0,140.6 103.8,139.4 106.7,138.2 109.5,137.1 112.4,136.0 115.2,135.0 118.1,133.9 120.9,132.9 123.8,131.9 126.6,131.0 129.5,130.0 132.3,129.1 135.2,128.2 138.0,127.3 140.9,126.5 143.7,125.6 146.6,124.8 149.4,124.0 152.3,123.2 155.1,122.4 157.9,121.6 160.8,120.9 163.6,120.1 166.5,119.4 169.3,118.7 172.2,118.0 175.0,117.3 177.9,116.6 180.7,115.9 183.6,115.3 186.4,114.6 189.3,114.0 192.1,113.3 195.0,112.7 197.8,112.1 200.7,111.5 203.5,110.9 206.4,110.3 209.2,109.7 212.1,109.2 214.9,108.6 217.8,108.1 220.6,107.5 223.5,107.0 226.3,106.4 229.2,105.9 232.0,105.4 234.9,104.9 237.7,104.4 240.6,103.9 243.4,103.4 246.3,102.9 249.1,102.4 252.0,101.9 254.8,101.4 257.7,101.0 260.5,100.5 263.4,100.0 266.2,99.6 269.1,99.1 271.9,98.7 274.7,98.3 277.6,97.8 280.4,97.4 283.3,97.0 286.1,96.5 289.0,96.1 291.8,95.7 294.7,95.3 297.5,94.9 300.4,94.5 303.2,94.1 306.1,93.7 308.9,93.3 311.8,92.9 314.6,92.5 317.5,92.2 320.3,91.8 323.2,91.4 326.0,91.0 328.9,90.7 331.7,90.3 334.6,90.0 337.4,89.6 340.3,89.2 343.1,88.9 346.0,88.5 348.8,88.2 351.7,87.9 354.5,87.5 357.4,87.2 360.2,86.8 363.1,86.5 365.9,86.2 368.8,85.9 371.6,85.5 374.5,85.2 377.3,84.9 380.2,84.6 383.0,84.3 385.8,84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><text x=\"383.7\" y=\"72.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text></svg>"
+          },
+          "answer": "The strip from \\(x=k\\) to \\(x=k+1\\) has width \\(1\\). Joining \\((k,\\ln k)\\) to \\((k+1,\\ln(k+1))\\) makes a trapezium of area \\(\\dfrac{1}{2}\\left(\\ln k+\\ln(k+1)\\right)\\cdot1\\). Since \\(\\dfrac{d^{2}}{dx^{2}}\\ln x=-\\dfrac{1}{x^{2}}<0\\), the curve is concave down, so it lies ABOVE each chord: each trapezium is smaller than the area under the curve over its strip. Adding the \\(n-1\\) strips from \\(k=1\\) to \\(k=n-1\\): \\(\\displaystyle\\sum_{k=1}^{n-1}\\dfrac{\\ln k+\\ln(k+1)}{2}<\\int_{1}^{n}\\ln x\\,dx\\). \\(\\blacksquare\\)",
+          "hint": "Each strip is a TRAPEZIUM with parallel sides \\(\\ln k\\) and \\(\\ln(k+1)\\) and width \\(1\\). The sum of the trapezium areas is the left-hand side. Why is it smaller than the integral? Look at the concavity of \\(y=\\ln x\\).",
+          "steps": [
+            {
+              "explain": "Look at the strip between \\(x=k\\) and \\(x=k+1\\) (width \\(1\\)). Joining the two curve points makes a TRAPEZIUM (green). Area of a trapezium \\(=\\dfrac{1}{2}(a+b)h\\) with parallel sides \\(a=\\ln k\\), \\(b=\\ln(k+1)\\) and height (width of strip) \\(h=1\\).",
+              "work": "\\(A_{k}=\\dfrac{1}{2}\\left(\\ln k+\\ln(k+1)\\right)\\times1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"176.0\" x2=\"407.8\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"412.0,176.0 405.6,178.7 405.6,173.3\" fill=\"#1e293b\"/><line x1=\"32.0\" y1=\"196.0\" x2=\"32.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"32.0,14.0 34.7,20.4 29.3,20.4\" fill=\"#1e293b\"/><text x=\"412.0\" y=\"192.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"42.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"130.0,176 130.0,129.9 173.0,117.8 173.0,176\" fill=\"#bbf7d0\" fill-opacity=\"0.7\" stroke=\"#047857\" stroke-width=\"1.4\"/><polygon points=\"44.0,176 44.0,176.0 87.0,146.9 87.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"87.0,176 87.0,146.9 130.0,129.9 130.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"173.0,176 173.0,117.8 216.0,108.4 216.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"216.0,176 216.0,108.4 259.0,100.7 259.0,176\" fill=\"#e2e8f0\" fill-opacity=\"0.7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><polygon points=\"130.0,129.9 131.4,129.4 132.9,128.9 134.3,128.5 135.7,128.0 137.2,127.6 138.6,127.1 140.0,126.7 141.5,126.3 142.9,125.9 144.3,125.4 145.8,125.0 147.2,124.6 148.6,124.2 150.1,123.8 151.5,123.4 152.9,123.0 154.4,122.6 155.8,122.2 157.2,121.8 158.7,121.4 160.1,121.1 161.5,120.7 163.0,120.3 164.4,119.9 165.8,119.6 167.3,119.2 168.7,118.8 170.1,118.5 171.6,118.1 173.0,117.8 173.0,117.8 130.0,129.9\" fill=\"#fecaca\" fill-opacity=\"0.9\" stroke=\"none\"/><polyline points=\"44.0,176.0 46.8,173.3 49.7,170.8 52.5,168.4 55.4,166.1 58.2,164.0 61.1,161.9 63.9,160.0 66.8,158.1 69.6,156.4 72.5,154.7 75.3,153.0 78.2,151.4 81.0,149.9 83.9,148.4 86.7,147.0 89.6,145.6 92.4,144.3 95.3,143.0 98.1,141.8 101.0,140.6 103.8,139.4 106.7,138.2 109.5,137.1 112.4,136.0 115.2,135.0 118.1,133.9 120.9,132.9 123.8,131.9 126.6,131.0 129.5,130.0 132.3,129.1 135.2,128.2 138.0,127.3 140.9,126.5 143.7,125.6 146.6,124.8 149.4,124.0 152.3,123.2 155.1,122.4 157.9,121.6 160.8,120.9 163.6,120.1 166.5,119.4 169.3,118.7 172.2,118.0 175.0,117.3 177.9,116.6 180.7,115.9 183.6,115.3 186.4,114.6 189.3,114.0 192.1,113.3 195.0,112.7 197.8,112.1 200.7,111.5 203.5,110.9 206.4,110.3 209.2,109.7 212.1,109.2 214.9,108.6 217.8,108.1 220.6,107.5 223.5,107.0 226.3,106.4 229.2,105.9 232.0,105.4 234.9,104.9 237.7,104.4 240.6,103.9 243.4,103.4 246.3,102.9 249.1,102.4 252.0,101.9 254.8,101.4 257.7,101.0 260.5,100.5 263.4,100.0 266.2,99.6 269.1,99.1 271.9,98.7 274.7,98.3 277.6,97.8 280.4,97.4 283.3,97.0 286.1,96.5 289.0,96.1 291.8,95.7 294.7,95.3 297.5,94.9 300.4,94.5 303.2,94.1 306.1,93.7 308.9,93.3 311.8,92.9 314.6,92.5 317.5,92.2 320.3,91.8 323.2,91.4 326.0,91.0 328.9,90.7 331.7,90.3 334.6,90.0 337.4,89.6 340.3,89.2 343.1,88.9 346.0,88.5 348.8,88.2 351.7,87.9 354.5,87.5 357.4,87.2 360.2,86.8 363.1,86.5 365.9,86.2 368.8,85.9 371.6,85.5 374.5,85.2 377.3,84.9 380.2,84.6 383.0,84.3 385.8,84.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"130.0\" y1=\"129.9\" x2=\"173.0\" y2=\"117.8\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"130.0\" cy=\"129.9\" r=\"3.6\" fill=\"#dc2626\"/><circle cx=\"173.0\" cy=\"117.8\" r=\"3.6\" fill=\"#dc2626\"/><text x=\"44.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"87.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"130.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"173.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k+1</text><text x=\"216.0\" y=\"191.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"60.0\" y=\"34.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">green trapezium on [k, k+1]: area = ½(ln k + ln(k+1))</text><text x=\"60.0\" y=\"52.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">red gap: the curve is ABOVE the chord, so ∫ > trapezium</text></svg>"
+              }
+            },
+            {
+              "explain": "Check against the terms in the question: \\(k=1\\) gives \\(\\dfrac{\\ln1+\\ln2}{2}\\), \\(k=2\\) gives \\(\\dfrac{\\ln2+\\ln3}{2}\\), ..., \\(k=n-1\\) gives \\(\\dfrac{\\ln(n-1)+\\ln n}{2}\\). So the left side is the total trapezium area.",
+              "work": "\\(\\text{LHS}=\\sum_{k=1}^{n-1}A_{k}\\)"
+            },
+            {
+              "explain": "Concavity: \\(y'=\\dfrac{1}{x}\\), \\(y''=-\\dfrac{1}{x^{2}}<0\\) for all \\(x>0\\), so the graph is concave down. A concave-down curve lies ABOVE any chord joining two of its points (the red gap in the figure).",
+              "work": "\\(y''=-\\dfrac{1}{x^{2}}<0\\ \\Rightarrow\\ \\text{curve above each chord}\\)"
+            },
+            {
+              "explain": "So in every strip: trapezium area \\(<\\) area under the curve: \\(A_{k}<\\displaystyle\\int_{k}^{k+1}\\ln x\\,dx\\).",
+              "work": "\\(A_{k}<\\displaystyle\\int_{k}^{k+1}\\ln x\\,dx\\)"
+            },
+            {
+              "explain": "Add the \\(n-1\\) inequalities for \\(k=1,2,\\dots,n-1\\). The integrals join end-to-end: \\(\\displaystyle\\int_{1}^{2}+\\int_{2}^{3}+\\cdots+\\int_{n-1}^{n}=\\int_{1}^{n}\\).",
+              "work": "\\(\\dfrac{\\ln1+\\ln2}{2}+\\cdots+\\dfrac{\\ln(n-1)+\\ln n}{2}<\\displaystyle\\int_{1}^{n}\\ln x\\,dx\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Strip \\(k\\to k+1\\): trapezium \\(\\dfrac12(\\ln k+\\ln(k+1))\\); \\(\\ln x\\) concave \\(\\Rightarrow\\) chord below curve."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "normanhurst2020-e2-q16d2",
+          "type": "review",
+          "stem": "Using \\(\\dfrac{\\ln1+\\ln2}{2}+\\dfrac{\\ln2+\\ln3}{2}+\\cdots+\\dfrac{\\ln(n-1)+\\ln n}{2}<\\displaystyle\\int_{1}^{n}\\ln x\\,dx\\), hence deduce that \\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\).",
+          "difficulty": "hard",
+          "answer": "Left side: \\(\\dfrac{\\ln1+\\ln2}{2}+\\cdots=\\dfrac{1}{2}\\ln1+\\ln2+\\ln3+\\cdots+\\ln(n-1)+\\dfrac{1}{2}\\ln n=\\ln(n!)-\\dfrac{1}{2}\\ln n\\) (since \\(\\ln1=0\\), \\(\\ln2+\\cdots+\\ln n=\\ln n!\\)). Right side: \\(\\displaystyle\\int_{1}^{n}\\ln x\\,dx=\\Big[x\\ln x-x\\Big]_{1}^{n}=n\\ln n-n+1\\). So \\(\\ln(n!)-\\dfrac{1}{2}\\ln n<n\\ln n-n+1\\), \\(\\ln(n!)<\\left(n+\\dfrac{1}{2}\\right)\\ln n-n+1=\\ln n^{n+\\frac{1}{2}}-n\\ln e+\\ln e=\\ln\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\). Since \\(\\ln\\) is increasing, \\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\). \\(\\blacksquare\\)",
+          "hint": "Add up the left side: every \\(\\ln k\\) with \\(2\\le k\\le n-1\\) appears TWICE with a half, so the middle terms are whole; \\(\\ln1=0\\) and \\(\\ln n\\) only appears with \\(\\dfrac{1}{2}\\). Then find \\(\\displaystyle\\int\\ln x\\,dx\\) and tidy up with log laws.",
+          "steps": [
+            {
+              "explain": "Left side: each interior \\(\\ln k\\) is halved twice (once in its left trapezium and once in its right), so it appears with coefficient \\(1\\); the end terms only appear once, halved.",
+              "work": "\\(\\text{LHS}=\\dfrac{1}{2}\\ln1+\\ln2+\\ln3+\\cdots+\\ln(n-1)+\\dfrac{1}{2}\\ln n\\)"
+            },
+            {
+              "explain": "\\(\\ln1=0\\) and \\(\\ln2+\\ln3+\\cdots+\\ln n=\\ln(2\\cdot3\\cdots n)=\\ln(n!)\\). Write the last term as \\(\\ln n-\\dfrac{1}{2}\\ln n\\) to complete the sum.",
+              "work": "\\(\\text{LHS}=\\ln(n!)-\\dfrac{1}{2}\\ln n\\)"
+            },
+            {
+              "explain": "Right side by parts (from the earlier work \\(\\displaystyle\\int\\ln x\\,dx=x\\ln x-x\\)).",
+              "work": "\\(\\displaystyle\\int_{1}^{n}\\ln x\\,dx=\\Big[x\\ln x-x\\Big]_{1}^{n}=(n\\ln n-n)-(0-1)=n\\ln n-n+1\\)"
+            },
+            {
+              "explain": "Put into the inequality and move \\(\\dfrac{1}{2}\\ln n\\) across.",
+              "work": "\\(\\begin{aligned}\\ln(n!)-\\dfrac{1}{2}\\ln n&<n\\ln n-n+1\\\\ \\ln(n!)&<\\left(n+\\dfrac{1}{2}\\right)\\ln n-n+1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write everything as one log: \\(\\left(n+\\dfrac{1}{2}\\right)\\ln n=\\ln n^{n+\\frac{1}{2}}\\), \\(n=n\\ln e=\\ln e^{n}\\), \\(1=\\ln e\\).",
+              "work": "\\(\\begin{aligned}\\ln(n!)&<\\ln n^{n+\\frac{1}{2}}-\\ln e^{n}+\\ln e\\\\ &=\\ln\\left(\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\ln\\) is an increasing function, so \\(\\ln A<\\ln B\\Rightarrow A<B\\).",
+              "work": "\\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^{n}}\\ \\blacksquare\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "hence deduce that",
+              "note": "LHS \\(=\\ln(n!)-\\dfrac12\\ln n\\); RHS \\(=n\\ln n-n+1\\); log laws."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
+            "school": "Normanhurst Boys’ High School",
             "grade": "12",
             "origin": "teacher"
           }
