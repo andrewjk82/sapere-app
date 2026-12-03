@@ -3964,6 +3964,49 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q1",
+          "type": "mc",
+          "stem": "Calculate \\(16\\frac{1}{4}\\%\\) of \\(158\\text{ kg}\\).",
+          "options": [
+            "\\(25.675\\text{ kg}\\)",
+            "\\(25.28\\text{ kg}\\)",
+            "\\(26.07\\text{ kg}\\)",
+            "\\(24.675\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(16\\frac{1}{4}\\%\\) as \\(16.25\\% = 0.1625\\), then multiply by \\(158\\).",
+          "keyPoints": [
+            {
+              "text": "16\\frac{1}{4}\\%",
+              "note": "Equals 16.25%, or 0.1625 as a decimal."
+            },
+            {
+              "text": "158\\text{ kg}",
+              "note": "Multiply the decimal percentage by 158."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number percentage into a decimal percentage.",
+              "work": "\\(16\\frac{1}{4}\\% = 16.25\\%\\)"
+            },
+            {
+              "explain": "Convert the percentage into a decimal by dividing by \\(100\\).",
+              "work": "\\(\\frac{16.25}{100} = 0.1625\\)"
+            },
+            {
+              "explain": "Multiply \\(0.1625\\) by \\(158\\text{ kg}\\).",
+              "work": "\\(0.1625 \\times 158 = 25.675\\)"
+            },
+            {
+              "explain": "Include the unit of mass in the final answer.",
+              "work": "\\(25.675\\text{ kg}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4423,6 +4466,53 @@
             {
               "explain": "Evaluate as a decimal percentage.",
               "work": "\\(42.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q4",
+          "type": "mc",
+          "stem": "In a school there are \\(207\\) male students and \\(196\\) female students. What percentage of the students are girls? Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(48.64\\%\\)",
+            "\\(51.36\\%\\)",
+            "\\(48.63\\%\\)",
+            "\\(94.69\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the total number of students (\\(207 + 196\\)), then divide the number of girls by the total and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "207",
+              "note": "Number of male students."
+            },
+            {
+              "text": "196",
+              "note": "Number of female students (girls)."
+            },
+            {
+              "text": "2",
+              "note": "Round the final percentage to 2 decimal places."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of students in the school.",
+              "work": "\\(\\text{Total students} = 207 + 196 = 403\\)"
+            },
+            {
+              "explain": "Write the number of girls as a fraction of the total number of students.",
+              "work": "\\(\\frac{196}{403}\\)"
+            },
+            {
+              "explain": "Convert the fraction to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(\\frac{196}{403} \\times 100\\% \\approx 48.635235\\ldots\\%\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (the third decimal digit is \\(5\\), so round up).",
+              "work": "\\(48.64\\%\\)"
             }
           ],
           "timeLimit": 60,
@@ -5320,6 +5410,49 @@
             {
               "explain": "Therefore, the sale price of the television was \\(\\$3639.09\\).",
               "work": "\\(\\text{Answer: } \\$3639.09\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q2",
+          "type": "mc",
+          "stem": "A pair of shoes is discounted by \\(40\\%\\). If I paid \\(\\$150\\) for them, what was their original price?",
+          "options": [
+            "\\(\\$250\\)",
+            "\\(\\$210\\)",
+            "\\(\\$375\\)",
+            "\\(\\$190\\)"
+          ],
+          "answer": 0,
+          "hint": "A \\(40\\%\\) discount means the sale price of \\(\\$150\\) represents \\(60\\%\\) of the original price.",
+          "keyPoints": [
+            {
+              "text": "discounted by \\(40\\%\\)",
+              "note": "Sale price is 100% - 40% = 60% of the original price."
+            },
+            {
+              "text": "\\$150",
+              "note": "60% of the original price equals $150."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that was actually paid after a \\(40\\%\\) discount.",
+              "work": "\\(100\\% - 40\\% = 60\\%\\)"
+            },
+            {
+              "explain": "Set \\(60\\%\\) of the original price equal to \\(\\$150\\).",
+              "work": "\\(60\\% = \\$150\\)"
+            },
+            {
+              "explain": "Use the unitary method to find \\(1\\%\\) of the original price by dividing by \\(60\\).",
+              "work": "\\(1\\% = \\frac{150}{60} = \\$2.50\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\), the original price.",
+              "work": "\\(100\\% = 2.50 \\times 100 = \\$250\\)"
             }
           ],
           "timeLimit": 60,
@@ -6439,6 +6572,100 @@
             {
               "explain": "Convert to a recurring decimal (or mixed number).",
               "work": "\\(\\frac{212}{3}\\% = 70\\frac{2}{3}\\% = 70.\\dot{6}\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q3",
+          "type": "mc",
+          "stem": "A house is valued at \\(\\$820\\,000\\). If its value increases at a rate of \\(9\\%\\) per annum, what will it be worth in \\(3\\) years?",
+          "options": [
+            "\\(\\$1\\,061\\,923.78\\)",
+            "\\(\\$1\\,041\\,400.00\\)",
+            "\\(\\$974\\,242.00\\)",
+            "\\(\\$1\\,060\\,000.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Each year the house value is multiplied by \\(1.09\\), so after \\(3\\) years multiply \\(820\\,000\\) by \\(1.09^3\\).",
+          "keyPoints": [
+            {
+              "text": "\\$820\\,000",
+              "note": "Initial value of the house."
+            },
+            {
+              "text": "9\\%",
+              "note": "Annual multiplier is 1 + 0.09 = 1.09."
+            },
+            {
+              "text": "3",
+              "note": "Apply the 1.09 multiplier 3 times (compounded annually)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the annual growth multiplier for a \\(9\\%\\) increase per annum.",
+              "work": "\\(1 + 9\\% = 1 + 0.09 = 1.09\\)"
+            },
+            {
+              "explain": "Apply the multiplier \\(3\\) times for \\(3\\) consecutive years.",
+              "work": "\\(\\text{Value} = 820\\,000 \\times (1.09)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\((1.09)^3\\).",
+              "work": "\\((1.09)^3 = 1.295029\\)"
+            },
+            {
+              "explain": "Multiply by \\(820\\,000\\) and round to the nearest cent.",
+              "work": "\\(820\\,000 \\times 1.295029 = \\$1\\,061\\,923.78\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sl-q2",
+          "type": "mc",
+          "stem": "A man has a rectangular garden bed. He decides to enlarge it by increasing both its length and breadth by \\(20\\%\\). What is the percentage increase in area?",
+          "options": [
+            "\\(44\\%\\)",
+            "\\(40\\%\\)",
+            "\\(20\\%\\)",
+            "\\(144\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Each dimension is multiplied by \\(1.2\\), so the new area is \\(1.2 \\times 1.2 = 1.44\\) times the original area.",
+          "keyPoints": [
+            {
+              "text": "both its length and breadth",
+              "note": "New length = 1.2L and new breadth = 1.2B."
+            },
+            {
+              "text": "20\\%",
+              "note": "Multiplier for a 20% increase is 1.2."
+            },
+            {
+              "text": "percentage increase in area",
+              "note": "Subtract 100% from 144%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the original length be \\(L\\) and breadth be \\(B\\), so the original area is \\(A = LB\\).",
+              "work": "\\(A_{\\text{orig}} = LB\\)"
+            },
+            {
+              "explain": "Increase each dimension by \\(20\\%\\) by multiplying by \\(1.2\\).",
+              "work": "\\(L_{\\text{new}} = 1.2L, \\quad B_{\\text{new}} = 1.2B\\)"
+            },
+            {
+              "explain": "Multiply the new length and breadth to find the new area.",
+              "work": "\\(A_{\\text{new}} = (1.2L)(1.2B) = 1.44LB\\)"
+            },
+            {
+              "explain": "Compare \\(1.44LB\\) with \\(1.00LB\\): the area has increased by \\(0.44 = 44\\%\\).",
+              "work": "\\((1.44 - 1) \\times 100\\% = 44\\%\\)"
             }
           ],
           "timeLimit": 60,

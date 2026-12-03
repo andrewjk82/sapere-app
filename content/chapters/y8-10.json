@@ -4109,6 +4109,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q4",
+          "type": "mc",
+          "stem": "A car travels at \\(60\\text{ km/h}\\) for \\(90\\text{ km}\\), and then at \\(80\\text{ km/h}\\) for \\(40\\text{ km}\\). What is its average speed for the whole journey?",
+          "options": [
+            "\\(65\\text{ km/h}\\)",
+            "\\(70\\text{ km/h}\\)",
+            "\\(68\\text{ km/h}\\)",
+            "\\(62.5\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Average speed is total distance divided by total time — do not simply average the two speeds.",
+          "keyPoints": [
+            {
+              "text": "60\\text{ km/h}",
+              "note": "Time for first leg = distance / speed = 90 / 60."
+            },
+            {
+              "text": "80\\text{ km/h}",
+              "note": "Time for second leg = distance / speed = 40 / 80."
+            },
+            {
+              "text": "average speed",
+              "note": "Use Total Distance / Total Time."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the time taken for each leg using \\(\\text{time} = \\frac{\\text{distance}}{\\text{speed}}\\).",
+              "work": "\\(t_1 = \\frac{90}{60} = 1.5\\text{ hours}, \\quad t_2 = \\frac{40}{80} = 0.5\\text{ hours}\\)"
+            },
+            {
+              "explain": "Add the two times to find the total time for the journey.",
+              "work": "\\(\\text{Total time} = 1.5 + 0.5 = 2\\text{ hours}\\)"
+            },
+            {
+              "explain": "Add the two distances to find the total distance travelled.",
+              "work": "\\(\\text{Total distance} = 90 + 40 = 130\\text{ km}\\)"
+            },
+            {
+              "explain": "Divide the total distance by the total time to obtain the average speed.",
+              "work": "\\(\\text{Average speed} = \\frac{130}{2} = 65\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5639,6 +5686,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q1i",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(1.8\\text{ m}\\) to \\(16\\text{ cm}\\).",
+          "options": [
+            "\\(45 : 4\\)",
+            "\\(9 : 8\\)",
+            "\\(9 : 80\\)",
+            "\\(45 : 40\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both quantities to the same unit (centimetres) before dividing both terms by their highest common factor.",
+          "keyPoints": [
+            {
+              "text": "1.8\\text{ m}",
+              "note": "Convert metres to centimetres by multiplying by 100."
+            },
+            {
+              "text": "16\\text{ cm}",
+              "note": "Both quantities must be in centimetres before simplifying."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1.8\\text{ m}\\) into centimetres so both parts of the ratio have the same unit.",
+              "work": "\\(1.8\\text{ m} = 1.8 \\times 100\\text{ cm} = 180\\text{ cm}\\)"
+            },
+            {
+              "explain": "Write the ratio using centimetres and drop the matching units.",
+              "work": "\\(180\\text{ cm} : 16\\text{ cm} = 180 : 16\\)"
+            },
+            {
+              "explain": "Find the highest common factor of \\(180\\) and \\(16\\), which is \\(4\\), and divide both terms by \\(4\\).",
+              "work": "\\(\\frac{180}{4} : \\frac{16}{4} = 45 : 4\\)"
+            },
+            {
+              "explain": "Check that \\(45\\) and \\(4\\) share no common factor greater than \\(1\\), so the ratio is in simplest form.",
+              "work": "\\(45 : 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q1ii",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(6ax^2 : 9a^2x^3\\).",
+          "options": [
+            "\\(2 : 3ax\\)",
+            "\\(3 : 2ax\\)",
+            "\\(2ax : 3\\)",
+            "\\(2 : 3a^2x\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides of the ratio by the highest common factor of the numbers and variables, which is \\(3ax^2\\).",
+          "keyPoints": [
+            {
+              "text": "6ax^2",
+              "note": "Contains numerical factor 3, one factor of a, and x squared."
+            },
+            {
+              "text": "9a^2x^3",
+              "note": "Share common factor 3ax^2 with the first term."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of the coefficients \\(6\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\(\\text{HCF}(6, 9) = 3\\)"
+            },
+            {
+              "explain": "Identify the highest common powers of each variable: \\(a^1\\) (lowest power of \\(a\\)) and \\(x^2\\) (lowest power of \\(x\\)).",
+              "work": "\\(\\text{Common factor} = 3ax^2\\)"
+            },
+            {
+              "explain": "Divide each term of the ratio by \\(3ax^2\\).",
+              "work": "\\(\\frac{6ax^2}{3ax^2} : \\frac{9a^2x^3}{3ax^2}\\)"
+            },
+            {
+              "explain": "Simplify the numbers and subtract indices on matching bases.",
+              "work": "\\(2 : 3a^{2-1}x^{3-2} = 2 : 3ax\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6887,6 +7020,53 @@
             {
               "explain": "Multiply \\(6\\) parts by \\(32\\) people per part.",
               "work": "\\(6 \\times 32 = 192\\) boys and girls altogether."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q2",
+          "type": "mc",
+          "stem": "In a school the ratio of seniors to juniors is \\(1 : 4\\). If there are \\(600\\) pupils in the school, how many more juniors than seniors are there?",
+          "options": [
+            "\\(360\\)",
+            "\\(480\\)",
+            "\\(120\\)",
+            "\\(240\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the ratio parts (\\(1 + 4 = 5\\)) to find the value of \\(1\\) part, then find the difference between the number of juniors and seniors.",
+          "keyPoints": [
+            {
+              "text": "1 : 4",
+              "note": "Total number of equal parts is 1 + 4 = 5."
+            },
+            {
+              "text": "600",
+              "note": "Divide 600 by 5 to find how many pupils are in 1 part."
+            },
+            {
+              "text": "how many more juniors than seniors",
+              "note": "Subtract seniors from juniors (or multiply 3 parts by 120)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the ratio of seniors to juniors.",
+              "work": "\\(\\text{Total parts} = 1 + 4 = 5\\)"
+            },
+            {
+              "explain": "Divide the total number of pupils by \\(5\\) to find the value of \\(1\\) part (the number of seniors).",
+              "work": "\\(1\\text{ part} = \\frac{600}{5} = 120\\text{ seniors}\\)"
+            },
+            {
+              "explain": "Find the number of juniors by multiplying \\(1\\) part by \\(4\\).",
+              "work": "\\(\\text{Juniors} = 4 \\times 120 = 480\\)"
+            },
+            {
+              "explain": "Subtract the number of seniors from the number of juniors to find how many more juniors there are.",
+              "work": "\\(480 - 120 = 360\\)"
             }
           ],
           "timeLimit": 60,
@@ -9504,6 +9684,49 @@
             {
               "explain": "Therefore, Carl will have read \\(40\\text{ pages}\\).",
               "work": "\\(\\text{Answer: } 40\\text{ pages}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q3",
+          "type": "mc",
+          "stem": "Convert \\(50\\text{ mL/sec}\\) to \\(\\text{L/hour}\\).",
+          "options": [
+            "\\(180\\text{ L/hour}\\)",
+            "\\(3\\text{ L/hour}\\)",
+            "\\(18\\text{ L/hour}\\)",
+            "\\(1800\\text{ L/hour}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(60\\) to convert per second to per minute, multiply by \\(60\\) again for per hour, and divide by \\(1000\\) to convert mL to L.",
+          "keyPoints": [
+            {
+              "text": "50\\text{ mL/sec}",
+              "note": "Start with 50 mL every 1 second."
+            },
+            {
+              "text": "\\text{L/hour}",
+              "note": "1 hour = 3600 seconds and 1000 mL = 1 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert from millilitres per second to millilitres per minute by multiplying by \\(60\\).",
+              "work": "\\(50 \\times 60 = 3000\\text{ mL/min}\\)"
+            },
+            {
+              "explain": "Convert from millilitres per minute to millilitres per hour by multiplying by \\(60\\) again.",
+              "work": "\\(3000 \\times 60 = 180\\,000\\text{ mL/hour}\\)"
+            },
+            {
+              "explain": "Convert millilitres to litres by dividing by \\(1000\\) (since \\(1\\text{ L} = 1000\\text{ mL}\\)).",
+              "work": "\\(\\frac{180\\,000}{1000} = 180\\text{ L/hour}\\)"
+            },
+            {
+              "explain": "State the converted rate clearly with units.",
+              "work": "\\(180\\text{ L/hour}\\)"
             }
           ],
           "timeLimit": 60,

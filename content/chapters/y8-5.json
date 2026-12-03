@@ -2350,6 +2350,57 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-se-q1i",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"45\" x2=\"165\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 73.0 40.6 L 65.0 45.0 L 73.0 49.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 73.0 140.6 L 65.0 145.0 L 73.0 149.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"165\" y1=\"45\" x2=\"122\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"45\" x2=\"266\" y2=\"196\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 165.0 45.0 L 155.5 67.0 A 24 24 0 0 1 141.0 45.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 155.5 67.0 A 24 24 0 0 1 141.0 45.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 165.0 45.0 L 178.4 64.9 A 24 24 0 0 1 155.5 67.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 178.4 64.9 A 24 24 0 0 1 155.5 67.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 232.0 145.0 L 256.0 145.0 A 24 24 0 0 1 245.4 164.9 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 256.0 145.0 A 24 24 0 0 1 245.4 164.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"139\" y=\"63\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text><text x=\"167\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">66°</text><text x=\"265\" y=\"166\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">40°</text></svg>"
+          },
+          "options": [
+            "\\(74\\)",
+            "\\(66\\)",
+            "\\(106\\)",
+            "\\(84\\)"
+          ],
+          "answer": 0,
+          "hint": "Use alternate angles on the parallel lines to bring \\(x\\) inside the triangle, and vertically opposite angles to bring \\(40^\\circ\\) inside the triangle.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Move both x and 40° into the central triangle, then use angle sum = 180°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the parallel lines (highlighted in blue) to transfer angle \\(x\\) into the bottom-left interior corner of the triangle as an alternate angle.",
+              "work": "\\(\\text{Bottom-left interior angle} = x \\quad (\\text{alternate angles, parallel lines})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"45\" x2=\"165\" y2=\"45\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"40\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 73.0 40.6 L 65.0 45.0 L 73.0 49.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 73.0 140.6 L 65.0 145.0 L 73.0 149.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"165\" y1=\"45\" x2=\"122\" y2=\"145\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"165\" y1=\"45\" x2=\"266\" y2=\"196\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 165.0 45.0 L 155.5 67.0 A 24 24 0 0 1 141.0 45.0 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"none\"/><path d=\"M 155.5 67.0 A 24 24 0 0 1 141.0 45.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 165.0 45.0 L 178.4 64.9 A 24 24 0 0 1 155.5 67.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 178.4 64.9 A 24 24 0 0 1 155.5 67.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 232.0 145.0 L 256.0 145.0 A 24 24 0 0 1 245.4 164.9 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 256.0 145.0 A 24 24 0 0 1 245.4 164.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 122.0 145.0 L 131.5 123.0 A 24 24 0 0 1 146.0 145.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 131.5 123.0 A 24 24 0 0 1 146.0 145.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"144\" y=\"135\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">x</text><text x=\"139\" y=\"63\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">x</text><text x=\"167\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">66°</text><text x=\"265\" y=\"166\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">40°</text></svg>"
+              }
+            },
+            {
+              "explain": "Use vertically opposite angles (highlighted in green) at the bottom-right intersection to bring \\(40^\\circ\\) inside the triangle.",
+              "work": "\\(\\text{Bottom-right interior angle} = 40^\\circ \\quad (\\text{vertically opposite angles})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><line x1=\"40\" y1=\"45\" x2=\"165\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 73.0 40.6 L 65.0 45.0 L 73.0 49.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 73.0 140.6 L 65.0 145.0 L 73.0 149.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"165\" y1=\"45\" x2=\"122\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"45\" x2=\"266\" y2=\"196\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><path d=\"M 165.0 45.0 L 155.5 67.0 A 24 24 0 0 1 141.0 45.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 155.5 67.0 A 24 24 0 0 1 141.0 45.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 165.0 45.0 L 178.4 64.9 A 24 24 0 0 1 155.5 67.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 178.4 64.9 A 24 24 0 0 1 155.5 67.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 232.0 145.0 L 256.0 145.0 A 24 24 0 0 1 245.4 164.9 Z\" fill=\"rgba(22,163,74,0.25)\" stroke=\"none\"/><path d=\"M 256.0 145.0 A 24 24 0 0 1 245.4 164.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.4\"/><path d=\"M 232.0 145.0 L 208.0 145.0 A 24 24 0 0 1 218.6 125.1 Z\" fill=\"rgba(22,163,74,0.25)\" stroke=\"none\"/><path d=\"M 208.0 145.0 A 24 24 0 0 1 218.6 125.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"200\" y=\"135\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">40°</text><text x=\"139\" y=\"63\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text><text x=\"167\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">66°</text><text x=\"265\" y=\"166\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">40°</text></svg>"
+              }
+            },
+            {
+              "explain": "Now all three angles of the shaded triangle are \\(x\\), \\(66^\\circ\\), and \\(40^\\circ\\). Set their sum equal to \\(180^\\circ\\).",
+              "work": "\\(x + 66 + 40 = 180\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"165,45 122,145 232,145\" fill=\"#fef3c7\" fill-opacity=\"0.7\" stroke=\"none\"/><line x1=\"40\" y1=\"45\" x2=\"165\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 73.0 40.6 L 65.0 45.0 L 73.0 49.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 73.0 140.6 L 65.0 145.0 L 73.0 149.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"165\" y1=\"45\" x2=\"122\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"45\" x2=\"266\" y2=\"196\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 165.0 45.0 L 155.5 67.0 A 24 24 0 0 1 141.0 45.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 155.5 67.0 A 24 24 0 0 1 141.0 45.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 165.0 45.0 L 178.4 64.9 A 24 24 0 0 1 155.5 67.0 Z\" fill=\"rgba(217,119,6,0.25)\" stroke=\"none\"/><path d=\"M 178.4 64.9 A 24 24 0 0 1 155.5 67.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\"/><path d=\"M 232.0 145.0 L 256.0 145.0 A 24 24 0 0 1 245.4 164.9 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 256.0 145.0 A 24 24 0 0 1 245.4 164.9\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 122.0 145.0 L 131.5 123.0 A 24 24 0 0 1 146.0 145.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 131.5 123.0 A 24 24 0 0 1 146.0 145.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"144\" y=\"135\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">x</text><path d=\"M 232.0 145.0 L 208.0 145.0 A 24 24 0 0 1 218.6 125.1 Z\" fill=\"rgba(22,163,74,0.25)\" stroke=\"none\"/><path d=\"M 208.0 145.0 A 24 24 0 0 1 218.6 125.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"200\" y=\"135\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">40°</text><text x=\"139\" y=\"63\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text><text x=\"167\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#b45309\" font-weight=\"700\" text-anchor=\"middle\">66°</text><text x=\"265\" y=\"166\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">40°</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine \\(66 + 40 = 106\\) and subtract from \\(180\\) to find \\(x\\).",
+              "work": "\\(x + 106 = 180 \\implies x = 180 - 106 = 74\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3302,6 +3353,54 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-se-q1ii",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 190\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"120,30 35,165 305,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"120\" y1=\"30\" x2=\"175\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"82.6\" y1=\"100.7\" x2=\"72.4\" y2=\"94.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"153.1\" y1=\"95.2\" x2=\"141.9\" y2=\"99.8\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"240.0\" y1=\"159.0\" x2=\"240.0\" y2=\"171.0\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 120.0 30.0 L 130.6 55.9 A 28 28 0 0 1 105.1 53.7 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 130.6 55.9 A 28 28 0 0 1 105.1 53.7\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 305.0 165.0 L 273.0 165.0 A 32 32 0 0 1 279.2 146.1 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 273.0 165.0 A 32 32 0 0 1 279.2 146.1\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"116\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">48°</text><text x=\"263\" y=\"157\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text></svg>"
+          },
+          "options": [
+            "\\(33\\)",
+            "\\(66\\)",
+            "\\(48\\)",
+            "\\(24\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the equal base angles of the left isosceles triangle (with apex \\(48^\\circ\\)), then use the exterior angle theorem on the right isosceles triangle.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Both triangles are isosceles (equal tick marks)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the left isosceles triangle (shaded blue), the two base angles are equal and the apex angle is \\(48^\\circ\\).",
+              "work": "\\(\\text{Each base angle} = \\frac{180^\\circ - 48^\\circ}{2} = \\frac{132^\\circ}{2} = 66^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 190\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"120,30 35,165 175,165\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"120,30 35,165 305,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"120\" y1=\"30\" x2=\"175\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"82.6\" y1=\"100.7\" x2=\"72.4\" y2=\"94.3\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"153.1\" y1=\"95.2\" x2=\"141.9\" y2=\"99.8\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"240.0\" y1=\"159.0\" x2=\"240.0\" y2=\"171.0\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 120.0 30.0 L 130.6 55.9 A 28 28 0 0 1 105.1 53.7 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"none\"/><path d=\"M 130.6 55.9 A 28 28 0 0 1 105.1 53.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 305.0 165.0 L 273.0 165.0 A 32 32 0 0 1 279.2 146.1 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 273.0 165.0 A 32 32 0 0 1 279.2 146.1\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 175.0 165.0 L 151.0 165.0 A 24 24 0 0 1 165.9 142.8 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 151.0 165.0 A 24 24 0 0 1 165.9 142.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"147\" y=\"155\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">66°</text><path d=\"M 35.0 165.0 L 47.8 144.7 A 24 24 0 0 1 59.0 165.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 47.8 144.7 A 24 24 0 0 1 59.0 165.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"63\" y=\"155\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">66°</text><text x=\"116\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">48°</text><text x=\"263\" y=\"157\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "In the right isosceles triangle (shaded red), the two equal sides mean the two base angles are both \\(x\\).",
+              "work": "\\(\\text{Top-right interior angle} = x \\quad (\\text{base angles of isosceles triangle})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 190\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"120,30 175,165 305,165\" fill=\"#fee2e2\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"120,30 35,165 305,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"120\" y1=\"30\" x2=\"175\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"82.6\" y1=\"100.7\" x2=\"72.4\" y2=\"94.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"153.1\" y1=\"95.2\" x2=\"141.9\" y2=\"99.8\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"240.0\" y1=\"159.0\" x2=\"240.0\" y2=\"171.0\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 120.0 30.0 L 130.6 55.9 A 28 28 0 0 1 105.1 53.7 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 130.6 55.9 A 28 28 0 0 1 105.1 53.7\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 305.0 165.0 L 273.0 165.0 A 32 32 0 0 1 279.2 146.1 Z\" fill=\"rgba(220,38,38,0.22)\" stroke=\"none\"/><path d=\"M 273.0 165.0 A 32 32 0 0 1 279.2 146.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 175.0 165.0 L 151.0 165.0 A 24 24 0 0 1 165.9 142.8 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"none\"/><path d=\"M 151.0 165.0 A 24 24 0 0 1 165.9 142.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"147\" y=\"155\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">66°</text><path d=\"M 120.0 30.0 L 144.2 47.7 A 30 30 0 0 1 131.3 57.8 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 144.2 47.7 A 30 30 0 0 1 131.3 57.8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"155\" y=\"70\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x</text><text x=\"116\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">48°</text><text x=\"263\" y=\"157\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "The \\(66^\\circ\\) angle is an exterior angle to the right triangle, so it equals the sum of the two opposite interior angles (\\(x + x\\)).",
+              "work": "\\(x + x = 66 \\implies 2x = 66\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{66}{2} = 33\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3608,6 +3707,58 @@
             {
               "explain": "Confirm a kite",
               "work": "A kite has two pairs of equal adjacent sides and exactly \\(1\\) axis of symmetry (its main diagonal)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-se-q1iii",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) is a square. Find the value of \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 212\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"75\" y=\"25\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"75\" y1=\"185\" x2=\"235\" y2=\"25\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"142\" y1=\"118\" x2=\"235\" y2=\"185\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 142.0 118.0 L 159.0 101.0 A 24 24 0 0 1 161.5 132.0 Z\" fill=\"rgba(0,0,0,0.06)\" stroke=\"none\"/><path d=\"M 159.0 101.0 A 24 24 0 0 1 161.5 132.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 185.0 L 207.0 185.0 A 28 28 0 0 1 212.3 168.6 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 207.0 185.0 A 28 28 0 0 1 212.3 168.6\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"62\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"248\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"248\" y=\"196\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"62\" y=\"196\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">D</text><text x=\"157\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text><text x=\"193\" y=\"177\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">35°</text></svg>"
+          },
+          "options": [
+            "\\(80\\)",
+            "\\(100\\)",
+            "\\(55\\)",
+            "\\(90\\)"
+          ],
+          "answer": 0,
+          "hint": "The diagonal \\(BD\\) bisects the \\(90^\\circ\\) corner of the square into \\(45^\\circ\\). Then \\(x\\) is an exterior angle of the bottom triangle.",
+          "keyPoints": [
+            {
+              "text": "square",
+              "note": "A diagonal of a square bisects each corner angle into 45°."
+            },
+            {
+              "text": "value of \\(x\\)",
+              "note": "Exterior angle of a triangle equals the sum of the two opposite interior angles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(ABCD\\) is a square, diagonal \\(BD\\) (highlighted in blue) bisects the \\(90^\\circ\\) corner at \\(D\\).",
+              "work": "\\(\\angle BDC = \\frac{90^\\circ}{2} = 45^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 212\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect x=\"75\" y=\"25\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"75\" y1=\"185\" x2=\"235\" y2=\"25\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"142\" y1=\"118\" x2=\"235\" y2=\"185\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 142.0 118.0 L 159.0 101.0 A 24 24 0 0 1 161.5 132.0 Z\" fill=\"rgba(0,0,0,0.06)\" stroke=\"none\"/><path d=\"M 159.0 101.0 A 24 24 0 0 1 161.5 132.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 185.0 L 207.0 185.0 A 28 28 0 0 1 212.3 168.6 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 207.0 185.0 A 28 28 0 0 1 212.3 168.6\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 75.0 185.0 L 94.8 165.2 A 28 28 0 0 1 103.0 185.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 94.8 165.2 A 28 28 0 0 1 103.0 185.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"115\" y=\"175\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">45°</text><text x=\"62\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"248\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"248\" y=\"196\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"62\" y=\"196\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">D</text><text x=\"157\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text><text x=\"193\" y=\"177\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">35°</text></svg>"
+              }
+            },
+            {
+              "explain": "Look at the bottom triangle (shaded yellow): its two opposite interior angles are \\(45^\\circ\\) and \\(35^\\circ\\), and \\(x\\) is its exterior angle along diagonal \\(BD\\).",
+              "work": "\\(\\text{Interior angles} = 45^\\circ \\text{ and } 35^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 212\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"75,185 235,185 142,118\" fill=\"#fef3c7\" fill-opacity=\"0.7\" stroke=\"none\"/><rect x=\"75\" y=\"25\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"75\" y1=\"185\" x2=\"235\" y2=\"25\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"142\" y1=\"118\" x2=\"235\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 142.0 118.0 L 159.0 101.0 A 24 24 0 0 1 161.5 132.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 159.0 101.0 A 24 24 0 0 1 161.5 132.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 235.0 185.0 L 207.0 185.0 A 28 28 0 0 1 212.3 168.6 Z\" fill=\"rgba(217,119,6,0.25)\" stroke=\"none\"/><path d=\"M 207.0 185.0 A 28 28 0 0 1 212.3 168.6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\"/><path d=\"M 75.0 185.0 L 94.8 165.2 A 28 28 0 0 1 103.0 185.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 94.8 165.2 A 28 28 0 0 1 103.0 185.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"115\" y=\"175\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">45°</text><text x=\"62\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"248\" y=\"24\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"248\" y=\"196\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"62\" y=\"196\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">D</text><text x=\"157\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x</text><text x=\"193\" y=\"177\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#b45309\" font-weight=\"700\" text-anchor=\"middle\">35°</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the exterior angle theorem of a triangle (exterior angle equals the sum of the two interior opposite angles).",
+              "work": "\\(x = 45 + 35\\)"
+            },
+            {
+              "explain": "Add the two angles to get \\(x\\).",
+              "work": "\\(x = 80\\)"
             }
           ],
           "timeLimit": 60,

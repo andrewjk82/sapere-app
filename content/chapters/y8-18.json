@@ -3155,6 +3155,157 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sk-q1i",
+          "type": "mc",
+          "stem": "\\(A(-2, 2)\\) and \\(B(10, 8)\\) are two points on a number plane, as shown. Find the coordinates of \\(M\\), the midpoint of the interval \\(AB\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 195\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"185\" x2=\"90\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 303.0 168.8 L 310.0 165.0 L 303.0 161.2\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 93.8 25.0 L 90.0 18.0 L 86.2 25.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"318\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">x</text><text x=\"102\" y=\"26\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">y</text><line x1=\"58\" y1=\"139\" x2=\"250\" y2=\"61\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"101.3\" y1=\"116.0\" x2=\"105.1\" y2=\"125.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"106.9\" y1=\"113.7\" x2=\"110.7\" y2=\"123.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"197.3\" y1=\"77.0\" x2=\"201.1\" y2=\"86.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"202.9\" y1=\"74.7\" x2=\"206.7\" y2=\"84.0\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"139\" r=\"3.5\" fill=\"#111\"/><circle cx=\"154\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"61\" r=\"3.5\" fill=\"#111\"/><rect x=\"16.9\" y=\"114.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50\" y=\"127\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">A(-2, 2)</text><rect x=\"220.9\" y=\"34.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"254\" y=\"47\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">B(10, 8)</text><rect x=\"151.0\" y=\"109.1\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"162\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">M</text></svg>"
+          },
+          "options": [
+            "\\((4, 5)\\)",
+            "\\((6, 3)\\)",
+            "\\((4, 3)\\)",
+            "\\((6, 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Average the \\(x\\)-coordinates and average the \\(y\\)-coordinates using \\(M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)\\).",
+          "keyPoints": [
+            {
+              "text": "A(-2, 2)",
+              "note": "x1 = -2, y1 = 2."
+            },
+            {
+              "text": "B(10, 8)",
+              "note": "x2 = 10, y2 = 8."
+            },
+            {
+              "text": "midpoint",
+              "note": "Take the average of each coordinate pair."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the midpoint formula for two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\).",
+              "work": "\\(M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)\\)"
+            },
+            {
+              "explain": "Substitute \\(A(-2, 2)\\) and \\(B(10, 8)\\) into the formula.",
+              "work": "\\(M = \\left(\\frac{-2 + 10}{2}, \\frac{2 + 8}{2}\\right)\\)"
+            },
+            {
+              "explain": "Simplify the numerators.",
+              "work": "\\(M = \\left(\\frac{8}{2}, \\frac{10}{2}\\right)\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) to obtain the coordinates of \\(M\\) (highlighted in red on the graph).",
+              "work": "\\(M = (4, 5)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 195\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"185\" x2=\"90\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 303.0 168.8 L 310.0 165.0 L 303.0 161.2\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 93.8 25.0 L 90.0 18.0 L 86.2 25.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"318\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">x</text><text x=\"102\" y=\"26\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">y</text><line x1=\"58\" y1=\"139\" x2=\"250\" y2=\"61\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"101.3\" y1=\"116.0\" x2=\"105.1\" y2=\"125.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"106.9\" y1=\"113.7\" x2=\"110.7\" y2=\"123.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"197.3\" y1=\"77.0\" x2=\"201.1\" y2=\"86.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"202.9\" y1=\"74.7\" x2=\"206.7\" y2=\"84.0\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"139\" r=\"3.5\" fill=\"#111\"/><circle cx=\"154\" cy=\"100\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"250\" cy=\"61\" r=\"3.5\" fill=\"#111\"/><rect x=\"16.9\" y=\"114.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50\" y=\"127\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">A(-2, 2)</text><rect x=\"220.9\" y=\"34.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"254\" y=\"47\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">B(10, 8)</text><rect x=\"130.6\" y=\"109.1\" width=\"62.9\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"162\" y=\"122\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">M(4, 5)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sk-q1ii",
+          "type": "mc",
+          "stem": "\\(A(-2, 2)\\) and \\(B(10, 8)\\) are two points on a number plane, as shown. Find the exact length of the interval \\(AB\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 195\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"185\" x2=\"90\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 303.0 168.8 L 310.0 165.0 L 303.0 161.2\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 93.8 25.0 L 90.0 18.0 L 86.2 25.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"318\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">x</text><text x=\"102\" y=\"26\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">y</text><line x1=\"58\" y1=\"139\" x2=\"250\" y2=\"61\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"101.3\" y1=\"116.0\" x2=\"105.1\" y2=\"125.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"106.9\" y1=\"113.7\" x2=\"110.7\" y2=\"123.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"197.3\" y1=\"77.0\" x2=\"201.1\" y2=\"86.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"202.9\" y1=\"74.7\" x2=\"206.7\" y2=\"84.0\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"139\" r=\"3.5\" fill=\"#111\"/><circle cx=\"154\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"61\" r=\"3.5\" fill=\"#111\"/><rect x=\"16.9\" y=\"114.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50\" y=\"127\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">A(-2, 2)</text><rect x=\"220.9\" y=\"34.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"254\" y=\"47\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">B(10, 8)</text><rect x=\"151.0\" y=\"109.1\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"162\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">M</text></svg>"
+          },
+          "options": [
+            "\\(\\sqrt{180}\\)",
+            "\\(\\sqrt{100}\\)",
+            "\\(\\sqrt{144}\\)",
+            "\\(\\sqrt{108}\\)"
+          ],
+          "answer": 0,
+          "hint": "Form a right-angled triangle using the horizontal run \\(10 - (-2) = 12\\) and vertical rise \\(8 - 2 = 6\\), then apply Pythagoras's theorem.",
+          "keyPoints": [
+            {
+              "text": "A(-2, 2)",
+              "note": "Careful with the negative x-coordinate: 10 - (-2) = 12."
+            },
+            {
+              "text": "B(10, 8)",
+              "note": "Vertical change: 8 - 2 = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the horizontal run (blue) and vertical rise (green) between \\(A(-2, 2)\\) and \\(B(10, 8)\\).",
+              "work": "\\(\\text{run} = 10 - (-2) = 12, \\quad \\text{rise} = 8 - 2 = 6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 195\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"165\" x2=\"310\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"185\" x2=\"90\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 303.0 168.8 L 310.0 165.0 L 303.0 161.2\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 93.8 25.0 L 90.0 18.0 L 86.2 25.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"318\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">x</text><text x=\"102\" y=\"26\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">y</text><polygon points=\"58,139 250,139 250,61\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"none\"/><line x1=\"58\" y1=\"139\" x2=\"250\" y2=\"139\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\"/><line x1=\"250\" y1=\"139\" x2=\"250\" y2=\"61\" stroke=\"#16a34a\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\"/><path d=\"M 240.0 139.0 L 240.0 129.0 L 250.0 129.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"120.9\" y=\"143.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"154\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">run = 12</text><rect x=\"246.9\" y=\"91.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"280\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">rise = 6</text><line x1=\"58\" y1=\"139\" x2=\"250\" y2=\"61\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"101.3\" y1=\"116.0\" x2=\"105.1\" y2=\"125.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"106.9\" y1=\"113.7\" x2=\"110.7\" y2=\"123.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"197.3\" y1=\"77.0\" x2=\"201.1\" y2=\"86.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"202.9\" y1=\"74.7\" x2=\"206.7\" y2=\"84.0\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"58\" cy=\"139\" r=\"3.5\" fill=\"#111\"/><circle cx=\"154\" cy=\"100\" r=\"3.5\" fill=\"#111\"/><circle cx=\"250\" cy=\"61\" r=\"3.5\" fill=\"#111\"/><rect x=\"16.9\" y=\"114.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"50\" y=\"127\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">A(-2, 2)</text><rect x=\"220.9\" y=\"34.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"254\" y=\"47\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">B(10, 8)</text><rect x=\"151.0\" y=\"109.1\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"162\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">M</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the distance formula \\(AB = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\).",
+              "work": "\\(AB = \\sqrt{12^2 + 6^2}\\)"
+            },
+            {
+              "explain": "Evaluate the squares and add them.",
+              "work": "\\(AB = \\sqrt{144 + 36} = \\sqrt{180}\\)"
+            },
+            {
+              "explain": "State the exact length (note: \\(\\sqrt{180} = 6\\sqrt{5} \\approx 13.42\\)).",
+              "work": "\\(AB = \\sqrt{180}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sk-q2",
+          "type": "mc",
+          "stem": "Suppose the interval \\(PQ\\) has midpoint \\(M\\). If \\(P\\) has coordinates \\(P(-4, 6)\\) and \\(M\\) has coordinates \\(M(2, 1)\\), what are the coordinates of \\(Q\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"55\" y1=\"45\" x2=\"275\" y2=\"145\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"109.8\" y1=\"63.3\" x2=\"104.8\" y2=\"74.2\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"115.2\" y1=\"65.8\" x2=\"110.2\" y2=\"76.7\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"219.8\" y1=\"113.3\" x2=\"214.8\" y2=\"124.2\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"225.2\" y1=\"115.8\" x2=\"220.2\" y2=\"126.7\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"55\" cy=\"45\" r=\"3.5\" fill=\"#111\"/><circle cx=\"165\" cy=\"95\" r=\"3.5\" fill=\"#111\"/><circle cx=\"275\" cy=\"145\" r=\"3.5\" fill=\"#111\"/><rect x=\"25.6\" y=\"20.1\" width=\"70.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"61\" y=\"33\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">P(-4, 6)</text><rect x=\"125.6\" y=\"106.1\" width=\"62.9\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"157\" y=\"119\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">M(2, 1)</text><rect x=\"255.6\" y=\"154.1\" width=\"62.9\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"287\" y=\"167\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">Q(x, y)</text></svg>"
+          },
+          "options": [
+            "\\((8, -4)\\)",
+            "\\((-1, 3.5)\\)",
+            "\\((8, 4)\\)",
+            "\\((4, -4)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the midpoint formula \\(\\frac{-4 + x}{2} = 2\\) and \\(\\frac{6 + y}{2} = 1\\) (or step from \\(P\\) to \\(M\\) and repeat the same step to \\(Q\\)).",
+          "keyPoints": [
+            {
+              "text": "P(-4, 6)",
+              "note": "One endpoint of the segment."
+            },
+            {
+              "text": "M(2, 1)",
+              "note": "Midpoint — half-way between P and Q."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(Q = (x, y)\\) and set up the midpoint equations for the \\(x\\)- and \\(y\\)-coordinates.",
+              "work": "\\(\\frac{-4 + x}{2} = 2 \\quad \\text{and} \\quad \\frac{6 + y}{2} = 1\\)"
+            },
+            {
+              "explain": "Multiply both equations by \\(2\\).",
+              "work": "\\(-4 + x = 4 \\quad \\text{and} \\quad 6 + y = 2\\)"
+            },
+            {
+              "explain": "Solve each equation for \\(x\\) and \\(y\\) (equivalently, jump \\(+6\\) in \\(x\\) and \\(-5\\) in \\(y\\) twice, as shown).",
+              "work": "\\(x = 4 + 4 = 8, \\quad y = 2 - 6 = -4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 180\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"55\" y1=\"45\" x2=\"275\" y2=\"145\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"109.8\" y1=\"63.3\" x2=\"104.8\" y2=\"74.2\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"115.2\" y1=\"65.8\" x2=\"110.2\" y2=\"76.7\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"219.8\" y1=\"113.3\" x2=\"214.8\" y2=\"124.2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"225.2\" y1=\"115.8\" x2=\"220.2\" y2=\"126.7\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 55 37 Q 110 17 165 83\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><rect x=\"94.2\" y=\"25.9\" width=\"51.7\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120\" y=\"38\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">+6, −5</text><path d=\"M 165 87 Q 220 67 275 133\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><rect x=\"204.2\" y=\"75.9\" width=\"51.7\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"230\" y=\"88\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">+6, −5</text><circle cx=\"55\" cy=\"45\" r=\"3.5\" fill=\"#111\"/><circle cx=\"165\" cy=\"95\" r=\"3.5\" fill=\"#111\"/><circle cx=\"275\" cy=\"145\" r=\"5\" fill=\"#dc2626\"/><rect x=\"25.6\" y=\"20.1\" width=\"70.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"61\" y=\"33\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">P(-4, 6)</text><rect x=\"125.6\" y=\"106.1\" width=\"62.9\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"157\" y=\"119\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">M(2, 1)</text><rect x=\"251.6\" y=\"154.1\" width=\"70.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"287\" y=\"167\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Q(8, -4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the coordinates of \\(Q\\).",
+              "work": "\\(Q = (8, -4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7517,6 +7668,59 @@
             {
               "explain": "Confirm the correct description.",
               "work": "Upward-sloping line through \\((-1.5, 0)\\) and \\((0, 3)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sk-q3",
+          "type": "mc",
+          "stem": "Find the area of the triangle on the number plane which has vertices \\(A(1, 2)\\), \\(B(8, 2)\\), and \\(C(5, 12)\\).",
+          "options": [
+            "\\(35\\text{ units}^2\\)",
+            "\\(70\\text{ units}^2\\)",
+            "\\(42\\text{ units}^2\\)",
+            "\\(28\\text{ units}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice that \\(A(1, 2)\\) and \\(B(8, 2)\\) have the same \\(y\\)-coordinate, so \\(AB\\) is a horizontal base of length \\(8 - 1 = 7\\).",
+          "keyPoints": [
+            {
+              "text": "A(1, 2)",
+              "note": "Same y-coordinate (y = 2) as B, forming a horizontal base."
+            },
+            {
+              "text": "B(8, 2)",
+              "note": "Base length = 8 - 1 = 7 units."
+            },
+            {
+              "text": "C(5, 12)",
+              "note": "Perpendicular height = 12 - 2 = 10 units."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Plot \\(A(1, 2)\\), \\(B(8, 2)\\), and \\(C(5, 12)\\) on the Cartesian plane and notice \\(AB\\) is horizontal along \\(y = 2\\).",
+              "work": "\\(y_A = y_B = 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"180\" x2=\"295\" y2=\"180\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"192\" x2=\"45\" y2=\"14\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 288.0 183.8 L 295.0 180.0 L 288.0 176.2\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 48.9 21.0 L 45.0 14.0 L 41.1 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"302\" y=\"185\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">x</text><text x=\"55\" y=\"22\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">y</text><polygon points=\"71,155 253,155 175,30\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"71\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"253\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"175\" cy=\"30\" r=\"3.5\" fill=\"#111\"/><rect x=\"35.5\" y=\"133.6\" width=\"55.0\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"63\" y=\"145\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">A(1, 2)</text><rect x=\"239.5\" y=\"133.6\" width=\"55.0\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"267\" y=\"145\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">B(8, 2)</text><rect x=\"168.1\" y=\"22.6\" width=\"61.8\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"199\" y=\"34\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">C(5, 12)</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the length of the horizontal base \\(AB\\) (highlighted in blue) and perpendicular height from \\(C\\) to \\(AB\\) (highlighted in red).",
+              "work": "\\(\\text{base} = 8 - 1 = 7, \\quad \\text{height} = 12 - 2 = 10\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"180\" x2=\"295\" y2=\"180\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"192\" x2=\"45\" y2=\"14\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 288.0 183.8 L 295.0 180.0 L 288.0 176.2\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 48.9 21.0 L 45.0 14.0 L 41.1 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"302\" y=\"185\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">x</text><text x=\"55\" y=\"22\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">y</text><polygon points=\"71,155 253,155 175,30\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"71\" y1=\"155\" x2=\"253\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"5,4\"/><path d=\"M 185.0 155.0 L 185.0 145.0 L 175.0 145.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"128.9\" y=\"161.9\" width=\"66.2\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"162\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">base = 7</text><rect x=\"183.2\" y=\"84.4\" width=\"51.7\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"209\" y=\"96.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">h = 10</text><circle cx=\"71\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"253\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"175\" cy=\"30\" r=\"3.5\" fill=\"#111\"/><rect x=\"35.5\" y=\"133.6\" width=\"55.0\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"63\" y=\"145\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">A(1, 2)</text><rect x=\"239.5\" y=\"133.6\" width=\"55.0\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"267\" y=\"145\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">B(8, 2)</text><rect x=\"168.1\" y=\"22.6\" width=\"61.8\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"199\" y=\"34\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">C(5, 12)</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute base and height into the triangle area formula \\(A = \\frac{1}{2}bh\\).",
+              "work": "\\(\\text{Area} = \\frac{1}{2} \\times 7 \\times 10\\)"
+            },
+            {
+              "explain": "Compute the area.",
+              "work": "\\(\\text{Area} = 35\\text{ units}^2\\)"
             }
           ],
           "timeLimit": 60,

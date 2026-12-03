@@ -2300,6 +2300,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sj-q3",
+          "type": "mc",
+          "stem": "Given the formula \\(S = \\dfrac{n}{2}(a + L)\\), find \\(a\\) when \\(S = 689\\), \\(n = 26\\), and \\(L = 48\\).",
+          "options": [
+            "\\(a = 5\\)",
+            "\\(a = 10\\)",
+            "\\(a = 53\\)",
+            "\\(a = 15\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute the three given values into the formula, simplify \\(\\frac{26}{2} = 13\\), then divide \\(689\\) by \\(13\\).",
+          "keyPoints": [
+            {
+              "text": "S = \\dfrac{n}{2}(a + L)",
+              "note": "Substitute S = 689, n = 26, and L = 48."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(S = 689\\), \\(n = 26\\), and \\(L = 48\\) into the formula.",
+              "work": "\\(689 = \\frac{26}{2}(a + 48)\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{26}{2} = 13\\).",
+              "work": "\\(689 = 13(a + 48)\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(13\\).",
+              "work": "\\(\\frac{689}{13} = a + 48 \\implies 53 = a + 48\\)"
+            },
+            {
+              "explain": "Subtract \\(48\\) from both sides to find \\(a\\).",
+              "work": "\\(a = 53 - 48 = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sj-q4",
+          "type": "mc",
+          "stem": "Make \\(x\\) the subject of the formula \\(y = \\dfrac{3x - 2}{5}\\).",
+          "options": [
+            "\\(x = \\dfrac{5y + 2}{3}\\)",
+            "\\(x = \\dfrac{5y - 2}{3}\\)",
+            "\\(x = \\dfrac{5y}{3} + 2\\)",
+            "\\(x = \\dfrac{3y + 2}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo the operations in reverse order: first multiply by \\(5\\), then add \\(2\\), and finally divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "Make \\(x\\) the subject",
+              "note": "Rearrange the equation so x is alone on one side."
+            },
+            {
+              "text": "y = \\dfrac{3x - 2}{5}",
+              "note": "Clear the denominator 5 first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(5\\) to clear the fraction.",
+              "work": "\\(5y = 3x - 2\\)"
+            },
+            {
+              "explain": "Add \\(2\\) to both sides to isolate the \\(3x\\) term.",
+              "work": "\\(5y + 2 = 3x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to isolate \\(x\\).",
+              "work": "\\(\\frac{5y + 2}{3} = x\\)"
+            },
+            {
+              "explain": "Write the rearranged formula with \\(x\\) on the left.",
+              "work": "\\(x = \\frac{5y + 2}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4138,6 +4220,131 @@
             {
               "explain": "Combine the two identical factors \\((x - 1)\\).",
               "work": "\\((x - 1)^2(x + 1)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q2i",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^3 + 9x^2 + 3x + 27\\).",
+          "options": [
+            "\\((x + 9)(x^2 + 3)\\)",
+            "\\((x + 3)(x^2 + 9)\\)",
+            "\\((x + 9)(x^2 - 3)\\)",
+            "\\(x(x^2 + 9x + 3) + 27\\)"
+          ],
+          "answer": 0,
+          "hint": "Group the four terms in pairs: \\((x^3 + 9x^2) + (3x + 27)\\), factor each pair, then take out the common bracket.",
+          "keyPoints": [
+            {
+              "text": "x^3 + 9x^2",
+              "note": "Common factor is x^2, leaving (x + 9)."
+            },
+            {
+              "text": "3x + 27",
+              "note": "Common factor is 3, leaving (x + 9)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs.",
+              "work": "\\((x^3 + 9x^2) + (3x + 27)\\)"
+            },
+            {
+              "explain": "Factor out \\(x^2\\) from the first pair and \\(3\\) from the second pair.",
+              "work": "\\(x^2(x + 9) + 3(x + 9)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x + 9)\\).",
+              "work": "\\((x + 9)(x^2 + 3)\\)"
+            },
+            {
+              "explain": "Check that \\(x^2 + 3\\) cannot be factorised further over the real numbers.",
+              "work": "\\((x + 9)(x^2 + 3)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q2ii",
+          "type": "mc",
+          "stem": "Fully factorise \\(2x^2 - 50\\).",
+          "options": [
+            "\\(2(x - 5)(x + 5)\\)",
+            "\\(2(x^2 - 25)\\)",
+            "\\((2x - 5)(x + 10)\\)",
+            "\\(2(x - 5)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "First take out the common factor \\(2\\), then recognise \\(x^2 - 25\\) as a difference of two squares.",
+          "keyPoints": [
+            {
+              "text": "Fully factorise",
+              "note": "Do not stop at 2(x^2 - 25); factorise the difference of two squares too."
+            },
+            {
+              "text": "2x^2 - 50",
+              "note": "Factor out 2 first to reveal x^2 - 25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor, \\(2\\), from both terms.",
+              "work": "\\(2x^2 - 50 = 2(x^2 - 25)\\)"
+            },
+            {
+              "explain": "Recognise \\(x^2 - 25\\) as a difference of two squares: \\(x^2 - 5^2\\).",
+              "work": "\\(2(x^2 - 5^2)\\)"
+            },
+            {
+              "explain": "Apply the identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "\\(2(x - 5)(x + 5)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(2(x^2 - 25) = 2x^2 - 50\\).",
+              "work": "\\(2(x - 5)(x + 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q2iii",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^2 + 4x - 5\\).",
+          "options": [
+            "\\((x + 5)(x - 1)\\)",
+            "\\((x - 5)(x + 1)\\)",
+            "\\((x + 5)(x + 1)\\)",
+            "\\((x - 4)(x - 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(-5\\) and add to \\(+4\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 4x - 5",
+              "note": "Need two numbers with product -5 and sum +4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the product (constant term \\(-5\\)) and sum (coefficient of \\(x\\), which is \\(+4\\)).",
+              "work": "\\(\\text{Product} = -5, \\quad \\text{Sum} = +4\\)"
+            },
+            {
+              "explain": "List factor pairs of \\(-5\\) and find the pair that adds to \\(+4\\).",
+              "work": "\\(5 \\times (-1) = -5 \\quad \\text{and} \\quad 5 + (-1) = 4\\)"
+            },
+            {
+              "explain": "Write the factorised form using \\(+5\\) and \\(-1\\).",
+              "work": "\\((x + 5)(x - 1)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 - x + 5x - 5 = x^2 + 4x - 5\\).",
+              "work": "\\((x + 5)(x - 1)\\)"
             }
           ],
           "timeLimit": 60,

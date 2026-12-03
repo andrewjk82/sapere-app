@@ -1083,6 +1083,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sl-q4",
+          "type": "mc",
+          "stem": "The diagram shows a circular running track, \\(1\\text{ metre}\\) wide. Two runners circle the track once: one boy runs on the inside line and one on the outside line. What is the difference in the distance each runs?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 210\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><circle cx=\"155\" cy=\"105\" r=\"84\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"105\" r=\"62\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"155\" y1=\"21\" x2=\"155\" y2=\"43\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 157.8 26.0 L 155.0 21.0 L 152.3 26.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 152.3 38.0 L 155.0 43.0 L 157.8 38.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"173\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">1 m</text></svg>"
+          },
+          "options": [
+            "\\(2\\pi\\text{ m}\\)",
+            "\\(\\pi\\text{ m}\\)",
+            "\\(4\\pi\\text{ m}\\)",
+            "\\(1\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the inner radius be \\(r\\); then the outer radius is \\(r + 1\\). Subtract the two circumferences \\(2\\pi(r + 1) - 2\\pi r\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ metre}",
+              "note": "Outer radius is 1 m greater than inner radius: R = r + 1."
+            },
+            {
+              "text": "difference in the distance",
+              "note": "Subtract the inner circumference from the outer circumference."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the radius of the inner circle (red) be \\(r\\text{ m}\\). Since the track is \\(1\\text{ m}\\) wide, the outer circle (blue) has radius \\((r + 1)\\text{ m}\\).",
+              "work": "\\(r_{\\text{inner}} = r, \\quad r_{\\text{outer}} = r + 1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 210\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><circle cx=\"155\" cy=\"105\" r=\"84\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"155\" cy=\"105\" r=\"62\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><circle cx=\"155\" cy=\"105\" r=\"3\" fill=\"#111\"/><line x1=\"155\" y1=\"105\" x2=\"217\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"217\" y1=\"105\" x2=\"239\" y2=\"105\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><rect x=\"175.0\" y=\"83.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"186\" y=\"97\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">r</text><rect x=\"217.4\" y=\"111.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"236\" y=\"124\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">+1 m</text><line x1=\"155\" y1=\"21\" x2=\"155\" y2=\"43\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 157.8 26.0 L 155.0 21.0 L 152.3 26.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 152.3 38.0 L 155.0 43.0 L 157.8 38.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"173\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">1 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the circumference formula \\(C = 2\\pi r\\) for both runners.",
+              "work": "\\(C_{\\text{inner}} = 2\\pi r, \\quad C_{\\text{outer}} = 2\\pi(r + 1)\\)"
+            },
+            {
+              "explain": "Subtract the inner distance from the outer distance and expand the bracket.",
+              "work": "\\(\\text{Difference} = 2\\pi(r + 1) - 2\\pi r = 2\\pi r + 2\\pi - 2\\pi r\\)"
+            },
+            {
+              "explain": "Cancel \\(2\\pi r - 2\\pi r = 0\\) to find the exact difference (\\(\\approx 6.28\\text{ m}\\), independent of \\(r\\)!).",
+              "work": "\\(\\text{Difference} = 2\\pi\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
