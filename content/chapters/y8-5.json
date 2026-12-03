@@ -1218,6 +1218,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sh-q3",
+          "type": "mc",
+          "stem": "In the diagram below, four rays meet at \\(O\\) with \\(\\angle AOC = \\angle BOD = 160^\\circ\\) and \\(\\angle BOC = \\frac{1}{3}\\angle AOD\\). Find \\(\\angle BOC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 190\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    \n    <line x1=\"110\" y1=\"96\" x2=\"66.4\" y2=\"33.7\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"110\" y1=\"96\" x2=\"184.3\" y2=\"61.3\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"110\" y1=\"96\" x2=\"191.1\" y2=\"117.7\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"110\" y1=\"96\" x2=\"78.7\" y2=\"163.1\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <circle cx=\"110\" cy=\"96\" r=\"3\" fill=\"#111827\"/>\n    <text x=\"58.4\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"194.3\" y=\"57.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"203.1\" y=\"121.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"70.7\" y=\"177.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n    <text x=\"116\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">O</text>\n  </svg>"
+          },
+          "options": [
+            "\\(20^\\circ\\)",
+            "\\(40^\\circ\\)",
+            "\\(60^\\circ\\)",
+            "\\(30^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(\\angle BOC = x\\), so \\(\\angle AOD = 3x\\). Then \\(\\angle AOB = 160^\\circ - x\\) and \\(\\angle DOC = 160^\\circ - x\\). Add all four angles around point \\(O\\) to \\(360^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "\\angle BOC = \\frac{1}{3}\\angle AOD",
+              "note": "Let \\(\\angle BOC = x\\) so \\(\\angle AOD = 3x\\), avoiding fractions."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the yellow angle \\(\\angle BOC = x\\). Then the blue angle \\(\\angle AOD = 3x\\).",
+              "work": "\\(\\angle BOC = x\\), \\(\\angle AOD = 3x\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 190\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <path d=\"M 110.0 96.0 L 135.4 84.2 A 28 28 0 0 1 137.0 103.2 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><path d=\"M 110.0 96.0 L 98.2 121.4 A 28 28 0 0 1 93.9 73.1 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><rect x=\"143.0\" y=\"84.5\" width=\"18\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"152.0\" y=\"96.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#b45309\">x</text><rect x=\"57.0\" y=\"88.5\" width=\"22\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"68.0\" y=\"100.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">3x</text><rect x=\"90.0\" y=\"46.5\" width=\"44\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"112.0\" y=\"57.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#059669\">160°-x</text><rect x=\"116.0\" y=\"126.5\" width=\"44\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"138.0\" y=\"137.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#059669\">160°-x</text>\n    <line x1=\"110\" y1=\"96\" x2=\"66.4\" y2=\"33.7\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"110\" y1=\"96\" x2=\"184.3\" y2=\"61.3\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"110\" y1=\"96\" x2=\"191.1\" y2=\"117.7\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"110\" y1=\"96\" x2=\"78.7\" y2=\"163.1\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <circle cx=\"110\" cy=\"96\" r=\"3\" fill=\"#111827\"/>\n    <text x=\"58.4\" y=\"29.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"194.3\" y=\"57.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"203.1\" y=\"121.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"70.7\" y=\"177.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n    <text x=\"116\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">O</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Express the two remaining green angles using \\(\\angle AOC = \\angle BOD = 160^\\circ\\).",
+              "work": "\\(\\angle AOB = 160^\\circ - x\\) and \\(\\angle DOC = 160^\\circ - x\\)."
+            },
+            {
+              "explain": "Set the sum of all four angles around point \\(O\\) equal to \\(360^\\circ\\).",
+              "work": "\\(3x + x + (160^\\circ - x) + (160^\\circ - x) = 360^\\circ\\)"
+            },
+            {
+              "explain": "Simplify and solve for \\(x\\).",
+              "work": "\\(2x + 320^\\circ = 360^\\circ \\implies 2x = 40^\\circ \\implies x = 20^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1852,6 +1897,51 @@
             {
               "explain": "State the complete reason",
               "work": "\\(\\angle BAC = \\angle DEC\\) (alternate angles on parallel lines, \\(AB \\parallel DE\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sb-q4",
+          "type": "mc",
+          "stem": "In the diagram below, \\(BA \\parallel DC\\) and \\(EBF\\) is a straight line with \\(\\angle ABD = 3x^\\circ\\) and \\(\\angle CDB = 6x^\\circ\\). Find the value of \\(x\\) giving reasons.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 145\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <line x1=\"28\" y1=\"114\" x2=\"232\" y2=\"114\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"68\" y1=\"114\" x2=\"96\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"114\" x2=\"216\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n    <!-- Parallel arrows -->\n    <polyline points=\"77,73 83,65 85,75\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polyline points=\"197,73 203,65 205,75\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <text x=\"86\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"68\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"225\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"188\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n    <text x=\"18\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">E</text>\n    <text x=\"242\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">F</text>\n    <text x=\"98\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">3x°</text>\n    <text x=\"166\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">6x°</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 10\\)",
+            "\\(x = 20\\)",
+            "\\(x = 30\\)",
+            "\\(x = 60\\)"
+          ],
+          "answer": 1,
+          "hint": "The two marked angles \\(3x^\\circ\\) and \\(6x^\\circ\\) lie between the parallel lines \\(BA \\parallel DC\\) on the same side of transversal \\(EF\\) — they are co-interior angles, so they add to \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "BA \\parallel DC",
+              "note": "Co-interior (C-shape) angles between parallel lines are supplementary (sum to \\(180^\\circ\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the blue parallel rays \\(BA \\parallel DC\\) and the red transversal \\(EF\\). The yellow angle \\(3x^\\circ\\) and green angle \\(6x^\\circ\\) are co-interior angles.",
+              "work": "\\(3x^\\circ + 6x^\\circ = 180^\\circ\\) (co-interior angles on parallel lines \\(BA \\parallel DC\\) sum to \\(180^\\circ\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 145\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <line x1=\"28\" y1=\"114\" x2=\"232\" y2=\"114\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"68\" y1=\"114\" x2=\"96\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"114\" x2=\"216\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"68\" y1=\"114\" x2=\"96\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"188\" y1=\"114\" x2=\"216\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"28\" y1=\"114\" x2=\"232\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 68.0 114.0 L 75.3 91.1 A 24 24 0 0 1 92.0 114.0 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><path d=\"M 188.0 114.0 L 164.0 114.0 A 24 24 0 0 1 195.3 91.1 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.8\" stroke=\"#059669\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"77,73 83,65 85,75\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polyline points=\"197,73 203,65 205,75\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <text x=\"86\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"68\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"225\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"188\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n    <text x=\"18\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">E</text>\n    <text x=\"242\" y=\"118\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">F</text>\n    <text x=\"98\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">3x°</text>\n    <text x=\"166\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">6x°</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Collect like terms on the left-hand side.",
+              "work": "\\(9x = 180\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(9\\).",
+              "work": "\\(x = \\frac{180}{9} = 20\\)"
+            },
+            {
+              "explain": "Check the two angles: \\(3(20)^\\circ = 60^\\circ\\) and \\(6(20)^\\circ = 120^\\circ\\), and \\(60^\\circ + 120^\\circ = 180^\\circ\\).",
+              "work": "\\(x = 20\\)"
             }
           ],
           "timeLimit": 60,

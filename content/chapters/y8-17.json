@@ -2222,6 +2222,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sa-q3",
+          "type": "mc",
+          "stem": "Given \\(E = \\frac{1}{2}mv^2\\), find \\(E\\) when \\(m = 4.2\\) and \\(v = 3.8\\). Give your answer to \\(1\\) decimal place.",
+          "options": [
+            "\\(30.3\\)",
+            "\\(8.0\\)",
+            "\\(60.6\\)",
+            "\\(127.4\\)"
+          ],
+          "answer": 0,
+          "hint": "Square \\(v = 3.8\\) first (\\(3.8^2 = 14.44\\)), then multiply by \\(0.5 \\times 4.2 = 2.1\\) and round to \\(1\\) decimal place.",
+          "keyPoints": [
+            {
+              "text": "E = \\frac{1}{2}mv^2",
+              "note": "Only \\(v\\) is squared, not \\(m\\) or \\(\\frac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(m = 4.2\\) and \\(v = 3.8\\) into \\(E = \\frac{1}{2}mv^2\\).",
+              "work": "\\(E = \\frac{1}{2} \\times 4.2 \\times 3.8^2\\)"
+            },
+            {
+              "explain": "Evaluate \\(3.8^2\\) first (order of operations: indices before multiplication).",
+              "work": "\\(3.8^2 = 14.44\\)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{2} \\times 4.2 = 2.1\\) by \\(14.44\\).",
+              "work": "\\(E = 2.1 \\times 14.44 = 30.324\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(E \\approx 30.3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sh-q2",
+          "type": "mc",
+          "stem": "Make \\(b\\) the subject of \\(\\frac{b + c}{b + a} = \\frac{3}{m}\\).",
+          "options": [
+            "\\(b = \\frac{3a - mc}{m - 3}\\)",
+            "\\(b = \\frac{3a + mc}{m - 3}\\)",
+            "\\(b = \\frac{mc - 3a}{m - 3}\\)",
+            "\\(b = \\frac{3a - mc}{m + 3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cross-multiply to get \\(m(b + c) = 3(b + a)\\), expand, move all \\(b\\)-terms to one side, factor out \\(b\\), and divide.",
+          "keyPoints": [
+            {
+              "text": "Make \\(b\\) the subject",
+              "note": "Cross-multiply, collect all \\(b\\)-terms on one side, factor out \\(b\\), then divide."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply to clear both denominators.",
+              "work": "\\(m(b + c) = 3(b + a)\\)"
+            },
+            {
+              "explain": "Expand both brackets.",
+              "work": "\\(mb + mc = 3b + 3a\\)"
+            },
+            {
+              "explain": "Collect all \\(b\\)-terms on the left and all other terms on the right, then factor out \\(b\\).",
+              "work": "\\(mb - 3b = 3a - mc \\implies b(m - 3) = 3a - mc\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((m - 3)\\).",
+              "work": "\\(b = \\frac{3a - mc}{m - 3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3826,6 +3904,240 @@
             {
               "explain": "Verify by expanding: \\((x + y)(x - y) - (x + y)(1) = x^2 - y^2 - x - y\\).",
               "work": "Final answer: \\((x + y)(x - y - 1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q2a",
+          "type": "mc",
+          "stem": "Factorise fully \\(3x^2 - 9x\\).",
+          "options": [
+            "\\(3(x^2 - 3x)\\)",
+            "\\(x(3x - 9)\\)",
+            "\\(3x(x - 3)\\)",
+            "\\(3x(x - 9)\\)"
+          ],
+          "answer": 2,
+          "hint": "Take out the complete HCF of both terms: \\(3x\\).",
+          "keyPoints": [
+            {
+              "text": "3x^2 - 9x",
+              "note": "HCF is \\(3x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(3x^2\\) and \\(9x\\).",
+              "work": "\\(\\text{HCF} = 3x\\)"
+            },
+            {
+              "explain": "Divide each term by \\(3x\\).",
+              "work": "\\(\\frac{3x^2}{3x} = x\\) and \\(\\frac{-9x}{3x} = -3\\)."
+            },
+            {
+              "explain": "Write the factorised expression.",
+              "work": "\\(3x(x - 3)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(3x(x) - 3x(3) = 3x^2 - 9x\\).",
+              "work": "\\(3x(x - 3)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q2b",
+          "type": "mc",
+          "stem": "Factorise fully \\(25x^2 - 1\\).",
+          "options": [
+            "\\((5x - 1)^2\\)",
+            "\\((5x - 1)(5x + 1)\\)",
+            "\\((25x - 1)(x + 1)\\)",
+            "\\(5(5x^2 - 1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Write as a difference of two squares \\((5x)^2 - 1^2\\) and apply \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "25x^2 - 1",
+              "note": "\\((5x)^2 - 1^2 = (5x - 1)(5x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express both terms as perfect squares.",
+              "work": "\\(25x^2 = (5x)^2\\) and \\(1 = 1^2\\)."
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\) with \\(a = 5x\\) and \\(b = 1\\).",
+              "work": "\\((5x - 1)(5x + 1)\\)"
+            },
+            {
+              "explain": "Verify by expanding.",
+              "work": "\\(25x^2 + 5x - 5x - 1 = 25x^2 - 1\\)."
+            },
+            {
+              "explain": "State the factorised form.",
+              "work": "\\((5x - 1)(5x + 1)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q2c",
+          "type": "mc",
+          "stem": "Factorise fully \\((x - a) - y(x - a)\\).",
+          "options": [
+            "\\((x - a)(1 - y)\\)",
+            "\\(-y(x - a)\\)",
+            "\\((x - a)(y - 1)\\)",
+            "\\((x - a)(1 + y)\\)"
+          ],
+          "answer": 0,
+          "hint": "Treat the entire bracket \\((x - a)\\) as the common factor! Remember the first term has an implied coefficient of \\(1\\): \\(1(x - a) - y(x - a)\\).",
+          "keyPoints": [
+            {
+              "text": "(x - a) - y(x - a)",
+              "note": "Factor out the common binomial \\((x - a)\\), leaving \\((1 - y)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the implied coefficient \\(1\\) in front of the first bracket.",
+              "work": "\\(1(x - a) - y(x - a)\\)"
+            },
+            {
+              "explain": "Identify the common binomial factor \\((x - a)\\).",
+              "work": "Both terms contain \\((x - a)\\)."
+            },
+            {
+              "explain": "Factor out \\((x - a)\\).",
+              "work": "\\((x - a)(1 - y)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(1(x - a) - y(x - a) = (x - a) - y(x - a)\\).",
+              "work": "\\((x - a)(1 - y)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q2d",
+          "type": "mc",
+          "stem": "Factorise fully \\(m^2 - m - 56\\).",
+          "options": [
+            "\\((m + 8)(m - 7)\\)",
+            "\\((m - 8)(m + 7)\\)",
+            "\\((m - 8)(m - 7)\\)",
+            "\\((m - 14)(m + 4)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers whose product is \\(-56\\) and whose sum is \\(-1\\) (namely \\(-8\\) and \\(+7\\)).",
+          "keyPoints": [
+            {
+              "text": "m^2 - m - 56",
+              "note": "Product \\(= -56\\), sum \\(= -1 \\implies -8\\) and \\(+7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the target product and sum.",
+              "work": "Product \\(= -56\\), Sum \\(= -1\\)."
+            },
+            {
+              "explain": "Test factor pairs of \\(-56\\) with opposite signs.",
+              "work": "\\((-8) \\times 7 = -56\\) and \\((-8) + 7 = -1\\) (match!)."
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "\\((m - 8)(m + 7)\\)"
+            },
+            {
+              "explain": "Verify by expanding.",
+              "work": "\\(m^2 + 7m - 8m - 56 = m^2 - m - 56\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q2e",
+          "type": "mc",
+          "stem": "Factorise fully \\((x - y)^2 - 9\\).",
+          "options": [
+            "\\((x - y - 3)(x - y + 3)\\)",
+            "\\((x - y - 9)(x - y + 9)\\)",
+            "\\((x - y - 3)^2\\)",
+            "\\((x + y - 3)(x - y + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write as \\((x - y)^2 - 3^2\\) and apply difference of two squares \\(A^2 - B^2 = (A - B)(A + B)\\) with \\(A = x - y\\) and \\(B = 3\\).",
+          "keyPoints": [
+            {
+              "text": "(x - y)^2 - 9",
+              "note": "Difference of two squares with \\(A = x - y\\) and \\(B = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(9\\) as \\(3^2\\).",
+              "work": "\\((x - y)^2 - 3^2\\)"
+            },
+            {
+              "explain": "Let \\(A = x - y\\) and \\(B = 3\\) in \\(A^2 - B^2 = (A - B)(A + B)\\).",
+              "work": "\\(((x - y) - 3)((x - y) + 3)\\)"
+            },
+            {
+              "explain": "Remove the inner brackets.",
+              "work": "\\((x - y - 3)(x - y + 3)\\)"
+            },
+            {
+              "explain": "Check by multiplying back.",
+              "work": "\\((x - y)^2 + 3(x - y) - 3(x - y) - 9 = (x - y)^2 - 9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q2f",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^3 - x^2 - x + 1\\).",
+          "options": [
+            "\\((x^2 - 1)(x - 1)\\)",
+            "\\((x - 1)^2(x + 1)\\)",
+            "\\((x + 1)^2(x - 1)\\)",
+            "\\(x^2(x - 1) - (x - 1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Factor by grouping: \\(x^2(x - 1) - 1(x - 1) = (x^2 - 1)(x - 1)\\), then keep going and factorise \\(x^2 - 1 = (x - 1)(x + 1)\\)!",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "After grouping to \\((x^2 - 1)(x - 1)\\), factorise \\(x^2 - 1\\) further as a difference of two squares."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group into two pairs and factor out \\(x^2\\) from the first pair and \\(-1\\) from the second.",
+              "work": "\\(x^2(x - 1) - 1(x - 1)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x - 1)\\).",
+              "work": "\\((x^2 - 1)(x - 1)\\)"
+            },
+            {
+              "explain": "Factorise \\(x^2 - 1\\) as a difference of two squares.",
+              "work": "\\((x - 1)(x + 1)(x - 1)\\)"
+            },
+            {
+              "explain": "Combine the two identical factors \\((x - 1)\\).",
+              "work": "\\((x - 1)^2(x + 1)\\)"
             }
           ],
           "timeLimit": 60,

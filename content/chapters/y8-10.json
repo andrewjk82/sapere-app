@@ -1908,6 +1908,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q6",
+          "type": "mc",
+          "stem": "A leaking tap is losing water so that it takes \\(1\\) hour to fill a \\(9\\text{ L}\\) bucket. What rate is this in millilitres per second?",
+          "options": [
+            "\\(2.5\\text{ mL/s}\\)",
+            "\\(0.15\\text{ mL/s}\\)",
+            "\\(150\\text{ mL/s}\\)",
+            "\\(25\\text{ mL/s}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(9\\text{ L}\\) into millilitres (\\(9000\\text{ mL}\\)) and \\(1\\) hour into seconds (\\(3600\\text{ s}\\)), then divide.",
+          "keyPoints": [
+            {
+              "text": "millilitres per second",
+              "note": "\\(1\\text{ L} = 1000\\text{ mL}\\) and \\(1\\text{ hour} = 60 \\times 60 = 3600\\text{ s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(9\\text{ L}\\) to millilitres.",
+              "work": "\\(9\\text{ L} = 9 \\times 1000 = 9000\\text{ mL}\\)"
+            },
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to seconds.",
+              "work": "\\(1\\text{ hour} = 60 \\times 60 = 3600\\text{ s}\\)"
+            },
+            {
+              "explain": "Divide volume in mL by time in seconds.",
+              "work": "\\(\\text{Rate} = \\frac{9000}{3600} = \\frac{90}{36} = \\frac{5}{2}\\text{ mL/s}\\)"
+            },
+            {
+              "explain": "Write as a decimal.",
+              "work": "\\(2.5\\text{ mL/s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4025,6 +4064,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q7",
+          "type": "mc",
+          "stem": "The distance-time graph below shows Jack's trip to his friend's place and back home. Find the average speed of the entire journey.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"52\" y1=\"133\" x2=\"268\" y2=\"133\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"137\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"52\" y1=\"114\" x2=\"268\" y2=\"114\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"52\" y1=\"95\" x2=\"268\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"99\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">30</text><line x1=\"52\" y1=\"76\" x2=\"268\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"80\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"52\" y1=\"57\" x2=\"268\" y2=\"57\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"61\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">50</text><line x1=\"52\" y1=\"38\" x2=\"268\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"42\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"52\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">8</text><line x1=\"76\" y1=\"152\" x2=\"76\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"76\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">9</text><line x1=\"100\" y1=\"152\" x2=\"100\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"124\" y1=\"152\" x2=\"124\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"124\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">11</text><line x1=\"148\" y1=\"152\" x2=\"148\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"148\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">12</text><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"172\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">1</text><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"196\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">2</text><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">3</text><line x1=\"244\" y1=\"152\" x2=\"244\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"244\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">4</text><line x1=\"268\" y1=\"152\" x2=\"268\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"268\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">5</text>\n    <line x1=\"52\" y1=\"152\" x2=\"282.4\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"52,152 100,114 124,114 196,38 220,38 268,152\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/>\n    \n    <text x=\"88\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">a.m.</text>\n    <text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">noon</text>\n    <text x=\"220\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">p.m.</text>\n    <text x=\"16\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" transform=\"rotate(-90 16 88)\">Distance (km)</text>\n    <text x=\"289.6\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">t</text>\n    <text x=\"52\" y=\"13\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">d</text>\n  </svg>"
+          },
+          "options": [
+            "\\(6\\frac{2}{3}\\text{ km/h}\\)",
+            "\\(13\\frac{1}{3}\\text{ km/h}\\)",
+            "\\(17\\frac{1}{7}\\text{ km/h}\\)",
+            "\\(20\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "Average speed \\(= \\frac{\\text{Total distance}}{\\text{Total time}}\\). Jack travels \\(60\\text{ km}\\) out and \\(60\\text{ km}\\) back (total \\(120\\text{ km}\\)), from \\(8\\text{ a.m.}\\) to \\(5\\text{ p.m.}\\) (total \\(9\\) hours including rest stops).",
+          "keyPoints": [
+            {
+              "text": "average speed of the entire journey",
+              "note": "Include BOTH the outward and return distances (\\(60 + 60 = 120\\text{ km}\\)) and the entire elapsed time (\\(9\\text{ h}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the total distance travelled from the graph: \\(60\\text{ km}\\) to his friend's place (red point) plus \\(60\\text{ km}\\) back home (green point).",
+              "work": "Total distance \\(= 60 + 60 = 120\\text{ km}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"52\" y1=\"133\" x2=\"268\" y2=\"133\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"137\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"52\" y1=\"114\" x2=\"268\" y2=\"114\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"52\" y1=\"95\" x2=\"268\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"99\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">30</text><line x1=\"52\" y1=\"76\" x2=\"268\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"80\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"52\" y1=\"57\" x2=\"268\" y2=\"57\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"61\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">50</text><line x1=\"52\" y1=\"38\" x2=\"268\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"42\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"52\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">8</text><line x1=\"76\" y1=\"152\" x2=\"76\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"76\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">9</text><line x1=\"100\" y1=\"152\" x2=\"100\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"124\" y1=\"152\" x2=\"124\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"124\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">11</text><line x1=\"148\" y1=\"152\" x2=\"148\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"148\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">12</text><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"172\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">1</text><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"196\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">2</text><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">3</text><line x1=\"244\" y1=\"152\" x2=\"244\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"244\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">4</text><line x1=\"268\" y1=\"152\" x2=\"268\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"268\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">5</text>\n    <line x1=\"52\" y1=\"152\" x2=\"282.4\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"52,152 100,114 124,114 196,38 220,38 268,152\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/>\n    <circle cx=\"196\" cy=\"38\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"268\" cy=\"152\" r=\"4.5\" fill=\"#059669\"/><rect x=\"72.5\" y=\"18.6\" width=\"175\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"160.0\" y=\"30.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">60 km out + 60 km back = 120 km</text>\n    <text x=\"88\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">a.m.</text>\n    <text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">noon</text>\n    <text x=\"220\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">p.m.</text>\n    <text x=\"16\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" transform=\"rotate(-90 16 88)\">Distance (km)</text>\n    <text x=\"289.6\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">t</text>\n    <text x=\"52\" y=\"13\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">d</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the total elapsed time from \\(8\\text{ a.m.}\\) to \\(5\\text{ p.m.}\\) (average speed over the entire journey includes rest stops).",
+              "work": "Total time \\(= 9\\text{ hours}\\)."
+            },
+            {
+              "explain": "Apply \\(\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\\).",
+              "work": "\\(\\frac{120}{9} = \\frac{40}{3}\\text{ km/h}\\)"
+            },
+            {
+              "explain": "Write as a mixed number.",
+              "work": "\\(13\\frac{1}{3}\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5512,6 +5596,45 @@
             {
               "explain": "Verify that \\(1\\) and \\(200\\) share no common factor greater than \\(1\\).",
               "work": "Simplest form: \\(1 : 200\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q5",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(1\\frac{2}{3} : 2\\).",
+          "options": [
+            "\\(5 : 6\\)",
+            "\\(5 : 2\\)",
+            "\\(3 : 2\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1\\frac{2}{3}\\) to the improper fraction \\(\\frac{5}{3}\\), then multiply both sides of the ratio by \\(3\\) to clear the denominator.",
+          "keyPoints": [
+            {
+              "text": "1\\frac{2}{3} : 2",
+              "note": "Convert mixed numeral to \\(\\frac{5}{3}\\), then multiply both terms by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(1\\frac{2}{3}\\) to an improper fraction.",
+              "work": "\\(1\\frac{2}{3} = \\frac{5}{3}\\), giving \\(\\frac{5}{3} : 2\\)."
+            },
+            {
+              "explain": "Multiply both parts of the ratio by \\(3\\) to eliminate the denominator.",
+              "work": "\\(\\left(\\frac{5}{3} \\times 3\\right) : (2 \\times 3)\\)"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "\\(5 : 6\\)"
+            },
+            {
+              "explain": "Confirm \\(\\text{HCF}(5, 6) = 1\\), so the ratio is in simplest form.",
+              "work": "\\(5 : 6\\)"
             }
           ],
           "timeLimit": 60,

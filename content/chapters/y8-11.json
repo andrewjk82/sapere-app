@@ -3535,6 +3535,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2m - 3(m - 4)\\).",
+          "options": [
+            "\\(-m - 12\\)",
+            "\\(-m + 12\\)",
+            "\\(5m - 12\\)",
+            "\\(-m - 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply BOTH terms inside \\((m - 4)\\) by \\(-3\\), remembering \\(-3 \\times (-4) = +12\\).",
+          "keyPoints": [
+            {
+              "text": "- 3(m - 4)",
+              "note": "A negative times a negative gives \\(+12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(-3(m - 4)\\) by multiplying each term inside by \\(-3\\).",
+              "work": "\\(2m - 3m + 12\\)"
+            },
+            {
+              "explain": "Collect the like terms \\(2m - 3m\\).",
+              "work": "\\((2 - 3)m + 12 = -m + 12\\)"
+            },
+            {
+              "explain": "Check by substituting \\(m = 5\\): \\(2(5) - 3(1) = 7\\) and \\(-5 + 12 = 7\\).",
+              "work": "Verified."
+            },
+            {
+              "explain": "Write the simplified result.",
+              "work": "\\(-m + 12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x + 9)(2x - 1)\\).",
+          "options": [
+            "\\(2x^2 + 17x - 9\\)",
+            "\\(2x^2 + 19x - 9\\)",
+            "\\(2x^2 - 17x - 9\\)",
+            "\\(2x^2 + 17x + 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Use FOIL: \\(x(2x) + x(-1) + 9(2x) + 9(-1)\\), then combine \\(-x + 18x = +17x\\).",
+          "keyPoints": [
+            {
+              "text": "(x + 9)(2x - 1)",
+              "note": "Collect outer \\((-x)\\) and inner \\((+18x)\\) terms carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL.",
+              "work": "\\(x(2x) + x(-1) + 9(2x) + 9(-1)\\)"
+            },
+            {
+              "explain": "Simplify each of the four products.",
+              "work": "\\(2x^2 - x + 18x - 9\\)"
+            },
+            {
+              "explain": "Collect like terms \\(-x + 18x = 17x\\).",
+              "work": "\\(2x^2 + 17x - 9\\)"
+            },
+            {
+              "explain": "Check with \\(x = 1\\): \\((10)(1) = 10\\) and \\(2 + 17 - 9 = 10\\).",
+              "work": "\\(2x^2 + 17x - 9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sh-q4",
+          "type": "mc",
+          "stem": "If \\(m + n = 11\\) and \\(mn = 9\\), find \\(m^2 + n^2\\).",
+          "options": [
+            "\\(103\\)",
+            "\\(121\\)",
+            "\\(139\\)",
+            "\\(112\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((m + n)^2 = m^2 + 2mn + n^2\\) and rearrange to \\(m^2 + n^2 = (m + n)^2 - 2mn\\).",
+          "keyPoints": [
+            {
+              "text": "m^2 + n^2",
+              "note": "Use the identity \\(m^2 + n^2 = (m + n)^2 - 2mn\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the perfect square identity \\((m + n)^2 = m^2 + 2mn + n^2\\).",
+              "work": "Rearranging gives \\(m^2 + n^2 = (m + n)^2 - 2mn\\)."
+            },
+            {
+              "explain": "Substitute \\(m + n = 11\\) and \\(mn = 9\\).",
+              "work": "\\(m^2 + n^2 = 11^2 - 2(9)\\)"
+            },
+            {
+              "explain": "Evaluate each term.",
+              "work": "\\(121 - 18\\)"
+            },
+            {
+              "explain": "Subtract to find the value.",
+              "work": "\\(103\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

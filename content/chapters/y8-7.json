@@ -4388,6 +4388,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q4",
+          "type": "mc",
+          "stem": "What percentage is \\(51\\text{ s}\\) of \\(2\\text{ min}\\)?",
+          "options": [
+            "\\(25.5\\%\\)",
+            "\\(42.5\\%\\)",
+            "\\(51\\%\\)",
+            "\\(85\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(2\\text{ min}\\) to \\(120\\text{ s}\\) first so both units match, then calculate \\(\\frac{51}{120} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "51\\text{ s}\\) of \\(2\\text{ min}",
+              "note": "Convert \\(2\\text{ min} = 120\\text{ s}\\) first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\text{ minutes}\\) into seconds.",
+              "work": "\\(2\\text{ min} = 2 \\times 60 = 120\\text{ s}\\)"
+            },
+            {
+              "explain": "Form the percentage expression.",
+              "work": "\\(\\frac{51}{120} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{51}{120}\\) by dividing top and bottom by \\(3\\).",
+              "work": "\\(\\frac{17}{40} \\times 100\\% = \\frac{170}{4}\\%\\)"
+            },
+            {
+              "explain": "Evaluate as a decimal percentage.",
+              "work": "\\(42.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4761,6 +4800,45 @@
             {
               "explain": "Multiply by \\(100\\%\\) and round to \\(2\\) decimal places.",
               "work": "\\(r \\approx 9.35\\%\\text{ p.a.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q1",
+          "type": "mc",
+          "stem": "Find the simple interest earned on \\(\\$5000\\) which is invested for \\(9\\) months at \\(2.4\\%\\text{ p.a.}\\)",
+          "options": [
+            "\\(\\$90\\)",
+            "\\(\\$1080\\)",
+            "\\(\\$120\\)",
+            "\\(\\$900\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(9\\) months into years (\\(\\frac{9}{12} = 0.75\\) years) before substituting into \\(I = Prn\\).",
+          "keyPoints": [
+            {
+              "text": "9\\) months at \\(2.4\\%\\text{ p.a.}",
+              "note": "Rate is per annum (per year), so write time in years: \\(n = \\frac{9}{12}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P, r,\\) and \\(n\\) in consistent annual units.",
+              "work": "\\(P = \\$5000\\), \\(r = 2.4\\% = 0.024\\), \\(n = \\frac{9}{12} = \\frac{3}{4}\\text{ year}\\)."
+            },
+            {
+              "explain": "Substitute into \\(I = Prn\\).",
+              "work": "\\(I = 5000 \\times 0.024 \\times \\frac{9}{12}\\)"
+            },
+            {
+              "explain": "Evaluate \\(5000 \\times 0.024 = 120\\) (one full year's interest).",
+              "work": "\\(I = 120 \\times \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Compute the final simple interest.",
+              "work": "\\(I = \\$90\\)"
             }
           ],
           "timeLimit": 60,
@@ -6752,6 +6830,45 @@
             {
               "explain": "Round to the nearest cent.",
               "work": "\\(\\$226.36\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q3",
+          "type": "mc",
+          "stem": "A GST of \\(10\\%\\) is charged on goods. If a TV costs \\(\\$1250\\) including GST, find the amount of GST paid (to the nearest cent).",
+          "options": [
+            "\\(\\$125.00\\)",
+            "\\(\\$113.64\\)",
+            "\\(\\$1136.36\\)",
+            "\\(\\$112.50\\)"
+          ],
+          "answer": 1,
+          "hint": "The GST-inclusive price is \\(110\\%\\) of the pre-GST price, and GST itself is \\(10\\%\\), so GST is \\(\\frac{10}{110} = \\frac{1}{11}\\) of \\(\\$1250\\)!",
+          "keyPoints": [
+            {
+              "text": "amount of GST paid",
+              "note": "When \\(10\\%\\) GST is included, GST \\(= \\frac{\\text{price}}{11}\\) (NOT \\(10\\%\\) of \\(\\$1250\\)!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relate the GST-inclusive price to percentages of the pre-GST price.",
+              "work": "\\(110\\% = \\$1250\\)"
+            },
+            {
+              "explain": "Find \\(1\\%\\) by dividing by \\(110\\).",
+              "work": "\\(1\\% = \\frac{\\$1250}{110}\\)"
+            },
+            {
+              "explain": "Multiply by \\(10\\) to find the \\(10\\%\\) GST component (equivalently divide \\(\\$1250\\) by \\(11\\)).",
+              "work": "\\(\\text{GST} = \\frac{1250}{110} \\times 10 = \\frac{1250}{11} = 113.6363\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\$113.64\\)"
             }
           ],
           "timeLimit": 60,
@@ -8956,6 +9073,45 @@
             {
               "explain": "Subtract the original principal \\(\\$255\\) to find the compound interest earned.",
               "work": "\\(I = \\$819.91 - \\$255 = \\$564.91\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q2",
+          "type": "mc",
+          "stem": "Find how much \\(\\$280\\) will amount to when it is invested for \\(3\\) years at \\(3\\%\\text{ p.a.}\\) compounded annually (to the nearest cent).",
+          "options": [
+            "\\(\\$305.20\\)",
+            "\\(\\$305.96\\)",
+            "\\(\\$25.96\\)",
+            "\\(\\$308.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 280\\), \\(r = 0.03\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "amount to",
+              "note": "Find the final balance \\(A = P(1 + r)^n\\), not just the interest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P, r,\\) and \\(n\\) for \\(A = P(1 + r)^n\\).",
+              "work": "\\(P = \\$280\\), \\(r = 3\\% = 0.03\\), \\(n = 3\\)."
+            },
+            {
+              "explain": "Substitute into the compound interest formula.",
+              "work": "\\(A = 280(1 + 0.03)^3 = 280(1.03)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\((1.03)^3 = 1.092727\\) and multiply by \\(280\\).",
+              "work": "\\(A = 280 \\times 1.092727 = 305.96356\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\$305.96\\)"
             }
           ],
           "timeLimit": 60,
