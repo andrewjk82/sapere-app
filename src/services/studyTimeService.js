@@ -207,13 +207,16 @@ export const flushStudySession = async ({ uid, dateStr, subject, deltaSec, avata
     studyTimeTotalSec: increment(deltaSec),
     ...(Object.keys(studyTimeByHour).length > 0 ? { studyTimeByHour } : {}),
   }, { merge: true });
+  // `merge: true`, never `mergeFields` with increment(): a field named in mergeFields is cleared before the
+  // transform runs, so the all-time total became just the latest chunk (2026-11-27 → 12-03).
   batch.set(totalsRef, {
     uid,
     avatarUrl: avatarUrl || '',
-    ...(hero ? { hero } : {}),
     totalSec: increment(deltaSec),
     updatedAt: serverTimestamp(),
-  }, { mergeFields: ['uid', 'avatarUrl', 'totalSec', 'updatedAt', ...(hero ? ['hero'] : [])] });
+  }, { merge: true });
+  // The hero map is replaced whole (a deep merge would keep items the student took off).
+  if (hero) batch.update(totalsRef, { hero });
   await batch.commit();
 
   let totalSec;
