@@ -3256,6 +3256,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3e",
+          "type": "mc",
+          "stem": "If \\(p = 3x\\) and \\(S = 2x^2\\), find the value of \\(S\\) when \\(p = -12\\).",
+          "options": [
+            "\\(-32\\)",
+            "\\(32\\)",
+            "\\(64\\)",
+            "\\(16\\)"
+          ],
+          "answer": 1,
+          "hint": "First solve \\(3x = -12\\) to find \\(x = -4\\), then substitute \\(x = -4\\) into \\(S = 2x^2\\) (remember \\((-4)^2 = +16\\)!).",
+          "keyPoints": [
+            {
+              "text": "p = -12",
+              "note": "Find \\(x = -4\\) first, then square \\((-4)^2 = +16\\) before multiplying by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(p = -12\\) into \\(p = 3x\\) and solve for \\(x\\).",
+              "work": "\\(-12 = 3x \\implies x = \\frac{-12}{3} = -4\\)"
+            },
+            {
+              "explain": "Substitute \\(x = -4\\) into \\(S = 2x^2\\) using brackets around \\(-4\\).",
+              "work": "\\(S = 2(-4)^2\\)"
+            },
+            {
+              "explain": "Evaluate \\((-4)^2 = 16\\) first.",
+              "work": "\\(S = 2 \\times 16\\)"
+            },
+            {
+              "explain": "Multiply to find \\(S\\).",
+              "work": "\\(S = 32\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6257,6 +6296,45 @@
             {
               "explain": "Therefore, \\(b - a\\) is equivalent to \\(-a + b\\).",
               "work": "\\(\\text{Answer: } -a + b\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9a",
+          "type": "mc",
+          "stem": "A person earns a salary of \\(\\$x\\) in the first year of work and obtains a pay rise of \\(\\$y\\) each subsequent year. How much has that person earned in total over \\(3\\) years, starting from the time he was employed?",
+          "options": [
+            "\\(\\$(3x + 3y)\\)",
+            "\\(\\$(3x + 2y)\\)",
+            "\\(\\$(3x + 6y)\\)",
+            "\\(\\$(x + 3y)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write each year's salary: Year 1 is \\(x\\), Year 2 is \\(x + y\\), Year 3 is \\(x + 2y\\), then add all three!",
+          "keyPoints": [
+            {
+              "text": "total over \\(3\\) years",
+              "note": "Sum Year 1 (\\(x\\)) + Year 2 (\\(x + y\\)) + Year 3 (\\(x + 2y\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the salary earned in each of the three years.",
+              "work": "Year 1: \\(x\\); Year 2: \\(x + y\\); Year 3: \\(x + 2y\\)."
+            },
+            {
+              "explain": "Add all three yearly salaries together.",
+              "work": "\\(x + (x + y) + (x + 2y)\\)"
+            },
+            {
+              "explain": "Collect like terms.",
+              "work": "\\((x + x + x) + (y + 2y) = 3x + 3y\\)"
+            },
+            {
+              "explain": "Write the total earnings with dollar unit.",
+              "work": "\\(\\$(3x + 3y)\\)"
             }
           ],
           "timeLimit": 60,
@@ -12279,6 +12357,45 @@
             {
               "explain": "Therefore, the simplified form is \\(m^3\\).",
               "work": "\\(\\text{Answer: } m^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3b",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{18ab^2c}{6abc^3}\\).",
+          "options": [
+            "\\(\\frac{3b}{c^2}\\)",
+            "\\(3bc^2\\)",
+            "\\(\\frac{3ab}{c^2}\\)",
+            "\\(\\frac{12b}{c^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(18 \\div 6 = 3\\), cancel \\(a\\) with \\(a\\), cancel one \\(b\\), and cancel one \\(c\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{18ab^2c}{6abc^3}",
+              "note": "Cancel numerical coefficients and each variable separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the numerical coefficients.",
+              "work": "\\(\\frac{18}{6} = 3\\)"
+            },
+            {
+              "explain": "Cancel \\(a\\) from numerator and denominator.",
+              "work": "\\(\\frac{a}{a} = 1\\)"
+            },
+            {
+              "explain": "Apply index subtraction to \\(b\\) and \\(c\\).",
+              "work": "\\(\\frac{b^2}{b} = b\\) and \\(\\frac{c}{c^3} = \\frac{1}{c^2}\\)."
+            },
+            {
+              "explain": "Combine the simplified factors.",
+              "work": "\\(\\frac{3b}{c^2}\\)"
             }
           ],
           "timeLimit": 60,
@@ -20373,6 +20490,45 @@
             {
               "explain": "Check by substituting \\(x = 1\\): \\((4)(-7) = -28\\) and \\(1 - 5 - 24 = -28\\).",
               "work": "Final answer: \\(x^2 - 5x - 24\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3a",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3m + 5)(2m - 3)\\).",
+          "options": [
+            "\\(6m^2 + m - 15\\)",
+            "\\(6m^2 - m - 15\\)",
+            "\\(6m^2 + 19m - 15\\)",
+            "\\(6m^2 - 15\\)"
+          ],
+          "answer": 0,
+          "hint": "Use FOIL: \\(3m(2m) + 3m(-3) + 5(2m) + 5(-3)\\) and combine \\(-9m + 10m = +m\\).",
+          "keyPoints": [
+            {
+              "text": "(3m + 5)(2m - 3)",
+              "note": "Middle term is \\(-9m + 10m = +m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL.",
+              "work": "\\(3m(2m) + 3m(-3) + 5(2m) + 5(-3)\\)"
+            },
+            {
+              "explain": "Simplify each of the four products.",
+              "work": "\\(6m^2 - 9m + 10m - 15\\)"
+            },
+            {
+              "explain": "Collect like terms \\(-9m + 10m = m\\).",
+              "work": "\\(6m^2 + m - 15\\)"
+            },
+            {
+              "explain": "Check with \\(m = 1\\): \\((8)(-1) = -8\\) and \\(6 + 1 - 15 = -8\\).",
+              "work": "\\(6m^2 + m - 15\\)"
             }
           ],
           "timeLimit": 60,

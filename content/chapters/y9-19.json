@@ -2996,6 +2996,261 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q8a1",
+          "type": "mc",
+          "stem": "At a school swimming carnival, \\(40\\) students entered the diving competition. The table below shows the distribution of scores. Find the mode score.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 68\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"8\" y=\"33\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Score</text>\n    <text x=\"44\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Students</text>\n    <rect x=\"80\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"80\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"93.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><text x=\"93.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"107\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"107\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"120.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"134\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"134\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"147.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><text x=\"147.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">2</text><rect x=\"161\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"161\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"174.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text><text x=\"174.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text><rect x=\"188\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"188\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"201.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">5</text><text x=\"201.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"215\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"215\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6</text><text x=\"228.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"242\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"242\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"255.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">7</text><text x=\"255.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">5</text><rect x=\"269\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"269\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"282.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">8</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">9</text><rect x=\"296\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"296\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"309.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">9</text><text x=\"309.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">8</text><rect x=\"323\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"323\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"336.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10</text><text x=\"336.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text>\n  </svg>"
+          },
+          "options": [
+            "\\(9\\)",
+            "\\(8\\)",
+            "\\(7\\)",
+            "\\(10\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the largest frequency in the Students row (\\(9\\)) and read the SCORE directly above it!",
+          "keyPoints": [
+            {
+              "text": "mode score",
+              "note": "The score with the highest frequency is \\(8\\) (which has frequency \\(9\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan the Students (frequency) row for the largest number.",
+              "work": "The highest frequency is \\(9\\) students (highlighted in yellow).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 68\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"8\" y=\"33\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Score</text>\n    <text x=\"44\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Students</text>\n    <rect x=\"80\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"80\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"93.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><text x=\"93.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"107\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"107\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"120.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"134\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"134\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"147.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><text x=\"147.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">2</text><rect x=\"161\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"161\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"174.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text><text x=\"174.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text><rect x=\"188\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"188\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"201.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">5</text><text x=\"201.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"215\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"215\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6</text><text x=\"228.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"242\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"242\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"255.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">7</text><text x=\"255.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">5</text><rect x=\"269\" y=\"8\" width=\"27\" height=\"25\" fill=\"#fef08a\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"269\" y=\"33\" width=\"27\" height=\"25\" fill=\"#fef08a\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"282.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">8</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">9</text><rect x=\"296\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"296\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"309.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">9</text><text x=\"309.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">8</text><rect x=\"323\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"323\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"336.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10</text><text x=\"336.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the Score directly above frequency \\(9\\).",
+              "work": "Score \\(= 8\\)."
+            },
+            {
+              "explain": "Be careful not to give the frequency \\(9\\) instead of the score \\(8\\).",
+              "work": "Mode score \\(= 8\\)."
+            },
+            {
+              "explain": "State the mode.",
+              "work": "\\(8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q8a2",
+          "type": "mc",
+          "stem": "Using the diving competition table below (\\(40\\) students), find the median score.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 68\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"8\" y=\"33\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Score</text>\n    <text x=\"44\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Students</text>\n    <rect x=\"80\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"80\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"93.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><text x=\"93.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"107\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"107\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"120.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"134\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"134\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"147.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><text x=\"147.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">2</text><rect x=\"161\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"161\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"174.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text><text x=\"174.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text><rect x=\"188\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"188\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"201.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">5</text><text x=\"201.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"215\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"215\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6</text><text x=\"228.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"242\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"242\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"255.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">7</text><text x=\"255.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">5</text><rect x=\"269\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"269\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"282.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">8</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">9</text><rect x=\"296\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"296\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"309.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">9</text><text x=\"309.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">8</text><rect x=\"323\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"323\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"336.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10</text><text x=\"336.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text>\n  </svg>"
+          },
+          "options": [
+            "\\(7\\)",
+            "\\(7.5\\)",
+            "\\(8\\)",
+            "\\(6.85\\)"
+          ],
+          "answer": 1,
+          "hint": "For \\(n = 40\\) students, the median is the average of the 20th and 21st scores. Use cumulative frequency: up to score \\(7\\) there are \\(20\\) students, and the 21st student scored \\(8\\)!",
+          "keyPoints": [
+            {
+              "text": "median score",
+              "note": "Average of the 20th score (\\(7\\)) and 21st score (\\(8\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the median position for \\(n = 40\\).",
+              "work": "Average of the 20th and 21st ordered scores."
+            },
+            {
+              "explain": "Compute cumulative frequencies from score \\(1\\) upward.",
+              "work": "\\(1, 2, 4, 7, 11, 15, 20, 29, 37, 40\\)."
+            },
+            {
+              "explain": "Read the 20th score (last student in score \\(7\\)) and 21st score (first student in score \\(8\\)).",
+              "work": "20th \\(= 7\\), 21st \\(= 8\\)."
+            },
+            {
+              "explain": "Average them to find the median.",
+              "work": "\\(\\text{Median} = \\frac{7 + 8}{2} = 7.5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q8a3",
+          "type": "mc",
+          "stem": "Using the diving competition table below (\\(40\\) students), find the mean score, correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 68\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"8\" y=\"33\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Score</text>\n    <text x=\"44\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Students</text>\n    <rect x=\"80\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"80\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"93.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><text x=\"93.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"107\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"107\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"120.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"134\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"134\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"147.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><text x=\"147.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">2</text><rect x=\"161\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"161\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"174.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text><text x=\"174.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text><rect x=\"188\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"188\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"201.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">5</text><text x=\"201.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"215\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"215\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6</text><text x=\"228.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"242\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"242\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"255.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">7</text><text x=\"255.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">5</text><rect x=\"269\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"269\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"282.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">8</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">9</text><rect x=\"296\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"296\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"309.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">9</text><text x=\"309.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">8</text><rect x=\"323\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"323\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"336.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10</text><text x=\"336.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text>\n  </svg>"
+          },
+          "options": [
+            "\\(6.85\\)",
+            "\\(7.50\\)",
+            "\\(5.50\\)",
+            "\\(7.15\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply each Score by its number of Students, add all \\(10\\) products (\\(\\sum fx = 274\\)), and divide by \\(40\\).",
+          "keyPoints": [
+            {
+              "text": "mean score",
+              "note": "\\(\\bar{x} = \\frac{\\sum fx}{40}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate \\(f \\times x\\) for every column of the table.",
+              "work": "\\(1(1)+2(1)+3(2)+4(3)+5(4)+6(4)+7(5)+8(9)+9(8)+10(3)\\)"
+            },
+            {
+              "explain": "Sum all ten products.",
+              "work": "\\(1 + 2 + 6 + 12 + 20 + 24 + 35 + 72 + 72 + 30 = 274\\)"
+            },
+            {
+              "explain": "Divide by the total number of students (\\(40\\)).",
+              "work": "\\(\\bar{x} = \\frac{274}{40}\\)"
+            },
+            {
+              "explain": "Evaluate as a decimal.",
+              "work": "\\(\\bar{x} = 6.85\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q8a4",
+          "type": "mc",
+          "stem": "Using the diving competition table below (\\(40\\) students), find the lower quartile (\\(Q_1\\)) and upper quartile (\\(Q_3\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 68\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"8\" y=\"33\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Score</text>\n    <text x=\"44\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Students</text>\n    <rect x=\"80\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"80\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"93.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><text x=\"93.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"107\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"107\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"120.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"134\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"134\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"147.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><text x=\"147.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">2</text><rect x=\"161\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"161\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"174.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text><text x=\"174.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text><rect x=\"188\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"188\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"201.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">5</text><text x=\"201.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"215\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"215\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6</text><text x=\"228.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"242\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"242\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"255.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">7</text><text x=\"255.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">5</text><rect x=\"269\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"269\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"282.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">8</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">9</text><rect x=\"296\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"296\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"309.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">9</text><text x=\"309.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">8</text><rect x=\"323\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"323\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"336.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10</text><text x=\"336.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text>\n  </svg>"
+          },
+          "options": [
+            "\\(Q_1 = 5,\\ Q_3 = 9\\)",
+            "\\(Q_1 = 4,\\ Q_3 = 8\\)",
+            "\\(Q_1 = 5,\\ Q_3 = 8\\)",
+            "\\(Q_1 = 6,\\ Q_3 = 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the \\(40\\) ordered scores into a lower half (positions 1–20) and upper half (positions 21–40). \\(Q_1\\) is the average of the 10th and 11th scores; \\(Q_3\\) is the average of the 30th and 31st scores.",
+          "keyPoints": [
+            {
+              "text": "lower quartile",
+              "note": "Use cumulative frequencies \\(1, 2, 4, 7, 11, 15, 20, 29, 37, 40\\) to locate positions 10–11 and 30–31."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the cumulative frequencies for scores \\(1\\) to \\(10\\).",
+              "work": "\\(1, 2, 4, 7, 11, 15, 20, 29, 37, 40\\)."
+            },
+            {
+              "explain": "Find \\(Q_1\\) (median of the lower \\(20\\) scores: average of 10th and 11th).",
+              "work": "Positions 8–11 all have score \\(5\\), so \\(Q_1 = \\frac{5 + 5}{2} = 5\\)."
+            },
+            {
+              "explain": "Find \\(Q_3\\) (median of the upper \\(20\\) scores: average of 30th and 31st).",
+              "work": "Positions 30–37 all have score \\(9\\), so \\(Q_3 = \\frac{9 + 9}{2} = 9\\)."
+            },
+            {
+              "explain": "State both quartiles.",
+              "work": "\\(Q_1 = 5\\) and \\(Q_3 = 9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q8a5",
+          "type": "mc",
+          "stem": "Which five-number summary \\((\\min,\\ Q_1,\\ \\text{median},\\ Q_3,\\ \\max)\\) correctly draws the box-and-whisker plot for the diving competition scores below?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 68\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\">\n    <rect x=\"8\" y=\"8\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"8\" y=\"33\" width=\"72\" height=\"25\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"44\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Score</text>\n    <text x=\"44\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"bold\">Students</text>\n    <rect x=\"80\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"80\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"93.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">1</text><text x=\"93.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"107\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"107\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"120.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">2</text><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">1</text><rect x=\"134\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"134\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"147.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">3</text><text x=\"147.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">2</text><rect x=\"161\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"161\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"174.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">4</text><text x=\"174.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text><rect x=\"188\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"188\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"201.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">5</text><text x=\"201.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"215\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"215\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6</text><text x=\"228.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4</text><rect x=\"242\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"242\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"255.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">7</text><text x=\"255.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">5</text><rect x=\"269\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"269\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"282.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">8</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">9</text><rect x=\"296\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"296\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"309.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">9</text><text x=\"309.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">8</text><rect x=\"323\" y=\"8\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><rect x=\"323\" y=\"33\" width=\"27\" height=\"25\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"336.5\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10</text><text x=\"336.5\" y=\"50\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">3</text>\n  </svg>"
+          },
+          "options": [
+            "\\((1,\\ 5,\\ 7.5,\\ 9,\\ 10)\\)",
+            "\\((1,\\ 4,\\ 7,\\ 8,\\ 10)\\)",
+            "\\((1,\\ 5,\\ 6.85,\\ 9,\\ 10)\\)",
+            "\\((1,\\ 5,\\ 8,\\ 9,\\ 10)\\)"
+          ],
+          "answer": 0,
+          "hint": "A box-and-whisker plot uses the five-number summary: minimum (\\(1\\)), \\(Q_1\\) (\\(5\\)), median (\\(7.5\\)), \\(Q_3\\) (\\(9\\)), and maximum (\\(10\\)).",
+          "keyPoints": [
+            {
+              "text": "box-and-whisker plot",
+              "note": "Uses the median (\\(7.5\\)), NOT the mean (\\(6.85\\))!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the minimum and maximum scores from the table.",
+              "work": "\\(\\min = 1\\), \\(\\max = 10\\)."
+            },
+            {
+              "explain": "Include the quartiles and median found from cumulative frequencies.",
+              "work": "\\(Q_1 = 5\\), \\(\\text{median} = 7.5\\), \\(Q_3 = 9\\)."
+            },
+            {
+              "explain": "Write the five-number summary in order.",
+              "work": "\\((1,\\ 5,\\ 7.5,\\ 9,\\ 10)\\)"
+            },
+            {
+              "explain": "Visualise the resulting box-and-whisker plot.",
+              "work": "Whiskers at \\(1\\) and \\(10\\), box from \\(5\\) to \\(9\\), red median line at \\(7.5\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 90\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\">\n    <line x1=\"20\" y1=\"62\" x2=\"265\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"28\" y1=\"58\" x2=\"28\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"28\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">1</text><line x1=\"53\" y1=\"58\" x2=\"53\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"53\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">2</text><line x1=\"78\" y1=\"58\" x2=\"78\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"78\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">3</text><line x1=\"103\" y1=\"58\" x2=\"103\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"103\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">4</text><line x1=\"128\" y1=\"58\" x2=\"128\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"128\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">5</text><line x1=\"153\" y1=\"58\" x2=\"153\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"153\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">6</text><line x1=\"178\" y1=\"58\" x2=\"178\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"178\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">7</text><line x1=\"203\" y1=\"58\" x2=\"203\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"203\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">8</text><line x1=\"228\" y1=\"58\" x2=\"228\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"228\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">9</text><line x1=\"253\" y1=\"58\" x2=\"253\" y2=\"66\" stroke=\"#111827\" stroke-width=\"1\"/><text x=\"253\" y=\"80\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text>\n    <line x1=\"28\" y1=\"32\" x2=\"128\" y2=\"32\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n    <line x1=\"228\" y1=\"32\" x2=\"253\" y2=\"32\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n    <line x1=\"28\" y1=\"22\" x2=\"28\" y2=\"42\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n    <line x1=\"253\" y1=\"22\" x2=\"253\" y2=\"42\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n    <rect x=\"128\" y=\"18\" width=\"100\" height=\"28\" fill=\"#dbeafe\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n    <line x1=\"190.5\" y1=\"18\" x2=\"190.5\" y2=\"46\" stroke=\"#dc2626\" stroke-width=\"2.6\"/>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q8b",
+          "type": "mc",
+          "stem": "Max has completed four of the five tasks for the year in English and is presently averaging \\(73\\%\\). Max wishes to improve and would like his average by the end of the year to be \\(80\\%\\). Is this possible?",
+          "options": [
+            "No — he would need \\(108\\%\\) on the fifth task, which is impossible since the maximum score is \\(100\\%\\).",
+            "Yes — he needs \\(87\\%\\) on the fifth task.",
+            "Yes — he needs \\(98\\%\\) on the fifth task.",
+            "No — he would need \\(115\\%\\) on the fifth task."
+          ],
+          "answer": 0,
+          "hint": "Find his current total across \\(4\\) tasks (\\(4 \\times 73 = 292\\)) and the total needed across \\(5\\) tasks for an \\(80\\%\\) average (\\(5 \\times 80 = 400\\)), then subtract!",
+          "keyPoints": [
+            {
+              "text": "Is this possible",
+              "note": "Required 5th task mark \\(= 5(80) - 4(73) = 400 - 292 = 108\\% > 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate Max's total marks across the first \\(4\\) tasks.",
+              "work": "\\(4 \\times 73 = 292\\)"
+            },
+            {
+              "explain": "Calculate the total marks needed across all \\(5\\) tasks to average \\(80\\%\\).",
+              "work": "\\(5 \\times 80 = 400\\)"
+            },
+            {
+              "explain": "Subtract to find the score Max would need on the 5th task.",
+              "work": "\\(400 - 292 = 108\\%\\)"
+            },
+            {
+              "explain": "Conclude why it is impossible.",
+              "work": "Since \\(108\\% > 100\\%\\) (maximum possible mark), it is impossible for Max to reach an \\(80\\%\\) average."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

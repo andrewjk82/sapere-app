@@ -2947,6 +2947,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1f",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) if \\(7\\sqrt{3} = \\sqrt{a}\\).",
+          "options": [
+            "\\(21\\)",
+            "\\(147\\)",
+            "\\(63\\)",
+            "\\(49\\)"
+          ],
+          "answer": 1,
+          "hint": "Bring \\(7\\) inside the square root by squaring it: \\(7\\sqrt{3} = \\sqrt{7^2 \\times 3} = \\sqrt{49 \\times 3}\\).",
+          "keyPoints": [
+            {
+              "text": "7\\sqrt{3} = \\sqrt{a}",
+              "note": "Square both sides: \\((7\\sqrt{3})^2 = a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(7\\) as a square root.",
+              "work": "\\(7 = \\sqrt{49}\\)"
+            },
+            {
+              "explain": "Combine the product under a single square root.",
+              "work": "\\(7\\sqrt{3} = \\sqrt{49} \\times \\sqrt{3} = \\sqrt{49 \\times 3}\\)"
+            },
+            {
+              "explain": "Multiply \\(49 \\times 3\\).",
+              "work": "\\(49 \\times 3 = 147\\)"
+            },
+            {
+              "explain": "Match \\(\\sqrt{147} = \\sqrt{a}\\) to read \\(a\\).",
+              "work": "\\(a = 147\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1j1",
+          "type": "mc",
+          "stem": "Fully simplify \\(5\\sqrt{28}\\).",
+          "options": [
+            "\\(10\\sqrt{7}\\)",
+            "\\(7\\sqrt{7}\\)",
+            "\\(20\\sqrt{7}\\)",
+            "\\(5\\sqrt{4}\\sqrt{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the square factor \\(4\\) from \\(28 = 4 \\times 7\\), so \\(\\sqrt{28} = 2\\sqrt{7}\\), then multiply by the \\(5\\) outside.",
+          "keyPoints": [
+            {
+              "text": "5\\sqrt{28}",
+              "note": "\\(\\sqrt{28} = \\sqrt{4 \\times 7} = 2\\sqrt{7}\\), then \\(5 \\times 2\\sqrt{7} = 10\\sqrt{7}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the largest perfect square factor of \\(28\\).",
+              "work": "\\(28 = 4 \\times 7\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{28}\\).",
+              "work": "\\(\\sqrt{28} = \\sqrt{4} \\times \\sqrt{7} = 2\\sqrt{7}\\)"
+            },
+            {
+              "explain": "Multiply by the coefficient \\(5\\) outside.",
+              "work": "\\(5 \\times 2\\sqrt{7}\\)"
+            },
+            {
+              "explain": "Write the fully simplified surd.",
+              "work": "\\(10\\sqrt{7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4507,6 +4585,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1j2",
+          "type": "mc",
+          "stem": "Fully simplify \\((5\\sqrt{6} - 4)^2\\).",
+          "options": [
+            "\\(166 - 40\\sqrt{6}\\)",
+            "\\(134 - 40\\sqrt{6}\\)",
+            "\\(166 - 20\\sqrt{6}\\)",
+            "\\(150 - 16\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 5\\sqrt{6}\\) (so \\(a^2 = 25 \\times 6 = 150\\)) and \\(b = 4\\).",
+          "keyPoints": [
+            {
+              "text": "(5\\sqrt{6} - 4)^2",
+              "note": "\\((5\\sqrt{6})^2 = 25 \\times 6 = 150\\) and \\((-4)^2 = +16\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square formula \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((5\\sqrt{6})^2 - 2(5\\sqrt{6})(4) + 4^2\\)"
+            },
+            {
+              "explain": "Evaluate each term carefully.",
+              "work": "\\(25 \\times 6 - 40\\sqrt{6} + 16 = 150 - 40\\sqrt{6} + 16\\)"
+            },
+            {
+              "explain": "Combine the rational terms \\(150 + 16\\).",
+              "work": "\\(166 - 40\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Confirm no further simplification is possible.",
+              "work": "\\(166 - 40\\sqrt{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9c",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\([x - (1 - \\sqrt{5})][x + (1 - \\sqrt{5})]\\).",
+          "options": [
+            "\\(x^2 - 6 + 2\\sqrt{5}\\)",
+            "\\(x^2 - 6 - 2\\sqrt{5}\\)",
+            "\\(x^2 + 6 - 2\\sqrt{5}\\)",
+            "\\(x^2 - 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Use difference of two squares \\((A - B)(A + B) = A^2 - B^2\\) with \\(A = x\\) and \\(B = 1 - \\sqrt{5}\\), then distribute the minus sign across \\((1 - \\sqrt{5})^2 = 6 - 2\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "[x - (1 - \\sqrt{5})][x + (1 - \\sqrt{5})]",
+              "note": "\\(x^2 - (1 - \\sqrt{5})^2 = x^2 - (6 - 2\\sqrt{5})\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the difference of two squares identity with \\(A = x\\) and \\(B = 1 - \\sqrt{5}\\).",
+              "work": "\\(x^2 - (1 - \\sqrt{5})^2\\)"
+            },
+            {
+              "explain": "Expand \\((1 - \\sqrt{5})^2\\) inside brackets.",
+              "work": "\\((1 - \\sqrt{5})^2 = 1 - 2\\sqrt{5} + 5 = 6 - 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Substitute back and distribute the minus sign carefully.",
+              "work": "\\(x^2 - (6 - 2\\sqrt{5}) = x^2 - 6 + 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Confirm the expression is fully simplified.",
+              "work": "\\(x^2 - 6 + 2\\sqrt{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5433,6 +5589,45 @@
             {
               "explain": "Write the simplified fraction with a rational denominator.",
               "work": "\\(\\frac{3\\sqrt{5}}{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1k",
+          "type": "mc",
+          "stem": "Express \\(\\frac{5}{4 - \\sqrt{3}}\\) with a rational denominator, in simplest form.",
+          "options": [
+            "\\(\\frac{5(4 + \\sqrt{3})}{13}\\)",
+            "\\(\\frac{5(4 + \\sqrt{3})}{19}\\)",
+            "\\(\\frac{5(4 - \\sqrt{3})}{13}\\)",
+            "\\(\\frac{20 + \\sqrt{3}}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\(4 + \\sqrt{3}\\) so the denominator becomes \\(4^2 - (\\sqrt{3})^2 = 16 - 3 = 13\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply top and bottom by the conjugate \\(4 + \\sqrt{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(4 + \\sqrt{3}\\).",
+              "work": "\\(\\frac{5}{4 - \\sqrt{3}} \\times \\frac{4 + \\sqrt{3}}{4 + \\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Expand the denominator using the difference of two squares.",
+              "work": "\\((4 - \\sqrt{3})(4 + \\sqrt{3}) = 4^2 - (\\sqrt{3})^2 = 16 - 3 = 13\\)"
+            },
+            {
+              "explain": "Write the fraction with the rational denominator.",
+              "work": "\\(\\frac{5(4 + \\sqrt{3})}{13}\\)"
+            },
+            {
+              "explain": "Check that \\(5\\) and \\(13\\) share no common factor.",
+              "work": "\\(\\frac{5(4 + \\sqrt{3})}{13}\\)"
             }
           ],
           "timeLimit": 60,

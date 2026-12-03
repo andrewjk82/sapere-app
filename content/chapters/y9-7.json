@@ -2988,6 +2988,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a1",
+          "type": "mc",
+          "stem": "Fill in the missing expression: \"The sum of interior angles of an \\(n\\)-sided polygon is ______ degrees.\"",
+          "options": [
+            "\\(180(n - 2)\\)",
+            "\\(180n\\)",
+            "\\(360(n - 2)\\)",
+            "\\(90(n - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Any \\(n\\)-sided polygon can be divided from one vertex into \\((n - 2)\\) triangles, each with angle sum \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "sum of interior angles",
+              "note": "Formula: \\((n - 2) \\times 180^\\circ\\) (equivalently \\((2n - 4) \\times 90^\\circ\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw diagonals from one vertex of an \\(n\\)-sided polygon to split it into triangles.",
+              "work": "An \\(n\\)-gon splits into \\(n - 2\\) triangles."
+            },
+            {
+              "explain": "Multiply the number of triangles by \\(180^\\circ\\).",
+              "work": "\\(180(n - 2)\\text{ degrees}\\)"
+            },
+            {
+              "explain": "Test with a triangle (\\(n = 3\\)): \\(180(1) = 180^\\circ\\), and quadrilateral (\\(n = 4\\)): \\(180(2) = 360^\\circ\\).",
+              "work": "Both match!"
+            },
+            {
+              "explain": "State the formula.",
+              "work": "\\(180(n - 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a2",
+          "type": "mc",
+          "stem": "Fill in the missing word: \"Each angle of an ______ triangle is \\(60^\\circ\\).\"",
+          "options": [
+            "isosceles",
+            "equilateral",
+            "acute",
+            "scalene"
+          ],
+          "answer": 1,
+          "hint": "When all three sides of a triangle are equal, all three interior angles are equal to \\(180^\\circ \\div 3 = 60^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "60^\\circ",
+              "note": "All three angles equal \\(60^\\circ\\) defines an equilateral triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum of interior angles in any triangle is \\(180^\\circ\\).",
+              "work": "Three equal angles: \\(\\frac{180^\\circ}{3} = 60^\\circ\\)."
+            },
+            {
+              "explain": "Recall the name of a triangle with three equal sides and three equal \\(60^\\circ\\) angles.",
+              "work": "Equilateral triangle."
+            },
+            {
+              "explain": "Eliminate isosceles (only 2 equal angles required), scalene (all different), and acute (any angles \\(< 90^\\circ\\)).",
+              "work": "Only equilateral guarantees every angle is \\(60^\\circ\\)."
+            },
+            {
+              "explain": "State the missing word.",
+              "work": "equilateral"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3641,6 +3719,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a3",
+          "type": "mc",
+          "stem": "Fill in the missing word: \"Two triangles are ______ if all of their corresponding sides are equal.\"",
+          "options": [
+            "similar",
+            "congruent",
+            "isosceles",
+            "supplementary"
+          ],
+          "answer": 1,
+          "hint": "This is the SSS (Side–Side–Side) congruence test!",
+          "keyPoints": [
+            {
+              "text": "all of their corresponding sides are equal",
+              "note": "SSS test proves the two triangles are congruent (identical in shape and size)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the SSS test for triangles.",
+              "work": "If all three pairs of corresponding sides are equal, the triangles are identical in size and shape."
+            },
+            {
+              "explain": "Identify the geometric term for identical in size and shape.",
+              "work": "Congruent."
+            },
+            {
+              "explain": "Note the distinction from \"similar\" (same shape, proportional sides, not necessarily equal size).",
+              "work": "Equal sides \\(\\implies\\) congruent."
+            },
+            {
+              "explain": "State the missing word.",
+              "work": "congruent"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6b1",
+          "type": "mc",
+          "stem": "In the diagram below, \\(AD\\) and \\(BE\\) are two altitudes of \\(\\triangle ABC\\) with \\(AD = BE\\). Which congruence test and conditions prove \\(\\triangle ABE \\equiv \\triangle BAD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\text{RHS}\\): \\(\\angle AEB = \\angle BDA = 90^\\circ\\) (altitudes), hypotenuse \\(AB\\) is common, and \\(BE = AD\\) (given).",
+            "\\(\\text{SAS}\\): \\(AE = BD\\), \\(\\angle AEB = \\angle BDA\\), and \\(BE = AD\\).",
+            "\\(\\text{AAS}\\): \\(\\angle EAB = \\angle DBA\\), \\(\\angle AEB = \\angle BDA\\), and \\(AB\\) is common.",
+            "\\(\\text{SSS}\\): \\(AB = BA\\), \\(AE = BD\\), and \\(BE = AD\\)."
+          ],
+          "answer": 0,
+          "hint": "Both \\(\\triangle ABE\\) and \\(\\triangle BAD\\) are right-angled (at \\(E\\) and \\(D\\)), share the common hypotenuse \\(AB\\), and have equal legs \\(BE = AD\\) — that is RHS!",
+          "keyPoints": [
+            {
+              "text": "AD = BE",
+              "note": "Right angle + common Hypotenuse \\(AB\\) + equal Side \\(AD = BE\\) \\(\\implies \\text{RHS}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the overlapping blue triangle \\(\\triangle ABE\\) and green triangle \\(\\triangle BAD\\), which share the red hypotenuse \\(AB\\).",
+              "work": "1. \\(AB\\) is common (hypotenuse of both right-angled triangles).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polygon points=\"52,174 178,174 69,133\" fill=\"#bfdbfe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><polygon points=\"52,174 178,174 161,133\" fill=\"#bbf7d0\" fill-opacity=\"0.5\" stroke=\"#059669\" stroke-width=\"2.4\"/><line x1=\"52\" y1=\"174\" x2=\"178\" y2=\"174\" stroke=\"#dc2626\" stroke-width=\"3.4\"/>\n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the fact that \\(AD\\) and \\(BE\\) are altitudes.",
+              "work": "2. \\(\\angle AEB = \\angle BDA = 90^\\circ\\) (given altitudes)."
+            },
+            {
+              "explain": "Use the given side equality.",
+              "work": "3. \\(BE = AD\\) (given)."
+            },
+            {
+              "explain": "Conclude the congruence test.",
+              "work": "\\(\\therefore \\triangle ABE \\equiv \\triangle BAD\\) (\\(\\text{RHS}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6b2",
+          "type": "mc",
+          "stem": "Given that \\(\\triangle ABE \\equiv \\triangle BAD\\) in the diagram below, why does it follow that \\(\\triangle ABC\\) is isosceles?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+          },
+          "options": [
+            "Because \\(\\angle EAB = \\angle DBA\\) (corresponding angles of congruent triangles), so \\(\\triangle ABC\\) has two equal base angles and is therefore isosceles.",
+            "Because \\(AD = BE\\) implies \\(AB = BC\\) directly.",
+            "Because all triangles with two altitudes are isosceles.",
+            "Because \\(\\angle C = 90^\\circ\\)."
+          ],
+          "answer": 0,
+          "hint": "From \\(\\triangle ABE \\equiv \\triangle BAD\\), the matching angles at \\(A\\) and \\(B\\) (\\(\\angle CAB\\) and \\(\\angle CBA\\)) are equal — a triangle with two equal angles is isosceles!",
+          "keyPoints": [
+            {
+              "text": "\\triangle ABC\\) is isosceles",
+              "note": "Corresponding angles \\(\\angle CAB = \\angle CBA\\) make \\(CA = CB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the corresponding base angles in \\(\\triangle ABE \\equiv \\triangle BAD\\) (highlighted in yellow).",
+              "work": "\\(\\angle EAB = \\angle DBA\\) (corresponding angles of congruent triangles).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <path d=\"M 52.0 174.0 L 61.2 151.8 A 24 24 0 0 1 76.0 174.0 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><path d=\"M 178.0 174.0 L 154.0 174.0 A 24 24 0 0 1 168.8 151.8 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/>\n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recognise that \\(\\angle EAB\\) is \\(\\angle CAB\\) and \\(\\angle DBA\\) is \\(\\angle CBA\\) in \\(\\triangle ABC\\).",
+              "work": "\\(\\angle CAB = \\angle CBA\\)"
+            },
+            {
+              "explain": "Apply the converse of the isosceles triangle theorem.",
+              "work": "Sides opposite equal angles in a triangle are equal, so \\(AC = BC\\)."
+            },
+            {
+              "explain": "Conclude that \\(\\triangle ABC\\) is isosceles.",
+              "work": "\\(\\therefore \\triangle ABC\\) is isosceles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4021,6 +4228,45 @@
             {
               "explain": "Solve for \\(\\theta\\).",
               "work": "\\(\\theta = \\frac{180^\\circ - 34^\\circ}{2} = \\frac{146^\\circ}{2} = 73^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a4",
+          "type": "mc",
+          "stem": "Fill in the two missing words: \"Opposite sides of a parallelogram are ______ and ______.\"",
+          "options": [
+            "equal and parallel",
+            "perpendicular and equal",
+            "parallel and perpendicular",
+            "adjacent and supplementary"
+          ],
+          "answer": 0,
+          "hint": "In every parallelogram, opposite sides have the same length and point in the same direction.",
+          "keyPoints": [
+            {
+              "text": "Opposite sides of a parallelogram",
+              "note": "They are both equal in length and parallel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the defining property of a parallelogram.",
+              "work": "Both pairs of opposite sides are parallel."
+            },
+            {
+              "explain": "Recall the side-length property of a parallelogram.",
+              "work": "Both pairs of opposite sides are equal in length."
+            },
+            {
+              "explain": "Eliminate \"perpendicular\" (only true for rectangles/squares, not general parallelograms).",
+              "work": "Correct pair: equal and parallel."
+            },
+            {
+              "explain": "State the two missing words.",
+              "work": "equal and parallel"
             }
           ],
           "timeLimit": 60,

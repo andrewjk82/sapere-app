@@ -2178,6 +2178,45 @@
             "grade": "9",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4c",
+          "type": "mc",
+          "stem": "Find the value of \\(r\\) if \\(S = \\frac{a}{1 - r}\\), \\(S = 32\\), and \\(a = 8\\).",
+          "options": [
+            "\\(r = \\frac{1}{4}\\)",
+            "\\(r = \\frac{3}{4}\\)",
+            "\\(r = -3\\)",
+            "\\(r = \\frac{5}{4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(S = 32\\) and \\(a = 8\\) to get \\(32 = \\frac{8}{1 - r}\\), so \\(1 - r = \\frac{8}{32} = \\frac{1}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "S = \\frac{a}{1 - r}",
+              "note": "Solve for \\(1 - r = \\frac{a}{S} = \\frac{1}{4}\\) first, then find \\(r = 1 - \\frac{1}{4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(S = 32\\) and \\(a = 8\\) into the formula.",
+              "work": "\\(32 = \\frac{8}{1 - r}\\)"
+            },
+            {
+              "explain": "Multiply by \\((1 - r)\\) and divide by \\(32\\).",
+              "work": "\\(1 - r = \\frac{8}{32} = \\frac{1}{4}\\)"
+            },
+            {
+              "explain": "Solve for \\(r\\).",
+              "work": "\\(r = 1 - \\frac{1}{4} = \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{8}{1 - 3/4} = \\frac{8}{1/4} = 32\\).",
+              "work": "\\(r = \\frac{3}{4}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4461,6 +4500,45 @@
             {
               "explain": "Check by substituting \\(n = 2, a = 1, d = 3\\): \\(S = 5\\), and \\(\\frac{2(5) - 2(1)(2)}{2(1)} = \\frac{6}{2} = 3\\).",
               "work": "\\(d = \\frac{2S - 2an}{n(n - 1)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4a",
+          "type": "mc",
+          "stem": "Make \\(p\\) the subject of \\(y = \\frac{2x - p}{6}\\).",
+          "options": [
+            "\\(p = 2x - 6y\\)",
+            "\\(p = 6y - 2x\\)",
+            "\\(p = 2x + 6y\\)",
+            "\\(p = \\frac{2x - y}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\(6\\) to get \\(6y = 2x - p\\), then swap \\(p\\) and \\(6y\\) across the equals sign.",
+          "keyPoints": [
+            {
+              "text": "Make \\(p\\) the subject",
+              "note": "Add \\(p\\) to both sides and subtract \\(6y\\) from both sides so \\(p\\) is positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(6\\) to clear the denominator.",
+              "work": "\\(6y = 2x - p\\)"
+            },
+            {
+              "explain": "Add \\(p\\) to both sides so \\(p\\) has a positive coefficient.",
+              "work": "\\(p + 6y = 2x\\)"
+            },
+            {
+              "explain": "Subtract \\(6y\\) from both sides to isolate \\(p\\).",
+              "work": "\\(p = 2x - 6y\\)"
+            },
+            {
+              "explain": "Check by substituting back: \\(\\frac{2x - (2x - 6y)}{6} = \\frac{6y}{6} = y\\).",
+              "work": "\\(p = 2x - 6y\\)"
             }
           ],
           "timeLimit": 60,

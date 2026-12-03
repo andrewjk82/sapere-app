@@ -7060,6 +7060,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4d",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(x + 2y = 5\\) and \\(3x - 2y = 7\\).",
+          "options": [
+            "\\(x = 3,\\ y = 1\\)",
+            "\\(x = 1,\\ y = 3\\)",
+            "\\(x = 3,\\ y = -1\\)",
+            "\\(x = 2,\\ y = 1.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice \\(+2y\\) and \\(-2y\\) have opposite signs! Add the two equations directly to eliminate \\(y\\) immediately.",
+          "keyPoints": [
+            {
+              "text": "x + 2y = 5",
+              "note": "Adding the two equations cancels \\(+2y\\) and \\(-2y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(y\\).",
+              "work": "\\((x + 2y) + (3x - 2y) = 5 + 7 \\implies 4x = 12\\)"
+            },
+            {
+              "explain": "Divide by \\(4\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{12}{4} = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 3\\) into equation (1) to find \\(y\\).",
+              "work": "\\(3 + 2y = 5 \\implies 2y = 2 \\implies y = 1\\)"
+            },
+            {
+              "explain": "Check in equation (2): \\(3(3) - 2(1) = 9 - 2 = 7\\).",
+              "work": "\\(x = 3,\\ y = 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8254,6 +8293,45 @@
             {
               "explain": "Substitute \\(y = 12\\) into (1) to find \\(x\\), and verify the total marks.",
               "work": "\\(x = 20 - 12 = 8\\). Check: \\(8(2) + 12(3) = 16 + 36 = 52\\) marks."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9b",
+          "type": "mc",
+          "stem": "The value of a certain fraction becomes \\(\\frac{1}{5}\\) when \\(1\\) is added to the numerator. If \\(1\\) is subtracted from the denominator, it becomes \\(\\frac{1}{7}\\). What is the value of this fraction?",
+          "options": [
+            "\\(\\frac{2}{15}\\)",
+            "\\(\\frac{3}{20}\\)",
+            "\\(\\frac{1}{8}\\)",
+            "\\(\\frac{2}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the fraction be \\(\\frac{x}{y}\\). Set up two equations: \\(\\frac{x + 1}{y} = \\frac{1}{5} \\implies y = 5x + 5\\) and \\(\\frac{x}{y - 1} = \\frac{1}{7} \\implies y = 7x + 1\\).",
+          "keyPoints": [
+            {
+              "text": "value of this fraction",
+              "note": "Equate the two expressions for \\(y\\): \\(5x + 5 = 7x + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the fraction be \\(\\frac{x}{y}\\) and translate both sentences into equations.",
+              "work": "(1) \\(\\frac{x + 1}{y} = \\frac{1}{5} \\implies y = 5x + 5\\); (2) \\(\\frac{x}{y - 1} = \\frac{1}{7} \\implies y - 1 = 7x \\implies y = 7x + 1\\)."
+            },
+            {
+              "explain": "Equate the two expressions for \\(y\\) and solve for \\(x\\).",
+              "work": "\\(5x + 5 = 7x + 1 \\implies 4 = 2x \\implies x = 2\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 2\\) to find \\(y\\).",
+              "work": "\\(y = 5(2) + 5 = 15\\)"
+            },
+            {
+              "explain": "Write the fraction and check both conditions.",
+              "work": "\\(\\frac{2}{15}\\). Check: \\(\\frac{2+1}{15} = \\frac{3}{15} = \\frac{1}{5}\\) and \\(\\frac{2}{15-1} = \\frac{2}{14} = \\frac{1}{7}\\)."
             }
           ],
           "timeLimit": 60,
@@ -9839,6 +9917,45 @@
           "hint": "Find the intersection point (2, -2) first, then find the points where the other lines cross the boundaries.",
           "solution": "The two lines intersect where \\( x - (-x) = 4 \\implies 2x = 4 \\implies x = 2, y = -2 \\). The intersection point is \\( (2, -2) \\).",
           "timeLimit": 90
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9d2",
+          "type": "mc",
+          "stem": "Since the simultaneous equations \\(y = \\frac{3}{x}\\) and \\(x + y = 0\\) have no real solution, what geometric implication does this have?",
+          "options": [
+            "The two graphs do not intersect.",
+            "The two graphs intersect at the origin.",
+            "The two graphs are parallel straight lines.",
+            "The two graphs coincide everywhere."
+          ],
+          "answer": 0,
+          "hint": "Simultaneous solutions correspond to points of intersection of the two graphs. No real solution means no intersection points!",
+          "keyPoints": [
+            {
+              "text": "geometric implication",
+              "note": "No real solution \\(\\iff\\) the hyperbola \\(y = \\frac{3}{x}\\) (in Q1 & Q3) and line \\(y = -x\\) (in Q2 & Q4) never meet."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall what a real simultaneous solution represents graphically.",
+              "work": "Each real solution \\((x, y)\\) is a point where both graphs intersect."
+            },
+            {
+              "explain": "Note the quadrants of each graph: \\(y = \\frac{3}{x}\\) lies in Q1 and Q3, while \\(y = -x\\) lies in Q2 and Q4.",
+              "work": "They lie in completely different quadrants (and neither passes through the origin for the hyperbola)."
+            },
+            {
+              "explain": "Connect \"no real solution\" to intersection points.",
+              "work": "Zero real solutions means zero points of intersection."
+            },
+            {
+              "explain": "State the geometric implication.",
+              "work": "The two graphs do not intersect."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

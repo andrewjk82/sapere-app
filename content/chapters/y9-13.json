@@ -1834,6 +1834,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1c",
+          "type": "mc",
+          "stem": "Write \\(\\sin 25^\\circ\\) correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(0.422\\)",
+            "\\(0.423\\)",
+            "\\(0.906\\)",
+            "\\(0.466\\)"
+          ],
+          "answer": 1,
+          "hint": "Ensure your calculator is in DEGREE mode, compute \\(\\sin 25^\\circ = 0.422618\\ldots\\), and round up because the 4th decimal digit is \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "3\\) decimal places",
+              "note": "\\(0.4226\\ldots\\) rounds up to \\(0.423\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that the calculator is set to Degrees (DEG).",
+              "work": "Compute \\(\\sin 25^\\circ\\)."
+            },
+            {
+              "explain": "Read at least four decimal places from the calculator.",
+              "work": "\\(\\sin 25^\\circ = 0.422618\\ldots\\)"
+            },
+            {
+              "explain": "Inspect the 4th decimal digit (\\(6 \\ge 5\\)), so round the 3rd decimal digit up from \\(2\\) to \\(3\\).",
+              "work": "\\(0.4226\\ldots \\approx 0.423\\)"
+            },
+            {
+              "explain": "State the rounded value.",
+              "work": "\\(0.423\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q7a1",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\), correct to \\(1\\) decimal place, in the right-angled triangle shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 135\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"45,108 205,108 205,28\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"193\" y=\"96\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"88\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">25°</text>\n    <text x=\"108\" y=\"58\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">40 m</text><text x=\"125\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text>\n  </svg>"
+          },
+          "options": [
+            "\\(16.9\\text{ m}\\)",
+            "\\(36.3\\text{ m}\\)",
+            "\\(44.1\\text{ m}\\)",
+            "\\(18.7\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Relative to \\(25^\\circ\\), \\(x\\) is Adjacent and \\(40\\text{ m}\\) is the Hypotenuse, so use \\(\\cos 25^\\circ = \\frac{x}{40}\\).",
+          "keyPoints": [
+            {
+              "text": "1\\) decimal place",
+              "note": "\\(x = 40\\cos 25^\\circ = 36.252\\ldots \\approx 36.3\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the red Hypotenuse (\\(40\\text{ m}\\)) and blue Adjacent side (\\(x\\)) relative to the yellow \\(25^\\circ\\) angle.",
+              "work": "Adjacent and Hypotenuse \\(\\implies\\) use \\(\\cos\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 135\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"45,108 205,108 205,28\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"45\" y1=\"108\" x2=\"205\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><line x1=\"45\" y1=\"108\" x2=\"205\" y2=\"108\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><path d=\"M 45.0 108.0 L 70.0 95.5 A 28 28 0 0 1 73.0 108.0 Z\" fill=\"#fde047\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><rect x=\"71.0\" y=\"44.5\" width=\"66\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"104.0\" y=\"55.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Hyp = 40 m</text><rect x=\"102.0\" y=\"118.5\" width=\"46\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"125.0\" y=\"129.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">Adj = x</text>\n    <rect x=\"193\" y=\"96\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"88\" y=\"102\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">25°</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the cosine ratio equation.",
+              "work": "\\(\\cos 25^\\circ = \\frac{x}{40}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(40\\).",
+              "work": "\\(x = 40\\cos 25^\\circ = 36.2523\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(x \\approx 36.3\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q7a2",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\), correct to \\(1\\) decimal place, in the right-angled triangle shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"55,34 185,34 55,124\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"55\" y=\"34\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"72\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">50°</text>\n    <text x=\"120\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">20 m</text><text x=\"132\" y=\"94\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text>\n  </svg>"
+          },
+          "options": [
+            "\\(15.3\\text{ m}\\)",
+            "\\(26.1\\text{ m}\\)",
+            "\\(31.1\\text{ m}\\)",
+            "\\(16.8\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Relative to \\(50^\\circ\\), \\(20\\text{ m}\\) is Opposite and \\(x\\) is the Hypotenuse, so use \\(\\sin 50^\\circ = \\frac{20}{x}\\).",
+          "keyPoints": [
+            {
+              "text": "1\\) decimal place",
+              "note": "Unknown in denominator: swap \\(x\\) and \\(\\sin 50^\\circ\\) to get \\(x = \\frac{20}{\\sin 50^\\circ}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the red Opposite side (\\(20\\text{ m}\\)) and blue Hypotenuse (\\(x\\)) relative to the yellow \\(50^\\circ\\) angle.",
+              "work": "Opposite and Hypotenuse \\(\\implies\\) use \\(\\sin\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"55,34 185,34 55,124\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"55\" y1=\"34\" x2=\"185\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><line x1=\"55\" y1=\"124\" x2=\"185\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><path d=\"M 55.0 124.0 L 55.0 96.0 A 28 28 0 0 1 78.0 108.1 Z\" fill=\"#fde047\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><rect x=\"87.0\" y=\"10.5\" width=\"66\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"120.0\" y=\"21.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Opp = 20 m</text><rect x=\"120.0\" y=\"84.5\" width=\"48\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"144.0\" y=\"95.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">Hyp = x</text>\n    <rect x=\"55\" y=\"34\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"72\" y=\"96\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">50°</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the sine ratio equation.",
+              "work": "\\(\\sin 50^\\circ = \\frac{20}{x}\\)"
+            },
+            {
+              "explain": "Rearrange to solve for \\(x\\).",
+              "work": "\\(x = \\frac{20}{\\sin 50^\\circ} = 26.1081\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(x \\approx 26.1\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2484,6 +2613,51 @@
             {
               "explain": "List all four solutions in \\(0^\\circ \\le \\theta \\le 360^\\circ\\).",
               "work": "\\(\\theta = 45^\\circ,\\ 135^\\circ,\\ 225^\\circ,\\ 315^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q7a3",
+          "type": "mc",
+          "stem": "Find the value of \\(\\theta\\), correct to the nearest degree, in the right-angled triangle shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"45,112 205,112 205,28\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"193\" y=\"100\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"82\" y=\"105\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">θ</text>\n    <text x=\"226\" y=\"74\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">18 m</text><text x=\"125\" y=\"130\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">32 m</text>\n  </svg>"
+          },
+          "options": [
+            "\\(29^\\circ\\)",
+            "\\(61^\\circ\\)",
+            "\\(34^\\circ\\)",
+            "\\(26^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "Relative to \\(\\theta\\), \\(18\\text{ m}\\) is Opposite and \\(32\\text{ m}\\) is Adjacent, so use \\(\\tan\\theta = \\frac{18}{32}\\).",
+          "keyPoints": [
+            {
+              "text": "nearest degree",
+              "note": "\\(\\theta = \\tan^{-1}\\left(\\frac{18}{32}\\right) = 29.36^\\circ \\approx 29^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the red Opposite side (\\(18\\text{ m}\\)) and blue Adjacent side (\\(32\\text{ m}\\)) relative to \\(\\theta\\).",
+              "work": "Opposite and Adjacent \\(\\implies\\) use \\(\\tan\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 140\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <polygon points=\"45,112 205,112 205,28\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"205\" y1=\"112\" x2=\"205\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><line x1=\"45\" y1=\"112\" x2=\"205\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><path d=\"M 45.0 112.0 L 69.8 99.0 A 28 28 0 0 1 73.0 112.0 Z\" fill=\"#fde047\" fill-opacity=\"0.7\" stroke=\"#ca8a04\" stroke-width=\"1.4\"/><rect x=\"212.0\" y=\"62.5\" width=\"28\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"226.0\" y=\"73.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">Opp</text><rect x=\"94.0\" y=\"122.5\" width=\"62\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"125.0\" y=\"133.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">Adj = 32 m</text>\n    <rect x=\"193\" y=\"100\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <text x=\"82\" y=\"105\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">θ</text>\n    <rect x=\"170.0\" y=\"62.5\" width=\"32\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"186.0\" y=\"73.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">18 m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the tangent ratio equation.",
+              "work": "\\(\\tan\\theta = \\frac{18}{32}\\)"
+            },
+            {
+              "explain": "Apply inverse tangent on a calculator.",
+              "work": "\\(\\theta = \\tan^{-1}\\left(\\frac{18}{32}\\right) = 29.3577\\ldots^\\circ\\)"
+            },
+            {
+              "explain": "Round to the nearest degree.",
+              "work": "\\(\\theta \\approx 29^\\circ\\)"
             }
           ],
           "timeLimit": 60,
@@ -3312,6 +3486,54 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q7b",
+          "type": "mc",
+          "stem": "Find the lengths of \\(x\\) and \\(y\\) to two decimal places in the diagram below (angles of depression \\(6^\\circ\\) and \\(10^\\circ\\) from height \\(112\\text{ m}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"252,26 252,118 36,118\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <line x1=\"252\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"252\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/>\n    \n    <rect x=\"242\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"195\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6°</text>\n    <text x=\"225\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10°</text>\n    <text x=\"282\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\">112 m</text>\n    <text x=\"92\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text>\n    <text x=\"200\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">y</text>\n  </svg>"
+          },
+          "options": [
+            "\\(y = 635.18\\text{ m},\\ x = 430.43\\text{ m}\\)",
+            "\\(y = 635.18\\text{ m},\\ x = 1065.61\\text{ m}\\)",
+            "\\(y = 19.75\\text{ m},\\ x = 11.77\\text{ m}\\)",
+            "\\(y = 430.43\\text{ m},\\ x = 635.18\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use alternate angles to transfer \\(10^\\circ\\) into the inner right triangle (\\(\\tan 10^\\circ = \\frac{112}{y}\\)) and \\(6^\\circ\\) into the outer right triangle (\\(\\tan 6^\\circ = \\frac{112}{x + y}\\)), then subtract \\(y\\) to find \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "Keep full calculator precision for \\(y\\) before subtracting to find \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the blue inner right-angled triangle, the angle of elevation equals the \\(10^\\circ\\) angle of depression (alternate angles).",
+              "work": "\\(\\tan 10^\\circ = \\frac{112}{y} \\implies y = \\frac{112}{\\tan 10^\\circ} = 635.1836\\ldots \\approx 635.18\\text{ m}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"252,26 252,118 36,118\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <line x1=\"252\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"252\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/>\n    <polygon points=\"252,26 252,118 148,118\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><rect x=\"168.0\" y=\"100.0\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"180.0\" y=\"110.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">10°</text>\n    <rect x=\"242\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"195\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6°</text>\n    <text x=\"225\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10°</text>\n    <text x=\"282\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\">112 m</text>\n    <text x=\"92\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text>\n    <text x=\"200\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1d4ed8\">y</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "In the green outer right-angled triangle, the angle of elevation equals \\(6^\\circ\\) and the full horizontal base is \\(x + y\\).",
+              "work": "\\(\\tan 6^\\circ = \\frac{112}{x + y} \\implies x + y = \\frac{112}{\\tan 6^\\circ} = 1065.6089\\ldots\\text{ m}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 155\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"252,26 252,118 36,118\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>\n    <line x1=\"252\" y1=\"26\" x2=\"148\" y2=\"118\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"120\" y1=\"26\" x2=\"252\" y2=\"26\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/>\n    <polygon points=\"252,26 252,118 36,118\" fill=\"#dcfce7\" fill-opacity=\"0.6\" stroke=\"#059669\" stroke-width=\"2.4\"/><rect x=\"76.0\" y=\"102.0\" width=\"20\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"86.0\" y=\"112.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#059669\">6°</text>\n    <rect x=\"242\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <text x=\"195\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">6°</text>\n    <text x=\"225\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">10°</text>\n    <text x=\"282\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\">112 m</text>\n    <text x=\"92\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#059669\">x</text>\n    <text x=\"200\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">y</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract the unrounded value of \\(y\\) from \\(x + y\\) to find \\(x\\).",
+              "work": "\\(x = 1065.6089\\ldots - 635.1836\\ldots = 430.4253\\ldots\\text{ m}\\)"
+            },
+            {
+              "explain": "Round both values to \\(2\\) decimal places.",
+              "work": "\\(y = 635.18\\text{ m}\\) and \\(x = 430.43\\text{ m}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4118,6 +4340,90 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 184\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"184\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"164\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"34\" y1=\"96\" x2=\"210\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"110\" y=\"17\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" font-weight=\"700\">N</text><line x1=\"110\" y1=\"96\" x2=\"152.4\" y2=\"35.4\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"110\" y1=\"96\" x2=\"152.6\" y2=\"125.8\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\">O</text><text x=\"158.4\" y=\"33.4\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">J</text><text x=\"158.6\" y=\"135.8\" text-anchor=\"start\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12.5\" font-weight=\"700\">T</text><text x=\"126\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#334155\">43 km</text></svg>"
           }
+        },
+        {
+          "id": "nsbhs13-y9-yr-q7c1",
+          "type": "mc",
+          "stem": "A ship sails from port \\(A\\) on a bearing of \\(124^\\circ\\text{T}\\) towards port \\(B\\), which is \\(80\\text{ km}\\) east of port \\(A\\). In the right-angled triangle formed with the eastward line from \\(A\\), what is the acute angle between due east and the ship's path \\(AB\\)?",
+          "options": [
+            "\\(34^\\circ\\)",
+            "\\(56^\\circ\\)",
+            "\\(124^\\circ\\)",
+            "\\(24^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "True bearings are measured clockwise from North (\\(000^\\circ\\text{T}\\)). Due East is \\(090^\\circ\\text{T}\\), so subtract \\(90^\\circ\\) from \\(124^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "bearing of \\(124^\\circ\\text{T}\\)",
+              "note": "Due East is \\(090^\\circ\\text{T}\\), so \\(124^\\circ\\text{T}\\) is \\(124^\\circ - 90^\\circ = 34^\\circ\\) south of east."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw North (\\(000^\\circ\\text{T}\\)) and East (\\(090^\\circ\\text{T}\\)) at port \\(A\\).",
+              "work": "East is \\(90^\\circ\\) clockwise from North."
+            },
+            {
+              "explain": "Draw ray \\(AB\\) at \\(124^\\circ\\) clockwise from North (yellow sector).",
+              "work": "Angle from East to \\(AB\\) \\(= 124^\\circ - 90^\\circ = 34^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <line x1=\"68\" y1=\"18\" x2=\"68\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"68,14 64,22 72,22\" fill=\"#111827\"/>\n    <text x=\"56\" y=\"22\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">N</text>\n    <polygon points=\"68,62 188,62 188,143\" fill=\"#eff6ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"68\" y1=\"62\" x2=\"188\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"188\" y1=\"62\" x2=\"188\" y2=\"143\" stroke=\"#111827\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <rect x=\"177\" y=\"62\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <path d=\"M 68.0 62.0 L 68.0 38.0 A 24 24 0 0 1 87.9 75.4 Z\" fill=\"#fde047\" fill-opacity=\"0.55\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/>\n    <text x=\"104\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#b45309\">124°</text>\n    <text x=\"106\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1d4ed8\">34°</text>\n    <text x=\"135\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\">80 km</text>\n    <text x=\"55\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"199\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Form the blue right-angled triangle by dropping a south line from \\(80\\text{ km}\\) east of \\(A\\) down to \\(B\\).",
+              "work": "Adjacent side \\(= 80\\text{ km}\\), acute angle at \\(A = 34^\\circ\\)."
+            },
+            {
+              "explain": "State the acute angle.",
+              "work": "\\(34^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q7c2",
+          "type": "mc",
+          "stem": "A ship sails from port \\(A\\) on a bearing of \\(124^\\circ\\text{T}\\) towards port \\(B\\), which is \\(80\\text{ km}\\) east of port \\(A\\). How far has the ship sailed, correct to the nearest kilometre?",
+          "options": [
+            "\\(66\\text{ km}\\)",
+            "\\(96\\text{ km}\\)",
+            "\\(143\\text{ km}\\)",
+            "\\(54\\text{ km}\\)"
+          ],
+          "answer": 1,
+          "hint": "In the right-angled triangle, the angle below East is \\(124^\\circ - 90^\\circ = 34^\\circ\\), Adjacent \\(= 80\\text{ km}\\), and Hypotenuse \\(= AB\\), so \\(\\cos 34^\\circ = \\frac{80}{AB}\\).",
+          "keyPoints": [
+            {
+              "text": "nearest kilometre",
+              "note": "\\(AB = \\frac{80}{\\cos 34^\\circ} = 96.497\\ldots \\approx 96\\text{ km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sketch the bearing triangle: \\(124^\\circ - 90^\\circ = 34^\\circ\\) below due East, with Adjacent \\(= 80\\text{ km}\\) and Hypotenuse \\(= AB\\).",
+              "work": "Use \\(\\cos 34^\\circ = \\frac{80}{AB}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\">\n    <line x1=\"68\" y1=\"18\" x2=\"68\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"68,14 64,22 72,22\" fill=\"#111827\"/>\n    <text x=\"56\" y=\"22\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">N</text>\n    <polygon points=\"68,62 188,62 188,143\" fill=\"#eff6ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <line x1=\"68\" y1=\"62\" x2=\"188\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"188\" y1=\"62\" x2=\"188\" y2=\"143\" stroke=\"#111827\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <rect x=\"177\" y=\"62\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <path d=\"M 68.0 62.0 L 68.0 38.0 A 24 24 0 0 1 87.9 75.4 Z\" fill=\"#fde047\" fill-opacity=\"0.55\" stroke=\"#ca8a04\" stroke-width=\"1.3\"/>\n    <text x=\"104\" y=\"42\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#b45309\">124°</text>\n    <text x=\"106\" y=\"76\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" fill=\"#1d4ed8\">34°</text>\n    <text x=\"135\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\">80 km</text>\n    <text x=\"55\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"199\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to solve for \\(AB\\).",
+              "work": "\\(AB = \\frac{80}{\\cos 34^\\circ}\\)"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "\\(AB = \\frac{80}{0.829037\\ldots} = 96.4974\\ldots\\text{ km}\\)"
+            },
+            {
+              "explain": "Round to the nearest kilometre.",
+              "work": "\\(96\\text{ km}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

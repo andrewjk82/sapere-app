@@ -824,6 +824,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4b3",
+          "type": "mc",
+          "stem": "Solve \\(5x^2 = 100x\\).",
+          "options": [
+            "\\(x = 20\\) only",
+            "\\(x = 0\\) or \\(x = 20\\)",
+            "\\(x = \\pm 20\\)",
+            "\\(x = 0\\) or \\(x = -20\\)"
+          ],
+          "answer": 1,
+          "hint": "NEVER divide both sides by \\(x\\) (you would lose the root \\(x = 0\\)!). Move \\(100x\\) to the left and factorise: \\(5x(x - 20) = 0\\).",
+          "keyPoints": [
+            {
+              "text": "5x^2 = 100x",
+              "note": "Bring all terms to one side and factor out \\(5x\\) so you keep \\(x = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(100x\\) from both sides so the right-hand side is \\(0\\).",
+              "work": "\\(5x^2 - 100x = 0\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(5x\\).",
+              "work": "\\(5x(x - 20) = 0\\)"
+            },
+            {
+              "explain": "Apply the null factor law: either \\(5x = 0\\) or \\(x - 20 = 0\\).",
+              "work": "\\(x = 0\\) or \\(x = 20\\)."
+            },
+            {
+              "explain": "Verify both solutions in \\(5x^2 = 100x\\).",
+              "work": "\\(5(0)^2 = 0 = 100(0)\\) and \\(5(20)^2 = 2000 = 100(20)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2575,6 +2614,45 @@
             {
               "explain": "Write the exact roots",
               "work": "\\(x = \\frac{3 \\pm \\sqrt{41}}{4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9d1",
+          "type": "mc",
+          "stem": "Solve simultaneously over the real numbers: \\(y = \\frac{3}{x}\\) and \\(x + y = 0\\).",
+          "options": [
+            "No real solution",
+            "\\(x = \\sqrt{3},\\ y = -\\sqrt{3}\\)",
+            "\\(x = 3,\\ y = -3\\)",
+            "\\(x = 0,\\ y = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(y = \\frac{3}{x}\\) into \\(x + y = 0\\) and multiply by \\(x\\) to get \\(x^2 + 3 = 0 \\implies x^2 = -3\\), which has no real solution!",
+          "keyPoints": [
+            {
+              "text": "y = \\frac{3}{x}",
+              "note": "Leads to \\(x^2 = -3\\), which is impossible for any real number \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = \\frac{3}{x}\\) into \\(x + y = 0\\).",
+              "work": "\\(x + \\frac{3}{x} = 0\\)"
+            },
+            {
+              "explain": "Multiply through by \\(x\\) (noting \\(x \\neq 0\\)).",
+              "work": "\\(x^2 + 3 = 0\\)"
+            },
+            {
+              "explain": "Isolate \\(x^2\\).",
+              "work": "\\(x^2 = -3\\)"
+            },
+            {
+              "explain": "Since the square of any real number is non-negative (\\(x^2 \\ge 0\\)), conclude there is no real solution.",
+              "work": "No real solution."
             }
           ],
           "timeLimit": 60,

@@ -8001,6 +8001,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4b1",
+          "type": "mc",
+          "stem": "Solve \\(\\frac{3x + 2}{2} = \\frac{x}{5} - 4\\).",
+          "options": [
+            "\\(x = -\\frac{50}{13}\\)",
+            "\\(x = \\frac{50}{13}\\)",
+            "\\(x = -\\frac{30}{13}\\)",
+            "\\(x = -\\frac{14}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply EVERY term (including \\(-4\\)!) by \\(\\text{LCM}(2, 5) = 10\\) to get \\(5(3x + 2) = 2x - 40\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3x + 2}{2} = \\frac{x}{5} - 4",
+              "note": "Multiply every term by \\(10\\), remembering \\(-4 \\times 10 = -40\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(10\\).",
+              "work": "\\(5(3x + 2) = 2x - 40\\)"
+            },
+            {
+              "explain": "Expand the left-hand side.",
+              "work": "\\(15x + 10 = 2x - 40\\)"
+            },
+            {
+              "explain": "Subtract \\(2x\\) and subtract \\(10\\) from both sides.",
+              "work": "\\(13x = -50\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(13\\).",
+              "work": "\\(x = -\\frac{50}{13}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4b2",
+          "type": "mc",
+          "stem": "Solve \\(\\frac{4}{x} - \\frac{3}{2x} = 9\\).",
+          "options": [
+            "\\(x = \\frac{5}{18}\\)",
+            "\\(x = \\frac{18}{5}\\)",
+            "\\(x = \\frac{1}{18}\\)",
+            "\\(x = \\frac{11}{18}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by the common denominator \\(2x\\) to get \\(8 - 3 = 18x\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{4}{x} - \\frac{3}{2x} = 9",
+              "note": "Multiply every term by \\(2x\\) to eliminate the variable in the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by the common denominator \\(2x\\) (with \\(x \\neq 0\\)).",
+              "work": "\\(2x\\left(\\frac{4}{x}\\right) - 2x\\left(\\frac{3}{2x}\\right) = 9(2x)\\)"
+            },
+            {
+              "explain": "Cancel the denominators.",
+              "work": "\\(8 - 3 = 18x\\)"
+            },
+            {
+              "explain": "Simplify the left-hand side.",
+              "work": "\\(5 = 18x\\)"
+            },
+            {
+              "explain": "Divide by \\(18\\) to solve for \\(x\\).",
+              "work": "\\(x = \\frac{5}{18}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -15086,6 +15164,48 @@
             {
               "explain": "Verify with \\(x = 0 > -3.5\\): \\(\\frac{5 - 0}{3} = \\frac{5}{3} < 4\\) (true).",
               "work": "Final answer: \\(x > -\\frac{7}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3f",
+          "type": "mc",
+          "stem": "Solve the inequality \\(3x + 5 > 6x - 4\\) and identify its number-line graph.",
+          "options": [
+            "\\(x < 3\\) (open circle at \\(3\\), arrow pointing left)",
+            "\\(x > 3\\) (open circle at \\(3\\), arrow pointing right)",
+            "\\(x \\le 3\\) (closed circle at \\(3\\), arrow pointing left)",
+            "\\(x < -3\\) (open circle at \\(-3\\), arrow pointing left)"
+          ],
+          "answer": 0,
+          "hint": "Collect \\(x\\)-terms on the right (\\(9 > 3x \\implies 3 > x\\), i.e., \\(x < 3\\)) — or if you divide by \\(-3\\), remember to flip the inequality sign!",
+          "keyPoints": [
+            {
+              "text": "3x + 5 > 6x - 4",
+              "note": "Strict inequality \\(<\\) uses an open circle at \\(3\\) pointing left."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(3x\\) from both sides and add \\(4\\) to both sides.",
+              "work": "\\(5 + 4 > 6x - 3x \\implies 9 > 3x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(3 > x\\), which is equivalent to \\(x < 3\\)."
+            },
+            {
+              "explain": "Determine the number-line features: open circle at \\(3\\) (not included) with arrow pointing left.",
+              "work": "Open circle at \\(3\\), shading all values less than \\(3\\)."
+            },
+            {
+              "explain": "Visualise the number-line graph.",
+              "work": "\\(x < 3\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 68\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\">\n    <line x1=\"20\" y1=\"38\" x2=\"240\" y2=\"38\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"15,38 23,34 23,42\" fill=\"#111827\"/>\n    <polygon points=\"245,38 237,34 237,42\" fill=\"#111827\"/>\n    <line x1=\"43\" y1=\"34\" x2=\"43\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"43\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">-2</text><line x1=\"69\" y1=\"34\" x2=\"69\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"69\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">-1</text><line x1=\"95\" y1=\"34\" x2=\"95\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"95\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">0</text><line x1=\"121\" y1=\"34\" x2=\"121\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"121\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">1</text><line x1=\"147\" y1=\"34\" x2=\"147\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"147\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">2</text><line x1=\"173\" y1=\"34\" x2=\"173\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"173\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">3</text><line x1=\"199\" y1=\"34\" x2=\"199\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"199\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">4</text><line x1=\"225\" y1=\"34\" x2=\"225\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.2\"/><text x=\"225\" y=\"56\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">5</text>\n    <line x1=\"24\" y1=\"26\" x2=\"168\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <polygon points=\"16,26 26,21 26,31\" fill=\"#2563eb\"/>\n    <circle cx=\"173\" cy=\"26\" r=\"5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/>\n  </svg>"
+              }
             }
           ],
           "timeLimit": 60,

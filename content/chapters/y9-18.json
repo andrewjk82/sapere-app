@@ -758,6 +758,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1h",
+          "type": "mc",
+          "stem": "Convert \\(98\\text{ m/s}\\) to kilometres per hour.",
+          "options": [
+            "\\(27.2\\text{ km/h}\\)",
+            "\\(352.8\\text{ km/h}\\)",
+            "\\(5.88\\text{ km/h}\\)",
+            "\\(3528\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "To convert \\(\\text{m/s}\\) to \\(\\text{km/h}\\), multiply by \\(3600\\) (seconds in an hour) and divide by \\(1000\\) (metres in a km) — i.e., multiply by \\(3.6\\).",
+          "keyPoints": [
+            {
+              "text": "98\\text{ m/s}",
+              "note": "\\(\\text{m/s} \\times 3.6 = \\text{km/h}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many metres are covered in \\(1\\) hour (\\(3600\\) seconds).",
+              "work": "\\(98 \\times 3600 = 352\\,800\\text{ m/h}\\)"
+            },
+            {
+              "explain": "Convert metres to kilometres by dividing by \\(1000\\).",
+              "work": "\\(\\frac{352\\,800}{1000} = 352.8\\text{ km/h}\\)"
+            },
+            {
+              "explain": "Note the shortcut: \\(98 \\times 3.6 = 352.8\\).",
+              "work": "Verified."
+            },
+            {
+              "explain": "State the converted speed.",
+              "work": "\\(352.8\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

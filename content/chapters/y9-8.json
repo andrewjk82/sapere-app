@@ -7738,6 +7738,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1d",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\sqrt{49x^{16}}\\).",
+          "options": [
+            "\\(7x^4\\)",
+            "\\(7x^8\\)",
+            "\\(49x^8\\)",
+            "\\(7x^{14}\\)"
+          ],
+          "answer": 1,
+          "hint": "Take the square root of \\(49\\) (which is \\(7\\)) and HALVE the exponent \\(16\\) (since \\(\\sqrt{x^{16}} = (x^{16})^{1/2} = x^8\\)) — do NOT take \\(\\sqrt{16} = 4\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{49x^{16}}",
+              "note": "For powers under a square root, divide the index by \\(2\\): \\(16 \\div 2 = 8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the square root across the two factors.",
+              "work": "\\(\\sqrt{49} \\times \\sqrt{x^{16}}\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{49}\\).",
+              "work": "\\(\\sqrt{49} = 7\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{x^{16}}\\) by halving the exponent.",
+              "work": "\\((x^{16})^{1/2} = x^{16/2} = x^8\\)"
+            },
+            {
+              "explain": "Combine the two simplified factors.",
+              "work": "\\(7x^8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d1",
+          "type": "mc",
+          "stem": "Fully simplify \\(3^y \\times 3^{1 - 2y}\\).",
+          "options": [
+            "\\(3^{1 - y}\\)",
+            "\\(9^{1 - y}\\)",
+            "\\(3^{1 - 3y}\\)",
+            "\\(3^{y - 2y^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Same base \\(3\\): keep the base \\(3\\) and ADD the exponents \\(y + (1 - 2y)\\).",
+          "keyPoints": [
+            {
+              "text": "3^y \\times 3^{1 - 2y}",
+              "note": "Keep base \\(3\\) and add exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "\\(3^{y + (1 - 2y)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the exponent: \\(y - 2y = -y\\).",
+              "work": "\\(1 - y\\)"
+            },
+            {
+              "explain": "Write the simplified power.",
+              "work": "\\(3^{1 - y}\\)"
+            },
+            {
+              "explain": "Confirm the base stays \\(3\\) (not \\(9\\)).",
+              "work": "\\(3^{1 - y}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d2",
+          "type": "mc",
+          "stem": "Fully simplify \\((5n^2)^3\\).",
+          "options": [
+            "\\(15n^6\\)",
+            "\\(125n^6\\)",
+            "\\(125n^5\\)",
+            "\\(5n^6\\)"
+          ],
+          "answer": 1,
+          "hint": "Cube BOTH \\(5\\) (\\(5^3 = 125\\)) and \\(n^2\\) (\\((n^2)^3 = n^6\\)).",
+          "keyPoints": [
+            {
+              "text": "(5n^2)^3",
+              "note": "\\(5^3 = 125\\) and \\((n^2)^3 = n^{2 \\times 3} = n^6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power of \\(3\\) to every factor inside the brackets.",
+              "work": "\\(5^3 \\times (n^2)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\(5^3 = 5 \\times 5 \\times 5\\).",
+              "work": "\\(125\\)"
+            },
+            {
+              "explain": "Multiply the exponents on \\(n\\).",
+              "work": "\\((n^2)^3 = n^{2 \\times 3} = n^6\\)"
+            },
+            {
+              "explain": "Combine the results.",
+              "work": "\\(125n^6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8617,6 +8734,45 @@
             {
               "explain": "Note that a negative exponent NEVER makes a positive base negative.",
               "work": "Final answer: \\(64\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1e",
+          "type": "mc",
+          "stem": "Write \\(3x^{-2}\\) without a negative index.",
+          "options": [
+            "\\(\\frac{1}{3x^2}\\)",
+            "\\(\\frac{3}{x^2}\\)",
+            "\\(-3x^2\\)",
+            "\\(\\frac{1}{9x^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "There are no brackets around \\(3x\\), so the \\(-2\\) exponent applies only to \\(x\\); the \\(3\\) stays in the numerator.",
+          "keyPoints": [
+            {
+              "text": "3x^{-2}",
+              "note": "\\(3 \\times x^{-2} = 3 \\times \\frac{1}{x^2} = \\frac{3}{x^2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficient \\(3\\) from \\(x^{-2}\\).",
+              "work": "\\(3 \\times x^{-2}\\)"
+            },
+            {
+              "explain": "Rewrite \\(x^{-2}\\) using \\(x^{-n} = \\frac{1}{x^n}\\).",
+              "work": "\\(x^{-2} = \\frac{1}{x^2}\\)"
+            },
+            {
+              "explain": "Multiply by \\(3\\).",
+              "work": "\\(3 \\times \\frac{1}{x^2} = \\frac{3}{x^2}\\)"
+            },
+            {
+              "explain": "Confirm all indices are positive.",
+              "work": "\\(\\frac{3}{x^2}\\)"
             }
           ],
           "timeLimit": 60,
@@ -11334,6 +11490,84 @@
             {
               "explain": "Combine the powers of \\(10\\).",
               "work": "\\(1.3104 \\times 10^1 \\times 10^{10} = 1.3104 \\times 10^{11}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1a",
+          "type": "mc",
+          "stem": "Write the basic numeral for \\(1.397 \\times 10^5\\).",
+          "options": [
+            "\\(13\\,970\\)",
+            "\\(139\\,700\\)",
+            "\\(1\\,397\\,000\\)",
+            "\\(0.00001397\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiplying by \\(10^5\\) shifts the decimal point \\(5\\) places to the right.",
+          "keyPoints": [
+            {
+              "text": "1.397 \\times 10^5",
+              "note": "Shift decimal point \\(5\\) places right (3 digits past decimal + 2 trailing zeros)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with \\(1.397\\) and note the exponent \\(5\\) on \\(10^5\\).",
+              "work": "\\(10^5 = 100\\,000\\)"
+            },
+            {
+              "explain": "Move the decimal point \\(3\\) places right to clear the decimal digits.",
+              "work": "\\(1.397 \\times 10^3 = 1397\\)"
+            },
+            {
+              "explain": "Move \\(2\\) more places right by appending two zeros.",
+              "work": "\\(1397 \\times 10^2 = 139\\,700\\)"
+            },
+            {
+              "explain": "State the basic numeral.",
+              "work": "\\(139\\,700\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1b",
+          "type": "mc",
+          "stem": "Write \\(173.69\\) correct to \\(2\\) significant figures.",
+          "options": [
+            "\\(17\\)",
+            "\\(170\\)",
+            "\\(174\\)",
+            "\\(180\\)"
+          ],
+          "answer": 1,
+          "hint": "Keep the first two non-zero digits (\\(1\\) and \\(7\\)), check the third digit (\\(3 < 5\\), so round down), and replace the units digit with a placeholder \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "2\\) significant figures",
+              "note": "Never drop place value — \\(173.69\\) rounds to \\(170\\), NOT \\(17\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the first two significant figures of \\(173.69\\).",
+              "work": "1st sig fig \\(= 1\\) (hundreds), 2nd sig fig \\(= 7\\) (tens)."
+            },
+            {
+              "explain": "Look at the next digit (the 3rd digit) to decide whether to round up or down.",
+              "work": "The 3rd digit is \\(3 < 5\\), so keep \\(7\\) unchanged."
+            },
+            {
+              "explain": "Replace the units digit with a placeholder zero to preserve magnitude.",
+              "work": "\\(170\\)"
+            },
+            {
+              "explain": "Check that \\(170\\) has \\(2\\) significant figures and is close to \\(173.69\\).",
+              "work": "\\(170\\)"
             }
           ],
           "timeLimit": 60,

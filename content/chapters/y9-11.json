@@ -2410,6 +2410,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q2a3",
+          "type": "mc",
+          "stem": "Given \\(A(2, 4),\\ B(-5, 6),\\ C(3, 1)\\) and \\(D(-7, 1)\\), find the exact length of \\(AB\\).",
+          "options": [
+            "\\(\\sqrt{53}\\)",
+            "\\(\\sqrt{13}\\)",
+            "\\(\\sqrt{109}\\)",
+            "\\(9\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\) with \\(-5 - 2 = -7\\) and \\(6 - 4 = 2\\).",
+          "keyPoints": [
+            {
+              "text": "length of \\(AB\\)",
+              "note": "\\((-7)^2 + 2^2 = 49 + 4 = 53\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the distance formula for \\(A(2, 4)\\) and \\(B(-5, 6)\\).",
+              "work": "\\(AB = \\sqrt{(-5 - 2)^2 + (6 - 4)^2}\\)"
+            },
+            {
+              "explain": "Simplify each difference inside the brackets.",
+              "work": "\\(\\sqrt{(-7)^2 + 2^2}\\)"
+            },
+            {
+              "explain": "Square both differences.",
+              "work": "\\(\\sqrt{49 + 4}\\)"
+            },
+            {
+              "explain": "Add under the square root.",
+              "work": "\\(AB = \\sqrt{53}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4917,6 +4956,45 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 205\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"205\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"166\" x2=\"252\" y2=\"166\" stroke=\"#374151\" stroke-width=\"1.2\"/><line x1=\"46\" y1=\"18\" x2=\"46\" y2=\"190\" stroke=\"#374151\" stroke-width=\"1.2\"/><text x=\"256\" y=\"170\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">x</text><text x=\"36\" y=\"22\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#111827\">y</text><polygon points=\"98,166 176,114 228,36 150,88\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"176\" y1=\"114\" x2=\"150\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"#dc2626\"/><rect x=\"94.8\" y=\"72.7\" width=\"48\" height=\"15\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"118.8\" y=\"84.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11\" fill=\"#dc2626\">E(4, 3)</text><polygon points=\"98,166 176,114 228,36\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.6\"/><circle cx=\"98\" cy=\"166\" r=\"3.5\" fill=\"#111827\"/><circle cx=\"176\" cy=\"114\" r=\"3.5\" fill=\"#111827\"/><circle cx=\"228\" cy=\"36\" r=\"3.5\" fill=\"#111827\"/><circle cx=\"163\" cy=\"101\" r=\"3.8\" fill=\"#111827\"/><text x=\"98\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">A(2, 0)</text><text x=\"184\" y=\"126\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">B(5, 2)</text><text x=\"232\" y=\"30\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-size=\"11.5\" fill=\"#111827\">C(7, 5)</text><text x=\"149\" y=\"95\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-size=\"12.5\" fill=\"#111827\">D</text></svg>"
               }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q2a2",
+          "type": "mc",
+          "stem": "Given \\(A(2, 4),\\ B(-5, 6),\\ C(3, 1)\\) and \\(D(-7, 1)\\), find the midpoint of \\(AD\\).",
+          "options": [
+            "\\(\\left(-\\frac{5}{2},\\ \\frac{5}{2}\\right)\\)",
+            "\\(\\left(\\frac{9}{2},\\ \\frac{3}{2}\\right)\\)",
+            "\\((-5,\\ 5)\\)",
+            "\\(\\left(-\\frac{5}{2},\\ \\frac{3}{2}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Average the \\(x\\)-coordinates and \\(y\\)-coordinates of \\(A(2, 4)\\) and \\(D(-7, 1)\\).",
+          "keyPoints": [
+            {
+              "text": "midpoint of \\(AD\\)",
+              "note": "\\(M = \\left(\\frac{x_1 + x_2}{2},\\ \\frac{y_1 + y_2}{2}\\right)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the midpoint formula.",
+              "work": "\\(M_{AD} = \\left(\\frac{x_1 + x_2}{2},\\ \\frac{y_1 + y_2}{2}\\right)\\)"
+            },
+            {
+              "explain": "Substitute \\(A(2, 4)\\) and \\(D(-7, 1)\\).",
+              "work": "\\(\\left(\\frac{2 + (-7)}{2},\\ \\frac{4 + 1}{2}\\right)\\)"
+            },
+            {
+              "explain": "Simplify the numerators.",
+              "work": "\\(2 + (-7) = -5\\) and \\(4 + 1 = 5\\)."
+            },
+            {
+              "explain": "Write the exact midpoint coordinates.",
+              "work": "\\(\\left(-\\frac{5}{2},\\ \\frac{5}{2}\\right)\\)"
             }
           ],
           "timeLimit": 60,
@@ -7509,6 +7587,45 @@
             {
               "explain": "State the gradient.",
               "work": "\\(m = -8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q2a1",
+          "type": "mc",
+          "stem": "Given \\(A(2, 4),\\ B(-5, 6),\\ C(3, 1)\\) and \\(D(-7, 1)\\), find the gradient of \\(CD\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(\\text{undefined}\\)",
+            "\\(-\\frac{1}{5}\\)",
+            "\\(10\\)"
+          ],
+          "answer": 0,
+          "hint": "Both \\(C(3, 1)\\) and \\(D(-7, 1)\\) have the SAME \\(y\\)-coordinate (\\(1\\)), so \\(CD\\) is horizontal with rise \\(= 0\\).",
+          "keyPoints": [
+            {
+              "text": "C(3, 1)\\) and \\(D(-7, 1)",
+              "note": "Horizontal line (\\(y_2 = y_1 = 1\\)) always has gradient \\(0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the gradient formula for \\(C(3, 1)\\) and \\(D(-7, 1)\\).",
+              "work": "\\(m_{CD} = \\frac{y_2 - y_1}{x_2 - x_1}\\)"
+            },
+            {
+              "explain": "Substitute the coordinates.",
+              "work": "\\(m_{CD} = \\frac{1 - 1}{-7 - 3}\\)"
+            },
+            {
+              "explain": "Evaluate numerator and denominator.",
+              "work": "\\(\\frac{0}{-10}\\)"
+            },
+            {
+              "explain": "Simplify to obtain the gradient.",
+              "work": "\\(m_{CD} = 0\\)"
             }
           ],
           "timeLimit": 60,
@@ -11345,6 +11462,84 @@
             {
               "explain": "Move all terms to the left-hand side so the \\(x\\)-coefficient is positive.",
               "work": "\\(x + 4y - 4 = 0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q2b",
+          "type": "mc",
+          "stem": "What is the equation of the line that passes through \\((3, 5)\\) and is parallel to the \\(x\\)-axis?",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(y = 5\\)",
+            "\\(y = 3x + 5\\)",
+            "\\(y = 3\\)"
+          ],
+          "answer": 1,
+          "hint": "A line parallel to the \\(x\\)-axis is horizontal, so every point on it has the exact same \\(y\\)-coordinate (\\(5\\)).",
+          "keyPoints": [
+            {
+              "text": "parallel to the \\(x\\)-axis",
+              "note": "Horizontal lines always have the form \\(y = c\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the orientation of a line parallel to the \\(x\\)-axis.",
+              "work": "The \\(x\\)-axis is horizontal, so the line is horizontal."
+            },
+            {
+              "explain": "Recall the equation form of any horizontal line.",
+              "work": "\\(y = c\\), where \\(c\\) is a constant."
+            },
+            {
+              "explain": "Read the \\(y\\)-coordinate of the given point \\((3, 5)\\).",
+              "work": "\\(y = 5\\)"
+            },
+            {
+              "explain": "Verify: every point \\((x, 5)\\) lies at height \\(5\\), passing through \\((3, 5)\\).",
+              "work": "\\(y = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q2c",
+          "type": "mc",
+          "stem": "Find the gradient and \\(y\\)-intercept of \\(2x + 3y = 6\\).",
+          "options": [
+            "Gradient \\(-\\frac{2}{3}\\) and \\(y\\)-intercept \\(2\\)",
+            "Gradient \\(\\frac{2}{3}\\) and \\(y\\)-intercept \\(2\\)",
+            "Gradient \\(2\\) and \\(y\\)-intercept \\(6\\)",
+            "Gradient \\(-2\\) and \\(y\\)-intercept \\(6\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange \\(2x + 3y = 6\\) into gradient-intercept form \\(y = mx + b\\) by subtracting \\(2x\\) and dividing by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "2x + 3y = 6",
+              "note": "Make \\(y\\) the subject before reading \\(m\\) and \\(b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(2x\\) from both sides to isolate \\(3y\\).",
+              "work": "\\(3y = -2x + 6\\)"
+            },
+            {
+              "explain": "Divide every term by \\(3\\) to obtain \\(y = mx + b\\).",
+              "work": "\\(y = -\\frac{2}{3}x + 2\\)"
+            },
+            {
+              "explain": "Read the gradient \\(m\\) (coefficient of \\(x\\)).",
+              "work": "\\(m = -\\frac{2}{3}\\)"
+            },
+            {
+              "explain": "Read the \\(y\\)-intercept \\(b\\) (constant term).",
+              "work": "\\(b = 2\\) (point \\((0, 2)\\))."
             }
           ],
           "timeLimit": 60,
@@ -15473,6 +15668,45 @@
             "school": "Willoughby Girls High School",
             "year": "2016"
           }
+        },
+        {
+          "id": "nsbhs13-y9-yr-q2d",
+          "type": "mc",
+          "stem": "What is the equation of the line with gradient \\(\\frac{2}{3}\\) that passes through the point \\((0, -3)\\)?",
+          "options": [
+            "\\(y = \\frac{2}{3}x - 3\\)",
+            "\\(y = \\frac{2}{3}x + 3\\)",
+            "\\(y = -3x + \\frac{2}{3}\\)",
+            "\\(y = \\frac{3}{2}x - 3\\)"
+          ],
+          "answer": 0,
+          "hint": "The point \\((0, -3)\\) lies directly on the \\(y\\)-axis, so \\(b = -3\\)! Substitute \\(m = \\frac{2}{3}\\) and \\(b = -3\\) into \\(y = mx + b\\).",
+          "keyPoints": [
+            {
+              "text": "(0, -3)",
+              "note": "Since \\(x = 0\\), this point IS the \\(y\\)-intercept: \\(b = -3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the given gradient \\(m\\).",
+              "work": "\\(m = \\frac{2}{3}\\)"
+            },
+            {
+              "explain": "Recognise that \\((0, -3)\\) is the \\(y\\)-intercept.",
+              "work": "\\(b = -3\\)"
+            },
+            {
+              "explain": "Substitute \\(m = \\frac{2}{3}\\) and \\(b = -3\\) into \\(y = mx + b\\).",
+              "work": "\\(y = \\frac{2}{3}x - 3\\)"
+            },
+            {
+              "explain": "Check: when \\(x = 0\\), \\(y = -3\\).",
+              "work": "\\(y = \\frac{2}{3}x - 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -1769,6 +1769,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3c",
+          "type": "mc",
+          "stem": "Fully factorise \\(6x^2 - 5x - 4\\).",
+          "options": [
+            "\\((2x + 1)(3x - 4)\\)",
+            "\\((2x - 1)(3x + 4)\\)",
+            "\\((6x + 1)(x - 4)\\)",
+            "\\((3x + 2)(2x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two integers multiplying to \\(6 \\times (-4) = -24\\) and adding to \\(-5\\) (namely \\(-8\\) and \\(+3\\)), split \\(-5x = 3x - 8x\\), and factorise by grouping.",
+          "keyPoints": [
+            {
+              "text": "6x^2 - 5x - 4",
+              "note": "Non-monic quadratic: \\(ac = -24\\), \\(b = -5 \\implies 3\\) and \\(-8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers whose product is \\(6 \\times (-4) = -24\\) and whose sum is \\(-5\\).",
+              "work": "\\(3 \\times (-8) = -24\\) and \\(3 + (-8) = -5\\)."
+            },
+            {
+              "explain": "Split the middle term \\(-5x\\) into \\(+3x - 8x\\).",
+              "work": "\\(6x^2 + 3x - 8x - 4\\)"
+            },
+            {
+              "explain": "Factorise in pairs by grouping.",
+              "work": "\\(3x(2x + 1) - 4(2x + 1)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((2x + 1)\\).",
+              "work": "\\((2x + 1)(3x - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2944,6 +2983,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d3",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{ab - abc}{2ac - 2ac^2}\\).",
+          "options": [
+            "\\(\\frac{b}{2c}\\)",
+            "\\(\\frac{b - c}{2c}\\)",
+            "\\(\\frac{b}{2}\\)",
+            "\\(\\frac{ab}{2ac}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(ab\\) from the numerator and \\(2ac\\) from the denominator so the common bracket \\((1 - c)\\) cancels!",
+          "keyPoints": [
+            {
+              "text": "\\frac{ab - abc}{2ac - 2ac^2}",
+              "note": "Factorise top as \\(ab(1 - c)\\) and bottom as \\(2ac(1 - c)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the HCF \\(ab\\) from the numerator.",
+              "work": "\\(ab - abc = ab(1 - c)\\)"
+            },
+            {
+              "explain": "Factor out the HCF \\(2ac\\) from the denominator.",
+              "work": "\\(2ac - 2ac^2 = 2ac(1 - c)\\)"
+            },
+            {
+              "explain": "Rewrite the fraction and cancel the common factors \\((1 - c)\\) and \\(a\\).",
+              "work": "\\(\\frac{ab(1 - c)}{2ac(1 - c)} = \\frac{ab}{2ac}\\)"
+            },
+            {
+              "explain": "Cancel \\(a\\) to leave the simplest form.",
+              "work": "\\(\\frac{b}{2c}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3903,6 +3981,45 @@
             {
               "explain": "Collect like terms in the numerator.",
               "work": "\\(\\frac{2x - 3}{15}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d4",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x - 3}{5} - \\frac{x - 4}{6}\\).",
+          "options": [
+            "\\(\\frac{x + 2}{30}\\)",
+            "\\(\\frac{x - 38}{30}\\)",
+            "\\(\\frac{x - 2}{30}\\)",
+            "\\(\\frac{11x - 38}{30}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use common denominator \\(30\\) and watch the double negative when expanding \\(-5(x - 4) = -5x + 20\\)!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{x - 4}{6}",
+              "note": "\\(-5(x - 4) = -5x + 20\\), NOT \\(-5x - 20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine both fractions over the common denominator \\(\\text{LCM}(5, 6) = 30\\).",
+              "work": "\\(\\frac{6(x - 3) - 5(x - 4)}{30}\\)"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting \\(-5(-4) = +20\\).",
+              "work": "\\(\\frac{6x - 18 - 5x + 20}{30}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(6x - 5x = x\\) and \\(-18 + 20 = +2\\).",
+              "work": "\\(\\frac{x + 2}{30}\\)"
+            },
+            {
+              "explain": "Confirm the fraction cannot be simplified further.",
+              "work": "\\(\\frac{x + 2}{30}\\)"
             }
           ],
           "timeLimit": 60,
