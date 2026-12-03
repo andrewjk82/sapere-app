@@ -71,7 +71,7 @@ export const subscribeStudyTimeMeta = (onChange) => {
 };
 
 const signatureOf = (top10) =>
-  top10.map((e) => `${e.uid}:${e.totalSec}`).join('|');
+  top10.map((e) => `${e.uid}:${e.totalSec}:${e.hero ? JSON.stringify(e.hero) : ''}`).join('|');
 
 /**
  * True when `newTotalSec` could change the visible top 10. Uses only the
