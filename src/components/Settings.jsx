@@ -5,7 +5,6 @@ import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
 import { db, requestNotificationPermission, wantsForcedLongPolling, requestForcedLongPolling, clearForcedLongPolling } from '../firebase/config';
 import { doc, setDoc, updateDoc, getDoc } from 'firebase/firestore';
-import AvatarPickerModal from './AvatarPickerModal';
 import { MyHero } from './hero/PixelHero';
 import Face from './hero/Face';
 import FilmingGuidelinesModal from './FilmingGuidelinesModal';
@@ -48,7 +47,6 @@ const Settings = () => {
     try { await setDoc(doc(db, 'users', user.uid), { theme: id }, { merge: true }); }
     catch { showToast('Saved on this device only — check your connection to keep it on every device.', 'error'); }
   };
-  const [avatarOpen, setAvatarOpen] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const { profile } = useProfile();
   const [editData, setEditData] = useState({
@@ -291,9 +289,9 @@ const Settings = () => {
             </div>
 
             <div className="settings-profile" style={{ marginBottom: '2rem' }}>
-              <div className="settings-profile__avatar clickable-avatar" onClick={() => (isAdmin ? setAvatarOpen(true) : window.dispatchEvent(new Event('sapere:open-hero')))} role="button" tabIndex={0}>
+              <div className={`settings-profile__avatar${isAdmin ? '' : ' clickable-avatar'}`} onClick={isAdmin ? undefined : () => window.dispatchEvent(new Event('sapere:open-hero'))} role={isAdmin ? undefined : 'button'} tabIndex={isAdmin ? undefined : 0}>
                 {isAdmin ? <img src={avatarUrl} alt="Avatar" /> : <Face photo={profile?.dreamImageUrl} hero={profile?.avatar} />}
-                <div className="avatar-overlay">Change</div>
+                {!isAdmin && <div className="avatar-overlay">Change</div>}
               </div>
               <div>
                 <strong>{displayName}</strong>
@@ -987,29 +985,6 @@ const Settings = () => {
         }}
       />
 
-      <AvatarPickerModal
-        open={avatarOpen}
-        title="My Persona"
-        subtitle="Choose your face"
-        initialStyle={profile?.avatarStyle || 'avataaars'}
-        initialSeed={profile?.avatarSeed || (user?.email?.split('@')[0] ?? '')}
-        onClose={() => setAvatarOpen(false)}
-        onApply={async ({ avatarStyle, avatarSeed, avatarUrl: nextUrl }) => {
-          if (!user?.uid) return;
-          await setDoc(
-            doc(db, 'users', user.uid),
-            { avatarStyle, avatarSeed, avatarUrl: nextUrl, updatedAt: new Date().toISOString() },
-            { merge: true },
-          );
-          // Sync avatar to leaderboard so the race view updates immediately
-          setDoc(
-            doc(db, 'leaderboard', user.uid),
-            { avatarUrl: nextUrl },
-            { merge: true },
-          ).catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-          setAvatarOpen(false);
-        }}
-      />
 
       <ShareAppQrModal open={qrModalOpen} onClose={() => setQrModalOpen(false)} extraLinks={isAdmin ? TEACHER_QR_LINKS : []} />
     </div>

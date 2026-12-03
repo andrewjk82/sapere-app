@@ -6,7 +6,6 @@ import { db, requestForcedLongPolling, wantsForcedLongPolling } from '../firebas
 import { collection, doc, getDoc, getDocs, setDoc, writeBatch } from 'firebase/firestore';
 import { useAdminFeed } from '../context/AdminFeedContext';
 import useLiveDoc from '../hooks/useLiveDoc';
-import AvatarPickerModal from './AvatarPickerModal';
 import Face from './hero/Face';
 import StudentProfileModal from './StudentProfileModal';
 
@@ -14,8 +13,6 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [isSendingReminders, setIsSendingReminders] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
-  const [avatarOpen, setAvatarOpen] = useState(false);
-  const [activeStudent, setActiveStudent] = useState(null);
   const [activeMenuId, setActiveMenuId] = useState(null);
   const [profileOpen, setProfileOpen] = useState(false);
   const [profileStudent, setProfileStudent] = useState(null);
@@ -475,28 +472,6 @@ const StudentList = ({ students, onAddStudent, onRefreshStudents, onSelectStuden
         }}
       />
 
-      <AvatarPickerModal
-        open={avatarOpen}
-        title={activeStudent ? `${activeStudent.name}'s Persona` : 'Student Persona'}
-        subtitle="Choose an avatar for this student"
-        initialStyle={activeStudent?.avatarStyle || 'avataaars'}
-        initialSeed={activeStudent?.avatarSeed || (activeStudent?.name?.split(' ')?.[0] ?? '')}
-        onClose={() => {
-          setAvatarOpen(false);
-          setActiveStudent(null);
-        }}
-        onApply={async ({ avatarStyle, avatarSeed, avatarUrl }) => {
-          if (!activeStudent?.id) return;
-          await studentService.updateStudent(activeStudent.id, {
-            avatarStyle,
-            avatarSeed,
-            avatarUrl,
-            updatedAt: new Date().toISOString(),
-          });
-          setAvatarOpen(false);
-          setActiveStudent(null);
-        }}
-      />
     </div>
   );
 };

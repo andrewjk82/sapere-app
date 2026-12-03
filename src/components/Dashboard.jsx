@@ -11,12 +11,11 @@ import { useProfile } from '../context/ProfileContext';
 import { db } from '../firebase/config';
 import { subscribeStudentSessions } from '../services/studentSessionsService';
 import { hasRecentPractice, recentPracticeDay } from '../utils/recentPractice';
-import { doc, onSnapshot, setDoc, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
+import { doc, onSnapshot, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
 import { useWithMedia } from '../utils/submissionMedia';
 import { gradeSubmission } from '../services/gradingService';
 import { localCache } from '../services/localCacheService';
 
-import AvatarPickerModal from './AvatarPickerModal';
 import AnnotationModal from './AnnotationModal';
 import AdminDashboard from './AdminDashboard';
 import ScheduleLessonModal from './ScheduleLessonModal';
@@ -61,7 +60,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const { user, isAdmin } = useAuth();
   const { showToast } = useToast();
   const { profile } = useProfile();
-  const [avatarOpen, setAvatarOpen] = useState(false);
   const [studyRoomOn, setStudyRoomOn] = useState(false);
   const [showScheduleModal, setShowScheduleModal] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -929,14 +927,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         />
       )}
 
-      <AvatarPickerModal open={avatarOpen} onClose={() => setAvatarOpen(false)} onApply={async ({ avatarStyle, avatarSeed, avatarUrl: nextUrl }) => {
-        if (!user?.uid) return;
-        await setDoc(doc(db, 'users', user.uid), { avatarStyle, avatarSeed, avatarUrl: nextUrl, updatedAt: new Date().toISOString() }, { merge: true });
-        // Sync avatar to leaderboard so the race view updates immediately
-        setDoc(doc(db, 'leaderboard', user.uid), { avatarUrl: nextUrl }, { merge: true })
-          .catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-        setAvatarOpen(false);
-      }} />
 
       {showScheduleModal && <ScheduleLessonModal isOpen={showScheduleModal} onClose={() => setShowScheduleModal(false)} students={students} />}
     </>

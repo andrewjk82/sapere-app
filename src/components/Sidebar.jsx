@@ -28,11 +28,8 @@ import {
 import { motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { useAdminFeed } from '../context/AdminFeedContext';
-import { db } from '../firebase/config';
-import { doc, setDoc } from 'firebase/firestore';
 import { useProfile } from '../context/ProfileContext';
 import { hubExamsFor, HUB_PAGES } from '../utils/examHub';
-import AvatarPickerModal from './AvatarPickerModal';
 import Face from './hero/Face';
 import { CURRENT_APP_VERSION } from '../constants/appVersion';
 
@@ -130,7 +127,6 @@ const PhoneDock = ({ activeTab, setActiveTab, isLocked, profile, onShowLeaderboa
 const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowNotifs, unreadCount = 0 }) => {
   const { user, isAdmin, logout } = useAuth();
   const { gradingCount, reportCount } = useAdminFeed();
-  const [avatarOpen, setAvatarOpen] = useState(false);
   const { profile } = useProfile();
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 1024);
   const [isPhone, setIsPhone] = useState(window.innerWidth <= 720);
@@ -278,10 +274,10 @@ const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowN
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
               <div
-                className="app-avatar clickable-avatar"
-                onClick={() => (isAdmin ? setAvatarOpen(true) : window.dispatchEvent(new Event('sapere:open-hero')))}
-                role="button"
-                tabIndex={0}
+                className={`app-avatar${isAdmin ? '' : ' clickable-avatar'}`}
+                onClick={isAdmin ? undefined : () => window.dispatchEvent(new Event('sapere:open-hero'))}
+                role={isAdmin ? undefined : 'button'}
+                tabIndex={isAdmin ? undefined : 0}
                 style={{ width: '42px', height: '42px', border: '2px solid #fff', boxShadow: '0 2px 8px rgba(0,0,0,0.1)' }}
               >
                 {isAdmin ? <img src={avatarUrl} alt="Avatar" /> : <Face photo={profile?.dreamImageUrl} hero={profile?.avatar} />}
@@ -303,29 +299,6 @@ const Sidebar = ({ activeTab, setActiveTab, isLocked, onShowLeaderboard, onShowN
         </div>
       </div>
 
-      <AvatarPickerModal
-        open={avatarOpen}
-        title="My Persona"
-        subtitle="Choose your face"
-        initialStyle={profile?.avatarStyle || 'avataaars'}
-        initialSeed={profile?.avatarSeed || (user?.email?.split('@')[0] ?? '')}
-        onClose={() => setAvatarOpen(false)}
-        onApply={async ({ avatarStyle, avatarSeed, avatarUrl: nextUrl }) => {
-          if (!user?.uid) return;
-          await setDoc(
-            doc(db, 'users', user.uid),
-            { avatarStyle, avatarSeed, avatarUrl: nextUrl, updatedAt: new Date().toISOString() },
-            { merge: true },
-          );
-          // Sync avatar to leaderboard so the race view updates immediately
-          setDoc(
-            doc(db, 'leaderboard', user.uid),
-            { avatarUrl: nextUrl },
-            { merge: true },
-          ).catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-          setAvatarOpen(false);
-        }}
-      />
     </aside>
   );
 };
