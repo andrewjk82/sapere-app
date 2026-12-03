@@ -2477,6 +2477,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q7",
+          "type": "mc",
+          "stem": "Find the first multiple of \\(8\\) that is greater than \\(30\\).",
+          "options": [
+            "\\(24\\)",
+            "\\(32\\)",
+            "\\(38\\)",
+            "\\(40\\)"
+          ],
+          "answer": 1,
+          "hint": "Skip-count by \\(8\\)s: \\(8, 16, 24, 32, \\ldots\\) and stop at the first number larger than \\(30\\).",
+          "keyPoints": [
+            {
+              "text": "first multiple of \\(8\\) that is greater than \\(30\\)",
+              "note": "List multiples \\(8 \\times 1, 8 \\times 2, 8 \\times 3, 8 \\times 4, \\ldots\\)"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the first few multiples of \\(8\\) using the \\(8\\) times table.",
+              "work": "\\(8 \\times 1 = 8\\), \\(8 \\times 2 = 16\\), \\(8 \\times 3 = 24\\), \\(8 \\times 4 = 32\\), \\(8 \\times 5 = 40\\)."
+            },
+            {
+              "explain": "Check which multiples are still less than or equal to \\(30\\).",
+              "work": "\\(8, 16, 24\\) are all less than \\(30\\)."
+            },
+            {
+              "explain": "Identify the very next multiple after \\(24\\).",
+              "work": "\\(8 \\times 4 = 32 > 30\\)."
+            },
+            {
+              "explain": "State the first multiple of \\(8\\) greater than \\(30\\).",
+              "work": "\\(32\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4122,6 +4161,45 @@
             {
               "explain": "Therefore, the answer is \\(31 \\text{ and } 37\\).",
               "work": "\\(31 \\text{ and } 37\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q4",
+          "type": "mc",
+          "stem": "List the prime numbers between \\(20\\) and \\(30\\).",
+          "options": [
+            "\\(21, 23, 29\\)",
+            "\\(23, 27, 29\\)",
+            "\\(23, 29\\)",
+            "\\(21, 23, 27, 29\\)"
+          ],
+          "answer": 2,
+          "hint": "Test each odd number from \\(21\\) to \\(29\\): eliminate any that are divisible by \\(3\\) or \\(5\\) (such as \\(21 = 3 \\times 7\\), \\(25 = 5 \\times 5\\), and \\(27 = 3 \\times 9\\)).",
+          "keyPoints": [
+            {
+              "text": "prime numbers between \\(20\\) and \\(30\\)",
+              "note": "A prime number has exactly two factors: \\(1\\) and itself."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Skip all even numbers between \\(20\\) and \\(30\\) (\\(22, 24, 26, 28\\)) because every even number greater than \\(2\\) is divisible by \\(2\\).",
+              "work": "Odd candidates: \\(21, 23, 25, 27, 29\\)."
+            },
+            {
+              "explain": "Test \\(21, 25,\\) and \\(27\\) for divisibility by small primes.",
+              "work": "\\(21 = 3 \\times 7\\) (composite); \\(25 = 5 \\times 5\\) (composite); \\(27 = 3 \\times 9\\) (composite)."
+            },
+            {
+              "explain": "Test \\(23\\) and \\(29\\) by checking primes up to \\(\\sqrt{29} \\approx 5.4\\) (i.e. \\(2, 3, 5\\)).",
+              "work": "Neither \\(23\\) nor \\(29\\) is divisible by \\(2, 3,\\) or \\(5\\), so both are prime."
+            },
+            {
+              "explain": "List the prime numbers between \\(20\\) and \\(30\\).",
+              "work": "\\(23, 29\\)"
             }
           ],
           "timeLimit": 60,
@@ -6584,6 +6662,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q1",
+          "type": "mc",
+          "stem": "Write \\(5 \\times 5 \\times 5 \\times 5\\) using index notation.",
+          "options": [
+            "\\(5^4\\)",
+            "\\(4^5\\)",
+            "\\(5 \\times 4\\)",
+            "\\(5^5\\)"
+          ],
+          "answer": 0,
+          "hint": "In index notation \\(a^n\\), the base \\(a\\) is the repeated factor (\\(5\\)) and the index \\(n\\) is how many times it is multiplied by itself.",
+          "keyPoints": [
+            {
+              "text": "index notation",
+              "note": "Base = repeated number (\\(5\\)); index = count of factors (\\(4\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base (the number being multiplied repeatedly).",
+              "work": "The repeated factor is \\(5\\)."
+            },
+            {
+              "explain": "Count how many times \\(5\\) appears in the product.",
+              "work": "\\(5 \\times 5 \\times 5 \\times 5\\) has \\(4\\) factors of \\(5\\)."
+            },
+            {
+              "explain": "Write the base with the count as a superscript (index/exponent).",
+              "work": "\\(5^4\\)"
+            },
+            {
+              "explain": "Check that \\(5^4\\) is not confused with \\(4^5\\) or \\(5 \\times 4 = 20\\).",
+              "work": "Final answer: \\(5^4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8416,6 +8533,57 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q3",
+          "type": "mc",
+          "stem": "Complete the factor tree below and write \\(36\\) as a product of its prime factors in index form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <!-- Arrows -->\n    <line x1=\"135\" y1=\"28\" x2=\"88\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"135\" y1=\"28\" x2=\"182\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"54\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"110\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"160\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"216\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Top 36 -->\n    <text x=\"135\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"bold\">36</text>\n    <!-- Middle nodes -->\n    <ellipse cx=\"82\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">9</text>\n    <ellipse cx=\"188\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n    <!-- Leaf nodes -->\n    <ellipse cx=\"52\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"112\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"158\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"218\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          },
+          "options": [
+            "\\(2^2 \\times 3^2\\)",
+            "\\(2^3 \\times 3\\)",
+            "\\(4 \\times 9\\)",
+            "\\(2 \\times 3^3\\)"
+          ],
+          "answer": 0,
+          "hint": "First fill in the missing factor paired with \\(9\\) (since \\(9 \\times 4 = 36\\)), then split \\(9 = 3 \\times 3\\) and \\(4 = 2 \\times 2\\), and write the prime leaves using indices.",
+          "keyPoints": [
+            {
+              "text": "prime factors in index form",
+              "note": "Keep splitting until every bottom leaf is a prime number, then group identical primes with exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the missing right-hand branch from \\(36\\) (highlighted in yellow): since \\(36 \\div 9 = 4\\), the missing factor is \\(4\\).",
+              "work": "\\(36 = 9 \\times 4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <!-- Arrows -->\n    <line x1=\"135\" y1=\"28\" x2=\"88\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"135\" y1=\"28\" x2=\"182\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"54\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"110\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"160\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"216\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Top 36 -->\n    <text x=\"135\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"bold\">36</text>\n    <!-- Middle nodes -->\n    <ellipse cx=\"82\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">9</text>\n    <ellipse cx=\"188\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#fde047\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"188\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">4</text>\n    <!-- Leaf nodes -->\n    <ellipse cx=\"52\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"112\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"158\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"218\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Split both composite numbers into prime factors: \\(9 = 3 \\times 3\\) and \\(4 = 2 \\times 2\\).",
+              "work": "\\(9 = 3 \\times 3\\) and \\(4 = 2 \\times 2\\) (all leaves are now prime).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <!-- Arrows -->\n    <line x1=\"135\" y1=\"28\" x2=\"88\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"135\" y1=\"28\" x2=\"182\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"54\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"110\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"160\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"216\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Top 36 -->\n    <text x=\"135\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"bold\">36</text>\n    <!-- Middle nodes -->\n    <ellipse cx=\"82\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">9</text>\n    <ellipse cx=\"188\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"188\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">4</text>\n    <!-- Leaf nodes -->\n    <ellipse cx=\"52\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#fef9c3\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"112\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#fef9c3\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"158\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#fef9c3\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"218\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#fef9c3\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    \n      <text x=\"52\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#047857\">3</text>\n      <text x=\"112\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#047857\">3</text>\n      <text x=\"158\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">2</text>\n      <text x=\"218\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">2</text>\n    \n  </svg>"
+              }
+            },
+            {
+              "explain": "Write \\(36\\) as the product of all four prime leaves.",
+              "work": "\\(36 = 2 \\times 2 \\times 3 \\times 3\\)"
+            },
+            {
+              "explain": "Group the two green \\(3\\)s as \\(3^2\\) and the two blue \\(2\\)s as \\(2^2\\) to write in index form.",
+              "work": "\\(36 = 2^2 \\times 3^2\\) (equivalently \\(3^2 \\times 2^2\\)).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <!-- Arrows -->\n    <line x1=\"135\" y1=\"28\" x2=\"88\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"135\" y1=\"28\" x2=\"182\" y2=\"62\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"54\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"82\" y1=\"84\" x2=\"110\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"160\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"188\" y1=\"84\" x2=\"216\" y2=\"116\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Top 36 -->\n    <text x=\"135\" y=\"22\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"bold\">36</text>\n    <!-- Middle nodes -->\n    <ellipse cx=\"82\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <text x=\"82\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">9</text>\n    <ellipse cx=\"188\" cy=\"73\" rx=\"18\" ry=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <text x=\"188\" y=\"78\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">4</text>\n    <!-- Leaf nodes -->\n    <ellipse cx=\"52\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#bbf7d0\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"112\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#bbf7d0\" stroke=\"#059669\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"158\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"218\" cy=\"128\" rx=\"18\" ry=\"12\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.8\"/>\n    \n      <text x=\"52\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#047857\">3</text>\n      <text x=\"112\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#047857\">3</text>\n      <text x=\"158\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">2</text>\n      <text x=\"218\" y=\"133\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">2</text>\n    \n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9738,6 +9906,88 @@
             {
               "explain": "Verify by squaring",
               "work": "\\(180^2 = 32{,}400\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q2",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{25} - \\sqrt[3]{8}\\).",
+          "options": [
+            "\\(1\\)",
+            "\\(3\\)",
+            "\\(7\\)",
+            "\\(17\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate each root separately: find the number whose square is \\(25\\) and the number whose cube is \\(8\\), then subtract.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{25}",
+              "note": "Since \\(5 \\times 5 = 25\\), \\(\\sqrt{25} = 5\\)."
+            },
+            {
+              "text": "\\sqrt[3]{8}",
+              "note": "Since \\(2 \\times 2 \\times 2 = 8\\), \\(\\sqrt[3]{8} = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the square root \\(\\sqrt{25}\\).",
+              "work": "\\(5^2 = 25 \\implies \\sqrt{25} = 5\\)"
+            },
+            {
+              "explain": "Evaluate the cube root \\(\\sqrt[3]{8}\\).",
+              "work": "\\(2^3 = 2 \\times 2 \\times 2 = 8 \\implies \\sqrt[3]{8} = 2\\)"
+            },
+            {
+              "explain": "Substitute both values back into the subtraction.",
+              "work": "\\(\\sqrt{25} - \\sqrt[3]{8} = 5 - 2\\)"
+            },
+            {
+              "explain": "Compute the final difference.",
+              "work": "\\(5 - 2 = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q5",
+          "type": "mc",
+          "stem": "Find the whole number nearest to the square root of \\(50\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(8\\)",
+            "\\(25\\)"
+          ],
+          "answer": 1,
+          "hint": "Bracket \\(50\\) between two consecutive perfect squares: \\(7^2 = 49\\) and \\(8^2 = 64\\), then see which one \\(50\\) is much closer to.",
+          "keyPoints": [
+            {
+              "text": "nearest to the square root of \\(50\\)",
+              "note": "Compare \\(50\\) with nearby square numbers \\(49 = 7^2\\) and \\(64 = 8^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the two consecutive perfect squares just below and just above \\(50\\).",
+              "work": "\\(7^2 = 49\\) and \\(8^2 = 64\\), so \\(49 < 50 < 64\\)."
+            },
+            {
+              "explain": "Take square roots across the inequality.",
+              "work": "\\(7 < \\sqrt{50} < 8\\)"
+            },
+            {
+              "explain": "Compare how close \\(50\\) is to \\(49\\) versus \\(64\\).",
+              "work": "\\(50 - 49 = 1\\) whereas \\(64 - 50 = 14\\), so \\(\\sqrt{50} \\approx 7.07\\) is very close to \\(7\\)."
+            },
+            {
+              "explain": "State the nearest whole number.",
+              "work": "\\(7\\)"
             }
           ],
           "timeLimit": 60,
@@ -11551,6 +11801,84 @@
             {
               "explain": "Evaluate the HCF",
               "work": "\\(\\text{HCF}(416, 512) = 2^5 = 32\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q6",
+          "type": "mc",
+          "stem": "What is the Highest Common Factor of \\(12\\) and \\(20\\)?",
+          "options": [
+            "\\(2\\)",
+            "\\(4\\)",
+            "\\(6\\)",
+            "\\(60\\)"
+          ],
+          "answer": 1,
+          "hint": "List all factors of \\(12\\) and all factors of \\(20\\), then pick the largest number that appears in both lists.",
+          "keyPoints": [
+            {
+              "text": "Highest Common Factor",
+              "note": "The largest whole number that divides evenly into both \\(12\\) and \\(20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List all factors of \\(12\\).",
+              "work": "Factors of \\(12\\): \\(1, 2, 3, 4, 6, 12\\)."
+            },
+            {
+              "explain": "List all factors of \\(20\\).",
+              "work": "Factors of \\(20\\): \\(1, 2, 4, 5, 10, 20\\)."
+            },
+            {
+              "explain": "Identify the common factors shared by both lists.",
+              "work": "Common factors: \\(1, 2, 4\\)."
+            },
+            {
+              "explain": "Choose the highest common factor.",
+              "work": "\\(\\text{HCF}(12, 20) = 4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s1-q8",
+          "type": "mc",
+          "stem": "Find the Lowest Common Multiple of \\(18\\) and \\(42\\) using the given prime factors: \\(18 = 2 \\times 3 \\times 3\\) and \\(42 = 2 \\times 3 \\times 7\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(63\\)",
+            "\\(126\\)",
+            "\\(756\\)"
+          ],
+          "answer": 2,
+          "hint": "For the LCM from prime factorisations, take the highest power of every prime that appears in either number: \\(2^1 \\times 3^2 \\times 7^1\\).",
+          "keyPoints": [
+            {
+              "text": "Lowest Common Multiple",
+              "note": "Multiply the highest power of each distinct prime factor: \\(2 \\times 3^2 \\times 7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both prime factorisations in index form so the highest powers are easy to compare.",
+              "work": "\\(18 = 2^1 \\times 3^2\\) and \\(42 = 2^1 \\times 3^1 \\times 7^1\\)."
+            },
+            {
+              "explain": "Select the highest power of each distinct prime (\\(2, 3,\\) and \\(7\\)).",
+              "work": "Highest powers: \\(2^1\\), \\(3^2\\), and \\(7^1\\)."
+            },
+            {
+              "explain": "Multiply these highest powers together to get the LCM.",
+              "work": "\\(\\text{LCM}(18, 42) = 2 \\times 3^2 \\times 7 = 2 \\times 9 \\times 7\\)"
+            },
+            {
+              "explain": "Evaluate the product and check that both \\(18\\) and \\(42\\) divide evenly into it.",
+              "work": "\\(18 \\times 7 = 126\\). Check: \\(126 \\div 18 = 7\\) and \\(126 \\div 42 = 3\\)."
             }
           ],
           "timeLimit": 60,

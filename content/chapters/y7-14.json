@@ -4153,6 +4153,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q7",
+          "type": "mc",
+          "stem": "Change \\(300\\%\\) to a number.",
+          "options": [
+            "\\(0.3\\)",
+            "\\(3\\)",
+            "\\(30\\)",
+            "\\(3000\\)"
+          ],
+          "answer": 1,
+          "hint": "Percent means \"out of \\(100\\)\", so divide by \\(100\\): \\(\\frac{300}{100}\\).",
+          "keyPoints": [
+            {
+              "text": "300\\%",
+              "note": "To convert any percentage to a number, divide by \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(\\%\\) means \"per \\(100\\)\".",
+              "work": "\\(300\\% = \\frac{300}{100}\\)"
+            },
+            {
+              "explain": "Divide \\(300\\) by \\(100\\) by cancelling the two trailing zeros.",
+              "work": "\\(\\frac{300}{100} = 3\\)"
+            },
+            {
+              "explain": "Check by converting back: \\(3 \\times 100\\% = 300\\%\\).",
+              "work": "Verified: \\(3 = 300\\%\\)."
+            },
+            {
+              "explain": "State the final number.",
+              "work": "\\(3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q9",
+          "type": "mc",
+          "stem": "Write \\(\\frac{1}{8}\\) as a percentage.",
+          "options": [
+            "\\(8\\%\\)",
+            "\\(12.5\\%\\)",
+            "\\(18\\%\\)",
+            "\\(1.25\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(\\frac{1}{8}\\) by \\(100\\%\\), i.e., divide \\(100\\) by \\(8\\). (Alternatively, \\(\\frac{1}{8}\\) is half of \\(\\frac{1}{4} = 25\\%\\).)",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{8}",
+              "note": "Convert a fraction to a percentage by multiplying by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\).",
+              "work": "\\(\\frac{1}{8} \\times 100\\% = \\frac{100}{8}\\%\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing top and bottom by \\(4\\).",
+              "work": "\\(\\frac{100 \\div 4}{8 \\div 4}\\% = \\frac{25}{2}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(25\\) by \\(2\\) to express as a decimal percentage.",
+              "work": "\\(25 \\div 2 = 12.5\\)"
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "\\(12.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4286,6 +4364,84 @@
               "note": "Use all students as the denominator, not just the students who own a phone."
             }
           ]
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q8",
+          "type": "mc",
+          "stem": "Express \\(132\\) seconds as a percentage of \\(2\\) minutes.",
+          "options": [
+            "\\(66\\%\\)",
+            "\\(90.9\\%\\)",
+            "\\(110\\%\\)",
+            "\\(132\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "First convert \\(2\\) minutes into seconds (\\(2 \\times 60 = 120\\) seconds) so both quantities have the same unit, then compute \\(\\frac{132}{120} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "132\\) seconds as a percentage of \\(2\\) minutes",
+              "note": "Always convert both quantities to the same unit first: \\(2\\text{ min} = 120\\text{ s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\) minutes to seconds so both quantities are in seconds.",
+              "work": "\\(2\\text{ minutes} = 2 \\times 60 = 120\\text{ seconds}\\)."
+            },
+            {
+              "explain": "Form the fraction of \\(132\\) seconds out of \\(120\\) seconds and multiply by \\(100\\%\\).",
+              "work": "\\(\\frac{132}{120} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{132}{120}\\) by dividing numerator and denominator by \\(12\\).",
+              "work": "\\(\\frac{132 \\div 12}{120 \\div 12} \\times 100\\% = \\frac{11}{10} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Evaluate the percentage.",
+              "work": "\\(11 \\times 10\\% = 110\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q11",
+          "type": "mc",
+          "stem": "At the school concert, there were \\(12\\) teachers, \\(45\\) boys, \\(48\\) girls and \\(35\\) parents. What percentage of those at the concert were parents?",
+          "options": [
+            "\\(20\\%\\)",
+            "\\(25\\%\\)",
+            "\\(35\\%\\)",
+            "\\(30\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First add all four groups together to find the total number of people at the concert (\\(140\\)), then calculate \\(\\frac{35}{140} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "percentage of those at the concert were parents",
+              "note": "\\(\\frac{\\text{number of parents}}{\\text{total people}} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of people at the concert by adding all four groups.",
+              "work": "\\(12 + 45 + 48 + 35 = 140\\) people."
+            },
+            {
+              "explain": "Write the number of parents as a fraction of the total attendance.",
+              "work": "\\(\\frac{35}{140}\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(35\\).",
+              "work": "\\(\\frac{35 \\div 35}{140 \\div 35} = \\frac{1}{4}\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{1}{4}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(\\frac{1}{4} \\times 100\\% = 25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5341,6 +5497,84 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 106\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"290\" height=\"106\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><rect x=\"26\" y=\"14\" width=\"238\" height=\"78\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"145\" y=\"34\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"13.5\" font-weight=\"700\" text-decoration=\"underline\" fill=\"#0f172a\">Family Discount Card</text><text x=\"145\" y=\"56\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">20% off all adult tickets</text><text x=\"145\" y=\"76\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">50% off all child tickets</text></svg>"
           }
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q10",
+          "type": "mc",
+          "stem": "Find \\(30\\%\\) of \\(\\$170\\).",
+          "options": [
+            "\\(\\$17\\)",
+            "\\(\\$34\\)",
+            "\\(\\$51\\)",
+            "\\(\\$119\\)"
+          ],
+          "answer": 2,
+          "hint": "Find \\(10\\%\\) of \\(\\$170\\) first (\\(\\$17\\)), then multiply by \\(3\\) to get \\(30\\%\\).",
+          "keyPoints": [
+            {
+              "text": "30\\%\\) of \\(\\$170",
+              "note": "\\(10\\%\\) of \\(\\$170 = \\$17\\), so \\(30\\% = 3 \\times \\$17\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(30\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(30\\% = \\frac{30}{100} = \\frac{3}{10}\\)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{3}{10}\\) by \\(\\$170\\).",
+              "work": "\\(\\frac{3}{10} \\times \\$170\\)"
+            },
+            {
+              "explain": "Divide \\(170\\) by \\(10\\) first (giving \\(10\\% = \\$17\\)), then multiply by \\(3\\).",
+              "work": "\\(3 \\times \\$17\\)"
+            },
+            {
+              "explain": "Evaluate the final amount.",
+              "work": "\\(\\$51\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q12",
+          "type": "mc",
+          "stem": "Kai spent \\(30\\%\\) of his money to buy a book for \\(\\$18\\). How much did he have before buying the book?",
+          "options": [
+            "\\(\\$54\\)",
+            "\\(\\$60\\)",
+            "\\(\\$48\\)",
+            "\\(\\$90\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the unitary method: \\(30\\% = \\$18\\). Divide both sides by \\(3\\) to find \\(10\\%\\) (\\(\\$6\\)), then multiply by \\(10\\) to get \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "30\\%\\) of his money to buy a book for \\(\\$18",
+              "note": "Work backwards from \\(30\\% = \\$18\\) to \\(100\\%\\) using the unitary method."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the percentage spent to the dollar amount spent.",
+              "work": "\\(30\\% = \\$18\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(10\\%\\) of Kai's money (or divide by \\(30\\) to find \\(1\\% = \\$0.60\\)).",
+              "work": "\\(10\\% = \\frac{\\$18}{3} = \\$6\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(10\\) to find \\(100\\%\\) (his total money before buying the book).",
+              "work": "\\(100\\% = 10 \\times \\$6 = \\$60\\)"
+            },
+            {
+              "explain": "Check by computing \\(30\\%\\) of \\(\\$60\\).",
+              "work": "\\(0.3 \\times \\$60 = \\$18\\) (matches!)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

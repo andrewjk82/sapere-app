@@ -1623,6 +1623,49 @@
               "note": "Change equals the amount paid minus the total cost."
             }
           ]
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q2",
+          "type": "mc",
+          "stem": "Write an algebraic expression to match the words: \"Subtract three from the product of two and \\(x\\).\"",
+          "options": [
+            "\\(3 - 2x\\)",
+            "\\(2x - 3\\)",
+            "\\(2(x - 3)\\)",
+            "\\(2 + x - 3\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Product of two and \\(x\\)\" is \\(2x\\). \"Subtract three from \\(A\\)\" means \\(A - 3\\), NOT \\(3 - A\\)!",
+          "keyPoints": [
+            {
+              "text": "Subtract three from",
+              "note": "Subtracting \\(3\\) FROM something puts \\(- 3\\) at the end."
+            },
+            {
+              "text": "product of two and \\(x\\)",
+              "note": "Product means multiplication: \\(2 \\times x = 2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Translate \"the product of two and \\(x\\)\" into algebra.",
+              "work": "\\(2 \\times x = 2x\\)"
+            },
+            {
+              "explain": "Translate \"subtract three from ...\" carefully: we start with \\(2x\\) and take away \\(3\\).",
+              "work": "\\(2x - 3\\)"
+            },
+            {
+              "explain": "Check the order: \\(3 - 2x\\) would mean \"subtract the product of two and \\(x\\) from three\", which is the opposite.",
+              "work": "Correct order is \\(2x - 3\\)."
+            },
+            {
+              "explain": "State the final algebraic expression.",
+              "work": "\\(2x - 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3332,6 +3375,45 @@
               "work": "\\(-8\\div(k+4j)=\\dfrac{-8}{k+4j}\\)"
             }
           ],
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(16 + c \\div 2\\).",
+          "options": [
+            "\\(\\frac{16 + c}{2}\\)",
+            "\\(8 + c\\)",
+            "\\(16 + \\frac{c}{2}\\)",
+            "\\(16 + 2c\\)"
+          ],
+          "answer": 2,
+          "hint": "Follow order of operations (BODMAS): division happens before addition, so only \\(c\\) is divided by \\(2\\), written as \\(\\frac{c}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "16 + c \\div 2",
+              "note": "Division comes before addition, so write \\(c \\div 2\\) as \\(\\frac{c}{2}\\), not \\(\\frac{16 + c}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: division (\\(c \\div 2\\)) must be performed before addition.",
+              "work": "\\(16 + (c \\div 2)\\)"
+            },
+            {
+              "explain": "Write \\(c \\div 2\\) in standard algebraic fraction notation.",
+              "work": "\\(c \\div 2 = \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Combine with the \\(16 +\\) term.",
+              "work": "\\(16 + \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Confirm \\(16\\) and \\(\\frac{c}{2}\\) are unlike terms and cannot be combined further.",
+              "work": "Final answer: \\(16 + \\frac{c}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
           "xp": 1
         }
       ]
@@ -6313,6 +6395,45 @@
             {
               "explain": "State the final answer",
               "work": "\\(-7b^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(7h - 4h\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(3h\\)",
+            "\\(11h\\)",
+            "\\(3h^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(7h\\) and \\(4h\\) are like terms, subtract their coefficients (\\(7 - 4 = 3\\)) and keep the variable \\(h\\).",
+          "keyPoints": [
+            {
+              "text": "7h - 4h",
+              "note": "Like terms have the exact same variable part; subtract coefficients only."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that both terms are like terms (both contain the exact same variable \\(h\\)).",
+              "work": "\\(7h\\) and \\(-4h\\) are like terms."
+            },
+            {
+              "explain": "Subtract the numerical coefficients while keeping \\(h\\).",
+              "work": "\\((7 - 4)h\\)"
+            },
+            {
+              "explain": "Evaluate \\(7 - 4\\).",
+              "work": "\\(3h\\)"
+            },
+            {
+              "explain": "Remember the variable \\(h\\) does not disappear when subtracting like terms.",
+              "work": "Final answer: \\(3h\\)."
             }
           ],
           "timeLimit": 60,
@@ -9704,6 +9825,45 @@
             {
               "explain": "Write the single simplified term",
               "work": "\\(24x^4y^5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(2 \\times a \\times 3 \\times b\\).",
+          "options": [
+            "\\(5ab\\)",
+            "\\(6ab\\)",
+            "\\(6a + b\\)",
+            "\\(23ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numbers together (\\(2 \\times 3 = 6\\)) and write the pronumerals next to each other in alphabetical order without multiplication signs.",
+          "keyPoints": [
+            {
+              "text": "2 \\times a \\times 3 \\times b",
+              "note": "Multiply the numerical coefficients first, then omit \\(\\times\\) signs between letters."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numbers together and the pronumerals together (multiplication is commutative).",
+              "work": "\\((2 \\times 3) \\times (a \\times b)\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(2 \\times 3 = 6\\)"
+            },
+            {
+              "explain": "Write the product of the pronumerals in alphabetical order without \\(\\times\\) signs.",
+              "work": "\\(a \\times b = ab\\)"
+            },
+            {
+              "explain": "Combine the coefficient and variables.",
+              "work": "\\(6ab\\)"
             }
           ],
           "timeLimit": 60,
