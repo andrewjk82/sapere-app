@@ -941,6 +941,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q6-d",
+          "type": "mc",
+          "stem": "Solve \\(x + \\dfrac{10}{x} = 7\\).",
+          "options": [
+            "\\(x = 2 \\text{ or } x = 5\\)",
+            "\\(x = -2 \\text{ or } x = -5\\)",
+            "\\(x = 1 \\text{ or } x = 10\\)",
+            "\\(x = 2 \\text{ or } x = -5\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by \\(x\\) to form the quadratic \\(x^2 - 7x + 10 = 0\\), then factorise.",
+          "keyPoints": [
+            {
+              "text": "x + \\dfrac{10}{x} = 7",
+              "note": "Multiply through by x to clear the fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term by \\(x\\) (assuming \\(x \\ne 0\\)).",
+              "work": "\\(x^2 + 10 = 7x\\)"
+            },
+            {
+              "explain": "Move \\(7x\\) to the left-hand side to form a quadratic equation.",
+              "work": "\\(x^2 - 7x + 10 = 0\\)"
+            },
+            {
+              "explain": "Factorise (product \\(+10\\), sum \\(-7\\) gives \\(-5\\) and \\(-2\\)).",
+              "work": "\\((x - 5)(x - 2) = 0\\)"
+            },
+            {
+              "explain": "Apply the null factor law.",
+              "work": "\\(x = 2 \\text{ or } x = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2731,6 +2770,45 @@
             {
               "explain": "Since the square of any real number is non-negative (\\(x^2 \\ge 0\\)), conclude there is no real solution.",
               "work": "No real solution."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-d",
+          "type": "mc",
+          "stem": "Solve \\(2x^2 + 3x - 3 = 0\\), giving your solutions as exact values.",
+          "options": [
+            "\\(x = \\dfrac{-3 \\pm \\sqrt{33}}{4}\\)",
+            "\\(x = \\dfrac{3 \\pm \\sqrt{33}}{4}\\)",
+            "\\(x = \\dfrac{-3 \\pm \\sqrt{15}}{4}\\)",
+            "\\(x = \\dfrac{-3 \\pm \\sqrt{33}}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the quadratic formula \\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\) with \\(a = 2, b = 3, c = -3\\).",
+          "keyPoints": [
+            {
+              "text": "2x^2 + 3x - 3 = 0",
+              "note": "a = 2, b = 3, c = -3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(a = 2\\), \\(b = 3\\), and \\(c = -3\\) for the quadratic formula.",
+              "work": "\\(x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\)"
+            },
+            {
+              "explain": "Substitute \\(a, b, c\\) carefully with brackets.",
+              "work": "\\(x = \\frac{-3 \\pm \\sqrt{3^2 - 4(2)(-3)}}{2(2)}\\)"
+            },
+            {
+              "explain": "Evaluate the discriminant: \\(9 - (-24) = 9 + 24 = 33\\).",
+              "work": "\\(x = \\frac{-3 \\pm \\sqrt{33}}{4}\\)"
+            },
+            {
+              "explain": "Confirm \\(\\sqrt{33}\\) cannot be simplified further.",
+              "work": "\\(x = \\frac{-3 \\pm \\sqrt{33}}{4}\\)"
             }
           ],
           "timeLimit": 60,

@@ -4109,6 +4109,45 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "nsbhs11-y9-yr-q6-c",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(y = x - 10\\) and \\(x - 3y = 6\\).",
+          "options": [
+            "\\(x = 12, \\; y = 2\\)",
+            "\\(x = 6, \\; y = -4\\)",
+            "\\(x = 18, \\; y = 8\\)",
+            "\\(x = -12, \\; y = -22\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(y = x - 10\\) directly into \\(x - 3y = 6\\) (keeping brackets around \\(x - 10\\)).",
+          "keyPoints": [
+            {
+              "text": "y = x - 10",
+              "note": "Substitute into x - 3y = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = x - 10\\) into the second equation \\(x - 3y = 6\\).",
+              "work": "\\(x - 3(x - 10) = 6\\)"
+            },
+            {
+              "explain": "Expand the bracket (watching the negative sign) and collect like terms.",
+              "work": "\\(x - 3x + 30 = 6 \\implies -2x + 30 = 6\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\).",
+              "work": "\\(2x = 24 \\implies x = 12\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 12\\) back into \\(y = x - 10\\).",
+              "work": "\\(y = 12 - 10 = 2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8500,6 +8539,49 @@
             {
               "explain": "Subtract \\(368\\) from both sides and divide by \\(7\\).",
               "work": "\\(7x = 70 \\implies x = 10\\text{ adult tickets}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q8-c",
+          "type": "mc",
+          "stem": "Sammi thinks of a two-digit number. The sum of the digits is \\(8\\). If she reverses the digits, the new number is \\(36\\) greater than her original number. What was Sammi's original number?",
+          "options": [
+            "\\(26\\)",
+            "\\(62\\)",
+            "\\(35\\)",
+            "\\(17\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the original number as \\(10x + y\\) and the reversed number as \\(10y + x\\). Solve \\(x + y = 8\\) and \\((10y + x) - (10x + y) = 36\\).",
+          "keyPoints": [
+            {
+              "text": "sum of the digits is \\(8\\)",
+              "note": "x + y = 8."
+            },
+            {
+              "text": "36\\) greater",
+              "note": "(10y + x) - (10x + y) = 36 -> y - x = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the tens digit be \\(x\\) and the units digit be \\(y\\), so the original number is \\(10x + y\\) and the reversed number is \\(10y + x\\).",
+              "work": "\\(x + y = 8\\)"
+            },
+            {
+              "explain": "Translate \"the new number is \\(36\\) greater than the original number\" into a second equation.",
+              "work": "\\(10y + x = (10x + y) + 36\\)"
+            },
+            {
+              "explain": "Simplify the second equation by collecting terms and dividing by \\(9\\).",
+              "work": "\\(9y - 9x = 36 \\implies y - x = 4 \\implies y = x + 4\\)"
+            },
+            {
+              "explain": "Substitute \\(y = x + 4\\) into \\(x + y = 8\\) and solve (check: \\(62 - 26 = 36\\)).",
+              "work": "\\(x + (x + 4) = 8 \\implies 2x = 4 \\implies x = 2, \\; y = 6 \\implies 26\\)"
             }
           ],
           "timeLimit": 60,

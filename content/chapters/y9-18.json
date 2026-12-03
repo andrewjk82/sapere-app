@@ -885,6 +885,135 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-b",
+          "type": "mc",
+          "stem": "Divide \\(\\$2\\,247\\) in the ratio \\(3 : 2 : 1\\).",
+          "options": [
+            "\\(\\$1\\,123.50 : \\$749 : \\$374.50\\)",
+            "\\(\\$1\\,124 : \\$749 : \\$374\\)",
+            "\\(\\$1\\,123.50 : \\$750 : \\$373.50\\)",
+            "\\(\\$749 : \\$1\\,123.50 : \\$374.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Total parts \\(= 3 + 2 + 1 = 6\\); divide \\(\\$2\\,247\\) by \\(6\\) to find \\(1\\) part, then multiply by \\(3\\), \\(2\\), and \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "3 : 2 : 1",
+              "note": "Total parts = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the ratio.",
+              "work": "\\(3 + 2 + 1 = 6\\text{ parts}\\)"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(\\$2\\,247\\) by \\(6\\).",
+              "work": "\\(1\\text{ part} = \\frac{\\$2\\,247}{6} = \\$374.50\\)"
+            },
+            {
+              "explain": "Multiply \\(\\$374.50\\) by \\(3\\) and by \\(2\\) to find the remaining shares.",
+              "work": "\\(3\\text{ parts} = \\$1\\,123.50, \\quad 2\\text{ parts} = \\$749\\)"
+            },
+            {
+              "explain": "Check the sum: \\(1123.50 + 749 + 374.50 = \\$2\\,247\\).",
+              "work": "\\(\\$1\\,123.50 : \\$749 : \\$374.50\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-bi",
+          "type": "mc",
+          "stem": "The graph shows the temperature of hot water cooling over time. Was the water cooling more rapidly at \\(2\\) hours or at \\(8\\) hours, and why?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+          },
+          "options": [
+            "At \\(2\\) hours, because the graph is much steeper (greater downward gradient) at \\(t = 2\\) than at \\(t = 8\\).",
+            "At \\(8\\) hours, because the temperature is lower at \\(t = 8\\) than at \\(t = 2\\).",
+            "At \\(8\\) hours, because the curve is flatter and closer to the dashed line.",
+            "At the same rate, because the water cools steadily over time."
+          ],
+          "answer": 0,
+          "hint": "The rate of cooling is represented by the steepness (slope) of the curve.",
+          "keyPoints": [
+            {
+              "text": "cooling more rapidly",
+              "note": "Faster rate of change = steeper graph."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(t = 2\\) (red dot) and \\(t = 8\\) (blue dot) on the cooling curve.",
+              "work": "\\(\\text{Compare steepness at } t = 2 \\text{ and } t = 8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><circle cx=\"96\" cy=\"110.68698398515701\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"228\" cy=\"132.75212478233337\" r=\"4.5\" fill=\"#2563eb\"/><rect x=\"85.7\" y=\"89.3\" width=\"88.6\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"130\" y=\"100.68698398515701\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Steep at t=2</text><rect x=\"163.5\" y=\"103.4\" width=\"129.0\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"228\" y=\"114.75212478233337\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">Nearly flat at t=8</text><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+              }
+            },
+            {
+              "explain": "At \\(t = 2\\), the curve drops steeply downward, showing a fast rate of temperature decrease.",
+              "work": "\\(t = 2 \\implies \\text{steep downward slope}\\)"
+            },
+            {
+              "explain": "At \\(t = 8\\), the curve is almost horizontal (nearly flat), showing very slow cooling.",
+              "work": "\\(t = 8 \\implies \\text{nearly zero slope}\\)"
+            },
+            {
+              "explain": "Conclude the water was cooling more rapidly at \\(2\\) hours.",
+              "work": "\\(2\\text{ hours (graph is steeper)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-bii",
+          "type": "mc",
+          "stem": "As time passes, the temperature of the water shown in the graph approaches the temperature of the room. What is the temperature of the room?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+          },
+          "options": [
+            "\\(20^\\circ\\text{C}\\)",
+            "\\(0^\\circ\\text{C}\\)",
+            "\\(100^\\circ\\text{C}\\)",
+            "\\(25^\\circ\\text{C}\\)"
+          ],
+          "answer": 0,
+          "hint": "Read the temperature value of the horizontal dashed asymptote that the curve approaches as \\(t\\) gets large.",
+          "keyPoints": [
+            {
+              "text": "approaches the temperature of the room",
+              "note": "Read the horizontal dashed asymptote."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Follow the curve to the right as time \\(t\\) increases toward \\(10\\) hours and beyond.",
+              "work": "\\(t \\to \\infty\\)"
+            },
+            {
+              "explain": "Notice the horizontal dashed line (highlighted in red) that the curve levels off toward without crossing.",
+              "work": "\\(\\text{Horizontal asymptote at } 20^\\circ\\text{C}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 312 185\" width=\"65%\" height=\"auto\" style=\"max-width:406px;display:block;margin:0 auto;\"><text x=\"165\" y=\"16\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Temperature of water cooling</text><line x1=\"52\" y1=\"158\" x2=\"290\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"52\" y1=\"158\" x2=\"52\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 285.0 160.8 L 290.0 158.0 L 285.0 155.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 54.8 29.0 L 52.0 24.0 L 49.3 29.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"48\" y1=\"133\" x2=\"56\" y2=\"133\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"137\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"108\" x2=\"56\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"83\" x2=\"56\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"87\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"58\" x2=\"56\" y2=\"58\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"62\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">80</text><line x1=\"48\" y1=\"33\" x2=\"56\" y2=\"33\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"44\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">100</text><line x1=\"52\" y1=\"154\" x2=\"52\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"52\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">0</text><line x1=\"96\" y1=\"154\" x2=\"96\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"96\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"154\" x2=\"140\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"140\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"184\" y1=\"154\" x2=\"184\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"184\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">6</text><line x1=\"228\" y1=\"154\" x2=\"228\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"228\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"272\" y1=\"154\" x2=\"272\" y2=\"162\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"272\" y=\"174\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">10</text><line x1=\"52\" y1=\"133\" x2=\"280\" y2=\"133\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><polyline points=\"52.0,33.0 57.5,50.1 63.0,64.3 68.5,76.0 74.0,85.8 79.5,93.8 85.0,100.5 90.5,106.1 96.0,110.7 101.5,114.5 107.0,117.7 112.5,120.3 118.0,122.5 123.5,124.3 129.0,125.8 134.5,127.0 140.0,128.0 145.5,128.9 151.0,129.6 156.5,130.2 162.0,130.6 167.5,131.1 173.0,131.4 178.5,131.7 184.0,131.9 189.5,132.1 195.0,132.2 200.5,132.4 206.0,132.5 211.5,132.6 217.0,132.6 222.5,132.7 228.0,132.8 233.5,132.8 239.0,132.8 244.5,132.9 250.0,132.9 255.5,132.9 261.0,132.9 266.5,132.9 272.0,132.9\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><rect x=\"137.2\" y=\"111.6\" width=\"115.5\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"195\" y=\"123\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">Room temp = 20°C</text><text x=\"296\" y=\"162\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">t</text><text x=\"52\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">°C</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the temperature on the vertical axis at this dashed line.",
+              "work": "\\(20^\\circ\\text{C}\\)"
+            },
+            {
+              "explain": "State the room temperature.",
+              "work": "\\(20^\\circ\\text{C}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

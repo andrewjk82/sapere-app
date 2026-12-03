@@ -2449,6 +2449,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-civ",
+          "type": "mc",
+          "stem": "In the diagram, \\(A\\) has coordinates \\((-4, 0)\\) and \\(D\\) has coordinates \\((0, 8)\\). Find the exact length of \\(AD\\) in simplest surd form.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+          },
+          "options": [
+            "\\(4\\sqrt{5}\\text{ units}\\)",
+            "\\(2\\sqrt{5}\\text{ units}\\)",
+            "\\(8\\sqrt{5}\\text{ units}\\)",
+            "\\(\\sqrt{48}\\text{ units}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the distance formula \\(AD = \\sqrt{(0 - (-4))^2 + (8 - 0)^2} = \\sqrt{80}\\), then simplify \\(\\sqrt{80} = \\sqrt{16 \\times 5}\\).",
+          "keyPoints": [
+            {
+              "text": "exact length of \\(AD\\)",
+              "note": "Simplify sqrt(80) to 4*sqrt(5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(A(-4, 0)\\) and \\(D(0, 8)\\) into the distance formula (blue segment \\(AD\\)).",
+              "work": "\\(AD = \\sqrt{(0 - (-4))^2 + (8 - 0)^2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"155\" x2=\"140\" y2=\"35\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"140\" y1=\"35\" x2=\"220\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the squares and sum.",
+              "work": "\\(AD = \\sqrt{4^2 + 8^2} = \\sqrt{16 + 64} = \\sqrt{80}\\)"
+            },
+            {
+              "explain": "Pull out the largest square factor \\(16\\) from \\(80\\).",
+              "work": "\\(\\sqrt{80} = \\sqrt{16 \\times 5} = 4\\sqrt{5}\\)"
+            },
+            {
+              "explain": "State the exact length.",
+              "work": "\\(4\\sqrt{5}\\text{ units}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5038,6 +5083,51 @@
             {
               "explain": "Write the coordinates of \\(N\\).",
               "work": "\\(N = (4, 6)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-ciii",
+          "type": "mc",
+          "stem": "In the diagram, \\(A(-4, 0)\\) and \\(B(0, 3)\\) lie on line \\(\\ell\\). If point \\(C\\) lies on \\(\\ell\\) such that \\(B\\) is the midpoint of \\(AC\\), find the coordinates of \\(C\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+          },
+          "options": [
+            "\\((4, 6)\\)",
+            "\\((-2, 1.5)\\)",
+            "\\((4, 3)\\)",
+            "\\((8, 6)\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(\\frac{-4 + x}{2} = 0\\) and \\(\\frac{0 + y}{2} = 3\\) and solve for \\(x\\) and \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "B\\) is the midpoint of \\(AC",
+              "note": "Use midpoint formula with A(-4,0) and B(0,3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(C = (x, y)\\) and apply the midpoint formula to \\(A(-4, 0)\\) and \\(C(x, y)\\).",
+              "work": "\\(\\left(\\frac{-4 + x}{2}, \\frac{0 + y}{2}\\right) = (0, 3)\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\) by multiplying both sides by \\(2\\).",
+              "work": "\\(-4 + x = 0 \\implies x = 4\\)"
+            },
+            {
+              "explain": "Solve for \\(y\\) by multiplying both sides by \\(2\\).",
+              "work": "\\(0 + y = 6 \\implies y = 6\\)"
+            },
+            {
+              "explain": "Confirm \\(C(4, 6)\\) lies on line \\(\\ell\\) (shown on the graph).",
+              "work": "\\(C(4, 6)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C(4,6)</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,
@@ -7747,6 +7837,55 @@
             {
               "explain": "Since \\(AB\\) and \\(BC\\) also share the common point \\(B\\), all three points lie on the same straight line (collinear).",
               "work": "\\(A, B, C \\text{ are collinear.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-ci",
+          "type": "mc",
+          "stem": "The diagram shows line \\(\\ell\\) cutting the \\(x\\)-axis at \\(A(-4, 0)\\) and the \\(y\\)-axis at \\(B(0, 3)\\). Find the gradient of the line \\(\\ell\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{3}{4}\\)",
+            "\\(-\\dfrac{3}{4}\\)",
+            "\\(\\dfrac{4}{3}\\)",
+            "\\(-\\dfrac{4}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(m = \\frac{y_2 - y_1}{x_2 - x_1}\\) with \\(A(-4, 0)\\) and \\(B(0, 3)\\).",
+          "keyPoints": [
+            {
+              "text": "A(-4, 0)",
+              "note": "x1 = -4, y1 = 0."
+            },
+            {
+              "text": "B(0, 3)",
+              "note": "x2 = 0, y2 = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the gradient formula for line \\(\\ell\\) (highlighted in blue).",
+              "work": "\\(m = \\frac{y_2 - y_1}{x_2 - x_1}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(A(-4, 0)\\) and \\(B(0, 3)\\).",
+              "work": "\\(m = \\frac{3 - 0}{0 - (-4)}\\)"
+            },
+            {
+              "explain": "Simplify the denominator \\(0 - (-4) = +4\\).",
+              "work": "\\(m = \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Check: the line rises from left to right, so a positive gradient \\(\\frac{3}{4}\\) makes sense.",
+              "work": "\\(\\frac{3}{4}\\)"
             }
           ],
           "timeLimit": 60,
@@ -11708,6 +11847,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-cii",
+          "type": "mc",
+          "stem": "Line \\(\\ell\\) cuts the \\(x\\)-axis at \\(A(-4, 0)\\) and the \\(y\\)-axis at \\(B(0, 3)\\), as shown. What is the general equation of line \\(\\ell\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+          },
+          "options": [
+            "\\(3x - 4y + 12 = 0\\)",
+            "\\(3x + 4y - 12 = 0\\)",
+            "\\(4x - 3y + 12 = 0\\)",
+            "\\(3x - 4y - 12 = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(y = mx + b\\) using gradient \\(m = \\frac{3}{4}\\) and \\(y\\)-intercept \\(b = 3\\), then multiply by \\(4\\) and rearrange.",
+          "keyPoints": [
+            {
+              "text": "B(0, 3)",
+              "note": "y-intercept is b = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the gradient \\(m = \\frac{3}{4}\\) and \\(y\\)-intercept \\(b = 3\\) to write the equation of line \\(\\ell\\) (blue) in gradient-intercept form.",
+              "work": "\\(y = \\frac{3}{4}x + 3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply every term by \\(4\\) to clear the fraction.",
+              "work": "\\(4y = 3x + 12\\)"
+            },
+            {
+              "explain": "Subtract \\(4y\\) from both sides to write in general form \\(Ax + By + C = 0\\).",
+              "work": "\\(3x - 4y + 12 = 0\\)"
+            },
+            {
+              "explain": "Check with \\(A(-4, 0)\\): \\(3(-4) - 4(0) + 12 = 0\\).",
+              "work": "\\(3x - 4y + 12 = 0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -13610,6 +13794,52 @@
               "work": "\\(\\text{Triangle with vertices } (0,0), (3,0), (0,2)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"85,145 220,145 85,55\" fill=\"#dbeafe\" fill-opacity=\"0.75\" stroke=\"none\"/><line x1=\"30\" y1=\"145\" x2=\"280\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85\" y1=\"180\" x2=\"85\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 274.0 148.3 L 280.0 145.0 L 274.0 141.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 88.3 24.0 L 85.0 18.0 L 81.7 24.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"85\" y1=\"145\" x2=\"220\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"85\" y1=\"145\" x2=\"85\" y2=\"55\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"49\" y1=\"31.015\" x2=\"260.5\" y2=\"172\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"6,4\"/><circle cx=\"220\" cy=\"145\" r=\"4\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"55\" r=\"4\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"287\" y=\"150\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">x</text><text x=\"95\" y=\"26\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111\">y</text><rect x=\"209.0\" y=\"151.9\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"220\" y=\"164\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">3</text><rect x=\"58.0\" y=\"46.9\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"69\" y=\"59\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">2</text><rect x=\"125.1\" y=\"72.9\" width=\"108.8\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"179.5\" y=\"84.25\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">2x + 3y - 6 = 0</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-a",
+          "type": "mc",
+          "stem": "Which description accurately represents the region defined simultaneously by the inequalities \\(x + y \\le 1\\) and \\(y \\ge 2x\\)?",
+          "options": [
+            "The shaded wedge below or on the solid line \\(x + y = 1\\) and above or on the solid line \\(y = 2x\\), with corner at \\(\\left(\\frac{1}{3}, \\frac{2}{3}\\right)\\).",
+            "The shaded wedge above the dashed line \\(x + y = 1\\) and below the dashed line \\(y = 2x\\).",
+            "The shaded wedge below the solid line \\(x + y = 1\\) and below the solid line \\(y = 2x\\).",
+            "The shaded wedge above the solid line \\(x + y = 1\\) and above the solid line \\(y = 2x\\)."
+          ],
+          "answer": 0,
+          "hint": "Both inequalities are non-strict (\\(\\le, \\ge\\), so both lines are solid), rewrite the first as \\(y \\le 1 - x\\) (below), and solve \\(2x = 1 - x\\) for their intersection.",
+          "keyPoints": [
+            {
+              "text": "x + y \\le 1",
+              "note": "y ≤ 1 - x -> shade below or on solid line."
+            },
+            {
+              "text": "y \\ge 2x",
+              "note": "Shade above or on solid line y = 2x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the boundary lines: \\(x + y = 1\\) (intercepts \\((1, 0)\\) and \\((0, 1)\\), red) and \\(y = 2x\\) (through \\((0, 0)\\) with gradient \\(2\\), green). Both are solid because of \\(\\le\\) and \\(\\ge\\).",
+              "work": "\\(y = 1 - x \\quad \\text{and} \\quad y = 2x\\)"
+            },
+            {
+              "explain": "Find the point of intersection by solving \\(2x = 1 - x\\).",
+              "work": "\\(3x = 1 \\implies x = \\frac{1}{3}, \\quad y = \\frac{2}{3}\\)"
+            },
+            {
+              "explain": "Determine the shading: \\(y \\le 1 - x\\) is below the red line, and \\(y \\ge 2x\\) is above the green line.",
+              "work": "\\(2x \\le y \\le 1 - x\\)"
+            },
+            {
+              "explain": "Verify with test point \\((-1, 0)\\): \\(-1 + 0 = -1 \\le 1\\) (True) and \\(0 \\ge -2\\) (True), matching the blue shaded wedge.",
+              "work": "\\(\\text{Intersection at } \\left(\\frac{1}{3}, \\frac{2}{3}\\right)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 205\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><polygon points=\"154,92 47.599999999999994,-14.400000000000006 47.599999999999994,220.8 89.6,220.8\" fill=\"#dbeafe\" fill-opacity=\"0.75\"/><line x1=\"25\" y1=\"120\" x2=\"265\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"195\" x2=\"140\" y2=\"14\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 260.0 122.8 L 265.0 120.0 L 260.0 117.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 19.0 L 140.0 14.0 L 137.3 19.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"77\" y1=\"15\" x2=\"240.8\" y2=\"178.8\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"102.19999999999999\" y1=\"195.60000000000002\" x2=\"190.4\" y2=\"19.200000000000003\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><circle cx=\"154\" cy=\"92\" r=\"4\" fill=\"#111\"/><rect x=\"168.8\" y=\"117.0\" width=\"68.5\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"203\" y=\"128.4\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">x + y = 1</text><rect x=\"180.9\" y=\"28.8\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"205.10000000000002\" y=\"40.2\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">y = 2x</text><rect x=\"161.8\" y=\"72.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"186\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">(⅓, ⅔)</text></svg>"
               }
             }
           ],
@@ -20201,6 +20431,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-cv",
+          "type": "mc",
+          "stem": "Given \\(A(-4, 0)\\), \\(D(0, 8)\\), and \\(C(4, 6)\\) in the diagram shown, which calculation proves that \\(AD \\perp DC\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+          },
+          "options": [
+            "\\(m_{AD} = 2\\) and \\(m_{DC} = -\\dfrac{1}{2}\\), so \\(m_{AD} \\times m_{DC} = -1\\).",
+            "\\(m_{AD} = 2\\) and \\(m_{DC} = 2\\), so \\(m_{AD} = m_{DC}\\).",
+            "\\(m_{AD} = \\dfrac{1}{2}\\) and \\(m_{DC} = -2\\), so \\(m_{AD} + m_{DC} = -\\dfrac{3}{2}\\).",
+            "\\(AD = DC\\), so the two segments meet at a right angle."
+          ],
+          "answer": 0,
+          "hint": "Compute the gradients \\(m_{AD}\\) and \\(m_{DC}\\); two lines are perpendicular if the product of their gradients is \\(-1\\).",
+          "keyPoints": [
+            {
+              "text": "AD \\perp DC",
+              "note": "Show m_AD × m_DC = -1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the gradient of \\(AD\\) (blue) from \\(A(-4, 0)\\) to \\(D(0, 8)\\).",
+              "work": "\\(m_{AD} = \\frac{8 - 0}{0 - (-4)} = \\frac{8}{4} = 2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"155\" x2=\"140\" y2=\"35\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"140\" y1=\"35\" x2=\"220\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the gradient of \\(DC\\) (red) from \\(D(0, 8)\\) to \\(C(4, 6)\\).",
+              "work": "\\(m_{DC} = \\frac{6 - 8}{4 - 0} = \\frac{-2}{4} = -\\frac{1}{2}\\)"
+            },
+            {
+              "explain": "Multiply the two gradients together.",
+              "work": "\\(m_{AD} \\times m_{DC} = 2 \\times \\left(-\\frac{1}{2}\\right) = -1\\)"
+            },
+            {
+              "explain": "Since the product of gradients equals \\(-1\\), \\(AD \\perp DC\\).",
+              "work": "\\(AD \\perp DC\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -24618,6 +24893,51 @@
             "grade": "9",
             "sourceQuestion": "q18"
           }
+        },
+        {
+          "id": "nsbhs11-y9-yr-q5-cvi",
+          "type": "mc",
+          "stem": "In the diagram shown, \\(A(-4, 0)\\), \\(D(0, 8)\\), and \\(C(4, 6)\\) form a right-angled triangle at \\(D\\) with \\(AD = 4\\sqrt{5}\\). Find the area of \\(\\triangle ADC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+          },
+          "options": [
+            "\\(20\\text{ units}^2\\)",
+            "\\(40\\text{ units}^2\\)",
+            "\\(10\\sqrt{5}\\text{ units}^2\\)",
+            "\\(16\\text{ units}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(AD \\perp DC\\), use \\(AD = 4\\sqrt{5}\\) and \\(DC = \\sqrt{4^2 + 2^2} = 2\\sqrt{5}\\) as the base and height in \\(\\text{Area} = \\frac{1}{2} \\times AD \\times DC\\).",
+          "keyPoints": [
+            {
+              "text": "right-angled triangle at \\(D\\)",
+              "note": "Area = (1/2) × AD × DC."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the length of \\(DC\\) (red) from \\(D(0, 8)\\) to \\(C(4, 6)\\).",
+              "work": "\\(DC = \\sqrt{(4 - 0)^2 + (6 - 8)^2} = \\sqrt{16 + 4} = \\sqrt{20} = 2\\sqrt{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 195\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><polygon points=\"60,155 140,35 220,65\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><line x1=\"28\" y1=\"155\" x2=\"275\" y2=\"155\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"16\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 270.0 157.8 L 275.0 155.0 L 270.0 152.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 142.8 21.0 L 140.0 16.0 L 137.3 21.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"168.5\" x2=\"244\" y2=\"51.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"155\" x2=\"140\" y2=\"35\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"140\" y1=\"35\" x2=\"220\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"60\" cy=\"155\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#111\"/><circle cx=\"220\" cy=\"65\" r=\"3.5\" fill=\"#111\"/><circle cx=\"140\" cy=\"35\" r=\"3.5\" fill=\"#111\"/><text x=\"52\" y=\"147\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text><text x=\"60\" y=\"171\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">-4</text><text x=\"150\" y=\"124\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text><text x=\"128\" y=\"113\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">3</text><text x=\"228\" y=\"77\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C(4,6)</text><text x=\"150\" y=\"39\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text><text x=\"128\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"end\">8</text><text x=\"282\" y=\"159\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">x</text><text x=\"140\" y=\"11\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">y</text></svg>"
+              }
+            },
+            {
+              "explain": "Use \\(AD = 4\\sqrt{5}\\) and \\(DC = 2\\sqrt{5}\\) as the perpendicular legs of \\(\\triangle ADC\\).",
+              "work": "\\(\\text{Area} = \\frac{1}{2} \\times 4\\sqrt{5} \\times 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Multiply the coefficients (\\(\\frac{1}{2} \\times 4 \\times 2 = 4\\)) and the surds (\\(\\sqrt{5} \\times \\sqrt{5} = 5\\)).",
+              "work": "\\(\\text{Area} = 4 \\times 5\\)"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "\\(20\\text{ units}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

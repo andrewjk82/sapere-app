@@ -3100,6 +3100,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-a",
+          "type": "mc",
+          "stem": "Simplify fully: \\(\\dfrac{7ab}{4} - \\dfrac{5ab}{4}\\).",
+          "options": [
+            "\\(\\dfrac{ab}{2}\\)",
+            "\\(\\dfrac{2ab}{4}\\)",
+            "\\(2ab\\)",
+            "\\(\\dfrac{3ab}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The fractions already have a common denominator of \\(4\\): subtract the numerators, then simplify \\(\\frac{2ab}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{7ab}{4} - \\dfrac{5ab}{4}",
+              "note": "Subtract numerators over 4, then cancel 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions over their common denominator \\(4\\).",
+              "work": "\\(\\frac{7ab - 5ab}{4}\\)"
+            },
+            {
+              "explain": "Subtract the like terms in the numerator.",
+              "work": "\\(\\frac{2ab}{4}\\)"
+            },
+            {
+              "explain": "Divide both numerator and denominator by \\(2\\).",
+              "work": "\\(\\frac{ab}{2}\\)"
+            },
+            {
+              "explain": "Confirm the fraction is in simplest form.",
+              "work": "\\(\\frac{ab}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4141,6 +4180,49 @@
             {
               "explain": "Simplify the numerator: \\(x - 1 - x = -1\\).",
               "work": "\\(\\frac{-1}{x(x + 1)(x - 1)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q6-e",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\dfrac{1}{x^2 - x - 6} + \\dfrac{4}{x^2 + 8x + 12}\\).",
+          "options": [
+            "\\(\\dfrac{5x - 6}{(x - 3)(x + 2)(x + 6)}\\)",
+            "\\(\\dfrac{5x + 6}{(x - 3)(x + 2)(x + 6)}\\)",
+            "\\(\\dfrac{5x - 18}{(x - 3)(x + 2)(x + 6)}\\)",
+            "\\(\\dfrac{5}{(x - 3)(x + 6)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both denominators first: \\(x^2 - x - 6 = (x - 3)(x + 2)\\) and \\(x^2 + 8x + 12 = (x + 6)(x + 2)\\), then combine over their LCD.",
+          "keyPoints": [
+            {
+              "text": "x^2 - x - 6",
+              "note": "(x - 3)(x + 2)."
+            },
+            {
+              "text": "x^2 + 8x + 12",
+              "note": "(x + 6)(x + 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both quadratic denominators.",
+              "work": "\\(\\frac{1}{(x - 3)(x + 2)} + \\frac{4}{(x + 6)(x + 2)}\\)"
+            },
+            {
+              "explain": "Identify the lowest common denominator: \\((x - 3)(x + 2)(x + 6)\\).",
+              "work": "\\(\\frac{x + 6}{(x - 3)(x + 2)(x + 6)} + \\frac{4(x - 3)}{(x - 3)(x + 2)(x + 6)}\\)"
+            },
+            {
+              "explain": "Combine the numerators and expand \\(4(x - 3) = 4x - 12\\).",
+              "work": "\\(\\frac{x + 6 + 4x - 12}{(x - 3)(x + 2)(x + 6)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{5x - 6}{(x - 3)(x + 2)(x + 6)}\\)"
             }
           ],
           "timeLimit": 60,

@@ -3478,6 +3478,282 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-a",
+          "type": "mc",
+          "stem": "Boxes of soap powder are normally distributed with a mean of \\(1.02\\text{ kg}\\) and a standard deviation of \\(0.01\\text{ kg}\\). Using the empirical (68–95–99.7) rule, what percentage of boxes have an actual mass between \\(1\\text{ kg}\\) and \\(1.03\\text{ kg}\\)?",
+          "options": [
+            "\\(81.5\\%\\)",
+            "\\(68\\%\\)",
+            "\\(95\\%\\)",
+            "\\(84\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(1.00\\text{ kg}\\) is \\(2\\) standard deviations below the mean (\\(\\frac{95\\%}{2} = 47.5\\%\\)) and \\(1.03\\text{ kg}\\) is \\(1\\) standard deviation above the mean (\\(\\frac{68\\%}{2} = 34\\%\\)).",
+          "keyPoints": [
+            {
+              "text": "mean of \\(1.02\\text{ kg}\\)",
+              "note": "1.00 = μ - 2σ and 1.03 = μ + 1σ."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(1.00\\text{ kg}\\) and \\(1.03\\text{ kg}\\) in terms of \\(\\mu = 1.02\\) and \\(\\sigma = 0.01\\).",
+              "work": "\\(1.00 = \\mu - 2\\sigma, \\quad 1.03 = \\mu + 1\\sigma\\)"
+            },
+            {
+              "explain": "By the empirical rule, \\(95\\%\\) lies within \\(\\pm 2\\sigma\\), so half of that (\\(47.5\\%\\)) lies between \\(\\mu - 2\\sigma\\) and \\(\\mu\\).",
+              "work": "\\(P(\\mu - 2\\sigma < X < \\mu) = \\frac{95\\%}{2} = 47.5\\%\\)"
+            },
+            {
+              "explain": "Similarly, \\(68\\%\\) lies within \\(\\pm 1\\sigma\\), so \\(34\\%\\) lies between \\(\\mu\\) and \\(\\mu + 1\\sigma\\).",
+              "work": "\\(P(\\mu < X < \\mu + \\sigma) = \\frac{68\\%}{2} = 34\\%\\)"
+            },
+            {
+              "explain": "Add both halves together.",
+              "work": "\\(47.5\\% + 34\\% = 81.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-bi",
+          "type": "mc",
+          "stem": "Consider the \\(15\\) scores: \\(4, 6, 7, 8, 9, 10, 10, 11, 11, 12, 16, 17, 18, 19, 20\\). Find the population standard deviation (\\(\\sigma\\)), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(4.83\\)",
+            "\\(5.00\\)",
+            "\\(4.65\\)",
+            "\\(5.12\\)"
+          ],
+          "answer": 0,
+          "hint": "Enter the \\(15\\) scores into your calculator's statistics mode and read \\(\\sigma_n\\) (population standard deviation).",
+          "keyPoints": [
+            {
+              "text": "population standard deviation",
+              "note": "Use σ_n on your scientific calculator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the mean of the \\(15\\) scores.",
+              "work": "\\(\\bar{x} = \\frac{178}{15} \\approx 11.8667\\)"
+            },
+            {
+              "explain": "Compute the sum of squared deviations \\(\\sum (x_i - \\bar{x})^2\\).",
+              "work": "\\(\\sum (x_i - \\bar{x})^2 \\approx 349.7333\\)"
+            },
+            {
+              "explain": "Divide by \\(n = 15\\) to get the variance and take the square root.",
+              "work": "\\(\\sigma = \\sqrt{\\frac{349.7333}{15}} = \\sqrt{23.3156} \\approx 4.8286\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(4.83\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-bii",
+          "type": "mc",
+          "stem": "Consider the \\(15\\) ordered scores: \\(4, 6, 7, 8, 9, 10, 10, 11, 11, 12, 16, 17, 18, 19, 20\\). What is the median?",
+          "options": [
+            "\\(11\\)",
+            "\\(10\\)",
+            "\\(11.5\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(15\\) ordered scores, the median is the \\(\\frac{15 + 1}{2} = 8\\text{th}\\) score.",
+          "keyPoints": [
+            {
+              "text": "15\\) ordered scores",
+              "note": "Middle score is the 8th value."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify the scores are already in ascending order and count \\(n = 15\\).",
+              "work": "\\(n = 15\\)"
+            },
+            {
+              "explain": "Find the median position using \\(\\frac{n + 1}{2}\\).",
+              "work": "\\(\\frac{15 + 1}{2} = 8\\text{th score}\\)"
+            },
+            {
+              "explain": "Count to the \\(8\\text{th}\\) score in the list: \\(4, 6, 7, 8, 9, 10, 10, \\mathbf{11}\\).",
+              "work": "\\(8\\text{th score} = 11\\)"
+            },
+            {
+              "explain": "State the median.",
+              "work": "\\(11\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-biii",
+          "type": "mc",
+          "stem": "Consider the \\(15\\) ordered scores: \\(4, 6, 7, 8, 9, 10, 10, 11, 11, 12, 16, 17, 18, 19, 20\\). What is the lower quartile \\(Q_1\\)?",
+          "options": [
+            "\\(8\\)",
+            "\\(7.5\\)",
+            "\\(9\\)",
+            "\\(7\\)"
+          ],
+          "answer": 0,
+          "hint": "Take the lower half of \\(7\\) scores below the median (\\(4, 6, 7, 8, 9, 10, 10\\)) and find its middle score (the \\(4\\text{th}\\) value).",
+          "keyPoints": [
+            {
+              "text": "lower quartile \\(Q_1\\)",
+              "note": "Median of the lower 7 scores."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Exclude the median (\\(8\\text{th}\\) score, \\(11\\)) to form the lower half of \\(7\\) scores.",
+              "work": "\\(4, 6, 7, 8, 9, 10, 10\\)"
+            },
+            {
+              "explain": "Find the middle position of \\(7\\) scores: \\(\\frac{7 + 1}{2} = 4\\text{th}\\).",
+              "work": "\\(4\\text{th score}\\)"
+            },
+            {
+              "explain": "Read the \\(4\\text{th}\\) score.",
+              "work": "\\(Q_1 = 8\\)"
+            },
+            {
+              "explain": "State \\(Q_1\\).",
+              "work": "\\(8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-biv",
+          "type": "mc",
+          "stem": "Consider the \\(15\\) ordered scores: \\(4, 6, 7, 8, 9, 10, 10, 11, 11, 12, 16, 17, 18, 19, 20\\). What is the upper quartile \\(Q_3\\)?",
+          "options": [
+            "\\(17\\)",
+            "\\(16\\)",
+            "\\(18\\)",
+            "\\(16.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Take the upper half of \\(7\\) scores above the median (\\(11, 12, 16, 17, 18, 19, 20\\)) and find its middle score.",
+          "keyPoints": [
+            {
+              "text": "upper quartile \\(Q_3\\)",
+              "note": "Median of the upper 7 scores."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Exclude the median (\\(8\\text{th}\\) score) to form the upper half of \\(7\\) scores.",
+              "work": "\\(11, 12, 16, 17, 18, 19, 20\\)"
+            },
+            {
+              "explain": "Find the middle position of \\(7\\) scores: \\(4\\text{th}\\) value of the upper half.",
+              "work": "\\(4\\text{th value of upper half}\\)"
+            },
+            {
+              "explain": "Read the \\(4\\text{th}\\) value: \\(17\\).",
+              "work": "\\(Q_3 = 17\\)"
+            },
+            {
+              "explain": "State \\(Q_3\\).",
+              "work": "\\(17\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-bv",
+          "type": "mc",
+          "stem": "Consider the \\(15\\) ordered scores: \\(4, 6, 7, 8, 9, 10, 10, 11, 11, 12, 16, 17, 18, 19, 20\\). Find the interquartile range (IQR).",
+          "options": [
+            "\\(9\\)",
+            "\\(16\\)",
+            "\\(8\\)",
+            "\\(11\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\text{IQR} = Q_3 - Q_1 = 17 - 8\\).",
+          "keyPoints": [
+            {
+              "text": "interquartile range (IQR)",
+              "note": "IQR = Q3 - Q1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the lower quartile \\(Q_1 = 8\\) and upper quartile \\(Q_3 = 17\\).",
+              "work": "\\(Q_1 = 8, \\quad Q_3 = 17\\)"
+            },
+            {
+              "explain": "Write the interquartile range formula.",
+              "work": "\\(\\text{IQR} = Q_3 - Q_1\\)"
+            },
+            {
+              "explain": "Subtract \\(8\\) from \\(17\\).",
+              "work": "\\(\\text{IQR} = 17 - 8 = 9\\)"
+            },
+            {
+              "explain": "State the IQR.",
+              "work": "\\(9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-bvi",
+          "type": "mc",
+          "stem": "Which five-number summary (Min, \\(Q_1\\), Median, \\(Q_3\\), Max) correctly draws the box-and-whisker plot for the scores \\(4, 6, 7, 8, 9, 10, 10, 11, 11, 12, 16, 17, 18, 19, 20\\)?",
+          "options": [
+            "\\(4, \\; 8, \\; 11, \\; 17, \\; 20\\)",
+            "\\(4, \\; 7, \\; 11, \\; 17, \\; 20\\)",
+            "\\(4, \\; 8, \\; 10, \\; 17, \\; 20\\)",
+            "\\(4, \\; 8, \\; 11, \\; 16, \\; 20\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the minimum, \\(Q_1\\), median, \\(Q_3\\), and maximum into the five-number summary.",
+          "keyPoints": [
+            {
+              "text": "box-and-whisker plot",
+              "note": "Uses Min, Q1, Median, Q3, Max."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the minimum (\\(4\\)) and maximum (\\(20\\)) from the ordered list.",
+              "work": "\\(\\text{Min} = 4, \\quad \\text{Max} = 20\\)"
+            },
+            {
+              "explain": "Find the median (\\(8\\text{th}\\) score \\(= 11\\)).",
+              "work": "\\(\\text{Median} = 11\\)"
+            },
+            {
+              "explain": "Find the quartiles: \\(Q_1 = 8\\) and \\(Q_3 = 17\\).",
+              "work": "\\(Q_1 = 8, \\quad Q_3 = 17\\)"
+            },
+            {
+              "explain": "Plot all five values on the box-and-whisker plot shown.",
+              "work": "\\(4, \\; 8, \\; 11, \\; 17, \\; 20\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 315 124\" width=\"65%\" height=\"auto\" style=\"max-width:410px;display:block;margin:0 auto;\"><line x1=\"20\" y1=\"96\" x2=\"295\" y2=\"96\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"61\" y1=\"92\" x2=\"61\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"61\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"113\" y1=\"92\" x2=\"113\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"113\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">8</text><line x1=\"152\" y1=\"92\" x2=\"152\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"152\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">11</text><line x1=\"230\" y1=\"92\" x2=\"230\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"230\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">17</text><line x1=\"269\" y1=\"92\" x2=\"269\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"269\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" text-anchor=\"middle\">20</text><line x1=\"61\" y1=\"52\" x2=\"113\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"230\" y1=\"52\" x2=\"269\" y2=\"52\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"61\" y1=\"40\" x2=\"61\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"269\" y1=\"40\" x2=\"269\" y2=\"64\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><rect x=\"113\" y=\"35\" width=\"117\" height=\"34\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"152\" y1=\"35\" x2=\"152\" y2=\"69\" stroke=\"#dc2626\" stroke-width=\"2.8\"/></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }
