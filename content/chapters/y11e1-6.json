@@ -733,6 +733,65 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2020-e1-q11a",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{x+2}{x-5}\\ge0\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(x\\le-2\\) or \\(x>5\\)",
+            "\\(-2\\le x<5\\)",
+            "\\(x\\le-2\\) or \\(x\\ge5\\)",
+            "\\(-2<x\\le5\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the critical values (where the numerator is \\(0\\) and where the denominator is \\(0\\)), then test the sign of the fraction in each region. Remember the denominator can NEVER be zero.",
+          "steps": [
+            {
+              "explain": "Find the critical values. The numerator is zero at \\(x=-2\\) (the fraction equals \\(0\\), which IS allowed by \\(\\ge\\)). The denominator is zero at \\(x=5\\) (the fraction is undefined, so \\(x=5\\) is NOT allowed).",
+              "work": "\\(x+2=0\\Rightarrow x=-2\\ (\\text{include}),\\qquad x-5=0\\Rightarrow x=5\\ (\\text{exclude})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 110\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"56.0\" x2=\"320.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"92.5\" cy=\"56\" r=\"5.5\" fill=\"#1e293b\"/><circle cx=\"219.4\" cy=\"56\" r=\"5.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"92.5\" y=\"80.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"219.4\" y=\"80.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"92.5\" y=\"99.0\" font-size=\"10.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\">(numerator 0)</text><text x=\"219.4\" y=\"99.0\" font-size=\"10.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\">(undefined)</text></svg>"
+              }
+            },
+            {
+              "explain": "These two values split the number line into three regions. Test one value in each region.",
+              "work": "\\(\\begin{aligned}x=-3:&\\ \\dfrac{-3+2}{-3-5}=\\dfrac{-1}{-8}>0\\ \\ (+)\\\\ x=0:&\\ \\dfrac{0+2}{0-5}=\\dfrac{2}{-5}<0\\ \\ (-)\\\\ x=6:&\\ \\dfrac{6+2}{6-5}=\\dfrac{8}{1}>0\\ \\ (+)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 110\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"56.0\" x2=\"320.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"20.0\" y=\"30\" width=\"72.5\" height=\"20\" fill=\"#bbf7d0\" fill-opacity=\"0.8\"/><text x=\"56.2\" y=\"46.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+</text><rect x=\"92.5\" y=\"30\" width=\"126.9\" height=\"20\" fill=\"#fecaca\" fill-opacity=\"0.8\"/><text x=\"155.9\" y=\"46.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><rect x=\"219.4\" y=\"30\" width=\"90.6\" height=\"20\" fill=\"#bbf7d0\" fill-opacity=\"0.8\"/><text x=\"264.7\" y=\"46.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+</text><circle cx=\"92.5\" cy=\"56\" r=\"5.5\" fill=\"#1e293b\"/><circle cx=\"219.4\" cy=\"56\" r=\"5.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"92.5\" y=\"80.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"219.4\" y=\"80.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"92.5\" y=\"99.0\" font-size=\"10.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\">(numerator 0)</text><text x=\"219.4\" y=\"99.0\" font-size=\"10.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\">(undefined)</text></svg>"
+              }
+            },
+            {
+              "explain": "We need the fraction \\(\\ge0\\): take the regions marked \\(+\\), include \\(x=-2\\) (solid dot) and exclude \\(x=5\\) (open dot).",
+              "work": "\\(x\\le-2\\quad\\text{or}\\quad x>5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 110\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"56.0\" x2=\"320.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"20.0\" y=\"30\" width=\"72.5\" height=\"20\" fill=\"#bbf7d0\" fill-opacity=\"0.8\"/><text x=\"56.2\" y=\"46.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+</text><rect x=\"92.5\" y=\"30\" width=\"126.9\" height=\"20\" fill=\"#fecaca\" fill-opacity=\"0.8\"/><text x=\"155.9\" y=\"46.0\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−</text><rect x=\"219.4\" y=\"30\" width=\"90.6\" height=\"20\" fill=\"#bbf7d0\" fill-opacity=\"0.8\"/><text x=\"264.7\" y=\"46.0\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+</text><circle cx=\"92.5\" cy=\"56\" r=\"5.5\" fill=\"#1e293b\"/><circle cx=\"219.4\" cy=\"56\" r=\"5.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"92.5\" y=\"80.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"219.4\" y=\"80.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"92.5\" y=\"99.0\" font-size=\"10.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\">(numerator 0)</text><text x=\"219.4\" y=\"99.0\" font-size=\"10.5\" fill=\"#64748b\" font-weight=\"600\" text-anchor=\"middle\">(undefined)</text><line x1=\"20.0\" y1=\"62.0\" x2=\"92.5\" y2=\"62.0\" stroke=\"#047857\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"219.4\" y1=\"62.0\" x2=\"310.0\" y2=\"62.0\" stroke=\"#047857\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B takes the negative region. C wrongly includes \\(x=5\\) (division by zero). D is the negative region with the endpoints swapped.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve \\(\\dfrac{x+2}{x-5}\\ge0\\).",
+              "note": "Numerator zero \\(\\Rightarrow\\) include; denominator zero \\(\\Rightarrow\\) exclude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7532,6 +7591,63 @@
           "meta": {
             "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q7",
+          "type": "mc",
+          "stem": "A curve \\(C\\) has parametric equations \\(x=\\cos^{2}t\\) and \\(y=4\\sin^{2}t\\) for \\(t\\in\\mathbb{R}\\). What is the Cartesian equation of \\(C\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(y=1-x\\) for \\(0\\le x\\le1\\)",
+            "\\(y=4-4x\\) for \\(x\\in\\mathbb{R}\\)",
+            "\\(y=4-4x\\) for \\(0\\le x\\le1\\)",
+            "\\(y=1-x\\) for \\(x\\in\\mathbb{R}\\)"
+          ],
+          "answer": 2,
+          "hint": "Eliminate \\(t\\) with \\(\\sin^{2}t+\\cos^{2}t=1\\). THEN ask: what values can \\(x=\\cos^{2}t\\) actually take? The Cartesian equation needs a domain.",
+          "steps": [
+            {
+              "explain": "Express \\(\\sin^{2}t\\) in terms of \\(y\\), and \\(\\cos^{2}t\\) in terms of \\(x\\).",
+              "work": "\\(\\begin{aligned}x&=\\cos^{2}t\\\\ y&=4\\sin^{2}t\\Rightarrow\\sin^{2}t=\\dfrac{y}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the identity \\(\\sin^{2}t+\\cos^{2}t=1\\) and substitute both expressions.",
+              "work": "\\(\\begin{aligned}\\dfrac{y}{4}+x&=1\\\\ y&=4-4x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find the domain: since \\(0\\le\\cos^{2}t\\le1\\) for every real \\(t\\), \\(x\\) can only take values from \\(0\\) to \\(1\\). (Also \\(0\\le y\\le4\\), consistent.) So the curve is only a SEGMENT of the line.",
+              "work": "\\(0\\le x\\le1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"179.1\" x2=\"299.8\" y2=\"179.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,179.1 297.6,181.9 297.6,176.4\" fill=\"#1e293b\"/><line x1=\"88.8\" y1=\"208.0\" x2=\"88.8\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"88.8,14.0 91.6,20.4 86.1,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"194.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"98.8\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"210.7\" y1=\"176.1\" x2=\"210.7\" y2=\"182.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"210.7\" y=\"195.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"85.8\" y1=\"50.9\" x2=\"91.8\" y2=\"50.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"80.8\" y=\"54.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"88.8\" y1=\"50.9\" x2=\"210.7\" y2=\"179.1\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"88.8\" cy=\"50.9\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"210.7\" cy=\"179.1\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"98.8\" y=\"54.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 4) when cos t = 0</text><text x=\"232.7\" y=\"215.1\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 0) when sin t = 0</text><text x=\"161.8\" y=\"109.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 4 − 4x</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the end points: \\(t=0\\Rightarrow(1,0)\\); \\(t=\\dfrac{\\pi}{2}\\Rightarrow(0,4)\\). The point moves back and forth along this segment as \\(t\\) increases.",
+              "work": "\\(y=4-4x,\\quad 0\\le x\\le1\\)"
+            },
+            {
+              "explain": "Why not the others: A and D give \\(y=1-x\\) (forgot the factor 4 in \\(y=4\\sin^{2}t\\)). B gives the whole line, ignoring \\(0\\le x\\le1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the Cartesian equation of \\(C\\)?",
+              "note": "State the DOMAIN as well: \\(0\\le\\cos^{2}t\\le1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }

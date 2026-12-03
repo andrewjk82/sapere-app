@@ -1248,6 +1248,96 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2020-e1-q13a1",
+          "type": "review",
+          "stem": "Melinda aims to prove that \\(7^{n}-3^{n}\\) is divisible by \\(4\\) for all positive integral values of \\(n\\). Part of her proof is shown below. \\(\\textit{Assume true for }n=k\\textit{, i.e. }7^{k}-3^{k}=4p\\), where \\(p\\) is a positive integer. \\(\\textit{Show that }7^{k+1}-3^{k+1}=4q\\), where \\(q\\) is a positive integer. LHS \\(=7^{k+1}-3^{k+1}\\) [unreadable lines] \\(=4q\\). \\(\\therefore\\) if true for \\(n=k\\) also true for \\(n=k+1\\); therefore by induction it is also true for all positive integral values of \\(n\\). Melinda spilled some ink on her work. Write what you think Melinda might have written in those unreadable lines.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 226\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"6\" y=\"6\" width=\"368\" height=\"214\" rx=\"10\" fill=\"#fffdf5\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"18.0\" y=\"30.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Assume true for n = k, i.e. 7ᵏ − 3ᵏ = 4p, where p is a positive integer.</text><text x=\"18.0\" y=\"52.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Show that 7ᵏ⁺¹ − 3ᵏ⁺¹ = 4q, where q is a positive integer.</text><text x=\"18.0\" y=\"74.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">LHS = 7ᵏ⁺¹ − 3ᵏ⁺¹</text><path d=\"M30,98 C48,88 110,92 150,96 C170,98 196,86 214,94 C250,102 276,96 290,108 C304,122 296,146 280,152 C250,160 214,150 190,156 C150,164 92,160 60,152 C30,146 22,114 30,98 Z\" fill=\"#9bbf5e\" stroke=\"#6b8e3a\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><text x=\"24.0\" y=\"178.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">= 4q</text><text x=\"18.0\" y=\"200.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">∴ if true for n = k also true for n = k + 1</text></svg>"
+          },
+          "answer": "\\(7^{k+1}-3^{k+1}=7\\cdot7^{k}-3\\cdot3^{k}\\). From the assumption \\(7^{k}=4p+3^{k}\\), so \\(=7\\left(4p+3^{k}\\right)-3\\cdot3^{k}=28p+7\\cdot3^{k}-3\\cdot3^{k}=28p+4\\cdot3^{k}=4\\left(7p+3^{k}\\right)=4q\\), where \\(q=7p+3^{k}\\) is a positive integer.",
+          "hint": "Split \\(7^{k+1}=7\\cdot7^{k}\\). Then use the ASSUMPTION \\(7^{k}-3^{k}=4p\\) to rewrite \\(7^{k}\\) as \\(4p+3^{k}\\) and substitute. Finally factor out a \\(4\\).",
+          "steps": [
+            {
+              "explain": "Start from the LHS and split the powers: \\(a^{k+1}=a\\cdot a^{k}\\).",
+              "work": "\\(7^{k+1}-3^{k+1}=7\\cdot7^{k}-3\\cdot3^{k}\\)"
+            },
+            {
+              "explain": "Use the induction ASSUMPTION \\(7^{k}-3^{k}=4p\\). Make \\(7^{k}\\) the subject: \\(7^{k}=4p+3^{k}\\), and substitute into the first term.",
+              "work": "\\(\\begin{aligned}&=7\\left(4p+3^{k}\\right)-3\\cdot3^{k}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 226\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"6\" y=\"6\" width=\"368\" height=\"214\" rx=\"10\" fill=\"#fffdf5\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"18.0\" y=\"30.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Assume true for n = k, i.e. 7ᵏ − 3ᵏ = 4p, where p is a positive integer.</text><text x=\"18.0\" y=\"52.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">Show that 7ᵏ⁺¹ − 3ᵏ⁺¹ = 4q, where q is a positive integer.</text><text x=\"18.0\" y=\"74.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">LHS = 7ᵏ⁺¹ − 3ᵏ⁺¹</text><path d=\"M30,98 C48,88 110,92 150,96 C170,98 196,86 214,94 C250,102 276,96 290,108 C304,122 296,146 280,152 C250,160 214,150 190,156 C150,164 92,160 60,152 C30,146 22,114 30,98 Z\" fill=\"#ecfccb\" stroke=\"#84cc16\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"34.0\" y=\"116.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\">= 7·7ᵏ − 3·3ᵏ</text><text x=\"34.0\" y=\"134.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\">= 7(4p + 3ᵏ) − 3·3ᵏ = 28p + 4·3ᵏ</text><text x=\"34.0\" y=\"150.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"24.0\" y=\"178.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\">= 4q</text><text x=\"18.0\" y=\"200.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\">∴ if true for n = k also true for n = k + 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Expand and collect the \\(3^{k}\\) terms: \\(7\\cdot3^{k}-3\\cdot3^{k}=4\\cdot3^{k}\\).",
+              "work": "\\(\\begin{aligned}&=28p+7\\cdot3^{k}-3\\cdot3^{k}\\\\ &=28p+4\\cdot3^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(4\\). Both terms are multiples of \\(4\\).",
+              "work": "\\(\\begin{aligned}&=4\\left(7p+3^{k}\\right)\\\\ &=4q,\\qquad q=7p+3^{k}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(q=7p+3^{k}\\) is a positive integer because \\(p\\) is a positive integer and \\(3^{k}\\) is a positive integer. This is exactly the line \\(=4q\\) at the bottom of the ink spill.",
+              "work": "\\(q=7p+3^{k}\\in\\mathbb{Z}^{+}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Write what you think Melinda might have written in those unreadable lines",
+              "note": "Split \\(7^{k+1}=7\\cdot7^{k}\\) and use \\(7^{k}=4p+3^{k}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q13a2",
+          "type": "review",
+          "stem": "Melinda aims to prove that \\(7^{n}-3^{n}\\) is divisible by \\(4\\) for all positive integral values of \\(n\\). Part of her proof is shown below. \\(\\textit{Assume true for }n=k\\textit{, i.e. }7^{k}-3^{k}=4p\\), where \\(p\\) is a positive integer. \\(\\textit{Show that }7^{k+1}-3^{k+1}=4q\\), where \\(q\\) is a positive integer. LHS \\(=7^{k+1}-3^{k+1}\\) [unreadable lines] \\(=4q\\). \\(\\therefore\\) if true for \\(n=k\\) also true for \\(n=k+1\\); therefore by induction it is also true for all positive integral values of \\(n\\). Apart from the obscured lines, another step has been left out of the proof. Write the missing step.",
+          "difficulty": "easy",
+          "answer": "The BASE CASE is missing: prove the statement true for \\(n=1\\). When \\(n=1\\): \\(7^{1}-3^{1}=4\\), which is divisible by \\(4\\). So the statement is true for \\(n=1\\).",
+          "hint": "A proof by induction has THREE parts: (1) base case, (2) assumption for \\(n=k\\), (3) prove for \\(n=k+1\\) and conclude. Which of these is missing from Melinda's work?",
+          "steps": [
+            {
+              "explain": "List the parts of a proof by mathematical induction: STEP 1 prove the statement is true for the first value (\\(n=1\\)); STEP 2 assume it is true for \\(n=k\\); STEP 3 show it is then true for \\(n=k+1\\); STEP 4 conclude.",
+              "work": ""
+            },
+            {
+              "explain": "Compare with Melinda's proof: she has STEP 2 (assume true for \\(n=k\\)), STEP 3 (show for \\(n=k+1\\), obscured), and STEP 4 (the conclusion). STEP 1, the BASE CASE, is missing.",
+              "work": ""
+            },
+            {
+              "explain": "Write the missing step: test \\(n=1\\) (the smallest positive integer).",
+              "work": "\\(\\begin{aligned}n=1:\\quad7^{1}-3^{1}&=7-3=4\\\\ &=4\\times1,\\ \\text{divisible by }4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore the statement is true for \\(n=1\\). Without this, the chain of implications \\(P(1)\\Rightarrow P(2)\\Rightarrow\\cdots\\) never starts.",
+              "work": "\\(P(1)\\ \\text{is true}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "another step has been left out of the proof",
+              "note": "Missing: the BASE CASE \\(n=1\\): \\(7-3=4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

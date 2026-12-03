@@ -285,6 +285,96 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2020-e1-q14b1",
+          "type": "review",
+          "stem": "For the differential equation \\(y'=\\dfrac{6}{5x^{2}+4x-1}\\): Show that \\(y'=\\dfrac{5}{5x-1}-\\dfrac{1}{x+1}\\).",
+          "difficulty": "easy",
+          "answer": "\\(\\dfrac{5}{5x-1}-\\dfrac{1}{x+1}=\\dfrac{5(x+1)-(5x-1)}{(5x-1)(x+1)}=\\dfrac{5x+5-5x+1}{5x^{2}+4x-1}=\\dfrac{6}{5x^{2}+4x-1}\\). Since \\((5x-1)(x+1)=5x^{2}+5x-x-1=5x^{2}+4x-1\\).",
+          "hint": "Combine the RIGHT-hand side over a common denominator \\((5x-1)(x+1)\\) and check it equals the original fraction. First factorise \\(5x^{2}+4x-1\\).",
+          "steps": [
+            {
+              "explain": "Factorise the denominator: \\(5x^{2}+4x-1=(5x-1)(x+1)\\) (check: \\(5x\\cdot x=5x^{2}\\), \\(5x\\cdot1-1\\cdot x=4x\\), \\(-1\\cdot1=-1\\)).",
+              "work": "\\(5x^{2}+4x-1=(5x-1)(x+1)\\)"
+            },
+            {
+              "explain": "Start from the right-hand side and put it over the common denominator \\((5x-1)(x+1)\\): multiply the first fraction's top by \\((x+1)\\) and the second's top by \\((5x-1)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{5}{5x-1}-\\dfrac{1}{x+1}&=\\dfrac{5(x+1)-1(5x-1)}{(5x-1)(x+1)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the numerator carefully (note \\(-1\\times(-1)=+1\\)): the \\(5x\\) terms cancel.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{5x+5-5x+1}{(5x-1)(x+1)}=\\dfrac{6}{5x^{2}+4x-1}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Common denominator \\((5x-1)(x+1)=5x^{2}+4x-1\\); the \\(5x\\) terms cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q14b2",
+          "type": "mc",
+          "stem": "For the differential equation \\(y'=\\dfrac{6}{5x^{2}+4x-1}\\): Find the solution to the differential equation; given that when \\(x=\\dfrac{1}{2},\\ y=3\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(y=\\ln\\left|\\dfrac{5x-1}{x+1}\\right|+3\\)",
+            "\\(y=\\ln\\left|\\dfrac{5x-1}{x+1}\\right|\\)",
+            "\\(y=5\\ln|5x-1|-\\ln|x+1|+3\\)",
+            "\\(y=\\ln\\left|(5x-1)(x+1)\\right|+3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use part (i): \\(y'=\\dfrac{5}{5x-1}-\\dfrac{1}{x+1}\\) and integrate each fraction (reverse chain rule: \\(\\int\\dfrac{a}{ax+b}dx=\\ln|ax+b|\\)). Then use \\(\\left(\\dfrac{1}{2},3\\right)\\) to find the constant.",
+          "steps": [
+            {
+              "explain": "Use the partial fractions from part (i): integrate both sides with respect to \\(x\\).",
+              "work": "\\(y=\\int\\left(\\dfrac{5}{5x-1}-\\dfrac{1}{x+1}\\right)dx\\)"
+            },
+            {
+              "explain": "Integrate each term. \\(\\int\\dfrac{5}{5x-1}dx=\\ln|5x-1|\\) because \\(\\dfrac{d}{dx}(5x-1)=5\\) is already on top; \\(\\int\\dfrac{1}{x+1}dx=\\ln|x+1|\\).",
+              "work": "\\(\\begin{aligned}y&=\\ln|5x-1|-\\ln|x+1|+C\\\\ &=\\ln\\left|\\dfrac{5x-1}{x+1}\\right|+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the given point \\(x=\\dfrac{1}{2}\\), \\(y=3\\): the fraction is \\(\\dfrac{5\\left(\\dfrac{1}{2}\\right)-1}{\\dfrac{1}{2}+1}=\\dfrac{1.5}{1.5}=1\\), and \\(\\ln1=0\\).",
+              "work": "\\(\\begin{aligned}3&=\\ln1+C=0+C\\\\ C&=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the particular solution.",
+              "work": "\\(y=\\ln\\left|\\dfrac{5x-1}{x+1}\\right|+3\\)"
+            },
+            {
+              "explain": "Why not the others: B omits the constant (\\(C=3\\)). C has \\(5\\ln|5x-1|\\) (the \\(5\\) on top is the chain-rule factor, not a coefficient of the log). D multiplies instead of dividing inside the logarithm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the solution to the differential equation",
+              "note": "\\(\\int\\dfrac{5}{5x-1}dx=\\ln|5x-1|\\); then use \\(\\left(\\dfrac{1}{2},3\\right)\\) for \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -918,6 +1008,66 @@
           "meta": {
             "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q4",
+          "type": "mc",
+          "stem": "Which of the following differential equations could be represented by the slope field diagram below?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"22.0\" y1=\"150.0\" x2=\"311.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"316.0,150.0 309.6,152.7 309.6,147.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"282.0\" x2=\"165.0\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,10.0 167.7,16.4 162.3,16.4\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"165.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"175.0\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"62.9\" y1=\"147.0\" x2=\"62.9\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.9\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"113.9\" y1=\"147.0\" x2=\"113.9\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"113.9\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"216.1\" y1=\"147.0\" x2=\"216.1\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.1\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"267.1\" y1=\"147.0\" x2=\"267.1\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"267.1\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"162.0\" y1=\"244.3\" x2=\"168.0\" y2=\"244.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"248.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"162.0\" y1=\"197.1\" x2=\"168.0\" y2=\"197.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"201.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"162.0\" y1=\"102.9\" x2=\"168.0\" y2=\"102.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"106.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"162.0\" y1=\"55.7\" x2=\"168.0\" y2=\"55.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"59.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"259.9\" x2=\"37.7\" y2=\"275.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.9\" y1=\"236.4\" x2=\"37.7\" y2=\"252.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.8\" y1=\"212.8\" x2=\"37.9\" y2=\"228.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.5\" y1=\"189.3\" x2=\"38.2\" y2=\"205.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"35.6\" y1=\"165.8\" x2=\"39.0\" y2=\"181.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"150.0\" x2=\"45.2\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"35.6\" y1=\"134.2\" x2=\"39.0\" y2=\"118.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.5\" y1=\"110.7\" x2=\"38.2\" y2=\"95.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.8\" y1=\"87.2\" x2=\"37.9\" y2=\"71.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"36.9\" y1=\"63.6\" x2=\"37.7\" y2=\"47.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"40.1\" x2=\"37.7\" y2=\"24.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.4\" y1=\"260.0\" x2=\"63.3\" y2=\"275.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.3\" y1=\"236.4\" x2=\"63.4\" y2=\"252.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.1\" y1=\"212.8\" x2=\"63.6\" y2=\"228.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"61.8\" y1=\"189.3\" x2=\"63.9\" y2=\"205.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.8\" y1=\"165.9\" x2=\"64.9\" y2=\"181.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"54.9\" y1=\"150.0\" x2=\"70.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.8\" y1=\"134.1\" x2=\"64.9\" y2=\"118.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"61.8\" y1=\"110.7\" x2=\"63.9\" y2=\"95.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.1\" y1=\"87.2\" x2=\"63.6\" y2=\"71.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.3\" y1=\"63.6\" x2=\"63.4\" y2=\"47.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62.4\" y1=\"40.0\" x2=\"63.3\" y2=\"24.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.8\" y1=\"260.0\" x2=\"89.0\" y2=\"275.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.7\" y1=\"236.4\" x2=\"89.1\" y2=\"252.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.4\" y1=\"212.9\" x2=\"89.3\" y2=\"228.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"189.4\" x2=\"89.8\" y2=\"204.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.7\" y1=\"166.1\" x2=\"91.1\" y2=\"181.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.5\" y1=\"150.0\" x2=\"96.3\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"85.7\" y1=\"133.9\" x2=\"91.1\" y2=\"119.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"110.6\" x2=\"89.8\" y2=\"95.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.4\" y1=\"87.1\" x2=\"89.3\" y2=\"71.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.7\" y1=\"63.6\" x2=\"89.1\" y2=\"47.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"87.8\" y1=\"40.0\" x2=\"89.0\" y2=\"24.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"260.0\" x2=\"114.8\" y2=\"275.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"112.9\" y1=\"236.4\" x2=\"115.0\" y2=\"252.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"112.5\" y1=\"212.9\" x2=\"115.3\" y2=\"228.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"111.9\" y1=\"189.5\" x2=\"116.0\" y2=\"204.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"110.2\" y1=\"166.6\" x2=\"117.7\" y2=\"180.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"150.0\" x2=\"121.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"110.2\" y1=\"133.4\" x2=\"117.7\" y2=\"119.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"111.9\" y1=\"110.5\" x2=\"116.0\" y2=\"95.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"112.5\" y1=\"87.1\" x2=\"115.3\" y2=\"71.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"112.9\" y1=\"63.6\" x2=\"115.0\" y2=\"47.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"40.0\" x2=\"114.8\" y2=\"24.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"137.8\" y1=\"260.1\" x2=\"141.1\" y2=\"275.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"137.4\" y1=\"236.6\" x2=\"141.5\" y2=\"251.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"136.8\" y1=\"213.3\" x2=\"142.2\" y2=\"228.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"135.7\" y1=\"190.2\" x2=\"143.2\" y2=\"204.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"133.6\" y1=\"168.2\" x2=\"145.3\" y2=\"178.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"131.5\" y1=\"150.0\" x2=\"147.4\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"133.6\" y1=\"131.8\" x2=\"145.3\" y2=\"121.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"135.7\" y1=\"109.8\" x2=\"143.2\" y2=\"95.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"136.8\" y1=\"86.7\" x2=\"142.2\" y2=\"71.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"137.4\" y1=\"63.4\" x2=\"141.5\" y2=\"48.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"137.8\" y1=\"39.9\" x2=\"141.1\" y2=\"24.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"267.9\" x2=\"172.9\" y2=\"267.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"244.3\" x2=\"172.9\" y2=\"244.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"220.7\" x2=\"172.9\" y2=\"220.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"197.1\" x2=\"172.9\" y2=\"197.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"173.6\" x2=\"172.9\" y2=\"173.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"150.0\" x2=\"172.9\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"126.4\" x2=\"172.9\" y2=\"126.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"102.9\" x2=\"172.9\" y2=\"102.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"79.3\" x2=\"172.9\" y2=\"79.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"55.7\" x2=\"172.9\" y2=\"55.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"32.1\" x2=\"172.9\" y2=\"32.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188.9\" y1=\"275.6\" x2=\"192.2\" y2=\"260.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"251.9\" x2=\"192.6\" y2=\"236.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"187.8\" y1=\"228.2\" x2=\"193.2\" y2=\"213.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.8\" y1=\"204.1\" x2=\"194.3\" y2=\"190.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"184.7\" y1=\"178.9\" x2=\"196.4\" y2=\"168.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"182.6\" y1=\"150.0\" x2=\"198.5\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"184.7\" y1=\"121.1\" x2=\"196.4\" y2=\"131.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"186.8\" y1=\"95.9\" x2=\"194.3\" y2=\"109.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"187.8\" y1=\"71.8\" x2=\"193.2\" y2=\"86.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"48.1\" x2=\"192.6\" y2=\"63.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188.9\" y1=\"24.4\" x2=\"192.2\" y2=\"39.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"215.2\" y1=\"275.7\" x2=\"216.9\" y2=\"260.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"252.1\" x2=\"217.1\" y2=\"236.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214.7\" y1=\"228.5\" x2=\"217.5\" y2=\"212.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"204.8\" x2=\"218.1\" y2=\"189.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.3\" y1=\"180.5\" x2=\"219.8\" y2=\"166.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"208.2\" y1=\"150.0\" x2=\"224.0\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"212.3\" y1=\"119.5\" x2=\"219.8\" y2=\"133.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"95.2\" x2=\"218.1\" y2=\"110.5\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214.7\" y1=\"71.5\" x2=\"217.5\" y2=\"87.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"47.9\" x2=\"217.1\" y2=\"63.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"215.2\" y1=\"24.3\" x2=\"216.9\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"241.0\" y1=\"275.8\" x2=\"242.2\" y2=\"260.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.9\" y1=\"252.2\" x2=\"242.3\" y2=\"236.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.7\" y1=\"228.6\" x2=\"242.6\" y2=\"212.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.2\" y1=\"204.9\" x2=\"243.0\" y2=\"189.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"238.9\" y1=\"181.0\" x2=\"244.3\" y2=\"166.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"233.7\" y1=\"150.0\" x2=\"249.5\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"238.9\" y1=\"119.0\" x2=\"244.3\" y2=\"133.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.2\" y1=\"95.1\" x2=\"243.0\" y2=\"110.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.7\" y1=\"71.4\" x2=\"242.6\" y2=\"87.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240.9\" y1=\"47.8\" x2=\"242.3\" y2=\"63.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"241.0\" y1=\"24.2\" x2=\"242.2\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.7\" y1=\"275.8\" x2=\"267.6\" y2=\"260.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.6\" y1=\"252.2\" x2=\"267.7\" y2=\"236.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.4\" y1=\"228.6\" x2=\"267.9\" y2=\"212.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.1\" y1=\"205.0\" x2=\"268.2\" y2=\"189.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"265.1\" y1=\"181.2\" x2=\"269.2\" y2=\"165.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"259.2\" y1=\"150.0\" x2=\"275.1\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"265.1\" y1=\"118.8\" x2=\"269.2\" y2=\"134.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.1\" y1=\"95.0\" x2=\"268.2\" y2=\"110.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.4\" y1=\"71.4\" x2=\"267.9\" y2=\"87.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.6\" y1=\"47.8\" x2=\"267.7\" y2=\"63.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"266.7\" y1=\"24.2\" x2=\"267.6\" y2=\"40.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"275.8\" x2=\"293.0\" y2=\"259.9\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"252.2\" x2=\"293.1\" y2=\"236.4\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.1\" y1=\"228.6\" x2=\"293.2\" y2=\"212.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"291.8\" y1=\"205.0\" x2=\"293.5\" y2=\"189.3\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"291.0\" y1=\"181.3\" x2=\"294.4\" y2=\"165.8\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"284.8\" y1=\"150.0\" x2=\"300.6\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"291.0\" y1=\"118.7\" x2=\"294.4\" y2=\"134.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"291.8\" y1=\"95.0\" x2=\"293.5\" y2=\"110.7\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.1\" y1=\"71.4\" x2=\"293.2\" y2=\"87.2\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"47.8\" x2=\"293.1\" y2=\"63.6\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"24.2\" x2=\"293.0\" y2=\"40.1\" stroke=\"#334155\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(y'=-xy\\)",
+            "\\(y'=xy\\)",
+            "\\(y'=-x^{2}y\\)",
+            "\\(y'=x^{2}y\\)"
+          ],
+          "answer": 0,
+          "hint": "Do not plot every segment. Pick quadrants: in the diagram, look at the SIGN of the slope (rising \\(/\\) = positive, falling \\(\\backslash\\) = negative) in the 1st and 2nd quadrants, then test each equation.",
+          "steps": [
+            {
+              "explain": "Read the diagram. In the 1st quadrant (\\(x>0,\\ y>0\\)) and the 3rd quadrant (\\(x<0,\\ y<0\\)) the segments fall \\(\\backslash\\): slope NEGATIVE. In the 2nd and 4th quadrants they rise \\(/\\): slope POSITIVE. On both axes the slope is \\(0\\) (horizontal segments). (Blue = negative, red = positive in the figure.)",
+              "work": "\\(x\\,y>0\\Rightarrow y'<0,\\qquad x\\,y<0\\Rightarrow y'>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 300\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"22.0\" y1=\"150.0\" x2=\"311.8\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"316.0,150.0 309.6,152.7 309.6,147.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"282.0\" x2=\"165.0\" y2=\"14.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,10.0 167.7,16.4 162.3,16.4\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"165.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"175.0\" y=\"12.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"62.9\" y1=\"147.0\" x2=\"62.9\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"62.9\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"113.9\" y1=\"147.0\" x2=\"113.9\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"113.9\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"216.1\" y1=\"147.0\" x2=\"216.1\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"216.1\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"267.1\" y1=\"147.0\" x2=\"267.1\" y2=\"153.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"267.1\" y=\"166.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"162.0\" y1=\"244.3\" x2=\"168.0\" y2=\"244.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"248.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"162.0\" y1=\"197.1\" x2=\"168.0\" y2=\"197.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"201.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"162.0\" y1=\"102.9\" x2=\"168.0\" y2=\"102.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"106.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"162.0\" y1=\"55.7\" x2=\"168.0\" y2=\"55.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"59.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"259.9\" x2=\"37.7\" y2=\"275.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.9\" y1=\"236.4\" x2=\"37.7\" y2=\"252.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.8\" y1=\"212.8\" x2=\"37.9\" y2=\"228.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.5\" y1=\"189.3\" x2=\"38.2\" y2=\"205.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"35.6\" y1=\"165.8\" x2=\"39.0\" y2=\"181.3\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"29.4\" y1=\"150.0\" x2=\"45.2\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"35.6\" y1=\"134.2\" x2=\"39.0\" y2=\"118.7\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.5\" y1=\"110.7\" x2=\"38.2\" y2=\"95.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.8\" y1=\"87.2\" x2=\"37.9\" y2=\"71.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.9\" y1=\"63.6\" x2=\"37.7\" y2=\"47.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"37.0\" y1=\"40.1\" x2=\"37.7\" y2=\"24.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.4\" y1=\"260.0\" x2=\"63.3\" y2=\"275.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.3\" y1=\"236.4\" x2=\"63.4\" y2=\"252.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.1\" y1=\"212.8\" x2=\"63.6\" y2=\"228.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.8\" y1=\"189.3\" x2=\"63.9\" y2=\"205.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.8\" y1=\"165.9\" x2=\"64.9\" y2=\"181.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"54.9\" y1=\"150.0\" x2=\"70.8\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"60.8\" y1=\"134.1\" x2=\"64.9\" y2=\"118.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"61.8\" y1=\"110.7\" x2=\"63.9\" y2=\"95.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.1\" y1=\"87.2\" x2=\"63.6\" y2=\"71.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.3\" y1=\"63.6\" x2=\"63.4\" y2=\"47.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.4\" y1=\"40.0\" x2=\"63.3\" y2=\"24.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.8\" y1=\"260.0\" x2=\"89.0\" y2=\"275.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.7\" y1=\"236.4\" x2=\"89.1\" y2=\"252.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.4\" y1=\"212.9\" x2=\"89.3\" y2=\"228.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"189.4\" x2=\"89.8\" y2=\"204.9\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"85.7\" y1=\"166.1\" x2=\"91.1\" y2=\"181.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"80.5\" y1=\"150.0\" x2=\"96.3\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"85.7\" y1=\"133.9\" x2=\"91.1\" y2=\"119.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.0\" y1=\"110.6\" x2=\"89.8\" y2=\"95.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.4\" y1=\"87.1\" x2=\"89.3\" y2=\"71.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.7\" y1=\"63.6\" x2=\"89.1\" y2=\"47.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"87.8\" y1=\"40.0\" x2=\"89.0\" y2=\"24.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"260.0\" x2=\"114.8\" y2=\"275.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"112.9\" y1=\"236.4\" x2=\"115.0\" y2=\"252.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"112.5\" y1=\"212.9\" x2=\"115.3\" y2=\"228.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"111.9\" y1=\"189.5\" x2=\"116.0\" y2=\"204.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"110.2\" y1=\"166.6\" x2=\"117.7\" y2=\"180.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"150.0\" x2=\"121.8\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"110.2\" y1=\"133.4\" x2=\"117.7\" y2=\"119.5\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"111.9\" y1=\"110.5\" x2=\"116.0\" y2=\"95.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"112.5\" y1=\"87.1\" x2=\"115.3\" y2=\"71.5\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"112.9\" y1=\"63.6\" x2=\"115.0\" y2=\"47.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"40.0\" x2=\"114.8\" y2=\"24.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"137.8\" y1=\"260.1\" x2=\"141.1\" y2=\"275.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"137.4\" y1=\"236.6\" x2=\"141.5\" y2=\"251.9\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"136.8\" y1=\"213.3\" x2=\"142.2\" y2=\"228.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"135.7\" y1=\"190.2\" x2=\"143.2\" y2=\"204.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"133.6\" y1=\"168.2\" x2=\"145.3\" y2=\"178.9\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"131.5\" y1=\"150.0\" x2=\"147.4\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"133.6\" y1=\"131.8\" x2=\"145.3\" y2=\"121.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"135.7\" y1=\"109.8\" x2=\"143.2\" y2=\"95.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"136.8\" y1=\"86.7\" x2=\"142.2\" y2=\"71.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"137.4\" y1=\"63.4\" x2=\"141.5\" y2=\"48.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"137.8\" y1=\"39.9\" x2=\"141.1\" y2=\"24.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"267.9\" x2=\"172.9\" y2=\"267.9\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"244.3\" x2=\"172.9\" y2=\"244.3\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"220.7\" x2=\"172.9\" y2=\"220.7\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"197.1\" x2=\"172.9\" y2=\"197.1\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"173.6\" x2=\"172.9\" y2=\"173.6\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"150.0\" x2=\"172.9\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"126.4\" x2=\"172.9\" y2=\"126.4\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"102.9\" x2=\"172.9\" y2=\"102.9\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"79.3\" x2=\"172.9\" y2=\"79.3\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"55.7\" x2=\"172.9\" y2=\"55.7\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"157.1\" y1=\"32.1\" x2=\"172.9\" y2=\"32.1\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"188.9\" y1=\"275.6\" x2=\"192.2\" y2=\"260.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"251.9\" x2=\"192.6\" y2=\"236.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"187.8\" y1=\"228.2\" x2=\"193.2\" y2=\"213.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"186.8\" y1=\"204.1\" x2=\"194.3\" y2=\"190.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"184.7\" y1=\"178.9\" x2=\"196.4\" y2=\"168.2\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"182.6\" y1=\"150.0\" x2=\"198.5\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"184.7\" y1=\"121.1\" x2=\"196.4\" y2=\"131.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"186.8\" y1=\"95.9\" x2=\"194.3\" y2=\"109.8\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"187.8\" y1=\"71.8\" x2=\"193.2\" y2=\"86.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"48.1\" x2=\"192.6\" y2=\"63.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"188.9\" y1=\"24.4\" x2=\"192.2\" y2=\"39.9\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"215.2\" y1=\"275.7\" x2=\"216.9\" y2=\"260.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"252.1\" x2=\"217.1\" y2=\"236.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"214.7\" y1=\"228.5\" x2=\"217.5\" y2=\"212.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"204.8\" x2=\"218.1\" y2=\"189.5\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"212.3\" y1=\"180.5\" x2=\"219.8\" y2=\"166.6\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"208.2\" y1=\"150.0\" x2=\"224.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"212.3\" y1=\"119.5\" x2=\"219.8\" y2=\"133.4\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"214.0\" y1=\"95.2\" x2=\"218.1\" y2=\"110.5\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"214.7\" y1=\"71.5\" x2=\"217.5\" y2=\"87.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"47.9\" x2=\"217.1\" y2=\"63.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"215.2\" y1=\"24.3\" x2=\"216.9\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"241.0\" y1=\"275.8\" x2=\"242.2\" y2=\"260.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240.9\" y1=\"252.2\" x2=\"242.3\" y2=\"236.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240.7\" y1=\"228.6\" x2=\"242.6\" y2=\"212.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240.2\" y1=\"204.9\" x2=\"243.0\" y2=\"189.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"238.9\" y1=\"181.0\" x2=\"244.3\" y2=\"166.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"233.7\" y1=\"150.0\" x2=\"249.5\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"238.9\" y1=\"119.0\" x2=\"244.3\" y2=\"133.9\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240.2\" y1=\"95.1\" x2=\"243.0\" y2=\"110.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240.7\" y1=\"71.4\" x2=\"242.6\" y2=\"87.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"240.9\" y1=\"47.8\" x2=\"242.3\" y2=\"63.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"241.0\" y1=\"24.2\" x2=\"242.2\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.7\" y1=\"275.8\" x2=\"267.6\" y2=\"260.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.6\" y1=\"252.2\" x2=\"267.7\" y2=\"236.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.4\" y1=\"228.6\" x2=\"267.9\" y2=\"212.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.1\" y1=\"205.0\" x2=\"268.2\" y2=\"189.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.1\" y1=\"181.2\" x2=\"269.2\" y2=\"165.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"259.2\" y1=\"150.0\" x2=\"275.1\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"265.1\" y1=\"118.8\" x2=\"269.2\" y2=\"134.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.1\" y1=\"95.0\" x2=\"268.2\" y2=\"110.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.4\" y1=\"71.4\" x2=\"267.9\" y2=\"87.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.6\" y1=\"47.8\" x2=\"267.7\" y2=\"63.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"266.7\" y1=\"24.2\" x2=\"267.6\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"275.8\" x2=\"293.0\" y2=\"259.9\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"252.2\" x2=\"293.1\" y2=\"236.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"292.1\" y1=\"228.6\" x2=\"293.2\" y2=\"212.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"291.8\" y1=\"205.0\" x2=\"293.5\" y2=\"189.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"291.0\" y1=\"181.3\" x2=\"294.4\" y2=\"165.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"284.8\" y1=\"150.0\" x2=\"300.6\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"291.0\" y1=\"118.7\" x2=\"294.4\" y2=\"134.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"291.8\" y1=\"95.0\" x2=\"293.5\" y2=\"110.7\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"292.1\" y1=\"71.4\" x2=\"293.2\" y2=\"87.2\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"47.8\" x2=\"293.1\" y2=\"63.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"292.3\" y1=\"24.2\" x2=\"293.0\" y2=\"40.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"246.7\" y=\"69.9\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slope < 0</text><text x=\"83.3\" y=\"69.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slope > 0</text><text x=\"83.3\" y=\"230.1\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slope < 0</text><text x=\"246.7\" y=\"230.1\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">slope > 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Test the sign of each equation in the 1st quadrant (\\(x>0,y>0\\)): \\(y'=xy>0\\) (B) and \\(y'=x^{2}y>0\\) (D) are positive, but the diagram is negative there. Eliminate B and D.",
+              "work": "\\(B:\\ xy>0\\ \\times\\qquad D:\\ x^{2}y>0\\ \\times\\)"
+            },
+            {
+              "explain": "Test the 2nd quadrant (\\(x<0,\\ y>0\\)) for the two remaining: \\(y'=-x^{2}y\\) (C) has \\(x^{2}>0\\), so \\(-x^{2}y<0\\): NEGATIVE, but the diagram is positive there. Eliminate C.",
+              "work": "\\(C:\\ -x^{2}y<0\\ \\times\\)"
+            },
+            {
+              "explain": "\\(y'=-xy\\) (A): 1st quadrant \\(-xy<0\\) ✓; 2nd quadrant \\(-(-)(+)=+\\) ✓; and \\(y'=0\\) when \\(x=0\\) or \\(y=0\\) ✓ (horizontal segments on both axes).",
+              "work": "\\(A:\\ y'=-xy\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why only A works: the sign must depend on the product \\(xy\\) (it flips across BOTH axes). \\(x^{2}\\) is never negative, so C and D cannot change sign when \\(x\\) changes sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which of the following differential equations could be represented",
+              "note": "Test the SIGN of \\(y'\\) in each quadrant, then rule options out."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3855,6 +4005,418 @@
           "meta": {
             "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q11d1",
+          "type": "mc",
+          "stem": "A heated metal ball is dropped into a liquid. As the ball cools, its temperature, \\(T\\) \\(^{\\circ}\\)C, \\(t\\) minutes after it enters the liquid, is given by: \\(T=400e^{-0.05t}+25,\\ t\\ge0\\). Find the temperature of the ball as it enters the liquid.",
+          "difficulty": "easy",
+          "options": [
+            "\\(400^{\\circ}\\)C",
+            "\\(425^{\\circ}\\)C",
+            "\\(25^{\\circ}\\)C",
+            "\\(375^{\\circ}\\)C"
+          ],
+          "answer": 1,
+          "hint": "\\(\\textit{As the ball enters}\\) the liquid means the very start: \\(t=0\\). Substitute \\(t=0\\) and remember \\(e^{0}=1\\).",
+          "steps": [
+            {
+              "explain": "Interpret the words: the ball ENTERS the liquid at time \\(t=0\\) minutes.",
+              "work": "\\(t=0\\)"
+            },
+            {
+              "explain": "Substitute \\(t=0\\) into \\(T=400e^{-0.05t}+25\\). Any number to the power \\(0\\) is \\(1\\), so \\(e^{0}=1\\).",
+              "work": "\\(\\begin{aligned}T&=400e^{-0.05(0)}+25\\\\ &=400(1)+25=425\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"196.3\" x2=\"293.8\" y2=\"196.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"298.0,196.3 291.6,199.0 291.6,193.5\" fill=\"#1e293b\"/><line x1=\"51.2\" y1=\"208.0\" x2=\"51.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"51.2,14.0 53.9,20.4 48.5,20.4\" fill=\"#1e293b\"/><text x=\"298.0\" y=\"211.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"61.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"51.2\" y1=\"193.3\" x2=\"51.2\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.2\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"125.8\" y1=\"193.3\" x2=\"125.8\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"125.8\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"200.4\" y1=\"193.3\" x2=\"200.4\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"200.4\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"275.1\" y1=\"193.3\" x2=\"275.1\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"275.1\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"48.2\" y1=\"186.5\" x2=\"54.2\" y2=\"186.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"190.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"48.2\" y1=\"78.8\" x2=\"54.2\" y2=\"78.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"82.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300</text><line x1=\"48.2\" y1=\"29.8\" x2=\"54.2\" y2=\"29.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"33.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">425</text><polyline points=\"51.2,29.8 52.6,32.8 54.1,35.8 55.5,38.7 57.0,41.5 58.4,44.3 59.9,47.0 61.3,49.7 62.8,52.3 64.2,54.9 65.7,57.4 67.1,59.9 68.5,62.3 70.0,64.7 71.4,67.0 72.9,69.3 74.3,71.6 75.8,73.8 77.2,75.9 78.7,78.1 80.1,80.1 81.6,82.2 83.0,84.2 84.4,86.2 85.9,88.1 87.3,90.0 88.8,91.8 90.2,93.6 91.7,95.4 93.1,97.2 94.6,98.9 96.0,100.6 97.5,102.2 98.9,103.8 100.4,105.4 101.8,107.0 103.2,108.5 104.7,110.0 106.1,111.5 107.6,112.9 109.0,114.3 110.5,115.7 111.9,117.0 113.4,118.4 114.8,119.7 116.3,121.0 117.7,122.2 119.2,123.5 120.6,124.7 122.0,125.8 123.5,127.0 124.9,128.2 126.4,129.3 127.8,130.4 129.3,131.4 130.7,132.5 132.2,133.5 133.6,134.6 135.1,135.5 136.5,136.5 137.9,137.5 139.4,138.4 140.8,139.3 142.3,140.2 143.7,141.1 145.2,142.0 146.6,142.9 148.1,143.7 149.5,144.5 151.0,145.3 152.4,146.1 153.9,146.9 155.3,147.6 156.7,148.4 158.2,149.1 159.6,149.8 161.1,150.5 162.5,151.2 164.0,151.9 165.4,152.6 166.9,153.2 168.3,153.9 169.8,154.5 171.2,155.1 172.6,155.7 174.1,156.3 175.5,156.9 177.0,157.4 178.4,158.0 179.9,158.5 181.3,159.1 182.8,159.6 184.2,160.1 185.7,160.6 187.1,161.1 188.6,161.6 190.0,162.1 191.4,162.5 192.9,163.0 194.3,163.5 195.8,163.9 197.2,164.3 198.7,164.8 200.1,165.2 201.6,165.6 203.0,166.0 204.5,166.4 205.9,166.8 207.4,167.1 208.8,167.5 210.2,167.9 211.7,168.2 213.1,168.6 214.6,168.9 216.0,169.3 217.5,169.6 218.9,169.9 220.4,170.2 221.8,170.5 223.3,170.8 224.7,171.1 226.1,171.4 227.6,171.7 229.0,172.0 230.5,172.3 231.9,172.6 233.4,172.8 234.8,173.1 236.3,173.3 237.7,173.6 239.2,173.8 240.6,174.1 242.1,174.3 243.5,174.6 244.9,174.8 246.4,175.0 247.8,175.2 249.3,175.4 250.7,175.7 252.2,175.9 253.6,176.1 255.1,176.3 256.5,176.5 258.0,176.7 259.4,176.8 260.8,177.0 262.3,177.2 263.7,177.4 265.2,177.6 266.6,177.7 268.1,177.9 269.5,178.1 271.0,178.2 272.4,178.4 273.9,178.5 275.3,178.7 276.8,178.8 278.2,179.0 279.6,179.1 281.1,179.3 282.5,179.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"51.2\" y1=\"186.5\" x2=\"290.0\" y2=\"186.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"51.2\" cy=\"29.8\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"61.2\" y=\"33.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T = 425 at t = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "The ball starts at \\(425^{\\circ}\\)C (the \\(25\\) is the liquid's temperature that the ball cools towards).",
+              "work": "\\(T(0)=425^{\\circ}\\text{C}\\)"
+            },
+            {
+              "explain": "Why not the others: A forgets the \\(+25\\). C is only the final (limiting) temperature. D subtracts instead of adds.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "as it enters the liquid",
+              "note": "Entering \\(\\Rightarrow t=0\\), and \\(e^{0}=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q11d2",
+          "type": "mc",
+          "stem": "A heated metal ball is dropped into a liquid. As the ball cools, its temperature, \\(T\\) \\(^{\\circ}\\)C, \\(t\\) minutes after it enters the liquid, is given by: \\(T=400e^{-0.05t}+25,\\ t\\ge0\\). Find the value of \\(t\\) if \\(T=300\\). Answer correct to 3 significant figures.",
+          "difficulty": "medium",
+          "options": [
+            "\\(t=7.49\\)",
+            "\\(t=5.75\\)",
+            "\\(t=-7.49\\)",
+            "\\(t=149\\)"
+          ],
+          "answer": 0,
+          "hint": "Set \\(400e^{-0.05t}+25=300\\). Isolate the exponential first (subtract 25, divide by 400), then take \\(\\ln\\) of both sides.",
+          "steps": [
+            {
+              "explain": "Substitute \\(T=300\\).",
+              "work": "\\(400e^{-0.05t}+25=300\\)"
+            },
+            {
+              "explain": "Isolate the exponential: subtract \\(25\\), then divide by \\(400\\).",
+              "work": "\\(\\begin{aligned}400e^{-0.05t}&=275\\\\ e^{-0.05t}&=\\dfrac{275}{400}=\\dfrac{11}{16}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the natural logarithm of both sides (\\(\\ln e^{x}=x\\)).",
+              "work": "\\(\\begin{aligned}-0.05t&=\\ln\\left(\\dfrac{11}{16}\\right)=-0.3747\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(-0.05\\) and round to 3 significant figures (the negatives cancel).",
+              "work": "\\(\\begin{aligned}t&=\\dfrac{-0.3747}{-0.05}=7.494\\ldots\\approx7.49\\ \\text{minutes}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"196.3\" x2=\"293.8\" y2=\"196.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"298.0,196.3 291.6,199.0 291.6,193.5\" fill=\"#1e293b\"/><line x1=\"51.2\" y1=\"208.0\" x2=\"51.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"51.2,14.0 53.9,20.4 48.5,20.4\" fill=\"#1e293b\"/><text x=\"298.0\" y=\"211.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"61.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"51.2\" y1=\"193.3\" x2=\"51.2\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.2\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"125.8\" y1=\"193.3\" x2=\"125.8\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"125.8\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"200.4\" y1=\"193.3\" x2=\"200.4\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"200.4\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"275.1\" y1=\"193.3\" x2=\"275.1\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"275.1\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"48.2\" y1=\"186.5\" x2=\"54.2\" y2=\"186.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"190.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"48.2\" y1=\"78.8\" x2=\"54.2\" y2=\"78.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"82.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300</text><line x1=\"48.2\" y1=\"29.8\" x2=\"54.2\" y2=\"29.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"33.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">425</text><polyline points=\"51.2,29.8 52.6,32.8 54.1,35.8 55.5,38.7 57.0,41.5 58.4,44.3 59.9,47.0 61.3,49.7 62.8,52.3 64.2,54.9 65.7,57.4 67.1,59.9 68.5,62.3 70.0,64.7 71.4,67.0 72.9,69.3 74.3,71.6 75.8,73.8 77.2,75.9 78.7,78.1 80.1,80.1 81.6,82.2 83.0,84.2 84.4,86.2 85.9,88.1 87.3,90.0 88.8,91.8 90.2,93.6 91.7,95.4 93.1,97.2 94.6,98.9 96.0,100.6 97.5,102.2 98.9,103.8 100.4,105.4 101.8,107.0 103.2,108.5 104.7,110.0 106.1,111.5 107.6,112.9 109.0,114.3 110.5,115.7 111.9,117.0 113.4,118.4 114.8,119.7 116.3,121.0 117.7,122.2 119.2,123.5 120.6,124.7 122.0,125.8 123.5,127.0 124.9,128.2 126.4,129.3 127.8,130.4 129.3,131.4 130.7,132.5 132.2,133.5 133.6,134.6 135.1,135.5 136.5,136.5 137.9,137.5 139.4,138.4 140.8,139.3 142.3,140.2 143.7,141.1 145.2,142.0 146.6,142.9 148.1,143.7 149.5,144.5 151.0,145.3 152.4,146.1 153.9,146.9 155.3,147.6 156.7,148.4 158.2,149.1 159.6,149.8 161.1,150.5 162.5,151.2 164.0,151.9 165.4,152.6 166.9,153.2 168.3,153.9 169.8,154.5 171.2,155.1 172.6,155.7 174.1,156.3 175.5,156.9 177.0,157.4 178.4,158.0 179.9,158.5 181.3,159.1 182.8,159.6 184.2,160.1 185.7,160.6 187.1,161.1 188.6,161.6 190.0,162.1 191.4,162.5 192.9,163.0 194.3,163.5 195.8,163.9 197.2,164.3 198.7,164.8 200.1,165.2 201.6,165.6 203.0,166.0 204.5,166.4 205.9,166.8 207.4,167.1 208.8,167.5 210.2,167.9 211.7,168.2 213.1,168.6 214.6,168.9 216.0,169.3 217.5,169.6 218.9,169.9 220.4,170.2 221.8,170.5 223.3,170.8 224.7,171.1 226.1,171.4 227.6,171.7 229.0,172.0 230.5,172.3 231.9,172.6 233.4,172.8 234.8,173.1 236.3,173.3 237.7,173.6 239.2,173.8 240.6,174.1 242.1,174.3 243.5,174.6 244.9,174.8 246.4,175.0 247.8,175.2 249.3,175.4 250.7,175.7 252.2,175.9 253.6,176.1 255.1,176.3 256.5,176.5 258.0,176.7 259.4,176.8 260.8,177.0 262.3,177.2 263.7,177.4 265.2,177.6 266.6,177.7 268.1,177.9 269.5,178.1 271.0,178.2 272.4,178.4 273.9,178.5 275.3,178.7 276.8,178.8 278.2,179.0 279.6,179.1 281.1,179.3 282.5,179.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"51.2\" y1=\"186.5\" x2=\"290.0\" y2=\"186.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"51.2\" y1=\"78.8\" x2=\"79.2\" y2=\"78.8\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"79.2\" y1=\"78.8\" x2=\"79.2\" y2=\"196.3\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"79.2\" cy=\"78.8\" r=\"5\" fill=\"#dc2626\"/><text x=\"87.2\" y=\"68.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 7.49</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B skips the subtraction of \\(25\\). C loses a negative sign (\\(t\\) must be positive). D divides by \\(0.05\\) in the wrong place.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(t\\) if \\(T=300\\)",
+              "note": "Isolate \\(e^{-0.05t}\\) BEFORE taking \\(\\ln\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q11d3",
+          "type": "mc",
+          "stem": "A heated metal ball is dropped into a liquid. As the ball cools, its temperature, \\(T\\) \\(^{\\circ}\\)C, \\(t\\) minutes after it enters the liquid, is given by: \\(T=400e^{-0.05t}+25,\\ t\\ge0\\). Find the rate at which the temperature of the ball is decreasing at the instant when \\(t=50\\). Give your answer in \\(^{\\circ}\\)C per minute to 3 significant figures.",
+          "difficulty": "medium",
+          "options": [
+            "\\(1.64^{\\circ}\\)C per minute",
+            "\\(32.8^{\\circ}\\)C per minute",
+            "\\(0.0821^{\\circ}\\)C per minute",
+            "\\(0.0164^{\\circ}\\)C per minute"
+          ],
+          "answer": 0,
+          "hint": "A RATE is a derivative. Find \\(\\dfrac{dT}{dt}\\) (the chain rule gives a factor \\(-0.05\\)), substitute \\(t=50\\), and give the size of the decrease.",
+          "steps": [
+            {
+              "explain": "'Rate of change of temperature' means \\(\\dfrac{dT}{dt}\\). Differentiate \\(T=400e^{-0.05t}+25\\): the derivative of \\(e^{kt}\\) is \\(ke^{kt}\\) and the constant \\(25\\) disappears.",
+              "work": "\\(\\begin{aligned}\\dfrac{dT}{dt}&=400\\times(-0.05)\\,e^{-0.05t}\\\\ &=-20e^{-0.05t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(t=50\\): \\(-0.05\\times50=-2.5\\).",
+              "work": "\\(\\begin{aligned}\\left.\\dfrac{dT}{dt}\\right|_{t=50}&=-20e^{-2.5}\\\\ &=-1.6417\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "The negative sign means the temperature is DECREASING, so the ball is cooling at \\(1.64^{\\circ}\\)C per minute (tangent line in the figure has slope \\(-1.64\\)).",
+              "work": "\\(\\text{rate of decrease}\\approx1.64^{\\circ}\\text{C per minute}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"196.3\" x2=\"293.8\" y2=\"196.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"298.0,196.3 291.6,199.0 291.6,193.5\" fill=\"#1e293b\"/><line x1=\"51.2\" y1=\"208.0\" x2=\"51.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"51.2,14.0 53.9,20.4 48.5,20.4\" fill=\"#1e293b\"/><text x=\"298.0\" y=\"211.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"61.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"51.2\" y1=\"193.3\" x2=\"51.2\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.2\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"125.8\" y1=\"193.3\" x2=\"125.8\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"125.8\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"200.4\" y1=\"193.3\" x2=\"200.4\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"200.4\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"275.1\" y1=\"193.3\" x2=\"275.1\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"275.1\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"48.2\" y1=\"186.5\" x2=\"54.2\" y2=\"186.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"190.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"48.2\" y1=\"78.8\" x2=\"54.2\" y2=\"78.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"82.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300</text><line x1=\"48.2\" y1=\"29.8\" x2=\"54.2\" y2=\"29.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"33.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">425</text><polyline points=\"51.2,29.8 52.6,32.8 54.1,35.8 55.5,38.7 57.0,41.5 58.4,44.3 59.9,47.0 61.3,49.7 62.8,52.3 64.2,54.9 65.7,57.4 67.1,59.9 68.5,62.3 70.0,64.7 71.4,67.0 72.9,69.3 74.3,71.6 75.8,73.8 77.2,75.9 78.7,78.1 80.1,80.1 81.6,82.2 83.0,84.2 84.4,86.2 85.9,88.1 87.3,90.0 88.8,91.8 90.2,93.6 91.7,95.4 93.1,97.2 94.6,98.9 96.0,100.6 97.5,102.2 98.9,103.8 100.4,105.4 101.8,107.0 103.2,108.5 104.7,110.0 106.1,111.5 107.6,112.9 109.0,114.3 110.5,115.7 111.9,117.0 113.4,118.4 114.8,119.7 116.3,121.0 117.7,122.2 119.2,123.5 120.6,124.7 122.0,125.8 123.5,127.0 124.9,128.2 126.4,129.3 127.8,130.4 129.3,131.4 130.7,132.5 132.2,133.5 133.6,134.6 135.1,135.5 136.5,136.5 137.9,137.5 139.4,138.4 140.8,139.3 142.3,140.2 143.7,141.1 145.2,142.0 146.6,142.9 148.1,143.7 149.5,144.5 151.0,145.3 152.4,146.1 153.9,146.9 155.3,147.6 156.7,148.4 158.2,149.1 159.6,149.8 161.1,150.5 162.5,151.2 164.0,151.9 165.4,152.6 166.9,153.2 168.3,153.9 169.8,154.5 171.2,155.1 172.6,155.7 174.1,156.3 175.5,156.9 177.0,157.4 178.4,158.0 179.9,158.5 181.3,159.1 182.8,159.6 184.2,160.1 185.7,160.6 187.1,161.1 188.6,161.6 190.0,162.1 191.4,162.5 192.9,163.0 194.3,163.5 195.8,163.9 197.2,164.3 198.7,164.8 200.1,165.2 201.6,165.6 203.0,166.0 204.5,166.4 205.9,166.8 207.4,167.1 208.8,167.5 210.2,167.9 211.7,168.2 213.1,168.6 214.6,168.9 216.0,169.3 217.5,169.6 218.9,169.9 220.4,170.2 221.8,170.5 223.3,170.8 224.7,171.1 226.1,171.4 227.6,171.7 229.0,172.0 230.5,172.3 231.9,172.6 233.4,172.8 234.8,173.1 236.3,173.3 237.7,173.6 239.2,173.8 240.6,174.1 242.1,174.3 243.5,174.6 244.9,174.8 246.4,175.0 247.8,175.2 249.3,175.4 250.7,175.7 252.2,175.9 253.6,176.1 255.1,176.3 256.5,176.5 258.0,176.7 259.4,176.8 260.8,177.0 262.3,177.2 263.7,177.4 265.2,177.6 266.6,177.7 268.1,177.9 269.5,178.1 271.0,178.2 272.4,178.4 273.9,178.5 275.3,178.7 276.8,178.8 278.2,179.0 279.6,179.1 281.1,179.3 282.5,179.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"51.2\" y1=\"186.5\" x2=\"290.0\" y2=\"186.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"185.5\" y1=\"164.6\" x2=\"275.1\" y2=\"180.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"237.8\" cy=\"173.6\" r=\"5\" fill=\"#dc2626\"/><text x=\"282.5\" y=\"137.5\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">tangent slope = −1.64</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B forgets the chain-rule factor \\(0.05\\) (\\(400e^{-2.5}=32.8\\)). C is \\(e^{-2.5}\\) alone. D has the decimal point in the wrong place.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "rate at which the temperature of the ball is decreasing",
+              "note": "Rate \\(=\\dfrac{dT}{dt}=-20e^{-0.05t}\\); 'decreasing' \\(\\Rightarrow\\) quote the positive size."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q11d4",
+          "type": "review",
+          "stem": "A heated metal ball is dropped into a liquid. As the ball cools, its temperature, \\(T\\) \\(^{\\circ}\\)C, \\(t\\) minutes after it enters the liquid, is given by: \\(T=400e^{-0.05t}+25,\\ t\\ge0\\). Using the equation for temperature \\(T\\) in terms of \\(t\\) given above, explain why the temperature of the ball can never fall to \\(20^{\\circ}\\)C.",
+          "difficulty": "medium",
+          "answer": "\\(400e^{-0.05t}>0\\) for every real \\(t\\) (an exponential is always positive), so \\(T=400e^{-0.05t}+25>25\\) for all \\(t\\). Hence \\(T\\) can only approach \\(25^{\\circ}\\)C as \\(t\\to\\infty\\) and never reaches \\(20^{\\circ}\\)C. (Equivalently, solving \\(400e^{-0.05t}+25=20\\) gives \\(e^{-0.05t}=-\\dfrac{5}{400}<0\\), which has no solution.)",
+          "hint": "Look at the two parts of \\(T=400e^{-0.05t}+25\\). Is the exponential part ever zero or negative? What does that tell you about the smallest possible value of \\(T\\)?",
+          "steps": [
+            {
+              "explain": "Look at the exponential part. \\(e^{-0.05t}\\) is positive for every value of \\(t\\) (it gets close to \\(0\\) but is never \\(0\\) or negative), so \\(400e^{-0.05t}>0\\).",
+              "work": "\\(400e^{-0.05t}>0\\ \\text{for all }t\\)"
+            },
+            {
+              "explain": "Add \\(25\\) to both sides of the inequality: the temperature is always strictly greater than \\(25^{\\circ}\\)C.",
+              "work": "\\(T=400e^{-0.05t}+25>25\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"196.3\" x2=\"293.8\" y2=\"196.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"298.0,196.3 291.6,199.0 291.6,193.5\" fill=\"#1e293b\"/><line x1=\"51.2\" y1=\"208.0\" x2=\"51.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"51.2,14.0 53.9,20.4 48.5,20.4\" fill=\"#1e293b\"/><text x=\"298.0\" y=\"211.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"61.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"51.2\" y1=\"193.3\" x2=\"51.2\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"51.2\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"125.8\" y1=\"193.3\" x2=\"125.8\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"125.8\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"200.4\" y1=\"193.3\" x2=\"200.4\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"200.4\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"275.1\" y1=\"193.3\" x2=\"275.1\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"275.1\" y=\"212.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60</text><line x1=\"48.2\" y1=\"186.5\" x2=\"54.2\" y2=\"186.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"190.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"48.2\" y1=\"78.8\" x2=\"54.2\" y2=\"78.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"82.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">300</text><line x1=\"48.2\" y1=\"29.8\" x2=\"54.2\" y2=\"29.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.2\" y=\"33.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">425</text><polyline points=\"51.2,29.8 52.6,32.8 54.1,35.8 55.5,38.7 57.0,41.5 58.4,44.3 59.9,47.0 61.3,49.7 62.8,52.3 64.2,54.9 65.7,57.4 67.1,59.9 68.5,62.3 70.0,64.7 71.4,67.0 72.9,69.3 74.3,71.6 75.8,73.8 77.2,75.9 78.7,78.1 80.1,80.1 81.6,82.2 83.0,84.2 84.4,86.2 85.9,88.1 87.3,90.0 88.8,91.8 90.2,93.6 91.7,95.4 93.1,97.2 94.6,98.9 96.0,100.6 97.5,102.2 98.9,103.8 100.4,105.4 101.8,107.0 103.2,108.5 104.7,110.0 106.1,111.5 107.6,112.9 109.0,114.3 110.5,115.7 111.9,117.0 113.4,118.4 114.8,119.7 116.3,121.0 117.7,122.2 119.2,123.5 120.6,124.7 122.0,125.8 123.5,127.0 124.9,128.2 126.4,129.3 127.8,130.4 129.3,131.4 130.7,132.5 132.2,133.5 133.6,134.6 135.1,135.5 136.5,136.5 137.9,137.5 139.4,138.4 140.8,139.3 142.3,140.2 143.7,141.1 145.2,142.0 146.6,142.9 148.1,143.7 149.5,144.5 151.0,145.3 152.4,146.1 153.9,146.9 155.3,147.6 156.7,148.4 158.2,149.1 159.6,149.8 161.1,150.5 162.5,151.2 164.0,151.9 165.4,152.6 166.9,153.2 168.3,153.9 169.8,154.5 171.2,155.1 172.6,155.7 174.1,156.3 175.5,156.9 177.0,157.4 178.4,158.0 179.9,158.5 181.3,159.1 182.8,159.6 184.2,160.1 185.7,160.6 187.1,161.1 188.6,161.6 190.0,162.1 191.4,162.5 192.9,163.0 194.3,163.5 195.8,163.9 197.2,164.3 198.7,164.8 200.1,165.2 201.6,165.6 203.0,166.0 204.5,166.4 205.9,166.8 207.4,167.1 208.8,167.5 210.2,167.9 211.7,168.2 213.1,168.6 214.6,168.9 216.0,169.3 217.5,169.6 218.9,169.9 220.4,170.2 221.8,170.5 223.3,170.8 224.7,171.1 226.1,171.4 227.6,171.7 229.0,172.0 230.5,172.3 231.9,172.6 233.4,172.8 234.8,173.1 236.3,173.3 237.7,173.6 239.2,173.8 240.6,174.1 242.1,174.3 243.5,174.6 244.9,174.8 246.4,175.0 247.8,175.2 249.3,175.4 250.7,175.7 252.2,175.9 253.6,176.1 255.1,176.3 256.5,176.5 258.0,176.7 259.4,176.8 260.8,177.0 262.3,177.2 263.7,177.4 265.2,177.6 266.6,177.7 268.1,177.9 269.5,178.1 271.0,178.2 272.4,178.4 273.9,178.5 275.3,178.7 276.8,178.8 278.2,179.0 279.6,179.1 281.1,179.3 282.5,179.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"51.2\" y1=\"186.5\" x2=\"290.0\" y2=\"186.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"51.2\" y1=\"188.4\" x2=\"290.0\" y2=\"188.4\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"282.5\" y=\"149.3\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T = 20: never reached</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(T>25\\) for every \\(t\\), \\(T\\) can never be \\(20\\) (which is less than \\(25\\)). It only approaches \\(25^{\\circ}\\)C as \\(t\\to\\infty\\) (the horizontal asymptote).",
+              "work": "\\(T\\to25^{+}\\ \\text{as}\\ t\\to\\infty\\)"
+            },
+            {
+              "explain": "Alternative check: try to solve \\(T=20\\). Then \\(400e^{-0.05t}=-5\\), i.e. \\(e^{-0.05t}=-\\dfrac{1}{80}\\), which is impossible because an exponential is never negative.",
+              "work": "\\(400e^{-0.05t}+25=20\\Rightarrow e^{-0.05t}=-\\dfrac{1}{80}\\ \\text{(no solution)}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "can never fall to \\(20^{\\circ}\\)C",
+              "note": "\\(e^{-0.05t}>0\\Rightarrow T>25\\) always."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q14a1",
+          "type": "review",
+          "stem": "A tank contains \\(2{,}500\\) litres of water and \\(25\\) kg of dissolved salt. Fresh water enters the tank at a rate of \\(20\\) litres per minute. The solution is thoroughly mixed at all times and is drained from the tank at a rate of \\(15\\) litres per minute. Using \\(y\\) for the amount of salt in the tank in kilograms (as a function of time), and \\(t\\) for time in minutes, show that the concentration of salt in the tank (kg/L) at time \\(t\\) can be given by \\(C=\\dfrac{y}{2500+5t}\\)",
+          "difficulty": "medium",
+          "answer": "Volume at time \\(t\\): \\(V=2500+20t-15t=2500+5t\\) litres (in at 20 L/min, out at 15 L/min). Concentration \\(=\\dfrac{\\text{amount of salt}}{\\text{volume}}=\\dfrac{y}{2500+5t}\\) kg/L.",
+          "hint": "Concentration \\(=\\dfrac{\\text{mass of salt}}{\\text{volume of solution}}\\). Find the VOLUME of liquid in the tank after \\(t\\) minutes: start volume, plus what flows in, minus what flows out.",
+          "steps": [
+            {
+              "explain": "Concentration is the mass of salt per litre of solution: \\(C=\\dfrac{y}{V}\\), where \\(V\\) is the volume (litres) in the tank at time \\(t\\).",
+              "work": "\\(C=\\dfrac{y}{V}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 208\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"100\" y=\"60\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><rect x=\"100\" y=\"60\" width=\"130\" height=\"14\" fill=\"#fff\" fill-opacity=\"0.35\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"122.1\" y2=\"70.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"128.0,72.0 118.2,74.0 119.8,66.3\" fill=\"#2563eb\"/><text x=\"70.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">IN: 20 L/min</text><text x=\"70.0\" y=\"32.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">fresh water (no salt)</text><line x1=\"230.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"312.0,150.0 302.8,153.9 302.8,146.1\" fill=\"#dc2626\"/><text x=\"278.0\" y=\"138.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">OUT: 15 L/min</text><text x=\"165.0\" y=\"108.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y kg salt</text><text x=\"165.0\" y=\"128.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V(t) = 2500 + 5t</text><text x=\"165.0\" y=\"148.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C = y / V</text></svg>"
+              }
+            },
+            {
+              "explain": "Volume at time \\(t\\): it starts at \\(2500\\) L, gains \\(20t\\) litres in, and loses \\(15t\\) litres out.",
+              "work": "\\(\\begin{aligned}V&=2500+20t-15t\\\\ &=2500+5t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(C=\\dfrac{y}{V}\\).",
+              "work": "\\(C=\\dfrac{y}{2500+5t}\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 208\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"100\" y=\"60\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><rect x=\"100\" y=\"60\" width=\"130\" height=\"14\" fill=\"#fff\" fill-opacity=\"0.35\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"122.1\" y2=\"70.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"128.0,72.0 118.2,74.0 119.8,66.3\" fill=\"#2563eb\"/><text x=\"70.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">IN: 20 L/min</text><text x=\"70.0\" y=\"32.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">fresh water (no salt)</text><line x1=\"230.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"312.0,150.0 302.8,153.9 302.8,146.1\" fill=\"#dc2626\"/><text x=\"278.0\" y=\"138.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">OUT: 15 L/min</text><text x=\"165.0\" y=\"108.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y kg salt</text><text x=\"165.0\" y=\"128.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V(t) = 2500 + 5t</text><text x=\"165.0\" y=\"148.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C = y / V</text><text x=\"165.0\" y=\"196.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\">net volume gain = 20 − 15 = 5 L/min</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that the concentration of salt in the tank",
+              "note": "\\(C=\\dfrac{y}{V}\\) with \\(V=2500+(20-15)t\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q14a2",
+          "type": "review",
+          "stem": "A tank contains \\(2{,}500\\) litres of water and \\(25\\) kg of dissolved salt. Fresh water enters the tank at a rate of \\(20\\) litres per minute. The solution is thoroughly mixed at all times and is drained from the tank at a rate of \\(15\\) litres per minute. Explain why the rate of change of salt in the tank can by given by \\(y'=-15C\\)",
+          "difficulty": "medium",
+          "answer": "No salt enters the tank (fresh water comes in), so \\(y\\) only decreases. Salt leaves with the solution at \\(15\\) litres per minute, and each litre contains \\(C\\) kg of salt, so salt leaves at \\(15\\times C\\) kg per minute. Rate of change \\(=\\) (rate in) \\(-\\) (rate out) \\(=0-15C=-15C\\).",
+          "hint": "Rate of change of salt \\(=\\) (rate salt enters) \\(-\\) (rate salt leaves). Units: litres per minute \\(\\times\\) kg per litre \\(=\\) kg per minute.",
+          "steps": [
+            {
+              "explain": "Rate of change of salt \\(=\\) rate IN \\(-\\) rate OUT. Rate IN: only fresh water enters, which contains NO salt, so salt enters at \\(0\\) kg/min.",
+              "work": "\\(\\text{rate in}=20\\times0=0\\ \\text{kg per min}\\)"
+            },
+            {
+              "explain": "Rate OUT: \\(15\\) litres leave each minute and each litre contains \\(C\\) kg of salt (the mixture is uniform).",
+              "work": "\\(\\text{rate out}=15\\ \\text{L per min}\\times C\\ \\text{kg per L}=15C\\ \\text{kg per min}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 208\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"100\" y=\"60\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><rect x=\"100\" y=\"60\" width=\"130\" height=\"14\" fill=\"#fff\" fill-opacity=\"0.35\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"122.1\" y2=\"70.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"128.0,72.0 118.2,74.0 119.8,66.3\" fill=\"#2563eb\"/><text x=\"70.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">IN: 20 L/min</text><text x=\"70.0\" y=\"32.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">fresh water (no salt)</text><line x1=\"230.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"312.0,150.0 302.8,153.9 302.8,146.1\" fill=\"#dc2626\"/><text x=\"278.0\" y=\"138.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">OUT: 15 L/min</text><text x=\"165.0\" y=\"108.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y kg salt</text><text x=\"165.0\" y=\"128.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V(t) = 2500 + 5t</text><text x=\"165.0\" y=\"148.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C = y / V</text><text x=\"165.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">salt leaves at 15 L/min × C kg/L  =  15C kg/min</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine: the amount of salt decreases, so the rate of change \\(y'\\) is NEGATIVE.",
+              "work": "\\(y'=0-15C=-15C\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why the rate of change of salt in the tank",
+              "note": "\\(y'=\\)(rate in)\\(-\\)(rate out); in \\(=0\\), out \\(=15C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q14a3",
+          "type": "mc",
+          "stem": "A tank contains \\(2{,}500\\) litres of water and \\(25\\) kg of dissolved salt. Fresh water enters the tank at a rate of \\(20\\) litres per minute. The solution is thoroughly mixed at all times and is drained from the tank at a rate of \\(15\\) litres per minute. Find \\(y\\), the amount of salt in the tank as a function of \\(t\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(y=25\\left(\\dfrac{2500}{2500+5t}\\right)^{3}\\)",
+            "\\(y=25\\left(\\dfrac{2500}{2500+5t}\\right)^{15}\\)",
+            "\\(y=25e^{-0.006t}\\)",
+            "\\(y=25\\left(2500+5t\\right)^{-3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Form and solve the differential equation \\(y'=-15C=-\\dfrac{15y}{2500+5t}\\). It is SEPARABLE: put all \\(y\\) terms on the left and all \\(t\\) terms on the right, integrate (note \\(\\int\\dfrac{dt}{2500+5t}=\\dfrac{1}{5}\\ln(2500+5t)\\)), then use \\(y(0)=25\\).",
+          "steps": [
+            {
+              "explain": "From (i) and (ii): \\(C=\\dfrac{y}{2500+5t}\\) and \\(y'=-15C\\). Substitute \\(C\\) to get a differential equation in \\(y\\) and \\(t\\) only.",
+              "work": "\\(\\dfrac{dy}{dt}=-\\dfrac{15y}{2500+5t}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 208\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"100\" y=\"60\" width=\"130\" height=\"110\" rx=\"6\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><rect x=\"100\" y=\"60\" width=\"130\" height=\"14\" fill=\"#fff\" fill-opacity=\"0.35\"/><line x1=\"30.0\" y1=\"52.0\" x2=\"122.1\" y2=\"70.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"128.0,72.0 118.2,74.0 119.8,66.3\" fill=\"#2563eb\"/><text x=\"70.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">IN: 20 L/min</text><text x=\"70.0\" y=\"32.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">fresh water (no salt)</text><line x1=\"230.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"312.0,150.0 302.8,153.9 302.8,146.1\" fill=\"#dc2626\"/><text x=\"278.0\" y=\"138.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">OUT: 15 L/min</text><text x=\"165.0\" y=\"108.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y kg salt</text><text x=\"165.0\" y=\"128.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V(t) = 2500 + 5t</text><text x=\"165.0\" y=\"148.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C = y / V</text></svg>"
+              }
+            },
+            {
+              "explain": "Separate the variables: divide by \\(y\\) and multiply by \\(dt\\).",
+              "work": "\\(\\dfrac{1}{y}\\,dy=-\\dfrac{15}{2500+5t}\\,dt\\)"
+            },
+            {
+              "explain": "Integrate both sides. For the right side, \\(\\int\\dfrac{15}{2500+5t}dt=15\\times\\dfrac{1}{5}\\ln(2500+5t)=3\\ln(2500+5t)\\) (the \\(\\dfrac{1}{5}\\) comes from the chain rule). The volume \\(2500+5t\\) is positive so no absolute value is needed.",
+              "work": "\\(\\begin{aligned}\\ln y&=-3\\ln(2500+5t)+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Remove the logarithms: write \\(C=\\ln K\\), use \\(-3\\ln u=\\ln u^{-3}\\).",
+              "work": "\\(\\begin{aligned}\\ln y&=\\ln K+\\ln(2500+5t)^{-3}\\\\ y&=K(2500+5t)^{-3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the initial condition: at \\(t=0\\), \\(y=25\\) kg.",
+              "work": "\\(\\begin{aligned}25&=K(2500)^{-3}\\\\ K&=25\\times2500^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(K\\) back and tidy up: \\(2500^{3}(2500+5t)^{-3}=\\left(\\dfrac{2500}{2500+5t}\\right)^{3}\\).",
+              "work": "\\(\\begin{aligned}y&=25\\left(\\dfrac{2500}{2500+5t}\\right)^{3}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"38.0\" y1=\"186.6\" x2=\"295.8\" y2=\"186.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,186.6 293.6,189.4 293.6,183.9\" fill=\"#1e293b\"/><line x1=\"50.9\" y1=\"198.0\" x2=\"50.9\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.9,14.0 53.6,20.4 48.2,20.4\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"201.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.9\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"50.9\" y1=\"183.6\" x2=\"50.9\" y2=\"189.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.9\" y=\"202.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"158.5\" y1=\"183.6\" x2=\"158.5\" y2=\"189.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"158.5\" y=\"202.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">250</text><line x1=\"266.2\" y1=\"183.6\" x2=\"266.2\" y2=\"189.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.2\" y=\"202.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">500</text><line x1=\"47.9\" y1=\"44.7\" x2=\"53.9\" y2=\"44.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.9\" y=\"48.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"47.9\" y1=\"168.9\" x2=\"53.9\" y2=\"168.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.9\" y=\"172.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.125</text><polyline points=\"50.9,44.7 52.3,47.4 53.7,50.1 55.1,52.7 56.5,55.2 57.9,57.7 59.3,60.1 60.7,62.4 62.1,64.7 63.5,67.0 64.9,69.1 66.3,71.3 67.7,73.3 69.1,75.4 70.5,77.3 71.9,79.3 73.3,81.2 74.7,83.0 76.1,84.8 77.5,86.6 78.9,88.3 80.3,90.0 81.7,91.6 83.1,93.2 84.5,94.8 85.9,96.3 87.3,97.8 88.7,99.3 90.1,100.7 91.5,102.1 92.9,103.5 94.3,104.8 95.7,106.1 97.1,107.4 98.5,108.7 99.9,109.9 101.3,111.1 102.7,112.3 104.1,113.4 105.5,114.6 106.9,115.7 108.3,116.8 109.7,117.8 111.1,118.9 112.5,119.9 113.9,120.9 115.3,121.9 116.7,122.9 118.1,123.8 119.5,124.7 120.9,125.6 122.3,126.5 123.7,127.4 125.1,128.2 126.5,129.1 127.9,129.9 129.3,130.7 130.7,131.5 132.1,132.3 133.5,133.0 134.9,133.8 136.3,134.5 137.7,135.3 139.1,136.0 140.5,136.7 141.9,137.3 143.3,138.0 144.7,138.7 146.1,139.3 147.5,139.9 148.9,140.6 150.3,141.2 151.7,141.8 153.1,142.4 154.5,143.0 155.9,143.5 157.3,144.1 158.6,144.6 160.0,145.2 161.4,145.7 162.8,146.2 164.2,146.7 165.6,147.2 167.0,147.7 168.4,148.2 169.8,148.7 171.2,149.2 172.6,149.7 174.0,150.1 175.4,150.6 176.8,151.0 178.2,151.4 179.6,151.9 181.0,152.3 182.4,152.7 183.8,153.1 185.2,153.5 186.6,153.9 188.0,154.3 189.4,154.7 190.8,155.0 192.2,155.4 193.6,155.8 195.0,156.1 196.4,156.5 197.8,156.8 199.2,157.2 200.6,157.5 202.0,157.9 203.4,158.2 204.8,158.5 206.2,158.8 207.6,159.1 209.0,159.4 210.4,159.7 211.8,160.0 213.2,160.3 214.6,160.6 216.0,160.9 217.4,161.2 218.8,161.5 220.2,161.8 221.6,162.0 223.0,162.3 224.4,162.5 225.8,162.8 227.2,163.1 228.6,163.3 230.0,163.6 231.4,163.8 232.8,164.0 234.2,164.3 235.6,164.5 237.0,164.7 238.4,165.0 239.8,165.2 241.2,165.4 242.6,165.6 244.0,165.9 245.4,166.1 246.8,166.3 248.2,166.5 249.6,166.7 251.0,166.9 252.4,167.1 253.8,167.3 255.2,167.5 256.6,167.7 258.0,167.9 259.4,168.0 260.8,168.2 262.2,168.4 263.6,168.6 265.0,168.8 266.4,168.9 267.8,169.1 269.2,169.3 270.6,169.4 272.0,169.6 273.4,169.8 274.8,169.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(t=0\\Rightarrow y=25(1)^{3}=25\\) ✓, and \\(y\\) decreases as \\(t\\) increases ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has exponent \\(15\\) (forgot the \\(\\dfrac{1}{5}\\) from the chain rule). C assumes a constant volume (\\(y'=-\\dfrac{15}{2500}y\\)). D does not satisfy \\(y(0)=25\\) (the constant \\(K\\) was never found).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(y\\), the amount of salt in the tank as a function of \\(t\\).",
+              "note": "Separate: \\(\\dfrac{dy}{y}=-\\dfrac{15\\,dt}{2500+5t}\\); \\(\\int\\dfrac{dt}{2500+5t}=\\dfrac{1}{5}\\ln(\\ldots)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q14a4",
+          "type": "mc",
+          "stem": "A tank contains \\(2{,}500\\) litres of water and \\(25\\) kg of dissolved salt. Fresh water enters the tank at a rate of \\(20\\) litres per minute. The solution is thoroughly mixed at all times and is drained from the tank at a rate of \\(15\\) litres per minute. If the tank has a capacity of \\(5{,}000\\) litres, how much salt is in the tank when it overflows?",
+          "difficulty": "medium",
+          "options": [
+            "3.125 kg",
+            "12.5 kg",
+            "6.25 kg",
+            "0.39 kg"
+          ],
+          "answer": 0,
+          "hint": "The tank overflows when the volume reaches \\(5000\\) L. Solve \\(2500+5t=5000\\) for \\(t\\), then substitute that \\(t\\) into your formula for \\(y\\) from part (iii).",
+          "steps": [
+            {
+              "explain": "The volume at time \\(t\\) is \\(2500+5t\\). The tank overflows when this equals its capacity of \\(5000\\) L.",
+              "work": "\\(\\begin{aligned}2500+5t&=5000\\\\ 5t&=2500\\Rightarrow t=500\\ \\text{min}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(t=500\\) into \\(y=25\\left(\\dfrac{2500}{2500+5t}\\right)^{3}\\). At \\(t=500\\) the volume is \\(5000\\), so the fraction is \\(\\dfrac{2500}{5000}=\\dfrac{1}{2}\\).",
+              "work": "\\(\\begin{aligned}y&=25\\left(\\dfrac{2500}{5000}\\right)^{3}=25\\left(\\dfrac{1}{2}\\right)^{3}\\\\ &=\\dfrac{25}{8}=3.125\\ \\text{kg}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"38.0\" y1=\"186.6\" x2=\"295.8\" y2=\"186.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"300.0,186.6 293.6,189.4 293.6,183.9\" fill=\"#1e293b\"/><line x1=\"50.9\" y1=\"198.0\" x2=\"50.9\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.9,14.0 53.6,20.4 48.2,20.4\" fill=\"#1e293b\"/><text x=\"300.0\" y=\"201.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.9\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"50.9\" y1=\"183.6\" x2=\"50.9\" y2=\"189.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.9\" y=\"202.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"158.5\" y1=\"183.6\" x2=\"158.5\" y2=\"189.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"158.5\" y=\"202.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">250</text><line x1=\"266.2\" y1=\"183.6\" x2=\"266.2\" y2=\"189.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"266.2\" y=\"202.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">500</text><line x1=\"47.9\" y1=\"44.7\" x2=\"53.9\" y2=\"44.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.9\" y=\"48.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25</text><line x1=\"47.9\" y1=\"168.9\" x2=\"53.9\" y2=\"168.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.9\" y=\"172.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.125</text><polyline points=\"50.9,44.7 52.3,47.4 53.7,50.1 55.1,52.7 56.5,55.2 57.9,57.7 59.3,60.1 60.7,62.4 62.1,64.7 63.5,67.0 64.9,69.1 66.3,71.3 67.7,73.3 69.1,75.4 70.5,77.3 71.9,79.3 73.3,81.2 74.7,83.0 76.1,84.8 77.5,86.6 78.9,88.3 80.3,90.0 81.7,91.6 83.1,93.2 84.5,94.8 85.9,96.3 87.3,97.8 88.7,99.3 90.1,100.7 91.5,102.1 92.9,103.5 94.3,104.8 95.7,106.1 97.1,107.4 98.5,108.7 99.9,109.9 101.3,111.1 102.7,112.3 104.1,113.4 105.5,114.6 106.9,115.7 108.3,116.8 109.7,117.8 111.1,118.9 112.5,119.9 113.9,120.9 115.3,121.9 116.7,122.9 118.1,123.8 119.5,124.7 120.9,125.6 122.3,126.5 123.7,127.4 125.1,128.2 126.5,129.1 127.9,129.9 129.3,130.7 130.7,131.5 132.1,132.3 133.5,133.0 134.9,133.8 136.3,134.5 137.7,135.3 139.1,136.0 140.5,136.7 141.9,137.3 143.3,138.0 144.7,138.7 146.1,139.3 147.5,139.9 148.9,140.6 150.3,141.2 151.7,141.8 153.1,142.4 154.5,143.0 155.9,143.5 157.3,144.1 158.6,144.6 160.0,145.2 161.4,145.7 162.8,146.2 164.2,146.7 165.6,147.2 167.0,147.7 168.4,148.2 169.8,148.7 171.2,149.2 172.6,149.7 174.0,150.1 175.4,150.6 176.8,151.0 178.2,151.4 179.6,151.9 181.0,152.3 182.4,152.7 183.8,153.1 185.2,153.5 186.6,153.9 188.0,154.3 189.4,154.7 190.8,155.0 192.2,155.4 193.6,155.8 195.0,156.1 196.4,156.5 197.8,156.8 199.2,157.2 200.6,157.5 202.0,157.9 203.4,158.2 204.8,158.5 206.2,158.8 207.6,159.1 209.0,159.4 210.4,159.7 211.8,160.0 213.2,160.3 214.6,160.6 216.0,160.9 217.4,161.2 218.8,161.5 220.2,161.8 221.6,162.0 223.0,162.3 224.4,162.5 225.8,162.8 227.2,163.1 228.6,163.3 230.0,163.6 231.4,163.8 232.8,164.0 234.2,164.3 235.6,164.5 237.0,164.7 238.4,165.0 239.8,165.2 241.2,165.4 242.6,165.6 244.0,165.9 245.4,166.1 246.8,166.3 248.2,166.5 249.6,166.7 251.0,166.9 252.4,167.1 253.8,167.3 255.2,167.5 256.6,167.7 258.0,167.9 259.4,168.0 260.8,168.2 262.2,168.4 263.6,168.6 265.0,168.8 266.4,168.9 267.8,169.1 269.2,169.3 270.6,169.4 272.0,169.6 273.4,169.8 274.8,169.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"266.2\" y1=\"186.6\" x2=\"266.2\" y2=\"168.9\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"50.9\" y1=\"168.9\" x2=\"266.2\" y2=\"168.9\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"266.2\" cy=\"168.9\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"270.2\" y=\"124.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 500: y = 3.125</text><line x1=\"266.2\" y1=\"160.9\" x2=\"266.2\" y2=\"132.9\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "So when the tank overflows it holds \\(3.125\\) kg of salt (the volume has doubled, so the salt has fallen to \\(\\dfrac{1}{8}\\) of \\(25\\)).",
+              "work": "\\(y=3.125\\ \\text{kg}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\dfrac{25}{2}\\) (forgot to cube). C is \\(\\dfrac{25}{4}\\) (squared instead of cubed). D is \\(25\\left(\\dfrac{1}{4}\\right)^{3}\\), using the wrong volume ratio.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "when it overflows",
+              "note": "Overflow: \\(2500+5t=5000\\Rightarrow t=500\\); then \\(y=25\\left(\\dfrac{1}{2}\\right)^{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }

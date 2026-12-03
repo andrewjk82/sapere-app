@@ -1336,6 +1336,92 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2020-e1-q13b1",
+          "type": "review",
+          "stem": "Show that \\(\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)=2\\sin\\alpha\\cos\\beta\\).",
+          "difficulty": "easy",
+          "answer": "\\(\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)=(\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta)+(\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta)=2\\sin\\alpha\\cos\\beta\\).",
+          "hint": "Expand each term with the compound-angle formulas \\(\\sin(A\\pm B)=\\sin A\\cos B\\pm\\cos A\\sin B\\), then look for terms that cancel.",
+          "steps": [
+            {
+              "explain": "Write the two compound-angle formulas you need.",
+              "work": "\\(\\begin{aligned}\\sin(\\alpha+\\beta)&=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta\\\\ \\sin(\\alpha-\\beta)&=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two expansions (LHS).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta+\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta\\end{aligned}\\)"
+            },
+            {
+              "explain": "The terms \\(+\\cos\\alpha\\sin\\beta\\) and \\(-\\cos\\alpha\\sin\\beta\\) CANCEL. The two \\(\\sin\\alpha\\cos\\beta\\) terms add.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2\\sin\\alpha\\cos\\beta=\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Expand both with the compound-angle formulas; the \\(\\cos\\alpha\\sin\\beta\\) terms cancel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q13b2",
+          "type": "review",
+          "stem": "Hence, if \\(\\alpha,\\ \\beta\\) and \\(\\gamma\\) are the angles of \\(\\Delta ABC\\) and \\(\\sin\\gamma=2\\sin\\alpha\\cos\\beta\\), show that \\(\\Delta ABC\\) has two equal angles.",
+          "difficulty": "hard",
+          "answer": "Angles of a triangle: \\(\\gamma=\\pi-(\\alpha+\\beta)\\), so \\(\\sin\\gamma=\\sin(\\alpha+\\beta)\\). Given \\(\\sin\\gamma=2\\sin\\alpha\\cos\\beta=\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)\\) (part (i)). Therefore \\(\\sin(\\alpha+\\beta)=\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)\\Rightarrow\\sin(\\alpha-\\beta)=0\\). Since \\(0<\\alpha,\\beta<\\pi\\), \\(-\\pi<\\alpha-\\beta<\\pi\\), so \\(\\alpha-\\beta=0\\), i.e. \\(\\alpha=\\beta\\): two equal angles, so \\(\\Delta ABC\\) is isosceles.",
+          "hint": "Angles in a triangle add to \\(\\pi\\): write \\(\\gamma\\) in terms of \\(\\alpha,\\beta\\), and use \\(\\sin(\\pi-\\theta)=\\sin\\theta\\). Then bring in part (i) for \\(2\\sin\\alpha\\cos\\beta\\).",
+          "steps": [
+            {
+              "explain": "The angles in a triangle add up to \\(\\pi\\), so \\(\\gamma=\\pi-(\\alpha+\\beta)\\). Since \\(\\sin(\\pi-\\theta)=\\sin\\theta\\):",
+              "work": "\\(\\begin{aligned}\\sin\\gamma&=\\sin\\left(\\pi-(\\alpha+\\beta)\\right)=\\sin(\\alpha+\\beta)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 196\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40,150 290,150 165,36\" fill=\"none\" fill-opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M70.0,150.0 A30,30 0 0 0 62.2,129.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"84.0\" y=\"140.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><path d=\"M267.8,129.8 A30,30 0 0 0 260.0,150.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"246.0\" y=\"140.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"165.0\" y=\"74.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text><text x=\"28.0\" y=\"166.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"302.0\" y=\"166.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"165.0\" y=\"26.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "From part (i): \\(2\\sin\\alpha\\cos\\beta=\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)\\). Use the GIVEN condition \\(\\sin\\gamma=2\\sin\\alpha\\cos\\beta\\) and substitute both facts.",
+              "work": "\\(\\begin{aligned}\\sin(\\alpha+\\beta)&=\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract \\(\\sin(\\alpha+\\beta)\\) from both sides.",
+              "work": "\\(\\sin(\\alpha-\\beta)=0\\)"
+            },
+            {
+              "explain": "\\(\\alpha\\) and \\(\\beta\\) are angles of a triangle, so \\(0<\\alpha<\\pi\\) and \\(0<\\beta<\\pi\\); hence \\(-\\pi<\\alpha-\\beta<\\pi\\). The only angle in this range with sine \\(0\\) is \\(0\\).",
+              "work": "\\(\\alpha-\\beta=0\\ \\Rightarrow\\ \\alpha=\\beta\\)"
+            },
+            {
+              "explain": "So two angles (\\(\\alpha\\) and \\(\\beta\\)) are equal: \\(\\Delta ABC\\) is isosceles.",
+              "work": "\\(\\alpha=\\beta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 196\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40,150 290,150 165,36\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><path d=\"M70.0,150.0 A30,30 0 0 0 62.2,129.8\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"84.0\" y=\"140.0\" font-size=\"15\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><path d=\"M267.8,129.8 A30,30 0 0 0 260.0,150.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"246.0\" y=\"140.0\" font-size=\"15\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"165.0\" y=\"74.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">γ</text><text x=\"28.0\" y=\"166.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"302.0\" y=\"166.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"165.0\" y=\"26.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"165.0\" y=\"186.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">α = β  ⇒  two equal angles (isosceles)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that \\(\\Delta ABC\\) has two equal angles",
+              "note": "\\(\\sin\\gamma=\\sin(\\alpha+\\beta)\\); use part (i) to get \\(\\sin(\\alpha-\\beta)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2361,6 +2447,67 @@
             "source": "Gosford High School 2020 Year 11 Preliminary Mathematics Extension 1 Final Assessment",
             "school": "Gosford High School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q3",
+          "type": "mc",
+          "stem": "What is the value of \\(\\sin 2x\\) given that \\(\\sin x=\\dfrac{\\sqrt{3}}{2}\\) and \\(x\\) is obtuse?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{\\sqrt{3}}{4}\\)",
+            "\\(-\\dfrac{\\sqrt{3}}{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{4}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\sin 2x=2\\sin x\\cos x\\). You know \\(\\sin x\\); find \\(\\cos x\\) from a right triangle (or \\(\\sin^{2}x+\\cos^{2}x=1\\)), and decide its SIGN from the quadrant: an obtuse angle is in the 2nd quadrant where cosine is negative.",
+          "steps": [
+            {
+              "explain": "Write the double-angle formula; we need \\(\\cos x\\).",
+              "work": "\\(\\sin 2x=2\\sin x\\cos x\\)"
+            },
+            {
+              "explain": "Draw the angle. \\(\\sin x=\\dfrac{\\sqrt{3}}{2}\\) = opposite/hypotenuse, so take opposite \\(=\\sqrt{3}\\), hypotenuse \\(=2\\). Pythagoras gives the adjacent side: \\(\\sqrt{2^{2}-(\\sqrt{3})^{2}}=1\\).",
+              "work": "\\(\\text{adjacent}=\\sqrt{4-3}=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"175.0\" x2=\"305.2\" y2=\"175.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"310.0,175.0 302.6,178.1 302.6,171.9\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"200.0\" x2=\"165.0\" y2=\"9.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"165.0,5.0 168.1,12.4 161.9,12.4\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"175.0\" x2=\"100.0\" y2=\"62.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"100.0\" cy=\"62.4\" r=\"4.5\" fill=\"#2563eb\"/><path d=\"M191.0,175.0 A26,26 0 0 0 152.0,152.5\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"173.0\" y=\"141.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><polygon points=\"165,175 100.0,175 100.0,62.4\" fill=\"#fef3c7\" fill-opacity=\"0.65\"/><line x1=\"165.0\" y1=\"175.0\" x2=\"100.0\" y2=\"62.4\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"62.4\" x2=\"100.0\" y2=\"175.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"175.0\" x2=\"165.0\" y2=\"175.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M154.0,155.9 A22,22 0 0 0 143.0,175.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"131.0\" y=\"166.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><polyline points=\"109.0,175.0 109.0,166.0 100.0,166.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"92.0\" y=\"118.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3 (opposite)</text><text x=\"132.5\" y=\"193.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 (adjacent, negative)</text><text x=\"162.5\" y=\"104.7\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"110.0\" y=\"54.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>"
+              }
+            },
+            {
+              "explain": "Fix the sign. \\(x\\) is OBTUSE (between \\(90^{\\circ}\\) and \\(180^{\\circ}\\)), so the point is in the 2nd quadrant, where \\(\\cos\\) is NEGATIVE (the adjacent side points left of the \\(y\\)-axis).",
+              "work": "\\(\\cos x=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute into the double-angle formula.",
+              "work": "\\(\\begin{aligned}\\sin 2x&=2\\left(\\dfrac{\\sqrt{3}}{2}\\right)\\left(-\\dfrac{1}{2}\\right)\\\\ &=-\\dfrac{\\sqrt{3}}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\sin x=\\dfrac{\\sqrt{3}}{2}\\) with \\(x\\) obtuse gives \\(x=120^{\\circ}\\), so \\(2x=240^{\\circ}\\) (3rd quadrant) and \\(\\sin240^{\\circ}=-\\dfrac{\\sqrt{3}}{2}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: C and D use \\(\\cos x=+\\dfrac{1}{2}\\) (ignoring that \\(x\\) is obtuse); A forgets the factor 2 in \\(2\\sin x\\cos x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "and \\(x\\) is obtuse",
+              "note": "Obtuse \\(\\Rightarrow\\) 2nd quadrant \\(\\Rightarrow\\cos x<0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

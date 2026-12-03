@@ -2875,6 +2875,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "hurlstone2020-e1-q13e",
+          "type": "review",
+          "stem": "Show that if \\(100\\) unique numbers are in a set, then at least \\(17\\) of them have the same remainder when divided by \\(6\\).",
+          "difficulty": "hard",
+          "answer": "When a number is divided by \\(6\\) the remainder is one of \\(0,1,2,3,4,5\\) (6 possible remainders — the 'boxes'). Suppose, for contradiction, that at most \\(16\\) numbers had any one remainder. Then the set would contain at most \\(6\\times16=96\\) numbers, but it contains \\(100>96\\). Contradiction, so some remainder is shared by at least \\(17\\) numbers. (Pigeonhole principle: \\(\\left\\lceil\\dfrac{100}{6}\\right\\rceil=17\\).)",
+          "hint": "Pigeonhole principle: how many different remainders are possible when dividing by \\(6\\)? These are the BOXES; the \\(100\\) numbers are the objects. Try assuming the opposite (each box holds at most \\(16\\)) and count the total.",
+          "steps": [
+            {
+              "explain": "List the possible remainders when an integer is divided by \\(6\\): \\(0,\\ 1,\\ 2,\\ 3,\\ 4,\\ 5\\). There are \\(6\\) possibilities — these are the 'boxes'.",
+              "work": "\\(\\text{number of boxes}=6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 160\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"14\" y=\"40\" width=\"46\" height=\"62\" rx=\"6\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"37.0\" y=\"34.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rem 0</text><text x=\"37.0\" y=\"76.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≤ 16</text><text x=\"37.0\" y=\"92.0\" font-size=\"10\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">numbers</text><rect x=\"66\" y=\"40\" width=\"46\" height=\"62\" rx=\"6\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"89.0\" y=\"34.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rem 1</text><text x=\"89.0\" y=\"76.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≤ 16</text><text x=\"89.0\" y=\"92.0\" font-size=\"10\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">numbers</text><rect x=\"118\" y=\"40\" width=\"46\" height=\"62\" rx=\"6\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"141.0\" y=\"34.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rem 2</text><text x=\"141.0\" y=\"76.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≤ 16</text><text x=\"141.0\" y=\"92.0\" font-size=\"10\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">numbers</text><rect x=\"170\" y=\"40\" width=\"46\" height=\"62\" rx=\"6\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"193.0\" y=\"34.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rem 3</text><text x=\"193.0\" y=\"76.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≤ 16</text><text x=\"193.0\" y=\"92.0\" font-size=\"10\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">numbers</text><rect x=\"222\" y=\"40\" width=\"46\" height=\"62\" rx=\"6\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"245.0\" y=\"34.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rem 4</text><text x=\"245.0\" y=\"76.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≤ 16</text><text x=\"245.0\" y=\"92.0\" font-size=\"10\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">numbers</text><rect x=\"274\" y=\"40\" width=\"46\" height=\"62\" rx=\"6\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"297.0\" y=\"34.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rem 5</text><text x=\"297.0\" y=\"76.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">≤ 16</text><text x=\"297.0\" y=\"92.0\" font-size=\"10\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">numbers</text><text x=\"165.0\" y=\"128.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">6 boxes × at most 16 numbers = at most 96 numbers</text><text x=\"165.0\" y=\"148.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">100 > 96, so some box holds at least 17</text></svg>"
+              }
+            },
+            {
+              "explain": "Assume the OPPOSITE of what we want to show: every remainder is shared by at most \\(16\\) numbers (i.e. no remainder has \\(17\\) or more).",
+              "work": "\\(\\text{each box holds}\\le16\\)"
+            },
+            {
+              "explain": "Count the maximum possible number of numbers under this assumption.",
+              "work": "\\(\\text{total}\\le6\\times16=96\\)"
+            },
+            {
+              "explain": "But the set has \\(100\\) numbers and \\(100>96\\). This is a CONTRADICTION, so the assumption was false.",
+              "work": "\\(100>96\\)"
+            },
+            {
+              "explain": "Therefore at least one remainder is shared by at least \\(17\\) of the numbers. (Same as \\(\\dfrac{100}{6}=16.67\\), rounded UP to \\(17\\).)",
+              "work": "\\(\\left\\lceil\\dfrac{100}{6}\\right\\rceil=17\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least \\(17\\) of them have the same remainder",
+              "note": "Pigeonhole: 6 remainders (boxes); if each \\(\\le16\\) the total \\(\\le96<100\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5602,6 +5649,63 @@
           "meta": {
             "source": "Hunters Hill High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hunters Hill High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "hurlstone2020-e1-q10",
+          "type": "mc",
+          "stem": "A four-digit security code is to be created for a building alarm, using any selection of the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. The code must be entered in the correct order to disarm the alarm when entering the building. Digits may be repeated. It has been decided that the code will contain exactly two different digits, for example 4224 or 7177. If an intruder, who knew about this restriction, tried to guess the alarm code, what is the probability they would get it correct?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{10000}\\)",
+            "\\(\\dfrac{1}{5040}\\)",
+            "\\(\\dfrac{1}{2100}\\)",
+            "\\(\\dfrac{1}{630}\\)"
+          ],
+          "answer": 3,
+          "hint": "The probability of a correct guess is \\(\\dfrac{1}{\\text{number of valid codes}}\\). Count the valid codes by (1) choosing which TWO digits are used, then (2) counting the ways to fill 4 positions using both of them.",
+          "steps": [
+            {
+              "explain": "Choose the two different digits that appear. Order does not matter yet (digits \\(\\{4,2\\}\\) is the same pair as \\(\\{2,4\\}\\)).",
+              "work": "\\(\\binom{10}{2}=45\\)"
+            },
+            {
+              "explain": "For one chosen pair, each of the 4 positions can be either digit: \\(2^{4}=16\\) fillings. But two of them use only ONE digit (e.g. 4444 and 2222) and are not allowed, so subtract those.",
+              "work": "\\(2^{4}-2=14\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 156\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"50\" y=\"30\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"75.0\" y=\"64.0\" font-size=\"24\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"108\" y=\"30\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"133.0\" y=\"64.0\" font-size=\"24\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"166\" y=\"30\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"191.0\" y=\"64.0\" font-size=\"24\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"224\" y=\"30\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"249.0\" y=\"64.0\" font-size=\"24\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"165.0\" y=\"108.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">two different digits, each used at least once</text><text x=\"165.0\" y=\"128.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\">choose the pair: C(10,2) = 45</text><text x=\"165.0\" y=\"146.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\">patterns per pair: 2⁴ − 2 = 14  (remove 4444 and 2222)</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply (multiplication principle) to count all valid codes.",
+              "work": "\\(45\\times14=630\\)"
+            },
+            {
+              "explain": "The intruder makes one guess among the \\(630\\) equally likely valid codes.",
+              "work": "\\(P(\\text{correct})=\\dfrac{1}{630}\\)"
+            },
+            {
+              "explain": "Why not the others: A treats all \\(10^{4}\\) codes as possible (ignores the restriction). B and C come from other wrong counts (such as \\(10\\times9\\times8\\times7\\) or forgetting to subtract 4444 and 2222).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly two different digits",
+              "note": "Choose the pair \\(\\binom{10}{2}\\), then \\(2^{4}-2\\) fillings."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "Hurlstone Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }
