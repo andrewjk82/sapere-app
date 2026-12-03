@@ -6676,6 +6676,101 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q14a",
+          "type": "review",
+          "stem": "The NSGHS brick company manufactures bricks for the building industry. The production capacity for the year is \\(100\\,000\\) standard bricks. The cost of production is fixed at \\(\\$60\\,000\\) plus \\(\\$0.60\\) per brick. The selling price of each brick is \\(\\$1.60\\). The equation of the revenue (\\(R\\)) is shown on the graph below. The \\(y\\)-axis displays the cost/revenue in dollars and the \\(x\\)-axis represents the amount of bricks. Find the equation for the cost (\\(C\\)) of \\(x\\) bricks and plot this graph on the grid above.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 250\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"221.4\" x2=\"393.8\" y2=\"221.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"398.0,221.4 391.6,224.1 391.6,218.7\" fill=\"#1e293b\"/><line x1=\"61.9\" y1=\"226.0\" x2=\"61.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"61.9,16.0 64.6,22.4 59.1,22.4\" fill=\"#1e293b\"/><text x=\"398.0\" y=\"236.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"71.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"116.6\" y1=\"218.4\" x2=\"116.6\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116.6\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20000</text><line x1=\"171.2\" y1=\"218.4\" x2=\"171.2\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.2\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40000</text><line x1=\"225.9\" y1=\"218.4\" x2=\"225.9\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"225.9\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60000</text><line x1=\"280.6\" y1=\"218.4\" x2=\"280.6\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.6\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80000</text><line x1=\"335.3\" y1=\"218.4\" x2=\"335.3\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"335.3\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100000</text><line x1=\"58.9\" y1=\"164.0\" x2=\"64.9\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"168.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50000</text><line x1=\"58.9\" y1=\"106.6\" x2=\"64.9\" y2=\"106.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"110.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100000</text><line x1=\"58.9\" y1=\"49.2\" x2=\"64.9\" y2=\"49.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"53.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150000</text><line x1=\"61.9\" y1=\"221.4\" x2=\"335.3\" y2=\"37.8\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"61.9\" cy=\"221.4\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"335.3\" cy=\"37.8\" r=\"4\" fill=\"#1e293b\"/><text x=\"242.3\" y=\"49.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = 1.6x</text></svg>"
+          },
+          "answer": "\\(C=60\\,000+0.6x\\). Plot a straight line through \\((0,60\\,000)\\) and \\((100\\,000,\\,120\\,000)\\), meeting the revenue line \\(R=1.6x\\) at \\((60\\,000,\\,96\\,000)\\).",
+          "hint": "Cost \\(=\\) fixed cost \\(+\\) (cost per brick) \\(\\times\\) (number of bricks): a straight line with \\(y\\)-intercept equal to the fixed cost and gradient equal to the cost per brick. To plot a line you only need two points.",
+          "steps": [
+            {
+              "explain": "Fixed cost \\(\\$60\\,000\\) (the \\(y\\)-intercept) plus \\(\\$0.60\\) for each of the \\(x\\) bricks.",
+              "work": "\\(C=60\\,000+0.6x\\)"
+            },
+            {
+              "explain": "Two points for the graph: at \\(x=0\\), \\(C=60\\,000\\); at the capacity \\(x=100\\,000\\), \\(C=60\\,000+0.6(100\\,000)=120\\,000\\).",
+              "work": "\\(\\begin{aligned}(0,\\,60\\,000)\\quad\\text{and}\\quad(100\\,000,\\,120\\,000)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Plot the two points and join them with a straight line (red). It starts above the revenue line (fixed costs) and the lines meet at the break-even point.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 250\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"221.4\" x2=\"393.8\" y2=\"221.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"398.0,221.4 391.6,224.1 391.6,218.7\" fill=\"#1e293b\"/><line x1=\"61.9\" y1=\"226.0\" x2=\"61.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"61.9,16.0 64.6,22.4 59.1,22.4\" fill=\"#1e293b\"/><text x=\"398.0\" y=\"236.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"71.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"116.6\" y1=\"218.4\" x2=\"116.6\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116.6\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20000</text><line x1=\"171.2\" y1=\"218.4\" x2=\"171.2\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.2\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40000</text><line x1=\"225.9\" y1=\"218.4\" x2=\"225.9\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"225.9\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60000</text><line x1=\"280.6\" y1=\"218.4\" x2=\"280.6\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.6\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80000</text><line x1=\"335.3\" y1=\"218.4\" x2=\"335.3\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"335.3\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100000</text><line x1=\"58.9\" y1=\"164.0\" x2=\"64.9\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"168.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50000</text><line x1=\"58.9\" y1=\"106.6\" x2=\"64.9\" y2=\"106.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"110.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100000</text><line x1=\"58.9\" y1=\"49.2\" x2=\"64.9\" y2=\"49.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"53.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150000</text><line x1=\"61.9\" y1=\"221.4\" x2=\"335.3\" y2=\"37.8\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"61.9\" cy=\"221.4\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"335.3\" cy=\"37.8\" r=\"4\" fill=\"#1e293b\"/><text x=\"242.3\" y=\"49.2\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = 1.6x</text><line x1=\"61.9\" y1=\"152.5\" x2=\"335.3\" y2=\"83.7\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"61.9\" cy=\"152.5\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"335.3\" cy=\"83.7\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"209.5\" y=\"100.6\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"231.4\" y=\"138.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C = 0.6x + 60 000</text><line x1=\"225.9\" y1=\"221.4\" x2=\"225.9\" y2=\"111.2\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"61.9\" y1=\"111.2\" x2=\"225.9\" y2=\"111.2\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"225.9\" cy=\"111.2\" r=\"5.5\" fill=\"#047857\"/><text x=\"217.9\" y=\"87.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">break even</text><text x=\"217.9\" y=\"101.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(60 000, 96 000)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the equation for the cost",
+              "note": "\\(C=\\) fixed cost \\(+\\) cost per brick \\(\\times x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q14b",
+          "type": "mc",
+          "stem": "The NSGHS brick company manufactures bricks. The cost of production is fixed at \\(\\$60\\,000\\) plus \\(\\$0.60\\) per brick (\\(C=60\\,000+0.6x\\)), and the selling price of each brick is \\(\\$1.60\\) (revenue \\(R=1.6x\\)). How many bricks must be sold to break even?",
+          "difficulty": "easy",
+          "options": [
+            "\\(60\\,000\\) bricks",
+            "\\(37\\,500\\) bricks",
+            "\\(100\\,000\\) bricks",
+            "\\(27\\,273\\) bricks"
+          ],
+          "answer": 0,
+          "hint": "Break even means revenue equals cost: \\(R=C\\). Solve for \\(x\\). Check that the answer is within the capacity of \\(100\\,000\\) bricks.",
+          "steps": [
+            {
+              "explain": "Set revenue equal to cost.",
+              "work": "\\(\\begin{aligned}1.6x&=60\\,000+0.6x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract \\(0.6x\\) from both sides, then divide by \\(1\\). (Each brick earns \\(\\$1.60-\\$0.60=\\$1.00\\) towards the fixed cost.)",
+              "work": "\\(\\begin{aligned}x&=60\\,000\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(60\\,000\\le100\\,000\\), so it is within capacity. The revenue and the cost are both \\(\\$96\\,000\\) there: figure.",
+              "work": "\\(R=1.6(60\\,000)=96\\,000=C\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 250\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"221.4\" x2=\"393.8\" y2=\"221.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"398.0,221.4 391.6,224.1 391.6,218.7\" fill=\"#1e293b\"/><line x1=\"61.9\" y1=\"226.0\" x2=\"61.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"61.9,16.0 64.6,22.4 59.1,22.4\" fill=\"#1e293b\"/><text x=\"398.0\" y=\"236.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"71.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"116.6\" y1=\"218.4\" x2=\"116.6\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"116.6\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20000</text><line x1=\"171.2\" y1=\"218.4\" x2=\"171.2\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"171.2\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40000</text><line x1=\"225.9\" y1=\"218.4\" x2=\"225.9\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"225.9\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60000</text><line x1=\"280.6\" y1=\"218.4\" x2=\"280.6\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.6\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80000</text><line x1=\"335.3\" y1=\"218.4\" x2=\"335.3\" y2=\"224.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"335.3\" y=\"237.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100000</text><line x1=\"58.9\" y1=\"164.0\" x2=\"64.9\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"168.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50000</text><line x1=\"58.9\" y1=\"106.6\" x2=\"64.9\" y2=\"106.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"110.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100000</text><line x1=\"58.9\" y1=\"49.2\" x2=\"64.9\" y2=\"49.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.9\" y=\"53.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">150000</text><line x1=\"61.9\" y1=\"221.4\" x2=\"335.3\" y2=\"37.8\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"61.9\" cy=\"221.4\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"335.3\" cy=\"37.8\" r=\"4\" fill=\"#1e293b\"/><text x=\"242.3\" y=\"49.2\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = 1.6x</text><line x1=\"61.9\" y1=\"152.5\" x2=\"335.3\" y2=\"83.7\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"61.9\" cy=\"152.5\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"335.3\" cy=\"83.7\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"209.5\" y=\"100.6\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"231.4\" y=\"138.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C = 0.6x + 60 000</text><line x1=\"225.9\" y1=\"221.4\" x2=\"225.9\" y2=\"111.2\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"61.9\" y1=\"111.2\" x2=\"225.9\" y2=\"111.2\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"225.9\" cy=\"111.2\" r=\"5.5\" fill=\"#047857\"/><text x=\"217.9\" y=\"87.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">break even</text><text x=\"217.9\" y=\"101.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(60 000, 96 000)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is \\(\\dfrac{60\\,000}{1.6}\\) (ignores the \\(\\$0.60\\) per brick). C is the capacity. D is \\(\\dfrac{60\\,000}{2.2}\\) (adds \\(\\$0.60\\) to the price).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "break even",
+              "note": "Break even: \\(R=C\\Rightarrow1.6x=60\\,000+0.6x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

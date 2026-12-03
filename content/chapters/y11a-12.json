@@ -11053,6 +11053,109 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q29a",
+          "type": "mc",
+          "stem": "A teacher in college asks her mathematics students what other subjects they are studying. She finds that, of her \\(24\\) students, \\(12\\) study physics, \\(8\\) study geography and \\(4\\) study both. A student is chosen at random from the class. Determine whether the event 'the student studies physics' and the event 'the student studies geography' are independent.",
+          "difficulty": "medium",
+          "options": [
+            "Independent: \\(P(P)\\times P(G)=\\dfrac12\\times\\dfrac13=\\dfrac16=P(P\\cap G)\\)",
+            "Not independent: \\(P(P\\cap G)=\\dfrac16\\neq\\dfrac12+\\dfrac13\\)",
+            "Not independent: the events can both happen",
+            "Independent: \\(P(P\\cap G)=P(P)+P(G)\\)"
+          ],
+          "answer": 0,
+          "hint": "Events \\(A\\) and \\(B\\) are independent if and only if \\(P(A\\cap B)=P(A)\\times P(B)\\). Find the three probabilities from the counts (out of \\(24\\)) and test.",
+          "steps": [
+            {
+              "explain": "Probabilities (out of \\(24\\) students).",
+              "work": "\\(\\begin{aligned}P(\\text{physics})&=\\dfrac{12}{24}=\\dfrac12\\\\ P(\\text{geography})&=\\dfrac{8}{24}=\\dfrac13\\\\ P(\\text{both})&=\\dfrac{4}{24}=\\dfrac16\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"10\" y=\"10\" width=\"320\" height=\"190\" rx=\"8\" fill=\"#fff\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><circle cx=\"130\" cy=\"105\" r=\"62\" fill=\"#bfdbfe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"105\" r=\"48\" fill=\"#bbf7d0\" fill-opacity=\"0.55\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"95.0\" y=\"100.0\" font-size=\"17\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"167.0\" y=\"100.0\" font-size=\"17\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"222.0\" y=\"100.0\" font-size=\"17\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"292.0\" y=\"132.0\" font-size=\"17\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"88.0\" y=\"36.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics only</text><text x=\"167.0\" y=\"36.0\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">both</text><text x=\"250.0\" y=\"36.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Geography only</text><text x=\"110.0\" y=\"190.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Physics: 12</text><text x=\"232.0\" y=\"190.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Geography: 8</text><text x=\"20.0\" y=\"22.0\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">24 students</text></svg>"
+              }
+            },
+            {
+              "explain": "Test the product rule.",
+              "work": "\\(\\begin{aligned}P(P)\\times P(G)&=\\dfrac12\\times\\dfrac13=\\dfrac16=P(P\\cap G)\\end{aligned}\\)"
+            },
+            {
+              "explain": "They are equal, so the events ARE independent.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and D mix up the product rule with the addition rule. C: events can overlap and still be independent (independence is about the product, not about being disjoint).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "independent",
+              "note": "Independent \\(\\iff P(A\\cap B)=P(A)P(B)\\): \\(\\dfrac12\\times\\dfrac13=\\dfrac16\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q29b",
+          "type": "mc",
+          "stem": "It is known that for the whole college: the probability of a student studying mathematics is \\(\\dfrac15\\); the probability of a student studying biology is \\(\\dfrac16\\); the probability of a student studying biology given that they study mathematics is \\(\\dfrac38\\). Calculate the probability that in the whole college a student studies mathematics or biology or both.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{7}{24}\\)",
+            "\\(\\dfrac{19}{120}\\)",
+            "\\(\\dfrac{11}{30}\\)",
+            "\\(\\dfrac{3}{40}\\)"
+          ],
+          "answer": 0,
+          "hint": "'Mathematics OR biology OR both' is \\(P(M\\cup B)=P(M)+P(B)-P(M\\cap B)\\). Find \\(P(M\\cap B)\\) from the conditional probability \\(P(B\\,|\\,M)=\\dfrac{P(M\\cap B)}{P(M)}\\).",
+          "steps": [
+            {
+              "explain": "From the conditional probability: \\(P(B\\,|\\,M)=\\dfrac{P(B\\cap M)}{P(M)}\\).",
+              "work": "\\(\\begin{aligned}P(B\\cap M)&=P(B\\,|\\,M)\\times P(M)=\\dfrac38\\times\\dfrac15=\\dfrac{3}{40}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Addition rule (subtract the overlap so it is not counted twice).",
+              "work": "\\(\\begin{aligned}P(M\\cup B)&=\\dfrac15+\\dfrac16-\\dfrac{3}{40}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\(120\\): \\(\\dfrac{24}{120}+\\dfrac{20}{120}-\\dfrac{9}{120}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{35}{120}=\\dfrac{7}{24}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B subtracts \\(\\dfrac{3}{8}\\times\\dfrac16\\) wrongly. C adds the two without subtracting the overlap (\\(\\dfrac{11}{30}\\)). D is just \\(P(M\\cap B)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mathematics or biology or both",
+              "note": "\\(P(M\\cup B)=P(M)+P(B)-P(M\\cap B)\\), \\(P(M\\cap B)=\\dfrac38\\cdot\\dfrac15\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

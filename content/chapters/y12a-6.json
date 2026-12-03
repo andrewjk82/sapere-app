@@ -18640,6 +18640,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q23",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{4}}\\left(\\tan^{2}x+\\sin2x\\right)dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac32-\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac12-\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{3}{2}+\\dfrac{\\pi}{4}\\)",
+            "\\(\\dfrac{\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "You cannot integrate \\(\\tan^{2}x\\) directly. Use the identity \\(\\tan^{2}x=\\sec^{2}x-1\\) and \\(\\int\\sec^{2}x\\,dx=\\tan x\\). Also \\(\\int\\sin2x\\,dx=-\\dfrac12\\cos2x\\).",
+          "steps": [
+            {
+              "explain": "Replace \\(\\tan^{2}x\\) with \\(\\sec^{2}x-1\\) (from \\(1+\\tan^{2}x=\\sec^{2}x\\)).",
+              "work": "\\(\\begin{aligned}\\int_{0}^{\\frac{\\pi}{4}}\\left(\\sec^{2}x-1+\\sin2x\\right)dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Antiderivative: \\(\\tan x-x-\\dfrac12\\cos2x\\).",
+              "work": "\\(\\begin{aligned}&=\\Big[\\tan x-x-\\dfrac12\\cos2x\\Big]_{0}^{\\frac{\\pi}{4}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Upper limit: \\(\\tan\\dfrac{\\pi}{4}-\\dfrac{\\pi}{4}-\\dfrac12\\cos\\dfrac{\\pi}{2}=1-\\dfrac{\\pi}{4}-0\\). Lower limit: \\(0-0-\\dfrac12\\cos0=-\\dfrac12\\).",
+              "work": "\\(\\begin{aligned}&=\\left(1-\\dfrac{\\pi}{4}-0\\right)-\\left(0-0-\\dfrac12\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify: \\(1+\\dfrac12=\\dfrac32\\).",
+              "work": "\\(\\dfrac32-\\dfrac{\\pi}{4}\\approx0.715\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the lower-limit \\(+\\dfrac12\\). C adds \\(\\dfrac{\\pi}{4}\\) (forgot the \\(-x\\) term sign). D keeps only \\(-x\\) evaluated.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "\\(\\tan^2x=\\sec^2x-1\\); watch the lower limit of \\(-\\dfrac12\\cos2x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

@@ -18755,6 +18755,58 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q20a",
+          "type": "mc",
+          "stem": "Helen is creating a mosaic pattern by placing square tiles next to each other in a straight line. Each subsequent tile is half the area of the previous one (the largest tile has side \\(w\\)). Find, in terms of \\(w\\), the length of the sides of the second largest tile.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 200\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"42.0\" y=\"86.0\" width=\"84.0\" height=\"84.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"110.6\" width=\"59.4\" height=\"59.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"185.4\" y=\"128.0\" width=\"42.0\" height=\"42.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"227.4\" y=\"140.3\" width=\"29.7\" height=\"29.7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"257.1\" y=\"149.0\" width=\"21.0\" height=\"21.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"278.1\" y=\"155.2\" width=\"14.8\" height=\"14.8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"292.9\" y=\"159.5\" width=\"10.5\" height=\"10.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"303.4\" y=\"162.6\" width=\"7.4\" height=\"7.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"310.9\" y=\"164.8\" width=\"5.2\" height=\"5.2\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"316.1\" y=\"166.3\" width=\"3.7\" height=\"3.7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"28.0\" y1=\"86.0\" x2=\"28.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"16.0\" y=\"132.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\">w</text><polygon points=\"28,86 24,94 32,94\" fill=\"#1e293b\"/><polygon points=\"28,170 24,162 32,162\" fill=\"#1e293b\"/><line x1=\"38.0\" y1=\"170.0\" x2=\"325.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{w}{\\sqrt{2}}\\)",
+            "\\(\\dfrac{w}{2}\\)",
+            "\\(\\dfrac{w}{4}\\)",
+            "\\(\\dfrac{w}{2\\sqrt2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Work with AREAS first: the largest tile has area \\(w^{2}\\), the next has half of that. The side of a square is the square root of its area.",
+          "steps": [
+            {
+              "explain": "Area of the largest tile \\(=w^{2}\\). The second tile has half that area.",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{2}&=\\dfrac{w^{2}}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Side length \\(=\\sqrt{\\text{area}}\\).",
+              "work": "\\(\\begin{aligned}s_{2}&=\\sqrt{\\dfrac{w^{2}}{2}}=\\dfrac{w}{\\sqrt2}\\approx0.707w\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 200\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"42.0\" y=\"86.0\" width=\"84.0\" height=\"84.0\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"110.6\" width=\"59.4\" height=\"59.4\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"185.4\" y=\"128.0\" width=\"42.0\" height=\"42.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"227.4\" y=\"140.3\" width=\"29.7\" height=\"29.7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"257.1\" y=\"149.0\" width=\"21.0\" height=\"21.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"278.1\" y=\"155.2\" width=\"14.8\" height=\"14.8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"292.9\" y=\"159.5\" width=\"10.5\" height=\"10.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"303.4\" y=\"162.6\" width=\"7.4\" height=\"7.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"310.9\" y=\"164.8\" width=\"5.2\" height=\"5.2\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"316.1\" y=\"166.3\" width=\"3.7\" height=\"3.7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"28.0\" y1=\"86.0\" x2=\"28.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"16.0\" y=\"132.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\">w</text><polygon points=\"28,86 24,94 32,94\" fill=\"#1e293b\"/><polygon points=\"28,170 24,162 32,162\" fill=\"#1e293b\"/><line x1=\"38.0\" y1=\"170.0\" x2=\"325.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"84.0\" y=\"132.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><text x=\"155.7\" y=\"144.3\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w/√2</text><text x=\"206.4\" y=\"153.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w/2</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B halves the SIDE, which would give a quarter of the area. C is a quarter of the side. D is \\(\\dfrac{w}{\\sqrt2}\\) halved again.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "second largest tile",
+              "note": "Half the AREA \\(\\Rightarrow\\) side \\(\\times\\dfrac{1}{\\sqrt2}\\), not \\(\\times\\dfrac12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -46290,6 +46342,49 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q20b",
+          "type": "review",
+          "stem": "Helen is creating a mosaic pattern by placing square tiles next to each other in a straight line. Each subsequent tile is half the area of the previous one (the largest tile has side \\(w\\)). Assume the tiles are in contact with the adjacent tiles, but do not overlap. Show that, no matter how many tiles are in the pattern, the total length of the line of tiles will be less than \\(3.5w\\).",
+          "difficulty": "hard",
+          "answer": "The side lengths form a geometric sequence \\(w,\\ \\dfrac{w}{\\sqrt2},\\ \\dfrac{w}{2},\\ \\ldots\\) with \\(a=w\\) and \\(r=\\dfrac{1}{\\sqrt2}\\approx0.707\\). Since \\(|r|<1\\) the series has a limiting sum \\(S_\\infty=\\dfrac{a}{1-r}=\\dfrac{w}{1-\\dfrac{1}{\\sqrt2}}=(2+\\sqrt2)w\\approx3.414w\\). Every partial sum is smaller than \\(S_\\infty\\), and \\(3.414w<3.5w\\).",
+          "hint": "The tile lengths are the terms of a geometric series. Find \\(a\\) and the common ratio \\(r\\), check \\(|r|<1\\), then use \\(S_\\infty=\\dfrac{a}{1-r}\\) as the upper bound for ANY number of tiles.",
+          "steps": [
+            {
+              "explain": "Side lengths: \\(w,\\ \\dfrac{w}{\\sqrt2},\\ \\dfrac{w}{2},\\ \\dfrac{w}{2\\sqrt2},\\ldots\\) Each is the previous times \\(\\dfrac{1}{\\sqrt2}\\) (from part (a)): geometric with \\(a=w\\), \\(r=\\dfrac{1}{\\sqrt2}\\).",
+              "work": "\\(a=w,\\qquad r=\\dfrac{1}{\\sqrt2}\\approx0.707\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 200\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"42.0\" y=\"86.0\" width=\"84.0\" height=\"84.0\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"110.6\" width=\"59.4\" height=\"59.4\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"185.4\" y=\"128.0\" width=\"42.0\" height=\"42.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"227.4\" y=\"140.3\" width=\"29.7\" height=\"29.7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"257.1\" y=\"149.0\" width=\"21.0\" height=\"21.0\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"278.1\" y=\"155.2\" width=\"14.8\" height=\"14.8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"292.9\" y=\"159.5\" width=\"10.5\" height=\"10.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"303.4\" y=\"162.6\" width=\"7.4\" height=\"7.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"310.9\" y=\"164.8\" width=\"5.2\" height=\"5.2\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"316.1\" y=\"166.3\" width=\"3.7\" height=\"3.7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"28.0\" y1=\"86.0\" x2=\"28.0\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"16.0\" y=\"132.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\">w</text><polygon points=\"28,86 24,94 32,94\" fill=\"#1e293b\"/><polygon points=\"28,170 24,162 32,162\" fill=\"#1e293b\"/><line x1=\"38.0\" y1=\"170.0\" x2=\"325.8\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"84.0\" y=\"132.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text><text x=\"155.7\" y=\"144.3\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w/√2</text><text x=\"206.4\" y=\"153.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w/2</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(|r|<1\\), so the infinite series converges to a limiting sum.",
+              "work": "\\(\\begin{aligned}S_\\infty&=\\dfrac{\\mathit{a}}{1-r}=\\dfrac{w}{1-\\dfrac{1}{\\sqrt2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify: multiply top and bottom by \\(\\sqrt2\\), then rationalise.",
+              "work": "\\(\\begin{aligned}S_\\infty&=\\dfrac{\\sqrt2\\,w}{\\sqrt2-1}\\times\\dfrac{\\sqrt2+1}{\\sqrt2+1}=\\dfrac{\\left(2+\\sqrt2\\right)w}{2-1}=\\left(2+\\sqrt2\\right)w\\approx3.414w\\end{aligned}\\)"
+            },
+            {
+              "explain": "All terms are positive, so every partial sum (any finite number of tiles) is less than \\(S_\\infty\\). Since \\(3.414w<3.5w\\), the total length is always less than \\(3.5w\\).",
+              "work": "\\(S_n<S_\\infty\\approx3.414w<3.5w\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "less than \\(3.5w\\)",
+              "note": "Geometric, \\(r=\\dfrac1{\\sqrt2}\\): \\(S_\\infty=(2+\\sqrt2)w\\approx3.414w<3.5w\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

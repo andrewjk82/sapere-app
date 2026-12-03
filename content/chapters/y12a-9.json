@@ -4290,6 +4290,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q6",
+          "type": "mc",
+          "stem": "James plays a game involving the tossing of two coins. One turn at this game costs \\(\\$1\\). The possible outcomes are listed below along with their payoffs: \\(2\\) Heads pays \\(\\$5\\); \\(1\\) Head and \\(1\\) Tail pays \\(\\$2\\); \\(2\\) Tails pays nothing. What is the financial expectation for this game?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\$1.25\\)",
+            "\\(-\\$1.00\\)",
+            "\\(\\$2.00\\)",
+            "\\(\\$2.25\\)"
+          ],
+          "answer": 0,
+          "hint": "Financial expectation \\(=\\) expected PAYOUT \\(-\\) cost to play. First find the probabilities of \\(2\\) heads, \\(1\\) head and \\(1\\) tail, \\(2\\) tails from the \\(4\\) equally likely outcomes HH, HT, TH, TT.",
+          "steps": [
+            {
+              "explain": "Four equally likely outcomes: HH, HT, TH, TT.",
+              "work": "\\(\\begin{aligned}P(2\\text{ heads})&=\\dfrac14,\\quad P(1\\text{ head, }1\\text{ tail})=\\dfrac24=\\dfrac12,\\quad P(2\\text{ tails})=\\dfrac14\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expected payout \\(=\\sum(\\text{payoff})\\times\\text{probability}\\).",
+              "work": "\\(\\begin{aligned}E(\\text{payout})&=5\\left(\\dfrac14\\right)+2\\left(\\dfrac12\\right)+0\\left(\\dfrac14\\right)=1.25+1=2.25\\end{aligned}\\)"
+            },
+            {
+              "explain": "A turn costs \\(\\$1\\), so the financial expectation (average profit per game) is the payout minus the cost.",
+              "work": "\\(\\begin{aligned}\\text{expectation}&=2.25-1=\\$1.25\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the cost alone (negative). C averages the payoffs without probabilities (\\(\\dfrac{5+2+0}{3}\\approx2.33\\)) or similar. D is \\(\\$2.25\\), the payout WITHOUT subtracting the \\(\\$1\\) cost.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "financial expectation",
+              "note": "Expected payout minus the cost per turn: \\(2.25-1=1.25\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q24",
+          "type": "mc",
+          "stem": "The discrete random variable \\(X\\) has the following probability distribution: \\(x=1,2,3,4,5\\) with \\(P(X=x)=0.3,\\ 0.2,\\ 0.1,\\ a,\\ b\\) respectively, where \\(a\\) and \\(b\\) are constants. Given that \\(E(X)=2.85\\), find the values of \\(a\\) and \\(b\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=0.15,\\ b=0.25\\)",
+            "\\(a=0.25,\\ b=0.15\\)",
+            "\\(a=0.2,\\ b=0.2\\)",
+            "\\(a=0.4,\\ b=0\\)"
+          ],
+          "answer": 0,
+          "hint": "Two unknowns need two equations: (1) the probabilities add to \\(1\\); (2) \\(E(X)=\\sum xP(X=x)=2.85\\). Solve them simultaneously.",
+          "steps": [
+            {
+              "explain": "Probabilities sum to \\(1\\): \\(0.3+0.2+0.1+a+b=1\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+b&=0.4\\qquad(1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expected value \\(\\sum xP(x)=2.85\\).",
+              "work": "\\(\\begin{aligned}1(0.3)+2(0.2)+3(0.1)+4\\mathit{a}+5b&=2.85\\\\ 0.3+0.4+0.3+4\\mathit{a}+5b&=2.85\\\\ 4\\mathit{a}+5b&=1.85\\qquad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve: from (1) \\(a=0.4-b\\); substitute into (2).",
+              "work": "\\(\\begin{aligned}4(0.4-b)+5b&=1.85\\\\ 1.6+b&=1.85\\Rightarrow b=0.25\\\\ \\mathit{a}&=0.4-0.25=0.15\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(0.3+0.2+0.1+0.15+0.25=1\\) ✓ and \\(E(X)=0.3+0.4+0.3+0.6+1.25=2.85\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps \\(a\\) and \\(b\\) (then \\(E=2.95\\)). C and D satisfy \\(a+b=0.4\\) but not \\(E(X)=2.85\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Given that \\(E(X)=2.85\\)",
+              "note": "\\(\\sum P=1\\) and \\(\\sum xP=2.85\\): two equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

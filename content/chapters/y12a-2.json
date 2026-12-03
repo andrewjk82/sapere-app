@@ -3053,6 +3053,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q26",
+          "type": "mc",
+          "stem": "Consider the function \\(f(x)=x^{3}-kx^{2}+3x+3\\). For what values of \\(k\\) is \\(f(x)\\) an increasing function?",
+          "difficulty": "hard",
+          "options": [
+            "\\(-3\\le k\\le3\\)",
+            "\\(k\\le-3\\) or \\(k\\ge3\\)",
+            "\\(k\\ge3\\)",
+            "\\(k\\le3\\)"
+          ],
+          "answer": 0,
+          "hint": "'Increasing' means \\(f'(x)\\ge0\\) for ALL \\(x\\). \\(f'(x)\\) is a quadratic with positive leading coefficient, so it stays \\(\\ge0\\) when it has no two distinct roots: discriminant \\(\\Delta\\le0\\).",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\begin{aligned}f'(x)&=3x^{2}-2kx+3\\end{aligned}\\)"
+            },
+            {
+              "explain": "A parabola opening upward is \\(\\ge0\\) everywhere when it never goes below the axis: \\(\\Delta\\le0\\).",
+              "work": "\\(\\begin{aligned}\\Delta&=(-2k)^{2}-4(3)(3)=4k^{2}-36\\le0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve \\(4k^{2}\\le36\\Rightarrow k^{2}\\le9\\).",
+              "work": "\\(-3\\le k\\le3\\)"
+            },
+            {
+              "explain": "Check \\(k=0\\): \\(f'=3x^{2}+3>0\\) ✓; \\(k=4\\): \\(f'=3x^{2}-8x+3\\) has roots, so it dips below \\(0\\) ✗.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(k^{2}\\ge9\\) (decreasing somewhere). C and D give only one bound.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "increasing function",
+              "note": "\\(f'(x)\\ge0\\) for all \\(x\\Rightarrow\\Delta\\le0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -19599,6 +19653,53 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q28",
+          "type": "review",
+          "stem": "Consider the curve \\(f(x)=2x^{3}-x^{2}-4x+6\\). Find the stationary points of \\(f(x)\\) and determine their nature. Then sketch the curve, clearly labelling the stationary points. You do not need to find the \\(x\\)-intercepts of \\(f(x)\\).",
+          "difficulty": "medium",
+          "answer": "\\(f'(x)=6x^{2}-2x-4=2(3x+2)(x-1)\\), so \\(x=-\\dfrac23\\) or \\(x=1\\). \\(f''(x)=12x-2\\): \\(f''\\left(-\\dfrac23\\right)=-10<0\\), a LOCAL MAXIMUM at \\(\\left(-\\dfrac23,\\dfrac{206}{27}\\right)\\approx(-0.67,\\,7.63)\\); \\(f''(1)=10>0\\), a LOCAL MINIMUM at \\((1,3)\\). Sketch: cubic with positive leading coefficient rising from the bottom left, over the maximum, down to the minimum at \\((1,3)\\) and up to the right; \\(y\\)-intercept \\((0,6)\\).",
+          "hint": "Stationary points: solve \\(f'(x)=0\\). Nature: use the second derivative (\\(f''<0\\) maximum, \\(f''>0\\) minimum) or a sign table. Then sketch a cubic (positive leading coefficient: low on the left, high on the right).",
+          "steps": [
+            {
+              "explain": "Differentiate and factorise.",
+              "work": "\\(\\begin{aligned}f'(x)&=6x^{2}-2x-4=2\\left(3x^{2}-x-2\\right)=2(3x+2)(x-1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Stationary points: \\(f'(x)=0\\).",
+              "work": "\\(\\begin{aligned}x&=-\\dfrac23\\quad\\text{or}\\quad x=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(y\\)-values.",
+              "work": "\\(\\begin{aligned}f(1)&=2-1-4+6=3\\\\ f\\left(-\\dfrac23\\right)&=2\\left(-\\dfrac{8}{27}\\right)-\\dfrac49+\\dfrac83+6=\\dfrac{206}{27}\\approx7.63\\end{aligned}\\)"
+            },
+            {
+              "explain": "Nature using \\(f''(x)=12x-2\\).",
+              "work": "\\(\\begin{aligned}f''\\left(-\\dfrac23\\right)&=-8-2=-10<0\\ \\Rightarrow\\ \\text{local maximum}\\\\ f''(1)&=12-2=10>0\\ \\Rightarrow\\ \\text{local minimum}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sketch: label the maximum \\(\\left(-\\dfrac23,\\dfrac{206}{27}\\right)\\), the minimum \\((1,3)\\) and the \\(y\\)-intercept \\((0,6)\\); positive cubic shape (figure).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"236.0\" x2=\"309.8\" y2=\"236.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,236.0 307.6,238.7 307.6,233.3\" fill=\"#1e293b\"/><line x1=\"164.6\" y1=\"236.0\" x2=\"164.6\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"164.6,16.0 167.3,22.4 161.8,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"251.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"174.6\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"55.8\" y1=\"233.0\" x2=\"55.8\" y2=\"239.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"55.8\" y=\"252.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"110.2\" y1=\"233.0\" x2=\"110.2\" y2=\"239.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"110.2\" y=\"252.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"219.0\" y1=\"233.0\" x2=\"219.0\" y2=\"239.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"219.0\" y=\"252.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"273.4\" y1=\"233.0\" x2=\"273.4\" y2=\"239.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.4\" y=\"252.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"161.6\" y1=\"175.4\" x2=\"167.6\" y2=\"175.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"156.6\" y=\"179.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"161.6\" y1=\"114.9\" x2=\"167.6\" y2=\"114.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"156.6\" y=\"118.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"161.6\" y1=\"54.3\" x2=\"167.6\" y2=\"54.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"156.6\" y=\"58.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><polyline points=\"71.4,238.9 72.3,232.8 73.3,226.8 74.3,221.0 75.3,215.3 76.2,209.8 77.2,204.4 78.2,199.2 79.2,194.1 80.1,189.1 81.1,184.3 82.1,179.6 83.1,175.0 84.0,170.6 85.0,166.2 86.0,162.1 86.9,158.0 87.9,154.0 88.9,150.2 89.9,146.5 90.8,143.0 91.8,139.5 92.8,136.2 93.8,132.9 94.7,129.8 95.7,126.8 96.7,123.9 97.7,121.1 98.6,118.5 99.6,115.9 100.6,113.5 101.6,111.1 102.5,108.9 103.5,106.7 104.5,104.7 105.5,102.7 106.4,100.9 107.4,99.1 108.4,97.4 109.4,95.9 110.3,94.4 111.3,93.0 112.3,91.7 113.3,90.5 114.2,89.4 115.2,88.4 116.2,87.4 117.2,86.5 118.1,85.7 119.1,85.0 120.1,84.4 121.1,83.8 122.0,83.4 123.0,82.9 124.0,82.6 125.0,82.3 125.9,82.1 126.9,82.0 127.9,82.0 128.9,82.0 129.8,82.0 130.8,82.2 131.8,82.4 132.8,82.6 133.7,82.9 134.7,83.3 135.7,83.7 136.7,84.2 137.6,84.7 138.6,85.3 139.6,85.9 140.6,86.6 141.5,87.3 142.5,88.1 143.5,88.9 144.5,89.8 145.4,90.7 146.4,91.7 147.4,92.6 148.4,93.7 149.3,94.7 150.3,95.8 151.3,96.9 152.3,98.1 153.2,99.3 154.2,100.5 155.2,101.7 156.2,103.0 157.1,104.3 158.1,105.6 159.1,107.0 160.0,108.3 161.0,109.7 162.0,111.1 163.0,112.5 163.9,114.0 164.9,115.4 165.9,116.9 166.9,118.3 167.8,119.8 168.8,121.3 169.8,122.8 170.8,124.3 171.7,125.8 172.7,127.3 173.7,128.8 174.7,130.3 175.6,131.8 176.6,133.3 177.6,134.8 178.6,136.3 179.5,137.8 180.5,139.3 181.5,140.7 182.5,142.2 183.4,143.6 184.4,145.1 185.4,146.5 186.4,147.9 187.3,149.3 188.3,150.6 189.3,151.9 190.3,153.3 191.2,154.6 192.2,155.8 193.2,157.1 194.2,158.3 195.1,159.5 196.1,160.6 197.1,161.7 198.1,162.8 199.0,163.9 200.0,164.9 201.0,165.9 202.0,166.8 202.9,167.7 203.9,168.6 204.9,169.4 205.9,170.1 206.8,170.9 207.8,171.5 208.8,172.2 209.8,172.7 210.7,173.3 211.7,173.7 212.7,174.1 213.7,174.5 214.6,174.8 215.6,175.1 216.6,175.2 217.6,175.4 218.5,175.4 219.5,175.4 220.5,175.3 221.5,175.2 222.4,175.0 223.4,174.7 224.4,174.4 225.4,174.0 226.3,173.5 227.3,172.9 228.3,172.3 229.3,171.5 230.2,170.7 231.2,169.9 232.2,168.9 233.1,167.8 234.1,166.7 235.1,165.5 236.1,164.2 237.0,162.8 238.0,161.3 239.0,159.7 240.0,158.0 240.9,156.3 241.9,154.4 242.9,152.4 243.9,150.4 244.8,148.2 245.8,146.0 246.8,143.6 247.8,141.1 248.7,138.5 249.7,135.9 250.7,133.1 251.7,130.2 252.6,127.1 253.6,124.0 254.6,120.8 255.6,117.4 256.5,113.9 257.5,110.3 258.5,106.6 259.5,102.8 260.4,98.8 261.4,94.7 262.4,90.5 263.4,86.2 264.3,81.7 265.3,77.2 266.3,72.4 267.3,67.6 268.2,62.6 269.2,57.5 270.2,52.2 271.2,46.8 272.1,41.3 273.1,35.6 274.1,29.7 275.1,23.8 276.0,17.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"128.3\" cy=\"82.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"118.3\" y=\"72.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max (−2/3, 206/27)</text><circle cx=\"219.0\" cy=\"175.4\" r=\"5.5\" fill=\"#047857\"/><text x=\"229.0\" y=\"197.4\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min (1, 3)</text><circle cx=\"164.6\" cy=\"114.9\" r=\"4\" fill=\"#1e293b\"/><text x=\"172.6\" y=\"108.9\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 6)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the stationary points",
+              "note": "\\(f'=0\\) gives \\(x=-\\dfrac23,1\\); \\(f''=12x-2\\) classifies: max then min."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -27750,6 +27851,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q35b",
+          "type": "review",
+          "stem": "Consider the diagram. \\(OAB\\) is a sector of a circle with centre \\(O\\) and radius \\(r\\) such that \\(\\angle AOB=\\dfrac{\\pi}{6}\\). \\(RSTU\\) is a rectangle drawn inside the sector and \\(\\angle ROA=\\theta\\) as shown in the diagram where \\(0<\\theta<\\dfrac{\\pi}{6}\\). Show that the area of the rectangle can be expressed as \\(A=r^{2}\\left(\\sin\\theta\\cos\\theta-\\sqrt{3}\\sin^{2}\\theta\\right)\\). Hence find the value of \\(\\theta\\) which will maximise the area of the rectangle.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 290\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M330,244 L60,244 A270,270 0 0 1 96.2,109.0 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"76.3,151.7 170.1,151.7 170.1,244.0 76.3,244.0\" fill=\"#fde68a\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"330.0\" y1=\"244.0\" x2=\"76.3\" y2=\"151.7\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"102.2\" y=\"103.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.3\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"180.1\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"170.1\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"76.3\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">U</text><text x=\"340.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M234.7,189.0 A110,110 0 0 0 220.0,244.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"204.5\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"195.8\" y1=\"206.5\" x2=\"204.2\" y2=\"206.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"200.0\" y=\"215.1\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><path d=\"M273.6,223.5 A60,60 0 0 0 270.0,244.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"248.0\" y=\"230.0\" font-size=\"13\" fill=\"#7c3aed\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "answer": "Area \\(=UT\\times RU=\\left(r\\cos\\theta-\\sqrt3\\,r\\sin\\theta\\right)(r\\sin\\theta)=r^{2}\\left(\\sin\\theta\\cos\\theta-\\sqrt3\\sin^{2}\\theta\\right)\\). \\(\\dfrac{dA}{d\\theta}=r^{2}\\left[\\cos^{2}\\theta-\\sin^{2}\\theta-2\\sqrt3\\sin\\theta\\cos\\theta\\right]=r^{2}\\left(\\cos2\\theta-\\sqrt3\\sin2\\theta\\right)=0\\Rightarrow\\tan2\\theta=\\dfrac{1}{\\sqrt3}\\Rightarrow2\\theta=\\dfrac{\\pi}{6}\\Rightarrow\\theta=\\dfrac{\\pi}{12}\\) (\\(15^{\\circ}\\)), inside \\(0<\\theta<\\dfrac{\\pi}{6}\\). It is a maximum: \\(A'\\) changes from positive (\\(\\theta=14^{\\circ}\\)) to negative (\\(\\theta=16^{\\circ}\\)).",
+          "hint": "Area of a rectangle \\(=\\) length \\(\\times\\) width \\(=UT\\times RU\\) (use part (a)). To maximise, differentiate with respect to \\(\\theta\\) (product rule on each term), set \\(\\dfrac{dA}{d\\theta}=0\\), and CHECK the answer is in the allowed range \\(0<\\theta<\\dfrac{\\pi}{6}\\) and that it is a maximum.",
+          "steps": [
+            {
+              "explain": "Width \\(RU=r\\sin\\theta\\); length \\(UT=r\\cos\\theta-\\sqrt3\\,r\\sin\\theta\\) (part (a)).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=UT\\times RU=\\left(r\\cos\\theta-\\sqrt3\\,r\\sin\\theta\\right)r\\sin\\theta\\\\ &=r^{2}\\left(\\sin\\theta\\cos\\theta-\\sqrt3\\sin^{2}\\theta\\right)\\ \\text{ as required}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 290\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M330,244 L60,244 A270,270 0 0 1 96.2,109.0 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"76.3,151.7 170.1,151.7 170.1,244.0 76.3,244.0\" fill=\"#e5e7eb\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"330.0\" y1=\"244.0\" x2=\"76.3\" y2=\"151.7\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polygon points=\"330,244 76.3,244.0 76.3,151.7\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"56.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"102.2\" y=\"103.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.3\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"180.1\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"170.1\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"76.3\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">U</text><text x=\"340.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M234.7,189.0 A110,110 0 0 0 220.0,244.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"204.5\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"195.8\" y1=\"206.5\" x2=\"204.2\" y2=\"206.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"200.0\" y=\"215.1\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><path d=\"M273.6,223.5 A60,60 0 0 0 270.0,244.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"248.0\" y=\"230.0\" font-size=\"13\" fill=\"#7c3aed\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"64.3\" y=\"197.8\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r sin θ</text><text x=\"203.1\" y=\"262.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r cos θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Differentiate (product rule for \\(\\sin\\theta\\cos\\theta\\); chain rule for \\(\\sin^{2}\\theta\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{dA}{d\\theta}&=r^{2}\\left[\\left(\\cos^{2}\\theta-\\sin^{2}\\theta\\right)-2\\sqrt3\\sin\\theta\\cos\\theta\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Double-angle identities: \\(\\cos^{2}\\theta-\\sin^{2}\\theta=\\cos2\\theta\\) and \\(2\\sin\\theta\\cos\\theta=\\sin2\\theta\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dA}{d\\theta}&=r^{2}\\left(\\cos2\\theta-\\sqrt3\\sin2\\theta\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Stationary: \\(\\dfrac{dA}{d\\theta}=0\\) (\\(r^{2}>0\\)). Divide by \\(\\cos2\\theta\\).",
+              "work": "\\(\\begin{aligned}\\cos2\\theta&=\\sqrt3\\sin2\\theta\\\\ \\tan2\\theta&=\\dfrac{1}{\\sqrt3}\\Rightarrow2\\theta=\\dfrac{\\pi}{6}\\Rightarrow\\theta=\\dfrac{\\pi}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{\\pi}{12}\\) (\\(15^{\\circ}\\)) lies in \\(0<\\theta<\\dfrac{\\pi}{6}\\) ✓ (the other solution \\(2\\theta=\\dfrac{\\pi}{6}+\\pi\\) gives \\(\\theta>\\dfrac{\\pi}{6}\\), rejected).",
+              "work": ""
+            },
+            {
+              "explain": "Nature: test the sign of \\(\\dfrac{dA}{d\\theta}\\) either side of \\(15^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\theta=14^{\\circ}&:\\ \\dfrac{dA}{d\\theta}\\approx0.07r^{2}>0\\\\ \\theta=16^{\\circ}&:\\ \\dfrac{dA}{d\\theta}\\approx-0.07r^{2}<0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The area increases then decreases: MAXIMUM at \\(\\theta=\\dfrac{\\pi}{12}\\). Maximum area \\(=r^{2}\\left(1-\\dfrac{\\sqrt3}{2}\\right)\\approx0.134r^{2}\\) (using \\(A=r^{2}\\left[\\sin\\left(2\\theta+\\dfrac{\\pi}{3}\\right)-\\dfrac{\\sqrt3}{2}\\right]\\)).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence find the value of \\(\\theta\\) which will maximise the area",
+              "note": "\\(A'=r^2(\\cos2\\theta-\\sqrt3\\sin2\\theta)=0\\Rightarrow\\theta=\\dfrac\\pi{12}\\); check range and sign change."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -33726,6 +33885,60 @@
           "meta": {
             "source": "Loreto Kirribilli 2024 Year 12 Trial Examination Mathematics Advanced",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q12",
+          "type": "mc",
+          "stem": "Given that \\(f'(x)=3x^{2}-7\\) and \\(f(3)=5\\), find \\(f(x)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(f(x)=x^{3}-7x-1\\)",
+            "\\(f(x)=x^{3}-7x+5\\)",
+            "\\(f(x)=6x-1\\)",
+            "\\(f(x)=x^{3}-7x+1\\)"
+          ],
+          "answer": 0,
+          "hint": "Integrate \\(f'(x)\\) to get \\(f(x)\\) PLUS a constant \\(C\\). Then use \\(f(3)=5\\) to find \\(C\\).",
+          "steps": [
+            {
+              "explain": "Integrate each term (raise the power by \\(1\\), divide by the new power).",
+              "work": "\\(\\begin{aligned}f(x)&=\\int(3x^{2}-7)\\,dx=x^{3}-7x+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(f(3)=5\\): substitute \\(x=3\\).",
+              "work": "\\(\\begin{aligned}5&=3^{3}-7(3)+C=27-21+C=6+C\\\\ C&=5-6=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the function.",
+              "work": "\\(f(x)=x^{3}-7x-1\\)"
+            },
+            {
+              "explain": "Check: \\(f(3)=27-21-1=5\\) ✓ and \\(f'(x)=3x^{2}-7\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B puts \\(C=5\\) (uses the value without substituting). C differentiates instead. D has the wrong sign for \\(C\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find \\(f(x)\\)",
+              "note": "Integrate, add \\(C\\), then use \\(f(3)=5\\) to find \\(C=-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

@@ -21476,6 +21476,102 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q30a",
+          "type": "mc",
+          "stem": "Consider the functions \\(f(x)=x+1\\) and \\(g(x)=\\sqrt{1-x^{2}}\\). Find the value of \\(g(f(-0.5))\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{\\sqrt{3}}{4}\\)",
+            "\\(\\sqrt{1-0.25}\\) is not defined"
+          ],
+          "answer": 0,
+          "hint": "Work from the INSIDE out: first \\(f(-0.5)\\), then put that result into \\(g\\).",
+          "steps": [
+            {
+              "explain": "Inner function first.",
+              "work": "\\(\\begin{aligned}f(-0.5)&=-0.5+1=0.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Now \\(g(0.5)\\).",
+              "work": "\\(\\begin{aligned}g(0.5)&=\\sqrt{1-(0.5)^{2}}=\\sqrt{0.75}=\\dfrac{\\sqrt3}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(f(-0.5)\\). C halves the answer. D: \\(1-0.25=0.75>0\\), so it is defined.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(g(f(-0.5))\\)",
+              "note": "Inside out: \\(f(-0.5)=0.5\\), then \\(g(0.5)=\\dfrac{\\sqrt3}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q30b",
+          "type": "mc",
+          "stem": "Consider the functions \\(f(x)=x+1\\) and \\(g(x)=\\sqrt{1-x^{2}}\\). Find the domain of \\(g(f(x))\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-2\\le x\\le0\\)",
+            "\\(-1\\le x\\le1\\)",
+            "\\(x\\le0\\)",
+            "\\(x\\ge-2\\)"
+          ],
+          "answer": 0,
+          "hint": "First write \\(g(f(x))=\\sqrt{1-(x+1)^{2}}\\). The domain is where the expression under the root is \\(\\ge0\\). (Don't just intersect the separate domains of \\(f\\) and \\(g\\): find it for the COMBINED function.)",
+          "steps": [
+            {
+              "explain": "Compose: replace \\(x\\) in \\(g\\) by \\(f(x)=x+1\\).",
+              "work": "\\(\\begin{aligned}g(f(x))&=\\sqrt{1-(x+1)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The root needs a non-negative argument: \\(1-(x+1)^{2}\\ge0\\Rightarrow(x+1)^{2}\\le1\\Rightarrow-1\\le x+1\\le1\\).",
+              "work": "\\(\\begin{aligned}-1&\\le x+1\\le1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\) from each part.",
+              "work": "\\(-2\\le x\\le0\\)"
+            },
+            {
+              "explain": "Why not the others: B is the domain of \\(g\\) alone. C and D give only one end.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain of \\(g(f(x))\\)",
+              "note": "\\(1-(x+1)^2\\ge0\\Rightarrow-1\\le x+1\\le1\\Rightarrow-2\\le x\\le0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -25607,6 +25703,175 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q10",
+          "type": "mc",
+          "stem": "The graph of \\(f(x)=\\sin x\\) is transformed to the graph of \\(y=g(x)\\) as shown below. Which of the following describes the CORRECT order of transformations that have been applied to \\(f(x)\\)?",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 230\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"115.0\" x2=\"349.8\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"354.0,115.0 347.6,117.7 347.6,112.3\" fill=\"#1e293b\"/><line x1=\"186.0\" y1=\"204.0\" x2=\"186.0\" y2=\"22.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"186.0,18.0 188.7,24.4 183.3,24.4\" fill=\"#1e293b\"/><text x=\"354.0\" y=\"130.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"196.0\" y=\"20.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"34.4,85.3 35.4,86.6 36.4,88.0 37.5,89.3 38.5,90.8 39.5,92.2 40.5,93.7 41.5,95.2 42.5,96.8 43.5,98.3 44.5,99.9 45.5,101.5 46.5,103.2 47.6,104.8 48.6,106.4 49.6,108.1 50.6,109.8 51.6,111.5 52.6,113.1 53.6,114.8 54.6,116.5 55.6,118.2 56.7,119.9 57.7,121.6 58.7,123.2 59.7,124.9 60.7,126.5 61.7,128.1 62.7,129.8 63.7,131.3 64.7,132.9 65.7,134.5 66.8,136.0 67.8,137.5 68.8,138.9 69.8,140.4 70.8,141.8 71.8,143.1 72.8,144.5 73.8,145.8 74.8,147.0 75.9,148.2 76.9,149.4 77.9,150.5 78.9,151.6 79.9,152.6 80.9,153.6 81.9,154.5 82.9,155.4 83.9,156.2 84.9,157.0 86.0,157.7 87.0,158.4 88.0,159.0 89.0,159.5 90.0,160.0 91.0,160.5 92.0,160.8 93.0,161.2 94.0,161.4 95.1,161.6 96.1,161.8 97.1,161.8 98.1,161.8 99.1,161.8 100.1,161.7 101.1,161.5 102.1,161.3 103.1,161.0 104.1,160.7 105.2,160.2 106.2,159.8 107.2,159.3 108.2,158.7 109.2,158.0 110.2,157.3 111.2,156.6 112.2,155.8 113.2,154.9 114.3,154.0 115.3,153.1 116.3,152.1 117.3,151.0 118.3,149.9 119.3,148.8 120.3,147.6 121.3,146.3 122.3,145.1 123.3,143.8 124.4,142.4 125.4,141.0 126.4,139.6 127.4,138.2 128.4,136.7 129.4,135.2 130.4,133.6 131.4,132.1 132.4,130.5 133.5,128.9 134.5,127.3 135.5,125.6 136.5,124.0 137.5,122.3 138.5,120.7 139.5,119.0 140.5,117.3 141.5,115.6 142.5,113.9 143.6,112.2 144.6,110.6 145.6,108.9 146.6,107.2 147.6,105.6 148.6,103.9 149.6,102.3 150.6,100.7 151.6,99.1 152.7,97.5 153.7,96.0 154.7,94.4 155.7,92.9 156.7,91.4 157.7,90.0 158.7,88.6 159.7,87.2 160.7,85.9 161.7,84.6 162.8,83.3 163.8,82.1 164.8,80.9 165.8,79.8 166.8,78.7 167.8,77.7 168.8,76.7 169.8,75.7 170.8,74.8 171.9,74.0 172.9,73.2 173.9,72.5 174.9,71.8 175.9,71.2 176.9,70.6 177.9,70.1 178.9,69.6 179.9,69.2 180.9,68.9 182.0,68.6 183.0,68.4 184.0,68.3 185.0,68.2 186.0,68.2 187.0,68.2 188.0,68.3 189.0,68.4 190.0,68.6 191.1,68.9 192.1,69.2 193.1,69.6 194.1,70.1 195.1,70.6 196.1,71.2 197.1,71.8 198.1,72.5 199.1,73.2 200.1,74.0 201.2,74.8 202.2,75.7 203.2,76.7 204.2,77.7 205.2,78.7 206.2,79.8 207.2,80.9 208.2,82.1 209.2,83.3 210.3,84.6 211.3,85.9 212.3,87.2 213.3,88.6 214.3,90.0 215.3,91.4 216.3,92.9 217.3,94.4 218.3,96.0 219.3,97.5 220.4,99.1 221.4,100.7 222.4,102.3 223.4,103.9 224.4,105.6 225.4,107.2 226.4,108.9 227.4,110.6 228.4,112.2 229.5,113.9 230.5,115.6 231.5,117.3 232.5,119.0 233.5,120.7 234.5,122.3 235.5,124.0 236.5,125.6 237.5,127.3 238.5,128.9 239.6,130.5 240.6,132.1 241.6,133.6 242.6,135.2 243.6,136.7 244.6,138.2 245.6,139.6 246.6,141.0 247.6,142.4 248.7,143.8 249.7,145.1 250.7,146.3 251.7,147.6 252.7,148.8 253.7,149.9 254.7,151.0 255.7,152.1 256.7,153.1 257.7,154.0 258.8,154.9 259.8,155.8 260.8,156.6 261.8,157.3 262.8,158.0 263.8,158.7 264.8,159.3 265.8,159.8 266.8,160.2 267.9,160.7 268.9,161.0 269.9,161.3 270.9,161.5 271.9,161.7 272.9,161.8 273.9,161.8 274.9,161.8 275.9,161.8 276.9,161.6 278.0,161.4 279.0,161.2 280.0,160.8 281.0,160.5 282.0,160.0 283.0,159.5 284.0,159.0 285.0,158.4 286.0,157.7 287.1,157.0 288.1,156.2 289.1,155.4 290.1,154.5 291.1,153.6 292.1,152.6 293.1,151.6 294.1,150.5 295.1,149.4 296.1,148.2 297.2,147.0 298.2,145.8 299.2,144.5 300.2,143.1 301.2,141.8 302.2,140.4 303.2,138.9 304.2,137.5 305.2,136.0 306.3,134.5 307.3,132.9 308.3,131.3 309.3,129.8 310.3,128.1 311.3,126.5 312.3,124.9 313.3,123.2 314.3,121.6 315.3,119.9 316.4,118.2 317.4,116.5 318.4,114.8 319.4,113.1 320.4,111.5 321.4,109.8 322.4,108.1 323.4,106.4 324.4,104.8 325.5,103.2 326.5,101.5 327.5,99.9 328.5,98.3 329.5,96.8 330.5,95.2 331.5,93.7 332.5,92.2 333.5,90.8 334.5,89.3 335.6,88.0 336.6,86.6 337.6,85.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"53.7\" y1=\"112.0\" x2=\"53.7\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"53.7\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3π</text><line x1=\"43.6\" y1=\"129.6\" x2=\"63.8\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53.7\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"141.9\" y1=\"112.0\" x2=\"141.9\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"141.9\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"134.8\" y1=\"129.6\" x2=\"149.0\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"141.9\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.1\" y1=\"112.0\" x2=\"230.1\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"230.1\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"226.1\" y1=\"129.6\" x2=\"234.1\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"230.1\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"318.3\" y1=\"112.0\" x2=\"318.3\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"318.3\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"311.2\" y1=\"129.6\" x2=\"325.4\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"318.3\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"178.0\" y=\"70.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"178.0\" y=\"165.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0.5</text><text x=\"259.0\" y=\"40.1\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = g(x)</text></svg>"
+          },
+          "options": [
+            "Vertical dilation by a factor of \\(2\\); horizontal translation to the right by \\(\\dfrac{\\pi}{2}\\); horizontal dilation by a factor of \\(2\\).",
+            "Vertical dilation by a factor of \\(\\dfrac12\\); horizontal translation to the left by \\(\\dfrac{\\pi}{2}\\); horizontal dilation by a factor of \\(\\dfrac12\\).",
+            "Vertical dilation by a factor of \\(\\dfrac12\\); horizontal dilation by a factor of \\(2\\); horizontal translation to the right by \\(\\dfrac{\\pi}{4}\\).",
+            "Vertical dilation by a factor of \\(\\dfrac12\\); horizontal dilation by a factor of \\(\\dfrac12\\); horizontal translation to the left by \\(\\dfrac{\\pi}{2}\\)."
+          ],
+          "answer": 1,
+          "hint": "First read the graph: amplitude \\(0.5\\), and it is a cosine-shaped curve starting at its maximum at \\(x=0\\). The zeros are \\(\\dfrac{\\pi}{2}\\) apart (half a period), so the period is \\(\\pi\\). Then see which ORDER of steps turns \\(\\sin x\\) into \\(0.5\\cos2x\\). Order matters for translations and dilations.",
+          "steps": [
+            {
+              "explain": "Amplitude is \\(0.5\\), so the vertical dilation factor is \\(\\dfrac12\\): \\(y=\\dfrac12\\sin x\\). Period: zeros at \\(\\dfrac{\\pi}{4}\\) and \\(\\dfrac{3\\pi}{4}\\) are \\(\\dfrac{\\pi}{2}\\) apart (half a period), so the period is \\(\\pi\\) instead of \\(2\\pi\\): horizontal dilation by factor \\(\\dfrac12\\) (\\(x\\to2x\\)).",
+              "work": "\\(y=0.5\\sin(2x)\\ \\text{ has period }\\pi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 230\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"115.0\" x2=\"349.8\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"354.0,115.0 347.6,117.7 347.6,112.3\" fill=\"#1e293b\"/><line x1=\"186.0\" y1=\"204.0\" x2=\"186.0\" y2=\"22.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"186.0,18.0 188.7,24.4 183.3,24.4\" fill=\"#1e293b\"/><text x=\"354.0\" y=\"130.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"196.0\" y=\"20.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"34.4,85.3 35.4,86.6 36.4,88.0 37.5,89.3 38.5,90.8 39.5,92.2 40.5,93.7 41.5,95.2 42.5,96.8 43.5,98.3 44.5,99.9 45.5,101.5 46.5,103.2 47.6,104.8 48.6,106.4 49.6,108.1 50.6,109.8 51.6,111.5 52.6,113.1 53.6,114.8 54.6,116.5 55.6,118.2 56.7,119.9 57.7,121.6 58.7,123.2 59.7,124.9 60.7,126.5 61.7,128.1 62.7,129.8 63.7,131.3 64.7,132.9 65.7,134.5 66.8,136.0 67.8,137.5 68.8,138.9 69.8,140.4 70.8,141.8 71.8,143.1 72.8,144.5 73.8,145.8 74.8,147.0 75.9,148.2 76.9,149.4 77.9,150.5 78.9,151.6 79.9,152.6 80.9,153.6 81.9,154.5 82.9,155.4 83.9,156.2 84.9,157.0 86.0,157.7 87.0,158.4 88.0,159.0 89.0,159.5 90.0,160.0 91.0,160.5 92.0,160.8 93.0,161.2 94.0,161.4 95.1,161.6 96.1,161.8 97.1,161.8 98.1,161.8 99.1,161.8 100.1,161.7 101.1,161.5 102.1,161.3 103.1,161.0 104.1,160.7 105.2,160.2 106.2,159.8 107.2,159.3 108.2,158.7 109.2,158.0 110.2,157.3 111.2,156.6 112.2,155.8 113.2,154.9 114.3,154.0 115.3,153.1 116.3,152.1 117.3,151.0 118.3,149.9 119.3,148.8 120.3,147.6 121.3,146.3 122.3,145.1 123.3,143.8 124.4,142.4 125.4,141.0 126.4,139.6 127.4,138.2 128.4,136.7 129.4,135.2 130.4,133.6 131.4,132.1 132.4,130.5 133.5,128.9 134.5,127.3 135.5,125.6 136.5,124.0 137.5,122.3 138.5,120.7 139.5,119.0 140.5,117.3 141.5,115.6 142.5,113.9 143.6,112.2 144.6,110.6 145.6,108.9 146.6,107.2 147.6,105.6 148.6,103.9 149.6,102.3 150.6,100.7 151.6,99.1 152.7,97.5 153.7,96.0 154.7,94.4 155.7,92.9 156.7,91.4 157.7,90.0 158.7,88.6 159.7,87.2 160.7,85.9 161.7,84.6 162.8,83.3 163.8,82.1 164.8,80.9 165.8,79.8 166.8,78.7 167.8,77.7 168.8,76.7 169.8,75.7 170.8,74.8 171.9,74.0 172.9,73.2 173.9,72.5 174.9,71.8 175.9,71.2 176.9,70.6 177.9,70.1 178.9,69.6 179.9,69.2 180.9,68.9 182.0,68.6 183.0,68.4 184.0,68.3 185.0,68.2 186.0,68.2 187.0,68.2 188.0,68.3 189.0,68.4 190.0,68.6 191.1,68.9 192.1,69.2 193.1,69.6 194.1,70.1 195.1,70.6 196.1,71.2 197.1,71.8 198.1,72.5 199.1,73.2 200.1,74.0 201.2,74.8 202.2,75.7 203.2,76.7 204.2,77.7 205.2,78.7 206.2,79.8 207.2,80.9 208.2,82.1 209.2,83.3 210.3,84.6 211.3,85.9 212.3,87.2 213.3,88.6 214.3,90.0 215.3,91.4 216.3,92.9 217.3,94.4 218.3,96.0 219.3,97.5 220.4,99.1 221.4,100.7 222.4,102.3 223.4,103.9 224.4,105.6 225.4,107.2 226.4,108.9 227.4,110.6 228.4,112.2 229.5,113.9 230.5,115.6 231.5,117.3 232.5,119.0 233.5,120.7 234.5,122.3 235.5,124.0 236.5,125.6 237.5,127.3 238.5,128.9 239.6,130.5 240.6,132.1 241.6,133.6 242.6,135.2 243.6,136.7 244.6,138.2 245.6,139.6 246.6,141.0 247.6,142.4 248.7,143.8 249.7,145.1 250.7,146.3 251.7,147.6 252.7,148.8 253.7,149.9 254.7,151.0 255.7,152.1 256.7,153.1 257.7,154.0 258.8,154.9 259.8,155.8 260.8,156.6 261.8,157.3 262.8,158.0 263.8,158.7 264.8,159.3 265.8,159.8 266.8,160.2 267.9,160.7 268.9,161.0 269.9,161.3 270.9,161.5 271.9,161.7 272.9,161.8 273.9,161.8 274.9,161.8 275.9,161.8 276.9,161.6 278.0,161.4 279.0,161.2 280.0,160.8 281.0,160.5 282.0,160.0 283.0,159.5 284.0,159.0 285.0,158.4 286.0,157.7 287.1,157.0 288.1,156.2 289.1,155.4 290.1,154.5 291.1,153.6 292.1,152.6 293.1,151.6 294.1,150.5 295.1,149.4 296.1,148.2 297.2,147.0 298.2,145.8 299.2,144.5 300.2,143.1 301.2,141.8 302.2,140.4 303.2,138.9 304.2,137.5 305.2,136.0 306.3,134.5 307.3,132.9 308.3,131.3 309.3,129.8 310.3,128.1 311.3,126.5 312.3,124.9 313.3,123.2 314.3,121.6 315.3,119.9 316.4,118.2 317.4,116.5 318.4,114.8 319.4,113.1 320.4,111.5 321.4,109.8 322.4,108.1 323.4,106.4 324.4,104.8 325.5,103.2 326.5,101.5 327.5,99.9 328.5,98.3 329.5,96.8 330.5,95.2 331.5,93.7 332.5,92.2 333.5,90.8 334.5,89.3 335.6,88.0 336.6,86.6 337.6,85.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"53.7\" y1=\"112.0\" x2=\"53.7\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"53.7\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3π</text><line x1=\"43.6\" y1=\"129.6\" x2=\"63.8\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53.7\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"141.9\" y1=\"112.0\" x2=\"141.9\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"141.9\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"134.8\" y1=\"129.6\" x2=\"149.0\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"141.9\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"230.1\" y1=\"112.0\" x2=\"230.1\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"230.1\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"226.1\" y1=\"129.6\" x2=\"234.1\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"230.1\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"318.3\" y1=\"112.0\" x2=\"318.3\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"318.3\" y=\"127.6\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"311.2\" y1=\"129.6\" x2=\"325.4\" y2=\"129.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"318.3\" y=\"137.8\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"178.0\" y=\"70.2\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"178.0\" y=\"165.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−0.5</text><text x=\"259.0\" y=\"40.1\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = g(x)</text><line x1=\"200.0\" y1=\"115.0\" x2=\"200.0\" y2=\"71.8\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"200.0,68.2 202.3,73.7 197.7,73.7\" fill=\"#dc2626\"/><text x=\"208.0\" y=\"89.7\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">amp 0.5</text><line x1=\"362.4\" y1=\"182.5\" x2=\"189.6\" y2=\"182.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"186.0,182.5 191.5,180.1 191.5,184.8\" fill=\"#047857\"/><line x1=\"186.0\" y1=\"182.5\" x2=\"358.8\" y2=\"182.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"362.4,182.5 356.8,184.8 356.8,180.1\" fill=\"#047857\"/><text x=\"274.2\" y=\"203.9\" font-size=\"11\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">period π</text></svg>"
+              }
+            },
+            {
+              "explain": "The graph starts at its MAXIMUM at \\(x=0\\), a cosine. \\(\\sin\\left(x+\\dfrac{\\pi}{2}\\right)=\\cos x\\): translate LEFT by \\(\\dfrac{\\pi}{2}\\) BEFORE the horizontal dilation.",
+              "work": "\\(\\begin{aligned}\\sin x&\\to\\sin\\left(x+\\dfrac{\\pi}{2}\\right)=\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Then the horizontal dilation by factor \\(\\dfrac12\\) replaces \\(x\\) by \\(2x\\): \\(\\cos x\\to\\cos2x\\). Finally times \\(\\dfrac12\\) (Step 1 vertical dilation).",
+              "work": "\\(\\begin{aligned}g(x)&=\\dfrac12\\cos2x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check D: dilating first gives \\(\\sin2x\\); then translating LEFT by \\(\\dfrac{\\pi}{2}\\) gives \\(\\sin2\\left(x+\\dfrac{\\pi}{2}\\right)=\\sin(2x+\\pi)=-\\sin2x\\), not \\(\\cos2x\\). So the translation must come BEFORE the dilation, and by \\(\\dfrac{\\pi}{2}\\) (left).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A has factor \\(2\\) (wrong amplitude). C dilates by \\(2\\) (period \\(4\\pi\\)) and translates by \\(\\dfrac{\\pi}{4}\\) right (wrong). D has the translation after the dilation (gives \\(-\\sin2x\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "CORRECT order of transformations",
+              "note": "Translate \\(\\sin x\\) left \\(\\dfrac\\pi2\\) to get \\(\\cos x\\), THEN dilate \\(\\times\\dfrac12\\) horizontally, and \\(\\times\\dfrac12\\) vertically."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q27a",
+          "type": "mc",
+          "stem": "The diagram shows a sketch of the graph of \\(y=f(x)\\). The graph passes through the points \\((-3,0)\\) and \\((5,0)\\), and has a minimum turning point at \\((2,-6)\\). The graph of \\(y=4f(x+a)\\) passes through the origin. Write down the possible values of \\(a\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"97.5\" x2=\"313.8\" y2=\"97.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,97.5 311.6,100.3 311.6,94.8\" fill=\"#1e293b\"/><line x1=\"145.0\" y1=\"228.0\" x2=\"145.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"145.0,14.0 147.7,20.4 142.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"112.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"155.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"58.7,42.6 59.4,49.0 60.1,55.0 60.8,60.7 61.5,65.9 62.2,70.8 62.9,75.2 63.6,79.3 64.2,83.0 64.9,86.2 65.6,89.1 66.3,91.5 67.0,93.5 67.7,95.2 68.4,96.4 69.1,97.1 69.7,97.5 70.4,97.5 71.1,97.6 71.8,97.6 72.5,97.7 73.2,97.7 73.9,97.8 74.6,97.9 75.2,98.1 75.9,98.2 76.6,98.4 77.3,98.5 78.0,98.7 78.7,99.0 79.4,99.2 80.1,99.4 80.7,99.7 81.4,100.0 82.1,100.3 82.8,100.6 83.5,100.9 84.2,101.2 84.9,101.6 85.6,101.9 86.2,102.3 86.9,102.7 87.6,103.1 88.3,103.5 89.0,103.9 89.7,104.4 90.4,104.9 91.1,105.3 91.8,105.8 92.4,106.3 93.1,106.8 93.8,107.3 94.5,107.9 95.2,108.4 95.9,108.9 96.6,109.5 97.2,110.1 97.9,110.7 98.6,111.3 99.3,111.9 100.0,112.5 100.7,113.1 101.4,113.7 102.1,114.4 102.7,115.0 103.4,115.7 104.1,116.4 104.8,117.1 105.5,117.7 106.2,118.4 106.9,119.1 107.6,119.8 108.2,120.6 108.9,121.3 109.6,122.0 110.3,122.8 111.0,123.5 111.7,124.3 112.4,125.0 113.1,125.8 113.7,126.6 114.4,127.3 115.1,128.1 115.8,128.9 116.5,129.7 117.2,130.5 117.9,131.3 118.6,132.1 119.2,132.9 119.9,133.7 120.6,134.5 121.3,135.4 122.0,136.2 122.7,137.0 123.4,137.8 124.1,138.7 124.7,139.5 125.4,140.3 126.1,141.2 126.8,142.0 127.5,142.9 128.2,143.7 128.9,144.6 129.6,145.4 130.2,146.3 130.9,147.1 131.6,148.0 132.3,148.8 133.0,149.7 133.7,150.5 134.4,151.4 135.1,152.2 135.8,153.0 136.4,153.9 137.1,154.7 137.8,155.6 138.5,156.4 139.2,157.3 139.9,158.1 140.6,158.9 141.2,159.8 141.9,160.6 142.6,161.4 143.3,162.3 144.0,163.1 144.7,163.9 145.4,164.7 146.1,165.5 146.8,166.3 147.4,167.1 148.1,167.9 148.8,168.7 149.5,169.5 150.2,170.3 150.9,171.1 151.6,171.9 152.2,172.6 152.9,173.4 153.6,174.1 154.3,174.9 155.0,175.6 155.7,176.4 156.4,177.1 157.1,177.8 157.8,178.5 158.4,179.3 159.1,180.0 159.8,180.6 160.5,181.3 161.2,182.0 161.9,182.7 162.6,183.3 163.2,184.0 163.9,184.6 164.6,185.2 165.3,185.9 166.0,186.5 166.7,187.1 167.4,187.7 168.1,188.2 168.8,188.8 169.4,189.4 170.1,189.9 170.8,190.5 171.5,191.0 172.2,191.5 172.9,192.0 173.6,192.5 174.2,193.0 174.9,193.4 175.6,193.9 176.3,194.3 177.0,194.7 177.7,195.2 178.4,195.6 179.1,195.9 179.8,196.3 180.4,196.7 181.1,197.0 181.8,197.3 182.5,197.6 183.2,197.9 183.9,198.2 184.6,198.5 185.2,198.8 185.9,199.0 186.6,199.2 187.3,199.4 188.0,199.6 188.7,199.8 189.4,199.9 190.1,200.1 190.8,200.2 191.4,200.3 192.1,200.4 192.8,200.4 193.5,200.5 194.2,200.5 194.9,200.5 195.6,200.5 196.2,200.5 196.9,200.4 197.6,200.4 198.3,200.3 199.0,200.1 199.7,200.0 200.4,199.8 201.1,199.6 201.8,199.4 202.4,199.2 203.1,198.9 203.8,198.6 204.5,198.3 205.2,198.0 205.9,197.6 206.6,197.3 207.2,196.9 207.9,196.5 208.6,196.0 209.3,195.6 210.0,195.1 210.7,194.6 211.4,194.1 212.1,193.6 212.8,193.0 213.4,192.4 214.1,191.8 214.8,191.2 215.5,190.6 216.2,190.0 216.9,189.3 217.6,188.6 218.2,187.9 218.9,187.2 219.6,186.4 220.3,185.7 221.0,184.9 221.7,184.1 222.4,183.3 223.1,182.5 223.7,181.7 224.4,180.8 225.1,179.9 225.8,179.1 226.5,178.1 227.2,177.2 227.9,176.3 228.6,175.3 229.2,174.4 229.9,173.4 230.6,172.4 231.3,171.4 232.0,170.4 232.7,169.3 233.4,168.3 234.1,167.2 234.8,166.2 235.4,165.1 236.1,164.0 236.8,162.9 237.5,161.7 238.2,160.6 238.9,159.4 239.6,158.3 240.2,157.1 240.9,155.9 241.6,154.7 242.3,153.5 243.0,152.3 243.7,151.0 244.4,149.8 245.1,148.5 245.8,147.3 246.4,146.0 247.1,144.7 247.8,143.4 248.5,142.1 249.2,140.8 249.9,139.5 250.6,138.1 251.2,136.8 251.9,135.5 252.6,134.1 253.3,132.7 254.0,131.4 254.7,130.0 255.4,128.6 256.1,127.2 256.8,125.8 257.4,124.4 258.1,122.9 258.8,121.5 259.5,120.1 260.2,118.6 260.9,117.2 261.6,115.8 262.2,114.3 262.9,112.8 263.6,111.4 264.3,109.9 265.0,108.4 265.7,106.9 266.4,105.4 267.1,104.0 267.8,102.5 268.4,101.0 269.1,99.5 269.8,97.9 270.5,96.2 271.2,93.7 271.9,90.4 272.6,86.3 273.2,81.7 273.9,76.4 274.6,70.7 275.3,64.5 276.0,57.9 276.7,50.9 277.4,43.8 278.1,36.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"66.0\" y=\"114.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, 0)</text><text x=\"274.0\" y=\"114.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(5, 0)</text><text x=\"195.0\" y=\"217.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −6)</text></svg>"
+          },
+          "options": [
+            "\\(a=-3\\) or \\(a=5\\)",
+            "\\(a=3\\) or \\(a=-5\\)",
+            "\\(a=-3\\) only",
+            "\\(a=2\\) or \\(a=-6\\)"
+          ],
+          "answer": 0,
+          "hint": "The graph \\(y=4f(x+a)\\) passes through the origin when \\(x=0\\) gives \\(y=0\\): \\(4f(a)=0\\). So \\(a\\) must be an \\(x\\)-intercept of the ORIGINAL graph. The factor \\(4\\) (vertical dilation) does not move the \\(x\\)-intercepts. Careful with the sign: \\(f(x+a)\\) shifts LEFT by \\(a\\).",
+          "steps": [
+            {
+              "explain": "At the origin \\(x=0\\) and \\(y=0\\).",
+              "work": "\\(\\begin{aligned}0&=4f(0+\\mathit{a})=4f(\\mathit{a})\\\\ f(\\mathit{a})&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(f(a)=0\\) happens at the \\(x\\)-intercepts of \\(y=f(x)\\): \\(x=-3\\) and \\(x=5\\).",
+              "work": "\\(a=-3\\quad\\text{or}\\quad a=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"97.5\" x2=\"313.8\" y2=\"97.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,97.5 311.6,100.3 311.6,94.8\" fill=\"#1e293b\"/><line x1=\"145.0\" y1=\"228.0\" x2=\"145.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"145.0,14.0 147.7,20.4 142.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"112.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"155.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"58.7,42.6 59.4,49.0 60.1,55.0 60.8,60.7 61.5,65.9 62.2,70.8 62.9,75.2 63.6,79.3 64.2,83.0 64.9,86.2 65.6,89.1 66.3,91.5 67.0,93.5 67.7,95.2 68.4,96.4 69.1,97.1 69.7,97.5 70.4,97.5 71.1,97.6 71.8,97.6 72.5,97.7 73.2,97.7 73.9,97.8 74.6,97.9 75.2,98.1 75.9,98.2 76.6,98.4 77.3,98.5 78.0,98.7 78.7,99.0 79.4,99.2 80.1,99.4 80.7,99.7 81.4,100.0 82.1,100.3 82.8,100.6 83.5,100.9 84.2,101.2 84.9,101.6 85.6,101.9 86.2,102.3 86.9,102.7 87.6,103.1 88.3,103.5 89.0,103.9 89.7,104.4 90.4,104.9 91.1,105.3 91.8,105.8 92.4,106.3 93.1,106.8 93.8,107.3 94.5,107.9 95.2,108.4 95.9,108.9 96.6,109.5 97.2,110.1 97.9,110.7 98.6,111.3 99.3,111.9 100.0,112.5 100.7,113.1 101.4,113.7 102.1,114.4 102.7,115.0 103.4,115.7 104.1,116.4 104.8,117.1 105.5,117.7 106.2,118.4 106.9,119.1 107.6,119.8 108.2,120.6 108.9,121.3 109.6,122.0 110.3,122.8 111.0,123.5 111.7,124.3 112.4,125.0 113.1,125.8 113.7,126.6 114.4,127.3 115.1,128.1 115.8,128.9 116.5,129.7 117.2,130.5 117.9,131.3 118.6,132.1 119.2,132.9 119.9,133.7 120.6,134.5 121.3,135.4 122.0,136.2 122.7,137.0 123.4,137.8 124.1,138.7 124.7,139.5 125.4,140.3 126.1,141.2 126.8,142.0 127.5,142.9 128.2,143.7 128.9,144.6 129.6,145.4 130.2,146.3 130.9,147.1 131.6,148.0 132.3,148.8 133.0,149.7 133.7,150.5 134.4,151.4 135.1,152.2 135.8,153.0 136.4,153.9 137.1,154.7 137.8,155.6 138.5,156.4 139.2,157.3 139.9,158.1 140.6,158.9 141.2,159.8 141.9,160.6 142.6,161.4 143.3,162.3 144.0,163.1 144.7,163.9 145.4,164.7 146.1,165.5 146.8,166.3 147.4,167.1 148.1,167.9 148.8,168.7 149.5,169.5 150.2,170.3 150.9,171.1 151.6,171.9 152.2,172.6 152.9,173.4 153.6,174.1 154.3,174.9 155.0,175.6 155.7,176.4 156.4,177.1 157.1,177.8 157.8,178.5 158.4,179.3 159.1,180.0 159.8,180.6 160.5,181.3 161.2,182.0 161.9,182.7 162.6,183.3 163.2,184.0 163.9,184.6 164.6,185.2 165.3,185.9 166.0,186.5 166.7,187.1 167.4,187.7 168.1,188.2 168.8,188.8 169.4,189.4 170.1,189.9 170.8,190.5 171.5,191.0 172.2,191.5 172.9,192.0 173.6,192.5 174.2,193.0 174.9,193.4 175.6,193.9 176.3,194.3 177.0,194.7 177.7,195.2 178.4,195.6 179.1,195.9 179.8,196.3 180.4,196.7 181.1,197.0 181.8,197.3 182.5,197.6 183.2,197.9 183.9,198.2 184.6,198.5 185.2,198.8 185.9,199.0 186.6,199.2 187.3,199.4 188.0,199.6 188.7,199.8 189.4,199.9 190.1,200.1 190.8,200.2 191.4,200.3 192.1,200.4 192.8,200.4 193.5,200.5 194.2,200.5 194.9,200.5 195.6,200.5 196.2,200.5 196.9,200.4 197.6,200.4 198.3,200.3 199.0,200.1 199.7,200.0 200.4,199.8 201.1,199.6 201.8,199.4 202.4,199.2 203.1,198.9 203.8,198.6 204.5,198.3 205.2,198.0 205.9,197.6 206.6,197.3 207.2,196.9 207.9,196.5 208.6,196.0 209.3,195.6 210.0,195.1 210.7,194.6 211.4,194.1 212.1,193.6 212.8,193.0 213.4,192.4 214.1,191.8 214.8,191.2 215.5,190.6 216.2,190.0 216.9,189.3 217.6,188.6 218.2,187.9 218.9,187.2 219.6,186.4 220.3,185.7 221.0,184.9 221.7,184.1 222.4,183.3 223.1,182.5 223.7,181.7 224.4,180.8 225.1,179.9 225.8,179.1 226.5,178.1 227.2,177.2 227.9,176.3 228.6,175.3 229.2,174.4 229.9,173.4 230.6,172.4 231.3,171.4 232.0,170.4 232.7,169.3 233.4,168.3 234.1,167.2 234.8,166.2 235.4,165.1 236.1,164.0 236.8,162.9 237.5,161.7 238.2,160.6 238.9,159.4 239.6,158.3 240.2,157.1 240.9,155.9 241.6,154.7 242.3,153.5 243.0,152.3 243.7,151.0 244.4,149.8 245.1,148.5 245.8,147.3 246.4,146.0 247.1,144.7 247.8,143.4 248.5,142.1 249.2,140.8 249.9,139.5 250.6,138.1 251.2,136.8 251.9,135.5 252.6,134.1 253.3,132.7 254.0,131.4 254.7,130.0 255.4,128.6 256.1,127.2 256.8,125.8 257.4,124.4 258.1,122.9 258.8,121.5 259.5,120.1 260.2,118.6 260.9,117.2 261.6,115.8 262.2,114.3 262.9,112.8 263.6,111.4 264.3,109.9 265.0,108.4 265.7,106.9 266.4,105.4 267.1,104.0 267.8,102.5 268.4,101.0 269.1,99.5 269.8,97.9 270.5,96.2 271.2,93.7 271.9,90.4 272.6,86.3 273.2,81.7 273.9,76.4 274.6,70.7 275.3,64.5 276.0,57.9 276.7,50.9 277.4,43.8 278.1,36.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"66.0\" y=\"114.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, 0)</text><text x=\"274.0\" y=\"114.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(5, 0)</text><text x=\"195.0\" y=\"217.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −6)</text><circle cx=\"70.0\" cy=\"97.5\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"270.0\" cy=\"97.5\" r=\"5.5\" fill=\"#dc2626\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(a=-3\\) shifts the graph RIGHT by \\(3\\), so the intercept at \\(x=-3\\) lands on the origin ✓. \\(a=5\\) shifts LEFT by \\(5\\): the intercept at \\(x=5\\) lands on the origin ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the signs reversed (the common mistake). C gives only one value. D uses the turning point's coordinates.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "passes through the origin",
+              "note": "\\(f(a)=0\\): \\(a\\) equals an \\(x\\)-intercept of \\(f\\) (mind the signs)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q27b",
+          "type": "mc",
+          "stem": "The diagram shows a sketch of the graph of \\(y=f(x)\\). The graph passes through the points \\((-3,0)\\) and \\((5,0)\\), and has a minimum turning point at \\((2,-6)\\). The curve \\(y=f(x)\\) is now transformed so that the \\(y\\)-coordinate of the stationary point on the graph of \\(y=bf(x+2)\\) is \\(4\\). Write down the value of \\(b\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"97.5\" x2=\"313.8\" y2=\"97.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,97.5 311.6,100.3 311.6,94.8\" fill=\"#1e293b\"/><line x1=\"145.0\" y1=\"228.0\" x2=\"145.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"145.0,14.0 147.7,20.4 142.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"112.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"155.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"58.7,42.6 59.4,49.0 60.1,55.0 60.8,60.7 61.5,65.9 62.2,70.8 62.9,75.2 63.6,79.3 64.2,83.0 64.9,86.2 65.6,89.1 66.3,91.5 67.0,93.5 67.7,95.2 68.4,96.4 69.1,97.1 69.7,97.5 70.4,97.5 71.1,97.6 71.8,97.6 72.5,97.7 73.2,97.7 73.9,97.8 74.6,97.9 75.2,98.1 75.9,98.2 76.6,98.4 77.3,98.5 78.0,98.7 78.7,99.0 79.4,99.2 80.1,99.4 80.7,99.7 81.4,100.0 82.1,100.3 82.8,100.6 83.5,100.9 84.2,101.2 84.9,101.6 85.6,101.9 86.2,102.3 86.9,102.7 87.6,103.1 88.3,103.5 89.0,103.9 89.7,104.4 90.4,104.9 91.1,105.3 91.8,105.8 92.4,106.3 93.1,106.8 93.8,107.3 94.5,107.9 95.2,108.4 95.9,108.9 96.6,109.5 97.2,110.1 97.9,110.7 98.6,111.3 99.3,111.9 100.0,112.5 100.7,113.1 101.4,113.7 102.1,114.4 102.7,115.0 103.4,115.7 104.1,116.4 104.8,117.1 105.5,117.7 106.2,118.4 106.9,119.1 107.6,119.8 108.2,120.6 108.9,121.3 109.6,122.0 110.3,122.8 111.0,123.5 111.7,124.3 112.4,125.0 113.1,125.8 113.7,126.6 114.4,127.3 115.1,128.1 115.8,128.9 116.5,129.7 117.2,130.5 117.9,131.3 118.6,132.1 119.2,132.9 119.9,133.7 120.6,134.5 121.3,135.4 122.0,136.2 122.7,137.0 123.4,137.8 124.1,138.7 124.7,139.5 125.4,140.3 126.1,141.2 126.8,142.0 127.5,142.9 128.2,143.7 128.9,144.6 129.6,145.4 130.2,146.3 130.9,147.1 131.6,148.0 132.3,148.8 133.0,149.7 133.7,150.5 134.4,151.4 135.1,152.2 135.8,153.0 136.4,153.9 137.1,154.7 137.8,155.6 138.5,156.4 139.2,157.3 139.9,158.1 140.6,158.9 141.2,159.8 141.9,160.6 142.6,161.4 143.3,162.3 144.0,163.1 144.7,163.9 145.4,164.7 146.1,165.5 146.8,166.3 147.4,167.1 148.1,167.9 148.8,168.7 149.5,169.5 150.2,170.3 150.9,171.1 151.6,171.9 152.2,172.6 152.9,173.4 153.6,174.1 154.3,174.9 155.0,175.6 155.7,176.4 156.4,177.1 157.1,177.8 157.8,178.5 158.4,179.3 159.1,180.0 159.8,180.6 160.5,181.3 161.2,182.0 161.9,182.7 162.6,183.3 163.2,184.0 163.9,184.6 164.6,185.2 165.3,185.9 166.0,186.5 166.7,187.1 167.4,187.7 168.1,188.2 168.8,188.8 169.4,189.4 170.1,189.9 170.8,190.5 171.5,191.0 172.2,191.5 172.9,192.0 173.6,192.5 174.2,193.0 174.9,193.4 175.6,193.9 176.3,194.3 177.0,194.7 177.7,195.2 178.4,195.6 179.1,195.9 179.8,196.3 180.4,196.7 181.1,197.0 181.8,197.3 182.5,197.6 183.2,197.9 183.9,198.2 184.6,198.5 185.2,198.8 185.9,199.0 186.6,199.2 187.3,199.4 188.0,199.6 188.7,199.8 189.4,199.9 190.1,200.1 190.8,200.2 191.4,200.3 192.1,200.4 192.8,200.4 193.5,200.5 194.2,200.5 194.9,200.5 195.6,200.5 196.2,200.5 196.9,200.4 197.6,200.4 198.3,200.3 199.0,200.1 199.7,200.0 200.4,199.8 201.1,199.6 201.8,199.4 202.4,199.2 203.1,198.9 203.8,198.6 204.5,198.3 205.2,198.0 205.9,197.6 206.6,197.3 207.2,196.9 207.9,196.5 208.6,196.0 209.3,195.6 210.0,195.1 210.7,194.6 211.4,194.1 212.1,193.6 212.8,193.0 213.4,192.4 214.1,191.8 214.8,191.2 215.5,190.6 216.2,190.0 216.9,189.3 217.6,188.6 218.2,187.9 218.9,187.2 219.6,186.4 220.3,185.7 221.0,184.9 221.7,184.1 222.4,183.3 223.1,182.5 223.7,181.7 224.4,180.8 225.1,179.9 225.8,179.1 226.5,178.1 227.2,177.2 227.9,176.3 228.6,175.3 229.2,174.4 229.9,173.4 230.6,172.4 231.3,171.4 232.0,170.4 232.7,169.3 233.4,168.3 234.1,167.2 234.8,166.2 235.4,165.1 236.1,164.0 236.8,162.9 237.5,161.7 238.2,160.6 238.9,159.4 239.6,158.3 240.2,157.1 240.9,155.9 241.6,154.7 242.3,153.5 243.0,152.3 243.7,151.0 244.4,149.8 245.1,148.5 245.8,147.3 246.4,146.0 247.1,144.7 247.8,143.4 248.5,142.1 249.2,140.8 249.9,139.5 250.6,138.1 251.2,136.8 251.9,135.5 252.6,134.1 253.3,132.7 254.0,131.4 254.7,130.0 255.4,128.6 256.1,127.2 256.8,125.8 257.4,124.4 258.1,122.9 258.8,121.5 259.5,120.1 260.2,118.6 260.9,117.2 261.6,115.8 262.2,114.3 262.9,112.8 263.6,111.4 264.3,109.9 265.0,108.4 265.7,106.9 266.4,105.4 267.1,104.0 267.8,102.5 268.4,101.0 269.1,99.5 269.8,97.9 270.5,96.2 271.2,93.7 271.9,90.4 272.6,86.3 273.2,81.7 273.9,76.4 274.6,70.7 275.3,64.5 276.0,57.9 276.7,50.9 277.4,43.8 278.1,36.4\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><text x=\"66.0\" y=\"114.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−3, 0)</text><text x=\"274.0\" y=\"114.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(5, 0)</text><text x=\"195.0\" y=\"217.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −6)</text></svg>"
+          },
+          "options": [
+            "\\(b=-\\dfrac23\\)",
+            "\\(b=\\dfrac23\\)",
+            "\\(b=-\\dfrac32\\)",
+            "\\(b=-\\dfrac{1}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "The horizontal shift \\(x+2\\) moves the stationary point sideways only: its \\(y\\)-coordinate is still \\(-6\\) before the vertical dilation by \\(b\\). The vertical dilation multiplies the \\(y\\)-coordinate by \\(b\\).",
+          "steps": [
+            {
+              "explain": "The stationary point \\((2,-6)\\) moves to \\((0,\\,-6)\\) under \\(x\\to x+2\\) (left by \\(2\\)); the \\(y\\)-value is unchanged.",
+              "work": "\\((2,-6)\\to(0,-6)\\)"
+            },
+            {
+              "explain": "Multiply the \\(y\\)-coordinate by \\(b\\): new \\(y=-6b\\).",
+              "work": "\\(\\begin{aligned}-6b&=4\\\\ b&=-\\dfrac{4}{6}=-\\dfrac23\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(-6\\times\\left(-\\dfrac23\\right)=4\\) ✓. The negative \\(b\\) also reflects the graph in the \\(x\\)-axis, so the minimum becomes a maximum.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B drops the minus sign (the \\(y\\)-value \\(-6\\) must become \\(+4\\)). C is \\(-\\dfrac{6}{4}\\) inverted. D divides by \\(-6\\) wrongly.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "the \\(y\\)-coordinate of the stationary point",
+              "note": "Horizontal shift does not change \\(y\\); \\(-6b=4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

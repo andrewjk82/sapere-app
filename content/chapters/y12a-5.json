@@ -7376,6 +7376,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q9",
+          "type": "mc",
+          "stem": "What is the derivative of \\(e^{3\\ln x}\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(3x^{2}\\)",
+            "\\(3e^{3\\ln x}\\)",
+            "\\((3\\ln x)e^{3\\ln x-1}\\)",
+            "\\((3\\ln x)e^{\\ln x}\\times\\dfrac{1}{x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify BEFORE differentiating. Use \\(a\\ln x=\\ln x^{a}\\) and \\(e^{\\ln N}=N\\) to turn \\(e^{3\\ln x}\\) into a simple power of \\(x\\).",
+          "steps": [
+            {
+              "explain": "Log law: \\(3\\ln x=\\ln x^{3}\\).",
+              "work": "\\(e^{3\\ln x}=e^{\\ln x^{3}}\\)"
+            },
+            {
+              "explain": "\\(e^{\\ln N}=N\\) (they are inverse functions).",
+              "work": "\\(e^{\\ln x^{3}}=x^{3}\\)"
+            },
+            {
+              "explain": "Differentiate the power.",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(x^{3}\\right)&=3x^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the chain rule: \\(\\dfrac{d}{dx}e^{3\\ln x}=e^{3\\ln x}\\times\\dfrac{3}{x}=x^{3}\\times\\dfrac{3}{x}=3x^{2}\\) ✓ (so B is \\(3e^{3\\ln x}\\), missing the \\(\\dfrac{1}{x}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the chain-rule factor \\(\\dfrac{3}{x}\\) (derivative of \\(3\\ln x\\)). C and D wrongly treat \\(e^{3\\ln x}\\) like a power function.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative of \\(e^{3\\ln x}\\)",
+              "note": "Simplify first: \\(e^{3\\ln x}=x^{3}\\), then differentiate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -17283,6 +17337,66 @@
           "meta": {
             "source": "Knox Grammar School 2021 Trial HSC Examination Mathematics Advanced",
             "school": "Knox Grammar School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q33",
+          "type": "mc",
+          "stem": "The curves \\(y=\\ln x\\) and \\(x+y-1=0\\) are shown in the diagram. Find the exact shaded area bounded by the curves, the \\(y\\)-axis, and the line \\(y=-2\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"32.0\" y1=\"96.6\" x2=\"311.8\" y2=\"96.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"316.0,96.6 309.6,99.3 309.6,93.9\" fill=\"#1e293b\"/><line x1=\"113.2\" y1=\"238.0\" x2=\"113.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"113.2,14.0 115.9,20.4 110.5,20.4\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"111.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"123.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"194.4\" y1=\"93.6\" x2=\"194.4\" y2=\"99.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.4\" y=\"112.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"110.2\" y1=\"57.3\" x2=\"116.2\" y2=\"57.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"61.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"110.2\" y1=\"135.9\" x2=\"116.2\" y2=\"135.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"139.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"110.2\" y1=\"175.2\" x2=\"116.2\" y2=\"175.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"179.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"110.2\" y1=\"214.4\" x2=\"116.2\" y2=\"214.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"218.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><polygon points=\"113.2,57.3 194.4,96.6 194.4,96.6 193.2,97.2 192.0,97.8 190.8,98.4 189.7,98.9 188.5,99.6 187.3,100.2 186.2,100.8 185.0,101.4 183.8,102.1 182.7,102.7 181.5,103.4 180.3,104.1 179.1,104.8 178.0,105.5 176.8,106.2 175.6,106.9 174.5,107.7 173.3,108.4 172.1,109.2 171.0,110.0 169.8,110.8 168.6,111.6 167.4,112.4 166.3,113.3 165.1,114.2 163.9,115.1 162.8,116.0 161.6,116.9 160.4,117.9 159.3,118.9 158.1,119.9 156.9,120.9 155.7,122.0 154.6,123.1 153.4,124.2 152.2,125.3 151.1,126.5 149.9,127.8 148.7,129.0 147.6,130.4 146.4,131.7 145.2,133.1 144.0,134.6 142.9,136.1 141.7,137.7 140.5,139.3 139.4,141.0 138.2,142.8 137.0,144.7 135.9,146.7 134.7,148.8 133.5,151.0 132.4,153.3 131.2,155.8 130.0,158.4 128.8,161.2 127.7,164.3 126.5,167.6 125.3,171.2 124.2,175.2 113.2,175.2\" fill=\"#9ca3af\" fill-opacity=\"0.7\"/><polyline points=\"115.6,234.3 116.3,224.3 117.0,216.3 117.7,209.7 118.4,204.0 119.2,199.1 119.9,194.7 120.6,190.7 121.3,187.1 122.0,183.8 122.7,180.8 123.4,178.0 124.1,175.3 124.8,172.9 125.5,170.5 126.2,168.4 127.0,166.3 127.7,164.3 128.4,162.4 129.1,160.6 129.8,158.9 130.5,157.3 131.2,155.7 131.9,154.2 132.6,152.7 133.3,151.3 134.0,150.0 134.7,148.7 135.5,147.4 136.2,146.2 136.9,145.0 137.6,143.8 138.3,142.7 139.0,141.6 139.7,140.5 140.4,139.5 141.1,138.5 141.8,137.5 142.5,136.5 143.3,135.6 144.0,134.7 144.7,133.8 145.4,132.9 146.1,132.1 146.8,131.2 147.5,130.4 148.2,129.6 148.9,128.8 149.6,128.1 150.3,127.3 151.0,126.6 151.8,125.8 152.5,125.1 153.2,124.4 153.9,123.7 154.6,123.0 155.3,122.4 156.0,121.7 156.7,121.1 157.4,120.4 158.1,119.8 158.8,119.2 159.6,118.6 160.3,118.0 161.0,117.4 161.7,116.8 162.4,116.3 163.1,115.7 163.8,115.2 164.5,114.6 165.2,114.1 165.9,113.5 166.6,113.0 167.3,112.5 168.1,112.0 168.8,111.5 169.5,111.0 170.2,110.5 170.9,110.0 171.6,109.5 172.3,109.1 173.0,108.6 173.7,108.1 174.4,107.7 175.1,107.2 175.9,106.8 176.6,106.3 177.3,105.9 178.0,105.5 178.7,105.0 179.4,104.6 180.1,104.2 180.8,103.8 181.5,103.4 182.2,103.0 182.9,102.6 183.7,102.2 184.4,101.8 185.1,101.4 185.8,101.0 186.5,100.6 187.2,100.2 187.9,99.9 188.6,99.5 189.3,99.1 190.0,98.8 190.7,98.4 191.4,98.1 192.2,97.7 192.9,97.3 193.6,97.0 194.3,96.7 195.0,96.3 195.7,96.0 196.4,95.6 197.1,95.3 197.8,95.0 198.5,94.6 199.2,94.3 200.0,94.0 200.7,93.7 201.4,93.4 202.1,93.0 202.8,92.7 203.5,92.4 204.2,92.1 204.9,91.8 205.6,91.5 206.3,91.2 207.0,90.9 207.7,90.6 208.5,90.3 209.2,90.0 209.9,89.7 210.6,89.5 211.3,89.2 212.0,88.9 212.7,88.6 213.4,88.3 214.1,88.1 214.8,87.8 215.5,87.5 216.3,87.2 217.0,87.0 217.7,86.7 218.4,86.4 219.1,86.2 219.8,85.9 220.5,85.7 221.2,85.4 221.9,85.1 222.6,84.9 223.3,84.6 224.0,84.4 224.8,84.1 225.5,83.9 226.2,83.6 226.9,83.4 227.6,83.1 228.3,82.9 229.0,82.7 229.7,82.4 230.4,82.2 231.1,81.9 231.8,81.7 232.6,81.5 233.3,81.2 234.0,81.0 234.7,80.8 235.4,80.6 236.1,80.3 236.8,80.1 237.5,79.9 238.2,79.7 238.9,79.4 239.6,79.2 240.3,79.0 241.1,78.8 241.8,78.6 242.5,78.3 243.2,78.1 243.9,77.9 244.6,77.7 245.3,77.5 246.0,77.3 246.7,77.1 247.4,76.9 248.1,76.7 248.9,76.4 249.6,76.2 250.3,76.0 251.0,75.8 251.7,75.6 252.4,75.4 253.1,75.2 253.8,75.0 254.5,74.8 255.2,74.6 255.9,74.4 256.6,74.3 257.4,74.1 258.1,73.9 258.8,73.7 259.5,73.5 260.2,73.3 260.9,73.1 261.6,72.9 262.3,72.7 263.0,72.5 263.7,72.4 264.4,72.2 265.2,72.0 265.9,71.8 266.6,71.6 267.3,71.4 268.0,71.3 268.7,71.1 269.4,70.9 270.1,70.7 270.8,70.6 271.5,70.4 272.2,70.2 273.0,70.0 273.7,69.9 274.4,69.7 275.1,69.5 275.8,69.3 276.5,69.2 277.2,69.0 277.9,68.8 278.6,68.7 279.3,68.5 280.0,68.3 280.7,68.2 281.5,68.0 282.2,67.8 282.9,67.7 283.6,67.5 284.3,67.3 285.0,67.2 285.7,67.0 286.4,66.8 287.1,66.7 287.8,66.5 288.5,66.4 289.3,66.2 290.0,66.1 290.7,65.9 291.4,65.7 292.1,65.6 292.8,65.4 293.5,65.3 294.2,65.1 294.9,65.0 295.6,64.8 296.3,64.7 297.0,64.5 297.8,64.4 298.5,64.2 299.2,64.1 299.9,63.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"40.1\" y1=\"22.0\" x2=\"275.5\" y2=\"135.9\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"239.0\" y=\"66.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text><text x=\"153.8\" y=\"37.7\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y − 1 = 0</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac32-e^{-2}\\)",
+            "\\(\\dfrac32+e^{-2}\\)",
+            "\\(\\dfrac52-e^{-2}\\)",
+            "\\(\\dfrac12+e^{-2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The region is easiest to find by integrating with respect to \\(y\\) (horizontal strips): the \\(y\\)-axis (\\(x=0\\)) is the left edge, and the right edge changes from the curve \\(x=e^{y}\\) (for \\(-2\\le y\\le0\\)) to the line \\(x=1-y\\) (for \\(0\\le y\\le1\\)). Rewrite each curve as \\(x=\\ldots\\)",
+          "steps": [
+            {
+              "explain": "Rewrite the boundaries as functions of \\(y\\): \\(y=\\ln x\\Rightarrow x=e^{y}\\); \\(x+y-1=0\\Rightarrow x=1-y\\). The curves meet at \\((1,0)\\).",
+              "work": "\\(x=e^{y},\\qquad x=1-y\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"32.0\" y1=\"96.6\" x2=\"311.8\" y2=\"96.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"316.0,96.6 309.6,99.3 309.6,93.9\" fill=\"#1e293b\"/><line x1=\"113.2\" y1=\"238.0\" x2=\"113.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"113.2,14.0 115.9,20.4 110.5,20.4\" fill=\"#1e293b\"/><text x=\"316.0\" y=\"111.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"123.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"194.4\" y1=\"93.6\" x2=\"194.4\" y2=\"99.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.4\" y=\"112.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"110.2\" y1=\"57.3\" x2=\"116.2\" y2=\"57.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"61.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"110.2\" y1=\"135.9\" x2=\"116.2\" y2=\"135.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"139.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"110.2\" y1=\"175.2\" x2=\"116.2\" y2=\"175.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"179.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"110.2\" y1=\"214.4\" x2=\"116.2\" y2=\"214.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"105.2\" y=\"218.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><polygon points=\"113.2,175.2 124.2,175.2 124.5,173.9 124.9,172.5 125.3,171.2 125.7,169.9 126.2,168.6 126.6,167.3 127.0,166.0 127.5,164.7 128.0,163.4 128.5,162.1 129.0,160.8 129.6,159.5 130.1,158.1 130.7,156.8 131.3,155.5 131.9,154.2 132.5,152.9 133.2,151.6 133.9,150.3 134.6,149.0 135.3,147.7 136.0,146.4 136.8,145.1 137.6,143.7 138.5,142.4 139.3,141.1 140.2,139.8 141.1,138.5 142.1,137.2 143.0,135.9 144.1,134.6 145.1,133.3 146.2,132.0 147.3,130.7 148.5,129.3 149.7,128.0 150.9,126.7 152.2,125.4 153.5,124.1 154.9,122.8 156.3,121.5 157.7,120.2 159.2,118.9 160.8,117.6 162.4,116.3 164.1,114.9 165.8,113.6 167.6,112.3 169.4,111.0 171.3,109.7 173.3,108.4 175.4,107.1 177.5,105.8 179.6,104.5 181.9,103.2 184.2,101.9 186.6,100.5 189.1,99.2 191.7,97.9 194.4,96.6 113.2,96.6\" fill=\"#bfdbfe\" fill-opacity=\"0.85\"/><polygon points=\"113.2,96.6 194.4,96.6 113.2,57.3\" fill=\"#fde68a\" fill-opacity=\"0.9\"/><polyline points=\"115.6,234.3 116.3,224.3 117.0,216.3 117.7,209.7 118.4,204.0 119.2,199.1 119.9,194.7 120.6,190.7 121.3,187.1 122.0,183.8 122.7,180.8 123.4,178.0 124.1,175.3 124.8,172.9 125.5,170.5 126.2,168.4 127.0,166.3 127.7,164.3 128.4,162.4 129.1,160.6 129.8,158.9 130.5,157.3 131.2,155.7 131.9,154.2 132.6,152.7 133.3,151.3 134.0,150.0 134.7,148.7 135.5,147.4 136.2,146.2 136.9,145.0 137.6,143.8 138.3,142.7 139.0,141.6 139.7,140.5 140.4,139.5 141.1,138.5 141.8,137.5 142.5,136.5 143.3,135.6 144.0,134.7 144.7,133.8 145.4,132.9 146.1,132.1 146.8,131.2 147.5,130.4 148.2,129.6 148.9,128.8 149.6,128.1 150.3,127.3 151.0,126.6 151.8,125.8 152.5,125.1 153.2,124.4 153.9,123.7 154.6,123.0 155.3,122.4 156.0,121.7 156.7,121.1 157.4,120.4 158.1,119.8 158.8,119.2 159.6,118.6 160.3,118.0 161.0,117.4 161.7,116.8 162.4,116.3 163.1,115.7 163.8,115.2 164.5,114.6 165.2,114.1 165.9,113.5 166.6,113.0 167.3,112.5 168.1,112.0 168.8,111.5 169.5,111.0 170.2,110.5 170.9,110.0 171.6,109.5 172.3,109.1 173.0,108.6 173.7,108.1 174.4,107.7 175.1,107.2 175.9,106.8 176.6,106.3 177.3,105.9 178.0,105.5 178.7,105.0 179.4,104.6 180.1,104.2 180.8,103.8 181.5,103.4 182.2,103.0 182.9,102.6 183.7,102.2 184.4,101.8 185.1,101.4 185.8,101.0 186.5,100.6 187.2,100.2 187.9,99.9 188.6,99.5 189.3,99.1 190.0,98.8 190.7,98.4 191.4,98.1 192.2,97.7 192.9,97.3 193.6,97.0 194.3,96.7 195.0,96.3 195.7,96.0 196.4,95.6 197.1,95.3 197.8,95.0 198.5,94.6 199.2,94.3 200.0,94.0 200.7,93.7 201.4,93.4 202.1,93.0 202.8,92.7 203.5,92.4 204.2,92.1 204.9,91.8 205.6,91.5 206.3,91.2 207.0,90.9 207.7,90.6 208.5,90.3 209.2,90.0 209.9,89.7 210.6,89.5 211.3,89.2 212.0,88.9 212.7,88.6 213.4,88.3 214.1,88.1 214.8,87.8 215.5,87.5 216.3,87.2 217.0,87.0 217.7,86.7 218.4,86.4 219.1,86.2 219.8,85.9 220.5,85.7 221.2,85.4 221.9,85.1 222.6,84.9 223.3,84.6 224.0,84.4 224.8,84.1 225.5,83.9 226.2,83.6 226.9,83.4 227.6,83.1 228.3,82.9 229.0,82.7 229.7,82.4 230.4,82.2 231.1,81.9 231.8,81.7 232.6,81.5 233.3,81.2 234.0,81.0 234.7,80.8 235.4,80.6 236.1,80.3 236.8,80.1 237.5,79.9 238.2,79.7 238.9,79.4 239.6,79.2 240.3,79.0 241.1,78.8 241.8,78.6 242.5,78.3 243.2,78.1 243.9,77.9 244.6,77.7 245.3,77.5 246.0,77.3 246.7,77.1 247.4,76.9 248.1,76.7 248.9,76.4 249.6,76.2 250.3,76.0 251.0,75.8 251.7,75.6 252.4,75.4 253.1,75.2 253.8,75.0 254.5,74.8 255.2,74.6 255.9,74.4 256.6,74.3 257.4,74.1 258.1,73.9 258.8,73.7 259.5,73.5 260.2,73.3 260.9,73.1 261.6,72.9 262.3,72.7 263.0,72.5 263.7,72.4 264.4,72.2 265.2,72.0 265.9,71.8 266.6,71.6 267.3,71.4 268.0,71.3 268.7,71.1 269.4,70.9 270.1,70.7 270.8,70.6 271.5,70.4 272.2,70.2 273.0,70.0 273.7,69.9 274.4,69.7 275.1,69.5 275.8,69.3 276.5,69.2 277.2,69.0 277.9,68.8 278.6,68.7 279.3,68.5 280.0,68.3 280.7,68.2 281.5,68.0 282.2,67.8 282.9,67.7 283.6,67.5 284.3,67.3 285.0,67.2 285.7,67.0 286.4,66.8 287.1,66.7 287.8,66.5 288.5,66.4 289.3,66.2 290.0,66.1 290.7,65.9 291.4,65.7 292.1,65.6 292.8,65.4 293.5,65.3 294.2,65.1 294.9,65.0 295.6,64.8 296.3,64.7 297.0,64.5 297.8,64.4 298.5,64.2 299.2,64.1 299.9,63.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"40.1\" y1=\"22.0\" x2=\"275.5\" y2=\"135.9\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"96.9\" y1=\"175.2\" x2=\"234.9\" y2=\"175.2\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"239.0\" y=\"66.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text><text x=\"153.8\" y=\"37.7\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + y − 1 = 0</text><text x=\"153.8\" y=\"159.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∫e^y dy</text><text x=\"129.4\" y=\"84.8\" font-size=\"13\" fill=\"#92400e\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½</text></svg>"
+              }
+            },
+            {
+              "explain": "Lower part: \\(-2\\le y\\le0\\), right edge \\(x=e^{y}\\), left edge \\(x=0\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{1}&=\\int_{-2}^{0}e^{y}\\,dy=\\Big[e^{y}\\Big]_{-2}^{0}=1-e^{-2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Upper part: \\(0\\le y\\le1\\), right edge \\(x=1-y\\) (a triangle with base and height \\(1\\)).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{2}&=\\int_{0}^{1}(1-y)\\,dy=\\Big[y-\\dfrac{y^{2}}{2}\\Big]_{0}^{1}=\\dfrac12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two parts.",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=1-e^{-2}+\\dfrac12=\\dfrac32-e^{-2}\\ \\text{units}^{2}\\approx1.36\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B adds \\(e^{-2}\\) (sign error on the lower limit). C uses \\(\\int\\) with the wrong triangle (area \\(1\\) not \\(\\dfrac12\\)). D leaves out the \\(1\\) from \\(\\left[e^{y}\\right]\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exact shaded area",
+              "note": "Integrate w.r.t. \\(y\\): \\(\\int_{-2}^{0}e^{y}dy+\\int_0^1(1-y)dy\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

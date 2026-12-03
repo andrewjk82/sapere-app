@@ -9697,6 +9697,96 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q19a",
+          "type": "review",
+          "stem": "The continuous random variable \\(X\\) has cumulative distribution function \\(F(x)=\\begin{cases}0,&x<1\\\\ k(x^{2}-x),&1\\le x\\le2\\\\ 1,&x>2\\end{cases}\\) where \\(k\\) is a constant. Show that \\(k=\\dfrac12\\), and hence find the \\(90^{\\text{th}}\\) percentile value of \\(X\\), giving your answer correct to three significant figures.",
+          "difficulty": "medium",
+          "answer": "\\(F(2)=1\\Rightarrow k(4-2)=1\\Rightarrow k=\\dfrac12\\). The \\(90^{\\text{th}}\\) percentile \\(m\\) satisfies \\(F(m)=0.9\\): \\(\\dfrac12(m^{2}-m)=0.9\\Rightarrow m^{2}-m-1.8=0\\Rightarrow m=\\dfrac{1+\\sqrt{8.2}}{2}\\approx1.93\\) (the negative root is rejected since \\(1\\le m\\le2\\)).",
+          "hint": "A CDF is continuous and must reach \\(1\\) at the top of the range: \\(F(2)=1\\). The \\(p\\)-th percentile is the value \\(m\\) with \\(F(m)=\\dfrac{p}{100}\\).",
+          "steps": [
+            {
+              "explain": "\\(F\\) is continuous and \\(F(x)=1\\) for \\(x>2\\), so \\(F(2)=1\\).",
+              "work": "\\(\\begin{aligned}k\\left(2^{2}-2\\right)&=1\\\\ 2k&=1\\Rightarrow k=\\dfrac12\\ \\text{ as required}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The \\(90^{\\text{th}}\\) percentile \\(m\\): \\(90\\%\\) of the distribution lies below it, so \\(F(m)=0.9\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12\\left(m^{2}-m\\right)&=0.9\\\\ m^{2}-m-1.8&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quadratic formula with \\(a=1\\), \\(b=-1\\), \\(c=-1.8\\).",
+              "work": "\\(\\begin{aligned}m&=\\dfrac{1\\pm\\sqrt{1+7.2}}{2}=\\dfrac{1\\pm\\sqrt{8.2}}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(m\\) must lie in \\([1,2]\\), so reject the negative root \\(\\dfrac{1-2.8636}{2}\\approx-0.93\\).",
+              "work": "\\(\\begin{aligned}m&=\\dfrac{1+2.8636}{2}\\approx1.93\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(k=\\dfrac12\\)",
+              "note": "\\(F(2)=1\\); percentile: solve \\(F(m)=0.9\\), reject roots outside \\([1,2]\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q19b",
+          "type": "mc",
+          "stem": "The continuous random variable \\(X\\) has cumulative distribution function \\(F(x)=\\begin{cases}0,&x<1\\\\ k(x^{2}-x),&1\\le x\\le2\\\\ 1,&x>2\\end{cases}\\) where \\(k\\) is a constant. Find an expression for \\(f(x)\\), which represents the probability density function of \\(X\\). (Use \\(k=\\dfrac12\\).)",
+          "difficulty": "easy",
+          "options": [
+            "\\(f(x)=x-\\dfrac12\\) for \\(1\\le x\\le2\\), and \\(0\\) otherwise",
+            "\\(f(x)=\\dfrac{x^{3}}{6}-\\dfrac{x^{2}}{4}\\) for \\(1\\le x\\le2\\), and \\(0\\) otherwise",
+            "\\(f(x)=\\dfrac12\\left(x^{2}-x\\right)\\) for \\(1\\le x\\le2\\), and \\(0\\) otherwise",
+            "\\(f(x)=2x-1\\) for \\(1\\le x\\le2\\), and \\(0\\) otherwise"
+          ],
+          "answer": 0,
+          "hint": "The PDF is the DERIVATIVE of the CDF: \\(f(x)=F'(x)\\). Differentiate each piece (the constants \\(0\\) and \\(1\\) give \\(0\\)).",
+          "steps": [
+            {
+              "explain": "Differentiate \\(F(x)=\\dfrac12\\left(x^{2}-x\\right)\\) on \\(1\\le x\\le2\\).",
+              "work": "\\(\\begin{aligned}f(x)&=F'(x)=\\dfrac12(2x-1)=x-\\dfrac12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Outside \\([1,2]\\) the CDF is constant (\\(0\\) or \\(1\\)), so \\(f(x)=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Check: \\(\\int_{1}^{2}\\left(x-\\dfrac12\\right)dx=\\left[\\dfrac{x^{2}}{2}-\\dfrac{x}{2}\\right]_{1}^{2}=(2-1)-\\left(\\dfrac12-\\dfrac12\\right)=1\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B integrates instead of differentiating. C is \\(F(x)\\) itself. D forgets the factor \\(\\dfrac12\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "probability density function",
+              "note": "\\(f(x)=F'(x)\\): differentiate the CDF."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13774,6 +13864,152 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q21a",
+          "type": "mc",
+          "stem": "The heights of female students at NSGHS are normally distributed with a mean of \\(168\\) cm and a standard deviation of \\(4.5\\) cm. Find the probability that the height of a randomly selected female student attending NSGHS is between \\(159\\) cm and \\(163.5\\) cm.",
+          "difficulty": "medium",
+          "options": [
+            "\\(0.135\\) (about \\(13.5\\%\\))",
+            "\\(0.34\\)",
+            "\\(0.025\\)",
+            "\\(0.27\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert the heights to \\(z\\)-scores \\(z=\\dfrac{x-\\mu}{\\sigma}\\) and use the empirical rule (\\(68\\%,95\\%,99.7\\%\\)). Both heights are a whole number of standard deviations from the mean.",
+          "steps": [
+            {
+              "explain": "\\(z\\)-scores: \\(\\mu=168\\), \\(\\sigma=4.5\\).",
+              "work": "\\(\\begin{aligned}z_{159}&=\\dfrac{159-168}{4.5}=-2\\\\ z_{163.5}&=\\dfrac{163.5-168}{4.5}=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "So we need \\(P(-2<Z<-1)\\): between \\(1\\) and \\(2\\) standard deviations BELOW the mean. By the empirical rule \\(P(-2<Z<2)\\approx0.95\\) and \\(P(-1<Z<1)\\approx0.68\\); the two tails (both sides) between \\(1\\) and \\(2\\) SD hold \\(0.95-0.68=0.27\\); by symmetry each side has half.",
+              "work": "\\(\\begin{aligned}P(-2<Z<-1)&=\\dfrac{0.95-0.68}{2}=0.135\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(P(-1<Z<0)\\) (\\(34\\%\\)). C is the tail below \\(-2\\) (\\(2.5\\%\\)). D is BOTH sides (\\(27\\%\\)), forgetting to halve.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "between \\(159\\) cm and \\(163.5\\) cm",
+              "note": "\\(z=-2\\) and \\(z=-1\\); empirical rule: \\(\\dfrac{95-68}{2}=13.5\\%\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q21b",
+          "type": "mc",
+          "stem": "The heights of female students at NSGHS are normally distributed with a mean of \\(168\\) cm and a standard deviation of \\(4.5\\) cm. It is also known that the heights of male students at NSBHS are normally distributed with a mean of \\(170\\) cm and standard deviation of \\(6.5\\) cm. Wendy is a student at NSGHS and she is \\(173.5\\) cm tall. Caleb is a student at NSBHS and he is \\(176\\) cm tall. Who is the taller student relative to their peers in their own school? Justify your answer.",
+          "difficulty": "medium",
+          "options": [
+            "Wendy: her \\(z\\)-score is \\(1.22\\), larger than Caleb's \\(0.92\\)",
+            "Caleb: he is taller (\\(176>173.5\\))",
+            "Caleb: his \\(z\\)-score \\(0.92\\) is larger than Wendy's \\(1.22\\)",
+            "They are equally tall relative to their peers"
+          ],
+          "answer": 0,
+          "hint": "To compare values from DIFFERENT distributions, convert each to a \\(z\\)-score (number of standard deviations above the mean). The larger \\(z\\)-score is further above the average of that group.",
+          "steps": [
+            {
+              "explain": "Wendy (NSGHS: \\(\\mu=168\\), \\(\\sigma=4.5\\)).",
+              "work": "\\(\\begin{aligned}z_{W}&=\\dfrac{173.5-168}{4.5}=\\dfrac{5.5}{4.5}\\approx1.22\\end{aligned}\\)"
+            },
+            {
+              "explain": "Caleb (NSBHS: \\(\\mu=170\\), \\(\\sigma=6.5\\)).",
+              "work": "\\(\\begin{aligned}z_{C}&=\\dfrac{176-170}{6.5}=\\dfrac{6}{6.5}\\approx0.92\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(1.22>0.92\\): Wendy is \\(1.22\\) standard deviations above her school's mean, Caleb only \\(0.92\\). Relative to peers, Wendy is taller.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B compares raw heights (different groups, different spreads). C reverses the comparison. D: the \\(z\\)-scores differ.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "taller student relative to their peers",
+              "note": "Compare \\(z\\)-scores: \\(1.22\\) vs \\(0.92\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q21c",
+          "type": "mc",
+          "stem": "The heights of female students at NSGHS are normally distributed with a mean of \\(168\\) cm and a standard deviation of \\(4.5\\) cm. The heights of male students at NSBHS are normally distributed with a mean of \\(170\\) cm and standard deviation of \\(6.5\\) cm. Wendy is \\(173.5\\) cm tall. What height would Caleb need to be in order to be comparable to Wendy's height in relation to her school peers?",
+          "difficulty": "medium",
+          "options": [
+            "\\(177.9\\) cm",
+            "\\(175.5\\) cm",
+            "\\(176\\) cm",
+            "\\(173.5\\) cm"
+          ],
+          "answer": 0,
+          "hint": "'Comparable in relation to peers' means the SAME \\(z\\)-score. Use Wendy's \\(z=\\dfrac{5.5}{4.5}\\) and convert back with \\(x=\\mu+z\\sigma\\) using the NSBHS mean and SD.",
+          "steps": [
+            {
+              "explain": "Wendy's \\(z\\)-score.",
+              "work": "\\(z=\\dfrac{173.5-168}{4.5}=\\dfrac{11}{9}\\approx1.222\\)"
+            },
+            {
+              "explain": "Caleb needs the same \\(z\\): \\(x=\\mu+z\\sigma\\) with \\(\\mu=170\\), \\(\\sigma=6.5\\).",
+              "work": "\\(\\begin{aligned}x&=170+\\dfrac{11}{9}\\times6.5=170+7.944\\ldots\\\\ &\\approx177.9\\ \\text{cm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{177.9-170}{6.5}\\approx1.22\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B adds Wendy's \\(5.5\\) cm above the mean to \\(170\\) (same raw difference, not the same \\(z\\)). C is Caleb's actual height (\\(z=0.92\\)). D is Wendy's actual height.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "comparable to Wendy's height",
+              "note": "Same \\(z\\)-score: \\(x=170+1.222\\times6.5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }

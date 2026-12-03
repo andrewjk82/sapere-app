@@ -5740,6 +5740,55 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q35a",
+          "type": "review",
+          "stem": "Consider the diagram. \\(OAB\\) is a sector of a circle with centre \\(O\\) and radius \\(r\\) such that \\(\\angle AOB=\\dfrac{\\pi}{6}\\). \\(RSTU\\) is a rectangle drawn inside the sector and \\(\\angle ROA=\\theta\\) as shown in the diagram where \\(0<\\theta<\\dfrac{\\pi}{6}\\). Show that \\(UT=r\\cos\\theta-\\sqrt{3}\\,r\\sin\\theta\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 290\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M330,244 L60,244 A270,270 0 0 1 96.2,109.0 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"76.3,151.7 170.1,151.7 170.1,244.0 76.3,244.0\" fill=\"#fde68a\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"330.0\" y1=\"244.0\" x2=\"76.3\" y2=\"151.7\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"102.2\" y=\"103.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.3\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"180.1\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"170.1\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"76.3\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">U</text><text x=\"340.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M234.7,189.0 A110,110 0 0 0 220.0,244.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"204.5\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"195.8\" y1=\"206.5\" x2=\"204.2\" y2=\"206.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"200.0\" y=\"215.1\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><path d=\"M273.6,223.5 A60,60 0 0 0 270.0,244.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"248.0\" y=\"230.0\" font-size=\"13\" fill=\"#7c3aed\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+          },
+          "answer": "In right triangle \\(ORU\\): \\(OU=r\\cos\\theta\\) and \\(RU=r\\sin\\theta\\). \\(ST=RU=r\\sin\\theta\\) (opposite sides of a rectangle). In right triangle \\(OTS\\) with \\(\\angle SOT=\\dfrac{\\pi}{6}\\): \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{ST}{OT}\\Rightarrow OT=\\sqrt3\\,ST=\\sqrt3\\,r\\sin\\theta\\). So \\(UT=OU-OT=r\\cos\\theta-\\sqrt3\\,r\\sin\\theta\\).",
+          "hint": "Find \\(OU\\) and \\(OT\\) (both on the line \\(OA\\)) and subtract. \\(OU\\) comes from the triangle containing \\(\\theta\\). \\(OT\\) comes from the triangle containing \\(\\dfrac{\\pi}{6}\\), using the fact that \\(ST=RU\\) in a rectangle. State the reason for each step.",
+          "steps": [
+            {
+              "explain": "Triangle \\(ORU\\) is right-angled at \\(U\\) with hypotenuse \\(OR=r\\) (radius) and angle \\(\\theta\\) at \\(O\\).",
+              "work": "\\(\\begin{aligned}OU&=r\\cos\\theta,\\qquad RU=r\\sin\\theta\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 290\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M330,244 L60,244 A270,270 0 0 1 96.2,109.0 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"76.3,151.7 170.1,151.7 170.1,244.0 76.3,244.0\" fill=\"#e5e7eb\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"330.0\" y1=\"244.0\" x2=\"76.3\" y2=\"151.7\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polygon points=\"330,244 76.3,244.0 76.3,151.7\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"56.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"102.2\" y=\"103.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.3\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"180.1\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"170.1\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"76.3\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">U</text><text x=\"340.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M234.7,189.0 A110,110 0 0 0 220.0,244.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"204.5\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"195.8\" y1=\"206.5\" x2=\"204.2\" y2=\"206.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"200.0\" y=\"215.1\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><path d=\"M273.6,223.5 A60,60 0 0 0 270.0,244.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"248.0\" y=\"230.0\" font-size=\"13\" fill=\"#7c3aed\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"64.3\" y=\"197.8\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r sin θ</text><text x=\"203.1\" y=\"262.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r cos θ</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(RSTU\\) is a rectangle, so opposite sides are equal: \\(ST=RU=r\\sin\\theta\\).",
+              "work": "\\(ST=r\\sin\\theta\\)"
+            },
+            {
+              "explain": "Triangle \\(OTS\\) is right-angled at \\(T\\) with \\(\\angle SOT=\\dfrac{\\pi}{6}\\) (because \\(S\\) is on \\(OB\\)). \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}=\\dfrac{ST}{OT}\\).",
+              "work": "\\(\\begin{aligned}OT&=\\dfrac{ST}{\\tan\\dfrac{\\pi}{6}}=\\sqrt3\\,ST=\\sqrt3\\,r\\sin\\theta\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 290\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M330,244 L60,244 A270,270 0 0 1 96.2,109.0 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"76.3,151.7 170.1,151.7 170.1,244.0 76.3,244.0\" fill=\"#e5e7eb\" fill-opacity=\"0.8\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"330.0\" y1=\"244.0\" x2=\"76.3\" y2=\"151.7\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polygon points=\"330,244 170.1,244.0 170.1,151.7\" fill=\"#bbf7d0\" fill-opacity=\"0.85\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"56.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"102.2\" y=\"103.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"62.3\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"180.1\" y=\"145.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"170.1\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"76.3\" y=\"262.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">U</text><text x=\"340.0\" y=\"260.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M234.7,189.0 A110,110 0 0 0 220.0,244.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"204.5\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"195.8\" y1=\"206.5\" x2=\"204.2\" y2=\"206.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"200.0\" y=\"215.1\" font-size=\"9.9\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><path d=\"M273.6,223.5 A60,60 0 0 0 270.0,244.0\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"248.0\" y=\"230.0\" font-size=\"13\" fill=\"#7c3aed\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"160.1\" y=\"197.8\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ST = r sin θ</text><text x=\"250.0\" y=\"262.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OT = √3 r sin θ</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(U\\), \\(T\\) lie on \\(OA\\) with \\(U\\) further from \\(O\\) than \\(T\\): \\(UT=OU-OT\\).",
+              "work": "\\(\\begin{aligned}UT&=r\\cos\\theta-\\sqrt3\\,r\\sin\\theta\\ \\text{ as required}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(UT=r\\cos\\theta-\\sqrt{3}\\,r\\sin\\theta\\)",
+              "note": "\\(UT=OU-OT\\); \\(OU=r\\cos\\theta\\); \\(OT=\\sqrt3\\,ST\\) and \\(ST=RU\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -21507,6 +21556,46 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q17a",
+          "type": "review",
+          "stem": "Show that the equation \\(\\dfrac{4\\cos\\theta}{\\tan\\theta}+15=0\\) can be expressed as \\(4\\sin^{2}\\theta-15\\sin\\theta-4=0\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dfrac{4\\cos\\theta}{\\tan\\theta}=\\dfrac{4\\cos\\theta\\cos\\theta}{\\sin\\theta}=\\dfrac{4\\cos^{2}\\theta}{\\sin\\theta}\\), so \\(\\dfrac{4\\cos^{2}\\theta}{\\sin\\theta}+15=0\\Rightarrow4\\cos^{2}\\theta+15\\sin\\theta=0\\Rightarrow4(1-\\sin^{2}\\theta)+15\\sin\\theta=0\\Rightarrow-4\\sin^{2}\\theta+15\\sin\\theta+4=0\\), and multiplying by \\(-1\\) gives \\(4\\sin^{2}\\theta-15\\sin\\theta-4=0\\).",
+          "hint": "Write \\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\). Dividing by a fraction means multiplying by its reciprocal. Then clear the denominator and replace \\(\\cos^{2}\\theta\\) using \\(\\sin^{2}\\theta+\\cos^{2}\\theta=1\\).",
+          "steps": [
+            {
+              "explain": "Replace \\(\\tan\\theta\\) by \\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\) and flip.",
+              "work": "\\(\\begin{aligned}\\dfrac{4\\cos\\theta}{\\tan\\theta}&=4\\cos\\theta\\times\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{4\\cos^{2}\\theta}{\\sin\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply every term of \\(\\dfrac{4\\cos^{2}\\theta}{\\sin\\theta}+15=0\\) by \\(\\sin\\theta\\) (\\(\\sin\\theta\\neq0\\)).",
+              "work": "\\(\\begin{aligned}4\\cos^{2}\\theta+15\\sin\\theta&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\cos^{2}\\theta=1-\\sin^{2}\\theta\\) so the equation has only \\(\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}4\\left(1-\\sin^{2}\\theta\\right)+15\\sin\\theta&=0\\\\ 4-4\\sin^{2}\\theta+15\\sin\\theta&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply through by \\(-1\\) and rearrange.",
+              "work": "\\(\\begin{aligned}4\\sin^{2}\\theta-15\\sin\\theta-4&=0\\ \\text{ as required}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the equation",
+              "note": "\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\), then \\(\\cos^2\\theta=1-\\sin^2\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -23955,6 +24044,60 @@
             "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
             "school": "Knox Grammar School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q17b",
+          "type": "mc",
+          "stem": "Hence solve the equation \\(\\dfrac{4\\cos\\theta}{\\tan\\theta}+15=0\\) for \\(0\\le\\theta\\le2\\pi\\). (Give answers to \\(2\\) decimal places; use \\(4\\sin^{2}\\theta-15\\sin\\theta-4=0\\) from part (a).)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\theta\\approx3.39\\) and \\(6.03\\)",
+            "\\(\\theta\\approx0.25\\) and \\(2.89\\)",
+            "\\(\\theta\\approx1.82\\) and \\(4.46\\)",
+            "\\(\\theta\\approx3.39\\) only"
+          ],
+          "answer": 0,
+          "hint": "Treat \\(4\\sin^{2}\\theta-15\\sin\\theta-4=0\\) as a quadratic in \\(s=\\sin\\theta\\): factorise, then solve \\(\\sin\\theta=\\) each value. Reject any value outside \\([-1,1]\\). Use RADIANS since \\(0\\le\\theta\\le2\\pi\\).",
+          "steps": [
+            {
+              "explain": "Factorise the quadratic in \\(\\sin\\theta\\) (look for two numbers with product \\(4\\times(-4)=-16\\) and sum \\(-15\\): \\(-16\\) and \\(1\\)).",
+              "work": "\\(\\begin{aligned}4\\sin^{2}\\theta-16\\sin\\theta+\\sin\\theta-4&=0\\\\ 4\\sin\\theta(\\sin\\theta-4)+(\\sin\\theta-4)&=0\\\\ (\\sin\\theta-4)(4\\sin\\theta+1)&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Two cases.",
+              "work": "\\(\\begin{aligned}\\sin\\theta&=4\\quad\\text{(no solution: }-1\\le\\sin\\theta\\le1)\\\\ \\sin\\theta&=-\\dfrac14\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\sin\\theta<0\\) in the 3rd and 4th quadrants. The reference angle is \\(\\sin^{-1}\\dfrac14\\approx0.2527\\).",
+              "work": "\\(\\begin{aligned}\\theta&=\\pi+0.2527\\approx3.39\\\\ \\theta&=2\\pi-0.2527\\approx6.03\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\sin(3.394)\\approx-0.25\\) ✓ and \\(\\tan\\theta\\neq0\\), \\(\\cos\\theta\\neq0\\) so the original equation is defined ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses the positive reference angle in quadrants 1 and 2 (\\(\\sin\\theta=+\\dfrac14\\)). C uses \\(\\sin\\theta=-\\dfrac14\\) with the angles in the wrong quadrants. D finds only the 3rd quadrant angle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(0\\le\\theta\\le2\\pi\\)",
+              "note": "Factorise \\((\\sin\\theta-4)(4\\sin\\theta+1)=0\\); \\(\\sin\\theta=4\\) impossible; radians."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }
@@ -29645,6 +29788,66 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneygirls2020-adv-q13",
+          "type": "mc",
+          "stem": "In triangle \\(ABC\\), \\(AB=20\\) cm, \\(AC=16\\) cm and \\(\\angle B=45^{\\circ}\\). Find \\(\\angle C\\), correct to the nearest degree.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"36.0\" y1=\"196.0\" x2=\"191.6\" y2=\"40.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.6\" y1=\"40.4\" x2=\"273.8\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"196.0\" x2=\"273.8\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"191.6\" y=\"30.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"24.0\" y=\"200.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"283.8\" y=\"201.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"79.8\" y=\"112.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 cm</text><text x=\"266.7\" y=\"116.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16 cm</text><path d=\"M70.0,196.0 A34,34 0 0 0 60.0,172.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"88.0\" y=\"189.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"262.0\" y=\"34.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"262.0\" y=\"48.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text></svg>"
+          },
+          "options": [
+            "\\(62^{\\circ}\\) or \\(118^{\\circ}\\)",
+            "\\(62^{\\circ}\\) only",
+            "\\(118^{\\circ}\\) only",
+            "\\(73^{\\circ}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the SINE rule to find a missing ANGLE: \\(\\dfrac{\\sin C}{c}=\\dfrac{\\sin B}{b}\\) with each side opposite its angle. Warning (ambiguous case): \\(\\sin C\\) has TWO angles between \\(0^{\\circ}\\) and \\(180^{\\circ}\\): \\(C\\) and \\(180^{\\circ}-C\\). Check whether both fit in a triangle.",
+          "steps": [
+            {
+              "explain": "Side \\(AB=20\\) is opposite \\(\\angle C\\); side \\(AC=16\\) is opposite \\(\\angle B=45^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\sin C}{20}&=\\dfrac{\\sin45^{\\circ}}{16}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(\\sin C\\).",
+              "work": "\\(\\begin{aligned}\\sin C&=\\dfrac{20\\sin45^{\\circ}}{16}=\\dfrac{20\\times\\dfrac{\\sqrt2}{2}}{16}=\\dfrac{5\\sqrt2}{8}\\approx0.8839\\end{aligned}\\)"
+            },
+            {
+              "explain": "Inverse sine gives the acute angle.",
+              "work": "\\(\\begin{aligned}C&=\\sin^{-1}(0.8839)\\approx62.1^{\\circ}\\approx62^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sine is also positive in the second quadrant: \\(C=180^{\\circ}-62.1^{\\circ}=117.9^{\\circ}\\approx118^{\\circ}\\). Does it fit? \\(B+C=45^{\\circ}+117.9^{\\circ}=162.9^{\\circ}<180^{\\circ}\\) ✓. Both triangles exist because \\(AB>AC\\) (side opposite \\(C\\) is longer than the side opposite \\(B\\)): figure.",
+              "work": "\\(C\\approx62^{\\circ}\\ \\text{or}\\ 118^{\\circ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"36.0\" y1=\"196.0\" x2=\"191.6\" y2=\"40.4\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.6\" y1=\"40.4\" x2=\"273.8\" y2=\"196.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"196.0\" x2=\"273.8\" y2=\"196.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"191.6\" y1=\"40.4\" x2=\"109.3\" y2=\"196.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"191.6\" y=\"30.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"24.0\" y=\"200.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"283.8\" y=\"201.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"105.3\" y=\"216.0\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C′</text><path d=\"M62.0,196.0 A26,26 0 0 0 54.4,177.6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"78.0\" y=\"188.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45°</text><text x=\"101.8\" y=\"122.2\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><text x=\"248.7\" y=\"110.2\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><text x=\"160.4\" y=\"122.2\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16</text><path d=\"M261.7,173.0 A26,26 0 0 0 247.8,196.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"237.8\" y=\"162.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">62°</text><path d=\"M115.8,183.6 A14,14 0 0 0 95.3,196.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"92.3\" y=\"170.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">118°</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B and C each give only one of the two angles. D is \\(180^{\\circ}-45^{\\circ}-62^{\\circ}\\), the third angle \\(A\\), not \\(\\angle C\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(\\angle C\\)",
+              "note": "Sine rule gives \\(\\sin C=\\dfrac{5\\sqrt2}{8}\\): TWO angles, \\(62^{\\circ}\\) and \\(118^{\\circ}\\) (ambiguous case)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "North Sydney Girls High School",
             "grade": "12",
             "origin": "teacher"
           }
