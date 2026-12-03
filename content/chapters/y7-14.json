@@ -4231,6 +4231,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q2",
+          "type": "mc",
+          "stem": "\\(\\frac{1}{4}\\) written as a percentage is equal to which value?",
+          "options": [
+            "\\(20\\%\\)",
+            "\\(25\\%\\)",
+            "\\(40\\%\\)",
+            "\\(50\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(\\frac{1}{4}\\) by \\(100\\%\\) (or scale the denominator up to \\(100\\): \\(\\frac{1 \\times 25}{4 \\times 25} = \\frac{25}{100}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{4}",
+              "note": "Convert a fraction to a percentage by multiplying by \\(100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply \\(\\frac{1}{4}\\) by \\(100\\%\\).",
+              "work": "\\(\\frac{1}{4} \\times 100\\% = \\frac{100}{4}\\%\\)"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(4\\).",
+              "work": "\\(100 \\div 4 = 25\\)"
+            },
+            {
+              "explain": "Check by scaling the fraction to denominator \\(100\\): \\(\\frac{1 \\times 25}{4 \\times 25} = \\frac{25}{100} = 25\\%\\).",
+              "work": "Verified."
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "\\(25\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q4",
+          "type": "mc",
+          "stem": "Arrange \\(\\frac{3}{4},\\ \\frac{4}{5},\\ 70\\%,\\ 0.78\\) from smallest to largest (ascending order).",
+          "options": [
+            "\\(70\\%,\\ \\frac{3}{4},\\ 0.78,\\ \\frac{4}{5}\\)",
+            "\\(\\frac{3}{4},\\ 70\\%,\\ 0.78,\\ \\frac{4}{5}\\)",
+            "\\(70\\%,\\ 0.78,\\ \\frac{3}{4},\\ \\frac{4}{5}\\)",
+            "\\(\\frac{4}{5},\\ 0.78,\\ \\frac{3}{4},\\ 70\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert all four values to decimals (or all to percentages) so you can compare them directly: \\(0.75, 0.80, 0.70, 0.78\\).",
+          "keyPoints": [
+            {
+              "text": "smallest to largest",
+              "note": "Convert every number into the same form (e.g. decimals) before ordering."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each fraction and percentage into a decimal.",
+              "work": "\\(\\frac{3}{4} = 0.75\\), \\(\\frac{4}{5} = 0.80\\), \\(70\\% = 0.70\\), and \\(0.78 = 0.78\\)."
+            },
+            {
+              "explain": "Order the four decimals from smallest to largest.",
+              "work": "\\(0.70 < 0.75 < 0.78 < 0.80\\)"
+            },
+            {
+              "explain": "Replace each decimal with its original form from the question.",
+              "work": "\\(70\\%,\\ \\frac{3}{4},\\ 0.78,\\ \\frac{4}{5}\\)"
+            },
+            {
+              "explain": "Double-check using percentages: \\(70\\% < 75\\% < 78\\% < 80\\%\\).",
+              "work": "\\(70\\%,\\ \\frac{3}{4},\\ 0.78,\\ \\frac{4}{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q5",
+          "type": "mc",
+          "stem": "Convert \\(\\frac{13}{20}\\) to a percentage.",
+          "options": [
+            "\\(13\\%\\)",
+            "\\(52\\%\\)",
+            "\\(65\\%\\)",
+            "\\(75\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply top and bottom by \\(5\\) so the denominator becomes \\(100\\): \\(\\frac{13 \\times 5}{20 \\times 5} = \\frac{65}{100}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{13}{20}",
+              "note": "Since \\(20 \\times 5 = 100\\), multiply numerator and denominator by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find what multiplies the denominator \\(20\\) to make \\(100\\).",
+              "work": "\\(20 \\times 5 = 100\\)"
+            },
+            {
+              "explain": "Multiply both numerator and denominator by \\(5\\).",
+              "work": "\\(\\frac{13 \\times 5}{20 \\times 5} = \\frac{65}{100}\\)"
+            },
+            {
+              "explain": "Convert the hundredths fraction directly into a percentage.",
+              "work": "\\(\\frac{65}{100} = 65\\%\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(65\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5571,6 +5688,123 @@
             {
               "explain": "Check by computing \\(30\\%\\) of \\(\\$60\\).",
               "work": "\\(0.3 \\times \\$60 = \\$18\\) (matches!)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q7",
+          "type": "mc",
+          "stem": "Complete the equation \\(20\\% \\times \\square = 40\\).",
+          "options": [
+            "\\(8\\)",
+            "\\(80\\)",
+            "\\(200\\)",
+            "\\(2000\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(20\\% = \\frac{1}{5}\\), one-fifth of the missing number equals \\(40\\), so multiply \\(40\\) by \\(5\\)!",
+          "keyPoints": [
+            {
+              "text": "20\\% \\times \\square = 40",
+              "note": "\\(20\\% = \\frac{1}{5} = 0.2\\), so \\(\\square = 40 \\div 0.2 = 40 \\times 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(20\\%\\) as a simple fraction.",
+              "work": "\\(20\\% = \\frac{20}{100} = \\frac{1}{5}\\)"
+            },
+            {
+              "explain": "Substitute into the equation.",
+              "work": "\\(\\frac{1}{5} \\times \\square = 40\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(5\\) to isolate the missing number.",
+              "work": "\\(\\square = 40 \\times 5 = 200\\)"
+            },
+            {
+              "explain": "Check: \\(20\\% \\times 200 = 0.2 \\times 200 = 40\\).",
+              "work": "\\(200\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q10a",
+          "type": "mc",
+          "stem": "A pair of shoes that normally cost \\(\\$250\\) is now on sale at a discount of \\(30\\%\\). What is the discount amount?",
+          "options": [
+            "\\(\\$30\\)",
+            "\\(\\$75\\)",
+            "\\(\\$175\\)",
+            "\\(\\$25\\)"
+          ],
+          "answer": 1,
+          "hint": "Find \\(30\\%\\) of \\(\\$250\\) (tip: \\(10\\%\\) of \\(\\$250\\) is \\(\\$25\\), so \\(30\\%\\) is \\(3 \\times \\$25\\)).",
+          "keyPoints": [
+            {
+              "text": "discount amount",
+              "note": "Calculate \\(30\\% \\times \\$250\\) (do not subtract yet!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(30\\%\\) as a fraction out of \\(100\\).",
+              "work": "\\(\\frac{30}{100} \\times \\$250\\)"
+            },
+            {
+              "explain": "Cancel the zeros from \\(30\\) and \\(250\\) against \\(100\\).",
+              "work": "\\(3 \\times \\$25\\)"
+            },
+            {
+              "explain": "Multiply to get the dollar discount.",
+              "work": "\\(\\$75\\)"
+            },
+            {
+              "explain": "Confirm this is the discount amount (amount saved).",
+              "work": "Discount \\(= \\$75\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q10b",
+          "type": "mc",
+          "stem": "A pair of shoes that normally cost \\(\\$250\\) is now on sale at a discount of \\(30\\%\\). What is the new discounted price?",
+          "options": [
+            "\\(\\$75\\)",
+            "\\(\\$175\\)",
+            "\\(\\$220\\)",
+            "\\(\\$325\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the \\(30\\%\\) discount (\\(\\$75\\)) from the original price \\(\\$250\\) (or directly calculate \\(70\\%\\) of \\(\\$250\\)).",
+          "keyPoints": [
+            {
+              "text": "new discounted price",
+              "note": "Discounted price \\(= \\text{original price} - \\text{discount}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(30\\%\\) discount amount.",
+              "work": "\\(30\\% \\times \\$250 = \\$75\\)"
+            },
+            {
+              "explain": "Subtract the discount from the original price of \\(\\$250\\).",
+              "work": "\\(\\$250 - \\$75\\)"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "\\(\\$175\\)"
+            },
+            {
+              "explain": "Check by computing \\(70\\%\\) of \\(\\$250\\): \\(0.7 \\times 250 = \\$175\\).",
+              "work": "\\(\\$175\\)"
             }
           ],
           "timeLimit": 60,

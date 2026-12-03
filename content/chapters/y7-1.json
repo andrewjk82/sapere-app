@@ -57371,6 +57371,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q2",
+          "type": "mc",
+          "stem": "Which working correctly shows why \\((27 \\div 9) \\div 3\\) is not equal to \\(27 \\div (9 \\div 3)\\)?",
+          "options": [
+            "\\((27 \\div 9) \\div 3 = 3 \\div 3 = 1\\), whereas \\(27 \\div (9 \\div 3) = 27 \\div 3 = 9\\).",
+            "\\((27 \\div 9) \\div 3 = 27 \\div 3 = 9\\), whereas \\(27 \\div (9 \\div 3) = 3 \\div 3 = 1\\).",
+            "\\((27 \\div 9) \\div 3 = 3 \\div 3 = 0\\), whereas \\(27 \\div (9 \\div 3) = 27 \\div 3 = 9\\).",
+            "Division is associative, so both expressions actually equal \\(3\\)."
+          ],
+          "answer": 0,
+          "hint": "Evaluate inside the brackets FIRST for each expression, then complete the remaining division and compare the two answers.",
+          "keyPoints": [
+            {
+              "text": "(27 \\div 9) \\div 3",
+              "note": "Always evaluate the operation inside the brackets first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the left expression \\((27 \\div 9) \\div 3\\) by doing the bracket first.",
+              "work": "\\(27 \\div 9 = 3\\), then \\(3 \\div 3 = 1\\)."
+            },
+            {
+              "explain": "Evaluate the right expression \\(27 \\div (9 \\div 3)\\) by doing its bracket first.",
+              "work": "\\(9 \\div 3 = 3\\), then \\(27 \\div 3 = 9\\)."
+            },
+            {
+              "explain": "Compare the two results.",
+              "work": "\\(1 \\neq 9\\)."
+            },
+            {
+              "explain": "Conclude why they are not equal (division is not associative).",
+              "work": "\\((27 \\div 9) \\div 3 = 1\\) while \\(27 \\div (9 \\div 3) = 9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q4a",
+          "type": "mc",
+          "stem": "Use order of operations to simplify \\(20 \\div 5 - 4\\).",
+          "options": [
+            "\\(20\\)",
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(4\\)"
+          ],
+          "answer": 1,
+          "hint": "Follow BODMAS: perform division BEFORE subtraction (do NOT compute \\(5 - 4\\) first!).",
+          "keyPoints": [
+            {
+              "text": "order of operations",
+              "note": "Division comes before subtraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two operations: division (\\(\\div\\)) and subtraction (\\(-\\)).",
+              "work": "According to BODMAS, do \\(20 \\div 5\\) first."
+            },
+            {
+              "explain": "Compute the division.",
+              "work": "\\(20 \\div 5 = 4\\)"
+            },
+            {
+              "explain": "Substitute back and subtract \\(4\\).",
+              "work": "\\(4 - 4\\)"
+            },
+            {
+              "explain": "Write the final answer.",
+              "work": "\\(0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q4b",
+          "type": "mc",
+          "stem": "Use order of operations to simplify \\(6 \\times 4 - 16 - 4 \\div 2\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(6\\)",
+            "\\(4\\)",
+            "\\(10\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate the multiplication \\(6 \\times 4\\) and the division \\(4 \\div 2\\) FIRST, then subtract from left to right.",
+          "keyPoints": [
+            {
+              "text": "6 \\times 4 - 16 - 4 \\div 2",
+              "note": "Evaluate \\(6 \\times 4 = 24\\) and \\(4 \\div 2 = 2\\) before subtracting."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Perform multiplication and division before subtraction.",
+              "work": "\\(6 \\times 4 = 24\\) and \\(4 \\div 2 = 2\\)."
+            },
+            {
+              "explain": "Rewrite the expression with those results.",
+              "work": "\\(24 - 16 - 2\\)"
+            },
+            {
+              "explain": "Subtract from left to right: first \\(24 - 16\\).",
+              "work": "\\(24 - 16 = 8\\)"
+            },
+            {
+              "explain": "Subtract \\(2\\) to get the final answer.",
+              "work": "\\(8 - 2 = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

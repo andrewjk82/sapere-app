@@ -1927,6 +1927,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q7a",
+          "type": "mc",
+          "stem": "Solve the equation \\(e + 4 = 9\\).",
+          "options": [
+            "\\(e = 5\\)",
+            "\\(e = 13\\)",
+            "\\(e = -5\\)",
+            "\\(e = 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(4\\) from both sides of the equation to isolate \\(e\\).",
+          "keyPoints": [
+            {
+              "text": "e + 4 = 9",
+              "note": "Use the inverse operation (\\(-4\\)) on both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation applied to \\(e\\): \\(4\\) is added to \\(e\\).",
+              "work": "\\(e + 4 = 9\\)"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides.",
+              "work": "\\(e = 9 - 4\\)"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "\\(e = 5\\)"
+            },
+            {
+              "explain": "Check: \\(5 + 4 = 9\\) (true).",
+              "work": "\\(e = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3828,6 +3867,84 @@
             {
               "explain": "Check by substituting \\(x = \\frac{16}{3}\\) back into the original equation.",
               "work": "\\(3 \\times \\frac{16}{3} - 1 = 16 - 1 = 15\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q7b",
+          "type": "mc",
+          "stem": "Solve the equation \\(3n - 4 = 11\\).",
+          "options": [
+            "\\(n = 5\\)",
+            "\\(n = \\frac{7}{3}\\)",
+            "\\(n = 45\\)",
+            "\\(n = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(4\\) to both sides first to get \\(3n = 15\\), then divide both sides by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3n - 4 = 11",
+              "note": "Two-step equation: undo \\(- 4\\) first, then undo \\(\\times 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(4\\) to both sides to isolate the \\(3n\\) term.",
+              "work": "\\(3n = 11 + 4 = 15\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(n = \\frac{15}{3}\\)"
+            },
+            {
+              "explain": "Evaluate the quotient.",
+              "work": "\\(n = 5\\)"
+            },
+            {
+              "explain": "Check: \\(3(5) - 4 = 15 - 4 = 11\\) (true).",
+              "work": "\\(n = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q7c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{2x}{3} + 5 = 9\\).",
+          "options": [
+            "\\(x = 6\\)",
+            "\\(x = 21\\)",
+            "\\(x = 12\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(5\\) from both sides first to get \\(\\frac{2x}{3} = 4\\), then multiply by \\(3\\) and divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x}{3} + 5 = 9",
+              "note": "Undo \\(+ 5\\) first, then \\(\\div 3\\), then \\(\\times 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate the fraction term.",
+              "work": "\\(\\frac{2x}{3} = 9 - 5 = 4\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear the denominator.",
+              "work": "\\(2x = 4 \\times 3 = 12\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(x = \\frac{12}{2} = 6\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{2(6)}{3} + 5 = 4 + 5 = 9\\) (true).",
+              "work": "\\(x = 6\\)"
             }
           ],
           "timeLimit": 60,
@@ -5970,6 +6087,45 @@
             {
               "explain": "Check the three consecutive odd numbers.",
               "work": "\\(13 + 15 + 17 = 45\\), so the smallest odd number is \\(13\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q8",
+          "type": "mc",
+          "stem": "Catherine is \\(5\\) years older than Bligh, and their ages add to give \\(31\\). How old is Catherine? (Hint: let Bligh's age be \\(x\\).)",
+          "options": [
+            "\\(13\\text{ years old}\\)",
+            "\\(18\\text{ years old}\\)",
+            "\\(16\\text{ years old}\\)",
+            "\\(26\\text{ years old}\\)"
+          ],
+          "answer": 1,
+          "hint": "Solve \\(x + (x + 5) = 31\\) to find Bligh's age \\(x = 13\\), then remember the question asks for CATHERINE's age (\\(x + 5\\))!",
+          "keyPoints": [
+            {
+              "text": "How old is Catherine",
+              "note": "Do not stop at \\(x = 13\\) (Bligh's age) — add \\(5\\) to find Catherine's age!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Bligh's age be \\(x\\). Since Catherine is \\(5\\) years older, Catherine's age is \\(x + 5\\).",
+              "work": "Bligh \\(= x\\), Catherine \\(= x + 5\\)."
+            },
+            {
+              "explain": "Set the sum of their ages equal to \\(31\\) and collect like terms.",
+              "work": "\\(x + (x + 5) = 31 \\implies 2x + 5 = 31\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\) (Bligh's age).",
+              "work": "\\(2x = 31 - 5 = 26 \\implies x = 13\\)"
+            },
+            {
+              "explain": "Add \\(5\\) to find Catherine's age and verify the sum.",
+              "work": "Catherine \\(= 13 + 5 = 18\\text{ years old}\\). Check: \\(13 + 18 = 31\\)."
             }
           ],
           "timeLimit": 60,

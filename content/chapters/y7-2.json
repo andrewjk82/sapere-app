@@ -4204,6 +4204,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q1",
+          "type": "mc",
+          "stem": "Which number is prime?",
+          "options": [
+            "\\(21\\)",
+            "\\(23\\)",
+            "\\(27\\)",
+            "\\(273\\)"
+          ],
+          "answer": 1,
+          "hint": "Test each option for divisibility by \\(3\\): if the sum of its digits is a multiple of \\(3\\), it is composite (not prime).",
+          "keyPoints": [
+            {
+              "text": "prime",
+              "note": "A prime number has exactly two factors: \\(1\\) and itself."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Test \\(21\\) for factors other than \\(1\\) and itself.",
+              "work": "\\(21 = 3 \\times 7\\) (composite)."
+            },
+            {
+              "explain": "Test \\(27\\) and \\(273\\) using the divisibility rule for \\(3\\).",
+              "work": "\\(27 = 3 \\times 9\\) and \\(273 = 3 \\times 91\\) (both composite)."
+            },
+            {
+              "explain": "Test \\(23\\) by checking small primes \\(2, 3\\) (since \\(5^2 = 25 > 23\\)).",
+              "work": "\\(23\\) is not divisible by \\(2\\) or \\(3\\), so its only factors are \\(1\\) and \\(23\\)."
+            },
+            {
+              "explain": "Conclude which number is prime.",
+              "work": "\\(23\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6697,6 +6736,84 @@
             {
               "explain": "Check that \\(5^4\\) is not confused with \\(4^5\\) or \\(5 \\times 4 = 20\\).",
               "work": "Final answer: \\(5^4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q6a1",
+          "type": "mc",
+          "stem": "Evaluate \\(6^2\\).",
+          "options": [
+            "\\(12\\)",
+            "\\(36\\)",
+            "\\(64\\)",
+            "\\(18\\)"
+          ],
+          "answer": 1,
+          "hint": "\\(6^2\\) means \\(6\\) multiplied by itself (\\(6 \\times 6\\)), NOT \\(6 \\times 2\\)!",
+          "keyPoints": [
+            {
+              "text": "6^2",
+              "note": "Squaring means multiplying a number by itself."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(6^2\\) in expanded multiplication form.",
+              "work": "\\(6^2 = 6 \\times 6\\)"
+            },
+            {
+              "explain": "Multiply \\(6\\) by \\(6\\).",
+              "work": "\\(6 \\times 6 = 36\\)"
+            },
+            {
+              "explain": "Check that you did not accidentally compute \\(6 \\times 2 = 12\\).",
+              "work": "\\(6^2 = 36\\)."
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(36\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q6b",
+          "type": "mc",
+          "stem": "Find the missing index in \\(27 = 3^{\\square}\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(9\\)",
+            "\\(4\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply \\(3\\) by itself repeatedly until you reach \\(27\\): count how many \\(3\\)s are multiplied.",
+          "keyPoints": [
+            {
+              "text": "27 = 3^{\\square}",
+              "note": "Count how many factors of \\(3\\) multiply to give \\(27\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the powers of \\(3\\) starting from \\(3^1\\).",
+              "work": "\\(3^1 = 3\\), \\(3^2 = 3 \\times 3 = 9\\)."
+            },
+            {
+              "explain": "Multiply by \\(3\\) once more.",
+              "work": "\\(3^3 = 3 \\times 3 \\times 3 = 27\\)."
+            },
+            {
+              "explain": "Match \\(3^3 = 27\\) with \\(3^{\\square} = 27\\).",
+              "work": "The missing index is \\(3\\)."
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(3\\)"
             }
           ],
           "timeLimit": 60,
@@ -9992,6 +10109,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q6a2",
+          "type": "mc",
+          "stem": "Evaluate \\(5^2 - 2 \\times \\sqrt{9}\\).",
+          "options": [
+            "\\(19\\)",
+            "\\(4\\)",
+            "\\(69\\)",
+            "\\(7\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the power \\(5^2 = 25\\) and square root \\(\\sqrt{9} = 3\\) first, then multiply \\(2 \\times 3 = 6\\), and finally subtract.",
+          "keyPoints": [
+            {
+              "text": "5^2 - 2 \\times \\sqrt{9}",
+              "note": "BODMAS order: powers/roots first, then multiplication, then subtraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the power and the square root first.",
+              "work": "\\(5^2 = 25\\) and \\(\\sqrt{9} = 3\\)."
+            },
+            {
+              "explain": "Substitute both values back into the expression.",
+              "work": "\\(25 - 2 \\times 3\\)"
+            },
+            {
+              "explain": "Perform the multiplication before subtraction.",
+              "work": "\\(25 - 6\\)"
+            },
+            {
+              "explain": "Evaluate the final difference.",
+              "work": "\\(19\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q6c",
+          "type": "mc",
+          "stem": "Does \\(\\sqrt{4} \\times \\sqrt{9} = \\sqrt{4 \\times 9}\\)?",
+          "options": [
+            "Yes, because \\(\\sqrt{4} \\times \\sqrt{9} = 2 \\times 3 = 6\\) and \\(\\sqrt{4 \\times 9} = \\sqrt{36} = 6\\).",
+            "No, because \\(\\sqrt{4} \\times \\sqrt{9} = 5\\) while \\(\\sqrt{36} = 6\\).",
+            "No, because \\(\\sqrt{4} \\times \\sqrt{9} = 36\\) while \\(\\sqrt{4 \\times 9} = 6\\).",
+            "Yes, because both sides equal \\(13\\)."
+          ],
+          "answer": 0,
+          "hint": "Evaluate the left-hand side (\\(\\sqrt{4} = 2\\) and \\(\\sqrt{9} = 3\\)) and the right-hand side (\\(\\sqrt{36}\\)) separately and compare.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{4} \\times \\sqrt{9} = \\sqrt{4 \\times 9}",
+              "note": "Evaluate LHS and RHS separately to verify the square-root product rule."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the left-hand side (LHS) by taking each square root first.",
+              "work": "\\(\\text{LHS} = \\sqrt{4} \\times \\sqrt{9} = 2 \\times 3 = 6\\)"
+            },
+            {
+              "explain": "Evaluate the right-hand side (RHS) by multiplying inside the root first.",
+              "work": "\\(\\text{RHS} = \\sqrt{4 \\times 9} = \\sqrt{36} = 6\\)"
+            },
+            {
+              "explain": "Compare LHS and RHS.",
+              "work": "\\(\\text{LHS} = 6 = \\text{RHS}\\)."
+            },
+            {
+              "explain": "Conclude that the equation is true.",
+              "work": "Yes, \\(\\sqrt{4} \\times \\sqrt{9} = \\sqrt{4 \\times 9} = 6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q6d",
+          "type": "mc",
+          "stem": "Since \\(25 \\times 49 = 1225\\), which working correctly explains why \\(\\sqrt{1225} = 35\\)?",
+          "options": [
+            "\\(\\sqrt{1225} = \\sqrt{25 \\times 49} = \\sqrt{25} \\times \\sqrt{49} = 5 \\times 7 = 35\\).",
+            "\\(\\sqrt{1225} = 25 + 49 - 39 = 35\\).",
+            "\\(\\sqrt{1225} = \\frac{25 + 49}{2} = 35\\).",
+            "\\(\\sqrt{1225} = 49 - 25 + 11 = 35\\)."
+          ],
+          "answer": 0,
+          "hint": "Use the square-root product rule \\(\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}\\) with \\(25 = 5^2\\) and \\(49 = 7^2\\).",
+          "keyPoints": [
+            {
+              "text": "25 \\times 49 = 1225",
+              "note": "Take the square root of each perfect square factor separately: \\(\\sqrt{25} = 5\\) and \\(\\sqrt{49} = 7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(1225 = 25 \\times 49\\) under the square root.",
+              "work": "\\(\\sqrt{1225} = \\sqrt{25 \\times 49}\\)"
+            },
+            {
+              "explain": "Apply the product rule for square roots (\\(\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}\\)).",
+              "work": "\\(\\sqrt{25} \\times \\sqrt{49}\\)"
+            },
+            {
+              "explain": "Evaluate each square root using \\(5^2 = 25\\) and \\(7^2 = 49\\).",
+              "work": "\\(5 \\times 7\\)"
+            },
+            {
+              "explain": "Multiply to show the result is \\(35\\).",
+              "work": "\\(5 \\times 7 = 35\\), so \\(\\sqrt{1225} = 35\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q7",
+          "type": "mc",
+          "stem": "Between which two consecutive whole numbers does \\(\\sqrt{30}\\) lie?",
+          "options": [
+            "\\(4\\) and \\(5\\)",
+            "\\(5\\) and \\(6\\)",
+            "\\(6\\) and \\(7\\)",
+            "\\(14\\) and \\(16\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the two consecutive square numbers just below and just above \\(30\\): \\(5^2 = 25\\) and \\(6^2 = 36\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{30}",
+              "note": "Since \\(25 < 30 < 36\\), taking square roots gives \\(5 < \\sqrt{30} < 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List perfect squares near \\(30\\).",
+              "work": "\\(5^2 = 25\\) and \\(6^2 = 36\\)."
+            },
+            {
+              "explain": "Place \\(30\\) between those two consecutive squares.",
+              "work": "\\(25 < 30 < 36\\)"
+            },
+            {
+              "explain": "Take the square root of each number in the inequality.",
+              "work": "\\(\\sqrt{25} < \\sqrt{30} < \\sqrt{36} \\implies 5 < \\sqrt{30} < 6\\)"
+            },
+            {
+              "explain": "State the two consecutive whole numbers.",
+              "work": "\\(5\\) and \\(6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11879,6 +12152,84 @@
             {
               "explain": "Evaluate the product and check that both \\(18\\) and \\(42\\) divide evenly into it.",
               "work": "\\(18 \\times 7 = 126\\). Check: \\(126 \\div 18 = 7\\) and \\(126 \\div 42 = 3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q5",
+          "type": "mc",
+          "stem": "Emily has a bag containing between \\(40\\) and \\(50\\) lollipops. She can divide them exactly into two parts, three parts, four parts and six parts. How many lollipops does she have?",
+          "options": [
+            "\\(42\\)",
+            "\\(44\\)",
+            "\\(48\\)",
+            "\\(46\\)"
+          ],
+          "answer": 2,
+          "hint": "The number must be a common multiple of \\(2, 3, 4,\\) and \\(6\\) — i.e., a multiple of \\(\\text{LCM}(2, 3, 4, 6) = 12\\) that lies between \\(40\\) and \\(50\\).",
+          "keyPoints": [
+            {
+              "text": "between \\(40\\) and \\(50\\)",
+              "note": "Find multiples of \\(12\\) (the LCM of \\(2, 3, 4, 6\\)) in the range \\(40\\) to \\(50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the Lowest Common Multiple (LCM) of \\(2, 3, 4,\\) and \\(6\\).",
+              "work": "\\(\\text{LCM}(2, 3, 4, 6) = 12\\)."
+            },
+            {
+              "explain": "List the multiples of \\(12\\).",
+              "work": "\\(12, 24, 36, 48, 60, \\ldots\\)"
+            },
+            {
+              "explain": "Pick the multiple that lies between \\(40\\) and \\(50\\).",
+              "work": "\\(48\\) lies between \\(40\\) and \\(50\\)."
+            },
+            {
+              "explain": "Verify that \\(48\\) divides evenly by \\(2, 3, 4,\\) and \\(6\\).",
+              "work": "\\(48 \\div 2 = 24\\), \\(48 \\div 3 = 16\\), \\(48 \\div 4 = 12\\), \\(48 \\div 6 = 8\\). Answer: \\(48\\) lollipops."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q8",
+          "type": "mc",
+          "stem": "In a running competition, Ruby completes each lap in \\(40\\) seconds while Anais completes it in \\(50\\) seconds. How long after the start of the race will they pass the starting point together?",
+          "options": [
+            "\\(90\\text{ seconds}\\)",
+            "\\(100\\text{ seconds}\\)",
+            "\\(200\\text{ seconds}\\)",
+            "\\(400\\text{ seconds}\\)"
+          ],
+          "answer": 2,
+          "hint": "They meet again at the starting line at the Lowest Common Multiple (LCM) of \\(40\\) and \\(50\\).",
+          "keyPoints": [
+            {
+              "text": "40\\) seconds while Anais completes it in \\(50\\) seconds",
+              "note": "Find \\(\\text{LCM}(40, 50)\\) by listing multiples of \\(40\\) and \\(50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the times when Ruby passes the starting point (multiples of \\(40\\)).",
+              "work": "\\(40,\\ 80,\\ 120,\\ 160,\\ 200,\\ 240,\\ \\ldots\\)"
+            },
+            {
+              "explain": "List the times when Anais passes the starting point (multiples of \\(50\\)).",
+              "work": "\\(50,\\ 100,\\ 150,\\ 200,\\ 250,\\ \\ldots\\)"
+            },
+            {
+              "explain": "Identify the first time that appears in both lists (the LCM).",
+              "work": "\\(\\text{LCM}(40, 50) = 200\\text{ seconds}\\)."
+            },
+            {
+              "explain": "Note that \\(200\\text{ seconds} = 3\\text{ minutes } 20\\text{ seconds}\\) (Ruby has done \\(5\\) laps and Anais has done \\(4\\) laps).",
+              "work": "\\(200\\text{ seconds}\\)"
             }
           ],
           "timeLimit": 60,

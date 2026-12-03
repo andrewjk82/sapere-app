@@ -3335,6 +3335,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q5",
+          "type": "mc",
+          "stem": "Find the value of the algebraic expression \\(2g + 8\\) if \\(g = 2\\).",
+          "options": [
+            "\\(10\\)",
+            "\\(12\\)",
+            "\\(20\\)",
+            "\\(30\\)"
+          ],
+          "answer": 1,
+          "hint": "Remember \\(2g\\) means \\(2 \\times g\\) (NOT the two-digit number \\(22\\)!). Substitute \\(g = 2\\) and multiply before adding \\(8\\).",
+          "keyPoints": [
+            {
+              "text": "2g + 8",
+              "note": "Multiply \\(2 \\times 2 = 4\\) first, then add \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(g = 2\\) into \\(2g + 8\\).",
+              "work": "\\(2 \\times 2 + 8\\)"
+            },
+            {
+              "explain": "Perform multiplication before addition.",
+              "work": "\\(4 + 8\\)"
+            },
+            {
+              "explain": "Add the two numbers.",
+              "work": "\\(12\\)"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "\\(12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
