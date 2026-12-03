@@ -6227,6 +6227,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s1-q3",
+          "type": "mc",
+          "stem": "What numeral replaces the box to make the statement \\(-10 \\times \\square = 20\\) true?",
+          "options": [
+            "\\(2\\)",
+            "\\(-2\\)",
+            "\\(30\\)",
+            "\\(-10\\)"
+          ],
+          "answer": 1,
+          "hint": "A negative number times a NEGATIVE number gives a positive result! Divide \\(20\\) by \\(-10\\).",
+          "keyPoints": [
+            {
+              "text": "-10 \\times \\square = 20",
+              "note": "Negative \\(\\times\\) Negative \\(=\\) Positive."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the sign of the missing number: \\(-10\\) is negative and the product \\(20\\) is positive, so the missing number must be negative.",
+              "work": "\\((- ) \\times (-) = (+)\\)"
+            },
+            {
+              "explain": "Divide \\(20\\) by \\(-10\\) to find the missing factor.",
+              "work": "\\(\\square = \\frac{20}{-10}\\)"
+            },
+            {
+              "explain": "Evaluate the quotient.",
+              "work": "\\(\\square = -2\\)"
+            },
+            {
+              "explain": "Verify by multiplying back.",
+              "work": "\\(-10 \\times (-2) = 20\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

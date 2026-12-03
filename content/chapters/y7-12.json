@@ -5719,6 +5719,48 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s4-q4",
+          "type": "mc",
+          "stem": "Which of the following correctly describes all the key features that must be marked on a neat sketch of an isosceles triangle?",
+          "options": [
+            "All three sides marked equal and all three angles marked \\(60^\\circ\\).",
+            "Two equal sides marked with matching dashes (ticks) and two equal base angles opposite those sides marked with matching angle arcs.",
+            "One right-angle symbol (\\(90^\\circ\\)) and three sides of different lengths.",
+            "Two parallel sides marked with arrows and four right angles."
+          ],
+          "answer": 1,
+          "hint": "An isosceles triangle is defined by having two equal sides — and consequently, the two base angles opposite those equal sides are also equal.",
+          "keyPoints": [
+            {
+              "text": "isosceles triangle",
+              "note": "Key features: \\(2\\) equal sides (matching tick marks) and \\(2\\) equal base angles (matching arcs)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the side property of an isosceles triangle.",
+              "work": "An isosceles triangle has two sides of equal length, shown with matching red tick marks on the two blue legs."
+            },
+            {
+              "explain": "Recall the angle property of an isosceles triangle.",
+              "work": "The two base angles opposite the equal sides are equal, shown with matching yellow angle arcs."
+            },
+            {
+              "explain": "Visualise the complete labelled sketch of an isosceles triangle.",
+              "work": "Both equal sides and equal base angles are clearly marked.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 45,138 185,138\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"115\" y1=\"22\" x2=\"45\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <line x1=\"115\" y1=\"22\" x2=\"185\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <!-- Equal side tick marks -->\n    <line x1=\"72\" y1=\"76\" x2=\"88\" y2=\"85\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <line x1=\"158\" y1=\"76\" x2=\"142\" y2=\"85\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n    <!-- Equal base angle arcs -->\n    <path d=\"M 45.0 138.0 L 57.4 117.5 A 24 24 0 0 1 69.0 138.0 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/>\n    <path d=\"M 185.0 138.0 L 161.0 138.0 A 24 24 0 0 1 172.6 117.5 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/>\n    <text x=\"115\" y=\"156\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\">2 equal sides + 2 equal base angles</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Eliminate the other options: three equal sides describes an equilateral triangle, a right angle with all different sides is a right scalene triangle, and parallel sides belong to quadrilaterals.",
+              "work": "Correct description: two equal sides (matching dashes) and two equal base angles opposite them."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

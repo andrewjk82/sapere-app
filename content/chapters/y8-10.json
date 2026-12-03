@@ -1908,6 +1908,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q6",
+          "type": "mc",
+          "stem": "A leaking tap is losing water so that it takes \\(1\\) hour to fill a \\(9\\text{ L}\\) bucket. What rate is this in millilitres per second?",
+          "options": [
+            "\\(2.5\\text{ mL/s}\\)",
+            "\\(0.15\\text{ mL/s}\\)",
+            "\\(150\\text{ mL/s}\\)",
+            "\\(25\\text{ mL/s}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(9\\text{ L}\\) into millilitres (\\(9000\\text{ mL}\\)) and \\(1\\) hour into seconds (\\(3600\\text{ s}\\)), then divide.",
+          "keyPoints": [
+            {
+              "text": "millilitres per second",
+              "note": "\\(1\\text{ L} = 1000\\text{ mL}\\) and \\(1\\text{ hour} = 60 \\times 60 = 3600\\text{ s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(9\\text{ L}\\) to millilitres.",
+              "work": "\\(9\\text{ L} = 9 \\times 1000 = 9000\\text{ mL}\\)"
+            },
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) to seconds.",
+              "work": "\\(1\\text{ hour} = 60 \\times 60 = 3600\\text{ s}\\)"
+            },
+            {
+              "explain": "Divide volume in mL by time in seconds.",
+              "work": "\\(\\text{Rate} = \\frac{9000}{3600} = \\frac{90}{36} = \\frac{5}{2}\\text{ mL/s}\\)"
+            },
+            {
+              "explain": "Write as a decimal.",
+              "work": "\\(2.5\\text{ mL/s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3982,6 +4021,141 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7a3",
+          "type": "mc",
+          "stem": "A snail crawls \\(20\\text{ metres}\\) in \\(90\\text{ minutes}\\). Calculate its speed in \\(\\text{cm/s}\\) (correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(0.22\\text{ cm/s}\\)",
+            "\\(0.37\\text{ cm/s}\\)",
+            "\\(3.70\\text{ cm/s}\\)",
+            "\\(37.04\\text{ cm/s}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(20\\text{ m}\\) into centimetres (\\(\\times 100\\)) and \\(90\\text{ min}\\) into seconds (\\(\\times 60\\)), then divide distance by time.",
+          "keyPoints": [
+            {
+              "text": "20\\text{ metres}",
+              "note": "Convert metres to centimetres: \\(20 \\times 100 = 2000\\text{ cm}\\)."
+            },
+            {
+              "text": "90\\text{ minutes}",
+              "note": "Convert minutes to seconds: \\(90 \\times 60 = 5400\\text{ s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the distance from metres to centimetres using \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "\\(\\text{Distance} = 20 \\times 100 = 2000\\text{ cm}\\)"
+            },
+            {
+              "explain": "Convert the time from minutes to seconds using \\(1\\text{ min} = 60\\text{ s}\\).",
+              "work": "\\(\\text{Time} = 90 \\times 60 = 5400\\text{ s}\\)"
+            },
+            {
+              "explain": "Use the speed formula \\(\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\\).",
+              "work": "\\(\\text{Speed} = \\frac{2000}{5400} = \\frac{10}{27}\\text{ cm/s}\\)"
+            },
+            {
+              "explain": "Convert to a decimal and round to \\(2\\) decimal places.",
+              "work": "\\(\\frac{10}{27} = 0.37037\\ldots \\approx 0.37\\text{ cm/s}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q7",
+          "type": "mc",
+          "stem": "The distance-time graph below shows Jack's trip to his friend's place and back home. Find the average speed of the entire journey.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"52\" y1=\"133\" x2=\"268\" y2=\"133\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"137\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"52\" y1=\"114\" x2=\"268\" y2=\"114\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"52\" y1=\"95\" x2=\"268\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"99\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">30</text><line x1=\"52\" y1=\"76\" x2=\"268\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"80\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"52\" y1=\"57\" x2=\"268\" y2=\"57\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"61\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">50</text><line x1=\"52\" y1=\"38\" x2=\"268\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"42\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"52\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">8</text><line x1=\"76\" y1=\"152\" x2=\"76\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"76\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">9</text><line x1=\"100\" y1=\"152\" x2=\"100\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"124\" y1=\"152\" x2=\"124\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"124\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">11</text><line x1=\"148\" y1=\"152\" x2=\"148\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"148\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">12</text><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"172\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">1</text><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"196\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">2</text><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">3</text><line x1=\"244\" y1=\"152\" x2=\"244\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"244\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">4</text><line x1=\"268\" y1=\"152\" x2=\"268\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"268\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">5</text>\n    <line x1=\"52\" y1=\"152\" x2=\"282.4\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"52,152 100,114 124,114 196,38 220,38 268,152\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/>\n    \n    <text x=\"88\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">a.m.</text>\n    <text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">noon</text>\n    <text x=\"220\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">p.m.</text>\n    <text x=\"16\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" transform=\"rotate(-90 16 88)\">Distance (km)</text>\n    <text x=\"289.6\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">t</text>\n    <text x=\"52\" y=\"13\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">d</text>\n  </svg>"
+          },
+          "options": [
+            "\\(6\\frac{2}{3}\\text{ km/h}\\)",
+            "\\(13\\frac{1}{3}\\text{ km/h}\\)",
+            "\\(17\\frac{1}{7}\\text{ km/h}\\)",
+            "\\(20\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "Average speed \\(= \\frac{\\text{Total distance}}{\\text{Total time}}\\). Jack travels \\(60\\text{ km}\\) out and \\(60\\text{ km}\\) back (total \\(120\\text{ km}\\)), from \\(8\\text{ a.m.}\\) to \\(5\\text{ p.m.}\\) (total \\(9\\) hours including rest stops).",
+          "keyPoints": [
+            {
+              "text": "average speed of the entire journey",
+              "note": "Include BOTH the outward and return distances (\\(60 + 60 = 120\\text{ km}\\)) and the entire elapsed time (\\(9\\text{ h}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the total distance travelled from the graph: \\(60\\text{ km}\\) to his friend's place (red point) plus \\(60\\text{ km}\\) back home (green point).",
+              "work": "Total distance \\(= 60 + 60 = 120\\text{ km}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 195\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <line x1=\"52\" y1=\"133\" x2=\"268\" y2=\"133\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"137\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"52\" y1=\"114\" x2=\"268\" y2=\"114\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"118\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">20</text><line x1=\"52\" y1=\"95\" x2=\"268\" y2=\"95\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"99\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">30</text><line x1=\"52\" y1=\"76\" x2=\"268\" y2=\"76\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"80\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">40</text><line x1=\"52\" y1=\"57\" x2=\"268\" y2=\"57\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"61\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">50</text><line x1=\"52\" y1=\"38\" x2=\"268\" y2=\"38\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"44\" y=\"42\" text-anchor=\"end\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">60</text>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"52\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">8</text><line x1=\"76\" y1=\"152\" x2=\"76\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"76\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">9</text><line x1=\"100\" y1=\"152\" x2=\"100\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"100\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">10</text><line x1=\"124\" y1=\"152\" x2=\"124\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"124\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">11</text><line x1=\"148\" y1=\"152\" x2=\"148\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"148\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">12</text><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"172\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">1</text><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"196\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">2</text><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"220\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">3</text><line x1=\"244\" y1=\"152\" x2=\"244\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"244\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">4</text><line x1=\"268\" y1=\"152\" x2=\"268\" y2=\"28.5\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><text x=\"268\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\">5</text>\n    <line x1=\"52\" y1=\"152\" x2=\"282.4\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"52\" y1=\"152\" x2=\"52\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"52,152 100,114 124,114 196,38 220,38 268,152\" fill=\"none\" stroke=\"#1e40af\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/>\n    <circle cx=\"196\" cy=\"38\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"268\" cy=\"152\" r=\"4.5\" fill=\"#059669\"/><rect x=\"72.5\" y=\"18.6\" width=\"175\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"160.0\" y=\"30.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">60 km out + 60 km back = 120 km</text>\n    <text x=\"88\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">a.m.</text>\n    <text x=\"148\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">noon</text>\n    <text x=\"220\" y=\"179\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"10\">p.m.</text>\n    <text x=\"16\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11.5\" transform=\"rotate(-90 16 88)\">Distance (km)</text>\n    <text x=\"289.6\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">t</text>\n    <text x=\"52\" y=\"13\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\">d</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Read the total elapsed time from \\(8\\text{ a.m.}\\) to \\(5\\text{ p.m.}\\) (average speed over the entire journey includes rest stops).",
+              "work": "Total time \\(= 9\\text{ hours}\\)."
+            },
+            {
+              "explain": "Apply \\(\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\\).",
+              "work": "\\(\\frac{120}{9} = \\frac{40}{3}\\text{ km/h}\\)"
+            },
+            {
+              "explain": "Write as a mixed number.",
+              "work": "\\(13\\frac{1}{3}\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q4",
+          "type": "mc",
+          "stem": "A car travels at \\(60\\text{ km/h}\\) for \\(90\\text{ km}\\), and then at \\(80\\text{ km/h}\\) for \\(40\\text{ km}\\). What is its average speed for the whole journey?",
+          "options": [
+            "\\(65\\text{ km/h}\\)",
+            "\\(70\\text{ km/h}\\)",
+            "\\(68\\text{ km/h}\\)",
+            "\\(62.5\\text{ km/h}\\)"
+          ],
+          "answer": 0,
+          "hint": "Average speed is total distance divided by total time — do not simply average the two speeds.",
+          "keyPoints": [
+            {
+              "text": "60\\text{ km/h}",
+              "note": "Time for first leg = distance / speed = 90 / 60."
+            },
+            {
+              "text": "80\\text{ km/h}",
+              "note": "Time for second leg = distance / speed = 40 / 80."
+            },
+            {
+              "text": "average speed",
+              "note": "Use Total Distance / Total Time."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the time taken for each leg using \\(\\text{time} = \\frac{\\text{distance}}{\\text{speed}}\\).",
+              "work": "\\(t_1 = \\frac{90}{60} = 1.5\\text{ hours}, \\quad t_2 = \\frac{40}{80} = 0.5\\text{ hours}\\)"
+            },
+            {
+              "explain": "Add the two times to find the total time for the journey.",
+              "work": "\\(\\text{Total time} = 1.5 + 0.5 = 2\\text{ hours}\\)"
+            },
+            {
+              "explain": "Add the two distances to find the total distance travelled.",
+              "work": "\\(\\text{Total distance} = 90 + 40 = 130\\text{ km}\\)"
+            },
+            {
+              "explain": "Divide the total distance by the total time to obtain the average speed.",
+              "work": "\\(\\text{Average speed} = \\frac{130}{2} = 65\\text{ km/h}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5434,6 +5608,170 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7a1",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(0.006 : 1.2\\).",
+          "options": [
+            "\\(1 : 20\\)",
+            "\\(1 : 200\\)",
+            "\\(1 : 2000\\)",
+            "\\(3 : 60\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply both sides of the ratio by \\(1000\\) to remove all decimal places, then divide both numbers by their HCF (\\(6\\)).",
+          "keyPoints": [
+            {
+              "text": "0.006 : 1.2",
+              "note": "Multiply both terms by \\(1000\\) first to make them whole numbers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Clear the decimals by multiplying both sides of the ratio by \\(1000\\) (since \\(0.006\\) has \\(3\\) decimal places).",
+              "work": "\\((0.006 \\times 1000) : (1.2 \\times 1000) = 6 : 1200\\)"
+            },
+            {
+              "explain": "Find the highest common factor of \\(6\\) and \\(1200\\).",
+              "work": "\\(\\text{HCF}(6, 1200) = 6\\)"
+            },
+            {
+              "explain": "Divide both sides of the ratio by \\(6\\).",
+              "work": "\\(\\frac{6}{6} : \\frac{1200}{6} = 1 : 200\\)"
+            },
+            {
+              "explain": "Verify that \\(1\\) and \\(200\\) share no common factor greater than \\(1\\).",
+              "work": "Simplest form: \\(1 : 200\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q5",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(1\\frac{2}{3} : 2\\).",
+          "options": [
+            "\\(5 : 6\\)",
+            "\\(5 : 2\\)",
+            "\\(3 : 2\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1\\frac{2}{3}\\) to the improper fraction \\(\\frac{5}{3}\\), then multiply both sides of the ratio by \\(3\\) to clear the denominator.",
+          "keyPoints": [
+            {
+              "text": "1\\frac{2}{3} : 2",
+              "note": "Convert mixed numeral to \\(\\frac{5}{3}\\), then multiply both terms by \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(1\\frac{2}{3}\\) to an improper fraction.",
+              "work": "\\(1\\frac{2}{3} = \\frac{5}{3}\\), giving \\(\\frac{5}{3} : 2\\)."
+            },
+            {
+              "explain": "Multiply both parts of the ratio by \\(3\\) to eliminate the denominator.",
+              "work": "\\(\\left(\\frac{5}{3} \\times 3\\right) : (2 \\times 3)\\)"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "\\(5 : 6\\)"
+            },
+            {
+              "explain": "Confirm \\(\\text{HCF}(5, 6) = 1\\), so the ratio is in simplest form.",
+              "work": "\\(5 : 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q1i",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(1.8\\text{ m}\\) to \\(16\\text{ cm}\\).",
+          "options": [
+            "\\(45 : 4\\)",
+            "\\(9 : 8\\)",
+            "\\(9 : 80\\)",
+            "\\(45 : 40\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both quantities to the same unit (centimetres) before dividing both terms by their highest common factor.",
+          "keyPoints": [
+            {
+              "text": "1.8\\text{ m}",
+              "note": "Convert metres to centimetres by multiplying by 100."
+            },
+            {
+              "text": "16\\text{ cm}",
+              "note": "Both quantities must be in centimetres before simplifying."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1.8\\text{ m}\\) into centimetres so both parts of the ratio have the same unit.",
+              "work": "\\(1.8\\text{ m} = 1.8 \\times 100\\text{ cm} = 180\\text{ cm}\\)"
+            },
+            {
+              "explain": "Write the ratio using centimetres and drop the matching units.",
+              "work": "\\(180\\text{ cm} : 16\\text{ cm} = 180 : 16\\)"
+            },
+            {
+              "explain": "Find the highest common factor of \\(180\\) and \\(16\\), which is \\(4\\), and divide both terms by \\(4\\).",
+              "work": "\\(\\frac{180}{4} : \\frac{16}{4} = 45 : 4\\)"
+            },
+            {
+              "explain": "Check that \\(45\\) and \\(4\\) share no common factor greater than \\(1\\), so the ratio is in simplest form.",
+              "work": "\\(45 : 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q1ii",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(6ax^2 : 9a^2x^3\\).",
+          "options": [
+            "\\(2 : 3ax\\)",
+            "\\(3 : 2ax\\)",
+            "\\(2ax : 3\\)",
+            "\\(2 : 3a^2x\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides of the ratio by the highest common factor of the numbers and variables, which is \\(3ax^2\\).",
+          "keyPoints": [
+            {
+              "text": "6ax^2",
+              "note": "Contains numerical factor 3, one factor of a, and x squared."
+            },
+            {
+              "text": "9a^2x^3",
+              "note": "Share common factor 3ax^2 with the first term."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of the coefficients \\(6\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\(\\text{HCF}(6, 9) = 3\\)"
+            },
+            {
+              "explain": "Identify the highest common powers of each variable: \\(a^1\\) (lowest power of \\(a\\)) and \\(x^2\\) (lowest power of \\(x\\)).",
+              "work": "\\(\\text{Common factor} = 3ax^2\\)"
+            },
+            {
+              "explain": "Divide each term of the ratio by \\(3ax^2\\).",
+              "work": "\\(\\frac{6ax^2}{3ax^2} : \\frac{9a^2x^3}{3ax^2}\\)"
+            },
+            {
+              "explain": "Simplify the numbers and subtract indices on matching bases.",
+              "work": "\\(2 : 3a^{2-1}x^{3-2} = 2 : 3ax\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6639,6 +6977,96 @@
             {
               "explain": "Verify via accountant's full salary",
               "work": "Accountant earns \\(7 \\times \\$5{,}600 = \\$39{,}200\\); \\(\\$39{,}200 - \\$28{,}000 = \\$11{,}200\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7a2",
+          "type": "mc",
+          "stem": "The ratio of adults to boys to girls at the theatre was \\(3 : 4 : 2\\). If there were \\(96\\) adults, how many boys and girls were there altogether?",
+          "options": [
+            "\\(128\\)",
+            "\\(192\\)",
+            "\\(288\\)",
+            "\\(64\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the unitary method: \\(3\\) parts \\(= 96\\) adults, so find \\(1\\) part first, then multiply by the total number of parts for boys and girls combined (\\(4 + 2 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "3 : 4 : 2",
+              "note": "Adults \\(= 3\\) parts, boys \\(= 4\\) parts, girls \\(= 2\\) parts."
+            },
+            {
+              "text": "boys and girls were there altogether",
+              "note": "Boys and girls together make \\(4 + 2 = 6\\) parts (not the whole \\(9\\) parts!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the known number of adults to the adults share in the ratio.",
+              "work": "\\(3\\text{ parts} = 96\\text{ adults}\\)"
+            },
+            {
+              "explain": "Divide by \\(3\\) to find the value of \\(1\\) part.",
+              "work": "\\(1\\text{ part} = \\frac{96}{3} = 32\\text{ people}\\)"
+            },
+            {
+              "explain": "Add the ratio parts for boys and girls together.",
+              "work": "Boys and girls \\(= 4 + 2 = 6\\text{ parts}\\)."
+            },
+            {
+              "explain": "Multiply \\(6\\) parts by \\(32\\) people per part.",
+              "work": "\\(6 \\times 32 = 192\\) boys and girls altogether."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q2",
+          "type": "mc",
+          "stem": "In a school the ratio of seniors to juniors is \\(1 : 4\\). If there are \\(600\\) pupils in the school, how many more juniors than seniors are there?",
+          "options": [
+            "\\(360\\)",
+            "\\(480\\)",
+            "\\(120\\)",
+            "\\(240\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the ratio parts (\\(1 + 4 = 5\\)) to find the value of \\(1\\) part, then find the difference between the number of juniors and seniors.",
+          "keyPoints": [
+            {
+              "text": "1 : 4",
+              "note": "Total number of equal parts is 1 + 4 = 5."
+            },
+            {
+              "text": "600",
+              "note": "Divide 600 by 5 to find how many pupils are in 1 part."
+            },
+            {
+              "text": "how many more juniors than seniors",
+              "note": "Subtract seniors from juniors (or multiply 3 parts by 120)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the ratio of seniors to juniors.",
+              "work": "\\(\\text{Total parts} = 1 + 4 = 5\\)"
+            },
+            {
+              "explain": "Divide the total number of pupils by \\(5\\) to find the value of \\(1\\) part (the number of seniors).",
+              "work": "\\(1\\text{ part} = \\frac{600}{5} = 120\\text{ seniors}\\)"
+            },
+            {
+              "explain": "Find the number of juniors by multiplying \\(1\\) part by \\(4\\).",
+              "work": "\\(\\text{Juniors} = 4 \\times 120 = 480\\)"
+            },
+            {
+              "explain": "Subtract the number of seniors from the number of juniors to find how many more juniors there are.",
+              "work": "\\(480 - 120 = 360\\)"
             }
           ],
           "timeLimit": 60,
@@ -9256,6 +9684,49 @@
             {
               "explain": "Therefore, Carl will have read \\(40\\text{ pages}\\).",
               "work": "\\(\\text{Answer: } 40\\text{ pages}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sa-q3",
+          "type": "mc",
+          "stem": "Convert \\(50\\text{ mL/sec}\\) to \\(\\text{L/hour}\\).",
+          "options": [
+            "\\(180\\text{ L/hour}\\)",
+            "\\(3\\text{ L/hour}\\)",
+            "\\(18\\text{ L/hour}\\)",
+            "\\(1800\\text{ L/hour}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply by \\(60\\) to convert per second to per minute, multiply by \\(60\\) again for per hour, and divide by \\(1000\\) to convert mL to L.",
+          "keyPoints": [
+            {
+              "text": "50\\text{ mL/sec}",
+              "note": "Start with 50 mL every 1 second."
+            },
+            {
+              "text": "\\text{L/hour}",
+              "note": "1 hour = 3600 seconds and 1000 mL = 1 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert from millilitres per second to millilitres per minute by multiplying by \\(60\\).",
+              "work": "\\(50 \\times 60 = 3000\\text{ mL/min}\\)"
+            },
+            {
+              "explain": "Convert from millilitres per minute to millilitres per hour by multiplying by \\(60\\) again.",
+              "work": "\\(3000 \\times 60 = 180\\,000\\text{ mL/hour}\\)"
+            },
+            {
+              "explain": "Convert millilitres to litres by dividing by \\(1000\\) (since \\(1\\text{ L} = 1000\\text{ mL}\\)).",
+              "work": "\\(\\frac{180\\,000}{1000} = 180\\text{ L/hour}\\)"
+            },
+            {
+              "explain": "State the converted rate clearly with units.",
+              "work": "\\(180\\text{ L/hour}\\)"
             }
           ],
           "timeLimit": 60,

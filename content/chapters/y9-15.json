@@ -438,6 +438,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q1iii",
+          "type": "mc",
+          "stem": "Fully factorise \\(m^3 + 125\\).",
+          "options": [
+            "\\((m + 5)(m^2 - 5m + 25)\\)",
+            "\\((m + 5)(m^2 + 5m + 25)\\)",
+            "\\((m - 5)(m^2 + 5m + 25)\\)",
+            "\\((m + 5)^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(m^3 + 5^3\\) as a sum of two cubes: \\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\).",
+          "keyPoints": [
+            {
+              "text": "m^3 + 125",
+              "note": "125 = 5^3; apply the sum of two cubes formula."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(125\\) as \\(5^3\\) to see the sum of two cubes.",
+              "work": "\\(m^3 + 125 = m^3 + 5^3\\)"
+            },
+            {
+              "explain": "Recall the sum of two cubes identity.",
+              "work": "\\(a^3 + b^3 = (a + b)(a^2 - ab + b^2)\\)"
+            },
+            {
+              "explain": "Substitute \\(a = m\\) and \\(b = 5\\).",
+              "work": "\\((m + 5)(m^2 - 5m + 5^2)\\)"
+            },
+            {
+              "explain": "Simplify \\(5^2 = 25\\).",
+              "work": "\\((m + 5)(m^2 - 5m + 25)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1769,6 +1808,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3c",
+          "type": "mc",
+          "stem": "Fully factorise \\(6x^2 - 5x - 4\\).",
+          "options": [
+            "\\((2x + 1)(3x - 4)\\)",
+            "\\((2x - 1)(3x + 4)\\)",
+            "\\((6x + 1)(x - 4)\\)",
+            "\\((3x + 2)(2x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two integers multiplying to \\(6 \\times (-4) = -24\\) and adding to \\(-5\\) (namely \\(-8\\) and \\(+3\\)), split \\(-5x = 3x - 8x\\), and factorise by grouping.",
+          "keyPoints": [
+            {
+              "text": "6x^2 - 5x - 4",
+              "note": "Non-monic quadratic: \\(ac = -24\\), \\(b = -5 \\implies 3\\) and \\(-8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers whose product is \\(6 \\times (-4) = -24\\) and whose sum is \\(-5\\).",
+              "work": "\\(3 \\times (-8) = -24\\) and \\(3 + (-8) = -5\\)."
+            },
+            {
+              "explain": "Split the middle term \\(-5x\\) into \\(+3x - 8x\\).",
+              "work": "\\(6x^2 + 3x - 8x - 4\\)"
+            },
+            {
+              "explain": "Factorise in pairs by grouping.",
+              "work": "\\(3x(2x + 1) - 4(2x + 1)\\)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((2x + 1)\\).",
+              "work": "\\((2x + 1)(3x - 4)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q1i",
+          "type": "mc",
+          "stem": "Fully factorise \\(2x^2 + 3x - 2\\).",
+          "options": [
+            "\\((2x - 1)(x + 2)\\)",
+            "\\((2x + 1)(x - 2)\\)",
+            "\\((2x - 2)(x + 1)\\)",
+            "\\((x + 4)(2x - 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(2 \\times (-2) = -4\\) and add to \\(+3\\), namely \\(+4\\) and \\(-1\\), then split the middle term.",
+          "keyPoints": [
+            {
+              "text": "2x^2 + 3x - 2",
+              "note": "ac = -4, b = 3 -> split 3x into +4x - x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two numbers whose product is \\(2 \\times (-2) = -4\\) and whose sum is \\(3\\).",
+              "work": "\\(4 \\times (-1) = -4 \\quad \\text{and} \\quad 4 + (-1) = 3\\)"
+            },
+            {
+              "explain": "Split the middle term \\(3x\\) into \\(4x - x\\).",
+              "work": "\\(2x^2 + 4x - x - 2\\)"
+            },
+            {
+              "explain": "Factor by grouping in pairs.",
+              "work": "\\(2x(x + 2) - 1(x + 2)\\)"
+            },
+            {
+              "explain": "Factor out the common bracket \\((x + 2)\\).",
+              "work": "\\((2x - 1)(x + 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2866,6 +2983,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d3",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{3x - 6}{4} \\times \\frac{8x}{x^2 - 2x}\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(6x\\)",
+            "\\(\\frac{6}{x}\\)",
+            "\\(3\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise \\(3x - 6 = 3(x - 2)\\) and \\(x^2 - 2x = x(x - 2)\\), then cancel common factors \\((x - 2)\\), \\(x\\), and \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3x - 6}{4} \\times \\frac{8x}{x^2 - 2x}",
+              "note": "Factorise every binomial before cancelling."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(3x - 6\\) and the denominator \\(x^2 - 2x\\).",
+              "work": "\\(\\frac{3(x - 2)}{4} \\times \\frac{8x}{x(x - 2)}\\)"
+            },
+            {
+              "explain": "Cancel the common binomial factor \\((x - 2)\\).",
+              "work": "\\(\\frac{3}{4} \\times \\frac{8x}{x}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(x\\) and simplify \\(\\frac{8}{4} = 2\\).",
+              "work": "\\(3 \\times 2\\)"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "\\(6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d4",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x^2 - y^2}{x^2 + x} \\div \\frac{x - y}{x + 1}\\).",
+          "options": [
+            "\\(\\frac{x - y}{x}\\)",
+            "\\(\\frac{x + y}{x}\\)",
+            "\\(\\frac{x + y}{x + 1}\\)",
+            "\\(x + y\\)"
+          ],
+          "answer": 1,
+          "hint": "Flip the second fraction to multiply, factorise \\(x^2 - y^2 = (x - y)(x + y)\\) and \\(x^2 + x = x(x + 1)\\), then cancel \\((x - y)\\) and \\((x + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{x - y}{x + 1}",
+              "note": "Invert and multiply by \\(\\frac{x + 1}{x - y}\\), then factorise and cancel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by the reciprocal of the second fraction.",
+              "work": "\\(\\frac{x^2 - y^2}{x^2 + x} \\times \\frac{x + 1}{x - y}\\)"
+            },
+            {
+              "explain": "Factorise \\(x^2 - y^2 = (x - y)(x + y)\\) and \\(x^2 + x = x(x + 1)\\).",
+              "work": "\\(\\frac{(x - y)(x + y)}{x(x + 1)} \\times \\frac{x + 1}{x - y}\\)"
+            },
+            {
+              "explain": "Cancel the common factors \\((x - y)\\) and \\((x + 1)\\).",
+              "work": "\\(\\frac{x + y}{x}\\)"
+            },
+            {
+              "explain": "Confirm no further cancellation is possible (do not cancel \\(x\\) across the \\(+\\) sign).",
+              "work": "Final answer: \\(\\frac{x + y}{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d3",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{ab - abc}{2ac - 2ac^2}\\).",
+          "options": [
+            "\\(\\frac{b}{2c}\\)",
+            "\\(\\frac{b - c}{2c}\\)",
+            "\\(\\frac{b}{2}\\)",
+            "\\(\\frac{ab}{2ac}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(ab\\) from the numerator and \\(2ac\\) from the denominator so the common bracket \\((1 - c)\\) cancels!",
+          "keyPoints": [
+            {
+              "text": "\\frac{ab - abc}{2ac - 2ac^2}",
+              "note": "Factorise top as \\(ab(1 - c)\\) and bottom as \\(2ac(1 - c)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the HCF \\(ab\\) from the numerator.",
+              "work": "\\(ab - abc = ab(1 - c)\\)"
+            },
+            {
+              "explain": "Factor out the HCF \\(2ac\\) from the denominator.",
+              "work": "\\(2ac - 2ac^2 = 2ac(1 - c)\\)"
+            },
+            {
+              "explain": "Rewrite the fraction and cancel the common factors \\((1 - c)\\) and \\(a\\).",
+              "work": "\\(\\frac{ab(1 - c)}{2ac(1 - c)} = \\frac{ab}{2ac}\\)"
+            },
+            {
+              "explain": "Cancel \\(a\\) to leave the simplest form.",
+              "work": "\\(\\frac{b}{2c}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3747,6 +3981,166 @@
             {
               "explain": "Cancel the common factor \\((x + 2)\\)",
               "work": "\\(\\frac{x + 2}{(x + 2)(x + 3)} = \\frac{1}{x + 3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d1",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{2x + 5}{6} + \\frac{x - 4}{3}\\).",
+          "options": [
+            "\\(\\frac{4x - 3}{6}\\)",
+            "\\(\\frac{3x + 1}{9}\\)",
+            "\\(\\frac{4x + 1}{6}\\)",
+            "\\(\\frac{4x - 13}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the common denominator \\(6\\): multiply the top and bottom of the second fraction by \\(2\\), giving \\(\\frac{2x + 5 + 2(x - 4)}{6}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x + 5}{6} + \\frac{x - 4}{3}",
+              "note": "Common denominator is \\(6\\); multiply BOTH \\(x\\) and \\(-4\\) by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(6\\) and \\(3\\), which is \\(6\\).",
+              "work": "\\(\\frac{2x + 5}{6} + \\frac{2(x - 4)}{6}\\)"
+            },
+            {
+              "explain": "Combine over the single denominator \\(6\\).",
+              "work": "\\(\\frac{2x + 5 + 2(x - 4)}{6}\\)"
+            },
+            {
+              "explain": "Expand \\(2(x - 4) = 2x - 8\\).",
+              "work": "\\(\\frac{2x + 5 + 2x - 8}{6}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{4x - 3}{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4d2",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x}{3} - \\frac{x + 1}{5}\\).",
+          "options": [
+            "\\(\\frac{2x + 3}{15}\\)",
+            "\\(\\frac{2x - 3}{15}\\)",
+            "\\(\\frac{2x - 1}{15}\\)",
+            "\\(\\frac{-1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\(15\\) and keep brackets around \\((x + 1)\\) so the minus sign distributes to BOTH \\(x\\) and \\(1\\): \\(5x - 3(x + 1) = 5x - 3x - 3\\).",
+          "keyPoints": [
+            {
+              "text": "- \\frac{x + 1}{5}",
+              "note": "Watch the minus sign: \\(-3(x + 1) = -3x - 3\\), NOT \\(-3x + 3\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both fractions to the common denominator \\(\\text{LCM}(3, 5) = 15\\).",
+              "work": "\\(\\frac{5x}{15} - \\frac{3(x + 1)}{15}\\)"
+            },
+            {
+              "explain": "Combine over \\(15\\), keeping brackets around \\((x + 1)\\).",
+              "work": "\\(\\frac{5x - 3(x + 1)}{15}\\)"
+            },
+            {
+              "explain": "Expand \\(-3(x + 1) = -3x - 3\\).",
+              "work": "\\(\\frac{5x - 3x - 3}{15}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{2x - 3}{15}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d4",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{x - 3}{5} - \\frac{x - 4}{6}\\).",
+          "options": [
+            "\\(\\frac{x + 2}{30}\\)",
+            "\\(\\frac{x - 38}{30}\\)",
+            "\\(\\frac{x - 2}{30}\\)",
+            "\\(\\frac{11x - 38}{30}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use common denominator \\(30\\) and watch the double negative when expanding \\(-5(x - 4) = -5x + 20\\)!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{x - 4}{6}",
+              "note": "\\(-5(x - 4) = -5x + 20\\), NOT \\(-5x - 20\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine both fractions over the common denominator \\(\\text{LCM}(5, 6) = 30\\).",
+              "work": "\\(\\frac{6(x - 3) - 5(x - 4)}{30}\\)"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting \\(-5(-4) = +20\\).",
+              "work": "\\(\\frac{6x - 18 - 5x + 20}{30}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator: \\(6x - 5x = x\\) and \\(-18 + 20 = +2\\).",
+              "work": "\\(\\frac{x + 2}{30}\\)"
+            },
+            {
+              "explain": "Confirm the fraction cannot be simplified further.",
+              "work": "\\(\\frac{x + 2}{30}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q3",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{1}{x^2 + x} - \\dfrac{1}{x^2 - 1}\\) and express in simplest fraction form.",
+          "options": [
+            "\\(\\dfrac{-1}{x(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{1}{x(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{2x - 1}{x(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{-1}{x(x - 1)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both denominators first: \\(x^2 + x = x(x + 1)\\) and \\(x^2 - 1 = (x + 1)(x - 1)\\), then use the lowest common denominator \\(x(x + 1)(x - 1)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + x",
+              "note": "Factorises to x(x + 1)."
+            },
+            {
+              "text": "x^2 - 1",
+              "note": "Difference of squares: (x + 1)(x - 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both denominators.",
+              "work": "\\(\\frac{1}{x(x + 1)} - \\frac{1}{(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Identify the lowest common denominator: \\(x(x + 1)(x - 1)\\).",
+              "work": "\\(\\text{LCD} = x(x + 1)(x - 1)\\)"
+            },
+            {
+              "explain": "Rewrite both fractions over the common denominator and subtract numerators.",
+              "work": "\\(\\frac{x - 1}{x(x + 1)(x - 1)} - \\frac{x}{x(x + 1)(x - 1)} = \\frac{(x - 1) - x}{x(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Simplify the numerator: \\(x - 1 - x = -1\\).",
+              "work": "\\(\\frac{-1}{x(x + 1)(x - 1)}\\)"
             }
           ],
           "timeLimit": 60,

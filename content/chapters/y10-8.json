@@ -3758,36 +3758,49 @@
         },
         {
           "id": "y10-8e-q5",
-          "type": "short",
+          "type": "review",
+          "stem": "In the figure shown, \\(AB = AC\\), \\(D\\) is on the ray from \\(B\\) through \\(A\\), \\(DF \\perp BC\\) and \\(DF\\) intersects \\(AC\\) at \\(E\\).\n\nProve that \\(\\Delta DAE\\) is isosceles.",
           "difficulty": "medium",
-          "stem": "Complete the proof that, in the figure shown, \\(\\Delta DAE\\) is isosceles.\n\n<strong>Given:</strong> In \\(\\Delta ABC\\), \\(AB = AC\\), \\(D\\) is on the ray from \\(B\\) through \\(A\\), \\(DF \\perp BC\\) and \\(DF\\) intersects \\(AC\\) at \\(E\\).\n<strong>Prove:</strong> \\(\\Delta DAE\\) is isosceles.",
           "figure": {
-            "svg": "fig:73d3b0a706"
+            "svg": "fig:5d3a4f8eb6"
           },
-          "answer": "See solution",
-          "hint": "Use the base angle property of isosceles triangle \\(ABC\\) and sum of angles in right-angled triangles \\(DFB\\) and \\(EFC\\).",
-          "solution": "See solution",
+          "answer": "Let \\(\\angle ABC = x\\). Since \\(AB = AC\\), \\(\\angle ACB = x\\) (base angles of an isosceles triangle). In \\(\\Delta DFB\\), \\(\\angle DFB = 90^\\circ\\), so \\(\\angle BDF = 90^\\circ - x\\) (angle sum). In \\(\\Delta EFC\\), \\(\\angle EFC = 90^\\circ\\), so \\(\\angle FEC = 90^\\circ - x\\). \\(\\angle AED = \\angle FEC = 90^\\circ - x\\) (vertically opposite angles). So \\(\\angle ADE = \\angle AED\\), hence \\(AD = AE\\) and \\(\\Delta DAE\\) is isosceles.",
+          "hint": "Let \\(\\angle ABC = x\\). Use the base angles of \\(\\Delta ABC\\), then the angle sum of the two right-angled triangles \\(DFB\\) and \\(EFC\\).",
+          "solution": "Let \\(\\angle ABC = x\\). Since \\(AB = AC\\), \\(\\angle ACB = x\\) (base angles of an isosceles triangle). In \\(\\Delta DFB\\), \\(\\angle DFB = 90^\\circ\\), so \\(\\angle BDF = 90^\\circ - x\\) (angle sum). In \\(\\Delta EFC\\), \\(\\angle EFC = 90^\\circ\\), so \\(\\angle FEC = 90^\\circ - x\\). \\(\\angle AED = \\angle FEC = 90^\\circ - x\\) (vertically opposite angles). So \\(\\angle ADE = \\angle AED\\), hence \\(AD = AE\\) and \\(\\Delta DAE\\) is isosceles.",
           "steps": [
             {
-              "explain": "State the triangles: Identify the triangles you are comparing, e.g., \\(\\Delta ABC\\) and \\(\\Delta DEF\\).",
-              "work": "\\text{In } \\Delta ABC \\text{ and } \\Delta DEF:"
+              "explain": "\\(AB = AC\\), so \\(\\Delta ABC\\) is isosceles. Its base angles are equal. Call each one \\(x\\).",
+              "work": "\\(\\angle ABC = \\angle ACB = x\\) \\quad (\\text{base angles, } AB = AC)",
+              "figure": {
+                "svg": "fig:ea0a959d71"
+              }
             },
             {
-              "explain": "List conditions or set up the ratio: State the three matching parts (with reasons) or the similarity ratio fraction.",
-              "work": "\\text{Identify SSS, SAS, AAS, RHS, or set up } \\frac{x}{a} = \\frac{y}{b}"
+              "explain": "\\(\\Delta DFB\\) has a right angle at \\(F\\). The angle at \\(B\\) is \\(x\\), so use the angle sum of a triangle to find \\(\\angle BDF\\). Since \\(A\\) lies on \\(DB\\), \\(\\angle ADE = \\angle BDF\\).",
+              "work": "\\(\\angle ADE = 180^\\circ - 90^\\circ - x = 90^\\circ - x\\)"
             },
             {
-              "explain": "Solve or Conclude: Conclude congruence/similarity with the appropriate test or solve for the unknown.",
-              "work": "\\text{Therefore, } \\Delta ABC \\equiv \\Delta DEF \\text{ (Test)} \\text{ or } x = \\dots"
+              "explain": "\\(\\Delta EFC\\) also has a right angle at \\(F\\), and the angle at \\(C\\) is \\(x\\).",
+              "work": "\\(\\angle FEC = 180^\\circ - 90^\\circ - x = 90^\\circ - x\\)"
             },
             {
-              "explain": "Final Answer & Pitfall: Always ensure the vertices in your congruence or similarity statement are listed in exactly the matching order!",
-              "work": "See solution"
+              "explain": "\\(\\angle AED\\) and \\(\\angle FEC\\) are vertically opposite angles, so they are equal.",
+              "work": "\\(\\angle AED = \\angle FEC = 90^\\circ - x\\)",
+              "figure": {
+                "svg": "fig:cf200771d1"
+              }
+            },
+            {
+              "explain": "In \\(\\Delta DAE\\), the angles at \\(D\\) and \\(E\\) are equal, so the sides opposite them are equal.",
+              "work": "\\(\\angle ADE = \\angle AED \\implies AD = AE\\), so \\(\\Delta DAE\\) is isosceles."
             }
           ],
           "manual": true,
           "timeLimit": 90,
-          "xp": 2
+          "xp": 2,
+          "meta": {
+            "origin": "teacher"
+          }
         },
         {
           "id": "y10-8e-q6a",

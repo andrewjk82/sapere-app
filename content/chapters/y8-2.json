@@ -5469,6 +5469,53 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q5",
+          "type": "mc",
+          "stem": "Use your calculator to evaluate \\(\\dfrac{\\sqrt{5^2 + 4^3}}{207 - \\sqrt{18}}\\), giving your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(0.05\\)",
+            "\\(0.04\\)",
+            "\\(0.47\\)",
+            "\\(0.06\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the numerator \\(\\sqrt{25 + 64} = \\sqrt{89}\\) and denominator \\(207 - \\sqrt{18}\\) separately, divide, then round to \\(2\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{5^2 + 4^3}",
+              "note": "5^2 = 25 and 4^3 = 64, giving sqrt(89)."
+            },
+            {
+              "text": "207 - \\sqrt{18}",
+              "note": "Keep the full denominator grouped when dividing."
+            },
+            {
+              "text": "2",
+              "note": "Check the third decimal place when rounding to 2 d.p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the expression inside the square root in the numerator.",
+              "work": "\\(5^2 + 4^3 = 25 + 64 = 89 \\implies \\sqrt{89} \\approx 9.433981\\)"
+            },
+            {
+              "explain": "Evaluate the denominator using a calculator.",
+              "work": "\\(207 - \\sqrt{18} \\approx 207 - 4.242641 = 202.757359\\)"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\(\\frac{9.433981}{202.757359} \\approx 0.046528\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (since the third decimal digit is \\(6 \\ge 5\\), round up).",
+              "work": "\\(0.05\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

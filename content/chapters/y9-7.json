@@ -2943,6 +2943,177 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8c",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the parallel-line diagram shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"25\" x2=\"195\" y2=\"25\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"75\" y1=\"25\" x2=\"145\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"145\" y1=\"72\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"45\" y1=\"145\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"130,21 138,25 130,29\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"72,141 80,145 72,149\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"108\" y=\"40\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">40°</text>\n    <text x=\"118\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">100°</text>\n    <text x=\"102\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 60^\\circ\\)",
+            "\\(x = 100^\\circ\\)",
+            "\\(x = 120^\\circ\\)",
+            "\\(x = 140^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "Draw a dashed horizontal line parallel to the top and bottom lines through the \\(100^\\circ\\) vertex. It splits \\(100^\\circ\\) into \\(40^\\circ\\) (alternate) and \\(60^\\circ\\), which is co-interior with \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "parallel-line diagram",
+              "note": "Always add a parallel auxiliary line through any \"bend\" vertex between two parallel lines."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a dashed red line through the \\(100^\\circ\\) bend parallel to both horizontal lines.",
+              "work": "The dashed line splits the \\(100^\\circ\\) angle into an upper part and a lower part.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <line x1=\"75\" y1=\"25\" x2=\"195\" y2=\"25\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"75\" y1=\"25\" x2=\"145\" y2=\"72\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"145\" y1=\"72\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"45\" y1=\"145\" x2=\"115\" y2=\"145\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"130,21 138,25 130,29\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polyline points=\"72,141 80,145 72,149\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"65\" y1=\"72\" x2=\"145\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"110.0\" y=\"55.0\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"122.0\" y=\"65.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#2563eb\">40°</text><rect x=\"112.0\" y=\"77.0\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"124.0\" y=\"87.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">60°</text>\n    <text x=\"108\" y=\"40\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">40°</text>\n    \n    <text x=\"102\" y=\"137\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#059669\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the upper blue part using alternate angles with the top \\(40^\\circ\\) angle.",
+              "work": "Upper part \\(= 40^\\circ\\) (alternate angles on parallel lines)."
+            },
+            {
+              "explain": "Subtract from \\(100^\\circ\\) to find the lower red part.",
+              "work": "Lower part \\(= 100^\\circ - 40^\\circ = 60^\\circ\\)."
+            },
+            {
+              "explain": "Use co-interior angles with the bottom parallel line to find the green angle \\(x\\).",
+              "work": "\\(x = 180^\\circ - 60^\\circ = 120^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a1",
+          "type": "mc",
+          "stem": "Fill in the missing expression: \"The sum of interior angles of an \\(n\\)-sided polygon is ______ degrees.\"",
+          "options": [
+            "\\(180(n - 2)\\)",
+            "\\(180n\\)",
+            "\\(360(n - 2)\\)",
+            "\\(90(n - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Any \\(n\\)-sided polygon can be divided from one vertex into \\((n - 2)\\) triangles, each with angle sum \\(180^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "sum of interior angles",
+              "note": "Formula: \\((n - 2) \\times 180^\\circ\\) (equivalently \\((2n - 4) \\times 90^\\circ\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw diagonals from one vertex of an \\(n\\)-sided polygon to split it into triangles.",
+              "work": "An \\(n\\)-gon splits into \\(n - 2\\) triangles."
+            },
+            {
+              "explain": "Multiply the number of triangles by \\(180^\\circ\\).",
+              "work": "\\(180(n - 2)\\text{ degrees}\\)"
+            },
+            {
+              "explain": "Test with a triangle (\\(n = 3\\)): \\(180(1) = 180^\\circ\\), and quadrilateral (\\(n = 4\\)): \\(180(2) = 360^\\circ\\).",
+              "work": "Both match!"
+            },
+            {
+              "explain": "State the formula.",
+              "work": "\\(180(n - 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a2",
+          "type": "mc",
+          "stem": "Fill in the missing word: \"Each angle of an ______ triangle is \\(60^\\circ\\).\"",
+          "options": [
+            "isosceles",
+            "equilateral",
+            "acute",
+            "scalene"
+          ],
+          "answer": 1,
+          "hint": "When all three sides of a triangle are equal, all three interior angles are equal to \\(180^\\circ \\div 3 = 60^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "60^\\circ",
+              "note": "All three angles equal \\(60^\\circ\\) defines an equilateral triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sum of interior angles in any triangle is \\(180^\\circ\\).",
+              "work": "Three equal angles: \\(\\frac{180^\\circ}{3} = 60^\\circ\\)."
+            },
+            {
+              "explain": "Recall the name of a triangle with three equal sides and three equal \\(60^\\circ\\) angles.",
+              "work": "Equilateral triangle."
+            },
+            {
+              "explain": "Eliminate isosceles (only 2 equal angles required), scalene (all different), and acute (any angles \\(< 90^\\circ\\)).",
+              "work": "Only equilateral guarantees every angle is \\(60^\\circ\\)."
+            },
+            {
+              "explain": "State the missing word.",
+              "work": "equilateral"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sf-q1ii",
+          "type": "mc",
+          "stem": "In the diagram, \\(WV = XV\\). Find the value of \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><line x1=\"90\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"162\" x2=\"220\" y2=\"162\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"90\" y1=\"35\" x2=\"220\" y2=\"162\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"162\" x2=\"260\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"172.0\" y1=\"30.0\" x2=\"172.0\" y2=\"40.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"30.0\" x2=\"178.0\" y2=\"40.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"202.3\" y1=\"64.8\" x2=\"207.6\" y2=\"73.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"207.4\" y1=\"61.7\" x2=\"212.7\" y2=\"70.2\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 260.0 35.0 L 232.8 51.8 A 32 32 0 0 1 228.0 35.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 232.8 51.8 A 32 32 0 0 1 228.0 35.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 55.0 162.0 L 80.5 146.2 A 30 30 0 0 1 85.0 162.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 80.5 146.2 A 30 30 0 0 1 85.0 162.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 220.0 162.0 L 196.0 162.0 A 24 24 0 0 1 202.6 145.4 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 196.0 162.0 A 24 24 0 0 1 202.6 145.4\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"76\" y=\"34\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">W</text><text x=\"270\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">V</text><text x=\"171\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">X</text><text x=\"40\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">Z</text><text x=\"231\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">Y</text><text x=\"216\" y=\"52\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x°</text><text x=\"100\" y=\"155\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">43°</text><text x=\"188\" y=\"154\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">75°</text></svg>"
+          },
+          "options": [
+            "\\(56\\)",
+            "\\(62\\)",
+            "\\(68\\)",
+            "\\(43\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(\\angle ZXY\\) in the bottom triangle first, transfer it to \\(\\angle WXV\\) by vertically opposite angles, then use isosceles triangle \\(\\triangle WXV\\).",
+          "keyPoints": [
+            {
+              "text": "WV = XV",
+              "note": "Triangle WXV is isosceles with base angles ∠W = ∠WXV."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the bottom triangle \\(\\triangle ZXY\\) (shaded blue), find \\(\\angle ZXY\\) using the angle sum of a triangle.",
+              "work": "\\(\\angle ZXY = 180^\\circ - (43^\\circ + 75^\\circ) = 180^\\circ - 118^\\circ = 62^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"155,100 55,162 220,162\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><line x1=\"90\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"162\" x2=\"220\" y2=\"162\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"90\" y1=\"35\" x2=\"220\" y2=\"162\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"162\" x2=\"260\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"172.0\" y1=\"30.0\" x2=\"172.0\" y2=\"40.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"30.0\" x2=\"178.0\" y2=\"40.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"202.3\" y1=\"64.8\" x2=\"207.6\" y2=\"73.3\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"207.4\" y1=\"61.7\" x2=\"212.7\" y2=\"70.2\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 260.0 35.0 L 232.8 51.8 A 32 32 0 0 1 228.0 35.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 232.8 51.8 A 32 32 0 0 1 228.0 35.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 55.0 162.0 L 80.5 146.2 A 30 30 0 0 1 85.0 162.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 80.5 146.2 A 30 30 0 0 1 85.0 162.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 220.0 162.0 L 196.0 162.0 A 24 24 0 0 1 202.6 145.4 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 196.0 162.0 A 24 24 0 0 1 202.6 145.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 155.0 100.0 L 139.4 84.4 A 22 22 0 0 1 173.7 88.4 Z\" fill=\"rgba(22,163,74,0.28)\" stroke=\"none\"/><path d=\"M 139.4 84.4 A 22 22 0 0 1 173.7 88.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><rect x=\"142.1\" y=\"63.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"157\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">62°</text><text x=\"76\" y=\"34\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">W</text><text x=\"270\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">V</text><text x=\"171\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">X</text><text x=\"40\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">Z</text><text x=\"231\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">Y</text><text x=\"216\" y=\"52\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x°</text><text x=\"100\" y=\"155\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">43°</text><text x=\"188\" y=\"154\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">75°</text></svg>"
+              }
+            },
+            {
+              "explain": "Use vertically opposite angles at \\(X\\) (highlighted in green) to find \\(\\angle WXV\\).",
+              "work": "\\(\\angle WXV = \\angle ZXY = 62^\\circ\\)"
+            },
+            {
+              "explain": "In isosceles triangle \\(\\triangle WXV\\) (shaded red), \\(WV = XV\\), so the base angles opposite those sides are equal: \\(\\angle XWV = \\angle WXV = 62^\\circ\\).",
+              "work": "\\(\\angle XWV = 62^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"90,35 260,35 155,100\" fill=\"#fee2e2\" fill-opacity=\"0.65\" stroke=\"none\"/><line x1=\"90\" y1=\"35\" x2=\"260\" y2=\"35\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"55\" y1=\"162\" x2=\"220\" y2=\"162\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"90\" y1=\"35\" x2=\"220\" y2=\"162\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"162\" x2=\"260\" y2=\"35\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"172.0\" y1=\"30.0\" x2=\"172.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"178.0\" y1=\"30.0\" x2=\"178.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"202.3\" y1=\"64.8\" x2=\"207.6\" y2=\"73.3\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"207.4\" y1=\"61.7\" x2=\"212.7\" y2=\"70.2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 260.0 35.0 L 232.8 51.8 A 32 32 0 0 1 228.0 35.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 232.8 51.8 A 32 32 0 0 1 228.0 35.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 55.0 162.0 L 80.5 146.2 A 30 30 0 0 1 85.0 162.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 80.5 146.2 A 30 30 0 0 1 85.0 162.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 220.0 162.0 L 196.0 162.0 A 24 24 0 0 1 202.6 145.4 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 196.0 162.0 A 24 24 0 0 1 202.6 145.4\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 155.0 100.0 L 139.4 84.4 A 22 22 0 0 1 173.7 88.4 Z\" fill=\"rgba(22,163,74,0.28)\" stroke=\"none\"/><path d=\"M 139.4 84.4 A 22 22 0 0 1 173.7 88.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><rect x=\"142.1\" y=\"63.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"157\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">62°</text><rect x=\"103.1\" y=\"42.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"118\" y=\"55\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">62°</text><text x=\"76\" y=\"34\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">W</text><text x=\"270\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">V</text><text x=\"171\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">X</text><text x=\"40\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">Z</text><text x=\"231\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">Y</text><text x=\"216\" y=\"52\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x°</text><text x=\"100\" y=\"155\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">43°</text><text x=\"188\" y=\"154\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">75°</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of \\(\\triangle WXV\\) to find \\(x\\).",
+              "work": "\\(x = 180 - 2(62) = 180 - 124 = 56\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3596,6 +3767,229 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a3",
+          "type": "mc",
+          "stem": "Fill in the missing word: \"Two triangles are ______ if all of their corresponding sides are equal.\"",
+          "options": [
+            "similar",
+            "congruent",
+            "isosceles",
+            "supplementary"
+          ],
+          "answer": 1,
+          "hint": "This is the SSS (Side–Side–Side) congruence test!",
+          "keyPoints": [
+            {
+              "text": "all of their corresponding sides are equal",
+              "note": "SSS test proves the two triangles are congruent (identical in shape and size)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the SSS test for triangles.",
+              "work": "If all three pairs of corresponding sides are equal, the triangles are identical in size and shape."
+            },
+            {
+              "explain": "Identify the geometric term for identical in size and shape.",
+              "work": "Congruent."
+            },
+            {
+              "explain": "Note the distinction from \"similar\" (same shape, proportional sides, not necessarily equal size).",
+              "work": "Equal sides \\(\\implies\\) congruent."
+            },
+            {
+              "explain": "State the missing word.",
+              "work": "congruent"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6b1",
+          "type": "mc",
+          "stem": "In the diagram below, \\(AD\\) and \\(BE\\) are two altitudes of \\(\\triangle ABC\\) with \\(AD = BE\\). Which congruence test and conditions prove \\(\\triangle ABE \\equiv \\triangle BAD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\text{RHS}\\): \\(\\angle AEB = \\angle BDA = 90^\\circ\\) (altitudes), hypotenuse \\(AB\\) is common, and \\(BE = AD\\) (given).",
+            "\\(\\text{SAS}\\): \\(AE = BD\\), \\(\\angle AEB = \\angle BDA\\), and \\(BE = AD\\).",
+            "\\(\\text{AAS}\\): \\(\\angle EAB = \\angle DBA\\), \\(\\angle AEB = \\angle BDA\\), and \\(AB\\) is common.",
+            "\\(\\text{SSS}\\): \\(AB = BA\\), \\(AE = BD\\), and \\(BE = AD\\)."
+          ],
+          "answer": 0,
+          "hint": "Both \\(\\triangle ABE\\) and \\(\\triangle BAD\\) are right-angled (at \\(E\\) and \\(D\\)), share the common hypotenuse \\(AB\\), and have equal legs \\(BE = AD\\) — that is RHS!",
+          "keyPoints": [
+            {
+              "text": "AD = BE",
+              "note": "Right angle + common Hypotenuse \\(AB\\) + equal Side \\(AD = BE\\) \\(\\implies \\text{RHS}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the overlapping blue triangle \\(\\triangle ABE\\) and green triangle \\(\\triangle BAD\\), which share the red hypotenuse \\(AB\\).",
+              "work": "1. \\(AB\\) is common (hypotenuse of both right-angled triangles).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <polygon points=\"52,174 178,174 69,133\" fill=\"#bfdbfe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><polygon points=\"52,174 178,174 161,133\" fill=\"#bbf7d0\" fill-opacity=\"0.5\" stroke=\"#059669\" stroke-width=\"2.4\"/><line x1=\"52\" y1=\"174\" x2=\"178\" y2=\"174\" stroke=\"#dc2626\" stroke-width=\"3.4\"/>\n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the fact that \\(AD\\) and \\(BE\\) are altitudes.",
+              "work": "2. \\(\\angle AEB = \\angle BDA = 90^\\circ\\) (given altitudes)."
+            },
+            {
+              "explain": "Use the given side equality.",
+              "work": "3. \\(BE = AD\\) (given)."
+            },
+            {
+              "explain": "Conclude the congruence test.",
+              "work": "\\(\\therefore \\triangle ABE \\equiv \\triangle BAD\\) (\\(\\text{RHS}\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6b2",
+          "type": "mc",
+          "stem": "Given that \\(\\triangle ABE \\equiv \\triangle BAD\\) in the diagram below, why does it follow that \\(\\triangle ABC\\) is isosceles?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+          },
+          "options": [
+            "Because \\(\\angle EAB = \\angle DBA\\) (corresponding angles of congruent triangles), so \\(\\triangle ABC\\) has two equal base angles and is therefore isosceles.",
+            "Because \\(AD = BE\\) implies \\(AB = BC\\) directly.",
+            "Because all triangles with two altitudes are isosceles.",
+            "Because \\(\\angle C = 90^\\circ\\)."
+          ],
+          "answer": 0,
+          "hint": "From \\(\\triangle ABE \\equiv \\triangle BAD\\), the matching angles at \\(A\\) and \\(B\\) (\\(\\angle CAB\\) and \\(\\angle CBA\\)) are equal — a triangle with two equal angles is isosceles!",
+          "keyPoints": [
+            {
+              "text": "\\triangle ABC\\) is isosceles",
+              "note": "Corresponding angles \\(\\angle CAB = \\angle CBA\\) make \\(CA = CB\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the corresponding base angles in \\(\\triangle ABE \\equiv \\triangle BAD\\) (highlighted in yellow).",
+              "work": "\\(\\angle EAB = \\angle DBA\\) (corresponding angles of congruent triangles).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"115,22 52,174 178,174\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"52\" y1=\"174\" x2=\"161\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"178\" y1=\"174\" x2=\"69\" y2=\"133\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <path d=\"M 52.0 174.0 L 61.2 151.8 A 24 24 0 0 1 76.0 174.0 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><path d=\"M 178.0 174.0 L 154.0 174.0 A 24 24 0 0 1 168.8 151.8 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/>\n    <text x=\"126\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"39\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"191\" y=\"180\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"175\" y=\"132\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recognise that \\(\\angle EAB\\) is \\(\\angle CAB\\) and \\(\\angle DBA\\) is \\(\\angle CBA\\) in \\(\\triangle ABC\\).",
+              "work": "\\(\\angle CAB = \\angle CBA\\)"
+            },
+            {
+              "explain": "Apply the converse of the isosceles triangle theorem.",
+              "work": "Sides opposite equal angles in a triangle are equal, so \\(AC = BC\\)."
+            },
+            {
+              "explain": "Conclude that \\(\\triangle ABC\\) is isosceles.",
+              "work": "\\(\\therefore \\triangle ABC\\) is isosceles."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sf-q2ii",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) is a quadrilateral whose diagonals \\(AC\\) and \\(BD\\) intersect at right angles at \\(S\\), and \\(\\angle DAS = \\angle BAS\\). Which congruence test and set of reasons proves \\(\\triangle DAS \\equiv \\triangle BAS\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"60.3,114.4 116.6,36.0 265.7,61.6 147.4,156.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"265.7\" y2=\"61.6\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"116.6\" y1=\"36.0\" x2=\"147.4\" y2=\"156.0\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 121.3 98.7 L 118.6 88.1 L 129.3 85.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"78.3\" cy=\"103.4\" r=\"2.8\" fill=\"#111\"/><circle cx=\"82.3\" cy=\"119.4\" r=\"2.8\" fill=\"#111\"/><text x=\"45.3\" y=\"120.4\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"110.6\" y=\"28.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"275.7\" y=\"66.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"153.4\" y=\"172.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"142\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text></svg>"
+          },
+          "options": [
+            "\\(\\text{AAS}\\): \\(AS\\) is common, \\(\\angle DAS = \\angle BAS\\) (given), and \\(\\angle DSA = \\angle BSA = 90^\\circ\\) (straight line \\(BD\\)).",
+            "\\(\\text{SAS}\\): \\(AS\\) is common, \\(DS = BS\\) (given), and \\(\\angle DSA = \\angle BSA = 90^\\circ\\).",
+            "\\(\\text{RHS}\\): \\(\\angle DSA = \\angle BSA = 90^\\circ\\), \\(DA = AB\\) (given), and \\(AS\\) is common.",
+            "\\(\\text{SSS}\\): \\(DA = AB\\), \\(DS = BS\\), and \\(AS\\) is common."
+          ],
+          "answer": 0,
+          "hint": "You are NOT given \\(DA = AB\\) or \\(DS = BS\\) yet! Look at the two pairs of equal angles and the shared side \\(AS\\).",
+          "keyPoints": [
+            {
+              "text": "intersect at right angles",
+              "note": "Gives ∠DSA = ∠BSA = 90°."
+            },
+            {
+              "text": "\\angle DAS = \\angle BAS",
+              "note": "Second pair of equal angles (marked with dots)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the common side \\(AS\\) (highlighted in red) shared by \\(\\triangle DAS\\) (blue) and \\(\\triangle BAS\\) (green).",
+              "work": "\\(AS \\text{ is common}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"60.3,114.4 116.6,36.0 132,96\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"60.3,114.4 147.4,156.0 132,96\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"60.3,114.4 116.6,36.0 265.7,61.6 147.4,156.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"265.7\" y2=\"61.6\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"116.6\" y1=\"36.0\" x2=\"147.4\" y2=\"156.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"132\" y2=\"96\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><path d=\"M 121.3 98.7 L 124.1 109.4 L 134.7 106.7\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M 121.3 98.7 L 118.6 88.1 L 129.3 85.3\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"78.3\" cy=\"103.4\" r=\"2.8\" fill=\"#2563eb\"/><circle cx=\"82.3\" cy=\"119.4\" r=\"2.8\" fill=\"#16a34a\"/><text x=\"45.3\" y=\"120.4\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"110.6\" y=\"28.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"275.7\" y=\"66.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"153.4\" y=\"172.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"142\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Note the first pair of equal angles marked with dots at \\(A\\).",
+              "work": "\\(\\angle DAS = \\angle BAS \\quad (\\text{given})\\)"
+            },
+            {
+              "explain": "Note the second pair of equal angles at \\(S\\): since \\(BD\\) is a straight line and \\(\\angle DSA = 90^\\circ\\), \\(\\angle BSA = 180^\\circ - 90^\\circ = 90^\\circ\\).",
+              "work": "\\(\\angle DSA = \\angle BSA = 90^\\circ\\)"
+            },
+            {
+              "explain": "Two pairs of angles and a corresponding side are equal, so the triangles are congruent by AAS.",
+              "work": "\\(\\triangle DAS \\equiv \\triangle BAS \\quad (\\text{AAS})\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sf-q2iii",
+          "type": "mc",
+          "stem": "In the quadrilateral \\(ABCD\\) shown, once we have proved \\(\\triangle DAS \\equiv \\triangle BAS\\), what is the geometric reason that \\(DA = AB\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"60.3,114.4 116.6,36.0 265.7,61.6 147.4,156.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"265.7\" y2=\"61.6\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"116.6\" y1=\"36.0\" x2=\"147.4\" y2=\"156.0\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 121.3 98.7 L 118.6 88.1 L 129.3 85.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"78.3\" cy=\"103.4\" r=\"2.8\" fill=\"#111\"/><circle cx=\"82.3\" cy=\"119.4\" r=\"2.8\" fill=\"#111\"/><text x=\"45.3\" y=\"120.4\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"110.6\" y=\"28.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"275.7\" y=\"66.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"153.4\" y=\"172.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"142\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text></svg>"
+          },
+          "options": [
+            "Matching (corresponding) sides in congruent triangles are equal.",
+            "Opposite sides of a parallelogram are equal.",
+            "Adjacent sides of every quadrilateral are equal.",
+            "Radii of a circle are equal."
+          ],
+          "answer": 0,
+          "hint": "In congruent triangles, all corresponding sides and angles are equal.",
+          "keyPoints": [
+            {
+              "text": "\\triangle DAS \\equiv \\triangle BAS",
+              "note": "Vertex D matches B, A matches A, S matches S."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the vertices in order from the congruence statement \\(\\triangle DAS \\equiv \\triangle BAS\\): \\(D \\leftrightarrow B\\), \\(A \\leftrightarrow A\\), \\(S \\leftrightarrow S\\).",
+              "work": "\\(DA \\leftrightarrow BA\\)"
+            },
+            {
+              "explain": "Highlight the two matching sides \\(DA\\) and \\(AB\\) (in red) on the diagram.",
+              "work": "\\(DA = AB\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"60.3,114.4 116.6,36.0 265.7,61.6 147.4,156.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"265.7\" y2=\"61.6\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"116.6\" y1=\"36.0\" x2=\"147.4\" y2=\"156.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"116.6\" y2=\"36.0\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><line x1=\"60.3\" y1=\"114.4\" x2=\"147.4\" y2=\"156.0\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><path d=\"M 121.3 98.7 L 118.6 88.1 L 129.3 85.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"78.3\" cy=\"103.4\" r=\"2.8\" fill=\"#111\"/><circle cx=\"82.3\" cy=\"119.4\" r=\"2.8\" fill=\"#111\"/><text x=\"45.3\" y=\"120.4\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"110.6\" y=\"28.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"275.7\" y=\"66.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"153.4\" y=\"172.0\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"142\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Because congruent triangles are identical in shape and size, their corresponding (matching) sides are equal.",
+              "work": "\\(\\text{Matching sides in congruent triangles}\\)"
+            },
+            {
+              "explain": "State the reason clearly.",
+              "work": "\\(DA = AB \\text{ (matching sides in congruent triangles)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3876,6 +4270,197 @@
             {
               "explain": "State the conclusion and reason",
               "work": "It is a rectangle because the diagonals bisect each other and are equal in length."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the parallelogram diagram shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"78,24 228,24 194,134 44,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"134\" x2=\"115.0\" y2=\"59.1\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    \n    <!-- Right angle at F -->\n    <polyline points=\"107.0,67.1 116.0,75.1 124.0,67.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"146,20 153,24 146,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"152,20 159,24 152,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"116,130 123,134 116,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"122,130 129,134 122,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"57,82 62,74 65,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"207,82 212,74 215,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"206\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">80°</text>\n    <text x=\"184\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">60°</text>\n    <text x=\"65\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 20^\\circ\\)",
+            "\\(x = 30^\\circ\\)",
+            "\\(x = 40^\\circ\\)",
+            "\\(x = 60^\\circ\\)"
+          ],
+          "answer": 1,
+          "hint": "Use alternate angles on the left and right parallel sides of the parallelogram to transfer \\(60^\\circ\\) into the right-angled triangle containing \\(x\\). (The \\(80^\\circ\\) angle is extra information!)",
+          "keyPoints": [
+            {
+              "text": "parallelogram diagram",
+              "note": "Opposite sides are parallel, giving alternate angles along the diagonal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the blue parallel left and right sides cut by the red diagonal. The yellow angles are alternate angles and therefore equal.",
+              "work": "The top-left angle between the left side and diagonal equals \\(60^\\circ\\) (alternate angles on parallel sides).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"78,24 228,24 194,134 44,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"134\" x2=\"115.0\" y2=\"59.1\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"44\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"228\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 78.0 24.0 L 95.4 40.5 A 24 24 0 0 1 70.9 46.9 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><path d=\"M 194.0 134.0 L 176.6 117.5 A 24 24 0 0 1 201.1 111.1 Z\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><rect x=\"71.0\" y=\"56.5\" width=\"24\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"83.0\" y=\"68.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">60°</text>\n    <!-- Right angle at F -->\n    <polyline points=\"107.0,67.1 116.0,75.1 124.0,67.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"146,20 153,24 146,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"152,20 159,24 152,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"116,130 123,134 116,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"122,130 129,134 122,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"57,82 62,74 65,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"207,82 212,74 215,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"206\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">80°</text>\n    <text x=\"184\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">60°</text>\n    <text x=\"65\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111827\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Focus on the green right-angled triangle containing \\(x\\), the \\(90^\\circ\\) right angle, and the \\(60^\\circ\\) angle we just found.",
+              "work": "Interior angles of the green right-angled triangle are \\(x,\\ 60^\\circ,\\) and \\(90^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 160\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"78,24 228,24 194,134 44,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"78\" y1=\"24\" x2=\"194\" y2=\"134\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"44\" y1=\"134\" x2=\"115.0\" y2=\"59.1\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"78,24 115.0,59.1 44,134\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.5\"/><rect x=\"71.0\" y=\"56.5\" width=\"24\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"83.0\" y=\"68.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">60°</text>\n    <!-- Right angle at F -->\n    <polyline points=\"107.0,67.1 116.0,75.1 124.0,67.1\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <!-- Parallel arrows -->\n    <polyline points=\"146,20 153,24 146,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"152,20 159,24 152,28\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"116,130 123,134 116,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"122,130 129,134 122,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"57,82 62,74 65,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"207,82 212,74 215,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"206\" y=\"45\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">80°</text>\n    <text x=\"184\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">60°</text>\n    <text x=\"65\" y=\"106\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#059669\">x</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of a triangle (\\(180^\\circ\\)).",
+              "work": "\\(x + 60^\\circ + 90^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\).",
+              "work": "\\(x = 180^\\circ - 150^\\circ = 30^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a rhombus with \\(DC = EC\\), \\(\\angle ADC = 68^\\circ\\), and \\(\\angle ACE = 90^\\circ\\). Find the value of \\(\\theta\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"92.5,27.3 192.5,27.3 155,120 55,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"92.5\" y1=\"27.3\" x2=\"155\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    \n    <!-- Right angle at C between CA and CE -->\n    <polyline points=\"148,111 139,117 146,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Double ticks on DC and EC -->\n    <line x1=\"103\" y1=\"115\" x2=\"103\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"107\" y1=\"115\" x2=\"107\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"143\" x2=\"117\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"114\" y1=\"140\" x2=\"121\" y2=\"149\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"84\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"204\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"169\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"41\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n    <text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"78\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">68°</text>\n    <text x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">θ</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\theta = 56^\\circ\\)",
+            "\\(\\theta = 68^\\circ\\)",
+            "\\(\\theta = 73^\\circ\\)",
+            "\\(\\theta = 34^\\circ\\)"
+          ],
+          "answer": 2,
+          "hint": "In rhombus \\(ABCD\\), \\(AD = DC\\), so \\(\\triangle ADC\\) is isosceles giving \\(\\angle DCA = 56^\\circ\\). Subtract from \\(\\angle ACE = 90^\\circ\\) to get \\(\\angle DCE = 34^\\circ\\), then use isosceles \\(\\triangle DCE\\).",
+          "keyPoints": [
+            {
+              "text": "ABCD\\) is a rhombus",
+              "note": "All four sides of a rhombus are equal, so \\(AD = DC\\) makes \\(\\triangle ADC\\) isosceles."
+            },
+            {
+              "text": "\\angle ACE = 90^\\circ",
+              "note": "\\(\\angle DCA + \\angle DCE = 90^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(ABCD\\) is a rhombus, \\(AD = DC\\), so the blue triangle \\(\\triangle ADC\\) is isosceles with equal base angles \\(\\angle DAC = \\angle DCA\\) (yellow).",
+              "work": "\\(\\angle DCA = \\frac{180^\\circ - 68^\\circ}{2} = \\frac{112^\\circ}{2} = 56^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"92.5,27.3 192.5,27.3 155,120 55,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"92.5\" y1=\"27.3\" x2=\"155\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"92.5,27.3 55,120 155,120\" fill=\"#dbeafe\" fill-opacity=\"0.65\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 155.0 120.0 L 131.0 120.0 A 24 24 0 0 1 141.6 100.1 Z\" fill=\"#fde047\" fill-opacity=\"0.85\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><rect x=\"113.0\" y=\"101.0\" width=\"22\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"124.0\" y=\"111.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">56°</text>\n    <!-- Right angle at C between CA and CE -->\n    <polyline points=\"148,111 139,117 146,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Double ticks on DC and EC -->\n    <line x1=\"103\" y1=\"115\" x2=\"103\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"107\" y1=\"115\" x2=\"107\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"143\" x2=\"117\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"114\" y1=\"140\" x2=\"121\" y2=\"149\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"84\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"204\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"169\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"41\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n    <text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"78\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">68°</text>\n    <text x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">θ</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Use the right angle \\(\\angle ACE = 90^\\circ\\) to find the red angle \\(\\angle DCE\\).",
+              "work": "\\(\\angle DCE = 90^\\circ - \\angle DCA = 90^\\circ - 56^\\circ = 34^\\circ\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 230\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"92.5,27.3 192.5,27.3 155,120 55,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"92.5\" y1=\"27.3\" x2=\"155\" y2=\"120\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"55,120 155,120 72.1,175.9\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.4\"/><path d=\"M 155.0 120.0 L 135.1 133.4 A 24 24 0 0 1 131.0 120.0 Z\" fill=\"#fecaca\" fill-opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"111.0\" y=\"127.0\" width=\"22\" height=\"14\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"122.0\" y=\"137.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">34°</text>\n    <!-- Right angle at C between CA and CE -->\n    <polyline points=\"148,111 139,117 146,126\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Double ticks on DC and EC -->\n    <line x1=\"103\" y1=\"115\" x2=\"103\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"107\" y1=\"115\" x2=\"107\" y2=\"125\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"143\" x2=\"117\" y2=\"152\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"114\" y1=\"140\" x2=\"121\" y2=\"149\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"84\" y=\"21\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"204\" y=\"26\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"169\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"41\" y=\"124\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">D</text>\n    <text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">E</text>\n    <text x=\"78\" y=\"111\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">68°</text>\n    <text x=\"82\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#059669\">θ</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Look at the green triangle \\(\\triangle DCE\\): we are given \\(DC = EC\\), so it is also isosceles with equal base angles \\(\\angle CDE = \\angle DEC = \\theta\\).",
+              "work": "\\(2\\theta + 34^\\circ = 180^\\circ\\)"
+            },
+            {
+              "explain": "Solve for \\(\\theta\\).",
+              "work": "\\(\\theta = \\frac{180^\\circ - 34^\\circ}{2} = \\frac{146^\\circ}{2} = 73^\\circ\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q6a4",
+          "type": "mc",
+          "stem": "Fill in the two missing words: \"Opposite sides of a parallelogram are ______ and ______.\"",
+          "options": [
+            "equal and parallel",
+            "perpendicular and equal",
+            "parallel and perpendicular",
+            "adjacent and supplementary"
+          ],
+          "answer": 0,
+          "hint": "In every parallelogram, opposite sides have the same length and point in the same direction.",
+          "keyPoints": [
+            {
+              "text": "Opposite sides of a parallelogram",
+              "note": "They are both equal in length and parallel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the defining property of a parallelogram.",
+              "work": "Both pairs of opposite sides are parallel."
+            },
+            {
+              "explain": "Recall the side-length property of a parallelogram.",
+              "work": "Both pairs of opposite sides are equal in length."
+            },
+            {
+              "explain": "Eliminate \"perpendicular\" (only true for rectangles/squares, not general parallelograms).",
+              "work": "Correct pair: equal and parallel."
+            },
+            {
+              "explain": "State the two missing words.",
+              "work": "equal and parallel"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sf-q1i",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) is a rhombus with \\(EB = FB\\) and \\(\\angle BEF = 72^\\circ\\). Find the value of \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"100,45 280,45 225,155 45,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"45\" y1=\"155\" x2=\"280\" y2=\"45\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"205\" y1=\"45\" x2=\"246.5\" y2=\"112.1\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"239.5\" y1=\"40.0\" x2=\"239.5\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"245.5\" y1=\"40.0\" x2=\"245.5\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"269.1\" y1=\"78.1\" x2=\"260.1\" y2=\"73.6\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"266.4\" y1=\"83.5\" x2=\"257.4\" y2=\"79.0\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 205.0 45.0 L 227.0 45.0 A 22 22 0 0 1 216.6 63.7 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 227.0 45.0 A 22 22 0 0 1 216.6 63.7\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 45.0 155.0 L 74.0 141.4 A 32 32 0 0 1 77.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 74.0 141.4 A 32 32 0 0 1 77.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"90\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"288\" y=\"42\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"234\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"30\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"200\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">E</text><text x=\"256\" y=\"120\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">F</text><text x=\"229\" y=\"64\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">72°</text><text x=\"91\" y=\"149\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x°</text></svg>"
+          },
+          "options": [
+            "\\(18\\)",
+            "\\(36\\)",
+            "\\(72\\)",
+            "\\(54\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the isosceles triangle \\(\\triangle EBF\\) to find \\(\\angle EBF\\), then remember that diagonal \\(BD\\) bisects \\(\\angle ABC\\) and \\(\\angle ADC\\) in a rhombus.",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "Opposite angles are equal and diagonals bisect the vertex angles."
+            },
+            {
+              "text": "EB = FB",
+              "note": "Triangle EBF is isosceles with base angles 72°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In isosceles triangle \\(\\triangle EBF\\) (shaded blue), \\(EB = FB\\), so the two base angles are equal: \\(\\angle BFE = \\angle BEF = 72^\\circ\\).",
+              "work": "\\(\\angle BFE = 72^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"205,45 280,45 246.5,112.1\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"100,45 280,45 225,155 45,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"45\" y1=\"155\" x2=\"280\" y2=\"45\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"205\" y1=\"45\" x2=\"246.5\" y2=\"112.1\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"239.5\" y1=\"40.0\" x2=\"239.5\" y2=\"50.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"245.5\" y1=\"40.0\" x2=\"245.5\" y2=\"50.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"269.1\" y1=\"78.1\" x2=\"260.1\" y2=\"73.6\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"266.4\" y1=\"83.5\" x2=\"257.4\" y2=\"79.0\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M 205.0 45.0 L 227.0 45.0 A 22 22 0 0 1 216.6 63.7 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 227.0 45.0 A 22 22 0 0 1 216.6 63.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 45.0 155.0 L 74.0 141.4 A 32 32 0 0 1 77.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 74.0 141.4 A 32 32 0 0 1 77.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 280.0 45.0 L 269.3 66.5 A 24 24 0 0 1 256.0 45.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 269.3 66.5 A 24 24 0 0 1 256.0 45.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><rect x=\"233.1\" y=\"56.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"248\" y=\"69\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">36°</text><rect x=\"207.6\" y=\"88.0\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"222.5\" y=\"100.1\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">72°</text><text x=\"90\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"288\" y=\"42\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"234\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"30\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"200\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">E</text><text x=\"256\" y=\"120\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">F</text><text x=\"229\" y=\"64\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">72°</text><text x=\"91\" y=\"149\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x°</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the angle sum of \\(\\triangle EBF\\) to find \\(\\angle EBF\\) (which is \\(\\angle ABC\\)).",
+              "work": "\\(\\angle EBF = 180^\\circ - (72^\\circ + 72^\\circ) = 180^\\circ - 144^\\circ = 36^\\circ\\)"
+            },
+            {
+              "explain": "In rhombus \\(ABCD\\), diagonal \\(BD\\) (red) bisects \\(\\angle ABC\\), so \\(\\angle DBC = \\frac{1}{2}(36^\\circ) = 18^\\circ\\); also \\(CB = CD\\) makes \\(\\triangle BCD\\) isosceles.",
+              "work": "\\(\\angle BDC = \\angle DBC = \\frac{36^\\circ}{2} = 18^\\circ\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"45,155 225,155 280,45\" fill=\"#fef3c7\" fill-opacity=\"0.55\" stroke=\"none\"/><polygon points=\"100,45 280,45 225,155 45,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"45\" y1=\"155\" x2=\"280\" y2=\"45\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"205\" y1=\"45\" x2=\"246.5\" y2=\"112.1\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"239.5\" y1=\"40.0\" x2=\"239.5\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"245.5\" y1=\"40.0\" x2=\"245.5\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"269.1\" y1=\"78.1\" x2=\"260.1\" y2=\"73.6\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"266.4\" y1=\"83.5\" x2=\"257.4\" y2=\"79.0\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 205.0 45.0 L 227.0 45.0 A 22 22 0 0 1 216.6 63.7 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 227.0 45.0 A 22 22 0 0 1 216.6 63.7\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 45.0 155.0 L 74.0 141.4 A 32 32 0 0 1 77.0 155.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 74.0 141.4 A 32 32 0 0 1 77.0 155.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\"/><path d=\"M 280.0 45.0 L 269.3 66.5 A 24 24 0 0 1 256.0 45.0 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"none\"/><path d=\"M 269.3 66.5 A 24 24 0 0 1 256.0 45.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"231.1\" y=\"56.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"246\" y=\"69\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">18°</text><text x=\"90\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">A</text><text x=\"288\" y=\"42\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">B</text><text x=\"234\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">C</text><text x=\"30\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\">D</text><text x=\"200\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">E</text><text x=\"256\" y=\"120\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">F</text><text x=\"229\" y=\"64\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">72°</text><text x=\"91\" y=\"149\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x°</text></svg>"
+              }
+            },
+            {
+              "explain": "State the value of \\(x\\).",
+              "work": "\\(x = 18\\)"
             }
           ],
           "timeLimit": 60,

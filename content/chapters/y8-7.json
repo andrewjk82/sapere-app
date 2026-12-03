@@ -3964,6 +3964,49 @@
             "school": "Year 8 End of Year Assessment Revision"
           },
           "keyPoints": []
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q1",
+          "type": "mc",
+          "stem": "Calculate \\(16\\frac{1}{4}\\%\\) of \\(158\\text{ kg}\\).",
+          "options": [
+            "\\(25.675\\text{ kg}\\)",
+            "\\(25.28\\text{ kg}\\)",
+            "\\(26.07\\text{ kg}\\)",
+            "\\(24.675\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(16\\frac{1}{4}\\%\\) as \\(16.25\\% = 0.1625\\), then multiply by \\(158\\).",
+          "keyPoints": [
+            {
+              "text": "16\\frac{1}{4}\\%",
+              "note": "Equals 16.25%, or 0.1625 as a decimal."
+            },
+            {
+              "text": "158\\text{ kg}",
+              "note": "Multiply the decimal percentage by 158."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed number percentage into a decimal percentage.",
+              "work": "\\(16\\frac{1}{4}\\% = 16.25\\%\\)"
+            },
+            {
+              "explain": "Convert the percentage into a decimal by dividing by \\(100\\).",
+              "work": "\\(\\frac{16.25}{100} = 0.1625\\)"
+            },
+            {
+              "explain": "Multiply \\(0.1625\\) by \\(158\\text{ kg}\\).",
+              "work": "\\(0.1625 \\times 158 = 25.675\\)"
+            },
+            {
+              "explain": "Include the unit of mass in the final answer.",
+              "work": "\\(25.675\\text{ kg}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4388,6 +4431,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q4",
+          "type": "mc",
+          "stem": "What percentage is \\(51\\text{ s}\\) of \\(2\\text{ min}\\)?",
+          "options": [
+            "\\(25.5\\%\\)",
+            "\\(42.5\\%\\)",
+            "\\(51\\%\\)",
+            "\\(85\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(2\\text{ min}\\) to \\(120\\text{ s}\\) first so both units match, then calculate \\(\\frac{51}{120} \\times 100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "51\\text{ s}\\) of \\(2\\text{ min}",
+              "note": "Convert \\(2\\text{ min} = 120\\text{ s}\\) first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\text{ minutes}\\) into seconds.",
+              "work": "\\(2\\text{ min} = 2 \\times 60 = 120\\text{ s}\\)"
+            },
+            {
+              "explain": "Form the percentage expression.",
+              "work": "\\(\\frac{51}{120} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{51}{120}\\) by dividing top and bottom by \\(3\\).",
+              "work": "\\(\\frac{17}{40} \\times 100\\% = \\frac{170}{4}\\%\\)"
+            },
+            {
+              "explain": "Evaluate as a decimal percentage.",
+              "work": "\\(42.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q4",
+          "type": "mc",
+          "stem": "In a school there are \\(207\\) male students and \\(196\\) female students. What percentage of the students are girls? Give your answer correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(48.64\\%\\)",
+            "\\(51.36\\%\\)",
+            "\\(48.63\\%\\)",
+            "\\(94.69\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the total number of students (\\(207 + 196\\)), then divide the number of girls by the total and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "207",
+              "note": "Number of male students."
+            },
+            {
+              "text": "196",
+              "note": "Number of female students (girls)."
+            },
+            {
+              "text": "2",
+              "note": "Round the final percentage to 2 decimal places."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of students in the school.",
+              "work": "\\(\\text{Total students} = 207 + 196 = 403\\)"
+            },
+            {
+              "explain": "Write the number of girls as a fraction of the total number of students.",
+              "work": "\\(\\frac{196}{403}\\)"
+            },
+            {
+              "explain": "Convert the fraction to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\(\\frac{196}{403} \\times 100\\% \\approx 48.635235\\ldots\\%\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (the third decimal digit is \\(5\\), so round up).",
+              "work": "\\(48.64\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4718,6 +4847,88 @@
             {
               "explain": "State the interest",
               "work": "\\(\\$178.50\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b3",
+          "type": "mc",
+          "stem": "Marty invests \\(\\$255\\) with a bank for \\(13\\) years at a fixed simple interest rate. After the \\(13\\) years his investment has grown to \\(\\$565\\). Calculate the simple rate of interest per annum (correct to \\(2\\) decimal places).",
+          "options": [
+            "\\(9.35\\%\\text{ p.a.}\\)",
+            "\\(17.04\\%\\text{ p.a.}\\)",
+            "\\(7.69\\%\\text{ p.a.}\\)",
+            "\\(12.16\\%\\text{ p.a.}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the interest earned \\(I = \\$565 - \\$255 = \\$310\\), then rearrange \\(I = Prt\\) to get \\(r = \\frac{I}{Pt}\\).",
+          "keyPoints": [
+            {
+              "text": "grown to \\(\\$565\\)",
+              "note": "\\(\\$565\\) is the final amount \\(A = P + I\\), so subtract \\(P = \\$255\\) first to get \\(I\\)."
+            },
+            {
+              "text": "simple rate of interest",
+              "note": "Use \\(I = Prt\\) with \\(P = 255\\), \\(t = 13\\), and \\(I = 310\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the simple interest earned \\(I\\) by subtracting the principal from the final amount.",
+              "work": "\\(I = \\$565 - \\$255 = \\$310\\)"
+            },
+            {
+              "explain": "Substitute \\(I = 310\\), \\(P = 255\\), and \\(t = 13\\) into the simple interest formula \\(I = Prt\\).",
+              "work": "\\(310 = 255 \\times r \\times 13\\)"
+            },
+            {
+              "explain": "Rearrange to solve for the annual rate \\(r\\) as a decimal.",
+              "work": "\\(r = \\frac{310}{255 \\times 13} = \\frac{310}{3315} = 0.093514\\ldots\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) and round to \\(2\\) decimal places.",
+              "work": "\\(r \\approx 9.35\\%\\text{ p.a.}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q1",
+          "type": "mc",
+          "stem": "Find the simple interest earned on \\(\\$5000\\) which is invested for \\(9\\) months at \\(2.4\\%\\text{ p.a.}\\)",
+          "options": [
+            "\\(\\$90\\)",
+            "\\(\\$1080\\)",
+            "\\(\\$120\\)",
+            "\\(\\$900\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(9\\) months into years (\\(\\frac{9}{12} = 0.75\\) years) before substituting into \\(I = Prn\\).",
+          "keyPoints": [
+            {
+              "text": "9\\) months at \\(2.4\\%\\text{ p.a.}",
+              "note": "Rate is per annum (per year), so write time in years: \\(n = \\frac{9}{12}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P, r,\\) and \\(n\\) in consistent annual units.",
+              "work": "\\(P = \\$5000\\), \\(r = 2.4\\% = 0.024\\), \\(n = \\frac{9}{12} = \\frac{3}{4}\\text{ year}\\)."
+            },
+            {
+              "explain": "Substitute into \\(I = Prn\\).",
+              "work": "\\(I = 5000 \\times 0.024 \\times \\frac{9}{12}\\)"
+            },
+            {
+              "explain": "Evaluate \\(5000 \\times 0.024 = 120\\) (one full year's interest).",
+              "work": "\\(I = 120 \\times \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Compute the final simple interest.",
+              "work": "\\(I = \\$90\\)"
             }
           ],
           "timeLimit": 60,
@@ -5199,6 +5410,49 @@
             {
               "explain": "Therefore, the sale price of the television was \\(\\$3639.09\\).",
               "work": "\\(\\text{Answer: } \\$3639.09\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q2",
+          "type": "mc",
+          "stem": "A pair of shoes is discounted by \\(40\\%\\). If I paid \\(\\$150\\) for them, what was their original price?",
+          "options": [
+            "\\(\\$250\\)",
+            "\\(\\$210\\)",
+            "\\(\\$375\\)",
+            "\\(\\$190\\)"
+          ],
+          "answer": 0,
+          "hint": "A \\(40\\%\\) discount means the sale price of \\(\\$150\\) represents \\(60\\%\\) of the original price.",
+          "keyPoints": [
+            {
+              "text": "discounted by \\(40\\%\\)",
+              "note": "Sale price is 100% - 40% = 60% of the original price."
+            },
+            {
+              "text": "\\$150",
+              "note": "60% of the original price equals $150."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that was actually paid after a \\(40\\%\\) discount.",
+              "work": "\\(100\\% - 40\\% = 60\\%\\)"
+            },
+            {
+              "explain": "Set \\(60\\%\\) of the original price equal to \\(\\$150\\).",
+              "work": "\\(60\\% = \\$150\\)"
+            },
+            {
+              "explain": "Use the unitary method to find \\(1\\%\\) of the original price by dividing by \\(60\\).",
+              "work": "\\(1\\% = \\frac{150}{60} = \\$2.50\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\), the original price.",
+              "work": "\\(100\\% = 2.50 \\times 100 = \\$250\\)"
             }
           ],
           "timeLimit": 60,
@@ -6283,6 +6537,139 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b2",
+          "type": "mc",
+          "stem": "Marie bought an old car for \\(\\$7500\\). She gave it a good clean and then sold it for \\(\\$12\\,800\\). Find the percentage profit made on the car.",
+          "options": [
+            "\\(41.4\\%\\)",
+            "\\(58.6\\%\\)",
+            "\\(70.\\dot{6}\\%\\)",
+            "\\(170.\\dot{6}\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "First calculate the dollar profit (\\(\\text{selling price} - \\text{cost price}\\)), then divide by the original cost price (\\(\\$7500\\)) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "percentage profit",
+              "note": "\\(\\%\\text{ Profit} = \\frac{\\text{Profit}}{\\text{Cost price}} \\times 100\\%\\) — always divide by the cost price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar profit by subtracting the cost price from the selling price.",
+              "work": "\\(\\text{Profit} = \\$12\\,800 - \\$7500 = \\$5300\\)"
+            },
+            {
+              "explain": "Write the percentage profit formula using the original cost price of \\(\\$7500\\) in the denominator.",
+              "work": "\\(\\%\\text{ Profit} = \\frac{5300}{7500} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(100\\).",
+              "work": "\\(\\frac{53}{75} \\times 100\\% = \\frac{5300}{75}\\% = \\frac{212}{3}\\%\\)"
+            },
+            {
+              "explain": "Convert to a recurring decimal (or mixed number).",
+              "work": "\\(\\frac{212}{3}\\% = 70\\frac{2}{3}\\% = 70.\\dot{6}\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sb-q3",
+          "type": "mc",
+          "stem": "A house is valued at \\(\\$820\\,000\\). If its value increases at a rate of \\(9\\%\\) per annum, what will it be worth in \\(3\\) years?",
+          "options": [
+            "\\(\\$1\\,061\\,923.78\\)",
+            "\\(\\$1\\,041\\,400.00\\)",
+            "\\(\\$974\\,242.00\\)",
+            "\\(\\$1\\,060\\,000.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Each year the house value is multiplied by \\(1.09\\), so after \\(3\\) years multiply \\(820\\,000\\) by \\(1.09^3\\).",
+          "keyPoints": [
+            {
+              "text": "\\$820\\,000",
+              "note": "Initial value of the house."
+            },
+            {
+              "text": "9\\%",
+              "note": "Annual multiplier is 1 + 0.09 = 1.09."
+            },
+            {
+              "text": "3",
+              "note": "Apply the 1.09 multiplier 3 times (compounded annually)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the annual growth multiplier for a \\(9\\%\\) increase per annum.",
+              "work": "\\(1 + 9\\% = 1 + 0.09 = 1.09\\)"
+            },
+            {
+              "explain": "Apply the multiplier \\(3\\) times for \\(3\\) consecutive years.",
+              "work": "\\(\\text{Value} = 820\\,000 \\times (1.09)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\((1.09)^3\\).",
+              "work": "\\((1.09)^3 = 1.295029\\)"
+            },
+            {
+              "explain": "Multiply by \\(820\\,000\\) and round to the nearest cent.",
+              "work": "\\(820\\,000 \\times 1.295029 = \\$1\\,061\\,923.78\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sl-q2",
+          "type": "mc",
+          "stem": "A man has a rectangular garden bed. He decides to enlarge it by increasing both its length and breadth by \\(20\\%\\). What is the percentage increase in area?",
+          "options": [
+            "\\(44\\%\\)",
+            "\\(40\\%\\)",
+            "\\(20\\%\\)",
+            "\\(144\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Each dimension is multiplied by \\(1.2\\), so the new area is \\(1.2 \\times 1.2 = 1.44\\) times the original area.",
+          "keyPoints": [
+            {
+              "text": "both its length and breadth",
+              "note": "New length = 1.2L and new breadth = 1.2B."
+            },
+            {
+              "text": "20\\%",
+              "note": "Multiplier for a 20% increase is 1.2."
+            },
+            {
+              "text": "percentage increase in area",
+              "note": "Subtract 100% from 144%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the original length be \\(L\\) and breadth be \\(B\\), so the original area is \\(A = LB\\).",
+              "work": "\\(A_{\\text{orig}} = LB\\)"
+            },
+            {
+              "explain": "Increase each dimension by \\(20\\%\\) by multiplying by \\(1.2\\).",
+              "work": "\\(L_{\\text{new}} = 1.2L, \\quad B_{\\text{new}} = 1.2B\\)"
+            },
+            {
+              "explain": "Multiply the new length and breadth to find the new area.",
+              "work": "\\(A_{\\text{new}} = (1.2L)(1.2B) = 1.44LB\\)"
+            },
+            {
+              "explain": "Compare \\(1.44LB\\) with \\(1.00LB\\): the area has increased by \\(0.44 = 44\\%\\).",
+              "work": "\\((1.44 - 1) \\times 100\\% = 44\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6631,6 +7018,84 @@
             {
               "explain": "Therefore, Sven initially paid \\(\\$120\\) for the book.",
               "work": "\\(\\text{Answer: } \\$120\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b1",
+          "type": "mc",
+          "stem": "A coffee table is marked at \\(\\$249\\). This includes a \\(10\\%\\) GST charge. Find the price before GST (to the nearest cent).",
+          "options": [
+            "\\(\\$224.10\\)",
+            "\\(\\$226.36\\)",
+            "\\(\\$273.90\\)",
+            "\\(\\$229.00\\)"
+          ],
+          "answer": 1,
+          "hint": "The marked price of \\(\\$249\\) represents \\(110\\%\\) of the pre-GST price (not \\(100\\%\\)!). Divide by \\(1.1\\) — do NOT simply subtract \\(10\\%\\) of \\(\\$249\\).",
+          "keyPoints": [
+            {
+              "text": "includes a \\(10\\%\\) GST charge",
+              "note": "Marked price \\(= 110\\%\\) of original price, so divide by \\(1.1\\) (or divide by \\(110\\) and multiply by \\(100\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise that adding \\(10\\%\\) GST to the original \\(100\\%\\) price gives \\(110\\%\\) of the pre-GST price.",
+              "work": "\\(110\\%\\text{ of original price} = \\$249\\)"
+            },
+            {
+              "explain": "Find \\(1\\%\\) of the original price by dividing by \\(110\\).",
+              "work": "\\(1\\%\\text{ of original price} = \\frac{\\$249}{110}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\) (the price before GST).",
+              "work": "\\(\\text{Original price} = \\frac{249}{110} \\times 100 = \\frac{249}{1.1} = 226.3636\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\$226.36\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q3",
+          "type": "mc",
+          "stem": "A GST of \\(10\\%\\) is charged on goods. If a TV costs \\(\\$1250\\) including GST, find the amount of GST paid (to the nearest cent).",
+          "options": [
+            "\\(\\$125.00\\)",
+            "\\(\\$113.64\\)",
+            "\\(\\$1136.36\\)",
+            "\\(\\$112.50\\)"
+          ],
+          "answer": 1,
+          "hint": "The GST-inclusive price is \\(110\\%\\) of the pre-GST price, and GST itself is \\(10\\%\\), so GST is \\(\\frac{10}{110} = \\frac{1}{11}\\) of \\(\\$1250\\)!",
+          "keyPoints": [
+            {
+              "text": "amount of GST paid",
+              "note": "When \\(10\\%\\) GST is included, GST \\(= \\frac{\\text{price}}{11}\\) (NOT \\(10\\%\\) of \\(\\$1250\\)!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relate the GST-inclusive price to percentages of the pre-GST price.",
+              "work": "\\(110\\% = \\$1250\\)"
+            },
+            {
+              "explain": "Find \\(1\\%\\) by dividing by \\(110\\).",
+              "work": "\\(1\\% = \\frac{\\$1250}{110}\\)"
+            },
+            {
+              "explain": "Multiply by \\(10\\) to find the \\(10\\%\\) GST component (equivalently divide \\(\\$1250\\) by \\(11\\)).",
+              "work": "\\(\\text{GST} = \\frac{1250}{110} \\times 10 = \\frac{1250}{11} = 113.6363\\ldots\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\$113.64\\)"
             }
           ],
           "timeLimit": 60,
@@ -8792,6 +9257,88 @@
             {
               "explain": "State the interest earned",
               "work": "\\(\\$633.62\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q7b4",
+          "type": "mc",
+          "stem": "Alice invests \\(\\$255\\) for \\(13\\) years where interest is compounded annually at \\(9.4\\%\\text{ p.a.}\\) Calculate the interest earned (to the nearest cent).",
+          "options": [
+            "\\(\\$819.91\\)",
+            "\\(\\$564.91\\)",
+            "\\(\\$311.61\\)",
+            "\\(\\$540.32\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) to find the final balance first, then subtract the principal \\(\\$255\\) to get the interest earned.",
+          "keyPoints": [
+            {
+              "text": "compounded annually",
+              "note": "Use \\(A = P(1 + r)^n\\) with \\(P = 255\\), \\(r = 0.094\\), and \\(n = 13\\)."
+            },
+            {
+              "text": "interest earned",
+              "note": "Do not stop at \\(A\\) — subtract the initial \\(\\$255\\) principal: \\(I = A - P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parameters for the compound interest formula \\(A = P(1 + r)^n\\).",
+              "work": "\\(P = 255\\), \\(r = 9.4\\% = 0.094\\), \\(n = 13\\)."
+            },
+            {
+              "explain": "Substitute into \\(A = P(1 + r)^n\\).",
+              "work": "\\(A = 255(1 + 0.094)^{13} = 255(1.094)^{13}\\)"
+            },
+            {
+              "explain": "Evaluate the final balance \\(A\\) on a calculator.",
+              "work": "\\(A = 255 \\times 3.215327\\ldots = \\$819.9085\\ldots \\approx \\$819.91\\)"
+            },
+            {
+              "explain": "Subtract the original principal \\(\\$255\\) to find the compound interest earned.",
+              "work": "\\(I = \\$819.91 - \\$255 = \\$564.91\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sc-q2",
+          "type": "mc",
+          "stem": "Find how much \\(\\$280\\) will amount to when it is invested for \\(3\\) years at \\(3\\%\\text{ p.a.}\\) compounded annually (to the nearest cent).",
+          "options": [
+            "\\(\\$305.20\\)",
+            "\\(\\$305.96\\)",
+            "\\(\\$25.96\\)",
+            "\\(\\$308.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the compound interest formula \\(A = P(1 + r)^n\\) with \\(P = 280\\), \\(r = 0.03\\), and \\(n = 3\\).",
+          "keyPoints": [
+            {
+              "text": "amount to",
+              "note": "Find the final balance \\(A = P(1 + r)^n\\), not just the interest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P, r,\\) and \\(n\\) for \\(A = P(1 + r)^n\\).",
+              "work": "\\(P = \\$280\\), \\(r = 3\\% = 0.03\\), \\(n = 3\\)."
+            },
+            {
+              "explain": "Substitute into the compound interest formula.",
+              "work": "\\(A = 280(1 + 0.03)^3 = 280(1.03)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\((1.03)^3 = 1.092727\\) and multiply by \\(280\\).",
+              "work": "\\(A = 280 \\times 1.092727 = 305.96356\\)"
+            },
+            {
+              "explain": "Round to the nearest cent.",
+              "work": "\\(\\$305.96\\)"
             }
           ],
           "timeLimit": 60,

@@ -7582,6 +7582,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3e1",
+          "type": "mc",
+          "stem": "Fully simplify \\((5p^2)^3 \\times 3p\\).",
+          "options": [
+            "\\(45p^7\\)",
+            "\\(375p^7\\)",
+            "\\(375p^6\\)",
+            "\\(125p^7\\)"
+          ],
+          "answer": 1,
+          "hint": "First cube BOTH the \\(5\\) and \\(p^2\\) inside the bracket (\\(5^3 = 125\\), \\((p^2)^3 = p^6\\)), then multiply by \\(3p^1\\).",
+          "keyPoints": [
+            {
+              "text": "(5p^2)^3",
+              "note": "Raise the coefficient \\(5\\) to the power \\(3\\) as well: \\(5^3 = 125\\), not \\(15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the outer power of \\(3\\) to every factor inside the brackets.",
+              "work": "\\((5p^2)^3 = 5^3 \\times (p^2)^3 = 125p^6\\)"
+            },
+            {
+              "explain": "Multiply by \\(3p = 3p^1\\).",
+              "work": "\\(125p^6 \\times 3p^1\\)"
+            },
+            {
+              "explain": "Multiply the coefficients and add the indices on \\(p\\).",
+              "work": "\\((125 \\times 3)p^{6 + 1}\\)"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "\\(375p^7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3e2",
+          "type": "mc",
+          "stem": "Fully simplify \\(3^x \\times 3^{x+1}\\).",
+          "options": [
+            "\\(9^{2x+1}\\)",
+            "\\(3^{2x+1}\\)",
+            "\\(3^{x^2+x}\\)",
+            "\\(6^{2x+1}\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying powers with the same base \\(3\\), keep the base \\(3\\) and ADD the exponents: \\(x + (x + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "3^x \\times 3^{x+1}",
+              "note": "Same base \\(3\\): keep the base \\(3\\) (do NOT multiply \\(3 \\times 3\\) to get \\(9\\)!) and add indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that both factors share the same base \\(3\\).",
+              "work": "Apply the index law \\(a^m \\times a^n = a^{m + n}\\)."
+            },
+            {
+              "explain": "Keep the base \\(3\\) and add the two exponents.",
+              "work": "\\(3^{x + (x + 1)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the exponent.",
+              "work": "\\(x + x + 1 = 2x + 1\\)"
+            },
+            {
+              "explain": "Write the final simplified power.",
+              "work": "\\(3^{2x + 1}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3e3",
+          "type": "mc",
+          "stem": "Fully simplify \\(6a^4b^3 \\div a^3b^5\\).",
+          "options": [
+            "\\(\\frac{6a}{b^2}\\)",
+            "\\(6ab^2\\)",
+            "\\(\\frac{6a^7}{b^8}\\)",
+            "\\(\\frac{6}{ab^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the division as a fraction \\(\\frac{6a^4b^3}{a^3b^5}\\) and cancel common powers of \\(a\\) and \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "6a^4b^3 \\div a^3b^5",
+              "note": "Subtract indices: \\(a^{4-3} = a\\) in the numerator and \\(b^{5-3} = b^2\\) in the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division in fraction form.",
+              "work": "\\(\\frac{6a^4b^3}{a^3b^5}\\)"
+            },
+            {
+              "explain": "Apply the division index law to \\(a\\): \\(\\frac{a^4}{a^3} = a^{4-3} = a\\).",
+              "work": "\\(\\frac{6a \\cdot b^3}{b^5}\\)"
+            },
+            {
+              "explain": "Apply the division index law to \\(b\\): \\(\\frac{b^3}{b^5} = b^{3-5} = b^{-2} = \\frac{1}{b^2}\\).",
+              "work": "\\(\\frac{6a}{b^2}\\)"
+            },
+            {
+              "explain": "Confirm all exponents are positive.",
+              "work": "Final answer: \\(\\frac{6a}{b^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3h",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\frac{2^x + 2^{x+1}}{2^x}\\).",
+          "options": [
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(2^{x+1}\\)",
+            "\\(1 + 2^x\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite \\(2^{x+1} = 2 \\times 2^x\\), factor \\(2^x\\) out of the numerator to get \\(2^x(1 + 2)\\), and cancel \\(2^x\\).",
+          "keyPoints": [
+            {
+              "text": "2^x + 2^{x+1}",
+              "note": "Use \\(2^{x+1} = 2^x \\cdot 2^1 = 2 \\cdot 2^x\\) so you can factor out \\(2^x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(2^{x+1}\\) using \\(a^{m+n} = a^m \\cdot a^n\\).",
+              "work": "\\(2^{x+1} = 2^x \\times 2\\)"
+            },
+            {
+              "explain": "Factor out the common factor \\(2^x\\) from the numerator.",
+              "work": "\\(\\frac{2^x + 2 \\times 2^x}{2^x} = \\frac{2^x(1 + 2)}{2^x}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(2^x\\) from numerator and denominator.",
+              "work": "\\(1 + 2\\)"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "\\(3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1d",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\sqrt{49x^{16}}\\).",
+          "options": [
+            "\\(7x^4\\)",
+            "\\(7x^8\\)",
+            "\\(49x^8\\)",
+            "\\(7x^{14}\\)"
+          ],
+          "answer": 1,
+          "hint": "Take the square root of \\(49\\) (which is \\(7\\)) and HALVE the exponent \\(16\\) (since \\(\\sqrt{x^{16}} = (x^{16})^{1/2} = x^8\\)) — do NOT take \\(\\sqrt{16} = 4\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{49x^{16}}",
+              "note": "For powers under a square root, divide the index by \\(2\\): \\(16 \\div 2 = 8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the square root across the two factors.",
+              "work": "\\(\\sqrt{49} \\times \\sqrt{x^{16}}\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{49}\\).",
+              "work": "\\(\\sqrt{49} = 7\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{x^{16}}\\) by halving the exponent.",
+              "work": "\\((x^{16})^{1/2} = x^{16/2} = x^8\\)"
+            },
+            {
+              "explain": "Combine the two simplified factors.",
+              "work": "\\(7x^8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d1",
+          "type": "mc",
+          "stem": "Fully simplify \\(3^y \\times 3^{1 - 2y}\\).",
+          "options": [
+            "\\(3^{1 - y}\\)",
+            "\\(9^{1 - y}\\)",
+            "\\(3^{1 - 3y}\\)",
+            "\\(3^{y - 2y^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Same base \\(3\\): keep the base \\(3\\) and ADD the exponents \\(y + (1 - 2y)\\).",
+          "keyPoints": [
+            {
+              "text": "3^y \\times 3^{1 - 2y}",
+              "note": "Keep base \\(3\\) and add exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "\\(3^{y + (1 - 2y)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the exponent: \\(y - 2y = -y\\).",
+              "work": "\\(1 - y\\)"
+            },
+            {
+              "explain": "Write the simplified power.",
+              "work": "\\(3^{1 - y}\\)"
+            },
+            {
+              "explain": "Confirm the base stays \\(3\\) (not \\(9\\)).",
+              "work": "\\(3^{1 - y}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q3d2",
+          "type": "mc",
+          "stem": "Fully simplify \\((5n^2)^3\\).",
+          "options": [
+            "\\(15n^6\\)",
+            "\\(125n^6\\)",
+            "\\(125n^5\\)",
+            "\\(5n^6\\)"
+          ],
+          "answer": 1,
+          "hint": "Cube BOTH \\(5\\) (\\(5^3 = 125\\)) and \\(n^2\\) (\\((n^2)^3 = n^6\\)).",
+          "keyPoints": [
+            {
+              "text": "(5n^2)^3",
+              "note": "\\(5^3 = 125\\) and \\((n^2)^3 = n^{2 \\times 3} = n^6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power of \\(3\\) to every factor inside the brackets.",
+              "work": "\\(5^3 \\times (n^2)^3\\)"
+            },
+            {
+              "explain": "Evaluate \\(5^3 = 5 \\times 5 \\times 5\\).",
+              "work": "\\(125\\)"
+            },
+            {
+              "explain": "Multiply the exponents on \\(n\\).",
+              "work": "\\((n^2)^3 = n^{2 \\times 3} = n^6\\)"
+            },
+            {
+              "explain": "Combine the results.",
+              "work": "\\(125n^6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q2v",
+          "type": "mc",
+          "stem": "Solve \\(27^{x+1} = 81^{2x}\\).",
+          "options": [
+            "\\(x = \\dfrac{3}{5}\\)",
+            "\\(x = \\dfrac{1}{5}\\)",
+            "\\(x = \\dfrac{3}{11}\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Express both \\(27\\) and \\(81\\) as powers of \\(3\\) (\\(27 = 3^3\\), \\(81 = 3^4\\)), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "27^{x+1} = 81^{2x}",
+              "note": "Rewrite both bases as powers of 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite both \\(27\\) and \\(81\\) with base \\(3\\).",
+              "work": "\\((3^3)^{x+1} = (3^4)^{2x}\\)"
+            },
+            {
+              "explain": "Apply the power of a power law \\((a^m)^n = a^{mn}\\).",
+              "work": "\\(3^{3(x+1)} = 3^{8x} \\implies 3^{3x+3} = 3^{8x}\\)"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents.",
+              "work": "\\(3x + 3 = 8x\\)"
+            },
+            {
+              "explain": "Subtract \\(3x\\) from both sides and divide by \\(5\\).",
+              "work": "\\(3 = 5x \\implies x = \\frac{3}{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8383,6 +8695,201 @@
             {
               "explain": "State the answer",
               "work": "\\(\\frac{y}{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3f",
+          "type": "mc",
+          "stem": "Write \\(4x^{-3}\\) without a negative index.",
+          "options": [
+            "\\(\\frac{1}{4x^3}\\)",
+            "\\(\\frac{4}{x^3}\\)",
+            "\\(-4x^3\\)",
+            "\\(\\frac{4}{x^{-3}}\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice there are NO brackets around \\(4x\\), so the negative index \\(-3\\) applies ONLY to \\(x\\), not to \\(4\\)!",
+          "keyPoints": [
+            {
+              "text": "4x^{-3}",
+              "note": "Only \\(x\\) has the exponent \\(-3\\): \\(4 \\times x^{-3} = 4 \\times \\frac{1}{x^3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the coefficient \\(4\\) from the negative power \\(x^{-3}\\).",
+              "work": "\\(4x^{-3} = 4 \\times x^{-3}\\)"
+            },
+            {
+              "explain": "Apply the negative index rule \\(x^{-n} = \\frac{1}{x^n}\\) to \\(x^{-3}\\).",
+              "work": "\\(x^{-3} = \\frac{1}{x^3}\\)"
+            },
+            {
+              "explain": "Multiply by \\(4\\) (the \\(4\\) stays in the numerator).",
+              "work": "\\(4 \\times \\frac{1}{x^3} = \\frac{4}{x^3}\\)"
+            },
+            {
+              "explain": "Verify why \\(\\frac{1}{4x^3}\\) would be wrong (that equals \\((4x)^{-3} = \\frac{1}{64x^3}\\) or \\(4^{-1}x^{-3}\\)).",
+              "work": "Final answer: \\(\\frac{4}{x^3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3g",
+          "type": "mc",
+          "stem": "Evaluate \\(\\left(\\frac{1}{4}\\right)^{-3}\\).",
+          "options": [
+            "\\(-64\\)",
+            "\\(\\frac{1}{64}\\)",
+            "\\(64\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Flip the fraction to remove the negative sign on the index: \\(\\left(\\frac{1}{4}\\right)^{-3} = 4^3\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{1}{4}\\right)^{-3}",
+              "note": "Use \\(\\left(\\frac{1}{a}\\right)^{-n} = a^n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the reciprocal of \\(\\frac{1}{4}\\) to change the negative index \\(-3\\) to positive \\(3\\).",
+              "work": "\\(\\left(\\frac{1}{4}\\right)^{-3} = \\left(\\frac{4}{1}\\right)^3 = 4^3\\)"
+            },
+            {
+              "explain": "Write \\(4^3\\) as repeated multiplication.",
+              "work": "\\(4 \\times 4 \\times 4\\)"
+            },
+            {
+              "explain": "Evaluate \\(4 \\times 4 = 16\\), then \\(16 \\times 4 = 64\\).",
+              "work": "\\(64\\)"
+            },
+            {
+              "explain": "Note that a negative exponent NEVER makes a positive base negative.",
+              "work": "Final answer: \\(64\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1e",
+          "type": "mc",
+          "stem": "Write \\(3x^{-2}\\) without a negative index.",
+          "options": [
+            "\\(\\frac{1}{3x^2}\\)",
+            "\\(\\frac{3}{x^2}\\)",
+            "\\(-3x^2\\)",
+            "\\(\\frac{1}{9x^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "There are no brackets around \\(3x\\), so the \\(-2\\) exponent applies only to \\(x\\); the \\(3\\) stays in the numerator.",
+          "keyPoints": [
+            {
+              "text": "3x^{-2}",
+              "note": "\\(3 \\times x^{-2} = 3 \\times \\frac{1}{x^2} = \\frac{3}{x^2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficient \\(3\\) from \\(x^{-2}\\).",
+              "work": "\\(3 \\times x^{-2}\\)"
+            },
+            {
+              "explain": "Rewrite \\(x^{-2}\\) using \\(x^{-n} = \\frac{1}{x^n}\\).",
+              "work": "\\(x^{-2} = \\frac{1}{x^2}\\)"
+            },
+            {
+              "explain": "Multiply by \\(3\\).",
+              "work": "\\(3 \\times \\frac{1}{x^2} = \\frac{3}{x^2}\\)"
+            },
+            {
+              "explain": "Confirm all indices are positive.",
+              "work": "\\(\\frac{3}{x^2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q6",
+          "type": "mc",
+          "stem": "Express \\(\\dfrac{1}{8^x}\\) as a power of \\(2\\).",
+          "options": [
+            "\\(2^{-3x}\\)",
+            "\\(2^{3x}\\)",
+            "\\(2^{-x-3}\\)",
+            "\\(2^{-8x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Replace \\(8\\) with \\(2^3\\) and use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{8^x}",
+              "note": "8 = 2^3, and reciprocal negates the exponent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(8\\) as a power of \\(2\\).",
+              "work": "\\(8 = 2^3\\)"
+            },
+            {
+              "explain": "Substitute into the denominator and apply \\((a^m)^n = a^{mn}\\).",
+              "work": "\\(\\frac{1}{(2^3)^x} = \\frac{1}{2^{3x}}\\)"
+            },
+            {
+              "explain": "Use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\).",
+              "work": "\\(2^{-3x}\\)"
+            },
+            {
+              "explain": "Confirm the result is a single power of \\(2\\).",
+              "work": "\\(2^{-3x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sc-q2",
+          "type": "mc",
+          "stem": "Write \\(\\left(\\dfrac{1}{x} + \\dfrac{y}{x}\\right)^{-1}\\) as the simplest fraction.",
+          "options": [
+            "\\(\\dfrac{x}{1 + y}\\)",
+            "\\(x + \\dfrac{x}{y}\\)",
+            "\\(\\dfrac{1 + y}{x}\\)",
+            "\\(\\dfrac{x}{y}\\)"
+          ],
+          "answer": 0,
+          "hint": "First combine the two fractions inside the bracket over their common denominator \\(x\\), then flip the resulting fraction.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\dfrac{1}{x} + \\dfrac{y}{x}\\right)^{-1}",
+              "note": "Combine inside the brackets first before taking the reciprocal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions inside the bracket (they already share the denominator \\(x\\)).",
+              "work": "\\(\\frac{1}{x} + \\frac{y}{x} = \\frac{1 + y}{x}\\)"
+            },
+            {
+              "explain": "Rewrite the expression with the combined fraction.",
+              "work": "\\(\\left(\\frac{1 + y}{x}\\right)^{-1}\\)"
+            },
+            {
+              "explain": "Apply the negative index law \\(\\left(\\frac{A}{B}\\right)^{-1} = \\frac{B}{A}\\) to take the reciprocal.",
+              "work": "\\(\\frac{x}{1 + y}\\)"
+            },
+            {
+              "explain": "Confirm the fraction cannot be simplified further.",
+              "work": "\\(\\frac{x}{1 + y}\\)"
             }
           ],
           "timeLimit": 60,
@@ -11061,6 +11568,166 @@
             {
               "explain": "State the final answer",
               "work": "\\(4 \\times 10^7\\) copies."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q4a",
+          "type": "mc",
+          "stem": "Express \\(3.12 \\times 10^4 \\times 4.2 \\times 10^6\\) in scientific notation.",
+          "options": [
+            "\\(13.104 \\times 10^{10}\\)",
+            "\\(1.3104 \\times 10^{11}\\)",
+            "\\(1.3104 \\times 10^{10}\\)",
+            "\\(1.3104 \\times 10^{25}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the decimals (\\(3.12 \\times 4.2 = 13.104\\)) and add the powers of \\(10\\) (\\(10^{10}\\)), then adjust \\(13.104 = 1.3104 \\times 10^1\\) so the leading number is between \\(1\\) and \\(10\\).",
+          "keyPoints": [
+            {
+              "text": "scientific notation",
+              "note": "Must have the form \\(a \\times 10^n\\) with \\(1 \\le a < 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the decimal numbers together and the powers of \\(10\\) together.",
+              "work": "\\((3.12 \\times 4.2) \\times (10^4 \\times 10^6)\\)"
+            },
+            {
+              "explain": "Multiply the decimals and add the exponents on base \\(10\\).",
+              "work": "\\(13.104 \\times 10^{4 + 6} = 13.104 \\times 10^{10}\\)"
+            },
+            {
+              "explain": "Convert \\(13.104\\) so the leading factor lies between \\(1\\) and \\(10\\).",
+              "work": "\\(13.104 = 1.3104 \\times 10^1\\)"
+            },
+            {
+              "explain": "Combine the powers of \\(10\\).",
+              "work": "\\(1.3104 \\times 10^1 \\times 10^{10} = 1.3104 \\times 10^{11}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1a",
+          "type": "mc",
+          "stem": "Write the basic numeral for \\(1.397 \\times 10^5\\).",
+          "options": [
+            "\\(13\\,970\\)",
+            "\\(139\\,700\\)",
+            "\\(1\\,397\\,000\\)",
+            "\\(0.00001397\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiplying by \\(10^5\\) shifts the decimal point \\(5\\) places to the right.",
+          "keyPoints": [
+            {
+              "text": "1.397 \\times 10^5",
+              "note": "Shift decimal point \\(5\\) places right (3 digits past decimal + 2 trailing zeros)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with \\(1.397\\) and note the exponent \\(5\\) on \\(10^5\\).",
+              "work": "\\(10^5 = 100\\,000\\)"
+            },
+            {
+              "explain": "Move the decimal point \\(3\\) places right to clear the decimal digits.",
+              "work": "\\(1.397 \\times 10^3 = 1397\\)"
+            },
+            {
+              "explain": "Move \\(2\\) more places right by appending two zeros.",
+              "work": "\\(1397 \\times 10^2 = 139\\,700\\)"
+            },
+            {
+              "explain": "State the basic numeral.",
+              "work": "\\(139\\,700\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1b",
+          "type": "mc",
+          "stem": "Write \\(173.69\\) correct to \\(2\\) significant figures.",
+          "options": [
+            "\\(17\\)",
+            "\\(170\\)",
+            "\\(174\\)",
+            "\\(180\\)"
+          ],
+          "answer": 1,
+          "hint": "Keep the first two non-zero digits (\\(1\\) and \\(7\\)), check the third digit (\\(3 < 5\\), so round down), and replace the units digit with a placeholder \\(0\\).",
+          "keyPoints": [
+            {
+              "text": "2\\) significant figures",
+              "note": "Never drop place value — \\(173.69\\) rounds to \\(170\\), NOT \\(17\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the first two significant figures of \\(173.69\\).",
+              "work": "1st sig fig \\(= 1\\) (hundreds), 2nd sig fig \\(= 7\\) (tens)."
+            },
+            {
+              "explain": "Look at the next digit (the 3rd digit) to decide whether to round up or down.",
+              "work": "The 3rd digit is \\(3 < 5\\), so keep \\(7\\) unchanged."
+            },
+            {
+              "explain": "Replace the units digit with a placeholder zero to preserve magnitude.",
+              "work": "\\(170\\)"
+            },
+            {
+              "explain": "Check that \\(170\\) has \\(2\\) significant figures and is close to \\(173.69\\).",
+              "work": "\\(170\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q1",
+          "type": "mc",
+          "stem": "Calculate \\(2.057 \\times 10^{12} - 5.57 \\times 10^{11}\\), giving your answer in scientific notation.",
+          "options": [
+            "\\(1.5 \\times 10^{12}\\)",
+            "\\(1.5 \\times 10^{11}\\)",
+            "\\(1.507 \\times 10^{12}\\)",
+            "\\(2.614 \\times 10^{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite both terms with the same power of \\(10\\) (for example, \\(5.57 \\times 10^{11} = 0.557 \\times 10^{12}\\)), then subtract the decimals.",
+          "keyPoints": [
+            {
+              "text": "2.057 \\times 10^{12} - 5.57 \\times 10^{11}",
+              "note": "Match the powers of 10 before subtracting."
+            },
+            {
+              "text": "scientific notation",
+              "note": "Write the final answer as a × 10^n with 1 ≤ a < 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the second term using \\(10^{12}\\) so both terms share the same power of \\(10\\).",
+              "work": "\\(5.57 \\times 10^{11} = 0.557 \\times 10^{12}\\)"
+            },
+            {
+              "explain": "Factor out \\(10^{12}\\) and subtract the decimal parts.",
+              "work": "\\((2.057 - 0.557) \\times 10^{12}\\)"
+            },
+            {
+              "explain": "Compute \\(2.057 - 0.557\\).",
+              "work": "\\(2.057 - 0.557 = 1.5\\)"
+            },
+            {
+              "explain": "Confirm \\(1.5\\) lies between \\(1\\) and \\(10\\), so it is already in scientific notation.",
+              "work": "\\(1.5 \\times 10^{12}\\)"
             }
           ],
           "timeLimit": 60,

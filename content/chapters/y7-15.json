@@ -1888,6 +1888,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q4a",
+          "type": "mc",
+          "stem": "Solve the equation \\(g + 7 = 12\\).",
+          "options": [
+            "\\(g = 5\\)",
+            "\\(g = 19\\)",
+            "\\(g = -5\\)",
+            "\\(g = 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo adding \\(7\\) by subtracting \\(7\\) from both sides of the equation.",
+          "keyPoints": [
+            {
+              "text": "g + 7 = 12",
+              "note": "Use the inverse operation (subtract \\(7\\) from both sides) to isolate \\(g\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation applied to \\(g\\): \\(7\\) is being added to \\(g\\).",
+              "work": "\\(g + 7 = 12\\)"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides to isolate \\(g\\).",
+              "work": "\\(g + 7 - 7 = 12 - 7\\)"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "\\(g = 5\\)"
+            },
+            {
+              "explain": "Check by substituting \\(g = 5\\) back into the equation.",
+              "work": "\\(5 + 7 = 12\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q7a",
+          "type": "mc",
+          "stem": "Solve the equation \\(e + 4 = 9\\).",
+          "options": [
+            "\\(e = 5\\)",
+            "\\(e = 13\\)",
+            "\\(e = -5\\)",
+            "\\(e = 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(4\\) from both sides of the equation to isolate \\(e\\).",
+          "keyPoints": [
+            {
+              "text": "e + 4 = 9",
+              "note": "Use the inverse operation (\\(-4\\)) on both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation applied to \\(e\\): \\(4\\) is added to \\(e\\).",
+              "work": "\\(e + 4 = 9\\)"
+            },
+            {
+              "explain": "Subtract \\(4\\) from both sides.",
+              "work": "\\(e = 9 - 4\\)"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "\\(e = 5\\)"
+            },
+            {
+              "explain": "Check: \\(5 + 4 = 9\\) (true).",
+              "work": "\\(e = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4a",
+          "type": "mc",
+          "stem": "Solve the equation \\(x - 20 = 32\\).",
+          "options": [
+            "\\(x = 52\\)",
+            "\\(x = 12\\)",
+            "\\(x = -12\\)",
+            "\\(x = 640\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo subtracting \\(20\\) by adding \\(20\\) to both sides of the equation.",
+          "keyPoints": [
+            {
+              "text": "x - 20 = 32",
+              "note": "Add 20 to both sides to isolate x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "\\(x - 20 = 32\\)"
+            },
+            {
+              "explain": "Add \\(20\\) to both sides to undo \\(-20\\).",
+              "work": "\\(x - 20 + 20 = 32 + 20\\)"
+            },
+            {
+              "explain": "Simplify both sides.",
+              "work": "\\(x = 52\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = 52\\): \\(52 - 20 = 32\\).",
+              "work": "\\(x = 52\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4b",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{m}{12} = 12\\).",
+          "options": [
+            "\\(m = 144\\)",
+            "\\(m = 1\\)",
+            "\\(m = 24\\)",
+            "\\(m = 0\\)"
+          ],
+          "answer": 0,
+          "hint": "Undo dividing by \\(12\\) by multiplying both sides of the equation by \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{m}{12} = 12",
+              "note": "Multiply both sides by 12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the given equation.",
+              "work": "\\(\\frac{m}{12} = 12\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(12\\) to undo dividing by \\(12\\).",
+              "work": "\\(\\frac{m}{12} \\times 12 = 12 \\times 12\\)"
+            },
+            {
+              "explain": "Evaluate \\(12 \\times 12\\).",
+              "work": "\\(m = 144\\)"
+            },
+            {
+              "explain": "Check by substituting \\(m = 144\\): \\(\\frac{144}{12} = 12\\).",
+              "work": "\\(m = 144\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3754,6 +3910,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q4c",
+          "type": "mc",
+          "stem": "Solve the equation \\(3x - 1 = 15\\).",
+          "options": [
+            "\\(x = 5\\frac{1}{3}\\)",
+            "\\(x = 4\\frac{2}{3}\\)",
+            "\\(x = 5\\)",
+            "\\(x = 48\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(1\\) to both sides first to get \\(3x = 16\\), then divide by \\(3\\) to leave the answer as an exact fraction \\(\\frac{16}{3} = 5\\frac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 1 = 15",
+              "note": "Two-step equation: undo \\(- 1\\) first, then undo \\(\\times 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(1\\) to both sides to isolate the \\(3x\\) term.",
+              "work": "\\(3x - 1 + 1 = 15 + 1 \\implies 3x = 16\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to solve for \\(x\\).",
+              "work": "\\(x = \\frac{16}{3}\\)"
+            },
+            {
+              "explain": "Convert the improper fraction \\(\\frac{16}{3}\\) to a mixed numeral.",
+              "work": "\\(16 \\div 3 = 5\\text{ remainder } 1 \\implies x = 5\\frac{1}{3}\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = \\frac{16}{3}\\) back into the original equation.",
+              "work": "\\(3 \\times \\frac{16}{3} - 1 = 16 - 1 = 15\\) (true)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q7b",
+          "type": "mc",
+          "stem": "Solve the equation \\(3n - 4 = 11\\).",
+          "options": [
+            "\\(n = 5\\)",
+            "\\(n = \\frac{7}{3}\\)",
+            "\\(n = 45\\)",
+            "\\(n = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Add \\(4\\) to both sides first to get \\(3n = 15\\), then divide both sides by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3n - 4 = 11",
+              "note": "Two-step equation: undo \\(- 4\\) first, then undo \\(\\times 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(4\\) to both sides to isolate the \\(3n\\) term.",
+              "work": "\\(3n = 11 + 4 = 15\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(n = \\frac{15}{3}\\)"
+            },
+            {
+              "explain": "Evaluate the quotient.",
+              "work": "\\(n = 5\\)"
+            },
+            {
+              "explain": "Check: \\(3(5) - 4 = 15 - 4 = 11\\) (true).",
+              "work": "\\(n = 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q7c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{2x}{3} + 5 = 9\\).",
+          "options": [
+            "\\(x = 6\\)",
+            "\\(x = 21\\)",
+            "\\(x = 12\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(5\\) from both sides first to get \\(\\frac{2x}{3} = 4\\), then multiply by \\(3\\) and divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2x}{3} + 5 = 9",
+              "note": "Undo \\(+ 5\\) first, then \\(\\div 3\\), then \\(\\times 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate the fraction term.",
+              "work": "\\(\\frac{2x}{3} = 9 - 5 = 4\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear the denominator.",
+              "work": "\\(2x = 4 \\times 3 = 12\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(x = \\frac{12}{2} = 6\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{2(6)}{3} + 5 = 4 + 5 = 9\\) (true).",
+              "work": "\\(x = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4c",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{h}{7} - 6 = -2\\).",
+          "options": [
+            "\\(h = 28\\)",
+            "\\(h = -56\\)",
+            "\\(h = 4\\)",
+            "\\(h = -28\\)"
+          ],
+          "answer": 0,
+          "hint": "First add \\(6\\) to both sides to get \\(\\frac{h}{7} = 4\\), then multiply both sides by \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{h}{7} - 6 = -2",
+              "note": "Undo -6 first, then undo ÷7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(6\\) to both sides to isolate the fraction term \\(\\frac{h}{7}\\).",
+              "work": "\\(\\frac{h}{7} = -2 + 6\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(\\frac{h}{7} = 4\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(7\\) to solve for \\(h\\).",
+              "work": "\\(h = 4 \\times 7 = 28\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{28}{7} - 6 = 4 - 6 = -2\\).",
+              "work": "\\(h = 28\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4d",
+          "type": "mc",
+          "stem": "Solve the equation \\(85 - y = 46\\).",
+          "options": [
+            "\\(y = 39\\)",
+            "\\(y = -39\\)",
+            "\\(y = 131\\)",
+            "\\(y = 49\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(85\\) from both sides to get \\(-y = -39\\) (or add \\(y\\) to both sides and subtract \\(46\\)).",
+          "keyPoints": [
+            {
+              "text": "85 - y = 46",
+              "note": "Watch the minus sign in front of y."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(85\\) from both sides of the equation.",
+              "work": "\\(-y = 46 - 85\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(-y = -39\\)"
+            },
+            {
+              "explain": "Divide (or multiply) both sides by \\(-1\\) to find \\(y\\).",
+              "work": "\\(y = 39\\)"
+            },
+            {
+              "explain": "Check: \\(85 - 39 = 46\\).",
+              "work": "\\(y = 39\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q4e",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\dfrac{k + 12}{4} = 9\\).",
+          "options": [
+            "\\(k = 24\\)",
+            "\\(k = 48\\)",
+            "\\(k = 6\\)",
+            "\\(k = 36\\)"
+          ],
+          "answer": 0,
+          "hint": "Because the entire numerator \\(k + 12\\) is divided by \\(4\\), multiply both sides by \\(4\\) first, then subtract \\(12\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{k + 12}{4} = 9",
+              "note": "Multiply by 4 first to clear the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(4\\) to clear the denominator.",
+              "work": "\\(k + 12 = 9 \\times 4\\)"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "\\(k + 12 = 36\\)"
+            },
+            {
+              "explain": "Subtract \\(12\\) from both sides to isolate \\(k\\).",
+              "work": "\\(k = 36 - 12 = 24\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{24 + 12}{4} = \\frac{36}{4} = 9\\).",
+              "work": "\\(k = 24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4193,6 +4583,45 @@
             {
               "explain": "Therefore, \\(x = -4\\).",
               "work": "\\(\\text{Answer: } x = -4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q4b",
+          "type": "mc",
+          "stem": "Solve the equation \\(-4e = 16\\).",
+          "options": [
+            "\\(e = 4\\)",
+            "\\(e = -4\\)",
+            "\\(e = 20\\)",
+            "\\(e = -12\\)"
+          ],
+          "answer": 1,
+          "hint": "Undo multiplying by \\(-4\\) by dividing both sides by \\(-4\\). A positive number divided by a negative number is negative.",
+          "keyPoints": [
+            {
+              "text": "-4e = 16",
+              "note": "Divide both sides by \\(-4\\) (do not add \\(4\\)!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the operation applied to \\(e\\): \\(e\\) is multiplied by \\(-4\\).",
+              "work": "\\(-4 \\times e = 16\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\) to isolate \\(e\\).",
+              "work": "\\(\\frac{-4e}{-4} = \\frac{16}{-4}\\)"
+            },
+            {
+              "explain": "Evaluate the quotient (positive divided by negative is negative).",
+              "work": "\\(e = -4\\)"
+            },
+            {
+              "explain": "Check by substituting \\(e = -4\\) back into the equation.",
+              "work": "\\(-4 \\times (-4) = 16\\) (true)."
             }
           ],
           "timeLimit": 60,
@@ -5814,6 +6243,174 @@
             {
               "explain": "Check: \\(2 \\oplus 7 = 2(7) + 2 + 7 = 14 + 9 = 23\\). Exact!",
               "work": "\\(\\text{Answer: } x = 7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q5",
+          "type": "mc",
+          "stem": "The sum of three consecutive odd numbers adds up to \\(45\\). What is the smallest odd number?",
+          "options": [
+            "\\(11\\)",
+            "\\(13\\)",
+            "\\(15\\)",
+            "\\(17\\)"
+          ],
+          "answer": 1,
+          "hint": "Consecutive odd numbers increase by \\(2\\) each time! Let them be \\(x,\\ x + 2,\\) and \\(x + 4\\), set their sum equal to \\(45\\), and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "three consecutive odd numbers",
+              "note": "Write consecutive odd numbers as \\(x,\\ x + 2,\\ x + 4\\) (gap of \\(2\\), not \\(1\\)!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the smallest odd number be \\(x\\). Because odd numbers are \\(2\\) apart, the next two consecutive odd numbers are \\(x + 2\\) and \\(x + 4\\).",
+              "work": "Three numbers: \\(x,\\ x + 2,\\ x + 4\\)."
+            },
+            {
+              "explain": "Form an equation using the given sum of \\(45\\) and collect like terms.",
+              "work": "\\(x + (x + 2) + (x + 4) = 45 \\implies 3x + 6 = 45\\)"
+            },
+            {
+              "explain": "Subtract \\(6\\) from both sides, then divide by \\(3\\).",
+              "work": "\\(3x = 45 - 6 = 39 \\implies x = \\frac{39}{3} = 13\\)"
+            },
+            {
+              "explain": "Check the three consecutive odd numbers.",
+              "work": "\\(13 + 15 + 17 = 45\\), so the smallest odd number is \\(13\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q8",
+          "type": "mc",
+          "stem": "Catherine is \\(5\\) years older than Bligh, and their ages add to give \\(31\\). How old is Catherine? (Hint: let Bligh's age be \\(x\\).)",
+          "options": [
+            "\\(13\\text{ years old}\\)",
+            "\\(18\\text{ years old}\\)",
+            "\\(16\\text{ years old}\\)",
+            "\\(26\\text{ years old}\\)"
+          ],
+          "answer": 1,
+          "hint": "Solve \\(x + (x + 5) = 31\\) to find Bligh's age \\(x = 13\\), then remember the question asks for CATHERINE's age (\\(x + 5\\))!",
+          "keyPoints": [
+            {
+              "text": "How old is Catherine",
+              "note": "Do not stop at \\(x = 13\\) (Bligh's age) — add \\(5\\) to find Catherine's age!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Bligh's age be \\(x\\). Since Catherine is \\(5\\) years older, Catherine's age is \\(x + 5\\).",
+              "work": "Bligh \\(= x\\), Catherine \\(= x + 5\\)."
+            },
+            {
+              "explain": "Set the sum of their ages equal to \\(31\\) and collect like terms.",
+              "work": "\\(x + (x + 5) = 31 \\implies 2x + 5 = 31\\)"
+            },
+            {
+              "explain": "Solve for \\(x\\) (Bligh's age).",
+              "work": "\\(2x = 31 - 5 = 26 \\implies x = 13\\)"
+            },
+            {
+              "explain": "Add \\(5\\) to find Catherine's age and verify the sum.",
+              "work": "Catherine \\(= 13 + 5 = 18\\text{ years old}\\). Check: \\(13 + 18 = 31\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q5",
+          "type": "mc",
+          "stem": "If \\(7\\) is subtracted from the product of \\(3\\) and a number, the result is \\(23\\). What is the number?",
+          "options": [
+            "\\(10\\)",
+            "\\(30\\)",
+            "\\(\\dfrac{16}{3}\\)",
+            "\\(12\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the number be \\(x\\). \"7 subtracted from the product of 3 and \\(x\\)\" translates to \\(3x - 7 = 23\\).",
+          "keyPoints": [
+            {
+              "text": "7\\) is subtracted from the product of \\(3\\) and a number",
+              "note": "Writes as 3x - 7 (not 7 - 3x)."
+            },
+            {
+              "text": "result is \\(23\\)",
+              "note": "Set 3x - 7 = 23 and solve."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the unknown number be \\(x\\). Write an equation matching the sentence.",
+              "work": "\\(3x - 7 = 23\\)"
+            },
+            {
+              "explain": "Add \\(7\\) to both sides to undo \\(-7\\).",
+              "work": "\\(3x = 23 + 7 \\implies 3x = 30\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{30}{3} = 10\\)"
+            },
+            {
+              "explain": "Check: \\(3 \\times 10 - 7 = 30 - 7 = 23\\).",
+              "work": "\\(10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q6",
+          "type": "mc",
+          "stem": "Four pens and five pencils cost a total of \\(\\$3.70\\). If a pen costs \\(25\\text{ cents}\\) more than a pencil, find the cost of each item.",
+          "options": [
+            "Pencil: \\(\\$0.30\\), Pen: \\(\\$0.55\\)",
+            "Pencil: \\(\\$0.35\\), Pen: \\(\\$0.60\\)",
+            "Pencil: \\(\\$0.55\\), Pen: \\(\\$0.30\\)",
+            "Pencil: \\(\\$0.25\\), Pen: \\(\\$0.50\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the cost of a pencil be \\(x\\) dollars, so a pen costs \\((x + 0.25)\\) dollars. Write \\(4(x + 0.25) + 5x = 3.70\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "Four pens and five pencils",
+              "note": "Total cost = 4(x + 0.25) + 5x."
+            },
+            {
+              "text": "\\$3.70",
+              "note": "Keep all amounts in dollars (25 cents = $0.25)."
+            },
+            {
+              "text": "25\\text{ cents}",
+              "note": "Pen costs x + 0.25 dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the cost of \\(1\\) pencil be \\(x\\) dollars, so the cost of \\(1\\) pen is \\(x + 0.25\\) dollars.",
+              "work": "\\(\\text{Pencil} = x, \\quad \\text{Pen} = x + 0.25\\)"
+            },
+            {
+              "explain": "Write an equation for the total cost of \\(4\\) pens and \\(5\\) pencils.",
+              "work": "\\(4(x + 0.25) + 5x = 3.70\\)"
+            },
+            {
+              "explain": "Expand the bracket and collect like terms.",
+              "work": "\\(4x + 1.00 + 5x = 3.70 \\implies 9x + 1 = 3.70\\)"
+            },
+            {
+              "explain": "Subtract \\(1\\) and divide by \\(9\\) to find the pencil price, then add \\(\\$0.25\\) for the pen price.",
+              "work": "\\(9x = 2.70 \\implies x = \\$0.30 \\quad (\\text{pencil}), \\quad \\text{pen} = \\$0.30 + \\$0.25 = \\$0.55\\)"
             }
           ],
           "timeLimit": 60,

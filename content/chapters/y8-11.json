@@ -3457,6 +3457,244 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3a",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x - 4)^2\\).",
+          "options": [
+            "\\(x^2 - 16\\)",
+            "\\(x^2 - 4x + 16\\)",
+            "\\(x^2 - 8x + 16\\)",
+            "\\(x^2 + 8x + 16\\)"
+          ],
+          "answer": 2,
+          "hint": "Write \\((x - 4)^2 = (x - 4)(x - 4)\\) or use the perfect square identity \\((a - b)^2 = a^2 - 2ab + b^2\\). Do not forget the middle term!",
+          "keyPoints": [
+            {
+              "text": "(x - 4)^2",
+              "note": "Perfect square: square the first term, subtract twice the product, and add the square of the second term."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical binomials.",
+              "work": "\\((x - 4)^2 = (x - 4)(x - 4)\\)"
+            },
+            {
+              "explain": "Expand using FOIL (First, Outer, Inner, Last).",
+              "work": "\\(x \\cdot x + x(-4) + (-4)x + (-4)(-4)\\)"
+            },
+            {
+              "explain": "Simplify each product carefully, noting \\((-4)(-4) = +16\\).",
+              "work": "\\(x^2 - 4x - 4x + 16\\)"
+            },
+            {
+              "explain": "Collect the like terms \\(-4x - 4x = -8x\\).",
+              "work": "\\(x^2 - 8x + 16\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q3b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2 - (x - 1)(x + 1)\\).",
+          "options": [
+            "\\(1 - x^2\\)",
+            "\\(3 - x^2\\)",
+            "\\(x^2 - 3\\)",
+            "\\(3 + x^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand \\((x - 1)(x + 1) = x^2 - 1\\) inside brackets first, then distribute the minus sign in front of the brackets to both terms.",
+          "keyPoints": [
+            {
+              "text": "2 - (x - 1)(x + 1)",
+              "note": "Keep brackets around the difference of two squares \\((x^2 - 1)\\) until you distribute the minus sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the product \\((x - 1)(x + 1)\\) using the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\), keeping it inside brackets.",
+              "work": "\\(2 - (x^2 - 1)\\)"
+            },
+            {
+              "explain": "Distribute the negative sign across every term inside the brackets.",
+              "work": "\\(2 - x^2 + 1\\)"
+            },
+            {
+              "explain": "Collect the constant terms \\(2 + 1\\).",
+              "work": "\\((2 + 1) - x^2 = 3 - x^2\\)"
+            },
+            {
+              "explain": "Check by substituting \\(x = 2\\): \\(2 - (1)(3) = -1\\) and \\(3 - 2^2 = 3 - 4 = -1\\).",
+              "work": "Final answer: \\(3 - x^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2m - 3(m - 4)\\).",
+          "options": [
+            "\\(-m - 12\\)",
+            "\\(-m + 12\\)",
+            "\\(5m - 12\\)",
+            "\\(-m - 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply BOTH terms inside \\((m - 4)\\) by \\(-3\\), remembering \\(-3 \\times (-4) = +12\\).",
+          "keyPoints": [
+            {
+              "text": "- 3(m - 4)",
+              "note": "A negative times a negative gives \\(+12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(-3(m - 4)\\) by multiplying each term inside by \\(-3\\).",
+              "work": "\\(2m - 3m + 12\\)"
+            },
+            {
+              "explain": "Collect the like terms \\(2m - 3m\\).",
+              "work": "\\((2 - 3)m + 12 = -m + 12\\)"
+            },
+            {
+              "explain": "Check by substituting \\(m = 5\\): \\(2(5) - 3(1) = 7\\) and \\(-5 + 12 = 7\\).",
+              "work": "Verified."
+            },
+            {
+              "explain": "Write the simplified result.",
+              "work": "\\(-m + 12\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x + 9)(2x - 1)\\).",
+          "options": [
+            "\\(2x^2 + 17x - 9\\)",
+            "\\(2x^2 + 19x - 9\\)",
+            "\\(2x^2 - 17x - 9\\)",
+            "\\(2x^2 + 17x + 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Use FOIL: \\(x(2x) + x(-1) + 9(2x) + 9(-1)\\), then combine \\(-x + 18x = +17x\\).",
+          "keyPoints": [
+            {
+              "text": "(x + 9)(2x - 1)",
+              "note": "Collect outer \\((-x)\\) and inner \\((+18x)\\) terms carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand using FOIL.",
+              "work": "\\(x(2x) + x(-1) + 9(2x) + 9(-1)\\)"
+            },
+            {
+              "explain": "Simplify each of the four products.",
+              "work": "\\(2x^2 - x + 18x - 9\\)"
+            },
+            {
+              "explain": "Collect like terms \\(-x + 18x = 17x\\).",
+              "work": "\\(2x^2 + 17x - 9\\)"
+            },
+            {
+              "explain": "Check with \\(x = 1\\): \\((10)(1) = 10\\) and \\(2 + 17 - 9 = 10\\).",
+              "work": "\\(2x^2 + 17x - 9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sh-q4",
+          "type": "mc",
+          "stem": "If \\(m + n = 11\\) and \\(mn = 9\\), find \\(m^2 + n^2\\).",
+          "options": [
+            "\\(103\\)",
+            "\\(121\\)",
+            "\\(139\\)",
+            "\\(112\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((m + n)^2 = m^2 + 2mn + n^2\\) and rearrange to \\(m^2 + n^2 = (m + n)^2 - 2mn\\).",
+          "keyPoints": [
+            {
+              "text": "m^2 + n^2",
+              "note": "Use the identity \\(m^2 + n^2 = (m + n)^2 - 2mn\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the perfect square identity \\((m + n)^2 = m^2 + 2mn + n^2\\).",
+              "work": "Rearranging gives \\(m^2 + n^2 = (m + n)^2 - 2mn\\)."
+            },
+            {
+              "explain": "Substitute \\(m + n = 11\\) and \\(mn = 9\\).",
+              "work": "\\(m^2 + n^2 = 11^2 - 2(9)\\)"
+            },
+            {
+              "explain": "Evaluate each term.",
+              "work": "\\(121 - 18\\)"
+            },
+            {
+              "explain": "Subtract to find the value.",
+              "work": "\\(103\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sc-q2",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3x - 4)(2x - 1)\\).",
+          "options": [
+            "\\(6x^2 - 11x + 4\\)",
+            "\\(6x^2 - 11x - 4\\)",
+            "\\(6x^2 - 5x + 4\\)",
+            "\\(5x^2 - 11x + 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term in the first bracket by every term in the second bracket (FOIL), watching the negative signs carefully.",
+          "keyPoints": [
+            {
+              "text": "(3x - 4)",
+              "note": "Multiply both 3x and -4 by (2x - 1)."
+            },
+            {
+              "text": "(2x - 1)",
+              "note": "(-4) × (-1) = +4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute each term of the first bracket across the second bracket.",
+              "work": "\\(3x(2x - 1) - 4(2x - 1)\\)"
+            },
+            {
+              "explain": "Multiply out each product, paying attention to signs (negative times negative is positive).",
+              "work": "\\(6x^2 - 3x - 8x + 4\\)"
+            },
+            {
+              "explain": "Collect the two like \\(x\\) terms: \\(-3x - 8x = -11x\\).",
+              "work": "\\(6x^2 + (-3 - 8)x + 4\\)"
+            },
+            {
+              "explain": "Write the fully simplified quadratic expression.",
+              "work": "\\(6x^2 - 11x + 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

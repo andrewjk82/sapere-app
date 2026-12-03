@@ -1035,6 +1035,103 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sb-q2",
+          "type": "mc",
+          "stem": "Find the perimeter of the shape below, consisting of right-angled \\(\\triangle ABC\\) (\\(AB = 3\\), \\(AC = 4\\)) with a semicircle drawn on diameter \\(BC\\). Give your answer to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <path d=\"M 48 155 L 48 65 A 75 75 0 0 1 168 155 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"48\" y1=\"65\" x2=\"168\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <circle cx=\"108\" cy=\"110\" r=\"2.8\" fill=\"#111827\"/>\n    \n    <rect x=\"48\" y=\"143\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"36\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"178\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">3</text>\n    <text x=\"108\" y=\"174\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n  </svg>"
+          },
+          "options": [
+            "\\(14.85\\)",
+            "\\(12.85\\)",
+            "\\(22.71\\)",
+            "\\(19.85\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the diameter \\(BC = \\sqrt{3^2 + 4^2} = 5\\). Then add the two straight outer legs (\\(3 + 4 = 7\\)) and the semicircular arc \\(\\frac{1}{2}\\pi d = \\frac{5\\pi}{2}\\) — do NOT include the internal chord \\(BC\\)!",
+          "keyPoints": [
+            {
+              "text": "perimeter of the shape",
+              "note": "Outer boundary only: \\(AB + AC + \\text{arc } BC\\) (do not add the interior segment \\(BC\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply Pythagoras' theorem to the blue right-angled triangle \\(\\triangle ABC\\) to find the red diameter \\(BC\\).",
+              "work": "\\(BC = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <path d=\"M 48 155 L 48 65 A 75 75 0 0 1 168 155 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"48\" y1=\"65\" x2=\"168\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <circle cx=\"108\" cy=\"110\" r=\"2.8\" fill=\"#111827\"/>\n    <polygon points=\"48,155 48,65 168,155\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"48\" y1=\"65\" x2=\"168\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><rect x=\"99.0\" y=\"94.0\" width=\"46\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"122.0\" y=\"106.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">BC = 5</text>\n    <rect x=\"48\" y=\"143\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"36\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"178\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">3</text>\n    <text x=\"108\" y=\"174\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the length of the green semicircular arc \\(BC\\) using \\(\\text{Arc} = \\frac{1}{2}\\pi d\\).",
+              "work": "\\(\\text{Arc } BC = \\frac{1}{2} \\times \\pi \\times 5 = \\frac{5\\pi}{2} \\approx 7.8540\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <path d=\"M 48 155 L 48 65 A 75 75 0 0 1 168 155 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"48\" y1=\"65\" x2=\"168\" y2=\"155\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <circle cx=\"108\" cy=\"110\" r=\"2.8\" fill=\"#111827\"/>\n    <path d=\"M 48 65 A 75 75 0 0 1 168 155\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3.8\"/><line x1=\"48\" y1=\"155\" x2=\"48\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"48\" y1=\"155\" x2=\"168\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.5\"/>\n    <rect x=\"48\" y=\"143\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"64\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">B</text>\n    <text x=\"36\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">A</text>\n    <text x=\"178\" y=\"168\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"114\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">3</text>\n    <text x=\"108\" y=\"174\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Add the two blue straight edges (\\(3\\) and \\(4\\)) and the green semicircular arc.",
+              "work": "\\(P = 3 + 4 + \\frac{5\\pi}{2} = 7 + 7.8540\\ldots = 14.8539\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(P \\approx 14.85\\text{ units}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sl-q4",
+          "type": "mc",
+          "stem": "The diagram shows a circular running track, \\(1\\text{ metre}\\) wide. Two runners circle the track once: one boy runs on the inside line and one on the outside line. What is the difference in the distance each runs?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 210\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><circle cx=\"155\" cy=\"105\" r=\"84\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"105\" r=\"62\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"155\" y1=\"21\" x2=\"155\" y2=\"43\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 157.8 26.0 L 155.0 21.0 L 152.3 26.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 152.3 38.0 L 155.0 43.0 L 157.8 38.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"173\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">1 m</text></svg>"
+          },
+          "options": [
+            "\\(2\\pi\\text{ m}\\)",
+            "\\(\\pi\\text{ m}\\)",
+            "\\(4\\pi\\text{ m}\\)",
+            "\\(1\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the inner radius be \\(r\\); then the outer radius is \\(r + 1\\). Subtract the two circumferences \\(2\\pi(r + 1) - 2\\pi r\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ metre}",
+              "note": "Outer radius is 1 m greater than inner radius: R = r + 1."
+            },
+            {
+              "text": "difference in the distance",
+              "note": "Subtract the inner circumference from the outer circumference."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the radius of the inner circle (red) be \\(r\\text{ m}\\). Since the track is \\(1\\text{ m}\\) wide, the outer circle (blue) has radius \\((r + 1)\\text{ m}\\).",
+              "work": "\\(r_{\\text{inner}} = r, \\quad r_{\\text{outer}} = r + 1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 210\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><circle cx=\"155\" cy=\"105\" r=\"84\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"155\" cy=\"105\" r=\"62\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><circle cx=\"155\" cy=\"105\" r=\"3\" fill=\"#111\"/><line x1=\"155\" y1=\"105\" x2=\"217\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"217\" y1=\"105\" x2=\"239\" y2=\"105\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><rect x=\"175.0\" y=\"83.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"186\" y=\"97\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">r</text><rect x=\"217.4\" y=\"111.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"236\" y=\"124\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">+1 m</text><line x1=\"155\" y1=\"21\" x2=\"155\" y2=\"43\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 157.8 26.0 L 155.0 21.0 L 152.3 26.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 152.3 38.0 L 155.0 43.0 L 157.8 38.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"173\" y=\"37\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">1 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the circumference formula \\(C = 2\\pi r\\) for both runners.",
+              "work": "\\(C_{\\text{inner}} = 2\\pi r, \\quad C_{\\text{outer}} = 2\\pi(r + 1)\\)"
+            },
+            {
+              "explain": "Subtract the inner distance from the outer distance and expand the bracket.",
+              "work": "\\(\\text{Difference} = 2\\pi(r + 1) - 2\\pi r = 2\\pi r + 2\\pi - 2\\pi r\\)"
+            },
+            {
+              "explain": "Cancel \\(2\\pi r - 2\\pi r = 0\\) to find the exact difference (\\(\\approx 6.28\\text{ m}\\), independent of \\(r\\)!).",
+              "work": "\\(\\text{Difference} = 2\\pi\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2191,6 +2288,200 @@
             {
               "explain": "Add both parts for the exact total area",
               "work": "\\(A = (100\\pi + 96)\\text{ cm}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q4d",
+          "type": "mc",
+          "stem": "Find the shaded area of the semicircular arch shown below, giving your answer to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <path d=\"M 47 122 A 98 98 0 0 1 243 122 L 201 122 A 56 56 0 0 0 89 122 Z\" fill=\"#bae6fd\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n    <!-- Dimension lines -->\n    <line x1=\"47\" y1=\"142\" x2=\"89\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"89\" y1=\"142\" x2=\"201\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"201\" y1=\"142\" x2=\"243\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"47\" y1=\"137\" x2=\"47\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"89\" y1=\"137\" x2=\"89\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"201\" y1=\"137\" x2=\"201\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"243\" y1=\"137\" x2=\"243\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <text x=\"68\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">3 cm</text>\n    <text x=\"145\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">8 cm</text>\n    <text x=\"222\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">3 cm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(51.8\\text{ cm}^2\\)",
+            "\\(103.7\\text{ cm}^2\\)",
+            "\\(77.0\\text{ cm}^2\\)",
+            "\\(33.0\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Find both radii carefully: inner diameter is \\(8\\text{ cm}\\) so \\(r = 4\\text{ cm}\\), and outer radius is \\(R = 4 + 3 = 7\\text{ cm}\\). Subtract the inner semicircle area from the outer semicircle area.",
+          "keyPoints": [
+            {
+              "text": "shaded area",
+              "note": "Shaded region is a half-annulus: \\(A = \\frac{1}{2}\\pi R^2 - \\frac{1}{2}\\pi r^2\\)."
+            },
+            {
+              "text": "\\(1\\) decimal place",
+              "note": "Evaluate \\(\\frac{33\\pi}{2} = 51.836\\ldots\\) and round to \\(51.8\\text{ cm}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the inner radius \\(r\\) (blue) and the outer radius \\(R\\) (red) from the labelled diameters.",
+              "work": "Inner diameter \\(= 8\\text{ cm} \\implies r = 4\\text{ cm}\\). Outer radius \\(R = r + 3 = 4 + 3 = 7\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <path d=\"M 47 122 A 98 98 0 0 1 243 122 L 201 122 A 56 56 0 0 0 89 122 Z\" fill=\"#bae6fd\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <circle cx=\"145\" cy=\"122\" r=\"3.5\" fill=\"#dc2626\"/><line x1=\"145\" y1=\"122\" x2=\"201\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"145\" y1=\"122\" x2=\"145\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"5,3\"/><rect x=\"146.0\" y=\"102.0\" width=\"54\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"173.0\" y=\"114.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1d4ed8\">r = 4 cm</text><rect x=\"85.0\" y=\"53.0\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"113.0\" y=\"65.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">R = 7 cm</text>\n    <!-- Dimension lines -->\n    <line x1=\"47\" y1=\"142\" x2=\"89\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"89\" y1=\"142\" x2=\"201\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"201\" y1=\"142\" x2=\"243\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"47\" y1=\"137\" x2=\"47\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"89\" y1=\"137\" x2=\"89\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"201\" y1=\"137\" x2=\"201\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"243\" y1=\"137\" x2=\"243\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <text x=\"68\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">3 cm</text>\n    <text x=\"145\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">8 cm</text>\n    <text x=\"222\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">3 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Set up the shaded area as the outer semicircle minus the inner red semicircle.",
+              "work": "\\(A = \\frac{\\pi R^2}{2} - \\frac{\\pi r^2}{2} = \\frac{\\pi(7^2)}{2} - \\frac{\\pi(4^2)}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <path d=\"M 47 122 A 98 98 0 0 1 243 122 L 201 122 A 56 56 0 0 0 89 122 Z\" fill=\"#bae6fd\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 89 122 A 56 56 0 0 1 201 122 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"145\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">subtract inner</text>\n    <!-- Dimension lines -->\n    <line x1=\"47\" y1=\"142\" x2=\"89\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"89\" y1=\"142\" x2=\"201\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"201\" y1=\"142\" x2=\"243\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"47\" y1=\"137\" x2=\"47\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"89\" y1=\"137\" x2=\"89\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"201\" y1=\"137\" x2=\"201\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <line x1=\"243\" y1=\"137\" x2=\"243\" y2=\"147\" stroke=\"#2563eb\" stroke-width=\"1.4\"/>\n    <text x=\"68\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">3 cm</text>\n    <text x=\"145\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">8 cm</text>\n    <text x=\"222\" y=\"162\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">3 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Evaluate the squares and subtract the fractions.",
+              "work": "\\(A = \\frac{49\\pi}{2} - \\frac{16\\pi}{2} = \\frac{33\\pi}{2}\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Calculate the decimal value and round to \\(1\\) decimal place.",
+              "work": "\\(\\frac{33\\pi}{2} = 51.8362\\ldots \\approx 51.8\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q9d",
+          "type": "mc",
+          "stem": "In the circles below, \\(\\text{diameter } PQ = \\text{diameter } MN\\). In Diagram I, \\(PRQ\\) is an arc of a circle with centre \\(S\\) and \\(\\angle PSQ = 90^\\circ\\). In Diagram II, the semicircle on \\(MN\\) is shaded. Are the shaded areas of Diagram I and Diagram II equal?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 180\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\">\n    <!-- Diagram I -->\n    <circle cx=\"92\" cy=\"82\" r=\"56\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 36 82 L 92 26 A 79.2 79.2 0 0 1 92 138 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.75\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"92\" y1=\"26\" x2=\"92\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <!-- Right angle at S (rotated 45 deg) -->\n    <polyline points=\"45,73 54,82 45,91\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <!-- Diagram II -->\n    <circle cx=\"242\" cy=\"82\" r=\"56\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 242 26 A 56 56 0 0 1 242 138 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.75\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n    <text x=\"92\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">P</text>\n    <text x=\"92\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Q</text>\n    <text x=\"26\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">S</text>\n    <text x=\"123\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">R</text>\n    <text x=\"242\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">M</text>\n    <text x=\"242\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">N</text>\n    <text x=\"92\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Diagram I</text>\n    <text x=\"242\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Diagram II</text>\n  </svg>"
+          },
+          "options": [
+            "Yes — both shaded areas equal \\(\\frac{1}{2}\\pi r^2\\) (where \\(r\\) is the radius of each circle).",
+            "No — Diagram I has shaded area \\(\\frac{1}{4}\\pi r^2\\), which is half of Diagram II.",
+            "No — Diagram I has shaded area \\(\\pi r^2\\), which is twice Diagram II.",
+            "No — Diagram I is smaller because the sector does not fill the entire semicircle."
+          ],
+          "answer": 0,
+          "hint": "Let each circle have radius \\(r\\), so \\(PQ = MN = 2r\\). Find the sector radius \\(x = SP = SQ\\) using Pythagoras' theorem on right-angled isosceles \\(\\triangle PSQ\\): \\(x^2 + x^2 = (2r)^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\angle PSQ = 90^\\circ",
+              "note": "Sector \\(SPRQ\\) is a quarter-circle of radius \\(x = SP = SQ\\), so its area is \\(\\frac{1}{4}\\pi x^2\\)."
+            },
+            {
+              "text": "\\text{diameter } PQ = \\text{diameter } MN",
+              "note": "Both diameters equal \\(2r\\), allowing direct comparison in terms of \\(r\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the radius of each circle be \\(r\\), so both diameters are \\(PQ = MN = 2r\\). In Diagram II, the shaded region is simply a semicircle of radius \\(r\\).",
+              "work": "\\(\\text{Area}_{\\text{II}} = \\frac{1}{2}\\pi r^2\\)"
+            },
+            {
+              "explain": "In Diagram I, let the radius of the quarter-circle sector centred at \\(S\\) be \\(x = SP = SQ\\). Apply Pythagoras' theorem to the red right-angled triangle \\(\\triangle PSQ\\).",
+              "work": "\\(x^2 + x^2 = (2r)^2 \\implies 2x^2 = 4r^2 \\implies x^2 = 2r^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 180\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\">\n    <!-- Diagram I -->\n    <circle cx=\"92\" cy=\"82\" r=\"56\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 36 82 L 92 26 A 79.2 79.2 0 0 1 92 138 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.75\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"92\" y1=\"26\" x2=\"92\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <!-- Right angle at S (rotated 45 deg) -->\n    <polyline points=\"45,73 54,82 45,91\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <!-- Diagram II -->\n    <circle cx=\"242\" cy=\"82\" r=\"56\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 242 26 A 56 56 0 0 1 242 138 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.75\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <polygon points=\"36,82 92,26 92,138\" fill=\"#fde047\" fill-opacity=\"0.45\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"51.0\" y=\"40.0\" width=\"18\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"60.0\" y=\"52.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x</text><rect x=\"51.0\" y=\"108.0\" width=\"18\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"60.0\" y=\"120.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">x</text><rect x=\"93.0\" y=\"74.0\" width=\"22\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"104.0\" y=\"86.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">2r</text>\n    <text x=\"92\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">P</text>\n    <text x=\"92\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Q</text>\n    <text x=\"26\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">S</text>\n    <text x=\"123\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">R</text>\n    <text x=\"242\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">M</text>\n    <text x=\"242\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">N</text>\n    <text x=\"92\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Diagram I</text>\n    <text x=\"242\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Diagram II</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Compute the area of the \\(90^\\circ\\) sector (quarter-circle) in Diagram I by substituting \\(x^2 = 2r^2\\).",
+              "work": "\\(\\text{Area}_{\\text{I}} = \\frac{1}{4}\\pi x^2 = \\frac{1}{4}\\pi(2r^2) = \\frac{1}{2}\\pi r^2\\)"
+            },
+            {
+              "explain": "Compare the two shaded green areas.",
+              "work": "\\(\\text{Area}_{\\text{I}} = \\frac{1}{2}\\pi r^2 = \\text{Area}_{\\text{II}}\\), so yes — the shaded areas are equal!",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 180\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\">\n    <!-- Diagram I -->\n    <circle cx=\"92\" cy=\"82\" r=\"56\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 36 82 L 92 26 A 79.2 79.2 0 0 1 92 138 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.75\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <line x1=\"92\" y1=\"26\" x2=\"92\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <!-- Right angle at S (rotated 45 deg) -->\n    <polyline points=\"45,73 54,82 45,91\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <!-- Diagram II -->\n    <circle cx=\"242\" cy=\"82\" r=\"56\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 242 26 A 56 56 0 0 1 242 138 Z\" fill=\"#cbd5e1\" fill-opacity=\"0.75\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <path d=\"M 36 82 L 92 26 A 79.2 79.2 0 0 1 92 138 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.2\"/><path d=\"M 242 26 A 56 56 0 0 1 242 138 Z\" fill=\"#bbf7d0\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.2\"/><line x1=\"242\" y1=\"82\" x2=\"298\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"262.0\" y=\"62.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"270.0\" y=\"74.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1d4ed8\">r</text>\n    <text x=\"92\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">P</text>\n    <text x=\"92\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Q</text>\n    <text x=\"26\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">S</text>\n    <text x=\"123\" y=\"86\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">R</text>\n    <text x=\"242\" y=\"20\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">M</text>\n    <text x=\"242\" y=\"153\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">N</text>\n    <text x=\"92\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Diagram I</text>\n    <text x=\"242\" y=\"170\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">Diagram II</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q3",
+          "type": "mc",
+          "stem": "Find the total area of the composite shape below, consisting of a \\(5\\text{ mm} \\times 14\\text{ mm}\\) rectangle and a semicircle of radius \\(5\\text{ mm}\\). Give your answer to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 215\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\">\n    <path d=\"M 65 72 A 40 40 0 0 1 145 72 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <rect x=\"65\" y=\"72\" width=\"40\" height=\"112\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <circle cx=\"105\" cy=\"72\" r=\"2.8\" fill=\"#111827\"/>\n    \n    <text x=\"129\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">14 mm</text>\n    <text x=\"85\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">5 mm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(109.3\\text{ mm}^2\\)",
+            "\\(79.8\\text{ mm}^2\\)",
+            "\\(148.5\\text{ mm}^2\\)",
+            "\\(85.7\\text{ mm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the shape into the rectangle (\\(5 \\times 14 = 70\\text{ mm}^2\\)) and the semicircle of radius \\(5\\text{ mm}\\) (\\(\\frac{1}{2}\\pi \\times 5^2\\)), then add them together.",
+          "keyPoints": [
+            {
+              "text": "radius \\(5\\text{ mm}\\)",
+              "note": "The centre dot sits at the top-right corner of the rectangle, so the radius equals the width \\(5\\text{ mm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the composite shape into the green rectangle (\\(5\\text{ mm} \\times 14\\text{ mm}\\)) and the blue semicircle of radius \\(r = 5\\text{ mm}\\).",
+              "work": "\\(A_{\\text{rect}} = 5 \\times 14 = 70\\text{ mm}^2\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 215\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\">\n    <path d=\"M 65 72 A 40 40 0 0 1 145 72 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <rect x=\"65\" y=\"72\" width=\"40\" height=\"112\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <circle cx=\"105\" cy=\"72\" r=\"2.8\" fill=\"#111827\"/>\n    <path d=\"M 65 72 A 40 40 0 0 1 145 72 Z\" fill=\"#bfdbfe\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><rect x=\"65\" y=\"72\" width=\"40\" height=\"112\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.2\"/><rect x=\"110.0\" y=\"52.5\" width=\"34\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"127.0\" y=\"63.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">r = 5</text>\n    <text x=\"129\" y=\"134\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">14 mm</text>\n    <text x=\"85\" y=\"200\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\">5 mm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the blue semicircle using \\(A = \\frac{1}{2}\\pi r^2\\).",
+              "work": "\\(A_{\\text{semi}} = \\frac{1}{2}\\pi(5^2) = 12.5\\pi \\approx 39.2699\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Add both areas together.",
+              "work": "\\(A_{\\text{total}} = 70 + 39.2699\\ldots = 109.2699\\ldots\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(109.3\\text{ mm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sh-q6",
+          "type": "mc",
+          "stem": "In the diagram below, two overlapping quadrants of radius \\(2\\text{ cm}\\) share an inscribed square (with its diagonal equal to the radius). Find the area of the entire shape, correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <path d=\"M 75 135 L 75 36 A 99 99 0 0 1 174 135 Z\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <path d=\"M 145 65 L 145 164 A 99 99 0 0 1 46 65 Z\" fill=\"#dcfce7\" fill-opacity=\"0.55\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <rect x=\"75\" y=\"65\" width=\"70\" height=\"70\" fill=\"#ffffff\" fill-opacity=\"0.65\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    \n    <!-- Equal side tick marks on the square -->\n    <line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"70\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"130\" x2=\"110\" y2=\"140\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"70\" y1=\"100\" x2=\"80\" y2=\"100\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"140\" y1=\"100\" x2=\"150\" y2=\"100\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n  </svg>"
+          },
+          "options": [
+            "\\(4.28\\text{ cm}^2\\)",
+            "\\(6.28\\text{ cm}^2\\)",
+            "\\(2.28\\text{ cm}^2\\)",
+            "\\(8.28\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The square's diagonal is the quadrant radius \\(2\\text{ cm}\\), so \\(x^2 + x^2 = 2^2 \\implies x^2 = 2\\text{ cm}^2\\). By inclusion-exclusion, Total Area \\(= 2 \\times \\text{quadrant} - \\text{square}\\).",
+          "keyPoints": [
+            {
+              "text": "area of the entire shape",
+              "note": "The square is counted twice when adding both quadrants, so subtract its area once: \\(2(\\frac{1}{4}\\pi r^2) - x^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the red dashed diagonal of the square — it is a radius of the quadrant, so its length is \\(2\\text{ cm}\\). Apply Pythagoras' theorem to the yellow right-angled triangle.",
+              "work": "\\(x^2 + x^2 = 2^2 \\implies 2x^2 = 4 \\implies x^2 = 2\\text{ cm}^2\\) (area of the overlapping square).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 190\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <path d=\"M 75 135 L 75 36 A 99 99 0 0 1 174 135 Z\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <path d=\"M 145 65 L 145 164 A 99 99 0 0 1 46 65 Z\" fill=\"#dcfce7\" fill-opacity=\"0.55\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <rect x=\"75\" y=\"65\" width=\"70\" height=\"70\" fill=\"#ffffff\" fill-opacity=\"0.65\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <polygon points=\"75,135 145,135 145,65\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"75\" y1=\"135\" x2=\"145\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-dasharray=\"5,3\"/><rect x=\"87.0\" y=\"86.5\" width=\"34\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"104.0\" y=\"97.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">2 cm</text><rect x=\"102.0\" y=\"138.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"110.0\" y=\"150.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">x</text><rect x=\"148.0\" y=\"92.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"156.0\" y=\"104.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\">x</text>\n    <!-- Equal side tick marks on the square -->\n    <line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"70\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"110\" y1=\"130\" x2=\"110\" y2=\"140\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"70\" y1=\"100\" x2=\"80\" y2=\"100\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <line x1=\"140\" y1=\"100\" x2=\"150\" y2=\"100\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Find the combined area of the two quadrants (blue and green) of radius \\(r = 2\\text{ cm}\\).",
+              "work": "\\(2 \\times \\frac{1}{4}\\pi r^2 = \\frac{1}{2}\\pi(2^2) = 2\\pi\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Subtract the overlapping square area once (so it is not double-counted).",
+              "work": "\\(\\text{Area} = 2\\pi - 2 = 6.28318\\ldots - 2 = 4.28318\\ldots\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(4.28\\text{ cm}^2\\)"
             }
           ],
           "timeLimit": 60,

@@ -2967,6 +2967,239 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q4a",
+          "type": "mc",
+          "stem": "Find the area of the trapezium shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <polygon points=\"65,50 220,22 220,118 65,118\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"65\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <rect x=\"208\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">7 cm</text>\n    <text x=\"252\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">12 cm</text>\n    <text x=\"142\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">20 cm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(190\\text{ cm}^2\\)",
+            "\\(380\\text{ cm}^2\\)",
+            "\\(140\\text{ cm}^2\\)",
+            "\\(240\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The two vertical sides (\\(7\\text{ cm}\\) and \\(12\\text{ cm}\\)) are parallel because both meet the bottom edge at \\(90^\\circ\\). Use \\(A = \\frac{1}{2}(a + b)h\\) with \\(h = 20\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "area of the trapezium",
+              "note": "Use \\(A = \\frac{1}{2}(a + b)h\\), where \\(a, b\\) are the parallel sides and \\(h\\) is the perpendicular distance between them."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two parallel sides (highlighted in blue): both the \\(7\\text{ cm}\\) left side and the \\(12\\text{ cm}\\) right side are perpendicular to the base, so they are parallel.",
+              "work": "\\(a = 7\\text{ cm}\\), \\(b = 12\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <polygon points=\"65,50 220,22 220,118 65,118\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"65\" y1=\"50\" x2=\"65\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"4\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"4\"/>\n    <rect x=\"65\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <rect x=\"208\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">7 cm</text>\n    <text x=\"252\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">12 cm</text>\n    <text x=\"142\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">20 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the perpendicular height \\(h\\) between the two parallel sides (highlighted in red along the horizontal base).",
+              "work": "\\(h = 20\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\">\n    <polygon points=\"65,50 220,22 220,118 65,118\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"65\" y1=\"50\" x2=\"65\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"220\" y1=\"22\" x2=\"220\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"65\" y1=\"118\" x2=\"220\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"4\"/>\n    <rect x=\"65\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <rect x=\"208\" y=\"106\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"36\" y=\"88\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">7 cm</text>\n    <text x=\"252\" y=\"75\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">12 cm</text>\n    <text x=\"142\" y=\"140\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">20 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(a = 7\\), \\(b = 12\\), and \\(h = 20\\) into the trapezium area formula \\(A = \\frac{1}{2}(a + b)h\\).",
+              "work": "\\(A = \\frac{1}{2} \\times (7 + 12) \\times 20\\)"
+            },
+            {
+              "explain": "Simplify step by step: \\(\\frac{1}{2} \\times 20 = 10\\) and \\(7 + 12 = 19\\).",
+              "work": "\\(A = 10 \\times 19 = 190\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q4b",
+          "type": "mc",
+          "stem": "Find the area of the rhombus shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 215\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"120,18 200,108 120,198 40,108\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\"/>\n    \n    <line x1=\"120\" y1=\"18\" x2=\"120\" y2=\"198\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"40\" y1=\"108\" x2=\"200\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Equal side ticks -->\n    <line x1=\"74\" y1=\"58\" x2=\"86\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"154\" y1=\"68\" x2=\"166\" y2=\"58\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"74\" y1=\"158\" x2=\"86\" y2=\"148\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"154\" y1=\"148\" x2=\"166\" y2=\"158\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"108\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"108\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n    <text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n  </svg>"
+          },
+          "options": [
+            "\\(20\\text{ units}^2\\)",
+            "\\(40\\text{ units}^2\\)",
+            "\\(80\\text{ units}^2\\)",
+            "\\(18\\text{ units}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the full lengths of both diagonals (\\(5 + 5 = 10\\) and \\(4 + 4 = 8\\)), then apply the rhombus area formula \\(A = \\frac{1}{2}xy\\).",
+          "keyPoints": [
+            {
+              "text": "area of the rhombus",
+              "note": "Remember \\(5\\) and \\(4\\) are half-diagonals; double them to get the full diagonals \\(10\\) and \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the full length of the vertical diagonal (blue) and the horizontal diagonal (red) by adding their two halves.",
+              "work": "\\(x = 5 + 5 = 10\\) and \\(y = 4 + 4 = 8\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 215\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"120,18 200,108 120,198 40,108\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\"/>\n    <line x1=\"120\" y1=\"18\" x2=\"120\" y2=\"198\" stroke=\"#2563eb\" stroke-width=\"3.5\" stroke-dasharray=\"6,3\"/><line x1=\"40\" y1=\"108\" x2=\"200\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"3.5\" stroke-dasharray=\"6,3\"/>\n    <line x1=\"120\" y1=\"18\" x2=\"120\" y2=\"198\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"40\" y1=\"108\" x2=\"200\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Equal side ticks -->\n    <line x1=\"74\" y1=\"58\" x2=\"86\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"154\" y1=\"68\" x2=\"166\" y2=\"58\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"74\" y1=\"158\" x2=\"86\" y2=\"148\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"154\" y1=\"148\" x2=\"166\" y2=\"158\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"108\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">5</text>\n    <text x=\"108\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">5</text>\n    <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">4</text>\n    <text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">4</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Recall the area formula for a rhombus in terms of its diagonals \\(x\\) and \\(y\\).",
+              "work": "\\(A = \\frac{1}{2}xy\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 10\\) and \\(y = 8\\) into the formula.",
+              "work": "\\(A = \\frac{1}{2} \\times 10 \\times 8\\)"
+            },
+            {
+              "explain": "Evaluate the product to find the shaded area of the rhombus.",
+              "work": "\\(A = 5 \\times 8 = 40\\text{ units}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 215\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\">\n    <polygon points=\"120,18 200,108 120,198 40,108\" fill=\"#f8fafc\" stroke=\"#1e3a8a\" stroke-width=\"2\"/>\n    <polygon points=\"120,18 200,108 120,198 40,108\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"#059669\" stroke-width=\"2.5\"/>\n    <line x1=\"120\" y1=\"18\" x2=\"120\" y2=\"198\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"40\" y1=\"108\" x2=\"200\" y2=\"108\" stroke=\"#111827\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/>\n    <!-- Equal side ticks -->\n    <line x1=\"74\" y1=\"58\" x2=\"86\" y2=\"68\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"154\" y1=\"68\" x2=\"166\" y2=\"58\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"74\" y1=\"158\" x2=\"86\" y2=\"148\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <line x1=\"154\" y1=\"148\" x2=\"166\" y2=\"158\" stroke=\"#1e3a8a\" stroke-width=\"1.5\"/>\n    <text x=\"108\" y=\"68\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"108\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5</text>\n    <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n    <text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">4</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q1a",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a rhombus with diagonals \\(AC = 5\\text{ cm}\\) and \\(BD = 8\\text{ cm}\\). Find the area of \\(ABCD\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"76,26 184,26 154,134 46,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <text x=\"64\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"196\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"160\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n  </svg>"
+          },
+          "options": [
+            "\\(40\\text{ cm}^2\\)",
+            "\\(20\\text{ cm}^2\\)",
+            "\\(13\\text{ cm}^2\\)",
+            "\\(10\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the rhombus area formula \\(A = \\frac{1}{2}xy\\), where \\(x = AC = 5\\text{ cm}\\) and \\(y = BD = 8\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "AC = 5\\text{ cm}\\) and \\(BD = 8\\text{ cm}",
+              "note": "The area of a rhombus is half the product of its diagonals: \\(A = \\frac{1}{2} \\times AC \\times BD\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw both diagonals \\(AC\\) (blue, \\(5\\text{ cm}\\)) and \\(BD\\) (red, \\(8\\text{ cm}\\)) inside the rhombus.",
+              "work": "\\(x = 5\\text{ cm}\\), \\(y = 8\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"76,26 184,26 154,134 46,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"76\" y1=\"26\" x2=\"154\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\"/><line x1=\"184\" y1=\"26\" x2=\"46\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\"/>\n    <text x=\"64\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"196\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"160\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a rhombus.",
+              "work": "\\(A = \\frac{1}{2}xy\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 5\\) and \\(y = 8\\).",
+              "work": "\\(A = \\frac{1}{2} \\times 5 \\times 8\\)"
+            },
+            {
+              "explain": "Evaluate the area.",
+              "work": "\\(A = 20\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q6",
+          "type": "mc",
+          "stem": "Find the area of the trapezium shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 140\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"82,34 178,34 235,104 42,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"104\" stroke=\"#111827\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    \n    <polyline points=\"126,30 134,34 126,38\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"134,100 142,104 134,108\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"130\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">8 cm</text>\n    <text x=\"104\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">4 cm</text>\n    <text x=\"138\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111827\">15 cm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(46\\text{ cm}^2\\)",
+            "\\(92\\text{ cm}^2\\)",
+            "\\(60\\text{ cm}^2\\)",
+            "\\(32\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = \\frac{1}{2}h(a + b)\\) with parallel sides \\(a = 8\\text{ cm}\\), \\(b = 15\\text{ cm}\\) and perpendicular height \\(h = 4\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "area of the trapezium",
+              "note": "\\(A = \\frac{1}{2}(a + b)h\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two blue parallel sides \\(a = 8\\text{ cm}\\), \\(b = 15\\text{ cm}\\) and the red perpendicular height \\(h = 4\\text{ cm}\\).",
+              "work": "\\(a = 8,\\ b = 15,\\ h = 4\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 140\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"82,34 178,34 235,104 42,104\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"104\" stroke=\"#111827\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"82\" y1=\"34\" x2=\"178\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"42\" y1=\"104\" x2=\"235\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"126,30 134,34 126,38\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <polyline points=\"134,100 142,104 134,108\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.4\"/>\n    <text x=\"130\" y=\"23\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1d4ed8\">8 cm</text>\n    <text x=\"104\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#dc2626\">4 cm</text>\n    <text x=\"138\" y=\"126\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#1d4ed8\">15 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(A = \\frac{1}{2}h(a + b)\\).",
+              "work": "\\(A = \\frac{1}{2} \\times 4 \\times (8 + 15)\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{1}{2} \\times 4 = 2\\) and \\(8 + 15 = 23\\).",
+              "work": "\\(A = 2 \\times 23\\)"
+            },
+            {
+              "explain": "Evaluate the area.",
+              "work": "\\(A = 46\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sg-q1",
+          "type": "mc",
+          "stem": "A rhombus has diagonals of length \\(7\\text{ cm}\\) and \\(8\\text{ cm}\\). What is its area?",
+          "options": [
+            "\\(28\\text{ cm}^2\\)",
+            "\\(56\\text{ cm}^2\\)",
+            "\\(15\\text{ cm}^2\\)",
+            "\\(14\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The area of a rhombus is half the product of its two diagonals: \\(A = \\frac{1}{2}xy\\).",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "Area formula using diagonals: A = (d1 × d2) / 2."
+            },
+            {
+              "text": "7\\text{ cm}",
+              "note": "First diagonal d1 = 7 cm."
+            },
+            {
+              "text": "8\\text{ cm}",
+              "note": "Second diagonal d2 = 8 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the formula for the area of a rhombus in terms of its diagonals \\(d_1\\) and \\(d_2\\).",
+              "work": "\\(A = \\frac{1}{2} d_1 d_2\\)"
+            },
+            {
+              "explain": "Substitute \\(d_1 = 7\\text{ cm}\\) and \\(d_2 = 8\\text{ cm}\\).",
+              "work": "\\(A = \\frac{1}{2} \\times 7 \\times 8\\)"
+            },
+            {
+              "explain": "Multiply \\(7 \\times 8 = 56\\) and divide by \\(2\\).",
+              "work": "\\(A = \\frac{56}{2} = 28\\)"
+            },
+            {
+              "explain": "Include the square units.",
+              "work": "\\(28\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3352,6 +3585,45 @@
             {
               "explain": "State the final answer",
               "work": "Each galleon has a volume of \\(11.25\\text{ cm}^3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q2",
+          "type": "mc",
+          "stem": "The volume of a rectangular box is \\(1\\text{ L}\\). If its length and breadth are \\(25\\text{ cm}\\) and \\(10\\text{ cm}\\), what is its height?",
+          "options": [
+            "\\(4\\text{ cm}\\)",
+            "\\(0.4\\text{ cm}\\)",
+            "\\(40\\text{ cm}\\)",
+            "\\(2.5\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1\\text{ L}\\) to \\(1000\\text{ cm}^3\\) first, then solve \\(25 \\times 10 \\times h = 1000\\).",
+          "keyPoints": [
+            {
+              "text": "1\\text{ L}",
+              "note": "\\(1\\text{ L} = 1000\\text{ mL} = 1000\\text{ cm}^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the volume from litres to cubic centimetres.",
+              "work": "\\(1\\text{ L} = 1000\\text{ cm}^3\\)"
+            },
+            {
+              "explain": "Substitute \\(V = 1000\\), \\(l = 25\\), and \\(b = 10\\) into \\(V = lbh\\).",
+              "work": "\\(1000 = 25 \\times 10 \\times h \\implies 1000 = 250h\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(250\\).",
+              "work": "\\(h = \\frac{1000}{250}\\)"
+            },
+            {
+              "explain": "Evaluate the height.",
+              "work": "\\(h = 4\\text{ cm}\\)"
             }
           ],
           "timeLimit": 60,
@@ -3988,6 +4260,106 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q4c1",
+          "type": "mc",
+          "stem": "Find the volume of the triangular prism shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"75,58 115,22 228,112 188,148\" fill=\"#f1f5f9\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"75\" y=\"134\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"48\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">9 cm</text>\n    <text x=\"132\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8 cm</text>\n    <text x=\"232\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5 cm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(360\\text{ cm}^3\\)",
+            "\\(180\\text{ cm}^3\\)",
+            "\\(36\\text{ cm}^3\\)",
+            "\\(120\\text{ cm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(V = A_{\\text{base}} \\times h\\), where the cross-sectional base is a right-angled triangle of base \\(8\\text{ cm}\\) and height \\(9\\text{ cm}\\), and the prism length is \\(5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "volume of the triangular prism",
+              "note": "First find the triangular cross-section area \\(\\frac{1}{2}bh\\), then multiply by the prism depth."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Highlight the front right-angled triangular cross-section in blue. Its perpendicular legs are \\(8\\text{ cm}\\) and \\(9\\text{ cm}\\).",
+              "work": "\\(A_{\\text{base}} = \\frac{1}{2} \\times 8 \\times 9 = 4 \\times 9 = 36\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"75,58 115,22 228,112 188,148\" fill=\"#f1f5f9\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#bfdbfe\" fill-opacity=\"0.75\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <rect x=\"75\" y=\"134\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"48\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">9 cm</text>\n    <text x=\"132\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">8 cm</text>\n    <text x=\"232\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Identify the perpendicular length (depth) of the prism highlighted in red.",
+              "work": "\\(h = 5\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"75,58 115,22 228,112 188,148\" fill=\"#f1f5f9\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"188\" y1=\"148\" x2=\"228\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"75\" y1=\"58\" x2=\"115\" y2=\"22\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <rect x=\"75\" y=\"134\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"48\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">9 cm</text>\n    <text x=\"132\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8 cm</text>\n    <text x=\"232\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">5 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply the prism volume formula \\(V = A_{\\text{base}} \\times h\\).",
+              "work": "\\(V = 36 \\times 5\\)"
+            },
+            {
+              "explain": "Compute the final volume with cubic units.",
+              "work": "\\(V = 180\\text{ cm}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sg-q4i",
+          "type": "mc",
+          "stem": "A pool has a trapezoidal cross-section, as shown. It is \\(50\\text{ metres}\\) long, \\(21\\text{ metres}\\) wide, and is \\(2\\text{ metres}\\) deep at the deep end and \\(0.8\\text{ metres}\\) deep at the shallow end. Calculate the total volume of the pool in cubic metres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 182\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><line x1=\"103\" y1=\"37\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"165\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"103\" y1=\"137\" x2=\"293\" y2=\"89\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 103,37 293,37 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"293,37 293,89 245,117\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 65.0 65.0 L 65.0 75.0 L 55.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 65.0 L 235.0 75.0 L 245.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"198\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">50 m</text><text x=\"66\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">21 m</text><text x=\"34\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2 m</text><text x=\"315\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.8 m</text></svg>"
+          },
+          "options": [
+            "\\(1470\\text{ m}^3\\)",
+            "\\(2940\\text{ m}^3\\)",
+            "\\(1260\\text{ m}^3\\)",
+            "\\(2100\\text{ m}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the area of the front trapezoidal cross-section using \\(A = \\frac{a + b}{2} \\times h\\), then multiply by the width of \\(21\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "trapezoidal cross-section",
+              "note": "Parallel sides are the depths 2 m and 0.8 m; distance between them is 50 m."
+            },
+            {
+              "text": "21\\text{ metres}",
+              "note": "Multiply the cross-sectional area by the width 21 m to get volume."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the front trapezoidal cross-section (shaded blue): parallel depths \\(a = 2\\text{ m}\\) and \\(b = 0.8\\text{ m}\\), separated by length \\(h = 50\\text{ m}\\).",
+              "work": "\\(A = \\frac{a + b}{2} \\times h = \\frac{2 + 0.8}{2} \\times 50\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 182\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"103\" y1=\"37\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"165\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"103\" y1=\"137\" x2=\"293\" y2=\"89\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"55,65 103,37 293,37 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"293,37 293,89 245,117\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 65.0 65.0 L 65.0 75.0 L 55.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 65.0 L 235.0 75.0 L 245.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"198\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">50 m</text><text x=\"66\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">21 m</text><text x=\"34\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">2 m</text><text x=\"315\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">0.8 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the trapezoidal cross-section.",
+              "work": "\\(A = \\frac{2.8}{2} \\times 50 = 1.4 \\times 50 = 70\\text{ m}^2\\)"
+            },
+            {
+              "explain": "Multiply the cross-sectional area by the width of the pool (\\(21\\text{ m}\\), highlighted in green) using \\(V = A \\times \\text{width}\\).",
+              "work": "\\(V = 70 \\times 21\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 182\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"none\"/><polygon points=\"55,65 103,37 293,37 245,65\" fill=\"#dcfce7\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"103\" y1=\"37\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"165\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"103\" y1=\"137\" x2=\"293\" y2=\"89\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 103,37 293,37 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"293,37 293,89 245,117\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"65\" x2=\"103\" y2=\"37\" stroke=\"#16a34a\" stroke-width=\"3.4\"/><path d=\"M 65.0 65.0 L 65.0 75.0 L 55.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 65.0 L 235.0 75.0 L 245.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"198\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">50 m</text><text x=\"66\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">21 m</text><text x=\"34\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2 m</text><text x=\"315\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.8 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute the product to obtain the total volume.",
+              "work": "\\(V = 1470\\text{ m}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4547,6 +4919,139 @@
             {
               "explain": "Round to \\(2\\) decimal places",
               "work": "\\(V = 1555.09\\text{ cm}^3\\) (2 d.p.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q9b",
+          "type": "mc",
+          "stem": "The large cylindrical tank shown has three times the diameter and two times the height of the small tank. What is the ratio of the volume of the big tank to the small tank?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\">\n    <!-- Large cylinder -->\n    <path d=\"M 40 32 L 40 122 A 60 13 0 0 0 160 122 L 160 32\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"100\" cy=\"32\" rx=\"60\" ry=\"13\" fill=\"#ffffff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <!-- Small cylinder -->\n    <path d=\"M 222 62 L 222 107 A 20 6 0 0 0 262 107 L 262 62\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"242\" cy=\"62\" rx=\"20\" ry=\"6\" fill=\"#ffffff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    \n  </svg>"
+          },
+          "options": [
+            "\\(6 : 1\\)",
+            "\\(12 : 1\\)",
+            "\\(18 : 1\\)",
+            "\\(36 : 1\\)"
+          ],
+          "answer": 2,
+          "hint": "If the diameter is \\(3\\) times larger, the radius is also \\(3\\) times larger (\\(3r\\)). In \\(V = \\pi r^2 h\\), the radius is squared: \\(3^2 \\times 2 = 18\\).",
+          "keyPoints": [
+            {
+              "text": "three times the diameter and two times the height",
+              "note": "Radius scales by \\(3\\) (so \\(r^2\\) scales by \\(3^2 = 9\\)) and height scales by \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the small cylinder have radius \\(r\\) and height \\(h\\). Since the large cylinder has \\(3\\) times the diameter and \\(2\\) times the height, its radius is \\(3r\\) (red) and its height is \\(2h\\) (blue).",
+              "work": "Small: radius \\(r\\), height \\(h\\). Large: radius \\(3r\\), height \\(2h\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 150\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\">\n    <!-- Large cylinder -->\n    <path d=\"M 40 32 L 40 122 A 60 13 0 0 0 160 122 L 160 32\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"100\" cy=\"32\" rx=\"60\" ry=\"13\" fill=\"#ffffff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <!-- Small cylinder -->\n    <path d=\"M 222 62 L 222 107 A 20 6 0 0 0 262 107 L 262 62\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"242\" cy=\"62\" rx=\"20\" ry=\"6\" fill=\"#ffffff\" stroke=\"#1e3a8a\" stroke-width=\"1.8\"/>\n    <line x1=\"100\" y1=\"32\" x2=\"160\" y2=\"32\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"130\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">3r</text><line x1=\"168\" y1=\"32\" x2=\"168\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"182\" y=\"81\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#2563eb\">2h</text><line x1=\"242\" y1=\"62\" x2=\"262\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"252\" y=\"54\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\">r</text><line x1=\"270\" y1=\"62\" x2=\"270\" y2=\"107\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"282\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#2563eb\">h</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula \\(V = \\pi r^2 h\\) for both tanks.",
+              "work": "\\(V_{\\text{small}} = \\pi r^2 h\\) and \\(V_{\\text{big}} = \\pi (3r)^2 (2h)\\)"
+            },
+            {
+              "explain": "Expand \\((3r)^2 = 9r^2\\) and simplify \\(V_{\\text{big}}\\).",
+              "work": "\\(V_{\\text{big}} = \\pi (9r^2)(2h) = 18\\pi r^2 h\\)"
+            },
+            {
+              "explain": "Form the ratio \\(V_{\\text{big}} : V_{\\text{small}}\\) and cancel \\(\\pi r^2 h\\).",
+              "work": "\\(18\\pi r^2 h : \\pi r^2 h = 18 : 1\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q5",
+          "type": "mc",
+          "stem": "A hollow concrete pipe of height \\(12\\text{ cm}\\) has an outer diameter of \\(20\\text{ cm}\\) and an inner diameter of \\(14\\text{ cm}\\). Calculate the exact volume of concrete in the pipe.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <path d=\"M 50 36 L 50 144 A 65 18 0 0 0 180 144 L 180 36\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"115\" cy=\"36\" rx=\"65\" ry=\"18\" fill=\"#cbd5e1\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"115\" cy=\"36\" rx=\"45\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"144\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"160\" y1=\"36\" x2=\"160\" y2=\"144\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    \n  </svg>"
+          },
+          "options": [
+            "\\(612\\pi\\text{ cm}^3\\)",
+            "\\(2448\\pi\\text{ cm}^3\\)",
+            "\\(432\\pi\\text{ cm}^3\\)",
+            "\\(1200\\pi\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Halve BOTH diameters first to get outer radius \\(R = 10\\text{ cm}\\) and inner radius \\(r = 7\\text{ cm}\\). Subtract the inner cylinder volume from the outer cylinder volume: \\(\\pi(R^2 - r^2)h\\).",
+          "keyPoints": [
+            {
+              "text": "outer diameter of \\(20\\text{ cm}\\) and an inner diameter of \\(14\\text{ cm}\\)",
+              "note": "Convert diameters to radii first: \\(R = 10\\text{ cm}\\), \\(r = 7\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the red outer radius \\(R\\), blue inner radius \\(r\\), and green height \\(h\\).",
+              "work": "\\(R = \\frac{20}{2} = 10\\text{ cm}\\), \\(r = \\frac{14}{2} = 7\\text{ cm}\\), \\(h = 12\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <path d=\"M 50 36 L 50 144 A 65 18 0 0 0 180 144 L 180 36\" fill=\"#e2e8f0\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"115\" cy=\"36\" rx=\"65\" ry=\"18\" fill=\"#cbd5e1\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"115\" cy=\"36\" rx=\"45\" ry=\"12\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.6\"/>\n    <line x1=\"70\" y1=\"36\" x2=\"70\" y2=\"144\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"160\" y1=\"36\" x2=\"160\" y2=\"144\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n    <line x1=\"115\" y1=\"36\" x2=\"180\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"115\" y1=\"36\" x2=\"70\" y2=\"36\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><rect x=\"128.0\" y=\"14.5\" width=\"40\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"148.0\" y=\"25.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#dc2626\">R = 10</text><rect x=\"71.0\" y=\"14.5\" width=\"34\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"88.0\" y=\"25.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#1d4ed8\">r = 7</text><rect x=\"177.0\" y=\"84.5\" width=\"42\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"198.0\" y=\"95.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#059669\">h = 12</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Write the concrete volume as outer cylinder minus inner hollow cylinder.",
+              "work": "\\(V = \\pi R^2 h - \\pi r^2 h = \\pi(10^2)(12) - \\pi(7^2)(12)\\)"
+            },
+            {
+              "explain": "Evaluate each term.",
+              "work": "\\(V = 1200\\pi - 588\\pi\\)"
+            },
+            {
+              "explain": "Subtract to leave the exact answer in terms of \\(\\pi\\).",
+              "work": "\\(V = 612\\pi\\text{ cm}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sg-q3",
+          "type": "mc",
+          "stem": "Calculate the exact volume of a cylindrical glass jar that has a diameter of \\(8\\text{ cm}\\) and a height of \\(16\\text{ cm}\\).",
+          "options": [
+            "\\(256\\pi\\text{ cm}^3\\)",
+            "\\(1024\\pi\\text{ cm}^3\\)",
+            "\\(128\\pi\\text{ cm}^3\\)",
+            "\\(64\\pi\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Halve the diameter first to find the radius (\\(r = 4\\text{ cm}\\)), then use \\(V = \\pi r^2 h\\).",
+          "keyPoints": [
+            {
+              "text": "diameter of \\(8\\text{ cm}\\)",
+              "note": "Radius r = diameter / 2 = 4 cm."
+            },
+            {
+              "text": "height of \\(16\\text{ cm}\\)",
+              "note": "h = 16 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius by dividing the diameter by \\(2\\).",
+              "work": "\\(r = \\frac{8}{2} = 4\\text{ cm}\\)"
+            },
+            {
+              "explain": "Write the volume formula for a cylinder.",
+              "work": "\\(V = \\pi r^2 h\\)"
+            },
+            {
+              "explain": "Substitute \\(r = 4\\) and \\(h = 16\\) into the formula.",
+              "work": "\\(V = \\pi \\times 4^2 \\times 16 = \\pi \\times 16 \\times 16\\)"
+            },
+            {
+              "explain": "Multiply \\(16 \\times 16 = 256\\) to find the exact volume (which is \\(\\approx 804.25\\text{ cm}^3\\)).",
+              "work": "\\(V = 256\\pi\\text{ cm}^3\\)"
             }
           ],
           "timeLimit": 60,
@@ -5458,6 +5963,184 @@
             {
               "explain": "State the answer with units",
               "work": "\\(29\\text{ kL}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q4c2",
+          "type": "mc",
+          "stem": "Find the capacity in litres of the triangular prism shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"75,58 115,22 228,112 188,148\" fill=\"#f1f5f9\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    \n    <rect x=\"75\" y=\"134\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"48\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">9 cm</text>\n    <text x=\"132\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8 cm</text>\n    <text x=\"232\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5 cm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(18\\text{ L}\\)",
+            "\\(1.8\\text{ L}\\)",
+            "\\(0.18\\text{ L}\\)",
+            "\\(0.018\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "First find the volume in \\(\\text{cm}^3\\), then use \\(1\\text{ cm}^3 = 1\\text{ mL}\\) and divide by \\(1000\\) to convert millilitres to litres.",
+          "keyPoints": [
+            {
+              "text": "capacity in litres",
+              "note": "\\(1\\text{ cm}^3 = 1\\text{ mL}\\) and \\(1000\\text{ mL} = 1\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the blue right-angled triangular base.",
+              "work": "\\(A_{\\text{base}} = \\frac{1}{2} \\times 8 \\times 9 = 36\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"75,58 115,22 228,112 188,148\" fill=\"#f1f5f9\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#bfdbfe\" fill-opacity=\"0.75\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n    <rect x=\"75\" y=\"134\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"48\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">9 cm</text>\n    <text x=\"132\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#1d4ed8\">8 cm</text>\n    <text x=\"232\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">5 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Multiply by the red prism depth of \\(5\\text{ cm}\\) to get the volume in cubic centimetres.",
+              "work": "\\(V = 36 \\times 5 = 180\\text{ cm}^3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 185\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\">\n    <polygon points=\"75,58 115,22 228,112 188,148\" fill=\"#f1f5f9\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polygon points=\"75,58 75,148 188,148\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"188\" y1=\"148\" x2=\"228\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"75\" y1=\"58\" x2=\"115\" y2=\"22\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n    <rect x=\"75\" y=\"134\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"48\" y=\"108\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">9 cm</text>\n    <text x=\"132\" y=\"169\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111827\">8 cm</text>\n    <text x=\"232\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\">5 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Convert cubic centimetres to millilitres using \\(1\\text{ cm}^3 = 1\\text{ mL}\\).",
+              "work": "\\(180\\text{ cm}^3 = 180\\text{ mL}\\)"
+            },
+            {
+              "explain": "Divide by \\(1000\\) to convert millilitres to litres.",
+              "work": "\\(\\frac{180}{1000} = 0.18\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q4",
+          "type": "mc",
+          "stem": "Convert \\(800\\text{ mm}^2\\) into \\(\\text{m}^2\\).",
+          "options": [
+            "\\(0.8\\text{ m}^2\\)",
+            "\\(0.008\\text{ m}^2\\)",
+            "\\(0.0008\\text{ m}^2\\)",
+            "\\(0.00008\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(1\\text{ m} = 1000\\text{ mm}\\), for area we square the conversion factor: \\(1\\text{ m}^2 = 1000^2 = 1\\,000\\,000\\text{ mm}^2\\). Divide \\(800\\) by \\(1\\,000\\,000\\).",
+          "keyPoints": [
+            {
+              "text": "800\\text{ mm}^2",
+              "note": "Area conversion squares the linear factor: divide by \\(1000^2 = 10^6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between metres and millimetres.",
+              "work": "\\(1\\text{ m} = 1000\\text{ mm}\\)"
+            },
+            {
+              "explain": "Square both sides to get the area conversion.",
+              "work": "\\(1\\text{ m}^2 = (1000\\text{ mm})^2 = 1\\,000\\,000\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Divide \\(800\\) by \\(1\\,000\\,000\\).",
+              "work": "\\(\\frac{800}{1\\,000\\,000} = \\frac{8}{10\\,000}\\)"
+            },
+            {
+              "explain": "Write as a decimal.",
+              "work": "\\(0.0008\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sg-q2",
+          "type": "mc",
+          "stem": "Convert \\(14\\,480\\,000\\text{ mm}^2\\) to \\(\\text{m}^2\\).",
+          "options": [
+            "\\(14.48\\text{ m}^2\\)",
+            "\\(144.8\\text{ m}^2\\)",
+            "\\(14\\,480\\text{ m}^2\\)",
+            "\\(1.448\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(1\\text{ m} = 1000\\text{ mm}\\), \\(1\\text{ m}^2 = 1000^2\\text{ mm}^2 = 1\\,000\\,000\\text{ mm}^2\\).",
+          "keyPoints": [
+            {
+              "text": "14\\,480\\,000\\text{ mm}^2",
+              "note": "Divide by 1 000 000 to convert square millimetres to square metres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between metres and millimetres.",
+              "work": "\\(1\\text{ m} = 1000\\text{ mm}\\)"
+            },
+            {
+              "explain": "Square both sides to get the area conversion factor.",
+              "work": "\\(1\\text{ m}^2 = 1000\\text{ mm} \\times 1000\\text{ mm} = 1\\,000\\,000\\text{ mm}^2\\)"
+            },
+            {
+              "explain": "Divide \\(14\\,480\\,000\\) by \\(1\\,000\\,000\\) (move the decimal point \\(6\\) places to the left).",
+              "work": "\\(\\frac{14\\,480\\,000}{1\\,000\\,000} = 14.48\\)"
+            },
+            {
+              "explain": "State the answer in square metres.",
+              "work": "\\(14.48\\text{ m}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sg-q4ii",
+          "type": "mc",
+          "stem": "A pool has a trapezoidal cross-section, as shown. It is \\(50\\text{ metres}\\) long, \\(21\\text{ metres}\\) wide, and is \\(2\\text{ metres}\\) deep at the deep end and \\(0.8\\text{ metres}\\) deep at the shallow end. How many litres of water are required to fill it to the brim?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 182\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><line x1=\"103\" y1=\"37\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"165\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"103\" y1=\"137\" x2=\"293\" y2=\"89\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 103,37 293,37 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"293,37 293,89 245,117\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 65.0 65.0 L 65.0 75.0 L 55.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 65.0 L 235.0 75.0 L 245.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"198\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">50 m</text><text x=\"66\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">21 m</text><text x=\"34\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2 m</text><text x=\"315\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.8 m</text></svg>"
+          },
+          "options": [
+            "\\(1\\,470\\,000\\text{ L}\\)",
+            "\\(147\\,000\\text{ L}\\)",
+            "\\(14\\,700\\text{ L}\\)",
+            "\\(1\\,470\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the volume in cubic metres (\\(1470\\text{ m}^3\\)) and multiply by \\(1000\\), since \\(1\\text{ m}^3 = 1000\\text{ L}\\).",
+          "keyPoints": [
+            {
+              "text": "litres of water",
+              "note": "1 cubic metre holds 1000 litres."
+            },
+            {
+              "text": "trapezoidal cross-section",
+              "note": "Volume = 70 m^2 × 21 m = 1470 m^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the trapezoidal cross-section (shaded blue).",
+              "work": "\\(A = \\frac{2 + 0.8}{2} \\times 50 = 1.4 \\times 50 = 70\\text{ m}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 182\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"none\"/><line x1=\"103\" y1=\"37\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"165\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"103\" y1=\"137\" x2=\"293\" y2=\"89\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polyline points=\"55,65 103,37 293,37 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"293,37 293,89 245,117\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 65.0 65.0 L 65.0 75.0 L 55.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 65.0 L 235.0 75.0 L 245.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"198\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">50 m</text><text x=\"66\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">21 m</text><text x=\"34\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">2 m</text><text x=\"315\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">0.8 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by the width (\\(21\\text{ m}\\), highlighted in green) to find the volume in cubic metres.",
+              "work": "\\(V = 70 \\times 21 = 1470\\text{ m}^3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 182\" width=\"65%\" height=\"auto\" style=\"max-width:455px;display:block;margin:0 auto;\"><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"#dbeafe\" fill-opacity=\"0.55\" stroke=\"none\"/><polygon points=\"55,65 103,37 293,37 245,65\" fill=\"#dcfce7\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"103\" y1=\"37\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"55\" y1=\"165\" x2=\"103\" y2=\"137\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"103\" y1=\"137\" x2=\"293\" y2=\"89\" stroke=\"#666\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><polygon points=\"55,65 245,65 245,117 55,165\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,65 103,37 293,37 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"293,37 293,89 245,117\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"65\" x2=\"103\" y2=\"37\" stroke=\"#16a34a\" stroke-width=\"3.4\"/><path d=\"M 65.0 65.0 L 65.0 75.0 L 55.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 235.0 65.0 L 235.0 75.0 L 245.0 75.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"198\" y=\"28\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">50 m</text><text x=\"66\" y=\"45\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">21 m</text><text x=\"34\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">2 m</text><text x=\"315\" y=\"67\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">0.8 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the capacity conversion \\(1\\text{ m}^3 = 1000\\text{ L}\\).",
+              "work": "\\(\\text{Capacity} = 1470 \\times 1000\\text{ L}\\)"
+            },
+            {
+              "explain": "Calculate the total number of litres.",
+              "work": "\\(1\\,470\\,000\\text{ L}\\)"
             }
           ],
           "timeLimit": 60,

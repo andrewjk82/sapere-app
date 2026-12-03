@@ -809,12 +809,17 @@ function App() {
   const boardPhoto = sharedProfile?.dreamImageUrl || '';
   useEffect(() => {
     if (isAdmin || !user?.uid || (!heroJson && !boardPhoto)) return;
-    const key = `sapere:heroPublished:${user.uid}`;
+    const key = `sapere:heroPublished2:${user.uid}`;
     const stamp = `${heroJson}|${boardPhoto.length}:${boardPhoto.slice(-24)}`;
     try { if (localStorage.getItem(key) === stamp) return; } catch { /* storage blocked */ }
     updateDoc(doc(db, 'leaderboard', user.uid), { ...(heroJson ? { hero: JSON.parse(heroJson) } : {}), ...(boardPhoto ? { avatarUrl: boardPhoto } : {}) })
       .then(() => { try { localStorage.setItem(key, stamp); } catch { /* storage blocked */ } })
       .catch((e) => console.warn('[hero] leaderboard copy failed:', e?.code || e));
+    // Study Time Leaders draws heroes from its own totals rows; same rule (no row yet = nothing to update).
+    if (heroJson) {
+      updateDoc(doc(db, 'study_time_totals', user.uid), { hero: JSON.parse(heroJson) })
+        .catch((e) => { if (e?.code !== 'not-found') console.warn('[hero] study time copy failed:', e?.code || e); });
+    }
   }, [isAdmin, user?.uid, heroJson, boardPhoto]);
 
   // Settings (and anything without the tab setter) asks for the My Hero page with an event.

@@ -1623,6 +1623,49 @@
               "note": "Change equals the amount paid minus the total cost."
             }
           ]
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q2",
+          "type": "mc",
+          "stem": "Write an algebraic expression to match the words: \"Subtract three from the product of two and \\(x\\).\"",
+          "options": [
+            "\\(3 - 2x\\)",
+            "\\(2x - 3\\)",
+            "\\(2(x - 3)\\)",
+            "\\(2 + x - 3\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Product of two and \\(x\\)\" is \\(2x\\). \"Subtract three from \\(A\\)\" means \\(A - 3\\), NOT \\(3 - A\\)!",
+          "keyPoints": [
+            {
+              "text": "Subtract three from",
+              "note": "Subtracting \\(3\\) FROM something puts \\(- 3\\) at the end."
+            },
+            {
+              "text": "product of two and \\(x\\)",
+              "note": "Product means multiplication: \\(2 \\times x = 2x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Translate \"the product of two and \\(x\\)\" into algebra.",
+              "work": "\\(2 \\times x = 2x\\)"
+            },
+            {
+              "explain": "Translate \"subtract three from ...\" carefully: we start with \\(2x\\) and take away \\(3\\).",
+              "work": "\\(2x - 3\\)"
+            },
+            {
+              "explain": "Check the order: \\(3 - 2x\\) would mean \"subtract the product of two and \\(x\\) from three\", which is the opposite.",
+              "work": "Correct order is \\(2x - 3\\)."
+            },
+            {
+              "explain": "State the final algebraic expression.",
+              "work": "\\(2x - 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3332,6 +3375,123 @@
               "work": "\\(-8\\div(k+4j)=\\dfrac{-8}{k+4j}\\)"
             }
           ],
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(16 + c \\div 2\\).",
+          "options": [
+            "\\(\\frac{16 + c}{2}\\)",
+            "\\(8 + c\\)",
+            "\\(16 + \\frac{c}{2}\\)",
+            "\\(16 + 2c\\)"
+          ],
+          "answer": 2,
+          "hint": "Follow order of operations (BODMAS): division happens before addition, so only \\(c\\) is divided by \\(2\\), written as \\(\\frac{c}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "16 + c \\div 2",
+              "note": "Division comes before addition, so write \\(c \\div 2\\) as \\(\\frac{c}{2}\\), not \\(\\frac{16 + c}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: division (\\(c \\div 2\\)) must be performed before addition.",
+              "work": "\\(16 + (c \\div 2)\\)"
+            },
+            {
+              "explain": "Write \\(c \\div 2\\) in standard algebraic fraction notation.",
+              "work": "\\(c \\div 2 = \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Combine with the \\(16 +\\) term.",
+              "work": "\\(16 + \\frac{c}{2}\\)"
+            },
+            {
+              "explain": "Confirm \\(16\\) and \\(\\frac{c}{2}\\) are unlike terms and cannot be combined further.",
+              "work": "Final answer: \\(16 + \\frac{c}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q2",
+          "type": "mc",
+          "stem": "Which statement correctly explains the difference between \\(a + a\\) and \\(a \\times a\\)?",
+          "options": [
+            "\\(a + a = 2a\\) (adding \\(a\\) to itself gives twice \\(a\\)), whereas \\(a \\times a = a^2\\) (multiplying \\(a\\) by itself gives \\(a\\) squared).",
+            "\\(a + a = a^2\\) whereas \\(a \\times a = 2a\\).",
+            "They are always equal for every value of \\(a\\).",
+            "\\(a + a = 2 + a\\) whereas \\(a \\times a = 2a\\)."
+          ],
+          "answer": 0,
+          "hint": "Test with \\(a = 5\\): \\(5 + 5 = 10 = 2(5)\\), whereas \\(5 \\times 5 = 25 = 5^2\\).",
+          "keyPoints": [
+            {
+              "text": "a + a\\) and \\(a \\times a",
+              "note": "Addition gives \\(2a\\); multiplication gives \\(a^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(a + a\\) by collecting like terms.",
+              "work": "\\(a + a = 2a\\) (double \\(a\\))."
+            },
+            {
+              "explain": "Simplify \\(a \\times a\\) using index notation.",
+              "work": "\\(a \\times a = a^2\\) (\\(a\\) squared)."
+            },
+            {
+              "explain": "Check with a numerical example such as \\(a = 3\\).",
+              "work": "\\(3 + 3 = 6 = 2(3)\\), whereas \\(3 \\times 3 = 9 = 3^2\\)."
+            },
+            {
+              "explain": "State the clear difference.",
+              "work": "\\(a + a = 2a\\) while \\(a \\times a = a^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q1a",
+          "type": "mc",
+          "stem": "Simplify the expression \\(k \\div 5 + m\\).",
+          "options": [
+            "\\(\\dfrac{k}{5} + m\\)",
+            "\\(\\dfrac{k + m}{5}\\)",
+            "\\(5k + m\\)",
+            "\\(\\dfrac{5}{k} + m\\)"
+          ],
+          "answer": 0,
+          "hint": "By order of operations, division happens before addition, so only \\(k\\) is divided by \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "k \\div 5 + m",
+              "note": "Write k ÷ 5 as the fraction k/5, then add m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply order of operations: evaluate the division \\(k \\div 5\\) before adding \\(m\\).",
+              "work": "\\((k \\div 5) + m\\)"
+            },
+            {
+              "explain": "Write the division \\(k \\div 5\\) in algebraic fraction notation.",
+              "work": "\\(k \\div 5 = \\frac{k}{5}\\)"
+            },
+            {
+              "explain": "Add \\(m\\) to the fraction (note that \\(m\\) is not divided by \\(5\\)).",
+              "work": "\\(\\frac{k}{5} + m\\)"
+            },
+            {
+              "explain": "Confirm no further simplification is possible since \\(\\frac{k}{5}\\) and \\(m\\) are unlike terms.",
+              "work": "\\(\\frac{k}{5} + m\\)"
+            }
+          ],
+          "timeLimit": 60,
           "xp": 1
         }
       ]
@@ -6317,6 +6477,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(7h - 4h\\).",
+          "options": [
+            "\\(3\\)",
+            "\\(3h\\)",
+            "\\(11h\\)",
+            "\\(3h^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(7h\\) and \\(4h\\) are like terms, subtract their coefficients (\\(7 - 4 = 3\\)) and keep the variable \\(h\\).",
+          "keyPoints": [
+            {
+              "text": "7h - 4h",
+              "note": "Like terms have the exact same variable part; subtract coefficients only."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that both terms are like terms (both contain the exact same variable \\(h\\)).",
+              "work": "\\(7h\\) and \\(-4h\\) are like terms."
+            },
+            {
+              "explain": "Subtract the numerical coefficients while keeping \\(h\\).",
+              "work": "\\((7 - 4)h\\)"
+            },
+            {
+              "explain": "Evaluate \\(7 - 4\\).",
+              "work": "\\(3h\\)"
+            },
+            {
+              "explain": "Remember the variable \\(h\\) does not disappear when subtracting like terms.",
+              "work": "Final answer: \\(3h\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q1",
+          "type": "mc",
+          "stem": "Which expression is equal to \\(a + a + b + b\\)?",
+          "options": [
+            "\\(a^2b^2\\)",
+            "\\(a^2 + b^2\\)",
+            "\\(2a + 2b\\)",
+            "\\(2a^2 + 2b^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Collect like terms: \\(a + a = 2a\\) and \\(b + b = 2b\\). Adding like terms changes the coefficient, NOT the exponent!",
+          "keyPoints": [
+            {
+              "text": "a + a + b + b",
+              "note": "Repeated addition uses coefficients (\\(2a\\)), whereas repeated multiplication uses indices (\\(a^2\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the like terms: \\(a\\)-terms together and \\(b\\)-terms together.",
+              "work": "\\((a + a) + (b + b)\\)"
+            },
+            {
+              "explain": "Add the \\(a\\)-terms: \\(1a + 1a = 2a\\).",
+              "work": "\\(a + a = 2a\\)"
+            },
+            {
+              "explain": "Add the \\(b\\)-terms: \\(1b + 1b = 2b\\).",
+              "work": "\\(b + b = 2b\\)"
+            },
+            {
+              "explain": "Combine the unlike terms \\(2a\\) and \\(2b\\) with a plus sign.",
+              "work": "\\(2a + 2b\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q3",
+          "type": "mc",
+          "stem": "Which terms in the list \\(2n,\\ n^2,\\ n,\\ 3mn,\\ -5n\\) are like terms?",
+          "options": [
+            "\\(2n,\\ n,\\) and \\(-5n\\)",
+            "\\(2n,\\ n^2,\\) and \\(n\\)",
+            "\\(2n,\\ n,\\ 3mn,\\) and \\(-5n\\)",
+            "All five terms are like terms"
+          ],
+          "answer": 0,
+          "hint": "Like terms must have the EXACT same pronumerals raised to the EXACT same powers. Here \\(n^2\\) has power \\(2\\) and \\(3mn\\) includes \\(m\\), so neither is like \\(n\\).",
+          "keyPoints": [
+            {
+              "text": "like terms",
+              "note": "Identical variable part and identical exponents — only the number in front may differ."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the variable part of every term in the list.",
+              "work": "\\(2n\\) (variable \\(n\\)), \\(n^2\\) (variable \\(n^2\\)), \\(n\\) (variable \\(n\\)), \\(3mn\\) (variable \\(mn\\)), \\(-5n\\) (variable \\(n\\))."
+            },
+            {
+              "explain": "Eliminate \\(n^2\\) because its exponent on \\(n\\) is \\(2\\), not \\(1\\).",
+              "work": "\\(n^2\\) is unlike \\(n\\)."
+            },
+            {
+              "explain": "Eliminate \\(3mn\\) because it has an extra variable \\(m\\).",
+              "work": "\\(3mn\\) is unlike \\(n\\)."
+            },
+            {
+              "explain": "List the three terms that share the exact variable part \\(n\\).",
+              "work": "\\(2n,\\ n,\\) and \\(-5n\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q4c",
+          "type": "mc",
+          "stem": "Simplify \\(2a + 4a\\).",
+          "options": [
+            "\\(6a\\)",
+            "\\(6a^2\\)",
+            "\\(8a\\)",
+            "\\(6\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the coefficients of the like terms (\\(2 + 4 = 6\\)) and keep the variable \\(a\\).",
+          "keyPoints": [
+            {
+              "text": "2a + 4a",
+              "note": "Add coefficients only: \\((2 + 4)a = 6a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify that \\(2a\\) and \\(4a\\) are like terms.",
+              "work": "Both have the exact same variable \\(a\\)."
+            },
+            {
+              "explain": "Add the coefficients \\(2\\) and \\(4\\).",
+              "work": "\\((2 + 4)a\\)"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "\\(6a\\)"
+            },
+            {
+              "explain": "Remember adding like terms never changes \\(a\\) into \\(a^2\\).",
+              "work": "\\(6a\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8232,6 +8548,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q6a",
+          "type": "mc",
+          "stem": "Expand the algebraic expression \\(6(2c - 3d)\\).",
+          "options": [
+            "\\(12c - 3d\\)",
+            "\\(12c - 18d\\)",
+            "\\(8c - 9d\\)",
+            "\\(12c + 18d\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the \\(6\\) outside the bracket by BOTH \\(2c\\) and \\(-3d\\) inside the bracket.",
+          "keyPoints": [
+            {
+              "text": "6(2c - 3d)",
+              "note": "Distributive law: \\(a(b - c) = ab - ac\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law by multiplying \\(6\\) into each term inside the brackets.",
+              "work": "\\(6 \\times 2c - 6 \\times 3d\\)"
+            },
+            {
+              "explain": "Multiply the first term.",
+              "work": "\\(6 \\times 2c = 12c\\)"
+            },
+            {
+              "explain": "Multiply the second term.",
+              "work": "\\(-6 \\times 3d = -18d\\)"
+            },
+            {
+              "explain": "Combine the two unlike terms.",
+              "work": "\\(12c - 18d\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q6b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(4 - 5d) + 3d - 2\\).",
+          "options": [
+            "\\(10 - 12d\\)",
+            "\\(10 - 18d\\)",
+            "\\(14 - 12d\\)",
+            "\\(10 - 2d\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(3(4 - 5d) = 12 - 15d\\) first, then collect the constant terms (\\(12 - 2\\)) and the \\(d\\)-terms (\\(-15d + 3d\\)).",
+          "keyPoints": [
+            {
+              "text": "3(4 - 5d) + 3d - 2",
+              "note": "Expand the bracket first, then collect like terms carefully with signs."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\(3(4 - 5d)\\) using the distributive law.",
+              "work": "\\(12 - 15d + 3d - 2\\)"
+            },
+            {
+              "explain": "Group the constant terms together and the \\(d\\)-terms together.",
+              "work": "\\((12 - 2) + (-15d + 3d)\\)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "\\(12 - 2 = 10\\) and \\(-15d + 3d = -12d\\)."
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "\\(10 - 12d\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9704,6 +10098,162 @@
             {
               "explain": "Write the single simplified term",
               "work": "\\(24x^4y^5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s3-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(2 \\times a \\times 3 \\times b\\).",
+          "options": [
+            "\\(5ab\\)",
+            "\\(6ab\\)",
+            "\\(6a + b\\)",
+            "\\(23ab\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numbers together (\\(2 \\times 3 = 6\\)) and write the pronumerals next to each other in alphabetical order without multiplication signs.",
+          "keyPoints": [
+            {
+              "text": "2 \\times a \\times 3 \\times b",
+              "note": "Multiply the numerical coefficients first, then omit \\(\\times\\) signs between letters."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numbers together and the pronumerals together (multiplication is commutative).",
+              "work": "\\((2 \\times 3) \\times (a \\times b)\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(2 \\times 3 = 6\\)"
+            },
+            {
+              "explain": "Write the product of the pronumerals in alphabetical order without \\(\\times\\) signs.",
+              "work": "\\(a \\times b = ab\\)"
+            },
+            {
+              "explain": "Combine the coefficient and variables.",
+              "work": "\\(6ab\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q4a",
+          "type": "mc",
+          "stem": "Simplify \\(a \\times b \\times c\\).",
+          "options": [
+            "\\(a + b + c\\)",
+            "\\(abc\\)",
+            "\\(3abc\\)",
+            "\\(a^3\\)"
+          ],
+          "answer": 1,
+          "hint": "In algebraic notation, multiplication signs between different pronumerals are omitted.",
+          "keyPoints": [
+            {
+              "text": "a \\times b \\times c",
+              "note": "Drop the \\(\\times\\) signs and write in alphabetical order."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the convention for writing algebraic products.",
+              "work": "Multiplication signs between variables are omitted."
+            },
+            {
+              "explain": "Check the alphabetical order of the variables \\(a, b, c\\).",
+              "work": "Already in alphabetical order: \\(a, b, c\\)."
+            },
+            {
+              "explain": "Remove the \\(\\times\\) signs.",
+              "work": "\\(abc\\)"
+            },
+            {
+              "explain": "Confirm the implied coefficient is \\(1\\) (not \\(3\\)).",
+              "work": "\\(abc\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s3-q4b",
+          "type": "mc",
+          "stem": "Simplify \\(2 \\times w \\times 3 \\times v \\times v\\).",
+          "options": [
+            "\\(5v^2w\\)",
+            "\\(6v^2w\\)",
+            "\\(6vw\\)",
+            "\\(6v^2w^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the numbers (\\(2 \\times 3 = 6\\)), write \\(v \\times v = v^2\\), and combine with \\(w\\).",
+          "keyPoints": [
+            {
+              "text": "2 \\times w \\times 3 \\times v \\times v",
+              "note": "\\(2 \\times 3 = 6\\) and \\(v \\times v = v^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numbers together and the variables together.",
+              "work": "\\((2 \\times 3) \\times (v \\times v) \\times w\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(2 \\times 3 = 6\\)"
+            },
+            {
+              "explain": "Write \\(v \\times v\\) in index notation.",
+              "work": "\\(v \\times v = v^2\\)"
+            },
+            {
+              "explain": "Combine in alphabetical order (\\(6v^2w\\), also equivalent to \\(6wv^2\\)).",
+              "work": "\\(6v^2w\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s2-q1b",
+          "type": "mc",
+          "stem": "Simplify the expression \\(3 \\times m \\times m \\times 3 \\times m \\times m\\).",
+          "options": [
+            "\\(9m^4\\)",
+            "\\(6m^4\\)",
+            "\\(9m^2\\)",
+            "\\(3m^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numbers together (\\(3 \\times 3\\)) and count how many times \\(m\\) is multiplied by itself.",
+          "keyPoints": [
+            {
+              "text": "3 \\times m \\times m \\times 3 \\times m \\times m",
+              "note": "Group numbers together and m factors together."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the product so the numbers are grouped together and the pronumerals are grouped together.",
+              "work": "\\((3 \\times 3) \\times (m \\times m \\times m \\times m)\\)"
+            },
+            {
+              "explain": "Multiply the numerical coefficients.",
+              "work": "\\(3 \\times 3 = 9\\)"
+            },
+            {
+              "explain": "Write \\(m\\) multiplied by itself \\(4\\) times using index notation.",
+              "work": "\\(m \\times m \\times m \\times m = m^4\\)"
+            },
+            {
+              "explain": "Combine the coefficient and power without a multiplication sign.",
+              "work": "\\(9m^4\\)"
             }
           ],
           "timeLimit": 60,

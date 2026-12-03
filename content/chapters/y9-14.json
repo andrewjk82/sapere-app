@@ -7017,6 +7017,170 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5c",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(3x - 2y = 4\\) and \\(2x + 3y = 10\\).",
+          "options": [
+            "\\(x = \\frac{32}{13},\\ y = \\frac{22}{13}\\)",
+            "\\(x = \\frac{22}{13},\\ y = \\frac{32}{13}\\)",
+            "\\(x = 2,\\ y = 1\\)",
+            "\\(x = \\frac{32}{13},\\ y = -\\frac{22}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply equation (1) by \\(2\\) and equation (2) by \\(3\\) so both have \\(6x\\), then subtract to find \\(13y = 22\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 2y = 4",
+              "note": "Multiply by \\(2\\) to get \\(6x - 4y = 8\\)."
+            },
+            {
+              "text": "2x + 3y = 10",
+              "note": "Multiply by \\(3\\) to get \\(6x + 9y = 30\\), then subtract."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply (1) by \\(2\\) and (2) by \\(3\\) to match the \\(x\\)-coefficients at \\(6x\\).",
+              "work": "(3) \\(6x - 4y = 8\\); (4) \\(6x + 9y = 30\\)."
+            },
+            {
+              "explain": "Subtract equation (3) from equation (4) to eliminate \\(x\\).",
+              "work": "\\((6x + 9y) - (6x - 4y) = 30 - 8 \\implies 13y = 22 \\implies y = \\frac{22}{13}\\)"
+            },
+            {
+              "explain": "Substitute \\(y = \\frac{22}{13}\\) back into equation (1) to solve for \\(x\\).",
+              "work": "\\(3x - 2\\left(\\frac{22}{13}\\right) = 4 \\implies 3x = 4 + \\frac{44}{13} = \\frac{52 + 44}{13} = \\frac{96}{13}\\)"
+            },
+            {
+              "explain": "Divide by \\(3\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{96}{3 \\times 13} = \\frac{32}{13}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q4d",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(x + 2y = 5\\) and \\(3x - 2y = 7\\).",
+          "options": [
+            "\\(x = 3,\\ y = 1\\)",
+            "\\(x = 1,\\ y = 3\\)",
+            "\\(x = 3,\\ y = -1\\)",
+            "\\(x = 2,\\ y = 1.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice \\(+2y\\) and \\(-2y\\) have opposite signs! Add the two equations directly to eliminate \\(y\\) immediately.",
+          "keyPoints": [
+            {
+              "text": "x + 2y = 5",
+              "note": "Adding the two equations cancels \\(+2y\\) and \\(-2y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(y\\).",
+              "work": "\\((x + 2y) + (3x - 2y) = 5 + 7 \\implies 4x = 12\\)"
+            },
+            {
+              "explain": "Divide by \\(4\\) to find \\(x\\).",
+              "work": "\\(x = \\frac{12}{4} = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 3\\) into equation (1) to find \\(y\\).",
+              "work": "\\(3 + 2y = 5 \\implies 2y = 2 \\implies y = 1\\)"
+            },
+            {
+              "explain": "Check in equation (2): \\(3(3) - 2(1) = 9 - 2 = 7\\).",
+              "work": "\\(x = 3,\\ y = 1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q3",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(x + 2y = 4\\) and \\(3x + 14y = 36\\).",
+          "options": [
+            "\\(x = -2, \\; y = 3\\)",
+            "\\(x = 2, \\; y = 1\\)",
+            "\\(x = -4, \\; y = 4\\)",
+            "\\(x = 3, \\; y = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the first equation by \\(3\\) to get \\(3x + 6y = 12\\), then subtract it from the second equation to eliminate \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "x + 2y = 4",
+              "note": "Multiply by 3 to match the 3x in the second equation."
+            },
+            {
+              "text": "3x + 14y = 36",
+              "note": "Subtract 3x + 6y = 12 to get 8y = 24."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply equation (1) by \\(3\\) so the \\(x\\)-coefficients match.",
+              "work": "\\(3(x + 2y) = 3(4) \\implies 3x + 6y = 12\\)"
+            },
+            {
+              "explain": "Subtract \\(3x + 6y = 12\\) from \\(3x + 14y = 36\\) to eliminate \\(x\\).",
+              "work": "\\((3x + 14y) - (3x + 6y) = 36 - 12 \\implies 8y = 24\\)"
+            },
+            {
+              "explain": "Divide by \\(8\\) to find \\(y\\).",
+              "work": "\\(y = \\frac{24}{8} = 3\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 3\\) into \\(x + 2y = 4\\) to find \\(x\\).",
+              "work": "\\(x + 2(3) = 4 \\implies x = 4 - 6 = -2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sj-q2",
+          "type": "mc",
+          "stem": "Solve the simultaneous equations \\(\\dfrac{1}{x} + \\dfrac{1}{y} = 10\\) and \\(\\dfrac{1}{x} - \\dfrac{1}{y} = -6\\).",
+          "options": [
+            "\\(x = \\dfrac{1}{2}, \\; y = \\dfrac{1}{8}\\)",
+            "\\(x = 2, \\; y = 8\\)",
+            "\\(x = \\dfrac{1}{8}, \\; y = \\dfrac{1}{2}\\)",
+            "\\(x = -\\dfrac{1}{2}, \\; y = \\dfrac{1}{8}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the two equations directly to eliminate \\(\\frac{1}{y}\\) and find \\(\\frac{1}{x}\\), then take reciprocals.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{x} + \\dfrac{1}{y} = 10",
+              "note": "Treat 1/x and 1/y as the two unknowns."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(\\frac{1}{y}\\).",
+              "work": "\\(\\left(\\frac{1}{x} + \\frac{1}{y}\\right) + \\left(\\frac{1}{x} - \\frac{1}{y}\\right) = 10 + (-6)\\)"
+            },
+            {
+              "explain": "Simplify and solve for \\(x\\).",
+              "work": "\\(\\frac{2}{x} = 4 \\implies x = \\frac{2}{4} = \\frac{1}{2}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\frac{1}{x} = 2\\) into equation (1) to find \\(\\frac{1}{y}\\).",
+              "work": "\\(2 + \\frac{1}{y} = 10 \\implies \\frac{1}{y} = 8\\)"
+            },
+            {
+              "explain": "Take the reciprocal to find \\(y\\).",
+              "work": "\\(x = \\frac{1}{2}, \\quad y = \\frac{1}{8}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8172,6 +8336,174 @@
             "grade": "9"
           },
           "xp": 2
+        },
+        {
+          "id": "nsbhs14-y9-yr-q5d",
+          "type": "mc",
+          "stem": "A mathematics test had \\(20\\) questions. Some questions are worth \\(2\\) marks, whilst others were worth \\(3\\) marks. The test had a total of \\(52\\) marks. How many of each type of question were in the test?",
+          "options": [
+            "\\(8\\) two-mark questions and \\(12\\) three-mark questions",
+            "\\(12\\) two-mark questions and \\(8\\) three-mark questions",
+            "\\(10\\) two-mark questions and \\(10\\) three-mark questions",
+            "\\(6\\) two-mark questions and \\(14\\) three-mark questions"
+          ],
+          "answer": 0,
+          "hint": "Let \\(x\\) be the number of \\(2\\)-mark questions and \\(y\\) be the number of \\(3\\)-mark questions: \\(x + y = 20\\) and \\(2x + 3y = 52\\).",
+          "keyPoints": [
+            {
+              "text": "20\\) questions",
+              "note": "First equation: \\(x + y = 20\\)."
+            },
+            {
+              "text": "total of \\(52\\) marks",
+              "note": "Second equation: \\(2x + 3y = 52\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define variables and write the two simultaneous equations.",
+              "work": "Let \\(x =\\) number of 2-mark questions, \\(y =\\) number of 3-mark questions. (1) \\(x + y = 20\\); (2) \\(2x + 3y = 52\\)."
+            },
+            {
+              "explain": "Multiply equation (1) by \\(2\\) to match the \\(2x\\) term.",
+              "work": "(3) \\(2x + 2y = 40\\)."
+            },
+            {
+              "explain": "Subtract equation (3) from equation (2) to find \\(y\\).",
+              "work": "\\((2x + 3y) - (2x + 2y) = 52 - 40 \\implies y = 12\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 12\\) into (1) to find \\(x\\), and verify the total marks.",
+              "work": "\\(x = 20 - 12 = 8\\). Check: \\(8(2) + 12(3) = 16 + 36 = 52\\) marks."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9b",
+          "type": "mc",
+          "stem": "The value of a certain fraction becomes \\(\\frac{1}{5}\\) when \\(1\\) is added to the numerator. If \\(1\\) is subtracted from the denominator, it becomes \\(\\frac{1}{7}\\). What is the value of this fraction?",
+          "options": [
+            "\\(\\frac{2}{15}\\)",
+            "\\(\\frac{3}{20}\\)",
+            "\\(\\frac{1}{8}\\)",
+            "\\(\\frac{2}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the fraction be \\(\\frac{x}{y}\\). Set up two equations: \\(\\frac{x + 1}{y} = \\frac{1}{5} \\implies y = 5x + 5\\) and \\(\\frac{x}{y - 1} = \\frac{1}{7} \\implies y = 7x + 1\\).",
+          "keyPoints": [
+            {
+              "text": "value of this fraction",
+              "note": "Equate the two expressions for \\(y\\): \\(5x + 5 = 7x + 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the fraction be \\(\\frac{x}{y}\\) and translate both sentences into equations.",
+              "work": "(1) \\(\\frac{x + 1}{y} = \\frac{1}{5} \\implies y = 5x + 5\\); (2) \\(\\frac{x}{y - 1} = \\frac{1}{7} \\implies y - 1 = 7x \\implies y = 7x + 1\\)."
+            },
+            {
+              "explain": "Equate the two expressions for \\(y\\) and solve for \\(x\\).",
+              "work": "\\(5x + 5 = 7x + 1 \\implies 4 = 2x \\implies x = 2\\)"
+            },
+            {
+              "explain": "Substitute \\(x = 2\\) to find \\(y\\).",
+              "work": "\\(y = 5(2) + 5 = 15\\)"
+            },
+            {
+              "explain": "Write the fraction and check both conditions.",
+              "work": "\\(\\frac{2}{15}\\). Check: \\(\\frac{2+1}{15} = \\frac{3}{15} = \\frac{1}{5}\\) and \\(\\frac{2}{15-1} = \\frac{2}{14} = \\frac{1}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q4i",
+          "type": "mc",
+          "stem": "Tickets for a castle tour cost \\(\\$15\\) for an adult and \\(\\$8\\) for a child. On a particular tour, \\(46\\) tickets were sold and the money received was \\(\\$438\\). Letting \\(x\\) be the number of adult tickets and \\(y\\) be the number of child tickets, which pair of equations represents this information?",
+          "options": [
+            "\\(x + y = 46\\) and \\(15x + 8y = 438\\)",
+            "\\(x + y = 438\\) and \\(15x + 8y = 46\\)",
+            "\\(x + y = 46\\) and \\(8x + 15y = 438\\)",
+            "\\(15x - 8y = 438\\) and \\(x + y = 46\\)"
+          ],
+          "answer": 0,
+          "hint": "Write one equation for the total number of tickets (\\(46\\)) and a second equation for the total money received (\\(\\$438\\)).",
+          "keyPoints": [
+            {
+              "text": "46\\) tickets",
+              "note": "Total tickets: x + y = 46."
+            },
+            {
+              "text": "\\$438",
+              "note": "Total cost: 15x + 8y = 438."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Define the variables: \\(x =\\) number of adult tickets and \\(y =\\) number of child tickets.",
+              "work": "\\(x = \\text{adult tickets}, \\quad y = \\text{child tickets}\\)"
+            },
+            {
+              "explain": "Form the first equation from the total number of tickets sold (\\(46\\)).",
+              "work": "\\(x + y = 46\\)"
+            },
+            {
+              "explain": "Form the second equation from the ticket prices (\\(\\$15\\) per adult, \\(\\$8\\) per child) totalling \\(\\$438\\).",
+              "work": "\\(15x + 8y = 438\\)"
+            },
+            {
+              "explain": "State the pair of simultaneous equations.",
+              "work": "\\(x + y = 46 \\quad \\text{and} \\quad 15x + 8y = 438\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sd-q4ii",
+          "type": "mc",
+          "stem": "Tickets for a castle tour cost \\(\\$15\\) for an adult and \\(\\$8\\) for a child. On a particular tour, \\(46\\) tickets were sold and the money received was \\(\\$438\\). How many adult tickets were sold for the tour?",
+          "options": [
+            "\\(10\\)",
+            "\\(36\\)",
+            "\\(12\\)",
+            "\\(14\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(y = 46 - x\\) into \\(15x + 8y = 438\\) and solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "46\\) tickets",
+              "note": "y = 46 - x."
+            },
+            {
+              "text": "\\$438",
+              "note": "15x + 8(46 - x) = 438."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange \\(x + y = 46\\) to express \\(y\\) in terms of \\(x\\).",
+              "work": "\\(y = 46 - x\\)"
+            },
+            {
+              "explain": "Substitute \\(y = 46 - x\\) into \\(15x + 8y = 438\\).",
+              "work": "\\(15x + 8(46 - x) = 438\\)"
+            },
+            {
+              "explain": "Expand the bracket and combine like terms.",
+              "work": "\\(15x + 368 - 8x = 438 \\implies 7x + 368 = 438\\)"
+            },
+            {
+              "explain": "Subtract \\(368\\) from both sides and divide by \\(7\\).",
+              "work": "\\(7x = 70 \\implies x = 10\\text{ adult tickets}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9753,6 +10085,45 @@
           "hint": "Find the intersection point (2, -2) first, then find the points where the other lines cross the boundaries.",
           "solution": "The two lines intersect where \\( x - (-x) = 4 \\implies 2x = 4 \\implies x = 2, y = -2 \\). The intersection point is \\( (2, -2) \\).",
           "timeLimit": 90
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9d2",
+          "type": "mc",
+          "stem": "Since the simultaneous equations \\(y = \\frac{3}{x}\\) and \\(x + y = 0\\) have no real solution, what geometric implication does this have?",
+          "options": [
+            "The two graphs do not intersect.",
+            "The two graphs intersect at the origin.",
+            "The two graphs are parallel straight lines.",
+            "The two graphs coincide everywhere."
+          ],
+          "answer": 0,
+          "hint": "Simultaneous solutions correspond to points of intersection of the two graphs. No real solution means no intersection points!",
+          "keyPoints": [
+            {
+              "text": "geometric implication",
+              "note": "No real solution \\(\\iff\\) the hyperbola \\(y = \\frac{3}{x}\\) (in Q1 & Q3) and line \\(y = -x\\) (in Q2 & Q4) never meet."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall what a real simultaneous solution represents graphically.",
+              "work": "Each real solution \\((x, y)\\) is a point where both graphs intersect."
+            },
+            {
+              "explain": "Note the quadrants of each graph: \\(y = \\frac{3}{x}\\) lies in Q1 and Q3, while \\(y = -x\\) lies in Q2 and Q4.",
+              "work": "They lie in completely different quadrants (and neither passes through the origin for the hyperbola)."
+            },
+            {
+              "explain": "Connect \"no real solution\" to intersection points.",
+              "work": "Zero real solutions means zero points of intersection."
+            },
+            {
+              "explain": "State the geometric implication.",
+              "work": "The two graphs do not intersect."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

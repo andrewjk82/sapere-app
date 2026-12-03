@@ -4449,6 +4449,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q3b",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{5}{6} \\div 2\\).",
+          "options": [
+            "\\(\\dfrac{5}{12}\\)",
+            "\\(\\dfrac{5}{3}\\)",
+            "\\(\\dfrac{10}{6}\\)",
+            "\\(\\dfrac{7}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(2\\) as \\(\\frac{2}{1}\\), then multiply \\(\\frac{5}{6}\\) by its reciprocal \\(\\frac{1}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{5}{6} \\div 2",
+              "note": "Dividing by 2 is the same as multiplying by 1/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the whole number \\(2\\) as a fraction \\(\\frac{2}{1}\\).",
+              "work": "\\(\\frac{5}{6} \\div \\frac{2}{1}\\)"
+            },
+            {
+              "explain": "Change division to multiplication by flipping the second fraction (taking its reciprocal).",
+              "work": "\\(\\frac{5}{6} \\times \\frac{1}{2}\\)"
+            },
+            {
+              "explain": "Multiply the numerators together and the denominators together.",
+              "work": "\\(\\frac{5 \\times 1}{6 \\times 2} = \\frac{5}{12}\\)"
+            },
+            {
+              "explain": "Check that \\(\\frac{5}{12}\\) is in simplest form (5 and 12 share no common factor greater than 1).",
+              "work": "\\(\\frac{5}{12}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4757,6 +4796,45 @@
             "\\\\(7 \\\\frac{1}{2}\\\\)",
             "\\\\(7 \\\\frac{1}{4}\\\\)",
             "\\\\(6 \\\\frac{3}{12}\\\\)"
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q3c",
+          "type": "mc",
+          "stem": "Simplify \\(3\\dfrac{1}{4} \\times \\dfrac{4}{7}\\).",
+          "options": [
+            "\\(\\dfrac{13}{7}\\)",
+            "\\(\\dfrac{12}{7}\\)",
+            "\\(\\dfrac{13}{28}\\)",
+            "\\(\\dfrac{52}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "First convert the mixed numeral \\(3\\frac{1}{4}\\) into the improper fraction \\(\\frac{13}{4}\\), then cancel the common factor \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "3\\dfrac{1}{4}",
+              "note": "Convert to improper fraction: (3 × 4 + 1) / 4 = 13/4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(3\\frac{1}{4}\\) into an improper fraction.",
+              "work": "\\(3\\frac{1}{4} = \\frac{3 \\times 4 + 1}{4} = \\frac{13}{4}\\)"
+            },
+            {
+              "explain": "Rewrite the product using the improper fraction.",
+              "work": "\\(\\frac{13}{4} \\times \\frac{4}{7}\\)"
+            },
+            {
+              "explain": "Cancel the common factor of \\(4\\) between the denominator and numerator.",
+              "work": "\\(\\frac{13}{\\cancel{4}} \\times \\frac{\\cancel{4}}{7} = \\frac{13}{7}\\)"
+            },
+            {
+              "explain": "Write the simplified result (which is \\(1\\frac{6}{7}\\) as a mixed numeral).",
+              "work": "\\(\\frac{13}{7}\\)"
+            }
           ],
           "timeLimit": 60,
           "xp": 1

@@ -1,7 +1,7 @@
 import Face from './hero/Face';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, BookOpen, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, FileText, Award } from 'lucide-react';
+import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle } from 'lucide-react';
 import StatCard from './StatCard';
 import StudentRow from './StudentRow';
 import { useAuth } from '../context/AuthContext';
@@ -11,12 +11,11 @@ import { useProfile } from '../context/ProfileContext';
 import { db } from '../firebase/config';
 import { subscribeStudentSessions } from '../services/studentSessionsService';
 import { hasRecentPractice, recentPracticeDay } from '../utils/recentPractice';
-import { doc, onSnapshot, setDoc, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
+import { doc, onSnapshot, updateDoc, deleteDoc, getDoc, getDocs, increment, serverTimestamp, collection, addDoc, query, where, or, orderBy, limit } from 'firebase/firestore';
 import { useWithMedia } from '../utils/submissionMedia';
 import { gradeSubmission } from '../services/gradingService';
 import { localCache } from '../services/localCacheService';
 
-import AvatarPickerModal from './AvatarPickerModal';
 import AnnotationModal from './AnnotationModal';
 import AdminDashboard from './AdminDashboard';
 import ScheduleLessonModal from './ScheduleLessonModal';
@@ -27,13 +26,12 @@ import { upcomingExams, formatExamDate, formatExamTime } from '../utils/examCoun
 import { seedLeaderboardFromExistingData } from '../services/leaderboardService';
 import JourneyMapSnapshot from './JourneyMapSnapshot';
 import MedalShelf from './MedalShelf';
-import SprintDashboardCard from './sprint/SprintDashboardCard';
 import OnlineStudySessionCard from './OnlineStudySessionCard';
 import { getHomeworkItems, curriculumDocIdsForProfile } from '../utils/homework';
 import { findTopicAfter } from '../utils/lessonTopics';
 import { loadTopicWriting, mergeNoteDates, pickLastLessonTopics } from '../utils/lessonWriting';
 import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
-import { loadLastStudy, continueCaption, requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
+import { requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
 import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
 import { requestPlanStart } from '../utils/planStart';
 import DailyBingoCard from './DailyBingoCard';
@@ -62,7 +60,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const { user, isAdmin } = useAuth();
   const { showToast } = useToast();
   const { profile } = useProfile();
-  const [avatarOpen, setAvatarOpen] = useState(false);
   const [studyRoomOn, setStudyRoomOn] = useState(false);
   const [showScheduleModal, setShowScheduleModal] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -240,7 +237,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   }, [user?.uid, isAdmin]);
 
   // Small "Continue" chip on the Next Lesson card: straight back to what was last studied (this browser only).
-  const continueLabel = useMemo(() => continueCaption(loadLastStudy(user?.uid)), [user?.uid]);
   const goContinueStudying = (e) => {
     e.stopPropagation();
     requestContinueStudy();
@@ -469,21 +465,21 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   }, [isAdmin, user?.uid]);
   const lastLessonTopicIds = useMemo(() => {
     if (isAdmin || !user?.uid) return [];
+    // The teacher's "Today covered" on the latest past lesson wins; the topics the student happened to write notes on
+    // (any year, any day) are only the fallback. Otherwise notes on an older-year topic send "This lesson" backwards.
+    const today = new Date().toLocaleDateString('en-CA');
+    const covered = studentSessions
+      .filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id && Array.isArray(s.learnedTopics) && s.learnedTopics.length > 0)
+      .sort((a, b) => b.date.localeCompare(a.date))[0];
+    const coveredIds = (covered?.learnedTopics || []).map((t) => t?.id).filter(Boolean);
+    if (coveredIds.length) return coveredIds;
     const picked = pickLastLessonTopics(mergeNoteDates(loadTopicWriting(user.uid), noteDates), lessonDates);
     return picked ? picked.topicIds : [];
-  }, [isAdmin, user?.uid, noteDates, lessonDates]);
+  }, [isAdmin, user?.uid, noteDates, lessonDates, studentSessions, nextLesson?.id]);
   // Captions only — from the curriculum Curriculum already saved on this device (no reads).
   const cachedChapters = useMemo(() => curriculumDocIdsForProfile(profile || {})
     .map((docId) => localCache.get(`curriculum-doc:v1:${docId}`)?.chapters)
     .filter(Array.isArray), [profile]);
-  const lastLessonCaption = useMemo(() => {
-    if (lastLessonTopicIds.length === 0) return '';
-    const codes = new Map(cachedChapters.flat().flatMap((c) => c?.topics || []).map((t) => [t.id, t.code || t.title]));
-    const known = lastLessonTopicIds.map((id) => codes.get(id)).filter(Boolean);
-    return known.length === lastLessonTopicIds.length
-      ? known.join(', ')
-      : `${lastLessonTopicIds.length} topic${lastLessonTopicIds.length === 1 ? '' : 's'}`;
-  }, [lastLessonTopicIds, cachedChapters]);
   const thisLessonCaption = useMemo(() => {
     if (lastLessonTopicIds.length === 0) return '';
     for (const chapters of cachedChapters) {
@@ -497,6 +493,10 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     requestOpenTopic(lastLessonTopicIds, mode);
     setActiveTab?.('Curriculum');
   };
+
+  // The whole Next Lesson card opens "this lesson": the topic after the last one covered, else the curriculum.
+  const studentLessonLink = !isAdmin && Boolean(setActiveTab);
+  const goThisLesson = (e) => (lastLessonTopicIds.length ? openLessonTopic('next')(e) : goContinueStudying(e));
 
   const getGreeting = () => {
     const hour = new Date().getHours();
@@ -565,7 +565,11 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               <div
                 data-press
                 {...liftHover}
-                onClick={() => nextLesson && setSelectedViewSession(nextLesson)}
+                onClick={studentLessonLink ? goThisLesson : () => nextLesson && setSelectedViewSession(nextLesson)}
+                role={studentLessonLink ? 'button' : undefined}
+                tabIndex={studentLessonLink ? 0 : undefined}
+                aria-label={studentLessonLink ? (thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum') : undefined}
+                onKeyDown={studentLessonLink ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goThisLesson(e); } } : undefined}
                 style={{
                   flex: '0 0 auto',
                   height: 156,
@@ -579,7 +583,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   boxShadow: '0 15px 35px rgba(99,102,241,0.25)',
                   position: 'relative',
                   overflow: 'hidden',
-                  cursor: nextLesson ? 'pointer' : 'default',
+                  cursor: nextLesson || studentLessonLink ? 'pointer' : 'default',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'center',
@@ -594,35 +598,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', fontWeight: 600, color: 'rgba(255,255,255,0.9)' }}><Clock size={16} />{nextLesson.date} @ {nextLesson.startTime}</div>
                   </div>
                 ) : <p style={{ margin: 0, fontWeight: 700, fontSize: '1.1rem' }}>No upcoming lessons.</p>}
-                {!isAdmin && setActiveTab && (
-                  <div style={{ position: 'relative', display: 'flex', gap: 8, marginTop: 12 }}>
-                    <button
-                      type="button"
-                      disabled={lastLessonTopicIds.length === 0}
-                      onClick={openLessonTopic('first')}
-                      aria-label="Last lesson notes and PDF"
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 8, minHeight: 44, padding: '6px 12px', borderRadius: 14, background: 'rgba(255,255,255,0.16)', border: '1px solid rgba(255,255,255,0.3)', color: '#fff', cursor: lastLessonTopicIds.length ? 'pointer' : 'default', opacity: lastLessonTopicIds.length ? 1 : 0.6, textAlign: 'left' }}
-                    >
-                      <FileText size={18} style={{ flexShrink: 0 }} />
-                      <span style={{ minWidth: 0 }}>
-                        <span style={{ display: 'block', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>Last lesson notes</span>
-                        <span style={{ display: 'block', fontSize: '0.66rem', fontWeight: 600, color: 'rgba(255,255,255,0.8)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{lastLessonTopicIds.length ? `${lastLessonCaption} · Notes + PDF` : 'No lesson yet'}</span>
-                      </span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={lastLessonTopicIds.length ? openLessonTopic('next') : goContinueStudying}
-                      aria-label={thisLessonCaption ? `This lesson: ${thisLessonCaption}` : 'Open curriculum'}
-                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 8, minHeight: 44, padding: '6px 12px', borderRadius: 14, border: 0, background: 'rgba(255,255,255,0.95)', color: '#4f46e5', cursor: 'pointer', boxShadow: '0 2px 8px rgba(30,27,75,0.2)', textAlign: 'left' }}
-                    >
-                      <BookOpen size={18} style={{ flexShrink: 0 }} />
-                      <span style={{ minWidth: 0 }}>
-                        <span style={{ display: 'block', fontWeight: 800, fontSize: '0.78rem', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>This lesson</span>
-                        <span style={{ display: 'block', fontSize: '0.66rem', fontWeight: 600, color: '#6366f1', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{lastLessonTopicIds.length ? thisLessonCaption : (continueLabel || 'Curriculum')}</span>
-                      </span>
-                    </button>
-                  </div>
-                )}
               </div>
               {/* Daily Practice week bar chart */}
               <div
@@ -711,11 +686,17 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
                   })}
                 </div>
               </div>
-              {/* Weekly Times Table Sprint — leader's time + reset countdown */}
-              <SprintDashboardCard
-                uid={user?.uid}
-                onClick={() => setActiveTab?.('TimesTableSprint')}
-              />
+              {/* Teacher Feedback: only when there is something unread; same size as the cards above. */}
+              {Number(profile?.unreadFeedbackCount) > 0 && (
+                <button type="button" onClick={() => setActiveTab?.('Feedback')} style={{ flex: '0 0 auto', width: '100%', height: 156, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'flex-start', padding: '16px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
+                  <span style={{ position: 'absolute', top: '-15px', right: '-15px', opacity: 0.15, display: 'block' }}><MessageCircle size={120} /></span>
+                  <span style={{ fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.75)', marginBottom: '4px' }}>Teacher Feedback</span>
+                  <span style={{ position: 'relative', fontSize: '1.1rem', fontWeight: 800, lineHeight: 1.4 }}>
+                    {Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''} from your teacher
+                  </span>
+                  <ArrowRight size={18} style={{ marginTop: 8 }} />
+                </button>
+              )}
             </div>
           </div>
         )}
@@ -796,22 +777,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
             </div>
           );
         })()}
-
-        {!isAdmin && Number(profile?.unreadFeedbackCount) > 0 && (
-          <button type="button" onClick={() => setActiveTab('Feedback')} style={{ display: 'flex', alignItems: 'center', gap: '16px', width: '100%', margin: isMobile ? '0 0 16px' : '0 0 24px', maxWidth: '100%', padding: '20px 24px', borderRadius: '28px', cursor: 'pointer', textAlign: 'left', background: 'linear-gradient(135deg, #0ea5e9, #6366f1)', border: 'none', color: '#fff', boxShadow: '0 15px 35px rgba(14,165,233,0.25)', position: 'relative', overflow: 'hidden' }}>
-            <div style={{ position: 'absolute', top: '-20px', right: '-20px', width: '100px', height: '100px', borderRadius: '50%', background: 'rgba(255,255,255,0.08)' }} />
-            <div style={{ width: '44px', height: '44px', borderRadius: '14px', background: 'rgba(255,255,255,0.2)', display: 'grid', placeItems: 'center', fontSize: '1.4rem', flexShrink: 0 }}>💬</div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: '0.68rem', fontWeight: 900, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', marginBottom: '3px' }}>Teacher Feedback</div>
-              <div style={{ fontSize: '0.97rem', fontWeight: 700, lineHeight: 1.4, color: '#fff' }}>
-                You have <strong style={{ fontWeight: 900 }}>{Number(profile.unreadFeedbackCount)} new comment{Number(profile.unreadFeedbackCount) > 1 ? 's' : ''}</strong> from your teacher.
-              </div>
-            </div>
-            <div style={{ width: '36px', height: '36px', borderRadius: '12px', background: 'rgba(255,255,255,0.2)', display: 'grid', placeItems: 'center', flexShrink: 0 }}>
-              <ArrowRight size={18} />
-            </div>
-          </button>
-        )}
 
         {isAdmin && (
           <AdminDashboard
@@ -962,14 +927,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
         />
       )}
 
-      <AvatarPickerModal open={avatarOpen} onClose={() => setAvatarOpen(false)} onApply={async ({ avatarStyle, avatarSeed, avatarUrl: nextUrl }) => {
-        if (!user?.uid) return;
-        await setDoc(doc(db, 'users', user.uid), { avatarStyle, avatarSeed, avatarUrl: nextUrl, updatedAt: new Date().toISOString() }, { merge: true });
-        // Sync avatar to leaderboard so the race view updates immediately
-        setDoc(doc(db, 'leaderboard', user.uid), { avatarUrl: nextUrl }, { merge: true })
-          .catch(e => console.warn('leaderboard avatar sync failed:', e?.code || e));
-        setAvatarOpen(false);
-      }} />
 
       {showScheduleModal && <ScheduleLessonModal isOpen={showScheduleModal} onClose={() => setShowScheduleModal(false)} students={students} />}
     </>

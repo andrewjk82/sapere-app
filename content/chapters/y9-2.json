@@ -1899,6 +1899,103 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q8d",
+          "type": "mc",
+          "stem": "A square of side length \\(x\\text{ cm}\\) is drawn inside a quadrant of a circle with radius \\(4\\text{ cm}\\), as shown below. Find the exact value of \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <!-- Quadrant -->\n    <path d=\"M 42 148 L 42 24 A 124 124 0 0 1 166 148 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Square -->\n    <rect x=\"42\" y=\"60.3\" width=\"87.7\" height=\"87.7\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    \n    <rect x=\"42\" y=\"136\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Equal side double ticks -->\n    <line x1=\"38\" y1=\"102.2\" x2=\"46\" y2=\"102.2\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"38\" y1=\"106.2\" x2=\"46\" y2=\"106.2\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"83.8\" y1=\"56.3\" x2=\"83.8\" y2=\"64.3\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"87.8\" y1=\"56.3\" x2=\"87.8\" y2=\"64.3\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Labels -->\n    <text x=\"145.7\" y=\"108.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#111827\">x</text>\n    <line x1=\"42\" y1=\"165\" x2=\"166\" y2=\"165\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <line x1=\"42\" y1=\"160\" x2=\"42\" y2=\"170\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <line x1=\"166\" y1=\"160\" x2=\"166\" y2=\"170\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"87.0\" y=\"157.5\" width=\"34\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"104.0\" y=\"169.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4 cm</text>\n  </svg>"
+          },
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = 2\\sqrt{2}\\)",
+            "\\(x = 4\\sqrt{2}\\)",
+            "\\(x = \\sqrt{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Draw the diagonal of the square from the centre of the quadrant to the corner touching the circular arc — its length is the radius \\(4\\text{ cm}\\)! Then apply Pythagoras' theorem: \\(x^2 + x^2 = 4^2\\).",
+          "keyPoints": [
+            {
+              "text": "quadrant of a circle with radius \\(4\\text{ cm}\\)",
+              "note": "Any line from the centre corner to the circular arc has length equal to the radius \\(4\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the red dashed diagonal of the square from the centre (bottom-left corner) to the top-right corner on the circular arc. Because it runs from the centre to the circle, its length is the radius \\(4\\text{ cm}\\).",
+              "work": "Hypotenuse of the yellow right-angled triangle \\(= 4\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\">\n    <!-- Quadrant -->\n    <path d=\"M 42 148 L 42 24 A 124 124 0 0 1 166 148 Z\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <!-- Square -->\n    <rect x=\"42\" y=\"60.3\" width=\"87.7\" height=\"87.7\" fill=\"#ffffff\" stroke=\"#111827\" stroke-width=\"1.8\"/>\n    <polygon points=\"42,148 129.7,148 129.7,60.3\" fill=\"#fef08a\" fill-opacity=\"0.65\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"42\" y1=\"148\" x2=\"129.7\" y2=\"60.3\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"5,3\"/><rect x=\"56.8\" y=\"86.7\" width=\"34\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"73.8\" y=\"98.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">4 cm</text>\n    <rect x=\"42\" y=\"136\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Equal side double ticks -->\n    <line x1=\"38\" y1=\"102.2\" x2=\"46\" y2=\"102.2\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"38\" y1=\"106.2\" x2=\"46\" y2=\"106.2\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"83.8\" y1=\"56.3\" x2=\"83.8\" y2=\"64.3\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <line x1=\"87.8\" y1=\"56.3\" x2=\"87.8\" y2=\"64.3\" stroke=\"#111827\" stroke-width=\"1.3\"/>\n    <!-- Labels -->\n    <text x=\"145.7\" y=\"108.2\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1d4ed8\">x</text>\n    <line x1=\"42\" y1=\"165\" x2=\"166\" y2=\"165\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <line x1=\"42\" y1=\"160\" x2=\"42\" y2=\"170\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <line x1=\"166\" y1=\"160\" x2=\"166\" y2=\"170\" stroke=\"#111827\" stroke-width=\"1.2\"/>\n    <rect x=\"87.0\" y=\"157.5\" width=\"34\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"104.0\" y=\"169.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111827\">4 cm</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to the yellow right-angled triangle with legs \\(x\\) and \\(x\\) and hypotenuse \\(4\\).",
+              "work": "\\(x^2 + x^2 = 4^2\\)"
+            },
+            {
+              "explain": "Simplify and solve for \\(x^2\\).",
+              "work": "\\(2x^2 = 16 \\implies x^2 = 8\\)"
+            },
+            {
+              "explain": "Take the positive square root and simplify the surd.",
+              "work": "\\(x = \\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sj-q4",
+          "type": "mc",
+          "stem": "A square \\(PQRS\\) is inscribed in a quadrant \\(OMN\\) of a circle of radius \\(1\\text{ unit}\\), as shown. Find the area of the square, in square units.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 196\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><line x1=\"165\" y1=\"25\" x2=\"62.5\" y2=\"127.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"25\" x2=\"267.5\" y2=\"127.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 62.5 127.5 A 145 145 0 0 0 267.5 127.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 157.2 32.8 L 165.0 40.6 L 172.8 32.8\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"119.1\" y=\"70.9\" width=\"91.7\" height=\"91.7\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"165\" y=\"16\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">O</text><text x=\"107.1\" y=\"67.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">P</text><text x=\"218.9\" y=\"67.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">Q</text><text x=\"218.9\" y=\"174.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">R</text><text x=\"105.1\" y=\"174.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text><text x=\"46.5\" y=\"133.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">M</text><text x=\"277.5\" y=\"133.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">N</text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{2}{5}\\text{ units}^2\\)",
+            "\\(\\dfrac{1}{2}\\text{ units}^2\\)",
+            "\\(\\dfrac{1}{5}\\text{ units}^2\\)",
+            "\\(\\dfrac{4}{9}\\text{ units}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Let the side length of the square be \\(2x\\). Draw the axis of symmetry from \\(O\\) through the midpoints of \\(PQ\\) and \\(SR\\), then apply Pythagoras's theorem to right triangle \\(\\triangle OTS\\) with hypotenuse \\(OS = 1\\).",
+          "keyPoints": [
+            {
+              "text": "quadrant \\(OMN\\) of a circle of radius \\(1\\text{ unit}\\)",
+              "note": "OS = OR = 1, and ∠MON = 90°."
+            },
+            {
+              "text": "area of the square",
+              "note": "If side = 2x, Area = 4x^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the side length of square \\(PQRS\\) be \\(2x\\). Draw the symmetry line from \\(O\\) perpendicular to \\(PQ\\) at \\(U\\) and \\(SR\\) at \\(T\\) (blue dashed line).",
+              "work": "\\(PU = UQ = ST = TR = x, \\quad UT = 2x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 196\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><line x1=\"165\" y1=\"25\" x2=\"62.5\" y2=\"127.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"25\" x2=\"267.5\" y2=\"127.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 62.5 127.5 A 145 145 0 0 0 267.5 127.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 157.2 32.8 L 165.0 40.6 L 172.8 32.8\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"119.1\" y=\"70.9\" width=\"91.7\" height=\"91.7\" fill=\"#fef3c7\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"25\" x2=\"165\" y2=\"162.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><path d=\"M 174.0 70.9 L 174.0 79.9 L 165.0 79.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M 156.0 162.6 L 156.0 153.6 L 165.0 153.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"131.1\" y=\"48.9\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"142.07348696377926\" y=\"61.853026072441494\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">x</text><rect x=\"176.9\" y=\"48.9\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"187.92651303622074\" y=\"61.853026072441494\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">x</text><rect x=\"176.0\" y=\"40.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"180\" y=\"51.92651303622075\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"start\">OU = x</text><rect x=\"215.0\" y=\"107.8\" width=\"23.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"226.85302607244148\" y=\"120.70605214488299\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">2x</text><text x=\"165\" y=\"16\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">O</text><text x=\"107.1\" y=\"67.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">P</text><text x=\"218.9\" y=\"67.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">Q</text><text x=\"218.9\" y=\"174.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">R</text><text x=\"105.1\" y=\"174.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text><text x=\"46.5\" y=\"133.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">M</text><text x=\"277.5\" y=\"133.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">N</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(\\angle POQ = 90^\\circ\\) and \\(OP = OQ\\) by symmetry, \\(\\triangle OUP\\) is a \\(45^\\circ\\text{–}45^\\circ\\text{–}90^\\circ\\) triangle, so \\(OU = PU = x\\). Therefore \\(OT = OU + UT = 3x\\).",
+              "work": "\\(OU = x \\implies OT = x + 2x = 3x\\)"
+            },
+            {
+              "explain": "Apply Pythagoras's theorem to right-angled triangle \\(\\triangle OTS\\) (shaded blue) where \\(OS = 1\\) (radius, red), \\(OT = 3x\\), and \\(ST = x\\) (green).",
+              "work": "\\((3x)^2 + x^2 = 1^2 \\implies 9x^2 + x^2 = 1 \\implies 10x^2 = 1 \\implies x^2 = \\frac{1}{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 196\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><polygon points=\"165,25 165,162.6 119.1,162.6\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><line x1=\"165\" y1=\"25\" x2=\"62.5\" y2=\"127.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"25\" x2=\"267.5\" y2=\"127.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 62.5 127.5 A 145 145 0 0 0 267.5 127.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 157.2 32.8 L 165.0 40.6 L 172.8 32.8\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"119.1\" y=\"70.9\" width=\"91.7\" height=\"91.7\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"25\" x2=\"165\" y2=\"162.6\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><path d=\"M 174.0 70.9 L 174.0 79.9 L 165.0 79.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M 156.0 162.6 L 156.0 153.6 L 165.0 153.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"25\" x2=\"119.1\" y2=\"162.6\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"119.1\" y1=\"162.6\" x2=\"165\" y2=\"162.6\" stroke=\"#16a34a\" stroke-width=\"3\"/><rect x=\"159.5\" y=\"81.6\" width=\"59.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"189\" y=\"93.77953910866225\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">OT = 3x</text><rect x=\"131.1\" y=\"165.6\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"142.07348696377926\" y=\"178.5590782173245\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">x</text><rect x=\"94.2\" y=\"81.6\" width=\"51.7\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"120.07348696377926\" y=\"93.77953910866225\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">OS = 1</text><text x=\"165\" y=\"16\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">O</text><text x=\"107.1\" y=\"67.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">P</text><text x=\"218.9\" y=\"67.9\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">Q</text><text x=\"218.9\" y=\"174.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">R</text><text x=\"105.1\" y=\"174.6\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">S</text><text x=\"46.5\" y=\"133.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">M</text><text x=\"277.5\" y=\"133.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">N</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute the area of the square \\((2x)^2 = 4x^2\\) and simplify.",
+              "work": "\\(\\text{Area} = 4x^2 = 4 \\times \\frac{1}{10} = \\frac{4}{10} = \\frac{2}{5}\\text{ units}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2863,6 +2960,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3b",
+          "type": "mc",
+          "stem": "Express \\(\\sqrt{162}\\) in the form \\(a\\sqrt{b}\\).",
+          "options": [
+            "\\(3\\sqrt{18}\\)",
+            "\\(9\\sqrt{2}\\)",
+            "\\(81\\sqrt{2}\\)",
+            "\\(6\\sqrt{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the largest perfect square factor of \\(162\\): notice \\(162 = 81 \\times 2\\) and \\(\\sqrt{81} = 9\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{162}",
+              "note": "Factor out the largest square factor \\(81\\): \\(\\sqrt{162} = \\sqrt{81 \\times 2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the largest perfect square that divides into \\(162\\).",
+              "work": "\\(162 = 81 \\times 2\\), where \\(81 = 9^2\\)."
+            },
+            {
+              "explain": "Split the square root using \\(\\sqrt{xy} = \\sqrt{x}\\sqrt{y}\\).",
+              "work": "\\(\\sqrt{162} = \\sqrt{81 \\times 2} = \\sqrt{81} \\times \\sqrt{2}\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{81} = 9\\).",
+              "work": "\\(9\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Confirm \\(2\\) has no square factors other than \\(1\\).",
+              "work": "Final answer: \\(9\\sqrt{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1f",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) if \\(7\\sqrt{3} = \\sqrt{a}\\).",
+          "options": [
+            "\\(21\\)",
+            "\\(147\\)",
+            "\\(63\\)",
+            "\\(49\\)"
+          ],
+          "answer": 1,
+          "hint": "Bring \\(7\\) inside the square root by squaring it: \\(7\\sqrt{3} = \\sqrt{7^2 \\times 3} = \\sqrt{49 \\times 3}\\).",
+          "keyPoints": [
+            {
+              "text": "7\\sqrt{3} = \\sqrt{a}",
+              "note": "Square both sides: \\((7\\sqrt{3})^2 = a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(7\\) as a square root.",
+              "work": "\\(7 = \\sqrt{49}\\)"
+            },
+            {
+              "explain": "Combine the product under a single square root.",
+              "work": "\\(7\\sqrt{3} = \\sqrt{49} \\times \\sqrt{3} = \\sqrt{49 \\times 3}\\)"
+            },
+            {
+              "explain": "Multiply \\(49 \\times 3\\).",
+              "work": "\\(49 \\times 3 = 147\\)"
+            },
+            {
+              "explain": "Match \\(\\sqrt{147} = \\sqrt{a}\\) to read \\(a\\).",
+              "work": "\\(a = 147\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1j1",
+          "type": "mc",
+          "stem": "Fully simplify \\(5\\sqrt{28}\\).",
+          "options": [
+            "\\(10\\sqrt{7}\\)",
+            "\\(7\\sqrt{7}\\)",
+            "\\(20\\sqrt{7}\\)",
+            "\\(5\\sqrt{4}\\sqrt{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out the square factor \\(4\\) from \\(28 = 4 \\times 7\\), so \\(\\sqrt{28} = 2\\sqrt{7}\\), then multiply by the \\(5\\) outside.",
+          "keyPoints": [
+            {
+              "text": "5\\sqrt{28}",
+              "note": "\\(\\sqrt{28} = \\sqrt{4 \\times 7} = 2\\sqrt{7}\\), then \\(5 \\times 2\\sqrt{7} = 10\\sqrt{7}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the largest perfect square factor of \\(28\\).",
+              "work": "\\(28 = 4 \\times 7\\)"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{28}\\).",
+              "work": "\\(\\sqrt{28} = \\sqrt{4} \\times \\sqrt{7} = 2\\sqrt{7}\\)"
+            },
+            {
+              "explain": "Multiply by the coefficient \\(5\\) outside.",
+              "work": "\\(5 \\times 2\\sqrt{7}\\)"
+            },
+            {
+              "explain": "Write the fully simplified surd.",
+              "work": "\\(10\\sqrt{7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3313,6 +3527,45 @@
             {
               "explain": "State the simplified surd",
               "work": "\\(3\\sqrt{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q3",
+          "type": "mc",
+          "stem": "Simplify \\(\\sqrt{3} + \\sqrt{27}\\) fully.",
+          "options": [
+            "\\(4\\sqrt{3}\\)",
+            "\\(\\sqrt{30}\\)",
+            "\\(3\\sqrt{3}\\)",
+            "\\(10\\sqrt{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\(\\sqrt{27}\\) by pulling out the square factor \\(9\\): \\(\\sqrt{27} = \\sqrt{9 \\times 3} = 3\\sqrt{3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{27}",
+              "note": "Write as sqrt(9 × 3) = 3*sqrt(3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(27\\) as a product containing the largest square factor, \\(9\\).",
+              "work": "\\(\\sqrt{27} = \\sqrt{9 \\times 3}\\)"
+            },
+            {
+              "explain": "Split the surd and evaluate \\(\\sqrt{9} = 3\\).",
+              "work": "\\(\\sqrt{9} \\times \\sqrt{3} = 3\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Substitute back into the original sum.",
+              "work": "\\(\\sqrt{3} + 3\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Collect like surds (\\(1\\sqrt{3} + 3\\sqrt{3}\\)).",
+              "work": "\\(4\\sqrt{3}\\)"
             }
           ],
           "timeLimit": 60,
@@ -4345,6 +4598,205 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3c",
+          "type": "mc",
+          "stem": "Fully simplify \\((\\sqrt{5} - 8)(\\sqrt{5} + 8)\\).",
+          "options": [
+            "\\(-59\\)",
+            "\\(59\\)",
+            "\\(-39\\)",
+            "\\(5 - 8\\sqrt{5} - 64\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the difference of two squares identity \\((a - b)(a + b) = a^2 - b^2\\) with \\(a = \\sqrt{5}\\) and \\(b = 8\\).",
+          "keyPoints": [
+            {
+              "text": "(\\sqrt{5} - 8)(\\sqrt{5} + 8)",
+              "note": "Conjugate pair: \\((\\sqrt{5})^2 - 8^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the product as a difference of two squares \\((a - b)(a + b) = a^2 - b^2\\).",
+              "work": "Here \\(a = \\sqrt{5}\\) and \\(b = 8\\)."
+            },
+            {
+              "explain": "Apply the identity.",
+              "work": "\\((\\sqrt{5})^2 - 8^2\\)"
+            },
+            {
+              "explain": "Evaluate each square: \\((\\sqrt{5})^2 = 5\\) and \\(8^2 = 64\\).",
+              "work": "\\(5 - 64\\)"
+            },
+            {
+              "explain": "Subtract to obtain the final integer.",
+              "work": "\\(-59\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3d",
+          "type": "mc",
+          "stem": "If \\((2 + 3\\sqrt{5})^2 = a + \\sqrt{b}\\), find the values of \\(a\\) and \\(b\\).",
+          "options": [
+            "\\(a = 49,\\ b = 720\\)",
+            "\\(a = 49,\\ b = 60\\)",
+            "\\(a = 19,\\ b = 720\\)",
+            "\\(a = 49,\\ b = 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((2 + 3\\sqrt{5})^2 = 4 + 12\\sqrt{5} + 45 = 49 + 12\\sqrt{5}\\), then push \\(12\\) inside the square root as \\(\\sqrt{12^2 \\times 5} = \\sqrt{720}\\).",
+          "keyPoints": [
+            {
+              "text": "a + \\sqrt{b}",
+              "note": "Convert \\(12\\sqrt{5}\\) into a single entire surd \\(\\sqrt{144 \\times 5} = \\sqrt{720}\\) to read \\(b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2 + 3\\sqrt{5})^2\\) using \\((x + y)^2 = x^2 + 2xy + y^2\\).",
+              "work": "\\(2^2 + 2(2)(3\\sqrt{5}) + (3\\sqrt{5})^2 = 4 + 12\\sqrt{5} + 9 \\times 5\\)"
+            },
+            {
+              "explain": "Combine the rational terms \\(4 + 45\\).",
+              "work": "\\(4 + 45 + 12\\sqrt{5} = 49 + 12\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Convert \\(12\\sqrt{5}\\) into \\(\\sqrt{b}\\) by squaring \\(12\\) inside the root.",
+              "work": "\\(12\\sqrt{5} = \\sqrt{12^2 \\times 5} = \\sqrt{144 \\times 5} = \\sqrt{720}\\)"
+            },
+            {
+              "explain": "Match \\(49 + \\sqrt{720}\\) against \\(a + \\sqrt{b}\\).",
+              "work": "\\(a = 49\\) and \\(b = 720\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1j2",
+          "type": "mc",
+          "stem": "Fully simplify \\((5\\sqrt{6} - 4)^2\\).",
+          "options": [
+            "\\(166 - 40\\sqrt{6}\\)",
+            "\\(134 - 40\\sqrt{6}\\)",
+            "\\(166 - 20\\sqrt{6}\\)",
+            "\\(150 - 16\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\((a - b)^2 = a^2 - 2ab + b^2\\) with \\(a = 5\\sqrt{6}\\) (so \\(a^2 = 25 \\times 6 = 150\\)) and \\(b = 4\\).",
+          "keyPoints": [
+            {
+              "text": "(5\\sqrt{6} - 4)^2",
+              "note": "\\((5\\sqrt{6})^2 = 25 \\times 6 = 150\\) and \\((-4)^2 = +16\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square formula \\((a - b)^2 = a^2 - 2ab + b^2\\).",
+              "work": "\\((5\\sqrt{6})^2 - 2(5\\sqrt{6})(4) + 4^2\\)"
+            },
+            {
+              "explain": "Evaluate each term carefully.",
+              "work": "\\(25 \\times 6 - 40\\sqrt{6} + 16 = 150 - 40\\sqrt{6} + 16\\)"
+            },
+            {
+              "explain": "Combine the rational terms \\(150 + 16\\).",
+              "work": "\\(166 - 40\\sqrt{6}\\)"
+            },
+            {
+              "explain": "Confirm no further simplification is possible.",
+              "work": "\\(166 - 40\\sqrt{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q9c",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\([x - (1 - \\sqrt{5})][x + (1 - \\sqrt{5})]\\).",
+          "options": [
+            "\\(x^2 - 6 + 2\\sqrt{5}\\)",
+            "\\(x^2 - 6 - 2\\sqrt{5}\\)",
+            "\\(x^2 + 6 - 2\\sqrt{5}\\)",
+            "\\(x^2 - 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Use difference of two squares \\((A - B)(A + B) = A^2 - B^2\\) with \\(A = x\\) and \\(B = 1 - \\sqrt{5}\\), then distribute the minus sign across \\((1 - \\sqrt{5})^2 = 6 - 2\\sqrt{5}\\).",
+          "keyPoints": [
+            {
+              "text": "[x - (1 - \\sqrt{5})][x + (1 - \\sqrt{5})]",
+              "note": "\\(x^2 - (1 - \\sqrt{5})^2 = x^2 - (6 - 2\\sqrt{5})\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the difference of two squares identity with \\(A = x\\) and \\(B = 1 - \\sqrt{5}\\).",
+              "work": "\\(x^2 - (1 - \\sqrt{5})^2\\)"
+            },
+            {
+              "explain": "Expand \\((1 - \\sqrt{5})^2\\) inside brackets.",
+              "work": "\\((1 - \\sqrt{5})^2 = 1 - 2\\sqrt{5} + 5 = 6 - 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Substitute back and distribute the minus sign carefully.",
+              "work": "\\(x^2 - (6 - 2\\sqrt{5}) = x^2 - 6 + 2\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Confirm the expression is fully simplified.",
+              "work": "\\(x^2 - 6 + 2\\sqrt{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q5",
+          "type": "mc",
+          "stem": "Given that \\((1 + 2\\sqrt{3})^2 = a + \\sqrt{b}\\), find the values of \\(a\\) and \\(b\\).",
+          "options": [
+            "\\(a = 13, \\; b = 48\\)",
+            "\\(a = 13, \\; b = 12\\)",
+            "\\(a = 7, \\; b = 48\\)",
+            "\\(a = 13, \\; b = 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((1 + 2\\sqrt{3})^2 = 1 + 4\\sqrt{3} + 12\\), then write \\(4\\sqrt{3}\\) as a single square root \\(\\sqrt{16 \\times 3}\\).",
+          "keyPoints": [
+            {
+              "text": "(1 + 2\\sqrt{3})^2",
+              "note": "Use (p + q)^2 = p^2 + 2pq + q^2."
+            },
+            {
+              "text": "a + \\sqrt{b}",
+              "note": "Move the coefficient 4 inside the square root as 4^2 = 16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the perfect square using \\((p + q)^2 = p^2 + 2pq + q^2\\).",
+              "work": "\\(1^2 + 2(1)(2\\sqrt{3}) + (2\\sqrt{3})^2\\)"
+            },
+            {
+              "explain": "Evaluate each term, noting \\((2\\sqrt{3})^2 = 4 \\times 3 = 12\\).",
+              "work": "\\(1 + 4\\sqrt{3} + 12 = 13 + 4\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Rewrite \\(4\\sqrt{3}\\) as a single surd \\(\\sqrt{b}\\) by squaring \\(4\\) inside the root.",
+              "work": "\\(4\\sqrt{3} = \\sqrt{4^2 \\times 3} = \\sqrt{16 \\times 3} = \\sqrt{48}\\)"
+            },
+            {
+              "explain": "Match \\(13 + \\sqrt{48} = a + \\sqrt{b}\\) to read off \\(a\\) and \\(b\\).",
+              "work": "\\(a = 13, \\quad b = 48\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5236,6 +5688,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y9-yr-q3a",
+          "type": "mc",
+          "stem": "Express \\(\\frac{3}{\\sqrt{5}}\\) with a rational denominator.",
+          "options": [
+            "\\(\\frac{3\\sqrt{5}}{5}\\)",
+            "\\(\\frac{\\sqrt{15}}{5}\\)",
+            "\\(\\frac{3\\sqrt{5}}{25}\\)",
+            "\\(3\\sqrt{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both the numerator and the denominator by \\(\\sqrt{5}\\) so that \\(\\sqrt{5} \\times \\sqrt{5} = 5\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply top and bottom by \\(\\sqrt{5}\\) to remove the surd from the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction by \\(\\frac{\\sqrt{5}}{\\sqrt{5}}\\) (which equals \\(1\\), so the value does not change).",
+              "work": "\\(\\frac{3}{\\sqrt{5}} \\times \\frac{\\sqrt{5}}{\\sqrt{5}}\\)"
+            },
+            {
+              "explain": "Multiply the numerators together.",
+              "work": "\\(3 \\times \\sqrt{5} = 3\\sqrt{5}\\)"
+            },
+            {
+              "explain": "Multiply the denominators together using \\(\\sqrt{5} \\times \\sqrt{5} = 5\\).",
+              "work": "\\(\\sqrt{5} \\times \\sqrt{5} = 5\\)"
+            },
+            {
+              "explain": "Write the simplified fraction with a rational denominator.",
+              "work": "\\(\\frac{3\\sqrt{5}}{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y9-yr-q1k",
+          "type": "mc",
+          "stem": "Express \\(\\frac{5}{4 - \\sqrt{3}}\\) with a rational denominator, in simplest form.",
+          "options": [
+            "\\(\\frac{5(4 + \\sqrt{3})}{13}\\)",
+            "\\(\\frac{5(4 + \\sqrt{3})}{19}\\)",
+            "\\(\\frac{5(4 - \\sqrt{3})}{13}\\)",
+            "\\(\\frac{20 + \\sqrt{3}}{13}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by the conjugate \\(4 + \\sqrt{3}\\) so the denominator becomes \\(4^2 - (\\sqrt{3})^2 = 16 - 3 = 13\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Multiply top and bottom by the conjugate \\(4 + \\sqrt{3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(4 + \\sqrt{3}\\).",
+              "work": "\\(\\frac{5}{4 - \\sqrt{3}} \\times \\frac{4 + \\sqrt{3}}{4 + \\sqrt{3}}\\)"
+            },
+            {
+              "explain": "Expand the denominator using the difference of two squares.",
+              "work": "\\((4 - \\sqrt{3})(4 + \\sqrt{3}) = 4^2 - (\\sqrt{3})^2 = 16 - 3 = 13\\)"
+            },
+            {
+              "explain": "Write the fraction with the rational denominator.",
+              "work": "\\(\\frac{5(4 + \\sqrt{3})}{13}\\)"
+            },
+            {
+              "explain": "Check that \\(5\\) and \\(13\\) share no common factor.",
+              "work": "\\(\\frac{5(4 + \\sqrt{3})}{13}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q4i",
+          "type": "mc",
+          "stem": "Express \\(\\dfrac{1}{2\\sqrt{7}}\\) with a rational denominator in simplest form.",
+          "options": [
+            "\\(\\dfrac{\\sqrt{7}}{14}\\)",
+            "\\(\\dfrac{\\sqrt{7}}{7}\\)",
+            "\\(\\dfrac{2\\sqrt{7}}{7}\\)",
+            "\\(\\dfrac{1}{14}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply numerator and denominator by \\(\\sqrt{7}\\) so the denominator becomes \\(2 \\times 7 = 14\\).",
+          "keyPoints": [
+            {
+              "text": "rational denominator",
+              "note": "Eliminate the surd from the denominator by multiplying top and bottom by sqrt(7)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both numerator and denominator by \\(\\sqrt{7}\\).",
+              "work": "\\(\\frac{1}{2\\sqrt{7}} \\times \\frac{\\sqrt{7}}{\\sqrt{7}}\\)"
+            },
+            {
+              "explain": "Use \\(\\sqrt{7} \\times \\sqrt{7} = 7\\) in the denominator.",
+              "work": "\\(\\frac{\\sqrt{7}}{2 \\times 7}\\)"
+            },
+            {
+              "explain": "Multiply \\(2 \\times 7 = 14\\).",
+              "work": "\\(\\frac{\\sqrt{7}}{14}\\)"
+            },
+            {
+              "explain": "Confirm the denominator is rational and the fraction is in simplest form.",
+              "work": "\\(\\frac{\\sqrt{7}}{14}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q4ii",
+          "type": "mc",
+          "stem": "Express \\(\\dfrac{10}{5 - 3\\sqrt{2}}\\) with a rational denominator in simplest form.",
+          "options": [
+            "\\(\\dfrac{50 + 30\\sqrt{2}}{7}\\)",
+            "\\(\\dfrac{50 - 30\\sqrt{2}}{7}\\)",
+            "\\(\\dfrac{50 + 30\\sqrt{2}}{19}\\)",
+            "\\(\\dfrac{10 + 6\\sqrt{2}}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply top and bottom by the conjugate \\(5 + 3\\sqrt{2}\\) and use the difference of two squares in the denominator.",
+          "keyPoints": [
+            {
+              "text": "5 - 3\\sqrt{2}",
+              "note": "Its conjugate is 5 + 3*sqrt(2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply numerator and denominator by the conjugate \\(5 + 3\\sqrt{2}\\).",
+              "work": "\\(\\frac{10}{5 - 3\\sqrt{2}} \\times \\frac{5 + 3\\sqrt{2}}{5 + 3\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\(10(5 + 3\\sqrt{2}) = 50 + 30\\sqrt{2}\\).",
+              "work": "\\(\\text{Numerator} = 50 + 30\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Expand the denominator using \\((a - b)(a + b) = a^2 - b^2\\), noting \\((3\\sqrt{2})^2 = 9 \\times 2 = 18\\).",
+              "work": "\\(5^2 - (3\\sqrt{2})^2 = 25 - 18 = 7\\)"
+            },
+            {
+              "explain": "Write the rationalised fraction.",
+              "work": "\\(\\frac{50 + 30\\sqrt{2}}{7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5547,6 +6155,92 @@
             {
               "explain": "Therefore, \\(\\dfrac{5}{9} = 0.\\dot{5}\\).",
               "work": "\\(\\text{Answer: } 0.\\dot{5}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sa-q2",
+          "type": "mc",
+          "stem": "Evaluate \\(\\sqrt{\\dfrac{3^2 + 12^2}{231 - 12^2}}\\) correct to \\(3\\) significant figures.",
+          "options": [
+            "\\(1.33\\)",
+            "\\(1.32\\)",
+            "\\(1.76\\)",
+            "\\(1.326\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the numerator (\\(9 + 144 = 153\\)) and denominator (\\(231 - 144 = 87\\)) first, divide, take the square root, and round to \\(3\\) significant figures.",
+          "keyPoints": [
+            {
+              "text": "3^2 + 12^2",
+              "note": "9 + 144 = 153."
+            },
+            {
+              "text": "231 - 12^2",
+              "note": "231 - 144 = 87."
+            },
+            {
+              "text": "3\\) significant figures",
+              "note": "Count the first three non-zero digits and check the fourth."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the numerator and denominator inside the square root.",
+              "work": "\\(\\text{Numerator} = 3^2 + 12^2 = 9 + 144 = 153, \\quad \\text{Denominator} = 231 - 144 = 87\\)"
+            },
+            {
+              "explain": "Divide \\(153\\) by \\(87\\).",
+              "work": "\\(\\frac{153}{87} = \\frac{51}{29} \\approx 1.7586207\\)"
+            },
+            {
+              "explain": "Take the square root using a calculator.",
+              "work": "\\(\\sqrt{1.7586207} \\approx 1.3261299\\ldots\\)"
+            },
+            {
+              "explain": "Round to \\(3\\) significant figures (the fourth digit is \\(6 \\ge 5\\), so round up).",
+              "work": "\\(1.33\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y9-yr-sj-q3",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\sqrt{x + 1} - \\sqrt{x - 1} = 1\\).",
+          "options": [
+            "\\(x = \\dfrac{5}{4}\\)",
+            "\\(x = \\dfrac{3}{4}\\)",
+            "\\(x = \\dfrac{5}{2}\\)",
+            "\\(x = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Square both sides once to get \\(2x - 2\\sqrt{x^2 - 1} = 1\\), isolate the remaining square root, and square both sides a second time.",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{x + 1} - \\sqrt{x - 1} = 1",
+              "note": "Square both sides twice to eliminate both radicals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Square both sides using \\((A - B)^2 = A^2 - 2AB + B^2\\).",
+              "work": "\\((x + 1) - 2\\sqrt{(x + 1)(x - 1)} + (x - 1) = 1\\)"
+            },
+            {
+              "explain": "Combine like terms and isolate the square root term.",
+              "work": "\\(2x - 2\\sqrt{x^2 - 1} = 1 \\implies 2\\sqrt{x^2 - 1} = 2x - 1\\)"
+            },
+            {
+              "explain": "Square both sides again to eliminate the remaining square root.",
+              "work": "\\(4(x^2 - 1) = (2x - 1)^2 \\implies 4x^2 - 4 = 4x^2 - 4x + 1\\)"
+            },
+            {
+              "explain": "Cancel \\(4x^2\\) from both sides, solve for \\(x\\), and check (\\(\\sqrt{9/4} - \\sqrt{1/4} = \\frac{3}{2} - \\frac{1}{2} = 1\\)).",
+              "work": "\\(-4 = -4x + 1 \\implies 4x = 5 \\implies x = \\frac{5}{4}\\)"
             }
           ],
           "timeLimit": 60,

@@ -1279,6 +1279,45 @@
           "figure": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 148\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"148\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><polygon points=\"110,74 166.0,74.0 138.0,122.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"110,74 138.0,122.5 82.0,122.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"110,74 82.0,122.5 54.0,74.0\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"110,74 54.0,74.0 82.0,25.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"110,74 82.0,25.5 138.0,25.5\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"110,74 138.0,25.5 166.0,74.0\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
           }
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q1",
+          "type": "mc",
+          "stem": "Sarah was asked to find \\(\\frac{1}{3}\\) of \\(\\frac{3}{4}\\). In mathematical language, \"of\" means:",
+          "options": [
+            "Addition",
+            "Subtraction",
+            "Multiplication",
+            "Division"
+          ],
+          "answer": 2,
+          "hint": "Taking a fraction \"of\" another quantity means multiplying the two quantities together.",
+          "keyPoints": [
+            {
+              "text": "\"of\"",
+              "note": "In fraction and percentage problems, \"of\" translates to multiplication (\\(\\times\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall what finding a fraction of a quantity means.",
+              "work": "\\(\\frac{1}{3}\\text{ of } \\frac{3}{4} = \\frac{1}{3} \\times \\frac{3}{4}\\)"
+            },
+            {
+              "explain": "Notice that multiplying by \\(\\frac{1}{3}\\) takes one-third of the second fraction (giving \\(\\frac{1}{4}\\)).",
+              "work": "\\(\\frac{1}{3} \\times \\frac{3}{4} = \\frac{1}{4}\\)"
+            },
+            {
+              "explain": "Eliminate addition, subtraction, and division.",
+              "work": "\"Of\" always means multiplication."
+            },
+            {
+              "explain": "State the operation.",
+              "work": "Multiplication."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2624,6 +2663,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q3",
+          "type": "mc",
+          "stem": "If \\(\\frac{6}{8} = \\frac{x}{4}\\), what is the value of \\(x\\)?",
+          "options": [
+            "\\(2\\)",
+            "\\(3\\)",
+            "\\(4\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "Look at how the denominator changes from \\(8\\) to \\(4\\) (divided by \\(2\\)), and do the exact same operation to the numerator \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{6}{8} = \\frac{x}{4}",
+              "note": "For equivalent fractions, divide (or multiply) numerator and denominator by the same number."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the denominators \\(8\\) and \\(4\\).",
+              "work": "\\(8 \\div 2 = 4\\)"
+            },
+            {
+              "explain": "Apply the exact same division by \\(2\\) to the numerator \\(6\\) to keep the fractions equivalent.",
+              "work": "\\(x = 6 \\div 2\\)"
+            },
+            {
+              "explain": "Compute the value of \\(x\\).",
+              "work": "\\(x = 3\\)"
+            },
+            {
+              "explain": "Verify by simplifying \\(\\frac{6}{8}\\): dividing top and bottom by \\(2\\) gives \\(\\frac{3}{4}\\).",
+              "work": "\\(x = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q1",
+          "type": "mc",
+          "stem": "Find the missing numbers \\(a\\) and \\(b\\) to complete the equivalent fractions: \\(\\dfrac{10}{30} = \\dfrac{1}{a} = \\dfrac{5}{b}\\).",
+          "options": [
+            "\\(a = 3, \\; b = 15\\)",
+            "\\(a = 3, \\; b = 25\\)",
+            "\\(a = 20, \\; b = 15\\)",
+            "\\(a = 3, \\; b = 6\\)"
+          ],
+          "answer": 0,
+          "hint": "First simplify \\(\\frac{10}{30}\\) by dividing numerator and denominator by \\(10\\) to find \\(a\\), then multiply both by \\(5\\) to find \\(b\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{10}{30} = \\dfrac{1}{a} = \\dfrac{5}{b}",
+              "note": "Divide or multiply both top and bottom by the same number."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify \\(\\frac{10}{30}\\) by dividing both numerator and denominator by \\(10\\).",
+              "work": "\\(\\frac{10 \\div 10}{30 \\div 10} = \\frac{1}{3}\\)"
+            },
+            {
+              "explain": "Compare \\(\\frac{1}{3}\\) with \\(\\frac{1}{a}\\) to read off \\(a\\).",
+              "work": "\\(a = 3\\)"
+            },
+            {
+              "explain": "Multiply both numerator and denominator of \\(\\frac{1}{3}\\) by \\(5\\) to get a numerator of \\(5\\).",
+              "work": "\\(\\frac{1 \\times 5}{3 \\times 5} = \\frac{5}{15}\\)"
+            },
+            {
+              "explain": "Compare \\(\\frac{5}{15}\\) with \\(\\frac{5}{b}\\) to read off \\(b\\).",
+              "work": "\\(a = 3, \\quad b = 15\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3232,6 +3349,123 @@
             {
               "explain": "Check simplest form",
               "work": "\\(\\text{HCF}(176, 65) = 1\\), so \\(\\frac{176}{65}\\) (or \\(2\\frac{46}{65}\\)) is fully simplified."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q1",
+          "type": "mc",
+          "stem": "Convert \\(3\\frac{4}{7}\\) to an improper fraction.",
+          "options": [
+            "\\(\\frac{19}{7}\\)",
+            "\\(\\frac{25}{7}\\)",
+            "\\(\\frac{14}{7}\\)",
+            "\\(\\frac{34}{7}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the whole number \\(3\\) by the denominator \\(7\\), add the numerator \\(4\\), and keep the denominator \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "3\\frac{4}{7}",
+              "note": "Use \\(\\frac{\\text{whole} \\times \\text{denominator} + \\text{numerator}}{\\text{denominator}}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the whole number \\(3\\) as sevenths by multiplying by \\(7\\).",
+              "work": "\\(3 = \\frac{3 \\times 7}{7} = \\frac{21}{7}\\)"
+            },
+            {
+              "explain": "Add the remaining \\(\\frac{4}{7}\\).",
+              "work": "\\(3\\frac{4}{7} = \\frac{21}{7} + \\frac{4}{7}\\)"
+            },
+            {
+              "explain": "Add the numerators while keeping the denominator \\(7\\).",
+              "work": "\\(\\frac{21 + 4}{7} = \\frac{25}{7}\\)"
+            },
+            {
+              "explain": "Confirm the result is an improper fraction (numerator larger than denominator).",
+              "work": "\\(\\frac{25}{7}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q2",
+          "type": "mc",
+          "stem": "Convert \\(\\frac{62}{9}\\) to a mixed numeral.",
+          "options": [
+            "\\(6\\frac{7}{9}\\)",
+            "\\(6\\frac{8}{9}\\)",
+            "\\(7\\frac{1}{9}\\)",
+            "\\(5\\frac{8}{9}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(62\\) by \\(9\\): \\(9 \\times 6 = 54\\) with remainder \\(62 - 54 = 8\\). Write the quotient as the whole number and the remainder over \\(9\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{62}{9}",
+              "note": "Divide numerator by denominator: quotient becomes the whole number, remainder becomes the new numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find how many whole times \\(9\\) goes into \\(62\\).",
+              "work": "\\(9 \\times 6 = 54\\) (and \\(9 \\times 7 = 63\\) is too big), so the whole number is \\(6\\)."
+            },
+            {
+              "explain": "Find the remainder after taking out \\(6\\) groups of \\(9\\).",
+              "work": "\\(62 - 54 = 8\\)"
+            },
+            {
+              "explain": "Write the remainder over the original denominator \\(9\\).",
+              "work": "\\(6\\frac{8}{9}\\)"
+            },
+            {
+              "explain": "Check by converting back: \\(6 \\times 9 + 8 = 54 + 8 = 62\\).",
+              "work": "\\(\\frac{62}{9} = 6\\frac{8}{9}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q3",
+          "type": "mc",
+          "stem": "Which explanation correctly shows why \\(\\frac{5}{4}\\) is greater than \\(1\\)?",
+          "options": [
+            "Because \\(\\frac{5}{4} = \\frac{4}{4} + \\frac{1}{4} = 1 + \\frac{1}{4} = 1\\frac{1}{4}\\), which is \\(\\frac{1}{4}\\) more than \\(1\\).",
+            "Because \\(5 + 4 = 9\\), which is greater than \\(1\\).",
+            "Because the denominator \\(4\\) is greater than \\(1\\).",
+            "Because every fraction with \\(5\\) in the numerator is greater than \\(1\\)."
+          ],
+          "answer": 0,
+          "hint": "One whole is \\(\\frac{4}{4}\\). Split \\(\\frac{5}{4}\\) into \\(\\frac{4}{4} + \\frac{1}{4}\\) to see it equals \\(1\\frac{1}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{5}{4}",
+              "note": "An improper fraction has numerator \\(>\\) denominator, so its value is strictly greater than \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(1\\) whole in quarters.",
+              "work": "\\(1 = \\frac{4}{4}\\)"
+            },
+            {
+              "explain": "Split \\(\\frac{5}{4}\\) into one whole plus the extra quarter.",
+              "work": "\\(\\frac{5}{4} = \\frac{4}{4} + \\frac{1}{4} = 1 + \\frac{1}{4} = 1\\frac{1}{4}\\)"
+            },
+            {
+              "explain": "Compare \\(1\\frac{1}{4}\\) with \\(1\\).",
+              "work": "Since \\(\\frac{1}{4} > 0\\), \\(1\\frac{1}{4} > 1\\)."
+            },
+            {
+              "explain": "Conclude why \\(\\frac{5}{4} > 1\\).",
+              "work": "\\(\\frac{5}{4} = 1\\frac{1}{4}\\), which is \\(\\frac{1}{4}\\) greater than \\(1\\)."
             }
           ],
           "timeLimit": 60,
@@ -3898,6 +4132,84 @@
               "note": "Compare percentages or decimals, not the raw marks."
             }
           ]
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q4",
+          "type": "mc",
+          "stem": "Arrange the fractions \\(\\frac{5}{8},\\ \\frac{3}{4},\\ \\frac{7}{12}\\) in ascending order.",
+          "options": [
+            "\\(\\frac{5}{8},\\ \\frac{7}{12},\\ \\frac{3}{4}\\)",
+            "\\(\\frac{7}{12},\\ \\frac{5}{8},\\ \\frac{3}{4}\\)",
+            "\\(\\frac{3}{4},\\ \\frac{5}{8},\\ \\frac{7}{12}\\)",
+            "\\(\\frac{7}{12},\\ \\frac{3}{4},\\ \\frac{5}{8}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert all three fractions to equivalent fractions with the lowest common denominator \\(24\\), then order from smallest to largest.",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Ascending means from smallest to largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCM) of \\(8, 4,\\) and \\(12\\).",
+              "work": "\\(\\text{LCM}(8, 4, 12) = 24\\)"
+            },
+            {
+              "explain": "Convert each fraction to an equivalent fraction with denominator \\(24\\).",
+              "work": "\\(\\frac{5}{8} = \\frac{5 \\times 3}{8 \\times 3} = \\frac{15}{24}\\), \\(\\frac{3}{4} = \\frac{3 \\times 6}{4 \\times 6} = \\frac{18}{24}\\), \\(\\frac{7}{12} = \\frac{7 \\times 2}{12 \\times 2} = \\frac{14}{24}\\)."
+            },
+            {
+              "explain": "Compare the numerators in ascending (smallest to largest) order.",
+              "work": "\\(14 < 15 < 18 \\implies \\frac{14}{24} < \\frac{15}{24} < \\frac{18}{24}\\)"
+            },
+            {
+              "explain": "Rewrite in the original fraction form.",
+              "work": "\\(\\frac{7}{12},\\ \\frac{5}{8},\\ \\frac{3}{4}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q9",
+          "type": "mc",
+          "stem": "Farmer Sophie has \\(\\frac{5}{8}\\) metres of fencing left to use to fence her paddock. Would she have enough fencing if she requires \\(\\frac{7}{12}\\) metres of fencing to finish the job?",
+          "options": [
+            "Yes, because \\(\\frac{5}{8} = \\frac{15}{24}\\) is greater than \\(\\frac{7}{12} = \\frac{14}{24}\\).",
+            "No, because \\(5 < 7\\) and \\(8 < 12\\).",
+            "No, because \\(\\frac{5}{8} = \\frac{10}{24}\\) is less than \\(\\frac{7}{12} = \\frac{14}{24}\\).",
+            "Yes, because \\(\\frac{5}{8}\\) and \\(\\frac{7}{12}\\) are equal."
+          ],
+          "answer": 0,
+          "hint": "Convert both fractions to the common denominator \\(24\\) so you can compare what Sophie has (\\(\\frac{15}{24}\\)) with what she needs (\\(\\frac{14}{24}\\)).",
+          "keyPoints": [
+            {
+              "text": "\\frac{5}{8}\\) metres of fencing",
+              "note": "Compare \\(\\frac{5}{8}\\) and \\(\\frac{7}{12}\\) using common denominator \\(\\text{LCM}(8, 12) = 24\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(8\\) and \\(12\\).",
+              "work": "\\(\\text{LCM}(8, 12) = 24\\)"
+            },
+            {
+              "explain": "Convert both fractions to twenty-fourths.",
+              "work": "\\(\\frac{5}{8} = \\frac{5 \\times 3}{8 \\times 3} = \\frac{15}{24}\\) and \\(\\frac{7}{12} = \\frac{7 \\times 2}{12 \\times 2} = \\frac{14}{24}\\)."
+            },
+            {
+              "explain": "Compare the two fractions.",
+              "work": "Since \\(15 > 14\\), \\(\\frac{15}{24} > \\frac{14}{24}\\), i.e., \\(\\frac{5}{8} > \\frac{7}{12}\\)."
+            },
+            {
+              "explain": "Conclude whether Sophie has enough fencing.",
+              "work": "Yes, she has enough fencing (with \\(\\frac{1}{24}\\text{ m}\\) to spare)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5941,6 +6253,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q5a",
+          "type": "mc",
+          "stem": "Calculate \\(\\frac{3}{7} + \\frac{2}{7}\\).",
+          "options": [
+            "\\(\\frac{5}{14}\\)",
+            "\\(\\frac{5}{7}\\)",
+            "\\(\\frac{6}{7}\\)",
+            "\\(\\frac{1}{7}\\)"
+          ],
+          "answer": 1,
+          "hint": "The denominators are already the same (\\(7\\)), so simply add the numerators and keep the denominator \\(7\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{7} + \\frac{2}{7}",
+              "note": "Same denominator: add numerators only, never add the denominators."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check that both fractions share the same denominator.",
+              "work": "Both fractions have denominator \\(7\\)."
+            },
+            {
+              "explain": "Combine the numerators over the common denominator \\(7\\).",
+              "work": "\\(\\frac{3 + 2}{7}\\)"
+            },
+            {
+              "explain": "Add the numerators.",
+              "work": "\\(\\frac{5}{7}\\)"
+            },
+            {
+              "explain": "Confirm \\(\\frac{5}{7}\\) is already in simplest form.",
+              "work": "Final answer: \\(\\frac{5}{7}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q5c",
+          "type": "mc",
+          "stem": "Calculate \\(\\frac{4}{5} \\div \\frac{8}{15}\\).",
+          "options": [
+            "\\(\\frac{32}{75}\\)",
+            "\\(\\frac{2}{3}\\)",
+            "\\(1\\frac{1}{2}\\)",
+            "\\(3\\)"
+          ],
+          "answer": 2,
+          "hint": "To divide by a fraction, multiply by its reciprocal (keep, change, flip): \\(\\frac{4}{5} \\times \\frac{15}{8}\\), then simplify.",
+          "keyPoints": [
+            {
+              "text": "\\frac{4}{5} \\div \\frac{8}{15}",
+              "note": "Keep the first fraction, change \\(\\div\\) to \\(\\times\\), and flip the second fraction to \\(\\frac{15}{8}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as multiplication by the reciprocal of \\(\\frac{8}{15}\\).",
+              "work": "\\(\\frac{4}{5} \\div \\frac{8}{15} = \\frac{4}{5} \\times \\frac{15}{8}\\)"
+            },
+            {
+              "explain": "Cross-cancel common factors (divide \\(4\\) and \\(8\\) by \\(4\\); divide \\(15\\) and \\(5\\) by \\(5\\)).",
+              "work": "\\(\\frac{1}{1} \\times \\frac{3}{2}\\)"
+            },
+            {
+              "explain": "Multiply the simplified numerators and denominators.",
+              "work": "\\(\\frac{3}{2}\\)"
+            },
+            {
+              "explain": "Write as a mixed numeral.",
+              "work": "\\(\\frac{3}{2} = 1\\frac{1}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q6",
+          "type": "mc",
+          "stem": "What is \\(\\frac{3}{8}\\) of \\(24\\) hours?",
+          "options": [
+            "\\(3\\text{ hours}\\)",
+            "\\(6\\text{ hours}\\)",
+            "\\(9\\text{ hours}\\)",
+            "\\(12\\text{ hours}\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide \\(24\\) by \\(8\\) first to find \\(\\frac{1}{8}\\) of \\(24\\) (\\(3\\) hours), then multiply by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{8}\\) of \\(24\\) hours",
+              "note": "Compute \\(\\frac{3}{8} \\times 24\\) by cancelling \\(24 \\div 8 = 3\\) first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Replace \"of\" with multiplication.",
+              "work": "\\(\\frac{3}{8} \\times 24\\)"
+            },
+            {
+              "explain": "Divide \\(24\\) by the denominator \\(8\\).",
+              "work": "\\(24 \\div 8 = 3\\)"
+            },
+            {
+              "explain": "Multiply the result by the numerator \\(3\\).",
+              "work": "\\(3 \\times 3 = 9\\)"
+            },
+            {
+              "explain": "Include the unit.",
+              "work": "\\(9\\text{ hours}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q8a",
+          "type": "mc",
+          "stem": "Simplify fully \\(\\frac{14}{15} - \\frac{10}{15}\\).",
+          "options": [
+            "\\(\\frac{4}{15}\\)",
+            "\\(\\frac{4}{30}\\)",
+            "\\(\\frac{24}{15}\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "Both fractions already share denominator \\(15\\), so subtract the numerators and keep \\(15\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{14}{15} - \\frac{10}{15}",
+              "note": "Same denominator: subtract numerators only."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify that both fractions have the same denominator \\(15\\).",
+              "work": "\\(\\frac{14 - 10}{15}\\)"
+            },
+            {
+              "explain": "Subtract the numerators.",
+              "work": "\\(14 - 10 = 4\\)"
+            },
+            {
+              "explain": "Write the resulting fraction.",
+              "work": "\\(\\frac{4}{15}\\)"
+            },
+            {
+              "explain": "Check if \\(\\frac{4}{15}\\) simplifies further: \\(\\text{HCF}(4, 15) = 1\\), so it is fully simplified.",
+              "work": "\\(\\frac{4}{15}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q8b",
+          "type": "mc",
+          "stem": "Simplify fully \\(\\frac{2}{3} + \\frac{1}{6}\\).",
+          "options": [
+            "\\(\\frac{3}{9}\\)",
+            "\\(\\frac{5}{6}\\)",
+            "\\(\\frac{3}{6}\\)",
+            "\\(\\frac{7}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(\\frac{2}{3}\\) to sixths (\\(\\frac{4}{6}\\)) first so both fractions have the common denominator \\(6\\), then add.",
+          "keyPoints": [
+            {
+              "text": "\\frac{2}{3} + \\frac{1}{6}",
+              "note": "Use common denominator \\(6\\): \\(\\frac{2}{3} = \\frac{4}{6}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(3\\) and \\(6\\), which is \\(6\\).",
+              "work": "Convert \\(\\frac{2}{3} = \\frac{2 \\times 2}{3 \\times 2} = \\frac{4}{6}\\)."
+            },
+            {
+              "explain": "Rewrite the addition with the common denominator.",
+              "work": "\\(\\frac{4}{6} + \\frac{1}{6}\\)"
+            },
+            {
+              "explain": "Add the numerators.",
+              "work": "\\(\\frac{4 + 1}{6} = \\frac{5}{6}\\)"
+            },
+            {
+              "explain": "Confirm \\(\\frac{5}{6}\\) is in simplest form.",
+              "work": "\\(\\frac{5}{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q8c",
+          "type": "mc",
+          "stem": "Simplify fully \\(\\frac{5}{6} \\times \\frac{2}{15}\\).",
+          "options": [
+            "\\(\\frac{10}{90}\\)",
+            "\\(\\frac{1}{9}\\)",
+            "\\(\\frac{7}{21}\\)",
+            "\\(\\frac{1}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Cross-cancel before multiplying: divide \\(5\\) and \\(15\\) by \\(5\\), and divide \\(2\\) and \\(6\\) by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "Simplify fully",
+              "note": "Always reduce \\(\\frac{10}{90}\\) to lowest terms \\(\\frac{1}{9}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-cancel \\(5\\) and \\(15\\) by dividing both by \\(5\\).",
+              "work": "\\(\\frac{1}{6} \\times \\frac{2}{3}\\)"
+            },
+            {
+              "explain": "Cross-cancel \\(2\\) and \\(6\\) by dividing both by \\(2\\).",
+              "work": "\\(\\frac{1}{3} \\times \\frac{1}{3}\\)"
+            },
+            {
+              "explain": "Multiply numerators together and denominators together.",
+              "work": "\\(\\frac{1 \\times 1}{3 \\times 3} = \\frac{1}{9}\\)"
+            },
+            {
+              "explain": "Confirm \\(\\frac{1}{9}\\) is fully simplified.",
+              "work": "\\(\\frac{1}{9}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs18-y7-t2-s2-q8d",
+          "type": "mc",
+          "stem": "Simplify fully \\(2\\frac{2}{5} \\div \\frac{4}{15}\\).",
+          "options": [
+            "\\(\\frac{16}{25}\\)",
+            "\\(3\\)",
+            "\\(9\\)",
+            "\\(6\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(2\\frac{2}{5}\\) to the improper fraction \\(\\frac{12}{5}\\) first, then multiply by the reciprocal \\(\\frac{15}{4}\\) and cross-cancel.",
+          "keyPoints": [
+            {
+              "text": "2\\frac{2}{5} \\div \\frac{4}{15}",
+              "note": "Convert mixed numeral to \\(\\frac{12}{5}\\), then invert and multiply by \\(\\frac{15}{4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\frac{2}{5}\\) to an improper fraction.",
+              "work": "\\(2\\frac{2}{5} = \\frac{2 \\times 5 + 2}{5} = \\frac{12}{5}\\)"
+            },
+            {
+              "explain": "Change division to multiplication by the reciprocal of \\(\\frac{4}{15}\\).",
+              "work": "\\(\\frac{12}{5} \\times \\frac{15}{4}\\)"
+            },
+            {
+              "explain": "Cross-cancel: \\(12 \\div 4 = 3\\) and \\(15 \\div 5 = 3\\).",
+              "work": "\\(\\frac{3}{1} \\times \\frac{3}{1}\\)"
+            },
+            {
+              "explain": "Multiply to get the final whole number.",
+              "work": "\\(3 \\times 3 = 9\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs16-y7-t2-s1-q3a",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{1}{2} + \\dfrac{1}{6}\\).",
+          "options": [
+            "\\(\\dfrac{2}{3}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{2}{8}\\)",
+            "\\(\\dfrac{5}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(\\frac{1}{2}\\) with denominator \\(6\\), add the numerators, and simplify the final fraction.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{1}{2} + \\dfrac{1}{6}",
+              "note": "Lowest common denominator of 2 and 6 is 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(2\\) and \\(6\\), which is \\(6\\).",
+              "work": "\\(\\text{LCD}(2, 6) = 6\\)"
+            },
+            {
+              "explain": "Convert \\(\\frac{1}{2}\\) to an equivalent fraction with denominator \\(6\\).",
+              "work": "\\(\\frac{1 \\times 3}{2 \\times 3} = \\frac{3}{6}\\)"
+            },
+            {
+              "explain": "Add the two fractions with the common denominator \\(6\\).",
+              "work": "\\(\\frac{3}{6} + \\frac{1}{6} = \\frac{4}{6}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\frac{4}{6}\\) by dividing numerator and denominator by \\(2\\).",
+              "work": "\\(\\frac{4 \\div 2}{6 \\div 2} = \\frac{2}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6693,6 +7317,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q6",
+          "type": "mc",
+          "stem": "A girl caught a train for two fifths of the journey to school then caught a bus for one twelfth of the journey. She walked for the remainder of the journey. What fraction of the distance did she have to walk?",
+          "options": [
+            "\\(\\frac{29}{60}\\)",
+            "\\(\\frac{31}{60}\\)",
+            "\\(\\frac{14}{17}\\)",
+            "\\(\\frac{3}{17}\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the train and bus fractions (\\(\\frac{2}{5} + \\frac{1}{12}\\)) using common denominator \\(60\\), then subtract that sum from \\(1\\) whole journey.",
+          "keyPoints": [
+            {
+              "text": "remainder of the journey",
+              "note": "The whole journey is \\(1\\), so walking fraction \\(= 1 - \\left(\\frac{2}{5} + \\frac{1}{12}\\right)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the fractions travelled by train and by bus.",
+              "work": "Train \\(= \\frac{2}{5}\\), Bus \\(= \\frac{1}{12}\\)."
+            },
+            {
+              "explain": "Add the train and bus fractions using the common denominator \\(\\text{LCM}(5, 12) = 60\\).",
+              "work": "\\(\\frac{2}{5} + \\frac{1}{12} = \\frac{24}{60} + \\frac{5}{60} = \\frac{29}{60}\\)"
+            },
+            {
+              "explain": "Subtract the combined train-and-bus fraction from \\(1\\) whole journey (\\(\\frac{60}{60}\\)).",
+              "work": "\\(1 - \\frac{29}{60} = \\frac{60}{60} - \\frac{29}{60}\\)"
+            },
+            {
+              "explain": "Evaluate the remaining fraction walked.",
+              "work": "\\(\\frac{31}{60}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6788,6 +7451,45 @@
             "variant": false,
             "origin": "teacher"
           }
+        },
+        {
+          "id": "wghs14-y7-t2-s2-q5b",
+          "type": "mc",
+          "stem": "Calculate \\(3\\frac{1}{3} - 1\\frac{1}{4}\\).",
+          "options": [
+            "\\(2\\frac{1}{12}\\)",
+            "\\(2\\frac{1}{7}\\)",
+            "\\(1\\frac{11}{12}\\)",
+            "\\(2\\frac{7}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract the whole numbers (\\(3 - 1 = 2\\)) and subtract the fractions using common denominator \\(12\\): \\(\\frac{4}{12} - \\frac{3}{12} = \\frac{1}{12}\\) (or convert both to improper fractions first).",
+          "keyPoints": [
+            {
+              "text": "3\\frac{1}{3} - 1\\frac{1}{4}",
+              "note": "Use common denominator \\(\\text{LCM}(3, 4) = 12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both mixed numerals to improper fractions.",
+              "work": "\\(3\\frac{1}{3} = \\frac{10}{3}\\) and \\(1\\frac{1}{4} = \\frac{5}{4}\\)."
+            },
+            {
+              "explain": "Convert both fractions to the common denominator \\(12\\).",
+              "work": "\\(\\frac{10}{3} - \\frac{5}{4} = \\frac{40}{12} - \\frac{15}{12}\\)"
+            },
+            {
+              "explain": "Subtract the numerators.",
+              "work": "\\(\\frac{40 - 15}{12} = \\frac{25}{12}\\)"
+            },
+            {
+              "explain": "Convert the improper fraction back to a mixed numeral.",
+              "work": "\\(\\frac{25}{12} = 2\\frac{1}{12}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

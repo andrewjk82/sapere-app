@@ -1790,6 +1790,138 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sb-q1",
+          "type": "mc",
+          "stem": "Which working correctly shows that a triangle with side lengths \\(9\\text{ cm},\\ 40\\text{ cm},\\) and \\(41\\text{ cm}\\) is right-angled?",
+          "options": [
+            "\\(9 + 40 = 49 > 41\\), so the triangle is right-angled.",
+            "\\(\\text{LHS} = 41^2 = 1681\\) and \\(\\text{RHS} = 9^2 + 40^2 = 81 + 1600 = 1681\\); since \\(\\text{LHS} = \\text{RHS}\\), it is right-angled by the converse of Pythagoras' theorem.",
+            "\\(41^2 - 40^2 = 1^2\\), so it is right-angled.",
+            "\\(9^2 + 41^2 = 40^2\\), so it is right-angled."
+          ],
+          "answer": 1,
+          "hint": "Test the converse of Pythagoras' theorem by checking whether the square of the longest side (\\(41^2\\)) equals the sum of the squares of the two shorter sides (\\(9^2 + 40^2\\)).",
+          "keyPoints": [
+            {
+              "text": "9\\text{ cm},\\ 40\\text{ cm},\\) and \\(41\\text{ cm}",
+              "note": "Evaluate \\(c^2\\) and \\(a^2 + b^2\\) separately to prove \\(\\text{LHS} = \\text{RHS}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the longest side \\(c = 41\\text{ cm}\\) and the two shorter sides \\(a = 9\\text{ cm}, b = 40\\text{ cm}\\).",
+              "work": "We test whether \\(c^2 = a^2 + b^2\\)."
+            },
+            {
+              "explain": "Evaluate the square of the longest side (LHS).",
+              "work": "\\(\\text{LHS} = 41^2 = 1681\\)"
+            },
+            {
+              "explain": "Evaluate the sum of the squares of the two shorter sides (RHS).",
+              "work": "\\(\\text{RHS} = 9^2 + 40^2 = 81 + 1600 = 1681\\)"
+            },
+            {
+              "explain": "Compare LHS and RHS to conclude.",
+              "work": "Since \\(\\text{LHS} = \\text{RHS} = 1681\\), the triangle is right-angled by the converse of Pythagoras' theorem."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sd-q1b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(ABCD\\) is a rhombus with diagonals \\(AC = 5\\text{ cm}\\) and \\(BD = 8\\text{ cm}\\). Find the length of side \\(DC\\) to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"76,26 184,26 154,134 46,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    \n    <text x=\"64\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"196\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"160\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n  </svg>"
+          },
+          "options": [
+            "\\(9.43\\text{ cm}\\)",
+            "\\(4.72\\text{ cm}\\)",
+            "\\(6.50\\text{ cm}\\)",
+            "\\(4.50\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "The diagonals of a rhombus bisect each other at \\(90^\\circ\\), forming a right-angled triangle with legs \\(\\frac{5}{2} = 2.5\\text{ cm}\\) and \\(\\frac{8}{2} = 4\\text{ cm}\\) and hypotenuse \\(DC\\).",
+          "keyPoints": [
+            {
+              "text": "length of side \\(DC\\)",
+              "note": "Halve both diagonals first (\\(2.5\\) and \\(4\\)), then use Pythagoras' theorem."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the diagonals of a rhombus bisect each other at right angles, the yellow right-angled triangle has legs equal to half of each diagonal.",
+              "work": "Half of \\(AC = \\frac{5}{2} = 2.5\\text{ cm}\\); half of \\(BD = \\frac{8}{2} = 4\\text{ cm}\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\">\n    <polygon points=\"76,26 184,26 154,134 46,134\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/>\n    <polygon points=\"115,80 46,134 154,134\" fill=\"#fef08a\" fill-opacity=\"0.7\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"76\" y1=\"26\" x2=\"154\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"184\" y1=\"26\" x2=\"46\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"68.0\" y=\"94.5\" width=\"16\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"76.0\" y=\"106.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\">4</text><rect x=\"131.0\" y=\"96.5\" width=\"26\" height=\"15\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"144.0\" y=\"108.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\">2.5</text>\n    <text x=\"64\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">A</text>\n    <text x=\"196\" y=\"24\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">B</text>\n    <text x=\"160\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">C</text>\n    <text x=\"35\" y=\"138\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\">D</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to find \\(DC^2\\).",
+              "work": "\\(DC^2 = 2.5^2 + 4^2 = 6.25 + 16 = 22.25\\)"
+            },
+            {
+              "explain": "Take the positive square root of \\(22.25\\).",
+              "work": "\\(DC = \\sqrt{22.25} = 4.71699\\ldots\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(DC \\approx 4.72\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sd-q1",
+          "type": "mc",
+          "stem": "Find the exact value of \\(x\\) in the diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"70,35 70,175 270,175\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 70.0 162.0 L 83.0 162.0 L 83.0 175.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"48\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">15</text><text x=\"170\" y=\"198\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">20</text><text x=\"180\" y=\"96\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"18\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text></svg>"
+          },
+          "options": [
+            "\\(25\\)",
+            "\\(35\\)",
+            "\\(\\sqrt{175}\\)",
+            "\\(22\\)"
+          ],
+          "answer": 0,
+          "hint": "The side \\(x\\) is opposite the right angle, so it is the hypotenuse: use \\(x^2 = 15^2 + 20^2\\).",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(x\\)",
+              "note": "Side x is the hypotenuse opposite the 90° angle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two shorter sides (legs) adjacent to the right angle (highlighted in blue): \\(15\\) and \\(20\\).",
+              "work": "\\(a = 15, \\quad b = 20\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"70,35 70,175 270,175\" fill=\"#eff6ff\" stroke=\"none\"/><polygon points=\"70,35 70,175 270,175\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 70.0 162.0 L 83.0 162.0 L 83.0 175.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"70\" y1=\"175\" x2=\"270\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><text x=\"48\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"17\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">15</text><text x=\"170\" y=\"198\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"17\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">20</text><text x=\"180\" y=\"96\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"18\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras's theorem \\(c^2 = a^2 + b^2\\) with hypotenuse \\(x\\).",
+              "work": "\\(x^2 = 15^2 + 20^2\\)"
+            },
+            {
+              "explain": "Square both numbers and add them together.",
+              "work": "\\(x^2 = 225 + 400 = 625\\)"
+            },
+            {
+              "explain": "Take the positive square root of \\(625\\) to find the hypotenuse \\(x\\) (highlighted in red).",
+              "work": "\\(x = \\sqrt{625} = 25\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"70,35 70,175 270,175\" fill=\"#fef2f2\" stroke=\"none\"/><polygon points=\"70,35 70,175 270,175\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 70.0 162.0 L 83.0 162.0 L 83.0 175.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"270\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"3.8\"/><text x=\"48\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">15</text><text x=\"170\" y=\"198\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"17\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">20</text><text x=\"180\" y=\"96\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"18\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x = 25</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2431,6 +2563,161 @@
             {
               "explain": "Take the positive square root",
               "work": "\\(RS = \\sqrt{c^2 - b^2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2a",
+          "type": "mc",
+          "stem": "Find the value of \\(m\\) to \\(2\\) decimal places in the right-angled triangle shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,120 245,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"55\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    \n    <text x=\"36\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111827\">4</text>\n    <text x=\"155\" y=\"62\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111827\">15</text>\n    <text x=\"150\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111827\">m</text>\n  </svg>"
+          },
+          "options": [
+            "\\(14.46\\)",
+            "\\(15.52\\)",
+            "\\(11.00\\)",
+            "\\(14.45\\)"
+          ],
+          "answer": 0,
+          "hint": "The side of length \\(15\\) is opposite the right angle (the hypotenuse), so use Pythagoras' theorem in subtraction form: \\(m^2 = 15^2 - 4^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\(2\\) decimal places",
+              "note": "Compute \\(\\sqrt{209} \\approx 14.4568\\) and round up because the third decimal digit is \\(6\\)."
+            },
+            {
+              "text": "right-angled triangle",
+              "note": "Identify the hypotenuse (opposite the right angle) before writing Pythagoras' theorem."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse opposite the right angle: the red slanted side has length \\(15\\), while the two shorter legs are \\(4\\) and \\(m\\).",
+              "work": "Hypotenuse \\(c = 15\\), legs \\(a = 4\\) and \\(b = m\\).",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,120 245,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"55\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"25\" x2=\"245\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"55\" y=\"106\" width=\"14\" height=\"14\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/>\n    <text x=\"36\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111827\">4</text>\n    <text x=\"155\" y=\"62\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#dc2626\">15</text>\n    <text x=\"150\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111827\">m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Substitute the blue leg (\\(4\\)), green leg (\\(m\\)), and red hypotenuse (\\(15\\)) into Pythagoras' theorem.",
+              "work": "\\(m^2 + 4^2 = 15^2 \\implies m^2 + 16 = 225\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,120 245,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"55\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"55\" y1=\"120\" x2=\"245\" y2=\"120\" stroke=\"#059669\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"55\" y1=\"25\" x2=\"245\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"5,3\"/>\n    <text x=\"36\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#2563eb\">4</text>\n    <text x=\"155\" y=\"62\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#dc2626\">15</text>\n    <text x=\"150\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#059669\">m</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(16\\) from \\(225\\) to find \\(m^2\\).",
+              "work": "\\(m^2 = 225 - 16 = 209\\)"
+            },
+            {
+              "explain": "Take the positive square root of \\(209\\) and round to \\(2\\) decimal places.",
+              "work": "\\(m = \\sqrt{209} = 14.4568\\ldots \\approx 14.46\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,120 245,120\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"55\" y=\"106\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <line x1=\"55\" y1=\"120\" x2=\"245\" y2=\"120\" stroke=\"#059669\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n    <text x=\"36\" y=\"77\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111827\">4</text>\n    <text x=\"155\" y=\"62\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111827\">15</text>\n    <text x=\"150\" y=\"142\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#059669\">m</text>\n  </svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q2e",
+          "type": "mc",
+          "stem": "In \\(\\triangle ABC\\), \\(BC = 39\\text{ cm}\\), \\(AC = 36\\text{ cm}\\), and \\(\\angle BAC = 90^\\circ\\). \\(D\\) is a point on the side \\(AB\\) such that \\(BD = 2AD\\). Find the length of \\(DC\\), leaving your answer as an exact value.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 175\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,138 272,138\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"55\" y1=\"100\" x2=\"272\" y2=\"138\" stroke=\"#60a5fa\" stroke-width=\"1.6\"/>\n    \n    <rect x=\"55\" y=\"124\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"42\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"42\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"43\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"285\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"172\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">39</text>\n    <text x=\"165\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">36</text>\n  </svg>"
+          },
+          "options": [
+            "\\(\\sqrt{1321}\\text{ cm}\\)",
+            "\\(\\sqrt{1396}\\text{ cm}\\)",
+            "\\(\\sqrt{1521}\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "First use Pythagoras' theorem on the large right-angled triangle \\(\\triangle ABC\\) to find \\(AB\\). Split \\(AB\\) in the ratio \\(AD : BD = 1 : 2\\) to find \\(AD\\), then apply Pythagoras' theorem to \\(\\triangle ADC\\).",
+          "keyPoints": [
+            {
+              "text": "BD = 2AD",
+              "note": "Let \\(AD = x\\), then \\(BD = 2x\\), so the whole side \\(AB = 3x\\)."
+            },
+            {
+              "text": "exact value",
+              "note": "Leave the final answer as a simplified surd \\(\\sqrt{1321}\\text{ cm}\\) rather than a decimal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(AD = x\\). Since \\(BD = 2AD\\), we have \\(BD = 2x\\), so the full vertical leg of the blue right-angled triangle \\(\\triangle ABC\\) is \\(AB = x + 2x = 3x\\).",
+              "work": "In \\(\\triangle ABC\\): \\((3x)^2 + 36^2 = 39^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 175\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,138 272,138\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"55\" y1=\"100\" x2=\"272\" y2=\"138\" stroke=\"#60a5fa\" stroke-width=\"1.6\"/>\n    <polygon points=\"55,25 55,138 272,138\" fill=\"#eff6ff\" fill-opacity=\"0.7\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"23.0\" y=\"54.0\" width=\"22\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"34.0\" y=\"66.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#2563eb\">2x</text><rect x=\"25.0\" y=\"112.0\" width=\"18\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"34.0\" y=\"124.5\" text-anchor=\"middle\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" fill=\"#2563eb\">x</text>\n    <rect x=\"55\" y=\"124\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"42\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"42\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"43\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"285\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"172\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#1d4ed8\">39</text>\n    <text x=\"165\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#059669\">36</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Compute \\(36^2\\) and \\(39^2\\) and solve for \\(x\\).",
+              "work": "\\(9x^2 + 1296 = 1521 \\implies 9x^2 = 225 \\implies x^2 = 25 \\implies x = 5\\text{ cm}\\)"
+            },
+            {
+              "explain": "Now focus on the smaller green right-angled triangle \\(\\triangle ADC\\), which has legs \\(AD = 5\\text{ cm}\\) and \\(AC = 36\\text{ cm}\\), and red hypotenuse \\(DC\\).",
+              "work": "\\(DC^2 = AD^2 + AC^2 = 5^2 + 36^2 = 25 + 1296 = 1321\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 175\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\">\n    <polygon points=\"55,25 55,138 272,138\" fill=\"#f8fafc\" stroke=\"#111827\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"55\" y1=\"100\" x2=\"272\" y2=\"138\" stroke=\"#60a5fa\" stroke-width=\"1.6\"/>\n    <polygon points=\"55,100 55,138 272,138\" fill=\"#ecfdf5\" fill-opacity=\"0.8\" stroke=\"#059669\" stroke-width=\"3\"/><line x1=\"55\" y1=\"100\" x2=\"272\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"3.5\"/><rect x=\"25.0\" y=\"112.0\" width=\"18\" height=\"16\" rx=\"4\" fill=\"#ffffff\" fill-opacity=\"0.92\"/><text x=\"34.0\" y=\"124.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#059669\">5</text>\n    <rect x=\"55\" y=\"124\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/>\n    <text x=\"42\" y=\"25\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">B</text>\n    <text x=\"42\" y=\"103\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">D</text>\n    <text x=\"43\" y=\"152\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">A</text>\n    <text x=\"285\" y=\"148\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\">C</text>\n    <text x=\"172\" y=\"72\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111827\">39</text>\n    <text x=\"165\" y=\"160\" text-anchor=\"middle\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#059669\">36</text>\n  </svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root to get the exact length of \\(DC\\).",
+              "work": "\\(DC = \\sqrt{1321}\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sd-q2",
+          "type": "mc",
+          "stem": "Find the exact value of \\(d\\) in the following diagram.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 200\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"35,165 295,165 195,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"195\" y1=\"50\" x2=\"195\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 183.0 165.0 L 183.0 153.0 L 195.0 153.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"22\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"195\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"309\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"195\" y=\"186\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">D</text><text x=\"108\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">17</text><text x=\"115\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">15</text><text x=\"247\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">10</text><text x=\"256\" y=\"98\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"18\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">d</text></svg>"
+          },
+          "options": [
+            "\\(\\sqrt{164}\\)",
+            "\\(\\sqrt{36}\\)",
+            "\\(\\sqrt{136}\\)",
+            "\\(18\\)"
+          ],
+          "answer": 0,
+          "hint": "First use the left right-angled triangle \\(\\triangle ABD\\) to find the shared height \\(BD\\), then use the right triangle \\(\\triangle BDC\\) to find \\(d\\).",
+          "keyPoints": [
+            {
+              "text": "exact value of \\(d\\)",
+              "note": "Leave your answer in exact surd form."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the left right-angled triangle \\(\\triangle ABD\\) (shaded blue), where hypotenuse \\(AB = 17\\) and base \\(AD = 15\\).",
+              "work": "\\(BD^2 = 17^2 - 15^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 200\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"35,165 195,165 195,50\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"35,165 295,165 195,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"195\" y1=\"50\" x2=\"195\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 183.0 165.0 L 183.0 153.0 L 195.0 153.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"35\" y1=\"165\" x2=\"195\" y2=\"50\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"35\" y1=\"165\" x2=\"195\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"195\" y1=\"50\" x2=\"195\" y2=\"165\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><rect x=\"209.0\" y=\"99.1\" width=\"55.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"213\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"start\">BD = 8</text><text x=\"22\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"195\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"309\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"195\" y=\"186\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">D</text><text x=\"108\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">17</text><text x=\"115\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">15</text><text x=\"247\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">10</text><text x=\"256\" y=\"98\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"18\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">d</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(BD^2\\) and take the square root to find the shared height \\(BD\\) (highlighted in green).",
+              "work": "\\(BD^2 = 289 - 225 = 64 \\implies BD = \\sqrt{64} = 8\\)"
+            },
+            {
+              "explain": "Now focus on the right-angled triangle \\(\\triangle BDC\\) (shaded red), where the two legs are \\(BD = 8\\) and \\(DC = 10\\), and \\(d\\) is the hypotenuse.",
+              "work": "\\(d^2 = 8^2 + 10^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 200\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"195,165 295,165 195,50\" fill=\"#fee2e2\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"35,165 295,165 195,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"195\" y1=\"50\" x2=\"195\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 183.0 165.0 L 183.0 153.0 L 195.0 153.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"50\" x2=\"195\" y2=\"165\" stroke=\"#16a34a\" stroke-width=\"3.5\"/><line x1=\"195\" y1=\"165\" x2=\"295\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"3.5\"/><line x1=\"195\" y1=\"50\" x2=\"295\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"3.8\"/><path d=\"M 207.0 165.0 L 207.0 153.0 L 195.0 153.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"159.0\" y=\"98.3\" width=\"22.0\" height=\"19.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"177\" y=\"112\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"end\">8</text><text x=\"22\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">A</text><text x=\"195\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">B</text><text x=\"309\" y=\"170\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"195\" y=\"186\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#111\" text-anchor=\"middle\">D</text><text x=\"108\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">17</text><text x=\"115\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">15</text><text x=\"247\" y=\"185\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"256\" y=\"98\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"18\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">d</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute \\(d^2\\) and take the positive square root for the exact value of \\(d\\) (\\(\\approx 12.81\\)).",
+              "work": "\\(d^2 = 64 + 100 = 164 \\implies d = \\sqrt{164}\\)"
             }
           ],
           "timeLimit": 60,
@@ -4354,6 +4641,114 @@
             {
               "explain": "Round to \\(1\\) decimal place",
               "work": "\\(A = 31.2\\text{ cm}^2\\) (1 d.p.)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sd-q3",
+          "type": "mc",
+          "stem": "If the diagonal of a square is \\(\\sqrt{72}\\text{ cm}\\) long, what is the area of the square?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 200\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><rect x=\"95\" y=\"25\" width=\"145\" height=\"145\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"95\" y1=\"170\" x2=\"240\" y2=\"25\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"138.1\" y=\"77.0\" width=\"34.9\" height=\"20.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"155.5\" y=\"91.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">√72</text></svg>"
+          },
+          "options": [
+            "\\(36\\text{ cm}^2\\)",
+            "\\(72\\text{ cm}^2\\)",
+            "\\(18\\text{ cm}^2\\)",
+            "\\(6\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Let each side of the square be \\(x\\). By Pythagoras's theorem, \\(x^2 + x^2 = (\\sqrt{72})^2\\), and remember the area of the square is \\(x^2\\).",
+          "keyPoints": [
+            {
+              "text": "diagonal of a square",
+              "note": "Divides the square into two equal right-angled isosceles triangles."
+            },
+            {
+              "text": "\\sqrt{72}\\text{ cm}",
+              "note": "The square of sqrt(72) is simply 72."
+            },
+            {
+              "text": "area of the square",
+              "note": "Area = x^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the side length of the square be \\(x\\text{ cm}\\). The diagonal splits the square into two right-angled triangles with legs \\(x\\) and \\(x\\) (highlighted in blue) and hypotenuse \\(\\sqrt{72}\\).",
+              "work": "\\(x^2 + x^2 = (\\sqrt{72})^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 200\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><polygon points=\"95,170 240,170 240,25\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"none\"/><rect x=\"95\" y=\"25\" width=\"145\" height=\"145\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"95\" y1=\"170\" x2=\"240\" y2=\"25\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"95\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"25\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><path d=\"M 227.0 170.0 L 227.0 157.0 L 240.0 157.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"167.5\" y=\"190\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">x</text><text x=\"256\" y=\"102.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">x</text><rect x=\"138.1\" y=\"77.0\" width=\"34.9\" height=\"20.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"155.5\" y=\"91.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">√72</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine the like terms on the left and evaluate \\((\\sqrt{72})^2 = 72\\) on the right.",
+              "work": "\\(2x^2 = 72\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to solve for \\(x^2\\).",
+              "work": "\\(x^2 = \\frac{72}{2} = 36\\)"
+            },
+            {
+              "explain": "Since the area of a square of side \\(x\\) is \\(x^2\\) (shaded green), we have the area directly.",
+              "work": "\\(\\text{Area} = x^2 = 36\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 200\" width=\"65%\" height=\"auto\" style=\"max-width:436px;display:block;margin:0 auto;\"><rect x=\"95\" y=\"25\" width=\"145\" height=\"145\" fill=\"#dcfce7\" fill-opacity=\"0.7\" stroke=\"none\"/><rect x=\"95\" y=\"25\" width=\"145\" height=\"145\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"95\" y1=\"170\" x2=\"240\" y2=\"25\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"167.5\" y=\"190\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">x = 6</text><text x=\"266\" y=\"102.5\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"17\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">x = 6</text><rect x=\"112.5\" y=\"114.6\" width=\"109.9\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"167.5\" y=\"127.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">Area = 36 cm²</text><rect x=\"138.1\" y=\"77.0\" width=\"34.9\" height=\"20.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"155.5\" y=\"91.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"16\" fill=\"#111\" text-anchor=\"middle\">√72</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sl-q3",
+          "type": "mc",
+          "stem": "An ant is standing at one corner (START) of a cube of side length \\(1\\text{ cm}\\). He walks along the surface of the cube to the furthest corner (END), taking the shortest route possible. How far does the ant walk?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"165,34 223,67 223,135 165,168 107,135 107,67\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"107\" y1=\"67\" x2=\"165\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"223\" y1=\"67\" x2=\"165\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"100\" x2=\"165\" y2=\"168\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"107\" cy=\"135\" r=\"4.5\" fill=\"#111\"/><circle cx=\"223\" cy=\"67\" r=\"4.5\" fill=\"#111\"/><text x=\"75\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">START</text><text x=\"251\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">END</text></svg>"
+          },
+          "options": [
+            "\\(\\sqrt{5}\\text{ cm}\\)",
+            "\\((1 + \\sqrt{2})\\text{ cm}\\)",
+            "\\(\\sqrt{3}\\text{ cm}\\)",
+            "\\(3\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Unfold two adjacent faces of the cube flat into a \\(2\\text{ cm} \\times 1\\text{ cm}\\) rectangle — the shortest path on the surface is the straight diagonal of that rectangle!",
+          "keyPoints": [
+            {
+              "text": "along the surface of the cube",
+              "note": "The ant cannot tunnel through the inside; unfold two faces into a flat net."
+            },
+            {
+              "text": "side length \\(1\\text{ cm}\\)",
+              "note": "Two adjacent faces unfold to a 2 cm by 1 cm rectangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To reach END from START along the surface, the ant must cross two adjacent faces (shaded blue and yellow).",
+              "work": "\\(\\text{Path crosses 2 faces of side } 1\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"107,67 165,100 165,168 107,135\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"none\"/><polygon points=\"165,100 223,67 223,135 165,168\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"none\"/><polygon points=\"165,34 223,67 223,135 165,168 107,135 107,67\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"107\" y1=\"67\" x2=\"165\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"223\" y1=\"67\" x2=\"165\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"165\" y1=\"100\" x2=\"165\" y2=\"168\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"107,135 165,134 223,67\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><circle cx=\"165\" cy=\"134\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"107\" cy=\"135\" r=\"4.5\" fill=\"#111\"/><circle cx=\"223\" cy=\"67\" r=\"4.5\" fill=\"#111\"/><text x=\"75\" y=\"140\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">START</text><text x=\"251\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"700\" text-anchor=\"middle\">END</text></svg>"
+              }
+            },
+            {
+              "explain": "Unfold those two adjacent faces into a flat \\(2\\text{ cm} \\times 1\\text{ cm}\\) rectangle. The shortest path between START and END is the straight diagonal (red).",
+              "work": "\\(\\text{Base} = 1 + 1 = 2\\text{ cm}, \\quad \\text{Height} = 1\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><rect x=\"70\" y=\"55\" width=\"85\" height=\"85\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"155\" y=\"55\" width=\"85\" height=\"85\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"70\" y1=\"140\" x2=\"240\" y2=\"55\" stroke=\"#dc2626\" stroke-width=\"3.5\"/><path d=\"M 228.0 140.0 L 228.0 128.0 L 240.0 128.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"240\" y1=\"140\" x2=\"240\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"140\" r=\"4.5\" fill=\"#111\"/><circle cx=\"240\" cy=\"55\" r=\"4.5\" fill=\"#111\"/><rect x=\"25.2\" y=\"134.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"46\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">START</text><rect x=\"249.9\" y=\"47.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"264\" y=\"59\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">END</text><rect x=\"93.9\" y=\"146.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"112.5\" y=\"159\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">1 cm</text><rect x=\"178.9\" y=\"146.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"197.5\" y=\"159\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">1 cm</text><rect x=\"243.4\" y=\"89.4\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"262\" y=\"101.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">1 cm</text><rect x=\"115.7\" y=\"74.6\" width=\"78.6\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"155\" y=\"87.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">d = √5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras's theorem to the right-angled triangle formed by the unfolded rectangle.",
+              "work": "\\(d^2 = 2^2 + 1^2 = 4 + 1 = 5\\)"
+            },
+            {
+              "explain": "Take the positive square root to find the shortest distance (\\(\\approx 2.24\\text{ cm}\\), shorter than \\(1 + \\sqrt{2} \\approx 2.41\\text{ cm}\\)).",
+              "work": "\\(d = \\sqrt{5}\\text{ cm}\\)"
             }
           ],
           "timeLimit": 60,

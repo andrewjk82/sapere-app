@@ -3940,6 +3940,283 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1e",
+          "type": "mc",
+          "stem": "Simplify \\(4a^7 \\times 3a\\).",
+          "options": [
+            "\\(12a^7\\)",
+            "\\(7a^8\\)",
+            "\\(12a^8\\)",
+            "\\(12a^{14}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply the numerical coefficients \\(4 \\times 3\\) and add the indices on the same base \\(a\\), remembering that \\(a = a^1\\).",
+          "keyPoints": [
+            {
+              "text": "4a^7 \\times 3a",
+              "note": "Write \\(a\\) as \\(a^1\\), multiply coefficients, and use \\(a^m \\times a^n = a^{m+n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the bare variable \\(a\\) with its implied exponent of \\(1\\).",
+              "work": "\\(4a^7 \\times 3a^1\\)"
+            },
+            {
+              "explain": "Group the numerical coefficients together and the powers of \\(a\\) together.",
+              "work": "\\((4 \\times 3) \\times (a^7 \\times a^1)\\)"
+            },
+            {
+              "explain": "Multiply the coefficients and apply the index law \\(a^m \\times a^n = a^{m+n}\\).",
+              "work": "\\(12 \\times a^{7 + 1}\\)"
+            },
+            {
+              "explain": "Write the simplified result.",
+              "work": "\\(12a^8\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1f",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{3m^3}{4a}\\right)^{-2}\\).",
+          "options": [
+            "\\(\\frac{16a^2}{9m^6}\\)",
+            "\\(\\frac{9m^6}{16a^2}\\)",
+            "\\(\\frac{8a^2}{6m^5}\\)",
+            "\\(-\\frac{9m^6}{16a^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative index flips the fraction: \\(\\left(\\frac{p}{q}\\right)^{-n} = \\left(\\frac{q}{p}\\right)^{n}\\). Then square every factor inside.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{3m^3}{4a}\\right)^{-2}",
+              "note": "Take the reciprocal first to make the outer index positive, then raise every factor to the power \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index rule \\(\\left(\\frac{p}{q}\\right)^{-n} = \\left(\\frac{q}{p}\\right)^n\\) by taking the reciprocal of the fraction inside the brackets.",
+              "work": "\\(\\left(\\frac{3m^3}{4a}\\right)^{-2} = \\left(\\frac{4a}{3m^3}\\right)^2\\)"
+            },
+            {
+              "explain": "Apply the outer power of \\(2\\) to every factor in both the numerator and the denominator.",
+              "work": "\\(\\frac{4^2 \\cdot a^2}{3^2 \\cdot (m^3)^2}\\)"
+            },
+            {
+              "explain": "Evaluate the numerical squares and apply the power-of-a-power law \\((m^3)^2 = m^{3 \\times 2} = m^6\\).",
+              "work": "\\(\\frac{16a^2}{9m^6}\\)"
+            },
+            {
+              "explain": "Confirm that \\(16\\) and \\(9\\) share no common factor and that all indices are positive.",
+              "work": "Final answer: \\(\\frac{16a^2}{9m^6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q4",
+          "type": "mc",
+          "stem": "Simplify \\((5^3)^0\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(5\\)",
+            "\\(125\\)"
+          ],
+          "answer": 1,
+          "hint": "Any non-zero number raised to the power \\(0\\) equals \\(1\\).",
+          "keyPoints": [
+            {
+              "text": "(5^3)^0",
+              "note": "Zero index law: \\(a^0 = 1\\) for any \\(a \\neq 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-power law \\((a^m)^n = a^{mn}\\).",
+              "work": "\\((5^3)^0 = 5^{3 \\times 0} = 5^0\\)"
+            },
+            {
+              "explain": "Apply the zero index law \\(a^0 = 1\\) (since \\(5 \\neq 0\\)).",
+              "work": "\\(5^0 = 1\\)"
+            },
+            {
+              "explain": "Alternatively, \\(5^3 = 125\\), and \\(125^0 = 1\\).",
+              "work": "Both methods give \\(1\\)."
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(1\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q7",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{1}{3g^2}\\right)^{-2}\\), leaving your answer with positive indices only.",
+          "options": [
+            "\\(9g^4\\)",
+            "\\(\\frac{1}{9g^4}\\)",
+            "\\(6g^4\\)",
+            "\\(3g^4\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative index flips the fraction: \\(\\left(\\frac{1}{3g^2}\\right)^{-2} = (3g^2)^2\\), then square both \\(3\\) and \\(g^2\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{1}{3g^2}\\right)^{-2}",
+              "note": "Take the reciprocal to make the index positive: \\((3g^2)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the reciprocal of the fraction inside the brackets to change \\(-2\\) to \\(+2\\).",
+              "work": "\\(\\left(\\frac{1}{3g^2}\\right)^{-2} = (3g^2)^2\\)"
+            },
+            {
+              "explain": "Square both the coefficient \\(3\\) and the power \\(g^2\\).",
+              "work": "\\(3^2 \\times (g^2)^2\\)"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\) and \\((g^2)^2 = g^4\\).",
+              "work": "\\(9g^4\\)"
+            },
+            {
+              "explain": "Confirm the answer uses positive indices only.",
+              "work": "\\(9g^4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-sh-q5",
+          "type": "mc",
+          "stem": "If \\(a^m = \\frac{1}{3}\\) and \\(a^n = 6\\), find \\(a^{2m + 3n}\\).",
+          "options": [
+            "\\(24\\)",
+            "\\(12\\)",
+            "\\(72\\)",
+            "\\(36\\)"
+          ],
+          "answer": 0,
+          "hint": "Split using index laws: \\(a^{2m + 3n} = (a^m)^2 \\times (a^n)^3 = \\left(\\frac{1}{3}\\right)^2 \\times 6^3\\).",
+          "keyPoints": [
+            {
+              "text": "a^{2m + 3n}",
+              "note": "Rewrite as \\((a^m)^2 \\cdot (a^n)^3\\) before substituting."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use \\(a^{x + y} = a^x \\times a^y\\) to split the exponent.",
+              "work": "\\(a^{2m + 3n} = a^{2m} \\times a^{3n}\\)"
+            },
+            {
+              "explain": "Use \\(a^{kn} = (a^n)^k\\) so \\(a^m\\) and \\(a^n\\) appear explicitly.",
+              "work": "\\((a^m)^2 \\times (a^n)^3\\)"
+            },
+            {
+              "explain": "Substitute \\(a^m = \\frac{1}{3}\\) and \\(a^n = 6\\).",
+              "work": "\\(\\left(\\frac{1}{3}\\right)^2 \\times 6^3 = \\frac{1}{9} \\times 216\\)"
+            },
+            {
+              "explain": "Divide \\(216\\) by \\(9\\).",
+              "work": "\\(24\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q1ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{(ab)^6}{ab^3}\\).",
+          "options": [
+            "\\(a^5b^3\\)",
+            "\\(a^6b^3\\)",
+            "\\(a^5b^2\\)",
+            "\\(a^7b^9\\)"
+          ],
+          "answer": 0,
+          "hint": "First expand \\((ab)^6 = a^6b^6\\), then subtract the indices of matching bases when dividing.",
+          "keyPoints": [
+            {
+              "text": "(ab)^6",
+              "note": "Apply the power 6 to both a and b: a^6 b^6."
+            },
+            {
+              "text": "ab^3",
+              "note": "Remember a = a^1 when subtracting indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power of a product law \\((ab)^n = a^n b^n\\) on the numerator.",
+              "work": "\\((ab)^6 = a^6 b^6\\)"
+            },
+            {
+              "explain": "Rewrite the fraction with explicit index \\(1\\) on \\(a\\) in the denominator.",
+              "work": "\\(\\frac{a^6 b^6}{a^1 b^3}\\)"
+            },
+            {
+              "explain": "Apply the division index law \\(\\frac{x^m}{x^n} = x^{m-n}\\) to each base separately.",
+              "work": "\\(a^{6-1} b^{6-3}\\)"
+            },
+            {
+              "explain": "Simplify the exponents.",
+              "work": "\\(a^5 b^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q4",
+          "type": "mc",
+          "stem": "\\(5x^{-1}\\) is the same as which of the following?",
+          "options": [
+            "\\(\\dfrac{1}{5x}\\)",
+            "\\(\\dfrac{-5}{x}\\)",
+            "\\(-5x\\)",
+            "\\(\\dfrac{5}{x}\\)"
+          ],
+          "answer": 3,
+          "hint": "The negative index \\(-1\\) applies only to \\(x\\), not to the coefficient \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "5x^{-1}",
+              "note": "Only x has the power -1; 5 stays in the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the coefficient \\(5\\) from the variable power \\(x^{-1}\\).",
+              "work": "\\(5x^{-1} = 5 \\times x^{-1}\\)"
+            },
+            {
+              "explain": "Apply the negative index law \\(x^{-1} = \\frac{1}{x}\\).",
+              "work": "\\(5 \\times \\frac{1}{x}\\)"
+            },
+            {
+              "explain": "Multiply the numerator by \\(5\\).",
+              "work": "\\(\\frac{5}{x}\\)"
+            },
+            {
+              "explain": "Note that \\(\\frac{1}{5x}\\) would require brackets \\((5x)^{-1}\\), so the correct option is \\(\\frac{5}{x}\\).",
+              "work": "\\(\\frac{5}{x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5946,6 +6223,256 @@
             {
               "explain": "Simplify each root",
               "work": "\\(\\frac{2x^2}{5y^3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs16-y8-yr-q1g",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{125a^3}{27m^9}\\right)^{\\frac{1}{3}}\\).",
+          "options": [
+            "\\(\\frac{5a}{3m^6}\\)",
+            "\\(\\frac{5a}{3m^3}\\)",
+            "\\(\\frac{25a}{9m^3}\\)",
+            "\\(\\frac{5a^3}{3m^3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Raising to the power \\(\\frac{1}{3}\\) means taking the cube root of the numbers and multiplying each variable index by \\(\\frac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{125a^3}{27m^9}\\right)^{\\frac{1}{3}}",
+              "note": "Recognise \\(125 = 5^3\\) and \\(27 = 3^3\\), and apply \\((x^n)^{1/3} = x^{n/3}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the fractional index \\(\\frac{1}{3}\\) to each factor in the numerator and the denominator.",
+              "work": "\\(\\frac{125^{1/3} \\cdot (a^3)^{1/3}}{27^{1/3} \\cdot (m^9)^{1/3}}\\)"
+            },
+            {
+              "explain": "Evaluate the cube roots of the numerical coefficients using \\(5^3 = 125\\) and \\(3^3 = 27\\).",
+              "work": "\\(125^{1/3} = \\sqrt[3]{125} = 5\\) and \\(27^{1/3} = \\sqrt[3]{27} = 3\\)"
+            },
+            {
+              "explain": "Multiply the exponents of \\(a\\) and \\(m\\) by \\(\\frac{1}{3}\\).",
+              "work": "\\((a^3)^{1/3} = a^{3 \\times 1/3} = a^1 = a\\) and \\((m^9)^{1/3} = m^{9 \\times 1/3} = m^3\\)"
+            },
+            {
+              "explain": "Combine the simplified numerator and denominator.",
+              "work": "\\(\\frac{5a}{3m^3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q5",
+          "type": "mc",
+          "stem": "Is the statement \\(\\sqrt{3y} = 3y^{\\frac{1}{2}}\\) true or false, and why?",
+          "options": [
+            "True, because the square root applies only to \\(y\\).",
+            "False, because \\(\\sqrt{3y} = (3y)^{\\frac{1}{2}} = 3^{\\frac{1}{2}}y^{\\frac{1}{2}} = \\sqrt{3}\\,y^{\\frac{1}{2}} \\neq 3y^{\\frac{1}{2}}\\).",
+            "True, because \\(\\sqrt{3} = 3\\).",
+            "False, because \\(\\sqrt{3y} = 3y^2\\)."
+          ],
+          "answer": 1,
+          "hint": "The square root covers BOTH \\(3\\) and \\(y\\), whereas \\(3y^{\\frac{1}{2}}\\) only takes the square root of \\(y\\)!",
+          "keyPoints": [
+            {
+              "text": "\\sqrt{3y} = 3y^{\\frac{1}{2}}",
+              "note": "\\(\\sqrt{3y} = (3y)^{1/2} = \\sqrt{3}\\,y^{1/2}\\); brackets matter!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the left-hand side \\(\\sqrt{3y}\\) using fractional indices.",
+              "work": "\\(\\sqrt{3y} = (3y)^{\\frac{1}{2}} = 3^{\\frac{1}{2}} y^{\\frac{1}{2}} = \\sqrt{3}\\,y^{\\frac{1}{2}}\\)"
+            },
+            {
+              "explain": "Compare with the right-hand side \\(3y^{\\frac{1}{2}} = 3\\sqrt{y}\\).",
+              "work": "Since \\(\\sqrt{3} \\neq 3\\), the two sides are not equal."
+            },
+            {
+              "explain": "Test with \\(y = 1\\): \\(\\text{LHS} = \\sqrt{3} \\approx 1.73\\), whereas \\(\\text{RHS} = 3(1) = 3\\).",
+              "work": "\\(\\text{LHS} \\neq \\text{RHS}\\)."
+            },
+            {
+              "explain": "Conclude the statement is False.",
+              "work": "False."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-yr-se-q6",
+          "type": "mc",
+          "stem": "Simplify \\((32h^{10})^{\\frac{2}{5}}\\).",
+          "options": [
+            "\\(4h^4\\)",
+            "\\(2h^4\\)",
+            "\\(4h^2\\)",
+            "\\(64h^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Apply the power \\(\\frac{2}{5}\\) to both \\(32\\) and \\(h^{10}\\). Since \\(32 = 2^5\\), \\(32^{2/5} = (2^5)^{2/5} = 2^2 = 4\\).",
+          "keyPoints": [
+            {
+              "text": "(32h^{10})^{\\frac{2}{5}}",
+              "note": "Write \\(32 = 2^5\\) and multiply both indices by \\(\\frac{2}{5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute the fractional index \\(\\frac{2}{5}\\) to both factors inside the brackets.",
+              "work": "\\(32^{2/5} \\times (h^{10})^{2/5}\\)"
+            },
+            {
+              "explain": "Rewrite \\(32 = 2^5\\) and evaluate \\((2^5)^{2/5}\\).",
+              "work": "\\(32^{2/5} = (2^5)^{2/5} = 2^{5 \\times 2/5} = 2^2 = 4\\)"
+            },
+            {
+              "explain": "Simplify \\((h^{10})^{2/5}\\) by multiplying the exponents.",
+              "work": "\\(h^{10 \\times 2/5} = h^4\\)"
+            },
+            {
+              "explain": "Combine the two simplified factors.",
+              "work": "\\(4h^4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q1iii",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\dfrac{27x^3}{8y^6}\\right)^{-\\frac{1}{3}}\\).",
+          "options": [
+            "\\(\\dfrac{2y^2}{3x}\\)",
+            "\\(\\dfrac{3x}{2y^2}\\)",
+            "\\(\\dfrac{2y^3}{3x}\\)",
+            "\\(-\\dfrac{3x}{2y^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "A negative index flips the fraction upside down, and the power \\(\\frac{1}{3}\\) takes the cube root of every factor.",
+          "keyPoints": [
+            {
+              "text": "-\\frac{1}{3}",
+              "note": "Negative power takes the reciprocal; 1/3 takes the cube root."
+            },
+            {
+              "text": "27x^3",
+              "note": "Cube root of 27 is 3, and (x^3)^(1/3) = x."
+            },
+            {
+              "text": "8y^6",
+              "note": "Cube root of 8 is 2, and (y^6)^(1/3) = y^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index rule \\(\\left(\\frac{A}{B}\\right)^{-n} = \\left(\\frac{B}{A}\\right)^{n}\\) to flip the fraction.",
+              "work": "\\(\\left(\\frac{27x^3}{8y^6}\\right)^{-\\frac{1}{3}} = \\left(\\frac{8y^6}{27x^3}\\right)^{\\frac{1}{3}}\\)"
+            },
+            {
+              "explain": "Apply the power \\(\\frac{1}{3}\\) (cube root) to every factor in the numerator and denominator.",
+              "work": "\\(\\frac{8^{1/3} \\cdot (y^6)^{1/3}}{27^{1/3} \\cdot (x^3)^{1/3}}\\)"
+            },
+            {
+              "explain": "Evaluate the numerical cube roots (\\(\\sqrt[3]{8} = 2\\), \\(\\sqrt[3]{27} = 3\\)) and multiply variable indices by \\(\\frac{1}{3}\\).",
+              "work": "\\(\\frac{2 \\cdot y^{6 \\times \\frac{1}{3}}}{3 \\cdot x^{3 \\times \\frac{1}{3}}}\\)"
+            },
+            {
+              "explain": "Simplify the exponents to get the final answer.",
+              "work": "\\(\\frac{2y^2}{3x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sf-q5",
+          "type": "mc",
+          "stem": "If \\(2^x = 10\\), what is the value of \\(32^x\\)?",
+          "options": [
+            "\\(100\\,000\\)",
+            "\\(50\\)",
+            "\\(160\\)",
+            "\\(10\\,000\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(32\\) as a power of \\(2\\) (\\(32 = 2^5\\)), then rewrite \\((2^5)^x\\) as \\((2^x)^5\\).",
+          "keyPoints": [
+            {
+              "text": "2^x = 10",
+              "note": "We do not need to find x; rewrite 32^x in terms of 2^x."
+            },
+            {
+              "text": "32^x",
+              "note": "32 = 2^5, so 32^x = (2^5)^x = (2^x)^5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(32\\) as a power of \\(2\\).",
+              "work": "\\(32 = 2^5\\)"
+            },
+            {
+              "explain": "Substitute \\(32 = 2^5\\) into \\(32^x\\) and use the power of a power law to swap the exponents.",
+              "work": "\\(32^x = (2^5)^x = 2^{5x} = (2^x)^5\\)"
+            },
+            {
+              "explain": "Substitute the given value \\(2^x = 10\\).",
+              "work": "\\((2^x)^5 = 10^5\\)"
+            },
+            {
+              "explain": "Evaluate \\(10^5\\).",
+              "work": "\\(10^5 = 100\\,000\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-yr-sl-q1",
+          "type": "mc",
+          "stem": "Simplify the index expression \\(\\dfrac{2^{1-x} \\times 2^{2x}}{2^{x-1}}\\).",
+          "options": [
+            "\\(4\\)",
+            "\\(1\\)",
+            "\\(2^x\\)",
+            "\\(2^{2x}\\)"
+          ],
+          "answer": 0,
+          "hint": "All three terms share base \\(2\\): add the exponents in the numerator, then subtract the exponent in the denominator (using brackets!).",
+          "keyPoints": [
+            {
+              "text": "2^{1-x} \\times 2^{2x}",
+              "note": "Same base 2: add the indices."
+            },
+            {
+              "text": "2^{x-1}",
+              "note": "Subtract the entire bracket (x - 1) from the numerator index."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the numerator using the multiplication index law \\(2^a \\times 2^b = 2^{a+b}\\).",
+              "work": "\\(2^{(1 - x) + 2x} = 2^{1 + x}\\)"
+            },
+            {
+              "explain": "Divide by \\(2^{x-1}\\) by subtracting the denominator's index (keep brackets around \\(x - 1\\)).",
+              "work": "\\(2^{(1 + x) - (x - 1)}\\)"
+            },
+            {
+              "explain": "Expand the negative bracket carefully: \\(-(x - 1) = -x + 1\\), so the \\(x\\) terms cancel.",
+              "work": "\\(2^{1 + x - x + 1} = 2^2\\)"
+            },
+            {
+              "explain": "Evaluate \\(2^2\\).",
+              "work": "\\(2^2 = 4\\)"
             }
           ],
           "timeLimit": 60,
