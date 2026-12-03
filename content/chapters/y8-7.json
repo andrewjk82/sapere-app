@@ -4007,6 +4007,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-bii",
+          "type": "mc",
+          "stem": "If Tony earns \\(\\$52\\,000\\) per annum but pays \\(\\$17\\,300\\) in tax, what percentage of his income does he keep? Round your answer to the nearest whole number.",
+          "options": [
+            "\\(67\\%\\)",
+            "\\(33\\%\\)",
+            "\\(66\\%\\)",
+            "\\(68\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "First subtract tax from income to find how much Tony keeps (\\(\\$34\\,700\\)), then divide by \\(\\$52\\,000\\) and multiply by \\(100\\%\\).",
+          "keyPoints": [
+            {
+              "text": "\\$52\\,000",
+              "note": "Total income."
+            },
+            {
+              "text": "keep",
+              "note": "Income kept = $52,000 - $17,300 = $34,700."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract the tax paid from Tony's total income to find the amount he keeps.",
+              "work": "\\(52\\,000 - 17\\,300 = \\$34\\,700\\)"
+            },
+            {
+              "explain": "Write the amount kept as a fraction of his total income.",
+              "work": "\\(\\frac{34\\,700}{52\\,000}\\)"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\(\\frac{34\\,700}{52\\,000} \\times 100\\% \\approx 66.73\\%\\)"
+            },
+            {
+              "explain": "Round to the nearest whole percentage.",
+              "work": "\\(67\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4517,6 +4560,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-ai",
+          "type": "mc",
+          "stem": "Convert \\(\\dfrac{3}{20}\\) to a percentage.",
+          "options": [
+            "\\(15\\%\\)",
+            "\\(30\\%\\)",
+            "\\(1.5\\%\\)",
+            "\\(60\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(\\frac{3}{20}\\) by \\(100\\%\\) (or scale top and bottom by \\(5\\) to get a denominator of \\(100\\)).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{3}{20}",
+              "note": "Multiply top and bottom by 5 -> 15/100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\).",
+              "work": "\\(\\frac{3}{20} \\times 100\\%\\)"
+            },
+            {
+              "explain": "Divide \\(100\\) by \\(20\\) to get \\(5\\).",
+              "work": "\\(3 \\times 5\\%\\)"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 5\\).",
+              "work": "\\(15\\%\\)"
+            },
+            {
+              "explain": "Verify: \\(\\frac{15}{100} = \\frac{3}{20}\\).",
+              "work": "\\(15\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-aii",
+          "type": "mc",
+          "stem": "Convert \\(0.012\\%\\) to a decimal.",
+          "options": [
+            "\\(0.00012\\)",
+            "\\(0.0012\\)",
+            "\\(0.12\\)",
+            "\\(1.2\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide by \\(100\\) by moving the decimal point two places to the left.",
+          "keyPoints": [
+            {
+              "text": "0.012\\%",
+              "note": "Move decimal point 2 places left."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(\\%\\) means divided by \\(100\\).",
+              "work": "\\(0.012\\% = \\frac{0.012}{100}\\)"
+            },
+            {
+              "explain": "Move the decimal point two places to the left.",
+              "work": "\\(0.012 \\div 100 = 0.00012\\)"
+            },
+            {
+              "explain": "Count the zeros after the decimal point: \\(3\\) zeros before \\(12\\).",
+              "work": "\\(0.00012\\)"
+            },
+            {
+              "explain": "Verify: \\(0.00012 \\times 100\\% = 0.012\\%\\).",
+              "work": "\\(0.00012\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-aiii",
+          "type": "mc",
+          "stem": "Convert \\(225.5\\%\\) to a fraction in simplest form.",
+          "options": [
+            "\\(\\dfrac{451}{200}\\)",
+            "\\(\\dfrac{225.5}{100}\\)",
+            "\\(\\dfrac{451}{100}\\)",
+            "\\(\\dfrac{902}{400}\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\frac{225.5}{100}\\), multiply top and bottom by \\(2\\) (or \\(10\\) then simplify) to get whole numbers.",
+          "keyPoints": [
+            {
+              "text": "225.5\\%",
+              "note": "225.5 / 100 = 2255 / 1000 = 451 / 200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the percentage as a fraction over \\(100\\).",
+              "work": "\\(225.5\\% = \\frac{225.5}{100}\\)"
+            },
+            {
+              "explain": "Multiply numerator and denominator by \\(10\\) to clear the decimal.",
+              "work": "\\(\\frac{2255}{1000}\\)"
+            },
+            {
+              "explain": "Divide both numerator and denominator by \\(5\\).",
+              "work": "\\(\\frac{2255 \\div 5}{1000 \\div 5} = \\frac{451}{200}\\)"
+            },
+            {
+              "explain": "Check that \\(451\\) is not divisible by \\(2\\) or \\(5\\), so the fraction is in simplest form.",
+              "work": "\\(\\frac{451}{200}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4929,6 +5089,45 @@
             {
               "explain": "Compute the final simple interest.",
               "work": "\\(I = \\$90\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-d",
+          "type": "mc",
+          "stem": "Simon borrows \\(\\$12\\,000\\) from the bank and pays back \\(\\$375\\) per month for \\(4\\) years. Calculate the annual rate of interest of the loan (assuming simple interest).",
+          "options": [
+            "\\(12.5\\%\\)",
+            "\\(50\\%\\)",
+            "\\(15\\%\\)",
+            "\\(10\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Find total repayments (\\(\\$375 \\times 48\\)), subtract \\(\\$12\\,000\\) to find total interest \\(I\\), then solve \\(I = P \\times r \\times t\\) for \\(r\\).",
+          "keyPoints": [
+            {
+              "text": "\\$375\\) per month for \\(4\\) years",
+              "note": "48 monthly payments = $18,000 total repaid."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total amount repaid over \\(4\\) years (\\(4 \\times 12 = 48\\) months).",
+              "work": "\\(\\$375 \\times 48 = \\$18\\,000\\)"
+            },
+            {
+              "explain": "Subtract the principal \\(\\$12\\,000\\) to find the total interest paid.",
+              "work": "\\(I = \\$18\\,000 - \\$12\\,000 = \\$6\\,000\\)"
+            },
+            {
+              "explain": "Divide the total interest by \\(4\\) years to find the interest per year.",
+              "work": "\\(\\text{Annual interest} = \\frac{\\$6\\,000}{4} = \\$1\\,500\\text{ p.a.}\\)"
+            },
+            {
+              "explain": "Express \\(\\$1\\,500\\) as a percentage of the \\(\\$12\\,000\\) principal.",
+              "work": "\\(\\frac{1\\,500}{12\\,000} \\times 100\\% = 12.5\\%\\)"
             }
           ],
           "timeLimit": 60,
@@ -5453,6 +5652,45 @@
             {
               "explain": "Multiply by \\(100\\) to find \\(100\\%\\), the original price.",
               "work": "\\(100\\% = 2.50 \\times 100 = \\$250\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-c",
+          "type": "mc",
+          "stem": "If a computer costs \\(\\$1134\\) after a \\(10\\%\\) discount, how much did it originally cost?",
+          "options": [
+            "\\(\\$1260\\)",
+            "\\(\\$1247.40\\)",
+            "\\(\\$1020.60\\)",
+            "\\(\\$1250\\)"
+          ],
+          "answer": 0,
+          "hint": "After a \\(10\\%\\) discount, \\(\\$1134\\) is \\(90\\%\\) of the original price — divide \\(1134\\) by \\(0.9\\).",
+          "keyPoints": [
+            {
+              "text": "10\\%\\) discount",
+              "note": "Sale price is 90% of original price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price remaining after a \\(10\\%\\) discount.",
+              "work": "\\(100\\% - 10\\% = 90\\%\\)"
+            },
+            {
+              "explain": "Set \\(90\\%\\) equal to \\(\\$1134\\).",
+              "work": "\\(0.90 \\times \\text{Original} = 1134\\)"
+            },
+            {
+              "explain": "Divide \\(1134\\) by \\(0.90\\).",
+              "work": "\\(\\text{Original} = \\frac{1134}{0.90} = 1260\\)"
+            },
+            {
+              "explain": "Verify: \\(1260 - 10\\%(1260) = 1260 - 126 = \\$1134\\).",
+              "work": "\\(\\$1260\\)"
             }
           ],
           "timeLimit": 60,
@@ -6666,6 +6904,45 @@
             {
               "explain": "Compare \\(1.44LB\\) with \\(1.00LB\\): the area has increased by \\(0.44 = 44\\%\\).",
               "work": "\\((1.44 - 1) \\times 100\\% = 44\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-bi",
+          "type": "mc",
+          "stem": "Increase \\(900\\text{ kg}\\) by \\(23\\%\\).",
+          "options": [
+            "\\(1107\\text{ kg}\\)",
+            "\\(207\\text{ kg}\\)",
+            "\\(693\\text{ kg}\\)",
+            "\\(1130\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(900\\) by \\(1.23\\) (or find \\(23\\%\\) of \\(900\\) and add it to \\(900\\)).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(900\\text{ kg}\\) by \\(23\\%\\)",
+              "note": "Multiplier = 1 + 0.23 = 1.23."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the multiplier for a \\(23\\%\\) increase.",
+              "work": "\\(100\\% + 23\\% = 123\\% = 1.23\\)"
+            },
+            {
+              "explain": "Multiply \\(900\\text{ kg}\\) by \\(1.23\\).",
+              "work": "\\(900 \\times 1.23\\)"
+            },
+            {
+              "explain": "Compute \\(900 + 207 = 1107\\).",
+              "work": "\\(1107\\)"
+            },
+            {
+              "explain": "Include the unit.",
+              "work": "\\(1107\\text{ kg}\\)"
             }
           ],
           "timeLimit": 60,

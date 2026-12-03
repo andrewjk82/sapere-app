@@ -5787,6 +5787,201 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-bi",
+          "type": "mc",
+          "stem": "What is the minimum number of axes of symmetry of a parallelogram?",
+          "options": [
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(2\\)",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "A general (non-rectangular, non-rhombus) parallelogram has rotational symmetry of order \\(2\\), but cannot be folded onto itself along any straight line.",
+          "keyPoints": [
+            {
+              "text": "minimum number of axes of symmetry",
+              "note": "A general parallelogram has 0 axes of symmetry."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Consider a general parallelogram whose adjacent sides are unequal and whose angles are not \\(90^\\circ\\).",
+              "work": "\\(\\text{Slanted sides, unequal lengths}\\)"
+            },
+            {
+              "explain": "Folding along a diagonal sends the acute corners onto the obtuse corners (no match).",
+              "work": "\\(\\text{Diagonals are not axes of symmetry}\\)"
+            },
+            {
+              "explain": "Folding along midlines of opposite sides also fails because the sides are slanted.",
+              "work": "\\(\\text{Midlines are not axes of symmetry}\\)"
+            },
+            {
+              "explain": "Therefore a general parallelogram has \\(0\\) axes of symmetry.",
+              "work": "\\(0\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-bii",
+          "type": "mc",
+          "stem": "Among the special quadrilaterals (kite, rectangle, parallelogram, trapezium), if a quadrilateral has perpendicular diagonals with one bisecting the other, which special quadrilateral family must it belong to?",
+          "options": [
+            "Kite",
+            "Rectangle",
+            "Parallelogram",
+            "Trapezium"
+          ],
+          "answer": 0,
+          "hint": "Every rhombus and square is also a kite — the broadest special quadrilateral family characterised by perpendicular diagonals (with symmetry across one) is the kite.",
+          "keyPoints": [
+            {
+              "text": "perpendicular diagonals",
+              "note": "Kites (including rhombuses and squares) have perpendicular diagonals."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check which special quadrilaterals always have perpendicular diagonals.",
+              "work": "\\(\\text{Kite, Rhombus, Square}\\)"
+            },
+            {
+              "explain": "Notice that rectangles, general parallelograms, and trapeziums do NOT generally have perpendicular diagonals.",
+              "work": "\\(\\text{Eliminate rectangle, parallelogram, trapezium}\\)"
+            },
+            {
+              "explain": "A rhombus and a square are special cases of a kite (two pairs of adjacent equal sides).",
+              "work": "\\(\\text{Broadest family} = \\text{Kite}\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(\\text{Kite}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-biii",
+          "type": "mc",
+          "stem": "Which group lists \\(3\\) quadrilaterals whose diagonals must always have equal lengths?",
+          "options": [
+            "Square, rectangle, and isosceles trapezium",
+            "Square, rectangle, and rhombus",
+            "Square, parallelogram, and kite",
+            "Rectangle, rhombus, and parallelogram"
+          ],
+          "answer": 0,
+          "hint": "A rhombus and a general parallelogram have one long diagonal and one short diagonal; think of the symmetrical trapezium instead!",
+          "keyPoints": [
+            {
+              "text": "diagonals must always have equal lengths",
+              "note": "Square, rectangle, and isosceles trapezium."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In a rectangle and a square, all angles are \\(90^\\circ\\), so by Pythagoras's theorem both diagonals have equal length.",
+              "work": "\\(\\text{Rectangle, Square} \\implies d_1 = d_2\\)"
+            },
+            {
+              "explain": "Check a rhombus and general parallelogram: one diagonal joins two acute corners (longer) and the other joins two obtuse corners (shorter).",
+              "work": "\\(\\text{Rhombus, Parallelogram} \\implies d_1 \\ne d_2\\)"
+            },
+            {
+              "explain": "Check an isosceles trapezium: by mirror symmetry across the vertical midline, both diagonals have identical length.",
+              "work": "\\(\\text{Isosceles trapezium} \\implies d_1 = d_2\\)"
+            },
+            {
+              "explain": "List all three quadrilaterals.",
+              "work": "\\(\\text{Square, rectangle, and isosceles trapezium}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-biv",
+          "type": "mc",
+          "stem": "Complete the statement: \"The \\(\\underline{\\qquad}\\) sides of a kite are equal in length.\"",
+          "options": [
+            "adjacent",
+            "opposite",
+            "parallel",
+            "perpendicular"
+          ],
+          "answer": 0,
+          "hint": "A kite has two pairs of equal sides that meet at the top and bottom vertices — sides that share a vertex are called adjacent.",
+          "keyPoints": [
+            {
+              "text": "kite",
+              "note": "Defined by two pairs of equal adjacent sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definition of a kite.",
+              "work": "\\(\\text{Two pairs of equal sides meeting at vertices}\\)"
+            },
+            {
+              "explain": "Sides that share a vertex (next to each other) are called adjacent sides.",
+              "work": "\\(\\text{Adjacent sides are equal}\\)"
+            },
+            {
+              "explain": "Opposite sides of a kite are generally NOT equal (unlike a parallelogram).",
+              "work": "\\(\\text{Not opposite or parallel}\\)"
+            },
+            {
+              "explain": "Complete the sentence with \"adjacent\".",
+              "work": "\\(\\text{adjacent}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q5-bv",
+          "type": "mc",
+          "stem": "Complete the statement: \"A rhombus is made up of two \\(\\underline{\\qquad}\\) triangles (when cut along a diagonal).\"",
+          "options": [
+            "congruent isosceles",
+            "right-angled",
+            "equilateral",
+            "scalene"
+          ],
+          "answer": 0,
+          "hint": "All four sides of a rhombus are equal, so any diagonal splits it into two identical triangles each having two equal sides.",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "All 4 sides equal -> diagonal creates two congruent isosceles triangles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "All four sides of a rhombus are equal in length.",
+              "work": "\\(AB = BC = CD = DA\\)"
+            },
+            {
+              "explain": "Draw either diagonal (say \\(AC\\)): it forms \\(\\triangle ABC\\) (with \\(AB = BC\\)) and \\(\\triangle ADC\\) (with \\(AD = DC\\)).",
+              "work": "\\(\\text{Each triangle has 2 equal sides} \\implies \\text{isosceles}\\)"
+            },
+            {
+              "explain": "By SSS (\\(AB = AD\\), \\(BC = DC\\), \\(AC\\) common), the two triangles are congruent.",
+              "work": "\\(\\triangle ABC \\equiv \\triangle ADC\\)"
+            },
+            {
+              "explain": "Therefore a rhombus is made up of two congruent isosceles triangles.",
+              "work": "\\(\\text{congruent isosceles}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -3695,6 +3695,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q3-bi",
+          "type": "mc",
+          "stem": "Expand \\(2(x - 5)\\).",
+          "options": [
+            "\\(2x - 10\\)",
+            "\\(2x - 5\\)",
+            "\\(2x + 10\\)",
+            "\\(x - 10\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(2\\) by both \\(x\\) and \\(-5\\).",
+          "keyPoints": [
+            {
+              "text": "2(x - 5)",
+              "note": "Distribute 2 to both terms inside the bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the first term inside the bracket by \\(2\\).",
+              "work": "\\(2 \\times x = 2x\\)"
+            },
+            {
+              "explain": "Multiply the second term inside the bracket by \\(2\\).",
+              "work": "\\(2 \\times (-5) = -10\\)"
+            },
+            {
+              "explain": "Combine the two results.",
+              "work": "\\(2x - 10\\)"
+            },
+            {
+              "explain": "Confirm no like terms remain.",
+              "work": "\\(2x - 10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q3-bii",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3(7 - x) - x(2 + y)\\).",
+          "options": [
+            "\\(21 - 5x - xy\\)",
+            "\\(21 - 5x + xy\\)",
+            "\\(21 - x - xy\\)",
+            "\\(10 - 5x - xy\\)"
+          ],
+          "answer": 0,
+          "hint": "Watch the minus sign in front of \\(x(2 + y)\\): it gives \\(-2x - xy\\).",
+          "keyPoints": [
+            {
+              "text": "- x(2 + y)",
+              "note": "Distribute -x to both 2 and y -> -2x - xy."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(3(7 - x)\\).",
+              "work": "\\(3(7 - x) = 21 - 3x\\)"
+            },
+            {
+              "explain": "Expand the second bracket \\(-x(2 + y)\\), distributing the negative sign.",
+              "work": "\\(-x(2 + y) = -2x - xy\\)"
+            },
+            {
+              "explain": "Combine both expanded parts.",
+              "work": "\\(21 - 3x - 2x - xy\\)"
+            },
+            {
+              "explain": "Collect the like \\(x\\) terms (\\(-3x - 2x = -5x\\)).",
+              "work": "\\(21 - 5x - xy\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

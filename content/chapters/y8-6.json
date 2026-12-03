@@ -4765,6 +4765,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q3-ci",
+          "type": "mc",
+          "stem": "Solve \\(3x + 5 = 17\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = 7\\)",
+            "\\(x = 36\\)",
+            "\\(x = 12\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(5\\) from both sides, then divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3x + 5 = 17",
+              "note": "Undo +5 first, then undo ×3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides.",
+              "work": "\\(3x = 17 - 5\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(3x = 12\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "\\(x = \\frac{12}{3} = 4\\)"
+            },
+            {
+              "explain": "Check: \\(3(4) + 5 = 12 + 5 = 17\\).",
+              "work": "\\(x = 4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q3-cii",
+          "type": "mc",
+          "stem": "Solve \\(2x - 1 = 4x + 7\\).",
+          "options": [
+            "\\(x = -4\\)",
+            "\\(x = 4\\)",
+            "\\(x = -3\\)",
+            "\\(x = 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(2x\\) from both sides and subtract \\(7\\) from both sides.",
+          "keyPoints": [
+            {
+              "text": "2x - 1 = 4x + 7",
+              "note": "Collect x terms on one side and constants on the other."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(2x\\) from both sides.",
+              "work": "\\(-1 = 2x + 7\\)"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides.",
+              "work": "\\(-1 - 7 = 2x \\implies -8 = 2x\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(x = \\frac{-8}{2} = -4\\)"
+            },
+            {
+              "explain": "Check: LHS \\(= 2(-4) - 1 = -9\\), RHS \\(= 4(-4) + 7 = -9\\).",
+              "work": "\\(x = -4\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q10-a",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(\\dfrac{2 + x}{5} = \\dfrac{x}{7}\\).",
+          "options": [
+            "\\(x = -7\\)",
+            "\\(x = 7\\)",
+            "\\(x = -\\dfrac{7}{6}\\)",
+            "\\(x = \\dfrac{14}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cross-multiply to get \\(7(2 + x) = 5x\\), expand, and collect \\(x\\) terms.",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2 + x}{5} = \\dfrac{x}{7}",
+              "note": "Cross-multiply: 7(2 + x) = 5x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply (equivalently multiply both sides by \\(35\\)).",
+              "work": "\\(7(2 + x) = 5x\\)"
+            },
+            {
+              "explain": "Expand the bracket on the left-hand side.",
+              "work": "\\(14 + 7x = 5x\\)"
+            },
+            {
+              "explain": "Subtract \\(5x\\) and \\(14\\) from both sides.",
+              "work": "\\(2x = -14\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(x = -7\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5604,6 +5721,84 @@
             {
               "explain": "Divide both sides by \\(6\\) to solve for \\(x\\).",
               "work": "\\(x = \\frac{7}{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q3-ai",
+          "type": "mc",
+          "stem": "Simplify \\(x^2 - y - 2x^2 + 5y + y^2\\).",
+          "options": [
+            "\\(-x^2 + y^2 + 4y\\)",
+            "\\(-x^2 + y^2 + 6y\\)",
+            "\\(3x^2 + y^2 + 4y\\)",
+            "\\(-x^2 + 5y^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Group like terms: \\(x^2 - 2x^2\\), \\(-y + 5y\\), and \\(y^2\\) (note \\(y^2\\) is not a like term with \\(y\\)).",
+          "keyPoints": [
+            {
+              "text": "x^2 - y - 2x^2 + 5y + y^2",
+              "note": "Combine x^2 terms and y terms separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group like terms together.",
+              "work": "\\((x^2 - 2x^2) + y^2 + (-y + 5y)\\)"
+            },
+            {
+              "explain": "Combine the \\(x^2\\) terms.",
+              "work": "\\(x^2 - 2x^2 = -x^2\\)"
+            },
+            {
+              "explain": "Combine the \\(y\\) terms, keeping \\(y^2\\) separate.",
+              "work": "\\(-y + 5y = 4y\\)"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "\\(-x^2 + y^2 + 4y\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q3-ciii",
+          "type": "mc",
+          "stem": "Solve \\(3(2x - 5) + 2x = 7 - 4(1 - x)\\).",
+          "options": [
+            "\\(x = \\dfrac{9}{2}\\)",
+            "\\(x = \\dfrac{3}{2}\\)",
+            "\\(x = \\dfrac{18}{12}\\)",
+            "\\(x = 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully (especially \\(-4(1 - x) = -4 + 4x\\)), simplify each side, then solve.",
+          "keyPoints": [
+            {
+              "text": "- 4(1 - x)",
+              "note": "(-4) × (-x) = +4x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand both brackets on each side.",
+              "work": "\\(6x - 15 + 2x = 7 - 4 + 4x\\)"
+            },
+            {
+              "explain": "Simplify both sides by collecting like terms.",
+              "work": "\\(8x - 15 = 3 + 4x\\)"
+            },
+            {
+              "explain": "Subtract \\(4x\\) from both sides and add \\(15\\) to both sides.",
+              "work": "\\(8x - 4x = 3 + 15 \\implies 4x = 18\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) and simplify the fraction.",
+              "work": "\\(x = \\frac{18}{4} = \\frac{9}{2}\\)"
             }
           ],
           "timeLimit": 60,
@@ -7970,6 +8165,127 @@
             {
               "explain": "Write the remaining factors as a single simplified fraction.",
               "work": "\\(\\frac{x - 1}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q6-ci",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\dfrac{2x + 4}{3x^2 + 6x}\\).",
+          "options": [
+            "\\(\\dfrac{2}{3x}\\)",
+            "\\(\\dfrac{2}{3x + 2}\\)",
+            "\\(\\dfrac{x + 2}{3x}\\)",
+            "\\(\\dfrac{4}{6x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both numerator (\\(2(x + 2)\\)) and denominator (\\(3x(x + 2)\\)), then cancel \\((x + 2)\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2x + 4}{3x^2 + 6x}",
+              "note": "Factorise top and bottom before cancelling."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(2\\) from the numerator.",
+              "work": "\\(2x + 4 = 2(x + 2)\\)"
+            },
+            {
+              "explain": "Factor out \\(3x\\) from the denominator.",
+              "work": "\\(3x^2 + 6x = 3x(x + 2)\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\).",
+              "work": "\\(\\frac{2\\cancel{(x + 2)}}{3x\\cancel{(x + 2)}}\\)"
+            },
+            {
+              "explain": "Write the simplified fraction.",
+              "work": "\\(\\frac{2}{3x}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q6-cii",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\dfrac{5}{x + 1} + \\dfrac{x}{x^2 - 1}\\), expressing your answer with a common denominator.",
+          "options": [
+            "\\(\\dfrac{6x - 5}{(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{6x + 5}{(x + 1)(x - 1)}\\)",
+            "\\(\\dfrac{5 + x}{x^2 - 1}\\)",
+            "\\(\\dfrac{6x - 1}{(x + 1)(x - 1)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise \\(x^2 - 1 = (x + 1)(x - 1)\\), then multiply the first fraction top and bottom by \\((x - 1)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 1",
+              "note": "Factorises to (x + 1)(x - 1), which is the LCD."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the second denominator as a difference of two squares.",
+              "work": "\\(\\frac{5}{x + 1} + \\frac{x}{(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Convert the first fraction to the common denominator \\((x + 1)(x - 1)\\).",
+              "work": "\\(\\frac{5(x - 1)}{(x + 1)(x - 1)} + \\frac{x}{(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Combine the numerators over the common denominator and expand \\(5(x - 1)\\).",
+              "work": "\\(\\frac{5x - 5 + x}{(x + 1)(x - 1)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(\\frac{6x - 5}{(x + 1)(x - 1)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q6-ciii",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\dfrac{2x + 4}{x^2 + 4x + 4} \\div \\dfrac{2}{x^2 - 3x - 10}\\).",
+          "options": [
+            "\\(x - 5\\)",
+            "\\(x + 5\\)",
+            "\\(\\dfrac{x - 5}{x + 2}\\)",
+            "\\(2(x - 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Invert the second fraction and multiply, factorise all quadratics, and cancel \\(2\\) and both copies of \\((x + 2)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 4x + 4",
+              "note": "Perfect square: (x + 2)^2."
+            },
+            {
+              "text": "x^2 - 3x - 10",
+              "note": "Factorises to (x + 2)(x - 5)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by flipping the second fraction.",
+              "work": "\\(\\frac{2x + 4}{x^2 + 4x + 4} \\times \\frac{x^2 - 3x - 10}{2}\\)"
+            },
+            {
+              "explain": "Factorise every numerator and denominator.",
+              "work": "\\(\\frac{2(x + 2)}{(x + 2)(x + 2)} \\times \\frac{(x + 2)(x - 5)}{2}\\)"
+            },
+            {
+              "explain": "Cancel the common factor \\(2\\) and both copies of \\((x + 2)\\).",
+              "work": "\\(\\frac{\\cancel{2}\\cancel{(x + 2)}}{\\cancel{(x + 2)}\\cancel{(x + 2)}} \\times \\frac{\\cancel{(x + 2)}(x - 5)}{\\cancel{2}}\\)"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "\\(x - 5\\)"
             }
           ],
           "timeLimit": 60,
@@ -10842,6 +11158,48 @@
             {
               "explain": "Test \\(x = 0\\) (which satisfies \\(x > -2\\)): \\(3 - 0 = 3 < 5\\), which is true.",
               "work": "\\(x > -2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q10-b",
+          "type": "mc",
+          "stem": "Solve the inequality \\(5 - 2x < 15\\) and identify its number line representation.",
+          "options": [
+            "\\(x > -5\\) (open circle at \\(-5\\), arrow pointing right)",
+            "\\(x < -5\\) (open circle at \\(-5\\), arrow pointing left)",
+            "\\(x > 5\\) (open circle at \\(5\\), arrow pointing right)",
+            "\\(x \\ge -5\\) (closed circle at \\(-5\\), arrow pointing right)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(5\\) from both sides, then divide by \\(-2\\) and flip the inequality sign!",
+          "keyPoints": [
+            {
+              "text": "5 - 2x < 15",
+              "note": "Dividing by -2 flips < to >; strict inequality uses an open circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides.",
+              "work": "\\(-2x < 15 - 5 \\implies -2x < 10\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\) and reverse the inequality sign.",
+              "work": "\\(x > -5\\)"
+            },
+            {
+              "explain": "Represent \\(x > -5\\) on a number line using an open circle at \\(-5\\) and an arrow pointing right.",
+              "work": "\\(x > -5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 82\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><line x1=\"25\" y1=\"50\" x2=\"295\" y2=\"50\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 31.0 46.7 L 25.0 50.0 L 31.0 53.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 289.0 53.3 L 295.0 50.0 L 289.0 46.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"135\" y1=\"44\" x2=\"135\" y2=\"56\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"36\" x2=\"265\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><path d=\"M 259.0 39.3 L 265.0 36.0 L 259.0 32.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"135\" cy=\"36\" r=\"5\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"135\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">-5</text><text x=\"200\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">0</text><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check with \\(x = 0\\): \\(5 - 2(0) = 5 < 15\\) (True).",
+              "work": "\\(x > -5\\)"
             }
           ],
           "timeLimit": 60,

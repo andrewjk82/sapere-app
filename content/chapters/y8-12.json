@@ -5406,6 +5406,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q9-a",
+          "type": "mc",
+          "stem": "Which of the following is a valid test for congruent triangles?",
+          "options": [
+            "\\(\\text{SSA}\\)",
+            "\\(\\text{LHS}\\)",
+            "\\(\\text{AAS}\\)",
+            "\\(\\text{AAA}\\)"
+          ],
+          "answer": 2,
+          "hint": "The four valid congruence tests are \\(\\text{SSS}\\), \\(\\text{SAS}\\), \\(\\text{AAS}\\), and \\(\\text{RHS}\\).",
+          "keyPoints": [
+            {
+              "text": "valid test for congruent triangles",
+              "note": "SSS, SAS, AAS, RHS."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the four valid congruence tests for triangles.",
+              "work": "\\(\\text{SSS}, \\quad \\text{SAS}, \\quad \\text{AAS}, \\quad \\text{RHS}\\)"
+            },
+            {
+              "explain": "Eliminate \\(\\text{AAA}\\) (proves similarity only, not congruence) and \\(\\text{SSA}\\) (ambiguous case).",
+              "work": "\\(\\text{AAA} \\to \\text{similar only}; \\quad \\text{SSA} \\to \\text{not valid}\\)"
+            },
+            {
+              "explain": "Eliminate \\(\\text{LHS}\\) (not a congruence test — the right-angle test is \\(\\text{RHS}\\)).",
+              "work": "\\(\\text{LHS} \\to \\text{invalid}\\)"
+            },
+            {
+              "explain": "Select \\(\\text{AAS}\\).",
+              "work": "\\(\\text{AAS}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q9-b",
+          "type": "mc",
+          "stem": "In the diagram shown, which congruence test and set of reasons proves that \\(\\triangle ABD \\equiv \\triangle ACD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"155,25 45,155 265,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"155\" y1=\"25\" x2=\"155\" y2=\"155\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 143.0 155.0 L 143.0 143.0 L 155.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 167.0 155.0 L 167.0 143.0 L 155.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"155\" y=\"17\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"33\" y=\"160\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"273\" y=\"160\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"155\" y=\"175\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">D</text><text x=\"80\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">75 mm</text><text x=\"230\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">75 mm</text><text x=\"100\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">45 mm</text><text x=\"210\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">45 mm</text></svg>"
+          },
+          "options": [
+            "\\(\\text{RHS}\\): \\(\\angle ADB = \\angle ADC = 90^\\circ\\) (given), \\(AB = AC = 75\\text{ mm}\\) (given hypotenuses), and \\(BD = CD = 45\\text{ mm}\\) (given).",
+            "\\(\\text{AAA}\\): all three pairs of angles are given as equal.",
+            "\\(\\text{AAS}\\): \\(\\angle B = \\angle C\\), \\(\\angle BAD = \\angle CAD\\), and \\(AD\\) is common (all directly marked).",
+            "\\(\\text{SSA}\\): \\(AB = AC\\), \\(BD = CD\\), and \\(\\angle B = \\angle C\\)."
+          ],
+          "answer": 0,
+          "hint": "Check what is directly marked: right angles at \\(D\\), equal hypotenuses \\(75\\text{ mm}\\), and equal bases \\(45\\text{ mm}\\) (giving RHS, or also SSS using common side \\(AD\\)).",
+          "keyPoints": [
+            {
+              "text": "\\triangle ABD \\equiv \\triangle ACD",
+              "note": "Right angle, Hypotenuse (75 mm), and Side (45 mm) -> RHS."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the right angles at \\(D\\) (highlighted in red).",
+              "work": "\\(\\angle ADB = \\angle ADC = 90^\\circ \\quad (\\text{given})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"155,25 45,155 155,155\" fill=\"#dbeafe\" fill-opacity=\"0.65\"/><polygon points=\"155,25 265,155 155,155\" fill=\"#dcfce7\" fill-opacity=\"0.65\"/><polygon points=\"155,25 45,155 265,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"155\" y1=\"25\" x2=\"155\" y2=\"155\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 143.0 155.0 L 143.0 143.0 L 155.0 143.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><path d=\"M 167.0 155.0 L 167.0 143.0 L 155.0 143.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"155\" y1=\"25\" x2=\"45\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"155\" y1=\"25\" x2=\"265\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"45\" y1=\"155\" x2=\"155\" y2=\"155\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><line x1=\"265\" y1=\"155\" x2=\"155\" y2=\"155\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><text x=\"155\" y=\"17\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"33\" y=\"160\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"273\" y=\"160\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"155\" y=\"175\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">D</text><text x=\"80\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">75 mm</text><text x=\"230\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">75 mm</text><text x=\"100\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">45 mm</text><text x=\"210\" y=\"173\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">45 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the equal hypotenuses opposite the right angles (highlighted in blue).",
+              "work": "\\(AB = AC = 75\\text{ mm} \\quad (\\text{given})\\)"
+            },
+            {
+              "explain": "Identify the equal pair of corresponding sides (highlighted in green).",
+              "work": "\\(BD = CD = 45\\text{ mm} \\quad (\\text{given})\\)"
+            },
+            {
+              "explain": "Conclude congruence by RHS (note: SSS with common side \\(AD\\) is also valid).",
+              "work": "\\(\\triangle ABD \\equiv \\triangle ACD \\quad (\\text{RHS})\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -11564,6 +11648,144 @@
             {
               "explain": "Because \\(OM\\) meets \\(AB\\) at \\(90^\\circ\\), conclude that \\(OM\\) is perpendicular to \\(AB\\).",
               "work": "\\(OM \\perp AB\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q9-ci",
+          "type": "mc",
+          "stem": "In the diagram shown, which similarity test and set of reasons proves that \\(\\triangle ABC \\mid\\mid\\mid \\triangle DEC\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "Two pairs of corresponding sides are in the same ratio (\\(\\frac{BC}{EC} = \\frac{2}{5}\\) and \\(\\frac{AC}{DC} = \\frac{3}{7.5} = \\frac{2}{5}\\)) and the included angles \\(\\angle ACB = \\angle DCE\\) are equal (vertically opposite).",
+            "All three pairs of corresponding sides are given in the ratio \\(2 : 5\\).",
+            "\\(AB \\parallel DE\\) is given, so all three pairs of corresponding angles are equal.",
+            "Both triangles are right-angled triangles with hypotenuses in the ratio \\(2 : 5\\)."
+          ],
+          "answer": 0,
+          "hint": "Compare the side ratios \\(\\frac{BC}{EC}\\) and \\(\\frac{AC}{DC}\\), and look at the vertically opposite angles at \\(C\\).",
+          "keyPoints": [
+            {
+              "text": "\\triangle ABC \\mid\\mid\\mid \\triangle DEC",
+              "note": "Check SAS similarity: two ratios equal and included angle equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compute the ratio of the green pair of corresponding sides \\(BC\\) and \\(EC\\).",
+              "work": "\\(\\frac{BC}{EC} = \\frac{2}{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"85,41 85,114 115,86\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"190,198.5 190,16 115,86\" fill=\"#fef3c7\" fill-opacity=\"0.6\"/><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Compute the ratio of the blue pair of corresponding sides \\(AC\\) and \\(DC\\).",
+              "work": "\\(\\frac{AC}{DC} = \\frac{3}{7.5} = \\frac{6}{15} = \\frac{2}{5}\\)"
+            },
+            {
+              "explain": "Note that the included angles between these two pairs of sides are equal because they are vertically opposite at \\(C\\).",
+              "work": "\\(\\angle ACB = \\angle DCE \\quad (\\text{vertically opposite angles})\\)"
+            },
+            {
+              "explain": "Conclude similarity: two pairs of sides are in proportion and the included angles are equal (SAS similarity).",
+              "work": "\\(\\triangle ABC \\mid\\mid\\mid \\triangle DEC\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q9-cii",
+          "type": "mc",
+          "stem": "Given that \\(\\triangle ABC \\mid\\mid\\mid \\triangle DEC\\) in the diagram shown, what is the scale factor (ratio of corresponding sides) from \\(\\triangle ABC\\) to \\(\\triangle DEC\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(2 : 5\\) (enlargement factor \\(2.5\\))",
+            "\\(2 : 3\\) (enlargement factor \\(1.5\\))",
+            "\\(3 : 5\\)",
+            "\\(1 : 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Take the ratio of any pair of corresponding sides, such as \\(BC : EC = 2 : 5\\).",
+          "keyPoints": [
+            {
+              "text": "scale factor",
+              "note": "Compare matching sides BC = 2 cm and EC = 5 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the corresponding sides of \\(\\triangle ABC\\) and \\(\\triangle DEC\\) (green: \\(BC\\) and \\(EC\\); blue: \\(AC\\) and \\(DC\\)).",
+              "work": "\\(BC = 2, \\; EC = 5; \\quad AC = 3, \\; DC = 7.5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"85,41 85,114 115,86\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"190,198.5 190,16 115,86\" fill=\"#fef3c7\" fill-opacity=\"0.6\"/><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the ratio of \\(\\triangle ABC\\) to \\(\\triangle DEC\\).",
+              "work": "\\(BC : EC = 2 : 5\\)"
+            },
+            {
+              "explain": "Check the other pair gives the exact same ratio: \\(3 : 7.5 = 6 : 15 = 2 : 5\\).",
+              "work": "\\(\\frac{7.5}{3} = 2.5 = \\frac{5}{2}\\)"
+            },
+            {
+              "explain": "State the scale factor.",
+              "work": "\\(2 : 5 \\text{ (enlargement factor } 2.5\\text{)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q9-ciii",
+          "type": "mc",
+          "stem": "Having proved \\(\\triangle ABC \\mid\\mid\\mid \\triangle DEC\\) in the diagram shown, which reasoning proves that \\(AB \\parallel DE\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\angle BAC = \\angle EDC\\) (matching angles in similar triangles are equal), and since these are equal alternate angles on transversal \\(AD\\), \\(AB \\parallel DE\\).",
+            "\\(BC = EC\\) and \\(AC = DC\\), so \\(AB\\) and \\(DE\\) must be parallel.",
+            "\\(\\angle ACB + \\angle DCE = 180^\\circ\\), so \\(AB \\parallel DE\\) by co-interior angles.",
+            "All similar triangles automatically have parallel sides."
+          ],
+          "answer": 0,
+          "hint": "Similar triangles have equal matching angles; notice that \\(\\angle BAC\\) and \\(\\angle EDC\\) form a Z-shape (alternate angles) along transversal \\(AD\\).",
+          "keyPoints": [
+            {
+              "text": "AB \\parallel DE",
+              "note": "Equal alternate angles prove two lines are parallel."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Since \\(\\triangle ABC \\mid\\mid\\mid \\triangle DEC\\), their matching angles are equal.",
+              "work": "\\(\\angle BAC = \\angle EDC \\quad (\\text{matching angles in similar triangles})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"85,41 85,114 115,86\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"190,198.5 190,16 115,86\" fill=\"#fef3c7\" fill-opacity=\"0.6\"/><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Observe the positions of \\(\\angle BAC\\) and \\(\\angle EDC\\) relative to lines \\(AB\\), \\(DE\\) (red) and transversal \\(AD\\): they are alternate angles.",
+              "work": "\\(\\angle BAC \\text{ and } \\angle EDC \\text{ are alternate angles}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 215\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"85\" y1=\"41\" x2=\"85\" y2=\"114\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"190\" y1=\"16\" x2=\"190\" y2=\"198.5\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"85\" y1=\"41\" x2=\"190\" y2=\"198.5\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"85\" y1=\"114\" x2=\"190\" y2=\"16\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 88.3 82.0 L 85.0 76.0 L 81.7 82.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 193.3 111.0 L 190.0 105.0 L 186.7 111.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"72\" y=\"40\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"114\" y=\"106\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" text-anchor=\"middle\">C</text><text x=\"198\" y=\"20\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">E</text><text x=\"198\" y=\"202\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><rect x=\"94.6\" y=\"42.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"112\" y=\"54\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">3 cm</text><rect x=\"140.8\" y=\"126.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">7.5 cm</text><rect x=\"78.6\" y=\"86.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"96\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">2 cm</text><rect x=\"130.6\" y=\"30.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"42\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Recall that if alternate angles are equal, the two lines cut by the transversal are parallel.",
+              "work": "\\(\\text{Equal alternate angles} \\implies AB \\parallel DE\\)"
+            },
+            {
+              "explain": "Conclude \\(AB \\parallel DE\\).",
+              "work": "\\(AB \\parallel DE\\)"
             }
           ],
           "timeLimit": 60,

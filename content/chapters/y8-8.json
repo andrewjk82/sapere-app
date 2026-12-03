@@ -1922,6 +1922,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q4-ai",
+          "type": "mc",
+          "stem": "Calculate the value of \\(x\\) in the diagram, correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 192\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"70,35 70,155 255,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 70.0 143.0 L 82.0 143.0 L 82.0 155.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"42\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">7 cm</text><text x=\"162\" y=\"176\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">12 cm</text><text x=\"176\" y=\"84\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x cm</text></svg>"
+          },
+          "options": [
+            "\\(13.9\\text{ cm}\\)",
+            "\\(9.7\\text{ cm}\\)",
+            "\\(19.0\\text{ cm}\\)",
+            "\\(13.8\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(x\\) is the hypotenuse opposite the right angle, so use \\(x^2 = 7^2 + 12^2\\).",
+          "keyPoints": [
+            {
+              "text": "1\\) decimal place",
+              "note": "Round sqrt(193) to 1 d.p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two legs (blue: \\(7\\text{ cm}\\) and \\(12\\text{ cm}\\)) and hypotenuse \\(x\\) (red).",
+              "work": "\\(x^2 = 7^2 + 12^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 192\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"70,35 70,155 255,155\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 70.0 143.0 L 82.0 143.0 L 82.0 155.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"70\" y1=\"155\" x2=\"255\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"70\" y1=\"35\" x2=\"255\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><text x=\"42\" y=\"100\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">7 cm</text><text x=\"162\" y=\"176\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">12 cm</text><text x=\"176\" y=\"84\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">x ≈ 13.9 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add them.",
+              "work": "\\(x^2 = 49 + 144 = 193\\)"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "\\(x = \\sqrt{193} \\approx 13.8924\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(13.9\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2718,6 +2763,51 @@
             {
               "explain": "Compute \\(d^2\\) and take the positive square root for the exact value of \\(d\\) (\\(\\approx 12.81\\)).",
               "work": "\\(d^2 = 64 + 100 = 164 \\implies d = \\sqrt{164}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q4-aii",
+          "type": "mc",
+          "stem": "Calculate the value of \\(y\\) in the diagram, correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"45,155 245,155 245,65\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 233.0 155.0 L 233.0 143.0 L 245.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"132\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">9.1 m</text><text x=\"275\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">3.4 m</text><text x=\"145\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">y m</text></svg>"
+          },
+          "options": [
+            "\\(8.4\\text{ m}\\)",
+            "\\(9.7\\text{ m}\\)",
+            "\\(8.5\\text{ m}\\)",
+            "\\(5.7\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(y\\) is a shorter side (not the hypotenuse \\(9.1\\text{ m}\\)), so subtract: \\(y^2 = 9.1^2 - 3.4^2\\).",
+          "keyPoints": [
+            {
+              "text": "1\\) decimal place",
+              "note": "Subtract squares when finding a shorter side."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse (blue: \\(9.1\\text{ m}\\)), known leg (green: \\(3.4\\text{ m}\\)), and unknown shorter side \\(y\\) (red).",
+              "work": "\\(y^2 = 9.1^2 - 3.4^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 192\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"45,155 245,155 245,65\" fill=\"#fef2f2\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 233.0 155.0 L 233.0 143.0 L 245.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"155\" x2=\"245\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"245\" y1=\"155\" x2=\"245\" y2=\"65\" stroke=\"#16a34a\" stroke-width=\"3.4\"/><line x1=\"45\" y1=\"155\" x2=\"245\" y2=\"155\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><text x=\"132\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">9.1 m</text><text x=\"275\" y=\"114\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#15803d\" font-weight=\"700\" text-anchor=\"middle\">3.4 m</text><text x=\"145\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">y ≈ 8.4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both values and subtract.",
+              "work": "\\(y^2 = 82.81 - 11.56 = 71.25\\)"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "\\(y = \\sqrt{71.25} \\approx 8.4410\\text{ m}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(8.4\\text{ m}\\)"
             }
           ],
           "timeLimit": 60,
@@ -4749,6 +4839,58 @@
             {
               "explain": "Take the positive square root to find the shortest distance (\\(\\approx 2.24\\text{ cm}\\), shorter than \\(1 + \\sqrt{2} \\approx 2.41\\text{ cm}\\)).",
               "work": "\\(d = \\sqrt{5}\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q4-c",
+          "type": "mc",
+          "stem": "In the diagram below, \\(AB = 21\\text{ cm}\\), \\(AD = 75\\text{ cm}\\), and \\(CD = 52\\text{ cm}\\). Find the length of \\(AC\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 192\" width=\"65%\" height=\"auto\" style=\"max-width:423px;display:block;margin:0 auto;\"><polygon points=\"55,32 55,158 295,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"32\" x2=\"125\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 67.0 158.0 L 67.0 146.0 L 55.0 146.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"42\" y=\"34\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">A</text><text x=\"42\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">B</text><text x=\"125\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"304\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">D</text><text x=\"32\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">21</text><text x=\"188\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">75</text><text x=\"210\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">52</text></svg>"
+          },
+          "options": [
+            "\\(29\\text{ cm}\\)",
+            "\\(20\\text{ cm}\\)",
+            "\\(72\\text{ cm}\\)",
+            "\\(31\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "First use the large right-angled triangle \\(\\triangle ABD\\) to find \\(BD\\), subtract \\(CD = 52\\) to get \\(BC\\), then use \\(\\triangle ABC\\) to find \\(AC\\).",
+          "keyPoints": [
+            {
+              "text": "AB = 21\\text{ cm}",
+              "note": "Height of both right-angled triangles."
+            },
+            {
+              "text": "AD = 75\\text{ cm}",
+              "note": "Hypotenuse of ΔABD."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the large right-angled triangle \\(\\triangle ABD\\) (shaded blue) to find the full base \\(BD\\).",
+              "work": "\\(BD^2 = 75^2 - 21^2 = 5625 - 441 = 5184 \\implies BD = \\sqrt{5184} = 72\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 192\" width=\"65%\" height=\"auto\" style=\"max-width:423px;display:block;margin:0 auto;\"><polygon points=\"55,32 55,158 295,158\" fill=\"#dbeafe\" fill-opacity=\"0.65\"/><polygon points=\"55,32 55,158 295,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"32\" x2=\"125\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.8\"/><path d=\"M 67.0 158.0 L 67.0 146.0 L 55.0 146.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"32\" x2=\"295\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"55\" y1=\"32\" x2=\"55\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><rect x=\"134.6\" y=\"165.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"175\" y=\"178\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">BD = 72 cm</text><text x=\"42\" y=\"34\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">A</text><text x=\"42\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">B</text><text x=\"125\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\">C</text><text x=\"304\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">D</text><text x=\"32\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">21</text><text x=\"188\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">75</text><text x=\"210\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">52</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(CD = 52\\text{ cm}\\) from \\(BD = 72\\text{ cm}\\) to find \\(BC\\).",
+              "work": "\\(BC = 72 - 52 = 20\\text{ cm}\\)"
+            },
+            {
+              "explain": "Now apply Pythagoras's theorem in the smaller right-angled triangle \\(\\triangle ABC\\) (shaded red) with legs \\(21\\) and \\(20\\).",
+              "work": "\\(AC^2 = 21^2 + 20^2 = 441 + 400 = 841\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325 192\" width=\"65%\" height=\"auto\" style=\"max-width:423px;display:block;margin:0 auto;\"><polygon points=\"55,32 55,158 125,158\" fill=\"#fee2e2\" fill-opacity=\"0.7\"/><polygon points=\"55,32 55,158 295,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"55\" y1=\"32\" x2=\"125\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><path d=\"M 67.0 158.0 L 67.0 146.0 L 55.0 146.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"32\" x2=\"55\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"55\" y1=\"158\" x2=\"125\" y2=\"158\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><rect x=\"60.5\" y=\"165.9\" width=\"59.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"90\" y=\"178\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">BC = 20</text><rect x=\"84.5\" y=\"89.9\" width=\"59.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"114\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">AC = 29</text><text x=\"42\" y=\"34\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">A</text><text x=\"42\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">B</text><text x=\"125\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\" text-anchor=\"middle\"></text><text x=\"304\" y=\"166\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" fill=\"#111\">D</text><text x=\"32\" y=\"98\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">21</text><text x=\"188\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">75</text><text x=\"210\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">52</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the square root of \\(841\\) to find \\(AC\\).",
+              "work": "\\(AC = \\sqrt{841} = 29\\text{ cm}\\)"
             }
           ],
           "timeLimit": 60,
