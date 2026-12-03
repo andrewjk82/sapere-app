@@ -7955,6 +7955,71 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q35",
+          "type": "mc",
+          "stem": "Find the equation of the normal to \\(y=x\\sin x\\) at the point where \\(x=\\dfrac{\\pi}{2}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(y=-x+\\pi\\)",
+            "\\(y=x\\)",
+            "\\(y=-x+\\dfrac{\\pi}{2}\\)",
+            "\\(y=x+\\dfrac{\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Steps: (1) find the point, (2) differentiate with the PRODUCT rule for the tangent gradient, (3) the normal's gradient is the negative reciprocal \\(-\\dfrac1m\\), (4) use \\(y-y_1=m(x-x_1)\\).",
+          "steps": [
+            {
+              "explain": "Point on the curve at \\(x=\\dfrac{\\pi}{2}\\): \\(y=\\dfrac{\\pi}{2}\\sin\\dfrac{\\pi}{2}=\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\left(\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)\\)"
+            },
+            {
+              "explain": "Product rule on \\(y=x\\sin x\\) (\\(u=x\\), \\(v=\\sin x\\)): \\(\\dfrac{dy}{dx}=u'v+uv'\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=1\\cdot\\sin x+x\\cos x=\\sin x+x\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Gradient of the tangent at \\(x=\\dfrac{\\pi}{2}\\): \\(\\sin\\dfrac{\\pi}{2}=1\\), \\(\\cos\\dfrac{\\pi}{2}=0\\).",
+              "work": "\\(\\begin{aligned}m_{\\text{tan}}&=1+\\dfrac{\\pi}{2}(0)=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "The normal is perpendicular to the tangent: \\(m_{\\text{normal}}=-\\dfrac{1}{m_{\\text{tan}}}=-1\\).",
+              "work": "\\(m_{\\text{normal}}=-1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"188.6\" x2=\"313.8\" y2=\"188.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,188.6 311.6,191.3 311.6,185.8\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"228.0\" x2=\"68.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,14.0 70.9,20.4 65.5,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"203.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"168.1\" y1=\"185.6\" x2=\"168.1\" y2=\"191.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.1\" y=\"198.9\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"163.8\" y1=\"200.9\" x2=\"172.4\" y2=\"200.9\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"168.1\" y=\"209.9\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"268.1\" y1=\"185.6\" x2=\"268.1\" y2=\"191.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"268.1\" y=\"204.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"65.2\" y1=\"119.7\" x2=\"71.2\" y2=\"119.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"54.9\" y=\"118.0\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"50.5\" y1=\"120.0\" x2=\"59.2\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"54.9\" y=\"129.0\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"68.2,188.6 69.1,188.5 70.0,188.5 71.0,188.5 71.9,188.4 72.8,188.3 73.8,188.2 74.7,188.1 75.6,188.0 76.5,187.8 77.5,187.6 78.4,187.4 79.3,187.2 80.2,187.0 81.2,186.7 82.1,186.5 83.0,186.2 84.0,185.9 84.9,185.6 85.8,185.2 86.7,184.9 87.7,184.5 88.6,184.1 89.5,183.7 90.5,183.3 91.4,182.9 92.3,182.4 93.2,181.9 94.2,181.4 95.1,180.9 96.0,180.4 97.0,179.9 97.9,179.4 98.8,178.8 99.7,178.2 100.7,177.6 101.6,177.0 102.5,176.4 103.4,175.8 104.4,175.1 105.3,174.5 106.2,173.8 107.2,173.1 108.1,172.4 109.0,171.7 109.9,171.0 110.9,170.3 111.8,169.5 112.7,168.8 113.7,168.0 114.6,167.3 115.5,166.5 116.4,165.7 117.4,164.9 118.3,164.1 119.2,163.3 120.2,162.5 121.1,161.6 122.0,160.8 122.9,160.0 123.9,159.1 124.8,158.3 125.7,157.4 126.6,156.5 127.6,155.7 128.5,154.8 129.4,153.9 130.4,153.1 131.3,152.2 132.2,151.3 133.1,150.4 134.1,149.5 135.0,148.6 135.9,147.7 136.9,146.9 137.8,146.0 138.7,145.1 139.6,144.2 140.6,143.3 141.5,142.4 142.4,141.5 143.4,140.7 144.3,139.8 145.2,138.9 146.1,138.0 147.1,137.2 148.0,136.3 148.9,135.5 149.8,134.6 150.8,133.8 151.7,132.9 152.6,132.1 153.6,131.3 154.5,130.5 155.4,129.7 156.3,128.9 157.3,128.1 158.2,127.3 159.1,126.5 160.1,125.8 161.0,125.0 161.9,124.3 162.8,123.6 163.8,122.9 164.7,122.2 165.6,121.5 166.6,120.8 167.5,120.2 168.4,119.5 169.3,118.9 170.3,118.3 171.2,117.7 172.1,117.1 173.0,116.5 174.0,116.0 174.9,115.5 175.8,114.9 176.8,114.5 177.7,114.0 178.6,113.5 179.5,113.1 180.5,112.7 181.4,112.3 182.3,111.9 183.3,111.5 184.2,111.2 185.1,110.9 186.0,110.6 187.0,110.3 187.9,110.0 188.8,109.8 189.8,109.6 190.7,109.4 191.6,109.3 192.5,109.1 193.5,109.0 194.4,108.9 195.3,108.9 196.3,108.8 197.2,108.8 198.1,108.8 199.0,108.8 200.0,108.9 200.9,109.0 201.8,109.1 202.7,109.2 203.7,109.4 204.6,109.6 205.5,109.8 206.5,110.1 207.4,110.3 208.3,110.6 209.2,111.0 210.2,111.3 211.1,111.7 212.0,112.1 213.0,112.6 213.9,113.0 214.8,113.5 215.7,114.0 216.7,114.6 217.6,115.2 218.5,115.8 219.5,116.4 220.4,117.1 221.3,117.8 222.2,118.5 223.2,119.3 224.1,120.1 225.0,120.9 225.9,121.7 226.9,122.6 227.8,123.5 228.7,124.4 229.7,125.4 230.6,126.4 231.5,127.4 232.4,128.4 233.4,129.5 234.3,130.6 235.2,131.7 236.2,132.9 237.1,134.1 238.0,135.3 238.9,136.5 239.9,137.8 240.8,139.1 241.7,140.4 242.7,141.8 243.6,143.1 244.5,144.6 245.4,146.0 246.4,147.4 247.3,148.9 248.2,150.4 249.1,152.0 250.1,153.5 251.0,155.1 251.9,156.7 252.9,158.4 253.8,160.0 254.7,161.7 255.6,163.4 256.6,165.2 257.5,166.9 258.4,168.7 259.4,170.5 260.3,172.3 261.2,174.2 262.1,176.1 263.1,177.9 264.0,179.9 264.9,181.8 265.9,183.7 266.8,185.7 267.7,187.7 268.6,189.7 269.6,191.7 270.5,193.8 271.4,195.9 272.3,197.9 273.3,200.0 274.2,202.1 275.1,204.3 276.1,206.4 277.0,208.6 277.9,210.7 278.8,212.9 279.8,215.1 280.7,217.3 281.6,219.6 282.6,221.8 283.5,224.1 284.4,226.3 285.3,228.6 286.3,230.9 287.2,233.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"68.2\" y1=\"50.9\" x2=\"268.1\" y2=\"188.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"110.9\" y1=\"119.7\" x2=\"225.4\" y2=\"119.7\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"168.1\" cy=\"119.7\" r=\"5\" fill=\"#1e293b\"/><line x1=\"172.1\" y1=\"114.7\" x2=\"205.0\" y2=\"69.3\" stroke=\"#64748b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"214.9\" y=\"63.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(</text><text x=\"226.9\" y=\"57.9\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"222.5\" y1=\"59.9\" x2=\"231.2\" y2=\"59.9\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"226.9\" y=\"68.9\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"238.9\" y=\"63.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">, </text><text x=\"250.9\" y=\"57.9\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"246.5\" y1=\"59.9\" x2=\"255.2\" y2=\"59.9\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"250.9\" y=\"68.9\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"259.6\" y=\"63.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">)</text><text x=\"306.8\" y=\"35.1\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x sin x</text><text x=\"103.2\" y=\"54.9\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">normal</text><text x=\"106.9\" y=\"123.7\" font-size=\"10.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">tangent</text></svg>"
+              }
+            },
+            {
+              "explain": "Equation of the normal through \\(\\left(\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)\\) with gradient \\(-1\\).",
+              "work": "\\(\\begin{aligned}y-\\dfrac{\\pi}{2}&=-1\\left(x-\\dfrac{\\pi}{2}\\right)\\\\ y&=-x+\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: the normal meets \\(\\left(\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)\\): \\(-\\dfrac{\\pi}{2}+\\pi=\\dfrac{\\pi}{2}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the TANGENT line (gradient \\(+1\\)), not the normal. C has the right gradient \\(-1\\) but the wrong intercept: it does not pass through \\(\\left(\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right)\\). D has the tangent gradient and the wrong intercept.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equation of the normal",
+              "note": "Normal gradient \\(=-\\dfrac{1}{m_{\\text{tan}}}\\); product rule for \\(\\dfrac{d}{dx}(x\\sin x)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

@@ -16039,6 +16039,66 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q3",
+          "type": "mc",
+          "stem": "The graph below shows the relation \\(y^{2}=x-1\\). What type of relation is it?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"110.0\" x2=\"303.8\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,110.0 301.6,112.7 301.6,107.3\" fill=\"#1e293b\"/><line x1=\"66.0\" y1=\"200.0\" x2=\"66.0\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"66.0,12.0 68.7,18.4 63.3,18.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"76.0\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"111.0\" y1=\"107.0\" x2=\"111.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"111.0\" y=\"126.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"63.0\" y1=\"149.1\" x2=\"69.0\" y2=\"149.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"153.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"63.0\" y1=\"70.9\" x2=\"69.0\" y2=\"70.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"74.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polyline points=\"291.0,188.3 282.1,186.3 273.4,184.3 265.0,182.4 256.8,180.4 248.8,178.5 241.0,176.5 233.5,174.6 226.2,172.6 219.1,170.7 212.2,168.7 205.6,166.7 199.2,164.8 193.0,162.8 187.1,160.9 181.3,158.9 175.8,157.0 170.5,155.0 165.4,153.0 160.6,151.1 156.0,149.1 151.6,147.2 147.5,145.2 143.5,143.3 139.8,141.3 136.3,139.3 133.1,137.4 130.0,135.4 127.2,133.5 124.6,131.5 122.2,129.6 120.1,127.6 118.2,125.7 116.5,123.7 115.1,121.7 113.8,119.8 112.8,117.8 112.0,115.9 111.5,113.9 111.1,112.0 111.0,110.0 111.1,108.0 111.5,106.1 112.0,104.1 112.8,102.2 113.8,100.2 115.1,98.3 116.5,96.3 118.2,94.3 120.1,92.4 122.2,90.4 124.6,88.5 127.2,86.5 130.0,84.6 133.1,82.6 136.3,80.7 139.8,78.7 143.5,76.7 147.5,74.8 151.6,72.8 156.0,70.9 160.6,68.9 165.4,67.0 170.5,65.0 175.8,63.0 181.3,61.1 187.1,59.1 193.0,57.2 199.2,55.2 205.6,53.3 212.2,51.3 219.1,49.3 226.2,47.4 233.5,45.4 241.0,43.5 248.8,41.5 256.8,39.6 265.0,37.6 273.4,35.7 282.1,33.7 291.0,31.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"111.0\" cy=\"110.0\" r=\"3.6\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "one-to-one",
+            "many-to-one",
+            "many-to-many",
+            "one-to-many"
+          ],
+          "answer": 3,
+          "hint": "Describe the relation by asking: how many \\(y\\)-values does one \\(x\\)-value give, and how many \\(x\\)-values does one \\(y\\)-value give? Use the vertical line test and the horizontal line test on the graph.",
+          "steps": [
+            {
+              "explain": "Vertical line test (does one \\(x\\) give more than one \\(y\\)?). Draw the vertical line \\(x=3\\): it cuts the curve at TWO points. Algebra: \\(y^{2}=3-1=2\\Rightarrow y=\\pm\\sqrt{2}\\).",
+              "work": "\\(\\begin{aligned}x=3&\\Rightarrow y^{2}=2\\\\ y&=\\sqrt{2}\\ \\text{or}\\ y=-\\sqrt{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 220\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"110.0\" x2=\"303.8\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,110.0 301.6,112.7 301.6,107.3\" fill=\"#1e293b\"/><line x1=\"66.0\" y1=\"200.0\" x2=\"66.0\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"66.0,12.0 68.7,18.4 63.3,18.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"125.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"76.0\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"111.0\" y1=\"107.0\" x2=\"111.0\" y2=\"113.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"111.0\" y=\"126.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"63.0\" y1=\"149.1\" x2=\"69.0\" y2=\"149.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"153.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"63.0\" y1=\"70.9\" x2=\"69.0\" y2=\"70.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"74.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polyline points=\"291.0,188.3 282.1,186.3 273.4,184.3 265.0,182.4 256.8,180.4 248.8,178.5 241.0,176.5 233.5,174.6 226.2,172.6 219.1,170.7 212.2,168.7 205.6,166.7 199.2,164.8 193.0,162.8 187.1,160.9 181.3,158.9 175.8,157.0 170.5,155.0 165.4,153.0 160.6,151.1 156.0,149.1 151.6,147.2 147.5,145.2 143.5,143.3 139.8,141.3 136.3,139.3 133.1,137.4 130.0,135.4 127.2,133.5 124.6,131.5 122.2,129.6 120.1,127.6 118.2,125.7 116.5,123.7 115.1,121.7 113.8,119.8 112.8,117.8 112.0,115.9 111.5,113.9 111.1,112.0 111.0,110.0 111.1,108.0 111.5,106.1 112.0,104.1 112.8,102.2 113.8,100.2 115.1,98.3 116.5,96.3 118.2,94.3 120.1,92.4 122.2,90.4 124.6,88.5 127.2,86.5 130.0,84.6 133.1,82.6 136.3,80.7 139.8,78.7 143.5,76.7 147.5,74.8 151.6,72.8 156.0,70.9 160.6,68.9 165.4,67.0 170.5,65.0 175.8,63.0 181.3,61.1 187.1,59.1 193.0,57.2 199.2,55.2 205.6,53.3 212.2,51.3 219.1,49.3 226.2,47.4 233.5,45.4 241.0,43.5 248.8,41.5 256.8,39.6 265.0,37.6 273.4,35.7 282.1,33.7 291.0,31.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"201.0\" y1=\"200.0\" x2=\"201.0\" y2=\"20.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"201.0\" cy=\"54.7\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"201.0\" cy=\"165.3\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"193.0\" y=\"46.7\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, √2)</text><text x=\"193.0\" y=\"183.3\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(3, −√2)</text></svg>"
+              }
+            },
+            {
+              "explain": "So ONE \\(x\\)-value gives TWO \\(y\\)-values: it is NOT a function (a function needs exactly one \\(y\\) for each \\(x\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Horizontal line test (does one \\(y\\) give more than one \\(x\\)?). For a given \\(y\\), \\(x=y^{2}+1\\) is a single value, so every horizontal line meets the curve once.",
+              "work": "\\(x=y^{2}+1\\ \\text{(one }x\\text{ for each }y)\\)"
+            },
+            {
+              "explain": "One \\(x\\) can match many \\(y\\) but each \\(y\\) has only one \\(x\\): the relation is ONE-to-MANY.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A and B describe functions (one \\(y\\) per \\(x\\)). C needs both directions to be many.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What type of relation is it?",
+              "note": "Vertical line hits twice \\(\\Rightarrow\\) one \\(x\\) to many \\(y\\); horizontal line hits once."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -27897,6 +27957,63 @@
             "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
             "school": "Knox Grammar School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q2",
+          "type": "mc",
+          "stem": "If \\(f(x)=\\dfrac{x^{2}+1}{4-x^{2}}\\) then the vertical and horizontal asymptotes are respectively:",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=-2,\\ x=2,\\ y=\\dfrac{1}{4}\\)",
+            "\\(x=-2,\\ x=2,\\ y=-1\\)",
+            "\\(x=-2,\\ x=2,\\ y=1\\)",
+            "\\(x=-2,\\ x=2,\\ y=0\\)"
+          ],
+          "answer": 1,
+          "hint": "Vertical asymptotes: put the DENOMINATOR \\(=0\\) (and check the numerator is not also \\(0\\)). Horizontal asymptote: divide top and bottom by the highest power of \\(x\\) and let \\(x\\to\\infty\\).",
+          "steps": [
+            {
+              "explain": "Vertical asymptotes: solve denominator \\(=0\\).",
+              "work": "\\(\\begin{aligned}4-x^{2}&=0\\Rightarrow x^{2}=4\\\\ x&=-2\\ \\text{or}\\ x=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the numerator is not zero there: at \\(x=\\pm2\\), \\(x^{2}+1=5\\neq0\\) ✓, so both really are vertical asymptotes.",
+              "work": "\\(x^{2}+1=5\\ne0\\)"
+            },
+            {
+              "explain": "Horizontal asymptote: divide every term by \\(x^{2}\\) (the highest power).",
+              "work": "\\(\\begin{aligned}f(x)&=\\dfrac{1+\\dfrac{1}{x^{2}}}{\\dfrac{4}{x^{2}}-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "As \\(x\\to\\pm\\infty\\): \\(\\dfrac{1}{x^{2}}\\to0\\) and \\(\\dfrac{4}{x^{2}}\\to0\\).",
+              "work": "\\(\\begin{aligned}f(x)&\\to\\dfrac{1+0}{0-1}=-1\\\\ y&=-1\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"109.7\" x2=\"303.8\" y2=\"109.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,109.7 301.6,112.4 301.6,107.0\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"218.0\" x2=\"165.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,14.0 167.7,20.4 162.3,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"124.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"175.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"106.0\" y=\"125.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"224.0\" y=\"125.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"157.0\" y=\"151.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"30.0\" y1=\"135.5\" x2=\"300.0\" y2=\"135.5\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"111.0\" y1=\"218.0\" x2=\"111.0\" y2=\"22.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"219.0\" y1=\"218.0\" x2=\"219.0\" y2=\"22.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><polyline points=\"32.7,141.9 33.1,142.0 33.5,142.0 33.9,142.1 34.2,142.1 34.6,142.1 35.0,142.2 35.4,142.2 35.8,142.3 36.2,142.3 36.5,142.4 36.9,142.4 37.3,142.5 37.7,142.5 38.1,142.6 38.5,142.7 38.8,142.7 39.2,142.8 39.6,142.8 40.0,142.9 40.4,142.9 40.8,143.0 41.1,143.0 41.5,143.1 41.9,143.2 42.3,143.2 42.7,143.3 43.1,143.3 43.4,143.4 43.8,143.5 44.2,143.5 44.6,143.6 45.0,143.7 45.4,143.7 45.7,143.8 46.1,143.9 46.5,143.9 46.9,144.0 47.3,144.1 47.7,144.1 48.0,144.2 48.4,144.3 48.8,144.4 49.2,144.4 49.6,144.5 50.0,144.6 50.3,144.7 50.7,144.7 51.1,144.8 51.5,144.9 51.9,145.0 52.3,145.1 52.6,145.2 53.0,145.2 53.4,145.3 53.8,145.4 54.2,145.5 54.6,145.6 54.9,145.7 55.3,145.8 55.7,145.9 56.1,146.0 56.5,146.1 56.9,146.2 57.2,146.3 57.6,146.4 58.0,146.5 58.4,146.6 58.8,146.7 59.2,146.8 59.5,146.9 59.9,147.0 60.3,147.2 60.7,147.3 61.1,147.4 61.5,147.5 61.8,147.6 62.2,147.8 62.6,147.9 63.0,148.0 63.4,148.2 63.8,148.3 64.1,148.4 64.5,148.6 64.9,148.7 65.3,148.9 65.7,149.0 66.1,149.1 66.4,149.3 66.8,149.5 67.2,149.6 67.6,149.8 68.0,149.9 68.4,150.1 68.7,150.3 69.1,150.5 69.5,150.6 69.9,150.8 70.3,151.0 70.7,151.2 71.0,151.4 71.4,151.6 71.8,151.8 72.2,152.0 72.6,152.2 73.0,152.4 73.3,152.6 73.7,152.8 74.1,153.1 74.5,153.3 74.9,153.5 75.3,153.8 75.6,154.0 76.0,154.3 76.4,154.5 76.8,154.8 77.2,155.1 77.6,155.3 77.9,155.6 78.3,155.9 78.7,156.2 79.1,156.5 79.5,156.8 79.9,157.2 80.2,157.5 80.6,157.8 81.0,158.2 81.4,158.5 81.8,158.9 82.2,159.3 82.5,159.7 82.9,160.1 83.3,160.5 83.7,160.9 84.1,161.4 84.5,161.8 84.8,162.3 85.2,162.7 85.6,163.2 86.0,163.7 86.4,164.3 86.8,164.8 87.1,165.4 87.5,165.9 87.9,166.5 88.3,167.1 88.7,167.8 89.1,168.4 89.4,169.1 89.8,169.8 90.2,170.6 90.6,171.3 91.0,172.1 91.4,173.0 91.7,173.8 92.1,174.7 92.5,175.7 92.9,176.6 93.3,177.7 93.7,178.7 94.0,179.8 94.4,181.0 94.8,182.2 95.2,183.5 95.6,184.9 96.0,186.3 96.3,187.8 96.7,189.3 97.1,191.0 97.5,192.8 97.9,194.6 98.3,196.6 98.6,198.7 99.0,200.9 99.4,203.3 99.8,205.9 100.2,208.6 100.6,211.5 100.9,214.7 101.3,218.1 101.7,221.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polyline points=\"118.9,16.7 119.4,23.5 120.0,29.5 120.5,34.8 121.0,39.6 121.5,43.8 122.0,47.7 122.6,51.2 123.1,54.4 123.6,57.4 124.1,60.1 124.7,62.6 125.2,64.9 125.7,67.0 126.2,69.0 126.8,70.8 127.3,72.5 127.8,74.2 128.3,75.7 128.9,77.1 129.4,78.4 129.9,79.7 130.4,80.8 131.0,82.0 131.5,83.0 132.0,84.0 132.5,85.0 133.0,85.9 133.6,86.7 134.1,87.5 134.6,88.3 135.1,89.0 135.7,89.7 136.2,90.4 136.7,91.0 137.2,91.7 137.8,92.2 138.3,92.8 138.8,93.3 139.3,93.8 139.9,94.3 140.4,94.8 140.9,95.2 141.4,95.6 142.0,96.1 142.5,96.4 143.0,96.8 143.5,97.2 144.0,97.5 144.6,97.9 145.1,98.2 145.6,98.5 146.1,98.8 146.7,99.0 147.2,99.3 147.7,99.6 148.2,99.8 148.8,100.0 149.3,100.3 149.8,100.5 150.3,100.7 150.9,100.9 151.4,101.0 151.9,101.2 152.4,101.4 153.0,101.5 153.5,101.7 154.0,101.8 154.5,102.0 155.0,102.1 155.6,102.2 156.1,102.3 156.6,102.4 157.1,102.5 157.7,102.6 158.2,102.7 158.7,102.8 159.2,102.9 159.8,102.9 160.3,103.0 160.8,103.0 161.3,103.1 161.9,103.1 162.4,103.2 162.9,103.2 163.4,103.2 164.0,103.2 164.5,103.2 165.0,103.2 165.5,103.2 166.0,103.2 166.6,103.2 167.1,103.2 167.6,103.2 168.1,103.1 168.7,103.1 169.2,103.0 169.7,103.0 170.2,102.9 170.8,102.9 171.3,102.8 171.8,102.7 172.3,102.6 172.9,102.5 173.4,102.4 173.9,102.3 174.4,102.2 175.0,102.1 175.5,102.0 176.0,101.8 176.5,101.7 177.0,101.5 177.6,101.4 178.1,101.2 178.6,101.0 179.1,100.9 179.7,100.7 180.2,100.5 180.7,100.3 181.2,100.0 181.8,99.8 182.3,99.6 182.8,99.3 183.3,99.0 183.9,98.8 184.4,98.5 184.9,98.2 185.4,97.9 186.0,97.5 186.5,97.2 187.0,96.8 187.5,96.4 188.0,96.1 188.6,95.6 189.1,95.2 189.6,94.8 190.1,94.3 190.7,93.8 191.2,93.3 191.7,92.8 192.2,92.2 192.8,91.7 193.3,91.0 193.8,90.4 194.3,89.7 194.9,89.0 195.4,88.3 195.9,87.5 196.4,86.7 197.0,85.9 197.5,85.0 198.0,84.0 198.5,83.0 199.0,82.0 199.6,80.8 200.1,79.7 200.6,78.4 201.1,77.1 201.7,75.7 202.2,74.2 202.7,72.5 203.2,70.8 203.8,69.0 204.3,67.0 204.8,64.9 205.3,62.6 205.9,60.1 206.4,57.4 206.9,54.4 207.4,51.2 208.0,47.7 208.5,43.8 209.0,39.6 209.5,34.8 210.0,29.5 210.6,23.5 211.1,16.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polyline points=\"228.3,221.8 228.7,218.1 229.1,214.7 229.4,211.5 229.8,208.6 230.2,205.9 230.6,203.3 231.0,200.9 231.4,198.7 231.7,196.6 232.1,194.6 232.5,192.8 232.9,191.0 233.3,189.3 233.7,187.8 234.0,186.3 234.4,184.9 234.8,183.5 235.2,182.2 235.6,181.0 236.0,179.8 236.3,178.7 236.7,177.7 237.1,176.6 237.5,175.7 237.9,174.7 238.3,173.8 238.6,173.0 239.0,172.1 239.4,171.3 239.8,170.6 240.2,169.8 240.6,169.1 240.9,168.4 241.3,167.8 241.7,167.1 242.1,166.5 242.5,165.9 242.9,165.4 243.2,164.8 243.6,164.3 244.0,163.7 244.4,163.2 244.8,162.7 245.2,162.3 245.5,161.8 245.9,161.4 246.3,160.9 246.7,160.5 247.1,160.1 247.5,159.7 247.8,159.3 248.2,158.9 248.6,158.5 249.0,158.2 249.4,157.8 249.8,157.5 250.1,157.2 250.5,156.8 250.9,156.5 251.3,156.2 251.7,155.9 252.1,155.6 252.4,155.3 252.8,155.1 253.2,154.8 253.6,154.5 254.0,154.3 254.4,154.0 254.7,153.8 255.1,153.5 255.5,153.3 255.9,153.1 256.3,152.8 256.7,152.6 257.0,152.4 257.4,152.2 257.8,152.0 258.2,151.8 258.6,151.6 259.0,151.4 259.3,151.2 259.7,151.0 260.1,150.8 260.5,150.6 260.9,150.5 261.3,150.3 261.6,150.1 262.0,149.9 262.4,149.8 262.8,149.6 263.2,149.5 263.6,149.3 263.9,149.1 264.3,149.0 264.7,148.9 265.1,148.7 265.5,148.6 265.9,148.4 266.2,148.3 266.6,148.2 267.0,148.0 267.4,147.9 267.8,147.8 268.2,147.6 268.5,147.5 268.9,147.4 269.3,147.3 269.7,147.2 270.1,147.0 270.5,146.9 270.8,146.8 271.2,146.7 271.6,146.6 272.0,146.5 272.4,146.4 272.8,146.3 273.1,146.2 273.5,146.1 273.9,146.0 274.3,145.9 274.7,145.8 275.1,145.7 275.4,145.6 275.8,145.5 276.2,145.4 276.6,145.3 277.0,145.2 277.4,145.2 277.7,145.1 278.1,145.0 278.5,144.9 278.9,144.8 279.3,144.7 279.7,144.7 280.0,144.6 280.4,144.5 280.8,144.4 281.2,144.4 281.6,144.3 282.0,144.2 282.3,144.1 282.7,144.1 283.1,144.0 283.5,143.9 283.9,143.9 284.3,143.8 284.6,143.7 285.0,143.7 285.4,143.6 285.8,143.5 286.2,143.5 286.6,143.4 286.9,143.3 287.3,143.3 287.7,143.2 288.1,143.2 288.5,143.1 288.9,143.0 289.2,143.0 289.6,142.9 290.0,142.9 290.4,142.8 290.8,142.8 291.2,142.7 291.5,142.7 291.9,142.6 292.3,142.5 292.7,142.5 293.1,142.4 293.5,142.4 293.8,142.3 294.2,142.3 294.6,142.2 295.0,142.2 295.4,142.1 295.8,142.1 296.1,142.1 296.5,142.0 296.9,142.0 297.3,141.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"32.7\" y=\"151.5\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = −1</text><text x=\"105.0\" y=\"29.7\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = −2</text><text x=\"225.0\" y=\"29.7\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A uses the ratio of leading coefficients \\(\\dfrac{1}{4}\\) (the wrong sign and ignoring \\(-x^{2}\\)). C forgets the minus sign (\\(1\\)). D is for a function whose degree is lower on top.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "vertical and horizontal asymptotes",
+              "note": "Vertical: denominator \\(=0\\). Horizontal: divide by \\(x^{2}\\); here the leading coefficients are \\(1\\) and \\(-1\\), so \\(y=-1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

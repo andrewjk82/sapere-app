@@ -2429,6 +2429,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q15",
+          "type": "mc",
+          "stem": "Write down the domain of \\(g(x)=\\log_{e}(x+\\pi)\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(x>-\\pi\\)",
+            "\\(x\\ge-\\pi\\)",
+            "\\(x>\\pi\\)",
+            "\\(x>0\\)"
+          ],
+          "answer": 0,
+          "hint": "The logarithm of a number is only defined when the number is STRICTLY POSITIVE. So the expression inside the log (\\(x+\\pi\\)) must be greater than \\(0\\).",
+          "steps": [
+            {
+              "explain": "The input of \\(\\log_{e}\\) must be positive.",
+              "work": "\\(x+\\pi>0\\)"
+            },
+            {
+              "explain": "Subtract \\(\\pi\\) from both sides.",
+              "work": "\\(x>-\\pi\\)"
+            },
+            {
+              "explain": "At \\(x=-\\pi\\) the input would be \\(0\\) and \\(\\ln0\\) is undefined, so \\(-\\pi\\) is NOT included (strict inequality).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B includes \\(-\\pi\\). C has the wrong sign (\\(x-\\pi>0\\)). D is the domain of \\(\\ln x\\), not of \\(\\ln(x+\\pi)\\) (the graph is shifted \\(\\pi\\) units LEFT).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain of",
+              "note": "Domain of \\(\\ln(\\text{something})\\): something \\(>0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7227,6 +7277,102 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q14b",
+          "type": "mc",
+          "stem": "Differentiate the following function: \\(y=\\dfrac{x}{\\log_{e}x}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{\\ln x-1}{(\\ln x)^{2}}\\)",
+            "\\(\\dfrac{1-\\ln x}{(\\ln x)^{2}}\\)",
+            "\\(\\dfrac{\\ln x+1}{(\\ln x)^{2}}\\)",
+            "\\(\\dfrac{1}{x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Quotient rule: \\(\\left(\\dfrac{u}{v}\\right)'=\\dfrac{u'v-uv'}{v^{2}}\\) with \\(u=x\\) and \\(v=\\ln x\\). Remember \\(\\dfrac{d}{dx}\\ln x=\\dfrac{1}{x}\\).",
+          "steps": [
+            {
+              "explain": "Name the parts and differentiate each.",
+              "work": "\\(\\begin{aligned}u&=x,\\quad u'=1\\\\ v&=\\ln x,\\quad v'=\\dfrac{1}{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(\\dfrac{u'v-uv'}{v^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{1\\times\\ln x-x\\times\\dfrac{1}{x}}{(\\ln x)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify \\(x\\times\\dfrac{1}{x}=1\\).",
+              "work": "\\(\\dfrac{dy}{dx}=\\dfrac{\\ln x-1}{(\\ln x)^{2}}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the subtraction the wrong way round. C adds instead of subtracts. D is \\(\\dfrac{d}{dx}\\ln x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate the following function",
+              "note": "Quotient rule with \\(u=x\\), \\(v=\\ln x\\); \\(u'v-uv'\\) in that order."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q33a",
+          "type": "mc",
+          "stem": "Differentiate \\(y=\\log_e(\\cos x)\\) with respect to \\(x\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(-\\tan x\\)",
+            "\\(\\tan x\\)",
+            "\\(-\\dfrac{1}{\\cos x}\\)",
+            "\\(\\dfrac{1}{\\cos x}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\dfrac{d}{dx}\\ln f(x)=\\dfrac{f'(x)}{f(x)}\\) with \\(f(x)=\\cos x\\), \\(f'(x)=-\\sin x\\).",
+          "steps": [
+            {
+              "explain": "Rule: \\(\\dfrac{d}{dx}\\ln f(x)=\\dfrac{f'(x)}{f(x)}\\). Here \\(f(x)=\\cos x\\) so \\(f'(x)=-\\sin x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{-\\sin x}{\\cos x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{\\sin x}{\\cos x}=\\tan x\\).",
+              "work": "\\(\\dfrac{dy}{dx}=-\\tan x\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the minus sign from \\(\\dfrac{d}{dx}\\cos x=-\\sin x\\). C and D forget to multiply by the derivative of the inside and only use \\(\\dfrac{1}{\\cos x}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate",
+              "note": "\\(\\dfrac{d}{dx}\\ln f=\\dfrac{f'}{f}\\); \\(\\dfrac{d}{dx}\\cos x=-\\sin x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -14882,6 +15028,224 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q13a",
+          "type": "mc",
+          "stem": "Find the following integral: \\(\\displaystyle\\int\\dfrac{1-2x^{5}}{x}\\,dx\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\ln|x|-\\dfrac{2x^{5}}{5}+C\\)",
+            "\\(\\ln|x|-\\dfrac{x^{5}}{5}+C\\)",
+            "\\(-\\dfrac{1}{x^{2}}-\\dfrac{2x^{5}}{5}+C\\)",
+            "\\(\\ln|x|-8x^{3}+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the fraction into separate terms by dividing EACH term of the top by \\(x\\). Then integrate: \\(\\displaystyle\\int\\dfrac{1}{x}dx=\\ln|x|\\) and \\(\\displaystyle\\int x^{n}dx=\\dfrac{x^{n+1}}{n+1}\\).",
+          "steps": [
+            {
+              "explain": "Divide each term of the numerator by \\(x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1-2x^{5}}{x}&=\\dfrac{1}{x}-\\dfrac{2x^{5}}{x}=\\dfrac{1}{x}-2x^{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate \\(\\dfrac{1}{x}\\): the integral is \\(\\ln|x|\\).",
+              "work": "\\(\\int\\dfrac{1}{x}\\,dx=\\ln|x|\\)"
+            },
+            {
+              "explain": "Integrate \\(-2x^{4}\\): raise the power by \\(1\\) and divide by the new power.",
+              "work": "\\(\\begin{aligned}\\int-2x^{4}\\,dx&=-2\\times\\dfrac{x^{5}}{5}=-\\dfrac{2x^{5}}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two results and the constant of integration.",
+              "work": "\\(\\ln|x|-\\dfrac{2x^{5}}{5}+C\\)"
+            },
+            {
+              "explain": "Why not the others: B drops the coefficient \\(2\\). C integrates \\(\\dfrac{1}{x}\\) as a power. D differentiates instead of integrating.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the following integral",
+              "note": "Split \\(\\dfrac{1-2x^{5}}{x}\\) into \\(\\dfrac{1}{x}-2x^{4}\\) first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q18",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int_{1}^{e^{3}}\\dfrac{5}{x}\\,dx\\)",
+          "difficulty": "easy",
+          "options": [
+            "15",
+            "5",
+            "3",
+            "\\(5e^{3}-5\\)"
+          ],
+          "answer": 0,
+          "hint": "Take the constant \\(5\\) outside: \\(\\displaystyle\\int\\dfrac{5}{x}dx=5\\ln|x|\\). Substitute the limits and use \\(\\ln e^{3}=3\\) and \\(\\ln1=0\\).",
+          "steps": [
+            {
+              "explain": "Integrate: \\(\\displaystyle\\int\\dfrac{1}{x}dx=\\ln|x|\\), so the constant \\(5\\) simply stays in front.",
+              "work": "\\(\\int_{1}^{e^{3}}\\dfrac{5}{x}\\,dx=\\left[5\\ln x\\right]_{1}^{e^{3}}\\)"
+            },
+            {
+              "explain": "Substitute the upper limit, then subtract the value at the lower limit.",
+              "work": "\\(\\begin{aligned}&=5\\ln e^{3}-5\\ln1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\ln e^{3}=3\\) (log and exponential undo each other) and \\(\\ln1=0\\).",
+              "work": "\\(\\begin{aligned}&=5(3)-5(0)=15\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"183.2\" x2=\"303.8\" y2=\"183.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,183.2 301.6,185.9 301.6,180.5\" fill=\"#1e293b\"/><line x1=\"41.7\" y1=\"208.0\" x2=\"41.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"41.7,14.0 44.5,20.4 39.0,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"198.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"51.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"53.5\" y1=\"180.2\" x2=\"53.5\" y2=\"186.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"53.5\" y=\"199.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"277.6\" y1=\"180.2\" x2=\"277.6\" y2=\"186.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"277.6\" y=\"199.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"38.7\" y1=\"59.2\" x2=\"44.7\" y2=\"59.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"33.7\" y=\"63.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><polygon points=\"53.5,183.2 53.5,59.2 54.6,70.0 55.7,79.1 56.8,86.8 58.0,93.5 59.1,99.3 60.2,104.3 61.3,108.9 62.4,112.9 63.6,116.5 64.7,119.7 65.8,122.7 66.9,125.4 68.0,127.9 69.2,130.1 70.3,132.2 71.4,134.1 72.5,135.9 73.6,137.6 74.8,139.1 75.9,140.6 77.0,141.9 78.1,143.2 79.2,144.4 80.4,145.5 81.5,146.6 82.6,147.6 83.7,148.5 84.8,149.4 86.0,150.3 87.1,151.1 88.2,151.9 89.3,152.6 90.4,153.3 91.6,154.0 92.7,154.6 93.8,155.2 94.9,155.8 96.0,156.4 97.2,156.9 98.3,157.5 99.4,158.0 100.5,158.4 101.6,158.9 102.8,159.3 103.9,159.8 105.0,160.2 106.1,160.6 107.2,161.0 108.4,161.4 109.5,161.7 110.6,162.1 111.7,162.4 112.9,162.7 114.0,163.0 115.1,163.4 116.2,163.7 117.3,163.9 118.5,164.2 119.6,164.5 120.7,164.8 121.8,165.0 122.9,165.3 124.1,165.5 125.2,165.8 126.3,166.0 127.4,166.2 128.5,166.4 129.7,166.6 130.8,166.9 131.9,167.1 133.0,167.3 134.1,167.4 135.3,167.6 136.4,167.8 137.5,168.0 138.6,168.2 139.7,168.3 140.9,168.5 142.0,168.7 143.1,168.8 144.2,169.0 145.3,169.1 146.5,169.3 147.6,169.4 148.7,169.6 149.8,169.7 150.9,169.9 152.1,170.0 153.2,170.1 154.3,170.3 155.4,170.4 156.5,170.5 157.7,170.6 158.8,170.8 159.9,170.9 161.0,171.0 162.1,171.1 163.3,171.2 164.4,171.3 165.5,171.4 166.6,171.5 167.7,171.6 168.9,171.7 170.0,171.8 171.1,171.9 172.2,172.0 173.3,172.1 174.5,172.2 175.6,172.3 176.7,172.4 177.8,172.5 178.9,172.6 180.1,172.7 181.2,172.8 182.3,172.8 183.4,172.9 184.5,173.0 185.7,173.1 186.8,173.2 187.9,173.2 189.0,173.3 190.1,173.4 191.3,173.5 192.4,173.5 193.5,173.6 194.6,173.7 195.7,173.7 196.9,173.8 198.0,173.9 199.1,174.0 200.2,174.0 201.3,174.1 202.5,174.1 203.6,174.2 204.7,174.3 205.8,174.3 207.0,174.4 208.1,174.4 209.2,174.5 210.3,174.6 211.4,174.6 212.6,174.7 213.7,174.7 214.8,174.8 215.9,174.8 217.0,174.9 218.2,174.9 219.3,175.0 220.4,175.1 221.5,175.1 222.6,175.2 223.8,175.2 224.9,175.3 226.0,175.3 227.1,175.3 228.2,175.4 229.4,175.4 230.5,175.5 231.6,175.5 232.7,175.6 233.8,175.6 235.0,175.7 236.1,175.7 237.2,175.8 238.3,175.8 239.4,175.8 240.6,175.9 241.7,175.9 242.8,176.0 243.9,176.0 245.0,176.0 246.2,176.1 247.3,176.1 248.4,176.2 249.5,176.2 250.6,176.2 251.8,176.3 252.9,176.3 254.0,176.3 255.1,176.4 256.2,176.4 257.4,176.4 258.5,176.5 259.6,176.5 260.7,176.6 261.8,176.6 263.0,176.6 264.1,176.7 265.2,176.7 266.3,176.7 267.4,176.8 268.6,176.8 269.7,176.8 270.8,176.8 271.9,176.9 273.0,176.9 274.2,176.9 275.3,177.0 276.4,177.0 277.5,177.0 277.5,183.2\" fill=\"#bfdbfe\" fill-opacity=\"0.7\"/><polyline points=\"51.1,28.2 51.9,40.5 52.8,51.0 53.6,60.1 54.4,68.0 55.2,74.9 56.0,81.1 56.8,86.6 57.6,91.5 58.4,95.9 59.2,100.0 60.0,103.7 60.9,107.0 61.7,110.1 62.5,113.0 63.3,115.6 64.1,118.1 64.9,120.4 65.7,122.5 66.5,124.5 67.3,126.3 68.1,128.1 69.0,129.7 69.8,131.3 70.6,132.7 71.4,134.1 72.2,135.4 73.0,136.6 73.8,137.8 74.6,138.9 75.4,140.0 76.2,141.0 77.1,142.0 77.9,142.9 78.7,143.8 79.5,144.6 80.3,145.4 81.1,146.2 81.9,147.0 82.7,147.7 83.5,148.4 84.3,149.0 85.2,149.7 86.0,150.3 86.8,150.9 87.6,151.4 88.4,152.0 89.2,152.5 90.0,153.0 90.8,153.5 91.6,154.0 92.4,154.5 93.3,154.9 94.1,155.4 94.9,155.8 95.7,156.2 96.5,156.6 97.3,157.0 98.1,157.4 98.9,157.7 99.7,158.1 100.5,158.4 101.4,158.8 102.2,159.1 103.0,159.4 103.8,159.7 104.6,160.0 105.4,160.3 106.2,160.6 107.0,160.9 107.8,161.2 108.6,161.4 109.5,161.7 110.3,162.0 111.1,162.2 111.9,162.4 112.7,162.7 113.5,162.9 114.3,163.1 115.1,163.4 115.9,163.6 116.7,163.8 117.6,164.0 118.4,164.2 119.2,164.4 120.0,164.6 120.8,164.8 121.6,165.0 122.4,165.2 123.2,165.3 124.0,165.5 124.8,165.7 125.7,165.9 126.5,166.0 127.3,166.2 128.1,166.3 128.9,166.5 129.7,166.7 130.5,166.8 131.3,167.0 132.1,167.1 132.9,167.2 133.8,167.4 134.6,167.5 135.4,167.7 136.2,167.8 137.0,167.9 137.8,168.0 138.6,168.2 139.4,168.3 140.2,168.4 141.0,168.5 141.9,168.7 142.7,168.8 143.5,168.9 144.3,169.0 145.1,169.1 145.9,169.2 146.7,169.3 147.5,169.4 148.3,169.5 149.1,169.6 150.0,169.7 150.8,169.8 151.6,169.9 152.4,170.0 153.2,170.1 154.0,170.2 154.8,170.3 155.6,170.4 156.4,170.5 157.2,170.6 158.1,170.7 158.9,170.8 159.7,170.9 160.5,170.9 161.3,171.0 162.1,171.1 162.9,171.2 163.7,171.3 164.5,171.3 165.3,171.4 166.2,171.5 167.0,171.6 167.8,171.7 168.6,171.7 169.4,171.8 170.2,171.9 171.0,171.9 171.8,172.0 172.6,172.1 173.4,172.1 174.3,172.2 175.1,172.3 175.9,172.3 176.7,172.4 177.5,172.5 178.3,172.5 179.1,172.6 179.9,172.7 180.7,172.7 181.5,172.8 182.4,172.8 183.2,172.9 184.0,173.0 184.8,173.0 185.6,173.1 186.4,173.1 187.2,173.2 188.0,173.2 188.8,173.3 189.6,173.4 190.5,173.4 191.3,173.5 192.1,173.5 192.9,173.6 193.7,173.6 194.5,173.7 195.3,173.7 196.1,173.8 196.9,173.8 197.7,173.9 198.6,173.9 199.4,174.0 200.2,174.0 201.0,174.1 201.8,174.1 202.6,174.2 203.4,174.2 204.2,174.2 205.0,174.3 205.8,174.3 206.7,174.4 207.5,174.4 208.3,174.5 209.1,174.5 209.9,174.5 210.7,174.6 211.5,174.6 212.3,174.7 213.1,174.7 213.9,174.7 214.8,174.8 215.6,174.8 216.4,174.9 217.2,174.9 218.0,174.9 218.8,175.0 219.6,175.0 220.4,175.1 221.2,175.1 222.0,175.1 222.9,175.2 223.7,175.2 224.5,175.2 225.3,175.3 226.1,175.3 226.9,175.3 227.7,175.4 228.5,175.4 229.3,175.4 230.1,175.5 231.0,175.5 231.8,175.5 232.6,175.6 233.4,175.6 234.2,175.6 235.0,175.7 235.8,175.7 236.6,175.7 237.4,175.8 238.2,175.8 239.1,175.8 239.9,175.9 240.7,175.9 241.5,175.9 242.3,175.9 243.1,176.0 243.9,176.0 244.7,176.0 245.5,176.1 246.3,176.1 247.2,176.1 248.0,176.1 248.8,176.2 249.6,176.2 250.4,176.2 251.2,176.3 252.0,176.3 252.8,176.3 253.6,176.3 254.4,176.4 255.3,176.4 256.1,176.4 256.9,176.4 257.7,176.5 258.5,176.5 259.3,176.5 260.1,176.5 260.9,176.6 261.7,176.6 262.5,176.6 263.4,176.6 264.2,176.7 265.0,176.7 265.8,176.7 266.6,176.7 267.4,176.7 268.2,176.8 269.0,176.8 269.8,176.8 270.6,176.8 271.5,176.9 272.3,176.9 273.1,176.9 273.9,176.9 274.7,177.0 275.5,177.0 276.3,177.0 277.1,177.0 277.9,177.0 278.7,177.1 279.6,177.1 280.4,177.1 281.2,177.1 282.0,177.1 282.8,177.2 283.6,177.2 284.4,177.2 285.2,177.2 286.0,177.2 286.8,177.3 287.7,177.3 288.5,177.3 289.3,177.3 290.1,177.3 290.9,177.4 291.7,177.4 292.5,177.4 293.3,177.4 294.1,177.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"277.5\" y=\"199.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">e³</text><text x=\"106.3\" y=\"103.8\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 15</text><text x=\"170.9\" y=\"146.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 5/x</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B forgets \\(\\ln e^{3}=3\\). C forgets the factor \\(5\\). D integrates \\(\\dfrac{1}{x}\\) as if it were a power (\\(5x\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "\\(\\int\\dfrac{5}{x}=5\\ln x\\); \\(\\ln e^{3}=3\\), \\(\\ln1=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q30",
+          "type": "mc",
+          "stem": "The gradient of a curve is given by \\(\\dfrac{dy}{dx}=\\dfrac{3x}{x^{2}+e}\\). The curve passes through \\((0,2)\\). What is its equation?",
+          "difficulty": "medium",
+          "options": [
+            "\\(y=\\dfrac32\\ln(x^{2}+e)+\\dfrac12\\)",
+            "\\(y=3\\ln(x^{2}+e)+2\\)",
+            "\\(y=\\dfrac32\\ln(x^{2}+e)+2\\)",
+            "\\(y=\\dfrac{3}{2}\\ln(x^{2}+e)-\\dfrac12\\)"
+          ],
+          "answer": 0,
+          "hint": "The numerator \\(3x\\) is a multiple of the derivative of the denominator \\(\\dfrac{d}{dx}(x^{2}+e)=2x\\). So use \\(\\int\\dfrac{f'(x)}{f(x)}dx=\\ln f(x)\\) after adjusting by a constant. Then use the point to find \\(C\\).",
+          "steps": [
+            {
+              "explain": "Write the numerator as a multiple of \\(2x\\): \\(3x=\\dfrac32\\times2x\\).",
+              "work": "\\(\\begin{aligned}y&=\\int\\dfrac{3x}{x^{2}+e}\\,dx=\\dfrac32\\int\\dfrac{2x}{x^{2}+e}\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|+C\\). Here \\(x^{2}+e>0\\), so no absolute value is needed.",
+              "work": "\\(\\begin{aligned}y&=\\dfrac32\\ln(x^{2}+e)+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\((0,2)\\). \\(\\ln e=1\\).",
+              "work": "\\(\\begin{aligned}2&=\\dfrac32\\ln(0+e)+C=\\dfrac32(1)+C\\\\ C&=2-\\dfrac32=\\dfrac12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the equation.",
+              "work": "\\(y=\\dfrac32\\ln(x^{2}+e)+\\dfrac12\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac12\\) from \\(3x\\div2x\\). C forgets to subtract \\(\\dfrac32\\) when finding \\(C\\). D has the wrong sign for \\(C\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The curve passes through \\((0,2)\\)",
+              "note": "Use the point to find \\(C\\) (remember \\(\\ln e=1\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q33c",
+          "type": "mc",
+          "stem": "Hence, using parts (a) and (b), find the area bounded by \\(y=\\tan x\\), the \\(x\\)-axis, and the line \\(x=\\dfrac{\\pi}{3}\\). (Leave the answer in simplest exact form.)",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\ln 2\\)",
+            "\\(\\ln\\dfrac12\\)",
+            "\\(\\ln\\dfrac{\\sqrt3}{2}\\)",
+            "\\(\\sqrt3-1\\)"
+          ],
+          "answer": 0,
+          "hint": "From (a): \\(\\dfrac{d}{dx}\\ln(\\cos x)=-\\tan x\\), so \\(\\int\\tan x\\,dx=-\\ln(\\cos x)\\). The sketch (b) shows \\(\\tan x\\ge0\\) on \\(\\left[0,\\dfrac{\\pi}{3}\\right]\\), so the area is the definite integral from \\(0\\) to \\(\\dfrac{\\pi}{3}\\).",
+          "steps": [
+            {
+              "explain": "By part (b) the curve is above the axis for \\(0\\le x\\le\\dfrac{\\pi}{3}\\) (shaded), so the area equals the definite integral.",
+              "work": "\\(\\text{Area}=\\int_0^{\\frac{\\pi}{3}}\\tan x\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"199.3\" x2=\"309.8\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,199.3 307.6,202.0 307.6,196.6\" fill=\"#1e293b\"/><line x1=\"73.8\" y1=\"226.0\" x2=\"73.8\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"73.8,16.0 76.5,22.4 71.1,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"214.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"83.8\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"212.8\" y1=\"196.3\" x2=\"212.8\" y2=\"202.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"212.8\" y=\"209.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"208.5\" y1=\"211.6\" x2=\"217.1\" y2=\"211.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"212.8\" y=\"220.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"282.2\" y1=\"196.3\" x2=\"282.2\" y2=\"202.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"282.2\" y=\"209.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"277.9\" y1=\"211.6\" x2=\"286.5\" y2=\"211.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"282.2\" y=\"220.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"70.8\" y1=\"161.2\" x2=\"76.8\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"65.8\" y=\"165.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"70.8\" y1=\"133.3\" x2=\"76.8\" y2=\"133.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"65.8\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><polygon points=\"73.8,199.3 73.8,199.3 76.1,198.7 78.4,198.0 80.8,197.3 83.1,196.7 85.4,196.0 87.7,195.3 90.0,194.6 92.3,194.0 94.6,193.3 97.0,192.6 99.3,191.9 101.6,191.2 103.9,190.5 106.2,189.8 108.5,189.1 110.9,188.4 113.2,187.7 115.5,186.9 117.8,186.2 120.1,185.4 122.4,184.7 124.8,183.9 127.1,183.1 129.4,182.4 131.7,181.5 134.0,180.7 136.3,179.9 138.6,179.1 141.0,178.2 143.3,177.3 145.6,176.4 147.9,175.5 150.2,174.6 152.5,173.6 154.9,172.6 157.2,171.6 159.5,170.6 161.8,169.5 164.1,168.5 166.4,167.3 168.8,166.2 171.1,165.0 173.4,163.8 175.7,162.5 178.0,161.2 180.3,159.9 182.6,158.4 185.0,157.0 187.3,155.5 189.6,153.9 191.9,152.3 194.2,150.5 196.5,148.7 198.9,146.9 201.2,144.9 203.5,142.8 205.8,140.6 208.1,138.3 210.4,135.9 212.8,133.3 212.8,199.3\" fill=\"#bfdbfe\" fill-opacity=\"0.65\"/><polyline points=\"73.8,199.3 74.5,199.1 75.1,198.9 75.8,198.7 76.5,198.5 77.2,198.4 77.8,198.2 78.5,198.0 79.2,197.8 79.9,197.6 80.5,197.4 81.2,197.2 81.9,197.0 82.5,196.8 83.2,196.6 83.9,196.4 84.6,196.2 85.2,196.0 85.9,195.8 86.6,195.6 87.3,195.4 87.9,195.3 88.6,195.1 89.3,194.9 89.9,194.7 90.6,194.5 91.3,194.3 92.0,194.1 92.6,193.9 93.3,193.7 94.0,193.5 94.6,193.3 95.3,193.1 96.0,192.9 96.7,192.7 97.3,192.5 98.0,192.3 98.7,192.1 99.4,191.9 100.0,191.7 100.7,191.5 101.4,191.3 102.0,191.1 102.7,190.9 103.4,190.7 104.1,190.5 104.7,190.3 105.4,190.1 106.1,189.9 106.7,189.7 107.4,189.5 108.1,189.2 108.8,189.0 109.4,188.8 110.1,188.6 110.8,188.4 111.5,188.2 112.1,188.0 112.8,187.8 113.5,187.6 114.1,187.4 114.8,187.2 115.5,186.9 116.2,186.7 116.8,186.5 117.5,186.3 118.2,186.1 118.8,185.9 119.5,185.6 120.2,185.4 120.9,185.2 121.5,185.0 122.2,184.8 122.9,184.5 123.6,184.3 124.2,184.1 124.9,183.9 125.6,183.6 126.2,183.4 126.9,183.2 127.6,183.0 128.3,182.7 128.9,182.5 129.6,182.3 130.3,182.0 130.9,181.8 131.6,181.6 132.3,181.3 133.0,181.1 133.6,180.9 134.3,180.6 135.0,180.4 135.7,180.1 136.3,179.9 137.0,179.7 137.7,179.4 138.3,179.2 139.0,178.9 139.7,178.7 140.4,178.4 141.0,178.2 141.7,177.9 142.4,177.7 143.0,177.4 143.7,177.1 144.4,176.9 145.1,176.6 145.7,176.4 146.4,176.1 147.1,175.8 147.8,175.6 148.4,175.3 149.1,175.0 149.8,174.8 150.4,174.5 151.1,174.2 151.8,173.9 152.5,173.6 153.1,173.4 153.8,173.1 154.5,172.8 155.1,172.5 155.8,172.2 156.5,171.9 157.2,171.6 157.8,171.3 158.5,171.0 159.2,170.7 159.9,170.4 160.5,170.1 161.2,169.8 161.9,169.5 162.5,169.2 163.2,168.9 163.9,168.6 164.6,168.2 165.2,167.9 165.9,167.6 166.6,167.3 167.2,166.9 167.9,166.6 168.6,166.3 169.3,165.9 169.9,165.6 170.6,165.2 171.3,164.9 172.0,164.5 172.6,164.2 173.3,163.8 174.0,163.5 174.6,163.1 175.3,162.7 176.0,162.4 176.7,162.0 177.3,161.6 178.0,161.2 178.7,160.8 179.3,160.4 180.0,160.0 180.7,159.6 181.4,159.2 182.0,158.8 182.7,158.4 183.4,158.0 184.1,157.6 184.7,157.1 185.4,156.7 186.1,156.3 186.7,155.8 187.4,155.4 188.1,154.9 188.8,154.5 189.4,154.0 190.1,153.5 190.8,153.1 191.5,152.6 192.1,152.1 192.8,151.6 193.5,151.1 194.1,150.6 194.8,150.1 195.5,149.6 196.2,149.0 196.8,148.5 197.5,148.0 198.2,147.4 198.8,146.9 199.5,146.3 200.2,145.7 200.9,145.2 201.5,144.6 202.2,144.0 202.9,143.4 203.6,142.8 204.2,142.1 204.9,141.5 205.6,140.9 206.2,140.2 206.9,139.5 207.6,138.9 208.3,138.2 208.9,137.5 209.6,136.8 210.3,136.1 210.9,135.3 211.6,134.6 212.3,133.8 213.0,133.1 213.6,132.3 214.3,131.5 215.0,130.7 215.7,129.8 216.3,129.0 217.0,128.1 217.7,127.3 218.3,126.4 219.0,125.5 219.7,124.5 220.4,123.6 221.0,122.6 221.7,121.6 222.4,120.6 223.0,119.6 223.7,118.6 224.4,117.5 225.1,116.4 225.7,115.3 226.4,114.1 227.1,113.0 227.8,111.8 228.4,110.5 229.1,109.3 229.8,108.0 230.4,106.7 231.1,105.3 231.8,103.9 232.5,102.5 233.1,101.1 233.8,99.6 234.5,98.0 235.1,96.4 235.8,94.8 236.5,93.2 237.2,91.4 237.8,89.7 238.5,87.9 239.2,86.0 239.9,84.1 240.5,82.1 241.2,80.0 241.9,77.9 242.5,75.7 243.2,73.4 243.9,71.1 244.6,68.7 245.2,66.2 245.9,63.6 246.6,60.9 247.2,58.1 247.9,55.2 248.6,52.2 249.3,49.1 249.9,45.8 250.6,42.4 251.3,38.9 252.0,35.2 252.6,31.3 253.3,27.3 254.0,23.0 254.6,18.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"282.2\" y1=\"218.4\" x2=\"282.2\" y2=\"35.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"301.0\" y=\"43.1\" font-size=\"11.0\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = </text><text x=\"318.9\" y=\"37.6\" font-size=\"9.9\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"314.7\" y1=\"39.6\" x2=\"323.1\" y2=\"39.6\" stroke=\"#64748b\" stroke-width=\"1.1\"/><text x=\"318.9\" y=\"48.2\" font-size=\"9.9\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"212.8\" y1=\"199.3\" x2=\"212.8\" y2=\"133.3\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"212.8\" cy=\"133.3\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"140.1\" y=\"126.9\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Area</text></svg>"
+              }
+            },
+            {
+              "explain": "Part (a) gave \\(\\dfrac{d}{dx}\\ln(\\cos x)=-\\tan x\\). Reverse it: \\(\\int\\tan x\\,dx=-\\ln(\\cos x)\\).",
+              "work": "\\(\\begin{aligned}\\text{Area}&=\\Big[-\\ln(\\cos x)\\Big]_0^{\\frac{\\pi}{3}}=-\\ln\\left(\\cos\\dfrac{\\pi}{3}\\right)+\\ln(\\cos0)\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\cos\\dfrac{\\pi}{3}=\\dfrac12\\) and \\(\\cos0=1\\), \\(\\ln1=0\\).",
+              "work": "\\(\\begin{aligned}\\text{Area}&=-\\ln\\dfrac12+0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(-\\ln\\dfrac12=\\ln\\left(\\dfrac12\\right)^{-1}=\\ln2\\).",
+              "work": "\\(\\text{Area}=\\ln2\\ \\text{units}^2\\approx0.69\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\ln\\dfrac12\\), negative (area cannot be negative): the minus sign was lost. C uses \\(\\cos\\dfrac{\\pi}{6}\\). D is \\(\\tan\\dfrac{\\pi}{3}-1\\), treating \\(\\tan x\\) as its own antiderivative.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, using parts (a) and (b)",
+              "note": "(a) \\(\\Rightarrow\\int\\tan x\\,dx=-\\ln\\cos x\\); (b) \\(\\Rightarrow\\) positive area."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

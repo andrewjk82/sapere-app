@@ -8966,6 +8966,60 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q12",
+          "type": "mc",
+          "stem": "Rationalise the denominator: \\(\\dfrac{2}{3-\\sqrt{2}}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{6+2\\sqrt{2}}{7}\\)",
+            "\\(\\dfrac{6-2\\sqrt{2}}{7}\\)",
+            "\\(\\dfrac{6+2\\sqrt{2}}{11}\\)",
+            "\\(\\dfrac{3+\\sqrt{2}}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply top and bottom by the CONJUGATE of the denominator (change the sign between the terms): \\(3+\\sqrt{2}\\). Then use \\((a-b)(a+b)=a^{2}-b^{2}\\) to remove the surd from the denominator.",
+          "steps": [
+            {
+              "explain": "The denominator is \\(3-\\sqrt{2}\\); its conjugate is \\(3+\\sqrt{2}\\). Multiplying top AND bottom by it does not change the value (we multiply by \\(1\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{2}{3-\\sqrt{2}}&=\\dfrac{2}{3-\\sqrt{2}}\\times\\dfrac{3+\\sqrt{2}}{3+\\sqrt{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Denominator: difference of two squares \\((a-b)(a+b)=a^{2}-b^{2}\\) with \\(a=3\\), \\(b=\\sqrt{2}\\).",
+              "work": "\\(\\begin{aligned}(3-\\sqrt{2})(3+\\sqrt{2})&=3^{2}-\\left(\\sqrt{2}\\right)^{2}=9-2=7\\end{aligned}\\)"
+            },
+            {
+              "explain": "Numerator: expand \\(2(3+\\sqrt{2})\\).",
+              "work": "\\(\\begin{aligned}2(3+\\sqrt{2})&=6+2\\sqrt{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put them together.",
+              "work": "\\(\\dfrac{2}{3-\\sqrt{2}}=\\dfrac{6+2\\sqrt{2}}{7}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the wrong conjugate in the numerator. C has \\(9+2=11\\) (sign error in the denominator). D forgets to multiply the numerator by \\(2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Rationalise the denominator",
+              "note": "Multiply by the conjugate \\(3+\\sqrt{2}\\); the denominator becomes \\(9-2=7\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

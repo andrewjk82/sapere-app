@@ -8061,6 +8061,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q16",
+          "type": "mc",
+          "stem": "Solve \\(2\\log_{e}x=\\log_{e}(2x+3)\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=3\\)",
+            "\\(x=3\\) or \\(x=-1\\)",
+            "\\(x=-1\\)",
+            "\\(x=\\dfrac{3}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the log law \\(n\\log a=\\log a^{n}\\) on the left, then equate the two arguments (since \\(\\log A=\\log B\\Rightarrow A=B\\)). Solve the quadratic and CHECK that the arguments of the logs are positive.",
+          "steps": [
+            {
+              "explain": "Power law: \\(2\\log_{e}x=\\log_{e}x^{2}\\).",
+              "work": "\\(\\log_{e}x^{2}=\\log_{e}(2x+3)\\)"
+            },
+            {
+              "explain": "Equal logs have equal arguments.",
+              "work": "\\(\\begin{aligned}x^{2}&=2x+3\\\\ x^{2}-2x-3&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: two numbers with product \\(-3\\) and sum \\(-2\\) are \\(-3\\) and \\(1\\).",
+              "work": "\\(\\begin{aligned}(x-3)(x+1)&=0\\\\ x&=3\\ \\text{or}\\ x=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "CHECK the domain: \\(\\log_{e}x\\) needs \\(x>0\\). \\(x=-1\\) makes \\(\\log_{e}(-1)\\) undefined, so reject it.",
+              "work": "\\(x=3\\ \\text{only}\\)"
+            },
+            {
+              "explain": "Check \\(x=3\\): LHS \\(=2\\ln3=\\ln9\\); RHS \\(=\\ln(2\\times3+3)=\\ln9\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B keeps the extraneous root. C is the rejected root only. D is a guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "\\(2\\ln x=\\ln x^{2}\\); then reject any root that makes a log argument \\(\\le0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9746,6 +9804,60 @@
             "source": "Kambala 2020 Preliminary Yearly Mathematics Advanced",
             "school": "Kambala",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q9",
+          "type": "mc",
+          "stem": "The difference in intensity of two sound sources \\(P_{1}\\) and \\(P_{2}\\) is defined to be \\(10\\log_{10}\\left(\\dfrac{P_{1}}{P_{2}}\\right)\\) decibels. How much louder is a sound of \\(112\\) dB than a sound of \\(80\\) dB?",
+          "difficulty": "medium",
+          "options": [
+            "32 times",
+            "1 585 times",
+            "25 times",
+            "3.2 times"
+          ],
+          "answer": 1,
+          "hint": "The decibel difference is \\(10\\log_{10}\\) of the intensity RATIO. Put the difference \\(112-80\\) equal to \\(10\\log_{10}\\left(\\dfrac{P_{1}}{P_{2}}\\right)\\) and undo the logarithm with a power of \\(10\\).",
+          "steps": [
+            {
+              "explain": "The difference in loudness is \\(112-80=32\\) dB. Let the ratio of intensities be \\(\\dfrac{P_{1}}{P_{2}}\\).",
+              "work": "\\(\\begin{aligned}10\\log_{10}\\left(\\dfrac{P_{1}}{P_{2}}\\right)&=32\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(10\\).",
+              "work": "\\(\\begin{aligned}\\log_{10}\\left(\\dfrac{P_{1}}{P_{2}}\\right)&=3.2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite in index form (\\(\\log_{10}N=k\\Leftrightarrow N=10^{k}\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{P_{1}}{P_{2}}&=10^{3.2}\\\\ &=1584.89\\ldots\\approx1585\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the \\(112\\) dB sound is about \\(1\\,585\\) times as intense.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is just the \\(32\\) dB difference, not a ratio of intensities. C is a guess close to \\(\\dfrac{112}{80}\\times\\) something. D is the exponent \\(3.2\\) itself, not \\(10^{3.2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How much louder is",
+              "note": "Difference in dB \\(=10\\log_{10}(\\text{ratio})\\Rightarrow\\text{ratio}=10^{\\text{dB}/10}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

@@ -9121,6 +9121,90 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q38a",
+          "type": "review",
+          "stem": "The diagram shows a sector of a circle of radius \\(r\\) centimetres. The angle at the centre is \\(\\theta\\) radians, and the perimeter of the whole sector is \\(8\\) cm. Show that \\(r=\\dfrac{8}{2+\\theta}\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"262.0\" x2=\"282.2\" y2=\"202.5\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"262.0\" x2=\"119.5\" y2=\"39.8\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M282.2,202.5 A230,230 0 0 0 119.5,39.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"60.0\" cy=\"262.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"282.2\" cy=\"202.5\" r=\"5\" fill=\"#818cf8\"/><circle cx=\"119.5\" cy=\"39.8\" r=\"5\" fill=\"#818cf8\"/><path d=\"M94.8,252.7 A36,36 0 0 0 69.3,227.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"106.2\" y=\"227.8\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"175.1\" y=\"250.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"75.8\" y=\"148.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"215.6\" y=\"74.6\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text></svg>"
+          },
+          "answer": "Arc length \\(l=r\\theta\\). Perimeter \\(=r+r+l=2r+r\\theta=8\\). Factorise: \\(r(2+\\theta)=8\\), so \\(r=\\dfrac{8}{2+\\theta}\\).",
+          "hint": "The perimeter of a sector is TWO radii plus the arc. Use the arc length formula \\(l=r\\theta\\) (\\(\\theta\\) in radians).",
+          "steps": [
+            {
+              "explain": "Arc length of a sector (angle in radians).",
+              "work": "\\(l=r\\theta\\)"
+            },
+            {
+              "explain": "Perimeter \\(=\\) two radii \\(+\\) arc.",
+              "work": "\\(\\begin{aligned}r+r+r\\theta&=8\\\\ 2r+r\\theta&=8\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"262.0\" x2=\"282.2\" y2=\"202.5\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"262.0\" x2=\"119.5\" y2=\"39.8\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M282.2,202.5 A230,230 0 0 0 119.5,39.8\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3\"/><circle cx=\"60.0\" cy=\"262.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"282.2\" cy=\"202.5\" r=\"5\" fill=\"#818cf8\"/><circle cx=\"119.5\" cy=\"39.8\" r=\"5\" fill=\"#818cf8\"/><path d=\"M94.8,252.7 A36,36 0 0 0 69.3,227.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"106.2\" y=\"227.8\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"175.1\" y=\"250.2\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"75.8\" y=\"148.9\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"215.6\" y=\"74.6\" font-size=\"15\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text><text x=\"330.0\" y=\"282.0\" font-size=\"11.5\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">perimeter = r + r + l = 8</text></svg>"
+              }
+            },
+            {
+              "explain": "Factorise \\(r\\) out of the left side and divide.",
+              "work": "\\(\\begin{aligned}r(2+\\theta)&=8\\\\ r&=\\dfrac{8}{2+\\theta}\\ \\text{ as required}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(r=\\dfrac{8}{2+\\theta}\\)",
+              "note": "Perimeter \\(=2r+l\\) with \\(l=r\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q38b",
+          "type": "review",
+          "stem": "The diagram shows a sector of a circle of radius \\(r\\) centimetres. The angle at the centre is \\(\\theta\\) radians, and the perimeter of the whole sector is \\(8\\) cm. Show that \\(A\\), the area of the sector in \\(\\text{cm}^2\\), is given by \\(A=\\dfrac{32\\theta}{(\\theta+2)^2}\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"262.0\" x2=\"282.2\" y2=\"202.5\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"262.0\" x2=\"119.5\" y2=\"39.8\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M282.2,202.5 A230,230 0 0 0 119.5,39.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"60.0\" cy=\"262.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"282.2\" cy=\"202.5\" r=\"5\" fill=\"#818cf8\"/><circle cx=\"119.5\" cy=\"39.8\" r=\"5\" fill=\"#818cf8\"/><path d=\"M94.8,252.7 A36,36 0 0 0 69.3,227.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"106.2\" y=\"227.8\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"175.1\" y=\"250.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"75.8\" y=\"148.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"215.6\" y=\"74.6\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text></svg>"
+          },
+          "answer": "\\(A=\\dfrac12r^{2}\\theta=\\dfrac12\\left(\\dfrac{8}{2+\\theta}\\right)^{2}\\theta=\\dfrac12\\cdot\\dfrac{64\\theta}{(2+\\theta)^{2}}=\\dfrac{32\\theta}{(\\theta+2)^{2}}\\).",
+          "hint": "Area of a sector \\(=\\dfrac12r^{2}\\theta\\). Substitute \\(r=\\dfrac{8}{2+\\theta}\\) from part (a) and simplify.",
+          "steps": [
+            {
+              "explain": "Sector area formula (radians).",
+              "work": "\\(A=\\dfrac12r^{2}\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 290\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M60,262 L282.2,202.5 A230,230 0 0 0 119.5,39.8 Z\" fill=\"#fde68a\" fill-opacity=\"0.45\"/><line x1=\"60.0\" y1=\"262.0\" x2=\"282.2\" y2=\"202.5\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"262.0\" x2=\"119.5\" y2=\"39.8\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M282.2,202.5 A230,230 0 0 0 119.5,39.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"60.0\" cy=\"262.0\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"282.2\" cy=\"202.5\" r=\"5\" fill=\"#818cf8\"/><circle cx=\"119.5\" cy=\"39.8\" r=\"5\" fill=\"#818cf8\"/><path d=\"M94.8,252.7 A36,36 0 0 0 69.3,227.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"106.2\" y=\"227.8\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"175.1\" y=\"250.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"75.8\" y=\"148.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r</text><text x=\"215.6\" y=\"74.6\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r=\\dfrac{8}{2+\\theta}\\) from part (a).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=\\dfrac12\\left(\\dfrac{8}{2+\\theta}\\right)^{2}\\theta=\\dfrac12\\cdot\\dfrac{64}{(2+\\theta)^{2}}\\cdot\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify \\(\\dfrac12\\times64=32\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=\\dfrac{32\\theta}{(2+\\theta)^{2}}=\\dfrac{32\\theta}{(\\theta+2)^{2}}\\ \\text{ as required}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the sector",
+              "note": "\\(A=\\dfrac12r^2\\theta\\), then substitute \\(r\\) from (a)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9419,6 +9503,45 @@
             "source": "Northern Beaches Secondary College Manly Campus 2020 Year 12 Trial Examination Mathematics Advanced",
             "school": "Northern Beaches Secondary College, Manly Campus",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q33b",
+          "type": "review",
+          "stem": "Sketch \\(y=\\tan x\\) for \\(0\\le x\\le\\dfrac{\\pi}{2}\\).",
+          "difficulty": "easy",
+          "answer": "Starts at the origin \\((0,0)\\), is increasing and concave up, passes through \\(\\left(\\dfrac{\\pi}{3},\\sqrt3\\right)\\), and rises without bound towards the vertical asymptote \\(x=\\dfrac{\\pi}{2}\\).",
+          "hint": "Plot a few exact values (\\(\\tan0\\), \\(\\tan\\dfrac{\\pi}{4}\\), \\(\\tan\\dfrac{\\pi}{3}\\)) and remember \\(\\tan x\\to\\infty\\) as \\(x\\to\\dfrac{\\pi}{2}\\).",
+          "steps": [
+            {
+              "explain": "Key values: \\(\\tan0=0\\), \\(\\tan\\dfrac{\\pi}{4}=1\\), \\(\\tan\\dfrac{\\pi}{3}=\\sqrt3\\approx1.73\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\tan x=\\dfrac{\\sin x}{\\cos x}\\) and \\(\\cos\\dfrac{\\pi}{2}=0\\), so the graph has a vertical asymptote at \\(x=\\dfrac{\\pi}{2}\\); the values grow without bound.",
+              "work": ""
+            },
+            {
+              "explain": "Draw a curve from the origin, increasing and curving upward, approaching the dashed asymptote (figure).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"199.3\" x2=\"309.8\" y2=\"199.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,199.3 307.6,202.0 307.6,196.6\" fill=\"#1e293b\"/><line x1=\"73.8\" y1=\"226.0\" x2=\"73.8\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"73.8,16.0 76.5,22.4 71.1,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"214.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"83.8\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"212.8\" y1=\"196.3\" x2=\"212.8\" y2=\"202.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"212.8\" y=\"209.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"208.5\" y1=\"211.6\" x2=\"217.1\" y2=\"211.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"212.8\" y=\"220.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"282.2\" y1=\"196.3\" x2=\"282.2\" y2=\"202.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"282.2\" y=\"209.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"277.9\" y1=\"211.6\" x2=\"286.5\" y2=\"211.6\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"282.2\" y=\"220.6\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"70.8\" y1=\"161.2\" x2=\"76.8\" y2=\"161.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"65.8\" y=\"165.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"70.8\" y1=\"133.3\" x2=\"76.8\" y2=\"133.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"65.8\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><polyline points=\"73.8,199.3 74.5,199.1 75.1,198.9 75.8,198.7 76.5,198.5 77.2,198.4 77.8,198.2 78.5,198.0 79.2,197.8 79.9,197.6 80.5,197.4 81.2,197.2 81.9,197.0 82.5,196.8 83.2,196.6 83.9,196.4 84.6,196.2 85.2,196.0 85.9,195.8 86.6,195.6 87.3,195.4 87.9,195.3 88.6,195.1 89.3,194.9 89.9,194.7 90.6,194.5 91.3,194.3 92.0,194.1 92.6,193.9 93.3,193.7 94.0,193.5 94.6,193.3 95.3,193.1 96.0,192.9 96.7,192.7 97.3,192.5 98.0,192.3 98.7,192.1 99.4,191.9 100.0,191.7 100.7,191.5 101.4,191.3 102.0,191.1 102.7,190.9 103.4,190.7 104.1,190.5 104.7,190.3 105.4,190.1 106.1,189.9 106.7,189.7 107.4,189.5 108.1,189.2 108.8,189.0 109.4,188.8 110.1,188.6 110.8,188.4 111.5,188.2 112.1,188.0 112.8,187.8 113.5,187.6 114.1,187.4 114.8,187.2 115.5,186.9 116.2,186.7 116.8,186.5 117.5,186.3 118.2,186.1 118.8,185.9 119.5,185.6 120.2,185.4 120.9,185.2 121.5,185.0 122.2,184.8 122.9,184.5 123.6,184.3 124.2,184.1 124.9,183.9 125.6,183.6 126.2,183.4 126.9,183.2 127.6,183.0 128.3,182.7 128.9,182.5 129.6,182.3 130.3,182.0 130.9,181.8 131.6,181.6 132.3,181.3 133.0,181.1 133.6,180.9 134.3,180.6 135.0,180.4 135.7,180.1 136.3,179.9 137.0,179.7 137.7,179.4 138.3,179.2 139.0,178.9 139.7,178.7 140.4,178.4 141.0,178.2 141.7,177.9 142.4,177.7 143.0,177.4 143.7,177.1 144.4,176.9 145.1,176.6 145.7,176.4 146.4,176.1 147.1,175.8 147.8,175.6 148.4,175.3 149.1,175.0 149.8,174.8 150.4,174.5 151.1,174.2 151.8,173.9 152.5,173.6 153.1,173.4 153.8,173.1 154.5,172.8 155.1,172.5 155.8,172.2 156.5,171.9 157.2,171.6 157.8,171.3 158.5,171.0 159.2,170.7 159.9,170.4 160.5,170.1 161.2,169.8 161.9,169.5 162.5,169.2 163.2,168.9 163.9,168.6 164.6,168.2 165.2,167.9 165.9,167.6 166.6,167.3 167.2,166.9 167.9,166.6 168.6,166.3 169.3,165.9 169.9,165.6 170.6,165.2 171.3,164.9 172.0,164.5 172.6,164.2 173.3,163.8 174.0,163.5 174.6,163.1 175.3,162.7 176.0,162.4 176.7,162.0 177.3,161.6 178.0,161.2 178.7,160.8 179.3,160.4 180.0,160.0 180.7,159.6 181.4,159.2 182.0,158.8 182.7,158.4 183.4,158.0 184.1,157.6 184.7,157.1 185.4,156.7 186.1,156.3 186.7,155.8 187.4,155.4 188.1,154.9 188.8,154.5 189.4,154.0 190.1,153.5 190.8,153.1 191.5,152.6 192.1,152.1 192.8,151.6 193.5,151.1 194.1,150.6 194.8,150.1 195.5,149.6 196.2,149.0 196.8,148.5 197.5,148.0 198.2,147.4 198.8,146.9 199.5,146.3 200.2,145.7 200.9,145.2 201.5,144.6 202.2,144.0 202.9,143.4 203.6,142.8 204.2,142.1 204.9,141.5 205.6,140.9 206.2,140.2 206.9,139.5 207.6,138.9 208.3,138.2 208.9,137.5 209.6,136.8 210.3,136.1 210.9,135.3 211.6,134.6 212.3,133.8 213.0,133.1 213.6,132.3 214.3,131.5 215.0,130.7 215.7,129.8 216.3,129.0 217.0,128.1 217.7,127.3 218.3,126.4 219.0,125.5 219.7,124.5 220.4,123.6 221.0,122.6 221.7,121.6 222.4,120.6 223.0,119.6 223.7,118.6 224.4,117.5 225.1,116.4 225.7,115.3 226.4,114.1 227.1,113.0 227.8,111.8 228.4,110.5 229.1,109.3 229.8,108.0 230.4,106.7 231.1,105.3 231.8,103.9 232.5,102.5 233.1,101.1 233.8,99.6 234.5,98.0 235.1,96.4 235.8,94.8 236.5,93.2 237.2,91.4 237.8,89.7 238.5,87.9 239.2,86.0 239.9,84.1 240.5,82.1 241.2,80.0 241.9,77.9 242.5,75.7 243.2,73.4 243.9,71.1 244.6,68.7 245.2,66.2 245.9,63.6 246.6,60.9 247.2,58.1 247.9,55.2 248.6,52.2 249.3,49.1 249.9,45.8 250.6,42.4 251.3,38.9 252.0,35.2 252.6,31.3 253.3,27.3 254.0,23.0 254.6,18.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"282.2\" y1=\"218.4\" x2=\"282.2\" y2=\"35.4\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"301.0\" y=\"43.1\" font-size=\"11.0\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = </text><text x=\"318.9\" y=\"37.6\" font-size=\"9.9\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"314.7\" y1=\"39.6\" x2=\"323.1\" y2=\"39.6\" stroke=\"#64748b\" stroke-width=\"1.1\"/><text x=\"318.9\" y=\"48.2\" font-size=\"9.9\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"206.5\" y=\"104.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = tan x</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Sketch \\(y=\\tan x\\)",
+              "note": "Asymptote at \\(x=\\dfrac\\pi2\\); passes through \\((0,0)\\), \\(\\left(\\dfrac\\pi4,1\\right)\\), \\(\\left(\\dfrac\\pi3,\\sqrt3\\right)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

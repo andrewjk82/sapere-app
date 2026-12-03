@@ -6276,6 +6276,66 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q17",
+          "type": "mc",
+          "stem": "Solve the inequality \\(x^{2}\\ge3x+18\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(-3\\le x\\le6\\)",
+            "\\(x\\le-3\\) or \\(x\\ge6\\)",
+            "\\(x<-3\\) or \\(x>6\\)",
+            "\\(x\\le-6\\) or \\(x\\ge3\\)"
+          ],
+          "answer": 1,
+          "hint": "Bring everything to one side so the other side is \\(0\\), factorise, find the roots, then sketch the parabola and read off where it is \\(\\ge0\\) (on or above the \\(x\\)-axis).",
+          "steps": [
+            {
+              "explain": "Subtract \\(3x+18\\) from both sides so one side is \\(0\\).",
+              "work": "\\(\\begin{aligned}x^{2}-3x-18&\\ge0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: two numbers with product \\(-18\\) and sum \\(-3\\) are \\(-6\\) and \\(3\\).",
+              "work": "\\(\\begin{aligned}(x-6)(x+3)&\\ge0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The roots are \\(x=-3\\) and \\(x=6\\). Sketch the upward parabola through them.",
+              "work": "\\(x=-3,\\quad x=6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"87.1\" x2=\"303.8\" y2=\"87.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,87.1 301.6,89.8 301.6,84.3\" fill=\"#1e293b\"/><line x1=\"133.8\" y1=\"210.0\" x2=\"133.8\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"133.8,12.0 136.6,18.4 131.1,18.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"102.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"143.8\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"130.8\" y1=\"187.6\" x2=\"136.8\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"125.8\" y=\"191.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−18</text><text x=\"65.5\" y=\"103.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"264.5\" y=\"103.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polyline points=\"45.4,14.8 46.5,18.2 47.6,21.6 48.7,25.0 49.8,28.3 50.9,31.6 52.0,34.8 53.1,38.1 54.2,41.3 55.3,44.4 56.4,47.6 57.6,50.7 58.7,53.7 59.8,56.8 60.9,59.8 62.0,62.7 63.1,65.7 64.2,68.6 65.3,71.5 66.4,74.3 67.5,77.1 68.6,79.9 69.7,82.7 70.8,85.4 72.0,88.1 73.1,90.7 74.2,93.3 75.3,95.9 76.4,98.5 77.5,101.0 78.6,103.5 79.7,106.0 80.8,108.4 81.9,110.8 83.0,113.2 84.1,115.5 85.2,117.8 86.4,120.1 87.5,122.3 88.6,124.5 89.7,126.7 90.8,128.9 91.9,131.0 93.0,133.1 94.1,135.1 95.2,137.1 96.3,139.1 97.4,141.1 98.5,143.0 99.6,144.9 100.8,146.7 101.9,148.6 103.0,150.4 104.1,152.1 105.2,153.9 106.3,155.6 107.4,157.2 108.5,158.9 109.6,160.5 110.7,162.1 111.8,163.6 112.9,165.1 114.0,166.6 115.2,168.0 116.3,169.4 117.4,170.8 118.5,172.2 119.6,173.5 120.7,174.8 121.8,176.0 122.9,177.3 124.0,178.5 125.1,179.6 126.2,180.7 127.3,181.8 128.4,182.9 129.6,183.9 130.7,184.9 131.8,185.9 132.9,186.9 134.0,187.8 135.1,188.6 136.2,189.5 137.3,190.3 138.4,191.1 139.5,191.8 140.6,192.5 141.7,193.2 142.8,193.9 144.0,194.5 145.1,195.1 146.2,195.6 147.3,196.2 148.4,196.6 149.5,197.1 150.6,197.5 151.7,197.9 152.8,198.3 153.9,198.6 155.0,198.9 156.1,199.2 157.2,199.4 158.4,199.6 159.5,199.8 160.6,200.0 161.7,200.1 162.8,200.2 163.9,200.2 165.0,200.2 166.1,200.2 167.2,200.2 168.3,200.1 169.4,200.0 170.5,199.8 171.6,199.6 172.8,199.4 173.9,199.2 175.0,198.9 176.1,198.6 177.2,198.3 178.3,197.9 179.4,197.5 180.5,197.1 181.6,196.6 182.7,196.2 183.8,195.6 184.9,195.1 186.0,194.5 187.2,193.9 188.3,193.2 189.4,192.5 190.5,191.8 191.6,191.1 192.7,190.3 193.8,189.5 194.9,188.6 196.0,187.8 197.1,186.9 198.2,185.9 199.3,184.9 200.4,183.9 201.6,182.9 202.7,181.8 203.8,180.7 204.9,179.6 206.0,178.5 207.1,177.3 208.2,176.0 209.3,174.8 210.4,173.5 211.5,172.2 212.6,170.8 213.7,169.4 214.8,168.0 216.0,166.6 217.1,165.1 218.2,163.6 219.3,162.1 220.4,160.5 221.5,158.9 222.6,157.2 223.7,155.6 224.8,153.9 225.9,152.1 227.0,150.4 228.1,148.6 229.2,146.7 230.4,144.9 231.5,143.0 232.6,141.1 233.7,139.1 234.8,137.1 235.9,135.1 237.0,133.1 238.1,131.0 239.2,128.9 240.3,126.7 241.4,124.5 242.5,122.3 243.6,120.1 244.8,117.8 245.9,115.5 247.0,113.2 248.1,110.8 249.2,108.4 250.3,106.0 251.4,103.5 252.5,101.0 253.6,98.5 254.7,95.9 255.8,93.3 256.9,90.7 258.0,88.1 259.2,85.4 260.3,82.7 261.4,79.9 262.5,77.1 263.6,74.3 264.7,71.5 265.8,68.6 266.9,65.7 268.0,62.7 269.1,59.8 270.2,56.8 271.3,53.7 272.4,50.7 273.6,47.6 274.7,44.4 275.8,41.3 276.9,38.1 278.0,34.8 279.1,31.6 280.2,28.3 281.3,25.0 282.4,21.6 283.5,18.2 284.6,14.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"71.5\" cy=\"87.1\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"258.5\" cy=\"87.1\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"221.1\" y=\"154.1\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x² − 3x − 18</text></svg>"
+              }
+            },
+            {
+              "explain": "We want \\(y\\ge0\\): the parts of the curve ON or ABOVE the \\(x\\)-axis — to the left of \\(-3\\) and to the right of \\(6\\) (green). The inequality includes \\(=\\), so the roots are included.",
+              "work": "\\(x\\le-3\\quad\\text{or}\\quad x\\ge6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"87.1\" x2=\"303.8\" y2=\"87.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,87.1 301.6,89.8 301.6,84.3\" fill=\"#1e293b\"/><line x1=\"133.8\" y1=\"210.0\" x2=\"133.8\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"133.8,12.0 136.6,18.4 131.1,18.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"102.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"143.8\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"130.8\" y1=\"187.6\" x2=\"136.8\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"125.8\" y=\"191.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−18</text><text x=\"65.5\" y=\"103.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"264.5\" y=\"103.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"30.0\" y=\"20.0\" width=\"41.5\" height=\"190.0\" fill=\"#bbf7d0\" fill-opacity=\"0.55\"/><rect x=\"258.5\" y=\"20.0\" width=\"41.5\" height=\"190.0\" fill=\"#bbf7d0\" fill-opacity=\"0.55\"/><polyline points=\"45.4,14.8 46.5,18.2 47.6,21.6 48.7,25.0 49.8,28.3 50.9,31.6 52.0,34.8 53.1,38.1 54.2,41.3 55.3,44.4 56.4,47.6 57.6,50.7 58.7,53.7 59.8,56.8 60.9,59.8 62.0,62.7 63.1,65.7 64.2,68.6 65.3,71.5 66.4,74.3 67.5,77.1 68.6,79.9 69.7,82.7 70.8,85.4 72.0,88.1 73.1,90.7 74.2,93.3 75.3,95.9 76.4,98.5 77.5,101.0 78.6,103.5 79.7,106.0 80.8,108.4 81.9,110.8 83.0,113.2 84.1,115.5 85.2,117.8 86.4,120.1 87.5,122.3 88.6,124.5 89.7,126.7 90.8,128.9 91.9,131.0 93.0,133.1 94.1,135.1 95.2,137.1 96.3,139.1 97.4,141.1 98.5,143.0 99.6,144.9 100.8,146.7 101.9,148.6 103.0,150.4 104.1,152.1 105.2,153.9 106.3,155.6 107.4,157.2 108.5,158.9 109.6,160.5 110.7,162.1 111.8,163.6 112.9,165.1 114.0,166.6 115.2,168.0 116.3,169.4 117.4,170.8 118.5,172.2 119.6,173.5 120.7,174.8 121.8,176.0 122.9,177.3 124.0,178.5 125.1,179.6 126.2,180.7 127.3,181.8 128.4,182.9 129.6,183.9 130.7,184.9 131.8,185.9 132.9,186.9 134.0,187.8 135.1,188.6 136.2,189.5 137.3,190.3 138.4,191.1 139.5,191.8 140.6,192.5 141.7,193.2 142.8,193.9 144.0,194.5 145.1,195.1 146.2,195.6 147.3,196.2 148.4,196.6 149.5,197.1 150.6,197.5 151.7,197.9 152.8,198.3 153.9,198.6 155.0,198.9 156.1,199.2 157.2,199.4 158.4,199.6 159.5,199.8 160.6,200.0 161.7,200.1 162.8,200.2 163.9,200.2 165.0,200.2 166.1,200.2 167.2,200.2 168.3,200.1 169.4,200.0 170.5,199.8 171.6,199.6 172.8,199.4 173.9,199.2 175.0,198.9 176.1,198.6 177.2,198.3 178.3,197.9 179.4,197.5 180.5,197.1 181.6,196.6 182.7,196.2 183.8,195.6 184.9,195.1 186.0,194.5 187.2,193.9 188.3,193.2 189.4,192.5 190.5,191.8 191.6,191.1 192.7,190.3 193.8,189.5 194.9,188.6 196.0,187.8 197.1,186.9 198.2,185.9 199.3,184.9 200.4,183.9 201.6,182.9 202.7,181.8 203.8,180.7 204.9,179.6 206.0,178.5 207.1,177.3 208.2,176.0 209.3,174.8 210.4,173.5 211.5,172.2 212.6,170.8 213.7,169.4 214.8,168.0 216.0,166.6 217.1,165.1 218.2,163.6 219.3,162.1 220.4,160.5 221.5,158.9 222.6,157.2 223.7,155.6 224.8,153.9 225.9,152.1 227.0,150.4 228.1,148.6 229.2,146.7 230.4,144.9 231.5,143.0 232.6,141.1 233.7,139.1 234.8,137.1 235.9,135.1 237.0,133.1 238.1,131.0 239.2,128.9 240.3,126.7 241.4,124.5 242.5,122.3 243.6,120.1 244.8,117.8 245.9,115.5 247.0,113.2 248.1,110.8 249.2,108.4 250.3,106.0 251.4,103.5 252.5,101.0 253.6,98.5 254.7,95.9 255.8,93.3 256.9,90.7 258.0,88.1 259.2,85.4 260.3,82.7 261.4,79.9 262.5,77.1 263.6,74.3 264.7,71.5 265.8,68.6 266.9,65.7 268.0,62.7 269.1,59.8 270.2,56.8 271.3,53.7 272.4,50.7 273.6,47.6 274.7,44.4 275.8,41.3 276.9,38.1 278.0,34.8 279.1,31.6 280.2,28.3 281.3,25.0 282.4,21.6 283.5,18.2 284.6,14.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"71.5\" cy=\"87.1\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"258.5\" cy=\"87.1\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"221.1\" y=\"154.1\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x² − 3x − 18</text><text x=\"50.8\" y=\"42.4\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y ≥ 0</text><text x=\"279.2\" y=\"42.4\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y ≥ 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A is where the parabola is \\(\\le0\\). C uses strict inequalities (\\(>\\)) when \\(\\ge\\) was given. D has the roots with the wrong signs.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve the inequality",
+              "note": "Move to one side, factorise \\((x-6)(x+3)\\ge0\\), sketch, take the outside regions."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

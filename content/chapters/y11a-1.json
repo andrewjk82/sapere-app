@@ -17691,6 +17691,64 @@
             "grade": "11",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q11",
+          "type": "mc",
+          "stem": "Factorise \\(2x^{2}+5x+2\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\((2x+1)(x+2)\\)",
+            "\\((2x+2)(x+1)\\)",
+            "\\((2x-1)(x+2)\\)",
+            "\\((x+5)(2x+2)\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(ax^{2}+bx+c\\) find two numbers whose PRODUCT is \\(a\\times c\\) and whose SUM is \\(b\\). Use them to split the middle term, then factorise by grouping. Check by expanding.",
+          "steps": [
+            {
+              "explain": "Multiply the outer coefficients: \\(a\\times c=2\\times2=4\\). We need two numbers that multiply to \\(4\\) and add to \\(b=5\\): they are \\(1\\) and \\(4\\).",
+              "work": "\\(1\\times4=4,\\qquad1+4=5\\)"
+            },
+            {
+              "explain": "Split the middle term: \\(5x=x+4x\\).",
+              "work": "\\(2x^{2}+x+4x+2\\)"
+            },
+            {
+              "explain": "Group in pairs and take out the common factor of each pair: \\(x\\) from the first pair, \\(2\\) from the second.",
+              "work": "\\(\\begin{aligned}2x^{2}+x+4x+2&=x(2x+1)+2(2x+1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "The bracket \\((2x+1)\\) is common to both groups: take it out.",
+              "work": "\\(=(2x+1)(x+2)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\((2x+1)(x+2)=2x^{2}+4x+x+2=2x^{2}+5x+2\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B gives \\(2x^{2}+4x+2\\). C gives \\(2x^{2}+3x-2\\). D gives \\(2x^{2}+12x+10\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Factorise",
+              "note": "Find two numbers with product \\(ac=4\\) and sum \\(5\\); split the middle term and group."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

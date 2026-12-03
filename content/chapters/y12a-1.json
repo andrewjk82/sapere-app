@@ -13107,6 +13107,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q4",
+          "type": "mc",
+          "stem": "The \\(7^{\\text{th}}\\) term of an arithmetic sequence is \\(45\\) and the \\(11^{\\text{th}}\\) term is \\(77\\). Find the first term (\\(a\\)) and the common difference (\\(d\\)).",
+          "difficulty": "easy",
+          "options": [
+            "\\(a=-3\\) and \\(d=8\\)",
+            "\\(a=3\\) and \\(d=8\\)",
+            "\\(a=8\\) and \\(d=-3\\)",
+            "\\(a=8\\) and \\(d=3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(T_{n}=a+(n-1)d\\) for both terms to get two equations in \\(a\\) and \\(d\\), then subtract to eliminate \\(a\\).",
+          "steps": [
+            {
+              "explain": "Write each term with \\(T_{n}=a+(n-1)d\\).",
+              "work": "\\(\\begin{aligned}T_{7}&=\\mathit{a}+6d=45\\qquad(1)\\\\ T_{11}&=\\mathit{a}+10d=77\\qquad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract (1) from (2) to eliminate \\(a\\): the \\(4\\) extra steps of size \\(d\\) add \\(77-45=32\\).",
+              "work": "\\(\\begin{aligned}4d&=32\\\\ d&=8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(d=8\\) into (1).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+6(8)&=45\\\\ \\mathit{a}&=45-48=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with (2): \\(a+10d=-3+80=77\\) ✓.",
+              "work": "\\(a=-3,\\quad d=8\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign of \\(a\\). C and D swap the values of \\(a\\) and \\(d\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the first term",
+              "note": "\\(T_{n}=a+(n-1)d\\); subtract the two equations to find \\(d\\) first."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18590,6 +18644,114 @@
           "meta": {
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q23a",
+          "type": "mc",
+          "stem": "A geometric progression has \\(5^{\\text{th}}\\) term \\(9\\) and \\(13^{\\text{th}}\\) term \\(59\\,049\\). Find the first term and the common ratio.",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=\\dfrac{1}{9}\\) and \\(r=3\\) or \\(r=-3\\)",
+            "\\(a=\\dfrac{1}{9}\\) and \\(r=3\\) only",
+            "\\(a=9\\) and \\(r=3\\)",
+            "\\(a=\\dfrac{1}{81}\\) and \\(r=3\\) or \\(r=-3\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(T_{n}=ar^{n-1}\\) for both terms. DIVIDE the two equations to eliminate \\(a\\) and find \\(r^{8}\\). An EVEN power means \\(r\\) can be positive or negative.",
+          "steps": [
+            {
+              "explain": "Write both terms with \\(T_{n}=ar^{n-1}\\).",
+              "work": "\\(\\begin{aligned}T_{5}&=ar^{4}=9\\qquad(1)\\\\ T_{13}&=ar^{12}=59\\,049\\qquad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide (2) by (1): \\(\\dfrac{ar^{12}}{ar^{4}}=r^{8}\\).",
+              "work": "\\(\\begin{aligned}r^{8}&=\\dfrac{59\\,049}{9}=6561\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(6561=3^{8}\\). Since the power \\(8\\) is EVEN, both \\(3\\) and \\(-3\\) work.",
+              "work": "\\(\\begin{aligned}r&=3\\ \\text{or}\\ r=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into (1) (\\(r^{4}=81\\) either way).",
+              "work": "\\(\\begin{aligned}\\mathit{a}(81)&=9\\\\ \\mathit{a}&=\\dfrac{9}{81}=\\dfrac{1}{9}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B misses \\(r=-3\\). C uses \\(a=T_{5}\\). D has the wrong \\(a\\) (\\(\\dfrac{9}{729}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the first term and the common ratio",
+              "note": "Divide \\(T_{13}\\) by \\(T_{5}\\) to get \\(r^{8}\\); even power means \\(\\pm\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q23b",
+          "type": "mc",
+          "stem": "A geometric progression has \\(5^{\\text{th}}\\) term \\(9\\) and \\(13^{\\text{th}}\\) term \\(59\\,049\\). Find the \\(19^{\\text{th}}\\) term.",
+          "difficulty": "easy",
+          "options": [
+            "\\(43\\,046\\,721\\)",
+            "\\(387\\,420\\,489\\)",
+            "\\(14\\,348\\,907\\)",
+            "\\(531\\,441\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(a=\\dfrac{1}{9}\\) and \\(r=\\pm3\\) from part (a) in \\(T_{19}=ar^{18}\\). An even power \\(18\\) makes \\(r^{18}\\) the same for \\(3\\) and \\(-3\\).",
+          "steps": [
+            {
+              "explain": "Use \\(T_{n}=ar^{n-1}\\) with \\(n=19\\): the power is \\(n-1=18\\).",
+              "work": "\\(T_{19}=ar^{18}=\\dfrac{1}{9}\\times3^{18}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{1}{9}=3^{-2}\\), so combine the powers of \\(3\\).",
+              "work": "\\(\\begin{aligned}T_{19}&=3^{-2}\\times3^{18}=3^{16}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate \\(3^{16}\\) (or use a calculator).",
+              "work": "\\(3^{16}=43\\,046\\,721\\)"
+            },
+            {
+              "explain": "Using \\(r=-3\\) gives the same: \\((-3)^{18}=3^{18}\\) because \\(18\\) is even ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(3^{18}\\), forgetting to divide by \\(9\\). C is \\(3^{15}\\). D is \\(3^{12}\\) (the \\(13^{\\text{th}}\\) term's size).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the \\(19^{\\text{th}}\\) term",
+              "note": "\\(T_{19}=ar^{18}=3^{-2}\\cdot3^{18}=3^{16}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

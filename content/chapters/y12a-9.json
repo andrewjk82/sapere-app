@@ -2212,6 +2212,166 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q25a",
+          "type": "mc",
+          "stem": "In an experiment, \\(2\\) balls are drawn at random and without replacement from an urn containing \\(4\\) red balls and \\(6\\) black balls. Let \\(X\\) be the number of red balls selected. Complete the table of \\(P(X=x)\\) for the outcomes RR (\\(X=2\\)), RB (\\(X=1\\)), BR (\\(X=1\\)) and BB (\\(X=0\\)), given \\(P(\\text{RR})=\\dfrac{2}{15}\\).",
+          "difficulty": "medium",
+          "options": [
+            "RB \\(=\\dfrac{4}{15}\\), BR \\(=\\dfrac{4}{15}\\), BB \\(=\\dfrac{1}{3}\\)",
+            "RB \\(=\\dfrac{6}{25}\\), BR \\(=\\dfrac{6}{25}\\), BB \\(=\\dfrac{9}{25}\\)",
+            "RB \\(=\\dfrac{4}{15}\\), BR \\(=\\dfrac{4}{15}\\), BB \\(=\\dfrac{2}{5}\\)",
+            "RB \\(=\\dfrac{1}{3}\\), BR \\(=\\dfrac{1}{3}\\), BB \\(=\\dfrac{1}{15}\\)"
+          ],
+          "answer": 0,
+          "hint": "'Without replacement' means after the first ball is removed there are only \\(9\\) balls left, with different counts of each colour. Multiply the branch probabilities along each path of a probability tree. The four probabilities must add to \\(1\\).",
+          "steps": [
+            {
+              "explain": "First draw (\\(10\\) balls): \\(P(R)=\\dfrac{4}{10}\\), \\(P(B)=\\dfrac{6}{10}\\). After one ball is removed, \\(9\\) balls remain.",
+              "work": "\\(P(\\text{R first})=\\dfrac{4}{10},\\qquad P(\\text{B first})=\\dfrac{6}{10}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 260\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"165.0\" y=\"18.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\">First draw</text><line x1=\"24.0\" y1=\"130.0\" x2=\"124.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"88.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/10</text><circle cx=\"124\" cy=\"66\" r=\"13\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"124.0\" y=\"71.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><line x1=\"24.0\" y1=\"130.0\" x2=\"124.0\" y2=\"194.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"56.0\" y=\"186.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/10</text><circle cx=\"124\" cy=\"194\" r=\"13\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"124.0\" y=\"199.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><line x1=\"137.0\" y1=\"66.0\" x2=\"236.0\" y2=\"36.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"43.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3/9</text><circle cx=\"250\" cy=\"36\" r=\"13\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"41.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"272.0\" y=\"41.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">RR = 2/15</text><line x1=\"137.0\" y1=\"66.0\" x2=\"236.0\" y2=\"96.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"95.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6/9</text><circle cx=\"250\" cy=\"96\" r=\"13\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"101.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"272.0\" y=\"101.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">RB = 4/15</text><line x1=\"137.0\" y1=\"194.0\" x2=\"236.0\" y2=\"164.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"171.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4/9</text><circle cx=\"250\" cy=\"164\" r=\"13\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"169.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><text x=\"272.0\" y=\"169.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BR = 4/15</text><line x1=\"137.0\" y1=\"194.0\" x2=\"236.0\" y2=\"224.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"185.0\" y=\"223.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5/9</text><circle cx=\"250\" cy=\"224\" r=\"13\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"229.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"272.0\" y=\"229.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">BB = 1/3</text><text x=\"165.0\" y=\"254.0\" font-size=\"11\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\">Second draw: without replacement, so the counts change</text></svg>"
+              }
+            },
+            {
+              "explain": "RR (check the given value): \\(\\dfrac{4}{10}\\times\\dfrac{3}{9}=\\dfrac{12}{90}=\\dfrac{2}{15}\\) ✓.",
+              "work": "\\(P(RR)=\\dfrac{4}{10}\\times\\dfrac{3}{9}=\\dfrac{2}{15}\\)"
+            },
+            {
+              "explain": "RB: red first (\\(\\dfrac{4}{10}\\)), then black from the remaining \\(9\\) balls (\\(6\\) black, so \\(\\dfrac{6}{9}\\)). BR: black first (\\(\\dfrac{6}{10}\\)), then red (\\(4\\) red left of \\(9\\), \\(\\dfrac{4}{9}\\)).",
+              "work": "\\(\\begin{aligned}P(RB)&=\\dfrac{4}{10}\\times\\dfrac{6}{9}=\\dfrac{24}{90}=\\dfrac{4}{15}\\\\ P(BR)&=\\dfrac{6}{10}\\times\\dfrac{4}{9}=\\dfrac{24}{90}=\\dfrac{4}{15}\\end{aligned}\\)"
+            },
+            {
+              "explain": "BB: black first (\\(\\dfrac{6}{10}\\)), then black (\\(5\\) left of \\(9\\), \\(\\dfrac{5}{9}\\)).",
+              "work": "\\(\\begin{aligned}P(BB)&=\\dfrac{6}{10}\\times\\dfrac{5}{9}=\\dfrac{30}{90}=\\dfrac{1}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{2}{15}+\\dfrac{4}{15}+\\dfrac{4}{15}+\\dfrac{1}{3}=\\dfrac{2+4+4+5}{15}=1\\) ✓. The other rows are \\(x\\,p(x)\\): \\(\\dfrac{4}{15},\\dfrac{4}{15},\\dfrac{4}{15},0\\) and \\(x^{2}\\): \\(4,1,1,0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is WITH replacement (\\(\\dfrac{4}{10}\\times\\dfrac{6}{10}\\)). C has the wrong BB. D has the wrong denominators.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "without replacement",
+              "note": "Second-draw probabilities use \\(9\\) balls and the new colour counts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q37a",
+          "type": "review",
+          "stem": "One half percent (\\(0.5\\%\\)) of a country has a certain viral disease. A test is developed for the disease. The test gives a false positive \\(3\\%\\) of the time, and a false negative \\(2\\%\\) of the time. [Hint: let \\(D\\) be the event that Andy has the disease, \\(\\bar{D}\\) the event that he does not, and \\(T\\) the event that his test comes back positive.] Show that the probability that Andy, a randomly selected person, tests positive is \\(0.03475\\).",
+          "difficulty": "medium",
+          "answer": "\\(P(D)=0.005\\), \\(P(\\bar{D})=0.995\\); \\(P(T\\,|\\,D)=1-0.02=0.98\\); \\(P(T\\,|\\,\\bar{D})=0.03\\). \\(P(T)=P(D)P(T|D)+P(\\bar{D})P(T|\\bar{D})=0.005\\times0.98+0.995\\times0.03=0.0049+0.02985=0.03475\\).",
+          "hint": "Draw a tree: first branch \\(D\\) or \\(\\bar{D}\\), second branch \\(T\\) or \\(\\bar T\\). A positive test can happen two ways: diseased and positive, or healthy and positive (false positive). Add both.",
+          "steps": [
+            {
+              "explain": "Read off the probabilities. A false negative means a diseased person tests negative (\\(2\\%\\)), so \\(P(T\\,|\\,D)=1-0.02\\). A false positive means a healthy person tests positive: \\(P(T\\,|\\,\\bar{D})=0.03\\).",
+              "work": "\\(\\begin{aligned}P(D)&=0.005,\\quad P(\\bar{D})=0.995\\\\ P(T\\,|\\,D)&=0.98,\\quad P(T\\,|\\,\\bar{D})=0.03\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 270\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"135.0\" x2=\"106.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"88.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.005</text><circle cx=\"120\" cy=\"70\" r=\"14\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"75.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"26.0\" y1=\"135.0\" x2=\"106.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"51.0\" y=\"193.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.995</text><circle cx=\"120\" cy=\"200\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"205.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"115.0\" y1=\"192.0\" x2=\"125.0\" y2=\"192.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"70.0\" x2=\"236.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"40.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.98</text><circle cx=\"250\" cy=\"34\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"39.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"274.0\" y=\"39.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.0049</text><line x1=\"134.0\" y1=\"70.0\" x2=\"236.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"108.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02</text><circle cx=\"250\" cy=\"102\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"107.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"245.0\" y1=\"94.0\" x2=\"255.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"200.0\" x2=\"236.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"172.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.03</text><circle cx=\"250\" cy=\"168\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"173.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"274.0\" y=\"173.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02985</text><line x1=\"134.0\" y1=\"200.0\" x2=\"236.0\" y2=\"236.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"240.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.97</text><circle cx=\"250\" cy=\"236\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"241.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"245.0\" y1=\"228.0\" x2=\"255.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Positive test via the disease branch \\(D\\to T\\) (multiply along the branch).",
+              "work": "\\(\\begin{aligned}P(D\\cap T)&=0.005\\times0.98=0.0049\\end{aligned}\\)"
+            },
+            {
+              "explain": "Positive test via the healthy branch \\(\\bar{D}\\to T\\) (false positive).",
+              "work": "\\(\\begin{aligned}P(\\bar{D}\\cap T)&=0.995\\times0.03=0.02985\\end{aligned}\\)"
+            },
+            {
+              "explain": "The two branches are mutually exclusive, so add them.",
+              "work": "\\(\\begin{aligned}P(T)&=0.0049+0.02985=0.03475\\ \\text{ as required}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 270\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"135.0\" x2=\"106.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"88.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.005</text><circle cx=\"120\" cy=\"70\" r=\"14\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"75.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"26.0\" y1=\"135.0\" x2=\"106.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"51.0\" y=\"193.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.995</text><circle cx=\"120\" cy=\"200\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"205.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"115.0\" y1=\"192.0\" x2=\"125.0\" y2=\"192.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"70.0\" x2=\"236.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"40.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.98</text><circle cx=\"250\" cy=\"34\" r=\"14\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"39.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"274.0\" y=\"39.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.0049</text><line x1=\"134.0\" y1=\"70.0\" x2=\"236.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"108.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02</text><circle cx=\"250\" cy=\"102\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"107.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"245.0\" y1=\"94.0\" x2=\"255.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"200.0\" x2=\"236.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"172.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.03</text><circle cx=\"250\" cy=\"168\" r=\"14\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"173.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"274.0\" y=\"173.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02985</text><line x1=\"134.0\" y1=\"200.0\" x2=\"236.0\" y2=\"236.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"240.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.97</text><circle cx=\"250\" cy=\"236\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"241.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"245.0\" y1=\"228.0\" x2=\"255.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tests positive is \\(0.03475\\)",
+              "note": "\\(P(T)=P(D)P(T|D)+P(\\bar{D})P(T|\\bar{D})\\): add BOTH positive branches."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q37b",
+          "type": "mc",
+          "stem": "One half percent (\\(0.5\\%\\)) of a country has a certain viral disease. A test is developed for the disease. The test gives a false positive \\(3\\%\\) of the time, and a false negative \\(2\\%\\) of the time. [Hint: let \\(D\\) be the event that Andy has the disease, \\(\\bar{D}\\) the event that he does not, and \\(T\\) the event that his test comes back positive.] Andy just got the bad news that his test came back positive. Find the probability that Andy actually has the disease.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{0.0049}{0.03475}\\approx0.141\\)",
+            "\\(0.98\\)",
+            "\\(0.0049\\)",
+            "\\(\\dfrac{0.02985}{0.03475}\\approx0.859\\)"
+          ],
+          "answer": 0,
+          "hint": "This is a conditional probability: \\(P(D\\,|\\,T)=\\dfrac{P(D\\cap T)}{P(T)}\\). You already have \\(P(D\\cap T)=0.0049\\) and \\(P(T)=0.03475\\) from part (a).",
+          "steps": [
+            {
+              "explain": "We want the chance of the disease GIVEN a positive test.",
+              "work": "\\(P(D\\,|\\,T)=\\dfrac{P(D\\cap T)}{P(T)}\\)"
+            },
+            {
+              "explain": "From the tree: \\(P(D\\cap T)=0.005\\times0.98=0.0049\\). From part (a): \\(P(T)=0.03475\\).",
+              "work": "\\(\\begin{aligned}P(D\\,|\\,T)&=\\dfrac{0.0049}{0.03475}\\approx0.141\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 372 270\" width=\"100%\" style=\"max-width:372px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"135.0\" x2=\"106.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"88.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.005</text><circle cx=\"120\" cy=\"70\" r=\"14\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"75.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"26.0\" y1=\"135.0\" x2=\"106.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"51.0\" y=\"193.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.995</text><circle cx=\"120\" cy=\"200\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"120.0\" y=\"205.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><line x1=\"115.0\" y1=\"192.0\" x2=\"125.0\" y2=\"192.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"70.0\" x2=\"236.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"40.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.98</text><circle cx=\"250\" cy=\"34\" r=\"14\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"39.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"274.0\" y=\"39.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.0049</text><line x1=\"134.0\" y1=\"70.0\" x2=\"236.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"108.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02</text><circle cx=\"250\" cy=\"102\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"107.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"245.0\" y1=\"94.0\" x2=\"255.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"200.0\" x2=\"236.0\" y2=\"168.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"172.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.03</text><circle cx=\"250\" cy=\"168\" r=\"14\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"173.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"274.0\" y=\"173.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.02985</text><line x1=\"134.0\" y1=\"200.0\" x2=\"236.0\" y2=\"236.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"240.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.97</text><circle cx=\"250\" cy=\"236\" r=\"14\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"250.0\" y=\"241.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"245.0\" y1=\"228.0\" x2=\"255.0\" y2=\"228.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "So there is only about a \\(14.1\\%\\) chance he actually has the disease, because the disease is so rare that most positive tests are false positives.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(P(T\\,|\\,D)\\) (the test's sensitivity), the reverse conditional. C is just \\(P(D\\cap T)\\) (forgot to divide by \\(P(T)\\)). D is \\(P(\\bar{D}\\,|\\,T)\\), the chance he does NOT have it.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "actually has the disease",
+              "note": "\\(P(D|T)=\\dfrac{P(D\\cap T)}{P(T)}\\), not \\(P(T|D)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4030,6 +4190,106 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q8",
+          "type": "mc",
+          "stem": "The discrete random variable \\(X\\) has this probability distribution: \\(x=0,1,2,3\\) with \\(P(X=x)=a,\\ 3a,\\ 5a,\\ 7a\\) respectively. The mean of \\(X\\) is:",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{1}{16}\\)",
+            "1",
+            "\\(\\dfrac{35}{16}\\)",
+            "\\(\\dfrac{17}{8}\\)"
+          ],
+          "answer": 3,
+          "hint": "First use \\(\\sum P(X=x)=1\\) to find \\(a\\). Then the mean is \\(E(X)=\\sum x\\,P(X=x)\\).",
+          "steps": [
+            {
+              "explain": "All the probabilities must add to \\(1\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+3\\mathit{a}+5\\mathit{a}+7\\mathit{a}&=1\\\\ 16\\mathit{a}&=1\\Rightarrow \\mathit{a}=\\dfrac{1}{16}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the probabilities are \\(\\dfrac{1}{16},\\ \\dfrac{3}{16},\\ \\dfrac{5}{16},\\ \\dfrac{7}{16}\\).",
+              "work": "\\(P(X=0)=\\dfrac{1}{16},\\ P(X=1)=\\dfrac{3}{16},\\ P(X=2)=\\dfrac{5}{16},\\ P(X=3)=\\dfrac{7}{16}\\)"
+            },
+            {
+              "explain": "Mean \\(E(X)=\\sum x\\,P(X=x)\\): multiply each value by its probability and add.",
+              "work": "\\(\\begin{aligned}E(X)&=0\\left(\\dfrac{1}{16}\\right)+1\\left(\\dfrac{3}{16}\\right)+2\\left(\\dfrac{5}{16}\\right)+3\\left(\\dfrac{7}{16}\\right)\\\\ &=\\dfrac{0+3+10+21}{16}=\\dfrac{34}{16}=\\dfrac{17}{8}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A is \\(a\\). B uses the unscaled sum \\(a+3a+5a+7a\\). C forgets to simplify \\(\\dfrac{34}{16}\\) wrongly as \\(\\dfrac{35}{16}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The mean of \\(X\\) is",
+              "note": "Find \\(a\\) from \\(\\sum P=1\\), then \\(E(X)=\\sum xP(x)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q25b",
+          "type": "mc",
+          "stem": "In an experiment, \\(2\\) balls are drawn at random and without replacement from an urn containing \\(4\\) red balls and \\(6\\) black balls. Let \\(X\\) be the number of red balls selected. What is the expected number of red balls drawn?",
+          "difficulty": "easy",
+          "options": [
+            "\\(0.8\\)",
+            "\\(1\\)",
+            "\\(\\dfrac{12}{15}\\ \\text{of a ball per }x\\)",
+            "\\(0.4\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(E(X)=\\sum x\\,P(X=x)\\): multiply each value of \\(X\\) by its probability and add. Use the distribution from part (a): \\(P(X=2)=\\dfrac{2}{15}\\), \\(P(X=1)=\\dfrac{4}{15}+\\dfrac{4}{15}=\\dfrac{8}{15}\\), \\(P(X=0)=\\dfrac{1}{3}\\).",
+          "steps": [
+            {
+              "explain": "Group the outcomes by the value of \\(X\\): \\(X=1\\) happens for both RB and BR.",
+              "work": "\\(\\begin{aligned}P(X=2)&=\\dfrac{2}{15}\\\\ P(X=1)&=\\dfrac{4}{15}+\\dfrac{4}{15}=\\dfrac{8}{15}\\\\ P(X=0)&=\\dfrac{1}{3}=\\dfrac{5}{15}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compute \\(x\\,p(x)\\) for each outcome and add.",
+              "work": "\\(\\begin{aligned}E(X)&=2\\left(\\dfrac{2}{15}\\right)+1\\left(\\dfrac{4}{15}\\right)+1\\left(\\dfrac{4}{15}\\right)+0\\\\ &=\\dfrac{4+4+4}{15}=\\dfrac{12}{15}=0.8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with intuition: \\(40\\%\\) of the balls are red, and \\(2\\) balls are drawn: \\(2\\times0.4=0.8\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the mode. D is the probability of ONE red ball on one draw.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "expected number of red balls",
+              "note": "\\(E(X)=\\sum xP(x)\\); check: \\(2\\times0.4=0.8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5755,6 +6015,56 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q25c",
+          "type": "mc",
+          "stem": "In an experiment, \\(2\\) balls are drawn at random and without replacement from an urn containing \\(4\\) red balls and \\(6\\) black balls. Let \\(X\\) be the number of red balls selected. What is the variance, \\(V(X)\\), of this distribution?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{32}{75}\\approx0.427\\)",
+            "\\(\\dfrac{16}{15}\\approx1.067\\)",
+            "\\(\\dfrac{4}{15}\\approx0.267\\)",
+            "\\(\\dfrac{16}{15}-\\dfrac{4}{5}\\approx0.267\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(V(X)=E(X^{2})-[E(X)]^{2}\\). Find \\(E(X^{2})=\\sum x^{2}P(x)\\) first (square the VALUES of \\(X\\), not the probabilities), then subtract the square of the mean \\(0.8\\).",
+          "steps": [
+            {
+              "explain": "\\(E(X^{2})\\): square each value of \\(X\\), multiply by its probability, add.",
+              "work": "\\(\\begin{aligned}E(X^{2})&=4\\left(\\dfrac{2}{15}\\right)+1\\left(\\dfrac{4}{15}\\right)+1\\left(\\dfrac{4}{15}\\right)+0\\left(\\dfrac{1}{3}\\right)\\\\ &=\\dfrac{8+4+4}{15}=\\dfrac{16}{15}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The mean from part (b) is \\(E(X)=0.8=\\dfrac{4}{5}\\). Use \\(V(X)=E(X^{2})-[E(X)]^{2}\\).",
+              "work": "\\(\\begin{aligned}V(X)&=\\dfrac{16}{15}-\\left(\\dfrac{4}{5}\\right)^{2}=\\dfrac{16}{15}-\\dfrac{16}{25}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\(75\\): \\(\\dfrac{16}{15}=\\dfrac{80}{75}\\) and \\(\\dfrac{16}{25}=\\dfrac{48}{75}\\).",
+              "work": "\\(\\begin{aligned}V(X)&=\\dfrac{80-48}{75}=\\dfrac{32}{75}\\approx0.427\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(E(X^{2})\\) (forgot to subtract). C and D subtract the mean instead of its square.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "variance",
+              "note": "\\(V(X)=E(X^{2})-[E(X)]^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }

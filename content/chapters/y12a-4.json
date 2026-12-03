@@ -9338,6 +9338,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q6",
+          "type": "mc",
+          "stem": "Find the derivative of \\(e^{x\\sin3x}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(e^{3x\\cos3x}\\)",
+            "\\(e^{x\\sin3x}\\left(\\sin3x+3x\\cos3x\\right)\\)",
+            "\\(e^{x\\sin3x}\\)",
+            "\\(e^{x\\sin3x}\\left(\\sin3x-3x\\cos3x\\right)\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\dfrac{d}{dx}e^{u}=u'\\,e^{u}\\) (chain rule), where \\(u=x\\sin3x\\). To find \\(u'\\) you need the PRODUCT rule, and \\(\\sin3x\\) itself needs the chain rule.",
+          "steps": [
+            {
+              "explain": "Name the power: \\(u=x\\sin3x\\). Then \\(\\dfrac{d}{dx}e^{u}=u'e^{u}\\).",
+              "work": "\\(\\dfrac{d}{dx}e^{u}=u'\\,e^{u}\\)"
+            },
+            {
+              "explain": "Find \\(u'\\) with the product rule \\((vw)'=v'w+vw'\\), where \\(v=x\\) and \\(w=\\sin3x\\).",
+              "work": "\\(\\begin{aligned}v'&=1,\\qquad w'=3\\cos3x\\ \\ \\text{(chain rule)}\\\\ u'&=1\\times\\sin3x+x\\times3\\cos3x=\\sin3x+3x\\cos3x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by \\(e^{u}\\).",
+              "work": "\\(\\dfrac{d}{dx}e^{x\\sin3x}=\\left(\\sin3x+3x\\cos3x\\right)e^{x\\sin3x}\\)"
+            },
+            {
+              "explain": "Why not the others: A differentiates only the power and drops \\(e^{u}\\). C forgets \\(u'\\). D has the wrong sign in the product rule.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the derivative of",
+              "note": "\\(\\dfrac{d}{dx}e^{u}=u'e^{u}\\); \\(u'\\) needs the product rule and the chain rule for \\(\\sin3x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12922,6 +12972,164 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Advanced (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q24a",
+          "type": "mc",
+          "stem": "The number of bacteria in a culture can be modelled by \\(B=120\\,000\\,e^{0.4t}\\) where \\(t\\) is the time in hours after the experiment started. How many bacteria are there after \\(6\\) hours have passed?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"215.1\" x2=\"299.8\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,215.1 297.6,217.9 297.6,212.4\" fill=\"#1e293b\"/><line x1=\"50.7\" y1=\"228.0\" x2=\"50.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.7,14.0 53.4,20.4 48.0,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"230.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (millions)</text><line x1=\"106.5\" y1=\"212.1\" x2=\"106.5\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"162.2\" y1=\"212.1\" x2=\"162.2\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"162.2\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"218.0\" y1=\"212.1\" x2=\"218.0\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"273.7\" y1=\"212.1\" x2=\"273.7\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.7\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"47.7\" y1=\"207.4\" x2=\"53.7\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"211.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><line x1=\"47.7\" y1=\"150.8\" x2=\"53.7\" y2=\"150.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"154.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"47.7\" y1=\"86.4\" x2=\"53.7\" y2=\"86.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"90.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"50.7,207.4 51.9,207.3 53.2,207.1 54.4,207.0 55.6,206.8 56.8,206.7 58.0,206.5 59.3,206.4 60.5,206.2 61.7,206.1 62.9,205.9 64.1,205.8 65.4,205.6 66.6,205.4 67.8,205.3 69.0,205.1 70.2,204.9 71.5,204.7 72.7,204.5 73.9,204.4 75.1,204.2 76.3,204.0 77.6,203.8 78.8,203.6 80.0,203.4 81.2,203.2 82.4,202.9 83.6,202.7 84.9,202.5 86.1,202.3 87.3,202.1 88.5,201.8 89.7,201.6 91.0,201.4 92.2,201.1 93.4,200.9 94.6,200.6 95.8,200.4 97.1,200.1 98.3,199.8 99.5,199.6 100.7,199.3 101.9,199.0 103.2,198.7 104.4,198.4 105.6,198.1 106.8,197.8 108.0,197.5 109.3,197.2 110.5,196.9 111.7,196.6 112.9,196.3 114.1,195.9 115.4,195.6 116.6,195.3 117.8,194.9 119.0,194.5 120.2,194.2 121.4,193.8 122.7,193.4 123.9,193.0 125.1,192.7 126.3,192.3 127.5,191.9 128.8,191.4 130.0,191.0 131.2,190.6 132.4,190.2 133.6,189.7 134.9,189.3 136.1,188.8 137.3,188.4 138.5,187.9 139.7,187.4 141.0,186.9 142.2,186.4 143.4,185.9 144.6,185.4 145.8,184.9 147.1,184.3 148.3,183.8 149.5,183.2 150.7,182.7 151.9,182.1 153.2,181.5 154.4,180.9 155.6,180.3 156.8,179.7 158.0,179.1 159.3,178.5 160.5,177.8 161.7,177.1 162.9,176.5 164.1,175.8 165.3,175.1 166.6,174.4 167.8,173.7 169.0,172.9 170.2,172.2 171.4,171.4 172.7,170.7 173.9,169.9 175.1,169.1 176.3,168.3 177.5,167.4 178.8,166.6 180.0,165.7 181.2,164.9 182.4,164.0 183.6,163.1 184.9,162.2 186.1,161.2 187.3,160.3 188.5,159.3 189.7,158.3 191.0,157.3 192.2,156.3 193.4,155.3 194.6,154.2 195.8,153.1 197.1,152.0 198.3,150.9 199.5,149.8 200.7,148.6 201.9,147.5 203.2,146.3 204.4,145.1 205.6,143.8 206.8,142.6 208.0,141.3 209.2,140.0 210.5,138.7 211.7,137.3 212.9,135.9 214.1,134.5 215.3,133.1 216.6,131.7 217.8,130.2 219.0,128.7 220.2,127.2 221.4,125.6 222.7,124.0 223.9,122.4 225.1,120.8 226.3,119.1 227.5,117.4 228.8,115.7 230.0,113.9 231.2,112.2 232.4,110.3 233.6,108.5 234.9,106.6 236.1,104.7 237.3,102.7 238.5,100.8 239.7,98.7 241.0,96.7 242.2,94.6 243.4,92.5 244.6,90.3 245.8,88.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(1\\,322\\,781\\)",
+            "\\(529\\,112\\)",
+            "\\(200\\,463\\)",
+            "\\(1\\,442\\,781\\)"
+          ],
+          "answer": 0,
+          "hint": "'After 6 hours' means substitute \\(t=6\\) into \\(B=120\\,000e^{0.4t}\\). Calculate the power first: \\(0.4\\times6=2.4\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(t=6\\).",
+              "work": "\\(\\begin{aligned}B&=120\\,000\\,e^{0.4\\times6}=120\\,000\\,e^{2.4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate \\(e^{2.4}\\approx11.0232\\) and multiply.",
+              "work": "\\(\\begin{aligned}B&=120\\,000\\times11.0232=1\\,322\\,781\\ \\text{(to the nearest bacterium)}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"215.1\" x2=\"299.8\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,215.1 297.6,217.9 297.6,212.4\" fill=\"#1e293b\"/><line x1=\"50.7\" y1=\"228.0\" x2=\"50.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.7,14.0 53.4,20.4 48.0,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"230.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (millions)</text><line x1=\"106.5\" y1=\"212.1\" x2=\"106.5\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"162.2\" y1=\"212.1\" x2=\"162.2\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"162.2\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"218.0\" y1=\"212.1\" x2=\"218.0\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"273.7\" y1=\"212.1\" x2=\"273.7\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.7\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"47.7\" y1=\"207.4\" x2=\"53.7\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"211.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><line x1=\"47.7\" y1=\"150.8\" x2=\"53.7\" y2=\"150.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"154.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"47.7\" y1=\"86.4\" x2=\"53.7\" y2=\"86.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"90.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"50.7,207.4 51.9,207.3 53.2,207.1 54.4,207.0 55.6,206.8 56.8,206.7 58.0,206.5 59.3,206.4 60.5,206.2 61.7,206.1 62.9,205.9 64.1,205.8 65.4,205.6 66.6,205.4 67.8,205.3 69.0,205.1 70.2,204.9 71.5,204.7 72.7,204.5 73.9,204.4 75.1,204.2 76.3,204.0 77.6,203.8 78.8,203.6 80.0,203.4 81.2,203.2 82.4,202.9 83.6,202.7 84.9,202.5 86.1,202.3 87.3,202.1 88.5,201.8 89.7,201.6 91.0,201.4 92.2,201.1 93.4,200.9 94.6,200.6 95.8,200.4 97.1,200.1 98.3,199.8 99.5,199.6 100.7,199.3 101.9,199.0 103.2,198.7 104.4,198.4 105.6,198.1 106.8,197.8 108.0,197.5 109.3,197.2 110.5,196.9 111.7,196.6 112.9,196.3 114.1,195.9 115.4,195.6 116.6,195.3 117.8,194.9 119.0,194.5 120.2,194.2 121.4,193.8 122.7,193.4 123.9,193.0 125.1,192.7 126.3,192.3 127.5,191.9 128.8,191.4 130.0,191.0 131.2,190.6 132.4,190.2 133.6,189.7 134.9,189.3 136.1,188.8 137.3,188.4 138.5,187.9 139.7,187.4 141.0,186.9 142.2,186.4 143.4,185.9 144.6,185.4 145.8,184.9 147.1,184.3 148.3,183.8 149.5,183.2 150.7,182.7 151.9,182.1 153.2,181.5 154.4,180.9 155.6,180.3 156.8,179.7 158.0,179.1 159.3,178.5 160.5,177.8 161.7,177.1 162.9,176.5 164.1,175.8 165.3,175.1 166.6,174.4 167.8,173.7 169.0,172.9 170.2,172.2 171.4,171.4 172.7,170.7 173.9,169.9 175.1,169.1 176.3,168.3 177.5,167.4 178.8,166.6 180.0,165.7 181.2,164.9 182.4,164.0 183.6,163.1 184.9,162.2 186.1,161.2 187.3,160.3 188.5,159.3 189.7,158.3 191.0,157.3 192.2,156.3 193.4,155.3 194.6,154.2 195.8,153.1 197.1,152.0 198.3,150.9 199.5,149.8 200.7,148.6 201.9,147.5 203.2,146.3 204.4,145.1 205.6,143.8 206.8,142.6 208.0,141.3 209.2,140.0 210.5,138.7 211.7,137.3 212.9,135.9 214.1,134.5 215.3,133.1 216.6,131.7 217.8,130.2 219.0,128.7 220.2,127.2 221.4,125.6 222.7,124.0 223.9,122.4 225.1,120.8 226.3,119.1 227.5,117.4 228.8,115.7 230.0,113.9 231.2,112.2 232.4,110.3 233.6,108.5 234.9,106.6 236.1,104.7 237.3,102.7 238.5,100.8 239.7,98.7 241.0,96.7 242.2,94.6 243.4,92.5 244.6,90.3 245.8,88.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"218.0\" y1=\"215.1\" x2=\"218.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"50.7\" y1=\"130.0\" x2=\"218.0\" y2=\"130.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"218.0\" cy=\"130.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"210.0\" y=\"122.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(6, 1.32 million)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is the RATE at \\(t=6\\) (part (b)). C is the average rate (part (c)). D is \\(120\\,000+\\ldots\\), adding instead of multiplying.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How many bacteria are there after \\(6\\) hours",
+              "note": "Just substitute \\(t=6\\): \\(120\\,000e^{2.4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q24b",
+          "type": "mc",
+          "stem": "The number of bacteria in a culture can be modelled by \\(B=120\\,000\\,e^{0.4t}\\) where \\(t\\) is the time in hours after the experiment started. How fast was the culture growing after \\(6\\) hours?",
+          "difficulty": "medium",
+          "options": [
+            "\\(529\\,112\\) bacteria per hour",
+            "\\(1\\,322\\,781\\) bacteria per hour",
+            "\\(200\\,463\\) bacteria per hour",
+            "\\(48\\,000\\) bacteria per hour"
+          ],
+          "answer": 0,
+          "hint": "'How fast' means the INSTANTANEOUS rate of change \\(\\dfrac{dB}{dt}\\). Differentiate \\(B=120\\,000e^{0.4t}\\) (the chain rule gives a factor \\(0.4\\)), then substitute \\(t=6\\).",
+          "steps": [
+            {
+              "explain": "Differentiate: \\(\\dfrac{d}{dt}e^{kt}=ke^{kt}\\) with \\(k=0.4\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dB}{dt}&=0.4\\times120\\,000\\,e^{0.4t}=48\\,000\\,e^{0.4t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(t=6\\).",
+              "work": "\\(\\begin{aligned}\\left.\\dfrac{dB}{dt}\\right|_{t=6}&=48\\,000\\,e^{2.4}=48\\,000\\times11.0232\\\\ &\\approx529\\,112\\ \\text{bacteria per hour}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"215.1\" x2=\"299.8\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,215.1 297.6,217.9 297.6,212.4\" fill=\"#1e293b\"/><line x1=\"50.7\" y1=\"228.0\" x2=\"50.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.7,14.0 53.4,20.4 48.0,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"230.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (millions)</text><line x1=\"106.5\" y1=\"212.1\" x2=\"106.5\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"162.2\" y1=\"212.1\" x2=\"162.2\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"162.2\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"218.0\" y1=\"212.1\" x2=\"218.0\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"273.7\" y1=\"212.1\" x2=\"273.7\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.7\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"47.7\" y1=\"207.4\" x2=\"53.7\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"211.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><line x1=\"47.7\" y1=\"150.8\" x2=\"53.7\" y2=\"150.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"154.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"47.7\" y1=\"86.4\" x2=\"53.7\" y2=\"86.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"90.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"50.7,207.4 51.9,207.3 53.2,207.1 54.4,207.0 55.6,206.8 56.8,206.7 58.0,206.5 59.3,206.4 60.5,206.2 61.7,206.1 62.9,205.9 64.1,205.8 65.4,205.6 66.6,205.4 67.8,205.3 69.0,205.1 70.2,204.9 71.5,204.7 72.7,204.5 73.9,204.4 75.1,204.2 76.3,204.0 77.6,203.8 78.8,203.6 80.0,203.4 81.2,203.2 82.4,202.9 83.6,202.7 84.9,202.5 86.1,202.3 87.3,202.1 88.5,201.8 89.7,201.6 91.0,201.4 92.2,201.1 93.4,200.9 94.6,200.6 95.8,200.4 97.1,200.1 98.3,199.8 99.5,199.6 100.7,199.3 101.9,199.0 103.2,198.7 104.4,198.4 105.6,198.1 106.8,197.8 108.0,197.5 109.3,197.2 110.5,196.9 111.7,196.6 112.9,196.3 114.1,195.9 115.4,195.6 116.6,195.3 117.8,194.9 119.0,194.5 120.2,194.2 121.4,193.8 122.7,193.4 123.9,193.0 125.1,192.7 126.3,192.3 127.5,191.9 128.8,191.4 130.0,191.0 131.2,190.6 132.4,190.2 133.6,189.7 134.9,189.3 136.1,188.8 137.3,188.4 138.5,187.9 139.7,187.4 141.0,186.9 142.2,186.4 143.4,185.9 144.6,185.4 145.8,184.9 147.1,184.3 148.3,183.8 149.5,183.2 150.7,182.7 151.9,182.1 153.2,181.5 154.4,180.9 155.6,180.3 156.8,179.7 158.0,179.1 159.3,178.5 160.5,177.8 161.7,177.1 162.9,176.5 164.1,175.8 165.3,175.1 166.6,174.4 167.8,173.7 169.0,172.9 170.2,172.2 171.4,171.4 172.7,170.7 173.9,169.9 175.1,169.1 176.3,168.3 177.5,167.4 178.8,166.6 180.0,165.7 181.2,164.9 182.4,164.0 183.6,163.1 184.9,162.2 186.1,161.2 187.3,160.3 188.5,159.3 189.7,158.3 191.0,157.3 192.2,156.3 193.4,155.3 194.6,154.2 195.8,153.1 197.1,152.0 198.3,150.9 199.5,149.8 200.7,148.6 201.9,147.5 203.2,146.3 204.4,145.1 205.6,143.8 206.8,142.6 208.0,141.3 209.2,140.0 210.5,138.7 211.7,137.3 212.9,135.9 214.1,134.5 215.3,133.1 216.6,131.7 217.8,130.2 219.0,128.7 220.2,127.2 221.4,125.6 222.7,124.0 223.9,122.4 225.1,120.8 226.3,119.1 227.5,117.4 228.8,115.7 230.0,113.9 231.2,112.2 232.4,110.3 233.6,108.5 234.9,106.6 236.1,104.7 237.3,102.7 238.5,100.8 239.7,98.7 241.0,96.7 242.2,94.6 243.4,92.5 244.6,90.3 245.8,88.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"176.1\" y1=\"181.1\" x2=\"243.0\" y2=\"99.3\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"218.0\" cy=\"130.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"112.0\" y=\"67.1\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">tangent slope = rate at t = 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Note \\(\\dfrac{dB}{dt}=0.4B\\): the growth rate is \\(40\\%\\) of the current number (\\(0.4\\times1\\,322\\,781=529\\,112\\)) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the number of bacteria, not its rate. C is the average rate over \\(6\\) hours. D is \\(48\\,000\\), forgetting \\(e^{2.4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How fast was the culture growing",
+              "note": "'How fast' \\(=\\dfrac{dB}{dt}\\) at \\(t=6\\) (gradient of the tangent)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q24d",
+          "type": "mc",
+          "stem": "The number of bacteria in a culture can be modelled by \\(B=120\\,000\\,e^{0.4t}\\) where \\(t\\) is the time in hours after the experiment started. How long, in hours and minutes, will it take until the number of bacteria doubles?",
+          "difficulty": "medium",
+          "options": [
+            "\\(1\\) hour \\(44\\) minutes",
+            "\\(1\\) hour \\(73\\) minutes",
+            "\\(2\\) hours \\(5\\) minutes",
+            "\\(1\\) hour \\(18\\) minutes"
+          ],
+          "answer": 0,
+          "hint": "Doubling means \\(B=2\\times120\\,000=240\\,000\\). Set up the equation, divide out \\(120\\,000\\), then take natural logs to bring down the exponent. Convert the decimal part of the hour into minutes.",
+          "steps": [
+            {
+              "explain": "Doubling: \\(B=240\\,000\\).",
+              "work": "\\(\\begin{aligned}240\\,000&=120\\,000\\,e^{0.4t}\\\\ 2&=e^{0.4t}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(\\ln\\) of both sides (\\(\\ln e^{x}=x\\)).",
+              "work": "\\(\\begin{aligned}\\ln2&=0.4t\\\\ t&=\\dfrac{\\ln2}{0.4}=1.7329\\ldots\\ \\text{hours}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"215.1\" x2=\"299.8\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,215.1 297.6,217.9 297.6,212.4\" fill=\"#1e293b\"/><line x1=\"50.7\" y1=\"228.0\" x2=\"50.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50.7,14.0 53.4,20.4 48.0,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"230.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"60.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B (millions)</text><line x1=\"106.5\" y1=\"212.1\" x2=\"106.5\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.5\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"162.2\" y1=\"212.1\" x2=\"162.2\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"162.2\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"218.0\" y1=\"212.1\" x2=\"218.0\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"273.7\" y1=\"212.1\" x2=\"273.7\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.7\" y=\"231.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"47.7\" y1=\"207.4\" x2=\"53.7\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"211.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.12</text><line x1=\"47.7\" y1=\"150.8\" x2=\"53.7\" y2=\"150.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"154.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"47.7\" y1=\"86.4\" x2=\"53.7\" y2=\"86.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"42.7\" y=\"90.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"50.7,207.4 51.9,207.3 53.2,207.1 54.4,207.0 55.6,206.8 56.8,206.7 58.0,206.5 59.3,206.4 60.5,206.2 61.7,206.1 62.9,205.9 64.1,205.8 65.4,205.6 66.6,205.4 67.8,205.3 69.0,205.1 70.2,204.9 71.5,204.7 72.7,204.5 73.9,204.4 75.1,204.2 76.3,204.0 77.6,203.8 78.8,203.6 80.0,203.4 81.2,203.2 82.4,202.9 83.6,202.7 84.9,202.5 86.1,202.3 87.3,202.1 88.5,201.8 89.7,201.6 91.0,201.4 92.2,201.1 93.4,200.9 94.6,200.6 95.8,200.4 97.1,200.1 98.3,199.8 99.5,199.6 100.7,199.3 101.9,199.0 103.2,198.7 104.4,198.4 105.6,198.1 106.8,197.8 108.0,197.5 109.3,197.2 110.5,196.9 111.7,196.6 112.9,196.3 114.1,195.9 115.4,195.6 116.6,195.3 117.8,194.9 119.0,194.5 120.2,194.2 121.4,193.8 122.7,193.4 123.9,193.0 125.1,192.7 126.3,192.3 127.5,191.9 128.8,191.4 130.0,191.0 131.2,190.6 132.4,190.2 133.6,189.7 134.9,189.3 136.1,188.8 137.3,188.4 138.5,187.9 139.7,187.4 141.0,186.9 142.2,186.4 143.4,185.9 144.6,185.4 145.8,184.9 147.1,184.3 148.3,183.8 149.5,183.2 150.7,182.7 151.9,182.1 153.2,181.5 154.4,180.9 155.6,180.3 156.8,179.7 158.0,179.1 159.3,178.5 160.5,177.8 161.7,177.1 162.9,176.5 164.1,175.8 165.3,175.1 166.6,174.4 167.8,173.7 169.0,172.9 170.2,172.2 171.4,171.4 172.7,170.7 173.9,169.9 175.1,169.1 176.3,168.3 177.5,167.4 178.8,166.6 180.0,165.7 181.2,164.9 182.4,164.0 183.6,163.1 184.9,162.2 186.1,161.2 187.3,160.3 188.5,159.3 189.7,158.3 191.0,157.3 192.2,156.3 193.4,155.3 194.6,154.2 195.8,153.1 197.1,152.0 198.3,150.9 199.5,149.8 200.7,148.6 201.9,147.5 203.2,146.3 204.4,145.1 205.6,143.8 206.8,142.6 208.0,141.3 209.2,140.0 210.5,138.7 211.7,137.3 212.9,135.9 214.1,134.5 215.3,133.1 216.6,131.7 217.8,130.2 219.0,128.7 220.2,127.2 221.4,125.6 222.7,124.0 223.9,122.4 225.1,120.8 226.3,119.1 227.5,117.4 228.8,115.7 230.0,113.9 231.2,112.2 232.4,110.3 233.6,108.5 234.9,106.6 236.1,104.7 237.3,102.7 238.5,100.8 239.7,98.7 241.0,96.7 242.2,94.6 243.4,92.5 244.6,90.3 245.8,88.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"50.7\" y1=\"199.7\" x2=\"99.0\" y2=\"199.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"99.0\" y1=\"215.1\" x2=\"99.0\" y2=\"199.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"99.0\" cy=\"199.7\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"107.0\" y=\"191.7\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">doubles at t ≈ 1.73</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the decimal part into minutes: \\(0.7329\\times60=43.97\\approx44\\).",
+              "work": "\\(t\\approx1\\ \\text{hour}\\ 44\\ \\text{minutes}\\)"
+            },
+            {
+              "explain": "Why not the others: B treats \\(1.73\\) hours as \\(1\\) hour \\(73\\) minutes (hours are not tenths). C uses \\(\\ln2\\) without dividing by \\(0.4\\) correctly. D is \\(\\dfrac{\\ln 2}{0.53}\\) (wrong rate).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How long, in hours and minutes",
+              "note": "\\(2=e^{0.4t}\\Rightarrow t=\\dfrac{\\ln2}{0.4}\\); convert \\(0.73\\) h to minutes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -21207,6 +21415,52 @@
           "meta": {
             "source": "Loreto Kirribilli 2024 Year 12 Trial Examination Mathematics Advanced",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "northsydneyboys2020-adv-q14a",
+          "type": "mc",
+          "stem": "Differentiate the following function: \\(y=3^{5x+2}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\ln3\\times3^{5x+2}\\)",
+            "\\((5x+2)\\,3^{5x+1}\\)",
+            "\\(\\ln3\\times3^{5x+2}\\)",
+            "\\(5\\times3^{5x+2}\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(y=a^{u}\\) use \\(\\dfrac{dy}{dx}=u'\\,a^{u}\\ln a\\). Do not use the power rule (the exponent contains \\(x\\)).",
+          "steps": [
+            {
+              "explain": "Write \\(a=3\\) and the power \\(u=5x+2\\), so \\(u'=5\\).",
+              "work": "\\(u=5x+2,\\qquad u'=5\\)"
+            },
+            {
+              "explain": "Use \\(\\dfrac{d}{dx}a^{u}=u'\\,a^{u}\\ln a\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=5\\times3^{5x+2}\\times\\ln3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the power rule. C forgets the chain-rule factor \\(5\\). D forgets \\(\\ln3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate the following function",
+              "note": "\\(\\dfrac{d}{dx}a^{u}=u'a^{u}\\ln a\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
+            "school": "North Sydney Boys High School",
             "grade": "12",
             "origin": "teacher"
           }
