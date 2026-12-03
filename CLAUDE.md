@@ -114,6 +114,20 @@ skill from the batch (or ask if the requested topic is mostly such skills).
 Pre-2026-07-30 generated questions with other types are grandfathered in —
 only touch them if the user explicitly asks.
 
+## Show that / Prove / Sketch-graph questions stay `review`, not MC (2026-12-03)
+
+Standing rule for every question you add or edit from exam papers, never needs to be repeated. The
+teacher grades these by hand, so do NOT force them into multiple choice:
+
+- "Show that…", "Prove…", "Explain why…", "Verify…" and "Sketch / Draw the graph…" questions → `type: 'review'`.
+  Keep the stem word-for-word (no trailing "Which working is correct?"), put the model answer
+  in `answer` (string), no `options`.
+- Still fill the detailed step-by-step `steps` (with highlighted step figures), `hint` and `keyPoints`.
+  Don't add "Why not the others" steps (there are no options).
+- Everything else stays multiple choice as before.
+- 2026-12-03: all 475 earlier "Show that/Prove" working-choice MCs were converted to `review`
+  (one unresolved one, `y11e1-4c-q16a`, stays `mc`).
+
 ## Corpus-generated geometry/mensuration questions need an SVG diagram (2026-07-30)
 
 Any corpus-generated question involving a shape or solid (composite area,
