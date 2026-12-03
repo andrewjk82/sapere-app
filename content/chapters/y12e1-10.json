@@ -768,6 +768,316 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q13d1",
+          "type": "mc",
+          "stem": "Danny wants to swim across the river from position \\(A\\) to position \\(B\\) shown on the diagram below. The riverbanks are parallel straight lines, and \\(\\overline{AB}\\) is perpendicular to the riverbanks. The speed of the river flow is \\(30\\) m/min from west to east and the river is \\(240\\) metres wide. Assume Danny swims at a constant speed of \\(60\\) m/min. In which direction should Danny aim to swim, in order to move from point \\(A\\) to point \\(B\\) in a straight line under the influence of the current? Draw a vector diagram to demonstrate the velocities and show all necessary working out.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"40\" y=\"48\" width=\"250\" height=\"124\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"246.0\" y=\"40.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><text x=\"246.0\" y=\"190.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><line x1=\"100.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"40.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"158.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"92.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"46.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"start\">Upstream</text><text x=\"284.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"end\">Downstream</text><line x1=\"306.0\" y1=\"66.0\" x2=\"306.0\" y2=\"36.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"306.0,32.0 309.1,39.4 302.9,39.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"165.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">river 240 m wide; flow 30 m/min (W → E); swim 60 m/min</text><line x1=\"58.0\" y1=\"100.0\" x2=\"87.2\" y2=\"100.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,100.0 84.6,103.1 84.6,96.9\" fill=\"#2563eb\"/><line x1=\"58.0\" y1=\"126.0\" x2=\"87.2\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,126.0 84.6,129.1 84.6,122.9\" fill=\"#2563eb\"/><line x1=\"58.0\" y1=\"152.0\" x2=\"87.2\" y2=\"152.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,152.0 84.6,155.1 84.6,148.9\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"92.0\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">flow</text><circle cx=\"150\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"150\" cy=\"48\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"100\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/></svg>"
+          },
+          "options": [
+            "N\\(30^{\\circ}\\)W",
+            "N\\(30^{\\circ}\\)E",
+            "N\\(60^{\\circ}\\)W",
+            "N\\(45^{\\circ}\\)W"
+          ],
+          "answer": 0,
+          "hint": "Actual velocity \\(=\\) swimming velocity \\(+\\) river velocity. The actual path \\(AB\\) is due NORTH, so the river's push EAST \\((30)\\) must be cancelled by a westward part of the swimming velocity. Use a right-angled triangle where the swimming speed \\(60\\) is the hypotenuse.",
+          "steps": [
+            {
+              "explain": "Draw the situation (figure): \\(A\\) to \\(B\\) is straight north across the river; the river carries everything east at \\(30\\) m/min.",
+              "work": "\\(\\vec{v}_{\\text{actual}}=\\vec{v}_{\\text{swim}}+\\vec{v}_{\\text{river}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"40\" y=\"48\" width=\"250\" height=\"124\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"246.0\" y=\"40.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><text x=\"246.0\" y=\"190.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><text x=\"150.0\" y=\"40.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"158.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"92.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"46.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"start\">Upstream</text><text x=\"284.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"end\">Downstream</text><line x1=\"306.0\" y1=\"66.0\" x2=\"306.0\" y2=\"36.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"306.0,32.0 309.1,39.4 302.9,39.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"165.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">river 240 m wide; flow 30 m/min (W → E); swim 60 m/min</text><line x1=\"150.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"172.0\" x2=\"107.7\" y2=\"99.7\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"105.0,95.0 112.2,100.4 106.2,103.9\" fill=\"#2563eb\"/><line x1=\"52.0\" y1=\"118.0\" x2=\"87.2\" y2=\"118.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"92.0,118.0 84.6,121.1 84.6,114.9\" fill=\"#d97706\"/><line x1=\"52.0\" y1=\"142.0\" x2=\"87.2\" y2=\"142.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"92.0,142.0 84.6,145.1 84.6,138.9\" fill=\"#d97706\"/><line x1=\"52.0\" y1=\"166.0\" x2=\"87.2\" y2=\"166.0\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"92.0,166.0 84.6,169.1 84.6,162.9\" fill=\"#d97706\"/><text x=\"160.0\" y=\"96.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">path: due north</text><text x=\"113.0\" y=\"93.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">aim</text><text x=\"72.0\" y=\"106.0\" font-size=\"10.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">flow 30</text><circle cx=\"150\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"150\" cy=\"48\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"100\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "For the actual path to be due north the EAST–WEST parts must cancel: Danny must aim WEST of north so that his westward swimming component equals the river's eastward \\(30\\) m/min. Draw the velocity triangle (figure): swim \\(=60\\) (hypotenuse), flow \\(=30\\), resultant north.",
+              "work": "\\(60\\sin\\theta=30\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"170.0\" y1=\"190.0\" x2=\"110.0\" y2=\"86.1\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"107.0,80.9 115.0,86.9 108.2,90.8\" fill=\"#2563eb\"/><line x1=\"107.0\" y1=\"80.9\" x2=\"164.0\" y2=\"80.9\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,80.9 160.8,84.8 160.8,77.0\" fill=\"#d97706\"/><line x1=\"170.0\" y1=\"190.0\" x2=\"170.0\" y2=\"86.9\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,80.9 173.9,90.1 166.1,90.1\" fill=\"#047857\"/><line x1=\"170.0\" y1=\"190.0\" x2=\"170.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"0\" stroke-linecap=\"round\"/><path d=\"M170.0,150.0 A40,40 0 0 0 150.0,155.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"156.0\" y=\"136.0\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"132.5\" y=\"157.4\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">swim: 60</text><text x=\"138.5\" y=\"72.9\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">flow: 30</text><text x=\"178.0\" y=\"135.4\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">resultant: R</text><text x=\"165.0\" y=\"24.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">swim + flow = resultant (due north)</text><line x1=\"90.0\" y1=\"202.0\" x2=\"230.0\" y2=\"202.0\" stroke=\"#94a3b8\" stroke-width=\"0\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Solve for the angle \\(\\theta\\) measured from north towards west.",
+              "work": "\\(\\begin{aligned}\\sin\\theta&=\\dfrac{30}{60}=\\dfrac{1}{2}\\\\ \\theta&=30^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Danny must aim \\(30^{\\circ}\\) west of north: N\\(30^{\\circ}\\)W. (His northward speed is \\(60\\cos30^{\\circ}=30\\sqrt{3}\\approx52\\) m/min.)",
+              "work": "\\(\\text{direction: N}30^{\\circ}\\text{W}\\)"
+            },
+            {
+              "explain": "Why not the others: B is east of north (the current would push him even further east). C and D use the wrong angle (\\(\\sin60^{\\circ}\\neq\\dfrac{1}{2}\\), \\(\\sin45^{\\circ}\\ne\\dfrac{1}{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "In which direction should Danny aim to swim",
+              "note": "Resultant due north: \\(60\\sin\\theta=30\\Rightarrow\\theta=30^{\\circ}\\) (aim WEST of north)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q13d2",
+          "type": "mc",
+          "stem": "Danny wants to swim across the river from position \\(A\\) to position \\(B\\) shown on the diagram below. The riverbanks are parallel straight lines, and \\(\\overline{AB}\\) is perpendicular to the riverbanks. The speed of the river flow is \\(30\\) m/min from west to east and the river is \\(240\\) metres wide. Assume Danny swims at a constant speed of \\(60\\) m/min. Gabriel also swims at \\(60\\) m/min. but he is to start at position \\(C\\), which is \\(60\\) metres upstream from position \\(A\\) in the diagram. In which direction should Gabriel aim to swim in order to swim directly to position \\(B\\) under the influence of the current? (Draw a vector diagram to demonstrate the velocities and show all necessary working out. Round your answer to one decimal place.)",
+          "difficulty": "hard",
+          "options": [
+            "N\\(15.0^{\\circ}\\)W",
+            "N\\(14.0^{\\circ}\\)E",
+            "N\\(30.0^{\\circ}\\)W",
+            "N\\(16.1^{\\circ}\\)W"
+          ],
+          "answer": 0,
+          "hint": "To go directly from \\(C\\) to \\(B\\) Gabriel's ACTUAL velocity must point along \\(CB\\). Work out the direction of \\(CB\\) (east \\(60\\), north \\(240\\)), then use the velocity triangle (flow \\(30\\) east + swim \\(60\\) = resultant along \\(CB\\)) and the SINE RULE to find the direction he must aim.",
+          "steps": [
+            {
+              "explain": "Direction of the required path \\(CB\\): it goes \\(60\\) m east (from \\(C\\) to the line through \\(A\\)) and \\(240\\) m north. The angle of \\(CB\\) from north is \\(\\tan^{-1}\\dfrac{60}{240}=14.04^{\\circ}\\); from the east direction it is \\(90^{\\circ}-14.04^{\\circ}=75.96^{\\circ}\\).",
+              "work": "\\(\\tan^{-1}\\left(\\dfrac{240}{60}\\right)=75.96^{\\circ}\\ \\text{(from east)}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"40\" y=\"48\" width=\"250\" height=\"124\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"246.0\" y=\"40.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><text x=\"246.0\" y=\"190.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><text x=\"150.0\" y=\"40.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"158.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"92.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"46.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"start\">Upstream</text><text x=\"284.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"end\">Downstream</text><line x1=\"306.0\" y1=\"66.0\" x2=\"306.0\" y2=\"36.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"306.0,32.0 309.1,39.4 302.9,39.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"165.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">river 240 m wide; flow 30 m/min (W → E); swim 60 m/min</text><line x1=\"100.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#047857\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"172.0\" x2=\"150.0\" y2=\"172.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"125.0\" y=\"164.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 m</text><text x=\"160.0\" y=\"110.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">240 m</text><text x=\"125.0\" y=\"90.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">path CB</text><circle cx=\"150\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"150\" cy=\"48\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"100\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/></svg>"
+              }
+            },
+            {
+              "explain": "Velocity triangle: draw the river flow \\(30\\) (east), then the swim vector \\(60\\) from its tip, so that the resultant points along \\(CB\\) (figure). The angle between the flow vector and the resultant is \\(75.96^{\\circ}\\).",
+              "work": "\\(\\vec{R}=\\vec{v}_{\\text{flow}}+\\vec{v}_{\\text{swim}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 226\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"100.0\" y1=\"190.0\" x2=\"172.0\" y2=\"190.0\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"178.0,190.0 168.8,193.9 168.8,186.1\" fill=\"#d97706\"/><line x1=\"178.0\" y1=\"190.0\" x2=\"139.2\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"137.7,39.3 143.8,47.2 136.3,49.2\" fill=\"#2563eb\"/><line x1=\"100.0\" y1=\"190.0\" x2=\"136.2\" y2=\"45.1\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"137.7,39.3 139.2,49.2 131.7,47.3\" fill=\"#047857\"/><text x=\"139.0\" y=\"210.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">flow: 30 (east)</text><text x=\"169.8\" y=\"114.7\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">swim: 60</text><text x=\"110.8\" y=\"114.7\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">resultant along CB</text><path d=\"M136.0,190.0 A36,36 0 0 0 108.7,155.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><text x=\"144.0\" y=\"156.0\" font-size=\"10.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75.96°</text><line x1=\"305.0\" y1=\"110.0\" x2=\"305.0\" y2=\"84.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"305.0,80.0 308.1,87.4 301.9,87.4\" fill=\"#1e293b\"/><text x=\"305.0\" y=\"72.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"165.0\" y=\"20.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">velocity triangle: flow + swim = resultant</text></svg>"
+              }
+            },
+            {
+              "explain": "Sine rule in this triangle: the side \\(30\\) is opposite the angle \\(Q\\) (between swim and resultant); the side \\(60\\) is opposite the \\(75.96^{\\circ}\\) angle.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\sin Q}{30}&=\\dfrac{\\sin75.96^{\\circ}}{60}\\\\ \\sin Q&=\\dfrac{30\\sin75.96^{\\circ}}{60}=0.4851\\\\ Q&=29.02^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Third angle of the triangle (angles add to \\(180^{\\circ}\\)): \\(180^{\\circ}-75.96^{\\circ}-29.02^{\\circ}=75.02^{\\circ}\\). The swim vector makes an angle of \\(180^{\\circ}-75.02^{\\circ}=104.98^{\\circ}\\) with the east direction, which is \\(104.98^{\\circ}-90^{\\circ}\\approx14.98^{\\circ}\\) WEST of north.",
+              "work": "\\(\\begin{aligned}\\text{heading}&=104.98^{\\circ}-90^{\\circ}=14.98^{\\circ}\\approx15.0^{\\circ}\\ \\text{west of north}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with components: swim \\(=60\\left(-\\sin\\varphi,\\ \\cos\\varphi\\right)\\) with \\(\\varphi=14.98^{\\circ}\\): \\(\\left(-15.5,\\ 57.96\\right)\\). Add the flow \\((30,\\ 0)\\): resultant \\(\\left(14.5,\\ 57.96\\right)\\), and \\(\\dfrac{14.5}{57.96}=0.25=\\dfrac{60}{240}\\) ✓ (along \\(CB\\)).",
+              "work": "\\(\\text{N}15.0^{\\circ}\\text{W}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the direction of travel along \\(CB\\) (not where he aims). C is Danny's answer from part (i). D comes from a rounding or sine-rule slip.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "directly to position \\(B\\) under the influence of the current",
+              "note": "Resultant along \\(CB\\) (\\(\\tan^{-1}\\dfrac{60}{240}\\) from north); sine rule: \\(\\dfrac{\\sin Q}{30}=\\dfrac{\\sin75.96^{\\circ}}{60}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"40\" y=\"48\" width=\"250\" height=\"124\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"246.0\" y=\"40.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><text x=\"246.0\" y=\"190.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">Riverbank</text><line x1=\"100.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"172.0\" x2=\"150.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"40.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"158.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"92.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"46.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"start\">Upstream</text><text x=\"284.0\" y=\"76.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"end\">Downstream</text><line x1=\"306.0\" y1=\"66.0\" x2=\"306.0\" y2=\"36.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"306.0,32.0 309.1,39.4 302.9,39.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"24.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"165.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">river 240 m wide; flow 30 m/min (W → E); swim 60 m/min</text><line x1=\"58.0\" y1=\"100.0\" x2=\"87.2\" y2=\"100.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,100.0 84.6,103.1 84.6,96.9\" fill=\"#2563eb\"/><line x1=\"58.0\" y1=\"126.0\" x2=\"87.2\" y2=\"126.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,126.0 84.6,129.1 84.6,122.9\" fill=\"#2563eb\"/><line x1=\"58.0\" y1=\"152.0\" x2=\"87.2\" y2=\"152.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"92.0,152.0 84.6,155.1 84.6,148.9\" fill=\"#2563eb\"/><text x=\"78.0\" y=\"92.0\" font-size=\"10.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">flow</text><circle cx=\"150\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"150\" cy=\"48\" r=\"3.2\" fill=\"#1e293b\"/><circle cx=\"100\" cy=\"172\" r=\"3.2\" fill=\"#1e293b\"/></svg>"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q14d1",
+          "type": "mc",
+          "stem": "The diagram below shows object \\(A\\) of mass \\(8\\) kg and object \\(B\\) of mass \\(5\\) kg. Both objects are attached to the ends of a light inextensible string that passes over a smooth pulley. Object \\(C\\) is fixed to the ground, and \\(D\\) is a fixed plane at an inclination of \\(30\\) degrees as shown. All objects are at rest, and all surfaces are smooth. \\(g\\) is \\(10\\) ms\\(^{-2}\\). The basis vectors are shown below. Let \\(\\underset{\\sim}{N_{1}}\\) be the normal force of object \\(C\\) acting on object \\(A\\) and let \\(\\underset{\\sim}{N_{2}}\\) be the normal force of the inclined plane acting on object \\(B\\). Let \\(\\underset{\\sim}{T_{1}}\\) and \\(\\underset{\\sim}{T_{2}}\\) be the tension forces in the string applied to object \\(A\\) and \\(B\\), respectively. Given \\(\\left|\\underset{\\sim}{T_{1}}\\right|=t\\) Newtons and \\(\\underset{\\sim}{N_{2}}=\\begin{pmatrix}\\dfrac{n}{2}\\\\ \\dfrac{\\sqrt{3}}{2}n\\end{pmatrix}\\). Express \\(\\underset{\\sim}{T_{2}}\\) in terms of \\(t\\) in column vector form.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text></svg>"
+          },
+          "options": [
+            "\\(\\begin{pmatrix}-\\dfrac{\\sqrt{3}}{2}t\\\\ \\dfrac{1}{2}t\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}\\dfrac{\\sqrt{3}}{2}t\\\\ \\dfrac{1}{2}t\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}-\\dfrac{1}{2}t\\\\ \\dfrac{\\sqrt{3}}{2}t\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}\\dfrac{\\sqrt{3}}{2}t\\\\ -\\dfrac{1}{2}t\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "The string passes over a smooth pulley, so the tension has the SAME size \\(t\\) all along it. \\(T_{2}\\) pulls \\(B\\) up along the incline towards the pulley (up and to the LEFT). Resolve it into \\(i\\) and \\(j\\) components using the \\(30^{\\circ}\\) angle: horizontal \\(=t\\cos30^{\\circ}\\) (negative), vertical \\(=t\\sin30^{\\circ}\\) (positive).",
+          "steps": [
+            {
+              "explain": "The string tension is the same everywhere (smooth pulley, light string): \\(\\left|\\underset{\\sim}{T_{2}}\\right|=\\left|\\underset{\\sim}{T_{1}}\\right|=t\\).",
+              "work": "\\(\\left|\\underset{\\sim}{T_{2}}\\right|=t\\)"
+            },
+            {
+              "explain": "Direction of \\(\\underset{\\sim}{T_{2}}\\): along the string, which lies parallel to the incline and pulls \\(B\\) UP the slope toward the pulley — to the left and upward (green arrow). The incline makes \\(30^{\\circ}\\) with the horizontal.",
+              "work": "\\(\\text{angle with horizontal}=30^{\\circ}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><line x1=\"210.1\" y1=\"150.5\" x2=\"210.1\" y2=\"188.5\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"210.1,194.5 206.2,185.3 214.0,185.3\" fill=\"#dc2626\"/><line x1=\"210.1\" y1=\"150.5\" x2=\"230.1\" y2=\"115.8\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"233.1,110.6 231.9,120.6 225.1,116.7\" fill=\"#2563eb\"/><line x1=\"210.1\" y1=\"150.5\" x2=\"175.5\" y2=\"130.5\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"170.3,127.5 180.2,128.7 176.3,135.5\" fill=\"#047857\"/><text x=\"202.1\" y=\"174.5\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W = 50 N</text><text x=\"239.1\" y=\"108.6\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N₂</text><text x=\"166.3\" y=\"119.5\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₂ (t)</text></svg>"
+              }
+            },
+            {
+              "explain": "Resolve into components (basis \\(\\underset{\\sim}{i}\\) to the right, \\(\\underset{\\sim}{j}\\) up). Horizontal: \\(t\\cos30^{\\circ}=\\dfrac{\\sqrt{3}}{2}t\\), but to the LEFT so negative. Vertical: \\(t\\sin30^{\\circ}=\\dfrac{1}{2}t\\), upward so positive.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{T_{2}}&=\\begin{pmatrix}-t\\cos30^{\\circ}\\\\ t\\sin30^{\\circ}\\end{pmatrix}=\\begin{pmatrix}-\\dfrac{\\sqrt{3}}{2}t\\\\ \\dfrac{1}{2}t\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the magnitude: \\(\\sqrt{\\left(\\dfrac{\\sqrt{3}}{2}t\\right)^{2}+\\left(\\dfrac{t}{2}\\right)^{2}}=\\sqrt{\\dfrac{3t^{2}}{4}+\\dfrac{t^{2}}{4}}=t\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the horizontal sign wrong (to the right, i.e. down the slope). C swaps sine and cosine (a \\(60^{\\circ}\\) slope). D points down the slope.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express \\(\\underset{\\sim}{T_{2}}\\) in terms of \\(t\\) in column vector form",
+              "note": "Up the slope: \\(\\left(-t\\cos30^{\\circ},\\ t\\sin30^{\\circ}\\right)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q14d2",
+          "type": "mc",
+          "stem": "The diagram below shows object \\(A\\) of mass \\(8\\) kg and object \\(B\\) of mass \\(5\\) kg. Both objects are attached to the ends of a light inextensible string that passes over a smooth pulley. Object \\(C\\) is fixed to the ground, and \\(D\\) is a fixed plane at an inclination of \\(30\\) degrees as shown. All objects are at rest, and all surfaces are smooth. \\(g\\) is \\(10\\) ms\\(^{-2}\\). The basis vectors are shown below. Let \\(\\underset{\\sim}{N_{1}}\\) be the normal force of object \\(C\\) acting on object \\(A\\) and let \\(\\underset{\\sim}{N_{2}}\\) be the normal force of the inclined plane acting on object \\(B\\). Let \\(\\underset{\\sim}{T_{1}}\\) and \\(\\underset{\\sim}{T_{2}}\\) be the tension forces in the string applied to object \\(A\\) and \\(B\\), respectively. Given \\(\\left|\\underset{\\sim}{T_{1}}\\right|=t\\) Newtons and \\(\\underset{\\sim}{N_{2}}=\\begin{pmatrix}\\dfrac{n}{2}\\\\ \\dfrac{\\sqrt{3}}{2}n\\end{pmatrix}\\). By setting up vector equations, find the values of \\(t\\) and \\(n\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(t=25,\\ n=25\\sqrt{3}\\)",
+            "\\(t=25\\sqrt{3},\\ n=25\\)",
+            "\\(t=50,\\ n=50\\sqrt{3}\\)",
+            "\\(t=25,\\ n=25\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(B\\) is at REST, so the forces on \\(B\\) add to the zero vector: weight \\(+\\) \\(N_{2}\\) \\(+\\) \\(T_{2}=\\underset{\\sim}{0}\\). Weight \\(=mg=5\\times10=50\\) N downward \\(=\\begin{pmatrix}0\\\\ -50\\end{pmatrix}\\). Write one equation for each component (\\(\\underset{\\sim}{i}\\) and \\(\\underset{\\sim}{j}\\)).",
+          "steps": [
+            {
+              "explain": "Forces on \\(B\\) (figure): weight \\(\\underset{\\sim}{W}=\\begin{pmatrix}0\\\\ -50\\end{pmatrix}\\) (since \\(m=5\\) kg and \\(g=10\\)); the normal force \\(\\underset{\\sim}{N_{2}}=\\begin{pmatrix}\\dfrac{n}{2}\\\\ \\dfrac{\\sqrt{3}}{2}n\\end{pmatrix}\\) (perpendicular to the plane); the tension \\(\\underset{\\sim}{T_{2}}=\\begin{pmatrix}-\\dfrac{\\sqrt{3}}{2}t\\\\ \\dfrac{1}{2}t\\end{pmatrix}\\).",
+              "work": "\\(W=mg=5\\times10=50\\ \\text{N}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><line x1=\"210.1\" y1=\"150.5\" x2=\"210.1\" y2=\"188.5\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"210.1,194.5 206.2,185.3 214.0,185.3\" fill=\"#dc2626\"/><line x1=\"210.1\" y1=\"150.5\" x2=\"230.1\" y2=\"115.8\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"233.1,110.6 231.9,120.6 225.1,116.7\" fill=\"#2563eb\"/><line x1=\"210.1\" y1=\"150.5\" x2=\"175.5\" y2=\"130.5\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"170.3,127.5 180.2,128.7 176.3,135.5\" fill=\"#047857\"/><text x=\"202.1\" y=\"174.5\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W = 50 N</text><text x=\"239.1\" y=\"108.6\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N₂</text><text x=\"166.3\" y=\"119.5\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₂ (t)</text></svg>"
+              }
+            },
+            {
+              "explain": "At rest means no resultant force: \\(\\underset{\\sim}{N_{2}}+\\underset{\\sim}{T_{2}}+\\underset{\\sim}{W}=\\underset{\\sim}{0}\\). Write this as two component equations.",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{i}:\\ \\ \\dfrac{n}{2}-\\dfrac{\\sqrt{3}}{2}t&=0\\qquad(1)\\\\ \\underset{\\sim}{j}:\\ \\ \\dfrac{\\sqrt{3}}{2}n+\\dfrac{1}{2}t-50&=0\\qquad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From (1): multiply by \\(2\\) to get \\(n=\\sqrt{3}\\,t\\).",
+              "work": "\\(n=\\sqrt{3}\\,t\\)"
+            },
+            {
+              "explain": "Substitute \\(n=\\sqrt{3}\\,t\\) into (2): \\(\\dfrac{\\sqrt{3}}{2}\\times\\sqrt{3}\\,t=\\dfrac{3}{2}t\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{3}{2}t+\\dfrac{1}{2}t&=50\\\\ 2t&=50\\Rightarrow t=25\\end{aligned}\\)"
+            },
+            {
+              "explain": "Then \\(n=\\sqrt{3}\\times25=25\\sqrt{3}\\approx43.3\\).",
+              "work": "\\(t=25\\ \\text{N},\\qquad n=25\\sqrt{3}\\ \\text{N}\\)"
+            },
+            {
+              "explain": "Why not the others: B swaps the values. C doubles \\(t\\) (forgets the component \\(\\dfrac{1}{2}\\)). D has \\(n=t\\) (wrong ratio from equation (1)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "By setting up vector equations",
+              "note": "At rest: \\(N_{2}+T_{2}+W=0\\); solve the \\(i\\) and \\(j\\) equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text></svg>"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q14d3",
+          "type": "mc",
+          "stem": "The diagram below shows object \\(A\\) of mass \\(8\\) kg and object \\(B\\) of mass \\(5\\) kg. Both objects are attached to the ends of a light inextensible string that passes over a smooth pulley. Object \\(C\\) is fixed to the ground, and \\(D\\) is a fixed plane at an inclination of \\(30\\) degrees as shown. All objects are at rest, and all surfaces are smooth. \\(g\\) is \\(10\\) ms\\(^{-2}\\). The basis vectors are shown below. Let \\(\\underset{\\sim}{N_{1}}\\) be the normal force of object \\(C\\) acting on object \\(A\\) and let \\(\\underset{\\sim}{N_{2}}\\) be the normal force of the inclined plane acting on object \\(B\\). Let \\(\\underset{\\sim}{T_{1}}\\) and \\(\\underset{\\sim}{T_{2}}\\) be the tension forces in the string applied to object \\(A\\) and \\(B\\), respectively. Given \\(\\left|\\underset{\\sim}{T_{1}}\\right|=t\\) Newtons and \\(\\underset{\\sim}{N_{2}}=\\begin{pmatrix}\\dfrac{n}{2}\\\\ \\dfrac{\\sqrt{3}}{2}n\\end{pmatrix}\\). Hence, find the components of \\(\\underset{\\sim}{N_{1}}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\begin{pmatrix}0\\\\ 55\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}0\\\\ 105\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}0\\\\ 80\\end{pmatrix}\\)",
+            "\\(\\begin{pmatrix}0\\\\ -55\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(A\\) is also at REST, so the forces on \\(A\\) add to \\(\\underset{\\sim}{0}\\): weight \\(\\begin{pmatrix}0\\\\ -80\\end{pmatrix}\\) (since \\(8\\times10=80\\)), the tension \\(\\underset{\\sim}{T_{1}}\\) (the string pulls \\(A\\) straight UP with size \\(t=25\\)) and the normal force \\(\\underset{\\sim}{N_{1}}\\) from \\(C\\) (also vertical, upward).",
+          "steps": [
+            {
+              "explain": "Forces on \\(A\\) (figure): weight \\(8\\times10=80\\) N down; tension \\(T_{1}\\) pulling UP along the vertical string; normal reaction \\(N_{1}\\) from \\(C\\) acting upward (all surfaces smooth, so there is no friction and no horizontal force).",
+              "work": "\\(\\begin{aligned}\\underset{\\sim}{W_{\\mathit{A}}}&=\\begin{pmatrix}0\\\\ -80\\end{pmatrix}\\\\ \\underset{\\sim}{T_{1}}&=\\begin{pmatrix}0\\\\ t\\end{pmatrix}=\\begin{pmatrix}0\\\\ 25\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text><line x1=\"102.0\" y1=\"150.0\" x2=\"102.0\" y2=\"194.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"102.0,200.0 98.1,190.8 105.9,190.8\" fill=\"#dc2626\"/><line x1=\"81.0\" y1=\"166.0\" x2=\"81.0\" y2=\"118.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"81.0,112.0 84.9,121.2 77.1,121.2\" fill=\"#2563eb\"/><line x1=\"111.0\" y1=\"128.0\" x2=\"111.0\" y2=\"84.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"111.0,78.0 114.9,87.2 107.1,87.2\" fill=\"#047857\"/><text x=\"104.0\" y=\"214.0\" font-size=\"10\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"106.0\" y=\"184.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W = 80 N</text><text x=\"77.0\" y=\"106.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N₁</text><text x=\"114.0\" y=\"76.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₁ (t)</text></svg>"
+              }
+            },
+            {
+              "explain": "Equilibrium of \\(A\\): the vertical forces cancel. Let \\(\\underset{\\sim}{N_{1}}=\\begin{pmatrix}0\\\\ N\\end{pmatrix}\\).",
+              "work": "\\(\\begin{aligned}N+25-80&=0\\\\ N&=55\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the normal force on \\(A\\) from \\(C\\) is \\(55\\) N upward: \\(\\underset{\\sim}{N_{1}}=\\begin{pmatrix}0\\\\ 55\\end{pmatrix}\\).",
+              "work": "\\(\\underset{\\sim}{N_{1}}=\\begin{pmatrix}0\\\\ 55\\end{pmatrix}\\)"
+            },
+            {
+              "explain": "Why not the others: B adds the tension instead of subtracting (\\(80+25\\)). C forgets the tension (\\(N=80\\)). D has the wrong direction (a normal force pushes \\(A\\) away from \\(C\\), upward).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, find the components of \\(\\underset{\\sim}{N_{1}}\\)",
+              "note": "\\(A\\) at rest: \\(N_{1}+T_{1}+W_{A}=0\\) with \\(t=25\\) from part (ii)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          },
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"10.0\" y1=\"212.0\" x2=\"320.0\" y2=\"212.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"118,110 118,212 295,212\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175.0\" y=\"200.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><rect x=\"40\" y=\"166\" width=\"78\" height=\"46\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"79.0\" y=\"196.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"76\" y=\"128\" width=\"36\" height=\"38\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"91.0\" y=\"152.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"118\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><polygon points=\"187.3,150.0 221.9,170.0 232.9,150.9 198.3,130.9\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"212.1\" y=\"155.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M111,128 L111,104 A7,7 0 0 1 121.5,97.9 L192.8,140.5\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M262.1,193.0 A38,38 0 0 0 257.0,212.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"243.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><line x1=\"20.0\" y1=\"58.0\" x2=\"45.2\" y2=\"58.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50.0,58.0 42.6,61.1 42.6,54.9\" fill=\"#1e293b\"/><line x1=\"20.0\" y1=\"58.0\" x2=\"20.0\" y2=\"32.8\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"20.0,28.0 23.1,35.4 16.9,35.4\" fill=\"#1e293b\"/><text x=\"54.0\" y=\"52.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><text x=\"12.0\" y=\"28.0\" font-size=\"13\" fill=\"#1e293b\" font-style=\"italic\" font-weight=\"600\" text-anchor=\"middle\" text-decoration=\"underline\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">j</text></svg>"
+          }
         }
       ]
     },

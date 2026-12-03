@@ -670,6 +670,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q11b",
+          "type": "mc",
+          "stem": "In a dice game, success is defined as obtaining a total of \\(9\\) when throwing two dice. Six rounds of the game are played. Find the probability of at least five successes. Give your answer to 3 significant figures.",
+          "difficulty": "medium",
+          "options": [
+            "\\(9.22\\times10^{-5}\\)",
+            "\\(9.03\\times10^{-5}\\)",
+            "\\(1.88\\times10^{-6}\\)",
+            "\\(6.65\\times10^{-4}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find \\(p\\), the probability of success in ONE round (a total of 9 with two dice). Then \\(X\\sim\\text{Bin}(6,p)\\) and 'at least five' means \\(X=5\\) or \\(X=6\\): add the two binomial probabilities.",
+          "steps": [
+            {
+              "explain": "Count the ways to get a total of \\(9\\) from two dice (rows and columns of the table): \\((3,6),\\ (4,5),\\ (5,4),\\ (6,3)\\) — that is \\(4\\) outcomes out of \\(36\\).",
+              "work": "\\(p=\\dfrac{4}{36}=\\dfrac{1}{9},\\qquad q=\\dfrac{8}{9}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 236\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"165.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">Sum of the two dice: 9</text><text x=\"48.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"22.0\" y=\"64.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"32\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"32\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"48.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"86.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"22.0\" y=\"94.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"70\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"70\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"86.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"124.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"22.0\" y=\"124.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><rect x=\"108\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"124.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"108\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"124.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3+6</text><text x=\"162.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"22.0\" y=\"154.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><rect x=\"146\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"146\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"162.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4+5</text><rect x=\"146\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"162.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"200.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"22.0\" y=\"184.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><rect x=\"184\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"200.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5+4</text><rect x=\"184\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"184\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"200.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"238.0\" y=\"38.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"22.0\" y=\"214.0\" font-size=\"12\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><rect x=\"222\" y=\"46\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"64.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"76\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"94.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"106\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"238.0\" y=\"124.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6+3</text><rect x=\"222\" y=\"136\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"154.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"166\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"184.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><rect x=\"222\" y=\"196\" width=\"32\" height=\"26\" rx=\"4\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"238.0\" y=\"214.0\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"292.0\" y=\"100.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\">4 of 36</text><text x=\"292.0\" y=\"118.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\">outcomes</text></svg>"
+              }
+            },
+            {
+              "explain": "Let \\(X\\) be the number of successes in \\(6\\) rounds: \\(X\\sim\\text{Bin}\\left(6,\\ \\dfrac{1}{9}\\right)\\). 'At least five' means \\(5\\) or \\(6\\) successes — add the two cases.",
+              "work": "\\(P(X\\ge5)=P(X=5)+P(X=6)\\)"
+            },
+            {
+              "explain": "Exactly five successes (one failure): choose which round fails, \\(\\binom{6}{5}=6\\).",
+              "work": "\\(P(X=5)=\\binom{6}{5}\\left(\\dfrac{1}{9}\\right)^{5}\\left(\\dfrac{8}{9}\\right)=\\dfrac{48}{9^{6}}\\)"
+            },
+            {
+              "explain": "Exactly six successes.",
+              "work": "\\(P(X=6)=\\left(\\dfrac{1}{9}\\right)^{6}=\\dfrac{1}{9^{6}}\\)"
+            },
+            {
+              "explain": "Add (common denominator \\(9^{6}=531\\,441\\)) and convert to scientific notation to 3 significant figures.",
+              "work": "\\(\\begin{aligned}P(X\\ge5)&=\\dfrac{48+1}{531\\,441}=\\dfrac{49}{531\\,441}\\\\ &=9.22\\times10^{-5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(P(X=5)\\) only. C is \\(P(X=6)\\) only. D uses \\(p=\\dfrac{1}{6}\\) instead of \\(\\dfrac{1}{9}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at least five successes",
+              "note": "At least 5 of 6: \\(P(X=5)+P(X=6)\\) with \\(p=\\dfrac{1}{9}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1147,6 +1208,112 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q1",
+          "type": "mc",
+          "stem": "The probability of success in a Bernoulli trial is \\(0.3\\). What is the variance?",
+          "difficulty": "easy",
+          "options": [
+            "0.09",
+            "0.7",
+            "0.3",
+            "0.21"
+          ],
+          "answer": 3,
+          "hint": "A Bernoulli trial has just two outcomes (success \\(=1\\), failure \\(=0\\)). For a Bernoulli trial with success probability \\(p\\): mean \\(=p\\) and variance \\(=pq=p(1-p)\\).",
+          "steps": [
+            {
+              "explain": "Identify \\(p\\) and \\(q\\). Success has probability \\(p=0.3\\), so failure has probability \\(q=1-0.3=0.7\\) (the two bars in the figure add to \\(1\\)).",
+              "work": "\\(p=0.3,\\qquad q=0.7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"36.0\" y1=\"160.8\" x2=\"297.8\" y2=\"160.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"302.0,160.8 295.6,163.5 295.6,158.1\" fill=\"#1e293b\"/><line x1=\"69.7\" y1=\"176.0\" x2=\"69.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"69.7,16.0 72.4,22.4 66.9,22.4\" fill=\"#1e293b\"/><text x=\"302.0\" y=\"175.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"79.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"148.2\" y1=\"157.8\" x2=\"148.2\" y2=\"163.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"148.2\" y=\"176.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"237.9\" y1=\"157.8\" x2=\"237.9\" y2=\"163.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"237.9\" y=\"176.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"66.7\" y1=\"115.2\" x2=\"72.7\" y2=\"115.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.7\" y=\"119.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.3</text><line x1=\"66.7\" y1=\"54.4\" x2=\"72.7\" y2=\"54.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.7\" y=\"58.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.7</text><rect x=\"123.5\" y=\"54.4\" width=\"49.4\" height=\"106.4\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"213.2\" y=\"115.2\" width=\"49.4\" height=\"45.6\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"148.2\" y=\"46.4\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">failure q = 0.7</text><text x=\"237.9\" y=\"107.2\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">success p = 0.3</text></svg>"
+              }
+            },
+            {
+              "explain": "For a Bernoulli trial \\(X\\) (a binomial with \\(n=1\\)), \\(\\operatorname{Var}(X)=npq=pq\\).",
+              "work": "\\(\\operatorname{Var}(X)=pq\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(X)&=0.3\\times0.7=0.21\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the definition: \\(E(X)=0.3\\), \\(E(X^{2})=0^{2}(0.7)+1^{2}(0.3)=0.3\\), so \\(\\operatorname{Var}=E(X^{2})-[E(X)]^{2}=0.3-0.09=0.21\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is \\(p^{2}\\) (\\(0.3^{2}\\)). B is \\(q\\). C is \\(p\\) (the MEAN, not the variance).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the variance?",
+              "note": "Bernoulli: variance \\(=pq=p(1-p)\\), not \\(p\\) or \\(p^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q6",
+          "type": "mc",
+          "stem": "A random variable \\(X\\) is defined by \\(P(X=k)=\\dbinom{15}{k}(0.29)^{k}(0.71)^{15-k}\\) for \\(k=0,1,2,\\ldots,15\\). What is the mean of \\(X\\)?",
+          "difficulty": "easy",
+          "options": [
+            "0.29",
+            "0.71",
+            "4.35",
+            "10.65"
+          ],
+          "answer": 2,
+          "hint": "Recognise the binomial formula \\(\\binom{n}{k}p^{k}q^{n-k}\\): read off \\(n\\) and \\(p\\). The mean of a binomial is \\(np\\).",
+          "steps": [
+            {
+              "explain": "Compare with \\(P(X=k)=\\binom{n}{k}p^{k}q^{n-k}\\): \\(n=15\\), \\(p=0.29\\) (and \\(q=0.71\\)). So \\(X\\sim\\text{Bin}(15,\\ 0.29)\\).",
+              "work": "\\(n=15,\\quad p=0.29,\\quad q=0.71\\)"
+            },
+            {
+              "explain": "The mean (expected value) of a binomial distribution is \\(E(X)=np\\).",
+              "work": "\\(\\begin{aligned}E(X)&=15\\times0.29=4.35\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"173.5\" x2=\"299.8\" y2=\"173.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,173.5 297.6,176.3 297.6,170.8\" fill=\"#1e293b\"/><line x1=\"49.0\" y1=\"186.0\" x2=\"49.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"49.0,16.0 51.7,22.4 46.2,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"188.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"59.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><line x1=\"49.0\" y1=\"170.5\" x2=\"49.0\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"49.0\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"114.1\" y1=\"170.5\" x2=\"114.1\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"114.1\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"123.8\" y1=\"170.5\" x2=\"123.8\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"123.8\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"198.7\" y1=\"170.5\" x2=\"198.7\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"198.7\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"273.5\" y1=\"170.5\" x2=\"273.5\" y2=\"176.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.5\" y=\"189.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><rect x=\"43.3\" y=\"169.9\" width=\"11.4\" height=\"3.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"58.3\" y=\"151.1\" width=\"11.4\" height=\"22.4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"73.2\" y=\"109.4\" width=\"11.4\" height=\"64.1\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"88.2\" y=\"60.1\" width=\"11.4\" height=\"113.5\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"103.2\" y=\"34.5\" width=\"11.4\" height=\"139.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"118.1\" y=\"48.6\" width=\"11.4\" height=\"124.9\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"133.1\" y=\"88.5\" width=\"11.4\" height=\"85.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"148.1\" y=\"128.9\" width=\"11.4\" height=\"44.7\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"163.1\" y=\"155.3\" width=\"11.4\" height=\"18.2\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"178.0\" y=\"167.7\" width=\"11.4\" height=\"5.8\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"193.0\" y=\"172.1\" width=\"11.4\" height=\"1.4\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"208.0\" y=\"173.3\" width=\"11.4\" height=\"0.3\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"222.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"237.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"252.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><rect x=\"267.9\" y=\"173.5\" width=\"11.4\" height=\"0.0\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1\"/><line x1=\"114.1\" y1=\"173.5\" x2=\"114.1\" y2=\"27.1\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"120.1\" y=\"33.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mean = 4.35</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A is \\(p\\) (the mean of ONE trial). B is \\(q\\). D is \\(nq=15\\times0.71=10.65\\) (the expected number of FAILURES).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "What is the mean of \\(X\\)?",
+              "note": "Binomial: mean \\(=np\\) (variance \\(npq\\))."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1497,6 +1664,67 @@
           "meta": {
             "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q12b",
+          "type": "mc",
+          "stem": "It is known that \\(80\\%\\) of patients with a certain disease can be cured with a certain drug. What is the probability that amongst \\(150\\) patients with the disease, at most \\(37\\) of them cannot be cured with the drug? You must justify the use of the normal approximation.",
+          "difficulty": "hard",
+          "options": [
+            "0.923",
+            "0.077",
+            "0.937",
+            "0.977"
+          ],
+          "answer": 0,
+          "hint": "'Cannot be cured' has probability \\(p=1-0.8=0.2\\). \\(X\\sim\\text{Bin}(150,\\ 0.2)\\). First CHECK that the normal approximation is OK (\\(np\\) and \\(nq\\) both at least \\(5\\), or \\(\\ge10\\)), then use \\(\\mu=np\\), \\(\\sigma=\\sqrt{npq}\\) and \\(z=\\dfrac{x-\\mu}{\\sigma}\\).",
+          "steps": [
+            {
+              "explain": "Define the variable: \\(X\\) = number of patients NOT cured among \\(150\\). Each is not cured with probability \\(p=1-0.8=0.2\\).",
+              "work": "\\(X\\sim\\text{Bin}(150,\\ 0.2),\\qquad\\text{want }P(X\\le37)\\)"
+            },
+            {
+              "explain": "JUSTIFY the normal approximation: both \\(np\\) and \\(nq\\) must be large (at least \\(5\\) is the usual test; here they are far above it).",
+              "work": "\\(\\begin{aligned}np&=150\\times0.2=30>5\\\\ nq&=150\\times0.8=120>5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find the mean and standard deviation of the approximating normal distribution.",
+              "work": "\\(\\begin{aligned}\\mu&=np=30\\\\ \\sigma&=\\sqrt{npq}=\\sqrt{150\\times0.2\\times0.8}=\\sqrt{24}=4.899\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Standardise \\(x=37\\): \\(z=\\dfrac{x-\\mu}{\\sigma}\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{37-30}{\\sqrt{24}}=\\dfrac{7}{4.899}=1.4289\\ldots\\approx1.43\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the standard normal table / calculator: \\(P(Z\\le1.43)\\) is the blue area in the figure.",
+              "work": "\\(\\begin{aligned}P(X\\le37)&\\approx P(Z\\le1.43)\\approx0.923\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"166.1\" x2=\"307.8\" y2=\"166.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"312.0,166.1 305.6,168.8 305.6,163.4\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"186.0\" x2=\"165.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,16.0 167.7,22.4 162.3,22.4\" fill=\"#1e293b\"/><text x=\"312.0\" y=\"181.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"175.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"165.0\" y1=\"163.1\" x2=\"165.0\" y2=\"169.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"182.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"220.2\" y1=\"163.1\" x2=\"220.2\" y2=\"169.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"220.2\" y=\"182.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.43</text><polygon points=\"26.0,166.1 26.0,165.9 27.9,165.9 29.9,165.9 31.8,165.8 33.8,165.8 35.7,165.7 37.7,165.6 39.6,165.5 41.5,165.4 43.5,165.3 45.4,165.2 47.4,165.0 49.3,164.8 51.2,164.6 53.2,164.4 55.1,164.1 57.1,163.8 59.0,163.5 61.0,163.1 62.9,162.7 64.8,162.2 66.8,161.6 68.7,161.0 70.7,160.4 72.6,159.6 74.6,158.8 76.5,157.9 78.4,156.9 80.4,155.8 82.3,154.7 84.3,153.4 86.2,152.0 88.1,150.5 90.1,148.8 92.0,147.1 94.0,145.2 95.9,143.2 97.9,141.1 99.8,138.9 101.7,136.5 103.7,134.0 105.6,131.3 107.6,128.6 109.5,125.7 111.5,122.8 113.4,119.7 115.3,116.5 117.3,113.3 119.2,110.0 121.2,106.6 123.1,103.2 125.0,99.7 127.0,96.3 128.9,92.8 130.9,89.4 132.8,86.0 134.8,82.7 136.7,79.4 138.6,76.3 140.6,73.3 142.5,70.4 144.5,67.7 146.4,65.1 148.4,62.8 150.3,60.7 152.2,58.7 154.2,57.1 156.1,55.7 158.1,54.5 160.0,53.7 161.9,53.1 163.9,52.8 165.8,52.7 167.8,53.0 169.7,53.6 171.7,54.4 173.6,55.5 175.5,56.9 177.5,58.5 179.4,60.4 181.4,62.5 183.3,64.8 185.3,67.3 187.2,70.0 189.1,72.9 191.1,75.9 193.0,79.0 195.0,82.2 196.9,85.5 198.9,88.9 200.8,92.3 202.7,95.8 204.7,99.2 206.6,102.7 208.6,106.1 210.5,109.5 212.4,112.8 214.4,116.1 216.3,119.2 218.3,122.3 220.2,125.3 220.2,166.1\" fill=\"#bfdbfe\" fill-opacity=\"0.8\"/><polyline points=\"29.9,165.9 31.2,165.8 32.6,165.8 33.9,165.7 35.3,165.7 36.6,165.7 38.0,165.6 39.3,165.5 40.7,165.5 42.0,165.4 43.4,165.3 44.7,165.2 46.1,165.1 47.4,165.0 48.8,164.9 50.1,164.7 51.5,164.6 52.8,164.4 54.2,164.3 55.5,164.1 56.9,163.9 58.2,163.6 59.6,163.4 60.9,163.1 62.3,162.8 63.6,162.5 65.0,162.1 66.3,161.8 67.7,161.4 69.1,160.9 70.4,160.5 71.8,160.0 73.1,159.4 74.5,158.9 75.8,158.2 77.2,157.6 78.5,156.9 79.9,156.1 81.2,155.3 82.6,154.5 83.9,153.6 85.3,152.7 86.6,151.7 88.0,150.6 89.3,149.5 90.7,148.3 92.0,147.1 93.4,145.8 94.7,144.5 96.1,143.1 97.4,141.6 98.8,140.1 100.1,138.5 101.5,136.8 102.8,135.1 104.2,133.3 105.5,131.5 106.9,129.6 108.2,127.6 109.6,125.6 110.9,123.6 112.3,121.4 113.6,119.3 115.0,117.1 116.4,114.8 117.7,112.6 119.1,110.3 120.4,107.9 121.8,105.5 123.1,103.2 124.5,100.8 125.8,98.4 127.2,96.0 128.5,93.6 129.9,91.2 131.2,88.8 132.6,86.4 133.9,84.1 135.3,81.8 136.6,79.6 138.0,77.4 139.3,75.2 140.7,73.1 142.0,71.1 143.4,69.2 144.7,67.3 146.1,65.5 147.4,63.9 148.8,62.3 150.1,60.8 151.5,59.5 152.8,58.2 154.2,57.1 155.5,56.1 156.9,55.2 158.2,54.4 159.6,53.8 160.9,53.3 162.3,53.0 163.6,52.8 165.0,52.7 166.4,52.8 167.7,53.0 169.1,53.3 170.4,53.8 171.8,54.4 173.1,55.2 174.5,56.1 175.8,57.1 177.2,58.2 178.5,59.5 179.9,60.8 181.2,62.3 182.6,63.9 183.9,65.5 185.3,67.3 186.6,69.2 188.0,71.1 189.3,73.1 190.7,75.2 192.0,77.4 193.4,79.6 194.7,81.8 196.1,84.1 197.4,86.4 198.8,88.8 200.1,91.2 201.5,93.6 202.8,96.0 204.2,98.4 205.5,100.8 206.9,103.2 208.2,105.5 209.6,107.9 210.9,110.3 212.3,112.6 213.6,114.8 215.0,117.1 216.4,119.3 217.7,121.4 219.1,123.6 220.4,125.6 221.8,127.6 223.1,129.6 224.5,131.5 225.8,133.3 227.2,135.1 228.5,136.8 229.9,138.5 231.2,140.1 232.6,141.6 233.9,143.1 235.3,144.5 236.6,145.8 238.0,147.1 239.3,148.3 240.7,149.5 242.0,150.6 243.4,151.7 244.7,152.7 246.1,153.6 247.4,154.5 248.8,155.3 250.1,156.1 251.5,156.9 252.8,157.6 254.2,158.2 255.5,158.9 256.9,159.4 258.2,160.0 259.6,160.5 260.9,160.9 262.3,161.4 263.7,161.8 265.0,162.1 266.4,162.5 267.7,162.8 269.1,163.1 270.4,163.4 271.8,163.6 273.1,163.9 274.5,164.1 275.8,164.3 277.2,164.4 278.5,164.6 279.9,164.7 281.2,164.9 282.6,165.0 283.9,165.1 285.3,165.2 286.6,165.3 288.0,165.4 289.3,165.5 290.7,165.5 292.0,165.6 293.4,165.7 294.7,165.7 296.1,165.7 297.4,165.8 298.8,165.8 300.1,165.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"220.2\" y1=\"166.1\" x2=\"220.2\" y2=\"125.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"33.7\" y=\"46.7\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(Z ≤ 1.43) ≈ 0.9235</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is the complement \\(P(Z>1.43)\\). C uses a continuity correction (\\(x=37.5\\), \\(z=1.53\\)); the Extension 1 course normally approximates WITHOUT it. D has \\(z=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "You must justify the use of the normal approximation",
+              "note": "Justify: \\(np=30>5\\) and \\(nq=120>5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }

@@ -1422,6 +1422,90 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q12c1",
+          "type": "review",
+          "stem": "Show that \\(\\tan\\left(\\theta+\\dfrac{\\pi}{6}\\right)=\\dfrac{1+\\sqrt{3}\\tan\\theta}{\\sqrt{3}-\\tan\\theta}\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\tan\\left(\\theta+\\dfrac{\\pi}{6}\\right)=\\dfrac{\\tan\\theta+\\tan\\dfrac{\\pi}{6}}{1-\\tan\\theta\\tan\\dfrac{\\pi}{6}}=\\dfrac{\\tan\\theta+\\dfrac{1}{\\sqrt{3}}}{1-\\dfrac{1}{\\sqrt{3}}\\tan\\theta}\\). Multiply numerator and denominator by \\(\\sqrt{3}\\): \\(=\\dfrac{\\sqrt{3}\\tan\\theta+1}{\\sqrt{3}-\\tan\\theta}\\).",
+          "hint": "Use \\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\) with \\(B=\\dfrac{\\pi}{6}\\), where \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt{3}}\\). To clear the \\(\\dfrac{1}{\\sqrt{3}}\\) fractions, multiply top and bottom by \\(\\sqrt{3}\\).",
+          "steps": [
+            {
+              "explain": "Write the compound-angle formula for tangent.",
+              "work": "\\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\)"
+            },
+            {
+              "explain": "Put \\(A=\\theta\\) and \\(B=\\dfrac{\\pi}{6}\\), using the exact value \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt{3}}\\) (the \\(30^{\\circ}\\)-\\(60^{\\circ}\\)-\\(90^{\\circ}\\) triangle: opposite \\(1\\), adjacent \\(\\sqrt{3}\\)).",
+              "work": "\\(\\begin{aligned}\\tan\\left(\\theta+\\dfrac{\\pi}{6}\\right)&=\\dfrac{\\tan\\theta+\\dfrac{1}{\\sqrt{3}}}{1-\\tan\\theta\\times\\dfrac{1}{\\sqrt{3}}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply the numerator AND the denominator by \\(\\sqrt{3}\\) (this does not change the value of the fraction): \\(\\sqrt{3}\\times\\dfrac{1}{\\sqrt{3}}=1\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{\\sqrt{3}\\tan\\theta+1}{\\sqrt{3}-\\tan\\theta}\\\\ &=\\dfrac{1+\\sqrt{3}\\tan\\theta}{\\sqrt{3}-\\tan\\theta}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(\\tan(A+B)\\) formula with \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt{3}}\\); then multiply by \\(\\sqrt{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q13c1",
+          "type": "review",
+          "stem": "Show that \\(\\sin2\\theta+\\sin4\\theta-\\sin6\\theta=4\\sin3\\theta\\sin2\\theta\\sin\\theta\\).",
+          "difficulty": "hard",
+          "answer": "Using \\(\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)=2\\sin\\alpha\\cos\\beta\\) with \\(\\alpha=3\\theta,\\ \\beta=\\theta\\): \\(\\sin4\\theta+\\sin2\\theta=2\\sin3\\theta\\cos\\theta\\). Also \\(\\sin6\\theta=2\\sin3\\theta\\cos3\\theta\\). So LHS \\(=2\\sin3\\theta(\\cos\\theta-\\cos3\\theta)\\). Using \\(\\cos(\\alpha-\\beta)-\\cos(\\alpha+\\beta)=2\\sin\\alpha\\sin\\beta\\) with \\(\\alpha=2\\theta,\\ \\beta=\\theta\\): \\(\\cos\\theta-\\cos3\\theta=2\\sin2\\theta\\sin\\theta\\). Hence LHS \\(=4\\sin3\\theta\\sin2\\theta\\sin\\theta\\).",
+          "hint": "Pair \\(\\sin2\\theta+\\sin4\\theta\\) (angles \\(3\\theta\\pm\\theta\\)) and write \\(\\sin6\\theta\\) as a double angle \\(\\sin2(3\\theta)\\). Then factor out \\(2\\sin3\\theta\\). Use the compound-angle formulas to turn \\(\\cos\\theta-\\cos3\\theta\\) into a product.",
+          "steps": [
+            {
+              "explain": "Write the two product-style identities you will use (both come from adding or subtracting the compound-angle formulas).",
+              "work": "\\(\\begin{aligned}\\sin(\\mathit{A}+B)+\\sin(\\mathit{A}-B)&=2\\sin \\mathit{A}\\cos B\\\\ \\cos(\\mathit{A}-B)-\\cos(\\mathit{A}+B)&=2\\sin \\mathit{A}\\sin B\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine \\(\\sin2\\theta+\\sin4\\theta\\) using the first identity with \\(A=3\\theta\\), \\(B=\\theta\\) (because \\(3\\theta+\\theta=4\\theta\\) and \\(3\\theta-\\theta=2\\theta\\)).",
+              "work": "\\(\\begin{aligned}\\sin4\\theta+\\sin2\\theta&=2\\sin3\\theta\\cos\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write \\(\\sin6\\theta\\) with the double angle formula \\(\\sin2x=2\\sin x\\cos x\\) and \\(x=3\\theta\\).",
+              "work": "\\(\\sin6\\theta=2\\sin3\\theta\\cos3\\theta\\)"
+            },
+            {
+              "explain": "Substitute and factor out the common factor \\(2\\sin3\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2\\sin3\\theta\\cos\\theta-2\\sin3\\theta\\cos3\\theta\\\\ &=2\\sin3\\theta\\left(\\cos\\theta-\\cos3\\theta\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the second identity for \\(\\cos\\theta-\\cos3\\theta\\), with \\(A=2\\theta\\), \\(B=\\theta\\) (so \\(A-B=\\theta\\) and \\(A+B=3\\theta\\)).",
+              "work": "\\(\\cos\\theta-\\cos3\\theta=2\\sin2\\theta\\sin\\theta\\)"
+            },
+            {
+              "explain": "Substitute back.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=2\\sin3\\theta\\times2\\sin2\\theta\\sin\\theta\\\\ &=4\\sin3\\theta\\sin2\\theta\\sin\\theta\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\sin2\\theta+\\sin4\\theta-\\sin6\\theta=4\\sin3\\theta\\sin2\\theta\\sin\\theta\\).",
+              "note": "Pair \\(\\sin2\\theta+\\sin4\\theta=2\\sin3\\theta\\cos\\theta\\); \\(\\sin6\\theta=2\\sin3\\theta\\cos3\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3743,6 +3827,193 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q11c3b",
+          "type": "mc",
+          "stem": "The function \\(f\\) is defined by \\(f(\\theta)=1-3\\cos2\\theta-4\\sin2\\theta,\\ \\theta\\in\\mathbb{R},\\ 0<\\theta<\\pi\\). Solve the equation \\(f(\\theta)=0\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\theta\\approx1.15\\) or \\(\\theta\\approx2.92\\)",
+            "\\(\\theta\\approx1.15\\) only",
+            "\\(\\theta\\approx0.68\\) or \\(\\theta\\approx2.46\\)",
+            "\\(\\theta\\approx0.46\\) or \\(\\theta\\approx2.03\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(f(\\theta)=1-5\\cos(2\\theta-\\alpha)=0\\Rightarrow\\cos(2\\theta-\\alpha)=\\dfrac{1}{5}\\). Cosine is positive in the 1st and 4th quadrants. Solve for \\(2\\theta-\\alpha\\), then \\(\\theta\\), and keep ONLY the answers with \\(0<\\theta<\\pi\\).",
+          "steps": [
+            {
+              "explain": "Set \\(f(\\theta)=0\\) and isolate the cosine.",
+              "work": "\\(\\begin{aligned}1-5\\cos(2\\theta-\\alpha)&=0\\\\ \\cos(2\\theta-\\alpha)&=\\dfrac{1}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find the reference angle: \\(\\cos^{-1}\\dfrac{1}{5}=1.3694\\). Cosine is positive, so \\(2\\theta-\\alpha=\\pm1.3694+2\\pi k\\).",
+              "work": "\\(2\\theta-\\alpha=1.3694\\quad\\text{or}\\quad2\\theta-\\alpha=-1.3694+2\\pi\\)"
+            },
+            {
+              "explain": "Case 1: \\(2\\theta=\\alpha+1.3694=0.9273+1.3694=2.2967\\).",
+              "work": "\\(\\begin{aligned}\\theta&=1.1483\\ldots\\approx1.15\\end{aligned}\\)"
+            },
+            {
+              "explain": "Case 2: \\(2\\theta=\\alpha-1.3694+2\\pi=0.9273-1.3694+6.2832=6.8411\\). (Without adding \\(2\\pi\\) we would get a negative \\(\\theta\\), outside the domain.)",
+              "work": "\\(\\begin{aligned}2\\theta&=5.8411\\Rightarrow\\theta=2.9205\\ldots\\approx2.92\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"32.0\" y1=\"135.3\" x2=\"301.8\" y2=\"135.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"306.0,135.3 299.6,138.0 299.6,132.6\" fill=\"#1e293b\"/><line x1=\"46.8\" y1=\"218.0\" x2=\"46.8\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"46.8,14.0 49.5,20.4 44.1,20.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"150.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"56.8\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f</text><line x1=\"120.7\" y1=\"132.3\" x2=\"120.7\" y2=\"138.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.7\" y=\"151.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"194.6\" y1=\"132.3\" x2=\"194.6\" y2=\"138.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.6\" y=\"151.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"43.8\" y1=\"196.6\" x2=\"49.8\" y2=\"196.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.8\" y=\"200.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"43.8\" y1=\"120.0\" x2=\"49.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.8\" y=\"124.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"43.8\" y1=\"43.4\" x2=\"49.8\" y2=\"43.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.8\" y=\"47.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polyline points=\"48.3,168.4 49.7,170.6 51.1,172.8 52.6,174.9 54.0,176.9 55.4,178.9 56.8,180.7 58.3,182.5 59.7,184.2 61.1,185.7 62.6,187.2 64.0,188.6 65.4,189.8 66.9,191.0 68.3,192.1 69.7,193.0 71.2,193.9 72.6,194.6 74.0,195.2 75.5,195.7 76.9,196.1 78.3,196.4 79.8,196.5 81.2,196.6 82.6,196.5 84.1,196.3 85.5,196.0 86.9,195.6 88.4,195.1 89.8,194.4 91.2,193.7 92.7,192.8 94.1,191.8 95.5,190.8 97.0,189.6 98.4,188.3 99.8,186.9 101.3,185.4 102.7,183.8 104.1,182.1 105.5,180.3 107.0,178.4 108.4,176.5 109.8,174.4 111.3,172.3 112.7,170.1 114.1,167.8 115.6,165.5 117.0,163.0 118.4,160.6 119.9,158.0 121.3,155.4 122.7,152.8 124.2,150.0 125.6,147.3 127.0,144.5 128.5,141.7 129.9,138.8 131.3,135.9 132.8,133.0 134.2,130.1 135.6,127.1 137.1,124.2 138.5,121.2 139.9,118.2 141.4,115.3 142.8,112.3 144.2,109.4 145.7,106.4 147.1,103.5 148.5,100.6 150.0,97.8 151.4,94.9 152.8,92.2 154.2,89.4 155.7,86.7 157.1,84.1 158.5,81.5 160.0,78.9 161.4,76.5 162.8,74.1 164.3,71.7 165.7,69.5 167.1,67.3 168.6,65.2 170.0,63.1 171.4,61.2 172.9,59.3 174.3,57.6 175.7,55.9 177.2,54.3 178.6,52.8 180.0,51.5 181.5,50.2 182.9,49.0 184.3,48.0 185.8,47.0 187.2,46.2 188.6,45.4 190.1,44.8 191.5,44.3 192.9,43.9 194.4,43.6 195.8,43.5 197.2,43.4 198.7,43.5 200.1,43.7 201.5,44.0 202.9,44.4 204.4,44.9 205.8,45.6 207.2,46.3 208.7,47.2 210.1,48.1 211.5,49.2 213.0,50.4 214.4,51.7 215.8,53.1 217.3,54.6 218.7,56.2 220.1,57.8 221.6,59.6 223.0,61.5 224.4,63.5 225.9,65.5 227.3,67.6 228.7,69.8 230.2,72.1 231.6,74.5 233.0,76.9 234.5,79.4 235.9,81.9 237.3,84.5 238.8,87.2 240.2,89.9 241.6,92.6 243.1,95.4 244.5,98.2 245.9,101.1 247.3,104.0 248.8,106.9 250.2,109.8 251.6,112.8 253.1,115.7 254.5,118.7 255.9,121.7 257.4,124.6 258.8,127.6 260.2,130.6 261.7,133.5 263.1,136.4 264.5,139.3 266.0,142.1 267.4,145.0 268.8,147.7 270.3,150.5 271.7,153.2 273.1,155.8 274.6,158.4 276.0,161.0 277.4,163.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"46.8\" y1=\"135.3\" x2=\"290.6\" y2=\"135.3\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"131.6\" cy=\"135.3\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"262.6\" cy=\"135.3\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"125.6\" y=\"155.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1.15</text><text x=\"270.6\" y=\"127.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.92</text></svg>"
+              }
+            },
+            {
+              "explain": "Both \\(1.15\\) and \\(2.92\\) lie in \\(0<\\theta<\\pi\\) (\\(\\pi\\approx3.14\\)); the next solutions are outside, so these are the only ones.",
+              "work": "\\(\\theta\\approx1.15\\ \\text{or}\\ \\theta\\approx2.92\\)"
+            },
+            {
+              "explain": "Why not the others: B misses the second root. C ignores \\(\\alpha\\) (solving \\(\\cos2\\theta=\\dfrac{1}{5}\\)). D gives the \\(\\theta\\)-values of the maximum and minimum, not the roots.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve the equation \\(f(\\theta)=0\\).",
+              "note": "\\(\\cos(2\\theta-\\alpha)=\\dfrac{1}{5}\\): two angles per \\(2\\pi\\); then keep \\(0<\\theta<\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q12c2",
+          "type": "mc",
+          "stem": "Hence, or otherwise, solve for \\(0\\le\\theta\\le\\pi\\), \\(1+\\sqrt{3}\\tan\\theta=\\left(\\sqrt{3}-\\tan\\theta\\right)\\tan(\\pi-\\theta)\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\theta=\\dfrac{5\\pi}{12}\\) or \\(\\theta=\\dfrac{11\\pi}{12}\\)",
+            "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{\\pi}{3},\\ \\dfrac{11\\pi}{12}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{12}\\) or \\(\\theta=\\dfrac{7\\pi}{12}\\)",
+            "\\(\\theta=\\dfrac{5\\pi}{12}\\) only"
+          ],
+          "answer": 0,
+          "hint": "Divide both sides by \\(\\sqrt{3}-\\tan\\theta\\) so the left side becomes \\(\\tan\\left(\\theta+\\dfrac{\\pi}{6}\\right)\\) (part (i)). Use \\(\\tan(\\pi-\\theta)=-\\tan\\theta\\) (the 2nd-quadrant angle \\(\\pi-\\theta\\)). BUT dividing by \\(\\sqrt{3}-\\tan\\theta\\) is only allowed when it is NOT zero: check \\(\\tan\\theta=\\sqrt{3}\\) separately.",
+          "steps": [
+            {
+              "explain": "Check the case where we are about to divide by zero: \\(\\sqrt{3}-\\tan\\theta=0\\iff\\tan\\theta=\\sqrt{3}\\iff\\theta=\\dfrac{\\pi}{3}\\). Substitute: LHS \\(=1+\\sqrt{3}\\times\\sqrt{3}=4\\), RHS \\(=0\\times\\tan\\dfrac{2\\pi}{3}=0\\). Since \\(4\\ne0\\), \\(\\theta=\\dfrac{\\pi}{3}\\) is NOT a solution.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=1+\\sqrt{3}\\cdot\\sqrt{3}=4\\\\ \\text{RHS}&=0\\ \\ne\\ 4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Otherwise divide both sides by \\(\\sqrt{3}-\\tan\\theta\\) and use part (i) on the left.",
+              "work": "\\(\\begin{aligned}\\dfrac{1+\\sqrt{3}\\tan\\theta}{\\sqrt{3}-\\tan\\theta}&=\\tan(\\pi-\\theta)\\\\ \\tan\\left(\\theta+\\dfrac{\\pi}{6}\\right)&=\\tan(\\pi-\\theta)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Two angles have equal tangents when they differ by a multiple of \\(\\pi\\) (tangent has period \\(\\pi\\)): \\(\\theta+\\dfrac{\\pi}{6}=\\pi-\\theta+k\\pi\\). Collect the \\(\\theta\\) terms and solve.",
+              "work": "\\(\\begin{aligned}2\\theta&=\\pi-\\dfrac{\\pi}{6}+k\\pi=\\dfrac{5\\pi}{6}+k\\pi\\\\ \\theta&=\\dfrac{5\\pi}{12}+\\dfrac{k\\pi}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "List values in \\(0\\le\\theta\\le\\pi\\): \\(k=0\\Rightarrow\\dfrac{5\\pi}{12}\\ (75^{\\circ})\\); \\(k=1\\Rightarrow\\dfrac{5\\pi}{12}+\\dfrac{\\pi}{2}=\\dfrac{11\\pi}{12}\\ (165^{\\circ})\\); \\(k=2\\Rightarrow\\dfrac{17\\pi}{12}>\\pi\\) (too big). Both graphs meet at these two angles (figure).",
+              "work": "\\(\\theta=\\dfrac{5\\pi}{12}\\quad\\text{or}\\quad\\theta=\\dfrac{11\\pi}{12}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 292\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"125.0\" x2=\"303.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,125.0 301.6,127.7 301.6,122.3\" fill=\"#1e293b\"/><line x1=\"45.0\" y1=\"228.0\" x2=\"45.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"45.0,14.0 47.7,20.4 42.3,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"55.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"162.8\" y1=\"122.0\" x2=\"162.8\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"162.8\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"280.6\" y1=\"122.0\" x2=\"280.6\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"280.6\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"42.0\" y1=\"201.3\" x2=\"48.0\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"37.0\" y=\"205.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"42.0\" y1=\"48.7\" x2=\"48.0\" y2=\"48.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"37.0\" y=\"52.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"280.6\" y=\"143.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"162.8\" y=\"136.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"159.4\" y1=\"139.0\" x2=\"166.2\" y2=\"139.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"162.8\" y=\"149.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"123.5\" y1=\"228.0\" x2=\"123.5\" y2=\"22.0\" stroke=\"#fed7aa\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"359.2\" y1=\"228.0\" x2=\"359.2\" y2=\"22.0\" stroke=\"#fed7aa\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"162.8\" y1=\"228.0\" x2=\"162.8\" y2=\"22.0\" stroke=\"#fed7aa\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polyline points=\"45.0,114.0 45.5,113.8 45.9,113.7 46.4,113.5 46.9,113.3 47.4,113.2 47.8,113.0 48.3,112.8 48.8,112.7 49.2,112.5 49.7,112.3 50.2,112.2 50.7,112.0 51.1,111.8 51.6,111.6 52.1,111.4 52.6,111.3 53.0,111.1 53.5,110.9 54.0,110.7 54.4,110.5 54.9,110.3 55.4,110.1 55.9,109.9 56.3,109.7 56.8,109.5 57.3,109.3 57.7,109.1 58.2,108.9 58.7,108.7 59.2,108.5 59.6,108.3 60.1,108.1 60.6,107.9 61.1,107.7 61.5,107.4 62.0,107.2 62.5,107.0 62.9,106.8 63.4,106.5 63.9,106.3 64.4,106.1 64.8,105.8 65.3,105.6 65.8,105.3 66.2,105.1 66.7,104.8 67.2,104.6 67.7,104.3 68.1,104.1 68.6,103.8 69.1,103.5 69.6,103.2 70.0,103.0 70.5,102.7 71.0,102.4 71.4,102.1 71.9,101.8 72.4,101.5 72.9,101.2 73.3,100.9 73.8,100.6 74.3,100.3 74.7,99.9 75.2,99.6 75.7,99.3 76.2,98.9 76.6,98.6 77.1,98.2 77.6,97.9 78.0,97.5 78.5,97.1 79.0,96.8 79.5,96.4 79.9,96.0 80.4,95.6 80.9,95.2 81.4,94.7 81.8,94.3 82.3,93.9 82.8,93.4 83.2,93.0 83.7,92.5 84.2,92.0 84.7,91.6 85.1,91.1 85.6,90.6 86.1,90.0 86.5,89.5 87.0,89.0 87.5,88.4 88.0,87.9 88.4,87.3 88.9,86.7 89.4,86.1 89.9,85.4 90.3,84.8 90.8,84.1 91.3,83.4 91.7,82.7 92.2,82.0 92.7,81.3 93.2,80.5 93.6,79.7 94.1,78.9 94.6,78.1 95.0,77.2 95.5,76.3 96.0,75.4 96.5,74.5 96.9,73.5 97.4,72.5 97.9,71.4 98.3,70.4 98.8,69.2 99.3,68.1 99.8,66.9 100.2,65.6 100.7,64.3 101.2,62.9 101.7,61.5 102.1,60.0 102.6,58.5 103.1,56.9 103.5,55.2 104.0,53.4 104.5,51.5 105.0,49.6 105.4,47.5 105.9,45.4 106.4,43.1 106.8,40.7 107.3,38.2 107.8,35.5 108.3,32.6 108.7,29.6 109.2,26.4 109.7,23.0 110.2,19.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"137.0,230.3 137.9,223.2 138.9,217.0 139.8,211.5 140.8,206.5 141.7,202.1 142.7,198.1 143.6,194.5 144.6,191.2 145.5,188.2 146.5,185.4 147.4,182.9 148.4,180.5 149.3,178.3 150.3,176.2 151.2,174.3 152.2,172.5 153.1,170.8 154.1,169.3 155.0,167.8 156.0,166.3 156.9,165.0 157.9,163.7 158.8,162.5 159.8,161.4 160.7,160.3 161.7,159.2 162.6,158.3 163.5,157.3 164.5,156.4 165.4,155.5 166.4,154.7 167.3,153.9 168.3,153.1 169.2,152.3 170.2,151.6 171.1,150.9 172.1,150.2 173.0,149.6 174.0,148.9 174.9,148.3 175.9,147.7 176.8,147.2 177.8,146.6 178.7,146.1 179.7,145.5 180.6,145.0 181.6,144.5 182.5,144.0 183.5,143.6 184.4,143.1 185.4,142.6 186.3,142.2 187.3,141.8 188.2,141.3 189.2,140.9 190.1,140.5 191.1,140.1 192.0,139.7 193.0,139.4 193.9,139.0 194.9,138.6 195.8,138.3 196.8,137.9 197.7,137.5 198.7,137.2 199.6,136.9 200.6,136.5 201.5,136.2 202.5,135.9 203.4,135.6 204.4,135.3 205.3,134.9 206.3,134.6 207.2,134.3 208.1,134.0 209.1,133.7 210.0,133.5 211.0,133.2 211.9,132.9 212.9,132.6 213.8,132.3 214.8,132.1 215.7,131.8 216.7,131.5 217.6,131.2 218.6,131.0 219.5,130.7 220.5,130.4 221.4,130.2 222.4,129.9 223.3,129.7 224.3,129.4 225.2,129.2 226.2,128.9 227.1,128.7 228.1,128.4 229.0,128.2 230.0,127.9 230.9,127.7 231.9,127.4 232.8,127.2 233.8,126.9 234.7,126.7 235.7,126.4 236.6,126.2 237.6,126.0 238.5,125.7 239.5,125.5 240.4,125.2 241.4,125.0 242.3,124.8 243.3,124.5 244.2,124.3 245.2,124.0 246.1,123.8 247.1,123.5 248.0,123.3 249.0,123.1 249.9,122.8 250.9,122.6 251.8,122.3 252.7,122.1 253.7,121.8 254.6,121.6 255.6,121.3 256.5,121.1 257.5,120.8 258.4,120.6 259.4,120.3 260.3,120.1 261.3,119.8 262.2,119.5 263.2,119.3 264.1,119.0 265.1,118.8 266.0,118.5 267.0,118.2 267.9,117.9 268.9,117.7 269.8,117.4 270.8,117.1 271.7,116.8 272.7,116.5 273.6,116.2 274.6,116.0 275.5,115.7 276.5,115.4 277.4,115.0 278.4,114.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"45.0,125.0 45.7,125.2 46.4,125.4 47.2,125.5 47.9,125.7 48.6,125.9 49.3,126.1 50.0,126.3 50.7,126.5 51.5,126.6 52.2,126.8 52.9,127.0 53.6,127.2 54.3,127.4 55.0,127.6 55.8,127.8 56.5,127.9 57.2,128.1 57.9,128.3 58.6,128.5 59.4,128.7 60.1,128.9 60.8,129.1 61.5,129.3 62.2,129.5 62.9,129.7 63.7,129.8 64.4,130.0 65.1,130.2 65.8,130.4 66.5,130.6 67.2,130.8 68.0,131.0 68.7,131.2 69.4,131.4 70.1,131.6 70.8,131.8 71.5,132.0 72.3,132.3 73.0,132.5 73.7,132.7 74.4,132.9 75.1,133.1 75.9,133.3 76.6,133.5 77.3,133.8 78.0,134.0 78.7,134.2 79.4,134.4 80.2,134.7 80.9,134.9 81.6,135.1 82.3,135.4 83.0,135.6 83.7,135.8 84.5,136.1 85.2,136.3 85.9,136.6 86.6,136.8 87.3,137.1 88.1,137.3 88.8,137.6 89.5,137.9 90.2,138.1 90.9,138.4 91.6,138.7 92.4,138.9 93.1,139.2 93.8,139.5 94.5,139.8 95.2,140.1 95.9,140.4 96.7,140.7 97.4,141.0 98.1,141.3 98.8,141.6 99.5,142.0 100.3,142.3 101.0,142.6 101.7,143.0 102.4,143.3 103.1,143.7 103.8,144.0 104.6,144.4 105.3,144.8 106.0,145.2 106.7,145.6 107.4,146.0 108.1,146.4 108.9,146.8 109.6,147.2 110.3,147.6 111.0,148.1 111.7,148.5 112.5,149.0 113.2,149.5 113.9,150.0 114.6,150.5 115.3,151.0 116.0,151.5 116.8,152.1 117.5,152.6 118.2,153.2 118.9,153.8 119.6,154.4 120.3,155.0 121.1,155.7 121.8,156.3 122.5,157.0 123.2,157.7 123.9,158.4 124.6,159.2 125.4,160.0 126.1,160.8 126.8,161.6 127.5,162.5 128.2,163.4 129.0,164.3 129.7,165.3 130.4,166.3 131.1,167.4 131.8,168.5 132.5,169.7 133.3,170.9 134.0,172.1 134.7,173.5 135.4,174.9 136.1,176.3 136.8,177.9 137.6,179.5 138.3,181.2 139.0,183.1 139.7,185.0 140.4,187.0 141.2,189.2 141.9,191.5 142.6,194.0 143.3,196.7 144.0,199.5 144.7,202.6 145.5,206.0 146.2,209.6 146.9,213.5 147.6,217.8 148.3,222.6 149.0,227.8 149.8,233.5\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"175.9,16.5 176.6,22.2 177.3,27.4 178.0,32.2 178.7,36.5 179.4,40.4 180.2,44.0 180.9,47.4 181.6,50.5 182.3,53.3 183.0,56.0 183.7,58.5 184.5,60.8 185.2,63.0 185.9,65.0 186.6,66.9 187.3,68.8 188.1,70.5 188.8,72.1 189.5,73.7 190.2,75.1 190.9,76.5 191.6,77.9 192.4,79.1 193.1,80.3 193.8,81.5 194.5,82.6 195.2,83.7 195.9,84.7 196.7,85.7 197.4,86.6 198.1,87.5 198.8,88.4 199.5,89.2 200.3,90.0 201.0,90.8 201.7,91.6 202.4,92.3 203.1,93.0 203.8,93.7 204.6,94.3 205.3,95.0 206.0,95.6 206.7,96.2 207.4,96.8 208.1,97.4 208.9,97.9 209.6,98.5 210.3,99.0 211.0,99.5 211.7,100.0 212.5,100.5 213.2,101.0 213.9,101.5 214.6,101.9 215.3,102.4 216.0,102.8 216.8,103.2 217.5,103.6 218.2,104.0 218.9,104.4 219.6,104.8 220.3,105.2 221.1,105.6 221.8,106.0 222.5,106.3 223.2,106.7 223.9,107.0 224.6,107.4 225.4,107.7 226.1,108.0 226.8,108.4 227.5,108.7 228.2,109.0 229.0,109.3 229.7,109.6 230.4,109.9 231.1,110.2 231.8,110.5 232.5,110.8 233.3,111.1 234.0,111.3 234.7,111.6 235.4,111.9 236.1,112.1 236.8,112.4 237.6,112.7 238.3,112.9 239.0,113.2 239.7,113.4 240.4,113.7 241.2,113.9 241.9,114.2 242.6,114.4 243.3,114.6 244.0,114.9 244.7,115.1 245.5,115.3 246.2,115.6 246.9,115.8 247.6,116.0 248.3,116.2 249.0,116.5 249.8,116.7 250.5,116.9 251.2,117.1 251.9,117.3 252.6,117.5 253.4,117.7 254.1,118.0 254.8,118.2 255.5,118.4 256.2,118.6 256.9,118.8 257.7,119.0 258.4,119.2 259.1,119.4 259.8,119.6 260.5,119.8 261.2,120.0 262.0,120.2 262.7,120.3 263.4,120.5 264.1,120.7 264.8,120.9 265.6,121.1 266.3,121.3 267.0,121.5 267.7,121.7 268.4,121.9 269.1,122.1 269.9,122.2 270.6,122.4 271.3,122.6 272.0,122.8 272.7,123.0 273.4,123.2 274.2,123.4 274.9,123.5 275.6,123.7 276.3,123.9 277.0,124.1 277.7,124.3 278.5,124.5 279.2,124.6 279.9,124.8 280.6,125.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"143.2\" cy=\"196.2\" r=\"5\" fill=\"#1e293b\"/><circle cx=\"261.0\" cy=\"119.9\" r=\"5\" fill=\"#1e293b\"/><line x1=\"143.2\" y1=\"196.2\" x2=\"143.2\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"143.2\" y=\"117.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">75°</text><text x=\"252.0\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">165°</text><line x1=\"40.0\" y1=\"262.0\" x2=\"62.0\" y2=\"262.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"266.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\">y = tan(θ + 30°)</text><line x1=\"40.0\" y1=\"280.0\" x2=\"62.0\" y2=\"280.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"284.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\">y = tan(π − θ) = −tan θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Also check that \\(\\tan\\theta\\) is defined: \\(\\dfrac{5\\pi}{12}\\) and \\(\\dfrac{11\\pi}{12}\\) are not \\(\\dfrac{\\pi}{2}\\), so the original equation makes sense ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B includes the extraneous value \\(\\dfrac{\\pi}{3}\\). C and D are wrong numerical results.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, or otherwise, solve for",
+              "note": "Divide by \\(\\sqrt{3}-\\tan\\theta\\) (but test \\(\\theta=\\dfrac{\\pi}{3}\\) first); \\(\\tan(\\pi-\\theta)=-\\tan\\theta\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q13c2",
+          "type": "mc",
+          "stem": "Hence, solve \\(\\sin2\\theta+\\sin4\\theta=\\sin6\\theta\\) for \\(0\\le\\theta\\le\\pi\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\theta=0,\\ \\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{2},\\ \\dfrac{2\\pi}{3},\\ \\pi\\)",
+            "\\(\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{2},\\ \\dfrac{2\\pi}{3}\\)",
+            "\\(\\theta=0,\\ \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{2},\\ \\pi\\)",
+            "\\(\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange to \\(\\sin2\\theta+\\sin4\\theta-\\sin6\\theta=0\\) and use part (i): \\(4\\sin3\\theta\\sin2\\theta\\sin\\theta=0\\). A product is zero when ANY factor is zero. Solve each factor in \\(0\\le\\theta\\le\\pi\\) and collect ALL the answers (do not lose the end points).",
+          "steps": [
+            {
+              "explain": "Move \\(\\sin6\\theta\\) to the left and use part (i).",
+              "work": "\\(\\begin{aligned}\\sin2\\theta+\\sin4\\theta-\\sin6\\theta&=0\\\\ 4\\sin3\\theta\\,\\sin2\\theta\\,\\sin\\theta&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "A product equals zero when one of its factors is zero: \\(\\sin3\\theta=0\\) OR \\(\\sin2\\theta=0\\) OR \\(\\sin\\theta=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Factor 1: \\(\\sin3\\theta=0\\). In \\(0\\le\\theta\\le\\pi\\) we have \\(0\\le3\\theta\\le3\\pi\\), so \\(3\\theta=0,\\ \\pi,\\ 2\\pi,\\ 3\\pi\\).",
+              "work": "\\(\\begin{aligned}\\theta&=0,\\ \\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3},\\ \\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor 2: \\(\\sin2\\theta=0\\). \\(0\\le2\\theta\\le2\\pi\\), so \\(2\\theta=0,\\ \\pi,\\ 2\\pi\\).",
+              "work": "\\(\\begin{aligned}\\theta&=0,\\ \\dfrac{\\pi}{2},\\ \\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor 3: \\(\\sin\\theta=0\\): \\(\\theta=0,\\ \\pi\\) (already included).",
+              "work": ""
+            },
+            {
+              "explain": "Collect all distinct solutions in ascending order. (The graph of \\(y=4\\sin3\\theta\\sin2\\theta\\sin\\theta\\) crosses the \\(\\theta\\)-axis at exactly these five points.)",
+              "work": "\\(\\theta=0,\\ \\dfrac{\\pi}{3},\\ \\dfrac{\\pi}{2},\\ \\dfrac{2\\pi}{3},\\ \\pi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"32.0\" y1=\"115.0\" x2=\"301.8\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"306.0,115.0 299.6,117.7 299.6,112.3\" fill=\"#1e293b\"/><line x1=\"39.6\" y1=\"208.0\" x2=\"39.6\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"39.6,14.0 42.3,20.4 36.9,20.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"130.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"49.6\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"36.6\" y1=\"173.1\" x2=\"42.6\" y2=\"173.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"31.6\" y=\"177.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"36.6\" y1=\"56.9\" x2=\"42.6\" y2=\"56.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"31.6\" y=\"60.9\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polyline points=\"39.6,115.0 41.1,115.0 42.6,115.0 44.1,114.9 45.6,114.7 47.1,114.4 48.6,113.9 50.0,113.3 51.5,112.4 53.0,111.4 54.5,110.2 56.0,108.7 57.5,107.0 59.0,105.1 60.5,102.9 62.0,100.5 63.5,97.9 65.0,95.1 66.5,92.2 68.0,89.1 69.4,85.9 70.9,82.7 72.4,79.4 73.9,76.1 75.4,72.8 76.9,69.7 78.4,66.6 79.9,63.7 81.4,61.0 82.9,58.6 84.4,56.5 85.9,54.7 87.4,53.2 88.8,52.1 90.3,51.4 91.8,51.2 93.3,51.4 94.8,52.1 96.3,53.2 97.8,54.8 99.3,56.9 100.8,59.4 102.3,62.3 103.8,65.7 105.3,69.4 106.8,73.5 108.2,77.8 109.7,82.5 111.2,87.4 112.7,92.4 114.2,97.6 115.7,102.8 117.2,108.1 118.7,113.3 120.2,118.4 121.7,123.4 123.2,128.1 124.7,132.6 126.2,136.8 127.6,140.6 129.1,144.1 130.6,147.1 132.1,149.6 133.6,151.7 135.1,153.2 136.6,154.2 138.1,154.7 139.6,154.6 141.1,154.0 142.6,152.9 144.1,151.3 145.6,149.2 147.0,146.6 148.5,143.6 150.0,140.3 151.5,136.6 153.0,132.6 154.5,128.4 156.0,124.1 157.5,119.6 159.0,115.0 160.5,110.4 162.0,105.9 163.5,101.6 164.9,97.4 166.4,93.4 167.9,89.7 169.4,86.4 170.9,83.4 172.4,80.8 173.9,78.7 175.4,77.1 176.9,76.0 178.4,75.4 179.9,75.3 181.4,75.8 182.9,76.8 184.3,78.3 185.8,80.4 187.3,82.9 188.8,85.9 190.3,89.4 191.8,93.2 193.3,97.4 194.8,101.9 196.3,106.6 197.8,111.6 199.3,116.7 200.8,121.9 202.3,127.2 203.7,132.4 205.2,137.6 206.7,142.6 208.2,147.5 209.7,152.2 211.2,156.5 212.7,160.6 214.2,164.3 215.7,167.7 217.2,170.6 218.7,173.1 220.2,175.2 221.7,176.8 223.1,177.9 224.6,178.6 226.1,178.8 227.6,178.6 229.1,177.9 230.6,176.8 232.1,175.3 233.6,173.5 235.1,171.4 236.6,169.0 238.1,166.3 239.6,163.4 241.1,160.3 242.5,157.2 244.0,153.9 245.5,150.6 247.0,147.3 248.5,144.1 250.0,140.9 251.5,137.8 253.0,134.9 254.5,132.1 256.0,129.5 257.5,127.1 259.0,124.9 260.5,123.0 261.9,121.3 263.4,119.8 264.9,118.6 266.4,117.6 267.9,116.7 269.4,116.1 270.9,115.6 272.4,115.3 273.9,115.1 275.4,115.0 276.9,115.0 278.4,115.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"39.6\" cy=\"115.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"39.6\" y=\"133.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><circle cx=\"119.2\" cy=\"115.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"119.2\" y=\"133.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><circle cx=\"159.0\" cy=\"115.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"159.0\" y=\"133.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90°</text><circle cx=\"198.8\" cy=\"115.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"198.8\" y=\"133.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">120°</text><circle cx=\"278.4\" cy=\"115.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"278.4\" y=\"133.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">180°</text><text x=\"184.0\" y=\"36.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 4 sin3θ sin2θ sinθ</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B leaves out the end points \\(0\\) and \\(\\pi\\) (they satisfy the equation). C includes \\(\\dfrac{\\pi}{6}\\) (not a root). D misses \\(0,\\ \\dfrac{\\pi}{2},\\ \\pi\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, solve \\(\\sin2\\theta+\\sin4\\theta=\\sin6\\theta\\)",
+              "note": "\\(4\\sin3\\theta\\sin2\\theta\\sin\\theta=0\\): solve each factor, keep every value in \\([0,\\pi]\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5585,6 +5856,181 @@
           "meta": {
             "source": "Hornsby Girls High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hornsby Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q11c1",
+          "type": "mc",
+          "stem": "Express \\(3\\cos\\theta+4\\sin\\theta\\) in the form \\(R\\cos(\\theta-\\alpha)\\), where \\(R>0\\) and \\(0<\\alpha<\\dfrac{\\pi}{2}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(5\\cos\\left(\\theta-\\tan^{-1}\\dfrac{4}{3}\\right)\\)",
+            "\\(5\\cos\\left(\\theta-\\tan^{-1}\\dfrac{3}{4}\\right)\\)",
+            "\\(\\sqrt{7}\\cos\\left(\\theta-\\tan^{-1}\\dfrac{4}{3}\\right)\\)",
+            "\\(5\\cos\\left(\\theta+\\tan^{-1}\\dfrac{4}{3}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(R\\cos(\\theta-\\alpha)=R\\cos\\theta\\cos\\alpha+R\\sin\\theta\\sin\\alpha\\) and MATCH the coefficients of \\(\\cos\\theta\\) and \\(\\sin\\theta\\): \\(R\\cos\\alpha=3\\), \\(R\\sin\\alpha=4\\). Then \\(R=\\sqrt{3^{2}+4^{2}}\\) and \\(\\tan\\alpha=\\dfrac{4}{3}\\).",
+          "steps": [
+            {
+              "explain": "Expand the target form with the compound-angle formula \\(\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B\\).",
+              "work": "\\(R\\cos(\\theta-\\alpha)=R\\cos\\alpha\\,\\cos\\theta+R\\sin\\alpha\\,\\sin\\theta\\)"
+            },
+            {
+              "explain": "Equate the coefficients of \\(\\cos\\theta\\) and \\(\\sin\\theta\\) with \\(3\\cos\\theta+4\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}R\\cos\\alpha&=3\\qquad(1)\\\\ R\\sin\\alpha&=4\\qquad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find \\(R\\): square and add (using \\(\\cos^{2}\\alpha+\\sin^{2}\\alpha=1\\)) — it is the hypotenuse of the 3-4-5 triangle in the figure.",
+              "work": "\\(\\begin{aligned}R^{2}&=3^{2}+4^{2}=25\\\\ R&=5\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 180\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"40,150 142,150 142,14\" fill=\"#fef3c7\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M76.0,150.0 A36,36 0 0 0 61.6,121.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"92.0\" y=\"138.0\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><polyline points=\"133.0,150.0 133.0,141.0 142.0,141.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"91.0\" y=\"170.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R cos α = 3</text><text x=\"150.0\" y=\"82.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R sin α = 4</text><text x=\"77.0\" y=\"72.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Find \\(\\alpha\\): divide (2) by (1). Both \\(R\\cos\\alpha\\) and \\(R\\sin\\alpha\\) are positive, so \\(\\alpha\\) is acute (\\(0<\\alpha<\\dfrac{\\pi}{2}\\)).",
+              "work": "\\(\\begin{aligned}\\tan\\alpha&=\\dfrac{4}{3}\\\\ \\alpha&=\\tan^{-1}\\dfrac{4}{3}\\approx0.927\\ \\text{rad}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the result.",
+              "work": "\\(3\\cos\\theta+4\\sin\\theta=5\\cos\\left(\\theta-\\tan^{-1}\\dfrac{4}{3}\\right)\\)"
+            },
+            {
+              "explain": "Why not the others: B has \\(\\tan\\alpha=\\dfrac{3}{4}\\) (sides swapped). C uses \\(R=\\sqrt{4+3}\\). D has \\(\\theta+\\alpha\\) (the wrong sign of the angle).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express \\(3\\cos\\theta+4\\sin\\theta\\) in the form \\(R\\cos(\\theta-\\alpha)\\)",
+              "note": "\\(R\\cos\\alpha=3,\\ R\\sin\\alpha=4\\Rightarrow R=5,\\ \\tan\\alpha=\\dfrac{4}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q11c2",
+          "type": "mc",
+          "stem": "Hence find, without the use of calculus, the coordinates of the turning point(s) of the curve \\(y=\\dfrac{2}{3\\cos\\theta+4\\sin\\theta}\\) in the interval \\([0,2\\pi]\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\left(0.927,\\ 0.4\\right)\\) and \\(\\left(4.069,\\ -0.4\\right)\\)",
+            "\\(\\left(0.927,\\ 0.4\\right)\\) and \\(\\left(4.069,\\ 0.4\\right)\\)",
+            "\\(\\left(0.644,\\ 0.4\\right)\\) and \\(\\left(3.785,\\ -0.4\\right)\\)",
+            "\\(\\left(0.927,\\ -0.4\\right)\\) and \\(\\left(4.069,\\ 0.4\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Use part (i): \\(y=\\dfrac{2}{5\\cos(\\theta-\\alpha)}\\). A reciprocal has its turning points exactly where \\(\\cos(\\theta-\\alpha)\\) is at its extreme values \\(\\pm1\\) (where the denominator is largest in size). Solve \\(\\cos(\\theta-\\alpha)=\\pm1\\) in \\([0,2\\pi]\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the curve using \\(3\\cos\\theta+4\\sin\\theta=5\\cos(\\theta-\\alpha)\\) with \\(\\alpha=\\tan^{-1}\\dfrac{4}{3}\\approx0.927\\).",
+              "work": "\\(y=\\dfrac{2}{5\\cos(\\theta-\\alpha)}\\)"
+            },
+            {
+              "explain": "The denominator \\(5\\cos(\\theta-\\alpha)\\) has extreme values \\(\\pm5\\) (since \\(\\cos=\\pm1\\)). The smallest possible SIZE of \\(y\\) is when the denominator is largest in size, giving the turning points \\(y=\\dfrac{2}{5}\\) and \\(y=-\\dfrac{2}{5}\\).",
+              "work": "\\(\\begin{aligned}\\cos(\\theta-\\alpha)=1&\\Rightarrow y=\\dfrac{2}{5}=0.4\\\\ \\cos(\\theta-\\alpha)=-1&\\Rightarrow y=-\\dfrac{2}{5}=-0.4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find \\(\\theta\\) for each. \\(\\cos(\\theta-\\alpha)=1\\Rightarrow\\theta-\\alpha=0\\); \\(\\cos(\\theta-\\alpha)=-1\\Rightarrow\\theta-\\alpha=\\pi\\). Check both lie in \\([0,2\\pi]\\).",
+              "work": "\\(\\begin{aligned}\\theta&=\\alpha=0.927\\\\ \\theta&=\\alpha+\\pi=0.927+3.142=4.069\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"125.0\" x2=\"303.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,125.0 301.6,127.7 301.6,122.3\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"228.0\" x2=\"30.0\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"30.0,14.0 32.7,20.4 27.3,20.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"40.0\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"71.5\" y1=\"122.0\" x2=\"71.5\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"71.5\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"113.1\" y1=\"122.0\" x2=\"113.1\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"113.1\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"154.6\" y1=\"122.0\" x2=\"154.6\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"154.6\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"196.2\" y1=\"122.0\" x2=\"196.2\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.2\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"237.7\" y1=\"122.0\" x2=\"237.7\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"237.7\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"279.2\" y1=\"122.0\" x2=\"279.2\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"279.2\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"27.0\" y1=\"189.4\" x2=\"33.0\" y2=\"189.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"22.0\" y=\"193.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"27.0\" y1=\"60.6\" x2=\"33.0\" y2=\"60.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"22.0\" y=\"64.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"133.8\" y1=\"228.0\" x2=\"133.8\" y2=\"22.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"264.3\" y1=\"228.0\" x2=\"264.3\" y2=\"22.0\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"112.1\" x2=\"68.5\" y2=\"112.1\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><polyline points=\"30.0,103.5 30.6,104.0 31.3,104.4 31.9,104.8 32.5,105.1 33.2,105.5 33.8,105.8 34.4,106.1 35.1,106.4 35.7,106.7 36.4,107.0 37.0,107.3 37.6,107.5 38.3,107.7 38.9,108.0 39.5,108.2 40.2,108.4 40.8,108.6 41.4,108.8 42.1,109.0 42.7,109.2 43.3,109.3 44.0,109.5 44.6,109.7 45.3,109.8 45.9,109.9 46.5,110.1 47.2,110.2 47.8,110.3 48.4,110.5 49.1,110.6 49.7,110.7 50.3,110.8 51.0,110.9 51.6,111.0 52.2,111.1 52.9,111.2 53.5,111.2 54.2,111.3 54.8,111.4 55.4,111.5 56.1,111.5 56.7,111.6 57.3,111.6 58.0,111.7 58.6,111.7 59.2,111.8 59.9,111.8 60.5,111.9 61.1,111.9 61.8,112.0 62.4,112.0 63.0,112.0 63.7,112.0 64.3,112.1 65.0,112.1 65.6,112.1 66.2,112.1 66.9,112.1 67.5,112.1 68.1,112.1 68.8,112.1 69.4,112.1 70.0,112.1 70.7,112.1 71.3,112.1 71.9,112.1 72.6,112.1 73.2,112.0 73.9,112.0 74.5,112.0 75.1,112.0 75.8,111.9 76.4,111.9 77.0,111.8 77.7,111.8 78.3,111.8 78.9,111.7 79.6,111.7 80.2,111.6 80.8,111.5 81.5,111.5 82.1,111.4 82.8,111.3 83.4,111.3 84.0,111.2 84.7,111.1 85.3,111.0 85.9,110.9 86.6,110.8 87.2,110.7 87.8,110.6 88.5,110.5 89.1,110.4 89.7,110.2 90.4,110.1 91.0,110.0 91.6,109.8 92.3,109.7 92.9,109.5 93.6,109.4 94.2,109.2 94.8,109.0 95.5,108.8 96.1,108.7 96.7,108.5 97.4,108.2 98.0,108.0 98.6,107.8 99.3,107.6 99.9,107.3 100.5,107.0 101.2,106.8 101.8,106.5 102.5,106.2 103.1,105.9 103.7,105.5 104.4,105.2 105.0,104.8 105.6,104.5 106.3,104.1 106.9,103.6 107.5,103.2 108.2,102.7 108.8,102.2 109.4,101.7 110.1,101.1 110.7,100.6 111.4,99.9 112.0,99.3 112.6,98.6 113.3,97.8 113.9,97.0 114.5,96.2 115.2,95.3 115.8,94.3 116.4,93.2 117.1,92.1 117.7,90.9 118.3,89.5 119.0,88.1 119.6,86.5 120.2,84.7 120.9,82.8 121.5,80.7 122.2,78.3 122.8,75.7 123.4,72.7 124.1,69.4 124.7,65.6 125.3,61.1 126.0,56.0 126.6,49.9 127.2,42.7 127.9,33.9 128.5,23.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"139.0,227.4 139.8,214.1 140.6,203.8 141.4,195.7 142.2,189.1 143.0,183.7 143.7,179.1 144.5,175.2 145.3,171.9 146.1,169.0 146.9,166.4 147.7,164.1 148.5,162.1 149.3,160.3 150.1,158.7 150.8,157.2 151.6,155.9 152.4,154.6 153.2,153.5 154.0,152.5 154.8,151.6 155.6,150.7 156.4,149.9 157.2,149.1 158.0,148.4 158.7,147.8 159.5,147.1 160.3,146.6 161.1,146.0 161.9,145.5 162.7,145.1 163.5,144.6 164.3,144.2 165.1,143.8 165.9,143.4 166.6,143.1 167.4,142.8 168.2,142.5 169.0,142.2 169.8,141.9 170.6,141.6 171.4,141.4 172.2,141.1 173.0,140.9 173.7,140.7 174.5,140.5 175.3,140.3 176.1,140.1 176.9,139.9 177.7,139.8 178.5,139.6 179.3,139.5 180.1,139.3 180.9,139.2 181.6,139.1 182.4,139.0 183.2,138.9 184.0,138.8 184.8,138.7 185.6,138.6 186.4,138.5 187.2,138.4 188.0,138.3 188.7,138.3 189.5,138.2 190.3,138.2 191.1,138.1 191.9,138.1 192.7,138.0 193.5,138.0 194.3,138.0 195.1,137.9 195.9,137.9 196.6,137.9 197.4,137.9 198.2,137.9 199.0,137.9 199.8,137.9 200.6,137.9 201.4,137.9 202.2,137.9 203.0,137.9 203.8,138.0 204.5,138.0 205.3,138.0 206.1,138.1 206.9,138.1 207.7,138.2 208.5,138.2 209.3,138.3 210.1,138.3 210.9,138.4 211.6,138.5 212.4,138.6 213.2,138.7 214.0,138.8 214.8,138.9 215.6,139.0 216.4,139.1 217.2,139.2 218.0,139.3 218.8,139.5 219.5,139.6 220.3,139.8 221.1,139.9 221.9,140.1 222.7,140.3 223.5,140.5 224.3,140.7 225.1,140.9 225.9,141.1 226.7,141.4 227.4,141.6 228.2,141.9 229.0,142.2 229.8,142.5 230.6,142.8 231.4,143.1 232.2,143.4 233.0,143.8 233.8,144.2 234.5,144.6 235.3,145.1 236.1,145.5 236.9,146.0 237.7,146.6 238.5,147.1 239.3,147.8 240.1,148.4 240.9,149.1 241.7,149.9 242.4,150.7 243.2,151.6 244.0,152.5 244.8,153.5 245.6,154.6 246.4,155.9 247.2,157.2 248.0,158.7 248.8,160.3 249.6,162.1 250.3,164.1 251.1,166.4 251.9,169.0 252.7,171.9 253.5,175.2 254.3,179.1 255.1,183.7 255.9,189.1 256.7,195.7 257.4,203.8 258.2,214.1 259.0,227.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><polyline points=\"269.3,17.9 269.4,21.1 269.6,24.1 269.7,26.9 269.9,29.6 270.0,32.1 270.2,34.5 270.3,36.8 270.5,38.9 270.7,41.0 270.8,43.0 271.0,44.8 271.1,46.6 271.3,48.3 271.4,50.0 271.6,51.5 271.7,53.0 271.9,54.5 272.0,55.8 272.2,57.2 272.3,58.4 272.5,59.7 272.7,60.9 272.8,62.0 273.0,63.1 273.1,64.2 273.3,65.2 273.4,66.2 273.6,67.1 273.7,68.1 273.9,68.9 274.0,69.8 274.2,70.7 274.4,71.5 274.5,72.3 274.7,73.0 274.8,73.8 275.0,74.5 275.1,75.2 275.3,75.9 275.4,76.5 275.6,77.2 275.7,77.8 275.9,78.4 276.0,79.0 276.2,79.6 276.4,80.1 276.5,80.7 276.7,81.2 276.8,81.7 277.0,82.3 277.1,82.7 277.3,83.2 277.4,83.7 277.6,84.2 277.7,84.6 277.9,85.1 278.1,85.5 278.2,85.9 278.4,86.3 278.5,86.7 278.7,87.1 278.8,87.5 279.0,87.9 279.1,88.2 279.3,88.6 279.4,89.0 279.6,89.3 279.7,89.6 279.9,90.0 280.1,90.3 280.2,90.6 280.4,90.9 280.5,91.2 280.7,91.5 280.8,91.8 281.0,92.1 281.1,92.4 281.3,92.7 281.4,93.0 281.6,93.2 281.7,93.5 281.9,93.7 282.1,94.0 282.2,94.3 282.4,94.5 282.5,94.7 282.7,95.0 282.8,95.2 283.0,95.4 283.1,95.7 283.3,95.9 283.4,96.1 283.6,96.3 283.8,96.5 283.9,96.7 284.1,96.9 284.2,97.1 284.4,97.3 284.5,97.5 284.7,97.7 284.8,97.9 285.0,98.1 285.1,98.3 285.3,98.4 285.4,98.6 285.6,98.8 285.8,99.0 285.9,99.1 286.1,99.3 286.2,99.5 286.4,99.6 286.5,99.8 286.7,99.9 286.8,100.1 287.0,100.2 287.1,100.4 287.3,100.5 287.4,100.7 287.6,100.8 287.8,101.0 287.9,101.1 288.1,101.3 288.2,101.4 288.4,101.5 288.5,101.7 288.7,101.8 288.8,101.9 289.0,102.0 289.1,102.2 289.3,102.3 289.5,102.4 289.6,102.5 289.8,102.6 289.9,102.8 290.1,102.9 290.2,103.0 290.4,103.1 290.5,103.2 290.7,103.3 290.8,103.4 291.0,103.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"68.5\" cy=\"112.1\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"199.0\" cy=\"137.9\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"35.0\" y=\"100.1\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0.927, 0.4)</text><text x=\"199.0\" y=\"163.9\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4.069, −0.4)</text></svg>"
+              }
+            },
+            {
+              "explain": "State the turning points: a local MINIMUM at \\((0.927,\\ 0.4)\\) and a local MAXIMUM at \\((4.069,\\ -0.4)\\). (The dashed orange lines are vertical asymptotes where \\(\\cos(\\theta-\\alpha)=0\\).)",
+              "work": "\\(\\left(0.927,\\ 0.4\\right)\\ \\text{and}\\ \\left(4.069,\\ -0.4\\right)\\)"
+            },
+            {
+              "explain": "Why not the others: B gives a positive \\(y\\) at both (the second is \\(-0.4\\)). C uses \\(\\tan^{-1}\\dfrac{3}{4}\\). D swaps the \\(y\\)-values.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "without the use of calculus",
+              "note": "\\(y=\\dfrac{2}{5\\cos(\\theta-\\alpha)}\\); turning points where \\(\\cos(\\theta-\\alpha)=\\pm1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q11c3a",
+          "type": "mc",
+          "stem": "The function \\(f\\) is defined by \\(f(\\theta)=1-3\\cos2\\theta-4\\sin2\\theta,\\ \\theta\\in\\mathbb{R},\\ 0<\\theta<\\pi\\). State the range of \\(f\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-4\\le f(\\theta)\\le6\\)",
+            "\\(-4<f(\\theta)<6\\)",
+            "\\(-5\\le f(\\theta)\\le5\\)",
+            "\\(1\\le f(\\theta)\\le6\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(3\\cos2\\theta+4\\sin2\\theta\\) with part (i) (replace \\(\\theta\\) by \\(2\\theta\\)): it equals \\(5\\cos(2\\theta-\\alpha)\\), which ranges over \\([-5,5]\\). Then use the fact that \\(f=1-5\\cos(2\\theta-\\alpha)\\). Check that the domain \\(0<\\theta<\\pi\\) is long enough to reach BOTH extremes.",
+          "steps": [
+            {
+              "explain": "By part (i) with \\(\\theta\\) replaced by \\(2\\theta\\): \\(3\\cos2\\theta+4\\sin2\\theta=5\\cos(2\\theta-\\alpha)\\).",
+              "work": "\\(f(\\theta)=1-5\\cos(2\\theta-\\alpha)\\)"
+            },
+            {
+              "explain": "\\(\\cos(\\cdot)\\) takes every value from \\(-1\\) to \\(1\\), so \\(5\\cos(\\cdot)\\) runs from \\(-5\\) to \\(5\\), and \\(-5\\cos(\\cdot)\\) also from \\(-5\\) to \\(5\\). Add \\(1\\).",
+              "work": "\\(\\begin{aligned}-1&\\le\\cos(2\\theta-\\alpha)\\le1\\\\ 1-5&\\le f\\le1+5\\ \\Rightarrow\\ -4\\le f\\le6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the domain reaches both extremes. For \\(0<\\theta<\\pi\\): \\(0<2\\theta<2\\pi\\), so \\(2\\theta-\\alpha\\) runs from \\(-0.927\\) to \\(5.356\\) — a full turn that contains \\(0\\) (where \\(\\cos=1\\Rightarrow f=-4\\)) and \\(\\pi\\) (where \\(\\cos=-1\\Rightarrow f=6\\)). Both are attained (figure).",
+              "work": "\\(\\theta=\\dfrac{\\alpha}{2}\\approx0.464:\\ f=-4;\\qquad\\theta=\\dfrac{\\alpha+\\pi}{2}\\approx2.034:\\ f=6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"32.0\" y1=\"135.3\" x2=\"301.8\" y2=\"135.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"306.0,135.3 299.6,138.0 299.6,132.6\" fill=\"#1e293b\"/><line x1=\"46.8\" y1=\"218.0\" x2=\"46.8\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"46.8,14.0 49.5,20.4 44.1,20.4\" fill=\"#1e293b\"/><text x=\"306.0\" y=\"150.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><text x=\"56.8\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f</text><line x1=\"120.7\" y1=\"132.3\" x2=\"120.7\" y2=\"138.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.7\" y=\"151.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"194.6\" y1=\"132.3\" x2=\"194.6\" y2=\"138.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"194.6\" y=\"151.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"43.8\" y1=\"196.6\" x2=\"49.8\" y2=\"196.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.8\" y=\"200.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"43.8\" y1=\"120.0\" x2=\"49.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.8\" y=\"124.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"43.8\" y1=\"43.4\" x2=\"49.8\" y2=\"43.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.8\" y=\"47.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><polyline points=\"48.3,168.4 49.7,170.6 51.1,172.8 52.6,174.9 54.0,176.9 55.4,178.9 56.8,180.7 58.3,182.5 59.7,184.2 61.1,185.7 62.6,187.2 64.0,188.6 65.4,189.8 66.9,191.0 68.3,192.1 69.7,193.0 71.2,193.9 72.6,194.6 74.0,195.2 75.5,195.7 76.9,196.1 78.3,196.4 79.8,196.5 81.2,196.6 82.6,196.5 84.1,196.3 85.5,196.0 86.9,195.6 88.4,195.1 89.8,194.4 91.2,193.7 92.7,192.8 94.1,191.8 95.5,190.8 97.0,189.6 98.4,188.3 99.8,186.9 101.3,185.4 102.7,183.8 104.1,182.1 105.5,180.3 107.0,178.4 108.4,176.5 109.8,174.4 111.3,172.3 112.7,170.1 114.1,167.8 115.6,165.5 117.0,163.0 118.4,160.6 119.9,158.0 121.3,155.4 122.7,152.8 124.2,150.0 125.6,147.3 127.0,144.5 128.5,141.7 129.9,138.8 131.3,135.9 132.8,133.0 134.2,130.1 135.6,127.1 137.1,124.2 138.5,121.2 139.9,118.2 141.4,115.3 142.8,112.3 144.2,109.4 145.7,106.4 147.1,103.5 148.5,100.6 150.0,97.8 151.4,94.9 152.8,92.2 154.2,89.4 155.7,86.7 157.1,84.1 158.5,81.5 160.0,78.9 161.4,76.5 162.8,74.1 164.3,71.7 165.7,69.5 167.1,67.3 168.6,65.2 170.0,63.1 171.4,61.2 172.9,59.3 174.3,57.6 175.7,55.9 177.2,54.3 178.6,52.8 180.0,51.5 181.5,50.2 182.9,49.0 184.3,48.0 185.8,47.0 187.2,46.2 188.6,45.4 190.1,44.8 191.5,44.3 192.9,43.9 194.4,43.6 195.8,43.5 197.2,43.4 198.7,43.5 200.1,43.7 201.5,44.0 202.9,44.4 204.4,44.9 205.8,45.6 207.2,46.3 208.7,47.2 210.1,48.1 211.5,49.2 213.0,50.4 214.4,51.7 215.8,53.1 217.3,54.6 218.7,56.2 220.1,57.8 221.6,59.6 223.0,61.5 224.4,63.5 225.9,65.5 227.3,67.6 228.7,69.8 230.2,72.1 231.6,74.5 233.0,76.9 234.5,79.4 235.9,81.9 237.3,84.5 238.8,87.2 240.2,89.9 241.6,92.6 243.1,95.4 244.5,98.2 245.9,101.1 247.3,104.0 248.8,106.9 250.2,109.8 251.6,112.8 253.1,115.7 254.5,118.7 255.9,121.7 257.4,124.6 258.8,127.6 260.2,130.6 261.7,133.5 263.1,136.4 264.5,139.3 266.0,142.1 267.4,145.0 268.8,147.7 270.3,150.5 271.7,153.2 273.1,155.8 274.6,158.4 276.0,161.0 277.4,163.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"46.8\" y1=\"43.4\" x2=\"197.1\" y2=\"43.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"46.8\" y1=\"196.6\" x2=\"81.0\" y2=\"196.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"81.0\" cy=\"196.6\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"197.1\" cy=\"43.4\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"89.0\" y=\"190.6\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min −4</text><text x=\"205.1\" y=\"39.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max 6</text></svg>"
+              }
+            },
+            {
+              "explain": "Range: \\(-4\\le f(\\theta)\\le6\\).",
+              "work": "\\(-4\\le f(\\theta)\\le6\\)"
+            },
+            {
+              "explain": "Why not the others: B uses open inequalities (the extremes ARE reached). C forgets the \\(+1\\). D uses a wrong lower end.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "State the range of \\(f\\).",
+              "note": "\\(f=1-5\\cos(2\\theta-\\alpha)\\); range \\([1-5,\\ 1+5]\\) if the domain covers a full period."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }

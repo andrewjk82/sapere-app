@@ -1301,6 +1301,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q5",
+          "type": "mc",
+          "stem": "The derivative of \\(\\sin^{-1}\\left(\\dfrac{3x}{4}\\right)\\) is which of the following?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{0.75}{\\sqrt{1-3x^{2}}}\\)",
+            "\\(\\dfrac{3}{\\sqrt{16-9x^{2}}}\\)",
+            "\\(\\dfrac{3}{\\sqrt{1-\\dfrac{9x^{2}}{16}}}\\)",
+            "\\(\\dfrac{1}{\\sqrt{16-9x^{2}}}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^{2}}}\\) with \\(u=\\dfrac{3x}{4}\\), so \\(u'=\\dfrac{3}{4}\\). Then clear the fraction inside the square root by multiplying top and bottom by \\(4\\).",
+          "steps": [
+            {
+              "explain": "Name \\(u\\) and find \\(u'\\).",
+              "work": "\\(u=\\dfrac{3x}{4},\\qquad u'=\\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "Substitute into \\(\\dfrac{u'}{\\sqrt{1-u^{2}}}\\). Remember to SQUARE \\(u\\): \\(\\left(\\dfrac{3x}{4}\\right)^{2}=\\dfrac{9x^{2}}{16}\\).",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}\\left(\\dfrac{3x}{4}\\right)=\\dfrac{\\dfrac{3}{4}}{\\sqrt{1-\\dfrac{9x^{2}}{16}}}\\)"
+            },
+            {
+              "explain": "Tidy the denominator: \\(1-\\dfrac{9x^{2}}{16}=\\dfrac{16-9x^{2}}{16}\\), whose square root is \\(\\dfrac{\\sqrt{16-9x^{2}}}{4}\\).",
+              "work": "\\(\\dfrac{3}{4}\\div\\dfrac{\\sqrt{16-9x^{2}}}{4}\\)"
+            },
+            {
+              "explain": "Dividing by a fraction means multiplying by its reciprocal; the \\(4\\)s cancel.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{3}{4}\\times\\dfrac{4}{\\sqrt{16-9x^{2}}}=\\dfrac{3}{\\sqrt{16-9x^{2}}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A has the wrong inside term (\\(3x^{2}\\)). C keeps the fraction inside the root but forgets to multiply \\(u'=\\dfrac{3}{4}\\) correctly (numerator should be \\(\\dfrac{3}{4}\\)). D forgets the chain-rule factor \\(3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "The derivative of",
+              "note": "\\(\\dfrac{d}{dx}\\sin^{-1}u=\\dfrac{u'}{\\sqrt{1-u^{2}}}\\); simplify by multiplying through by 4."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2334,6 +2388,64 @@
           "meta": {
             "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q13a",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=\\sqrt{x}\\) to find \\(\\displaystyle\\int\\dfrac{\\sin\\sqrt{x}}{\\sqrt{x}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-2\\cos\\sqrt{x}+C\\)",
+            "\\(2\\cos\\sqrt{x}+C\\)",
+            "\\(-\\cos\\sqrt{x}+C\\)",
+            "\\(2\\sin\\sqrt{x}+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(u=\\sqrt{x}=x^{\\frac{1}{2}}\\) and differentiate. You need \\(dx\\) in terms of \\(du\\) (note \\(\\dfrac{dx}{\\sqrt{x}}\\) appears in the integral, which simplifies nicely). After integrating, go back to \\(x\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the substitution: \\(u=x^{\\frac{1}{2}}\\Rightarrow\\dfrac{du}{dx}=\\dfrac{1}{2}x^{-\\frac{1}{2}}=\\dfrac{1}{2\\sqrt{x}}\\).",
+              "work": "\\(du=\\dfrac{1}{2\\sqrt{x}}\\,dx\\ \\Rightarrow\\ \\dfrac{dx}{\\sqrt{x}}=2\\,du\\)"
+            },
+            {
+              "explain": "Rewrite the integral. \\(\\sin\\sqrt{x}=\\sin u\\), and the factor \\(\\dfrac{dx}{\\sqrt{x}}\\) is replaced by \\(2\\,du\\).",
+              "work": "\\(\\int\\dfrac{\\sin\\sqrt{x}}{\\sqrt{x}}\\,dx=\\int\\sin u\\cdot2\\,du=2\\int\\sin u\\,du\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\int\\sin u\\,du=-\\cos u\\).",
+              "work": "\\(2\\int\\sin u\\,du=-2\\cos u+C\\)"
+            },
+            {
+              "explain": "Substitute back \\(u=\\sqrt{x}\\).",
+              "work": "\\(\\int\\dfrac{\\sin\\sqrt{x}}{\\sqrt{x}}\\,dx=-2\\cos\\sqrt{x}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left(-2\\cos\\sqrt{x}\\right)=-2\\left(-\\sin\\sqrt{x}\\right)\\cdot\\dfrac{1}{2\\sqrt{x}}=\\dfrac{\\sin\\sqrt{x}}{\\sqrt{x}}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B loses the minus sign. C forgets the factor \\(2\\). D integrates \\(\\sin\\) as \\(\\sin\\) (wrong).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(u=\\sqrt{x}\\)",
+              "note": "\\(du=\\dfrac{dx}{2\\sqrt{x}}\\Rightarrow\\dfrac{dx}{\\sqrt{x}}=2\\,du\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4425,6 +4537,63 @@
           "meta": {
             "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q11a",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\dfrac{5}{2+x^{2}}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{5}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{2}}\\right)+C\\)",
+            "\\(5\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{2}}\\right)+C\\)",
+            "\\(\\dfrac{5}{2}\\tan^{-1}\\left(\\dfrac{x}{2}\\right)+C\\)",
+            "\\(5\\ln\\left(2+x^{2}\\right)+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Match the standard form \\(\\displaystyle\\int\\dfrac{dx}{a^{2}+x^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C\\). Here the constant in the denominator is \\(2=a^{2}\\), so \\(a=\\sqrt{2}\\) (NOT \\(2\\)). The \\(5\\) is a constant multiplier.",
+          "steps": [
+            {
+              "explain": "Take the constant \\(5\\) outside the integral.",
+              "work": "\\(\\int\\dfrac{5}{2+x^{2}}\\,dx=5\\int\\dfrac{1}{2+x^{2}}\\,dx\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"150.7\" x2=\"303.8\" y2=\"150.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"308.0,150.7 301.6,153.4 301.6,147.9\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"176.0\" x2=\"165.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"165.0,16.0 167.7,22.4 162.3,22.4\" fill=\"#1e293b\"/><text x=\"308.0\" y=\"165.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"175.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"77.9\" y1=\"147.7\" x2=\"77.9\" y2=\"153.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"77.9\" y=\"166.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"121.5\" y1=\"147.7\" x2=\"121.5\" y2=\"153.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"121.5\" y=\"166.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"208.5\" y1=\"147.7\" x2=\"208.5\" y2=\"153.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"208.5\" y=\"166.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"252.1\" y1=\"147.7\" x2=\"252.1\" y2=\"153.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"252.1\" y=\"166.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"162.0\" y1=\"45.1\" x2=\"168.0\" y2=\"45.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"49.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5/2</text><polygon points=\"121.5,150.7 121.5,115.5 122.9,113.9 124.4,112.2 125.8,110.4 127.3,108.5 128.7,106.5 130.2,104.4 131.6,102.1 133.1,99.8 134.5,97.4 136.0,94.8 137.4,92.1 138.9,89.3 140.3,86.4 141.8,83.4 143.2,80.3 144.7,77.1 146.1,73.9 147.6,70.7 149.0,67.5 150.5,64.3 151.9,61.2 153.4,58.3 154.8,55.5 156.3,52.9 157.7,50.7 159.2,48.7 160.6,47.2 162.1,46.0 163.5,45.3 165.0,45.1 166.5,45.3 167.9,46.0 169.4,47.2 170.8,48.7 172.3,50.7 173.7,52.9 175.2,55.5 176.6,58.3 178.1,61.2 179.5,64.3 181.0,67.5 182.4,70.7 183.9,73.9 185.3,77.1 186.8,80.3 188.2,83.4 189.7,86.4 191.1,89.3 192.6,92.1 194.0,94.8 195.5,97.4 196.9,99.8 198.4,102.1 199.8,104.4 201.3,106.5 202.7,108.5 204.2,110.4 205.6,112.2 207.1,113.9 208.5,115.5 208.5,150.7\" fill=\"#bfdbfe\" fill-opacity=\"0.7\"/><polyline points=\"34.4,145.1 36.0,145.0 37.6,144.8 39.3,144.7 40.9,144.5 42.5,144.4 44.2,144.2 45.8,144.1 47.4,143.9 49.1,143.7 50.7,143.5 52.3,143.3 54.0,143.1 55.6,142.9 57.2,142.7 58.9,142.5 60.5,142.2 62.1,142.0 63.7,141.7 65.4,141.5 67.0,141.2 68.6,140.9 70.3,140.6 71.9,140.3 73.5,139.9 75.2,139.6 76.8,139.2 78.4,138.8 80.1,138.4 81.7,138.0 83.3,137.5 85.0,137.1 86.6,136.6 88.2,136.0 89.9,135.5 91.5,134.9 93.1,134.3 94.8,133.6 96.4,133.0 98.0,132.2 99.7,131.5 101.3,130.7 102.9,129.8 104.6,128.9 106.2,127.9 107.8,126.9 109.5,125.8 111.1,124.7 112.7,123.5 114.4,122.2 116.0,120.8 117.6,119.3 119.3,117.7 120.9,116.1 122.5,114.3 124.2,112.4 125.8,110.4 127.4,108.2 129.1,106.0 130.7,103.6 132.3,101.0 134.0,98.3 135.6,95.4 137.2,92.4 138.9,89.3 140.5,86.0 142.1,82.6 143.8,79.1 145.4,75.5 147.0,71.9 148.7,68.3 150.3,64.7 151.9,61.2 153.6,57.9 155.2,54.8 156.8,52.0 158.5,49.7 160.1,47.7 161.7,46.3 163.4,45.4 165.0,45.1 166.6,45.4 168.3,46.3 169.9,47.7 171.5,49.7 173.2,52.0 174.8,54.8 176.4,57.9 178.1,61.2 179.7,64.7 181.3,68.3 183.0,71.9 184.6,75.5 186.2,79.1 187.9,82.6 189.5,86.0 191.1,89.3 192.8,92.4 194.4,95.4 196.0,98.3 197.7,101.0 199.3,103.6 200.9,106.0 202.6,108.2 204.2,110.4 205.8,112.4 207.5,114.3 209.1,116.1 210.7,117.7 212.4,119.3 214.0,120.8 215.6,122.2 217.3,123.5 218.9,124.7 220.5,125.8 222.2,126.9 223.8,127.9 225.4,128.9 227.1,129.8 228.7,130.7 230.3,131.5 232.0,132.2 233.6,133.0 235.2,133.6 236.9,134.3 238.5,134.9 240.1,135.5 241.8,136.0 243.4,136.6 245.0,137.1 246.7,137.5 248.3,138.0 249.9,138.4 251.6,138.8 253.2,139.2 254.8,139.6 256.5,139.9 258.1,140.3 259.7,140.6 261.4,140.9 263.0,141.2 264.6,141.5 266.2,141.7 267.9,142.0 269.5,142.2 271.1,142.5 272.8,142.7 274.4,142.9 276.0,143.1 277.7,143.3 279.3,143.5 280.9,143.7 282.6,143.9 284.2,144.1 285.8,144.2 287.5,144.4 289.1,144.5 290.7,144.7 292.4,144.8 294.0,145.0 295.6,145.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"232.5\" y=\"95.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = 5/(2 + x²)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the denominator as \\(a^{2}+x^{2}\\): \\(2=\\left(\\sqrt{2}\\right)^{2}\\), so \\(a=\\sqrt{2}\\). (This is the form of the inverse-tangent integral — the denominator is a sum of squares, with no \\(x\\) on top.)",
+              "work": "\\(2+x^{2}=\\left(\\sqrt{2}\\right)^{2}+x^{2},\\qquad a=\\sqrt{2}\\)"
+            },
+            {
+              "explain": "Apply \\(\\displaystyle\\int\\dfrac{dx}{a^{2}+x^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\).",
+              "work": "\\(\\begin{aligned}5\\int\\dfrac{dx}{2+x^{2}}&=5\\times\\dfrac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{2}}\\right)+C\\\\ &=\\dfrac{5}{\\sqrt{2}}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{2}}\\right)+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[\\dfrac{5}{\\sqrt{2}}\\tan^{-1}\\dfrac{x}{\\sqrt{2}}\\right]=\\dfrac{5}{\\sqrt{2}}\\times\\dfrac{\\dfrac{1}{\\sqrt{2}}}{1+\\dfrac{x^{2}}{2}}=\\dfrac{5}{2+x^{2}}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(\\dfrac{1}{a}\\). C uses \\(a=2\\) instead of \\(\\sqrt{2}\\). D treats it as \\(\\int\\dfrac{f'}{f}\\), which would need an \\(x\\) in the numerator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(\\displaystyle\\int\\dfrac{5}{2+x^{2}}\\,dx\\).",
+              "note": "\\(\\int\\dfrac{dx}{a^{2}+x^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\) with \\(a=\\sqrt{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }

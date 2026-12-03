@@ -2922,6 +2922,106 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q3",
+          "type": "mc",
+          "stem": "How many arrangements of the letters of the word ‘OLYMPIC’ are possible if the C and the L are to be together?",
+          "difficulty": "medium",
+          "options": [
+            "120",
+            "720",
+            "240",
+            "1440"
+          ],
+          "answer": 3,
+          "hint": "'Together' problems: glue the two letters into ONE block. Arrange the objects, then multiply by the number of ways to arrange the letters INSIDE the block.",
+          "steps": [
+            {
+              "explain": "OLYMPIC has \\(7\\) different letters. Glue C and L together into one block \\(\\boxed{CL}\\) (orange in the figure). Now there are \\(7-2+1=6\\) objects: O, Y, M, P, I and the block.",
+              "work": "\\(\\text{objects}=O,\\ Y,\\ M,\\ P,\\ I,\\ [CL]\\ \\Rightarrow 6\\ \\text{objects}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 142\" width=\"100%\" style=\"max-width:350px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"16\" y=\"40\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"36.0\" y=\"67.0\" font-size=\"20\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><rect x=\"64\" y=\"40\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"84.0\" y=\"67.0\" font-size=\"20\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><rect x=\"112\" y=\"40\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"132.0\" y=\"67.0\" font-size=\"20\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><rect x=\"160\" y=\"40\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"67.0\" font-size=\"20\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><rect x=\"208\" y=\"40\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"228.0\" y=\"67.0\" font-size=\"20\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">I</text><rect x=\"254\" y=\"40\" width=\"84\" height=\"40\" rx=\"8\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"296.0\" y=\"67.0\" font-size=\"20\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C L</text><text x=\"165.0\" y=\"24.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\">treat C and L as ONE block → 6 objects</text><text x=\"165.0\" y=\"108.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">6 objects can be arranged in 6! = 720 ways</text><text x=\"165.0\" y=\"128.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\">inside the block: CL or LC → 2 ways</text></svg>"
+              }
+            },
+            {
+              "explain": "Arrange the \\(6\\) different objects in a row.",
+              "work": "\\(6!=720\\)"
+            },
+            {
+              "explain": "The block itself can be \\(CL\\) OR \\(LC\\): the two letters can swap places inside it.",
+              "work": "\\(2!=2\\)"
+            },
+            {
+              "explain": "Multiply (multiplication principle).",
+              "work": "\\(\\begin{aligned}\\text{total}&=6!\\times2!=720\\times2=1440\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(720\\)) forgets the \\(2\\) ways inside the block. A and C come from \\(5!\\) and \\(5!\\times2\\) (treating the block as removing one extra object).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "if the C and the L are to be together",
+              "note": "Block method: \\(6!\\times2!\\) (arrange 6 objects, then the 2 orders inside the block)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q12d",
+          "type": "review",
+          "stem": "A \\(3\\times3\\) grid is to be filled with numbers from the set \\(\\{-1,0,1\\}\\). Prove that among the sums by rows, columns and diagonals, there are at least \\(2\\) of these sums equal.",
+          "difficulty": "hard",
+          "answer": "There are \\(8\\) sums: \\(3\\) rows, \\(3\\) columns and \\(2\\) diagonals. Each sum is of \\(3\\) numbers from \\(\\{-1,0,1\\}\\), so it is an integer between \\(-3\\) and \\(3\\) inclusive: \\(7\\) possible values \\(\\{-3,-2,-1,0,1,2,3\\}\\). Since \\(8>7\\), by the pigeonhole principle at least two of the sums have the same value.",
+          "hint": "Pigeonhole principle: COUNT the sums (the 'pigeons') and COUNT the possible values a sum can take (the 'holes'). If there are more pigeons than holes, two pigeons share a hole.",
+          "steps": [
+            {
+              "explain": "Count the sums: \\(3\\) rows \\(+\\ 3\\) columns \\(+\\ 2\\) diagonals \\(=8\\) sums (figure).",
+              "work": "\\(3+3+2=8\\ \\text{sums}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 254\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"44\" y=\"34\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"60.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"84\" y=\"34\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"104.0\" y=\"60.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"124\" y=\"34\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"144.0\" y=\"60.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"44\" y=\"74\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"100.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"84\" y=\"74\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"104.0\" y=\"100.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"124\" y=\"74\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"144.0\" y=\"100.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"44\" y=\"114\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"64.0\" y=\"140.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"84\" y=\"114\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"104.0\" y=\"140.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><rect x=\"124\" y=\"114\" width=\"40\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"144.0\" y=\"140.0\" font-size=\"16\" fill=\"#64748b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">?</text><text x=\"194.0\" y=\"58.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">row 1</text><line x1=\"168.0\" y1=\"54.0\" x2=\"178.4\" y2=\"54.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"182.0,54.0 176.5,56.3 176.5,51.7\" fill=\"#2563eb\"/><text x=\"194.0\" y=\"98.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">row 2</text><line x1=\"168.0\" y1=\"94.0\" x2=\"178.4\" y2=\"94.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"182.0,94.0 176.5,96.3 176.5,91.7\" fill=\"#2563eb\"/><text x=\"194.0\" y=\"138.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">row 3</text><line x1=\"168.0\" y1=\"134.0\" x2=\"178.4\" y2=\"134.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"182.0,134.0 176.5,136.3 176.5,131.7\" fill=\"#2563eb\"/><text x=\"64.0\" y=\"170.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">col 1</text><text x=\"104.0\" y=\"170.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">col 2</text><text x=\"144.0\" y=\"170.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">col 3</text><line x1=\"44.0\" y1=\"34.0\" x2=\"164.0\" y2=\"154.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"164.0\" y1=\"34.0\" x2=\"44.0\" y2=\"154.0\" stroke=\"#d97706\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"50.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\">8 sums:</text><text x=\"250.0\" y=\"70.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\">3 rows</text><text x=\"250.0\" y=\"88.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\">3 columns</text><text x=\"250.0\" y=\"106.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\">2 diagonals</text><rect x=\"18\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"37.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><rect x=\"62\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"81.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><rect x=\"106\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"125.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><rect x=\"150\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"169.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><rect x=\"194\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"213.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><rect x=\"238\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"257.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><rect x=\"282\" y=\"196\" width=\"38\" height=\"30\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"301.0\" y=\"217.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"165.0\" y=\"184.0\" font-size=\"12\" fill=\"#475569\" font-weight=\"600\" text-anchor=\"middle\">possible sums (7 boxes)</text><text x=\"165.0\" y=\"246.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">8 sums, 7 possible values → two sums must share a box</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the possible values of any one sum. Each sum adds THREE entries, each one of \\(-1,0,1\\). The smallest sum is \\(-1-1-1=-3\\) and the largest is \\(1+1+1=3\\); every integer between them is possible.",
+              "work": "\\(\\text{possible values}\\in\\{-3,-2,-1,0,1,2,3\\}:\\ 7\\ \\text{values}\\)"
+            },
+            {
+              "explain": "Apply the pigeonhole principle: \\(8\\) sums (pigeons) must each take one of only \\(7\\) values (holes). Since \\(8>7\\), at least two sums share a value.",
+              "work": "\\(8>7\\ \\Rightarrow\\ \\text{at least two sums are equal}\\)"
+            },
+            {
+              "explain": "Hence among the sums by rows, columns and diagonals there are at least \\(2\\) that are equal. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "there are at least \\(2\\) of these sums equal",
+              "note": "Pigeonhole: 8 sums, only 7 possible values \\(-3\\) to \\(3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5706,6 +5806,63 @@
           "meta": {
             "source": "Hurlstone Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
             "school": "Hurlstone Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "jamesruse2020-e1-q14c",
+          "type": "mc",
+          "stem": "\\(12\\) cards are drawn from a regular deck of \\(52\\) playing cards which includes four kings and four queens. It is known that out of these \\(12\\) cards, exactly \\(2\\) are kings. What is the probability that there will be more queens than kings?",
+          "difficulty": "hard",
+          "options": [
+            "0.0245",
+            "0.0234",
+            "0.187",
+            "0.0007"
+          ],
+          "answer": 0,
+          "hint": "This is CONDITIONAL: we KNOW exactly \\(2\\) kings are among the \\(12\\). So the other \\(10\\) cards come from the \\(48\\) non-kings (\\(4\\) queens + \\(44\\) others). 'More queens than kings' means at least \\(3\\) queens among those \\(10\\) cards.",
+          "steps": [
+            {
+              "explain": "Use the given information: exactly \\(2\\) of the \\(12\\) cards are kings, so the remaining \\(10\\) cards are chosen from the \\(52-4=48\\) cards that are NOT kings (\\(4\\) queens and \\(44\\) other cards).",
+              "work": "\\(\\text{sample space}=\\binom{48}{10}=6\\,540\\,715\\,896\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 172\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"14\" y=\"36\" width=\"98\" height=\"56\" rx=\"8\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"63.0\" y=\"58.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Kings</text><text x=\"63.0\" y=\"78.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">exactly 2</text><rect x=\"118\" y=\"36\" width=\"98\" height=\"56\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"167.0\" y=\"58.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Queens</text><text x=\"167.0\" y=\"78.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 in the deck</text><rect x=\"222\" y=\"36\" width=\"98\" height=\"56\" rx=\"8\" fill=\"#e5e7eb\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><text x=\"271.0\" y=\"58.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Others</text><text x=\"271.0\" y=\"78.0\" font-size=\"11.5\" fill=\"#475569\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">44 in the deck</text><text x=\"165.0\" y=\"22.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">12 cards drawn from 52</text><text x=\"165.0\" y=\"114.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">2 kings are fixed, so the other 10 cards</text><text x=\"165.0\" y=\"132.0\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">come from the 48 non-kings (4 queens + 44 others)</text><text x=\"165.0\" y=\"160.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\">more queens than kings  ⇔  at least 3 queens</text></svg>"
+              }
+            },
+            {
+              "explain": "'More queens than kings' means MORE than \\(2\\) queens: \\(3\\) or \\(4\\) queens (there are only \\(4\\) queens).",
+              "work": "\\(\\text{queens}=3\\ \\text{or}\\ 4\\)"
+            },
+            {
+              "explain": "Exactly \\(3\\) queens: choose \\(3\\) of the \\(4\\) queens and the other \\(7\\) cards from the \\(44\\) others. Exactly \\(4\\) queens: all \\(4\\) queens and \\(6\\) others.",
+              "work": "\\(\\begin{aligned}N_{3}&=\\binom{4}{3}\\binom{44}{7}=4\\times38\\,320\\,568=153\\,282\\,272\\\\ N_{4}&=\\binom{4}{4}\\binom{44}{6}=7\\,059\\,052\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the favourable outcomes and divide by the total.",
+              "work": "\\(\\begin{aligned}P&=\\dfrac{\\binom{4}{3}\\binom{44}{7}+\\binom{4}{4}\\binom{44}{6}}{\\binom{48}{10}}=\\dfrac{160\\,341\\,324}{6\\,540\\,715\\,896}\\\\ &=0.0245\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B counts exactly \\(3\\) queens only (misses the case of \\(4\\)). C counts at least \\(2\\) queens (includes the equal case \\(2=2\\)). D uses \\(\\binom{52}{12}\\) as the sample space, ignoring the given information.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "exactly \\(2\\) are kings",
+              "note": "Given exactly 2 kings, the other 10 cards are from the 48 non-kings; need \\(\\ge3\\) queens."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
             "grade": "12",
             "origin": "teacher"
           }

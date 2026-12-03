@@ -2650,6 +2650,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "jamesruse2020-e1-q4",
+          "type": "mc",
+          "stem": "If \\(P(x)=x^{3}-6x^{2}+9x+k\\) has a root of multiplicity \\(2\\) then a possible value of \\(k\\) is which of the following?",
+          "difficulty": "medium",
+          "options": [
+            "\\(k=4\\)",
+            "\\(k=1\\)",
+            "\\(k=-4\\)",
+            "\\(k=-1\\)"
+          ],
+          "answer": 2,
+          "hint": "A root of multiplicity 2 (double root) is a root of BOTH \\(P(x)\\) and \\(P'(x)\\). Solve \\(P'(x)=0\\) for the possible \\(x\\), then substitute into \\(P(x)=0\\) to find \\(k\\). Only one of the answers will appear.",
+          "steps": [
+            {
+              "explain": "A double root means the graph touches the \\(x\\)-axis there, so the gradient is \\(0\\): \\(P'(x)=0\\) at that root.",
+              "work": "\\(P(a)=0\\ \\text{ and }\\ P'(a)=0\\)"
+            },
+            {
+              "explain": "Differentiate and solve \\(P'(x)=0\\).",
+              "work": "\\(\\begin{aligned}P'(x)&=3x^{2}-12x+9=3\\left(x^{2}-4x+3\\right)\\\\ &=3(x-1)(x-3)\\Rightarrow x=1\\ \\text{or}\\ x=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Case \\(x=1\\): substitute into \\(P(x)=0\\).",
+              "work": "\\(\\begin{aligned}P(1)&=1-6+9+k=4+k=0\\\\ k&=-4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Case \\(x=3\\): substitute into \\(P(x)=0\\).",
+              "work": "\\(\\begin{aligned}P(3)&=27-54+27+k=k=0\\\\ k&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The possible values are \\(k=-4\\) or \\(k=0\\). Only \\(k=-4\\) is among the options. Check: \\(x^{3}-6x^{2}+9x-4=(x-1)^{2}(x-4)\\) — double root at \\(x=1\\) ✓ (figure).",
+              "work": "\\(k=-4\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"100.0\" x2=\"299.8\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,100.0 297.6,102.7 297.6,97.3\" fill=\"#1e293b\"/><line x1=\"80.2\" y1=\"208.0\" x2=\"80.2\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"80.2,14.0 83.0,20.4 77.5,20.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"115.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"90.2\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"118.8\" y1=\"97.0\" x2=\"118.8\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"118.8\" y=\"116.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"195.8\" y1=\"97.0\" x2=\"195.8\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"195.8\" y=\"116.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"234.4\" y1=\"97.0\" x2=\"234.4\" y2=\"103.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"234.4\" y=\"116.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"77.2\" y1=\"148.0\" x2=\"83.2\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"72.2\" y=\"152.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><polyline points=\"62.8,212.8 64.1,206.7 65.4,200.8 66.8,195.1 68.1,189.6 69.4,184.3 70.7,179.2 72.0,174.3 73.4,169.6 74.7,165.0 76.0,160.7 77.3,156.5 78.7,152.5 80.0,148.7 81.3,145.0 82.6,141.5 84.0,138.2 85.3,135.0 86.6,132.0 87.9,129.2 89.3,126.5 90.6,123.9 91.9,121.5 93.2,119.3 94.6,117.2 95.9,115.2 97.2,113.4 98.5,111.7 99.9,110.1 101.2,108.6 102.5,107.3 103.8,106.1 105.2,105.0 106.5,104.0 107.8,103.2 109.1,102.4 110.5,101.8 111.8,101.3 113.1,100.8 114.4,100.5 115.8,100.2 117.1,100.1 118.4,100.0 119.7,100.0 121.1,100.1 122.4,100.3 123.7,100.6 125.0,100.9 126.4,101.3 127.7,101.8 129.0,102.3 130.3,102.9 131.6,103.6 133.0,104.3 134.3,105.1 135.6,105.9 136.9,106.8 138.3,107.7 139.6,108.6 140.9,109.6 142.2,110.7 143.6,111.7 144.9,112.8 146.2,113.9 147.5,115.1 148.9,116.3 150.2,117.4 151.5,118.6 152.8,119.9 154.2,121.1 155.5,122.3 156.8,123.6 158.1,124.8 159.5,126.0 160.8,127.3 162.1,128.5 163.4,129.7 164.8,130.9 166.1,132.1 167.4,133.2 168.7,134.4 170.1,135.5 171.4,136.6 172.7,137.6 174.0,138.7 175.4,139.6 176.7,140.6 178.0,141.5 179.3,142.3 180.7,143.2 182.0,143.9 183.3,144.6 184.6,145.3 186.0,145.8 187.3,146.4 188.6,146.8 189.9,147.2 191.2,147.5 192.6,147.8 193.9,147.9 195.2,148.0 196.5,148.0 197.9,147.9 199.2,147.7 200.5,147.4 201.8,147.1 203.2,146.6 204.5,146.0 205.8,145.4 207.1,144.6 208.5,143.7 209.8,142.7 211.1,141.6 212.4,140.3 213.8,139.0 215.1,137.5 216.4,135.9 217.7,134.1 219.1,132.3 220.4,130.3 221.7,128.1 223.0,125.8 224.4,123.4 225.7,120.8 227.0,118.1 228.3,115.2 229.7,112.1 231.0,108.9 232.3,105.5 233.6,102.0 235.0,98.3 236.3,94.4 237.6,90.4 238.9,86.1 240.3,81.7 241.6,77.1 242.9,72.4 244.2,67.4 245.6,62.2 246.9,56.9 248.2,51.3 249.5,45.6 250.8,39.6 252.2,33.5 253.5,27.1 254.8,20.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"118.8\" cy=\"100.0\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"234.4\" cy=\"100.0\" r=\"5\" fill=\"#047857\"/><text x=\"118.8\" y=\"86.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">double root x = 1</text><text x=\"228.4\" y=\"90.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 4</text><text x=\"157.3\" y=\"191.2\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k = −4: y = (x − 1)²(x − 4)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: \\(k=4,\\ 1,\\ -1\\) do not make \\(P(1)\\) or \\(P(3)\\) equal to zero.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "has a root of multiplicity \\(2\\)",
+              "note": "Double root \\(\\Rightarrow P(a)=0\\) and \\(P'(a)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "James Ruse Agricultural High School 2020 Trial HSC Examination Mathematics Extension 1",
+            "school": "James Ruse Agricultural High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
