@@ -25,6 +25,7 @@ import {
   getCachedPoolQuestions,
   EXAM_PREP_NOTE_KIND,
 } from '../services/examPrepService';
+import { buildPageSpeech, PAGE_SPEECH_TABS } from '../utils/buddyPageSpeech';
 import './FlameBuddy.css';
 
 /**
@@ -2060,6 +2061,13 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
       });
     }
 
+    // Other pages: one real fact for that page (coins, next lesson, feedback, where they left off).
+    const pageCtx = { name: firstName, profile, nextSession, unreadFeedback, dueNotes, uid };
+    if (PAGE_SPEECH_TABS.has(activeTab)) {
+      const page = buildPageSpeech(activeTab, pageCtx, rotateSeed);
+      if (page) return page;
+    }
+
     // Dashboard (and other tabs): time-escalating practice coaching.
     const needDaily = !tasks.dailyDone;
     const needCalc = calcEnabled && !tasks.calcDone;
@@ -2100,6 +2108,10 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
           key: `note-${today}-${dueNotes}-${speechEpoch}`,
         };
       }
+      if (activeTab === 'Dashboard') {
+        const fact = buildPageSpeech('Dashboard', pageCtx, rotateSeed);
+        if (fact) return fact;
+      }
       const line = pickLine(COPY.bothDone, `${rotateSeed}-done`, firstName);
       return {
         mood: 'idle',
@@ -2136,7 +2148,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
       cta: { label: 'Start sprint', tab: 'Challenge' },
       key: `calc-${today}-${stage}-${slot}-${speechEpoch}`,
     };
-  }, [cheerUntil, resultCoach, quizSession, tasks, calcEnabled, dueNotes, stage, today, activeTab, nextSession, uid, firstName, recentPerf, unreadFeedback, hour, speechEpoch, examPrepSnap, profile?.examPrepEnabled, bingoHint]);
+  }, [cheerUntil, resultCoach, quizSession, tasks, calcEnabled, dueNotes, stage, today, activeTab, nextSession, uid, firstName, recentPerf, unreadFeedback, hour, speechEpoch, examPrepSnap, profile, bingoHint]);
 
   // Auto-open bubble when situation key changes (new day / tab / urgency / complete).
   // Challenge tab is allowed — that is where the performance briefing lives.
