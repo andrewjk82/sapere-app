@@ -92,6 +92,7 @@ import useStudentSessions from "../hooks/useStudentSessions";
 import { adjustXp } from "../services/xpService";
 import { subscribeSessionHistory, resetSessionHistory } from "../services/teacherSessions";
 import { courseTopics, deriveTopicStates, topicStatuses, summarize, byChapter } from "../utils/topicProgress";
+import { curriculumDocIdsForProfile } from "../utils/homework";
 import "./student-detail.css";
 
 const ROLE_OPTIONS = [
@@ -1230,17 +1231,47 @@ const StudentDetail = ({ studentId, onBack }) => {
       const normalizedRole = editForm.role || "";
       // Parent contact details are kept out of the student's own document.
       const { parentEmail, parentExtraEmails, parentLang, ...profileFields } = editForm;
+      // A newly added year (or senior course) opens with all of its chapters Active; otherwise the student app
+      // hides that year's tab (no assigned chapters in it).
+      const had = new Set(curriculumDocIdsForProfile(student || {}));
+      const added = curriculumDocIdsForProfile(profileFields).filter((id) => !had.has(id));
+      let chapterFields = {};
+      if (added.length) {
+        const ids = (await Promise.all(added.map(async (docId) => {
+          const snap = await getDoc(doc(db, "curriculum", docId));
+          let list = snap.data()?.chapters;
+          if (!list?.length) {
+            const [, num, course] = docId.split("_");
+            const data = CURRICULUM_DATA[`Year ${num}`];
+            list = Array.isArray(data) ? data : data?.[course];
+          }
+          return (list || []).map((c) => c.id).filter(Boolean);
+        }))).flat();
+        const fresh = [...new Set(ids)].filter((id) => !assignedChapters.includes(id) && !completedChapters.includes(id));
+        if (fresh.length) {
+          // eslint-disable-next-line react-hooks/purity -- event handler, not render
+          const nowMs = Date.now();
+          const dates = { ...(student?.chapterDates || {}) };
+          fresh.forEach((id) => { dates[id] = { assignedAt: nowMs }; });
+          chapterFields = { assignedChapters: [...assignedChapters, ...fresh], chapterDates: dates };
+        }
+      }
       await updateDoc(doc(db, activeStudentCollection, activeStudentId), {
         ...profileFields,
+        ...chapterFields,
         role: normalizedRole,
         status: "Active",
         updatedAt: serverTimestamp(),
       });
       updateLocalStudentProfileCache({
         ...profileFields,
+        ...chapterFields,
         role: normalizedRole,
         status: "Active",
       });
+      if (chapterFields.assignedChapters) setAssignedChapters(chapterFields.assignedChapters);
+      // Keep the saved years current so the next save only opens what is newly added.
+      setStudent((prev) => (prev ? { ...prev, ...profileFields, ...chapterFields } : prev));
       if (challengeResultsUid) {
         const contact = { parentEmail: (parentEmail || "").trim(), parentExtraEmails: (parentExtraEmails || []).map((e) => e.trim()).filter(Boolean), parentLang: parentLang === "ko" ? "ko" : "en" };
         await setDoc(doc(db, "parent_contacts", challengeResultsUid), { ...contact, updatedAt: serverTimestamp() }, { merge: true });
