@@ -5516,6 +5516,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q2-aiv",
+          "type": "mc",
+          "stem": "Convert \\(\\dfrac{2}{7}\\) to a decimal, rounding your answer to \\(3\\) decimal places.",
+          "options": [
+            "\\(0.286\\)",
+            "\\(0.285\\)",
+            "\\(0.29\\)",
+            "\\(0.287\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide \\(2\\) by \\(7\\) to at least \\(4\\) decimal places (\\(0.2857\\ldots\\)), then round to \\(3\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "3\\) decimal places",
+              "note": "Check the 4th decimal digit (7 ≥ 5) to round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(2\\) by \\(7\\) to find the recurring decimal.",
+              "work": "\\(\\frac{2}{7} = 0.28571428\\ldots\\)"
+            },
+            {
+              "explain": "Identify the third decimal digit (\\(5\\)) and the fourth decimal digit (\\(7\\)).",
+              "work": "\\(0.28\\underline{5}7\\ldots\\)"
+            },
+            {
+              "explain": "Since \\(7 \\ge 5\\), round the third decimal digit up from \\(5\\) to \\(6\\).",
+              "work": "\\(0.286\\)"
+            },
+            {
+              "explain": "State the rounded decimal.",
+              "work": "\\(0.286\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

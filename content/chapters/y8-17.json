@@ -2382,6 +2382,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q10-c",
+          "type": "mc",
+          "stem": "Make \\(p\\) the subject of \\(2p - 5 = r(p + 3q)\\).",
+          "options": [
+            "\\(p = \\dfrac{3qr + 5}{2 - r}\\)",
+            "\\(p = \\dfrac{3qr - 5}{2 - r}\\)",
+            "\\(p = \\dfrac{3qr + 5}{2 + r}\\)",
+            "\\(p = \\dfrac{3q + 5}{2 - r}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\(r(p + 3q)\\), move all \\(p\\) terms to the left, factor out \\(p\\), and divide by \\((2 - r)\\).",
+          "keyPoints": [
+            {
+              "text": "Make \\(p\\) the subject",
+              "note": "Expand, collect p terms together, factorise p out."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the right-hand bracket.",
+              "work": "\\(2p - 5 = pr + 3qr\\)"
+            },
+            {
+              "explain": "Move \\(pr\\) to the left and \\(-5\\) to the right so all \\(p\\) terms are grouped.",
+              "work": "\\(2p - pr = 3qr + 5\\)"
+            },
+            {
+              "explain": "Factor out \\(p\\) on the left-hand side.",
+              "work": "\\(p(2 - r) = 3qr + 5\\)"
+            },
+            {
+              "explain": "Divide both sides by \\((2 - r)\\).",
+              "work": "\\(p = \\frac{3qr + 5}{2 - r}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4345,6 +4384,123 @@
             {
               "explain": "Verify by expanding: \\(x^2 - x + 5x - 5 = x^2 + 4x - 5\\).",
               "work": "\\((x + 5)(x - 1)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q6-bi",
+          "type": "mc",
+          "stem": "Fully factorise \\(4ab^2c^3 - 2bc^2 + 12abc\\).",
+          "options": [
+            "\\(2bc(2abc^2 - c + 6a)\\)",
+            "\\(2b(2abc^3 - c^2 + 6ac)\\)",
+            "\\(2bc(2abc^2 - 1 + 6a)\\)",
+            "\\(2abc(2bc^2 - c + 6)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor of all three terms: \\(\\text{HCF}(4, 2, 12) = 2\\), common variables \\(b\\) and \\(c\\), so factor out \\(2bc\\).",
+          "keyPoints": [
+            {
+              "text": "4ab^2c^3 - 2bc^2 + 12abc",
+              "note": "HCF of all three terms is 2bc (note: a is not in the middle term)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the numerical coefficients \\(4, 2, 12\\), which is \\(2\\).",
+              "work": "\\(\\text{HCF}(4, 2, 12) = 2\\)"
+            },
+            {
+              "explain": "Find the lowest power of each variable present in ALL three terms: \\(b^1\\) and \\(c^1\\) (\\(a\\) is absent from \\(-2bc^2\\)).",
+              "work": "\\(\\text{HCF} = 2bc\\)"
+            },
+            {
+              "explain": "Divide each term by \\(2bc\\) to find what remains inside the bracket.",
+              "work": "\\(2bc(2abc^2 - c + 6a)\\)"
+            },
+            {
+              "explain": "Check by expanding back to the original expression.",
+              "work": "\\(2bc(2abc^2 - c + 6a)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q6-bii",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^2 + 5x - 14\\).",
+          "options": [
+            "\\((x + 7)(x - 2)\\)",
+            "\\((x - 7)(x + 2)\\)",
+            "\\((x + 7)(x + 2)\\)",
+            "\\((x + 14)(x - 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to \\(-14\\) and add to \\(+5\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 5x - 14",
+              "note": "Product = -14, sum = +5 -> +7 and -2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the required product (\\(-14\\)) and sum (\\(+5\\)).",
+              "work": "\\(\\text{Product} = -14, \\quad \\text{Sum} = +5\\)"
+            },
+            {
+              "explain": "Find the pair of factors: \\(7 \\times (-2) = -14\\) and \\(7 + (-2) = 5\\).",
+              "work": "\\(+7 \\text{ and } -2\\)"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "\\((x + 7)(x - 2)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 - 2x + 7x - 14 = x^2 + 5x - 14\\).",
+              "work": "\\((x + 7)(x - 2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q6-biii",
+          "type": "mc",
+          "stem": "Fully factorise \\(12m^2 - 27n^2\\).",
+          "options": [
+            "\\(3(2m - 3n)(2m + 3n)\\)",
+            "\\(3(4m^2 - 9n^2)\\)",
+            "\\((2m - 3n)(6m + 9n)\\)",
+            "\\(3(2m - 3n)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "First factor out the common factor \\(3\\), then factorise the difference of two squares \\(4m^2 - 9n^2\\).",
+          "keyPoints": [
+            {
+              "text": "12m^2 - 27n^2",
+              "note": "Factor out 3 first -> 3(4m^2 - 9n^2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor, \\(3\\).",
+              "work": "\\(12m^2 - 27n^2 = 3(4m^2 - 9n^2)\\)"
+            },
+            {
+              "explain": "Recognise \\(4m^2 - 9n^2\\) as a difference of two squares: \\((2m)^2 - (3n)^2\\).",
+              "work": "\\(3\\big((2m)^2 - (3n)^2\\big)\\)"
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "\\(3(2m - 3n)(2m + 3n)\\)"
+            },
+            {
+              "explain": "Confirm no further factorisation is possible.",
+              "work": "\\(3(2m - 3n)(2m + 3n)\\)"
             }
           ],
           "timeLimit": 60,

@@ -2305,6 +2305,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q7-ai",
+          "type": "mc",
+          "stem": "Calculate the perimeter of the L-shaped figure shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"85,25 157,25 157,109 217,109 217,169 85,169\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"121\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">6 cm</text><text x=\"61\" y=\"101\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">12 cm</text><text x=\"177\" y=\"71\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">7 cm</text><text x=\"187\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"239\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"151\" y=\"187\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">11 cm</text></svg>"
+          },
+          "options": [
+            "\\(46\\text{ cm}\\)",
+            "\\(34\\text{ cm}\\)",
+            "\\(41\\text{ cm}\\)",
+            "\\(97\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add all six outer side lengths around the boundary of the shape.",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Sum of all 6 outer edges."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Trace around all \\(6\\) outer edges (highlighted in blue): \\(6, 7, 5, 5, 11, 12\\text{ cm}\\).",
+              "work": "\\(P = 6 + 7 + 5 + 5 + 11 + 12\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"85,25 157,25 157,109 217,109 217,169 85,169\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"121\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">6 cm</text><text x=\"61\" y=\"101\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">12 cm</text><text x=\"177\" y=\"71\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">7 cm</text><text x=\"187\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"239\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"151\" y=\"187\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">11 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Check horizontal edges (\\(6 + 5 = 11\\)) and vertical edges (\\(7 + 5 = 12\\)).",
+              "work": "\\(P = 2(11 + 12)\\)"
+            },
+            {
+              "explain": "Add the lengths together.",
+              "work": "\\(P = 2(23) = 46\\)"
+            },
+            {
+              "explain": "Include units.",
+              "work": "\\(46\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q7-aii",
+          "type": "mc",
+          "stem": "Calculate the area of the L-shaped figure shown, in \\(\\text{cm}^2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"85,25 157,25 157,109 217,109 217,169 85,169\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"121\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">6 cm</text><text x=\"61\" y=\"101\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">12 cm</text><text x=\"177\" y=\"71\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">7 cm</text><text x=\"187\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"239\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"151\" y=\"187\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">11 cm</text></svg>"
+          },
+          "options": [
+            "\\(97\\text{ cm}^2\\)",
+            "\\(132\\text{ cm}^2\\)",
+            "\\(102\\text{ cm}^2\\)",
+            "\\(87\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Split the L-shape horizontally into a top \\(6\\text{ cm} \\times 7\\text{ cm}\\) rectangle and a bottom \\(11\\text{ cm} \\times 5\\text{ cm}\\) rectangle.",
+          "keyPoints": [
+            {
+              "text": "area",
+              "note": "Split into two rectangles and add their areas."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the figure along the red dashed line into a top rectangle (blue: \\(6 \\times 7\\)) and a bottom rectangle (green: \\(11 \\times 5\\)).",
+              "work": "\\(A_1 = 6 \\times 7, \\quad A_2 = 11 \\times 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><rect x=\"85\" y=\"25\" width=\"72\" height=\"84\" fill=\"#dbeafe\" fill-opacity=\"0.75\"/><rect x=\"85\" y=\"109\" width=\"132\" height=\"60\" fill=\"#dcfce7\" fill-opacity=\"0.75\"/><line x1=\"85\" y1=\"109\" x2=\"157\" y2=\"109\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"83.4\" y=\"60.6\" width=\"75.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"121\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">6 × 7 = 42</text><rect x=\"110.0\" y=\"132.6\" width=\"81.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"151\" y=\"144\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">11 × 5 = 55</text><polygon points=\"85,25 157,25 157,109 217,109 217,169 85,169\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"121\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">6 cm</text><text x=\"61\" y=\"101\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">12 cm</text><text x=\"177\" y=\"71\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">7 cm</text><text x=\"187\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"239\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"151\" y=\"187\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">11 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate each rectangular area.",
+              "work": "\\(A_1 = 42\\text{ cm}^2, \\quad A_2 = 55\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Add the two areas together.",
+              "work": "\\(A = 42 + 55 = 97\\)"
+            },
+            {
+              "explain": "State the total area with units.",
+              "work": "\\(97\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3196,6 +3286,96 @@
             {
               "explain": "Include the square units.",
               "work": "\\(28\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q7-bi",
+          "type": "mc",
+          "stem": "Calculate the area of the trapezium shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 195\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><polygon points=\"110,22 175,78 175,155 110,175\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"110\" y1=\"78\" x2=\"175\" y2=\"78\" stroke=\"#555\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><path d=\"M 120.0 78.0 L 120.0 88.0 L 110.0 88.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 113.3 121.0 L 110.0 115.0 L 106.7 121.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 178.3 121.0 L 175.0 115.0 L 171.7 121.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"78\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">18 mm</text><text x=\"206\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">9 mm</text><text x=\"142\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">5 mm</text><text x=\"158\" y=\"46\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">10 mm</text><text x=\"148\" y=\"179\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">6 mm</text></svg>"
+          },
+          "options": [
+            "\\(67.5\\text{ mm}^2\\)",
+            "\\(135\\text{ mm}^2\\)",
+            "\\(81\\text{ mm}^2\\)",
+            "\\(90\\text{ mm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use ONLY the two parallel sides (\\(18\\text{ mm}\\) and \\(9\\text{ mm}\\)) and the perpendicular distance between them (\\(5\\text{ mm}\\)) — ignore the slanted sides!",
+          "keyPoints": [
+            {
+              "text": "trapezium",
+              "note": "A = (1/2) × h × (a + b) using parallel sides and perpendicular height."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two parallel sides (blue: \\(18\\text{ mm}\\) and \\(9\\text{ mm}\\)) and the perpendicular distance between them (red: \\(5\\text{ mm}\\)). Ignore the slanted edges \\(10\\text{ mm}\\) and \\(6\\text{ mm}\\).",
+              "work": "\\(a = 18, \\quad b = 9, \\quad h = 5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 195\" width=\"65%\" height=\"auto\" style=\"max-width:345px;display:block;margin:0 auto;\"><polygon points=\"110,22 175,78 175,155 110,175\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"110\" y1=\"78\" x2=\"175\" y2=\"78\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-dasharray=\"4,3\"/><path d=\"M 120.0 78.0 L 120.0 88.0 L 110.0 88.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"175\" y1=\"78\" x2=\"175\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><path d=\"M 113.3 121.0 L 110.0 115.0 L 106.7 121.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 178.3 121.0 L 175.0 115.0 L 171.7 121.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"78\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">18 mm</text><text x=\"206\" y=\"118\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">9 mm</text><text x=\"142\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">5 mm</text><text x=\"158\" y=\"46\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">10 mm</text><text x=\"148\" y=\"179\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">6 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the trapezium area formula \\(A = \\frac{1}{2}h(a + b)\\).",
+              "work": "\\(A = \\frac{1}{2} \\times 5 \\times (18 + 9)\\)"
+            },
+            {
+              "explain": "Add inside the brackets and multiply.",
+              "work": "\\(A = \\frac{1}{2} \\times 5 \\times 27 = \\frac{135}{2}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\) to get the area.",
+              "work": "\\(67.5\\text{ mm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q7-bii",
+          "type": "mc",
+          "stem": "Calculate the area of the rhombus shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 182\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"115,45 215,45 170,140 70,140\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"115\" y1=\"45\" x2=\"170\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"215\" y1=\"45\" x2=\"70\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"165.0\" y1=\"40.0\" x2=\"165.0\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"197.0\" y1=\"94.6\" x2=\"188.0\" y2=\"90.4\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"120.0\" y1=\"145.0\" x2=\"120.0\" y2=\"135.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"88.0\" y1=\"90.4\" x2=\"97.0\" y2=\"94.6\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"165\" y=\"34\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">65 cm</text><rect x=\"201.6\" y=\"63.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"242\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">d₁ = 58 cm</text><rect x=\"144.6\" y=\"152.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"185\" y=\"165\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">d₂ = 95 cm</text></svg>"
+          },
+          "options": [
+            "\\(2755\\text{ cm}^2\\)",
+            "\\(5510\\text{ cm}^2\\)",
+            "\\(4225\\text{ cm}^2\\)",
+            "\\(3770\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the rhombus diagonal formula \\(A = \\frac{1}{2}d_1 d_2\\) with diagonals \\(58\\text{ cm}\\) and \\(95\\text{ cm}\\) (ignore the side length \\(65\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "A = (1/2) × d1 × d2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two diagonals of the rhombus: \\(d_1 = 58\\text{ cm}\\) (blue) and \\(d_2 = 95\\text{ cm}\\) (red). The side length \\(65\\text{ cm}\\) is not needed.",
+              "work": "\\(d_1 = 58\\text{ cm}, \\quad d_2 = 95\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 182\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"115,45 215,45 170,140 70,140\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"115\" y1=\"45\" x2=\"170\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-dasharray=\"4,3\"/><line x1=\"215\" y1=\"45\" x2=\"70\" y2=\"140\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"4,3\"/><line x1=\"165.0\" y1=\"40.0\" x2=\"165.0\" y2=\"50.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"197.0\" y1=\"94.6\" x2=\"188.0\" y2=\"90.4\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"120.0\" y1=\"145.0\" x2=\"120.0\" y2=\"135.0\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"88.0\" y1=\"90.4\" x2=\"97.0\" y2=\"94.6\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"165\" y=\"34\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#64748b\" text-anchor=\"middle\">65 cm</text><rect x=\"201.6\" y=\"63.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"242\" y=\"76\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">d₁ = 58 cm</text><rect x=\"144.6\" y=\"152.9\" width=\"80.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"185\" y=\"165\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">d₂ = 95 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a rhombus.",
+              "work": "\\(A = \\frac{1}{2} d_1 d_2\\)"
+            },
+            {
+              "explain": "Substitute \\(d_1 = 58\\) and \\(d_2 = 95\\).",
+              "work": "\\(A = \\frac{1}{2} \\times 58 \\times 95 = 29 \\times 95\\)"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "\\(2755\\text{ cm}^2\\)"
             }
           ],
           "timeLimit": 60,
@@ -5056,6 +5236,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q7-c",
+          "type": "mc",
+          "stem": "A cylindrical tunnel of radius \\(7\\text{ m}\\) is cut through a rectangular concrete prism measuring \\(22\\text{ m} \\times 18\\text{ m} \\times 40\\text{ m}\\), as shown. How many \\(\\text{m}^3\\) of concrete are needed to construct the figure (to the nearest \\(\\text{m}^3\\))?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 185\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect x=\"55\" y=\"60\" width=\"85\" height=\"95\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,60 170,18 255,18 255,113 140,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"140\" y1=\"60\" x2=\"255\" y2=\"18\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"97.5\" cy=\"107.5\" r=\"32\" fill=\"#fff\" fill-opacity=\"0.4\" stroke=\"#334155\" stroke-width=\"1.6\"/><circle cx=\"212.5\" cy=\"65.5\" r=\"32\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"97.5\" y1=\"75.5\" x2=\"212.5\" y2=\"33.5\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"97.5\" y1=\"139.5\" x2=\"212.5\" y2=\"97.5\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"97.5\" cy=\"107.5\" r=\"2.5\" fill=\"#111\"/><line x1=\"97.5\" y1=\"107.5\" x2=\"74.5\" y2=\"129.6\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"71.4\" y=\"101.1\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"85.5\" y=\"112.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">7 m</text><text x=\"32\" y=\"111.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">22 m</text><text x=\"97.5\" y=\"172\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">18 m</text><text x=\"209.5\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">40 m</text></svg>"
+          },
+          "options": [
+            "\\(9682\\text{ m}^3\\)",
+            "\\(15\\,840\\text{ m}^3\\)",
+            "\\(6158\\text{ m}^3\\)",
+            "\\(14\\,301\\text{ m}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract the volume of the cylindrical tunnel (\\(\\pi r^2 h\\)) from the volume of the rectangular prism (\\(l \\times w \\times h\\)).",
+          "keyPoints": [
+            {
+              "text": "radius \\(7\\text{ m}\\)",
+              "note": "Tunnel volume = π × 7^2 × 40."
+            },
+            {
+              "text": "22\\text{ m} \\times 18\\text{ m} \\times 40\\text{ m}",
+              "note": "Prism volume = 15 840 m^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the volume of the solid rectangular prism (shaded blue).",
+              "work": "\\(V_{\\text{prism}} = 22 \\times 18 \\times 40 = 15\\,840\\text{ m}^3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 185\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect x=\"55\" y=\"60\" width=\"85\" height=\"95\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"140,60 255,18 255,113 140,155\" fill=\"#bfdbfe\" fill-opacity=\"0.5\"/><rect x=\"55\" y=\"60\" width=\"85\" height=\"95\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,60 170,18 255,18 255,113 140,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"140\" y1=\"60\" x2=\"255\" y2=\"18\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"97.5\" cy=\"107.5\" r=\"32\" fill=\"#fff\" fill-opacity=\"0.4\" stroke=\"#334155\" stroke-width=\"1.6\"/><circle cx=\"212.5\" cy=\"65.5\" r=\"32\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"97.5\" y1=\"75.5\" x2=\"212.5\" y2=\"33.5\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"97.5\" y1=\"139.5\" x2=\"212.5\" y2=\"97.5\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"97.5\" cy=\"107.5\" r=\"2.5\" fill=\"#111\"/><line x1=\"97.5\" y1=\"107.5\" x2=\"74.5\" y2=\"129.6\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"71.4\" y=\"101.1\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"85.5\" y=\"112.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#111\" text-anchor=\"middle\">7 m</text><text x=\"32\" y=\"111.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">22 m</text><text x=\"97.5\" y=\"172\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">18 m</text><text x=\"209.5\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">40 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the volume of the cylindrical tunnel removed (shaded red, radius \\(7\\text{ m}\\), length \\(40\\text{ m}\\)).",
+              "work": "\\(V_{\\text{cyl}} = \\pi \\times 7^2 \\times 40 = 1960\\pi \\approx 6157.52\\text{ m}^3\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 185\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><rect x=\"55\" y=\"60\" width=\"85\" height=\"95\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"55,60 170,18 255,18 255,113 140,155\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"140\" y1=\"60\" x2=\"255\" y2=\"18\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"97.5\" cy=\"107.5\" r=\"32\" fill=\"#fee2e2\" fill-opacity=\"0.85\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"212.5\" cy=\"65.5\" r=\"32\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"97.5\" y1=\"75.5\" x2=\"212.5\" y2=\"33.5\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"97.5\" y1=\"139.5\" x2=\"212.5\" y2=\"97.5\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><circle cx=\"97.5\" cy=\"107.5\" r=\"2.5\" fill=\"#111\"/><line x1=\"97.5\" y1=\"107.5\" x2=\"74.5\" y2=\"129.6\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"71.4\" y=\"101.1\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"85.5\" y=\"112.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">7 m</text><text x=\"32\" y=\"111.5\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">22 m</text><text x=\"97.5\" y=\"172\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">18 m</text><text x=\"209.5\" y=\"150\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">40 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the tunnel volume from the prism volume.",
+              "work": "\\(V_{\\text{concrete}} = 15\\,840 - 1960\\pi \\approx 9682.48\\text{ m}^3\\)"
+            },
+            {
+              "explain": "Round to the nearest cubic metre.",
+              "work": "\\(9682\\text{ m}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6141,6 +6373,51 @@
             {
               "explain": "Calculate the total number of litres.",
               "work": "\\(1\\,470\\,000\\text{ L}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q7-aiii",
+          "type": "mc",
+          "stem": "Calculate the area of the L-shaped figure shown (\\(97\\text{ cm}^2\\)), expressed in \\(\\text{m}^2\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><polygon points=\"85,25 157,25 157,109 217,109 217,169 85,169\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"121\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">6 cm</text><text x=\"61\" y=\"101\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">12 cm</text><text x=\"177\" y=\"71\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">7 cm</text><text x=\"187\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"239\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"151\" y=\"187\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">11 cm</text></svg>"
+          },
+          "options": [
+            "\\(0.0097\\text{ m}^2\\)",
+            "\\(0.97\\text{ m}^2\\)",
+            "\\(0.097\\text{ m}^2\\)",
+            "\\(0.00097\\text{ m}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(1\\text{ m} = 100\\text{ cm}\\), \\(1\\text{ m}^2 = 100^2\\text{ cm}^2 = 10\\,000\\text{ cm}^2\\) — divide \\(97\\) by \\(10\\,000\\).",
+          "keyPoints": [
+            {
+              "text": "97\\text{ cm}^2",
+              "note": "Divide by 10 000 to convert cm^2 to m^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Confirm the area in \\(\\text{cm}^2\\) by splitting into two rectangles (blue \\(42\\) + green \\(55\\)).",
+              "work": "\\(A = 42 + 55 = 97\\text{ cm}^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 285 195\" width=\"65%\" height=\"auto\" style=\"max-width:371px;display:block;margin:0 auto;\"><rect x=\"85\" y=\"25\" width=\"72\" height=\"84\" fill=\"#dbeafe\" fill-opacity=\"0.75\"/><rect x=\"85\" y=\"109\" width=\"132\" height=\"60\" fill=\"#dcfce7\" fill-opacity=\"0.75\"/><line x1=\"85\" y1=\"109\" x2=\"157\" y2=\"109\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"83.4\" y=\"60.6\" width=\"75.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"121\" y=\"72\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">6 × 7 = 42</text><rect x=\"110.0\" y=\"132.6\" width=\"81.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"151\" y=\"144\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">11 × 5 = 55</text><polygon points=\"85,25 157,25 157,109 217,109 217,169 85,169\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"121\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">6 cm</text><text x=\"61\" y=\"101\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">12 cm</text><text x=\"177\" y=\"71\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">7 cm</text><text x=\"187\" y=\"102\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"239\" y=\"143\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">5 cm</text><text x=\"151\" y=\"187\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" fill=\"#111\" text-anchor=\"middle\">11 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area conversion factor between \\(\\text{m}^2\\) and \\(\\text{cm}^2\\).",
+              "work": "\\(1\\text{ m}^2 = 100\\text{ cm} \\times 100\\text{ cm} = 10\\,000\\text{ cm}^2\\)"
+            },
+            {
+              "explain": "Divide \\(97\\) by \\(10\\,000\\) (move the decimal point \\(4\\) places left).",
+              "work": "\\(\\frac{97}{10\\,000} = 0.0097\\)"
+            },
+            {
+              "explain": "State the area in square metres.",
+              "work": "\\(0.0097\\text{ m}^2\\)"
             }
           ],
           "timeLimit": 60,

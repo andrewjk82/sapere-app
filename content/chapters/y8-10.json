@@ -4156,6 +4156,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q1-d",
+          "type": "mc",
+          "stem": "A turtle walks \\(35\\text{ cm}\\) every \\(10\\text{ seconds}\\). Calculate how long it will take the turtle to walk \\(1\\text{ kilometre}\\). Give your answer to the nearest minute.",
+          "options": [
+            "\\(476\\text{ minutes}\\)",
+            "\\(286\\text{ minutes}\\)",
+            "\\(477\\text{ minutes}\\)",
+            "\\(48\\text{ minutes}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(1\\text{ km}\\) into centimetres (\\(100\\,000\\text{ cm}\\)), divide by \\(35\\text{ cm}\\) to find how many \\(10\\)-second intervals, then divide by \\(60\\) to convert seconds to minutes.",
+          "keyPoints": [
+            {
+              "text": "35\\text{ cm}",
+              "note": "Speed = 0.35 m / 10 s = 0.035 m/s."
+            },
+            {
+              "text": "1\\text{ kilometre}",
+              "note": "1 km = 1000 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(35\\text{ cm}\\) to metres and calculate the turtle's speed in \\(\\text{m/s}\\).",
+              "work": "\\(\\text{Speed} = \\frac{0.35\\text{ m}}{10\\text{ s}} = 0.035\\text{ m/s}\\)"
+            },
+            {
+              "explain": "Convert \\(1\\text{ km}\\) to \\(1000\\text{ m}\\) and calculate total time in seconds.",
+              "work": "\\(\\text{Time} = \\frac{1000}{0.035} \\approx 28\\,571.43\\text{ seconds}\\)"
+            },
+            {
+              "explain": "Convert seconds to minutes by dividing by \\(60\\).",
+              "work": "\\(\\frac{28\\,571.43}{60} \\approx 476.19\\text{ minutes}\\)"
+            },
+            {
+              "explain": "Round to the nearest minute (which is \\(7\\text{ hours } 56\\text{ minutes}\\)).",
+              "work": "\\(476\\text{ minutes}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5772,6 +5815,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q1-ai",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(24 : 100\\).",
+          "options": [
+            "\\(6 : 25\\)",
+            "\\(12 : 50\\)",
+            "\\(3 : 25\\)",
+            "\\(6 : 20\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide both \\(24\\) and \\(100\\) by their highest common factor, \\(4\\).",
+          "keyPoints": [
+            {
+              "text": "24 : 100",
+              "note": "HCF(24, 100) = 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(24\\) and \\(100\\).",
+              "work": "\\(\\text{HCF}(24, 100) = 4\\)"
+            },
+            {
+              "explain": "Divide both terms of the ratio by \\(4\\).",
+              "work": "\\(\\frac{24}{4} : \\frac{100}{4}\\)"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "\\(6 : 25\\)"
+            },
+            {
+              "explain": "Confirm \\(6\\) and \\(25\\) share no common factor greater than \\(1\\).",
+              "work": "\\(6 : 25\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q1-aii",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(7.2 : 5\\).",
+          "options": [
+            "\\(36 : 25\\)",
+            "\\(72 : 5\\)",
+            "\\(72 : 50\\)",
+            "\\(18 : 25\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both terms by \\(10\\) to remove the decimal (\\(72 : 50\\)), then divide by \\(2\\).",
+          "keyPoints": [
+            {
+              "text": "7.2 : 5",
+              "note": "Clear the decimal by multiplying both sides by 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both parts of the ratio by \\(10\\) to eliminate the decimal point.",
+              "work": "\\(7.2 \\times 10 : 5 \\times 10 = 72 : 50\\)"
+            },
+            {
+              "explain": "Find the highest common factor of \\(72\\) and \\(50\\), which is \\(2\\).",
+              "work": "\\(\\text{HCF}(72, 50) = 2\\)"
+            },
+            {
+              "explain": "Divide both terms by \\(2\\).",
+              "work": "\\(\\frac{72}{2} : \\frac{50}{2} = 36 : 25\\)"
+            },
+            {
+              "explain": "Confirm \\(36\\) and \\(25\\) share no common factors.",
+              "work": "\\(36 : 25\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q1-aiii",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(36\\text{ seconds} : 2\\text{ minutes}\\).",
+          "options": [
+            "\\(3 : 10\\)",
+            "\\(18 : 1\\)",
+            "\\(3 : 20\\)",
+            "\\(6 : 20\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert \\(2\\text{ minutes}\\) into seconds (\\(120\\text{ seconds}\\)) before simplifying.",
+          "keyPoints": [
+            {
+              "text": "2\\text{ minutes}",
+              "note": "2 minutes = 120 seconds."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2\\text{ minutes}\\) into seconds so both units match.",
+              "work": "\\(2\\text{ minutes} = 2 \\times 60 = 120\\text{ seconds}\\)"
+            },
+            {
+              "explain": "Write the ratio in seconds and drop the matching units.",
+              "work": "\\(36 : 120\\)"
+            },
+            {
+              "explain": "Divide both terms by their highest common factor, \\(12\\).",
+              "work": "\\(\\frac{36}{12} : \\frac{120}{12} = 3 : 10\\)"
+            },
+            {
+              "explain": "Confirm \\(3 : 10\\) is in simplest form.",
+              "work": "\\(3 : 10\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7067,6 +7227,131 @@
             {
               "explain": "Subtract the number of seniors from the number of juniors to find how many more juniors there are.",
               "work": "\\(480 - 120 = 360\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q1-b",
+          "type": "mc",
+          "stem": "Divide \\(\\$77\\) into the ratio \\(8 : 3\\).",
+          "options": [
+            "\\(\\$56 : \\$21\\)",
+            "\\(\\$49 : \\$28\\)",
+            "\\(\\$55 : \\$22\\)",
+            "\\(\\$64 : \\$13\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the total number of parts (\\(8 + 3 = 11\\)), divide \\(\\$77\\) by \\(11\\) to find \\(1\\) part, then multiply by \\(8\\) and \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "\\$77",
+              "note": "Total amount to share."
+            },
+            {
+              "text": "8 : 3",
+              "note": "Total parts = 8 + 3 = 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the ratio parts to find the total number of equal parts.",
+              "work": "\\(8 + 3 = 11\\text{ parts}\\)"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(\\$77\\) by \\(11\\).",
+              "work": "\\(1\\text{ part} = \\frac{\\$77}{11} = \\$7\\)"
+            },
+            {
+              "explain": "Multiply \\(\\$7\\) by \\(8\\) and by \\(3\\) to find the two shares.",
+              "work": "\\(8 \\times \\$7 = \\$56, \\quad 3 \\times \\$7 = \\$21\\)"
+            },
+            {
+              "explain": "Check that the shares sum to \\(\\$77\\): \\(\\$56 + \\$21 = \\$77\\).",
+              "work": "\\(\\$56 : \\$21\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q1-c",
+          "type": "mc",
+          "stem": "The numbers \\(3\\), \\(5\\), and \\(x\\) are in continued proportion (meaning \\(3 : 5 = 5 : x\\)). Calculate the value of \\(x\\).",
+          "options": [
+            "\\(\\dfrac{25}{3}\\)",
+            "\\(\\dfrac{15}{3}\\)",
+            "\\(\\dfrac{9}{5}\\)",
+            "\\(7\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(\\frac{3}{5} = \\frac{5}{x}\\), cross-multiply to get \\(3x = 25\\), and divide by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "3 : 5 = 5 : x",
+              "note": "Write as equal fractions 3/5 = 5/x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express the continued proportion as an equation of equal fractions.",
+              "work": "\\(\\frac{3}{5} = \\frac{5}{x}\\)"
+            },
+            {
+              "explain": "Cross-multiply to clear the denominators.",
+              "work": "\\(3x = 5 \\times 5\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(3x = 25\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to solve for \\(x\\).",
+              "work": "\\(x = \\frac{25}{3}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-yr-q11-a",
+          "type": "mc",
+          "stem": "A recipe for oatmeal cookies mixes oatmeal, flour, and milk in the ratio \\(2 : 3 : 5\\). A recipe for chocolate mousse mixes chocolate, milk, and eggs in the ratio \\(3 : 4 : 2\\). Betty used the same amount of milk in both recipes and used \\(300\\text{ g}\\) of oatmeal. How many grams of chocolate did she use?",
+          "options": [
+            "\\(562.5\\text{ g}\\)",
+            "\\(750\\text{ g}\\)",
+            "\\(450\\text{ g}\\)",
+            "\\(1000\\text{ g}\\)"
+          ],
+          "answer": 0,
+          "hint": "First find how much milk Betty used in the cookies (from \\(2\\) parts \\(= 300\\text{ g}\\), find \\(5\\) parts), then use that same milk mass as \\(4\\) parts in the mousse to find \\(3\\) parts of chocolate!",
+          "keyPoints": [
+            {
+              "text": "2 : 3 : 5",
+              "note": "Oatmeal (2 parts) = 300 g -> 1 part = 150 g -> milk (5 parts) = 750 g."
+            },
+            {
+              "text": "3 : 4 : 2",
+              "note": "Milk (4 parts) = 750 g -> find chocolate (3 parts)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the cookie recipe, \\(2\\) parts of oatmeal equal \\(300\\text{ g}\\), so find \\(1\\) part.",
+              "work": "\\(1\\text{ cookie part} = \\frac{300}{2} = 150\\text{ g}\\)"
+            },
+            {
+              "explain": "Find the mass of milk used in the cookies (\\(5\\) parts).",
+              "work": "\\(\\text{Milk} = 5 \\times 150 = 750\\text{ g}\\)"
+            },
+            {
+              "explain": "Betty used the same \\(750\\text{ g}\\) of milk in the mousse, where milk is \\(4\\) parts.",
+              "work": "\\(1\\text{ mousse part} = \\frac{750}{4} = 187.5\\text{ g}\\)"
+            },
+            {
+              "explain": "Multiply by \\(3\\) to find the mass of chocolate used (\\(3\\) parts).",
+              "work": "\\(\\text{Chocolate} = 3 \\times 187.5 = 562.5\\text{ g}\\)"
             }
           ],
           "timeLimit": 60,
