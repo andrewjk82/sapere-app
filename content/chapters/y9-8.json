@@ -7894,6 +7894,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-a",
+          "type": "mc",
+          "stem": "Fully simplify \\(x^{2a - 1} \\times x^{a + 3}\\).",
+          "options": [
+            "\\(x^{3a + 2}\\)",
+            "\\(x^{2a^2 - 3}\\)",
+            "\\(x^{3a - 4}\\)",
+            "\\(x^{a + 2}\\)"
+          ],
+          "answer": 0,
+          "hint": "When multiplying terms with the same base \\(x\\), add their indices: \\((2a - 1) + (a + 3)\\).",
+          "keyPoints": [
+            {
+              "text": "x^{2a - 1} \\times x^{a + 3}",
+              "note": "Same base x: add the exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law \\(x^p \\times x^q = x^{p + q}\\).",
+              "work": "\\(x^{(2a - 1) + (a + 3)}\\)"
+            },
+            {
+              "explain": "Collect like terms in the exponent: \\(2a + a = 3a\\) and \\(-1 + 3 = 2\\).",
+              "work": "\\(x^{3a + 2}\\)"
+            },
+            {
+              "explain": "Confirm the exponent is simplified.",
+              "work": "\\(x^{3a + 2}\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(x^{3a + 2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9802,6 +9841,45 @@
             {
               "explain": "Simplify \\(2^2\\)",
               "work": "\\(\\sqrt[3]{2^2} = \\sqrt[3]{4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q8-a",
+          "type": "mc",
+          "stem": "Find \\(k\\) in terms of \\(n\\), given \\(x^k = \\sqrt{\\dfrac{x^{n + 1} \\times (x^2)^{n + 2}}{\\sqrt{x} \\times x^{n + \\frac{1}{2}}}}\\).",
+          "options": [
+            "\\(k = n + 2\\)",
+            "\\(k = 2n + 4\\)",
+            "\\(k = n + 1\\)",
+            "\\(k = n + \\dfrac{5}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify the numerator to \\(x^{3n + 5}\\) and the denominator to \\(x^{n + 1}\\), divide to get \\(x^{2n + 4}\\), then take the square root (halve the exponent).",
+          "keyPoints": [
+            {
+              "text": "k\\) in terms of \\(n",
+              "note": "Simplify the right side to a single power of x, then equate exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerator using \\((x^2)^{n+2} = x^{2n+4}\\) and adding exponents.",
+              "work": "\\(x^{n + 1} \\times x^{2n + 4} = x^{3n + 5}\\)"
+            },
+            {
+              "explain": "Simplify the denominator using \\(\\sqrt{x} = x^{\\frac{1}{2}}\\) and adding exponents.",
+              "work": "\\(x^{\\frac{1}{2}} \\times x^{n + \\frac{1}{2}} = x^{n + 1}\\)"
+            },
+            {
+              "explain": "Divide numerator by denominator by subtracting exponents.",
+              "work": "\\(\\frac{x^{3n + 5}}{x^{n + 1}} = x^{(3n + 5) - (n + 1)} = x^{2n + 4}\\)"
+            },
+            {
+              "explain": "Apply the outer square root (power \\(\\frac{1}{2}\\)) and equate exponents.",
+              "work": "\\((x^{2n + 4})^{\\frac{1}{2}} = x^{n + 2} \\implies k = n + 2\\)"
             }
           ],
           "timeLimit": 60,
@@ -11728,6 +11806,49 @@
             {
               "explain": "Confirm \\(1.5\\) lies between \\(1\\) and \\(10\\), so it is already in scientific notation.",
               "work": "\\(1.5 \\times 10^{12}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-e",
+          "type": "mc",
+          "stem": "The speed of light is \\(2.998 \\times 10^5\\text{ km}\\) per second and there are \\(365.25\\) days in a year. Find the number of kilometres in a light year in scientific notation, correct to \\(3\\) significant figures.",
+          "options": [
+            "\\(9.46 \\times 10^{12}\\text{ km}\\)",
+            "\\(9.46 \\times 10^{11}\\text{ km}\\)",
+            "\\(9.45 \\times 10^{12}\\text{ km}\\)",
+            "\\(1.58 \\times 10^{11}\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the number of seconds in a year (\\(60 \\times 60 \\times 24 \\times 365.25\\)) and multiply by \\(2.998 \\times 10^5\\).",
+          "keyPoints": [
+            {
+              "text": "2.998 \\times 10^5",
+              "note": "Distance = speed × total seconds in 1 year."
+            },
+            {
+              "text": "365.25\\) days",
+              "note": "Multiply by 24 × 60 × 60 to convert days to seconds."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the number of seconds in \\(1\\) year.",
+              "work": "\\(365.25 \\times 24 \\times 60 \\times 60 = 31\\,557\\,600\\text{ s}\\)"
+            },
+            {
+              "explain": "Multiply by the speed of light (\\(2.998 \\times 10^5\\text{ km/s}\\)).",
+              "work": "\\(2.998 \\times 10^5 \\times 31\\,557\\,600\\)"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "\\(9.46096848 \\times 10^{12}\\text{ km}\\)"
+            },
+            {
+              "explain": "Round to \\(3\\) significant figures.",
+              "work": "\\(9.46 \\times 10^{12}\\text{ km}\\)"
             }
           ],
           "timeLimit": 60,

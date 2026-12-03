@@ -3990,6 +3990,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q4-di",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) and \\(APQR\\) are squares and \\(\\angle DAP = \\alpha\\). Which congruence test and set of reasons proves \\(\\triangle DRA \\equiv \\triangle ABP\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 204\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"95\" y=\"35\" width=\"140\" height=\"140\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"95,175 152.5,151.8 129.3,94.3 71.8,117.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"95\" y1=\"35\" x2=\"71.8\" y2=\"117.5\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"235\" y1=\"175\" x2=\"152.5\" y2=\"151.8\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"238\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"238\" y=\"28\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"95\" y=\"27\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">D</text><text x=\"160\" y=\"148\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">P</text><text x=\"135\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">Q</text><text x=\"56\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">R</text><text x=\"111\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">α</text></svg>"
+          },
+          "options": [
+            "\\(\\text{SAS}\\): \\(AD = AB\\) (sides of square \\(ABCD\\)), \\(AR = AP\\) (sides of square \\(APQR\\)), and \\(\\angle DAR = \\angle BAP = 90^\\circ - \\alpha\\).",
+            "\\(\\text{SSS}\\): \\(AD = AB\\), \\(AR = AP\\), and \\(DR = BP\\) (all given).",
+            "\\(\\text{RHS}\\): \\(\\angle DRA = \\angle ABP = 90^\\circ\\), \\(AD = AB\\), and \\(AR = AP\\).",
+            "\\(\\text{AAS}\\): \\(\\angle DAR = \\angle BAP\\), \\(\\angle ADR = \\angle ABP\\), and \\(AD = AB\\)."
+          ],
+          "answer": 0,
+          "hint": "Compare \\(\\triangle DRA\\) and \\(\\triangle ABP\\): both share a vertex at \\(A\\), have one side from each square, and both included angles at \\(A\\) equal \\(90^\\circ - \\alpha\\)!",
+          "keyPoints": [
+            {
+              "text": "\\angle DAP = \\alpha",
+              "note": "Both ∠DAR and ∠BAP are complementary to α (equal to 90° - α)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Compare the blue sides from the large square \\(ABCD\\): \\(AD = AB\\).",
+              "work": "\\(AD = AB \\quad (\\text{sides of square } ABCD)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 204\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><polygon points=\"95,35 71.8,117.5 95,175\" fill=\"#dbeafe\" fill-opacity=\"0.75\"/><polygon points=\"95,175 235,175 152.5,151.8\" fill=\"#dcfce7\" fill-opacity=\"0.75\"/><rect x=\"95\" y=\"35\" width=\"140\" height=\"140\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"95,175 152.5,151.8 129.3,94.3 71.8,117.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"95\" y1=\"35\" x2=\"71.8\" y2=\"117.5\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"235\" y1=\"175\" x2=\"152.5\" y2=\"151.8\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"95\" y1=\"175\" x2=\"95\" y2=\"35\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"95\" y1=\"175\" x2=\"235\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"95\" y1=\"175\" x2=\"71.8\" y2=\"117.5\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><line x1=\"95\" y1=\"175\" x2=\"152.5\" y2=\"151.8\" stroke=\"#16a34a\" stroke-width=\"3.2\"/><text x=\"95\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"238\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"238\" y=\"28\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"95\" y=\"27\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">D</text><text x=\"160\" y=\"148\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">P</text><text x=\"135\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">Q</text><text x=\"56\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">R</text><text x=\"111\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">α</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare the green sides from the small square \\(APQR\\): \\(AR = AP\\).",
+              "work": "\\(AR = AP \\quad (\\text{sides of square } APQR)\\)"
+            },
+            {
+              "explain": "Compare the included angles at \\(A\\): since \\(\\angle RAP = 90^\\circ\\) and \\(\\angle DAB = 90^\\circ\\), both \\(\\angle DAR\\) and \\(\\angle BAP\\) equal \\(90^\\circ - \\alpha\\).",
+              "work": "\\(\\angle DAR = 90^\\circ - \\alpha = \\angle BAP\\)"
+            },
+            {
+              "explain": "Two pairs of sides and their included angles are equal, so \\(\\triangle DRA \\equiv \\triangle ABP\\) by SAS.",
+              "work": "\\(\\triangle DRA \\equiv \\triangle ABP \\quad (\\text{SAS})\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q4-dii",
+          "type": "mc",
+          "stem": "In the diagram of squares \\(ABCD\\) and \\(APQR\\), having proved \\(\\triangle DRA \\equiv \\triangle ABP\\), what is the reason that \\(BP = DR\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 204\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"95\" y=\"35\" width=\"140\" height=\"140\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"95,175 152.5,151.8 129.3,94.3 71.8,117.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"95\" y1=\"35\" x2=\"71.8\" y2=\"117.5\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"235\" y1=\"175\" x2=\"152.5\" y2=\"151.8\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"238\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"238\" y=\"28\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"95\" y=\"27\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">D</text><text x=\"160\" y=\"148\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">P</text><text x=\"135\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">Q</text><text x=\"56\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">R</text><text x=\"111\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">α</text></svg>"
+          },
+          "options": [
+            "Corresponding (matching) sides of congruent triangles \\(\\triangle ABP\\) and \\(\\triangle DRA\\) are equal.",
+            "Opposite sides of a square are equal.",
+            "Diagonals of a square are equal.",
+            "Both segments are radii of the same circle."
+          ],
+          "answer": 0,
+          "hint": "Once two triangles are proved congruent, all their matching sides are equal.",
+          "keyPoints": [
+            {
+              "text": "\\triangle DRA \\equiv \\triangle ABP",
+              "note": "DR matches BP in the congruent triangles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From \\(\\triangle DRA \\equiv \\triangle ABP\\), vertex \\(D \\leftrightarrow A\\)? Check exact correspondence: \\(D \\leftrightarrow B\\), \\(R \\leftrightarrow P\\), \\(A \\leftrightarrow A\\).",
+              "work": "\\(DR \\leftrightarrow BP\\)"
+            },
+            {
+              "explain": "Highlight the two matching sides \\(DR\\) and \\(BP\\) (in red) on the diagram.",
+              "work": "\\(BP = DR\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 204\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><rect x=\"95\" y=\"35\" width=\"140\" height=\"140\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"95,175 152.5,151.8 129.3,94.3 71.8,117.5\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"95\" y1=\"35\" x2=\"71.8\" y2=\"117.5\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"235\" y1=\"175\" x2=\"152.5\" y2=\"151.8\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><text x=\"95\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">A</text><text x=\"238\" y=\"193\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"238\" y=\"28\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"95\" y=\"27\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\">D</text><text x=\"160\" y=\"148\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">P</text><text x=\"135\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">Q</text><text x=\"56\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\">R</text><text x=\"111\" y=\"156\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\">α</text></svg>"
+              }
+            },
+            {
+              "explain": "Corresponding sides in congruent triangles are always equal.",
+              "work": "\\(\\text{Matching sides in congruent triangles}\\)"
+            },
+            {
+              "explain": "State the reason clearly.",
+              "work": "\\(BP = DR \\text{ (corresponding sides of congruent triangles)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4461,6 +4551,96 @@
             {
               "explain": "State the value of \\(x\\).",
               "work": "\\(x = 18\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q4-ci",
+          "type": "mc",
+          "stem": "In the diagram, \\(ABCD\\) is a parallelogram with \\(\\angle ADC = 30^\\circ\\) and \\(BC = 8\\text{ cm}\\). Find the size of \\(\\angle ABC\\) with a valid geometric reason.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 182\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"115,45 255,45 205,155 65,155\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 179.0 48.3 L 185.0 45.0 L 179.0 41.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 129.0 158.3 L 135.0 155.0 L 129.0 151.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 90.5 106.8 L 90.0 100.0 L 84.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 230.5 106.8 L 230.0 100.0 L 224.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 65.0 155.0 L 74.9 133.2 A 24 24 0 0 1 89.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 74.9 133.2 A 24 24 0 0 1 89.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"106\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"262\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"212\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"52\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><text x=\"102\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">30°</text><text x=\"255\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">8 cm</text></svg>"
+          },
+          "options": [
+            "\\(30^\\circ\\) (opposite angles of a parallelogram are equal)",
+            "\\(150^\\circ\\) (co-interior angles in parallel lines sum to \\(180^\\circ\\))",
+            "\\(60^\\circ\\) (alternate angles in parallel lines)",
+            "\\(90^\\circ\\) (angles of a parallelogram are right angles)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\angle ABC\\) and \\(\\angle ADC\\) are opposite angles of the parallelogram \\(ABCD\\).",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Opposite angles in a parallelogram are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(\\angle ADC = 30^\\circ\\) (blue) and \\(\\angle ABC\\) (red) at opposite vertices of parallelogram \\(ABCD\\).",
+              "work": "\\(\\angle ABC \\text{ is opposite } \\angle ADC\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 182\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"115,45 255,45 205,155 65,155\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 179.0 48.3 L 185.0 45.0 L 179.0 41.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 129.0 158.3 L 135.0 155.0 L 129.0 151.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 90.5 106.8 L 90.0 100.0 L 84.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 230.5 106.8 L 230.0 100.0 L 224.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 65.0 155.0 L 74.9 133.2 A 24 24 0 0 1 89.0 155.0 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"none\"/><path d=\"M 74.9 133.2 A 24 24 0 0 1 89.0 155.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 255.0 45.0 L 245.1 66.8 A 24 24 0 0 1 231.0 45.0 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"none\"/><path d=\"M 245.1 66.8 A 24 24 0 0 1 231.0 45.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><rect x=\"212.1\" y=\"56.9\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"227\" y=\"69\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">30°</text><text x=\"106\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"262\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"212\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"52\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><text x=\"102\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">30°</text><text x=\"255\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Recall the parallelogram property: opposite interior angles are equal.",
+              "work": "\\(\\angle ABC = \\angle ADC\\)"
+            },
+            {
+              "explain": "Substitute \\(\\angle ADC = 30^\\circ\\).",
+              "work": "\\(\\angle ABC = 30^\\circ\\)"
+            },
+            {
+              "explain": "State the value and geometric reason.",
+              "work": "\\(30^\\circ \\text{ (opposite angles of a parallelogram are equal)}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q4-cii",
+          "type": "mc",
+          "stem": "In the parallelogram \\(ABCD\\) shown (with \\(BC = 8\\text{ cm}\\)), if the diagonals \\(AC\\) and \\(BD\\) are perpendicular, what is the perimeter of \\(ABCD\\) and why?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 182\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"115,45 255,45 205,155 65,155\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 179.0 48.3 L 185.0 45.0 L 179.0 41.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 129.0 158.3 L 135.0 155.0 L 129.0 151.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 90.5 106.8 L 90.0 100.0 L 84.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 230.5 106.8 L 230.0 100.0 L 224.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 65.0 155.0 L 74.9 133.2 A 24 24 0 0 1 89.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 74.9 133.2 A 24 24 0 0 1 89.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><text x=\"106\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"262\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"212\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"52\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><text x=\"102\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">30°</text><text x=\"255\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">8 cm</text></svg>"
+          },
+          "options": [
+            "\\(32\\text{ cm}\\), because a parallelogram with perpendicular diagonals is a rhombus, so all \\(4\\) sides equal \\(8\\text{ cm}\\).",
+            "\\(16\\text{ cm}\\), because opposite sides equal \\(8\\text{ cm}\\).",
+            "\\(24\\text{ cm}\\), because the diagonals divide it into equilateral triangles.",
+            "Cannot be determined without knowing the length of \\(AB\\)."
+          ],
+          "answer": 0,
+          "hint": "A parallelogram whose diagonals intersect at right angles must be a rhombus (all four sides equal).",
+          "keyPoints": [
+            {
+              "text": "diagonals \\(AC\\) and \\(BD\\) are perpendicular",
+              "note": "Parallelogram + perpendicular diagonals = rhombus."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In any parallelogram, the diagonals bisect each other.",
+              "work": "\\(ABCD \\text{ is a parallelogram}\\)"
+            },
+            {
+              "explain": "Because the diagonals \\(AC\\) and \\(BD\\) are also perpendicular (blue dashed lines), \\(ABCD\\) must be a rhombus.",
+              "work": "\\(AC \\perp BD \\implies ABCD \\text{ is a rhombus}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 182\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"115,45 255,45 205,155 65,155\" fill=\"#dcfce7\" fill-opacity=\"0.5\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 179.0 48.3 L 185.0 45.0 L 179.0 41.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 129.0 158.3 L 135.0 155.0 L 129.0 151.7\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 90.5 106.8 L 90.0 100.0 L 84.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 230.5 106.8 L 230.0 100.0 L 224.5 104.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 65.0 155.0 L 74.9 133.2 A 24 24 0 0 1 89.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 74.9 133.2 A 24 24 0 0 1 89.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><line x1=\"115\" y1=\"45\" x2=\"205\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><line x1=\"65\" y1=\"155\" x2=\"255\" y2=\"45\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><rect x=\"98.9\" y=\"92.6\" width=\"122.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"160\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">AC ⊥ BD ⇒ Rhombus</text><text x=\"106\" y=\"36\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">A</text><text x=\"262\" y=\"38\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">B</text><text x=\"212\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">C</text><text x=\"52\" y=\"168\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">D</text><text x=\"102\" y=\"146\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">30°</text><text x=\"255\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" text-anchor=\"middle\">8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "All four sides of a rhombus are equal in length, so each side is \\(8\\text{ cm}\\).",
+              "work": "\\(AB = BC = CD = DA = 8\\text{ cm}\\)"
+            },
+            {
+              "explain": "Multiply by \\(4\\) to find the perimeter.",
+              "work": "\\(P = 4 \\times 8 = 32\\text{ cm}\\)"
             }
           ],
           "timeLimit": 60,

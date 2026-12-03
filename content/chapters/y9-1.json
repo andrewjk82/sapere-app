@@ -20533,6 +20533,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-ci",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x - 8)(x + 2)\\).",
+          "options": [
+            "\\(x^2 - 6x - 16\\)",
+            "\\(x^2 + 6x - 16\\)",
+            "\\(x^2 - 10x - 16\\)",
+            "\\(x^2 - 6x + 16\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term in the first bracket by every term in the second bracket (FOIL) and collect the \\(x\\) terms.",
+          "keyPoints": [
+            {
+              "text": "(x - 8)(x + 2)",
+              "note": "Middle term is (+2 - 8)x = -6x; constant is (-8)(+2) = -16."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(x\\) and \\(-8\\) across \\((x + 2)\\).",
+              "work": "\\(x(x + 2) - 8(x + 2)\\)"
+            },
+            {
+              "explain": "Expand each product.",
+              "work": "\\(x^2 + 2x - 8x - 16\\)"
+            },
+            {
+              "explain": "Collect the like \\(x\\) terms.",
+              "work": "\\(x^2 - 6x - 16\\)"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "\\(x^2 - 6x - 16\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -23697,6 +23736,45 @@
             {
               "explain": "Combine the remaining like terms.",
               "work": "\\(-4xy\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-cii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((m^2 + 3n)^2\\).",
+          "options": [
+            "\\(m^4 + 6m^2n + 9n^2\\)",
+            "\\(m^4 + 9n^2\\)",
+            "\\(m^4 + 3m^2n + 9n^2\\)",
+            "\\(m^4 + 6m^2n + 6n^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the perfect square identity \\((a + b)^2 = a^2 + 2ab + b^2\\) — don't forget the middle term \\(2ab\\)!",
+          "keyPoints": [
+            {
+              "text": "(m^2 + 3n)^2",
+              "note": "Include the middle term 2(m^2)(3n) = 6m^2n."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square expansion \\((a + b)^2 = a^2 + 2ab + b^2\\) with \\(a = m^2\\) and \\(b = 3n\\).",
+              "work": "\\((m^2)^2 + 2(m^2)(3n) + (3n)^2\\)"
+            },
+            {
+              "explain": "Evaluate each term: \\((m^2)^2 = m^4\\), \\(2(m^2)(3n) = 6m^2n\\), \\((3n)^2 = 9n^2\\).",
+              "work": "\\(m^4 + 6m^2n + 9n^2\\)"
+            },
+            {
+              "explain": "Confirm no like terms can be combined.",
+              "work": "\\(m^4 + 6m^2n + 9n^2\\)"
+            },
+            {
+              "explain": "State the expanded expression.",
+              "work": "\\(m^4 + 6m^2n + 9n^2\\)"
             }
           ],
           "timeLimit": 60,

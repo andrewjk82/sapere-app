@@ -3162,6 +3162,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-b",
+          "type": "mc",
+          "stem": "Solve the equation \\(17 + 6y = 35\\).",
+          "options": [
+            "\\(y = 3\\)",
+            "\\(y = 6\\)",
+            "\\(y = 9\\)",
+            "\\(y = -3\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(17\\) from both sides, then divide by \\(6\\).",
+          "keyPoints": [
+            {
+              "text": "17 + 6y = 35",
+              "note": "Undo +17 first, then divide by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(17\\) from both sides.",
+              "work": "\\(6y = 35 - 17\\)"
+            },
+            {
+              "explain": "Simplify the right-hand side.",
+              "work": "\\(6y = 18\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\).",
+              "work": "\\(y = \\frac{18}{6} = 3\\)"
+            },
+            {
+              "explain": "Check: \\(17 + 6(3) = 17 + 18 = 35\\).",
+              "work": "\\(y = 3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8153,6 +8192,84 @@
             {
               "explain": "Divide both sides by \\(6\\).",
               "work": "\\(x = \\frac{1}{6}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-ci",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{m + 6}{3} = \\dfrac{2m + 4}{4}\\).",
+          "options": [
+            "\\(m = 6\\)",
+            "\\(m = 12\\)",
+            "\\(m = 3\\)",
+            "\\(m = -6\\)"
+          ],
+          "answer": 0,
+          "hint": "Cross-multiply to get \\(4(m + 6) = 3(2m + 4)\\), expand both sides, and solve for \\(m\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{m + 6}{3} = \\dfrac{2m + 4}{4}",
+              "note": "Cross-multiply (or simplify right side to (m+2)/2 first)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cross-multiply to eliminate both denominators.",
+              "work": "\\(4(m + 6) = 3(2m + 4)\\)"
+            },
+            {
+              "explain": "Expand both brackets.",
+              "work": "\\(4m + 24 = 6m + 12\\)"
+            },
+            {
+              "explain": "Subtract \\(4m\\) and \\(12\\) from both sides.",
+              "work": "\\(12 = 2m\\)"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "\\(m = 6\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q2-cii",
+          "type": "mc",
+          "stem": "Solve \\(\\dfrac{4}{y - 3} + 2 = 1\\).",
+          "options": [
+            "\\(y = -1\\)",
+            "\\(y = 7\\)",
+            "\\(y = 1\\)",
+            "\\(y = -7\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract \\(2\\) from both sides first to get \\(\\frac{4}{y - 3} = -1\\), then multiply both sides by \\((y - 3)\\).",
+          "keyPoints": [
+            {
+              "text": "\\dfrac{4}{y - 3} + 2 = 1",
+              "note": "Isolate the fraction first by subtracting 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(2\\) from both sides.",
+              "work": "\\(\\frac{4}{y - 3} = 1 - 2 = -1\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\((y - 3)\\).",
+              "work": "\\(4 = -1(y - 3) \\implies 4 = -y + 3\\)"
+            },
+            {
+              "explain": "Rearrange to solve for \\(y\\).",
+              "work": "\\(y = 3 - 4 = -1\\)"
+            },
+            {
+              "explain": "Check: \\(\\frac{4}{-1 - 3} + 2 = -1 + 2 = 1\\).",
+              "work": "\\(y = -1\\)"
             }
           ],
           "timeLimit": 60,

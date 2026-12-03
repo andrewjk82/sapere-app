@@ -505,6 +505,48 @@
             "school": "Willoughby Girls High School",
             "year": "2016"
           }
+        },
+        {
+          "id": "nsbhs11-y9-yr-q7-c",
+          "type": "mc",
+          "stem": "Vincent travels to school every day by train. The probability the train is late by five or more minutes is \\(7\\%\\) on Mondays and \\(13\\%\\) on Tuesdays. Assuming independence, find the probability that the train is late by five minutes or more on either day, but not both.",
+          "options": [
+            "\\(0.1818\\)",
+            "\\(0.2000\\)",
+            "\\(0.0091\\)",
+            "\\(0.1909\\)"
+          ],
+          "answer": 0,
+          "hint": "Draw a tree diagram and add the probabilities of the two \"exactly one late\" branches: \\(P(L, L') + P(L', L) = (0.07 \\times 0.87) + (0.93 \\times 0.13)\\).",
+          "keyPoints": [
+            {
+              "text": "either day, but not both",
+              "note": "Add P(late Mon, on-time Tue) + P(on-time Mon, late Tue)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the probabilities for late (\\(L\\)) and not late (\\(L'\\)) on each day and draw the probability tree diagram.",
+              "work": "\\(\\text{Mon: } 0.07, 0.93; \\quad \\text{Tue: } 0.13, 0.87\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><text x=\"115\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Mon</text><text x=\"215\" y=\"18\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\">Tue</text><line x1=\"30\" y1=\"100\" x2=\"115\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"30\" y1=\"100\" x2=\"115\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"130\" y1=\"55\" x2=\"210\" y2=\"35\" stroke=\"#64748b\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"55\" x2=\"210\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"130\" y1=\"145\" x2=\"210\" y2=\"125\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"130\" y1=\"145\" x2=\"210\" y2=\"165\" stroke=\"#64748b\" stroke-width=\"1.6\"/><rect x=\"50.6\" y=\"54.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"68\" y=\"66\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">0.07</text><rect x=\"50.6\" y=\"126.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"68\" y=\"138\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">0.93</text><rect x=\"155.7\" y=\"25.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"172\" y=\"36\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111\" text-anchor=\"middle\">0.13</text><rect x=\"154.6\" y=\"66.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"172\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">0.87</text><rect x=\"154.6\" y=\"112.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"172\" y=\"124\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">0.13</text><rect x=\"155.7\" y=\"157.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"172\" y=\"168\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"11\" fill=\"#111\" text-anchor=\"middle\">0.87</text><text x=\"122\" y=\"59\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" text-anchor=\"middle\">L</text><text x=\"122\" y=\"149\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"13\" text-anchor=\"middle\">L'</text><text x=\"225\" y=\"39\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">L</text><text x=\"225\" y=\"79\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\">L' (0.0609)</text><text x=\"225\" y=\"129\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\">L (0.1209)</text><text x=\"225\" y=\"169\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\">L'</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the blue branch (late Monday, not late Tuesday).",
+              "work": "\\(P(L, L') = 0.07 \\times 0.87 = 0.0609\\)"
+            },
+            {
+              "explain": "Calculate the red branch (not late Monday, late Tuesday).",
+              "work": "\\(P(L', L) = 0.93 \\times 0.13 = 0.1209\\)"
+            },
+            {
+              "explain": "Add both mutually exclusive probabilities.",
+              "work": "\\(0.0609 + 0.1209 = 0.1818\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

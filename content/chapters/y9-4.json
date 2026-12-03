@@ -3606,6 +3606,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-di",
+          "type": "mc",
+          "stem": "Fully factorise \\(4a^2 + 10a\\).",
+          "options": [
+            "\\(2a(2a + 5)\\)",
+            "\\(2(2a^2 + 5a)\\)",
+            "\\(a(4a + 10)\\)",
+            "\\(4a(a + 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Take out the highest common factor of both terms, which is \\(2a\\).",
+          "keyPoints": [
+            {
+              "text": "4a^2 + 10a",
+              "note": "HCF = 2a."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(4a^2\\) and \\(10a\\).",
+              "work": "\\(\\text{HCF}(4a^2, 10a) = 2a\\)"
+            },
+            {
+              "explain": "Divide each term by \\(2a\\) to find what goes inside the brackets.",
+              "work": "\\(\\frac{4a^2}{2a} = 2a, \\quad \\frac{10a}{2a} = 5\\)"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "\\(2a(2a + 5)\\)"
+            },
+            {
+              "explain": "Check by expanding: \\(2a(2a + 5) = 4a^2 + 10a\\).",
+              "work": "\\(2a(2a + 5)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4193,6 +4232,45 @@
             {
               "explain": "Check that \\(1 + x^2y^2\\) is a sum of squares and cannot be factorised further over the reals.",
               "work": "\\((1 - xy)(1 + xy)(1 + x^2y^2)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q1-dii",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^2 - 36\\).",
+          "options": [
+            "\\((x - 6)(x + 6)\\)",
+            "\\((x - 6)^2\\)",
+            "\\((x - 18)(x + 2)\\)",
+            "\\((x + 6)^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise \\(x^2 - 6^2\\) as a difference of two squares: \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 36",
+              "note": "Difference of two squares: x^2 - 6^2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(36\\) as \\(6^2\\).",
+              "work": "\\(x^2 - 36 = x^2 - 6^2\\)"
+            },
+            {
+              "explain": "Apply the difference of two squares identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "\\((x - 6)(x + 6)\\)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x^2 + 6x - 6x - 36 = x^2 - 36\\).",
+              "work": "\\((x - 6)(x + 6)\\)"
+            },
+            {
+              "explain": "State the factorised result.",
+              "work": "\\((x - 6)(x + 6)\\)"
             }
           ],
           "timeLimit": 60,

@@ -366,6 +366,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q3-b",
+          "type": "mc",
+          "stem": "Use your calculator to find \\(\\tan 78.4^\\circ\\) correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(4.872\\)",
+            "\\(4.871\\)",
+            "\\(0.980\\)",
+            "\\(0.205\\)"
+          ],
+          "answer": 0,
+          "hint": "Make sure your calculator is in DEGREE (DEG) mode, press \\(\\tan(78.4)\\), and round to \\(3\\) decimal places.",
+          "keyPoints": [
+            {
+              "text": "3\\) decimal places",
+              "note": "Check the 4th decimal digit (6 ≥ 5) to round up."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Ensure the calculator is set to degrees (DEG).",
+              "work": "\\(\\text{Mode: DEG}\\)"
+            },
+            {
+              "explain": "Evaluate \\(\\tan 78.4^\\circ\\).",
+              "work": "\\(\\tan 78.4^\\circ = 4.871620\\ldots\\)"
+            },
+            {
+              "explain": "Check the fourth decimal digit (\\(6 \\ge 5\\)) to round the third decimal digit up.",
+              "work": "\\(4.872\\)"
+            },
+            {
+              "explain": "State the rounded value.",
+              "work": "\\(4.872\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2047,6 +2086,142 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q3-c",
+          "type": "mc",
+          "stem": "Find \\(x\\) in the right-angled triangle shown, correct to three significant figures.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 178\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"55,155 235,155 235,38\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 223.0 155.0 L 223.0 143.0 L 235.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 55.0 155.0 L 81.8 137.6 A 32 32 0 0 1 87.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 81.8 137.6 A 32 32 0 0 1 87.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"130\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">6 cm</text><text x=\"260\" y=\"102\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">x</text><text x=\"108\" y=\"147\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">37°</text></svg>"
+          },
+          "options": [
+            "\\(3.61\\text{ cm}\\)",
+            "\\(4.79\\text{ cm}\\)",
+            "\\(4.52\\text{ cm}\\)",
+            "\\(9.97\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Relative to \\(37^\\circ\\), \\(x\\) is Opposite and \\(6\\text{ cm}\\) is the Hypotenuse, so use \\(\\sin 37^\\circ = \\frac{x}{6}\\).",
+          "keyPoints": [
+            {
+              "text": "three significant figures",
+              "note": "Round 3.61089... to 3 s.f."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the Opposite side \\(x\\) (red) and Hypotenuse \\(6\\text{ cm}\\) (blue) relative to \\(37^\\circ\\).",
+              "work": "\\(\\text{Opp} = x, \\quad \\text{Hyp} = 6\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 178\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"55,155 235,155 235,38\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 223.0 155.0 L 223.0 143.0 L 235.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 55.0 155.0 L 81.8 137.6 A 32 32 0 0 1 87.0 155.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 81.8 137.6 A 32 32 0 0 1 87.0 155.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"155\" x2=\"235\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"3.6\"/><line x1=\"235\" y1=\"155\" x2=\"235\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"3.6\"/><text x=\"130\" y=\"84\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"15\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">Hyp = 6 cm</text><text x=\"260\" y=\"102\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">Opp = x</text><text x=\"108\" y=\"147\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">37°</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the sine ratio \\(\\sin\\theta = \\frac{\\text{Opp}}{\\text{Hyp}}\\).",
+              "work": "\\(\\sin 37^\\circ = \\frac{x}{6}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(6\\).",
+              "work": "\\(x = 6\\sin 37^\\circ \\approx 3.6109\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to \\(3\\) significant figures.",
+              "work": "\\(3.61\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q3-d",
+          "type": "mc",
+          "stem": "If \\(\\sin\\theta = -\\dfrac{1}{\\sqrt{6}}\\) and \\(\\tan\\theta > 0\\), find the exact value of \\(\\cos\\theta\\).",
+          "options": [
+            "\\(-\\sqrt{\\dfrac{5}{6}}\\)",
+            "\\(\\sqrt{\\dfrac{5}{6}}\\)",
+            "\\(-\\dfrac{1}{\\sqrt{5}}\\)",
+            "\\(-\\dfrac{5}{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(\\sin\\theta < 0\\) and \\(\\tan\\theta > 0\\) places \\(\\theta\\) in the 3rd quadrant (where \\(\\cos\\theta < 0\\)). Use Pythagoras to find the adjacent side.",
+          "keyPoints": [
+            {
+              "text": "\\sin\\theta = -\\dfrac{1}{\\sqrt{6}}",
+              "note": "Opposite = -1, Hypotenuse = sqrt(6)."
+            },
+            {
+              "text": "\\tan\\theta > 0",
+              "note": "With sin < 0 and tan > 0, θ is in Quadrant 3 (cos < 0)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Determine the quadrant: \\(\\sin\\theta < 0\\) and \\(\\tan\\theta > 0\\) only occur together in the 3rd quadrant, so \\(\\cos\\theta\\) is negative.",
+              "work": "\\(\\theta \\in \\text{Quadrant 3} \\implies \\cos\\theta < 0\\)"
+            },
+            {
+              "explain": "Draw a 3rd-quadrant reference triangle with opposite \\(-1\\) (blue) and hypotenuse \\(\\sqrt{6}\\) (red), and use Pythagoras to find the adjacent side \\(x\\) (green).",
+              "work": "\\(x^2 + 1^2 = (\\sqrt{6})^2 \\implies x^2 = 5 \\implies x = -\\sqrt{5}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 275 170\" width=\"65%\" height=\"auto\" style=\"max-width:358px;display:block;margin:0 auto;\"><polygon points=\"200,52 70,52 70,128\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><line x1=\"25\" y1=\"52\" x2=\"255\" y2=\"52\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"160\" x2=\"200\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 250.0 54.8 L 255.0 52.0 L 250.0 49.3\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 202.8 23.0 L 200.0 18.0 L 197.3 23.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"200\" y1=\"52\" x2=\"70\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"70\" y1=\"52\" x2=\"70\" y2=\"128\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"200\" y1=\"52\" x2=\"70\" y2=\"52\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><path d=\"M 80.0 52.0 L 80.0 62.0 L 70.0 62.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"105.5\" y=\"25.9\" width=\"59.0\" height=\"17.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"135\" y=\"38\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"13\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">x = -√5</text><rect x=\"34.2\" y=\"81.1\" width=\"23.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"46\" y=\"94\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">-1</text><rect x=\"138.2\" y=\"93.1\" width=\"23.7\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"150\" y=\"106\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">√6</text><rect x=\"201.1\" y=\"122.6\" width=\"61.8\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"232\" y=\"134\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">3rd Quad</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(\\cos\\theta = \\frac{\\text{Adj}}{\\text{Hyp}}\\) with the negative sign.",
+              "work": "\\(\\cos\\theta = -\\frac{\\sqrt{5}}{\\sqrt{6}}\\)"
+            },
+            {
+              "explain": "Combine under a single square root.",
+              "work": "\\(\\cos\\theta = -\\sqrt{\\frac{5}{6}}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q8-bi",
+          "type": "mc",
+          "stem": "In the \\(30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ\\) triangle shown (legs \\(x, y\\) and hypotenuse \\(z\\)), which exact trigonometric ratios prove that \\(y = \\sqrt{3}x\\) and \\(z = 2x\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 192\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><polygon points=\"55,155 235,155 235,51\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 223.0 155.0 L 223.0 143.0 L 235.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 55.0 155.0 L 79.2 141.0 A 28 28 0 0 1 83.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 79.2 141.0 A 28 28 0 0 1 83.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 235.0 51.0 L 235.0 77.0 A 26 26 0 0 1 212.5 64.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 235.0 77.0 A 26 26 0 0 1 212.5 64.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"108\" y=\"147\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" text-anchor=\"middle\">30°</text><text x=\"215\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">60°</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\">x</text><text x=\"145\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">y</text><text x=\"132\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#111\" font-weight=\"400\" text-anchor=\"middle\">z</text></svg>"
+          },
+          "options": [
+            "\\(\\tan 60^\\circ = \\dfrac{y}{x} = \\sqrt{3}\\) and \\(\\cos 60^\\circ = \\dfrac{x}{z} = \\dfrac{1}{2}\\).",
+            "\\(\\sin 60^\\circ = \\dfrac{y}{x} = \\sqrt{3}\\) and \\(\\tan 60^\\circ = \\dfrac{x}{z} = \\dfrac{1}{2}\\).",
+            "\\(\\cos 60^\\circ = \\dfrac{y}{x} = \\sqrt{3}\\) and \\(\\sin 60^\\circ = \\dfrac{x}{z} = \\dfrac{1}{2}\\).",
+            "\\(\\tan 30^\\circ = \\dfrac{y}{x} = \\sqrt{3}\\) and \\(\\cos 30^\\circ = \\dfrac{x}{z} = \\dfrac{1}{2}\\)."
+          ],
+          "answer": 0,
+          "hint": "Relative to \\(60^\\circ\\), \\(y\\) is Opposite, \\(x\\) is Adjacent, and \\(z\\) is the Hypotenuse.",
+          "keyPoints": [
+            {
+              "text": "y = \\sqrt{3}x\\) and \\(z = 2x",
+              "note": "Use exact values tan 60° = sqrt(3) and cos 60° = 1/2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Relative to \\(60^\\circ\\) (highlighted in red), \\(y\\) (blue) is Opposite, \\(x\\) is Adjacent, and \\(z\\) (red) is Hypotenuse.",
+              "work": "\\(\\text{Opp} = y, \\quad \\text{Adj} = x, \\quad \\text{Hyp} = z\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 295 192\" width=\"65%\" height=\"auto\" style=\"max-width:384px;display:block;margin:0 auto;\"><polygon points=\"55,155 235,155 235,51\" fill=\"#eff6ff\" stroke=\"#111\" stroke-width=\"2\"/><path d=\"M 223.0 155.0 L 223.0 143.0 L 235.0 143.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><path d=\"M 55.0 155.0 L 79.2 141.0 A 28 28 0 0 1 83.0 155.0 Z\" fill=\"rgba(0,0,0,0.05)\" stroke=\"none\"/><path d=\"M 79.2 141.0 A 28 28 0 0 1 83.0 155.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.4\"/><path d=\"M 235.0 51.0 L 235.0 77.0 A 26 26 0 0 1 212.5 64.0 Z\" fill=\"rgba(220,38,38,0.25)\" stroke=\"none\"/><path d=\"M 235.0 77.0 A 26 26 0 0 1 212.5 64.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"155\" x2=\"235\" y2=\"51\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"55\" y1=\"155\" x2=\"235\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><text x=\"108\" y=\"147\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" text-anchor=\"middle\">30°</text><text x=\"215\" y=\"92\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">60°</text><text x=\"252\" y=\"108\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\">x</text><text x=\"145\" y=\"176\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\">y = √3 x</text><text x=\"132\" y=\"92\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"16\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\">z = 2x</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the exact value \\(\\tan 60^\\circ = \\sqrt{3} = \\frac{y}{x}\\) to express \\(y\\) in terms of \\(x\\).",
+              "work": "\\(\\frac{y}{x} = \\sqrt{3} \\implies y = \\sqrt{3}x\\)"
+            },
+            {
+              "explain": "Use the exact value \\(\\cos 60^\\circ = \\frac{1}{2} = \\frac{x}{z}\\) to express \\(z\\) in terms of \\(x\\).",
+              "work": "\\(\\frac{x}{z} = \\frac{1}{2} \\implies z = 2x\\)"
+            },
+            {
+              "explain": "Both relationships are proved.",
+              "work": "\\(y = \\sqrt{3}x \\quad \\text{and} \\quad z = 2x\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3707,6 +3882,100 @@
             {
               "explain": "Round to \\(1\\) decimal place.",
               "work": "\\(x = 8.3\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q3-ei",
+          "type": "mc",
+          "stem": "A flagpole stands at one corner \\(P\\) of a level square field \\(PQRS\\), each side being \\(120\\text{ m}\\) long. If the angle of elevation to the top of the pole from \\(Q\\) is \\(13^\\circ 19'\\), find the height of the flagpole, correct to the nearest centimetre.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"235,118 125,118 45,158 155,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"235\" y1=\"118\" x2=\"235\" y2=\"38\" stroke=\"#111\" stroke-width=\"2.4\"/><rect x=\"235\" y=\"38\" width=\"42\" height=\"24\" fill=\"#1e3a8a\" stroke=\"#111\" stroke-width=\"1\"/><line x1=\"235\" y1=\"38\" x2=\"253\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"253\" y1=\"38\" x2=\"235\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M 225.0 118.0 L 225.0 108.0 L 235.0 108.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"248\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">P</text><text x=\"114\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">Q</text><text x=\"32\" y=\"164\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">R</text><text x=\"158\" y=\"175\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">S</text></svg>"
+          },
+          "options": [
+            "\\(28.40\\text{ m}\\)",
+            "\\(27.64\\text{ m}\\)",
+            "\\(28.44\\text{ m}\\)",
+            "\\(29.15\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "In the vertical right-angled triangle above side \\(QP = 120\\text{ m}\\), use \\(\\tan 13^\\circ 19' = \\frac{h}{120}\\).",
+          "keyPoints": [
+            {
+              "text": "120\\text{ m}",
+              "note": "Horizontal distance QP = 120 m."
+            },
+            {
+              "text": "nearest centimetre",
+              "note": "1 cm = 0.01 m, so round metres to 2 d.p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the vertical right-angled triangle \\(\\triangle TQP\\) (shaded blue) with horizontal base \\(QP = 120\\text{ m}\\) and angle of elevation \\(13^\\circ 19'\\).",
+              "work": "\\(\\tan 13^\\circ 19' = \\frac{h}{120}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"125,118 235,118 235,38\" fill=\"#dbeafe\" fill-opacity=\"0.7\"/><polygon points=\"235,118 125,118 45,158 155,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"235\" y1=\"118\" x2=\"235\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"235\" y=\"38\" width=\"42\" height=\"24\" fill=\"#1e3a8a\" stroke=\"#111\" stroke-width=\"1\"/><line x1=\"235\" y1=\"38\" x2=\"253\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"253\" y1=\"38\" x2=\"235\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M 225.0 118.0 L 225.0 108.0 L 235.0 108.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"118\" x2=\"235\" y2=\"38\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"125\" y1=\"118\" x2=\"235\" y2=\"118\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"159.2\" y=\"98.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"180\" y=\"110\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\" text-anchor=\"middle\">120 m</text><rect x=\"140.8\" y=\"84.6\" width=\"48.3\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"165\" y=\"96\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">13°19'</text><rect x=\"211.0\" y=\"67.1\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"222\" y=\"80\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">h</text><text x=\"248\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">P</text><text x=\"114\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">Q</text><text x=\"32\" y=\"164\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">R</text><text x=\"158\" y=\"175\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply both sides by \\(120\\).",
+              "work": "\\(h = 120\\tan 13^\\circ 19'\\)"
+            },
+            {
+              "explain": "Evaluate on a calculator (\\(13^\\circ 19' = 13 + \\frac{19}{60} \\approx 13.3167^\\circ\\)).",
+              "work": "\\(h \\approx 28.4037\\text{ m}\\)"
+            },
+            {
+              "explain": "Round to the nearest centimetre (\\(2\\) decimal places in metres).",
+              "work": "\\(28.40\\text{ m}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q3-eii",
+          "type": "mc",
+          "stem": "A flagpole stands at one corner \\(P\\) of a level square field \\(PQRS\\) of side \\(120\\text{ m}\\), with angle of elevation \\(13^\\circ 19'\\) from \\(Q\\). Find its angle of elevation from the opposite corner \\(R\\) (to the nearest minute).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"235,118 125,118 45,158 155,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"235\" y1=\"118\" x2=\"235\" y2=\"38\" stroke=\"#111\" stroke-width=\"2.4\"/><rect x=\"235\" y=\"38\" width=\"42\" height=\"24\" fill=\"#1e3a8a\" stroke=\"#111\" stroke-width=\"1\"/><line x1=\"235\" y1=\"38\" x2=\"253\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"253\" y1=\"38\" x2=\"235\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M 225.0 118.0 L 225.0 108.0 L 235.0 108.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"248\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">P</text><text x=\"114\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">Q</text><text x=\"32\" y=\"164\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">R</text><text x=\"158\" y=\"175\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">S</text></svg>"
+          },
+          "options": [
+            "\\(9^\\circ 30'\\)",
+            "\\(13^\\circ 19'\\)",
+            "\\(6^\\circ 40'\\)",
+            "\\(18^\\circ 44'\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the diagonal \\(PR = 120\\sqrt{2}\\text{ m}\\) across the square field, then use \\(\\tan\\phi = \\frac{h}{PR} = \\frac{120\\tan 13^\\circ 19'}{120\\sqrt{2}}\\).",
+          "keyPoints": [
+            {
+              "text": "square field \\(PQRS\\)",
+              "note": "Diagonal PR = 120*sqrt(2) by Pythagoras."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Pythagoras's theorem in right-angled triangle \\(\\triangle PSR\\) (shaded green) to find the diagonal \\(PR\\).",
+              "work": "\\(PR = \\sqrt{120^2 + 120^2} = 120\\sqrt{2}\\text{ m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 305 185\" width=\"65%\" height=\"auto\" style=\"max-width:397px;display:block;margin:0 auto;\"><polygon points=\"45,158 235,118 235,38\" fill=\"#fee2e2\" fill-opacity=\"0.6\"/><polygon points=\"235,118 155,158 45,158\" fill=\"#dcfce7\" fill-opacity=\"0.55\"/><polygon points=\"235,118 125,118 45,158 155,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"235\" y1=\"118\" x2=\"235\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"235\" y=\"38\" width=\"42\" height=\"24\" fill=\"#1e3a8a\" stroke=\"#111\" stroke-width=\"1\"/><line x1=\"235\" y1=\"38\" x2=\"253\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"253\" y1=\"38\" x2=\"235\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M 225.0 118.0 L 225.0 108.0 L 235.0 108.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"158\" x2=\"235\" y2=\"118\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"45\" y1=\"158\" x2=\"235\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><rect x=\"110.4\" y=\"136.6\" width=\"75.2\" height=\"16.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"148\" y=\"148\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" font-weight=\"700\" fill=\"#15803d\" text-anchor=\"middle\">PR = 120√2</text><rect x=\"84.0\" y=\"121.1\" width=\"22.0\" height=\"18.0\" rx=\"3\" fill=\"#fff\" fill-opacity=\"0.92\"/><text x=\"95\" y=\"134\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"14\" font-weight=\"700\" fill=\"#dc2626\" text-anchor=\"middle\">φ</text><text x=\"248\" y=\"122\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">P</text><text x=\"114\" y=\"112\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">Q</text><text x=\"32\" y=\"164\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">R</text><text x=\"158\" y=\"175\" font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\" font-size=\"15\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "In vertical right-angled triangle \\(\\triangle TRP\\) (shaded red), write \\(\\tan\\phi = \\frac{h}{PR}\\) using \\(h = 120\\tan 13^\\circ 19'\\).",
+              "work": "\\(\\tan\\phi = \\frac{120\\tan 13^\\circ 19'}{120\\sqrt{2}} = \\frac{\\tan 13^\\circ 19'}{\\sqrt{2}}\\)"
+            },
+            {
+              "explain": "Evaluate and take the inverse tangent.",
+              "work": "\\(\\tan\\phi \\approx 0.167367 \\implies \\phi = \\tan^{-1}(0.167367) \\approx 9.5015^\\circ\\)"
+            },
+            {
+              "explain": "Convert \\(0.5015^\\circ\\) to minutes (\\(0.5015 \\times 60 \\approx 30.1'\\)) and round to the nearest minute.",
+              "work": "\\(9^\\circ 30'\\)"
             }
           ],
           "timeLimit": 60,

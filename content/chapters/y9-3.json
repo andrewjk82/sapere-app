@@ -7932,6 +7932,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q3-a",
+          "type": "mc",
+          "stem": "Mrs Short has a taxable income of \\(\\$86\\,770\\). Using the tax table shown, find her tax payable.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 174\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"8\" width=\"420\" height=\"26\" fill=\"#f1f5f9\"/><line x1=\"10\" y1=\"8\" x2=\"430\" y2=\"8\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"34\" x2=\"430\" y2=\"34\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"60\" x2=\"430\" y2=\"60\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"430\" y2=\"86\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"430\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"430\" y2=\"138\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"8\" x2=\"10\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"155\" y1=\"8\" x2=\"155\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"430\" y1=\"8\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"18\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Taxable income</text><text x=\"163\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Tax on this income</text><text x=\"18\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$0 — $6,000</text><text x=\"163\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">Nil</text><text x=\"18\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$6,001 — $37,000</text><text x=\"163\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">15c for each $1 over $6,000</text><text x=\"18\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$37,001 — $80,000</text><text x=\"163\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$4,650 plus 30c for each $1 over $37,000</text><text x=\"18\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$80,001 — $180,000</text><text x=\"163\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$17,550 plus 37c for each $1 over $80,000</text><text x=\"18\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$180,001 and over</text><text x=\"163\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$54,550 plus 45c for each $1 over $180,000</text></svg>"
+          },
+          "options": [
+            "\\(\\$20\\,054.90\\)",
+            "\\(\\$17\\,550.00\\)",
+            "\\(\\$32\\,104.90\\)",
+            "\\(\\$19\\,581.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Locate \\(\\$86\\,770\\) in the \\(\\$80\\,001\\text{–}\\$180\\,000\\) bracket and compute \\(\\$17\\,550 + 0.37 \\times (86\\,770 - 80\\,000)\\).",
+          "keyPoints": [
+            {
+              "text": "\\$86\\,770",
+              "note": "Falls in the $80,001 — $180,000 bracket."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the matching tax bracket in the table (highlighted in blue): \\(\\$80\\,001\\text{–}\\$180\\,000\\).",
+              "work": "\\(\\text{Tax} = \\$17\\,550 + 0.37(\\text{income} - 80\\,000)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 174\" width=\"65%\" height=\"auto\" style=\"max-width:572px;display:block;margin:0 auto;\"><rect x=\"10\" y=\"8\" width=\"420\" height=\"26\" fill=\"#f1f5f9\"/><rect x=\"10\" y=\"112\" width=\"420\" height=\"26\" fill=\"#dbeafe\"/><line x1=\"10\" y1=\"8\" x2=\"430\" y2=\"8\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"34\" x2=\"430\" y2=\"34\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"60\" x2=\"430\" y2=\"60\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"430\" y2=\"86\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"430\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"430\" y2=\"138\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"8\" x2=\"10\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"155\" y1=\"8\" x2=\"155\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><line x1=\"430\" y1=\"8\" x2=\"430\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"18\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Taxable income</text><text x=\"163\" y=\"26\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"700\">Tax on this income</text><text x=\"18\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$0 — $6,000</text><text x=\"163\" y=\"52\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">Nil</text><text x=\"18\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$6,001 — $37,000</text><text x=\"163\" y=\"78\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">15c for each $1 over $6,000</text><text x=\"18\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$37,001 — $80,000</text><text x=\"163\" y=\"104\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$4,650 plus 30c for each $1 over $37,000</text><text x=\"18\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1d4ed8\" font-weight=\"700\">$80,001 — $180,000</text><text x=\"163\" y=\"130\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1d4ed8\" font-weight=\"700\">$17,550 plus 37c for each $1 over $80,000</text><text x=\"18\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$180,001 and over</text><text x=\"163\" y=\"156\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#111\" font-weight=\"400\">$54,550 plus 45c for each $1 over $180,000</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the amount over \\(\\$80\\,000\\).",
+              "work": "\\(86\\,770 - 80\\,000 = 6\\,770\\)"
+            },
+            {
+              "explain": "Multiply by \\(0.37\\) (37 cents per dollar).",
+              "work": "\\(0.37 \\times 6\\,770 = 2\\,504.90\\)"
+            },
+            {
+              "explain": "Add the base tax \\(\\$17\\,550\\).",
+              "work": "\\(17\\,550 + 2\\,504.90 = \\$20\\,054.90\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

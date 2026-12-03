@@ -12971,6 +12971,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q4-a",
+          "type": "mc",
+          "stem": "Find the radius of a sphere with volume \\(1\\,220\\text{ cm}^3\\), correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(6.6\\text{ cm}\\)",
+            "\\(17.1\\text{ cm}\\)",
+            "\\(8.3\\text{ cm}\\)",
+            "\\(5.3\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(V = 1220\\) into \\(V = \\frac{4}{3}\\pi r^3\\), solve for \\(r^3 = \\frac{1220 \\times 3}{4\\pi}\\), then take the cube root.",
+          "keyPoints": [
+            {
+              "text": "sphere with volume \\(1\\,220\\text{ cm}^3\\)",
+              "note": "Use V = (4/3)πr^3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the volume formula for a sphere and substitute \\(V = 1220\\).",
+              "work": "\\(1220 = \\frac{4}{3}\\pi r^3\\)"
+            },
+            {
+              "explain": "Multiply by \\(3\\) and divide by \\(4\\pi\\) to isolate \\(r^3\\).",
+              "work": "\\(r^3 = \\frac{1220 \\times 3}{4\\pi} = \\frac{915}{\\pi} \\approx 291.2535\\)"
+            },
+            {
+              "explain": "Take the cube root of both sides.",
+              "work": "\\(r = \\sqrt[3]{291.2535} \\approx 6.6286\\text{ cm}\\)"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\(6.6\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -17545,6 +17584,49 @@
             {
               "explain": "Add the like terms (\\(\\approx 301.6\\text{ cm}^2\\)).",
               "work": "\\(\\text{SA} = 96\\pi\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y9-yr-q4-b",
+          "type": "mc",
+          "stem": "A cone has a diameter of \\(16\\text{ cm}\\) and perpendicular height of \\(15\\text{ cm}\\). Calculate the curved surface area of the cone in terms of \\(\\pi\\).",
+          "options": [
+            "\\(136\\pi\\text{ cm}^2\\)",
+            "\\(200\\pi\\text{ cm}^2\\)",
+            "\\(120\\pi\\text{ cm}^2\\)",
+            "\\(272\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Halve the diameter to get \\(r = 8\\text{ cm}\\), find the slant height \\(s = \\sqrt{8^2 + 15^2} = 17\\text{ cm}\\), then use \\(\\text{CSA} = \\pi r s\\).",
+          "keyPoints": [
+            {
+              "text": "diameter of \\(16\\text{ cm}\\)",
+              "note": "r = 8 cm."
+            },
+            {
+              "text": "curved surface area",
+              "note": "Only the curved part: πrs (do not add the base πr^2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius by halving the diameter.",
+              "work": "\\(r = \\frac{16}{2} = 8\\text{ cm}\\)"
+            },
+            {
+              "explain": "Use Pythagoras's theorem to find the slant height \\(s\\) from \\(r = 8\\) and \\(h = 15\\).",
+              "work": "\\(s = \\sqrt{8^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17\\text{ cm}\\)"
+            },
+            {
+              "explain": "Substitute \\(r = 8\\) and \\(s = 17\\) into the curved surface area formula \\(\\text{CSA} = \\pi r s\\).",
+              "work": "\\(\\text{CSA} = \\pi \\times 8 \\times 17\\)"
+            },
+            {
+              "explain": "Multiply \\(8 \\times 17 = 136\\).",
+              "work": "\\(136\\pi\\text{ cm}^2\\)"
             }
           ],
           "timeLimit": 60,
