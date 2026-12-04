@@ -4228,6 +4228,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sd-q3b",
+          "type": "mc",
+          "stem": "The 2-tiered birthday cake weighs \\(2\\text{ kg}\\) in total. If the birthday boy cuts a \\(45^\\circ\\) wedge slice straight down through the cake from the centre, what weight of cake is he eating?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 48 95 L 48 140 A 72 16 0 0 0 192 140 L 192 95 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"95\" rx=\"72\" ry=\"16\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 72 48 L 72 92 A 48 12 0 0 0 168 92 L 168 48 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"48\" rx=\"48\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"35.9\" y=\"13.4\" width=\"168.2\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Top: d = 20 cm (r = 10 cm)</text><rect x=\"26.7\" y=\"155.4\" width=\"186.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"166\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Bottom: d = 30 cm (r = 15 cm)</text><rect x=\"194.6\" y=\"61.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><rect x=\"194.6\" y=\"109.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"120\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text></svg>"
+          },
+          "options": [
+            "\\(125\\text{ g}\\)",
+            "\\(250\\text{ g}\\)",
+            "\\(500\\text{ g}\\)",
+            "\\(400\\text{ g}\\)"
+          ],
+          "answer": 1,
+          "hint": "A 45° slice is 45°/360° = 1/8 of the whole circular cake! Find 1/8 of 2 kg (2000 g).",
+          "keyPoints": [
+            {
+              "text": "\\(2\\text{ kg}\\)",
+              "note": "Convert to grams: \\(2\\text{ kg} = 2000\\text{ g}\\)."
+            },
+            {
+              "text": "\\(45^\\circ\\) wedge slice",
+              "note": "Fraction of the full cake is \\(\\frac{45}{360} = \\frac{1}{8}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express the \\(45^\\circ\\) slice (shaded red) as a fraction of a full \\(360^\\circ\\) circle.",
+              "work": "\\frac{45^\\circ}{360^\\circ} = \\frac{1}{8}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 48 95 L 48 140 A 72 16 0 0 0 192 140 L 192 95 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"95\" rx=\"72\" ry=\"16\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 72 48 L 72 92 A 48 12 0 0 0 168 92 L 168 48 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"48\" rx=\"48\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 120.0 48.0 L 151.1 16.9 A 44 44 0 0 1 164.0 48.0 Z\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"146.3\" y=\"27.4\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"38\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">45° = 1/8</text><rect x=\"35.9\" y=\"13.4\" width=\"168.2\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Top: d = 20 cm (r = 10 cm)</text><rect x=\"26.7\" y=\"155.4\" width=\"186.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"166\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Bottom: d = 30 cm (r = 15 cm)</text><rect x=\"194.6\" y=\"61.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><rect x=\"194.6\" y=\"109.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"120\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the total weight of the cake from kilograms to grams.",
+              "work": "2\\text{ kg} = 2000\\text{ g}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{8}\\) by \\(2000\\text{ g}\\).",
+              "work": "\\frac{1}{8} \\times 2000 = 250\\text{ g}"
+            },
+            {
+              "explain": "State the weight of the slice.",
+              "work": "250\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

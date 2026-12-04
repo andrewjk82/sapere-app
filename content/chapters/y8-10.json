@@ -8485,6 +8485,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sd-q2",
+          "type": "mc",
+          "stem": "The table shows the approximate distances of the planets from the Sun. The distance of Mars from the Sun is \\(1.5\\) times Earth's distance. How many times further is Uranus from the Sun than Earth?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 215\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"215\" fill=\"#ffffff\"/><rect x=\"12\" y=\"8\" width=\"286\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"68\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Planet</text><text x=\"210\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Approx. Distance from Sun</text><rect x=\"12\" y=\"32\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"47\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Mercury</text><text x=\"134\" y=\"47\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">50 million km</text><rect x=\"12\" y=\"54\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"69\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Venus</text><text x=\"134\" y=\"69\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">100 million km</text><rect x=\"12\" y=\"76\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"91\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Earth</text><text x=\"134\" y=\"91\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">150 million km</text><rect x=\"12\" y=\"98\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Mars</text><text x=\"134\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">225 million km</text><rect x=\"12\" y=\"120\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Jupiter</text><text x=\"134\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">775 million km</text><rect x=\"12\" y=\"142\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"157\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Saturn</text><text x=\"134\" y=\"157\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">1.5 billion km</text><rect x=\"12\" y=\"164\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"179\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Uranus</text><text x=\"134\" y=\"179\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">3 billion km</text><rect x=\"12\" y=\"186\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Neptune</text><text x=\"134\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">4.5 billion km</text><line x1=\"124\" y1=\"8\" x2=\"124\" y2=\"208\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          },
+          "options": [
+            "\\(2\\)",
+            "\\(200\\)",
+            "\\(30\\)",
+            "\\(20\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert BOTH distances into the same unit first! 3 billion km = 3000 million km, then divide 3000 million by 150 million.",
+          "keyPoints": [
+            {
+              "text": "Uranus from the Sun than Earth",
+              "note": "Uranus = \\(3\\text{ billion km} = 3000\\text{ million km}\\); Earth = \\(150\\text{ million km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the distances of Earth (blue) and Uranus (yellow) from the table.",
+              "work": "\\text{Earth} = 150\\text{ million km}, \\quad \\text{Uranus} = 3\\text{ billion km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 215\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"215\" fill=\"#ffffff\"/><rect x=\"12\" y=\"8\" width=\"286\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"68\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Planet</text><text x=\"210\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Approx. Distance from Sun</text><rect x=\"12\" y=\"32\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"47\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Mercury</text><text x=\"134\" y=\"47\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">50 million km</text><rect x=\"12\" y=\"54\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"69\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Venus</text><text x=\"134\" y=\"69\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">100 million km</text><rect x=\"12\" y=\"76\" width=\"286\" height=\"22\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"91\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\">Earth</text><text x=\"134\" y=\"91\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\">150 million km</text><rect x=\"12\" y=\"98\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Mars</text><text x=\"134\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">225 million km</text><rect x=\"12\" y=\"120\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Jupiter</text><text x=\"134\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">775 million km</text><rect x=\"12\" y=\"142\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"157\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Saturn</text><text x=\"134\" y=\"157\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">1.5 billion km</text><rect x=\"12\" y=\"164\" width=\"286\" height=\"22\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"179\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\">Uranus</text><text x=\"134\" y=\"179\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"11\" fill=\"#1e293b\">3 billion km</text><rect x=\"12\" y=\"186\" width=\"286\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"22\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">Neptune</text><text x=\"134\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"normal\" font-size=\"11\" fill=\"#334155\">4.5 billion km</text><line x1=\"124\" y1=\"8\" x2=\"124\" y2=\"208\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Convert \\(3\\text{ billion km}\\) into millions using \\(1\\text{ billion} = 1000\\text{ million}\\).",
+              "work": "3\\text{ billion} = 3000\\text{ million}"
+            },
+            {
+              "explain": "Divide Uranus's distance by Earth's distance (both in millions of km).",
+              "work": "\\frac{3000}{150}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "20\\text{ times further}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

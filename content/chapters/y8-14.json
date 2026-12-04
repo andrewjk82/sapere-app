@@ -605,6 +605,52 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sd-q1a",
+          "type": "mc",
+          "stem": "A steel mains water pipe for a town has an external diameter of \\(1.8\\text{ metres}\\) and an internal steel wall thickness of \\(2\\text{ cm}\\). Which description accurately specifies its cross-section?",
+          "options": [
+            "Two concentric circles forming a ring (annulus) with outer radius \\(0.90\\text{ m}\\) and inner radius \\(0.88\\text{ m}\\)",
+            "Two concentric circles forming a ring (annulus) with outer radius \\(1.80\\text{ m}\\) and inner radius \\(1.78\\text{ m}\\)",
+            "Two concentric circles forming a ring (annulus) with outer radius \\(0.90\\text{ m}\\) and inner radius \\(0.86\\text{ m}\\)",
+            "A single solid circle of radius \\(0.90\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Halve the external diameter (1.8 m) to get outer radius R = 0.90 m, convert 2 cm to 0.02 m, and subtract 0.02 m from R to get inner radius r = 0.88 m.",
+          "keyPoints": [
+            {
+              "text": "external diameter of \\(1.8\\text{ metres}\\)",
+              "note": "Outer radius is half the diameter: \\(R = 0.90\\text{ m}\\)."
+            },
+            {
+              "text": "thickness of \\(2\\text{ cm}\\)",
+              "note": "Convert to metres: \\(2\\text{ cm} = 0.02\\text{ m}\\), so \\(r = 0.90 - 0.02 = 0.88\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the external diameter (\\(1.8\\text{ m}\\)) to find the outer radius \\(R\\) (red).",
+              "work": "R = \\frac{1.8}{2} = 0.90\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 185\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><defs><marker id=\"arrD1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"240\" height=\"185\" fill=\"#ffffff\"/><circle cx=\"120\" cy=\"92\" r=\"66\" fill=\"#93c5fd\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"120\" cy=\"92\" r=\"54\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"120\" cy=\"92\" r=\"2.5\" fill=\"#1e293b\"/><line x1=\"120\" y1=\"92\" x2=\"186\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"120\" y1=\"92\" x2=\"66\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2\"/><rect x=\"119.2\" y=\"71.4\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"154\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">R = 0.90 m</text><rect x=\"57.2\" y=\"97.4\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"92\" y=\"108\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1d4ed8\" text-anchor=\"middle\">r = 0.88 m</text><rect x=\"23.6\" y=\"163.4\" width=\"192.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Wall thickness = 0.02 m (2 cm)</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the wall thickness from centimetres to metres.",
+              "work": "2\\text{ cm} = 0.02\\text{ m}"
+            },
+            {
+              "explain": "Subtract the wall thickness from the outer radius to find the inner radius \\(r\\) (blue).",
+              "work": "r = 0.90 - 0.02 = 0.88\\text{ m}"
+            },
+            {
+              "explain": "Thus the cross-section is an annulus (ring) with outer radius \\(0.90\\text{ m}\\) and inner radius \\(0.88\\text{ m}\\).",
+              "work": "R = 0.90\\text{ m}, \\quad r = 0.88\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1426,6 +1472,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sc-q8a",
+          "type": "mc",
+          "stem": "The circle below of radius \\(2\\text{ cm}\\) has one quadrant extended to form a right-angle corner. What is the exact perimeter of the shape?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 185 165\" width=\"65%\" height=\"auto\" style=\"max-width:241px;display:block;margin:0 auto;\"><rect width=\"185\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 88 32 L 140 32 L 140 84 A 52 52 0 1 1 88 32 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "\\((3\\pi + 2)\\text{ cm}\\)",
+            "\\((6\\pi + 4)\\text{ cm}\\)",
+            "\\((3\\pi + 4)\\text{ cm}\\)",
+            "\\((4\\pi + 4)\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "The outer boundary consists of 3/4 of the circle's circumference (3/4 × 2π × 2 = 3π cm) plus 2 straight sides of the extended corner (2 + 2 = 4 cm).",
+          "keyPoints": [
+            {
+              "text": "radius \\(2\\text{ cm}\\)",
+              "note": "Each straight edge of the extended corner equals the radius \\(2\\text{ cm}\\)."
+            },
+            {
+              "text": "exact perimeter",
+              "note": "Add \\(\\frac{3}{4}\\) of the circumference and the two straight edges."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the curved boundary (highlighted in blue): it is \\(\\frac{3}{4}\\) of a circle of radius \\(r = 2\\text{ cm}\\).",
+              "work": "L_1 = \\frac{3}{4} \\times 2\\pi r = \\frac{3}{4} \\times 2\\pi(2) = 3\\pi\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 185 165\" width=\"65%\" height=\"auto\" style=\"max-width:241px;display:block;margin:0 auto;\"><rect width=\"185\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 88.0 84.0 L 140.0 84.0 A 52 52 0 1 1 88.0 32.0 Z\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><rect x=\"88\" y=\"32\" width=\"52\" height=\"52\" fill=\"#fef3c7\" opacity=\"0.6\"/><polyline points=\"88,32 140,32 140,84\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><rect x=\"97.7\" y=\"11.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"114\" y=\"22\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">2 cm</text><rect x=\"143.7\" y=\"47.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"160\" y=\"58\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">2 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the two straight outer edges forming the right angle (highlighted in red): each has length equal to the radius, \\(2\\text{ cm}\\).",
+              "work": "L_2 = 2 + 2 = 4\\text{ cm}"
+            },
+            {
+              "explain": "Add the curved and straight lengths together.",
+              "work": "P = (3\\pi + 4)\\text{ cm}"
+            },
+            {
+              "explain": "Note that \\(3\\pi + 4 \\approx 13.42\\text{ cm}\\).",
+              "work": "P = (3\\pi + 4)\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1977,6 +2072,49 @@
             {
               "explain": "State the exact base area with units.",
               "work": "4\\pi\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sc-q6",
+          "type": "mc",
+          "stem": "A circle has an area of \\(40\\text{ cm}^2\\). What is the diameter (correct to \\(2\\) decimal places)?",
+          "options": [
+            "\\(7.14\\text{ cm}\\)",
+            "\\(3.57\\text{ cm}\\)",
+            "\\(12.73\\text{ cm}\\)",
+            "\\(6.32\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Solve \\(\\pi r^2 = 40\\) for \\(r\\) first (\\(r = \\sqrt{\\frac{40}{\\pi}} \\approx 3.568\\text{ cm}\\)), then DOUBLE \\(r\\) to get the diameter!",
+          "keyPoints": [
+            {
+              "text": "area of \\(40\\text{ cm}^2\\)",
+              "note": "Set \\(\\pi r^2 = 40\\) to find the radius first."
+            },
+            {
+              "text": "diameter",
+              "note": "Do not stop at \\(r\\)—multiply \\(r\\) by 2 to get \\(d\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the area of a circle formula and substitute \\(A = 40\\).",
+              "work": "\\pi r^2 = 40"
+            },
+            {
+              "explain": "Divide by \\(\\pi\\) and take the positive square root to find the radius \\(r\\).",
+              "work": "r = \\sqrt{\\frac{40}{\\pi}} \\approx 3.5682\\text{ cm}"
+            },
+            {
+              "explain": "Double the radius to find the diameter \\(d = 2r\\).",
+              "work": "d = 2 \\times 3.5682 = 7.1365\\text{ cm}"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "d \\approx 7.14\\text{ cm}"
             }
           ],
           "timeLimit": 60,
@@ -2978,6 +3116,51 @@
             {
               "explain": "Add the straight and curved sections to get the exact length of the rubber band.",
               "work": "\\text{Total length} = (42 + 14\\pi)\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sc-q8b",
+          "type": "mc",
+          "stem": "The circle below of radius \\(2\\text{ cm}\\) has one quadrant extended to form a right-angle corner. What is the exact area of the shape?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 185 165\" width=\"65%\" height=\"auto\" style=\"max-width:241px;display:block;margin:0 auto;\"><rect width=\"185\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 88 32 L 140 32 L 140 84 A 52 52 0 1 1 88 32 Z\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "\\((4\\pi + 4)\\text{ cm}^2\\)",
+            "\\((3\\pi + 2)\\text{ cm}^2\\)",
+            "\\((12\\pi + 4)\\text{ cm}^2\\)",
+            "\\((3\\pi + 4)\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Split the shape into a 3/4 circle of radius 2 cm (area 3/4 × π × 2² = 3π cm²) plus a 2 cm × 2 cm square in the top-right corner (area 4 cm²).",
+          "keyPoints": [
+            {
+              "text": "exact area",
+              "note": "Add the \\(\\frac{3}{4}\\) circle area and the \\(2 \\times 2\\) corner square area."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the shape into a \\(\\frac{3}{4}\\) circle (shaded blue, \\(r = 2\\text{ cm}\\)) and a \\(2\\text{ cm} \\times 2\\text{ cm}\\) square (shaded yellow).",
+              "work": "A = A_1 + A_2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 185 165\" width=\"65%\" height=\"auto\" style=\"max-width:241px;display:block;margin:0 auto;\"><rect width=\"185\" height=\"165\" fill=\"#ffffff\"/><path d=\"M 88.0 84.0 L 140.0 84.0 A 52 52 0 1 1 88.0 32.0 Z\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"88\" y=\"32\" width=\"52\" height=\"52\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.6\"/><rect x=\"41.2\" y=\"89.4\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"76\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1d4ed8\" text-anchor=\"middle\">3/4 circle</text><rect x=\"94.6\" y=\"51.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"114\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">2 × 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the \\(\\frac{3}{4}\\) circle.",
+              "work": "A_1 = \\frac{3}{4} \\times \\pi \\times 2^2 = 3\\pi\\text{ cm}^2"
+            },
+            {
+              "explain": "Calculate the area of the \\(2\\text{ cm} \\times 2\\text{ cm}\\) square.",
+              "work": "A_2 = 2 \\times 2 = 4\\text{ cm}^2"
+            },
+            {
+              "explain": "Add both areas together.",
+              "work": "A = (3\\pi + 4)\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

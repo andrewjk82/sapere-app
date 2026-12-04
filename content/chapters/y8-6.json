@@ -9297,6 +9297,322 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q1",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x + 2}{x^2 + 3x + 2}\\) fully.",
+          "options": [
+            "\\(\\frac{1}{x + 2}\\)",
+            "\\(x + 1\\)",
+            "\\(\\frac{1}{3x}\\)",
+            "\\(\\frac{1}{x + 1}\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise the quadratic denominator x² + 3x + 2 = (x + 1)(x + 2) first, then cancel the common factor (x + 2).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 3x + 2",
+              "note": "Factorises to \\((x + 1)(x + 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the denominator \\(x^2 + 3x + 2\\) using two numbers with product \\(2\\) and sum \\(3\\): \\(1\\) and \\(2\\).",
+              "work": "x^2 + 3x + 2 = (x + 1)(x + 2)"
+            },
+            {
+              "explain": "Rewrite the algebraic fraction in factored form.",
+              "work": "\\frac{x + 2}{(x + 1)(x + 2)}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\) from numerator and denominator (leaving \\(1\\) in the numerator).",
+              "work": "\\frac{1}{x + 1}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{1}{x + 1}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q2",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2x - 5}{3x} \\times \\frac{6x^2}{4x - 10}\\) fully.",
+          "options": [
+            "\\(x\\)",
+            "\\(2x\\)",
+            "\\(\\frac{x}{2}\\)",
+            "\\(x^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor 2 out of (4x − 10) = 2(2x − 5), then cancel (2x − 5), cancel 3 × 2 = 6 with 6, and cancel x into x²!",
+          "keyPoints": [
+            {
+              "text": "4x - 10",
+              "note": "Factor out 2 to reveal \\(2(2x - 5)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor \\(2\\) out of the denominator \\(4x - 10 = 2(2x - 5)\\).",
+              "work": "\\frac{2x - 5}{3x} \\times \\frac{6x^2}{2(2x - 5)}"
+            },
+            {
+              "explain": "Cancel the common binomial factor \\((2x - 5)\\).",
+              "work": "\\frac{1}{3x} \\times \\frac{6x^2}{2} = \\frac{6x^2}{6x}"
+            },
+            {
+              "explain": "Divide \\(6 \\div 6 = 1\\) and simplify \\(\\frac{x^2}{x} = x\\).",
+              "work": "x"
+            },
+            {
+              "explain": "State the simplified result.",
+              "work": "x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q3",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{5x}{6} \\div \\frac{3x^2}{4} \\times \\frac{4}{5}\\) fully.",
+          "options": [
+            "\\(\\frac{4}{9x}\\)",
+            "\\(\\frac{8}{9x}\\)",
+            "\\(\\frac{2}{9x}\\)",
+            "\\(\\frac{8x}{9}\\)"
+          ],
+          "answer": 1,
+          "hint": "Work left to right: flip ONLY the fraction immediately after the ÷ sign (3x²/4 becomes 4/(3x²)), then multiply and cancel.",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{3x^2}{4}",
+              "note": "Flip only this fraction to \\(\\frac{4}{3x^2}\\); keep \\(\\times \\frac{4}{5}\\) unchanged."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division by \\(\\frac{3x^2}{4}\\) into multiplication by its reciprocal \\(\\frac{4}{3x^2}\\).",
+              "work": "\\frac{5x}{6} \\times \\frac{4}{3x^2} \\times \\frac{4}{5}"
+            },
+            {
+              "explain": "Cancel the common factor \\(5\\) and one factor of \\(x\\).",
+              "work": "\\frac{1}{6} \\times \\frac{4}{3x} \\times \\frac{4}{1} = \\frac{16}{18x}"
+            },
+            {
+              "explain": "Divide numerator and denominator by \\(2\\).",
+              "work": "\\frac{8}{9x}"
+            },
+            {
+              "explain": "Confirm no further cancellation is possible.",
+              "work": "\\frac{8}{9x}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q4",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x + 3}{x^2 - 9} - \\frac{x + 3}{x - 3} \\times \\frac{2}{x + 3}\\) fully.",
+          "options": [
+            "\\(\\frac{3}{x - 3}\\)",
+            "\\(-\\frac{1}{x + 3}\\)",
+            "\\(-\\frac{1}{x - 3}\\)",
+            "\\(\\frac{1}{x - 3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Follow order of operations: simplify the first fraction by factoring x² − 9 = (x − 3)(x + 3) to get 1/(x − 3), cancel (x + 3) in the product to get 2/(x − 3), then subtract!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 9",
+              "note": "Difference of two squares: \\((x - 3)(x + 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise \\(x^2 - 9 = (x - 3)(x + 3)\\) in the first fraction and cancel \\((x + 3)\\).",
+              "work": "\\frac{x + 3}{(x - 3)(x + 3)} = \\frac{1}{x - 3}"
+            },
+            {
+              "explain": "Simplify the product on the right by cancelling \\((x + 3)\\).",
+              "work": "\\frac{x + 3}{x - 3} \\times \\frac{2}{x + 3} = \\frac{2}{x - 3}"
+            },
+            {
+              "explain": "Subtract the two fractions, which now share the same denominator \\((x - 3)\\).",
+              "work": "\\frac{1}{x - 3} - \\frac{2}{x - 3} = \\frac{1 - 2}{x - 3}"
+            },
+            {
+              "explain": "Simplify the numerator.",
+              "work": "-\\frac{1}{x - 3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q5",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^3 - x}{x^2 - 1} - (x - 1)\\) fully.",
+          "options": [
+            "\\(-1\\)",
+            "\\(2x - 1\\)",
+            "\\(x + 1\\)",
+            "\\(1\\)"
+          ],
+          "answer": 3,
+          "hint": "Factor x out of the numerator (x³ − x = x(x² − 1)), cancel (x² − 1) to leave just x, then compute x − (x − 1) = x − x + 1 = 1!",
+          "keyPoints": [
+            {
+              "text": "x^3 - x",
+              "note": "Take out \\(x\\): \\(x(x^2 - 1)\\), which cancels directly with the denominator!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor \\(x\\) out of the numerator \\(x^3 - x\\).",
+              "work": "\\frac{x(x^2 - 1)}{x^2 - 1} - (x - 1)"
+            },
+            {
+              "explain": "Cancel the common factor \\((x^2 - 1)\\) (for \\(x \\neq \\pm 1\\)).",
+              "work": "x - (x - 1)"
+            },
+            {
+              "explain": "Expand the negative bracket: \\(-(x - 1) = -x + 1\\).",
+              "work": "x - x + 1"
+            },
+            {
+              "explain": "Simplify to get the constant answer.",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q6",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 - 5x + 6}{x^2 - 9} + \\frac{1}{x + 3}\\) fully.",
+          "options": [
+            "\\(\\frac{x - 1}{x + 3}\\)",
+            "\\(\\frac{x - 2}{x + 3}\\)",
+            "\\(\\frac{x - 3}{x + 3}\\)",
+            "\\(\\frac{x + 1}{x + 3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both numerator and denominator of the first fraction: (x − 2)(x − 3) / [(x − 3)(x + 3)]. Cancel (x − 3) to get (x − 2)/(x + 3), then add 1/(x + 3)!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 5x + 6",
+              "note": "Factorises to \\((x - 2)(x - 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(x^2 - 5x + 6 = (x - 2)(x - 3)\\) and denominator \\(x^2 - 9 = (x - 3)(x + 3)\\).",
+              "work": "\\frac{(x - 2)(x - 3)}{(x - 3)(x + 3)} + \\frac{1}{x + 3}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x - 3)\\) from the first fraction.",
+              "work": "\\frac{x - 2}{x + 3} + \\frac{1}{x + 3}"
+            },
+            {
+              "explain": "Add the numerators over the common denominator \\((x + 3)\\).",
+              "work": "\\frac{(x - 2) + 1}{x + 3}"
+            },
+            {
+              "explain": "Simplify the numerator.",
+              "work": "\\frac{x - 1}{x + 3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sb-q7",
+          "type": "mc",
+          "stem": "Simplify \\((m^3 - m^5) \\div m^3 + \\frac{m^2 - 1}{2}\\) fully.",
+          "options": [
+            "\\(\\frac{3 - 3m^2}{2}\\)",
+            "\\(\\frac{1 - m^2}{2}\\)",
+            "\\(\\frac{m^2 - 1}{2}\\)",
+            "\\(\\frac{1 + m^2}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide each term in (m³ − m⁵) by m³ first to get (1 − m²), rewrite it over denominator 2 as (2 − 2m²)/2, then add (m² − 1)/2.",
+          "keyPoints": [
+            {
+              "text": "(m^3 - m^5) \\div m^3",
+              "note": "Divide BOTH terms by \\(m^3\\): \\(1 - m^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide each term of \\((m^3 - m^5)\\) by \\(m^3\\).",
+              "work": "\\frac{m^3}{m^3} - \\frac{m^5}{m^3} = 1 - m^2"
+            },
+            {
+              "explain": "Rewrite the expression with a common denominator of \\(2\\).",
+              "work": "\\frac{2(1 - m^2)}{2} + \\frac{m^2 - 1}{2}"
+            },
+            {
+              "explain": "Expand and combine the numerators.",
+              "work": "\\frac{2 - 2m^2 + m^2 - 1}{2}"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\frac{1 - m^2}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sd-q4",
+          "type": "mc",
+          "stem": "An engineer with a flat battery on his calculator wants to evaluate \\(\\frac{144^{\\frac{1}{2}}(x^2 - 9)(x^4)^4 (4y^{16})^{0.5}(x^2 - 3x - 4)}{2y(x + 3)(x^2 - 7x + 12) \\times 3x^{16} y^{-4} \\times 4y^{10}} - xy\\) when \\(x = 4.48\\) and \\(y = 4.74\\). What exact answer should he get?",
+          "options": [
+            "\\(0\\)",
+            "\\(9.22\\)",
+            "\\(4.74\\)",
+            "\\(4.48\\)"
+          ],
+          "answer": 2,
+          "hint": "DO NOT substitute first! Simplify all powers and factorise every quadratic: almost every factor cancels out, reducing the huge fraction to y(x + 1) = xy + y, and subtracting xy leaves just y!",
+          "keyPoints": [
+            {
+              "text": "x = 4.48",
+              "note": "Simplify algebraically before substituting—\\(x\\) cancels completely!"
+            },
+            {
+              "text": "y = 4.74",
+              "note": "After simplifying, the entire expression equals \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerator powers and factorise both quadratics: \\(144^{\\frac{1}{2}} = 12\\), \\((x^4)^4 = x^{16}\\), \\((4y^{16})^{0.5} = 2y^8\\), \\(x^2 - 9 = (x - 3)(x + 3)\\), and \\(x^2 - 3x - 4 = (x - 4)(x + 1)\\).",
+              "work": "\\text{Num} = 24x^{16} y^8 (x - 3)(x + 3)(x - 4)(x + 1)"
+            },
+            {
+              "explain": "Simplify the denominator: \\(2 \\times 3 \\times 4 = 24\\), \\(y^{1 - 4 + 10} = y^7\\), and \\(x^2 - 7x + 12 = (x - 3)(x - 4)\\).",
+              "work": "\\text{Den} = 24x^{16} y^7 (x + 3)(x - 3)(x - 4)"
+            },
+            {
+              "explain": "Cancel all matching factors (\\(24, x^{16}, y^7, (x + 3), (x - 3), (x - 4)\\)) from numerator and denominator.",
+              "work": "y(x + 1) - xy = xy + y - xy = y"
+            },
+            {
+              "explain": "Substitute \\(y = 4.74\\) to get the exact value.",
+              "work": "y = 4.74"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

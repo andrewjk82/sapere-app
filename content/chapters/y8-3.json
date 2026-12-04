@@ -4607,6 +4607,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q1",
+          "type": "mc",
+          "stem": "Fully simplify \\((9x^6)^2\\).",
+          "options": [
+            "\\(81x^{12}\\)",
+            "\\(18x^{12}\\)",
+            "\\(81x^8\\)",
+            "\\(9x^{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Square BOTH the coefficient 9 (9² = 81) and the variable power x⁶ ((x⁶)² = x¹²).",
+          "keyPoints": [
+            {
+              "text": "\\((9x^6)^2\\)",
+              "note": "Apply the power of 2 to both 9 and \\(x^6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-product index law \\((ab)^n = a^n b^n\\).",
+              "work": "(9x^6)^2 = 9^2 \\times (x^6)^2"
+            },
+            {
+              "explain": "Square the coefficient \\(9\\).",
+              "work": "9^2 = 81"
+            },
+            {
+              "explain": "Use the power-of-a-power law \\((x^m)^n = x^{mn}\\) on \\((x^6)^2\\).",
+              "work": "(x^6)^2 = x^{6 \\times 2} = x^{12}"
+            },
+            {
+              "explain": "Combine both factors.",
+              "work": "81x^{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q3",
+          "type": "mc",
+          "stem": "Fully simplify \\(3(x^7 y)^2 \\div 3x^{12} y^0\\) (where \\(x, y \\neq 0\\)).",
+          "options": [
+            "\\(x^2 y\\)",
+            "\\(x^{26} y^2\\)",
+            "\\(x^2 y^2\\)",
+            "\\(3x^2 y^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Expand (x⁷y)² = x¹⁴y² first, remember y⁰ = 1, cancel 3 ÷ 3 = 1, and subtract indices on x (14 − 12 = 2).",
+          "keyPoints": [
+            {
+              "text": "(x^7 y)^2",
+              "note": "Expands to \\(x^{14} y^2\\)."
+            },
+            {
+              "text": "y^0",
+              "note": "By the zero index law, \\(y^0 = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the squared bracket \\((x^7 y)^2 = x^{14} y^2\\) and substitute \\(y^0 = 1\\).",
+              "work": "\\frac{3x^{14} y^2}{3x^{12} \\times 1}"
+            },
+            {
+              "explain": "Cancel the common factor \\(3\\) in numerator and denominator.",
+              "work": "\\frac{x^{14} y^2}{x^{12}}"
+            },
+            {
+              "explain": "Subtract the indices of \\(x\\): \\(14 - 12 = 2\\).",
+              "work": "x^{14 - 12} y^2 = x^2 y^2"
+            },
+            {
+              "explain": "State the fully simplified expression.",
+              "work": "x^2 y^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7413,6 +7495,162 @@
             {
               "explain": "State the exact value.",
               "work": "3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q2",
+          "type": "mc",
+          "stem": "Fully simplify \\(49(x^{-2})^{-2}\\).",
+          "options": [
+            "\\(7x^4\\)",
+            "\\(49x^4\\)",
+            "\\(\\frac{49}{x^4}\\)",
+            "\\(49x^{-4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice the outer exponent −2 applies only to (x^(−2)), not to 49. Multiply the exponents: (−2) × (−2) = +4.",
+          "keyPoints": [
+            {
+              "text": "(x^{-2})^{-2}",
+              "note": "Multiply exponents: \\((-2) \\times (-2) = +4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep the coefficient \\(49\\) outside the brackets unchanged.",
+              "work": "49 \\times (x^{-2})^{-2}"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((a^m)^n = a^{mn}\\).",
+              "work": "(x^{-2})^{-2} = x^{(-2) \\times (-2)}"
+            },
+            {
+              "explain": "Multiply the two negative exponents: \\((-2)(-2) = +4\\).",
+              "work": "x^4"
+            },
+            {
+              "explain": "Combine with the coefficient \\(49\\).",
+              "work": "49x^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q4",
+          "type": "mc",
+          "stem": "Fully simplify \\(\\left(x^{-\\frac{2}{3}}\\right)^{-6}\\).",
+          "options": [
+            "\\(x^{-4}\\)",
+            "\\(x^9\\)",
+            "\\(\\frac{1}{x^4}\\)",
+            "\\(x^4\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the power-of-a-power law and multiply the exponents: (−2/3) × (−6) = +12/3 = +4.",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(x^{-\\frac{2}{3}}\\right)^{-6}\\)",
+              "note": "Multiply \\(-\\frac{2}{3}\\) by \\(-6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-power index law \\((a^m)^n = a^{mn}\\).",
+              "work": "x^{\\left(-\\frac{2}{3}\\right) \\times (-6)}"
+            },
+            {
+              "explain": "Multiply the two negative numbers to get a positive exponent.",
+              "work": "\\left(-\\frac{2}{3}\\right)(-6) = \\frac{12}{3}"
+            },
+            {
+              "explain": "Simplify the fraction \\(\\frac{12}{3} = 4\\).",
+              "work": "4"
+            },
+            {
+              "explain": "Write the simplified power.",
+              "work": "x^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q5",
+          "type": "mc",
+          "stem": "Fully simplify \\((2x)^{-8} \\times (4x)^4\\).",
+          "options": [
+            "\\(\\frac{1}{x^4}\\)",
+            "\\(\\frac{16}{x^4}\\)",
+            "\\(\\frac{1}{16x^4}\\)",
+            "\\(x^4\\)"
+          ],
+          "answer": 0,
+          "hint": "Write 4 as 2² so (4x)⁴ = (2²)⁴ x⁴ = 2⁸ x⁴! Then 2^(−8) × 2⁸ = 2⁰ = 1, leaving x^(−8) × x⁴ = x^(−4) = 1/x⁴.",
+          "keyPoints": [
+            {
+              "text": "(4x)^4",
+              "note": "Rewrite \\(4 = 2^2\\) so \\(4^4 = (2^2)^4 = 2^8\\), which cancels \\(2^{-8}\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-product law to both brackets.",
+              "work": "2^{-8} x^{-8} \\times 4^4 x^4"
+            },
+            {
+              "explain": "Rewrite \\(4\\) as \\(2^2\\) so both numerical factors share base \\(2\\).",
+              "work": "4^4 = (2^2)^4 = 2^8"
+            },
+            {
+              "explain": "Combine the powers of \\(2\\) and the powers of \\(x\\) by adding indices.",
+              "work": "2^{-8 + 8} x^{-8 + 4} = 2^0 x^{-4} = 1 \\times x^{-4}"
+            },
+            {
+              "explain": "Express with positive indices.",
+              "work": "\\frac{1}{x^4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q7",
+          "type": "mc",
+          "stem": "Write \\((\\sqrt[5]{7})^{10}\\) as a whole number.",
+          "options": [
+            "\\(343\\)",
+            "\\(7\\)",
+            "\\(49\\)",
+            "\\(14\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite the 5th root as a fractional index: (7^(1/5))¹⁰ = 7^(10/5) = 7² = 49.",
+          "keyPoints": [
+            {
+              "text": "whole number",
+              "note": "Convert \\(\\sqrt[5]{7}\\) to \\(7^{\\frac{1}{5}}\\) and multiply exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the \\(5\\text{th}\\) root using a fractional index: \\(\\sqrt[5]{7} = 7^{\\frac{1}{5}}\\).",
+              "work": "\\left(7^{\\frac{1}{5}}\\right)^{10}"
+            },
+            {
+              "explain": "Apply the power-of-a-power law by multiplying the exponents.",
+              "work": "7^{\\frac{1}{5} \\times 10} = 7^{\\frac{10}{5}}"
+            },
+            {
+              "explain": "Simplify the exponent \\(\\frac{10}{5} = 2\\).",
+              "work": "7^2"
+            },
+            {
+              "explain": "Evaluate \\(7^2\\) as a whole number.",
+              "work": "49"
             }
           ],
           "timeLimit": 60,

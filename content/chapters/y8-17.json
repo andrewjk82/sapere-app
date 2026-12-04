@@ -5726,6 +5726,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sa-q6",
+          "type": "mc",
+          "stem": "Fully simplify \\((e^x + 2)(e^x - 2)\\).",
+          "options": [
+            "\\(2e^x - 4\\)",
+            "\\(e^{2x} - 4\\)",
+            "\\(e^{x^2} - 4\\)",
+            "\\(e^{2x} + 4\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the difference of two squares (a + b)(a − b) = a² − b² with a = e^x and b = 2. Note (e^x)² = e^(2x), NOT e^(x²)!",
+          "keyPoints": [
+            {
+              "text": "\\((e^x + 2)(e^x - 2)\\)",
+              "note": "Difference of two squares: \\((e^x)^2 - 2^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the difference-of-two-squares pattern \\((a + b)(a - b) = a^2 - b^2\\) with \\(a = e^x\\) and \\(b = 2\\).",
+              "work": "(e^x)^2 - 2^2"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((e^x)^2 = e^{x \\times 2} = e^{2x}\\).",
+              "work": "e^{2x} - 2^2"
+            },
+            {
+              "explain": "Evaluate \\(2^2 = 4\\).",
+              "work": "e^{2x} - 4"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "e^{2x} - 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
