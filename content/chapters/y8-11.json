@@ -3773,6 +3773,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3b-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(5 + p - (2p - 1)\\).",
+          "options": [
+            "\\(4 - p\\)",
+            "\\(6 - p\\)",
+            "\\(6 + 3p\\)",
+            "\\(4 + p\\)"
+          ],
+          "answer": 1,
+          "hint": "Distribute the negative sign (−1) to BOTH terms inside the brackets: −(2p − 1) = −2p + 1, then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "- (2p - 1)",
+              "note": "Multiplying \\(-1\\) by \\(-1\\) gives \\(+1\\), not \\(-1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Treat the minus sign in front of the brackets as multiplying by \\(-1\\).",
+              "work": "5 + p - 1(2p - 1)"
+            },
+            {
+              "explain": "Expand the brackets carefully: \\(-1 \\times 2p = -2p\\) and \\(-1 \\times (-1) = +1\\).",
+              "work": "5 + p - 2p + 1"
+            },
+            {
+              "explain": "Group the constant terms together and the \\(p\\) terms together.",
+              "work": "(5 + 1) + (p - 2p)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "6 - p"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

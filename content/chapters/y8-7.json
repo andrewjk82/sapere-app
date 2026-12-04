@@ -4050,6 +4050,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2b",
+          "type": "mc",
+          "stem": "Find \\(310\\%\\) of \\(3\\).",
+          "options": [
+            "\\(0.93\\)",
+            "\\(9.3\\)",
+            "\\(93\\)",
+            "\\(930\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 310% to a decimal by dividing by 100 (310% = 3.1), then multiply by 3.",
+          "keyPoints": [
+            {
+              "text": "\\(310\\%\\)",
+              "note": "Percent means out of 100: \\(310\\% = \\frac{310}{100} = 3.1\\)."
+            },
+            {
+              "text": "of \\(3\\)",
+              "note": "The word \"of\" means multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(310\\%\\) as a fraction out of \\(100\\).",
+              "work": "310\\% = \\frac{310}{100}"
+            },
+            {
+              "explain": "Convert the fraction to a decimal.",
+              "work": "\\frac{310}{100} = 3.1"
+            },
+            {
+              "explain": "Multiply \\(3.1\\) by \\(3\\).",
+              "work": "3.1 \\times 3 = 9.3"
+            },
+            {
+              "explain": "Check reasonableness: \\(300\\%\\) of \\(3\\) is \\(9\\), so \\(310\\%\\) of \\(3\\) is slightly more than \\(9\\), namely \\(9.3\\).",
+              "work": "9.3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5128,6 +5171,49 @@
             {
               "explain": "Express \\(\\$1\\,500\\) as a percentage of the \\(\\$12\\,000\\) principal.",
               "work": "\\(\\frac{1\\,500}{12\\,000} \\times 100\\% = 12.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2d",
+          "type": "mc",
+          "stem": "Find the simple interest earned on \\(\\$3000\\) at \\(3\\%\\text{ p.a.}\\) for \\(4\\text{ months}\\).",
+          "options": [
+            "\\(\\$30\\)",
+            "\\(\\$90\\)",
+            "\\(\\$360\\)",
+            "\\(\\$120\\)"
+          ],
+          "answer": 0,
+          "hint": "Use I = P × r × t, making sure to convert 4 months into years: t = 4/12 = 1/3 of a year.",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "Formula: \\(I = P \\times r \\times t\\)."
+            },
+            {
+              "text": "\\(4\\text{ months}\\)",
+              "note": "Since rate is per annum (p.a.), convert months to years: \\(t = \\frac{4}{12}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the principal \\(P\\), annual interest rate \\(r\\), and time \\(t\\) in years.",
+              "work": "P = 3000, \\quad r = 3\\% = 0.03, \\quad t = \\frac{4}{12} = \\frac{1}{3}\\text{ year}"
+            },
+            {
+              "explain": "Write the simple interest formula.",
+              "work": "I = P \\times r \\times t"
+            },
+            {
+              "explain": "Substitute \\(P = 3000\\), \\(r = 0.03\\), and \\(t = \\frac{1}{3}\\).",
+              "work": "I = 3000 \\times 0.03 \\times \\frac{1}{3} = 90 \\times \\frac{1}{3}"
+            },
+            {
+              "explain": "Evaluate to find the simple interest earned.",
+              "work": "I = \\$30"
             }
           ],
           "timeLimit": 60,
@@ -6947,6 +7033,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2a",
+          "type": "mc",
+          "stem": "Increase \\(400\\text{ mm}\\) by \\(5\\frac{4}{5}\\%\\).",
+          "options": [
+            "\\(423.2\\text{ mm}\\)",
+            "\\(420.8\\text{ mm}\\)",
+            "\\(405.8\\text{ mm}\\)",
+            "\\(424\\text{ mm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert 5 4/5% to a decimal percentage (5.8%), find 5.8% of 400 mm, and add it to 400 mm (or multiply 400 by 1.058).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(400\\text{ mm}\\)",
+              "note": "Add the percentage amount to the original 400 mm."
+            },
+            {
+              "text": "\\(5\\frac{4}{5}\\%\\)",
+              "note": "Since \\(\\frac{4}{5} = 0.8\\), this percentage is \\(5.8\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed fraction percentage \\(5\\frac{4}{5}\\%\\) to a decimal percentage.",
+              "work": "5\\frac{4}{5}\\% = 5.8\\%"
+            },
+            {
+              "explain": "Find the percentage multiplier for an increase of \\(5.8\\%\\).",
+              "work": "100\\% + 5.8\\% = 105.8\\% = 1.058"
+            },
+            {
+              "explain": "Multiply \\(400\\text{ mm}\\) by \\(1.058\\).",
+              "work": "400 \\times 1.058 = 423.2"
+            },
+            {
+              "explain": "State the increased length with units.",
+              "work": "423.2\\text{ mm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2c",
+          "type": "mc",
+          "stem": "A block of land is purchased by Phuong and Kevin for \\(\\$1\\,330\\,000\\). Seven years later, they sell it for \\(\\$1\\,640\\,000\\). Calculate their percentage profit, correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(18.9\\%\\)",
+            "\\(23.3\\%\\)",
+            "\\(31.0\\%\\)",
+            "\\(123.3\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the dollar profit (selling price − cost price), then divide by the original cost price ($1 330 000) and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1\\,330\\,000\\)",
+              "note": "This is the original cost price (denominator for percentage profit)."
+            },
+            {
+              "text": "percentage profit",
+              "note": "Use \\(\\frac{\\text{Profit}}{\\text{Cost Price}} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar profit by subtracting the purchase price from the selling price.",
+              "work": "1\\,640\\,000 - 1\\,330\\,000 = 310\\,000"
+            },
+            {
+              "explain": "Write the percentage profit formula using the original purchase price as the base.",
+              "work": "\\text{Percentage profit} = (\\text{Profit} \\div \\text{Cost price}) \\times 100\\%"
+            },
+            {
+              "explain": "Substitute the values and simplify the fraction.",
+              "work": "\\frac{310\\,000}{1\\,330\\,000} \\times 100\\% = \\frac{31}{133} \\times 100\\% \\approx 23.308\\%"
+            },
+            {
+              "explain": "Round the answer to \\(1\\) decimal place.",
+              "work": "23.3\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7373,6 +7545,49 @@
             {
               "explain": "Round to the nearest cent.",
               "work": "\\(\\$113.64\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2e",
+          "type": "mc",
+          "stem": "Eric bought a car DVD system for \\(\\$475\\). If he received a \\(35\\%\\) discount, what was the original cost of the DVD system, correct to the nearest cent?",
+          "options": [
+            "\\(\\$641.25\\)",
+            "\\(\\$730.77\\)",
+            "\\(\\$308.75\\)",
+            "\\(\\$1357.14\\)"
+          ],
+          "answer": 1,
+          "hint": "A 35% discount means Eric paid 65% of the original price. Use the unitary method: divide $475 by 65 to find 1%, then multiply by 100.",
+          "keyPoints": [
+            {
+              "text": "\\(35\\%\\) discount",
+              "note": "Sale price is \\(100\\% - 35\\% = 65\\%\\) of the original cost."
+            },
+            {
+              "text": "original cost",
+              "note": "Never add 35% of $475; divide $475 by 0.65 instead."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original cost that Eric actually paid.",
+              "work": "100\\% - 35\\% = 65\\%"
+            },
+            {
+              "explain": "Set up the equation relating \\(65\\%\\) of the original cost to \\(\\$475\\).",
+              "work": "65\\% \\text{ of original cost} = 475"
+            },
+            {
+              "explain": "Use the unitary method: divide by \\(65\\) to find \\(1\\%\\), then multiply by \\(100\\) to find \\(100\\%\\).",
+              "work": "\\frac{475}{65} \\times 100 = 730.7692\\ldots"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "730.77\\text{ dollars}"
             }
           ],
           "timeLimit": 60,

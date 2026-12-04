@@ -2421,6 +2421,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5b",
+          "type": "mc",
+          "stem": "If \\(s = ut + at^2\\) and \\(s = 60\\), \\(u = 10\\), \\(t = 5\\), find the value of \\(a\\).",
+          "options": [
+            "\\(a = \\frac{2}{5}\\)",
+            "\\(a = 2\\)",
+            "\\(a = \\frac{5}{2}\\)",
+            "\\(a = \\frac{12}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute s = 60, u = 10, and t = 5 into s = ut + at², evaluate ut and t² first, then solve the linear equation for a.",
+          "keyPoints": [
+            {
+              "text": "\\(s = ut + at^2\\)",
+              "note": "Substitute \\(s = 60, u = 10, t = 5\\) and remember to square \\(t\\) before multiplying by \\(a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(s = 60\\), \\(u = 10\\), and \\(t = 5\\) into the formula \\(s = ut + at^2\\).",
+              "work": "60 = (10)(5) + a(5^2)"
+            },
+            {
+              "explain": "Evaluate \\(10 \\times 5 = 50\\) and \\(5^2 = 25\\).",
+              "work": "60 = 50 + 25a"
+            },
+            {
+              "explain": "Subtract \\(50\\) from both sides.",
+              "work": "60 - 50 = 25a \\implies 10 = 25a"
+            },
+            {
+              "explain": "Divide both sides by \\(25\\) and simplify the fraction by dividing numerator and denominator by \\(5\\).",
+              "work": "a = \\frac{10}{25} = \\frac{2}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4501,6 +4540,170 @@
             {
               "explain": "Confirm no further factorisation is possible.",
               "work": "\\(3(2m - 3n)(2m + 3n)\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3b-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2t - 3)^2\\).",
+          "options": [
+            "\\(4t^2 - 9\\)",
+            "\\(4t^2 + 9\\)",
+            "\\(4t^2 - 6t + 9\\)",
+            "\\(4t^2 - 12t + 9\\)"
+          ],
+          "answer": 3,
+          "hint": "Write (2t − 3)² as (2t − 3)(2t − 3) or use (a − b)² = a² − 2ab + b². Don't forget the middle term −2(2t)(3) = −12t.",
+          "keyPoints": [
+            {
+              "text": "\\((2t - 3)^2\\)",
+              "note": "Squaring a binomial produces three terms: \\(a^2 - 2ab + b^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as a product of two identical binomials (or apply \\((a - b)^2 = a^2 - 2ab + b^2\\)).",
+              "work": "(2t - 3)^2 = (2t - 3)(2t - 3)"
+            },
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "2t(2t) + 2t(-3) - 3(2t) - 3(-3)"
+            },
+            {
+              "explain": "Evaluate each of the four products.",
+              "work": "4t^2 - 6t - 6t + 9"
+            },
+            {
+              "explain": "Collect the two like middle terms \\(-6t - 6t = -12t\\).",
+              "work": "4t^2 - 12t + 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3c-i",
+          "type": "mc",
+          "stem": "Factorise fully \\(9mn - 6m^2\\).",
+          "options": [
+            "\\(3(3mn - 2m^2)\\)",
+            "\\(m(9n - 6m)\\)",
+            "\\(3m(3n - 2m)\\)",
+            "\\(3m(3n + 2m)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the highest common factor (HCF) of both the numbers (9 and 6) and the variables (mn and m²), which is 3m.",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the complete HCF (both number and letter factors)."
+            },
+            {
+              "text": "\\(9mn - 6m^2\\)",
+              "note": "HCF of 9 and 6 is 3; HCF of \\(mn\\) and \\(m^2\\) is \\(m\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(9\\) and \\(6\\).",
+              "work": "\\text{HCF}(9, 6) = 3"
+            },
+            {
+              "explain": "Find the highest common variable factor of \\(mn\\) and \\(m^2\\). Both contain \\(m\\).",
+              "work": "\\text{HCF}(9mn, 6m^2) = 3m"
+            },
+            {
+              "explain": "Divide each term by \\(3m\\) to find what remains inside the brackets.",
+              "work": "\\frac{9mn}{3m} = 3n, \\quad \\frac{-6m^2}{3m} = -2m"
+            },
+            {
+              "explain": "Write the fully factorised expression and check by expanding.",
+              "work": "3m(3n - 2m)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3c-ii",
+          "type": "mc",
+          "stem": "Factorise fully \\(18 - 2x^2\\).",
+          "options": [
+            "\\(2(9 - x^2)\\)",
+            "\\(2(3 - x)(3 + x)\\)",
+            "\\(2(3 - x)^2\\)",
+            "\\((9 - x)(2 + 2x)\\)"
+          ],
+          "answer": 1,
+          "hint": "Always look for a common factor first (2), then recognise that 9 − x² is a difference of two squares: 3² − x² = (3 − x)(3 + x).",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "After taking out the common factor 2, factorise the difference of two squares."
+            },
+            {
+              "text": "\\(18 - 2x^2\\)",
+              "note": "Both 18 and 2 are even, so factor out 2 first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(2\\) from both terms.",
+              "work": "18 - 2x^2 = 2(9 - x^2)"
+            },
+            {
+              "explain": "Recognise that \\(9 - x^2\\) is a difference of two squares: \\(3^2 - x^2\\).",
+              "work": "2(3^2 - x^2)"
+            },
+            {
+              "explain": "Apply the difference-of-two-squares identity \\(a^2 - b^2 = (a - b)(a + b)\\) with \\(a = 3\\) and \\(b = x\\).",
+              "work": "9 - x^2 = (3 - x)(3 + x)"
+            },
+            {
+              "explain": "Write the complete factorisation including the factor of \\(2\\).",
+              "work": "2(3 - x)(3 + x)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3c-iii",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^2 - 3x - 10\\).",
+          "options": [
+            "\\((x - 5)(x + 2)\\)",
+            "\\((x + 5)(x - 2)\\)",
+            "\\((x - 10)(x + 1)\\)",
+            "\\((x - 5)(x - 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to −10 and add to −3. Those numbers are −5 and +2.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 3x - 10\\)",
+              "note": "Monic quadratic: find two integers with product \\(-10\\) and sum \\(-3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the product needed (constant term \\(-10\\)) and the sum needed (coefficient of \\(x\\), which is \\(-3\\)).",
+              "work": "p \\times q = -10, \\quad p + q = -3"
+            },
+            {
+              "explain": "List factor pairs of \\(-10\\) whose signs are opposite (since the product is negative) and where the larger-magnitude factor is negative (since the sum is negative).",
+              "work": "(-10, 1) \\to -9; \\quad (-5, 2) \\to -3"
+            },
+            {
+              "explain": "The pair \\(-5\\) and \\(+2\\) satisfies both conditions: \\((-5)(2) = -10\\) and \\(-5 + 2 = -3\\).",
+              "work": "(x - 5)(x + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 2x - 5x - 10 = x^2 - 3x - 10\\).",
+              "work": "(x - 5)(x + 2)"
             }
           ],
           "timeLimit": 60,

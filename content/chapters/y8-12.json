@@ -5490,6 +5490,104 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q4d-iii",
+          "type": "mc",
+          "stem": "In the diagram, \\(AB \\parallel EC\\), \\(AC \\parallel ED\\), and \\(BC = CD\\), with \\(\\angle BAC = \\angle CED\\) already proved. Which congruence test proves \\(\\triangle ABC \\equiv \\triangle ECD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 230\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"230\" fill=\"#ffffff\"/><line x1=\"40\" y1=\"105\" x2=\"260\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"35\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"65\" y1=\"126\" x2=\"215\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"196\" x2=\"190\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"35\" x2=\"165\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 244 100 L 254 105 L 244 110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 244 170 L 254 175 L 244 180\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 149 71 L 160 69 L 154 78 M 157 66 L 168 64 L 162 73\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 124 141 L 135 139 L 129 148 M 132 136 L 143 134 L 137 143\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"196\" y1=\"68\" x2=\"210\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"171\" y1=\"138\" x2=\"185\" y2=\"143\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"84\" y=\"98\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">A</text><text x=\"216\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"197\" y=\"121\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">C</text><text x=\"165\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"72\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"118.9\" y=\"84.1\" width=\"18.1\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"128\" y=\"97\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text></svg>"
+          },
+          "options": [
+            "\\(\\text{SSS}\\)",
+            "\\(\\text{SAS}\\)",
+            "\\(\\text{AAS}\\)",
+            "\\(\\text{RHS}\\)"
+          ],
+          "answer": 2,
+          "hint": "In triangles ABC and ECD, you have two pairs of equal angles (∠BAC = ∠CED and corresponding angles ∠BCA = ∠CDE on AC ∥ ED) plus one pair of equal corresponding sides (BC = CD).",
+          "keyPoints": [
+            {
+              "text": "\\(BC = CD\\)",
+              "note": "One pair of equal corresponding sides (marked with tick marks)."
+            },
+            {
+              "text": "\\(\\triangle ABC \\equiv \\triangle ECD\\)",
+              "note": "Match two pairs of equal angles and one pair of equal sides (AAS)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Shade \\(\\triangle ABC\\) (blue) and \\(\\triangle ECD\\) (yellow). List the first pair of equal angles already proved.",
+              "work": "1.\\; \\angle BAC = \\angle CED \\quad (\\text{proved above})",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 230\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"230\" fill=\"#ffffff\"/><polygon points=\"100,105 215,35 190,105\" fill=\"#dbeafe\" opacity=\"0.45\"/><polygon points=\"75,175 190,105 165,175\" fill=\"#fef3c7\" opacity=\"0.5\"/><path d=\"M 100.0 105.0 L 117.1 94.7 A 20 20 0 0 1 120.0 105.0 Z\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 75.0 175.0 L 92.1 164.7 A 20 20 0 0 1 95.0 175.0 Z\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 190.0 105.0 L 170.0 105.0 A 20 20 0 0 1 196.8 86.2 Z\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 165.0 175.0 L 145.0 175.0 A 20 20 0 0 1 171.8 156.2 Z\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"105\" x2=\"260\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"35\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"65\" y1=\"126\" x2=\"215\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"196\" x2=\"190\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"35\" x2=\"165\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 244 100 L 254 105 L 244 110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 244 170 L 254 175 L 244 180\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 149 71 L 160 69 L 154 78 M 157 66 L 168 64 L 162 73\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 124 141 L 135 139 L 129 148 M 132 136 L 143 134 L 137 143\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"196\" y1=\"68\" x2=\"210\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"171\" y1=\"138\" x2=\"185\" y2=\"143\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"84\" y=\"98\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">A</text><text x=\"216\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"197\" y=\"121\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">C</text><text x=\"165\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"72\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"118.9\" y=\"84.1\" width=\"18.1\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"128\" y=\"97\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the second pair of equal angles (shaded green) using the parallel lines \\(AC \\parallel ED\\) and transversal \\(BCD\\).",
+              "work": "2.\\; \\angle BCA = \\angle CDE \\quad (\\text{corresponding angles, } AC \\parallel ED)"
+            },
+            {
+              "explain": "Identify the pair of equal corresponding sides marked with tick marks on the diagram.",
+              "work": "3.\\; BC = CD \\quad (\\text{given})"
+            },
+            {
+              "explain": "Two angles and a corresponding side are equal in both triangles, so the triangles are congruent by the \\(\\text{AAS}\\) test.",
+              "work": "\\therefore \\triangle ABC \\equiv \\triangle ECD \\quad (\\text{AAS})"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q4d-iv",
+          "type": "mc",
+          "stem": "In the diagram, it has been proved that \\(\\triangle ABC \\equiv \\triangle ECD\\). Which geometric reason explains why \\(ED = AC\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 230\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"230\" fill=\"#ffffff\"/><line x1=\"40\" y1=\"105\" x2=\"260\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"35\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"65\" y1=\"126\" x2=\"215\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"196\" x2=\"190\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"35\" x2=\"165\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 244 100 L 254 105 L 244 110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 244 170 L 254 175 L 244 180\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 149 71 L 160 69 L 154 78 M 157 66 L 168 64 L 162 73\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 124 141 L 135 139 L 129 148 M 132 136 L 143 134 L 137 143\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"196\" y1=\"68\" x2=\"210\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"171\" y1=\"138\" x2=\"185\" y2=\"143\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"84\" y=\"98\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">A</text><text x=\"216\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"197\" y=\"121\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">C</text><text x=\"165\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"72\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"118.9\" y=\"84.1\" width=\"18.1\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"128\" y=\"97\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text></svg>"
+          },
+          "options": [
+            "Corresponding sides of congruent triangles are equal",
+            "Opposite sides of a rectangle are equal",
+            "Parallel lines are always equal in length",
+            "Equal sides are opposite equal right angles"
+          ],
+          "answer": 0,
+          "hint": "Once two triangles are proved congruent, every pair of matching (corresponding) sides has the same length.",
+          "keyPoints": [
+            {
+              "text": "\\(\\triangle ABC \\equiv \\triangle ECD\\)",
+              "note": "Matching vertices are \\(A \\leftrightarrow E\\), \\(B \\leftrightarrow C\\), \\(C \\leftrightarrow D\\)."
+            },
+            {
+              "text": "\\(ED = AC\\)",
+              "note": "Side \\(AC\\) matches side \\(ED\\) in the congruence statement."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Match the corresponding vertices from the congruence statement \\(\\triangle ABC \\equiv \\triangle ECD\\).",
+              "work": "A \\leftrightarrow E, \\quad B \\leftrightarrow C, \\quad C \\leftrightarrow D",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 230\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><rect width=\"310\" height=\"230\" fill=\"#ffffff\"/><polygon points=\"100,105 215,35 190,105\" fill=\"#dbeafe\" opacity=\"0.45\"/><polygon points=\"75,175 190,105 165,175\" fill=\"#fef3c7\" opacity=\"0.5\"/><path d=\"M 100.0 105.0 L 117.1 94.7 A 20 20 0 0 1 120.0 105.0 Z\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 75.0 175.0 L 92.1 164.7 A 20 20 0 0 1 95.0 175.0 Z\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 190.0 105.0 L 170.0 105.0 A 20 20 0 0 1 196.8 86.2 Z\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 165.0 175.0 L 145.0 175.0 A 20 20 0 0 1 171.8 156.2 Z\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"105\" x2=\"260\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"35\" y1=\"175\" x2=\"260\" y2=\"175\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"65\" y1=\"126\" x2=\"215\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"196\" x2=\"190\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"215\" y1=\"35\" x2=\"165\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 244 100 L 254 105 L 244 110\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 244 170 L 254 175 L 244 180\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 149 71 L 160 69 L 154 78 M 157 66 L 168 64 L 162 73\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 124 141 L 135 139 L 129 148 M 132 136 L 143 134 L 137 143\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"196\" y1=\"68\" x2=\"210\" y2=\"73\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"171\" y1=\"138\" x2=\"185\" y2=\"143\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"84\" y=\"98\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">A</text><text x=\"216\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"197\" y=\"121\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">C</text><text x=\"165\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"72\" y=\"195\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"118.9\" y=\"84.1\" width=\"18.1\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"128\" y=\"97\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Check which side of \\(\\triangle ECD\\) corresponds to side \\(AC\\) of \\(\\triangle ABC\\) (both highlighted in red).",
+              "work": "\\text{Side } AC \\text{ (1st and 3rd letters)} \\leftrightarrow \\text{Side } ED \\text{ (1st and 3rd letters)}"
+            },
+            {
+              "explain": "Because congruent triangles are identical in size and shape, all pairs of corresponding sides have equal lengths.",
+              "work": "ED = AC"
+            },
+            {
+              "explain": "State the standard geometric reason.",
+              "work": "ED = AC \\quad (\\text{corresponding sides of congruent triangles are equal})"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

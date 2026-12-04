@@ -4334,6 +4334,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3a-ii",
+          "type": "mc",
+          "stem": "Simplify \\(p^9 \\div p^3\\).",
+          "options": [
+            "\\(p^3\\)",
+            "\\(p^6\\)",
+            "\\(p^{12}\\)",
+            "\\(p^{27}\\)"
+          ],
+          "answer": 1,
+          "hint": "When dividing powers with the same base, subtract the indices: a^m ÷ a^n = a^(m − n).",
+          "keyPoints": [
+            {
+              "text": "\\(p^9 \\div p^3\\)",
+              "note": "Same base \\(p\\): subtract the exponents (do not divide 9 by 3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the index law for dividing powers with the same base.",
+              "work": "a^m \\div a^n = a^{m - n}"
+            },
+            {
+              "explain": "Identify the common base \\(p\\) and the indices \\(m = 9\\) and \\(n = 3\\).",
+              "work": "p^9 \\div p^3 = p^{9 - 3}"
+            },
+            {
+              "explain": "Subtract the exponents.",
+              "work": "9 - 3 = 6"
+            },
+            {
+              "explain": "Write the final simplified power.",
+              "work": "p^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3a-iii",
+          "type": "mc",
+          "stem": "Simplify \\(4m^0 - 3\\) (where \\(m \\neq 0\\)).",
+          "options": [
+            "\\(-3\\)",
+            "\\(0\\)",
+            "\\(1\\)",
+            "\\(4m - 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Any non-zero base raised to the power of 0 equals 1. Notice the index 0 applies only to m, not to 4.",
+          "keyPoints": [
+            {
+              "text": "\\(4m^0 - 3\\)",
+              "note": "\\(m^0 = 1\\), so \\(4m^0 = 4 \\times 1 = 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law: for any \\(m \\neq 0\\), \\(m^0 = 1\\).",
+              "work": "m^0 = 1"
+            },
+            {
+              "explain": "Notice that the exponent \\(0\\) applies only to \\(m\\), not to the coefficient \\(4\\).",
+              "work": "4m^0 = 4 \\times m^0 = 4 \\times 1 = 4"
+            },
+            {
+              "explain": "Substitute \\(4\\) back into the expression.",
+              "work": "4 - 3"
+            },
+            {
+              "explain": "Complete the subtraction.",
+              "work": "4 - 3 = 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3a-iv",
+          "type": "mc",
+          "stem": "Simplify \\((4x^2y^3)^3\\).",
+          "options": [
+            "\\(12x^6y^9\\)",
+            "\\(64x^5y^6\\)",
+            "\\(64x^6y^9\\)",
+            "\\(4x^6y^9\\)"
+          ],
+          "answer": 2,
+          "hint": "Raise every factor inside the brackets to the power of 3: cube the coefficient 4 (4³ = 64) and multiply each exponent by 3.",
+          "keyPoints": [
+            {
+              "text": "\\((4x^2y^3)^3\\)",
+              "note": "Apply the power of 3 to 4, \\(x^2\\), and \\(y^3\\) separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power-of-a-product index law: \\((abc)^n = a^n b^n c^n\\).",
+              "work": "(4x^2y^3)^3 = 4^3 \\times (x^2)^3 \\times (y^3)^3"
+            },
+            {
+              "explain": "Evaluate the numerical power \\(4^3\\).",
+              "work": "4^3 = 4 \\times 4 \\times 4 = 64"
+            },
+            {
+              "explain": "Use the power-of-a-power law \\((a^m)^n = a^{mn}\\) on each variable.",
+              "work": "(x^2)^3 = x^{2 \\times 3} = x^6, \\quad (y^3)^3 = y^{3 \\times 3} = y^9"
+            },
+            {
+              "explain": "Combine all factors into the final simplified term.",
+              "work": "64x^6y^9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6707,6 +6824,166 @@
             {
               "explain": "Rewrite \\(m^{\\frac{1}{3}}\\) as a cube root.",
               "work": "\\(\\frac{1}{\\sqrt[3]{m}}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3d-i",
+          "type": "mc",
+          "stem": "Express \\(y^{-5}\\) with positive indices only.",
+          "options": [
+            "\\(-y^5\\)",
+            "\\(-5y\\)",
+            "\\(\\frac{1}{y^5}\\)",
+            "\\(\\frac{5}{y}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the negative index law: a^(−n) = 1 / a^n. A negative exponent moves the base to the denominator; it does NOT make the term negative.",
+          "keyPoints": [
+            {
+              "text": "positive indices only",
+              "note": "Rewrite any negative power using \\(a^{-n} = \\frac{1}{a^n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the negative index law.",
+              "work": "a^{-n} = \\frac{1}{a^n}"
+            },
+            {
+              "explain": "Identify the base \\(y\\) and the negative index \\(-5\\).",
+              "work": "y^{-5}"
+            },
+            {
+              "explain": "Move \\(y\\) to the denominator and change the sign of the exponent from \\(-5\\) to \\(+5\\).",
+              "work": "y^{-5} = \\frac{1}{y^5}"
+            },
+            {
+              "explain": "Confirm that all indices in the answer are positive.",
+              "work": "\\frac{1}{y^5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3d-ii",
+          "type": "mc",
+          "stem": "Express \\(\\left(\\frac{a}{b}\\right)^{-2}\\) with positive indices only.",
+          "options": [
+            "\\(-\\frac{a^2}{b^2}\\)",
+            "\\(\\frac{b^2}{a^2}\\)",
+            "\\(\\frac{a^2}{b^2}\\)",
+            "\\(\\frac{2b}{a}\\)"
+          ],
+          "answer": 1,
+          "hint": "A negative power on a fraction flips the fraction to its reciprocal and makes the power positive: (a/b)^(−n) = (b/a)^n.",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\frac{a}{b}\\right)^{-2}\\)",
+              "note": "Take the reciprocal of \\(\\frac{a}{b}\\) and change \\(-2\\) to \\(+2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the negative index law for a fraction: taking a negative power takes the reciprocal of the fraction.",
+              "work": "\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n"
+            },
+            {
+              "explain": "Flip \\(\\frac{a}{b}\\) to \\(\\frac{b}{a}\\) and change the exponent from \\(-2\\) to \\(+2\\).",
+              "work": "\\left(\\frac{a}{b}\\right)^{-2} = \\left(\\frac{b}{a}\\right)^2"
+            },
+            {
+              "explain": "Apply the power of \\(2\\) to both the numerator and the denominator.",
+              "work": "\\frac{b^2}{a^2}"
+            },
+            {
+              "explain": "Verify that every index is positive.",
+              "work": "\\frac{b^2}{a^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3e-i",
+          "type": "mc",
+          "stem": "Express \\(r^{\\frac{1}{2}}\\) without indices.",
+          "options": [
+            "\\(\\frac{r}{2}\\)",
+            "\\(2r\\)",
+            "\\(\\sqrt{r}\\)",
+            "\\(\\frac{1}{r^2}\\)"
+          ],
+          "answer": 2,
+          "hint": "A fractional index of 1/2 means the square root: a^(1/2) = √a.",
+          "keyPoints": [
+            {
+              "text": "without indices",
+              "note": "Convert the fractional exponent into a radical (root) sign."
+            },
+            {
+              "text": "\\(r^{\\frac{1}{2}}\\)",
+              "note": "Denominator 2 in the exponent means square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the fractional index law relating roots and exponents.",
+              "work": "a^{\\frac{1}{n}} = \\sqrt[n]{a}"
+            },
+            {
+              "explain": "For \\(n = 2\\), the index \\(\\frac{1}{2}\\) represents the square root.",
+              "work": "a^{\\frac{1}{2}} = \\sqrt{a}"
+            },
+            {
+              "explain": "Substitute the base \\(r\\).",
+              "work": "r^{\\frac{1}{2}} = \\sqrt{r}"
+            },
+            {
+              "explain": "Confirm the expression is written with no indices.",
+              "work": "\\sqrt{r}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3e-ii",
+          "type": "mc",
+          "stem": "Express \\(16^{-\\frac{3}{4}}\\) without indices.",
+          "options": [
+            "\\(\\frac{1}{8}\\)",
+            "\\(-8\\)",
+            "\\(8\\)",
+            "\\(\\frac{1}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "First rewrite the negative index as a reciprocal: 1 / 16^(3/4). Then take the 4th root of 16 (which is 2) and cube it (2³ = 8).",
+          "keyPoints": [
+            {
+              "text": "\\(16^{-\\frac{3}{4}}\\)",
+              "note": "Handle the negative sign (reciprocal), denominator 4 (4th root), and numerator 3 (cube)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index law \\(a^{-n} = \\frac{1}{a^n}\\) to make the exponent positive.",
+              "work": "16^{-\\frac{3}{4}} = \\frac{1}{16^{\\frac{3}{4}}}"
+            },
+            {
+              "explain": "Rewrite the fractional power using the \\(4\\text{th}\\) root: \\(16^{\\frac{3}{4}} = (\\sqrt[4]{16})^3\\).",
+              "work": "1 \\div (\\sqrt[4]{16})^3"
+            },
+            {
+              "explain": "Find the \\(4\\text{th}\\) root of \\(16\\). Since \\(2^4 = 16\\), we have \\(\\sqrt[4]{16} = 2\\).",
+              "work": "\\frac{1}{2^3}"
+            },
+            {
+              "explain": "Evaluate \\(2^3 = 8\\) to express the value without indices.",
+              "work": "\\frac{1}{8}"
             }
           ],
           "timeLimit": 60,

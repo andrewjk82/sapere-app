@@ -3380,6 +3380,109 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q7a-i",
+          "type": "mc",
+          "stem": "Find the area of the trapezium shown below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 160\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrT\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker><marker id=\"arrTR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#dc2626\"/></marker></defs><rect width=\"300\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"75,45 255,45 215,125 115,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 160 40 L 170 45 L 160 50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 160 120 L 170 125 L 160 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"47\" x2=\"56\" y2=\"123\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrT)\" marker-end=\"url(#arrT)\"/><rect x=\"144.9\" y=\"17.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><rect x=\"144.9\" y=\"133.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">7 cm</text><rect x=\"9.9\" y=\"77.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"30\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(40\\text{ cm}^2\\)",
+            "\\(80\\text{ cm}^2\\)",
+            "\\(45\\text{ cm}^2\\)",
+            "\\(35\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the area of a trapezium formula A = 1/2 × h × (a + b), where a = 9 cm and b = 7 cm are the two parallel sides and h = 5 cm is the perpendicular height.",
+          "keyPoints": [
+            {
+              "text": "area of the trapezium",
+              "note": "Formula: \\(A = \\frac{1}{2}h(a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two parallel sides (highlighted in blue with parallel arrows): \\(a = 9\\text{ cm}\\) and \\(b = 7\\text{ cm}\\).",
+              "work": "a = 9\\text{ cm}, \\quad b = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 160\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrT\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker><marker id=\"arrTR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#dc2626\"/></marker></defs><rect width=\"300\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"75,45 255,45 215,125 115,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"75\" y1=\"45\" x2=\"255\" y2=\"45\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"115\" y1=\"125\" x2=\"215\" y2=\"125\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 160 40 L 170 45 L 160 50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 160 120 L 170 125 L 160 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"47\" x2=\"56\" y2=\"123\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrT)\" marker-end=\"url(#arrT)\"/><rect x=\"144.9\" y=\"17.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\">9 cm</text><rect x=\"144.9\" y=\"133.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\">7 cm</text><rect x=\"9.9\" y=\"77.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"30\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the perpendicular height between the parallel sides (highlighted in red): \\(h = 5\\text{ cm}\\).",
+              "work": "h = 5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 160\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrT\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker><marker id=\"arrTR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#dc2626\"/></marker></defs><rect width=\"300\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"75,45 255,45 215,125 115,125\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 160 40 L 170 45 L 160 50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 160 120 L 170 125 L 160 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"47\" x2=\"56\" y2=\"123\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-start=\"url(#arrTR)\" marker-end=\"url(#arrTR)\"/><rect x=\"144.9\" y=\"17.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><rect x=\"144.9\" y=\"133.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">7 cm</text><rect x=\"9.9\" y=\"77.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"30\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(a = 9\\), \\(b = 7\\), and \\(h = 5\\) into the trapezium area formula.",
+              "work": "A = \\frac{1}{2}h(a + b) = \\frac{1}{2} \\times 5 \\times (9 + 7)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 160\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrT\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker><marker id=\"arrTR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#dc2626\"/></marker></defs><rect width=\"300\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"75,45 255,45 215,125 115,125\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"75\" y1=\"45\" x2=\"255\" y2=\"45\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"115\" y1=\"125\" x2=\"215\" y2=\"125\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><path d=\"M 160 40 L 170 45 L 160 50\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 160 120 L 170 125 L 160 130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"47\" x2=\"56\" y2=\"123\" stroke=\"#dc2626\" stroke-width=\"1.4\" marker-start=\"url(#arrT)\" marker-end=\"url(#arrT)\"/><rect x=\"144.9\" y=\"17.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">9 cm</text><rect x=\"144.9\" y=\"133.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">7 cm</text><rect x=\"9.9\" y=\"77.9\" width=\"40.2\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"30\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate inside the brackets first (\\(9 + 7 = 16\\)) and then multiply.",
+              "work": "A = \\frac{1}{2} \\times 5 \\times 16 = 5 \\times 8 = 40\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q7a-ii",
+          "type": "mc",
+          "stem": "Find the area of the rhombus \\(ABCD\\) shown below, given that diagonals \\(AC = 48\\text{ mm}\\) and \\(BD = 32\\text{ mm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"210\" fill=\"#ffffff\"/><polygon points=\"120,28 180,105 120,182 60,105\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"154.7\" y1=\"62.8\" x2=\"145.3\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"154.7\" y1=\"147.2\" x2=\"145.3\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"85.3\" y1=\"147.2\" x2=\"94.7\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"85.3\" y1=\"62.8\" x2=\"94.7\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"120\" y=\"19\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"192\" y=\"110\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"120\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"44\" y=\"110\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">D</text></svg>"
+          },
+          "options": [
+            "\\(1536\\text{ mm}^2\\)",
+            "\\(768\\text{ mm}^2\\)",
+            "\\(80\\text{ mm}^2\\)",
+            "\\(384\\text{ mm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "For a rhombus (or kite), the area equals half the product of its two diagonals: A = 1/2 × AC × BD.",
+          "keyPoints": [
+            {
+              "text": "rhombus \\(ABCD\\)",
+              "note": "Area formula using diagonals: \\(A = \\frac{1}{2}xy\\)."
+            },
+            {
+              "text": "\\(AC = 48\\text{ mm}\\) and \\(BD = 32\\text{ mm}\\)",
+              "note": "Multiply the two diagonals and divide by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the two perpendicular diagonals of the rhombus: \\(AC = 48\\text{ mm}\\) (blue) and \\(BD = 32\\text{ mm}\\) (red).",
+              "work": "x = AC = 48\\text{ mm}, \\quad y = BD = 32\\text{ mm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"210\" fill=\"#ffffff\"/><polygon points=\"120,28 180,105 120,182 60,105\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"28\" x2=\"120\" y2=\"182\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"60\" y1=\"105\" x2=\"180\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><rect x=\"120\" y=\"95\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"83.1\" y=\"61.4\" width=\"73.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">AC = 48 mm</text><rect x=\"113.1\" y=\"111.4\" width=\"73.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"150\" y=\"122\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">BD = 32 mm</text><line x1=\"154.7\" y1=\"62.8\" x2=\"145.3\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"154.7\" y1=\"147.2\" x2=\"145.3\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"85.3\" y1=\"147.2\" x2=\"94.7\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"85.3\" y1=\"62.8\" x2=\"94.7\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"120\" y=\"19\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"192\" y=\"110\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"120\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"44\" y=\"110\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a rhombus in terms of its diagonals.",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute \\(x = 48\\) and \\(y = 32\\) into the formula.",
+              "work": "A = \\frac{1}{2} \\times 48 \\times 32 = 24 \\times 32",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"210\" fill=\"#ffffff\"/><polygon points=\"120,28 180,105 120,182 60,105\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"28\" x2=\"120\" y2=\"182\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"60\" y1=\"105\" x2=\"180\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><rect x=\"120\" y=\"95\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"83.1\" y=\"61.4\" width=\"73.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">AC = 48 mm</text><rect x=\"113.1\" y=\"111.4\" width=\"73.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"150\" y=\"122\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">BD = 32 mm</text><line x1=\"154.7\" y1=\"62.8\" x2=\"145.3\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"154.7\" y1=\"147.2\" x2=\"145.3\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"85.3\" y1=\"147.2\" x2=\"94.7\" y2=\"139.8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"85.3\" y1=\"62.8\" x2=\"94.7\" y2=\"70.2\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"120\" y=\"19\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"192\" y=\"110\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">B</text><text x=\"120\" y=\"201\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"44\" y=\"110\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"14\" fill=\"#1e293b\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply \\(24 \\times 32\\) to find the area in \\(\\text{mm}^2\\).",
+              "work": "A = 768\\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3804,6 +3907,97 @@
             {
               "explain": "Evaluate the height.",
               "work": "\\(h = 4\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q7d",
+          "type": "mc",
+          "stem": "The capacity of a rectangular box is \\(2\\text{ litres}\\). If its length and breadth are \\(30\\text{ cm}\\) and \\(25\\text{ cm}\\) respectively, what is the exact height of the box?",
+          "options": [
+            "\\(2\\frac{2}{3}\\text{ cm}\\)",
+            "\\(3\\frac{1}{3}\\text{ cm}\\)",
+            "\\(\\frac{8}{30}\\text{ cm}\\)",
+            "\\(2.6\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert 2 litres into cubic centimetres first (1 L = 1000 cm³, so 2 L = 2000 cm³), then divide 2000 by (30 × 25) and write as an exact fraction.",
+          "keyPoints": [
+            {
+              "text": "\\(2\\text{ litres}\\)",
+              "note": "Since \\(1\\text{ L} = 1000\\text{ mL} = 1000\\text{ cm}^3\\), \\(2\\text{ L} = 2000\\text{ cm}^3\\)."
+            },
+            {
+              "text": "exact height",
+              "note": "Leave as an exact fraction or mixed numeral rather than a rounded decimal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the capacity from litres to cubic centimetres using \\(1\\text{ L} = 1000\\text{ cm}^3\\).",
+              "work": "V = 2\\text{ L} = 2000\\text{ mL} = 2000\\text{ cm}^3"
+            },
+            {
+              "explain": "Write the volume formula for a rectangular prism and substitute \\(V = 2000\\), \\(l = 30\\), and \\(b = 25\\).",
+              "work": "V = lbh \\implies 2000 = 30 \\times 25 \\times h"
+            },
+            {
+              "explain": "Multiply \\(30 \\times 25 = 750\\) and divide both sides by \\(750\\).",
+              "work": "h = \\frac{2000}{750}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(250\\) and write as a mixed numeral.",
+              "work": "h = \\frac{8}{3} = 2\\frac{2}{3}\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q9b",
+          "type": "mc",
+          "stem": "A timber rectangular prism has three touching faces with areas \\(2\\text{ cm}^2\\), \\(4\\text{ cm}^2\\), and \\(8\\text{ cm}^2\\). What is the volume of the prism?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"40,65 175,65 175,130 40,130\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"40,65 75,35 210,35 175,65\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"175,65 210,35 210,100 175,130\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "\\(8\\text{ cm}^3\\)",
+            "\\(14\\text{ cm}^3\\)",
+            "\\(16\\text{ cm}^3\\)",
+            "\\(64\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "If the edges are l, b, and h, then the three face areas are lb = 4, bh = 2, and lh = 8. Multiply all three areas together: (lb)(bh)(lh) = (lbh)² = V² = 64, then take the square root!",
+          "keyPoints": [
+            {
+              "text": "three touching faces with areas \\(2\\text{ cm}^2\\), \\(4\\text{ cm}^2\\), and \\(8\\text{ cm}^2\\)",
+              "note": "The product of the three face areas equals \\((lbh)^2 = V^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the dimensions of the rectangular prism be \\(l\\), \\(b\\), and \\(h\\). The areas of the three touching faces (shaded blue, yellow, and green) are \\(lh = 8\\), \\(lb = 4\\), and \\(bh = 2\\).",
+              "work": "lh = 8, \\quad lb = 4, \\quad bh = 2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"40,65 175,65 175,130 40,130\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"40,65 75,35 210,35 175,65\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"175,65 210,35 210,100 175,130\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"71.7\" y=\"90.6\" width=\"72.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"108\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">A = 8 cm²</text><rect x=\"91.3\" y=\"43.4\" width=\"67.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"125\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">A = 4 cm²</text><rect x=\"185.0\" y=\"74.6\" width=\"18.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"194\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#15803d\" text-anchor=\"middle\">2</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply all three face equations together. Notice every dimension appears twice, giving \\(V^2\\).",
+              "work": "(lh)(lb)(bh) = l^2 b^2 h^2 = (lbh)^2 = V^2"
+            },
+            {
+              "explain": "Evaluate the product of the three areas.",
+              "work": "V^2 = 8 \\times 4 \\times 2 = 64"
+            },
+            {
+              "explain": "Take the positive square root to find the volume (and check with dimensions \\(l = 4\\text{ cm}, b = 1\\text{ cm}, h = 2\\text{ cm}\\)).",
+              "work": "V = \\sqrt{64} = 8\\text{ cm}^3 \\quad (\\text{Check: } 4 \\times 1 \\times 2 = 8)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"160\" fill=\"#ffffff\"/><polygon points=\"40,65 175,65 175,130 40,130\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"40,65 75,35 210,35 175,65\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"175,65 210,35 210,100 175,130\" fill=\"#dcfce7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"71.7\" y=\"90.6\" width=\"72.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"108\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">A = 8 cm²</text><rect x=\"91.3\" y=\"43.4\" width=\"67.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"125\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">A = 4 cm²</text><rect x=\"185.0\" y=\"74.6\" width=\"18.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"194\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#15803d\" text-anchor=\"middle\">2</text><rect x=\"75.2\" y=\"136.6\" width=\"65.7\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"108\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">l = 4 cm</text><rect x=\"195.2\" y=\"56.6\" width=\"65.7\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">h = 2 cm</text><rect x=\"175.2\" y=\"110.6\" width=\"65.7\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"208\" y=\"122\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">b = 1 cm</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,
@@ -5288,6 +5482,65 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q7c",
+          "type": "mc",
+          "stem": "A hollow concrete pipe of height \\(25\\text{ cm}\\) has an outer diameter of \\(40\\text{ cm}\\) and an inner diameter of \\(28\\text{ cm}\\), as shown. Calculate the volume of the concrete in the pipe, correct to three decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"300\" height=\"220\" fill=\"#ffffff\"/><ellipse cx=\"130\" cy=\"52\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"130\" cy=\"158\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"52\" x2=\"204\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"130\" cy=\"52\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><ellipse cx=\"130\" cy=\"158\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"78\" y1=\"52\" x2=\"78\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"80\" y1=\"52\" x2=\"180\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"107.6\" y=\"34.6\" width=\"44.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">28 cm</text><line x1=\"56\" y1=\"194\" x2=\"204\" y2=\"194\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"107.6\" y=\"198.6\" width=\"44.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"210\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">40 cm</text><line x1=\"226\" y1=\"52\" x2=\"226\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"236.2\" y=\"96.9\" width=\"47.7\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"260\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">25 cm</text></svg>"
+          },
+          "options": [
+            "\\(16\\,022.123\\text{ cm}^3\\)",
+            "\\(64\\,088.490\\text{ cm}^3\\)",
+            "\\(31\\,415.927\\text{ cm}^3\\)",
+            "\\(15\\,393.804\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both diameters to radii first (R = 20 cm, r = 14 cm), then subtract the inner cylinder volume from the outer cylinder volume: V = πR²h − πr²h.",
+          "keyPoints": [
+            {
+              "text": "outer diameter of \\(40\\text{ cm}\\)",
+              "note": "Halve the diameter to get outer radius \\(R = 20\\text{ cm}\\)."
+            },
+            {
+              "text": "inner diameter of \\(28\\text{ cm}\\)",
+              "note": "Halve the diameter to get inner radius \\(r = 14\\text{ cm}\\)."
+            },
+            {
+              "text": "three decimal places",
+              "note": "Keep full calculator precision for \\(\\pi\\) until the final rounding step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the outer radius \\(R\\) and the volume of the whole outer cylinder (shaded blue).",
+              "work": "R = \\frac{40}{2} = 20\\text{ cm}, \\quad V_1 = \\pi R^2 h = \\pi \\times 20^2 \\times 25 = 10\\,000\\pi\\text{ cm}^3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"300\" height=\"220\" fill=\"#ffffff\"/><path d=\"M 56 52 L 56 158 A 74 24 0 0 0 204 158 L 204 52 Z\" fill=\"#dbeafe\" opacity=\"0.6\"/><ellipse cx=\"130\" cy=\"52\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><ellipse cx=\"130\" cy=\"158\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"204\" y1=\"52\" x2=\"204\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><ellipse cx=\"130\" cy=\"52\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><ellipse cx=\"130\" cy=\"158\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"78\" y1=\"52\" x2=\"78\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"80\" y1=\"52\" x2=\"180\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"107.6\" y=\"34.6\" width=\"44.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">28 cm</text><line x1=\"56\" y1=\"194\" x2=\"204\" y2=\"194\" stroke=\"#2563eb\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"51.9\" y=\"198.6\" width=\"156.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"210\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#2563eb\" text-anchor=\"middle\">D = 40 cm (R = 20 cm)</text><line x1=\"226\" y1=\"52\" x2=\"226\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"236.2\" y=\"96.9\" width=\"47.7\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"260\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">25 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the inner radius \\(r\\) and the volume of the hollow inner cylinder (shaded red).",
+              "work": "r = \\frac{28}{2} = 14\\text{ cm}, \\quad V_2 = \\pi r^2 h = \\pi \\times 14^2 \\times 25 = 4900\\pi\\text{ cm}^3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"300\" height=\"220\" fill=\"#ffffff\"/><path d=\"M 78 52 L 78 158 A 52 16 0 0 0 182 158 L 182 52 Z\" fill=\"#fee2e2\" opacity=\"0.65\"/><ellipse cx=\"130\" cy=\"52\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"130\" cy=\"158\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"52\" x2=\"204\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"130\" cy=\"52\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><ellipse cx=\"130\" cy=\"158\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"4,3\"/><line x1=\"78\" y1=\"52\" x2=\"78\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><line x1=\"80\" y1=\"52\" x2=\"180\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"51.9\" y=\"34.6\" width=\"156.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">d = 28 cm (r = 14 cm)</text><line x1=\"56\" y1=\"194\" x2=\"204\" y2=\"194\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"107.6\" y=\"198.6\" width=\"44.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"210\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">40 cm</text><line x1=\"226\" y1=\"52\" x2=\"226\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"236.2\" y=\"96.9\" width=\"47.7\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"260\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">25 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the inner hollow volume from the outer volume to get the concrete volume (green annular ring times height).",
+              "work": "V = 10\\,000\\pi - 4900\\pi = 5100\\pi\\text{ cm}^3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><defs><marker id=\"arrP\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"300\" height=\"220\" fill=\"#ffffff\"/><ellipse cx=\"130\" cy=\"52\" rx=\"74\" ry=\"24\" fill=\"#bbf7d0\" opacity=\"0.7\"/><ellipse cx=\"130\" cy=\"52\" rx=\"52\" ry=\"16\" fill=\"#ffffff\"/><ellipse cx=\"130\" cy=\"52\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"130\" cy=\"158\" rx=\"74\" ry=\"24\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"52\" x2=\"204\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><ellipse cx=\"130\" cy=\"52\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\"/><ellipse cx=\"130\" cy=\"158\" rx=\"52\" ry=\"16\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><line x1=\"78\" y1=\"52\" x2=\"78\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"80\" y1=\"52\" x2=\"180\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"107.6\" y=\"34.6\" width=\"44.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">28 cm</text><line x1=\"56\" y1=\"194\" x2=\"204\" y2=\"194\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"107.6\" y=\"198.6\" width=\"44.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"130\" y=\"210\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">40 cm</text><line x1=\"226\" y1=\"52\" x2=\"226\" y2=\"158\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-start=\"url(#arrP)\" marker-end=\"url(#arrP)\"/><rect x=\"236.2\" y=\"96.9\" width=\"47.7\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"260\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">25 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(5100\\pi\\) and round to \\(3\\) decimal places.",
+              "work": "V = 5100\\pi \\approx 16\\,022.12253\\ldots \\approx 16\\,022.123\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5550,6 +5803,45 @@
             {
               "explain": "Add walls and floor (open top)",
               "work": "\\(\\text{Painted SA} = 132 + 180 = 312\\text{ m}^2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q7e",
+          "type": "mc",
+          "stem": "If the surface area of a cube is \\(486\\text{ cm}^2\\), find the length of its side.",
+          "options": [
+            "\\(9\\text{ cm}\\)",
+            "\\(81\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(18\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "A cube has 6 identical square faces, so SA = 6s². Divide 486 by 6 to get s², then take the square root.",
+          "keyPoints": [
+            {
+              "text": "surface area of a cube",
+              "note": "A cube has 6 equal square faces: \\(\\text{SA} = 6s^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the surface area formula for a cube of side length \\(s\\).",
+              "work": "\\text{SA} = 6s^2"
+            },
+            {
+              "explain": "Substitute \\(\\text{SA} = 486\\).",
+              "work": "6s^2 = 486"
+            },
+            {
+              "explain": "Divide both sides by \\(6\\) to find the area of one square face (\\(s^2\\)).",
+              "work": "s^2 = \\frac{486}{6} = 81"
+            },
+            {
+              "explain": "Take the positive square root of \\(81\\) to find the side length.",
+              "work": "s = \\sqrt{81} = 9\\text{ cm}"
             }
           ],
           "timeLimit": 60,

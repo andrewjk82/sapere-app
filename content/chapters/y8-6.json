@@ -4882,6 +4882,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5a-i",
+          "type": "mc",
+          "stem": "Solve \\(4x - 2 = \\frac{1}{4}\\) for \\(x\\).",
+          "options": [
+            "\\(x = \\frac{9}{16}\\)",
+            "\\(x = \\frac{7}{16}\\)",
+            "\\(x = \\frac{9}{4}\\)",
+            "\\(x = \\frac{3}{16}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add 2 to both sides first (2 + 1/4 = 9/4), then divide both sides by 4 (multiply by 1/4) to get x = 9/16.",
+          "keyPoints": [
+            {
+              "text": "\\(4x - 2 = \\frac{1}{4}\\)",
+              "note": "Undo subtraction of 2 first, then undo multiplication by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(2\\) to both sides of the equation to isolate the \\(4x\\) term.",
+              "work": "4x = \\frac{1}{4} + 2"
+            },
+            {
+              "explain": "Rewrite \\(2\\) with a denominator of \\(4\\) so you can add the fractions.",
+              "work": "4x = \\frac{1}{4} + \\frac{8}{4} = \\frac{9}{4}"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\) (equivalently, multiply both sides by \\(\\frac{1}{4}\\)).",
+              "work": "x = \\frac{9}{4} \\div 4 = \\frac{9}{4} \\times \\frac{1}{4}"
+            },
+            {
+              "explain": "Multiply the numerators and denominators to get the exact fraction.",
+              "work": "x = \\frac{9}{16}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5799,6 +5838,45 @@
             {
               "explain": "Divide both sides by \\(4\\) and simplify the fraction.",
               "work": "\\(x = \\frac{18}{4} = \\frac{9}{2}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3a-i",
+          "type": "mc",
+          "stem": "Simplify \\(-n^2 + 7n^2 - n\\).",
+          "options": [
+            "\\(6n^2 - n\\)",
+            "\\(5n^2\\)",
+            "\\(8n^2 - n\\)",
+            "\\(6n\\)"
+          ],
+          "answer": 0,
+          "hint": "Only like terms (same variable and same power) can be combined. Combine −n² and +7n², and keep −n separate.",
+          "keyPoints": [
+            {
+              "text": "\\(-n^2 + 7n^2 - n\\)",
+              "note": "\\(-n^2\\) and \\(7n^2\\) are like terms; \\(-n\\) has a different power."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the like terms in the expression. The terms \\(-n^2\\) and \\(+7n^2\\) both have \\(n^2\\), whereas \\(-n\\) has \\(n^1\\).",
+              "work": "(-1n^2 + 7n^2) - n"
+            },
+            {
+              "explain": "Add the coefficients of the \\(n^2\\) terms: \\(-1 + 7 = 6\\).",
+              "work": "(-1 + 7)n^2 - n = 6n^2 - n"
+            },
+            {
+              "explain": "Check whether \\(6n^2\\) and \\(-n\\) can be combined. They are unlike terms because their powers of \\(n\\) differ.",
+              "work": "6n^2 - n"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "6n^2 - n"
             }
           ],
           "timeLimit": 60,
@@ -6781,6 +6859,92 @@
             {
               "explain": "Divide both sides by \\(12\\) to find the time \\(x\\).",
               "work": "\\(x = \\frac{510}{12} = 42.5\\text{ hours}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5c",
+          "type": "mc",
+          "stem": "If it takes \\(x\\) grams of flour to make \\(y\\) cakes, how many grams are needed for \\(p\\) cakes?",
+          "options": [
+            "\\(\\frac{px}{y}\\text{ grams}\\)",
+            "\\(\\frac{py}{x}\\text{ grams}\\)",
+            "\\(\\frac{xy}{p}\\text{ grams}\\)",
+            "\\(pxy\\text{ grams}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the unitary method: first divide x grams by y to find the flour needed for 1 cake (x/y grams), then multiply by p for p cakes.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\) grams of flour to make \\(y\\) cakes",
+              "note": "For 1 cake, divide flour by cakes: \\(\\frac{x}{y}\\text{ grams}\\)."
+            },
+            {
+              "text": "for \\(p\\) cakes",
+              "note": "Multiply the amount for 1 cake by \\(p\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the given relationship between flour and cakes.",
+              "work": "y\\text{ cakes require } x\\text{ grams of flour}"
+            },
+            {
+              "explain": "Find the amount of flour needed for \\(1\\) cake by dividing both sides by \\(y\\).",
+              "work": "1\\text{ cake requires } \\frac{x}{y}\\text{ grams}"
+            },
+            {
+              "explain": "Multiply the amount for \\(1\\) cake by \\(p\\) to find the flour needed for \\(p\\) cakes.",
+              "work": "p\\text{ cakes require } p \\times \\frac{x}{y}\\text{ grams}"
+            },
+            {
+              "explain": "Write as a single algebraic fraction.",
+              "work": "\\frac{px}{y}\\text{ grams}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q9c",
+          "type": "mc",
+          "stem": "A fraction has a denominator of \\(2\\). If \\(1\\) is added to both the numerator and the denominator, the fraction is decreased by \\(\\frac{1}{2}\\). What is the original fraction?",
+          "options": [
+            "\\(\\frac{3}{2}\\)",
+            "\\(\\frac{5}{2}\\)",
+            "\\(\\frac{7}{2}\\)",
+            "\\(\\frac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Let the original fraction be x/2. Adding 1 to both top and bottom gives (x + 1)/3. Set (x + 1)/3 = x/2 − 1/2 and solve for x.",
+          "keyPoints": [
+            {
+              "text": "denominator of \\(2\\)",
+              "note": "Represent the original fraction as \\(\\frac{x}{2}\\)."
+            },
+            {
+              "text": "decreased by \\(\\frac{1}{2}\\)",
+              "note": "New fraction equals \\(\\frac{x}{2} - \\frac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the original fraction be \\(\\frac{x}{2}\\). When \\(1\\) is added to both numerator and denominator, the new fraction is \\(\\frac{x + 1}{2 + 1} = \\frac{x + 1}{3}\\).",
+              "work": "\\text{New fraction} = \\frac{x + 1}{3}"
+            },
+            {
+              "explain": "Translate \"the fraction is decreased by \\(\\frac{1}{2}\\)\" into an equation.",
+              "work": "\\frac{x + 1}{3} = \\frac{x}{2} - \\frac{1}{2} = \\frac{x - 1}{2}"
+            },
+            {
+              "explain": "Cross-multiply (or multiply both sides by \\(6\\)) to clear the denominators.",
+              "work": "2(x + 1) = 3(x - 1) \\implies 2x + 2 = 3x - 3"
+            },
+            {
+              "explain": "Solve for \\(x\\) and write the original fraction \\(\\frac{x}{2}\\).",
+              "work": "x = 5 \\implies \\text{Original fraction} = \\frac{5}{2}"
             }
           ],
           "timeLimit": 60,
@@ -8286,6 +8450,209 @@
             {
               "explain": "Write the simplified expression.",
               "work": "\\(x - 5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5a-iii",
+          "type": "mc",
+          "stem": "Solve \\(5 + \\frac{y - 1}{2} = 3y\\) for \\(y\\).",
+          "options": [
+            "\\(y = \\frac{9}{5}\\)",
+            "\\(y = \\frac{11}{5}\\)",
+            "\\(y = \\frac{4}{5}\\)",
+            "\\(y = 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply EVERY term in the equation by 2 to clear the fraction: 10 + (y − 1) = 6y, then solve for y.",
+          "keyPoints": [
+            {
+              "text": "\\(5 + \\frac{y - 1}{2} = 3y\\)",
+              "note": "Multiply all three terms (5, the fraction, and 3y) by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(2\\) to eliminate the denominator.",
+              "work": "2(5) + 2\\left(\\frac{y - 1}{2}\\right) = 2(3y)"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "10 + y - 1 = 6y"
+            },
+            {
+              "explain": "Combine the constant terms on the left (\\(10 - 1 = 9\\)) and subtract \\(y\\) from both sides.",
+              "work": "9 + y = 6y \\implies 9 = 5y"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to find \\(y\\).",
+              "work": "y = \\frac{9}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5d-i",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x}{3} + \\frac{x - 1}{6}\\).",
+          "options": [
+            "\\(\\frac{2x - 1}{9}\\)",
+            "\\(\\frac{3x - 1}{6}\\)",
+            "\\(\\frac{2x - 1}{6}\\)",
+            "\\(\\frac{3x + 1}{6}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the lowest common denominator of 3 and 6 (which is 6), convert x/3 to 2x/6, and add the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{x}{3} + \\frac{x - 1}{6}\\)",
+              "note": "LCD of 3 and 6 is 6: multiply top and bottom of \\(\\frac{x}{3}\\) by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCD) of \\(3\\) and \\(6\\), which is \\(6\\).",
+              "work": "\\text{LCD}(3, 6) = 6"
+            },
+            {
+              "explain": "Rewrite \\(\\frac{x}{3}\\) as an equivalent fraction with denominator \\(6\\) by multiplying top and bottom by \\(2\\).",
+              "work": "\\frac{x}{3} = \\frac{2x}{6}"
+            },
+            {
+              "explain": "Combine the two fractions over the common denominator \\(6\\).",
+              "work": "\\frac{2x}{6} + \\frac{x - 1}{6} = \\frac{2x + x - 1}{6}"
+            },
+            {
+              "explain": "Collect like terms in the numerator (\\(2x + x = 3x\\)).",
+              "work": "\\frac{3x - 1}{6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5d-ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3 - 12a}{5 - 20a}\\).",
+          "options": [
+            "\\(\\frac{3}{5}\\)",
+            "\\(\\frac{3 - 3a}{5 - 5a}\\)",
+            "\\(\\frac{12}{20a}\\)",
+            "\\(-\\frac{3}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise both the numerator (take out 3) and the denominator (take out 5) to reveal the common binomial factor (1 − 4a), then cancel it.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{3 - 12a}{5 - 20a}\\)",
+              "note": "Factorise top and bottom first; never cancel individual terms across a minus sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(3\\) from the numerator \\(3 - 12a\\).",
+              "work": "3 - 12a = 3(1 - 4a)"
+            },
+            {
+              "explain": "Factor out the highest common factor \\(5\\) from the denominator \\(5 - 20a\\).",
+              "work": "5 - 20a = 5(1 - 4a)"
+            },
+            {
+              "explain": "Rewrite the algebraic fraction in factored form.",
+              "work": "\\frac{3(1 - 4a)}{5(1 - 4a)}"
+            },
+            {
+              "explain": "Cancel the common factor \\((1 - 4a)\\) from numerator and denominator (for \\(a \\neq \\frac{1}{4}\\)).",
+              "work": "\\frac{3}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5d-iii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x + y}{x^2 - y^2} \\div \\frac{2}{2x - 2y}\\).",
+          "options": [
+            "\\(1\\)",
+            "\\(\\frac{1}{x - y}\\)",
+            "\\(x - y\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Change division to multiplication by the reciprocal, then factorise x² − y² = (x − y)(x + y) and 2x − 2y = 2(x − y) and cancel all common factors.",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{2}{2x - 2y}",
+              "note": "Multiply by the reciprocal \\(\\frac{2x - 2y}{2}\\)."
+            },
+            {
+              "text": "x^2 - y^2",
+              "note": "Difference of two squares: \\((x - y)(x + y)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as multiplication by the reciprocal of the second fraction.",
+              "work": "\\frac{x + y}{x^2 - y^2} \\times \\frac{2x - 2y}{2}"
+            },
+            {
+              "explain": "Factorise the difference of two squares \\(x^2 - y^2 = (x - y)(x + y)\\) and take out \\(2\\) from \\(2x - 2y = 2(x - y)\\).",
+              "work": "\\frac{x + y}{(x - y)(x + y)} \\times \\frac{2(x - y)}{2}"
+            },
+            {
+              "explain": "Cancel the common factors \\((x + y)\\), \\((x - y)\\), and \\(2\\) from the numerators and denominators.",
+              "work": "\\frac{1}{x - y} \\times (x - y) = \\frac{x - y}{x - y}"
+            },
+            {
+              "explain": "Simplify to obtain the final answer.",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q9a",
+          "type": "mc",
+          "stem": "If \\(\\frac{x}{2y} = 0.6\\), find the value of \\(\\frac{90y^2}{x^2}\\).",
+          "options": [
+            "\\(62.5\\)",
+            "\\(125\\)",
+            "\\(32.4\\)",
+            "\\(75\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by 2 to get x/y = 1.2 = 6/5, flip it to get y/x = 5/6, then rewrite 90y²/x² as 90 × (y/x)².",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{x}{2y} = 0.6\\)",
+              "note": "Multiply by 2 to find \\(\\frac{x}{y} = 1.2 = \\frac{6}{5}\\)."
+            },
+            {
+              "text": "\\(\\frac{90y^2}{x^2}\\)",
+              "note": "Notice this equals \\(90 \\times \\left(\\frac{y}{x}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(0.6\\) as a simplified fraction \\(\\frac{3}{5}\\) and multiply both sides by \\(2\\) to find \\(\\frac{x}{y}\\).",
+              "work": "\\frac{x}{2y} = \\frac{3}{5} \\implies \\frac{x}{y} = \\frac{6}{5}"
+            },
+            {
+              "explain": "Take the reciprocal of both sides to find \\(\\frac{y}{x}\\).",
+              "work": "\\frac{y}{x} = \\frac{5}{6}"
+            },
+            {
+              "explain": "Rewrite \\(\\frac{90y^2}{x^2}\\) using \\(\\left(\\frac{y}{x}\\right)^2\\) and substitute \\(\\frac{y}{x} = \\frac{5}{6}\\).",
+              "work": "\\frac{90y^2}{x^2} = 90\\left(\\frac{y}{x}\\right)^2 = 90 \\times \\left(\\frac{5}{6}\\right)^2 = 90 \\times \\frac{25}{36}"
+            },
+            {
+              "explain": "Simplify the product (divide \\(90\\) and \\(36\\) by \\(18\\) to get \\(5\\) and \\(2\\)).",
+              "work": "\\frac{5 \\times 25}{2} = \\frac{125}{2} = 62.5"
             }
           ],
           "timeLimit": 60,
@@ -11200,6 +11567,84 @@
             {
               "explain": "Check with \\(x = 0\\): \\(5 - 2(0) = 5 < 15\\) (True).",
               "work": "\\(x > -5\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5a-ii",
+          "type": "mc",
+          "stem": "Solve the inequality \\(6 - 3x < x - 10\\).",
+          "options": [
+            "\\(x < 4\\)",
+            "\\(x > 4\\)",
+            "\\(x > -4\\)",
+            "\\(x < -4\\)"
+          ],
+          "answer": 1,
+          "hint": "Collect x terms on one side and constants on the other. Remember: whenever you divide or multiply both sides of an inequality by a negative number, reverse the inequality sign!",
+          "keyPoints": [
+            {
+              "text": "\\(6 - 3x < x - 10\\)",
+              "note": "If you divide by \\(-4\\), flip \\(<\\) to \\(>\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(x\\) from both sides to collect the \\(x\\) terms on the left.",
+              "work": "6 - 3x - x < -10 \\implies 6 - 4x < -10"
+            },
+            {
+              "explain": "Subtract \\(6\\) from both sides to isolate the \\(-4x\\) term.",
+              "work": "-4x < -10 - 6 \\implies -4x < -16"
+            },
+            {
+              "explain": "Divide both sides by \\(-4\\). Because we are dividing by a negative number, reverse the inequality sign from \\(<\\) to \\(>\\).",
+              "work": "x > \\frac{-16}{-4}"
+            },
+            {
+              "explain": "Simplify the fraction to get the solution.",
+              "work": "x > 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q5e",
+          "type": "mc",
+          "stem": "Solve simultaneously for \\(x\\) and \\(y\\): \\(2x + y = 9\\) and \\(x - y = 3\\).",
+          "options": [
+            "\\(x = 4,\\; y = 1\\)",
+            "\\(x = 3,\\; y = 3\\)",
+            "\\(x = 5,\\; y = -1\\)",
+            "\\(x = 2,\\; y = 5\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice the y terms have opposite signs (+y and −y). Add the two equations together to eliminate y immediately and find x.",
+          "keyPoints": [
+            {
+              "text": "\\(2x + y = 9\\) and \\(x - y = 3\\)",
+              "note": "Adding the two equations eliminates \\(y\\) directly because \\(+y + (-y) = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the two equations (1) and (2). Notice the coefficients of \\(y\\) are \\(+1\\) and \\(-1\\).",
+              "work": "(1)\\; 2x + y = 9, \\quad (2)\\; x - y = 3"
+            },
+            {
+              "explain": "Add equation (1) and equation (2) together to eliminate \\(y\\).",
+              "work": "(2x + x) + (y - y) = 9 + 3 \\implies 3x = 12"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to find \\(x\\).",
+              "work": "x = \\frac{12}{3} = 4"
+            },
+            {
+              "explain": "Substitute \\(x = 4\\) into equation (2) to find \\(y\\), and check in equation (1).",
+              "work": "4 - y = 3 \\implies y = 1 \\quad (\\text{Check: } 2(4) + 1 = 9)"
             }
           ],
           "timeLimit": 60,

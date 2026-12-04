@@ -7767,6 +7767,345 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6a-i",
+          "type": "mc",
+          "stem": "A line segment \\(AB\\) has endpoints with coordinates \\(A(3, -2)\\) and \\(B(0, 4)\\). Find the exact distance \\(AB\\).",
+          "options": [
+            "\\(\\sqrt{13}\\text{ units}\\)",
+            "\\(\\sqrt{45}\\text{ units}\\)",
+            "\\(\\sqrt{15}\\text{ units}\\)",
+            "\\(9\\text{ units}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the distance formula d = √((x₂ − x₁)² + (y₂ − y₁)²). Watch the minus-a-negative: 4 − (−2) = 6.",
+          "keyPoints": [
+            {
+              "text": "\\(A(3, -2)\\) and \\(B(0, 4)\\)",
+              "note": "Horizontal difference is \\(3 - 0 = 3\\); vertical difference is \\(4 - (-2) = 6\\)."
+            },
+            {
+              "text": "exact distance",
+              "note": "Leave the answer in surd form using \\(d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the distance formula between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\).",
+              "work": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}"
+            },
+            {
+              "explain": "Substitute \\(A(3, -2)\\) and \\(B(0, 4)\\) into the formula.",
+              "work": "d = \\sqrt{(0 - 3)^2 + (4 - (-2))^2}"
+            },
+            {
+              "explain": "Simplify inside each bracket and square both differences.",
+              "work": "d = \\sqrt{(-3)^2 + 6^2} = \\sqrt{9 + 36}"
+            },
+            {
+              "explain": "Add the numbers under the square root sign (note \\(\\sqrt{45} = 3\\sqrt{5}\\)).",
+              "work": "d = \\sqrt{45}\\text{ units}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6a-ii",
+          "type": "mc",
+          "stem": "A line segment \\(AB\\) has endpoints with coordinates \\(A(3, -2)\\) and \\(B(0, 4)\\). Find the midpoint of \\(AB\\).",
+          "options": [
+            "\\(\\left(\\frac{3}{2}, 1\\right)\\)",
+            "\\(\\left(\\frac{3}{2}, 3\\right)\\)",
+            "\\((3, 2)\\)",
+            "\\(\\left(-\\frac{3}{2}, -3\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "Average the x-coordinates and average the y-coordinates: M = ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+          "keyPoints": [
+            {
+              "text": "midpoint of \\(AB\\)",
+              "note": "Average of the endpoints: \\(M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the midpoint formula.",
+              "work": "M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)"
+            },
+            {
+              "explain": "Substitute \\(A(3, -2)\\) and \\(B(0, 4)\\) into the formula.",
+              "work": "M = \\left(\\frac{3 + 0}{2}, \\frac{-2 + 4}{2}\\right)"
+            },
+            {
+              "explain": "Evaluate each numerator.",
+              "work": "M = \\left(\\frac{3}{2}, \\frac{2}{2}\\right)"
+            },
+            {
+              "explain": "Simplify the \\(y\\)-coordinate to write the midpoint.",
+              "work": "M = \\left(\\frac{3}{2}, 1\\right)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6b-i",
+          "type": "mc",
+          "stem": "Write down the equation of the line which is parallel to the \\(x\\)-axis and has a \\(y\\)-intercept of \\(4\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(y = 4\\)",
+            "\\(y = 4x\\)",
+            "\\(y = x + 4\\)"
+          ],
+          "answer": 1,
+          "hint": "A line parallel to the x-axis is horizontal, so every point on it has the same y-coordinate (y = c). Since its y-intercept is 4, the equation is y = 4.",
+          "keyPoints": [
+            {
+              "text": "parallel to the \\(x\\)-axis",
+              "note": "Horizontal line: gradient \\(m = 0\\), equation of the form \\(y = c\\)."
+            },
+            {
+              "text": "\\(y\\)-intercept of \\(4\\)",
+              "note": "Passes through \\((0, 4)\\), so \\(y = 4\\) everywhere on the line."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "A line parallel to the \\(x\\)-axis is horizontal and therefore has gradient \\(m = 0\\).",
+              "work": "m = 0"
+            },
+            {
+              "explain": "The line has a \\(y\\)-intercept of \\(4\\), so \\(b = 4\\).",
+              "work": "b = 4"
+            },
+            {
+              "explain": "Substitute \\(m = 0\\) and \\(b = 4\\) into the gradient-intercept form \\(y = mx + b\\).",
+              "work": "y = 0(x) + 4"
+            },
+            {
+              "explain": "Simplify to obtain the equation of the horizontal line.",
+              "work": "y = 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6b-ii",
+          "type": "mc",
+          "stem": "Write down the equation of the line which is parallel to \\(y = 5x - 1\\) and passes through the origin.",
+          "options": [
+            "\\(y = 5x\\)",
+            "\\(y = 5x + 1\\)",
+            "\\(y = -5x\\)",
+            "\\(y = \\frac{1}{5}x\\)"
+          ],
+          "answer": 0,
+          "hint": "Parallel lines have the exact same gradient (m = 5). Passing through the origin (0, 0) means the y-intercept is b = 0.",
+          "keyPoints": [
+            {
+              "text": "parallel to \\(y = 5x - 1\\)",
+              "note": "Same gradient: \\(m = 5\\)."
+            },
+            {
+              "text": "passes through the origin",
+              "note": "The origin is \\((0, 0)\\), so \\(y\\)-intercept \\(b = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the gradient of the given line \\(y = 5x - 1\\).",
+              "work": "m = 5"
+            },
+            {
+              "explain": "Because parallel lines have equal gradients, the new line also has \\(m = 5\\).",
+              "work": "m_{\\text{new}} = 5"
+            },
+            {
+              "explain": "Because the line passes through the origin \\((0, 0)\\), its \\(y\\)-intercept is \\(b = 0\\).",
+              "work": "b = 0"
+            },
+            {
+              "explain": "Substitute \\(m = 5\\) and \\(b = 0\\) into \\(y = mx + b\\).",
+              "work": "y = 5x + 0 \\implies y = 5x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6c-i",
+          "type": "mc",
+          "stem": "For the line with equation \\(y = 3 - 2x\\), find the \\(y\\)-intercept.",
+          "options": [
+            "\\(-2\\)",
+            "\\(3\\)",
+            "\\(\\frac{3}{2}\\)",
+            "\\(-3\\)"
+          ],
+          "answer": 1,
+          "hint": "To find the y-intercept, substitute x = 0 into the equation y = 3 − 2x.",
+          "keyPoints": [
+            {
+              "text": "\\(y\\)-intercept",
+              "note": "Occurs where the line crosses the \\(y\\)-axis, i.e. when \\(x = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that every point on the \\(y\\)-axis has \\(x = 0\\).",
+              "work": "\\text{Set } x = 0"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) into \\(y = 3 - 2x\\).",
+              "work": "y = 3 - 2(0)"
+            },
+            {
+              "explain": "Evaluate the right-hand side.",
+              "work": "y = 3 - 0 = 3"
+            },
+            {
+              "explain": "State the \\(y\\)-intercept (the point \\((0, 3)\\)).",
+              "work": "y = 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6c-ii",
+          "type": "mc",
+          "stem": "For the line with equation \\(y = 3 - 2x\\), find the \\(x\\)-intercept.",
+          "options": [
+            "\\(3\\)",
+            "\\(-2\\)",
+            "\\(\\frac{3}{2}\\)",
+            "\\(-\\frac{3}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "To find the x-intercept, substitute y = 0 into y = 3 − 2x and solve for x.",
+          "keyPoints": [
+            {
+              "text": "\\(x\\)-intercept",
+              "note": "Occurs where the line crosses the \\(x\\)-axis, i.e. when \\(y = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that every point on the \\(x\\)-axis has \\(y = 0\\).",
+              "work": "\\text{Set } y = 0"
+            },
+            {
+              "explain": "Substitute \\(y = 0\\) into \\(y = 3 - 2x\\).",
+              "work": "0 = 3 - 2x"
+            },
+            {
+              "explain": "Add \\(2x\\) to both sides.",
+              "work": "2x = 3"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find the \\(x\\)-intercept.",
+              "work": "x = \\frac{3}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6c-iii",
+          "type": "mc",
+          "stem": "When sketching the line \\(y = 3 - 2x\\) on the Cartesian plane, which description matches the correct graph?",
+          "options": [
+            "A straight line sloping downwards from left to right, passing through \\((0, 3)\\) and \\((1.5, 0)\\)",
+            "A straight line sloping upwards from left to right, passing through \\((0, 3)\\) and \\((-1.5, 0)\\)",
+            "A straight line sloping downwards from left to right, passing through \\((0, -2)\\) and \\((3, 0)\\)",
+            "A straight line sloping upwards from left to right, passing through \\((0, -3)\\) and \\((1.5, 0)\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite y = 3 − 2x as y = −2x + 3: gradient m = −2 (slopes downwards left to right), y-intercept (0, 3), and x-intercept (1.5, 0).",
+          "keyPoints": [
+            {
+              "text": "\\(y = 3 - 2x\\)",
+              "note": "Gradient is \\(-2\\) (negative, slopes downwards) and \\(y\\)-intercept is \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the \\(y\\)-intercept by setting \\(x = 0\\), giving the red point \\((0, 3)\\) on the \\(y\\)-axis.",
+              "work": "x = 0 \\implies y = 3 \\implies (0, 3)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 230\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"axA\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"260\" height=\"230\" fill=\"#ffffff\"/><line x1=\"41\" y1=\"20\" x2=\"41\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"73\" y1=\"20\" x2=\"73\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"105\" y1=\"20\" x2=\"105\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"137\" y1=\"20\" x2=\"137\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"169\" y1=\"20\" x2=\"169\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"201\" y1=\"20\" x2=\"201\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"233\" y1=\"20\" x2=\"233\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"209\" x2=\"240\" y2=\"209\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"177\" x2=\"240\" y2=\"177\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"145\" x2=\"240\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"113\" x2=\"240\" y2=\"113\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"81\" x2=\"240\" y2=\"81\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"49\" x2=\"240\" y2=\"49\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"17\" x2=\"240\" y2=\"17\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"145\" x2=\"240\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#axA)\"/><line x1=\"105\" y1=\"210\" x2=\"105\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#axA)\"/><text x=\"245\" y=\"150\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">x</text><text x=\"91\" y=\"22\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">y</text><line x1=\"92.2\" y1=\"23.400000000000006\" x2=\"181.8\" y2=\"202.6\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"105\" cy=\"49\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"153\" cy=\"145\" r=\"4.5\" fill=\"#16a34a\"/><rect x=\"113.1\" y=\"41.6\" width=\"51.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"139\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">(0, 3)</text><rect x=\"132.2\" y=\"121.6\" width=\"65.7\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"133\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#15803d\" text-anchor=\"middle\">(1.5, 0)</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the \\(x\\)-intercept by setting \\(y = 0\\), giving the green point \\((1.5, 0)\\) on the \\(x\\)-axis.",
+              "work": "0 = 3 - 2x \\implies x = \\frac{3}{2} = 1.5 \\implies (1.5, 0)"
+            },
+            {
+              "explain": "Check the gradient \\(m = -2\\): for every \\(1\\) unit moved right, the line drops \\(2\\) units down (orange rise/run triangle), so it slopes downwards from left to right.",
+              "work": "m = \\frac{-2}{1} = -2 < 0",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 230\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"axA\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"260\" height=\"230\" fill=\"#ffffff\"/><line x1=\"41\" y1=\"20\" x2=\"41\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"73\" y1=\"20\" x2=\"73\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"105\" y1=\"20\" x2=\"105\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"137\" y1=\"20\" x2=\"137\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"169\" y1=\"20\" x2=\"169\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"201\" y1=\"20\" x2=\"201\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"233\" y1=\"20\" x2=\"233\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"209\" x2=\"240\" y2=\"209\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"177\" x2=\"240\" y2=\"177\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"145\" x2=\"240\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"113\" x2=\"240\" y2=\"113\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"81\" x2=\"240\" y2=\"81\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"49\" x2=\"240\" y2=\"49\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"17\" x2=\"240\" y2=\"17\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"25\" y1=\"145\" x2=\"240\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#axA)\"/><line x1=\"105\" y1=\"210\" x2=\"105\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-end=\"url(#axA)\"/><text x=\"245\" y=\"150\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">x</text><text x=\"91\" y=\"22\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">y</text><line x1=\"92.2\" y1=\"23.400000000000006\" x2=\"181.8\" y2=\"202.6\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"105\" cy=\"49\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"153\" cy=\"145\" r=\"4.5\" fill=\"#16a34a\"/><rect x=\"113.1\" y=\"41.6\" width=\"51.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"139\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">(0, 3)</text><rect x=\"132.2\" y=\"121.6\" width=\"65.7\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"133\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#15803d\" text-anchor=\"middle\">(1.5, 0)</text><line x1=\"105\" y1=\"49\" x2=\"137\" y2=\"49\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><line x1=\"137\" y1=\"49\" x2=\"137\" y2=\"113\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"4,2\"/><rect x=\"93.7\" y=\"30.4\" width=\"54.7\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"121\" y=\"41\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">run = 1</text><rect x=\"137.3\" y=\"70.4\" width=\"67.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"171\" y=\"81\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">rise = −2</text></svg>"
+              }
+            },
+            {
+              "explain": "Therefore, the graph is a straight line sloping downwards from left to right through \\((0, 3)\\) and \\((1.5, 0)\\).",
+              "work": "\\text{Passes through } (0, 3) \\text{ and } (1.5, 0), \\text{ negative slope}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q6d",
+          "type": "mc",
+          "stem": "Write down the equation of the line graphed below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 230\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"axD\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"260\" height=\"230\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"95\" x2=\"235\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><line x1=\"135\" y1=\"215\" x2=\"135\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><text x=\"242\" y=\"100\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">x</text><text x=\"145\" y=\"24\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">y</text><line x1=\"70.4\" y1=\"41.800000000000004\" x2=\"152.1\" y2=\"205.2\" stroke=\"#1e293b\" stroke-width=\"2.2\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><rect x=\"70.5\" y=\"100.9\" width=\"25.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"83\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">−1</text><rect x=\"140.5\" y=\"162.9\" width=\"25.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"153\" y=\"175\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">−2</text></svg>"
+          },
+          "options": [
+            "\\(y = -2x - 2\\)",
+            "\\(y = 2x - 2\\)",
+            "\\(y = -2x - 1\\)",
+            "\\(y = -\\frac{1}{2}x - 2\\)"
+          ],
+          "answer": 0,
+          "hint": "Read the y-intercept directly from the graph (b = −2), then calculate the gradient m = rise / run between (−1, 0) and (0, −2).",
+          "keyPoints": [
+            {
+              "text": "equation of the line",
+              "note": "Use gradient-intercept form \\(y = mx + b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the two intercepts from the graph: the \\(x\\)-intercept is \\((-1, 0)\\) (blue) and the \\(y\\)-intercept is \\((0, -2)\\) (red).",
+              "work": "b = -2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 230\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"axD\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"260\" height=\"230\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"95\" x2=\"235\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><line x1=\"135\" y1=\"215\" x2=\"135\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><text x=\"242\" y=\"100\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">x</text><text x=\"145\" y=\"24\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">y</text><line x1=\"70.4\" y1=\"41.800000000000004\" x2=\"152.1\" y2=\"205.2\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><circle cx=\"97\" cy=\"95\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"135\" cy=\"171\" r=\"4.2\" fill=\"#dc2626\"/><rect x=\"70.5\" y=\"100.9\" width=\"25.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"83\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#2563eb\" text-anchor=\"middle\">−1</text><rect x=\"140.5\" y=\"162.9\" width=\"25.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"153\" y=\"175\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">−2</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the right-angled triangle between \\((-1, 0)\\) and \\((0, -2)\\) to find the rise and run: moving from \\((-1, 0)\\) to \\((0, -2)\\), run \\(= +1\\) and rise \\(= -2\\).",
+              "work": "\\text{run} = 0 - (-1) = 1, \\quad \\text{rise} = -2 - 0 = -2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 230\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"axD\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"260\" height=\"230\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"95\" x2=\"235\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><line x1=\"135\" y1=\"215\" x2=\"135\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.6\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><text x=\"242\" y=\"100\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">x</text><text x=\"145\" y=\"24\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\">y</text><polygon points=\"97,95 135,95 135,171\" fill=\"#fef3c7\" opacity=\"0.55\"/><line x1=\"97\" y1=\"95\" x2=\"135\" y2=\"95\" stroke=\"#d97706\" stroke-width=\"2.6\"/><line x1=\"135\" y1=\"95\" x2=\"135\" y2=\"171\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><rect x=\"85.5\" y=\"74.4\" width=\"61.0\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"116\" y=\"85\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">run = +1</text><rect x=\"135.3\" y=\"122.4\" width=\"67.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"169\" y=\"133\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">rise = −2</text><line x1=\"70.4\" y1=\"41.800000000000004\" x2=\"152.1\" y2=\"205.2\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-start=\"url(#axD)\" marker-end=\"url(#axD)\"/><circle cx=\"97\" cy=\"95\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"135\" cy=\"171\" r=\"4.2\" fill=\"#dc2626\"/><rect x=\"70.5\" y=\"100.9\" width=\"25.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"83\" y=\"113\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">−1</text><rect x=\"140.5\" y=\"162.9\" width=\"25.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"153\" y=\"175\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">−2</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the gradient \\(m = \\frac{\\text{rise}}{\\text{run}}\\).",
+              "work": "m = \\frac{-2}{1} = -2"
+            },
+            {
+              "explain": "Substitute \\(m = -2\\) and \\(b = -2\\) into \\(y = mx + b\\).",
+              "work": "y = -2x - 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }
