@@ -4093,6 +4093,98 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q2",
+          "type": "mc",
+          "stem": "\\(0.75\\%\\) of \\(6\\text{ tonnes}\\) is:",
+          "options": [
+            "\\(4500\\text{ kg}\\)",
+            "\\(450\\text{ kg}\\)",
+            "\\(45\\text{ kg}\\)",
+            "\\(4.5\\text{ kg}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert 6 tonnes to kilograms first (6000 kg), then multiply by 0.75 / 100 = 0.0075.",
+          "keyPoints": [
+            {
+              "text": "\\(0.75\\%\\)",
+              "note": "Divide by 100 to convert a percentage to a decimal: \\(0.0075\\)."
+            },
+            {
+              "text": "\\(6\\text{ tonnes}\\)",
+              "note": "Since \\(1\\text{ tonne} = 1000\\text{ kg}\\), \\(6\\text{ tonnes} = 6000\\text{ kg}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(6\\text{ tonnes}\\) into kilograms using \\(1\\text{ tonne} = 1000\\text{ kg}\\).",
+              "work": "6\\text{ tonnes} = 6 \\times 1000 = 6000\\text{ kg}"
+            },
+            {
+              "explain": "Convert \\(0.75\\%\\) to a fraction out of \\(100\\).",
+              "work": "0.75\\% = \\frac{0.75}{100} = 0.0075"
+            },
+            {
+              "explain": "Multiply \\(0.0075\\) by \\(6000\\text{ kg}\\).",
+              "work": "0.0075 \\times 6000 = 45"
+            },
+            {
+              "explain": "Check: \\(1\\%\\) of \\(6000\\text{ kg}\\) is \\(60\\text{ kg}\\), and three-quarters of \\(60\\text{ kg}\\) is \\(45\\text{ kg}\\).",
+              "work": "45\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pc-q2c",
+          "type": "mc",
+          "stem": "Using the sector graph of cultures in a suburb, if there are \\(5500\\) people in this suburb, how many are Japanese (to the nearest whole person)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+          },
+          "options": [
+            "\\(535\\)",
+            "\\(534\\)",
+            "\\(1925\\)",
+            "\\(764\\)"
+          ],
+          "answer": 0,
+          "hint": "The Japanese sector angle is 35° out of 360°. Calculate (35 / 360) × 5500 and round to the nearest whole person.",
+          "keyPoints": [
+            {
+              "text": "\\(5500\\) people",
+              "note": "The full \\(360^\\circ\\) circle represents \\(5500\\) people."
+            },
+            {
+              "text": "Japanese",
+              "note": "Sector angle is \\(35^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the angle of the Japanese sector (shaded red): \\(35^\\circ\\).",
+              "work": "\\text{Japanese angle} = 35^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+              }
+            },
+            {
+              "explain": "Express this sector as a fraction of the full circle (\\(360^\\circ\\)).",
+              "work": "\\frac{35}{360}"
+            },
+            {
+              "explain": "Multiply by the total population of \\(5500\\) people.",
+              "work": "\\frac{35}{360} \\times 5500 = \\frac{192\\,500}{360} \\approx 534.72"
+            },
+            {
+              "explain": "Round to the nearest whole person (since you cannot have \\(0.72\\) of a person).",
+              "work": "535\\text{ people}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4716,6 +4808,100 @@
             {
               "explain": "Check that \\(451\\) is not divisible by \\(2\\) or \\(5\\), so the fraction is in simplest form.",
               "work": "\\(\\frac{451}{200}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pc-q2a",
+          "type": "mc",
+          "stem": "The sector graph illustrates the different cultures present in a particular suburb. What percentage of the suburb are Australians?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+          },
+          "options": [
+            "\\(33\\frac{1}{3}\\%\\)",
+            "\\(12\\%\\)",
+            "\\(30\\%\\)",
+            "\\(40\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "A full circle is 360°. Divide the Australian sector angle (120°) by 360° and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "percentage",
+              "note": "Compute \\(\\frac{\\text{sector angle}}{360^\\circ} \\times 100\\%\\)."
+            },
+            {
+              "text": "Australians",
+              "note": "Read the Australian sector angle: \\(120^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the angle of the Australian sector from the sector graph (shaded blue): \\(120^\\circ\\).",
+              "work": "\\text{Australian angle} = 120^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+              }
+            },
+            {
+              "explain": "Express \\(120^\\circ\\) as a fraction of a full circle (\\(360^\\circ\\)).",
+              "work": "\\frac{120}{360} = \\frac{1}{3}"
+            },
+            {
+              "explain": "Convert the fraction \\(\\frac{1}{3}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{1}{3} \\times 100\\% = 33\\frac{1}{3}\\%"
+            },
+            {
+              "explain": "State the percentage of Australians in the suburb.",
+              "work": "33\\frac{1}{3}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pf-q3d",
+          "type": "mc",
+          "stem": "Using the stem-and-leaf plot showing the heights of \\(21\\) students in a class, what percentage of students have a height greater than \\(180\\text{ centimetres}\\) (to the nearest whole percent)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"155\" fill=\"#ffffff\"/><text x=\"150\" y=\"22\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Height (cm)</text><line x1=\"25\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"10\" x2=\"72\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"60\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">15</text><text x=\"88\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">□</text><text x=\"106\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"124\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">16</text><text x=\"88\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"106\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"124\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"142\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"160\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"178\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"196\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"214\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">17</text><text x=\"88\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"106\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"160\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"60\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">18</text><text x=\"88\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"106\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"130\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">Key: 16 | 2 = 162 cm</text></svg>"
+          },
+          "options": [
+            "\\(19\\%\\)",
+            "\\(24\\%\\)",
+            "\\(14\\%\\)",
+            "\\(4\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many students are taller than 180 cm (all 4 leaves in stem 18: 182, 184, 187, 188), then calculate (4 / 21) × 100%.",
+          "keyPoints": [
+            {
+              "text": "greater than \\(180\\text{ centimetres}\\)",
+              "note": "Count every leaf in stem 18 (\\(182, 184, 187, 188\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify all heights greater than \\(180\\text{ cm}\\) from the stem-and-leaf plot (stem \\(18\\), highlighted in blue): \\(182, 184, 187, 188\\).",
+              "work": "\\text{Count} = 4 \\text{ students}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"155\" fill=\"#ffffff\"/><text x=\"150\" y=\"22\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Height (cm)</text><line x1=\"25\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"10\" x2=\"72\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"60\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">15</text><text x=\"88\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">□</text><text x=\"106\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"124\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">16</text><text x=\"88\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"106\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"124\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"142\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"160\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"178\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"196\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"214\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">17</text><text x=\"88\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"106\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"160\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"60\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">18</text><rect x=\"81\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"88\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">2</text><rect x=\"99\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"106\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">4</text><rect x=\"117\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"124\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">7</text><rect x=\"135\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"142\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">8</text><text x=\"130\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">Key: 16 | 2 = 162 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write this as a fraction of the total \\(21\\) students.",
+              "work": "\\frac{4}{21}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert the fraction to a percentage.",
+              "work": "\\frac{4}{21} \\times 100\\% \\approx 19.05\\%"
+            },
+            {
+              "explain": "Round to the nearest whole percent.",
+              "work": "19\\%"
             }
           ],
           "timeLimit": 60,
@@ -7592,6 +7778,98 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q3",
+          "type": "mc",
+          "stem": "A sign at a store reads: \"SALE: \\(40\\%\\) OFF ALL ITEMS\". A woman buys a dress at the sale and pays \\(\\$75\\) for it. The original price of the dress before the sale was:",
+          "options": [
+            "\\(\\$105\\)",
+            "\\(\\$120\\)",
+            "\\(\\$125\\)",
+            "\\(\\$187.50\\)"
+          ],
+          "answer": 2,
+          "hint": "A 40% discount means she paid 60% of the original price. Divide $75 by 60 to find 1%, then multiply by 100.",
+          "keyPoints": [
+            {
+              "text": "\\(40\\%\\) OFF",
+              "note": "Sale price is \\(100\\% - 40\\% = 60\\%\\) of the original price."
+            },
+            {
+              "text": "pays \\(\\$75\\)",
+              "note": "This equals \\(60\\%\\) of the original price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that she paid after the \\(40\\%\\) discount.",
+              "work": "100\\% - 40\\% = 60\\%"
+            },
+            {
+              "explain": "Equate \\(60\\%\\) of the original price to \\(\\$75\\).",
+              "work": "60\\% \\text{ of original price} = 75"
+            },
+            {
+              "explain": "Use the unitary method: divide by \\(60\\) to find \\(1\\%\\), then multiply by \\(100\\).",
+              "work": "\\frac{75}{60} \\times 100 = 1.25 \\times 100 = 125"
+            },
+            {
+              "explain": "Check: \\(40\\%\\) of \\(\\$125\\) is \\(\\$50\\), and \\(\\$125 - \\$50 = \\$75\\).",
+              "work": "125\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pj-q1",
+          "type": "mc",
+          "stem": "On a flight, \\(15\\%\\) of passengers flew Business Class, \\(5\\%\\) flew First Class, and the rest flew Economy Class as shown. If \\(240\\) people flew Economy Class, how many people flew Business Class?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect width=\"360\" height=\"115\" fill=\"#ffffff\"/><path d=\"M 35 44 L 270 44 Q 325 44 335 54 Q 325 62 270 62 L 50 62 L 24 46 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"48,44 26,18 44,18 68,44\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"45\" y=\"72\" width=\"180\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"225\" y=\"72\" width=\"60\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"285\" y=\"72\" width=\"40\" height=\"22\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"135\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Economy Class</text><text x=\"255\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">15%</text><text x=\"305\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5%</text><text x=\"255\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Business</text><text x=\"305\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">First</text></svg>"
+          },
+          "options": [
+            "\\(45\\)",
+            "\\(36\\)",
+            "\\(60\\)",
+            "\\(300\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the Economy percentage: 100% − 15% − 5% = 80%. Since 80% = 240 passengers, divide by 80 to find 1% (= 3 passengers), then multiply by 15 for Business Class.",
+          "keyPoints": [
+            {
+              "text": "\\(240\\) people flew Economy Class",
+              "note": "Economy is \\(100\\% - 15\\% - 5\\% = 80\\%\\) of all passengers."
+            },
+            {
+              "text": "Business Class",
+              "note": "Business Class is \\(15\\%\\) of all passengers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of passengers who flew Economy Class (shaded blue) by subtracting Business (\\(15\\%\\)) and First Class (\\(5\\%\\)) from \\(100\\%\\).",
+              "work": "100\\% - 15\\% - 5\\% = 80\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect width=\"360\" height=\"115\" fill=\"#ffffff\"/><path d=\"M 35 44 L 270 44 Q 325 44 335 54 Q 325 62 270 62 L 50 62 L 24 46 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"48,44 26,18 44,18 68,44\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"45\" y=\"72\" width=\"180\" height=\"22\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"225\" y=\"72\" width=\"60\" height=\"22\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"285\" y=\"72\" width=\"40\" height=\"22\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"135\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">Economy (80% = 240)</text><text x=\"255\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#b45309\" text-anchor=\"middle\">15%</text><text x=\"305\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5%</text><text x=\"255\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Business</text><text x=\"305\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">First</text></svg>"
+              }
+            },
+            {
+              "explain": "Equate \\(80\\%\\) of the passengers to \\(240\\) people and find \\(1\\%\\) by dividing by \\(80\\).",
+              "work": "1\\% = \\frac{240}{80} = 3\\text{ passengers}"
+            },
+            {
+              "explain": "Multiply \\(1\\%\\) by \\(15\\) to find the number of Business Class passengers (shaded yellow).",
+              "work": "15\\% = 15 \\times 3 = 45"
+            },
+            {
+              "explain": "Check: total passengers \\(= 300\\), and \\(15\\% \\times 300 = 45\\).",
+              "work": "45\\text{ people}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7874,6 +8152,45 @@
             {
               "explain": "Solve for \\(r\\) as a percentage",
               "work": "\\(r = \\frac{57}{270} = \\frac{19}{90} \\approx 0.2111\\ldots = 21.1\\%\\text{ p.a.} \\approx 21\\%\\text{ p.a.}\\) (to the nearest whole percentage)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q7",
+          "type": "mc",
+          "stem": "\\(\\$1200\\) is invested for two years at \\(10\\%\\) per annum compounded annually. The amount of money after \\(2\\) years is:",
+          "options": [
+            "\\(\\$1452\\)",
+            "\\(\\$1332\\)",
+            "\\(\\$1440\\)",
+            "\\(\\$1320\\)"
+          ],
+          "answer": 0,
+          "hint": "For compound interest, add 10% after Year 1 ($1200 × 1.1 = $1320), then add 10% of the NEW amount for Year 2 ($1320 × 1.1 = $1452).",
+          "keyPoints": [
+            {
+              "text": "compounded annually",
+              "note": "Year 2 interest is earned on the Year 1 total, not just the original \\(\\$1200\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the amount at the end of Year 1 by increasing \\(\\$1200\\) by \\(10\\%\\).",
+              "work": "1200 \\times 1.10 = 1320"
+            },
+            {
+              "explain": "Find the Year 2 interest on the new balance of \\(\\$1320\\).",
+              "work": "10\\% \\times 1320 = 132"
+            },
+            {
+              "explain": "Add the Year 2 interest to \\(\\$1320\\) (equivalently, \\(1200 \\times 1.10^2\\)).",
+              "work": "1320 + 132 = 1452"
+            },
+            {
+              "explain": "State the total amount after \\(2\\) years.",
+              "work": "1452\\text{ dollars}"
             }
           ],
           "timeLimit": 60,

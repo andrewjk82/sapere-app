@@ -2605,6 +2605,54 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pi-q1",
+          "type": "mc",
+          "stem": "In the diagram with three parallel rays, what is the value of \\(a\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"190\" fill=\"#ffffff\"/><line x1=\"40\" y1=\"174\" x2=\"115\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"55\" y1=\"148\" x2=\"185\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"185\" y1=\"148\" x2=\"255\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"185\" y1=\"148\" x2=\"156\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"156\" y1=\"88\" x2=\"196\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 80 94 L 90 88 L 89 99\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 171 54 L 181 48 L 180 59\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 218 82 L 228 76 L 227 87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"56.6\" y=\"152.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"74\" y=\"164\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">130°</text><rect x=\"149.9\" y=\"126.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"164\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">60°</text><rect x=\"172.7\" y=\"75.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"184\" y=\"88\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">a°</text><text x=\"140\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO SCALE</text></svg>"
+          },
+          "options": [
+            "\\(110\\)",
+            "\\(70\\)",
+            "\\(120\\)",
+            "\\(130\\)"
+          ],
+          "answer": 0,
+          "hint": "First use alternate angles on the outer parallel rays to get (60° + x°) = 130°, giving x = 70°. Then use co-interior angles on the right pair of parallel rays: a° + 70° = 180°.",
+          "keyPoints": [
+            {
+              "text": "three parallel rays",
+              "note": "Use alternate angles (\\(130^\\circ\\)) first, then co-interior angles (sum \\(180^\\circ\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the left and right parallel rays with the horizontal transversal: the angle \\(130^\\circ\\) (blue) equals the full alternate angle at the right corner, which is split into \\(60^\\circ\\) and the yellow angle \\(x\\).",
+              "work": "x + 60^\\circ = 130^\\circ \\quad (\\text{alternate angles on parallel lines})",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"190\" fill=\"#ffffff\"/><path d=\"M 55.0 148.0 L 77.0 148.0 A 22 22 0 0 1 44.0 167.1 Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 185.0 148.0 L 175.4 128.2 A 22 22 0 0 1 196.0 128.9 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.5\"/><rect x=\"172.8\" y=\"107.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"186\" y=\"118\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">70°</text><line x1=\"40\" y1=\"174\" x2=\"115\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"55\" y1=\"148\" x2=\"185\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"185\" y1=\"148\" x2=\"255\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"185\" y1=\"148\" x2=\"156\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"156\" y1=\"88\" x2=\"196\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 80 94 L 90 88 L 89 99\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 171 54 L 181 48 L 180 59\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 218 82 L 228 76 L 227 87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"56.6\" y=\"152.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"74\" y=\"164\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">130°</text><rect x=\"149.9\" y=\"126.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"164\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">60°</text><rect x=\"172.7\" y=\"75.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"184\" y=\"88\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">a°</text><text x=\"140\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(60^\\circ\\) from \\(130^\\circ\\) to find the yellow angle \\(x\\).",
+              "work": "x = 130^\\circ - 60^\\circ = 70^\\circ"
+            },
+            {
+              "explain": "Now use the middle and right parallel rays: \\(a^\\circ\\) (red) and \\(70^\\circ\\) (yellow) are co-interior angles, so they add to \\(180^\\circ\\).",
+              "work": "a + 70 = 180 \\quad (\\text{co-interior angles on parallel lines})",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"190\" fill=\"#ffffff\"/><path d=\"M 185.0 148.0 L 175.4 128.2 A 22 22 0 0 1 196.0 128.9 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.5\"/><path d=\"M 156.0 88.0 L 167.0 68.9 A 22 22 0 0 1 165.6 107.8 Z\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"172.8\" y=\"107.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"186\" y=\"118\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">70°</text><line x1=\"40\" y1=\"174\" x2=\"115\" y2=\"44\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"55\" y1=\"148\" x2=\"185\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"185\" y1=\"148\" x2=\"255\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"185\" y1=\"148\" x2=\"156\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"156\" y1=\"88\" x2=\"196\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 80 94 L 90 88 L 89 99\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 171 54 L 181 48 L 180 59\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 218 82 L 228 76 L 227 87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"56.6\" y=\"152.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"74\" y=\"164\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">130°</text><rect x=\"149.9\" y=\"126.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"164\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">60°</text><rect x=\"172.7\" y=\"75.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"184\" y=\"88\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">a°</text><text x=\"140\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(70\\) from \\(180\\) to find \\(a\\).",
+              "work": "a = 180 - 70 = 110"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3223,6 +3271,51 @@
             {
               "explain": "Divide both sides by \\(4\\) to find \\(x\\).",
               "work": "x = \\frac{72}{4} = 18"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pb-q6",
+          "type": "mc",
+          "stem": "In the diagram, what is the value of \\(y\\) and the geometric reason?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 60.5 114.0 A 26 26 0 0 1 66.0 130.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><path d=\"M 164.1 50.8 A 28 28 0 0 1 152.9 42.2\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><path d=\"M 139.4 107.9 A 24 24 0 0 1 154.0 130.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"130\" x2=\"245\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"130\" x2=\"175\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"130\" y1=\"130\" x2=\"175\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"60.7\" y=\"109.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">y°</text><rect x=\"131.9\" y=\"50.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"146\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">22°</text><rect x=\"143.9\" y=\"110.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"158\" y=\"122\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">66°</text><text x=\"235\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO</text><text x=\"235\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">SCALE</text></svg>"
+          },
+          "options": [
+            "\\(y = 44\\) (exterior angle of a triangle equals the sum of the two opposite interior angles)",
+            "\\(y = 88\\) (exterior angle of a triangle equals the difference of interior angles)",
+            "\\(y = 44\\) (alternate angles on parallel lines are equal)",
+            "\\(y = 92\\) (angle sum of a triangle is \\(180^\\circ\\))"
+          ],
+          "answer": 0,
+          "hint": "Use the exterior angle theorem: the exterior angle (66°) equals the sum of the two opposite interior angles (y° + 22°).",
+          "keyPoints": [
+            {
+              "text": "value of \\(y\\)",
+              "note": "Exterior angle \\(66^\\circ = y^\\circ + 22^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the exterior angle \\(66^\\circ\\) (shaded red) and the two opposite interior angles \\(y^\\circ\\) and \\(22^\\circ\\) (shaded blue).",
+              "work": "\\text{Exterior angle} = \\text{sum of opposite interior angles}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 155\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"155\" fill=\"#ffffff\"/><path d=\"M 40.0 130.0 L 62.1 112.8 A 28 28 0 0 1 68.0 130.0 Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 175.0 25.0 L 162.5 54.5 A 32 32 0 0 1 149.8 44.7 Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><path d=\"M 130.0 130.0 L 140.9 104.2 A 28 28 0 0 1 158.0 130.0 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"130\" x2=\"245\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"40\" y1=\"130\" x2=\"175\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"130\" y1=\"130\" x2=\"175\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"60.7\" y=\"109.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"72\" y=\"122\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1d4ed8\" text-anchor=\"middle\">y°</text><rect x=\"131.9\" y=\"50.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"146\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">22°</text><rect x=\"143.9\" y=\"110.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"158\" y=\"122\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">66°</text><text x=\"235\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO</text><text x=\"235\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Set up the equation using the exterior angle theorem.",
+              "work": "y + 22 = 66"
+            },
+            {
+              "explain": "Subtract \\(22\\) from both sides to find \\(y\\).",
+              "work": "y = 66 - 22 = 44"
+            },
+            {
+              "explain": "Check via the straight-line method: adjacent interior angle is \\(180^\\circ - 66^\\circ = 114^\\circ\\), and \\(180^\\circ - 114^\\circ - 22^\\circ = 44^\\circ\\).",
+              "work": "y = 44"
             }
           ],
           "timeLimit": 60,

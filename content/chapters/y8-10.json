@@ -4199,6 +4199,102 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q4",
+          "type": "mc",
+          "stem": "A boat sailed \\(24\\text{ kilometres}\\) in \\(90\\text{ minutes}\\). What was the average speed of the boat?",
+          "options": [
+            "\\(12\\text{ km/h}\\)",
+            "\\(16\\text{ km/h}\\)",
+            "\\(18\\text{ km/h}\\)",
+            "\\(36\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 90 minutes into hours (90 ÷ 60 = 1.5 hours), then use Speed = Distance ÷ Time.",
+          "keyPoints": [
+            {
+              "text": "\\(90\\text{ minutes}\\)",
+              "note": "Convert to hours: \\(\\frac{90}{60} = 1.5\\text{ hours}\\)."
+            },
+            {
+              "text": "average speed",
+              "note": "Use \\(\\text{Speed} = \\text{Distance} \\div \\text{Time}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(90\\text{ minutes}\\) into hours by dividing by \\(60\\).",
+              "work": "t = \\frac{90}{60} = 1.5\\text{ hours}"
+            },
+            {
+              "explain": "Write the average speed formula.",
+              "work": "s = \\frac{d}{t}"
+            },
+            {
+              "explain": "Substitute \\(d = 24\\text{ km}\\) and \\(t = 1.5\\text{ hours}\\).",
+              "work": "s = \\frac{24}{1.5} = \\frac{240}{15}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "s = 16\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pc-q1",
+          "type": "mc",
+          "stem": "A man jogs slowly up a hill, stops for a rest at the top, then runs quickly down the other side. Which graph (A, B, C, or D) best represents his total distance jogged over time?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"65%\" height=\"auto\" style=\"max-width:520px;display:block;margin:0 auto;\"><rect width=\"400\" height=\"230\" fill=\"#ffffff\"/><text x=\"13\" y=\"25\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(A)</text><line x1=\"55\" y1=\"95\" x2=\"173\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"55\" y1=\"95\" x2=\"55\" y2=\"19\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"111\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"31\" y=\"51\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"31\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"31\" y=\"73\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"55,95 71,61 107,61 165,27\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"203\" y=\"25\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(B)</text><line x1=\"245\" y1=\"95\" x2=\"363\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"245\" y1=\"95\" x2=\"245\" y2=\"19\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"301\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"221\" y=\"51\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"221\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"221\" y=\"73\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"245,95 301,67 337,67 355,27\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"13\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(C)</text><line x1=\"55\" y1=\"205\" x2=\"173\" y2=\"205\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"55\" y1=\"205\" x2=\"55\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"111\" y=\"219\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"31\" y=\"161\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"31\" y=\"172\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"31\" y=\"183\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"55,205 71,171 107,171 165,205\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"203\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(D)</text><line x1=\"245\" y1=\"205\" x2=\"363\" y2=\"205\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"245\" y1=\"205\" x2=\"245\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"301\" y=\"219\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"221\" y=\"161\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"221\" y=\"172\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"221\" y=\"183\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"245,205 301,177 337,177 355,205\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/></svg>"
+          },
+          "options": [
+            "Graph (A)",
+            "Graph (B)",
+            "Graph (C)",
+            "Graph (D)"
+          ],
+          "answer": 1,
+          "hint": "Remember the vertical axis is TOTAL distance jogged (so it can never decrease!). Slow uphill = gentle upward slope; rest = flat horizontal segment; fast downhill = steeper upward slope.",
+          "keyPoints": [
+            {
+              "text": "jogs slowly",
+              "note": "Gentle positive slope (distance increases slowly)."
+            },
+            {
+              "text": "stops for a rest",
+              "note": "Horizontal line segment (distance stays constant)."
+            },
+            {
+              "text": "runs quickly down the other side",
+              "note": "Total distance still INCREASES, now with a steeper positive slope!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the vertical axis shows \"Total distance jogged\", the graph can never go downwards—running downhill still adds to total distance. This immediately rules out Graphs (C) and (D).",
+              "work": "\\text{Total distance never decreases} \\implies \\text{eliminate (C) and (D)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" width=\"65%\" height=\"auto\" style=\"max-width:520px;display:block;margin:0 auto;\"><rect width=\"400\" height=\"230\" fill=\"#ffffff\"/><text x=\"13\" y=\"25\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(A)</text><line x1=\"55\" y1=\"95\" x2=\"173\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"55\" y1=\"95\" x2=\"55\" y2=\"19\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"111\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"31\" y=\"51\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"31\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"31\" y=\"73\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"55,95 71,61 107,61 165,27\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"200\" y=\"7\" width=\"172\" height=\"108\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"203\" y=\"25\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#2563eb\">(B)</text><line x1=\"245\" y1=\"95\" x2=\"363\" y2=\"95\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"245\" y1=\"95\" x2=\"245\" y2=\"19\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"301\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"221\" y=\"51\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"221\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"221\" y=\"73\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"245,95 301,67 337,67 355,27\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"13\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(C)</text><line x1=\"55\" y1=\"205\" x2=\"173\" y2=\"205\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"55\" y1=\"205\" x2=\"55\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"111\" y=\"219\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"31\" y=\"161\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"31\" y=\"172\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"31\" y=\"183\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"55,205 71,171 107,171 165,205\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><text x=\"203\" y=\"135\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">(D)</text><line x1=\"245\" y1=\"205\" x2=\"363\" y2=\"205\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"245\" y1=\"205\" x2=\"245\" y2=\"129\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"301\" y=\"219\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Time</text><text x=\"221\" y=\"161\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">Total</text><text x=\"221\" y=\"172\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">distance</text><text x=\"221\" y=\"183\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"9\" fill=\"#475569\" text-anchor=\"middle\">jogged</text><polyline points=\"245,205 301,177 337,177 355,205\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/></svg>"
+              }
+            },
+            {
+              "explain": "First stage (\"jogs slowly up a hill\"): slower speed means a gentler (less steep) upward slope.",
+              "work": "\\text{Slow speed} \\implies \\text{gentle upward slope}"
+            },
+            {
+              "explain": "Second stage (\"stops for a rest\"): zero speed means a flat horizontal segment.",
+              "work": "\\text{Rest} \\implies \\text{horizontal line}"
+            },
+            {
+              "explain": "Third stage (\"runs quickly down the other side\"): faster speed means a steeper upward slope. Graph (B) (highlighted in blue) shows gentle slope, flat line, then steep slope.",
+              "work": "\\text{Graph (B)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6018,6 +6114,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q1",
+          "type": "mc",
+          "stem": "What is the ratio of \\(1\\text{ cm}\\) to \\(0.1\\text{ m}\\)?",
+          "options": [
+            "\\(1 : 10\\)",
+            "\\(10 : 1\\)",
+            "\\(1 : 100\\)",
+            "\\(100 : 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert both quantities into the same unit first: 0.1 m = 0.1 × 100 cm = 10 cm, then write the ratio.",
+          "keyPoints": [
+            {
+              "text": "\\(1\\text{ cm}\\) to \\(0.1\\text{ m}\\)",
+              "note": "Convert metres to centimetres using \\(1\\text{ m} = 100\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "1\\text{ m} = 100\\text{ cm}"
+            },
+            {
+              "explain": "Convert \\(0.1\\text{ m}\\) to centimetres by multiplying by \\(100\\).",
+              "work": "0.1 \\times 100\\text{ cm} = 10\\text{ cm}"
+            },
+            {
+              "explain": "Write the ratio with both quantities in centimetres and drop the units.",
+              "work": "1\\text{ cm} : 10\\text{ cm} = 1 : 10"
+            },
+            {
+              "explain": "Confirm the ratio is in simplest whole-number form.",
+              "work": "1 : 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pc-q2b",
+          "type": "mc",
+          "stem": "Using the sector graph of cultures in a suburb, what is the simplest ratio of Australians to Italians?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+          },
+          "options": [
+            "\\(12 : 5\\)",
+            "\\(5 : 12\\)",
+            "\\(24 : 7\\)",
+            "\\(12 : 7\\)"
+          ],
+          "answer": 0,
+          "hint": "Compare the sector angles directly: Australian = 120° and Italians = 50°. Simplify 120 : 50 by dividing both by 10.",
+          "keyPoints": [
+            {
+              "text": "Australians to Italians",
+              "note": "Put Australian angle (\\(120^\\circ\\)) first and Italian angle (\\(50^\\circ\\)) second."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the two sector angles from the graph: Australians (blue) \\(= 120^\\circ\\) and Italians (yellow) \\(= 50^\\circ\\).",
+              "work": "\\text{Australians} : \\text{Italians} = 120^\\circ : 50^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+              }
+            },
+            {
+              "explain": "Because sector sizes are proportional to their central angles, the population ratio equals the angle ratio.",
+              "work": "120 : 50"
+            },
+            {
+              "explain": "Divide both parts of the ratio by their highest common factor, \\(10\\).",
+              "work": "\\frac{120}{10} : \\frac{50}{10} = 12 : 5"
+            },
+            {
+              "explain": "Check that \\(12\\) and \\(5\\) share no common factor other than \\(1\\).",
+              "work": "12 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7567,6 +7747,88 @@
             {
               "explain": "Multiply both parts by \\(4\\) to write the ratio using whole numbers.",
               "work": "(1 \\times 4) : \\left(\\frac{5}{4} \\times 4\\right) = 4 : 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q5",
+          "type": "mc",
+          "stem": "An amount of \\(\\$55\\,000\\) is to be divided amongst three friends, Chris, Ted and Gloria, in the ratio \\(3 : 5 : 3\\). How much does Ted receive?",
+          "options": [
+            "\\(\\$5000\\)",
+            "\\(\\$11\\,000\\)",
+            "\\(\\$15\\,000\\)",
+            "\\(\\$25\\,000\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all parts of the ratio (3 + 5 + 3 = 11), divide $55 000 by 11 to find 1 part ($5000), then multiply by Ted's 5 parts.",
+          "keyPoints": [
+            {
+              "text": "ratio \\(3 : 5 : 3\\)",
+              "note": "Total parts = \\(3 + 5 + 3 = 11\\); Ted is the middle person with \\(5\\) parts."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of parts in the ratio \\(3 : 5 : 3\\).",
+              "work": "3 + 5 + 3 = 11\\text{ parts}"
+            },
+            {
+              "explain": "Find the value of \\(1\\) part by dividing \\(\\$55\\,000\\) by \\(11\\).",
+              "work": "55\\,000 \\div 11 = 5000"
+            },
+            {
+              "explain": "Ted is the second person listed, so he receives \\(5\\) parts.",
+              "work": "5 \\times 5000 = 25\\,000"
+            },
+            {
+              "explain": "State Ted's share.",
+              "work": "25\\,000\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q6",
+          "type": "mc",
+          "stem": "A microscope magnifies images in the ratio \\(1 : 300\\). A \\(2\\text{ mm}\\) long ant appears in the microscope to have a length of:",
+          "options": [
+            "\\(6\\text{ cm}\\)",
+            "\\(60\\text{ cm}\\)",
+            "\\(6\\text{ m}\\)",
+            "\\(6\\text{ mm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply the real length (2 mm) by 300 to get 600 mm, then convert millimetres to centimetres by dividing by 10.",
+          "keyPoints": [
+            {
+              "text": "ratio \\(1 : 300\\)",
+              "note": "Every \\(1\\text{ mm}\\) of actual size appears as \\(300\\text{ mm}\\) under the microscope."
+            },
+            {
+              "text": "\\(2\\text{ mm}\\)",
+              "note": "Multiply by 300 to get mm, then divide by 10 to convert to cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the actual length (\\(2\\text{ mm}\\)) by the magnification factor \\(300\\).",
+              "work": "2\\text{ mm} \\times 300 = 600\\text{ mm}"
+            },
+            {
+              "explain": "Recall the metric conversion between millimetres and centimetres: \\(10\\text{ mm} = 1\\text{ cm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Divide \\(600\\text{ mm}\\) by \\(10\\) to convert to centimetres.",
+              "work": "600 \\div 10 = 60\\text{ cm}"
+            },
+            {
+              "explain": "Match with the given options.",
+              "work": "60\\text{ cm}"
             }
           ],
           "timeLimit": 60,

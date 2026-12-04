@@ -4451,6 +4451,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{18a^2 x y^2}{6 a x y^3}\\).",
+          "options": [
+            "\\(\\frac{3a}{y}\\)",
+            "\\(3ay\\)",
+            "\\(\\frac{12a}{y}\\)",
+            "\\(\\frac{3a^2}{y}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the numbers (18 ÷ 6 = 3), then cancel or subtract indices for each variable: a²/a = a, x/x = 1, and y²/y³ = 1/y.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{18a^2 x y^2}{6 a x y^3}\\)",
+              "note": "Simplify coefficients and each variable \\(a, x, y\\) one by one."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide the numerical coefficients: \\(18 \\div 6 = 3\\).",
+              "work": "\\frac{18}{6} = 3"
+            },
+            {
+              "explain": "Simplify the \\(a\\) and \\(x\\) factors using \\(a^m \\div a^n = a^{m-n}\\).",
+              "work": "\\frac{a^2}{a} = a^1 = a, \\quad \\frac{x}{x} = 1"
+            },
+            {
+              "explain": "Simplify the \\(y\\) factor: \\(\\frac{y^2}{y^3} = y^{2-3} = y^{-1} = \\frac{1}{y}\\).",
+              "work": "\\frac{y^2}{y^3} = \\frac{1}{y}"
+            },
+            {
+              "explain": "Combine all simplified factors into a single fraction.",
+              "work": "3 \\times a \\times 1 \\times \\frac{1}{y} = \\frac{3a}{y}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6984,6 +7023,84 @@
             {
               "explain": "Evaluate \\(2^3 = 8\\) to express the value without indices.",
               "work": "\\frac{1}{8}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(x^2 y^{-3} \\times x^{-4} y^9\\).",
+          "options": [
+            "\\(\\frac{y^6}{x^2}\\)",
+            "\\(\\frac{y^{12}}{x^6}\\)",
+            "\\(x^2 y^6\\)",
+            "\\(\\frac{x^2}{y^6}\\)"
+          ],
+          "answer": 0,
+          "hint": "When multiplying powers with the same base, add the indices: x^(2 + (−4)) = x^(−2) and y^(−3 + 9) = y^6, then rewrite x^(−2) as 1/x².",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 y^{-3} \\times x^{-4} y^9\\)",
+              "note": "Add indices for \\(x\\) and add indices for \\(y\\) separately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group powers with the same base together.",
+              "work": "(x^2 \\times x^{-4}) \\times (y^{-3} \\times y^9)"
+            },
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m+n}\\) to each base.",
+              "work": "x^{2 + (-4)} \\times y^{-3 + 9}"
+            },
+            {
+              "explain": "Simplify the exponents.",
+              "work": "x^{-2} y^6"
+            },
+            {
+              "explain": "Rewrite the negative index \\(x^{-2} = \\frac{1}{x^2}\\) with positive indices.",
+              "work": "\\frac{y^6}{x^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q1c",
+          "type": "mc",
+          "stem": "Simplify \\((x^4 y^{-2})^{\\frac{1}{2}}\\).",
+          "options": [
+            "\\(\\frac{x^2}{y}\\)",
+            "\\(x^2 y\\)",
+            "\\(\\frac{x^8}{y^4}\\)",
+            "\\(x^2 y^{-2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply each exponent inside the brackets by 1/2: 4 × (1/2) = 2 and −2 × (1/2) = −1, giving x² y^(−1) = x² / y.",
+          "keyPoints": [
+            {
+              "text": "\\((x^4 y^{-2})^{\\frac{1}{2}}\\)",
+              "note": "Use the power-of-a-power law \\((a^m)^n = a^{mn}\\) on both \\(x\\) and \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-product law \\((ab)^n = a^n b^n\\).",
+              "work": "(x^4)^{\\frac{1}{2}} \\times (y^{-2})^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Multiply each exponent by \\(\\frac{1}{2}\\).",
+              "work": "x^{4 \\times \\frac{1}{2}} \\times y^{-2 \\times \\frac{1}{2}}"
+            },
+            {
+              "explain": "Evaluate the products in the exponents.",
+              "work": "x^2 y^{-1}"
+            },
+            {
+              "explain": "Rewrite with positive indices only using \\(y^{-1} = \\frac{1}{y}\\).",
+              "work": "\\frac{x^2}{y}"
             }
           ],
           "timeLimit": 60,

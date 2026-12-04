@@ -2351,6 +2351,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q3",
+          "type": "mc",
+          "stem": "Given \\(x = 3\\) and \\(y = -2\\), find the exact value of \\(3x - y\\).",
+          "options": [
+            "\\(7\\)",
+            "\\(11\\)",
+            "\\(-11\\)",
+            "\\(5\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute x = 3 and y = −2 carefully using brackets: 3(3) − (−2). Subtracting a negative becomes addition!",
+          "keyPoints": [
+            {
+              "text": "\\(y = -2\\)",
+              "note": "Subtracting \\(-2\\) is the same as adding \\(+2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(x = 3\\) and \\(y = -2\\) into \\(3x - y\\) using brackets.",
+              "work": "3(3) - (-2)"
+            },
+            {
+              "explain": "Evaluate the product \\(3 \\times 3 = 9\\).",
+              "work": "9 - (-2)"
+            },
+            {
+              "explain": "Rewrite subtracting a negative number as addition.",
+              "work": "9 + 2"
+            },
+            {
+              "explain": "Evaluate the sum.",
+              "work": "11"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4921,6 +4960,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q5a",
+          "type": "mc",
+          "stem": "Solve \\(7 + 4x = 0\\) for \\(x\\).",
+          "options": [
+            "\\(x = -\\frac{7}{4}\\)",
+            "\\(x = \\frac{7}{4}\\)",
+            "\\(x = -\\frac{4}{7}\\)",
+            "\\(x = -3\\)"
+          ],
+          "answer": 0,
+          "hint": "Subtract 7 from both sides to get 4x = −7, then divide both sides by 4.",
+          "keyPoints": [
+            {
+              "text": "\\(7 + 4x = 0\\)",
+              "note": "Move 7 to the right-hand side as \\(-7\\), then divide by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the equation \\(7 + 4x = 0\\).",
+              "work": "7 + 4x = 0"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides to isolate the \\(4x\\) term.",
+              "work": "4x = -7"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "x = -\\frac{7}{4}"
+            },
+            {
+              "explain": "Check by substituting back: \\(7 + 4(-\\frac{7}{4}) = 7 - 7 = 0\\).",
+              "work": "x = -\\frac{7}{4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5877,6 +5955,49 @@
             {
               "explain": "Write the simplified expression.",
               "work": "6n^2 - n"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q5b",
+          "type": "mc",
+          "stem": "Solve \\(3(2x - 1) + 3 = 12 - 5(x - 2)\\) for \\(x\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = \\frac{2}{11}\\)",
+            "\\(x = \\frac{28}{11}\\)",
+            "\\(x = -2\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand BOTH brackets first (remember −5 × (−2) = +10!), simplify each side, then collect x terms on one side and numbers on the other.",
+          "keyPoints": [
+            {
+              "text": "3(2x - 1) + 3",
+              "note": "Expands to \\(6x - 3 + 3 = 6x\\)."
+            },
+            {
+              "text": "- 5(x - 2)",
+              "note": "Expands to \\(-5x + 10\\) (watch the double negative!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides of the equation.",
+              "work": "6x - 3 + 3 = 12 - 5x + 10"
+            },
+            {
+              "explain": "Simplify the constants on each side: \\(-3 + 3 = 0\\) on the left and \\(12 + 10 = 22\\) on the right.",
+              "work": "6x = 22 - 5x"
+            },
+            {
+              "explain": "Add \\(5x\\) to both sides to collect the \\(x\\) terms.",
+              "work": "6x + 5x = 22 \\implies 11x = 22"
+            },
+            {
+              "explain": "Divide both sides by \\(11\\).",
+              "work": "x = \\frac{22}{11} = 2"
             }
           ],
           "timeLimit": 60,
@@ -6945,6 +7066,49 @@
             {
               "explain": "Solve for \\(x\\) and write the original fraction \\(\\frac{x}{2}\\).",
               "work": "x = 5 \\implies \\text{Original fraction} = \\frac{5}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pj-q3",
+          "type": "mc",
+          "stem": "Charbel's grandmother was \\(42\\) years old when Charbel was born. His grandmother was three times his age when she retired. How old was Charbel when his grandmother retired?",
+          "options": [
+            "\\(14\\)",
+            "\\(21\\)",
+            "\\(28\\)",
+            "\\(63\\)"
+          ],
+          "answer": 1,
+          "hint": "Let Charbel's age when his grandmother retired be x. Since she is always 42 years older than him, her age was x + 42. Set x + 42 = 3x and solve for x.",
+          "keyPoints": [
+            {
+              "text": "\\(42\\) years old when Charbel was born",
+              "note": "Grandmother's age is always \\(x + 42\\)."
+            },
+            {
+              "text": "three times his age",
+              "note": "Form the equation \\(x + 42 = 3x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be Charbel's age when his grandmother retired.",
+              "work": "\\text{Charbel} = x"
+            },
+            {
+              "explain": "Because his grandmother was \\(42\\) when he was born, her age is always \\(42\\) more than his.",
+              "work": "\\text{Grandmother} = x + 42"
+            },
+            {
+              "explain": "Translate \"his grandmother was three times his age\" into an equation.",
+              "work": "x + 42 = 3x"
+            },
+            {
+              "explain": "Subtract \\(x\\) from both sides and divide by \\(2\\).",
+              "work": "42 = 2x \\implies x = 21"
             }
           ],
           "timeLimit": 60,
@@ -8653,6 +8817,127 @@
             {
               "explain": "Simplify the product (divide \\(90\\) and \\(36\\) by \\(18\\) to get \\(5\\) and \\(2\\)).",
               "work": "\\frac{5 \\times 25}{2} = \\frac{125}{2} = 62.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q5c",
+          "type": "mc",
+          "stem": "Solve \\(\\frac{x - 2}{2} + \\frac{x - 3}{3} = 3\\) for \\(x\\).",
+          "options": [
+            "\\(x = 6\\)",
+            "\\(x = 4\\)",
+            "\\(x = 3\\)",
+            "\\(x = \\frac{18}{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply EVERY term on both sides by the lowest common denominator 6: 3(x − 2) + 2(x − 3) = 18, then expand and solve.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{x - 2}{2} + \\frac{x - 3}{3} = 3\\)",
+              "note": "LCD of 2 and 3 is 6; multiply all three terms by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term in the equation by the LCD \\(6\\) to clear all fractions.",
+              "work": "6\\left(\\frac{x - 2}{2}\\right) + 6\\left(\\frac{x - 3}{3}\\right) = 6(3)"
+            },
+            {
+              "explain": "Cancel the denominators to obtain a bracket equation.",
+              "work": "3(x - 2) + 2(x - 3) = 18"
+            },
+            {
+              "explain": "Expand the brackets and collect like terms.",
+              "work": "3x - 6 + 2x - 6 = 18 \\implies 5x - 12 = 18"
+            },
+            {
+              "explain": "Add \\(12\\) to both sides and divide by \\(5\\).",
+              "work": "5x = 30 \\implies x = 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q7a",
+          "type": "mc",
+          "stem": "Factorise and simplify \\(\\frac{1}{x^2 - 5x + 6} \\times \\frac{6x - 12}{2}\\).",
+          "options": [
+            "\\(\\frac{3}{x - 3}\\)",
+            "\\(\\frac{3}{x - 2}\\)",
+            "\\(\\frac{6}{x - 3}\\)",
+            "\\(\\frac{1}{x - 3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise x² − 5x + 6 = (x − 3)(x − 2) and 6x − 12 = 6(x − 2), then cancel (x − 2) and divide 6 by 2.",
+          "keyPoints": [
+            {
+              "text": "x^2 - 5x + 6",
+              "note": "Factorises to \\((x - 3)(x - 2)\\) since \\((-3)(-2)=6\\) and \\(-3-2=-5\\)."
+            },
+            {
+              "text": "6x - 12",
+              "note": "Take out common factor 6: \\(6(x - 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the quadratic denominator \\(x^2 - 5x + 6\\) using two numbers with product \\(6\\) and sum \\(-5\\): \\(-3\\) and \\(-2\\).",
+              "work": "x^2 - 5x + 6 = (x - 3)(x - 2)"
+            },
+            {
+              "explain": "Factor out \\(6\\) from the numerator \\(6x - 12\\).",
+              "work": "6x - 12 = 6(x - 2)"
+            },
+            {
+              "explain": "Rewrite the product in factored form.",
+              "work": "\\frac{1}{(x - 3)(x - 2)} \\times \\frac{6(x - 2)}{2}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x - 2)\\) and divide \\(6 \\div 2 = 3\\).",
+              "work": "\\frac{3}{x - 3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q7b",
+          "type": "mc",
+          "stem": "Factorise and simplify \\(\\frac{2}{x^2 + x} + \\frac{x}{x + 1}\\) as a single algebraic fraction.",
+          "options": [
+            "\\(\\frac{x^2 + 2}{x(x + 1)}\\)",
+            "\\(\\frac{x + 2}{x(x + 1)}\\)",
+            "\\(\\frac{2x + 2}{x(x + 1)}\\)",
+            "\\(\\frac{x^2 + 2}{x + 1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise x² + x = x(x + 1). The lowest common denominator is x(x + 1), so multiply the top and bottom of the second fraction by x.",
+          "keyPoints": [
+            {
+              "text": "x^2 + x",
+              "note": "Factor out \\(x\\) to get \\(x(x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the first denominator by taking out the common factor \\(x\\).",
+              "work": "\\frac{2}{x(x + 1)} + \\frac{x}{x + 1}"
+            },
+            {
+              "explain": "Identify the lowest common denominator: \\(x(x + 1)\\).",
+              "work": "\\text{LCD} = x(x + 1)"
+            },
+            {
+              "explain": "Multiply the numerator and denominator of the second fraction by \\(x\\) so both fractions share the denominator \\(x(x + 1)\\).",
+              "work": "\\frac{2}{x(x + 1)} + \\frac{x \\times x}{x(x + 1)} = \\frac{2}{x(x + 1)} + \\frac{x^2}{x(x + 1)}"
+            },
+            {
+              "explain": "Combine the numerators over the common denominator.",
+              "work": "\\frac{x^2 + 2}{x(x + 1)}"
             }
           ],
           "timeLimit": 60,
@@ -11645,6 +11930,175 @@
             {
               "explain": "Substitute \\(x = 4\\) into equation (2) to find \\(y\\), and check in equation (1).",
               "work": "4 - y = 3 \\implies y = 1 \\quad (\\text{Check: } 2(4) + 1 = 9)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q6",
+          "type": "mc",
+          "stem": "Solve the inequality \\(1 - 2x \\le 7\\) and select the correct solution and number-line representation.",
+          "options": [
+            "\\(x \\ge -3\\) (closed circle at \\(-3\\), arrow pointing right)",
+            "\\(x \\le -3\\) (closed circle at \\(-3\\), arrow pointing left)",
+            "\\(x > -3\\) (open circle at \\(-3\\), arrow pointing right)",
+            "\\(x \\ge -4\\) (closed circle at \\(-4\\), arrow pointing right)"
+          ],
+          "answer": 0,
+          "hint": "Subtract 1 from both sides to get −2x ≤ 6, then divide by −2 and REVERSE the inequality sign to get x ≥ −3. Use a closed (filled) circle because ≥ includes −3.",
+          "keyPoints": [
+            {
+              "text": "\\(1 - 2x \\le 7\\)",
+              "note": "Dividing by \\(-2\\) reverses \\(\\le\\) to \\(\\ge\\)."
+            },
+            {
+              "text": "number-line",
+              "note": "Use a closed (filled) dot for \\(\\ge\\) and shade to the right."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(1\\) from both sides of the inequality.",
+              "work": "-2x \\le 7 - 1 \\implies -2x \\le 6"
+            },
+            {
+              "explain": "Divide both sides by \\(-2\\). Because we divide by a negative number, reverse \\(\\le\\) to \\(\\ge\\).",
+              "work": "x \\ge \\frac{6}{-2} \\implies x \\ge -3"
+            },
+            {
+              "explain": "Represent \\(x \\ge -3\\) on a number line: draw a closed (filled) circle at \\(-3\\) because \\(-3\\) is included, and draw a bold arrow pointing right for all numbers greater than \\(-3\\).",
+              "work": "x \\ge -3 \\text{ (closed circle at } -3, \\text{ arrow right)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 75\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><defs><marker id=\"arrNL\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker><marker id=\"arrNLB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#2563eb\"/></marker></defs><rect width=\"280\" height=\"75\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-start=\"url(#arrNL)\" marker-end=\"url(#arrNL)\"/><line x1=\"40\" y1=\"35\" x2=\"40\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"40\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-5</text><line x1=\"78\" y1=\"35\" x2=\"78\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"78\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-4</text><line x1=\"116\" y1=\"35\" x2=\"116\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"116\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-3</text><line x1=\"154\" y1=\"35\" x2=\"154\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"154\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-2</text><line x1=\"192\" y1=\"35\" x2=\"192\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"192\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-1</text><line x1=\"230\" y1=\"35\" x2=\"230\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"230\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><line x1=\"116\" y1=\"40\" x2=\"255\" y2=\"40\" stroke=\"#2563eb\" stroke-width=\"4\" marker-end=\"url(#arrNLB)\"/><circle cx=\"116\" cy=\"40\" r=\"5.5\" fill=\"#2563eb\"/><rect x=\"101.2\" y=\"9.4\" width=\"143.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"173\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1d4ed8\" text-anchor=\"middle\">x ≥ −3 (closed circle)</text></svg>"
+              }
+            },
+            {
+              "explain": "Match with the correct option.",
+              "work": "x \\ge -3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-ph-q2",
+          "type": "mc",
+          "stem": "The lines \\(x - y = -7\\) and \\(x + y = 1\\) intersect at point \\(P\\) as shown. Which of the following are the coordinates of \\(P\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><defs><marker id=\"arrH2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"240\" height=\"175\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"115\" x2=\"215\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arrH2)\"/><line x1=\"128\" y1=\"162\" x2=\"128\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arrH2)\"/><line x1=\"38\" y1=\"121\" x2=\"146\" y2=\"13\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"25\" x2=\"182\" y2=\"157\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"67\" r=\"4\" fill=\"#1e293b\"/><rect x=\"74.0\" y=\"45.6\" width=\"16.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"82\" y=\"57\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">P</text><rect x=\"140.2\" y=\"31.4\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"175\" y=\"42\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">x − y = −7</text><rect x=\"146.3\" y=\"137.4\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"148\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">x + y = 1</text><text x=\"120\" y=\"16\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO SCALE</text></svg>"
+          },
+          "options": [
+            "\\((-4, 3)\\)",
+            "\\((-3, -4)\\)",
+            "\\((-3, 4)\\)",
+            "\\((-2, 3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the two equations (x − y = −7) and (x + y = 1) together to eliminate y immediately: 2x = −6, so x = −3, then find y.",
+          "keyPoints": [
+            {
+              "text": "intersect at point \\(P\\)",
+              "note": "Point of intersection satisfies BOTH equations simultaneously."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "To find the intersection point \\(P\\) (red dot) of the blue line \\(x - y = -7\\) and green line \\(x + y = 1\\), solve the two equations simultaneously.",
+              "work": "(1)\\; x - y = -7, \\quad (2)\\; x + y = 1",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><defs><marker id=\"arrH2\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"240\" height=\"175\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"115\" x2=\"215\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arrH2)\"/><line x1=\"128\" y1=\"162\" x2=\"128\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.4\" marker-end=\"url(#arrH2)\"/><line x1=\"38\" y1=\"121\" x2=\"146\" y2=\"13\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"25\" x2=\"182\" y2=\"157\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><circle cx=\"92\" cy=\"67\" r=\"4\" fill=\"#dc2626\"/><rect x=\"51.1\" y=\"45.6\" width=\"61.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"82\" y=\"57\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#dc2626\" text-anchor=\"middle\">P(−3, 4)</text><rect x=\"140.2\" y=\"31.4\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"175\" y=\"42\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">x − y = −7</text><rect x=\"146.3\" y=\"137.4\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"148\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"11\" fill=\"#15803d\" text-anchor=\"middle\">x + y = 1</text><text x=\"120\" y=\"16\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">NOT TO SCALE</text></svg>"
+              }
+            },
+            {
+              "explain": "Add equations (1) and (2) to eliminate \\(y\\).",
+              "work": "(x + x) + (-y + y) = -7 + 1 \\implies 2x = -6"
+            },
+            {
+              "explain": "Divide by \\(2\\) to find \\(x\\).",
+              "work": "x = -3"
+            },
+            {
+              "explain": "Substitute \\(x = -3\\) into \\(x + y = 1\\) to find \\(y\\).",
+              "work": "-3 + y = 1 \\implies y = 4 \\implies P(-3, 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-ph-q3",
+          "type": "mc",
+          "stem": "By using the substitution method, solve simultaneously to find the value of \\(x\\): \\(y - 2x = 9\\) and \\(x + 5y = 1\\).",
+          "options": [
+            "\\(x = -4\\)",
+            "\\(x = 4\\)",
+            "\\(x = -\\frac{44}{9}\\)",
+            "\\(x = 1\\)"
+          ],
+          "answer": 0,
+          "hint": "Rearrange the first equation to y = 2x + 9, then substitute (2x + 9) in place of y in the second equation: x + 5(2x + 9) = 1.",
+          "keyPoints": [
+            {
+              "text": "substitution method",
+              "note": "Express \\(y = 2x + 9\\) from the first equation and substitute into the second."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rearrange the first equation \\(y - 2x = 9\\) to make \\(y\\) the subject.",
+              "work": "y = 2x + 9"
+            },
+            {
+              "explain": "Substitute \\(y = 2x + 9\\) into the second equation \\(x + 5y = 1\\).",
+              "work": "x + 5(2x + 9) = 1"
+            },
+            {
+              "explain": "Expand the bracket and collect like terms.",
+              "work": "x + 10x + 45 = 1 \\implies 11x + 45 = 1"
+            },
+            {
+              "explain": "Subtract \\(45\\) from both sides and divide by \\(11\\).",
+              "work": "11x = -44 \\implies x = -4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-ph-q4",
+          "type": "mc",
+          "stem": "Solve simultaneously by using the elimination method: \\(2x - y = 2\\) and \\(-3x + y = -2\\).",
+          "options": [
+            "\\(x = 0,\\; y = -2\\)",
+            "\\(x = 0,\\; y = 2\\)",
+            "\\(x = 2,\\; y = 2\\)",
+            "\\(x = -2,\\; y = -6\\)"
+          ],
+          "answer": 0,
+          "hint": "Since the y terms are −y and +y, add the two equations together to eliminate y: −x = 0, so x = 0, then substitute x = 0 to find y.",
+          "keyPoints": [
+            {
+              "text": "elimination method",
+              "note": "Add the two equations directly so \\(-y + y = 0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Label the two equations (1) and (2). Notice the \\(y\\) terms are \\(-y\\) and \\(+y\\).",
+              "work": "(1)\\; 2x - y = 2, \\quad (2)\\; -3x + y = -2"
+            },
+            {
+              "explain": "Add equation (1) and equation (2) to eliminate \\(y\\).",
+              "work": "(2x - 3x) + (-y + y) = 2 + (-2) \\implies -x = 0"
+            },
+            {
+              "explain": "Solve for \\(x\\).",
+              "work": "x = 0"
+            },
+            {
+              "explain": "Substitute \\(x = 0\\) into equation (1) to find \\(y\\), and check in equation (2).",
+              "work": "2(0) - y = 2 \\implies y = -2 \\quad (\\text{Check: } -3(0) + (-2) = -2)"
             }
           ],
           "timeLimit": 60,

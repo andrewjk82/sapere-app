@@ -3812,6 +3812,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q2a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2(a + b) - 3(a - b)\\).",
+          "options": [
+            "\\(-a + 5b\\)",
+            "\\(-a - b\\)",
+            "\\(5a - b\\)",
+            "\\(-a + b\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully—watch the double negative in −3 × (−b) = +3b! Then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "- 3(a - b)",
+              "note": "Multiplying \\(-3\\) by \\(-b\\) gives \\(+3b\\), not \\(-3b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(2(a + b)\\).",
+              "work": "2(a + b) = 2a + 2b"
+            },
+            {
+              "explain": "Expand the second bracket \\(-3(a - b)\\), noting that \\(-3 \\times (-b) = +3b\\).",
+              "work": "-3(a - b) = -3a + 3b"
+            },
+            {
+              "explain": "Combine the two expanded expressions and group like terms.",
+              "work": "(2a - 3a) + (2b + 3b)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "-a + 5b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
