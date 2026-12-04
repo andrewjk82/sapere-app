@@ -4323,6 +4323,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q11",
+          "type": "mc",
+          "stem": "Calculate the volume of the rectangular prism shown below (\\(28\\text{ mm} \\times 16\\text{ mm} \\times 3\\text{ mm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 140\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"44,64 156,64 202,30 90,30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"44\" y=\"64\" width=\"112\" height=\"34\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"156,64 202,30 202,64 156,98\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"78.5\" y=\"105.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"118.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">28 mm</text><rect x=\"178.5\" y=\"83.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"200.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">16 mm</text><rect x=\"206.0\" y=\"39.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"224.0\" y=\"52.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 mm</text></svg>"
+          },
+          "options": [
+            "\\(1\\,344\\text{ mm}^3\\)",
+            "\\(448\\text{ mm}^3\\)",
+            "\\(47\\text{ mm}^3\\)",
+            "\\(1\\,160\\text{ mm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply all three dimensions together: \\(V = l \\times w \\times h = 28 \\times 16 \\times 3\\).",
+          "keyPoints": [
+            {
+              "text": "rectangular prism",
+              "note": "Volume of a rectangular prism is \\(V = l \\times w \\times h\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the three perpendicular dimensions from the diagram: length \\(l = 28\\text{ mm}\\) (blue), width \\(w = 16\\text{ mm}\\) (green), and height \\(h = 3\\text{ mm}\\) (red).",
+              "work": "l = 28\\text{ mm}, \\quad w = 16\\text{ mm}, \\quad h = 3\\text{ mm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 140\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><polygon points=\"44,64 156,64 202,30 90,30\" fill=\"rgba(22,163,74,0.18)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"44\" y=\"64\" width=\"112\" height=\"34\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"156,64 202,30 202,64 156,98\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"78.5\" y=\"105.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"118.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">28 mm</text><rect x=\"178.5\" y=\"83.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"200.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">16 mm</text><rect x=\"206.0\" y=\"39.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"224.0\" y=\"52.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">3 mm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula for a rectangular prism.",
+              "work": "V = l \\times w \\times h = 28 \\times 16 \\times 3"
+            },
+            {
+              "explain": "Multiply the first two dimensions: \\(28 \\times 16 = 448\\).",
+              "work": "28 \\times 16 = 448"
+            },
+            {
+              "explain": "Multiply by the height \\(3\\): \\(448 \\times 3 = 1\\,344\\text{ mm}^3\\).",
+              "work": "V = 448 \\times 3 = 1\\,344\\text{ mm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5286,6 +5331,190 @@
             {
               "explain": "State the volume in cubic millimetres.",
               "work": "1440\\text{ mm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q6",
+          "type": "mc",
+          "stem": "A cross-section is cut horizontally from the circular cone below (parallel to its base). What shape is the cross-section?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><ellipse cx=\"120\" cy=\"146\" rx=\"44\" ry=\"13\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><path d=\"M 76,146 A 44,13 0 0,0 164,146\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"76\" y1=\"146\" x2=\"120\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"164\" y1=\"146\" x2=\"120\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polygon points=\"48,96 192,96 174,74 66,74\" fill=\"rgba(226,232,240,0.88)\" stroke=\"#334155\" stroke-width=\"1.4\"/><polygon points=\"120,20 98,85 142,85\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"120\" cy=\"85\" rx=\"22\" ry=\"7\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></svg>"
+          },
+          "options": [
+            "Square",
+            "Semi-circle",
+            "Triangle",
+            "Circle"
+          ],
+          "answer": 3,
+          "hint": "Look at the base of the circular cone: any slice parallel to the base has the exact same shape as the base, just smaller.",
+          "keyPoints": [
+            {
+              "text": "circular cone",
+              "note": "A circular cone has a circular base, so horizontal slices parallel to the base are circles."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe the base of the 3D solid: it is a circular cone, meaning its base is a circle.",
+              "work": "\\text{Base shape} = \\text{circle}"
+            },
+            {
+              "explain": "Notice that the cutting plane is horizontal, parallel to the circular base (highlighted in blue).",
+              "work": "\\text{Slice parallel to base} \\implies \\text{similar shape to base}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><ellipse cx=\"120\" cy=\"146\" rx=\"44\" ry=\"13\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><path d=\"M 76,146 A 44,13 0 0,0 164,146\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"76\" y1=\"146\" x2=\"120\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"164\" y1=\"146\" x2=\"120\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polygon points=\"48,96 192,96 174,74 66,74\" fill=\"rgba(226,232,240,0.88)\" stroke=\"#334155\" stroke-width=\"1.4\"/><polygon points=\"120,20 98,85 142,85\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"120\" cy=\"85\" rx=\"22\" ry=\"7\" fill=\"rgba(37,99,235,0.34)\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><rect x=\"141.4\" y=\"44.3\" width=\"85.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"184.0\" y=\"55.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">Circular cut</text></svg>"
+              }
+            },
+            {
+              "explain": "Every horizontal cross-section of a circular cone is a smaller circle centred on the cone axis.",
+              "work": "\\text{Cross-section} = \\text{circle}"
+            },
+            {
+              "explain": "Therefore, the correct option is Circle.",
+              "work": "\\text{Answer: Circle}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q7",
+          "type": "mc",
+          "stem": "A square pyramid is cut along the horizontal shaded plane shown below (parallel to its base). What shape is the cross-section of the pyramid?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"56,126 126,144 184,120 114,104\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"126\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"126\" y1=\"144\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"120\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"46,84 134,104 196,76 108,58\" fill=\"rgba(226,232,240,0.9)\" stroke=\"#334155\" stroke-width=\"1.4\"/><polygon points=\"88,76 123,85 152,73 117,65\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"88\" y1=\"76\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"123\" y1=\"85\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"73\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle",
+            "Trapezium"
+          ],
+          "answer": 0,
+          "hint": "A horizontal cut parallel to the base of any pyramid produces a smaller version of the base shape.",
+          "keyPoints": [
+            {
+              "text": "square pyramid",
+              "note": "The base is a square, so any cross-section parallel to the base is also a square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base of the solid: a square pyramid has a square base.",
+              "work": "\\text{Base shape} = \\text{square}"
+            },
+            {
+              "explain": "Look at the cutting plane (highlighted in green): it slices horizontally, parallel to the base.",
+              "work": "\\text{Parallel slice of a pyramid} \\implies \\text{scaled copy of base}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"56,126 126,144 184,120 114,104\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"126\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"126\" y1=\"144\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"120\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"46,84 134,104 196,76 108,58\" fill=\"rgba(226,232,240,0.9)\" stroke=\"#334155\" stroke-width=\"1.4\"/><polygon points=\"88,76 123,85 152,73 117,65\" fill=\"rgba(22,163,74,0.32)\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"88\" y1=\"76\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"123\" y1=\"85\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"73\" x2=\"120\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"147.8\" y=\"34.3\" width=\"72.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"184.0\" y=\"45.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">Square cut</text></svg>"
+              }
+            },
+            {
+              "explain": "Each of the four triangular faces is cut at the same height, producing four equal sides meeting at \\(90^\\circ\\) corners.",
+              "work": "\\text{Cross-section} = \\text{square}"
+            },
+            {
+              "explain": "Therefore, the cross-section is a Square.",
+              "work": "\\text{Answer: Square}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q8",
+          "type": "mc",
+          "stem": "Six 3D solids are numbered \\(1\\) to \\(6\\) below (\\(1\\): cube, \\(2\\): sphere, \\(3\\): cone, \\(4\\): square pyramid, \\(5\\): cylinder, \\(6\\): rectangular prism). Which of the shapes have a uniform (regular) cross-section?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 115\" width=\"65%\" height=\"auto\" style=\"max-width:533px;display:block;margin:0 auto;\"><rect x=\"14\" y=\"32\" width=\"36\" height=\"36\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"14,32 26,22 62,22 50,32\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"50,32 62,22 62,58 50,68\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"30.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">1</text><circle cx=\"104\" cy=\"46\" r=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><ellipse cx=\"104\" cy=\"46\" rx=\"24\" ry=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"96.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">2</text><ellipse cx=\"168\" cy=\"64\" rx=\"20\" ry=\"7\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"64\" x2=\"168\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"188\" y1=\"64\" x2=\"168\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"160.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"168.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">3</text><polygon points=\"210,64 234,72 256,64 232,56\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"64\" x2=\"233\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"72\" x2=\"233\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"64\" x2=\"233\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"225.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"233.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">4</text><path d=\"M 278,28 L 278,64 A 18,6 0 0,0 314,64 L 314,28 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><ellipse cx=\"296\" cy=\"28\" rx=\"18\" ry=\"6\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"288.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"296.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">5</text><rect x=\"336\" y=\"42\" width=\"46\" height=\"24\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"336,42 350,30 396,30 382,42\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"382,42 396,30 396,54 382,66\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"358.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"366.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">6</text></svg>"
+          },
+          "options": [
+            "Shapes \\(1\\), \\(2\\), and \\(6\\) (cube, sphere, and rectangular prism)",
+            "Shapes \\(1\\), \\(5\\), and \\(6\\) (cube, cylinder, and rectangular prism)",
+            "Shapes \\(1\\), \\(3\\), and \\(5\\) (cube, cone, and cylinder)",
+            "Shapes \\(1\\), \\(4\\), and \\(6\\) (cube, square pyramid, and rectangular prism)"
+          ],
+          "answer": 1,
+          "hint": "A solid has a uniform (regular) cross-section if slicing it parallel to its base always gives the EXACT same size and shape from bottom to top — prisms and cylinders do, while spheres, cones, and pyramids taper!",
+          "keyPoints": [
+            {
+              "text": "uniform (regular) cross-section",
+              "note": "Prisms and cylinders keep the exact same cross-section size all the way through."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check which solids taper or curve in size as you slice them: the sphere (\\(2\\)), cone (\\(3\\)), and square pyramid (\\(4\\)) all change cross-section size from bottom to top.",
+              "work": "\\text{Not uniform: } 2 \\text{ (sphere)}, \\; 3 \\text{ (cone)}, \\; 4 \\text{ (pyramid)}"
+            },
+            {
+              "explain": "Now check the remaining solids (highlighted in green): the cube (\\(1\\)), cylinder (\\(5\\)), and rectangular prism (\\(6\\)) have straight parallel sides.",
+              "work": "\\text{Uniform: } 1 \\text{ (cube)}, \\; 5 \\text{ (cylinder)}, \\; 6 \\text{ (rectangular prism)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 115\" width=\"65%\" height=\"auto\" style=\"max-width:533px;display:block;margin:0 auto;\"><rect x=\"14\" y=\"32\" width=\"36\" height=\"36\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><polygon points=\"14,32 26,22 62,22 50,32\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><polygon points=\"50,32 62,22 62,58 50,68\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><rect x=\"30.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">1</text><circle cx=\"104\" cy=\"46\" r=\"24\" fill=\"rgba(239,68,68,0.08)\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><ellipse cx=\"104\" cy=\"46\" rx=\"24\" ry=\"8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><rect x=\"96.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#94a3b8\">2</text><ellipse cx=\"168\" cy=\"64\" rx=\"20\" ry=\"7\" fill=\"rgba(239,68,68,0.08)\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"148\" y1=\"64\" x2=\"168\" y2=\"20\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"188\" y1=\"64\" x2=\"168\" y2=\"20\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"160.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"168.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#94a3b8\">3</text><polygon points=\"210,64 234,72 256,64 232,56\" fill=\"rgba(239,68,68,0.08)\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"64\" x2=\"233\" y2=\"20\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"234\" y1=\"72\" x2=\"233\" y2=\"20\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"64\" x2=\"233\" y2=\"20\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"225.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"233.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#94a3b8\">4</text><path d=\"M 278,28 L 278,64 A 18,6 0 0,0 314,64 L 314,28 Z\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><ellipse cx=\"296\" cy=\"28\" rx=\"18\" ry=\"6\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><rect x=\"288.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"296.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">5</text><rect x=\"336\" y=\"42\" width=\"46\" height=\"24\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><polygon points=\"336,42 350,30 396,30 382,42\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><polygon points=\"382,42 396,30 396,54 382,66\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#15803d\" stroke-width=\"1.5\"/><rect x=\"358.8\" y=\"80.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"366.0\" y=\"91.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">6</text></svg>"
+              }
+            },
+            {
+              "explain": "Every slice parallel to the base of a cube, cylinder, or rectangular prism is congruent (same shape and same size) to the base.",
+              "work": "V = Ah \\text{ applies to shapes } 1, 5, 6"
+            },
+            {
+              "explain": "Therefore, shapes \\(1\\), \\(5\\), and \\(6\\) have a uniform cross-section.",
+              "work": "\\text{Answer: Shapes } 1, 5, \\text{ and } 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q10",
+          "type": "mc",
+          "stem": "Calculate the volume of the uniform prism shown below (base area \\(24\\text{ cm}^2\\), height \\(7\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 145\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><path d=\"M 42,68 L 42,96 C 46,108 52,118 84,120 C 124,122 174,108 168,86 L 168,58 C 174,80 124,94 84,92 C 52,90 46,80 42,68 Z\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 42,68 C 36,42 74,40 72,28 C 70,14 114,12 118,28 C 122,42 162,36 168,58 C 174,80 124,94 84,92 C 52,90 46,80 42,68 Z\" fill=\"#475569\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"126\" y1=\"52\" x2=\"178\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"170.1\" y=\"18.3\" width=\"91.7\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"29.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">Area = 24 cm²</text><line x1=\"176\" y1=\"74\" x2=\"204\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><line x1=\"176\" y1=\"102\" x2=\"204\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"54\" x2=\"194\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"194\" y1=\"102\" x2=\"194\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"178.6\" y=\"80.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"92.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#0f172a\">7 cm</text></svg>"
+          },
+          "options": [
+            "\\(31\\text{ cm}^3\\)",
+            "\\(84\\text{ cm}^3\\)",
+            "\\(56\\text{ cm}^3\\)",
+            "\\(168\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "For any prism with a uniform cross-section, use \\(V = Ah\\) where \\(A = 24\\text{ cm}^2\\) and \\(h = 7\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "base area \\(24\\text{ cm}^2\\)",
+              "note": "The cross-sectional area \\(A = 24\\text{ cm}^2\\) is already given."
+            },
+            {
+              "text": "height \\(7\\text{ cm}\\)",
+              "note": "Multiply \\(A\\) by the perpendicular height \\(h = 7\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the cross-sectional base area \\(A = 24\\text{ cm}^2\\) (highlighted in green) and perpendicular height \\(h = 7\\text{ cm}\\) (blue).",
+              "work": "A = 24\\text{ cm}^2, \\quad h = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 145\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><path d=\"M 42,68 L 42,96 C 46,108 52,118 84,120 C 124,122 174,108 168,86 L 168,58 C 174,80 124,94 84,92 C 52,90 46,80 42,68 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 42,68 C 36,42 74,40 72,28 C 70,14 114,12 118,28 C 122,42 162,36 168,58 C 174,80 124,94 84,92 C 52,90 46,80 42,68 Z\" fill=\"rgba(22,163,74,0.28)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"126\" y1=\"52\" x2=\"178\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"170.1\" y=\"18.3\" width=\"91.7\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"216.0\" y=\"29.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">Area = 24 cm²</text><line x1=\"176\" y1=\"74\" x2=\"204\" y2=\"74\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><line x1=\"176\" y1=\"102\" x2=\"204\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.1\"/><line x1=\"194\" y1=\"54\" x2=\"194\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"194\" y1=\"102\" x2=\"194\" y2=\"122\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><rect x=\"178.6\" y=\"80.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"92.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#1d4ed8\">7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula for a prism.",
+              "work": "V = Ah"
+            },
+            {
+              "explain": "Substitute \\(A = 24\\) and \\(h = 7\\) into the formula.",
+              "work": "V = 24 \\times 7"
+            },
+            {
+              "explain": "Calculate \\(20 \\times 7 + 4 \\times 7 = 140 + 28 = 168\\) with cubic centimetre units.",
+              "work": "V = 168\\text{ cm}^3"
             }
           ],
           "timeLimit": 60,
@@ -6490,6 +6719,92 @@
             {
               "explain": "Multiply \\(\\dfrac{1}{2} \\times 32 = 16\\), then \\(16 \\times 75 = 1\\,200\\). The question asks for the exact volume, so leave \\(\\pi\\) in the answer.",
               "work": "\\(V = 16 \\times 75\\pi = 1\\,200\\pi\\text{ m}^3\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q12a",
+          "type": "mc",
+          "stem": "A circular swimming pool has a diameter of \\(14\\text{ m}\\) and a depth of \\(1.5\\text{ m}\\). Calculate its volume to 1 decimal place.",
+          "options": [
+            "\\(923.6\\text{ m}^3\\)",
+            "\\(230.9\\text{ m}^3\\)",
+            "\\(66.0\\text{ m}^3\\)",
+            "\\(153.9\\text{ m}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Halve the diameter \\(14\\text{ m}\\) to find the radius \\(r = 7\\text{ m}\\), then use the cylinder volume formula \\(V = \\pi r^2 h\\) with \\(h = 1.5\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "diameter of \\(14\\text{ m}\\)",
+              "note": "Radius \\(r = \\frac{14}{2} = 7\\text{ m}\\)."
+            },
+            {
+              "text": "depth of \\(1.5\\text{ m}\\)",
+              "note": "The depth is the height \\(h = 1.5\\text{ m}\\) of the cylinder."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the diameter \\(14\\text{ m}\\) to obtain the radius \\(r\\).",
+              "work": "r = \\frac{14}{2} = 7\\text{ m}, \\quad h = 1.5\\text{ m}"
+            },
+            {
+              "explain": "Write the cylinder volume formula \\(V = \\pi r^2 h\\) and substitute \\(r = 7\\) and \\(h = 1.5\\).",
+              "work": "V = \\pi \\times 7^2 \\times 1.5"
+            },
+            {
+              "explain": "Evaluate \\(7^2 \\times 1.5 = 49 \\times 1.5 = 73.5\\) and multiply by \\(\\pi\\).",
+              "work": "V = 73.5\\pi = 230.9070\\ldots\\text{ m}^3"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "V \\approx 230.9\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-ext2",
+          "type": "mc",
+          "stem": "Mr Uma buys a cylindrical tin of paint that has a capacity of \\(10\\) litres. If the tin is \\(60\\text{ cm}\\) high, calculate the radius of the can to 1 decimal place in centimetres.",
+          "options": [
+            "\\(14.6\\text{ cm}\\)",
+            "\\(53.1\\text{ cm}\\)",
+            "\\(7.3\\text{ cm}\\)",
+            "\\(2.3\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(10\\text{ L}\\) to cubic centimetres first (\\(1\\text{ L} = 1\\,000\\text{ cm}^3\\), so \\(V = 10\\,000\\text{ cm}^3\\)), then solve \\(\\pi r^2 (60) = 10\\,000\\) for \\(r\\).",
+          "keyPoints": [
+            {
+              "text": "10\\) litres",
+              "note": "\\(10\\text{ L} = 10 \\times 1\\,000 = 10\\,000\\text{ cm}^3\\)."
+            },
+            {
+              "text": "60\\text{ cm}\\) high",
+              "note": "Substitute \\(V = 10\\,000\\) and \\(h = 60\\) into \\(V = \\pi r^2 h\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the capacity from litres to cubic centimetres using \\(1\\text{ L} = 1\\,000\\text{ cm}^3\\).",
+              "work": "V = 10 \\times 1\\,000 = 10\\,000\\text{ cm}^3"
+            },
+            {
+              "explain": "Substitute \\(V = 10\\,000\\) and \\(h = 60\\) into the cylinder volume formula \\(V = \\pi r^2 h\\).",
+              "work": "\\pi r^2 \\times 60 = 10\\,000"
+            },
+            {
+              "explain": "Divide both sides by \\(60\\pi\\) to isolate \\(r^2\\).",
+              "work": "r^2 = \\frac{10\\,000}{60\\pi} = \\frac{500}{3\\pi} \\approx 53.0516"
+            },
+            {
+              "explain": "Take the positive square root and round to 1 decimal place.",
+              "work": "r = \\sqrt{53.0516} = 7.2836\\ldots \\approx 7.3\\text{ cm}"
             }
           ],
           "timeLimit": 60,
@@ -8562,6 +8877,88 @@
             {
               "explain": "Write the final answer with units.",
               "work": "= 3.3\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q9",
+          "type": "mc",
+          "stem": "Complete the unit conversion: \\(35\\text{ cm}^3 = \\underline{\\quad\\quad}\\text{ mm}^3\\).",
+          "options": [
+            "\\(350\\text{ mm}^3\\)",
+            "\\(3\\,500\\text{ mm}^3\\)",
+            "\\(35\\,000\\text{ mm}^3\\)",
+            "\\(0.035\\text{ mm}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), for volume you must CUBE the conversion factor: \\(1\\text{ cm}^3 = 10^3\\text{ mm}^3 = 1\\,000\\text{ mm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "35\\text{ cm}^3",
+              "note": "Converting from \\(\\text{cm}^3\\) to \\(\\text{mm}^3\\) multiplies by \\(10^3 = 1\\,000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between centimetres and millimetres.",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Cube both sides to find the volume conversion between \\(\\text{cm}^3\\) and \\(\\text{mm}^3\\).",
+              "work": "1\\text{ cm}^3 = 10^3\\text{ mm}^3 = 1\\,000\\text{ mm}^3"
+            },
+            {
+              "explain": "Multiply \\(35\\) by \\(1\\,000\\).",
+              "work": "35\\text{ cm}^3 = 35 \\times 1\\,000\\text{ mm}^3"
+            },
+            {
+              "explain": "Write the final converted volume.",
+              "work": "= 35\\,000\\text{ mm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q12b",
+          "type": "mc",
+          "stem": "A circular swimming pool has a diameter of \\(14\\text{ m}\\) and a depth of \\(1.5\\text{ m}\\) (volume \\(73.5\\pi\\text{ m}^3\\)). Find the number of litres of water required to fill the pool to the nearest litre.",
+          "options": [
+            "\\(23\\,091\\text{ L}\\)",
+            "\\(2\\,309\\text{ L}\\)",
+            "\\(230\\,907\\text{ L}\\)",
+            "\\(230\\,900\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the unit conversion \\(1\\text{ m}^3 = 1\\,000\\text{ L}\\): multiply the exact volume \\(73.5\\pi\\text{ m}^3\\) by \\(1\\,000\\) and round to the nearest whole litre.",
+          "keyPoints": [
+            {
+              "text": "73.5\\pi\\text{ m}^3",
+              "note": "Use the unrounded volume \\(230.90706\\ldots\\text{ m}^3\\) before multiplying by \\(1\\,000\\)."
+            },
+            {
+              "text": "nearest litre",
+              "note": "\\(1\\text{ m}^3 = 1\\,000\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the capacity conversion between cubic metres and litres.",
+              "work": "1\\text{ m}^3 = 1\\,000\\text{ L}"
+            },
+            {
+              "explain": "Write the unrounded volume of the pool in cubic metres.",
+              "work": "V = 73.5\\pi = 230.90706\\ldots\\text{ m}^3"
+            },
+            {
+              "explain": "Multiply the volume in \\(\\text{m}^3\\) by \\(1\\,000\\) to convert to litres.",
+              "work": "C = 230.90706\\ldots \\times 1\\,000 = 230\\,907.06\\ldots\\text{ L}"
+            },
+            {
+              "explain": "Round to the nearest whole litre.",
+              "work": "C \\approx 230\\,907\\text{ L}"
             }
           ],
           "timeLimit": 60,

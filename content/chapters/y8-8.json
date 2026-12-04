@@ -2209,6 +2209,197 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q20",
+          "type": "mc",
+          "stem": "In the right-angled triangle shown below, three boxes are labelled \\(A\\), \\(B\\), and \\(C\\). Which box names the hypotenuse (\\(h\\))?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"72,32 72,134 174,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><rect x=\"72\" y=\"122\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"71\" width=\"28\" height=\"26\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"44\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text><rect x=\"138\" y=\"53\" width=\"28\" height=\"26\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"152\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text><rect x=\"108\" y=\"145\" width=\"28\" height=\"26\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"122\" y=\"163\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text><rect x=\"133.0\" y=\"113.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"144.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">x°</text></svg>"
+          },
+          "options": [
+            "Box \\(B\\)",
+            "Box \\(A\\)",
+            "Box \\(C\\)",
+            "Both Box \\(A\\) and Box \\(C\\)"
+          ],
+          "answer": 0,
+          "hint": "The hypotenuse is always the longest side of a right-angled triangle — it sits directly opposite the \\(90^\\circ\\) right-angle square.",
+          "keyPoints": [
+            {
+              "text": "hypotenuse",
+              "note": "The side opposite the right angle (and the longest side of the triangle)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate the right-angle square (\\(90^\\circ\\)) at the bottom-left corner of the triangle.",
+              "work": "\\text{Right angle at bottom-left corner}"
+            },
+            {
+              "explain": "The two sides that meet to form the right angle (labelled \\(A\\) and \\(C\\)) are the two shorter legs.",
+              "work": "A, C = \\text{shorter legs}"
+            },
+            {
+              "explain": "The side directly opposite the right angle (highlighted in blue) is the longest side — the hypotenuse — which is labelled with Box \\(B\\).",
+              "work": "B = \\text{hypotenuse } (h)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"72,32 72,134 174,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><rect x=\"72\" y=\"122\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><line x1=\"72\" y1=\"32\" x2=\"174\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><rect x=\"30\" y=\"71\" width=\"28\" height=\"26\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"44\" y=\"89\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text><rect x=\"138\" y=\"53\" width=\"28\" height=\"26\" rx=\"3\" fill=\"rgba(37,99,235,0.18)\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"152\" y=\"71\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">B</text><rect x=\"108\" y=\"145\" width=\"28\" height=\"26\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"122\" y=\"163\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text><rect x=\"133.0\" y=\"113.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"144.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">x°</text></svg>"
+              }
+            },
+            {
+              "explain": "Therefore, Box \\(B\\) names the hypotenuse.",
+              "work": "\\text{Answer: Box } B"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q22",
+          "type": "mc",
+          "stem": "Calculate the length of the unknown side \\(x\\) in the right-angled triangle shown below, correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><polygon points=\"64,28 64,134 184,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"64\" y=\"122\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"18.0\" y=\"73.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"86.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">15 m</text><rect x=\"106.0\" y=\"141.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"124.0\" y=\"154.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">23 m</text><rect x=\"127.5\" y=\"61.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"142.0\" y=\"74.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x m</text></svg>"
+          },
+          "options": [
+            "\\(17.4\\text{ m}\\)",
+            "\\(38.0\\text{ m}\\)",
+            "\\(27.5\\text{ m}\\)",
+            "\\(27.4\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(x\\) is opposite the right angle, it is the hypotenuse! Use \\(x^2 = 15^2 + 23^2\\) and take the square root.",
+          "keyPoints": [
+            {
+              "text": "unknown side \\(x\\)",
+              "note": "\\(x\\) is opposite the \\(90^\\circ\\) angle, so \\(x\\) is the hypotenuse."
+            },
+            {
+              "text": "1 decimal place",
+              "note": "Round \\(27.459\\ldots\\) to 1 decimal place."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(x\\) (highlighted in red) and the two shorter legs \\(15\\text{ m}\\) and \\(23\\text{ m}\\).",
+              "work": "x^2 = 15^2 + 23^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><polygon points=\"64,28 64,134 184,134\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"64\" y=\"122\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"64\" y1=\"28\" x2=\"184\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><rect x=\"18.0\" y=\"73.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"86.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">15 m</text><rect x=\"106.0\" y=\"141.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"124.0\" y=\"154.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">23 m</text><rect x=\"127.5\" y=\"61.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"142.0\" y=\"74.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">x m</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add them together.",
+              "work": "x^2 = 225 + 529 = 754"
+            },
+            {
+              "explain": "Take the positive square root of \\(754\\).",
+              "work": "x = \\sqrt{754} = 27.4590\\ldots\\text{ m}"
+            },
+            {
+              "explain": "Round to 1 decimal place (second decimal digit is \\(5\\), so round \\(4\\) up to \\(5\\)).",
+              "work": "x \\approx 27.5\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q25",
+          "type": "mc",
+          "stem": "If a softball diamond is a square with sides of length \\(30\\text{ m}\\), determine the distance a fielder must throw the ball from second base to reach home base. Give your answer as an exact value.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"14\" y=\"10\" width=\"202\" height=\"175\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><polygon points=\"115,34 175,94 115,154 55,94\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"148.5\" y1=\"60.5\" x2=\"141.5\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"148.5\" y1=\"127.5\" x2=\"141.5\" y2=\"120.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"127.5\" x2=\"88.5\" y2=\"120.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"60.5\" x2=\"88.5\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"101.3\" y=\"14.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"25.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">2nd</text><rect x=\"180.3\" y=\"86.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"194.0\" y=\"97.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">1st</text><rect x=\"98.1\" y=\"161.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"172.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">home</text><rect x=\"22.3\" y=\"86.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"97.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">3rd</text><rect x=\"151.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"168.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">30 m</text></svg>"
+          },
+          "options": [
+            "\\(60\\text{ m}\\)",
+            "\\(30\\sqrt{2}\\text{ m}\\)",
+            "\\(\\sqrt{60}\\text{ m}\\)",
+            "\\(15\\sqrt{2}\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "The throw from 2nd base to home base is the diagonal of a \\(30\\text{ m} \\times 30\\text{ m}\\) square, forming the hypotenuse of a right-angled triangle with legs \\(30\\text{ m}\\) and \\(30\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "sides of length \\(30\\text{ m}\\)",
+              "note": "Both legs from 2nd to 1st and 1st to home are \\(30\\text{ m}\\), meeting at \\(90^\\circ\\)."
+            },
+            {
+              "text": "exact value",
+              "note": "Simplify \\(\\sqrt{1\\,800}\\) as a surd rather than rounding to a decimal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the diagonal \\(d\\) (highlighted in red) from 2nd base to home base: it forms the hypotenuse of a right-angled triangle with legs \\(30\\text{ m}\\) and \\(30\\text{ m}\\).",
+              "work": "d^2 = 30^2 + 30^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"14\" y=\"10\" width=\"202\" height=\"175\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><polygon points=\"115,34 175,94 115,154 55,94\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"148.5\" y1=\"60.5\" x2=\"141.5\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"148.5\" y1=\"127.5\" x2=\"141.5\" y2=\"120.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"127.5\" x2=\"88.5\" y2=\"120.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"81.5\" y1=\"60.5\" x2=\"88.5\" y2=\"67.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"115,34 175,94 115,154\" fill=\"rgba(239,68,68,0.14)\" stroke=\"none\"/><line x1=\"115\" y1=\"34\" x2=\"115\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-dasharray=\"5,3\"/><rect x=\"120.5\" y=\"85.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"128.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">d</text><rect x=\"101.3\" y=\"14.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"25.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">2nd</text><rect x=\"180.3\" y=\"86.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"194.0\" y=\"97.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">1st</text><rect x=\"98.1\" y=\"161.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"172.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">home</text><rect x=\"22.3\" y=\"86.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"97.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">3rd</text><rect x=\"151.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"168.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">30 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add them together.",
+              "work": "d^2 = 900 + 900 = 1\\,800"
+            },
+            {
+              "explain": "Take the positive square root and factor out the largest perfect square \\(900 = 30^2\\).",
+              "work": "d = \\sqrt{1\\,800} = \\sqrt{900 \\times 2} = \\sqrt{900} \\times \\sqrt{2}"
+            },
+            {
+              "explain": "Simplify \\(\\sqrt{900} = 30\\) to write the exact distance.",
+              "work": "d = 30\\sqrt{2}\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q26",
+          "type": "mc",
+          "stem": "A steel footbridge is constructed over a creek and rests on concrete footings as shown below (all lengths in metres). Calculate the total length of the steel beams in the bridge to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 145\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"24\" y=\"80\" width=\"16\" height=\"30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"290\" y=\"80\" width=\"16\" height=\"30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"114\" y1=\"44\" x2=\"216\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"114\" y1=\"80\" x2=\"114\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"216\" y1=\"80\" x2=\"216\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"80\" x2=\"114\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><line x1=\"216\" y1=\"44\" x2=\"290\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><line x1=\"74.8\" y1=\"57.5\" x2=\"79.2\" y2=\"66.5\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"255.2\" y1=\"57.5\" x2=\"250.8\" y2=\"66.5\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"72\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"72\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"66.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"77.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">16</text><rect x=\"154.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"165.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">20</text><rect x=\"242.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"253.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">16</text><rect x=\"118.5\" y=\"51.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"126.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3</text><rect x=\"196.5\" y=\"51.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"204.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3</text><rect x=\"135.2\" y=\"118.3\" width=\"59.5\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"165.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"400\" font-size=\"11.5\" fill=\"#475569\">footings</text></svg>"
+          },
+          "options": [
+            "\\(94.3\\text{ m}\\)",
+            "\\(78.0\\text{ m}\\)",
+            "\\(110.6\\text{ m}\\)",
+            "\\(116.0\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "First use Pythagoras' theorem on one end right-angled triangle (legs \\(16\\text{ m}\\) and \\(3\\text{ m}\\)) to find each slanted beam \\(s = \\sqrt{16^2 + 3^2}\\), then add ALL beams: bottom (\\(16 + 20 + 16\\)), top (\\(20\\)), two verticals (\\(3 + 3\\)), and two slants (\\(2s\\)).",
+          "keyPoints": [
+            {
+              "text": "total length of the steel beams",
+              "note": "Include bottom deck (\\(52\\text{ m}\\)), top beam (\\(20\\text{ m}\\)), two vertical struts (\\(3 + 3\\text{ m}\\)), and two slanted beams."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Pythagoras' theorem on the left right-angled triangle (highlighted in red) with legs \\(16\\text{ m}\\) and \\(3\\text{ m}\\) to find the length \\(s\\) of one slanted steel beam.",
+              "work": "s^2 = 16^2 + 3^2 = 256 + 9 = 265 \\implies s = \\sqrt{265} \\approx 16.2788\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 145\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"24\" y=\"80\" width=\"16\" height=\"30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"290\" y=\"80\" width=\"16\" height=\"30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"40,80 114,80 114,44\" fill=\"rgba(239,68,68,0.16)\" stroke=\"none\"/><line x1=\"40\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"114\" y1=\"44\" x2=\"216\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"2.4\"/><line x1=\"114\" y1=\"80\" x2=\"114\" y2=\"44\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"216\" y1=\"80\" x2=\"216\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"80\" x2=\"114\" y2=\"44\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"216\" y1=\"44\" x2=\"290\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"74.8\" y1=\"57.5\" x2=\"79.2\" y2=\"66.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"255.2\" y1=\"57.5\" x2=\"250.8\" y2=\"66.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"72\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"72\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"66.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"77.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">16</text><rect x=\"154.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"165.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">20</text><rect x=\"242.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"253.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">16</text><rect x=\"118.5\" y=\"51.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"126.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3</text><rect x=\"196.5\" y=\"51.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"204.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3</text><rect x=\"135.2\" y=\"118.3\" width=\"59.5\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"165.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"400\" font-size=\"11.5\" fill=\"#475569\">footings</text><rect x=\"41.4\" y=\"40.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"70.0\" y=\"51.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">s = √265</text></svg>"
+              }
+            },
+            {
+              "explain": "Because both slanted beams have equal tick marks, their combined length is \\(2s\\).",
+              "work": "2s = 2\\sqrt{265} \\approx 32.5576\\text{ m}"
+            },
+            {
+              "explain": "Sum all horizontal and vertical steel beams (highlighted in green): bottom deck \\(16 + 20 + 16 = 52\\text{ m}\\), top beam \\(20\\text{ m}\\), and two vertical struts \\(3 + 3 = 6\\text{ m}\\).",
+              "work": "L_1 = (16 + 20 + 16) + 20 + 3 + 3 = 78\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 145\" width=\"65%\" height=\"auto\" style=\"max-width:429px;display:block;margin:0 auto;\"><rect x=\"24\" y=\"80\" width=\"16\" height=\"30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"290\" y=\"80\" width=\"16\" height=\"30\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"114\" y1=\"44\" x2=\"216\" y2=\"44\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"114\" y1=\"80\" x2=\"114\" y2=\"44\" stroke=\"#15803d\" stroke-width=\"2.2\"/><line x1=\"216\" y1=\"80\" x2=\"216\" y2=\"44\" stroke=\"#15803d\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"80\" x2=\"114\" y2=\"44\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"216\" y1=\"44\" x2=\"290\" y2=\"80\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"74.8\" y1=\"57.5\" x2=\"79.2\" y2=\"66.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"255.2\" y1=\"57.5\" x2=\"250.8\" y2=\"66.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"72\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"72\" width=\"8\" height=\"8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"66.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"77.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">16</text><rect x=\"154.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"165.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">20</text><rect x=\"242.0\" y=\"85.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"253.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">16</text><rect x=\"118.5\" y=\"51.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"126.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3</text><rect x=\"196.5\" y=\"51.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"204.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3</text><rect x=\"135.2\" y=\"118.3\" width=\"59.5\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"165.0\" y=\"129.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"400\" font-size=\"11.5\" fill=\"#475569\">footings</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the straight beams and the two slanted beams, then round to 1 decimal place.",
+              "work": "L = 78 + 32.5576 = 110.5576\\ldots \\approx 110.6\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3294,6 +3485,103 @@
             {
               "explain": "Take the positive square root of both sides (since \\(x > 0\\) and \\(r > 0\\)).",
               "work": "x = \\sqrt{\\frac{r^2}{2}} = \\frac{r}{\\sqrt{2}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q24",
+          "type": "mc",
+          "stem": "Find the length of the unknown side \\(x\\) in the right-angled triangle shown below, correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"44,92 122,30 206,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"113,38 121,46 130,39\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"48.0\" y=\"37.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"66.0\" y=\"50.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">92 m</text><rect x=\"169.5\" y=\"65.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"184.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x m</text><rect x=\"83.5\" y=\"123.8\" width=\"57.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"112.0\" y=\"136.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">147.2 m</text></svg>"
+          },
+          "options": [
+            "\\(114.9\\text{ m}\\)",
+            "\\(173.6\\text{ m}\\)",
+            "\\(55.2\\text{ m}\\)",
+            "\\(114.8\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Look at the right angle: \\(147.2\\text{ m}\\) is opposite the right angle (the hypotenuse), so \\(x\\) is a SHORTER side! Subtract squares: \\(x^2 = 147.2^2 - 92^2\\).",
+          "keyPoints": [
+            {
+              "text": "unknown side \\(x\\)",
+              "note": "\\(x\\) is a shorter side next to the right angle, so subtract from the hypotenuse squared."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the hypotenuse \\(147.2\\text{ m}\\) (highlighted in blue, opposite the right angle) and the unknown shorter side \\(x\\) (red).",
+              "work": "x^2 + 92^2 = 147.2^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 165\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"44,92 122,30 206,134\" fill=\"rgba(239,68,68,0.1)\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"113,38 121,46 130,39\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"44\" y1=\"92\" x2=\"206\" y2=\"134\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"122\" y1=\"30\" x2=\"206\" y2=\"134\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><rect x=\"48.0\" y=\"37.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"66.0\" y=\"50.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">92 m</text><rect x=\"169.5\" y=\"65.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"184.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">x m</text><rect x=\"83.5\" y=\"123.8\" width=\"57.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"112.0\" y=\"136.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">147.2 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Rearrange to isolate \\(x^2\\) by subtracting \\(92^2\\) from both sides.",
+              "work": "x^2 = 147.2^2 - 92^2 = 21\\,667.84 - 8\\,464"
+            },
+            {
+              "explain": "Compute the difference and take the positive square root.",
+              "work": "x^2 = 13\\,203.84 \\implies x = \\sqrt{13\\,203.84} = 114.9079\\ldots\\text{ m}"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "x \\approx 114.9\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-ext3",
+          "type": "mc",
+          "stem": "An \\(8\\text{ m}\\) extension ladder rests \\(4\\text{ m}\\) up a wall. If the ladder is extended without moving the foot of the ladder, it now rests \\(1\\text{ m}\\) further up the wall. How long is the extended ladder? Give your answer to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 185\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"160\" y=\"38\" width=\"66\" height=\"120\" fill=\"#fef3c7\" stroke=\"#78350f\" stroke-width=\"1.4\"/><polygon points=\"150,38 194,14 226,14 226,38\" fill=\"#ef4444\" stroke=\"#78350f\" stroke-width=\"1.4\"/><line x1=\"28\" y1=\"158\" x2=\"226\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2.5\"/><rect x=\"149\" y=\"147\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"1.7\" stroke-dasharray=\"5,3\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"54\" stroke=\"#991b1b\" stroke-width=\"2.6\"/><rect x=\"104.3\" y=\"58.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"69.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">1 m</text><rect x=\"180.3\" y=\"114.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"194.0\" y=\"125.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">4 m</text></svg>"
+          },
+          "options": [
+            "\\(9.0\\text{ m}\\)",
+            "\\(8.6\\text{ m}\\)",
+            "\\(7.8\\text{ m}\\)",
+            "\\(8.5\\text{ m}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use Pythagoras' theorem twice! First find the horizontal distance squared from the wall (\\(d^2 = 8^2 - 4^2 = 48\\)), then use the new height \\(4 + 1 = 5\\text{ m}\\) to find \\(L = \\sqrt{d^2 + 5^2}\\).",
+          "keyPoints": [
+            {
+              "text": "without moving the foot",
+              "note": "The horizontal base distance \\(d\\) from the wall stays the same in both right-angled triangles."
+            },
+            {
+              "text": "1\\text{ m}\\) further up",
+              "note": "The new height up the wall is \\(4 + 1 = 5\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In the initial right-angled triangle (highlighted in blue), the ladder is \\(8\\text{ m}\\) and the wall height is \\(4\\text{ m}\\). Use Pythagoras' theorem to find the base distance squared \\(d^2\\).",
+              "work": "d^2 = 8^2 - 4^2 = 64 - 16 = 48",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 185\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"160\" y=\"38\" width=\"66\" height=\"120\" fill=\"#fef3c7\" stroke=\"#78350f\" stroke-width=\"1.4\"/><polygon points=\"150,38 194,14 226,14 226,38\" fill=\"#ef4444\" stroke=\"#78350f\" stroke-width=\"1.4\"/><line x1=\"28\" y1=\"158\" x2=\"226\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2.5\"/><rect x=\"149\" y=\"147\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"78\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"5,3\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"54\" stroke=\"#991b1b\" stroke-width=\"2.6\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"76.3\" y=\"164.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"108.0\" y=\"175.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">d = √48 m</text><rect x=\"102.3\" y=\"120.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"131.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">8 m</text><rect x=\"104.3\" y=\"58.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"69.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">1 m</text><rect x=\"180.3\" y=\"114.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"194.0\" y=\"125.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "When extended \\(1\\text{ m}\\) further up the wall without moving the foot, the new vertical height is \\(4 + 1 = 5\\text{ m}\\) (green), while \\(d^2 = 48\\) is unchanged.",
+              "work": "h = 4 + 1 = 5\\text{ m}, \\quad d^2 = 48",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 185\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"160\" y=\"38\" width=\"66\" height=\"120\" fill=\"#fef3c7\" stroke=\"#78350f\" stroke-width=\"1.4\"/><polygon points=\"150,38 194,14 226,14 226,38\" fill=\"#ef4444\" stroke=\"#78350f\" stroke-width=\"1.4\"/><line x1=\"28\" y1=\"158\" x2=\"226\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2.5\"/><rect x=\"149\" y=\"147\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"1.7\" stroke-dasharray=\"5,3\"/><line x1=\"56\" y1=\"158\" x2=\"160\" y2=\"54\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"160\" y1=\"158\" x2=\"160\" y2=\"54\" stroke=\"#15803d\" stroke-width=\"2.8\"/><rect x=\"180.3\" y=\"98.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"194.0\" y=\"109.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">5 m</text><rect x=\"73.9\" y=\"84.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"94.0\" y=\"95.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">L = ?</text><rect x=\"104.3\" y=\"58.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"69.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">1 m</text><rect x=\"180.3\" y=\"114.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"194.0\" y=\"125.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to the new right-angled triangle to find the extended ladder length \\(L\\) (red).",
+              "work": "L^2 = d^2 + 5^2 = 48 + 25 = 73"
+            },
+            {
+              "explain": "Take the positive square root of \\(73\\) and round to 1 decimal place.",
+              "work": "L = \\sqrt{73} = 8.5440\\ldots \\approx 8.5\\text{ m}"
             }
           ],
           "timeLimit": 60,
@@ -5473,6 +5761,90 @@
             {
               "explain": "Round to the nearest centimetre (\\(2\\) decimal places in metres).",
               "work": "d \\approx 41.83\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q21",
+          "type": "mc",
+          "stem": "A triangle has side lengths \\(24\\text{ m}\\), \\(45\\text{ m}\\), and \\(51\\text{ m}\\) as shown below. Use Pythagoras' theorem to determine whether the triangle is right-angled.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 155\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"52,122 94,34 208,86\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"32.0\" y=\"59.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"50.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">24 m</text><rect x=\"146.0\" y=\"39.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"164.0\" y=\"52.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">45 m</text><rect x=\"126.0\" y=\"113.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"144.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">51 m</text></svg>"
+          },
+          "options": [
+            "No, it is not right-angled because \\(24^2 + 45^2 \\neq 51^2\\)",
+            "Yes, it is right-angled because \\(24^2 + 45^2 = 51^2\\) (\\(2\\,601 = 2\\,601\\))",
+            "Yes, it is right-angled because \\(24 + 45 > 51\\)",
+            "No, it is not right-angled because \\(24 + 45 \\neq 51\\)"
+          ],
+          "answer": 1,
+          "hint": "Square the two shorter sides and add them (\\(24^2 + 45^2\\)), then compare the result with the square of the longest side (\\(51^2\\)).",
+          "keyPoints": [
+            {
+              "text": "24\\text{ m}\\), \\(45\\text{ m}\\), and \\(51\\text{ m}",
+              "note": "The longest side is \\(51\\text{ m}\\), so test whether \\(24^2 + 45^2 = 51^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two shorter sides (\\(24\\text{ m}\\) and \\(45\\text{ m}\\), blue) and the longest side (\\(51\\text{ m}\\), red).",
+              "work": "a = 24, \\quad b = 45, \\quad c = 51",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 155\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><polygon points=\"52,122 94,34 208,86\" fill=\"rgba(22,163,74,0.12)\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"52\" y1=\"122\" x2=\"208\" y2=\"86\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><line x1=\"52\" y1=\"122\" x2=\"94\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"94\" y1=\"34\" x2=\"208\" y2=\"86\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><rect x=\"32.0\" y=\"59.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"50.0\" y=\"72.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">24 m</text><rect x=\"146.0\" y=\"39.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"164.0\" y=\"52.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">45 m</text><rect x=\"126.0\" y=\"113.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"144.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">51 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the sum of the squares of the two shorter sides.",
+              "work": "24^2 + 45^2 = 576 + 2\\,025 = 2\\,601"
+            },
+            {
+              "explain": "Calculate the square of the longest side.",
+              "work": "51^2 = 2\\,601"
+            },
+            {
+              "explain": "Since \\(24^2 + 45^2 = 51^2\\) (\\(2\\,601 = 2\\,601\\)), by the converse of Pythagoras' theorem the triangle IS right-angled.",
+              "work": "24^2 + 45^2 = 51^2 \\implies \\text{right-angled}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q23",
+          "type": "mc",
+          "stem": "Which of the following sets of three numbers is a Pythagorean triad (or triple)?",
+          "options": [
+            "\\(4, 5, 6\\)",
+            "\\(6, 7, 10\\)",
+            "\\(3, 4, 6\\)",
+            "\\(5, 12, 13\\)"
+          ],
+          "answer": 3,
+          "hint": "A Pythagorean triad consists of three positive whole numbers \\((a, b, c)\\) that satisfy \\(a^2 + b^2 = c^2\\). Test each set!",
+          "keyPoints": [
+            {
+              "text": "Pythagorean triad",
+              "note": "Three positive integers \\((a, b, c)\\) satisfying \\(a^2 + b^2 = c^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that three positive whole numbers form a Pythagorean triad if and only if the squares of the two smaller numbers add to the square of the largest.",
+              "work": "a^2 + b^2 = c^2"
+            },
+            {
+              "explain": "Test the distractors: \\(4^2 + 5^2 = 41 \\neq 36\\), \\(6^2 + 7^2 = 85 \\neq 100\\), and \\(3^2 + 4^2 = 25 \\neq 36\\).",
+              "work": "4^2 + 5^2 \\neq 6^2, \\quad 6^2 + 7^2 \\neq 10^2, \\quad 3^2 + 4^2 \\neq 6^2"
+            },
+            {
+              "explain": "Now test \\(5, 12, 13\\): square \\(5\\) and \\(12\\) and add them.",
+              "work": "5^2 + 12^2 = 25 + 144 = 169"
+            },
+            {
+              "explain": "Compare with \\(13^2 = 169\\): they are equal, so \\((5, 12, 13)\\) is a Pythagorean triad.",
+              "work": "5^2 + 12^2 = 13^2 \\implies (5, 12, 13)"
             }
           ],
           "timeLimit": 60,

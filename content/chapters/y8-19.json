@@ -6132,6 +6132,272 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q12-data",
+          "type": "mc",
+          "stem": "Which of the following is an example of categorical data?",
+          "options": [
+            "The pulse rates of a group of athletes",
+            "The number of hours sunshine in a day",
+            "The heights of the school volleyball team",
+            "The countries of origin of immigrants"
+          ],
+          "answer": 3,
+          "hint": "Categorical data consists of words, labels, or groups (not numbers that you count or measure).",
+          "keyPoints": [
+            {
+              "text": "categorical data",
+              "note": "Data sorted into named categories or qualities rather than numerical measurements."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that categorical data records qualities, labels, or categories (like eye colour or country), whereas numerical data records counts or measurements.",
+              "work": "\\text{Categorical} = \\text{labels/groups}, \\quad \\text{Numerical} = \\text{counts/measurements}"
+            },
+            {
+              "explain": "Check the three numerical options: pulse rates (beats per minute), hours of sunshine, and heights (cm) are all numerical measurements.",
+              "work": "\\text{Pulse rates, sunshine hours, heights} \\implies \\text{numerical}"
+            },
+            {
+              "explain": "Countries of origin (e.g. Australia, Korea, India, UK) are named categories rather than numbers.",
+              "work": "\\text{Countries of origin} \\implies \\text{categorical}"
+            },
+            {
+              "explain": "Therefore, the countries of origin of immigrants is the example of categorical data.",
+              "work": "\\text{Answer: The countries of origin of immigrants}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q13",
+          "type": "mc",
+          "stem": "Which statement best explains what discrete data is and gives a valid example?",
+          "options": [
+            "Numerical data that is counted and can only take distinct separate values (usually whole numbers), such as the number of pets in a household.",
+            "Numerical data that is measured on a continuous scale and can take any decimal value, such as a student's height in cm.",
+            "Non-numerical data grouped into named categories, such as favourite ice-cream flavours.",
+            "Numerical data that is always rounded to the nearest ten, such as the mass of a truck."
+          ],
+          "answer": 0,
+          "hint": "Think \"discrete = counted\" (exact separate values like \\(0, 1, 2, 3\\)) vs \"continuous = measured\" (height, weight, time).",
+          "keyPoints": [
+            {
+              "text": "discrete data",
+              "note": "Discrete numerical data is obtained by counting and takes separate, distinct values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Classify the main types of data: categorical (words/labels) and numerical (discrete or continuous).",
+              "work": "\\text{Numerical} \\to \\text{Discrete (counted) or Continuous (measured)}"
+            },
+            {
+              "explain": "Discrete data can only take specific separate values (typically whole numbers like \\(0, 1, 2, 3\\)) with no in-between values.",
+              "work": "\\text{Discrete} = \\text{exact countable values}"
+            },
+            {
+              "explain": "Check the example: the number of pets in a household is counted (you can have \\(0, 1, 2\\) pets, not \\(1.37\\) pets), whereas height is measured (continuous) and ice-cream flavour is categorical.",
+              "work": "\\text{Number of pets} \\in \\{0, 1, 2, 3, \\ldots\\} \\implies \\text{discrete}"
+            },
+            {
+              "explain": "Therefore, the first statement accurately defines discrete data with a valid example.",
+              "work": "\\text{Answer: Counted numerical data (e.g. number of pets)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q16",
+          "type": "mc",
+          "stem": "David won \\(\\$100\\) in a lottery and spent it as follows: Shirt \\(\\$30\\), Cap \\(\\$10\\), Cinema \\(\\$10\\), Record \\(\\$20\\), and Savings \\(\\$30\\). Calculate the angle for the sector representing the amount David saved.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 120,96 L 194.0,96.0 A 74,74 0 0,1 97.1,166.4 Z\" fill=\"#4ade80\" fill-opacity=\"0.88\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"144.4\" y=\"133.5\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Savings</text><path d=\"M 120,96 L 97.1,166.4 A 74,74 0 0,1 46.0,96.0 Z\" fill=\"#f87171\" fill-opacity=\"0.88\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"86.5\" y=\"124.4\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Record</text><path d=\"M 120,96 L 46.0,96.0 A 74,74 0 0,1 60.1,52.5 Z\" fill=\"#93c5fd\" fill-opacity=\"0.88\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"72.1\" y=\"84.5\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Cinema</text><path d=\"M 120,96 L 60.1,52.5 A 74,74 0 0,1 97.1,25.6 Z\" fill=\"#fed7aa\" fill-opacity=\"0.88\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"59.3\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Cap</text><path d=\"M 120,96 L 97.1,25.6 A 74,74 0 0,1 194.0,96.0 Z\" fill=\"#a78bfa\" fill-opacity=\"0.88\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"144.4\" y=\"66.5\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Shirt</text></svg>"
+          },
+          "options": [
+            "\\(108^\\circ\\)",
+            "\\(30^\\circ\\)",
+            "\\(72^\\circ\\)",
+            "\\(120^\\circ\\)"
+          ],
+          "answer": 0,
+          "hint": "David saved \\(\\$30\\) out of \\(\\$100\\). Multiply the fraction \\(\\frac{30}{100}\\) by a full circle \\(360^\\circ\\).",
+          "keyPoints": [
+            {
+              "text": "Savings \\(\\$30\\)",
+              "note": "Savings is \\(\\frac{30}{100} = 0.3\\) of the total \\(\\$100\\)."
+            },
+            {
+              "text": "angle for the sector",
+              "note": "Sector angle \\(= \\frac{\\text{part}}{\\text{total}} \\times 360^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the total amount: \\(30 + 10 + 10 + 20 + 30 = 100\\), and identify the Savings amount (\\(\\$30\\)).",
+              "work": "\\text{Total} = 100, \\quad \\text{Savings} = 30"
+            },
+            {
+              "explain": "Write Savings as a fraction of the total.",
+              "work": "\\frac{30}{100} = \\frac{3}{10}"
+            },
+            {
+              "explain": "Multiply this fraction by \\(360^\\circ\\) (the angle sum of a full circle) to find the Savings sector angle (highlighted in green).",
+              "work": "\\theta = \\frac{30}{100} \\times 360^\\circ = 0.3 \\times 360^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 190\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 120,96 L 194.0,96.0 A 74,74 0 0,1 97.1,166.4 Z\" fill=\"#4ade80\" fill-opacity=\"0.88\" stroke=\"#15803d\" stroke-width=\"2.8\"/><text x=\"144.4\" y=\"133.5\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Savings</text><path d=\"M 120,96 L 97.1,166.4 A 74,74 0 0,1 46.0,96.0 Z\" fill=\"#f87171\" fill-opacity=\"0.35\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"86.5\" y=\"124.4\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Record</text><path d=\"M 120,96 L 46.0,96.0 A 74,74 0 0,1 60.1,52.5 Z\" fill=\"#93c5fd\" fill-opacity=\"0.35\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"72.1\" y=\"84.5\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Cinema</text><path d=\"M 120,96 L 60.1,52.5 A 74,74 0 0,1 97.1,25.6 Z\" fill=\"#fed7aa\" fill-opacity=\"0.35\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"59.3\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Cap</text><path d=\"M 120,96 L 97.1,25.6 A 74,74 0 0,1 194.0,96.0 Z\" fill=\"#a78bfa\" fill-opacity=\"0.35\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"144.4\" y=\"66.5\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Shirt</text><rect x=\"130.6\" y=\"106.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"148.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#15803d\">108°</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(3 \\times 36 = 108^\\circ\\).",
+              "work": "\\theta = 108^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q17",
+          "type": "mc",
+          "stem": "A frequency polygon for \"Total runs scored by innings for Killara 1st XI\" is shown below. What are the column heights of the corresponding frequency histogram for the class centres \\(100, 150, 200, 250\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 205\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><text x=\"165\" y=\"18\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Total runs scored by innings for Killara 1st XI</text><line x1=\"52\" y1=\"160\" x2=\"262\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136\" x2=\"262\" y2=\"136\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"140\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">10</text><line x1=\"52\" y1=\"112\" x2=\"262\" y2=\"112\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">20</text><line x1=\"52\" y1=\"88\" x2=\"262\" y2=\"88\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"92\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">30</text><line x1=\"52\" y1=\"64\" x2=\"262\" y2=\"64\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"68\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">40</text><line x1=\"52\" y1=\"40\" x2=\"262\" y2=\"40\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"44\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">50</text><line x1=\"52\" y1=\"28\" x2=\"52\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"73\" y1=\"28\" x2=\"73\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"94\" y1=\"28\" x2=\"94\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"115\" y1=\"28\" x2=\"115\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"136\" y1=\"28\" x2=\"136\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"157\" y1=\"28\" x2=\"157\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"178\" y1=\"28\" x2=\"178\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"199\" y1=\"28\" x2=\"199\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"220\" y1=\"28\" x2=\"220\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"241\" y1=\"28\" x2=\"241\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"52\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">50</text><text x=\"94\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">100</text><text x=\"136\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">150</text><text x=\"178\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">200</text><text x=\"220\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">250</text><text x=\"262\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">300</text><line x1=\"52\" y1=\"28\" x2=\"52\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"160\" x2=\"268.72\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"52,160 94,88 136,40 178,64 220,136 262,160\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"160\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"94\" cy=\"88\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"136\" cy=\"40\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"178\" cy=\"64\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"220\" cy=\"136\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"262\" cy=\"160\" r=\"3\" fill=\"#0f172a\"/><text x=\"165\" y=\"194\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Runs scored by innings</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Frequency</text></svg>"
+          },
+          "options": [
+            "\\(0, 30, 50, 40\\)",
+            "\\(30, 50, 40, 10\\)",
+            "\\(30, 40, 50, 10\\)",
+            "\\(20, 50, 40, 10\\)"
+          ],
+          "answer": 1,
+          "hint": "Each vertex of a frequency polygon sits directly at the top-centre of its corresponding histogram column! Read the y-values at \\(x = 100, 150, 200, 250\\).",
+          "keyPoints": [
+            {
+              "text": "frequency polygon",
+              "note": "A frequency polygon joins the midpoints of the tops of the histogram columns."
+            },
+            {
+              "text": "100, 150, 200, 250",
+              "note": "Read the vertical frequency coordinate directly above each of these four values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that a frequency polygon connects the top-centre of every column in the corresponding frequency histogram (and meets the horizontal axis at \\(50\\) and \\(300\\)).",
+              "work": "\\text{Polygon vertex } (x, f) \\implies \\text{column centred at } x \\text{ of height } f"
+            },
+            {
+              "explain": "Read the vertical frequency at \\(x = 100\\) and \\(x = 150\\) from the graph.",
+              "work": "x = 100 \\to f = 30, \\quad x = 150 \\to f = 50",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 205\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><text x=\"165\" y=\"18\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Total runs scored by innings for Killara 1st XI</text><line x1=\"52\" y1=\"160\" x2=\"262\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"52\" y1=\"136\" x2=\"262\" y2=\"136\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"140\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">10</text><line x1=\"52\" y1=\"112\" x2=\"262\" y2=\"112\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">20</text><line x1=\"52\" y1=\"88\" x2=\"262\" y2=\"88\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"92\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">30</text><line x1=\"52\" y1=\"64\" x2=\"262\" y2=\"64\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"68\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">40</text><line x1=\"52\" y1=\"40\" x2=\"262\" y2=\"40\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"44\" y=\"44\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">50</text><line x1=\"52\" y1=\"28\" x2=\"52\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"73\" y1=\"28\" x2=\"73\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"94\" y1=\"28\" x2=\"94\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"115\" y1=\"28\" x2=\"115\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"136\" y1=\"28\" x2=\"136\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"157\" y1=\"28\" x2=\"157\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"178\" y1=\"28\" x2=\"178\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"199\" y1=\"28\" x2=\"199\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"220\" y1=\"28\" x2=\"220\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"241\" y1=\"28\" x2=\"241\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><line x1=\"262\" y1=\"28\" x2=\"262\" y2=\"160\" stroke=\"#bae6fd\" stroke-width=\"1\"/><text x=\"52\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">50</text><text x=\"94\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">100</text><text x=\"136\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">150</text><text x=\"178\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">200</text><text x=\"220\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">250</text><text x=\"262\" y=\"175\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">300</text><rect x=\"73\" y=\"88\" width=\"42\" height=\"72\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"84.1\" y=\"70.8\" width=\"19.8\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"94.0\" y=\"81.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">30</text><rect x=\"115\" y=\"40\" width=\"42\" height=\"120\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"126.1\" y=\"22.8\" width=\"19.8\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"136.0\" y=\"33.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">50</text><rect x=\"157\" y=\"64\" width=\"42\" height=\"96\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"168.1\" y=\"46.8\" width=\"19.8\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"178.0\" y=\"57.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">40</text><rect x=\"199\" y=\"136\" width=\"42\" height=\"24\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"210.1\" y=\"118.8\" width=\"19.8\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"220.0\" y=\"129.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">10</text><line x1=\"52\" y1=\"28\" x2=\"52\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"160\" x2=\"268.72\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polyline points=\"52,160 94,88 136,40 178,64 220,136 262,160\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"160\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"94\" cy=\"88\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"136\" cy=\"40\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"178\" cy=\"64\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"220\" cy=\"136\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"262\" cy=\"160\" r=\"3\" fill=\"#0f172a\"/><text x=\"165\" y=\"194\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Runs scored by innings</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Frequency</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the vertical frequency at \\(x = 200\\) and \\(x = 250\\) from the graph.",
+              "work": "x = 200 \\to f = 40, \\quad x = 250 \\to f = 10"
+            },
+            {
+              "explain": "List the four histogram column heights in order.",
+              "work": "30, 50, 40, 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q18",
+          "type": "mc",
+          "stem": "For the histogram shown below (where Score \\(0\\) has Frequency \\(2\\)), which list correctly completes the missing frequencies for Scores \\(2, 4, 6,\\) and \\(8\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"46\" y1=\"152\" x2=\"250\" y2=\"152\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">0</text><line x1=\"46\" y1=\"128\" x2=\"250\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"132\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">1</text><line x1=\"46\" y1=\"104\" x2=\"250\" y2=\"104\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">2</text><line x1=\"46\" y1=\"80\" x2=\"250\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">3</text><line x1=\"46\" y1=\"56\" x2=\"250\" y2=\"56\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"60\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">4</text><line x1=\"46\" y1=\"32\" x2=\"250\" y2=\"32\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">5</text><rect x=\"63\" y=\"104\" width=\"34\" height=\"48\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"80\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">0</text><rect x=\"97\" y=\"80\" width=\"34\" height=\"72\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"114\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">2</text><rect x=\"131\" y=\"32\" width=\"34\" height=\"120\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"148\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">4</text><rect x=\"165\" y=\"128\" width=\"34\" height=\"24\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">6</text><rect x=\"199\" y=\"56\" width=\"34\" height=\"96\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"216\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">8</text><polyline points=\"46,152 80,104 114,80 148,32 182,128 216,56 250,152\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"46\" y1=\"24\" x2=\"46\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"46\" y1=\"152\" x2=\"256\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"148\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#0f172a\">Score</text><text x=\"15\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#0f172a\" transform=\"rotate(-90 15 92)\">Frequency</text></svg>"
+          },
+          "options": [
+            "\\(2, 5, 1, 4\\)",
+            "\\(3, 4, 1, 5\\)",
+            "\\(3, 5, 1, 4\\)",
+            "\\(3, 5, 2, 4\\)"
+          ],
+          "answer": 2,
+          "hint": "Trace horizontally from the top of each column above Scores \\(2, 4, 6,\\) and \\(8\\) across to the Frequency axis on the left.",
+          "keyPoints": [
+            {
+              "text": "Scores \\(2, 4, 6,\\) and \\(8\\)",
+              "note": "Read the height of each grey column directly above \\(2, 4, 6,\\) and \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Verify the given entry first: the column above Score \\(0\\) reaches a height of \\(2\\) on the vertical axis.",
+              "work": "\\text{Score } 0 \\to \\text{Frequency } 2"
+            },
+            {
+              "explain": "Read the heights of the columns above Score \\(2\\) and Score \\(4\\) (highlighted in blue).",
+              "work": "\\text{Score } 2 \\to 3, \\quad \\text{Score } 4 \\to 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 190\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><line x1=\"46\" y1=\"152\" x2=\"250\" y2=\"152\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">0</text><line x1=\"46\" y1=\"128\" x2=\"250\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"132\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">1</text><line x1=\"46\" y1=\"104\" x2=\"250\" y2=\"104\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">2</text><line x1=\"46\" y1=\"80\" x2=\"250\" y2=\"80\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"84\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">3</text><line x1=\"46\" y1=\"56\" x2=\"250\" y2=\"56\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"60\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">4</text><line x1=\"46\" y1=\"32\" x2=\"250\" y2=\"32\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"38\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#334155\">5</text><rect x=\"63\" y=\"104\" width=\"34\" height=\"48\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"80\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">0</text><rect x=\"97\" y=\"80\" width=\"34\" height=\"72\" fill=\"rgba(37,99,235,0.25)\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"114\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">2</text><rect x=\"107.0\" y=\"62.8\" width=\"14.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"114.0\" y=\"73.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">3</text><rect x=\"131\" y=\"32\" width=\"34\" height=\"120\" fill=\"rgba(37,99,235,0.25)\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"148\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">4</text><rect x=\"141.0\" y=\"14.8\" width=\"14.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"148.0\" y=\"25.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">5</text><rect x=\"165\" y=\"128\" width=\"34\" height=\"24\" fill=\"rgba(37,99,235,0.25)\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">6</text><rect x=\"175.0\" y=\"110.8\" width=\"14.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"182.0\" y=\"121.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">1</text><rect x=\"199\" y=\"56\" width=\"34\" height=\"96\" fill=\"rgba(37,99,235,0.25)\" stroke=\"#334155\" stroke-width=\"1.3\"/><text x=\"216\" y=\"166\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" fill=\"#0f172a\">8</text><rect x=\"209.0\" y=\"38.8\" width=\"14.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"216.0\" y=\"49.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">4</text><polyline points=\"46,152 80,104 114,80 148,32 182,128 216,56 250,152\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"46\" y1=\"24\" x2=\"46\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"46\" y1=\"152\" x2=\"256\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"148\" y=\"182\" text-anchor=\"middle\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#0f172a\">Score</text><text x=\"15\" y=\"92\" text-anchor=\"middle\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#0f172a\" transform=\"rotate(-90 15 92)\">Frequency</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the heights of the columns above Score \\(6\\) and Score \\(8\\).",
+              "work": "\\text{Score } 6 \\to 1, \\quad \\text{Score } 8 \\to 4"
+            },
+            {
+              "explain": "List the four missing frequencies in order for Scores \\(2, 4, 6, 8\\).",
+              "work": "3, 5, 1, 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q19",
+          "type": "mc",
+          "stem": "For the dot plot \"Books Read Last Summer\" shown below, how many people read \\(11\\) books last summer?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 145\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><text x=\"155\" y=\"18\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Books Read Last Summer</text><line x1=\"20\" y1=\"104\" x2=\"290\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"100\" x2=\"36\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"36\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">2</text><circle cx=\"36\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><line x1=\"58\" y1=\"100\" x2=\"58\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"58\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">3</text><circle cx=\"58\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"58\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"58\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><line x1=\"80\" y1=\"100\" x2=\"80\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"80\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">4</text><circle cx=\"80\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"80\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"80\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><line x1=\"102\" y1=\"100\" x2=\"102\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"102\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">5</text><circle cx=\"102\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"102\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"102\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><line x1=\"124\" y1=\"100\" x2=\"124\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"124\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">6</text><line x1=\"146\" y1=\"100\" x2=\"146\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"146\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">7</text><circle cx=\"146\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"146\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><line x1=\"168\" y1=\"100\" x2=\"168\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"168\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">8</text><line x1=\"190\" y1=\"100\" x2=\"190\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">9</text><circle cx=\"190\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"52\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"39\" r=\"4\" fill=\"#1e293b\"/><line x1=\"212\" y1=\"100\" x2=\"212\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"212\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">10</text><line x1=\"234\" y1=\"100\" x2=\"234\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"234\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">11</text><circle cx=\"234\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"234\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><line x1=\"256\" y1=\"100\" x2=\"256\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"256\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">12</text><text x=\"155\" y=\"138\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Number of Books</text></svg>"
+          },
+          "options": [
+            "\\(1\\)",
+            "\\(3\\)",
+            "\\(5\\)",
+            "\\(2\\)"
+          ],
+          "answer": 3,
+          "hint": "Each dot represents one person. Locate \\(11\\) on the horizontal number line and count the dots stacked directly above it.",
+          "keyPoints": [
+            {
+              "text": "11\\) books",
+              "note": "Count the number of dots directly above \\(11\\) on the horizontal axis."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Understand the dot plot: each dot represents \\(1\\) person, and the horizontal axis shows the number of books read.",
+              "work": "1 \\text{ dot} = 1 \\text{ person}"
+            },
+            {
+              "explain": "Locate \\(11\\) on the horizontal \"Number of Books\" axis (highlighted in red).",
+              "work": "\\text{Column at } 11 \\text{ books}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 145\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><text x=\"155\" y=\"18\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Books Read Last Summer</text><line x1=\"20\" y1=\"104\" x2=\"290\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"100\" x2=\"36\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"36\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">2</text><circle cx=\"36\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><line x1=\"58\" y1=\"100\" x2=\"58\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"58\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">3</text><circle cx=\"58\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"58\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"58\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><line x1=\"80\" y1=\"100\" x2=\"80\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"80\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">4</text><circle cx=\"80\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"80\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"80\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><line x1=\"102\" y1=\"100\" x2=\"102\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"102\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">5</text><circle cx=\"102\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"102\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"102\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><line x1=\"124\" y1=\"100\" x2=\"124\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"124\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">6</text><line x1=\"146\" y1=\"100\" x2=\"146\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"146\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">7</text><circle cx=\"146\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"146\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><line x1=\"168\" y1=\"100\" x2=\"168\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"168\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">8</text><line x1=\"190\" y1=\"100\" x2=\"190\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">9</text><circle cx=\"190\" cy=\"91\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"65\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"52\" r=\"4\" fill=\"#1e293b\"/><circle cx=\"190\" cy=\"39\" r=\"4\" fill=\"#1e293b\"/><line x1=\"212\" y1=\"100\" x2=\"212\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"212\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">10</text><line x1=\"234\" y1=\"100\" x2=\"234\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"234\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">11</text><circle cx=\"234\" cy=\"91\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"234\" cy=\"78\" r=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"68\" width=\"20\" height=\"32\" rx=\"4\" fill=\"rgba(239,68,68,0.14)\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"212.4\" y=\"48.8\" width=\"43.3\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"234.0\" y=\"59.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b91c1c\">2 dots</text><line x1=\"256\" y1=\"100\" x2=\"256\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"256\" y=\"121\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"400\" fill=\"#0f172a\">12</text><text x=\"155\" y=\"138\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Number of Books</text></svg>"
+              }
+            },
+            {
+              "explain": "Count the dots stacked vertically above \\(11\\): there are \\(2\\) dots.",
+              "work": "\\text{Count} = 2 \\text{ dots}"
+            },
+            {
+              "explain": "Therefore, \\(2\\) people read \\(11\\) books last summer.",
+              "work": "\\text{Answer: } 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6843,6 +7109,129 @@
             {
               "explain": "Join the midpoints with straight line segments and anchor both ends to the horizontal axis at \\((3, 0)\\) (the origin/half-bar left) and \\((8, 0)\\).",
               "work": "\\text{Polygon closes at } f = 0 \\text{ on both ends}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q14a",
+          "type": "mc",
+          "stem": "Mr Tsang conducted a survey of Killara students about Maths Club and included the question: \"What questions would you like to do in Maths Club?\" Why might he have a problem collecting and analysing responses to this question?",
+          "options": [
+            "It only allows \"Yes\" or \"No\" answers, which is too restrictive.",
+            "It is too open-ended and vague, so students will give many different answers that are difficult to group and tally.",
+            "It is a leading question that forces students to pick geometry.",
+            "It asks for personal information that students are not allowed to share."
+          ],
+          "answer": 1,
+          "hint": "Think about what happens if 100 students each write a free-text sentence about what maths questions they like — how easy is it to summarise?",
+          "keyPoints": [
+            {
+              "text": "What questions would you like to do in Maths Club?",
+              "note": "Open-ended questions without choices produce inconsistent, hard-to-tally data."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Examine the wording of Mr Tsang's survey question: it gives no categories, topics, or choices.",
+              "work": "\\text{Open-ended question} \\implies \\text{unlimited free-text answers}"
+            },
+            {
+              "explain": "Some students might answer \"hard ones\", others \"algebra\", others \"competition puzzles\", or leave it blank because it is vague.",
+              "work": "\\text{Vague wording} \\implies \\text{inconsistent responses}"
+            },
+            {
+              "explain": "Because the responses do not fall into clear categories, it is very difficult to tally, graph, or compare student preferences.",
+              "work": "\\text{Hard to group, count, and analyse}"
+            },
+            {
+              "explain": "Therefore, the main problem is that the question is too open-ended and vague.",
+              "work": "\\text{Answer: Too open-ended and vague}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q14b",
+          "type": "mc",
+          "stem": "Mr Tsang asked the open-ended survey question: \"What questions would you like to do in Maths Club?\" How could he best improve his survey question?",
+          "options": [
+            "Ask only students who already got an A in Maths.",
+            "Change the question to \"Do you hate Maths Club?\"",
+            "Give a multiple-choice list of specific Maths Club topic options (e.g. puzzles, competition problems, algebra, geometry) plus an \"Other\" box.",
+            "Remove all instructions so students can write as much as they want."
+          ],
+          "answer": 2,
+          "hint": "A good survey question is clear, unbiased, and uses closed options (tick-boxes) so answers are easy to tally.",
+          "keyPoints": [
+            {
+              "text": "improve his survey question",
+              "note": "Providing clear tick-box categories makes responses consistent and easy to analyse."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the weakness of the original question: it was too open-ended and vague.",
+              "work": "\\text{Problem: open-ended and vague}"
+            },
+            {
+              "explain": "Check the distractors: surveying only A-grade students creates sampling bias, and \"Do you hate Maths Club?\" is a biased leading question.",
+              "work": "\\text{Avoid sampling bias and leading questions}"
+            },
+            {
+              "explain": "Providing a clear multiple-choice list of specific topics (with an \"Other\" option) keeps the question unbiased while making results quick to tally.",
+              "work": "\\text{Closed list + Other} \\implies \\text{clear, unbiased, easy to tally}"
+            },
+            {
+              "explain": "Therefore, adding a multiple-choice list of specific topics with an \"Other\" option is the best improvement.",
+              "work": "\\text{Answer: Provide specific multiple-choice topic options}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "khs16-y8-t4-q15",
+          "type": "mc",
+          "stem": "The column graph below is said to compare two brands of dog food (Woofers and Barkers). What is the main reason this graph is misleading?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Arial, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Vitamin content in dog food</text><line x1=\"48\" y1=\"40\" x2=\"250\" y2=\"40\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"64\" x2=\"250\" y2=\"64\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"88\" x2=\"250\" y2=\"88\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"136\" x2=\"250\" y2=\"136\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"136\" x2=\"48\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"136\" x2=\"255\" y2=\"136\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"68\" y=\"114\" width=\"20\" height=\"22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"78\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">A</text><rect x=\"88\" y=\"90\" width=\"20\" height=\"46\" fill=\"#f472b6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"98\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">D</text><rect x=\"108\" y=\"114\" width=\"20\" height=\"22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"118\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">E</text><rect x=\"146\" y=\"68\" width=\"20\" height=\"68\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"156\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">A</text><rect x=\"166\" y=\"42\" width=\"20\" height=\"94\" fill=\"#f472b6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"176\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">D</text><rect x=\"186\" y=\"90\" width=\"20\" height=\"46\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"196\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">E</text><text x=\"98\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Woofers</text><text x=\"176\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Barkers</text><text x=\"234\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Brand</text></svg>"
+          },
+          "options": [
+            "The bars for Woofers and Barkers are drawn in different widths.",
+            "The horizontal axis is missing the names of the two brands.",
+            "A column graph cannot be used to compare two brands.",
+            "The vertical axis has no numerical scale or label, so the actual values and true differences between bars cannot be read."
+          ],
+          "answer": 3,
+          "hint": "Look closely along the vertical axis on the left of the graph — what essential information is completely missing?",
+          "keyPoints": [
+            {
+              "text": "misleading",
+              "note": "Without a numbered vertical scale (and label), you cannot tell where the axis starts or what each gridline represents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the horizontal axis: the two brands (Woofers and Barkers) and categories (A, D, E) are clearly labelled and have equal bar widths.",
+              "work": "\\text{Horizontal axis labels and bar widths are present}"
+            },
+            {
+              "explain": "Now inspect the vertical axis (highlighted in red): there are horizontal gridlines, but NO numbers, NO starting value (e.g. \\(0\\)), and NO vertical axis label or units.",
+              "work": "\\text{Vertical axis: no scale, no numbers, no units}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><text x=\"145\" y=\"18\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Arial, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0f172a\">Vitamin content in dog food</text><line x1=\"48\" y1=\"40\" x2=\"250\" y2=\"40\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"64\" x2=\"250\" y2=\"64\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"88\" x2=\"250\" y2=\"88\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"136\" x2=\"250\" y2=\"136\" stroke=\"#f472b6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"136\" x2=\"48\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"48\" y1=\"136\" x2=\"255\" y2=\"136\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"68\" y=\"114\" width=\"20\" height=\"22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"78\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">A</text><rect x=\"88\" y=\"90\" width=\"20\" height=\"46\" fill=\"#f472b6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"98\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">D</text><rect x=\"108\" y=\"114\" width=\"20\" height=\"22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"118\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">E</text><rect x=\"146\" y=\"68\" width=\"20\" height=\"68\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"156\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">A</text><rect x=\"166\" y=\"42\" width=\"20\" height=\"94\" fill=\"#f472b6\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"176\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">D</text><rect x=\"186\" y=\"90\" width=\"20\" height=\"46\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"196\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\">E</text><text x=\"98\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Woofers</text><text x=\"176\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Barkers</text><text x=\"234\" y=\"131\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Brand</text><rect x=\"-5.4\" y=\"74.8\" width=\"66.8\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"28.0\" y=\"85.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b91c1c\">? No scale</text></svg>"
+              }
+            },
+            {
+              "explain": "Without a numbered scale, a viewer cannot tell whether the difference between Woofers and Barkers is tiny or huge (and the title mentions vitamin content rather than sales).",
+              "work": "\\text{Missing scale} \\implies \\text{misleading comparison}"
+            },
+            {
+              "explain": "Therefore, the missing vertical axis scale and label is the main reason the graph is misleading.",
+              "work": "\\text{Answer: Vertical axis has no numerical scale or label}"
             }
           ],
           "timeLimit": 60,
