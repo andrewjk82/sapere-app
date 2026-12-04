@@ -4490,6 +4490,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q8b",
+          "type": "mc",
+          "stem": "Calculate \\((2x^0)^4\\) (where \\(x \\neq 0\\)).",
+          "options": [
+            "\\(2\\)",
+            "\\(16\\)",
+            "\\(1\\)",
+            "\\(8\\)"
+          ],
+          "answer": 1,
+          "hint": "Inside the brackets, x⁰ = 1, so 2x⁰ = 2 × 1 = 2. Then raise 2 to the power of 4: 2⁴ = 16.",
+          "keyPoints": [
+            {
+              "text": "\\((2x^0)^4\\)",
+              "note": "Evaluate \\(x^0 = 1\\) inside the brackets first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the zero index law inside the brackets: \\(x^0 = 1\\).",
+              "work": "2x^0 = 2 \\times 1 = 2"
+            },
+            {
+              "explain": "Substitute \\(2\\) back into the fourth power.",
+              "work": "(2)^4"
+            },
+            {
+              "explain": "Evaluate \\(2^4 = 2 \\times 2 \\times 2 \\times 2\\).",
+              "work": "2^4 = 16"
+            },
+            {
+              "explain": "State the final value.",
+              "work": "16"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q3b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2x^{10}}{(10x)^2}\\).",
+          "options": [
+            "\\(\\frac{x^8}{50}\\)",
+            "\\(\\frac{x^8}{5}\\)",
+            "\\(\\frac{x^5}{50}\\)",
+            "\\(\\frac{x^8}{20}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand the denominator first: (10x)² = 100x² (don't forget to square 10!). Then simplify 2/100 = 1/50 and x¹⁰/x² = x⁸.",
+          "keyPoints": [
+            {
+              "text": "(10x)^2",
+              "note": "Square BOTH 10 and \\(x\\): \\(10^2 x^2 = 100x^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the denominator \\((10x)^2 = 10^2 x^2 = 100x^2\\).",
+              "work": "\\frac{2x^{10}}{100x^2}"
+            },
+            {
+              "explain": "Simplify the numerical fraction \\(\\frac{2}{100} = \\frac{1}{50}\\).",
+              "work": "\\frac{x^{10}}{50x^2}"
+            },
+            {
+              "explain": "Subtract the indices of \\(x\\): \\(x^{10-2} = x^8\\).",
+              "work": "\\frac{x^8}{50}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "\\frac{x^8}{50}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-wm-q1a",
+          "type": "mc",
+          "stem": "If \\(x^y = 9\\), find the value of \\(x^{3y}\\).",
+          "options": [
+            "\\(729\\)",
+            "\\(27\\)",
+            "\\(81\\)",
+            "\\(243\\)"
+          ],
+          "answer": 0,
+          "hint": "Rewrite x^(3y) using the power-of-a-power index law: x^(3y) = (x^y)³, then substitute x^y = 9 to get 9³.",
+          "keyPoints": [
+            {
+              "text": "\\(x^{3y}\\)",
+              "note": "Rewrite as \\((x^y)^3\\) and substitute \\(x^y = 9\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power-of-a-power index law in reverse: \\(a^{mn} = (a^m)^n\\).",
+              "work": "x^{3y} = (x^y)^3"
+            },
+            {
+              "explain": "Substitute the given value \\(x^y = 9\\).",
+              "work": "(x^y)^3 = 9^3"
+            },
+            {
+              "explain": "Evaluate \\(9^3 = 9 \\times 9 \\times 9 = 81 \\times 9\\).",
+              "work": "9^3 = 729"
+            },
+            {
+              "explain": "State the exact value.",
+              "work": "729"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7218,6 +7335,84 @@
             {
               "explain": "Check: \\(3^{-2} = \\frac{1}{3^2} = \\frac{1}{9}\\).",
               "work": "x = -2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q4d",
+          "type": "mc",
+          "stem": "Solve \\(y^{-\\frac{1}{5}} = 2\\) for \\(y\\).",
+          "options": [
+            "\\(y = \\frac{1}{10}\\)",
+            "\\(y = \\frac{1}{32}\\)",
+            "\\(y = 32\\)",
+            "\\(y = -32\\)"
+          ],
+          "answer": 1,
+          "hint": "Raise both sides to the power of −5 so the exponent on y becomes (−1/5) × (−5) = 1: y = 2^(−5) = 1/2⁵ = 1/32.",
+          "keyPoints": [
+            {
+              "text": "\\(y^{-\\frac{1}{5}} = 2\\)",
+              "note": "Raise both sides to the power \\(-5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Raise both sides of the equation to the power of \\(-5\\) to cancel the exponent \\(-\\frac{1}{5}\\).",
+              "work": "\\left(y^{-\\frac{1}{5}}\\right)^{-5} = 2^{-5}"
+            },
+            {
+              "explain": "Multiply the exponents on the left: \\((-\\frac{1}{5})(-5) = 1\\).",
+              "work": "y = 2^{-5}"
+            },
+            {
+              "explain": "Apply the negative index law \\(2^{-5} = \\frac{1}{2^5}\\).",
+              "work": "y = \\frac{1}{2^5}"
+            },
+            {
+              "explain": "Evaluate \\(2^5 = 32\\).",
+              "work": "y = \\frac{1}{32}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-wm-q1b",
+          "type": "mc",
+          "stem": "If \\(x^y = 9\\), find the value of \\(x^{\\frac{y}{2}}\\).",
+          "options": [
+            "\\(\\frac{9}{2}\\)",
+            "\\(3\\)",
+            "\\(4.5\\)",
+            "\\(81\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite x^(y/2) as (x^y)^(1/2) = √(x^y), then substitute x^y = 9 to get √9 = 3.",
+          "keyPoints": [
+            {
+              "text": "\\(x^{\\frac{y}{2}}\\)",
+              "note": "Rewrite as \\((x^y)^{\\frac{1}{2}} = \\sqrt{x^y}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the exponent \\(\\frac{y}{2}\\) as \\(y \\times \\frac{1}{2}\\) using the power-of-a-power law.",
+              "work": "x^{\\frac{y}{2}} = (x^y)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Substitute \\(x^y = 9\\).",
+              "work": "9^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Recall that raising to the power \\(\\frac{1}{2}\\) means taking the square root.",
+              "work": "\\sqrt{9} = 3"
+            },
+            {
+              "explain": "State the exact value.",
+              "work": "3"
             }
           ],
           "timeLimit": 60,

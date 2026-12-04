@@ -3890,6 +3890,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3p - 3 + 5(p + 3)\\).",
+          "options": [
+            "\\(8p + 12\\)",
+            "\\(8p + 18\\)",
+            "\\(8p\\)",
+            "\\(8p + 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand 5(p + 3) = 5p + 15 first, then collect like p terms (3p + 5p) and constants (−3 + 15).",
+          "keyPoints": [
+            {
+              "text": "5(p + 3)",
+              "note": "Multiply 5 by BOTH \\(p\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket \\(5(p + 3)\\).",
+              "work": "3p - 3 + 5p + 15"
+            },
+            {
+              "explain": "Group the \\(p\\) terms and the constant terms.",
+              "work": "(3p + 5p) + (-3 + 15)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "8p + 12"
+            },
+            {
+              "explain": "State the final simplified expression.",
+              "work": "8p + 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

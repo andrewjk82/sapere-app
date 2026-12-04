@@ -5594,6 +5594,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q8a",
+          "type": "mc",
+          "stem": "Calculate \\(\\sqrt[3]{3.413 \\times \\frac{5}{8}}\\), correct to \\(3\\) decimal places.",
+          "options": [
+            "\\(1.287\\)",
+            "\\(1.288\\)",
+            "\\(2.133\\)",
+            "\\(1.461\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply 3.413 × 5/8 = 2.133125 inside the root first, then take the cube root and round to 3 decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(3\\) decimal places",
+              "note": "Evaluate the product inside the cube root before taking \\(\\sqrt[3]{\\;}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the product inside the cube root: \\(\\frac{5}{8} = 0.625\\).",
+              "work": "3.413 \\times 0.625 = 2.133125"
+            },
+            {
+              "explain": "Take the cube root of \\(2.133125\\).",
+              "work": "\\sqrt[3]{2.133125} \\approx 1.287277"
+            },
+            {
+              "explain": "Look at the fourth decimal digit (\\(2 < 5\\)), so round down.",
+              "work": "1.287"
+            },
+            {
+              "explain": "State the answer correct to \\(3\\) decimal places.",
+              "work": "1.287"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

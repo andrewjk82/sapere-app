@@ -5874,6 +5874,264 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-gs-q2a",
+          "type": "mc",
+          "stem": "For the unordered scores \\(13, 21, 12, 33, 27, 37, 40, 34, 35, 41, 40\\), which row of an ordered stem-and-leaf plot is correctly written for stem \\(3\\) and stem \\(4\\)?",
+          "options": [
+            "Stem \\(3 \\mid 3\\;4\\;5\\;7\\) and Stem \\(4 \\mid 0\\;1\\)",
+            "Stem \\(3 \\mid 1\\;3\\;4\\;5\\;7\\) and Stem \\(4 \\mid 0\\;0\\;1\\)",
+            "Stem \\(3 \\mid 3\\;4\\;5\\;7\\) and Stem \\(4 \\mid 0\\;0\\;1\\)",
+            "Stem \\(3 \\mid 3\\;7\\;4\\;5\\) and Stem \\(4 \\mid 0\\;1\\;0\\)"
+          ],
+          "answer": 2,
+          "hint": "Sort all 11 scores in ascending order first, keeping duplicate values (both 40s!) in the leaves.",
+          "keyPoints": [
+            {
+              "text": "unordered scores",
+              "note": "Always order leaves from smallest to largest and keep repeated values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort all \\(11\\) scores in ascending order.",
+              "work": "12, 13, 21, 27, 33, 34, 35, 37, 40, 40, 41",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 135\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"135\" fill=\"#ffffff\"/><text x=\"58\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">Stem</text><text x=\"80\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">Leaf</text><line x1=\"20\" y1=\"26\" x2=\"200\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"68\" y1=\"10\" x2=\"68\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"58\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">1</text><text x=\"84\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"104\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"58\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">2</text><text x=\"84\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"104\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">3</text><text x=\"84\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"104\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"144\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">4</text><text x=\"84\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"104\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"124\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "Group the scores in the 30s for stem \\(3\\): \\(33, 34, 35, 37\\) give ordered leaves \\(3\\;4\\;5\\;7\\).",
+              "work": "3 \\mid 3\\;4\\;5\\;7"
+            },
+            {
+              "explain": "Group the scores in the 40s for stem \\(4\\): \\(40, 40, 41\\) give ordered leaves \\(0\\;0\\;1\\) (keep both zeros!).",
+              "work": "4 \\mid 0\\;0\\;1"
+            },
+            {
+              "explain": "Match with the correct option.",
+              "work": "3 \\mid 3\\;4\\;5\\;7 \\text{ and } 4 \\mid 0\\;0\\;1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-gs-q2b-i",
+          "type": "mc",
+          "stem": "For the set of scores \\(13, 21, 12, 33, 27, 37, 40, 34, 35, 41, 40\\), state the range.",
+          "options": [
+            "\\(28\\)",
+            "\\(27\\)",
+            "\\(30\\)",
+            "\\(29\\)"
+          ],
+          "answer": 3,
+          "hint": "Range = highest score (41) − lowest score (12).",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Subtract the minimum value from the maximum value."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the smallest score (\\(12\\)) and largest score (\\(41\\)) from the ordered stem-and-leaf plot (highlighted in red).",
+              "work": "\\text{Lowest} = 12, \\quad \\text{Highest} = 41",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 135\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"135\" fill=\"#ffffff\"/><text x=\"58\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">Stem</text><text x=\"80\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">Leaf</text><line x1=\"20\" y1=\"26\" x2=\"200\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"68\" y1=\"10\" x2=\"68\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"58\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">1</text><rect x=\"77\" y=\"33\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#fecaca\"/><text x=\"84\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"middle\">2</text><text x=\"104\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"58\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">2</text><text x=\"84\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"104\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">3</text><text x=\"84\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"104\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"144\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">4</text><text x=\"84\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"104\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><rect x=\"117\" y=\"99\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#fecaca\"/><text x=\"124\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"middle\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply the range formula.",
+              "work": "\\text{Range} = 41 - 12"
+            },
+            {
+              "explain": "Evaluate the subtraction.",
+              "work": "41 - 12 = 29"
+            },
+            {
+              "explain": "State the range.",
+              "work": "29"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-gs-q2b-ii",
+          "type": "mc",
+          "stem": "For the set of scores \\(13, 21, 12, 33, 27, 37, 40, 34, 35, 41, 40\\), state the median.",
+          "options": [
+            "\\(34\\)",
+            "\\(33\\)",
+            "\\(35\\)",
+            "\\(37\\)"
+          ],
+          "answer": 0,
+          "hint": "There are 11 scores, so the median is the (11 + 1)/2 = 6th score when arranged in ascending order.",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "For \\(n = 11\\), find the \\(6\\text{th}\\) ordered value."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Order the \\(11\\) scores in ascending order using the stem-and-leaf plot.",
+              "work": "12, 13, 21, 27, 33, 34, 35, 37, 40, 40, 41",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 135\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"135\" fill=\"#ffffff\"/><text x=\"58\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">Stem</text><text x=\"80\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">Leaf</text><line x1=\"20\" y1=\"26\" x2=\"200\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"68\" y1=\"10\" x2=\"68\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"58\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">1</text><text x=\"84\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"104\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"58\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">2</text><text x=\"84\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"104\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">3</text><text x=\"84\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"97\" y=\"77\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bbf7d0\"/><text x=\"104\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#15803d\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"144\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">4</text><text x=\"84\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"104\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"124\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the median position for \\(n = 11\\).",
+              "work": "\\frac{11 + 1}{2} = 6\\text{th score}"
+            },
+            {
+              "explain": "Read the \\(6\\text{th}\\) score (highlighted in green): \\(34\\).",
+              "work": "6\\text{th score} = 34"
+            },
+            {
+              "explain": "Verify there are \\(5\\) scores below \\(34\\) and \\(5\\) scores above \\(34\\).",
+              "work": "\\text{Median} = 34"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-gs-q2b-iii",
+          "type": "mc",
+          "stem": "For the set of scores \\(13, 21, 12, 33, 27, 37, 40, 34, 35, 41, 40\\), state the mode.",
+          "options": [
+            "No mode",
+            "\\(40\\)",
+            "\\(41\\)",
+            "\\(34\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the score that appears most frequently in the list.",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "Most frequently occurring score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Inspect the ordered stem-and-leaf plot for repeated leaves (highlighted in yellow).",
+              "work": "4 \\mid 0\\;0\\;1",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 135\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect width=\"220\" height=\"135\" fill=\"#ffffff\"/><text x=\"58\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">Stem</text><text x=\"80\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\">Leaf</text><line x1=\"20\" y1=\"26\" x2=\"200\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"68\" y1=\"10\" x2=\"68\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"58\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">1</text><text x=\"84\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"104\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"58\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">2</text><text x=\"84\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"104\" y=\"68\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">3</text><text x=\"84\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"104\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"144\" y=\"90\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"58\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">4</text><rect x=\"77\" y=\"99\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#fde68a\"/><text x=\"84\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">0</text><rect x=\"97\" y=\"99\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#fde68a\"/><text x=\"104\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">0</text><text x=\"124\" y=\"112\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text></svg>"
+              }
+            },
+            {
+              "explain": "The score \\(40\\) appears twice, while every other score appears only once.",
+              "work": "40 \\text{ appears twice}"
+            },
+            {
+              "explain": "Therefore \\(40\\) has the highest frequency.",
+              "work": "\\text{Mode} = 40"
+            },
+            {
+              "explain": "State the mode.",
+              "work": "40"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-gs-q3a",
+          "type": "mc",
+          "stem": "From the frequency table below, calculate the mean correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 178\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"178\" fill=\"#ffffff\"/><rect x=\"45\" y=\"10\" width=\"150\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"80\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Scores</text><text x=\"155\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Freq</text><rect x=\"45\" y=\"34\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"155\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"45\" y=\"56\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"155\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"45\" y=\"78\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"155\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"45\" y=\"100\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"155\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"45\" y=\"122\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"155\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"117\" y1=\"10\" x2=\"117\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          },
+          "options": [
+            "\\(4.0\\)",
+            "\\(3.8\\)",
+            "\\(3.6\\)",
+            "\\(3.5\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply each score by its frequency (6, 21, 20, 15, 6), add them to get Σfx = 68, divide by Σf = 19, and round to 1 d.p.",
+          "keyPoints": [
+            {
+              "text": "mean correct to \\(1\\) decimal place",
+              "note": "Use \\(\\bar{x} = \\frac{\\sum fx}{\\sum f}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add a third column \\(fx\\) (shown in blue) by multiplying each score by its frequency.",
+              "work": "2(3)=6,\\; 3(7)=21,\\; 4(5)=20,\\; 5(3)=15,\\; 6(1)=6",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 178\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"178\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"210\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"50\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Scores</text><text x=\"125\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Freq</text><text x=\"193\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">fx</text><rect x=\"15\" y=\"34\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"125\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"193\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">6</text><rect x=\"15\" y=\"56\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"125\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"193\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">21</text><rect x=\"15\" y=\"78\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"125\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"193\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">20</text><rect x=\"15\" y=\"100\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"125\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"193\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">15</text><rect x=\"15\" y=\"122\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"125\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"193\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">6</text><rect x=\"15\" y=\"144\" width=\"210\" height=\"24\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"50\" y=\"160\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Total</text><text x=\"125\" y=\"160\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#b45309\" text-anchor=\"middle\">19</text><text x=\"193\" y=\"160\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#b45309\" text-anchor=\"middle\">68</text><line x1=\"87\" y1=\"10\" x2=\"87\" y2=\"168\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"163\" y1=\"10\" x2=\"163\" y2=\"168\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Sum the frequencies \\(\\sum f\\) and the products \\(\\sum fx\\).",
+              "work": "\\sum f = 19, \\quad \\sum fx = 68"
+            },
+            {
+              "explain": "Divide \\(\\sum fx\\) by \\(\\sum f\\).",
+              "work": "\\bar{x} = \\frac{68}{19} \\approx 3.5789"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "\\bar{x} \\approx 3.6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-gs-q3b",
+          "type": "mc",
+          "stem": "From the frequency table below, state the median.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 178\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"178\" fill=\"#ffffff\"/><rect x=\"45\" y=\"10\" width=\"150\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"80\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Scores</text><text x=\"155\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Freq</text><rect x=\"45\" y=\"34\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"155\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"45\" y=\"56\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"155\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><rect x=\"45\" y=\"78\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"155\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"45\" y=\"100\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"155\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"45\" y=\"122\" width=\"150\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"80\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"155\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"117\" y1=\"10\" x2=\"117\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          },
+          "options": [
+            "\\(4\\)",
+            "\\(3.5\\)",
+            "\\(5\\)",
+            "\\(3\\)"
+          ],
+          "answer": 3,
+          "hint": "Total frequency is 19, so the median is the (19 + 1)/2 = 10th score. Build cumulative frequencies: 3, 10, 15... The 10th score falls in the row for score 3!",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "For \\(n = 19\\), locate the \\(10\\text{th}\\) score using cumulative frequency."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add a cumulative frequency (cf) column (shown in blue) to the table.",
+              "work": "cf: 3,\\; 10,\\; 15,\\; 18,\\; 19",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 178\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"178\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"210\" height=\"24\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"50\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Scores</text><text x=\"125\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Freq</text><text x=\"193\" y=\"26\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">cf</text><rect x=\"15\" y=\"34\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"125\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"193\" y=\"50\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">3</text><rect x=\"15\" y=\"56\" width=\"210\" height=\"22\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"125\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"193\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">10</text><rect x=\"15\" y=\"78\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"125\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"193\" y=\"94\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">15</text><rect x=\"15\" y=\"100\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"125\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"193\" y=\"116\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">18</text><rect x=\"15\" y=\"122\" width=\"210\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"50\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"125\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"193\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">19</text><line x1=\"87\" y1=\"10\" x2=\"87\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"163\" y1=\"10\" x2=\"163\" y2=\"144\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find the median position for \\(n = 19\\).",
+              "work": "\\frac{19 + 1}{2} = 10\\text{th score}"
+            },
+            {
+              "explain": "Score \\(2\\) covers positions \\(1\\) to \\(3\\), and score \\(3\\) (highlighted in green) covers positions \\(4\\) to \\(10\\).",
+              "work": "10\\text{th score} = 3"
+            },
+            {
+              "explain": "Therefore, the median is \\(3\\).",
+              "work": "\\text{Median} = 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

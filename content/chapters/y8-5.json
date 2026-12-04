@@ -3368,6 +3368,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-g-q1a",
+          "type": "mc",
+          "stem": "In the diagram, \\(\\triangle ABC\\) is equilateral, \\(AD \\parallel BC\\), and \\(\\angle ACD = 70^\\circ\\). Calculate the value of \\(m\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"155\" fill=\"#ffffff\"/><line x1=\"25\" y1=\"42\" x2=\"225\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polygon points=\"85,42 45,130 125,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"125\" y1=\"130\" x2=\"225\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 148 37 L 158 42 L 148 47\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 80 125 L 90 130 L 80 135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"84\" x2=\"70\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"88\" x2=\"110\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"94\" y1=\"124\" x2=\"94\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"85\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"32\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"128\" y=\"142\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><rect x=\"120.9\" y=\"96.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"135\" y=\"108\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">70°</text><rect x=\"174.7\" y=\"45.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"186\" y=\"58\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">m°</text></svg>"
+          },
+          "options": [
+            "\\(50\\)",
+            "\\(60\\)",
+            "\\(70\\)",
+            "\\(40\\)"
+          ],
+          "answer": 0,
+          "hint": "Every angle of equilateral △ABC is 60°. Use alternate angles on AD ∥ BC to get ∠CAD = ∠ACB = 60°, then use the angle sum of △ACD: m = 180 − 60 − 70.",
+          "keyPoints": [
+            {
+              "text": "equilateral",
+              "note": "All interior angles of \\(\\triangle ABC\\) equal \\(60^\\circ\\)."
+            },
+            {
+              "text": "\\(AD \\parallel BC\\)",
+              "note": "Alternate angles give \\(\\angle CAD = \\angle ACB = 60^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because \\(\\triangle ABC\\) (shaded blue) has three equal sides, it is equilateral, so \\(\\angle ACB = 60^\\circ\\). Since \\(AD \\parallel BC\\), alternate angles give \\(\\angle CAD = 60^\\circ\\) (shaded yellow).",
+              "work": "\\angle CAD = \\angle ACB = 60^\\circ \\quad (\\text{alternate angles, } AD \\parallel BC)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"85,42 45,130 125,130\" fill=\"#dbeafe\" opacity=\"0.6\"/><path d=\"M 85.0 42.0 L 109.0 42.0 A 24 24 0 0 1 95.1 63.8 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.5\"/><rect x=\"108.8\" y=\"51.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"122\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">60°</text><line x1=\"25\" y1=\"42\" x2=\"225\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polygon points=\"85,42 45,130 125,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"125\" y1=\"130\" x2=\"225\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 148 37 L 158 42 L 148 47\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 80 125 L 90 130 L 80 135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"84\" x2=\"70\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"88\" x2=\"110\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"94\" y1=\"124\" x2=\"94\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"85\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"32\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"128\" y=\"142\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><rect x=\"120.9\" y=\"96.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"135\" y=\"108\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">70°</text><rect x=\"174.7\" y=\"45.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"186\" y=\"58\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">m°</text></svg>"
+              }
+            },
+            {
+              "explain": "Now focus on \\(\\triangle ACD\\) (shaded yellow): its three interior angles are \\(60^\\circ\\), \\(70^\\circ\\), and \\(m^\\circ\\) (red).",
+              "work": "m + 60 + 70 = 180",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 155\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"85,42 125,130 225,42\" fill=\"#fef3c7\" opacity=\"0.6\"/><path d=\"M 85.0 42.0 L 107.0 42.0 A 22 22 0 0 1 94.3 61.9 Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.4\"/><path d=\"M 225.0 42.0 L 206.6 57.4 A 24 24 0 0 1 201.0 42.0 Z\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"106.8\" y=\"51.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"62\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1d4ed8\" text-anchor=\"middle\">60°</text><line x1=\"25\" y1=\"42\" x2=\"225\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polygon points=\"85,42 45,130 125,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"125\" y1=\"130\" x2=\"225\" y2=\"42\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><path d=\"M 148 37 L 158 42 L 148 47\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 80 125 L 90 130 L 80 135\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"84\" x2=\"70\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"88\" x2=\"110\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"94\" y1=\"124\" x2=\"94\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"85\" y=\"30\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"32\" y=\"138\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"128\" y=\"142\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"232\" y=\"46\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><rect x=\"120.9\" y=\"96.6\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"135\" y=\"108\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">70°</text><rect x=\"174.7\" y=\"45.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"186\" y=\"58\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">m°</text></svg>"
+              }
+            },
+            {
+              "explain": "Add \\(60 + 70 = 130\\) and subtract from \\(180\\).",
+              "work": "m = 180 - 130"
+            },
+            {
+              "explain": "Evaluate to find \\(m\\).",
+              "work": "m = 50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4246,6 +4298,58 @@
             {
               "explain": "Divide both sides by \\(7\\).",
               "work": "\\(x = \\frac{210}{7} = 30\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-g-q1b",
+          "type": "mc",
+          "stem": "In the diagram, \\(BA = BE\\), \\(AED\\) is a straight line, \\(\\angle AEB = 50^\\circ\\), \\(\\angle C = 130^\\circ\\), and \\(\\angle D = 70^\\circ\\). Calculate the values of \\(a\\) and \\(b\\) (where \\(b^\\circ = \\angle ABC\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"165\" fill=\"#ffffff\"/><line x1=\"38\" y1=\"138\" x2=\"235\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"38\" y1=\"138\" x2=\"82\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"82\" y1=\"32\" x2=\"125\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"82\" y1=\"32\" x2=\"208\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"208\" y1=\"68\" x2=\"235\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"54\" y1=\"84\" x2=\"66\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"98\" y1=\"88\" x2=\"110\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"26\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"23\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"215\" y=\"64\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"242\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"125\" y=\"156\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"91.8\" y=\"117.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"105\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><rect x=\"133.3\" y=\"116.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"144\" y=\"128\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">a°</text><rect x=\"177.7\" y=\"73.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"194\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">130°</text><rect x=\"200.8\" y=\"117.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">70°</text><rect x=\"105.3\" y=\"36.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"116\" y=\"48\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">b°</text></svg>"
+          },
+          "options": [
+            "\\(a = 110,\\; b = 130\\)",
+            "\\(a = 130,\\; b = 110\\)",
+            "\\(a = 130,\\; b = 30\\)",
+            "\\(a = 130,\\; b = 80\\)"
+          ],
+          "answer": 1,
+          "hint": "First find a = 180 − 50 = 130 (straight line AED). In isosceles △ABE, ∠ABE = 180 − 2(50) = 80°. In quadrilateral BCDE, ∠EBC = 360 − 130 − 130 − 70 = 30°. Finally, add them: b = 80 + 30 = 110!",
+          "keyPoints": [
+            {
+              "text": "\\(BA = BE\\)",
+              "note": "Isosceles triangle: base angles \\(\\angle BAE = \\angle AEB = 50^\\circ\\)."
+            },
+            {
+              "text": "\\(b^\\circ = \\angle ABC\\)",
+              "note": "\\(b\\) is the FULL angle \\(\\angle ABE + \\angle EBC\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "In isosceles \\(\\triangle ABE\\) (shaded blue), \\(BA = BE\\) so \\(\\angle BAE = \\angle AEB = 50^\\circ\\). Find \\(\\angle ABE\\) (yellow).",
+              "work": "\\angle ABE = 180^\\circ - 2(50^\\circ) = 80^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"38,138 125,138 82,32\" fill=\"#dbeafe\" opacity=\"0.6\"/><path d=\"M 82.0 32.0 L 92.1 53.8 A 24 24 0 0 1 71.9 53.8 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.5\"/><rect x=\"68.8\" y=\"59.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"82\" y=\"70\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">80°</text><line x1=\"38\" y1=\"138\" x2=\"235\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"38\" y1=\"138\" x2=\"82\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"82\" y1=\"32\" x2=\"125\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"82\" y1=\"32\" x2=\"208\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"208\" y1=\"68\" x2=\"235\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"54\" y1=\"84\" x2=\"66\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"98\" y1=\"88\" x2=\"110\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"26\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"23\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"215\" y=\"64\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"242\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"125\" y=\"156\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"91.8\" y=\"117.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"105\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><rect x=\"133.3\" y=\"116.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"144\" y=\"128\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">a°</text><rect x=\"177.7\" y=\"73.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"194\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">130°</text><rect x=\"200.8\" y=\"117.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">70°</text><rect x=\"105.3\" y=\"36.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"116\" y=\"48\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">b°</text></svg>"
+              }
+            },
+            {
+              "explain": "Since \\(AED\\) is a straight line, \\(a^\\circ\\) (red) and \\(50^\\circ\\) are supplementary.",
+              "work": "a = 180 - 50 = 130",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"82,32 208,68 235,138 125,138\" fill=\"#dcfce7\" opacity=\"0.55\"/><path d=\"M 125.0 138.0 L 115.7 118.1 A 22 22 0 0 1 147.0 138.0 Z\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"121.4\" y=\"115.4\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"150\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">a = 130°</text><rect x=\"94.8\" y=\"49.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"108\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#15803d\" text-anchor=\"middle\">30°</text><line x1=\"38\" y1=\"138\" x2=\"235\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"38\" y1=\"138\" x2=\"82\" y2=\"32\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"82\" y1=\"32\" x2=\"125\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"82\" y1=\"32\" x2=\"208\" y2=\"68\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"208\" y1=\"68\" x2=\"235\" y2=\"138\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"54\" y1=\"84\" x2=\"66\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"98\" y1=\"88\" x2=\"110\" y2=\"84\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"26\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"82\" y=\"23\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"215\" y=\"64\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"242\" y=\"146\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"125\" y=\"156\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"91.8\" y=\"117.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"105\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><rect x=\"177.7\" y=\"73.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"194\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">130°</text><rect x=\"200.8\" y=\"117.4\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">70°</text><rect x=\"105.3\" y=\"36.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"116\" y=\"48\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">b°</text></svg>"
+              }
+            },
+            {
+              "explain": "In quadrilateral \\(BCDE\\) (shaded green), the interior angles sum to \\(360^\\circ\\). Find \\(\\angle EBC\\).",
+              "work": "\\angle EBC = 360^\\circ - 130^\\circ - 130^\\circ - 70^\\circ = 30^\\circ"
+            },
+            {
+              "explain": "Add \\(\\angle ABE\\) and \\(\\angle EBC\\) to find the full angle \\(b\\).",
+              "work": "b = 80 + 30 = 110 \\implies a = 130, b = 110"
             }
           ],
           "timeLimit": 60,

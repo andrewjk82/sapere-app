@@ -4949,6 +4949,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q4a",
+          "type": "mc",
+          "stem": "Convert \\(28\\%\\) to a fraction in simplest form and to a decimal.",
+          "options": [
+            "\\(\\frac{7}{25}\\) and \\(2.8\\)",
+            "\\(\\frac{7}{20}\\) and \\(0.28\\)",
+            "\\(\\frac{7}{25}\\) and \\(0.28\\)",
+            "\\(\\frac{14}{50}\\) and \\(0.28\\)"
+          ],
+          "answer": 2,
+          "hint": "Write 28% as 28/100, simplify by dividing numerator and denominator by 4 to get 7/25, and divide 28 by 100 to get 0.28.",
+          "keyPoints": [
+            {
+              "text": "\\(28\\%\\)",
+              "note": "Percent means out of 100: \\(\\frac{28}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(28\\%\\) as a fraction out of \\(100\\).",
+              "work": "28\\% = \\frac{28}{100}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(\\text{HCF}(28, 100) = 4\\).",
+              "work": "\\frac{28 \\div 4}{100 \\div 4} = \\frac{7}{25}"
+            },
+            {
+              "explain": "Convert \\(\\frac{28}{100}\\) to a decimal by moving the decimal point two places left.",
+              "work": "28 \\div 100 = 0.28"
+            },
+            {
+              "explain": "State both the simplest fraction and decimal.",
+              "work": "\\frac{7}{25} \\text{ and } 0.28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q4b",
+          "type": "mc",
+          "stem": "Convert the fraction \\(\\frac{1}{8}\\) to a decimal and to a percentage.",
+          "options": [
+            "\\(0.18\\) and \\(18\\%\\)",
+            "\\(0.125\\) and \\(1.25\\%\\)",
+            "\\(0.25\\) and \\(25\\%\\)",
+            "\\(0.125\\) and \\(12.5\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide 1 by 8 to get 0.125, then multiply by 100% to get 12.5%.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{1}{8}\\)",
+              "note": "Half of \\(\\frac{1}{4} = 0.25\\) is \\(0.125\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(1\\) by \\(8\\) (or halve \\(\\frac{1}{4} = 0.25\\)).",
+              "work": "1 \\div 8 = 0.125"
+            },
+            {
+              "explain": "Multiply the decimal by \\(100\\%\\) to convert to a percentage.",
+              "work": "0.125 \\times 100\\% = 12.5\\%"
+            },
+            {
+              "explain": "Check: \\(12.5\\% \\times 8 = 100\\%\\).",
+              "work": "12.5 \\times 8 = 100"
+            },
+            {
+              "explain": "State both the decimal and percentage.",
+              "work": "0.125 \\text{ and } 12.5\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q4c",
+          "type": "mc",
+          "stem": "Convert the decimal \\(1.05\\) to a fraction in simplest form and to a percentage.",
+          "options": [
+            "\\(\\frac{21}{20}\\) and \\(105\\%\\)",
+            "\\(\\frac{21}{20}\\) and \\(10.5\\%\\)",
+            "\\(\\frac{105}{100}\\) and \\(105\\%\\)",
+            "\\(\\frac{21}{10}\\) and \\(105\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Write 1.05 as 105/100, simplify by dividing by 5 to get 21/20, and multiply 1.05 by 100% to get 105%.",
+          "keyPoints": [
+            {
+              "text": "\\(1.05\\)",
+              "note": "Two decimal places means hundredths: \\(\\frac{105}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(1.05\\) as a fraction over \\(100\\).",
+              "work": "1.05 = \\frac{105}{100}"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(5\\).",
+              "work": "\\frac{105 \\div 5}{100 \\div 5} = \\frac{21}{20}"
+            },
+            {
+              "explain": "Multiply \\(1.05\\) by \\(100\\%\\) to convert to a percentage.",
+              "work": "1.05 \\times 100\\% = 105\\%"
+            },
+            {
+              "explain": "State both the simplest fraction and percentage.",
+              "work": "\\frac{21}{20} \\text{ and } 105\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q5",
+          "type": "mc",
+          "stem": "What percentage is \\(18\\text{ min}\\) of \\(1\\text{ hour}\\)?",
+          "options": [
+            "\\(25\\%\\)",
+            "\\(30\\%\\)",
+            "\\(18\\%\\)",
+            "\\(33.3\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 1 hour to 60 minutes so both quantities have the same unit, then calculate (18 / 60) × 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(18\\text{ min}\\) of \\(1\\text{ hour}\\)",
+              "note": "Use \\(1\\text{ hour} = 60\\text{ min}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) into minutes so both quantities share the same unit.",
+              "work": "1\\text{ hour} = 60\\text{ min}"
+            },
+            {
+              "explain": "Write \\(18\\text{ min}\\) as a fraction of \\(60\\text{ min}\\) and simplify.",
+              "work": "\\frac{18}{60} = \\frac{3}{10}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{3}{10} \\times 100\\% = 30\\%"
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "30\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7426,6 +7582,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q6",
+          "type": "mc",
+          "stem": "Due to an economic crisis, a house which was bought for \\(\\$620\\,000\\) is sold for \\(\\$560\\,000\\). Calculate the loss as a percentage of the original cost (correct to \\(1\\) d.p.).",
+          "options": [
+            "\\(9.6\\%\\)",
+            "\\(6.0\\%\\)",
+            "\\(9.7\\%\\)",
+            "\\(10.7\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the dollar loss ($620 000 − $560 000 = $60 000), divide by the ORIGINAL cost ($620 000), and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "original cost",
+              "note": "Divide the loss by \\(\\$620\\,000\\) (not \\(\\$560\\,000\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar loss by subtracting the selling price from the original cost.",
+              "work": "620\\,000 - 560\\,000 = 60\\,000"
+            },
+            {
+              "explain": "Divide the loss by the original cost (\\(620\\,000\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{60\\,000}{620\\,000} \\times 100\\% = \\frac{3}{31} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate the percentage.",
+              "work": "\\frac{300}{31}\\% \\approx 9.677\\%"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "9.7\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8394,6 +8589,49 @@
             {
               "explain": "Round to the nearest cent (\\(2\\) decimal places).",
               "work": "I \\approx 100.94\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q7",
+          "type": "mc",
+          "stem": "A \\(\\$1000\\) deposit is earning interest at a compounded rate of \\(6.5\\%\\text{ p.a.}\\) At the end of a \\(5\\)-year investment period, what would her money grow to (to the nearest cent)?",
+          "options": [
+            "\\(\\$1325.00\\)",
+            "\\(\\$1370.08\\)",
+            "\\(\\$370.09\\)",
+            "\\(\\$1370.09\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the compound amount formula A = P(1 + r)^n with P = 1000, r = 0.065, and n = 5.",
+          "keyPoints": [
+            {
+              "text": "compounded rate of \\(6.5\\%\\text{ p.a.}\\)",
+              "note": "Use \\(A = P(1 + r)^n = 1000(1.065)^5\\)."
+            },
+            {
+              "text": "grow to",
+              "note": "This asks for the final total amount \\(A\\), not just the interest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P = 1000\\), \\(r = 6.5\\% = 0.065\\), and \\(n = 5\\) years.",
+              "work": "P = 1000, \\quad r = 0.065, \\quad n = 5"
+            },
+            {
+              "explain": "Write the compound interest total amount formula.",
+              "work": "A = P(1 + r)^n = 1000(1.065)^5"
+            },
+            {
+              "explain": "Evaluate \\(1000 \\times 1.065^5\\).",
+              "work": "A = 1000 \\times 1.37008666 \\approx 1370.0867"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "1370.09\\text{ dollars}"
             }
           ],
           "timeLimit": 60,

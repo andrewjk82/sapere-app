@@ -5917,6 +5917,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q4b",
+          "type": "mc",
+          "stem": "Using the net of the cylinder shown (base area \\(4\\pi\\text{ cm}^2\\), height \\(5\\text{ cm}\\)), find the exact volume of the cylinder.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(80\\pi\\text{ cm}^3\\)",
+            "\\(10\\pi\\text{ cm}^3\\)",
+            "\\(28\\pi\\text{ cm}^3\\)",
+            "\\(20\\pi\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the circular base area (4π cm²) by the height of the cylinder (5 cm): V = A × h.",
+          "keyPoints": [
+            {
+              "text": "exact volume",
+              "note": "Use \\(V = A \\times h = 4\\pi \\times 5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base area \\(A = 4\\pi\\text{ cm}^2\\) (blue circle) and height \\(h = 5\\text{ cm}\\).",
+              "work": "A = 4\\pi\\text{ cm}^2, \\quad h = 5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume formula for a cylinder.",
+              "work": "V = A \\times h = \\pi r^2 h"
+            },
+            {
+              "explain": "Substitute \\(A = 4\\pi\\) and \\(h = 5\\).",
+              "work": "V = 4\\pi \\times 5 = 20\\pi"
+            },
+            {
+              "explain": "State the exact volume in \\(\\text{cm}^3\\).",
+              "work": "20\\pi\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6361,6 +6406,51 @@
             {
               "explain": "Evaluate \\(80\\pi\\) and round to \\(2\\) decimal places.",
               "work": "80\\pi \\approx 251.3274 \\approx 251.33\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q4d",
+          "type": "mc",
+          "stem": "Using the net of the cylinder shown (two circular ends of area \\(4\\pi\\text{ cm}^2\\) each, rectangle \\(4\\pi\\text{ cm} \\times 5\\text{ cm}\\)), find the exact total surface area of the cylinder.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(56\\pi\\text{ cm}^2\\)",
+            "\\(28\\pi\\text{ cm}^2\\)",
+            "\\(24\\pi\\text{ cm}^2\\)",
+            "\\(20\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the areas of all 3 pieces of the net: 2 circles (2 × 4π = 8π) + 1 rectangle (4π × 5 = 20π) = 28π cm².",
+          "keyPoints": [
+            {
+              "text": "total surface area",
+              "note": "Sum of the 2 circular ends and the curved rectangular face."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the combined area of the \\(2\\) circular bases (shaded blue): each has area \\(4\\pi\\text{ cm}^2\\).",
+              "work": "A_1 = 2 \\times 4\\pi = 8\\pi\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the rectangular curved surface (shaded yellow) with length \\(4\\pi\\text{ cm}\\) and width \\(5\\text{ cm}\\).",
+              "work": "A_2 = 4\\pi \\times 5 = 20\\pi\\text{ cm}^2"
+            },
+            {
+              "explain": "Add both areas together to get the total surface area.",
+              "work": "\\text{SA} = 8\\pi + 20\\pi = 28\\pi"
+            },
+            {
+              "explain": "State the exact total surface area.",
+              "work": "28\\pi\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -7316,6 +7406,123 @@
             {
               "explain": "State the answer with units.",
               "work": "3.2\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q1a",
+          "type": "mc",
+          "stem": "Convert \\(2.5\\text{ cm}^3\\) to \\(\\text{mm}^3\\).",
+          "options": [
+            "\\(25\\,000\\text{ mm}^3\\)",
+            "\\(2500\\text{ mm}^3\\)",
+            "\\(25\\text{ mm}^3\\)",
+            "\\(250\\text{ mm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Since 1 cm = 10 mm, 1 cm³ = 10³ mm³ = 1000 mm³. Multiply 2.5 by 1000.",
+          "keyPoints": [
+            {
+              "text": "\\(2.5\\text{ cm}^3\\) to \\(\\text{mm}^3\\)",
+              "note": "For volume, cube the linear scale factor: \\(10^3 = 1000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Cube both sides to convert cubic centimetres to cubic millimetres.",
+              "work": "1\\text{ cm}^3 = (10\\text{ mm})^3 = 1000\\text{ mm}^3"
+            },
+            {
+              "explain": "Multiply \\(2.5\\) by \\(1000\\).",
+              "work": "2.5 \\times 1000 = 2500"
+            },
+            {
+              "explain": "State the answer in \\(\\text{mm}^3\\).",
+              "work": "2500\\text{ mm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q1b",
+          "type": "mc",
+          "stem": "Convert \\(60\\text{ mL}\\) to \\(\\text{L}\\).",
+          "options": [
+            "\\(0.006\\text{ L}\\)",
+            "\\(60\\,000\\text{ L}\\)",
+            "\\(0.06\\text{ L}\\)",
+            "\\(0.6\\text{ L}\\)"
+          ],
+          "answer": 2,
+          "hint": "Recall 1 L = 1000 mL, so divide 60 by 1000 (move the decimal point 3 places left).",
+          "keyPoints": [
+            {
+              "text": "\\(60\\text{ mL}\\) to \\(\\text{L}\\)",
+              "note": "Divide by 1000 since \\(1\\text{ L} = 1000\\text{ mL}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(1\\text{ L} = 1000\\text{ mL}\\).",
+              "work": "1\\text{ L} = 1000\\text{ mL}"
+            },
+            {
+              "explain": "Divide \\(60\\text{ mL}\\) by \\(1000\\).",
+              "work": "60 \\div 1000"
+            },
+            {
+              "explain": "Move the decimal point three places to the left.",
+              "work": "0.06"
+            },
+            {
+              "explain": "State the capacity in litres.",
+              "work": "0.06\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q1c",
+          "type": "mc",
+          "stem": "Convert \\(4\\text{ m}^3\\) to \\(\\text{L}\\).",
+          "options": [
+            "\\(400\\text{ L}\\)",
+            "\\(40\\,000\\text{ L}\\)",
+            "\\(0.004\\text{ L}\\)",
+            "\\(4000\\text{ L}\\)"
+          ],
+          "answer": 3,
+          "hint": "Recall that 1 m³ holds 1000 litres, so multiply 4 by 1000.",
+          "keyPoints": [
+            {
+              "text": "\\(4\\text{ m}^3\\) to \\(\\text{L}\\)",
+              "note": "Use \\(1\\text{ m}^3 = 1000\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the conversion \\(1\\text{ m}^3 = 1000\\text{ L}\\).",
+              "work": "1\\text{ m}^3 = 1000\\text{ L}"
+            },
+            {
+              "explain": "Multiply \\(4\\) by \\(1000\\).",
+              "work": "4 \\times 1000 = 4000"
+            },
+            {
+              "explain": "Verify: \\(1\\text{ m}^3 = 1\\,000\\,000\\text{ cm}^3 = 1\\,000\\,000\\text{ mL} = 1000\\text{ L}\\).",
+              "work": "4000\\text{ L}"
+            },
+            {
+              "explain": "State the capacity in litres.",
+              "work": "4000\\text{ L}"
             }
           ],
           "timeLimit": 60,

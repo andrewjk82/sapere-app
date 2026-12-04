@@ -2655,6 +2655,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q5a",
+          "type": "mc",
+          "stem": "Make \\(b\\) the subject of \\(\\frac{1}{3}ab = 12\\).",
+          "options": [
+            "\\(b = 36a\\)",
+            "\\(b = \\frac{12}{3a}\\)",
+            "\\(b = \\frac{36}{a}\\)",
+            "\\(b = \\frac{4}{a}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply both sides by 3 first to clear the fraction (ab = 36), then divide both sides by a.",
+          "keyPoints": [
+            {
+              "text": "Make \\(b\\) the subject",
+              "note": "Undo dividing by 3 (multiply by 3), then undo multiplying by \\(a\\) (divide by \\(a\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(3\\) to clear the fraction \\(\\frac{1}{3}\\).",
+              "work": "ab = 12 \\times 3 = 36"
+            },
+            {
+              "explain": "Divide both sides by \\(a\\) (for \\(a \\neq 0\\)).",
+              "work": "b = \\frac{36}{a}"
+            },
+            {
+              "explain": "Check by substituting \\(b = \\frac{36}{a}\\) back into \\(\\frac{1}{3}ab\\): \\(\\frac{1}{3}a(\\frac{36}{a}) = 12\\).",
+              "work": "b = \\frac{36}{a}"
+            },
+            {
+              "explain": "State the rearranged formula.",
+              "work": "b = \\frac{36}{a}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q5b",
+          "type": "mc",
+          "stem": "Make \\(b\\) the subject of \\(\\sqrt{2 + b} = k\\).",
+          "options": [
+            "\\(b = k^2 + 2\\)",
+            "\\(b = (k - 2)^2\\)",
+            "\\(b = \\sqrt{k} - 2\\)",
+            "\\(b = k^2 - 2\\)"
+          ],
+          "answer": 3,
+          "hint": "Square both sides first to remove the square root (2 + b = k²), then subtract 2 from both sides.",
+          "keyPoints": [
+            {
+              "text": "\\(\\sqrt{2 + b} = k\\)",
+              "note": "Undo the square root first by squaring both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Square both sides of the equation to eliminate the square root.",
+              "work": "(\\sqrt{2 + b})^2 = k^2"
+            },
+            {
+              "explain": "Simplify the left-hand side.",
+              "work": "2 + b = k^2"
+            },
+            {
+              "explain": "Subtract \\(2\\) from both sides to isolate \\(b\\).",
+              "work": "b = k^2 - 2"
+            },
+            {
+              "explain": "State the rearranged formula.",
+              "work": "b = k^2 - 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q6",
+          "type": "mc",
+          "stem": "Given \\(C = \\frac{5}{9}(F - 32)\\), find the value of \\(F\\) when \\(C = 10\\).",
+          "options": [
+            "\\(F = 50\\)",
+            "\\(F = 38\\)",
+            "\\(F = 14\\)",
+            "\\(F = 42\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute C = 10, multiply both sides by 9/5 (getting 18 = F − 32), then add 32 to both sides.",
+          "keyPoints": [
+            {
+              "text": "\\(C = 10\\)",
+              "note": "Substitute \\(10 = \\frac{5}{9}(F - 32)\\) and solve for \\(F\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(C = 10\\) into the formula.",
+              "work": "10 = \\frac{5}{9}(F - 32)"
+            },
+            {
+              "explain": "Multiply both sides by \\(9\\) (or by \\(\\frac{9}{5}\\)).",
+              "work": "90 = 5(F - 32)"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\).",
+              "work": "18 = F - 32"
+            },
+            {
+              "explain": "Add \\(32\\) to both sides to find \\(F\\).",
+              "work": "F = 18 + 32 = 50"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5293,6 +5410,318 @@
             {
               "explain": "Combine the two identical \\((x + 1)\\) factors into \\((x + 1)^2\\).",
               "work": "x(x + 1)^2(x - 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x - 5)^2 - 10\\).",
+          "options": [
+            "\\(x^2 - 5x + 15\\)",
+            "\\(x^2 - 10x + 15\\)",
+            "\\(x^2 + 15\\)",
+            "\\(x^2 - 10x + 35\\)"
+          ],
+          "answer": 1,
+          "hint": "Expand (x − 5)² = x² − 10x + 25 first, then subtract 10 from 25.",
+          "keyPoints": [
+            {
+              "text": "(x - 5)^2",
+              "note": "Expands to \\(x^2 - 10x + 25\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the perfect square \\((x - 5)^2 = (x - 5)(x - 5)\\).",
+              "work": "x^2 - 10x + 25 - 10"
+            },
+            {
+              "explain": "Combine the constant terms \\(25 - 10 = 15\\).",
+              "work": "x^2 - 10x + 15"
+            },
+            {
+              "explain": "Check there are no remaining like terms.",
+              "work": "x^2 - 10x + 15"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "x^2 - 10x + 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q1c",
+          "type": "mc",
+          "stem": "Expand and simplify \\(\\left(\\frac{k}{2} + 3\\right)\\left(\\frac{k}{2} - 3\\right)\\).",
+          "options": [
+            "\\(\\frac{k^2}{4} + 9\\)",
+            "\\(\\frac{k^2}{4} - 6k - 9\\)",
+            "\\(\\frac{k^2}{4} - 9\\)",
+            "\\(\\frac{k^2}{2} - 9\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the difference of two squares pattern (a + b)(a − b) = a² − b² with a = k/2 and b = 3.",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\frac{k}{2} + 3\\right)\\left(\\frac{k}{2} - 3\\right)\\)",
+              "note": "Remember to square BOTH \\(k\\) and \\(2\\) in \\(\\left(\\frac{k}{2}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the difference of two squares \\((a + b)(a - b) = a^2 - b^2\\) with \\(a = \\frac{k}{2}\\) and \\(b = 3\\).",
+              "work": "\\left(\\frac{k}{2}\\right)^2 - 3^2"
+            },
+            {
+              "explain": "Square the fraction: \\(\\left(\\frac{k}{2}\\right)^2 = \\frac{k^2}{2^2} = \\frac{k^2}{4}\\).",
+              "work": "\\frac{k^2}{4} - 3^2"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\).",
+              "work": "\\frac{k^2}{4} - 9"
+            },
+            {
+              "explain": "State the expanded and simplified result.",
+              "work": "\\frac{k^2}{4} - 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q2a",
+          "type": "mc",
+          "stem": "Factorise fully \\(\\frac{5}{2}ab^2 - ab\\).",
+          "options": [
+            "\\(ab\\left(\\frac{5}{2}b\\right)\\)",
+            "\\(a\\left(\\frac{5}{2}b^2 - b\\right)\\)",
+            "\\(ab\\left(\\frac{5}{2}b + 1\\right)\\)",
+            "\\(ab\\left(\\frac{5}{2}b - 1\\right)\\)"
+          ],
+          "answer": 3,
+          "hint": "Both terms contain the common factor ab. Remember that ab ÷ ab = 1 (not 0!).",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{5}{2}ab^2 - ab\\)",
+              "note": "Factor out \\(ab\\); dividing \\(-ab\\) by \\(ab\\) leaves \\(-1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the common factor of \\(\\frac{5}{2}ab^2\\) and \\(-ab\\), which is \\(ab\\).",
+              "work": "\\text{Common factor} = ab"
+            },
+            {
+              "explain": "Divide each term by \\(ab\\).",
+              "work": "\\frac{\\frac{5}{2}ab^2}{ab} = \\frac{5}{2}b, \\quad \\frac{-ab}{ab} = -1"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "ab\\left(\\frac{5}{2}b - 1\\right)"
+            },
+            {
+              "explain": "Check by expanding back to \\(\\frac{5}{2}ab^2 - ab\\).",
+              "work": "ab\\left(\\frac{5}{2}b - 1\\right)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q2b",
+          "type": "mc",
+          "stem": "Factorise fully \\(36 - x^2\\).",
+          "options": [
+            "\\((6 - x)(6 + x)\\)",
+            "\\((x - 6)(x + 6)\\)",
+            "\\((6 - x)^2\\)",
+            "\\((36 - x)(1 + x)\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise 36 − x² as 6² − x² (difference of two squares). Keep the order: 6 first, then x.",
+          "keyPoints": [
+            {
+              "text": "\\(36 - x^2\\)",
+              "note": "Order matters: \\(6^2 - x^2 = (6 - x)(6 + x)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(36\\) as \\(6^2\\).",
+              "work": "6^2 - x^2"
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\) with \\(a = 6\\) and \\(b = x\\).",
+              "work": "(6 - x)(6 + x)"
+            },
+            {
+              "explain": "Check by expanding: \\(36 + 6x - 6x - x^2 = 36 - x^2\\).",
+              "work": "(6 - x)(6 + x)"
+            },
+            {
+              "explain": "State the fully factorised expression.",
+              "work": "(6 - x)(6 + x)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q2c",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^2 - 4x - 12\\).",
+          "options": [
+            "\\((x - 6)(x - 2)\\)",
+            "\\((x - 6)(x + 2)\\)",
+            "\\((x + 6)(x - 2)\\)",
+            "\\((x - 4)(x + 3)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers that multiply to −12 and add to −4: those numbers are −6 and +2.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 4x - 12\\)",
+              "note": "Product = \\(-12\\), sum = \\(-4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the required product (\\(-12\\)) and sum (\\(-4\\)).",
+              "work": "p \\times q = -12, \\quad p + q = -4"
+            },
+            {
+              "explain": "Test factor pairs of \\(-12\\): \\((-6)(2) = -12\\) and \\(-6 + 2 = -4\\).",
+              "work": "p = -6, \\quad q = 2"
+            },
+            {
+              "explain": "Write the factorised quadratic.",
+              "work": "(x - 6)(x + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 2x - 6x - 12 = x^2 - 4x - 12\\).",
+              "work": "(x - 6)(x + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q2d",
+          "type": "mc",
+          "stem": "Factorise fully \\(3c(b + 4) - (2b + 8)\\).",
+          "options": [
+            "\\((b - 4)(3c - 2)\\)",
+            "\\(3c(b + 4) - 2(b + 4)\\)",
+            "\\((b + 4)(3c - 2)\\)",
+            "\\((b + 4)(3c + 2)\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor 2 out of (2b + 8) to reveal the common binomial (b + 4): 3c(b + 4) − 2(b + 4) = (b + 4)(3c − 2).",
+          "keyPoints": [
+            {
+              "text": "(2b + 8)",
+              "note": "Factor out 2 to match \\((b + 4)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor \\(2\\) out of \\((2b + 8)\\).",
+              "work": "2b + 8 = 2(b + 4)"
+            },
+            {
+              "explain": "Substitute back into the expression.",
+              "work": "3c(b + 4) - 2(b + 4)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((b + 4)\\).",
+              "work": "(b + 4)(3c - 2)"
+            },
+            {
+              "explain": "Verify by expanding back.",
+              "work": "(b + 4)(3c - 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-wm-q2a",
+          "type": "mc",
+          "stem": "Using the difference of two cubes identity \\(a^3 - b^3 = (a - b)(a^2 + ab + b^2)\\), factorise \\(x^3 - 27\\).",
+          "options": [
+            "\\((x - 3)(x^2 + 6x + 9)\\)",
+            "\\((x - 3)^3\\)",
+            "\\((x - 3)(x^2 + 3x + 9)\\)",
+            "\\((x - 3)(x^2 - 3x + 9)\\)"
+          ],
+          "answer": 2,
+          "hint": "Write 27 as 3³, so a = x and b = 3, then substitute directly into (a − b)(a² + ab + b²).",
+          "keyPoints": [
+            {
+              "text": "\\(x^3 - 27\\)",
+              "note": "Set \\(a = x\\) and \\(b = 3\\) since \\(27 = 3^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(27\\) as a cube: \\(27 = 3^3\\).",
+              "work": "x^3 - 27 = x^3 - 3^3"
+            },
+            {
+              "explain": "Identify \\(a = x\\) and \\(b = 3\\) for \\(a^3 - b^3 = (a - b)(a^2 + ab + b^2)\\).",
+              "work": "a = x, \\quad b = 3"
+            },
+            {
+              "explain": "Substitute \\(a = x\\) and \\(b = 3\\) into the identity.",
+              "work": "(x - 3)(x^2 + x(3) + 3^2)"
+            },
+            {
+              "explain": "Simplify each term inside the second bracket.",
+              "work": "(x - 3)(x^2 + 3x + 9)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-wm-q2b",
+          "type": "mc",
+          "stem": "Using the difference of two cubes identity \\(a^3 - b^3 = (a - b)(a^2 + ab + b^2)\\), factorise \\(\\frac{p^3}{8} - 8q^3\\).",
+          "options": [
+            "\\(\\left(\\frac{p}{2} - 2q\\right)\\left(\\frac{p^2}{4} - pq + 4q^2\\right)\\)",
+            "\\(\\left(\\frac{p}{2} - 2q\\right)\\left(\\frac{p^2}{4} + 2pq + 4q^2\\right)\\)",
+            "\\(\\left(\\frac{p}{2} - 8q\\right)\\left(\\frac{p^2}{4} + 4pq + 64q^2\\right)\\)",
+            "\\(\\left(\\frac{p}{2} - 2q\\right)\\left(\\frac{p^2}{4} + pq + 4q^2\\right)\\)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite p³/8 as (p/2)³ and 8q³ as (2q)³, then substitute a = p/2 and b = 2q into (a − b)(a² + ab + b²). Notice ab = (p/2)(2q) = pq!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{p^3}{8} - 8q^3\\)",
+              "note": "Set \\(a = \\frac{p}{2}\\) and \\(b = 2q\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express each term as a perfect cube: \\(\\frac{p^3}{8} = \\left(\\frac{p}{2}\\right)^3\\) and \\(8q^3 = (2q)^3\\).",
+              "work": "\\left(\\frac{p}{2}\\right)^3 - (2q)^3"
+            },
+            {
+              "explain": "Substitute \\(a = \\frac{p}{2}\\) and \\(b = 2q\\) into \\((a - b)(a^2 + ab + b^2)\\).",
+              "work": "\\left(\\frac{p}{2} - 2q\\right)\\left(\\left(\\frac{p}{2}\\right)^2 + \\left(\\frac{p}{2}\\right)(2q) + (2q)^2\\right)"
+            },
+            {
+              "explain": "Simplify each term in the second bracket: \\(\\left(\\frac{p}{2}\\right)^2 = \\frac{p^2}{4}\\), \\(\\frac{p}{2} \\times 2q = pq\\), and \\((2q)^2 = 4q^2\\).",
+              "work": "\\left(\\frac{p}{2} - 2q\\right)\\left(\\frac{p^2}{4} + pq + 4q^2\\right)"
+            },
+            {
+              "explain": "State the fully factorised expression.",
+              "work": "\\left(\\frac{p}{2} - 2q\\right)\\left(\\frac{p^2}{4} + pq + 4q^2\\right)"
             }
           ],
           "timeLimit": 60,

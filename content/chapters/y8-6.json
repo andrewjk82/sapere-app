@@ -5038,6 +5038,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q4b",
+          "type": "mc",
+          "stem": "Solve \\(6 - \\frac{n}{3} = 16\\) for \\(n\\).",
+          "options": [
+            "\\(n = 30\\)",
+            "\\(n = -66\\)",
+            "\\(n = -\\frac{10}{3}\\)",
+            "\\(n = -30\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract 6 from both sides first (−n/3 = 10), then multiply both sides by −3.",
+          "keyPoints": [
+            {
+              "text": "6 - \\frac{n}{3} = 16",
+              "note": "Subtract 6 first, then multiply by \\(-3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(6\\) from both sides.",
+              "work": "-\\frac{n}{3} = 16 - 6 = 10"
+            },
+            {
+              "explain": "Multiply both sides by \\(-3\\) to isolate \\(n\\).",
+              "work": "n = 10 \\times (-3)"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "n = -30"
+            },
+            {
+              "explain": "Check: \\(6 - \\frac{-30}{3} = 6 - (-10) = 16\\).",
+              "work": "n = -30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6076,6 +6115,45 @@
             {
               "explain": "Check: \\(5(\\frac{5}{8}) - 3 = \\frac{1}{8}\\) and \\(2 - 3(\\frac{5}{8}) = \\frac{1}{8}\\).",
               "work": "x = \\frac{5}{8}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q4a",
+          "type": "mc",
+          "stem": "Solve \\(-5d = 3d + 24\\) for \\(d\\).",
+          "options": [
+            "\\(d = -12\\)",
+            "\\(d = 12\\)",
+            "\\(d = -3\\)",
+            "\\(d = 3\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract 3d from both sides to get −8d = 24, then divide both sides by −8.",
+          "keyPoints": [
+            {
+              "text": "\\(-5d = 3d + 24\\)",
+              "note": "Collect \\(d\\) terms on one side: \\(-5d - 3d = -8d\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(3d\\) from both sides.",
+              "work": "-5d - 3d = 24"
+            },
+            {
+              "explain": "Combine like terms on the left.",
+              "work": "-8d = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(-8\\).",
+              "work": "d = \\frac{24}{-8} = -3"
+            },
+            {
+              "explain": "Check: \\(-5(-3) = 15\\) and \\(3(-3) + 24 = -9 + 24 = 15\\).",
+              "work": "d = -3"
             }
           ],
           "timeLimit": 60,
@@ -7187,6 +7265,49 @@
             {
               "explain": "Subtract \\(x\\) from both sides and divide by \\(2\\).",
               "work": "42 = 2x \\implies x = 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-wm-q3",
+          "type": "mc",
+          "stem": "A and B start from the same place and travel in the same direction. B starts \\(2\\text{ hours}\\) after A. If A travels \\(30\\text{ km/h}\\) and B travels \\(50\\text{ km/h}\\), how far will they have travelled when B overtakes A?",
+          "options": [
+            "\\(150\\text{ km}\\)",
+            "\\(120\\text{ km}\\)",
+            "\\(100\\text{ km}\\)",
+            "\\(180\\text{ km}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let t be the time B travels. Then A has travelled for (t + 2) hours. When B overtakes A, their distances are equal: 50t = 30(t + 2). Solve for t (= 3 h), then find distance = 50 × 3.",
+          "keyPoints": [
+            {
+              "text": "B starts \\(2\\text{ hours}\\) after A",
+              "note": "A has a \\(2 \\times 30 = 60\\text{ km}\\) head start."
+            },
+            {
+              "text": "when B overtakes A",
+              "note": "Set B's distance equal to A's distance: \\(50t = 30(t + 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(t\\) hours be the time B travels until overtaking A. Since A started \\(2\\) hours earlier, A travels for \\((t + 2)\\) hours.",
+              "work": "\\text{Distance}_B = 50t, \\quad \\text{Distance}_A = 30(t + 2)"
+            },
+            {
+              "explain": "When B overtakes A, both have covered the exact same distance from the start.",
+              "work": "50t = 30(t + 2)"
+            },
+            {
+              "explain": "Expand and solve for \\(t\\).",
+              "work": "50t = 30t + 60 \\implies 20t = 60 \\implies t = 3\\text{ hours}"
+            },
+            {
+              "explain": "Substitute \\(t = 3\\) into B's distance (and check with A's distance: \\(30 \\times 5 = 150\\text{ km}\\)).",
+              "work": "d = 50 \\times 3 = 150\\text{ km}"
             }
           ],
           "timeLimit": 60,
@@ -9055,6 +9176,123 @@
             {
               "explain": "Check: \\(\\frac{-12}{3} - 2 = -4 - 2 = -6\\) and \\(\\frac{-12}{2} = -6\\).",
               "work": "x = -12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q3a",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{ac^2}{2} \\div \\frac{c}{16}\\).",
+          "options": [
+            "\\(\\frac{ac^3}{32}\\)",
+            "\\(8ac^2\\)",
+            "\\(\\frac{8a}{c}\\)",
+            "\\(8ac\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply by the reciprocal (16/c), then cancel 2 into 16 (= 8) and c into c² (= c).",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{c}{16}",
+              "note": "Change division to multiplication by \\(\\frac{16}{c}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite division as multiplication by the reciprocal.",
+              "work": "\\frac{ac^2}{2} \\times \\frac{16}{c}"
+            },
+            {
+              "explain": "Divide \\(16\\) by \\(2\\) to get \\(8\\).",
+              "work": "8 \\times \\frac{ac^2}{c}"
+            },
+            {
+              "explain": "Cancel one factor of \\(c\\): \\(\\frac{c^2}{c} = c\\).",
+              "work": "8ac"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "8ac"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q3c",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{p + 5}{5} - \\frac{p + 2}{3}\\).",
+          "options": [
+            "\\(\\frac{3}{2}\\)",
+            "\\(\\frac{-2p + 5}{15}\\)",
+            "\\(\\frac{-2p + 25}{15}\\)",
+            "\\(\\frac{8p + 5}{15}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator 15: [3(p + 5) − 5(p + 2)] / 15. Watch the minus sign on −5(p + 2) = −5p − 10!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{p + 2}{3}",
+              "note": "The minus sign applies to BOTH \\(p\\) and \\(2\\): \\(-5(p + 2) = -5p - 10\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(5\\) and \\(3\\), which is \\(15\\).",
+              "work": "\\frac{3(p + 5)}{15} - \\frac{5(p + 2)}{15}"
+            },
+            {
+              "explain": "Combine over the single denominator \\(15\\).",
+              "work": "\\frac{3(p + 5) - 5(p + 2)}{15}"
+            },
+            {
+              "explain": "Expand both brackets carefully (\\(-5 \\times 2 = -10\\)).",
+              "work": "\\frac{3p + 15 - 5p - 10}{15}"
+            },
+            {
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\frac{-2p + 5}{15}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q4c",
+          "type": "mc",
+          "stem": "Solve \\(\\frac{x}{2} + \\frac{2x}{3} = 4\\) for \\(x\\).",
+          "options": [
+            "\\(x = \\frac{24}{7}\\)",
+            "\\(x = \\frac{12}{7}\\)",
+            "\\(x = \\frac{24}{5}\\)",
+            "\\(x = 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term by the LCD 6 (giving 3x + 4x = 24), combine to 7x = 24, then divide by 7.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{x}{2} + \\frac{2x}{3} = 4\\)",
+              "note": "Multiply all three terms by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(6\\) (the LCD of \\(2\\) and \\(3\\)).",
+              "work": "6\\left(\\frac{x}{2}\\right) + 6\\left(\\frac{2x}{3}\\right) = 6(4)"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "3x + 4x = 24"
+            },
+            {
+              "explain": "Collect like terms on the left.",
+              "work": "7x = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(7\\).",
+              "work": "x = \\frac{24}{7}"
             }
           ],
           "timeLimit": 60,
@@ -12336,6 +12574,84 @@
             {
               "explain": "Substitute \\(x = 2\\) into \\(y = 7x - 18\\) to find \\(y\\).",
               "work": "y = 7(2) - 18 = 14 - 18 = -4 \\implies (2, -4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-cg-q6a",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(3x + 2y = 5\\) and \\(y = x - 2\\).",
+          "options": [
+            "\\(x = 3,\\; y = 1\\)",
+            "\\(x = \\frac{9}{5},\\; y = \\frac{1}{5}\\)",
+            "\\(x = \\frac{9}{5},\\; y = -\\frac{1}{5}\\)",
+            "\\(x = \\frac{1}{5},\\; y = -\\frac{9}{5}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use substitution: replace y in 3x + 2y = 5 with (x − 2) to get 3x + 2(x − 2) = 5, solve for x, then find y = x − 2.",
+          "keyPoints": [
+            {
+              "text": "\\(y = x - 2\\)",
+              "note": "Substitute \\((x - 2)\\) directly for \\(y\\) in the first equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = x - 2\\) into \\(3x + 2y = 5\\).",
+              "work": "3x + 2(x - 2) = 5"
+            },
+            {
+              "explain": "Expand the bracket and collect like terms.",
+              "work": "3x + 2x - 4 = 5 \\implies 5x - 4 = 5"
+            },
+            {
+              "explain": "Add \\(4\\) to both sides and divide by \\(5\\).",
+              "work": "5x = 9 \\implies x = \\frac{9}{5}"
+            },
+            {
+              "explain": "Substitute \\(x = \\frac{9}{5}\\) into \\(y = x - 2\\) to find \\(y\\).",
+              "work": "y = \\frac{9}{5} - \\frac{10}{5} = -\\frac{1}{5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-cg-q6b",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(\\frac{1}{2}x + y = 4\\) and \\(3y + x = 12\\).",
+          "options": [
+            "\\(x = 4,\\; y = 0\\)",
+            "\\(x = 2,\\; y = 3\\)",
+            "\\(x = 6,\\; y = 1\\)",
+            "\\(x = 0,\\; y = 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the first equation by 2 to clear the fraction (x + 2y = 8), then subtract it from x + 3y = 12 to get y = 4 directly!",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{1}{2}x + y = 4\\)",
+              "note": "Multiply by 2 to get \\(x + 2y = 8\\), matching the \\(x\\) in the second equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the first equation by \\(2\\) to eliminate the fraction.",
+              "work": "x + 2y = 8"
+            },
+            {
+              "explain": "Rewrite the second equation in the same order: \\(x + 3y = 12\\).",
+              "work": "(2)\\; x + 3y = 12, \\quad (3)\\; x + 2y = 8"
+            },
+            {
+              "explain": "Subtract equation (3) from equation (2) to eliminate \\(x\\).",
+              "work": "(x - x) + (3y - 2y) = 12 - 8 \\implies y = 4"
+            },
+            {
+              "explain": "Substitute \\(y = 4\\) back into \\(x + 2y = 8\\) to find \\(x\\).",
+              "work": "x + 2(4) = 8 \\implies x = 0"
             }
           ],
           "timeLimit": 60,

@@ -1329,6 +1329,103 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q3",
+          "type": "mc",
+          "stem": "A circle of radius \\(5\\text{ cm}\\) is sliced in half and attached to either end of a rhombus as shown. Calculate the perimeter of the resulting shape, correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"150\" fill=\"#ffffff\"/><path d=\"M 75 112 A 40.6 40.6 0 0 1 125 48 L 205 48 A 40.6 40.6 0 0 1 155 112 L 75 112 Z\" fill=\"#f8fafc\" stroke=\"none\"/><line x1=\"75\" y1=\"112\" x2=\"125\" y2=\"48\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"205\" y1=\"48\" x2=\"155\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><path d=\"M 75 112 A 40.6 40.6 0 0 1 125 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 205 48 A 40.6 40.6 0 0 1 155 112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"48\" x2=\"205\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"75\" y1=\"112\" x2=\"155\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/></svg>"
+          },
+          "options": [
+            "\\(61.42\\text{ cm}\\)",
+            "\\(51.42\\text{ cm}\\)",
+            "\\(41.42\\text{ cm}\\)",
+            "\\(35.71\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "The diameter of each semicircle is 2 × 5 = 10 cm, which is also the side length of the rhombus! So the perimeter is 2 straight sides (10 + 10 = 20 cm) plus 2 semicircles (= 1 full circle circumference 2π × 5 = 10π cm).",
+          "keyPoints": [
+            {
+              "text": "radius \\(5\\text{ cm}\\)",
+              "note": "Diameter = \\(10\\text{ cm}\\), so every side of the rhombus has length \\(10\\text{ cm}\\)."
+            },
+            {
+              "text": "perimeter",
+              "note": "Add only the outer boundary: 2 straight sides + 2 semicircles (1 full circle)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because each semicircle has radius \\(5\\text{ cm}\\), its diameter is \\(10\\text{ cm}\\). Since all four sides of a rhombus are equal, the two exposed straight sides (highlighted in blue) are each \\(10\\text{ cm}\\).",
+              "work": "P_1 = 10 + 10 = 20\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"150\" fill=\"#ffffff\"/><path d=\"M 75 112 A 40.6 40.6 0 0 1 125 48 L 205 48 A 40.6 40.6 0 0 1 155 112 L 75 112 Z\" fill=\"#f8fafc\" stroke=\"none\"/><line x1=\"75\" y1=\"112\" x2=\"125\" y2=\"48\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"205\" y1=\"48\" x2=\"155\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><path d=\"M 75 112 A 40.6 40.6 0 0 1 125 48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 205 48 A 40.6 40.6 0 0 1 155 112\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"48\" x2=\"205\" y2=\"48\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><line x1=\"75\" y1=\"112\" x2=\"155\" y2=\"112\" stroke=\"#2563eb\" stroke-width=\"3.4\"/><rect x=\"144.2\" y=\"22.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"34\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#2563eb\" text-anchor=\"middle\">10 cm</text><rect x=\"94.2\" y=\"118.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"115\" y=\"130\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#2563eb\" text-anchor=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "The two outer semicircles (highlighted in red) together form one complete circle of radius \\(5\\text{ cm}\\).",
+              "work": "P_2 = 2\\pi r = 2 \\times \\pi \\times 5 = 10\\pi\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><rect width=\"280\" height=\"150\" fill=\"#ffffff\"/><path d=\"M 75 112 A 40.6 40.6 0 0 1 125 48 L 205 48 A 40.6 40.6 0 0 1 155 112 L 75 112 Z\" fill=\"#f8fafc\" stroke=\"none\"/><line x1=\"75\" y1=\"112\" x2=\"125\" y2=\"48\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"205\" y1=\"48\" x2=\"155\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><path d=\"M 75 112 A 40.6 40.6 0 0 1 125 48\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><path d=\"M 205 48 A 40.6 40.6 0 0 1 155 112\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.4\"/><line x1=\"125\" y1=\"48\" x2=\"205\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"75\" y1=\"112\" x2=\"155\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"28.2\" y=\"73.4\" width=\"223.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"140\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">2 semicircles = 1 circle (r = 5 cm)</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the straight and curved lengths together.",
+              "work": "P = 20 + 10\\pi \\approx 20 + 31.4159 = 51.4159\\text{ cm}"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "P \\approx 51.42\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q4c",
+          "type": "mc",
+          "stem": "Using the net of the cylinder shown (circular ends of diameter \\(4\\text{ cm}\\)), calculate the exact length of the rectangle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(4\\pi\\text{ cm}\\)",
+            "\\(8\\pi\\text{ cm}\\)",
+            "\\(2\\pi\\text{ cm}\\)",
+            "\\(20\\pi\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "When folded into a cylinder, the length of the rectangle wraps exactly around the circumference of the circular base: L = πd = 2πr.",
+          "keyPoints": [
+            {
+              "text": "length of the rectangle",
+              "note": "Equals the circumference of the circular base: \\(C = \\pi d\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "When the net folds into a cylinder, the top edge of the rectangle (highlighted in red) wraps exactly once around the circular base.",
+              "work": "L = \\text{circumference of base}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"42\" y1=\"64\" x2=\"188\" y2=\"64\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><rect x=\"64.8\" y=\"73.4\" width=\"100.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"115\" y=\"84\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">L = 2πr = 4π cm</text><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the circumference formula \\(C = \\pi d\\) (or \\(2\\pi r\\)).",
+              "work": "L = \\pi d"
+            },
+            {
+              "explain": "Substitute \\(d = 4\\text{ cm}\\).",
+              "work": "L = \\pi \\times 4 = 4\\pi"
+            },
+            {
+              "explain": "State the exact length with units.",
+              "work": "4\\pi\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1831,6 +1928,55 @@
             {
               "explain": "Evaluate \\(12\\pi\\) and round to \\(2\\) decimal places.",
               "work": "A \\approx 37.6991\\text{ cm}^2 \\approx 37.70\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-m-q4a",
+          "type": "mc",
+          "stem": "The net of a cylinder is shown (circular ends of diameter \\(4\\text{ cm}\\), rectangle width \\(5\\text{ cm}\\)). Find the exact area of the cylinder's base.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(2\\pi\\text{ cm}^2\\)",
+            "\\(8\\pi\\text{ cm}^2\\)",
+            "\\(4\\pi\\text{ cm}^2\\)",
+            "\\(16\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "The diagram gives the DIAMETER (4 cm), so halve it first to get radius r = 2 cm, then use A = πr².",
+          "keyPoints": [
+            {
+              "text": "diameter \\(4\\text{ cm}\\)",
+              "note": "Halve the diameter to get radius \\(r = 2\\text{ cm}\\)."
+            },
+            {
+              "text": "exact area",
+              "note": "Leave the answer in terms of \\(\\pi\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius \\(r\\) of the circular base (shaded blue) by halving the diameter \\(4\\text{ cm}\\).",
+              "work": "r = \\frac{4}{2} = 2\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arrM4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><rect x=\"42\" y=\"64\" width=\"146\" height=\"48\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"24\" fill=\"#bfdbfe\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"136\" r=\"24\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"40\" r=\"2.2\" fill=\"#1e293b\"/><circle cx=\"115\" cy=\"136\" r=\"2.2\" fill=\"#1e293b\"/><line x1=\"154\" y1=\"16\" x2=\"154\" y2=\"64\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"162.6\" y=\"32.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"44\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><line x1=\"202\" y1=\"64\" x2=\"202\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.2\" marker-start=\"url(#arrM4)\" marker-end=\"url(#arrM4)\"/><rect x=\"210.6\" y=\"80.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"228\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a circle.",
+              "work": "A = \\pi r^2"
+            },
+            {
+              "explain": "Substitute \\(r = 2\\) into the formula.",
+              "work": "A = \\pi \\times 2^2 = 4\\pi"
+            },
+            {
+              "explain": "State the exact base area with units.",
+              "work": "4\\pi\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

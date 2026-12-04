@@ -5954,6 +5954,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-g-q2",
+          "type": "mc",
+          "stem": "Which list correctly names all \\(4\\) standard tests used to prove that two triangles are congruent?",
+          "options": [
+            "\\(\\text{SSS},\\; \\text{SSA},\\; \\text{AAS},\\; \\text{RHS}\\)",
+            "\\(\\text{SSS},\\; \\text{ASA},\\; \\text{AAA},\\; \\text{SSA}\\)",
+            "\\(\\text{SSS},\\; \\text{SAS},\\; \\text{AAS},\\; \\text{RHS}\\)",
+            "\\(\\text{SSS},\\; \\text{SAS},\\; \\text{AAA},\\; \\text{RHS}\\)"
+          ],
+          "answer": 2,
+          "hint": "Remember that AAA proves similarity (not congruence) and SSA is ambiguous. The four valid congruence tests are SSS, SAS, AAS (or ASA), and RHS.",
+          "keyPoints": [
+            {
+              "text": "4\\) standard tests",
+              "note": "SSS, SAS, AAS (or ASA), and RHS."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check the first two tests: \\(\\text{SSS}\\) (three pairs of equal sides) and \\(\\text{SAS}\\) (two sides and the included angle).",
+              "work": "\\text{SSS}, \\quad \\text{SAS}"
+            },
+            {
+              "explain": "Check the third test: \\(\\text{AAS}\\) (two angles and a corresponding side, also written \\(\\text{ASA}\\)).",
+              "work": "\\text{AAS}"
+            },
+            {
+              "explain": "Check the fourth test: \\(\\text{RHS}\\) (Right angle, Hypotenuse, and one other Side).",
+              "work": "\\text{RHS}"
+            },
+            {
+              "explain": "Rule out \\(\\text{AAA}\\) (proves similarity only) and \\(\\text{SSA}\\) (not a valid test).",
+              "work": "\\text{SSS, SAS, AAS, RHS}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-g-q3",
+          "type": "mc",
+          "stem": "In the diagram, \\(IH \\parallel FG\\) and \\(IH = FG\\). Complete the congruence proof for \\(\\triangle IGF \\equiv \\triangle IHG\\): \\(\\angle IGF = \\angle \\underline{\\;\\;\\;}\\) (\\(\\underline{\\;\\;\\;}\\)), \\(IG\\) is \\(\\underline{\\;\\;\\;}\\), \\(FG = \\underline{\\;\\;\\;}\\) (\\(\\underline{\\;\\;\\;}\\)), therefore \\(\\triangle IGF \\equiv \\triangle IHG\\) (\\(\\underline{\\;\\;\\;}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"135\" fill=\"#ffffff\"/><polygon points=\"42,112 148,112 198,28 92,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"92\" y1=\"28\" x2=\"148\" y2=\"112\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M 136 23 L 146 28 L 136 33\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 86 107 L 96 112 L 86 117\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"22\" x2=\"154\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"104\" y1=\"106\" x2=\"104\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"82\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">I</text><text x=\"206\" y=\"32\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">H</text><text x=\"30\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">F</text><text x=\"152\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">G</text></svg>"
+          },
+          "options": [
+            "\\(\\angle IHG\\) (corresponding angles), common side, \\(IH\\) (given), \\(\\text{AAS}\\)",
+            "\\(\\angle HIG\\) (co-interior angles), common side, \\(IF\\) (given), \\(\\text{SSS}\\)",
+            "\\(\\angle HIG\\) (vertically opposite angles), hypotenuse, \\(IH\\) (given), \\(\\text{RHS}\\)",
+            "\\(\\angle HIG\\) (alternate angles on parallel lines), common side, \\(IH\\) (given), \\(\\text{SAS}\\)"
+          ],
+          "answer": 3,
+          "hint": "Match the Z-shape on IH ∥ FG with transversal IG (∠IGF = ∠HIG, alternate angles), note IG is shared (common), FG = IH is given, and the equal angle is included between those two sides (SAS)!",
+          "keyPoints": [
+            {
+              "text": "\\(IH \\parallel FG\\) and \\(IH = FG\\)",
+              "note": "Parallel lines give alternate angles; equal tick marks give \\(FG = IH\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Shade \\(\\triangle IGF\\) (blue) and \\(\\triangle IHG\\) (yellow). Using \\(IH \\parallel FG\\) with transversal \\(IG\\) (red), identify the alternate angles (shaded green).",
+              "work": "\\angle IGF = \\angle HIG \\quad (\\text{alternate angles, } IH \\parallel FG)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect width=\"240\" height=\"135\" fill=\"#ffffff\"/><polygon points=\"92,28 42,112 148,112\" fill=\"#dbeafe\" opacity=\"0.6\"/><polygon points=\"92,28 198,28 148,112\" fill=\"#fef3c7\" opacity=\"0.6\"/><path d=\"M 148.0 112.0 L 128.0 112.0 A 20 20 0 0 1 136.8 95.4 Z\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M 92.0 28.0 L 112.0 28.0 A 20 20 0 0 1 103.2 44.6 Z\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"92\" y1=\"28\" x2=\"148\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><polygon points=\"42,112 148,112 198,28 92,28\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"92\" y1=\"28\" x2=\"148\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 136 23 L 146 28 L 136 33\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 86 107 L 96 112 L 86 117\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"22\" x2=\"154\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"104\" y1=\"106\" x2=\"104\" y2=\"118\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"82\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">I</text><text x=\"206\" y=\"32\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">H</text><text x=\"30\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">F</text><text x=\"152\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\">G</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the shared side \\(IG\\) (red) lying in both triangles.",
+              "work": "IG \\text{ is common}"
+            },
+            {
+              "explain": "Use the equal tick marks given on sides \\(FG\\) and \\(IH\\).",
+              "work": "FG = IH \\quad (\\text{given})"
+            },
+            {
+              "explain": "Since the equal angle lies directly between the two pairs of equal sides, the triangles are congruent by \\(\\text{SAS}\\).",
+              "work": "\\therefore \\triangle IGF \\equiv \\triangle IHG \\quad (\\text{SAS})"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
