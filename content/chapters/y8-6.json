@@ -9855,6 +9855,295 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{m^2 - 49}{2m - 14}\\).",
+          "options": [
+            "\\(\\frac{m - 7}{2}\\)",
+            "\\(\\frac{m + 7}{2}\\)",
+            "\\(\\frac{m + 7}{2m}\\)",
+            "\\(m + 7\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise the numerator using the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\), and take out the common factor \\(2\\) from the denominator.",
+          "keyPoints": [
+            {
+              "text": "m^2 - 49",
+              "note": "This is a difference of two squares: \\(m^2 - 7^2 = (m - 7)(m + 7)\\)."
+            },
+            {
+              "text": "2m - 14",
+              "note": "Factor out the highest common factor \\(2\\) to get \\(2(m - 7)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the numerator \\(m^2 - 49\\) as a difference of two squares \\(m^2 - 7^2\\) and factorise it.",
+              "work": "m^2 - 49 = (m - 7)(m + 7)"
+            },
+            {
+              "explain": "Factorise the denominator \\(2m - 14\\) by taking out the highest common factor \\(2\\).",
+              "work": "2m - 14 = 2(m - 7)"
+            },
+            {
+              "explain": "Rewrite the algebraic fraction with both the numerator and denominator in factorised form.",
+              "work": "\\frac{m^2 - 49}{2m - 14} = \\frac{(m - 7)(m + 7)}{2(m - 7)}"
+            },
+            {
+              "explain": "Cancel the common factor \\((m - 7)\\) from top and bottom (for \\(m \\neq 7\\)) to obtain the simplified fraction.",
+              "work": "= \\frac{m + 7}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2x - 6xy}{4xz}\\).",
+          "options": [
+            "\\(\\frac{1 - 6y}{2z}\\)",
+            "\\(\\frac{x - 3xy}{2z}\\)",
+            "\\(\\frac{1 - 3y}{2z}\\)",
+            "\\(\\frac{1 - 3y}{4z}\\)"
+          ],
+          "answer": 2,
+          "hint": "Do not cancel terms before factorising! Factor out the highest common factor \\(2x\\) from the numerator first, then cancel with \\(4xz\\).",
+          "keyPoints": [
+            {
+              "text": "2x - 6xy",
+              "note": "Both terms share the common factor \\(2x\\), giving \\(2x(1 - 3y)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the two terms in the numerator \\(2x\\) and \\(6xy\\), which is \\(2x\\).",
+              "work": "2x - 6xy = 2x(1 - 3y)"
+            },
+            {
+              "explain": "Write the fraction with the factorised numerator over the denominator \\(4xz\\).",
+              "work": "\\frac{2x - 6xy}{4xz} = \\frac{2x(1 - 3y)}{4xz}"
+            },
+            {
+              "explain": "Split the common factor \\(2x\\) out of \\(4xz = 2x \\times 2z\\) so the cancellation is clear.",
+              "work": "= \\frac{2x(1 - 3y)}{2x \\cdot 2z}"
+            },
+            {
+              "explain": "Cancel the common factor \\(2x\\) from the numerator and denominator.",
+              "work": "= \\frac{1 - 3y}{2z}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1d",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{6x^2}{y} \\times \\frac{y^3}{9x}\\).",
+          "options": [
+            "\\(\\frac{2x^2y^2}{3}\\)",
+            "\\(\\frac{3xy^2}{2}\\)",
+            "\\(\\frac{2xy^3}{3}\\)",
+            "\\(\\frac{2xy^2}{3}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply numerators together and denominators together (or cross-cancel first), then simplify \\(\\frac{6}{9}\\), \\(\\frac{x^2}{x}\\), and \\(\\frac{y^3}{y}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{6x^2}{y} \\times \\frac{y^3}{9x}",
+              "note": "Multiply numerators and denominators, then cancel common numerical and variable factors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerators together and the denominators together to form a single fraction.",
+              "work": "\\frac{6x^2}{y} \\times \\frac{y^3}{9x} = \\frac{6x^2y^3}{9xy}"
+            },
+            {
+              "explain": "Simplify the numerical coefficients by dividing \\(6\\) and \\(9\\) by their highest common factor \\(3\\).",
+              "work": "\\frac{6}{9} = \\frac{2}{3}"
+            },
+            {
+              "explain": "Apply the index law for division to simplify the powers of \\(x\\) and \\(y\\).",
+              "work": "\\frac{x^2}{x} = x^{2-1} = x, \\quad \\frac{y^3}{y} = y^{3-1} = y^2"
+            },
+            {
+              "explain": "Combine the simplified numerical fraction and pronumerals.",
+              "work": "= \\frac{2xy^2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1e",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{1 - a}{6} + \\frac{3 - a}{4}\\).",
+          "options": [
+            "\\(\\frac{11 - 5a}{12}\\)",
+            "\\(\\frac{11 - 2a}{12}\\)",
+            "\\(\\frac{4 - 2a}{10}\\)",
+            "\\(\\frac{7 - 5a}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the lowest common denominator of \\(6\\) and \\(4\\) (which is \\(12\\)), multiply each numerator accordingly, expand brackets carefully, and collect like terms.",
+          "keyPoints": [
+            {
+              "text": "\\frac{1 - a}{6} + \\frac{3 - a}{4}",
+              "note": "The lowest common multiple of \\(6\\) and \\(4\\) is \\(12\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator (LCD) of \\(6\\) and \\(4\\), which is \\(12\\).",
+              "work": "\\text{LCD}(6, 4) = 12"
+            },
+            {
+              "explain": "Convert both fractions to equivalent fractions with denominator \\(12\\): multiply the first by \\(\\frac{2}{2}\\) and the second by \\(\\frac{3}{3}\\).",
+              "work": "\\frac{2(1 - a)}{12} + \\frac{3(3 - a)}{12} = \\frac{2(1 - a) + 3(3 - a)}{12}"
+            },
+            {
+              "explain": "Expand both pairs of brackets in the numerator.",
+              "work": "= \\frac{2 - 2a + 9 - 3a}{12}"
+            },
+            {
+              "explain": "Collect the constant terms \\(2 + 9 = 11\\) and the \\(a\\)-terms \\(-2a - 3a = -5a\\).",
+              "work": "= \\frac{11 - 5a}{12}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1f",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{4}{a + 1} - \\frac{2}{a - 1}\\).",
+          "options": [
+            "\\(\\frac{2a - 2}{(a + 1)(a - 1)}\\)",
+            "\\(\\frac{2a - 6}{(a + 1)(a - 1)}\\)",
+            "\\(\\frac{2a + 6}{(a + 1)(a - 1)}\\)",
+            "\\(\\frac{6a - 2}{(a + 1)(a - 1)}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\((a + 1)(a - 1)\\) and watch the minus sign when expanding \\(-2(a + 1)\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{4}{a + 1} - \\frac{2}{a - 1}",
+              "note": "The common denominator is \\((a + 1)(a - 1)\\); remember to distribute \\(-2\\) to both \\(a\\) and \\(+1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the lowest common denominator of \\((a + 1)\\) and \\((a - 1)\\), which is their product \\((a + 1)(a - 1)\\).",
+              "work": "\\frac{4(a - 1)}{(a + 1)(a - 1)} - \\frac{2(a + 1)}{(a + 1)(a - 1)}"
+            },
+            {
+              "explain": "Combine the two fractions over the single common denominator.",
+              "work": "= \\frac{4(a - 1) - 2(a + 1)}{(a + 1)(a - 1)}"
+            },
+            {
+              "explain": "Expand the brackets in the numerator carefully, distributing \\(-2\\) to both terms inside \\((a + 1)\\).",
+              "work": "= \\frac{4a - 4 - 2a - 2}{(a + 1)(a - 1)}"
+            },
+            {
+              "explain": "Collect like terms: \\(4a - 2a = 2a\\) and \\(-4 - 2 = -6\\).",
+              "work": "= \\frac{2a - 6}{(a + 1)(a - 1)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1g",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 - 9}{x^2 + 2x - 15} \\div \\frac{x^2 + 6x + 9}{x - 3}\\).",
+          "options": [
+            "\\(\\frac{(x - 3)^2}{(x + 5)(x + 3)}\\)",
+            "\\(\\frac{x + 3}{(x + 5)(x - 3)}\\)",
+            "\\(\\frac{x - 3}{(x + 5)(x + 3)}\\)",
+            "\\(\\frac{1}{(x + 5)(x + 3)}\\)"
+          ],
+          "answer": 2,
+          "hint": "Change division to multiplication by flipping the second fraction, then factorise every quadratic before cancelling common factors.",
+          "keyPoints": [
+            {
+              "text": "x^2 - 9",
+              "note": "Difference of two squares: \\((x - 3)(x + 3)\\)."
+            },
+            {
+              "text": "x^2 + 2x - 15",
+              "note": "Monic quadratic: two numbers multiplying to \\(-15\\) and adding to \\(2\\) are \\(5\\) and \\(-3\\), giving \\((x + 5)(x - 3)\\)."
+            },
+            {
+              "text": "x^2 + 6x + 9",
+              "note": "Perfect square trinomial: \\((x + 3)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite division by a fraction as multiplication by its reciprocal.",
+              "work": "\\frac{x^2 - 9}{x^2 + 2x - 15} \\times \\frac{x - 3}{x^2 + 6x + 9}"
+            },
+            {
+              "explain": "Factorise each quadratic expression: \\(x^2 - 9 = (x - 3)(x + 3)\\), \\(x^2 + 2x - 15 = (x + 5)(x - 3)\\), and \\(x^2 + 6x + 9 = (x + 3)^2\\).",
+              "work": "= \\frac{(x - 3)(x + 3)}{(x + 5)(x - 3)} \\times \\frac{x - 3}{(x + 3)^2}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x - 3)\\) in the first fraction, and cancel one factor of \\((x + 3)\\) from the first numerator with \\((x + 3)^2\\) in the second denominator.",
+              "work": "= \\frac{1}{x + 5} \\times \\frac{x - 3}{x + 3}"
+            },
+            {
+              "explain": "Multiply the remaining numerators and denominators to get the final simplified fraction.",
+              "work": "= \\frac{x - 3}{(x + 5)(x + 3)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1h",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{\\frac{m}{n} - \\frac{m + 1}{n + 1}}{\\frac{m - 1}{n - 1} - \\frac{m}{n}}\\).",
+          "options": [
+            "\\(\\frac{n + 1}{n - 1}\\)",
+            "\\(\\frac{m - 1}{m + 1}\\)",
+            "\\(\\frac{n - m}{n + m}\\)",
+            "\\(\\frac{n - 1}{n + 1}\\)"
+          ],
+          "answer": 3,
+          "hint": "Simplify the top subtraction into a single fraction over \\(n(n + 1)\\), simplify the bottom subtraction into a single fraction over \\(n(n - 1)\\), then invert and multiply.",
+          "keyPoints": [
+            {
+              "text": "\\frac{m}{n} - \\frac{m + 1}{n + 1}",
+              "note": "Combine over the common denominator \\(n(n + 1)\\) — notice that \\(mn\\) cancels!"
+            },
+            {
+              "text": "\\frac{m - 1}{n - 1} - \\frac{m}{n}",
+              "note": "Combine over the common denominator \\(n(n - 1)\\) — notice that \\(mn\\) also cancels!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions in the overall numerator over their common denominator \\(n(n + 1)\\) and expand.",
+              "work": "\\frac{m}{n} - \\frac{m + 1}{n + 1} = \\frac{m(n + 1) - n(m + 1)}{n(n + 1)} = \\frac{mn + m - mn - n}{n(n + 1)} = \\frac{m - n}{n(n + 1)}"
+            },
+            {
+              "explain": "Combine the two fractions in the overall denominator over their common denominator \\(n(n - 1)\\) and expand.",
+              "work": "\\frac{m - 1}{n - 1} - \\frac{m}{n} = \\frac{n(m - 1) - m(n - 1)}{n(n - 1)} = \\frac{mn - n - mn + m}{n(n - 1)} = \\frac{m - n}{n(n - 1)}"
+            },
+            {
+              "explain": "Rewrite the compound fraction as the top fraction multiplied by the reciprocal of the bottom fraction.",
+              "work": "\\frac{m - n}{n(n + 1)} \\div \\frac{m - n}{n(n - 1)} = \\frac{m - n}{n(n + 1)} \\times \\frac{n(n - 1)}{m - n}"
+            },
+            {
+              "explain": "Cancel the common factors \\((m - n)\\) and \\(n\\) from numerator and denominator.",
+              "work": "= \\frac{n - 1}{n + 1}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

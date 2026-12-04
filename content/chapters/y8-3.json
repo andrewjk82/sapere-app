@@ -4806,6 +4806,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3xy^2}{12x^3y}\\).",
+          "options": [
+            "\\(\\frac{y}{4x^2}\\)",
+            "\\(\\frac{y}{4x^3}\\)",
+            "\\(\\frac{4y}{x^2}\\)",
+            "\\(\\frac{1}{4x^2y}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the numerical coefficients by their highest common factor \\(3\\), then cancel matching powers of \\(x\\) and \\(y\\) between the numerator and denominator.",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Cancel common numerical and pronumeral factors from the numerator and denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical fraction, the \\(x\\)-terms, and the \\(y\\)-terms so each factor can be simplified clearly.",
+              "work": "\\frac{3xy^2}{12x^3y} = \\frac{3}{12} \\times \\frac{x}{x^3} \\times \\frac{y^2}{y}"
+            },
+            {
+              "explain": "Simplify the numerical fraction by dividing both \\(3\\) and \\(12\\) by their highest common factor \\(3\\).",
+              "work": "\\frac{3}{12} = \\frac{1}{4}"
+            },
+            {
+              "explain": "Cancel \\(x\\) from the numerator with one \\(x\\) from \\(x^3\\) in the denominator, leaving \\(x^{3-1} = x^2\\) in the denominator.",
+              "work": "\\frac{x}{x^3} = \\frac{1}{x^2}"
+            },
+            {
+              "explain": "Cancel \\(y\\) from the denominator with one \\(y\\) from \\(y^2\\) in the numerator, leaving \\(y^{2-1} = y\\) in the numerator, then combine all parts.",
+              "work": "\\frac{1}{4} \\times \\frac{1}{x^2} \\times y = \\frac{y}{4x^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2a",
+          "type": "mc",
+          "stem": "Simplify \\(2x \\times 4x^2\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(8x^3\\)",
+            "\\(6x^3\\)",
+            "\\(8x^2\\)",
+            "\\(6x^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the numerical coefficients \\(2 \\times 4\\), and add the indices of \\(x\\) using \\(x^a \\times x^b = x^{a + b}\\) (remember \\(x = x^1\\)).",
+          "keyPoints": [
+            {
+              "text": "2x \\times 4x^2",
+              "note": "Multiply the coefficients and add the exponents on the same base \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the hidden index \\(1\\) on \\(x\\) so every power of \\(x\\) is explicit.",
+              "work": "2x \\times 4x^2 = 2x^1 \\times 4x^2"
+            },
+            {
+              "explain": "Group the numerical coefficients together and the powers of \\(x\\) together.",
+              "work": "= (2 \\times 4) \\times (x^1 \\times x^2)"
+            },
+            {
+              "explain": "Multiply the coefficients: \\(2 \\times 4 = 8\\), and apply the multiplication index law \\(x^a \\times x^b = x^{a + b}\\).",
+              "work": "= 8 \\times x^{1 + 2}"
+            },
+            {
+              "explain": "Simplify the exponent to get the final expression.",
+              "work": "= 8x^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2b",
+          "type": "mc",
+          "stem": "Simplify \\((2x^2)^5\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(10x^{10}\\)",
+            "\\(32x^{10}\\)",
+            "\\(32x^7\\)",
+            "\\(2x^{10}\\)"
+          ],
+          "answer": 1,
+          "hint": "Raise BOTH the coefficient \\(2\\) and the power \\(x^2\\) to the power of \\(5\\): \\((ab)^n = a^n b^n\\) and \\((x^m)^n = x^{mn}\\).",
+          "keyPoints": [
+            {
+              "text": "(2x^2)^5",
+              "note": "Apply the outer exponent \\(5\\) to every factor inside the brackets: \\(2^5\\) and \\((x^2)^5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power-of-a-product law \\((ab)^n = a^n b^n\\) to apply the exponent \\(5\\) to both \\(2\\) and \\(x^2\\).",
+              "work": "(2x^2)^5 = 2^5 \\times (x^2)^5"
+            },
+            {
+              "explain": "Evaluate the numerical power \\(2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2\\).",
+              "work": "2^5 = 32"
+            },
+            {
+              "explain": "Use the power-of-a-power law \\((x^m)^n = x^{m \\times n}\\) to multiply the indices on \\(x\\).",
+              "work": "(x^2)^5 = x^{2 \\times 5} = x^{10}"
+            },
+            {
+              "explain": "Combine the numerical coefficient and the simplified power of \\(x\\).",
+              "work": "= 32x^{10}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2c",
+          "type": "mc",
+          "stem": "Simplify \\((-3x)^0\\) (for \\(x \\neq 0\\)) and express all terms with positive indices only.",
+          "options": [
+            "\\(-1\\)",
+            "\\(-3\\)",
+            "\\(1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 2,
+          "hint": "Because the entire expression \\((-3x)\\) is inside the brackets, the zero index law \\(a^0 = 1\\) (for \\(a \\neq 0\\)) applies to all of it.",
+          "keyPoints": [
+            {
+              "text": "(-3x)^0",
+              "note": "Any non-zero base raised to the power of \\(0\\) equals \\(1\\). The negative sign is inside the brackets."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base being raised to the power of \\(0\\): because of the brackets, the entire base is \\(-3x\\).",
+              "work": "\\text{Base} = -3x, \\quad \\text{Index} = 0"
+            },
+            {
+              "explain": "Recall the zero index law: for any non-zero quantity \\(a\\), \\(a^0 = 1\\).",
+              "work": "a^0 = 1 \\quad (a \\neq 0)"
+            },
+            {
+              "explain": "Since \\(x \\neq 0\\), the base \\(-3x \\neq 0\\), so raising it to the power \\(0\\) gives \\(1\\) (not \\(-1\\) and not \\(-3\\)).",
+              "work": "(-3x)^0 = 1"
+            },
+            {
+              "explain": "State the final simplified value.",
+              "work": "= 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7963,6 +8119,213 @@
             {
               "explain": "Write the final simplified fraction with positive indices.",
               "work": "\\frac{27d^6 f^6}{64e^9}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2d",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{1}{4^{-3}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{1}{64}\\)",
+            "\\(-64\\)",
+            "\\(12\\)",
+            "\\(64\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the negative index law \\(\\frac{1}{a^{-n}} = a^n\\) to move \\(4^{-3}\\) to the numerator as \\(4^3\\), then evaluate.",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{4^{-3}}",
+              "note": "A negative index in the denominator becomes a positive index in the numerator: \\(\\frac{1}{a^{-n}} = a^n\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the negative index law \\(a^{-n} = \\frac{1}{a^n}\\), which means \\(\\frac{1}{a^{-n}} = a^n\\).",
+              "work": "\\frac{1}{4^{-3}} = \\frac{1}{\\frac{1}{4^3}}"
+            },
+            {
+              "explain": "Dividing by a fraction is the same as multiplying by its reciprocal, so \\(4^{-3}\\) moves to the numerator with a positive index.",
+              "work": "= 4^3"
+            },
+            {
+              "explain": "Expand \\(4^3\\) as repeated multiplication.",
+              "work": "4^3 = 4 \\times 4 \\times 4"
+            },
+            {
+              "explain": "Compute \\(4 \\times 4 = 16\\), then \\(16 \\times 4 = 64\\).",
+              "work": "= 64"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2e",
+          "type": "mc",
+          "stem": "Simplify \\(a^{3x} \\times a^{2x} \\div a^{6x}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{1}{a^x}\\)",
+            "\\(a^{-x}\\)",
+            "\\(a^x\\)",
+            "\\(\\frac{1}{a^{11x}}\\)"
+          ],
+          "answer": 0,
+          "hint": "All three terms share the same base \\(a\\): add the indices when multiplying, subtract when dividing, and convert the resulting negative index into a fraction.",
+          "keyPoints": [
+            {
+              "text": "a^{3x} \\times a^{2x} \\div a^{6x}",
+              "note": "Same base \\(a\\): add indices for \\(\\times\\) and subtract for \\(\\div\\)."
+            },
+            {
+              "text": "positive indices only",
+              "note": "Convert \\(a^{-x}\\) to \\(\\frac{1}{a^x}\\) so no negative exponent remains."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First combine the multiplication \\(a^{3x} \\times a^{2x}\\) by adding the indices.",
+              "work": "a^{3x} \\times a^{2x} = a^{3x + 2x} = a^{5x}"
+            },
+            {
+              "explain": "Now divide by \\(a^{6x}\\) by subtracting the indices.",
+              "work": "a^{5x} \\div a^{6x} = a^{5x - 6x}"
+            },
+            {
+              "explain": "Simplify the exponent \\(5x - 6x = -x\\).",
+              "work": "= a^{-x}"
+            },
+            {
+              "explain": "Express the answer with a positive index using \\(a^{-n} = \\frac{1}{a^n}\\).",
+              "work": "= \\frac{1}{a^x}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2f",
+          "type": "mc",
+          "stem": "Simplify \\((27x^6)^{\\frac{1}{3}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(9x^2\\)",
+            "\\(3x^2\\)",
+            "\\(3x^3\\)",
+            "\\(9x^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Raising to the power \\(\\frac{1}{3}\\) takes the cube root of \\(27\\) and multiplies the exponent \\(6\\) by \\(\\frac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "(27x^6)^{\\frac{1}{3}}",
+              "note": "Write \\(27 = 3^3\\) and apply the power \\(\\frac{1}{3}\\) to both \\(3^3\\) and \\(x^6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(27\\) as a cube: \\(27 = 3^3\\).",
+              "work": "(27x^6)^{\\frac{1}{3}} = (3^3 x^6)^{\\frac{1}{3}}"
+            },
+            {
+              "explain": "Apply the outer exponent \\(\\frac{1}{3}\\) to each factor inside the brackets.",
+              "work": "= (3^3)^{\\frac{1}{3}} \\times (x^6)^{\\frac{1}{3}}"
+            },
+            {
+              "explain": "Multiply the exponents using \\((a^m)^n = a^{mn}\\): \\(3 \\times \\frac{1}{3} = 1\\) and \\(6 \\times \\frac{1}{3} = 2\\).",
+              "work": "= 3^{3 \\times \\frac{1}{3}} \\times x^{6 \\times \\frac{1}{3}} = 3^1 x^2"
+            },
+            {
+              "explain": "Write the final simplified result.",
+              "work": "= 3x^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2g",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{25a^6b^4}{c^{-2}}\\right)^{\\frac{1}{2}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{5a^3b^2}{c}\\)",
+            "\\(5a^4b^2c\\)",
+            "\\(5a^3b^2c\\)",
+            "\\(25a^3b^2c\\)"
+          ],
+          "answer": 2,
+          "hint": "First move \\(c^{-2}\\) from the denominator to the numerator as \\(c^2\\), then take the power \\(\\frac{1}{2}\\) (square root) of every factor.",
+          "keyPoints": [
+            {
+              "text": "c^{-2}",
+              "note": "In the denominator, \\(\\frac{1}{c^{-2}} = c^2\\) moves to the numerator with a positive index."
+            },
+            {
+              "text": "\\frac{1}{2}",
+              "note": "Raising to the power \\(\\frac{1}{2}\\) takes the square root of \\(25\\) and halves every index."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index law \\(\\frac{1}{c^{-2}} = c^2\\) to move \\(c^{-2}\\) to the numerator.",
+              "work": "\\left(\\frac{25a^6b^4}{c^{-2}}\\right)^{\\frac{1}{2}} = (25a^6b^4c^2)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Rewrite \\(25\\) as \\(5^2\\) so every factor inside the brackets is written as a power.",
+              "work": "= (5^2 a^6 b^4 c^2)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Multiply every exponent inside the brackets by \\(\\frac{1}{2}\\).",
+              "work": "= 5^{2 \\times \\frac{1}{2}} a^{6 \\times \\frac{1}{2}} b^{4 \\times \\frac{1}{2}} c^{2 \\times \\frac{1}{2}}"
+            },
+            {
+              "explain": "Simplify each exponent to obtain the final answer with positive indices only.",
+              "work": "= 5a^3b^2c"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs18-y8-t3-q2h",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{4x^2y^{-3}}{3z^0}\\right)^{-3}\\) (for \\(z \\neq 0\\)) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{27}{64x^6y^9}\\)",
+            "\\(\\frac{9y^9}{12x^6}\\)",
+            "\\(\\frac{64x^6}{27y^9}\\)",
+            "\\(\\frac{27y^9}{64x^6}\\)"
+          ],
+          "answer": 3,
+          "hint": "First simplify \\(z^0 = 1\\) and flip the fraction to change the outer exponent from \\(-3\\) to \\(+3\\), then cube every factor and make all indices positive.",
+          "keyPoints": [
+            {
+              "text": "3z^0",
+              "note": "Since \\(z^0 = 1\\), the denominator inside the brackets simplifies to \\(3 \\times 1 = 3\\)."
+            },
+            {
+              "text": "positive indices only",
+              "note": "Flipping \\(\\left(\\frac{A}{B}\\right)^{-3} = \\left(\\frac{B}{A}\\right)^3\\) eliminates the outer negative index immediately."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the zero index law \\(z^0 = 1\\) to simplify the denominator inside the brackets.",
+              "work": "\\left(\\frac{4x^2y^{-3}}{3z^0}\\right)^{-3} = \\left(\\frac{4x^2y^{-3}}{3}\\right)^{-3}"
+            },
+            {
+              "explain": "Invert the fraction to change the outer exponent from \\(-3\\) to \\(+3\\) using \\(\\left(\\frac{A}{B}\\right)^{-n} = \\left(\\frac{B}{A}\\right)^n\\).",
+              "work": "= \\left(\\frac{3}{4x^2y^{-3}}\\right)^3"
+            },
+            {
+              "explain": "Move \\(y^{-3}\\) from the denominator to the numerator as \\(y^3\\) so all indices inside are positive before cubing.",
+              "work": "= \\left(\\frac{3y^3}{4x^2}\\right)^3"
+            },
+            {
+              "explain": "Cube every factor in the numerator and denominator: \\(3^3 = 27\\), \\((y^3)^3 = y^9\\), \\(4^3 = 64\\), and \\((x^2)^3 = x^6\\).",
+              "work": "= \\frac{3^3 (y^3)^3}{4^3 (x^2)^3} = \\frac{27y^9}{64x^6}"
             }
           ],
           "timeLimit": 60,
