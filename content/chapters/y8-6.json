@@ -10144,6 +10144,334 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{25 - m^2}{2m + 10}\\).",
+          "options": [
+            "\\(\\frac{m - 5}{2}\\)",
+            "\\(\\frac{5 - m}{2}\\)",
+            "\\(\\frac{5 + m}{2}\\)",
+            "\\(\\frac{5 - m}{2m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise \\(25 - m^2\\) as a difference of two squares \\((5 - m)(5 + m)\\), factor out \\(2\\) from \\(2m + 10\\), and note that \\(5 + m = m + 5\\).",
+          "keyPoints": [
+            {
+              "text": "25 - m^2",
+              "note": "Difference of two squares: \\(5^2 - m^2 = (5 - m)(5 + m)\\)."
+            },
+            {
+              "text": "2m + 10",
+              "note": "Factor out \\(2\\) to get \\(2(m + 5)\\), which shares the factor \\((m + 5)\\) with the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(25 - m^2 = 5^2 - m^2\\) using the difference of two squares.",
+              "work": "25 - m^2 = (5 - m)(5 + m)"
+            },
+            {
+              "explain": "Factorise the denominator \\(2m + 10\\) by taking out the common factor \\(2\\).",
+              "work": "2m + 10 = 2(m + 5)"
+            },
+            {
+              "explain": "Rewrite the fraction in factorised form, noting that \\(5 + m\\) and \\(m + 5\\) are identical.",
+              "work": "\\frac{25 - m^2}{2m + 10} = \\frac{(5 - m)(m + 5)}{2(m + 5)}"
+            },
+            {
+              "explain": "Cancel the common factor \\((m + 5)\\) from numerator and denominator.",
+              "work": "= \\frac{5 - m}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{5e - de}{ef}\\).",
+          "options": [
+            "\\(\\frac{5 - de}{f}\\)",
+            "\\(\\frac{5e - d}{f}\\)",
+            "\\(\\frac{5 - d}{f}\\)",
+            "\\(\\frac{5 - d}{ef}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out the common factor \\(e\\) from both terms of the numerator \\(5e - de\\) before cancelling with the \\(e\\) in \\(ef\\).",
+          "keyPoints": [
+            {
+              "text": "5e - de",
+              "note": "Both terms contain \\(e\\), so factor it out first: \\(e(5 - d)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of \\(5e\\) and \\(de\\) in the numerator, which is \\(e\\).",
+              "work": "5e - de = e(5 - d)"
+            },
+            {
+              "explain": "Rewrite the fraction with the factorised numerator.",
+              "work": "\\frac{5e - de}{ef} = \\frac{e(5 - d)}{ef}"
+            },
+            {
+              "explain": "Separate the common factor \\(\\frac{e}{e} = 1\\) (for \\(e \\neq 0\\)).",
+              "work": "= \\frac{e}{e} \\times \\frac{5 - d}{f}"
+            },
+            {
+              "explain": "Write the simplified fraction.",
+              "work": "= \\frac{5 - d}{f}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1d",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3c^3d}{4} \\times \\frac{8c}{6d^2}\\).",
+          "options": [
+            "\\(\\frac{c^3}{d}\\)",
+            "\\(\\frac{2c^4}{d}\\)",
+            "\\(\\frac{c^4}{2d}\\)",
+            "\\(\\frac{c^4}{d}\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply numerators and denominators (or cross-cancel \\(8 \\div 4 = 2\\) and \\(3 \\times 2 = 6\\)), then simplify the powers of \\(c\\) and \\(d\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3c^3d}{4} \\times \\frac{8c}{6d^2}",
+              "note": "Cross-cancel numerical factors and combine powers of \\(c\\) and \\(d\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerators together and the denominators together to form a single fraction.",
+              "work": "\\frac{3c^3d \\times 8c}{4 \\times 6d^2} = \\frac{24c^4d}{24d^2}"
+            },
+            {
+              "explain": "Notice that the numerical coefficients in the numerator and denominator are both \\(24\\), so they cancel completely.",
+              "work": "\\frac{24}{24} = 1"
+            },
+            {
+              "explain": "Simplify the powers of \\(d\\) by cancelling \\(d\\) from top and bottom.",
+              "work": "\\frac{d}{d^2} = \\frac{1}{d}"
+            },
+            {
+              "explain": "Combine the remaining terms to obtain the final simplified fraction.",
+              "work": "= \\frac{c^4}{d}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1e",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2}{x} - \\frac{2}{y}\\).",
+          "options": [
+            "\\(\\frac{2y - 2x}{xy}\\)",
+            "\\(\\frac{2x - 2y}{xy}\\)",
+            "\\(\\frac{0}{x - y}\\)",
+            "\\(\\frac{2}{x - y}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the common denominator \\(xy\\): multiply the first fraction by \\(\\frac{y}{y}\\) and the second by \\(\\frac{x}{x}\\), then subtract the numerators.",
+          "keyPoints": [
+            {
+              "text": "\\frac{2}{x} - \\frac{2}{y}",
+              "note": "The lowest common denominator of \\(x\\) and \\(y\\) is \\(xy\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the lowest common denominator of \\(x\\) and \\(y\\), which is \\(xy\\).",
+              "work": "\\text{LCD}(x, y) = xy"
+            },
+            {
+              "explain": "Convert \\(\\frac{2}{x}\\) to have denominator \\(xy\\) by multiplying top and bottom by \\(y\\).",
+              "work": "\\frac{2}{x} = \\frac{2y}{xy}"
+            },
+            {
+              "explain": "Convert \\(\\frac{2}{y}\\) to have denominator \\(xy\\) by multiplying top and bottom by \\(x\\).",
+              "work": "\\frac{2}{y} = \\frac{2x}{xy}"
+            },
+            {
+              "explain": "Subtract the numerators over the common denominator \\(xy\\).",
+              "work": "\\frac{2y}{xy} - \\frac{2x}{xy} = \\frac{2y - 2x}{xy}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1f",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2 - 3a}{4} + \\frac{5 - 4a}{8}\\).",
+          "options": [
+            "\\(\\frac{7 - 7a}{8}\\)",
+            "\\(\\frac{9 - 10a}{8}\\)",
+            "\\(\\frac{9 - 7a}{8}\\)",
+            "\\(\\frac{9 - 10a}{12}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\(8\\): multiply the first fraction by \\(\\frac{2}{2}\\), expand \\(2(2 - 3a)\\), and add it to \\(5 - 4a\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2 - 3a}{4} + \\frac{5 - 4a}{8}",
+              "note": "Since \\(8\\) is a multiple of \\(4\\), the lowest common denominator is \\(8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(4\\) and \\(8\\), which is \\(8\\).",
+              "work": "\\text{LCD}(4, 8) = 8"
+            },
+            {
+              "explain": "Multiply the numerator and denominator of the first fraction by \\(2\\) so both fractions have denominator \\(8\\).",
+              "work": "\\frac{2(2 - 3a)}{8} + \\frac{5 - 4a}{8}"
+            },
+            {
+              "explain": "Expand \\(2(2 - 3a) = 4 - 6a\\) and combine the numerators over \\(8\\).",
+              "work": "= \\frac{4 - 6a + 5 - 4a}{8}"
+            },
+            {
+              "explain": "Collect like terms: \\(4 + 5 = 9\\) and \\(-6a - 4a = -10a\\).",
+              "work": "= \\frac{9 - 10a}{8}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1g",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{4}{2b - 1} - \\frac{3 - b}{3b}\\).",
+          "options": [
+            "\\(\\frac{2b^2 + 7b - 3}{3b(2b - 1)}\\)",
+            "\\(\\frac{-2b^2 + 5b + 3}{3b(2b - 1)}\\)",
+            "\\(\\frac{2b^2 + 5b + 3}{3b(2b - 1)}\\)",
+            "\\(\\frac{2b^2 + 5b - 3}{3b(2b - 1)}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the common denominator \\(3b(2b - 1)\\). Expand \\((3 - b)(2b - 1)\\) inside brackets first so you distribute the minus sign to every term!",
+          "keyPoints": [
+            {
+              "text": "\\frac{4}{2b - 1} - \\frac{3 - b}{3b}",
+              "note": "Keep brackets around \\((3 - b)(2b - 1)\\) when subtracting to avoid sign errors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both fractions over the common denominator \\(3b(2b - 1)\\).",
+              "work": "\\frac{4(3b)}{3b(2b - 1)} - \\frac{(3 - b)(2b - 1)}{3b(2b - 1)} = \\frac{12b - (3 - b)(2b - 1)}{3b(2b - 1)}"
+            },
+            {
+              "explain": "Expand the product \\((3 - b)(2b - 1)\\) inside brackets first: \\(6b - 3 - 2b^2 + b = -2b^2 + 7b - 3\\).",
+              "work": "= \\frac{12b - (-2b^2 + 7b - 3)}{3b(2b - 1)}"
+            },
+            {
+              "explain": "Distribute the minus sign across all three terms inside the brackets.",
+              "work": "= \\frac{12b + 2b^2 - 7b + 3}{3b(2b - 1)}"
+            },
+            {
+              "explain": "Collect like terms (\\(12b - 7b = 5b\\)) and write the numerator in descending powers of \\(b\\).",
+              "work": "= \\frac{2b^2 + 5b + 3}{3b(2b - 1)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1h",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 - 12x + 36}{x^2 - 36} \\div \\frac{x^2 - x - 30}{x + 6}\\).",
+          "options": [
+            "\\(\\frac{x - 6}{x + 5}\\)",
+            "\\(\\frac{1}{x - 5}\\)",
+            "\\(\\frac{x + 6}{x + 5}\\)",
+            "\\(\\frac{1}{x + 5}\\)"
+          ],
+          "answer": 3,
+          "hint": "Flip the second fraction to multiply, then factorise all three quadratics: \\(x^2 - 12x + 36 = (x - 6)^2\\), \\(x^2 - 36 = (x - 6)(x + 6)\\), and \\(x^2 - x - 30 = (x - 6)(x + 5)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 12x + 36",
+              "note": "Perfect square trinomial: \\((x - 6)^2\\)."
+            },
+            {
+              "text": "x^2 - 36",
+              "note": "Difference of two squares: \\((x - 6)(x + 6)\\)."
+            },
+            {
+              "text": "x^2 - x - 30",
+              "note": "Factorises to \\((x - 6)(x + 5)\\) since \\(-6 + 5 = -1\\) and \\((-6)(5) = -30\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by taking the reciprocal of the second fraction.",
+              "work": "\\frac{x^2 - 12x + 36}{x^2 - 36} \\times \\frac{x + 6}{x^2 - x - 30}"
+            },
+            {
+              "explain": "Factorise every quadratic expression in the numerators and denominators.",
+              "work": "= \\frac{(x - 6)^2}{(x + 6)(x - 6)} \\times \\frac{x + 6}{(x - 6)(x + 5)}"
+            },
+            {
+              "explain": "Cancel \\((x + 6)\\) from top and bottom, and cancel both factors of \\((x - 6)\\) in \\((x - 6)^2\\) with the two \\((x - 6)\\) factors in the denominators.",
+              "work": "= \\frac{1}{1} \\times \\frac{1}{x + 5}"
+            },
+            {
+              "explain": "Write the final simplified fraction.",
+              "work": "= \\frac{1}{x + 5}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1i",
+          "type": "mc",
+          "stem": "Simplify \\(\\dfrac{\\frac{a}{b} - \\frac{b}{a}}{\\frac{1}{a} + \\frac{1}{b}}\\).",
+          "options": [
+            "\\(a - b\\)",
+            "\\(a + b\\)",
+            "\\(\\frac{a - b}{ab}\\)",
+            "\\(b - a\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the numerator over \\(ab\\) to get \\(\\frac{a^2 - b^2}{ab}\\), combine the denominator over \\(ab\\) to get \\(\\frac{b + a}{ab}\\), then factorise \\(a^2 - b^2\\) and cancel.",
+          "keyPoints": [
+            {
+              "text": "\\frac{a}{b} - \\frac{b}{a}",
+              "note": "Over common denominator \\(ab\\), this becomes \\(\\frac{a^2 - b^2}{ab} = \\frac{(a - b)(a + b)}{ab}\\)."
+            },
+            {
+              "text": "\\frac{1}{a} + \\frac{1}{b}",
+              "note": "Over common denominator \\(ab\\), this becomes \\(\\frac{b + a}{ab}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the two fractions in the numerator over their common denominator \\(ab\\).",
+              "work": "\\frac{a}{b} - \\frac{b}{a} = \\frac{a^2 - b^2}{ab}"
+            },
+            {
+              "explain": "Combine the two fractions in the denominator over their common denominator \\(ab\\).",
+              "work": "\\frac{1}{a} + \\frac{1}{b} = \\frac{b + a}{ab} = \\frac{a + b}{ab}"
+            },
+            {
+              "explain": "Divide the numerator fraction by the denominator fraction by multiplying by the reciprocal, and factorise \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "\\frac{(a - b)(a + b)}{ab} \\times \\frac{ab}{a + b}"
+            },
+            {
+              "explain": "Cancel the common factors \\(ab\\) and \\((a + b)\\) to leave the simplified expression.",
+              "work": "= a - b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

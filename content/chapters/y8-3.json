@@ -4962,6 +4962,162 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secA-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{-5x^2y}{2xy^3}\\).",
+          "options": [
+            "\\(-\\frac{5x}{2y^2}\\)",
+            "\\(\\frac{5x}{2y^2}\\)",
+            "\\(-\\frac{5x^2}{2y^2}\\)",
+            "\\(-\\frac{5}{2xy^2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Keep the negative sign, leave \\(\\frac{5}{2}\\) as is, and cancel matching powers of \\(x\\) and \\(y\\) between the numerator and denominator.",
+          "keyPoints": [
+            {
+              "text": "Simplify",
+              "note": "Cancel common factors of \\(x\\) and \\(y\\) while preserving the negative sign."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficient, the \\(x\\)-terms, and the \\(y\\)-terms.",
+              "work": "\\frac{-5x^2y}{2xy^3} = -\\frac{5}{2} \\times \\frac{x^2}{x} \\times \\frac{y}{y^3}"
+            },
+            {
+              "explain": "Cancel \\(x\\) from top and bottom using \\(\\frac{x^2}{x} = x^{2-1} = x\\).",
+              "work": "\\frac{x^2}{x} = x"
+            },
+            {
+              "explain": "Cancel \\(y\\) from top and bottom, leaving \\(y^{3-1} = y^2\\) in the denominator.",
+              "work": "\\frac{y}{y^3} = \\frac{1}{y^2}"
+            },
+            {
+              "explain": "Combine the negative coefficient and simplified variables into a single fraction.",
+              "work": "-\\frac{5}{2} \\times x \\times \\frac{1}{y^2} = -\\frac{5x}{2y^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(2x^3 \\times 3x^5\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(5x^8\\)",
+            "\\(6x^{15}\\)",
+            "\\(5x^{15}\\)",
+            "\\(6x^8\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the coefficients \\(2 \\times 3\\) and add the indices of \\(x\\) using \\(x^a \\times x^b = x^{a + b}\\).",
+          "keyPoints": [
+            {
+              "text": "2x^3 \\times 3x^5",
+              "note": "Multiply the numbers and add the exponents on the common base \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numerical coefficients and the powers of \\(x\\).",
+              "work": "2x^3 \\times 3x^5 = (2 \\times 3) \\times (x^3 \\times x^5)"
+            },
+            {
+              "explain": "Multiply the coefficients: \\(2 \\times 3 = 6\\).",
+              "work": "2 \\times 3 = 6"
+            },
+            {
+              "explain": "Add the indices of \\(x\\) using the index law \\(x^a \\times x^b = x^{a + b}\\).",
+              "work": "x^3 \\times x^5 = x^{3 + 5} = x^8"
+            },
+            {
+              "explain": "Combine the results to get the simplified expression.",
+              "work": "= 6x^8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1b",
+          "type": "mc",
+          "stem": "Simplify \\((2x^5)^3\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(8x^{15}\\)",
+            "\\(6x^{15}\\)",
+            "\\(8x^8\\)",
+            "\\(2x^{15}\\)"
+          ],
+          "answer": 0,
+          "hint": "Cube BOTH the coefficient \\(2\\) (\\(2^3 = 8\\)) and the power \\(x^5\\) (multiply exponents: \\(5 \\times 3 = 15\\)).",
+          "keyPoints": [
+            {
+              "text": "(2x^5)^3",
+              "note": "Apply the outer exponent \\(3\\) to both \\(2\\) and \\(x^5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power-of-a-product law \\((ab)^n = a^n b^n\\) to distribute the exponent \\(3\\).",
+              "work": "(2x^5)^3 = 2^3 \\times (x^5)^3"
+            },
+            {
+              "explain": "Evaluate the numerical cube \\(2^3 = 2 \\times 2 \\times 2\\).",
+              "work": "2^3 = 8"
+            },
+            {
+              "explain": "Use the power-of-a-power law \\((x^m)^n = x^{mn}\\) to multiply the indices.",
+              "work": "(x^5)^3 = x^{5 \\times 3} = x^{15}"
+            },
+            {
+              "explain": "Combine the numerical and algebraic parts.",
+              "work": "= 8x^{15}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(-5x^0\\) (for \\(x \\neq 0\\)) and express all terms with positive indices only.",
+          "options": [
+            "\\(1\\)",
+            "\\(-5\\)",
+            "\\(-1\\)",
+            "\\(0\\)"
+          ],
+          "answer": 1,
+          "hint": "Notice there are NO brackets around \\(-5x\\)! The exponent \\(0\\) applies ONLY to \\(x\\), so \\(x^0 = 1\\) and \\(-5 \\times 1 = -5\\).",
+          "keyPoints": [
+            {
+              "text": "-5x^0",
+              "note": "Without brackets, \\(-5x^0\\) means \\(-5 \\times (x^0)\\), NOT \\((-5x)^0\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Follow the order of operations: indices are evaluated before multiplication, so the exponent \\(0\\) applies only to \\(x\\).",
+              "work": "-5x^0 = -5 \\times (x^0)"
+            },
+            {
+              "explain": "Apply the zero index law \\(x^0 = 1\\) (for \\(x \\neq 0\\)).",
+              "work": "x^0 = 1"
+            },
+            {
+              "explain": "Multiply \\(-5\\) by \\(1\\).",
+              "work": "-5 \\times 1 = -5"
+            },
+            {
+              "explain": "State the final simplified value.",
+              "work": "= -5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8326,6 +8482,334 @@
             {
               "explain": "Cube every factor in the numerator and denominator: \\(3^3 = 27\\), \\((y^3)^3 = y^9\\), \\(4^3 = 64\\), and \\((x^2)^3 = x^6\\).",
               "work": "= \\frac{3^3 (y^3)^3}{4^3 (x^2)^3} = \\frac{27y^9}{64x^6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1d",
+          "type": "mc",
+          "stem": "Simplify \\(3^{-4}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(-81\\)",
+            "\\(-12\\)",
+            "\\(\\frac{1}{81}\\)",
+            "\\(\\frac{1}{12}\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the negative index law \\(a^{-n} = \\frac{1}{a^n}\\) to rewrite \\(3^{-4}\\) as \\(\\frac{1}{3^4}\\), then evaluate \\(3^4\\).",
+          "keyPoints": [
+            {
+              "text": "3^{-4}",
+              "note": "A negative exponent means reciprocal: \\(3^{-4} = \\frac{1}{3^4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the negative index law \\(a^{-n} = \\frac{1}{a^n}\\).",
+              "work": "3^{-4} = \\frac{1}{3^4}"
+            },
+            {
+              "explain": "Expand \\(3^4\\) as repeated multiplication.",
+              "work": "3^4 = 3 \\times 3 \\times 3 \\times 3"
+            },
+            {
+              "explain": "Compute \\(3 \\times 3 = 9\\) and \\(9 \\times 9 = 81\\).",
+              "work": "3^4 = 81"
+            },
+            {
+              "explain": "Write the final simplified fraction.",
+              "work": "= \\frac{1}{81}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1e",
+          "type": "mc",
+          "stem": "Simplify \\(e^{3a} \\times e^{-5a} \\div e^{2a}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(e^{-4a}\\)",
+            "\\(e^{4a}\\)",
+            "\\(1\\)",
+            "\\(\\frac{1}{e^{4a}}\\)"
+          ],
+          "answer": 3,
+          "hint": "All terms have the same base \\(e\\): add the indices for multiplication and subtract for division (\\(3a + (-5a) - 2a\\)), then convert the negative index to a fraction.",
+          "keyPoints": [
+            {
+              "text": "e^{3a} \\times e^{-5a} \\div e^{2a}",
+              "note": "Combine exponents on the same base \\(e\\): \\(3a - 5a - 2a\\)."
+            },
+            {
+              "text": "positive indices only",
+              "note": "Rewrite \\(e^{-4a}\\) as \\(\\frac{1}{e^{4a}}\\)"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Combine the multiplication first by adding the indices \\(3a\\) and \\(-5a\\).",
+              "work": "e^{3a} \\times e^{-5a} = e^{3a + (-5a)} = e^{-2a}"
+            },
+            {
+              "explain": "Now divide by \\(e^{2a}\\) by subtracting the exponent \\(2a\\).",
+              "work": "e^{-2a} \\div e^{2a} = e^{-2a - 2a}"
+            },
+            {
+              "explain": "Simplify the combined exponent \\(-2a - 2a = -4a\\).",
+              "work": "= e^{-4a}"
+            },
+            {
+              "explain": "Convert to a positive index using \\(a^{-n} = \\frac{1}{a^n}\\).",
+              "work": "= \\frac{1}{e^{4a}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1f",
+          "type": "mc",
+          "stem": "Simplify \\(a^{\\frac{1}{2}} \\times a^{\\frac{1}{3}} \\times a^{\\frac{3}{2}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(a^{\\frac{7}{3}}\\)",
+            "\\(a^{\\frac{5}{7}}\\)",
+            "\\(a^{\\frac{1}{4}}\\)",
+            "\\(a^{\\frac{5}{3}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the three fractional indices: notice \\(\\frac{1}{2} + \\frac{3}{2} = 2\\) first, then add \\(2 + \\frac{1}{3} = \\frac{7}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "a^{\\frac{1}{2}} \\times a^{\\frac{1}{3}} \\times a^{\\frac{3}{2}}",
+              "note": "Same base \\(a\\): add all three fractional exponents."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law by adding the three fractional exponents.",
+              "work": "a^{\\frac{1}{2}} \\times a^{\\frac{1}{3}} \\times a^{\\frac{3}{2}} = a^{\\frac{1}{2} + \\frac{1}{3} + \\frac{3}{2}}"
+            },
+            {
+              "explain": "Group the two halves together first: \\(\\frac{1}{2} + \\frac{3}{2} = \\frac{4}{2} = 2\\).",
+              "work": "\\frac{1}{2} + \\frac{3}{2} + \\frac{1}{3} = 2 + \\frac{1}{3}"
+            },
+            {
+              "explain": "Convert \\(2\\) to thirds (\\(\\frac{6}{3}\\)) and add \\(\\frac{1}{3}\\).",
+              "work": "2 + \\frac{1}{3} = \\frac{6}{3} + \\frac{1}{3} = \\frac{7}{3}"
+            },
+            {
+              "explain": "Write the simplified power with a positive index.",
+              "work": "= a^{\\frac{7}{3}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1g",
+          "type": "mc",
+          "stem": "Simplify \\((8x^9)^{\\frac{1}{3}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(2x^6\\)",
+            "\\(2x^3\\)",
+            "\\(8x^3\\)",
+            "\\(\\frac{8}{3}x^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Raising to the power \\(\\frac{1}{3}\\) takes the cube root of \\(8\\) (\\(\\sqrt[3]{8} = 2\\)) and multiplies the exponent \\(9\\) by \\(\\frac{1}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "(8x^9)^{\\frac{1}{3}}",
+              "note": "Write \\(8 = 2^3\\) and apply \\(\\frac{1}{3}\\) to both \\(2^3\\) and \\(x^9\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(8\\) as a cube: \\(8 = 2^3\\).",
+              "work": "(8x^9)^{\\frac{1}{3}} = (2^3 x^9)^{\\frac{1}{3}}"
+            },
+            {
+              "explain": "Distribute the exponent \\(\\frac{1}{3}\\) to each factor inside the brackets.",
+              "work": "= (2^3)^{\\frac{1}{3}} \\times (x^9)^{\\frac{1}{3}}"
+            },
+            {
+              "explain": "Multiply the exponents: \\(3 \\times \\frac{1}{3} = 1\\) and \\(9 \\times \\frac{1}{3} = 3\\).",
+              "work": "= 2^{3 \\times \\frac{1}{3}} \\times x^{9 \\times \\frac{1}{3}} = 2^1 x^3"
+            },
+            {
+              "explain": "State the final simplified expression.",
+              "work": "= 2x^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1h",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{3a}{8b}\\right)^{-2}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{9a^2}{64b^2}\\)",
+            "\\(\\frac{16b^2}{6a^2}\\)",
+            "\\(\\frac{64b^2}{9a^2}\\)",
+            "\\(-\\frac{9a^2}{64b^2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Flip the fraction to make the outer exponent positive (\\(\\left(\\frac{8b}{3a}\\right)^2\\)), then square every factor in the numerator and denominator.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{3a}{8b}\\right)^{-2}",
+              "note": "Use \\(\\left(\\frac{A}{B}\\right)^{-n} = \\left(\\frac{B}{A}\\right)^n\\) to turn \\(-2\\) into \\(+2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the fraction to change the outer negative index \\(-2\\) to \\(+2\\).",
+              "work": "\\left(\\frac{3a}{8b}\\right)^{-2} = \\left(\\frac{8b}{3a}\\right)^2"
+            },
+            {
+              "explain": "Apply the exponent \\(2\\) to every factor in the numerator and denominator.",
+              "work": "= \\frac{8^2 b^2}{3^2 a^2}"
+            },
+            {
+              "explain": "Evaluate the squares: \\(8^2 = 64\\) and \\(3^2 = 9\\).",
+              "work": "= \\frac{64b^2}{9a^2}"
+            },
+            {
+              "explain": "Check that all indices are positive and the fraction cannot be reduced further.",
+              "work": "= \\frac{64b^2}{9a^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1i",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{49b^2c^{-4}}{36a^6}\\right)^{\\frac{1}{2}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{7bc^2}{6a^3}\\)",
+            "\\(\\frac{7b}{6a^4c^2}\\)",
+            "\\(\\frac{49b}{36a^3c^2}\\)",
+            "\\(\\frac{7b}{6a^3c^2}\\)"
+          ],
+          "answer": 3,
+          "hint": "First move \\(c^{-4}\\) to the denominator as \\(c^4\\), then take the power \\(\\frac{1}{2}\\) (square root) of every number and halve every exponent.",
+          "keyPoints": [
+            {
+              "text": "c^{-4}",
+              "note": "Move \\(c^{-4}\\) to the denominator as \\(c^4\\) so all indices inside are positive."
+            },
+            {
+              "text": "\\frac{1}{2}",
+              "note": "Square root \\(49\\) and \\(36\\), and multiply all exponents by \\(\\frac{1}{2}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\(c^{-4}\\) from the numerator to the denominator as \\(c^4\\) using \\(c^{-4} = \\frac{1}{c^4}\\).",
+              "work": "\\left(\\frac{49b^2c^{-4}}{36a^6}\\right)^{\\frac{1}{2}} = \\left(\\frac{49b^2}{36a^6c^4}\\right)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Rewrite \\(49 = 7^2\\) and \\(36 = 6^2\\) so every factor is written as a power.",
+              "work": "= \\left(\\frac{7^2 b^2}{6^2 a^6 c^4}\\right)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Multiply every exponent in the numerator and denominator by \\(\\frac{1}{2}\\).",
+              "work": "= \\frac{7^{2 \\times \\frac{1}{2}} b^{2 \\times \\frac{1}{2}}}{6^{2 \\times \\frac{1}{2}} a^{6 \\times \\frac{1}{2}} c^{4 \\times \\frac{1}{2}}}"
+            },
+            {
+              "explain": "Simplify each exponent to get the final answer with positive indices only.",
+              "work": "= \\frac{7b}{6a^3c^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secC-q1j",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{9e^{-3}(f^4)^0}{16g^{-2}}\\right)^{-2}\\) (for \\(f \\neq 0\\)) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{256e^6}{81g^4}\\)",
+            "\\(\\frac{81g^4}{256e^6}\\)",
+            "\\(\\frac{256}{81e^6g^4}\\)",
+            "\\(\\frac{32e^6}{18g^4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Simplify \\((f^4)^0 = 1\\) first, move negative indices inside to make them positive (\\(\\frac{9g^2}{16e^3}\\)), flip the fraction for the \\(-2\\) exponent, and square every factor.",
+          "keyPoints": [
+            {
+              "text": "(f^4)^0",
+              "note": "Any non-zero base to the power \\(0\\) equals \\(1\\), so \\((f^4)^0 = 1\\)."
+            },
+            {
+              "text": "positive indices only",
+              "note": "Swap \\(e^{-3}\\) down and \\(g^{-2}\\) up first, then flip for the outer \\(-2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the zero index law \\((f^4)^0 = 1\\) to remove the \\(f\\)-term.",
+              "work": "\\left(\\frac{9e^{-3}(f^4)^0}{16g^{-2}}\\right)^{-2} = \\left(\\frac{9e^{-3}}{16g^{-2}}\\right)^{-2}"
+            },
+            {
+              "explain": "Make the indices inside the brackets positive by moving \\(e^{-3}\\) to the denominator as \\(e^3\\) and \\(g^{-2}\\) to the numerator as \\(g^2\\).",
+              "work": "= \\left(\\frac{9g^2}{16e^3}\\right)^{-2}"
+            },
+            {
+              "explain": "Invert the fraction to change the outer exponent from \\(-2\\) to \\(+2\\).",
+              "work": "= \\left(\\frac{16e^3}{9g^2}\\right)^2"
+            },
+            {
+              "explain": "Square every factor: \\(16^2 = 256\\), \\((e^3)^2 = e^6\\), \\(9^2 = 81\\), and \\((g^2)^2 = g^4\\).",
+              "work": "= \\frac{256e^6}{81g^4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secE-q2",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{8b^3d^{-6}}{27c^{-9}}\\right)^{-\\frac{2}{3}} \\div \\frac{(c^{-1})^4}{b\\left(d^{\\frac{1}{3}}\\right)^{-6}}\\) and express all terms with positive indices only.",
+          "options": [
+            "\\(\\frac{9d^2}{4b^2c^2}\\)",
+            "\\(\\frac{4d^2}{9bc^2}\\)",
+            "\\(\\frac{9d^2}{4bc^2}\\)",
+            "\\(\\frac{9c^2}{4bd^2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Simplify the first bracket in two stages (cube root \\(\\frac{1}{3}\\), then raise to \\(-2\\) by flipping and squaring), simplify the second fraction to \\(\\frac{d^2}{bc^4}\\), then invert and multiply.",
+          "keyPoints": [
+            {
+              "text": "-\\frac{2}{3}",
+              "note": "Treat \\(-\\frac{2}{3}\\) as taking the cube root (\\(\\frac{1}{3}\\)) first, then flipping and squaring (\\(-2\\))."
+            },
+            {
+              "text": "\\div",
+              "note": "Multiply by the reciprocal of the simplified second fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First make all indices inside the first bracket positive (\\(c^{-9}\\) moves up, \\(d^{-6}\\) moves down) and take the cube root (power \\(\\frac{1}{3}\\)).",
+              "work": "\\left(\\frac{8b^3c^9}{27d^6}\\right)^{\\frac{1}{3}} = \\frac{2bc^3}{3d^2}"
+            },
+            {
+              "explain": "Now apply the remaining outer exponent \\(-2\\) to the first term by flipping the fraction and squaring every factor.",
+              "work": "\\left(\\frac{2bc^3}{3d^2}\\right)^{-2} = \\left(\\frac{3d^2}{2bc^3}\\right)^2 = \\frac{9d^4}{4b^2c^6}"
+            },
+            {
+              "explain": "Simplify the divisor fraction using \\((c^{-1})^4 = c^{-4}\\) and \\((d^{\\frac{1}{3}})^{-6} = d^{-2}\\), then invert it to multiply.",
+              "work": "\\frac{c^{-4}}{bd^{-2}} = \\frac{d^2}{bc^4} \\implies \\text{reciprocal} = \\frac{bc^4}{d^2}"
+            },
+            {
+              "explain": "Multiply the two simplified fractions and cancel common powers of \\(b\\), \\(c\\), and \\(d\\).",
+              "work": "\\frac{9d^4}{4b^2c^6} \\times \\frac{bc^4}{d^2} = \\frac{9d^{4-2}}{4b^{2-1}c^{6-4}} = \\frac{9d^2}{4bc^2}"
             }
           ],
           "timeLimit": 60,

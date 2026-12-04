@@ -1566,6 +1566,58 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secB-q5",
+          "type": "mc",
+          "stem": "Find the perimeter of the major sector shown below (centre \\(O\\), radius \\(13\\text{ cm}\\), excluded angle \\(130^\\circ\\)), correct to 2 decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130,118 L 59.3,151.0 A 78,78 0 1,1 200.7,151.0 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 148.1,126.5 A 20,20 0 0,1 111.9,126.5\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><circle cx=\"130\" cy=\"118\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"126.5\" y=\"95.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"134.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">O</text><rect x=\"112.6\" y=\"144.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"156.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#1e293b\">130°</text><rect x=\"155.2\" y=\"122.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"176.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#0f172a\">13 cm</text></svg>"
+          },
+          "options": [
+            "\\(52.19\\text{ cm}\\)",
+            "\\(78.19\\text{ cm}\\)",
+            "\\(65.19\\text{ cm}\\)",
+            "\\(55.50\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the sector angle \\(360^\\circ - 130^\\circ = 230^\\circ\\) to calculate the curved arc length, then do NOT forget to add the two straight radii (\\(13 + 13 = 26\\text{ cm}\\))!",
+          "keyPoints": [
+            {
+              "text": "perimeter",
+              "note": "Perimeter of a sector \\(= \\text{arc length} + 2r\\) (include both straight radii!)."
+            },
+            {
+              "text": "excluded angle \\(130^\\circ\\)",
+              "note": "The reflex angle inside the sector is \\(360^\\circ - 130^\\circ = 230^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the central angle \\(\\theta\\) of the major sector (highlighted in blue) by subtracting the excluded \\(130^\\circ\\) angle from a full revolution \\(360^\\circ\\).",
+              "work": "\\theta = 360^\\circ - 130^\\circ = 230^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130,118 L 59.3,151.0 A 78,78 0 1,1 200.7,151.0 Z\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 148.1,126.5 A 20,20 0 0,1 111.9,126.5\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><path d=\"M 130,118 L 108.2,128.1 A 24,24 0 1,1 151.8,128.1 Z\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"112.0\" y=\"73.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"130.0\" y=\"86.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">230°</text><circle cx=\"130\" cy=\"118\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"126.5\" y=\"95.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"134.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">O</text><rect x=\"112.6\" y=\"144.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"156.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#1e293b\">130°</text><rect x=\"155.2\" y=\"122.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"176.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#0f172a\">13 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the curved arc length using \\(l = \\frac{\\theta}{360^\\circ} \\times 2\\pi r\\) with \\(\\theta = 230^\\circ\\) and \\(r = 13\\text{ cm}\\).",
+              "work": "l = \\frac{230}{360} \\times 2\\pi \\times 13 = \\frac{299\\pi}{18} \\approx 52.1853\\text{ cm}"
+            },
+            {
+              "explain": "Add the curved arc (blue) and the two straight radii of \\(13\\text{ cm}\\) each (highlighted in red) to find the full perimeter.",
+              "work": "P = 52.1853 + 13 + 13 = 78.1853\\ldots\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 210\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 130,118 L 59.3,151.0 A 78,78 0 1,1 200.7,151.0 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 148.1,126.5 A 20,20 0 0,1 111.9,126.5\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><path d=\"M 59.3,151.0 A 78,78 0 1,1 200.7,151.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"130\" y1=\"118\" x2=\"200.7\" y2=\"151.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"130\" y1=\"118\" x2=\"59.3\" y2=\"151.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"80.9\" y=\"14.3\" width=\"98.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"130.0\" y=\"25.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">Arc = 52.19 cm</text><rect x=\"63.9\" y=\"138.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"84.0\" y=\"149.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">13 cm</text><circle cx=\"130\" cy=\"118\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"126.5\" y=\"95.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"134.0\" y=\"108.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">O</text><rect x=\"112.6\" y=\"144.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"156.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#1e293b\">130°</text><rect x=\"155.2\" y=\"122.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"176.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#b91c1c\">13 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Round the final perimeter to 2 decimal places.",
+              "work": "P \\approx 78.19\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2213,6 +2265,62 @@
             {
               "explain": "Divide numerator and denominator by \\(2\\) to write the exact area in simplest form.",
               "work": "A = \\frac{10\\pi}{3}\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secE-q1",
+          "type": "mc",
+          "stem": "The area of a circle with radius \\(r\\) is \\(\\pi r^2\\). Consider the inscribed square \\(EFGH\\) and the circumscribed square \\(ABCD\\) shown below. Which area inequality comparing \\(EFGH\\), the circle, and \\(ABCD\\) proves that \\(2 < \\pi < 4\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"48\" y=\"38\" width=\"164\" height=\"164\" fill=\"#fdf2eb\" stroke=\"#7c2d12\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"120\" r=\"82\" fill=\"#ffffff\" fill-opacity=\"0.55\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"130,38 212,120 130,202 48,120\" fill=\"rgba(194,65,12,0.14)\" stroke=\"#7c2d12\" stroke-width=\"2\"/><line x1=\"130\" y1=\"120\" x2=\"130\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"130\" y1=\"120\" x2=\"212\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><circle cx=\"130\" cy=\"120\" r=\"3.4\" fill=\"#6366f1\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"48\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"48\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"120\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"48\" cy=\"120\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"30.5\" y=\"19.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"32.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">A</text><rect x=\"214.5\" y=\"19.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"222.0\" y=\"32.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">B</text><rect x=\"214.5\" y=\"203.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"222.0\" y=\"216.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">C</text><rect x=\"30.5\" y=\"203.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"216.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">D</text><rect x=\"122.5\" y=\"17.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"30.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">E</text><rect x=\"216.5\" y=\"111.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"224.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">F</text><rect x=\"122.5\" y=\"206.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"219.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">G</text><rect x=\"28.5\" y=\"111.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">H</text><rect x=\"163.5\" y=\"123.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"171.0\" y=\"136.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">r</text></svg>"
+          },
+          "options": [
+            "\\(r^2 < \\pi r^2 < 2r^2\\)",
+            "\\(2r^2 < \\pi r^2 < 4r^2\\)",
+            "\\(2r^2 < \\pi r^2 < 8r^2\\)",
+            "\\(\\sqrt{2}r^2 < \\pi r^2 < 4r^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the side length of inscribed square \\(EFGH\\) using Pythagoras' theorem on right triangle \\(\\triangle OEF\\) (legs \\(r\\) and \\(r\\)), and note that circumscribed square \\(ABCD\\) has side length equal to the diameter \\(2r\\).",
+          "keyPoints": [
+            {
+              "text": "inscribed square \\(EFGH\\)",
+              "note": "Side \\(EF = \\sqrt{r^2 + r^2} = \\sqrt{2}r\\), so its area is \\((\\sqrt{2}r)^2 = 2r^2\\)."
+            },
+            {
+              "text": "circumscribed square \\(ABCD\\)",
+              "note": "Side length equals the circle diameter \\(2r\\), so its area is \\((2r)^2 = 4r^2\\)."
+            },
+            {
+              "text": "2 < \\pi < 4",
+              "note": "Dividing \\(2r^2 < \\pi r^2 < 4r^2\\) by \\(r^2 > 0\\) yields \\(2 < \\pi < 4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the inscribed square \\(EFGH\\) (highlighted in green): right-angled \\(\\triangle OEF\\) (red) has legs \\(OE = r\\) and \\(OF = r\\). Apply Pythagoras' theorem to find side \\(EF\\).",
+              "work": "EF = \\sqrt{r^2 + r^2} = \\sqrt{2r^2} = \\sqrt{2}r",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"48\" y=\"38\" width=\"164\" height=\"164\" fill=\"#fdf2eb\" stroke=\"#7c2d12\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"120\" r=\"82\" fill=\"#ffffff\" fill-opacity=\"0.55\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"130,38 212,120 130,202 48,120\" fill=\"rgba(22,163,74,0.22)\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"130\" y1=\"120\" x2=\"130\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"130\" y1=\"120\" x2=\"212\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,4\"/><polygon points=\"130,120 130,38 212,120\" fill=\"rgba(239,68,68,0.18)\" stroke=\"none\"/><rect x=\"130\" y=\"110\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"38\" x2=\"212\" y2=\"120\" stroke=\"#15803d\" stroke-width=\"2.8\"/><rect x=\"110.6\" y=\"71.0\" width=\"14.7\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"83.1\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12\" fill=\"#b91c1c\">r</text><rect x=\"166.1\" y=\"67.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"183.0\" y=\"78.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">√2 r</text><circle cx=\"130\" cy=\"120\" r=\"3.4\" fill=\"#6366f1\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"48\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"48\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"120\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"48\" cy=\"120\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"30.5\" y=\"19.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"32.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">A</text><rect x=\"214.5\" y=\"19.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"222.0\" y=\"32.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">B</text><rect x=\"214.5\" y=\"203.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"222.0\" y=\"216.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">C</text><rect x=\"30.5\" y=\"203.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"216.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">D</text><rect x=\"122.5\" y=\"17.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"30.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">E</text><rect x=\"216.5\" y=\"111.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"224.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">F</text><rect x=\"122.5\" y=\"206.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"219.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">G</text><rect x=\"28.5\" y=\"111.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">H</text><rect x=\"163.5\" y=\"123.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"171.0\" y=\"136.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">r</text></svg>"
+              }
+            },
+            {
+              "explain": "Square the side length \\(EF\\) to find the area of the inscribed square \\(EFGH\\).",
+              "work": "A_1 = (\\sqrt{2}r)^2 = 2r^2"
+            },
+            {
+              "explain": "Focus on the circumscribed square \\(ABCD\\) (highlighted in blue): each side equals the circle diameter \\(2r\\), so compute its area.",
+              "work": "A_2 = (2r) \\times (2r) = 4r^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 240\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"48\" y=\"38\" width=\"164\" height=\"164\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"130\" cy=\"120\" r=\"82\" fill=\"#ffffff\" fill-opacity=\"0.55\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"130,38 212,120 130,202 48,120\" fill=\"rgba(194,65,12,0.14)\" stroke=\"#7c2d12\" stroke-width=\"2\"/><line x1=\"130\" y1=\"120\" x2=\"130\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"130\" y1=\"120\" x2=\"212\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><rect x=\"119.0\" y=\"15.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"130.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">2r</text><rect x=\"219.0\" y=\"111.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"230.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">2r</text><circle cx=\"130\" cy=\"120\" r=\"3.4\" fill=\"#6366f1\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"48\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"48\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"38\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"212\" cy=\"120\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"130\" cy=\"202\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"48\" cy=\"120\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"30.5\" y=\"19.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"32.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">A</text><rect x=\"214.5\" y=\"19.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"222.0\" y=\"32.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">B</text><rect x=\"214.5\" y=\"203.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"222.0\" y=\"216.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">C</text><rect x=\"30.5\" y=\"203.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"38.0\" y=\"216.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">D</text><rect x=\"122.5\" y=\"206.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"219.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">G</text><rect x=\"28.5\" y=\"111.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">H</text><rect x=\"163.5\" y=\"123.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"171.0\" y=\"136.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">r</text></svg>"
+              }
+            },
+            {
+              "explain": "Since the inscribed square lies inside the circle, which lies inside the circumscribed square, write the area inequality and divide by \\(r^2 > 0\\) to prove \\(2 < \\pi < 4\\).",
+              "work": "2r^2 < \\pi r^2 < 4r^2 \\implies 2 < \\pi < 4"
             }
           ],
           "timeLimit": 60,

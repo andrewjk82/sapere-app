@@ -3751,6 +3751,59 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secB-q3",
+          "type": "mc",
+          "stem": "Find the area of the rhombus \\(ABCD\\) shown below, given that \\(AC = 4\\text{ cm}\\) and \\(BD = 7\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 175\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><polygon points=\"56,144 122,34 226,34 160,144\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.9\"/><line x1=\"84.3\" y1=\"86.2\" x2=\"93.7\" y2=\"91.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"28.5\" x2=\"174.0\" y2=\"39.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"197.7\" y1=\"91.8\" x2=\"188.3\" y2=\"86.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"149.5\" x2=\"108.0\" y2=\"138.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"144\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"122\" cy=\"34\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"226\" cy=\"34\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"144\" r=\"3\" fill=\"#0f172a\"/><rect x=\"35.4\" y=\"139.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"43.0\" y=\"152.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">A</text><rect x=\"110.4\" y=\"11.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"24.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">B</text><rect x=\"228.4\" y=\"15.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"236.0\" y=\"28.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">C</text><rect x=\"164.4\" y=\"140.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"172.0\" y=\"153.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">D</text></svg>"
+          },
+          "options": [
+            "\\(28\\text{ cm}^2\\)",
+            "\\(11\\text{ cm}^2\\)",
+            "\\(7\\text{ cm}^2\\)",
+            "\\(14\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "All four sides have equal tick marks, so \\(ABCD\\) is a rhombus. Its area is half the product of its two diagonals: \\(A = \\frac{1}{2} \\times AC \\times BD\\).",
+          "keyPoints": [
+            {
+              "text": "rhombus",
+              "note": "A quadrilateral with four equal sides is a rhombus; its diagonals bisect each other at right angles."
+            },
+            {
+              "text": "AC = 4\\text{ cm}",
+              "note": "\\(AC\\) is the first diagonal (\\(x = 4\\text{ cm}\\))."
+            },
+            {
+              "text": "BD = 7\\text{ cm}",
+              "note": "\\(BD\\) is the second diagonal (\\(y = 7\\text{ cm}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two diagonals \\(AC = 4\\text{ cm}\\) (blue) and \\(BD = 7\\text{ cm}\\) (red) of the rhombus \\(ABCD\\).",
+              "work": "x = AC = 4\\text{ cm}, \\quad y = BD = 7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 175\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><polygon points=\"56,144 122,34 226,34 160,144\" fill=\"rgba(37,99,235,0.08)\" stroke=\"#0f172a\" stroke-width=\"1.9\"/><line x1=\"84.3\" y1=\"86.2\" x2=\"93.7\" y2=\"91.8\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"174.0\" y1=\"28.5\" x2=\"174.0\" y2=\"39.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"197.7\" y1=\"91.8\" x2=\"188.3\" y2=\"86.2\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"108.0\" y1=\"149.5\" x2=\"108.0\" y2=\"138.5\" stroke=\"#1e293b\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"144\" x2=\"226\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><line x1=\"122\" y1=\"34\" x2=\"160\" y2=\"144\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><circle cx=\"141\" cy=\"89\" r=\"3\" fill=\"#0f172a\"/><rect x=\"145.0\" y=\"55.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"178.0\" y=\"66.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">AC = 4 cm</text><rect x=\"71.0\" y=\"106.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"104.0\" y=\"117.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">BD = 7 cm</text><circle cx=\"56\" cy=\"144\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"122\" cy=\"34\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"226\" cy=\"34\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"144\" r=\"3\" fill=\"#0f172a\"/><rect x=\"35.4\" y=\"139.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"43.0\" y=\"152.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">A</text><rect x=\"110.4\" y=\"11.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"24.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">B</text><rect x=\"228.4\" y=\"15.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"236.0\" y=\"28.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">C</text><rect x=\"164.4\" y=\"140.5\" width=\"15.3\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"172.0\" y=\"153.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"13\" fill=\"#1e293b\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a rhombus in terms of its diagonals \\(x\\) and \\(y\\).",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute \\(x = 4\\) and \\(y = 7\\) into the formula.",
+              "work": "A = \\frac{1}{2} \\times 4 \\times 7"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{1}{2} \\times 28 = 14\\) and include square centimetres.",
+              "work": "A = 14\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6385,6 +6438,62 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secB-q6",
+          "type": "mc",
+          "stem": "Consider a \\(75\\text{ m}\\) long semi-circular tunnel that has been built to fit \\(4\\) lanes of traffic. Each lane is \\(3.5\\text{ m}\\) wide. An even layer of concrete, \\(2\\text{ m}\\) thick, is used to line the tunnel so that it is well supported. Find the exact volume of concrete lining that was used to make this tunnel.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"178\" x2=\"256\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 85.7,121.3 L 183.7,45.3 A 72,72 0 0,1 300,102 L 202,178 A 72,72 0 0,0 85.7,121.3 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 58,178 A 72,72 0 0,1 202,178 L 184,178 A 54,54 0 0,0 76,178 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"103\" y1=\"178\" x2=\"145\" y2=\"145.66\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"6,5\"/><line x1=\"130\" y1=\"178\" x2=\"188\" y2=\"133.34\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"157\" y1=\"178\" x2=\"199\" y2=\"145.66\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"6,5\"/></svg>"
+          },
+          "options": [
+            "\\(2\\,400\\pi\\text{ m}^3\\)",
+            "\\(600\\pi\\text{ m}^3\\)",
+            "\\(1\\,200\\pi\\text{ m}^3\\)",
+            "\\(1\\,500\\pi\\text{ m}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Four \\(3.5\\text{ m}\\) lanes give an inner diameter of \\(14\\text{ m}\\), so inner radius \\(r = 7\\text{ m}\\). Adding \\(2\\text{ m}\\) of concrete gives outer radius \\(R = 9\\text{ m}\\). Subtract the inner half-cylinder from the outer half-cylinder.",
+          "keyPoints": [
+            {
+              "text": "4\\) lanes of traffic. Each lane is \\(3.5\\text{ m}\\) wide",
+              "note": "Inner diameter \\(= 4 \\times 3.5 = 14\\text{ m}\\), so inner radius \\(r = 7\\text{ m}\\)."
+            },
+            {
+              "text": "2\\text{ m}\\) thick",
+              "note": "Outer radius \\(R = r + 2 = 7 + 2 = 9\\text{ m}\\)."
+            },
+            {
+              "text": "75\\text{ m}\\) long",
+              "note": "The length (height) of both half-cylinders is \\(h = 75\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the inner diameter from the \\(4\\) traffic lanes, then halve it to get the inner radius \\(r\\) (blue), and add the \\(2\\text{ m}\\) concrete thickness to get the outer radius \\(R\\) (red).",
+              "work": "d = 4 \\times 3.5 = 14\\text{ m} \\implies r = 7\\text{ m}, \\quad R = 7 + 2 = 9\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"178\" x2=\"256\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 85.7,121.3 L 183.7,45.3 A 72,72 0 0,1 300,102 L 202,178 A 72,72 0 0,0 85.7,121.3 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 58,178 A 72,72 0 0,1 202,178 L 184,178 A 54,54 0 0,0 76,178 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"103\" y1=\"178\" x2=\"145\" y2=\"145.66\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"6,5\"/><line x1=\"130\" y1=\"178\" x2=\"188\" y2=\"133.34\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"157\" y1=\"178\" x2=\"199\" y2=\"145.66\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"6,5\"/><line x1=\"130\" y1=\"178\" x2=\"184\" y2=\"178\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"130\" y1=\"178\" x2=\"130\" y2=\"106\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><circle cx=\"130\" cy=\"178\" r=\"3.2\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"186.3\" width=\"53.1\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"157.0\" y=\"197.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">r = 7 m</text><rect x=\"77.5\" y=\"132.3\" width=\"53.1\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"104.0\" y=\"143.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">R = 9 m</text><rect x=\"150.3\" y=\"114.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#64748b\" stroke-width=\"1\"/><text x=\"182.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">2 m thick</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the volume of the concrete lining (shaded blue ring extruded over \\(h = 75\\text{ m}\\)) as the outer half-cylinder minus the inner half-cylinder.",
+              "work": "V = \\frac{1}{2}\\pi R^2 h - \\frac{1}{2}\\pi r^2 h = \\frac{1}{2}\\pi (R^2 - r^2) h",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"28\" y1=\"178\" x2=\"256\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 85.7,121.3 L 183.7,45.3 A 72,72 0 0,1 300,102 L 202,178 A 72,72 0 0,0 85.7,121.3 Z\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 58,178 A 72,72 0 0,1 202,178 L 184,178 A 54,54 0 0,0 76,178 Z\" fill=\"rgba(37,99,235,0.34)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"103\" y1=\"178\" x2=\"145\" y2=\"145.66\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"6,5\"/><line x1=\"130\" y1=\"178\" x2=\"188\" y2=\"133.34\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"157\" y1=\"178\" x2=\"199\" y2=\"145.66\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"6,5\"/><line x1=\"210\" y1=\"178\" x2=\"308\" y2=\"102\" stroke=\"#15803d\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"237.1\" y=\"144.0\" width=\"61.8\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"268.0\" y=\"156.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#15803d\">h = 75 m</text><rect x=\"30.5\" y=\"190.5\" width=\"199.0\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"130.0\" y=\"201.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">Concrete ring: R = 9 m, r = 7 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(R = 9\\), \\(r = 7\\), and \\(h = 75\\) into the formula.",
+              "work": "V = \\frac{1}{2}\\pi (9^2 - 7^2)(75) = \\frac{1}{2}\\pi (81 - 49)(75) = \\frac{1}{2}\\pi (32)(75)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{2} \\times 32 = 16\\), then \\(16 \\times 75 = 1\\,200\\) (which is approximately \\(3\\,769.91\\text{ m}^3\\)).",
+              "work": "V = 16 \\times 75\\pi = 1\\,200\\pi\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6970,6 +7079,58 @@
             {
               "explain": "Add the outer and inner surface areas.",
               "work": "\\text{SA} = 432 + 216 = 648\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secB-q4",
+          "type": "mc",
+          "stem": "Find the surface area of the trapezoidal prism shown below (top parallel side \\(37\\text{ cm}\\), bottom parallel side \\(20\\text{ cm}\\), perpendicular height \\(14\\text{ cm}\\), slanted sides \\(17\\text{ cm}\\) and \\(16\\text{ cm}\\), and length \\(48\\text{ cm}\\)). All measurements are in centimetres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><polygon points=\"44,82 178,100 304,44 170,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"178,100 304,44 274,102 148,158\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"44,82 178,100 148,158 80,149\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polyline points=\"107,87 115,91 106,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"109,149 117,154 108,156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"94\" y1=\"89\" x2=\"94\" y2=\"151\" stroke=\"#334155\" stroke-width=\"1.4\"/><polyline points=\"94,143 102,144 102,152\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><rect x=\"93.0\" y=\"35.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">48</text><rect x=\"105.0\" y=\"70.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"83.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">37</text><rect x=\"38.0\" y=\"113.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"49.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">17</text><rect x=\"95.0\" y=\"111.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"106.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">14</text><rect x=\"141.0\" y=\"115.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"152.0\" y=\"128.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">16</text><line x1=\"80\" y1=\"160\" x2=\"148\" y2=\"169\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"156\" x2=\"80\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"148\" y1=\"165\" x2=\"148\" y2=\"173\" stroke=\"#334155\" stroke-width=\"1.2\"/><rect x=\"103.0\" y=\"157.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"114.0\" y=\"170.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">20</text></svg>"
+          },
+          "options": [
+            "\\(5\\,118\\text{ cm}^2\\)",
+            "\\(4\\,719\\text{ cm}^2\\)",
+            "\\(4\\,320\\text{ cm}^2\\)",
+            "\\(5\\,517\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the areas of the two identical trapezoidal ends (\\(2 \\times \\frac{1}{2}(a + b)h\\)) and the four rectangular side faces (perimeter of trapezium \\(\\times 48\\)).",
+          "keyPoints": [
+            {
+              "text": "surface area",
+              "note": "Total surface area \\(= 2 \\times \\text{trapezium area} + \\text{trapezium perimeter} \\times \\text{length}\\)."
+            },
+            {
+              "text": "length \\(48\\text{ cm}\\)",
+              "note": "All four rectangular lateral faces share the same length of \\(48\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the combined area of the two identical trapezoidal end faces (highlighted in green) with parallel sides \\(a = 37\\text{ cm}\\), \\(b = 20\\text{ cm}\\), and height \\(h = 14\\text{ cm}\\).",
+              "work": "A_1 = 2 \\times \\frac{14}{2}(20 + 37) = 14 \\times 57 = 798\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><polygon points=\"44,82 178,100 304,44 170,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"178,100 304,44 274,102 148,158\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"44,82 178,100 148,158 80,149\" fill=\"rgba(22,163,74,0.22)\" stroke=\"#15803d\" stroke-width=\"2.4\"/><polyline points=\"107,87 115,91 106,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"109,149 117,154 108,156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"94\" y1=\"89\" x2=\"94\" y2=\"151\" stroke=\"#15803d\" stroke-width=\"2.2\"/><polyline points=\"94,143 102,144 102,152\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"1.3\"/><rect x=\"93.0\" y=\"35.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">48</text><rect x=\"105.0\" y=\"70.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"83.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">37</text><rect x=\"38.0\" y=\"113.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"49.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">17</text><rect x=\"95.0\" y=\"111.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"106.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">14</text><rect x=\"141.0\" y=\"115.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"152.0\" y=\"128.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">16</text><line x1=\"80\" y1=\"160\" x2=\"148\" y2=\"169\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"156\" x2=\"80\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"148\" y1=\"165\" x2=\"148\" y2=\"173\" stroke=\"#334155\" stroke-width=\"1.2\"/><rect x=\"103.0\" y=\"157.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"114.0\" y=\"170.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">20</text><rect x=\"180.0\" y=\"160.3\" width=\"123.9\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"242.0\" y=\"171.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">2 trapezoidal ends</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the perimeter of the trapezoidal cross-section so we can compute the four rectangular lateral faces (highlighted in blue/amber) of length \\(48\\text{ cm}\\).",
+              "work": "P = 37 + 16 + 20 + 17 = 90\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><polygon points=\"44,82 178,100 304,44 170,26\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"178,100 304,44 274,102 148,158\" fill=\"rgba(245,158,11,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"44,82 178,100 148,158 80,149\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polyline points=\"107,87 115,91 106,94\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polyline points=\"109,149 117,154 108,156\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"94\" y1=\"89\" x2=\"94\" y2=\"151\" stroke=\"#334155\" stroke-width=\"1.4\"/><polyline points=\"94,143 102,144 102,152\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.3\"/><rect x=\"93.0\" y=\"35.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"104.0\" y=\"48.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">48</text><rect x=\"105.0\" y=\"70.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"83.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">37</text><rect x=\"38.0\" y=\"113.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"49.0\" y=\"126.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b45309\">17</text><rect x=\"95.0\" y=\"111.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"106.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">14</text><rect x=\"141.0\" y=\"115.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"152.0\" y=\"128.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b45309\">16</text><line x1=\"80\" y1=\"160\" x2=\"148\" y2=\"169\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"156\" x2=\"80\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"148\" y1=\"165\" x2=\"148\" y2=\"173\" stroke=\"#334155\" stroke-width=\"1.2\"/><rect x=\"103.0\" y=\"157.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"114.0\" y=\"170.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">20</text><rect x=\"147.8\" y=\"160.3\" width=\"188.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"242.0\" y=\"171.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">4 rectangular faces (L = 48)</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply the cross-section perimeter by the prism length \\(48\\text{ cm}\\) to get the total area of the four rectangular faces.",
+              "work": "A_2 = 90 \\times 48 = 4\\,320\\text{ cm}^2"
+            },
+            {
+              "explain": "Add the two trapezoidal ends and the four rectangular faces to obtain the total surface area.",
+              "work": "SA = 798 + 4\\,320 = 5\\,118\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -8315,6 +8476,92 @@
             {
               "explain": "State the volume in \\(\\text{m}^3\\).",
               "work": "4\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secB-q1",
+          "type": "mc",
+          "stem": "Convert \\(4.65\\) hectares to square metres.",
+          "options": [
+            "\\(4\\,650\\text{ m}^2\\)",
+            "\\(46\\,500\\text{ m}^2\\)",
+            "\\(465\\,000\\text{ m}^2\\)",
+            "\\(465\\text{ m}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Recall that \\(1\\text{ hectare (ha)} = 100\\text{ m} \\times 100\\text{ m} = 10\\,000\\text{ m}^2\\), so multiply by \\(10\\,000\\).",
+          "keyPoints": [
+            {
+              "text": "4.65",
+              "note": "Multiply \\(4.65\\) by \\(10\\,000\\) by shifting the decimal point \\(4\\) places to the right."
+            },
+            {
+              "text": "hectares to square metres",
+              "note": "\\(1\\text{ ha} = 10\\,000\\text{ m}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the area conversion between hectares and square metres: a hectare is a \\(100\\text{ m} \\times 100\\text{ m}\\) square.",
+              "work": "1\\text{ ha} = 100 \\times 100 = 10\\,000\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply \\(4.65\\) hectares by \\(10\\,000\\) to convert to square metres.",
+              "work": "4.65\\text{ ha} = 4.65 \\times 10\\,000\\text{ m}^2"
+            },
+            {
+              "explain": "Move the decimal point \\(4\\) places to the right: \\(4.65 \\to 46.5 \\to 465 \\to 4650 \\to 46\\,500\\).",
+              "work": "4.65 \\times 10\\,000 = 46\\,500"
+            },
+            {
+              "explain": "State the converted area with the correct units.",
+              "work": "= 46\\,500\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs17-y8-t3-secB-q2",
+          "type": "mc",
+          "stem": "Convert \\(3\\,300\\,000\\text{ mL}\\) to cubic metres.",
+          "options": [
+            "\\(33\\text{ m}^3\\)",
+            "\\(0.33\\text{ m}^3\\)",
+            "\\(3.3\\text{ m}^3\\)",
+            "\\(3\\,300\\text{ m}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Use \\(1\\text{ mL} = 1\\text{ cm}^3\\) and \\(1\\text{ m}^3 = 100^3\\text{ cm}^3 = 1\\,000\\,000\\text{ cm}^3\\) (or \\(1\\text{ m}^3 = 1000\\text{ L}\\)).",
+          "keyPoints": [
+            {
+              "text": "3\\,300\\,000\\text{ mL}",
+              "note": "Since \\(1\\text{ mL} = 1\\text{ cm}^3\\), this equals \\(3\\,300\\,000\\text{ cm}^3\\)."
+            },
+            {
+              "text": "cubic metres",
+              "note": "\\(1\\text{ m}^3 = 1\\,000\\,000\\text{ cm}^3 = 1\\,000\\,000\\text{ mL}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First convert millilitres to cubic centimetres using \\(1\\text{ mL} = 1\\text{ cm}^3\\).",
+              "work": "3\\,300\\,000\\text{ mL} = 3\\,300\\,000\\text{ cm}^3"
+            },
+            {
+              "explain": "Find how many cubic centimetres are in \\(1\\text{ m}^3\\): since \\(1\\text{ m} = 100\\text{ cm}\\), cube \\(100\\).",
+              "work": "1\\text{ m}^3 = 100^3\\text{ cm}^3 = 1\\,000\\,000\\text{ cm}^3"
+            },
+            {
+              "explain": "Divide \\(3\\,300\\,000\\text{ cm}^3\\) by \\(1\\,000\\,000\\) to convert to cubic metres.",
+              "work": "\\frac{3\\,300\\,000}{1\\,000\\,000} = 3.3"
+            },
+            {
+              "explain": "Write the final answer with units.",
+              "work": "= 3.3\\text{ m}^3"
             }
           ],
           "timeLimit": 60,
