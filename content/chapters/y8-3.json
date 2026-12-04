@@ -7105,6 +7105,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q3-ii",
+          "type": "mc",
+          "stem": "Write \\(\\frac{2}{x}\\) in index form.",
+          "options": [
+            "\\(x^{-2}\\)",
+            "\\(2x^{-1}\\)",
+            "\\((2x)^{-1}\\)",
+            "\\(2^{-1}x\\)"
+          ],
+          "answer": 1,
+          "hint": "Use 1/x = x^(−1). Only x is in the denominator, so the negative index applies ONLY to x, not to 2!",
+          "keyPoints": [
+            {
+              "text": "in index form",
+              "note": "Move \\(x\\) from the denominator to the numerator with exponent \\(-1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the constant factor \\(2\\) from the fraction \\(\\frac{1}{x}\\).",
+              "work": "\\frac{2}{x} = 2 \\times \\frac{1}{x}"
+            },
+            {
+              "explain": "Apply the negative index law \\(\\frac{1}{a^n} = a^{-n}\\) to \\(\\frac{1}{x}\\).",
+              "work": "\\frac{1}{x} = x^{-1}"
+            },
+            {
+              "explain": "Combine the coefficient \\(2\\) and \\(x^{-1}\\).",
+              "work": "2 \\times x^{-1} = 2x^{-1}"
+            },
+            {
+              "explain": "Note that \\((2x)^{-1} = \\frac{1}{2x} \\neq \\frac{2}{x}\\), so no brackets are used.",
+              "work": "2x^{-1}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q3-iii",
+          "type": "mc",
+          "stem": "Write down the value of \\(\\left(\\frac{27}{64}\\right)^{-\\frac{1}{3}}\\), giving your answer in simplified fraction form.",
+          "options": [
+            "\\(-\\frac{3}{4}\\)",
+            "\\(\\frac{64}{27}\\)",
+            "\\(\\frac{4}{3}\\)",
+            "\\(\\frac{3}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "First use the negative index to flip the fraction to (64/27)^(1/3), then take the cube root of both 64 (4) and 27 (3).",
+          "keyPoints": [
+            {
+              "text": "\\(\\left(\\frac{27}{64}\\right)^{-\\frac{1}{3}}\\)",
+              "note": "Negative power takes the reciprocal; power \\(\\frac{1}{3}\\) takes the cube root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the negative index law to flip the fraction and make the exponent positive.",
+              "work": "\\left(\\frac{27}{64}\\right)^{-\\frac{1}{3}} = \\left(\\frac{64}{27}\\right)^{\\frac{1}{3}}"
+            },
+            {
+              "explain": "Rewrite the power \\(\\frac{1}{3}\\) as a cube root.",
+              "work": "\\sqrt[3]{\\frac{64}{27}} = \\frac{\\sqrt[3]{64}}{\\sqrt[3]{27}}"
+            },
+            {
+              "explain": "Evaluate both cube roots: \\(4^3 = 64\\) and \\(3^3 = 27\\).",
+              "work": "\\sqrt[3]{64} = 4, \\quad \\sqrt[3]{27} = 3"
+            },
+            {
+              "explain": "Write the simplified fraction.",
+              "work": "\\frac{4}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8a-iv",
+          "type": "mc",
+          "stem": "Solve \\(3^x = \\frac{1}{9}\\) for \\(x\\).",
+          "options": [
+            "\\(x = \\frac{1}{2}\\)",
+            "\\(x = -2\\)",
+            "\\(x = 2\\)",
+            "\\(x = -3\\)"
+          ],
+          "answer": 1,
+          "hint": "Rewrite 1/9 as a power of 3: 1/9 = 1/3² = 3^(−2), then equate the exponents.",
+          "keyPoints": [
+            {
+              "text": "\\(3^x = \\frac{1}{9}\\)",
+              "note": "Write both sides with the same base 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(9\\) as \\(3^2\\).",
+              "work": "3^x = \\frac{1}{3^2}"
+            },
+            {
+              "explain": "Apply the negative index law \\(\\frac{1}{a^n} = a^{-n}\\).",
+              "work": "3^x = 3^{-2}"
+            },
+            {
+              "explain": "Because the bases are equal (both \\(3\\)), equate the exponents.",
+              "work": "x = -2"
+            },
+            {
+              "explain": "Check: \\(3^{-2} = \\frac{1}{3^2} = \\frac{1}{9}\\).",
+              "work": "x = -2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

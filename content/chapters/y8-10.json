@@ -4295,6 +4295,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-vii",
+          "type": "mc",
+          "stem": "Convert \\(27\\text{ m/s}\\) to kilometres per hour.",
+          "options": [
+            "\\(162\\text{ km/h}\\)",
+            "\\(972\\text{ km/h}\\)",
+            "\\(7.5\\text{ km/h}\\)",
+            "\\(97.2\\text{ km/h}\\)"
+          ],
+          "answer": 3,
+          "hint": "To convert m/s to km/h, multiply by 3600 (seconds in an hour) and divide by 1000 (metres in a km)—which is the same as multiplying by 3.6!",
+          "keyPoints": [
+            {
+              "text": "\\(27\\text{ m/s}\\) to kilometres per hour",
+              "note": "Multiply by \\(3.6\\) (since \\(\\frac{3600}{1000} = 3.6\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the distance travelled in \\(1\\text{ hour}\\) (\\(3600\\text{ seconds}\\)) in metres.",
+              "work": "27 \\times 3600 = 97\\,200\\text{ m}"
+            },
+            {
+              "explain": "Convert metres to kilometres by dividing by \\(1000\\).",
+              "work": "97\\,200 \\div 1000 = 97.2\\text{ km}"
+            },
+            {
+              "explain": "Notice the shortcut: \\(27 \\times 3.6 = 97.2\\).",
+              "work": "27 \\times 3.6 = 97.2"
+            },
+            {
+              "explain": "State the speed in \\(\\text{km/h}\\).",
+              "work": "97.2\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6198,6 +6237,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-i",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(12 : 9\\).",
+          "options": [
+            "\\(4 : 3\\)",
+            "\\(3 : 4\\)",
+            "\\(6 : 3\\)",
+            "\\(2 : 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor of 12 and 9 (which is 3) and divide both parts by 3.",
+          "keyPoints": [
+            {
+              "text": "\\(12 : 9\\)",
+              "note": "Divide both numbers by \\(\\text{HCF}(12, 9) = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(12\\) and \\(9\\).",
+              "work": "\\text{HCF}(12, 9) = 3"
+            },
+            {
+              "explain": "Divide the first term by \\(3\\).",
+              "work": "12 \\div 3 = 4"
+            },
+            {
+              "explain": "Divide the second term by \\(3\\).",
+              "work": "9 \\div 3 = 3"
+            },
+            {
+              "explain": "Write the simplified ratio in the same order.",
+              "work": "4 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-iii",
+          "type": "mc",
+          "stem": "If \\(3 : 5 = 4 : x\\), find \\(x\\) as a simplified fraction.",
+          "options": [
+            "\\(3\\frac{3}{4}\\)",
+            "\\(6\\frac{1}{3}\\)",
+            "\\(6\\frac{2}{3}\\)",
+            "\\(2\\frac{2}{5}\\)"
+          ],
+          "answer": 2,
+          "hint": "Rewrite the ratio equality as fractions: 3/5 = 4/x, cross-multiply to get 3x = 20, then divide by 3.",
+          "keyPoints": [
+            {
+              "text": "\\(3 : 5 = 4 : x\\)",
+              "note": "Write as equivalent fractions \\(\\frac{3}{5} = \\frac{4}{x}\\) and cross-multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the proportion as an equation of two fractions.",
+              "work": "\\frac{3}{5} = \\frac{4}{x}"
+            },
+            {
+              "explain": "Cross-multiply to clear the denominators.",
+              "work": "3 \\times x = 5 \\times 4 \\implies 3x = 20"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "x = \\frac{20}{3}"
+            },
+            {
+              "explain": "Express as a mixed numeral (note \\(\\frac{20}{3} = 6\\frac{2}{3}\\)).",
+              "work": "x = 6\\frac{2}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-v",
+          "type": "mc",
+          "stem": "The numbers \\(18, 12, x\\) are in continued proportion (meaning \\(18 : 12 = 12 : x\\)). Find \\(x\\).",
+          "options": [
+            "\\(6\\)",
+            "\\(8\\)",
+            "\\(9\\)",
+            "\\(10\\)"
+          ],
+          "answer": 1,
+          "hint": "Write 18/12 = 12/x, cross-multiply to get 18x = 144, then divide by 18.",
+          "keyPoints": [
+            {
+              "text": "\\(18 : 12 = 12 : x\\)",
+              "note": "Cross-multiply \\(\\frac{18}{12} = \\frac{12}{x}\\) to solve for \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the continued proportion as an equality of two fractions.",
+              "work": "\\frac{18}{12} = \\frac{12}{x}"
+            },
+            {
+              "explain": "Simplify the left-hand fraction by dividing top and bottom by \\(6\\).",
+              "work": "\\frac{3}{2} = \\frac{12}{x}"
+            },
+            {
+              "explain": "Cross-multiply to solve for \\(x\\).",
+              "work": "3x = 2 \\times 12 = 24"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "x = \\frac{24}{3} = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7828,6 +7984,88 @@
             },
             {
               "explain": "Match with the given options.",
+              "work": "60\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-ii",
+          "type": "mc",
+          "stem": "Divide \\(\\$390\\) in the ratio \\(4 : 9\\).",
+          "options": [
+            "\\(\\$90\\) and \\(\\$300\\)",
+            "\\(\\$120\\) and \\(\\$270\\)",
+            "\\(\\$130\\) and \\(\\$260\\)",
+            "\\(\\$150\\) and \\(\\$240\\)"
+          ],
+          "answer": 1,
+          "hint": "Add the ratio parts (4 + 9 = 13), divide $390 by 13 to find 1 part ($30), then multiply by 4 and by 9.",
+          "keyPoints": [
+            {
+              "text": "ratio \\(4 : 9\\)",
+              "note": "Total parts = \\(4 + 9 = 13\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of equal parts in the ratio \\(4 : 9\\).",
+              "work": "4 + 9 = 13\\text{ parts}"
+            },
+            {
+              "explain": "Divide \\(\\$390\\) by \\(13\\) to find the value of \\(1\\) part.",
+              "work": "390 \\div 13 = 30"
+            },
+            {
+              "explain": "Multiply \\(30\\) by \\(4\\) and by \\(9\\) to get the two shares.",
+              "work": "4 \\times 30 = 120, \\quad 9 \\times 30 = 270"
+            },
+            {
+              "explain": "Check that both shares add back to \\(\\$390\\).",
+              "work": "120 + 270 = 390"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-iv",
+          "type": "mc",
+          "stem": "The wingspan of a World War II Spitfire was \\(12\\text{ metres}\\). A scale model is built on a scale of \\(1 : 20\\). What is the wingspan of the model?",
+          "options": [
+            "\\(6\\text{ cm}\\)",
+            "\\(240\\text{ cm}\\)",
+            "\\(0.06\\text{ m}\\)",
+            "\\(60\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide the real wingspan (12 m = 1200 cm) by 20 to find the model's wingspan.",
+          "keyPoints": [
+            {
+              "text": "scale of \\(1 : 20\\)",
+              "note": "The model is 20 times smaller than the real aircraft."
+            },
+            {
+              "text": "\\(12\\text{ metres}\\)",
+              "note": "Convert to centimetres (\\(1200\\text{ cm}\\)) or divide \\(12\\text{ m}\\) by 20 first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the actual wingspan from metres to centimetres using \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "12\\text{ m} = 1200\\text{ cm}"
+            },
+            {
+              "explain": "Because the scale is \\(1 : 20\\), divide the real length by \\(20\\).",
+              "work": "\\text{Model wingspan} = \\frac{1200}{20}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "1200 \\div 20 = 60\\text{ cm}"
+            },
+            {
+              "explain": "Check: \\(60\\text{ cm} = 0.6\\text{ m}\\), and \\(0.6 \\times 20 = 12\\text{ m}\\).",
               "work": "60\\text{ cm}"
             }
           ],
@@ -10536,6 +10774,49 @@
             {
               "explain": "Round to \\(2\\) decimal places. Since the third decimal digit is \\(1\\) (less than \\(5\\)), round down.",
               "work": "8.57\\text{ L/100 km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q1-vi",
+          "type": "mc",
+          "stem": "A tank is leaking water at a rate of \\(400\\text{ mL/h}\\). How much water does it leak in \\(138\\text{ minutes}\\)?",
+          "options": [
+            "\\(1.38\\text{ L}\\)",
+            "\\(920\\text{ mL}\\) (or \\(0.92\\text{ L}\\))",
+            "\\(552\\text{ mL}\\)",
+            "\\(840\\text{ mL}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 138 minutes into hours by dividing by 60 (138 ÷ 60 = 2.3 hours), then multiply by 400 mL/h.",
+          "keyPoints": [
+            {
+              "text": "\\(400\\text{ mL/h}\\)",
+              "note": "Rate is per hour, so convert minutes into hours first."
+            },
+            {
+              "text": "\\(138\\text{ minutes}\\)",
+              "note": "\\(138 \\div 60 = 2.3\\text{ hours}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(138\\text{ minutes}\\) into hours by dividing by \\(60\\).",
+              "work": "t = \\frac{138}{60} = 2.3\\text{ hours}"
+            },
+            {
+              "explain": "Multiply the leak rate (\\(400\\text{ mL/h}\\)) by the time in hours (\\(2.3\\text{ h}\\)).",
+              "work": "\\text{Water leaked} = 400 \\times 2.3"
+            },
+            {
+              "explain": "Evaluate the product in millilitres.",
+              "work": "400 \\times 2.3 = 920\\text{ mL}"
+            },
+            {
+              "explain": "Note that \\(920\\text{ mL} = 0.92\\text{ L}\\).",
+              "work": "920\\text{ mL} = 0.92\\text{ L}"
             }
           ],
           "timeLimit": 60,

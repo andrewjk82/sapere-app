@@ -5625,6 +5625,255 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4a-i",
+          "type": "mc",
+          "stem": "Given the scores \\(7, 1, 4, 3, 9, 8, 1, 7\\), find the range.",
+          "options": [
+            "\\(9\\)",
+            "\\(6\\)",
+            "\\(7\\)",
+            "\\(8\\)"
+          ],
+          "answer": 3,
+          "hint": "Range = highest score − lowest score. Identify the largest (9) and smallest (1) scores and subtract.",
+          "keyPoints": [
+            {
+              "text": "range",
+              "note": "Highest score minus lowest score."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the scores in ascending order to see the extremes clearly.",
+              "work": "1, 1, 3, 4, 7, 7, 8, 9"
+            },
+            {
+              "explain": "Identify the highest score (\\(9\\)) and the lowest score (\\(1\\)).",
+              "work": "\\text{Highest} = 9, \\quad \\text{Lowest} = 1"
+            },
+            {
+              "explain": "Subtract the lowest score from the highest score.",
+              "work": "\\text{Range} = 9 - 1"
+            },
+            {
+              "explain": "Evaluate the difference.",
+              "work": "8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4a-ii",
+          "type": "mc",
+          "stem": "Given the scores \\(7, 1, 4, 3, 9, 8, 1, 7\\), find the mode.",
+          "options": [
+            "\\(1\\) and \\(7\\) (bimodal)",
+            "\\(7\\) only",
+            "\\(1\\) only",
+            "\\(4\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many times each score appears. Both 1 and 7 appear twice (more than any other score), so the data is bimodal!",
+          "keyPoints": [
+            {
+              "text": "mode",
+              "note": "The most frequently occurring score(s); there can be more than one mode."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Order the scores so repeated values stand side by side.",
+              "work": "1, 1, 3, 4, 7, 7, 8, 9"
+            },
+            {
+              "explain": "Count the frequency of each distinct score.",
+              "work": "1 \\text{ (twice)},\\; 7 \\text{ (twice)},\\; \\text{all others (once)}"
+            },
+            {
+              "explain": "Both \\(1\\) and \\(7\\) tie for the highest frequency of \\(2\\).",
+              "work": "\\text{Modes} = 1 \\text{ and } 7"
+            },
+            {
+              "explain": "Therefore the data set is bimodal with modes \\(1\\) and \\(7\\).",
+              "work": "1 \\text{ and } 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4a-iii",
+          "type": "mc",
+          "stem": "Given the scores \\(7, 1, 4, 3, 9, 8, 1, 7\\), find the median.",
+          "options": [
+            "\\(6\\)",
+            "\\(5.5\\)",
+            "\\(5\\)",
+            "\\(4\\)"
+          ],
+          "answer": 1,
+          "hint": "First sort the 8 scores in ascending order! Since there is an even number of scores (8), average the 4th and 5th scores.",
+          "keyPoints": [
+            {
+              "text": "median",
+              "note": "Always order the scores from smallest to largest first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Sort all \\(8\\) scores in ascending order.",
+              "work": "1, 1, 3, 4, 7, 7, 8, 9"
+            },
+            {
+              "explain": "For \\(n = 8\\) scores, the median is halfway between the \\(4\\text{th}\\) and \\(5\\text{th}\\) scores.",
+              "work": "4\\text{th score} = 4, \\quad 5\\text{th score} = 7"
+            },
+            {
+              "explain": "Average the two middle scores.",
+              "work": "\\text{Median} = \\frac{4 + 7}{2} = \\frac{11}{2}"
+            },
+            {
+              "explain": "Write as a decimal or mixed number.",
+              "work": "5.5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4a-iv",
+          "type": "mc",
+          "stem": "Given the scores \\(7, 1, 4, 3, 9, 8, 1, 7\\), find the mean.",
+          "options": [
+            "\\(4.5\\)",
+            "\\(6\\)",
+            "\\(5\\)",
+            "\\(5.5\\)"
+          ],
+          "answer": 2,
+          "hint": "Add all 8 scores together (sum = 40), then divide by 8.",
+          "keyPoints": [
+            {
+              "text": "mean",
+              "note": "Sum of all scores divided by the number of scores (8)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all \\(8\\) scores together.",
+              "work": "7 + 1 + 4 + 3 + 9 + 8 + 1 + 7 = 40"
+            },
+            {
+              "explain": "Count the total number of scores.",
+              "work": "n = 8"
+            },
+            {
+              "explain": "Divide the sum by the number of scores.",
+              "work": "\\bar{x} = \\frac{40}{8}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "\\bar{x} = 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4b",
+          "type": "mc",
+          "stem": "Find the median score represented in the stem-and-leaf plot below.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"145\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"34\" x2=\"240\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"50\" y=\"27\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Stem</text><text x=\"160\" y=\"27\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Leaf</text><text x=\"50\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"96\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"115\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"134\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"153\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"172\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><line x1=\"20\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"96\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"115\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"134\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"153\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"172\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"191\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"84\" x2=\"240\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"96\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"115\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"134\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"153\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"172\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"191\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"210\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><line x1=\"20\" y1=\"108\" x2=\"240\" y2=\"108\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"96\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"115\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"134\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"132\" x2=\"240\" y2=\"132\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"150\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"96\" y=\"150\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text></svg>"
+          },
+          "options": [
+            "\\(37\\)",
+            "\\(41\\)",
+            "\\(38\\)",
+            "\\(39\\)"
+          ],
+          "answer": 3,
+          "hint": "Count all leaves (n = 22). Since n is even, the median is the average of the 11th (37) and 12th (41) values.",
+          "keyPoints": [
+            {
+              "text": "median score",
+              "note": "Find total leaves \\(n = 22\\), then average the 11th and 12th ordered values."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Count the total number of leaves across all five stems: \\(5 + 6 + 7 + 3 + 1 = 22\\).",
+              "work": "n = 22",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"145\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"34\" x2=\"240\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"50\" y=\"27\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Stem</text><text x=\"160\" y=\"27\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Leaf</text><text x=\"50\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><rect x=\"89\" y=\"41\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"96\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">2</text><rect x=\"108\" y=\"41\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"115\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">3</text><rect x=\"127\" y=\"41\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"134\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">5</text><rect x=\"146\" y=\"41\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"153\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">7</text><rect x=\"165\" y=\"41\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"172\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">8</text><line x1=\"20\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><rect x=\"89\" y=\"65\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"96\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">0</text><rect x=\"108\" y=\"65\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"115\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">1</text><rect x=\"127\" y=\"65\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"134\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">3</text><rect x=\"146\" y=\"65\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"153\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">3</text><rect x=\"165\" y=\"65\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#dbeafe\"/><text x=\"172\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">6</text><text x=\"191\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"84\" x2=\"240\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"96\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"115\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"134\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"153\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"172\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"191\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"210\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><line x1=\"20\" y1=\"108\" x2=\"240\" y2=\"108\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"96\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"115\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"134\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"132\" x2=\"240\" y2=\"132\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"150\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"96\" y=\"150\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the median position: \\(\\frac{22 + 1}{2} = 11.5\\), so average the \\(11\\text{th}\\) and \\(12\\text{th}\\) values.",
+              "work": "\\text{Median} = \\text{average of 11th and 12th}"
+            },
+            {
+              "explain": "Stem \\(2\\) has \\(5\\) values and stem \\(3\\) has \\(6\\) values (\\(5 + 6 = 11\\) total). Thus the \\(11\\text{th}\\) value is the last leaf in stem \\(3\\) (\\(37\\)) and the \\(12\\text{th}\\) value is the first leaf in stem \\(4\\) (\\(41\\)) (both highlighted in red).",
+              "work": "11\\text{th} = 37, \\quad 12\\text{th} = 41",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><rect x=\"20\" y=\"10\" width=\"220\" height=\"145\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"34\" x2=\"240\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"80\" y1=\"10\" x2=\"80\" y2=\"155\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"50\" y=\"27\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Stem</text><text x=\"160\" y=\"27\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Leaf</text><text x=\"50\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"96\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"115\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"134\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"153\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"172\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><line x1=\"20\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"96\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"115\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"134\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"153\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"172\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"184\" y=\"65\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#fecaca\"/><text x=\"191\" y=\"78\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"84\" x2=\"240\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><rect x=\"89\" y=\"89\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#fecaca\"/><text x=\"96\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"middle\">1</text><text x=\"115\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"134\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"153\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"172\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"191\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"210\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><line x1=\"20\" y1=\"108\" x2=\"240\" y2=\"108\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"96\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"115\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"134\" y=\"126\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"20\" y1=\"132\" x2=\"240\" y2=\"132\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"50\" y=\"150\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"96\" y=\"150\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text></svg>"
+              }
+            },
+            {
+              "explain": "Average \\(37\\) and \\(41\\) to find the median.",
+              "work": "\\text{Median} = \\frac{37 + 41}{2} = \\frac{78}{2} = 39"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4c",
+          "type": "mc",
+          "stem": "Complete the frequency distribution table below and find the mean.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"230\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"53\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Score (x)</text><text x=\"132\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Frequency (f)</text><text x=\"208\" y=\"28\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">fx</text><rect x=\"15\" y=\"36\" width=\"230\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"132\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"15\" y=\"60\" width=\"230\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"77\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"132\" y=\"77\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><rect x=\"15\" y=\"84\" width=\"230\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"101\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"132\" y=\"101\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><rect x=\"15\" y=\"108\" width=\"230\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"125\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"132\" y=\"125\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><rect x=\"92\" y=\"132\" width=\"153\" height=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"53\" y=\"149\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Total</text><line x1=\"92\" y1=\"10\" x2=\"92\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"172\" y1=\"10\" x2=\"172\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+          },
+          "options": [
+            "\\(5.625\\)",
+            "\\(5.5\\)",
+            "\\(6.0\\)",
+            "\\(5.75\\)"
+          ],
+          "answer": 0,
+          "hint": "Compute fx for each row (24, 55, 90, 56), find Σf = 40 and Σfx = 225, then divide 225 by 40.",
+          "keyPoints": [
+            {
+              "text": "find the mean",
+              "note": "Use \\(\\bar{x} = \\frac{\\sum fx}{\\sum f}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each score \\(x\\) by its frequency \\(f\\) to complete the \\(fx\\) column (shown in blue).",
+              "work": "4(6)=24,\\; 5(11)=55,\\; 6(15)=90,\\; 7(8)=56",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 165\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"165\" fill=\"#ffffff\"/><rect x=\"15\" y=\"10\" width=\"230\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"53\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Score (x)</text><text x=\"132\" y=\"28\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Frequency (f)</text><text x=\"208\" y=\"28\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">fx</text><rect x=\"15\" y=\"36\" width=\"230\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"132\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"208\" y=\"53\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">24</text><rect x=\"15\" y=\"60\" width=\"230\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"77\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"132\" y=\"77\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><text x=\"208\" y=\"77\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">55</text><rect x=\"15\" y=\"84\" width=\"230\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"101\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"132\" y=\"101\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">15</text><text x=\"208\" y=\"101\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">90</text><rect x=\"15\" y=\"108\" width=\"230\" height=\"24\" fill=\"#eff6ff\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"53\" y=\"125\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"132\" y=\"125\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"208\" y=\"125\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">56</text><rect x=\"92\" y=\"132\" width=\"153\" height=\"24\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"53\" y=\"149\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Total</text><text x=\"132\" y=\"149\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#b45309\" text-anchor=\"middle\">40</text><text x=\"208\" y=\"149\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"12\" fill=\"#b45309\" text-anchor=\"middle\">225</text><line x1=\"92\" y1=\"10\" x2=\"92\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><line x1=\"172\" y1=\"10\" x2=\"172\" y2=\"156\" stroke=\"#1e293b\" stroke-width=\"1.2\"/></svg>"
+              }
+            },
+            {
+              "explain": "Sum all frequencies to find \\(\\sum f\\).",
+              "work": "\\sum f = 6 + 11 + 15 + 8 = 40"
+            },
+            {
+              "explain": "Sum the \\(fx\\) column to find \\(\\sum fx\\).",
+              "work": "\\sum fx = 24 + 55 + 90 + 56 = 225"
+            },
+            {
+              "explain": "Divide \\(\\sum fx\\) by \\(\\sum f\\) to find the exact mean.",
+              "work": "\\bar{x} = \\frac{225}{40} = 5.625"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6294,6 +6543,48 @@
             {
               "explain": "Therefore, water level is an example of continuous data.",
               "work": "\\text{Continuous data}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q4d",
+          "type": "mc",
+          "stem": "When drawing a frequency histogram and frequency polygon on the same diagram for the data \\((x=4, f=6), (x=5, f=11), (x=6, f=15), (x=7, f=8)\\), which description is completely correct?",
+          "options": [
+            "A single smooth curve passing through \\((4, 6)\\) and \\((7, 8)\\) with no columns",
+            "Four adjacent columns of heights \\(6, 11, 15, 8\\) with a half-column gap before \\(4\\), and a polygon joining the top midpoints from \\((3, 0)\\) to \\((8, 0)\\)",
+            "Four separated columns with gaps between every bar, and a polygon starting at \\((4, 6)\\) and ending at \\((7, 8)\\) without touching the horizontal axis",
+            "Four columns of heights \\(24, 55, 90, 56\\) representing \\(fx\\) values"
+          ],
+          "answer": 1,
+          "hint": "A standard frequency histogram has touching columns with a half-column gap at the vertical axis, and the frequency polygon connects the top midpoints of each column and closes back to the horizontal axis at both ends.",
+          "keyPoints": [
+            {
+              "text": "frequency histogram and frequency polygon",
+              "note": "Columns touch with a half-column gap at the start; polygon joins column midpoints and returns to \\(f = 0\\) at both ends."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw the horizontal axis (Score) and vertical axis (Frequency up to \\(15\\)), leaving a half-column gap before the first column centred at \\(x = 4\\).",
+              "work": "\\text{Bars centred at } x = 4, 5, 6, 7",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 215\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><defs><marker id=\"arr4d\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"310\" height=\"215\" fill=\"#ffffff\"/><line x1=\"52\" y1=\"128\" x2=\"282\" y2=\"128\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"44\" y=\"132\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">5</text><line x1=\"52\" y1=\"82\" x2=\"282\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"44\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">10</text><line x1=\"52\" y1=\"36\" x2=\"282\" y2=\"36\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"44\" y=\"40\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">15</text><line x1=\"52\" y1=\"174\" x2=\"290\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-end=\"url(#arr4d)\"/><line x1=\"52\" y1=\"174\" x2=\"52\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-end=\"url(#arr4d)\"/><text x=\"18\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\" transform=\"rotate(-90 18 102)\">Frequency</text><text x=\"167\" y=\"206\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Score</text><rect x=\"73\" y=\"118.8\" width=\"42\" height=\"55.2\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"94\" y=\"189\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><rect x=\"115\" y=\"72.8\" width=\"42\" height=\"101.2\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"136\" y=\"189\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><rect x=\"157\" y=\"36.0\" width=\"42\" height=\"138.0\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"178\" y=\"189\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><rect x=\"199\" y=\"100.4\" width=\"42\" height=\"73.6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"220\" y=\"189\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><polyline points=\"52,174 94,118.8 136,72.8 178,36.0 220,100.4 262,174\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><circle cx=\"94\" cy=\"118.8\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"136\" cy=\"72.8\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"178\" cy=\"36.0\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"220\" cy=\"100.4\" r=\"3.5\" fill=\"#dc2626\"/></svg>"
+              }
+            },
+            {
+              "explain": "Draw four touching columns (blue) with heights matching the frequencies \\(6, 11, 15, 8\\).",
+              "work": "\\text{Heights: } 6, 11, 15, 8"
+            },
+            {
+              "explain": "Plot red dots at the midpoint of the top of each column: \\((4, 6), (5, 11), (6, 15), (7, 8)\\).",
+              "work": "\\text{Midpoints: } (4, 6), (5, 11), (6, 15), (7, 8)"
+            },
+            {
+              "explain": "Join the midpoints with straight line segments and anchor both ends to the horizontal axis at \\((3, 0)\\) (the origin/half-bar left) and \\((8, 0)\\).",
+              "work": "\\text{Polygon closes at } f = 0 \\text{ on both ends}"
             }
           ],
           "timeLimit": 60,

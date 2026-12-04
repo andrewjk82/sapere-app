@@ -2538,6 +2538,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8c-i",
+          "type": "mc",
+          "stem": "Given the formula \\(v = ut + \\frac{1}{2}at^2\\) where \\(a = -9.8\\), find \\(v\\) when \\(u = 20\\) and \\(t = 3\\).",
+          "options": [
+            "\\(104.1\\)",
+            "\\(45.3\\)",
+            "\\(30.6\\)",
+            "\\(15.9\\)"
+          ],
+          "answer": 3,
+          "hint": "Substitute u = 20, t = 3, and a = −9.8 into v = ut + (1/2)at², squaring t = 3 first (t² = 9).",
+          "keyPoints": [
+            {
+              "text": "\\(a = -9.8\\)",
+              "note": "Watch the negative sign: \\(\\frac{1}{2}(-9.8)(9) = -44.1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(u = 20\\), \\(t = 3\\), and \\(a = -9.8\\) into the formula.",
+              "work": "v = (20)(3) + \\frac{1}{2}(-9.8)(3^2)"
+            },
+            {
+              "explain": "Evaluate \\(20 \\times 3 = 60\\) and \\(3^2 = 9\\).",
+              "work": "v = 60 + \\frac{1}{2}(-9.8)(9)"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{1}{2} \\times (-9.8) \\times 9 = -4.9 \\times 9 = -44.1\\).",
+              "work": "v = 60 - 44.1"
+            },
+            {
+              "explain": "Complete the subtraction.",
+              "work": "v = 15.9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8c-ii",
+          "type": "mc",
+          "stem": "Given the formula \\(v = ut + \\frac{1}{2}at^2\\) where \\(a = -9.8\\), find \\(u\\) when \\(v = 1\\) and \\(t = 5\\).",
+          "options": [
+            "\\(24.7\\)",
+            "\\(-24.3\\)",
+            "\\(24.5\\)",
+            "\\(123.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute v = 1, t = 5, and a = −9.8 into the formula to get 1 = 5u − 122.5, add 122.5 to both sides, then divide by 5.",
+          "keyPoints": [
+            {
+              "text": "\\(v = 1\\) and \\(t = 5\\)",
+              "note": "Evaluate \\(\\frac{1}{2}(-9.8)(5^2) = -122.5\\) first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(v = 1\\), \\(t = 5\\), and \\(a = -9.8\\) into \\(v = ut + \\frac{1}{2}at^2\\).",
+              "work": "1 = 5u + \\frac{1}{2}(-9.8)(5^2)"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{1}{2}(-9.8)(25) = -4.9 \\times 25 = -122.5\\).",
+              "work": "1 = 5u - 122.5"
+            },
+            {
+              "explain": "Add \\(122.5\\) to both sides.",
+              "work": "5u = 1 + 122.5 = 123.5"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\).",
+              "work": "u = \\frac{123.5}{5} = 24.7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8c-iii",
+          "type": "mc",
+          "stem": "Given the formula \\(v = ut + \\frac{1}{2}at^2\\), make \\(u\\) the subject, writing your answer in simplest form.",
+          "options": [
+            "\\(u = \\frac{v}{t} - at\\)",
+            "\\(u = \\frac{2v - at^2}{2t}\\)",
+            "\\(u = \\frac{2v + at^2}{2t}\\)",
+            "\\(u = \\frac{v - at^2}{2t}\\)"
+          ],
+          "answer": 1,
+          "hint": "First multiply both sides by 2 to clear the fraction (2v = 2ut + at²), subtract at², then divide both sides by 2t.",
+          "keyPoints": [
+            {
+              "text": "make \\(u\\) the subject",
+              "note": "Clear the \\(\\frac{1}{2}\\) first by multiplying by 2, then isolate \\(u\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides of \\(v = ut + \\frac{1}{2}at^2\\) by \\(2\\) to eliminate the fraction.",
+              "work": "2v = 2ut + at^2"
+            },
+            {
+              "explain": "Subtract \\(at^2\\) from both sides to isolate the \\(2ut\\) term.",
+              "work": "2v - at^2 = 2ut"
+            },
+            {
+              "explain": "Divide both sides by \\(2t\\) (for \\(t \\neq 0\\)).",
+              "work": "u = \\frac{2v - at^2}{2t}"
+            },
+            {
+              "explain": "Check equivalence with \\(\\frac{v}{t} - \\frac{1}{2}at\\): both are equal, and \\(\\frac{2v - at^2}{2t}\\) is a single simplified fraction.",
+              "work": "u = \\frac{2v - at^2}{2t}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4860,6 +4977,322 @@
             {
               "explain": "Collect the like middle terms \\(-2xy - 2xy = -4xy\\).",
               "work": "x^2 - 4xy + 4y^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5a-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x + 1)(1 - x)\\).",
+          "options": [
+            "\\(-2x^2 + 3x + 1\\)",
+            "\\(2x^2 + x + 1\\)",
+            "\\(-2x^2 - x + 1\\)",
+            "\\(-2x^2 + x + 1\\)"
+          ],
+          "answer": 3,
+          "hint": "Use FOIL: multiply 2x by (1 − x) and +1 by (1 − x), then collect the x terms (2x − x = +x).",
+          "keyPoints": [
+            {
+              "text": "\\((2x + 1)(1 - x)\\)",
+              "note": "Multiply each term in the first bracket by each term in the second."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law (FOIL) to multiply out both brackets.",
+              "work": "2x(1) + 2x(-x) + 1(1) + 1(-x)"
+            },
+            {
+              "explain": "Evaluate each of the four products.",
+              "work": "2x - 2x^2 + 1 - x"
+            },
+            {
+              "explain": "Collect the like \\(x\\) terms (\\(2x - x = x\\)).",
+              "work": "-2x^2 + x + 1"
+            },
+            {
+              "explain": "Write in standard descending order of powers.",
+              "work": "-2x^2 + x + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5a-iii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3a - 2)^2\\).",
+          "options": [
+            "\\(9a^2 - 12a + 4\\)",
+            "\\(9a^2 - 4\\)",
+            "\\(9a^2 + 4\\)",
+            "\\(9a^2 - 6a + 4\\)"
+          ],
+          "answer": 0,
+          "hint": "Use (A − B)² = A² − 2AB + B² with A = 3a and B = 2. The middle term is −2(3a)(2) = −12a.",
+          "keyPoints": [
+            {
+              "text": "\\((3a - 2)^2\\)",
+              "note": "Squaring a binomial gives three terms: \\((3a)^2 - 2(3a)(2) + 2^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as \\((3a - 2)(3a - 2)\\).",
+              "work": "(3a - 2)(3a - 2)"
+            },
+            {
+              "explain": "Expand all four products.",
+              "work": "9a^2 - 6a - 6a + 4"
+            },
+            {
+              "explain": "Combine the two middle terms \\(-6a - 6a = -12a\\).",
+              "work": "9a^2 - 12a + 4"
+            },
+            {
+              "explain": "Verify with \\((A - B)^2 = A^2 - 2AB + B^2\\).",
+              "work": "9a^2 - 12a + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5a-iv",
+          "type": "mc",
+          "stem": "Expand and simplify \\((a^2 - 3)(a^2 + 3)\\).",
+          "options": [
+            "\\(a^4 - 6a^2 - 9\\)",
+            "\\(a^4 - 9\\)",
+            "\\(a^4 + 9\\)",
+            "\\(a^2 - 9\\)"
+          ],
+          "answer": 1,
+          "hint": "Recognise the difference of two squares pattern (A − B)(A + B) = A² − B² with A = a² and B = 3.",
+          "keyPoints": [
+            {
+              "text": "\\((a^2 - 3)(a^2 + 3)\\)",
+              "note": "Difference of two squares: \\((a^2)^2 - 3^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the pattern \\((A - B)(A + B) = A^2 - B^2\\) with \\(A = a^2\\) and \\(B = 3\\).",
+              "work": "(a^2)^2 - 3^2"
+            },
+            {
+              "explain": "Apply the power-of-a-power law \\((a^2)^2 = a^{2 \\times 2} = a^4\\).",
+              "work": "a^4 - 3^2"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\).",
+              "work": "a^4 - 9"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "a^4 - 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5b-i",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^2 - 9x\\).",
+          "options": [
+            "\\(x(x + 9)\\)",
+            "\\(9x(x - 1)\\)",
+            "\\(x(x - 9)\\)",
+            "\\((x - 3)(x + 3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Both terms share the common factor x. Take x outside the brackets.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 9x\\)",
+              "note": "Take out the highest common factor \\(x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of \\(x^2\\) and \\(-9x\\), which is \\(x\\).",
+              "work": "\\text{HCF} = x"
+            },
+            {
+              "explain": "Divide each term by \\(x\\): \\(\\frac{x^2}{x} = x\\) and \\(\\frac{-9x}{x} = -9\\).",
+              "work": "x(x - 9)"
+            },
+            {
+              "explain": "Check whether \\((x - 9)\\) can be factorised further (it is already linear).",
+              "work": "x(x - 9)"
+            },
+            {
+              "explain": "Verify by expanding: \\(x \\times x - x \\times 9 = x^2 - 9x\\).",
+              "work": "x(x - 9)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5b-ii",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^2 - 9\\).",
+          "options": [
+            "\\((x - 3)^2\\)",
+            "\\((x - 9)(x + 1)\\)",
+            "\\(x(x - 9)\\)",
+            "\\((x - 3)(x + 3)\\)"
+          ],
+          "answer": 3,
+          "hint": "Recognise x² − 9 as a difference of two squares: x² − 3² = (x − 3)(x + 3).",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - 9\\)",
+              "note": "Difference of two squares: \\(x^2 - 3^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(9\\) as a square: \\(9 = 3^2\\).",
+              "work": "x^2 - 3^2"
+            },
+            {
+              "explain": "Apply the difference-of-two-squares identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "(x - 3)(x + 3)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 3x - 3x - 9 = x^2 - 9\\).",
+              "work": "(x - 3)(x + 3)"
+            },
+            {
+              "explain": "State the fully factorised form.",
+              "work": "(x - 3)(x + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5b-iii",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^2 - x - 30\\).",
+          "options": [
+            "\\((x - 6)(x + 5)\\)",
+            "\\((x + 6)(x - 5)\\)",
+            "\\((x - 10)(x + 3)\\)",
+            "\\((x - 6)(x - 5)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two integers that multiply to −30 and add to −1. Those numbers are −6 and +5.",
+          "keyPoints": [
+            {
+              "text": "\\(x^2 - x - 30\\)",
+              "note": "Find two numbers with product \\(-30\\) and sum \\(-1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the required product (\\(-30\\)) and sum (\\(-1\\)).",
+              "work": "p \\times q = -30, \\quad p + q = -1"
+            },
+            {
+              "explain": "Test factor pairs of \\(-30\\) with opposite signs.",
+              "work": "(-10, 3) \\to -7; \\quad (-6, 5) \\to -1"
+            },
+            {
+              "explain": "Write the factors using \\(-6\\) and \\(+5\\).",
+              "work": "(x - 6)(x + 5)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 5x - 6x - 30 = x^2 - x - 30\\).",
+              "work": "(x - 6)(x + 5)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5b-iv",
+          "type": "mc",
+          "stem": "Factorise fully \\(x^3 - ax^2 - x + a\\).",
+          "options": [
+            "\\((x^2 + 1)(x - a)\\)",
+            "\\((x - 1)(x + 1)(x - a)\\)",
+            "\\((x^2 - 1)(x - a)\\)",
+            "\\((x - 1)^2(x - a)\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise in pairs (grouping): take x² from the first pair and −1 from the second pair to get (x² − 1)(x − a), then factorise the difference of two squares x² − 1 = (x − 1)(x + 1)!",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Do not stop at \\((x^2 - 1)(x - a)\\)—factorise \\(x^2 - 1\\) as well!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs and factor out the HCF of each pair: \\(x^2\\) from the first pair and \\(-1\\) from the second pair.",
+              "work": "x^2(x - a) - 1(x - a)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x - a)\\).",
+              "work": "(x^2 - 1)(x - a)"
+            },
+            {
+              "explain": "Recognise that \\(x^2 - 1\\) is a difference of two squares: \\((x - 1)(x + 1)\\).",
+              "work": "x^2 - 1 = (x - 1)(x + 1)"
+            },
+            {
+              "explain": "Write the completely factorised expression.",
+              "work": "(x - 1)(x + 1)(x - a)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q13c",
+          "type": "mc",
+          "stem": "By first considering \\((x^2 - 1)^2 - (x + 1)^2\\) as a difference of two squares, factorise this expression FULLY.",
+          "options": [
+            "\\(x(x - 1)^2(x + 2)\\)",
+            "\\(x(x + 1)(x - 1)(x - 2)\\)",
+            "\\(x(x + 1)^2(x - 2)\\)",
+            "\\((x^2 - x - 2)(x^2 + x)\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply A² − B² = (A − B)(A + B) with A = x² − 1 and B = x + 1 to get (x² − x − 2)(x² + x), then factorise BOTH quadratics completely and combine the two (x + 1) factors into (x + 1)².",
+          "keyPoints": [
+            {
+              "text": "difference of two squares",
+              "note": "Set \\(A = x^2 - 1\\) and \\(B = x + 1\\) in \\(A^2 - B^2 = (A - B)(A + B)\\)."
+            },
+            {
+              "text": "factorise this expression FULLY",
+              "note": "Factorise both resulting quadratics and combine repeated factors."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply \\(A^2 - B^2 = (A - B)(A + B)\\) with \\(A = x^2 - 1\\) and \\(B = x + 1\\).",
+              "work": "[(x^2 - 1) - (x + 1)][(x^2 - 1) + (x + 1)]"
+            },
+            {
+              "explain": "Simplify inside both square brackets (watch the minus sign: \\(-(x + 1) = -x - 1\\)).",
+              "work": "(x^2 - x - 2)(x^2 + x)"
+            },
+            {
+              "explain": "Factorise each quadratic: \\(x^2 - x - 2 = (x - 2)(x + 1)\\) and \\(x^2 + x = x(x + 1)\\).",
+              "work": "(x - 2)(x + 1) \\cdot x(x + 1)"
+            },
+            {
+              "explain": "Combine the two identical \\((x + 1)\\) factors into \\((x + 1)^2\\).",
+              "work": "x(x + 1)^2(x - 2)"
             }
           ],
           "timeLimit": 60,

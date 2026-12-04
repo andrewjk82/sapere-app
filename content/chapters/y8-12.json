@@ -5864,6 +5864,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q12b-i",
+          "type": "mc",
+          "stem": "In the diagram, \\(O\\) is the centre of both concentric circles, with \\(AOB\\) and \\(COD\\) straight lines through \\(O\\). Which congruence test and conditions prove \\(\\triangle OAC \\equiv \\triangle OBD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"230\" fill=\"#ffffff\"/><circle cx=\"125\" cy=\"115\" r=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"115\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"152.6\" y2=\"159.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"35.0\" y1=\"134.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"35.0\" y2=\"134.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"152.6\" y1=\"159.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"115\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"87.4\" y=\"64.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"157.6\" y=\"174.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"20.0\" y=\"139.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"221.0\" y=\"100.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"130\" y=\"109\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text></svg>"
+          },
+          "options": [
+            "\\(\\text{AAS}\\): \\(OA = OB\\), \\(\\angle AOC = \\angle BOD\\), and \\(\\angle OAC = \\angle OBD\\) (given)",
+            "\\(\\text{RHS}\\): \\(\\angle AOC = \\angle BOD = 90^\\circ\\), \\(OC = OD\\), and \\(OA = OB\\)",
+            "\\(\\text{SAS}\\): \\(OA = OB\\) (radii of inner circle), \\(OC = OD\\) (radii of outer circle), \\(\\angle AOC = \\angle BOD\\) (vertically opposite angles)",
+            "\\(\\text{SSS}\\): \\(OA = OB\\), \\(OC = OD\\), and \\(AC = BD\\) (given)"
+          ],
+          "answer": 2,
+          "hint": "Use the equal radii of each circle (OA = OB on the inner circle, OC = OD on the outer circle) plus the vertically opposite angles at O between those two pairs of radii (SAS).",
+          "keyPoints": [
+            {
+              "text": "\\(O\\) is the centre of both concentric circles",
+              "note": "All radii of the inner circle are equal (\\(OA = OB\\)), and all radii of the outer circle are equal (\\(OC = OD\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Shade \\(\\triangle OAC\\) (blue) and \\(\\triangle OBD\\) (yellow). First, note that \\(OA\\) and \\(OB\\) are both radii of the smaller inner circle.",
+              "work": "1.\\; OA = OB \\quad (\\text{radii of inner circle})",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"230\" fill=\"#ffffff\"/><polygon points=\"125,115 97.4,70.9 35.0,134.1\" fill=\"#dbeafe\" opacity=\"0.65\"/><polygon points=\"125,115 152.6,159.1 215.0,95.9\" fill=\"#fef3c7\" opacity=\"0.65\"/><circle cx=\"125\" cy=\"115\" r=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"115\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"152.6\" y2=\"159.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"35.0\" y1=\"134.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"35.0\" y2=\"134.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"152.6\" y1=\"159.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"115\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"87.4\" y=\"64.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"157.6\" y=\"174.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"20.0\" y=\"139.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"221.0\" y=\"100.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"130\" y=\"109\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Second, note that \\(OC\\) and \\(OD\\) are both radii of the larger outer circle.",
+              "work": "2.\\; OC = OD \\quad (\\text{radii of outer circle})"
+            },
+            {
+              "explain": "Third, because \\(AOB\\) and \\(COD\\) are intersecting straight lines at \\(O\\), the included angles at \\(O\\) are vertically opposite.",
+              "work": "3.\\; \\angle AOC = \\angle BOD \\quad (\\text{vertically opposite angles})"
+            },
+            {
+              "explain": "Two pairs of sides and their included angle are equal, proving congruence by \\(\\text{SAS}\\).",
+              "work": "\\therefore \\triangle OAC \\equiv \\triangle OBD \\quad (\\text{SAS})"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q12b-ii",
+          "type": "mc",
+          "stem": "Having proved \\(\\triangle OAC \\equiv \\triangle OBD\\) in the concentric circles diagram, which reasoning proves that \\(AC \\parallel BD\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"230\" fill=\"#ffffff\"/><circle cx=\"125\" cy=\"115\" r=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"115\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"152.6\" y2=\"159.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"35.0\" y1=\"134.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"35.0\" y2=\"134.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"152.6\" y1=\"159.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"115\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"87.4\" y=\"64.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"157.6\" y=\"174.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"20.0\" y=\"139.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"221.0\" y=\"100.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"130\" y=\"109\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text></svg>"
+          },
+          "options": [
+            "\\(\\angle OAC + \\angle OBD = 180^\\circ\\) (co-interior angles), so \\(AC \\parallel BD\\)",
+            "\\(AC = BD\\) (equal chords), and any two equal chords in a circle are parallel",
+            "\\(\\angle AOC = \\angle BOD\\) (vertically opposite angles), which proves \\(AC \\parallel BD\\)",
+            "\\(\\angle OAC = \\angle OBD\\) (corresponding angles in congruent triangles), which are equal alternate angles on transversal \\(AB\\), so \\(AC \\parallel BD\\)"
+          ],
+          "answer": 3,
+          "hint": "From congruent triangles △OAC ≡ △OBD, matching angles ∠OAC and ∠OBD are equal. Since they form a Z-shape (alternate angles) along transversal AB, lines AC and BD must be parallel!",
+          "keyPoints": [
+            {
+              "text": "\\(AC \\parallel BD\\)",
+              "note": "Show a pair of alternate angles on transversal \\(AB\\) (or \\(CD\\)) are equal."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "From \\(\\triangle OAC \\equiv \\triangle OBD\\), corresponding angles are equal, so \\(\\angle OAC = \\angle OBD\\) (along blue transversal \\(AB\\)).",
+              "work": "\\angle OAC = \\angle OBD \\quad (\\text{corresponding angles in congruent triangles})",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 230\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"230\" fill=\"#ffffff\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"35.0\" y2=\"134.1\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"152.6\" y1=\"159.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"152.6\" y2=\"159.1\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><circle cx=\"125\" cy=\"115\" r=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"125\" cy=\"115\" r=\"52\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"152.6\" y2=\"159.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"35.0\" y1=\"134.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"97.4\" y1=\"70.9\" x2=\"35.0\" y2=\"134.1\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"152.6\" y1=\"159.1\" x2=\"215.0\" y2=\"95.9\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"115\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"87.4\" y=\"64.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"157.6\" y=\"174.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"20.0\" y=\"139.1\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"221.0\" y=\"100.9\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">D</text><text x=\"130\" y=\"109\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text></svg>"
+              }
+            },
+            {
+              "explain": "Observe that \\(\\angle OAC\\) and \\(\\angle OBD\\) lie on opposite sides of transversal \\(AB\\) between lines \\(AC\\) and \\(BD\\) (highlighted in red): they are alternate angles.",
+              "work": "\\angle OAC \\text{ and } \\angle OBD \\text{ are alternate angles}"
+            },
+            {
+              "explain": "Because a pair of alternate angles are equal, the two lines \\(AC\\) and \\(BD\\) must be parallel.",
+              "work": "\\therefore AC \\parallel BD \\quad (\\text{alternate angles are equal})"
+            },
+            {
+              "explain": "Match with the correct option.",
+              "work": "AC \\parallel BD"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

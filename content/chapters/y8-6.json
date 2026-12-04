@@ -4999,6 +4999,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8a-i",
+          "type": "mc",
+          "stem": "Solve \\(2x - 1 = 8\\) for \\(x\\).",
+          "options": [
+            "\\(x = 5\\)",
+            "\\(x = 18\\)",
+            "\\(x = \\frac{9}{2}\\)",
+            "\\(x = \\frac{7}{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add 1 to both sides first to get 2x = 9, then divide both sides by 2.",
+          "keyPoints": [
+            {
+              "text": "\\(2x - 1 = 8\\)",
+              "note": "Add 1 to both sides, then divide by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with the equation \\(2x - 1 = 8\\).",
+              "work": "2x - 1 = 8"
+            },
+            {
+              "explain": "Add \\(1\\) to both sides to isolate \\(2x\\).",
+              "work": "2x = 8 + 1 = 9"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "x = \\frac{9}{2}"
+            },
+            {
+              "explain": "Check: \\(2(\\frac{9}{2}) - 1 = 9 - 1 = 8\\).",
+              "work": "x = \\frac{9}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5998,6 +6037,45 @@
             {
               "explain": "Divide both sides by \\(11\\).",
               "work": "x = \\frac{22}{11} = 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8a-ii",
+          "type": "mc",
+          "stem": "Solve \\(5x - 3 = 2 - 3x\\) for \\(x\\).",
+          "options": [
+            "\\(x = \\frac{5}{2}\\)",
+            "\\(x = -\\frac{1}{8}\\)",
+            "\\(x = \\frac{8}{5}\\)",
+            "\\(x = \\frac{5}{8}\\)"
+          ],
+          "answer": 3,
+          "hint": "Add 3x to both sides to collect x terms on the left (8x − 3 = 2), then add 3 to both sides and divide by 8.",
+          "keyPoints": [
+            {
+              "text": "\\(5x - 3 = 2 - 3x\\)",
+              "note": "Add \\(3x\\) to both sides to get \\(8x\\) on the left."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add \\(3x\\) to both sides to collect the \\(x\\) terms on the left.",
+              "work": "5x + 3x - 3 = 2 \\implies 8x - 3 = 2"
+            },
+            {
+              "explain": "Add \\(3\\) to both sides to isolate \\(8x\\).",
+              "work": "8x = 2 + 3 = 5"
+            },
+            {
+              "explain": "Divide both sides by \\(8\\).",
+              "work": "x = \\frac{5}{8}"
+            },
+            {
+              "explain": "Check: \\(5(\\frac{5}{8}) - 3 = \\frac{1}{8}\\) and \\(2 - 3(\\frac{5}{8}) = \\frac{1}{8}\\).",
+              "work": "x = \\frac{5}{8}"
             }
           ],
           "timeLimit": 60,
@@ -8938,6 +9016,45 @@
             {
               "explain": "Combine the numerators over the common denominator.",
               "work": "\\frac{x^2 + 2}{x(x + 1)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8a-iii",
+          "type": "mc",
+          "stem": "Solve \\(\\frac{x}{3} - 2 = \\frac{x}{2}\\) for \\(x\\).",
+          "options": [
+            "\\(x = -12\\)",
+            "\\(x = 12\\)",
+            "\\(x = -2\\)",
+            "\\(x = -6\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply EVERY term by the lowest common denominator 6: 2x − 12 = 3x, then subtract 2x from both sides.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{x}{3} - 2 = \\frac{x}{2}\\)",
+              "note": "LCD of 3 and 2 is 6; multiply all three terms by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply every term on both sides by \\(6\\) to clear the fractions.",
+              "work": "6\\left(\\frac{x}{3}\\right) - 6(2) = 6\\left(\\frac{x}{2}\\right)"
+            },
+            {
+              "explain": "Simplify each term.",
+              "work": "2x - 12 = 3x"
+            },
+            {
+              "explain": "Subtract \\(2x\\) from both sides.",
+              "work": "-12 = 3x - 2x \\implies -12 = x"
+            },
+            {
+              "explain": "Check: \\(\\frac{-12}{3} - 2 = -4 - 2 = -6\\) and \\(\\frac{-12}{2} = -6\\).",
+              "work": "x = -12"
             }
           ],
           "timeLimit": 60,
@@ -12099,6 +12216,126 @@
             {
               "explain": "Substitute \\(x = 0\\) into equation (1) to find \\(y\\), and check in equation (2).",
               "work": "2(0) - y = 2 \\implies y = -2 \\quad (\\text{Check: } -3(0) + (-2) = -2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q8b",
+          "type": "mc",
+          "stem": "Solve the inequation \\(5 - 3x < 11\\) and select the correct solution and number-line representation.",
+          "options": [
+            "\\(x \\ge -2\\) (closed circle at \\(-2\\), arrow pointing right)",
+            "\\(x > 2\\) (open circle at \\(2\\), arrow pointing right)",
+            "\\(x > -2\\) (open circle at \\(-2\\), arrow pointing right)",
+            "\\(x < -2\\) (open circle at \\(-2\\), arrow pointing left)"
+          ],
+          "answer": 2,
+          "hint": "Subtract 5 to get −3x < 6, then divide by −3 and REVERSE the inequality sign to get x > −2. Use an open (hollow) circle because −2 is NOT included.",
+          "keyPoints": [
+            {
+              "text": "\\(5 - 3x < 11\\)",
+              "note": "Dividing by \\(-3\\) flips \\(<\\) to \\(>\\); strict inequality uses an open circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides.",
+              "work": "-3x < 11 - 5 \\implies -3x < 6"
+            },
+            {
+              "explain": "Divide both sides by \\(-3\\) and reverse the inequality sign from \\(<\\) to \\(>\\).",
+              "work": "x > \\frac{6}{-3} \\implies x > -2"
+            },
+            {
+              "explain": "Sketch on a number line: place an open (unfilled) circle at \\(-2\\) because \\(-2\\) is excluded, and draw an arrow pointing right.",
+              "work": "x > -2 \\text{ (open circle at } -2, \\text{ arrow right)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 75\" width=\"65%\" height=\"auto\" style=\"max-width:364px;display:block;margin:0 auto;\"><defs><marker id=\"arr8b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker><marker id=\"arr8bB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#2563eb\"/></marker></defs><rect width=\"280\" height=\"75\" fill=\"#ffffff\"/><line x1=\"20\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-start=\"url(#arr8b)\" marker-end=\"url(#arr8b)\"/><line x1=\"40\" y1=\"35\" x2=\"40\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"40\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-4</text><line x1=\"78\" y1=\"35\" x2=\"78\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"78\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-3</text><line x1=\"116\" y1=\"35\" x2=\"116\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"116\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-2</text><line x1=\"154\" y1=\"35\" x2=\"154\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"154\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">-1</text><line x1=\"192\" y1=\"35\" x2=\"192\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"192\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><line x1=\"230\" y1=\"35\" x2=\"230\" y2=\"45\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><text x=\"230\" y=\"60\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"121\" y1=\"40\" x2=\"255\" y2=\"40\" stroke=\"#2563eb\" stroke-width=\"4\" marker-end=\"url(#arr8bB)\"/><circle cx=\"116\" cy=\"40\" r=\"5.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><rect x=\"107.4\" y=\"9.4\" width=\"131.2\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"173\" y=\"20\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1d4ed8\" text-anchor=\"middle\">x > −2 (open circle)</text></svg>"
+              }
+            },
+            {
+              "explain": "Match with the correct option.",
+              "work": "x > -2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q11a",
+          "type": "mc",
+          "stem": "Solve simultaneously: \\(2x + y = 5\\) and \\(3x - 2y = 11\\).",
+          "options": [
+            "\\(x = 2,\\; y = 1\\)",
+            "\\(x = 3,\\; y = 1\\)",
+            "\\(x = -3,\\; y = 11\\)",
+            "\\(x = 3,\\; y = -1\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the first equation by 2 so it becomes 4x + 2y = 10, then add it to 3x − 2y = 11 to eliminate y (7x = 21).",
+          "keyPoints": [
+            {
+              "text": "\\(2x + y = 5\\) and \\(3x - 2y = 11\\)",
+              "note": "Double the first equation so the \\(y\\) terms are \\(+2y\\) and \\(-2y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the first equation \\(2x + y = 5\\) by \\(2\\) so the \\(y\\) coefficients are opposites.",
+              "work": "4x + 2y = 10"
+            },
+            {
+              "explain": "Add \\(4x + 2y = 10\\) and \\(3x - 2y = 11\\) to eliminate \\(y\\).",
+              "work": "(4x + 3x) + (2y - 2y) = 10 + 11 \\implies 7x = 21"
+            },
+            {
+              "explain": "Divide by \\(7\\) to find \\(x\\).",
+              "work": "x = \\frac{21}{7} = 3"
+            },
+            {
+              "explain": "Substitute \\(x = 3\\) into \\(2x + y = 5\\) to find \\(y\\).",
+              "work": "2(3) + y = 5 \\implies 6 + y = 5 \\implies y = -1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q11b",
+          "type": "mc",
+          "stem": "Find the point of intersection of the lines \\(3x - 2y - 14 = 0\\) and \\(y = 7x - 18\\).",
+          "options": [
+            "\\((2, -4)\\)",
+            "\\((2, 4)\\)",
+            "\\((-2, -32)\\)",
+            "\\((4, 10)\\)"
+          ],
+          "answer": 0,
+          "hint": "Substitute y = 7x − 18 directly into 3x − 2y − 14 = 0: 3x − 2(7x − 18) − 14 = 0, then solve for x and y.",
+          "keyPoints": [
+            {
+              "text": "point of intersection",
+              "note": "Substitute \\(y = 7x - 18\\) into the first equation."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Substitute \\(y = 7x - 18\\) into \\(3x - 2y - 14 = 0\\).",
+              "work": "3x - 2(7x - 18) - 14 = 0"
+            },
+            {
+              "explain": "Expand the bracket carefully (\\(-2 \\times (-18) = +36\\)).",
+              "work": "3x - 14x + 36 - 14 = 0"
+            },
+            {
+              "explain": "Collect like terms and solve for \\(x\\).",
+              "work": "-11x + 22 = 0 \\implies 11x = 22 \\implies x = 2"
+            },
+            {
+              "explain": "Substitute \\(x = 2\\) into \\(y = 7x - 18\\) to find \\(y\\).",
+              "work": "y = 7(2) - 18 = 14 - 18 = -4 \\implies (2, -4)"
             }
           ],
           "timeLimit": 60,

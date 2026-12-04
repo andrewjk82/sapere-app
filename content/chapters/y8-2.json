@@ -5555,6 +5555,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q3-i",
+          "type": "mc",
+          "stem": "Evaluate \\(\\frac{1.2 - (0.7)^3}{\\sqrt[3]{0.877}}\\), giving your answer correct to two decimal places.",
+          "options": [
+            "\\(0.90\\)",
+            "\\(0.89\\)",
+            "\\(0.92\\)",
+            "\\(0.86\\)"
+          ],
+          "answer": 0,
+          "hint": "Evaluate the numerator (1.2 − 0.343 = 0.857) and the cube root in the denominator (∛0.877 ≈ 0.95719), divide them, and round 0.8953... to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "two decimal places",
+              "note": "Since the 3rd decimal digit is 5, \\(0.8953\\ldots\\) rounds up to \\(0.90\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Evaluate the cube in the numerator: \\((0.7)^3 = 0.343\\).",
+              "work": "1.2 - (0.7)^3 = 1.2 - 0.343 = 0.857"
+            },
+            {
+              "explain": "Evaluate the cube root in the denominator.",
+              "work": "\\sqrt[3]{0.877} \\approx 0.9571938"
+            },
+            {
+              "explain": "Divide the numerator by the denominator.",
+              "work": "\\frac{0.857}{0.9571938} \\approx 0.895325"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places: the third decimal digit is \\(5\\), so \\(0.89\\) rounds up to \\(0.90\\).",
+              "work": "0.90"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

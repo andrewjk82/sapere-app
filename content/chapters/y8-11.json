@@ -3851,6 +3851,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5a-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(17 - 3(1 - 2x) - x\\).",
+          "options": [
+            "\\(14 + 7x\\)",
+            "\\(20 + 5x\\)",
+            "\\(14 + 5x\\)",
+            "\\(14 - 7x\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute −3 to BOTH terms inside the brackets: −3(1 − 2x) = −3 + 6x, then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "- 3(1 - 2x)",
+              "note": "Watch the double negative: \\(-3 \\times (-2x) = +6x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket by multiplying both \\(1\\) and \\(-2x\\) by \\(-3\\).",
+              "work": "17 - 3 + 6x - x"
+            },
+            {
+              "explain": "Group the constant terms together and the \\(x\\) terms together.",
+              "work": "(17 - 3) + (6x - x)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "14 + 5x"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "14 + 5x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

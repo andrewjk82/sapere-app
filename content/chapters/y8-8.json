@@ -2070,6 +2070,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q6-i",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the right-angled triangle shown (give your answer correct to \\(2\\) decimal places).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect width=\"230\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"62,118 95,26 175,152\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polyline points=\"67,104 80,108 75,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"32.6\" y=\"60.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"50\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text><rect x=\"87.2\" y=\"140.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"108\" y=\"152\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">11 cm</text><rect x=\"135.4\" y=\"65.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"154\" y=\"78\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">x cm</text></svg>"
+          },
+          "options": [
+            "\\(19.00\\)",
+            "\\(13.61\\)",
+            "\\(13.60\\)",
+            "\\(7.55\\)"
+          ],
+          "answer": 2,
+          "hint": "Side x is opposite the right angle, so it is the hypotenuse. Use x² = 8² + 11² and take the square root.",
+          "keyPoints": [
+            {
+              "text": "2\\) decimal places",
+              "note": "Include the trailing zero: \\(\\sqrt{185} = 13.6014\\ldots \\approx 13.60\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two shorter legs (blue: \\(8\\text{ cm}\\) and \\(11\\text{ cm}\\)) meeting at the right angle, and the hypotenuse \\(x\\) (red) opposite the right angle.",
+              "work": "x^2 = 8^2 + 11^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect width=\"230\" height=\"165\" fill=\"#ffffff\"/><polygon points=\"62,118 95,26 175,152\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"62\" y1=\"118\" x2=\"95\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"62\" y1=\"118\" x2=\"175\" y2=\"152\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"95\" y1=\"26\" x2=\"175\" y2=\"152\" stroke=\"#dc2626\" stroke-width=\"3\"/><polyline points=\"67,104 80,108 75,122\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"32.6\" y=\"60.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"50\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#2563eb\" text-anchor=\"middle\">8 cm</text><rect x=\"87.2\" y=\"140.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"108\" y=\"152\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#2563eb\" text-anchor=\"middle\">11 cm</text><rect x=\"135.4\" y=\"65.9\" width=\"37.1\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"154\" y=\"78\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#dc2626\" text-anchor=\"middle\">x cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Square both legs and add them.",
+              "work": "x^2 = 64 + 121 = 185"
+            },
+            {
+              "explain": "Take the positive square root of \\(185\\).",
+              "work": "x = \\sqrt{185} \\approx 13.6015"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places (keeping the trailing zero).",
+              "work": "x \\approx 13.60"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q7c-i",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the right-angled trapezium shown (parallel vertical sides \\(4\\text{ cm}\\) and \\(10\\text{ cm}\\), base \\(8\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 145\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"62,118 190,118 190,26 62,78\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><rect x=\"62\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"18.6\" y=\"88.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"36\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><rect x=\"193.2\" y=\"84.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><rect x=\"108.6\" y=\"124.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"126\" y=\"136\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text><rect x=\"114.0\" y=\"29.1\" width=\"16.0\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"122\" y=\"42\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text></svg>"
+          },
+          "options": [
+            "\\(14\\)",
+            "\\(6\\)",
+            "\\(10\\)",
+            "\\(12\\)"
+          ],
+          "answer": 2,
+          "hint": "Draw a horizontal dashed line across from the top of the 4 cm side to form a right-angled triangle at the top with legs 8 cm and (10 − 4) = 6 cm, then use Pythagoras' theorem.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Split off a top right triangle with horizontal leg \\(8\\text{ cm}\\) and vertical leg \\(10 - 4 = 6\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Draw a horizontal line across from the top of the \\(4\\text{ cm}\\) side (blue dashed line) to form a right-angled triangle at the top (shaded yellow).",
+              "work": "\\text{Horizontal leg} = 8\\text{ cm}, \\quad \\text{Vertical leg} = 10 - 4 = 6\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 145\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"145\" fill=\"#ffffff\"/><polygon points=\"62,118 190,118 190,26 62,78\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><polygon points=\"62,78 190,26 190,78\" fill=\"#fef3c7\" opacity=\"0.75\"/><line x1=\"62\" y1=\"78\" x2=\"190\" y2=\"78\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"190\" y1=\"78\" x2=\"190\" y2=\"26\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"62\" y1=\"78\" x2=\"190\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><rect x=\"180\" y=\"68\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.3\"/><rect x=\"109.7\" y=\"81.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"126\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">8 cm</text><rect x=\"195.7\" y=\"43.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"212\" y=\"54\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#15803d\" text-anchor=\"middle\">6 cm</text><rect x=\"62\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"18.6\" y=\"88.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"36\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">4 cm</text><rect x=\"193.2\" y=\"84.6\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><rect x=\"108.6\" y=\"124.6\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"126\" y=\"136\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text><rect x=\"114.0\" y=\"29.1\" width=\"16.0\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"122\" y=\"42\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\" text-anchor=\"middle\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to find the slanted hypotenuse \\(x\\) (red).",
+              "work": "x^2 = 8^2 + 6^2"
+            },
+            {
+              "explain": "Evaluate the sum of squares.",
+              "work": "x^2 = 64 + 36 = 100"
+            },
+            {
+              "explain": "Take the positive square root.",
+              "work": "x = \\sqrt{100} = 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5144,6 +5234,102 @@
             {
               "explain": "Take the square root of \\(841\\) to find \\(AC\\).",
               "work": "\\(AC = \\sqrt{841} = 29\\text{ cm}\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q6-ii",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) in the diagram shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arr6ii\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"35,136 235,136 95,26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"95\" y1=\"26\" x2=\"95\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"95\" y=\"126\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"35\" y1=\"154\" x2=\"235\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr6ii)\" marker-end=\"url(#arr6ii)\"/><rect x=\"38.7\" y=\"69.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"50\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">13</text><rect x=\"98.7\" y=\"69.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"110\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><rect x=\"172.0\" y=\"61.1\" width=\"16.0\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"74\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"124.3\" y=\"146.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"135\" y=\"158\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">14</text></svg>"
+          },
+          "options": [
+            "\\(14\\)",
+            "\\(16\\)",
+            "\\(13\\)",
+            "\\(15\\)"
+          ],
+          "answer": 3,
+          "hint": "Use Pythagoras' theorem TWICE: first on the left right-angled triangle (13 and 12) to find its base (5), subtract 5 from 14 to get the right triangle's base (9), then find hypotenuse x from 12 and 9.",
+          "keyPoints": [
+            {
+              "text": "value of \\(x\\)",
+              "note": "Split the total base 14 using the left right triangle first, then solve the right triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Focus on the left right-angled triangle (shaded blue) with hypotenuse \\(13\\) and vertical side \\(12\\). Let its base be \\(y\\) and apply Pythagoras' theorem.",
+              "work": "y^2 = 13^2 - 12^2 = 169 - 144 = 25 \\implies y = 5",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arr6ii\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"35,136 95,136 95,26\" fill=\"#dbeafe\" opacity=\"0.65\"/><rect x=\"45.6\" y=\"117.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"65\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1d4ed8\" text-anchor=\"middle\">y = 5</text><polygon points=\"35,136 235,136 95,26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"95\" y1=\"26\" x2=\"95\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"95\" y=\"126\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"35\" y1=\"154\" x2=\"235\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr6ii)\" marker-end=\"url(#arr6ii)\"/><rect x=\"38.7\" y=\"69.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"50\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1d4ed8\" text-anchor=\"middle\">13</text><rect x=\"98.7\" y=\"69.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"110\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><rect x=\"172.0\" y=\"61.1\" width=\"16.0\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"74\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><rect x=\"124.3\" y=\"146.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"135\" y=\"158\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">14</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(5\\) from the total base \\(14\\) to find the base of the right-hand triangle (shaded yellow).",
+              "work": "14 - 5 = 9",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 175\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><defs><marker id=\"arr6ii\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"270\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"95,136 235,136 95,26\" fill=\"#fef3c7\" opacity=\"0.7\"/><line x1=\"95\" y1=\"26\" x2=\"235\" y2=\"136\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"130.2\" y=\"117.4\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"165\" y=\"128\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">14 − 5 = 9</text><polygon points=\"35,136 235,136 95,26\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"95\" y1=\"26\" x2=\"95\" y2=\"136\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"95\" y=\"126\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"35\" y1=\"154\" x2=\"235\" y2=\"154\" stroke=\"#1e293b\" stroke-width=\"1.3\" marker-start=\"url(#arr6ii)\" marker-end=\"url(#arr6ii)\"/><rect x=\"38.7\" y=\"69.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"50\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">13</text><rect x=\"98.7\" y=\"69.9\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"110\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><rect x=\"172.0\" y=\"61.1\" width=\"16.0\" height=\"18.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"180\" y=\"74\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"14\" fill=\"#dc2626\" text-anchor=\"middle\">x</text><rect x=\"124.3\" y=\"146.6\" width=\"21.4\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"135\" y=\"158\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">14</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to the right-hand triangle with legs \\(12\\) and \\(9\\) to find hypotenuse \\(x\\) (red).",
+              "work": "x^2 = 12^2 + 9^2 = 144 + 81 = 225"
+            },
+            {
+              "explain": "Take the positive square root of \\(225\\).",
+              "work": "x = \\sqrt{225} = 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q13b",
+          "type": "mc",
+          "stem": "John walks \\(25\\text{ metres}\\) due North, then \\(30\\text{ metres}\\) due East, before riding \\(15\\text{ metres}\\) vertically upwards in a lift. How far is he now from his starting point? Give your answer correct to the nearest centimetre.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 170\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><defs><marker id=\"arr13b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"310\" height=\"170\" fill=\"#ffffff\"/><line x1=\"30\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-end=\"url(#arr13b)\"/><line x1=\"175\" y1=\"158\" x2=\"42\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-end=\"url(#arr13b)\"/><text x=\"280\" y=\"142\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\">East</text><text x=\"46\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\">North</text><polyline points=\"120,125 65,92 215,92 215,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><line x1=\"120\" y1=\"125\" x2=\"215\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4,3\"/><rect x=\"65.7\" y=\"107.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"82\" y=\"118\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">25 m</text><rect x=\"128.7\" y=\"71.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"145\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">30 m</text><rect x=\"219.7\" y=\"55.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"236\" y=\"66\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">15 m</text></svg>"
+          },
+          "options": [
+            "\\(41.84\\text{ m}\\)",
+            "\\(41.83\\text{ m}\\)",
+            "\\(39.05\\text{ m}\\)",
+            "\\(70.00\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use 3D Pythagoras: d² = 25² + 30² + 15² = 625 + 900 + 225 = 1750, then take √1750 and round to 2 decimal places (nearest centimetre).",
+          "keyPoints": [
+            {
+              "text": "nearest centimetre",
+              "note": "In metres, nearest centimetre means 2 decimal places."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "First find the horizontal ground distance \\(g\\) (blue dashed diagonal) from the \\(25\\text{ m}\\) North and \\(30\\text{ m}\\) East right triangle.",
+              "work": "g^2 = 25^2 + 30^2 = 625 + 900 = 1525",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 170\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><defs><marker id=\"arr13b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"310\" height=\"170\" fill=\"#ffffff\"/><line x1=\"30\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-end=\"url(#arr13b)\"/><line x1=\"175\" y1=\"158\" x2=\"42\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-end=\"url(#arr13b)\"/><text x=\"280\" y=\"142\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\">East</text><text x=\"46\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\">North</text><polygon points=\"120,125 65,92 215,92\" fill=\"#dbeafe\" opacity=\"0.6\"/><line x1=\"120\" y1=\"125\" x2=\"215\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-dasharray=\"5,3\"/><rect x=\"132.4\" y=\"108.2\" width=\"75.2\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"170\" y=\"118\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"10\" fill=\"#1d4ed8\" text-anchor=\"middle\">√(25² + 30²)</text><polyline points=\"120,125 65,92 215,92 215,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><rect x=\"65.7\" y=\"107.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"82\" y=\"118\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">25 m</text><rect x=\"128.7\" y=\"71.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"145\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">30 m</text><rect x=\"219.7\" y=\"55.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"236\" y=\"66\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">15 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Now use the vertical right-angled triangle (shaded yellow) with horizontal leg \\(g\\) and vertical leg \\(15\\text{ m}\\) to find the 3D distance \\(d\\) (red dashed line).",
+              "work": "d^2 = g^2 + 15^2 = 1525 + 225 = 1750",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 170\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><defs><marker id=\"arr13b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#1e293b\"/></marker></defs><rect width=\"310\" height=\"170\" fill=\"#ffffff\"/><line x1=\"30\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-end=\"url(#arr13b)\"/><line x1=\"175\" y1=\"158\" x2=\"42\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"1.2\" marker-end=\"url(#arr13b)\"/><text x=\"280\" y=\"142\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\">East</text><text x=\"46\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#334155\">North</text><polygon points=\"120,125 215,92 215,34\" fill=\"#fef3c7\" opacity=\"0.65\"/><line x1=\"120\" y1=\"125\" x2=\"215\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-dasharray=\"5,3\"/><rect x=\"112.1\" y=\"63.4\" width=\"75.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"150\" y=\"74\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">d ≈ 41.83 m</text><polyline points=\"120,125 65,92 215,92 215,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><rect x=\"65.7\" y=\"107.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"82\" y=\"118\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">25 m</text><rect x=\"128.7\" y=\"71.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"145\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">30 m</text><rect x=\"219.7\" y=\"55.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"236\" y=\"66\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">15 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Take the positive square root of \\(1750\\).",
+              "work": "d = \\sqrt{1750} \\approx 41.8330\\text{ m}"
+            },
+            {
+              "explain": "Round to the nearest centimetre (\\(2\\) decimal places in metres).",
+              "work": "d \\approx 41.83\\text{ m}"
             }
           ],
           "timeLimit": 60,
