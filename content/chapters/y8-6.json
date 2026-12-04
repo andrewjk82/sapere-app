@@ -9613,6 +9613,248 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2x - 4}{x^2 - 6x + 8}\\) fully.",
+          "options": [
+            "\\(\\frac{2}{x + 4}\\)",
+            "\\(\\frac{2}{x - 4}\\)",
+            "\\(\\frac{2}{x - 2}\\)",
+            "\\(\\frac{1}{x - 4}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise both top and bottom first: 2x − 4 = 2(x − 2) and x² − 6x + 8 = (x − 2)(x − 4), then cancel (x − 2).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 6x + 8",
+              "note": "Factorises to \\((x - 2)(x - 4)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor \\(2\\) out of the numerator: \\(2x - 4 = 2(x - 2)\\).",
+              "work": "2x - 4 = 2(x - 2)"
+            },
+            {
+              "explain": "Factorise the quadratic denominator using \\((-2)(-4) = 8\\) and \\(-2 - 4 = -6\\).",
+              "work": "x^2 - 6x + 8 = (x - 2)(x - 4)"
+            },
+            {
+              "explain": "Rewrite the fraction in factored form.",
+              "work": "\\frac{2(x - 2)}{(x - 2)(x - 4)}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x - 2)\\).",
+              "work": "\\frac{2}{x - 4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q1c",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{6x}{4} \\div \\frac{9x}{24} \\times \\frac{2}{3x}\\) fully.",
+          "options": [
+            "\\(\\frac{8x}{3}\\)",
+            "\\(\\frac{2}{3x}\\)",
+            "\\(\\frac{8}{3x}\\)",
+            "\\(\\frac{4}{3x}\\)"
+          ],
+          "answer": 2,
+          "hint": "Change division by 9x/24 into multiplication by 24/(9x), keeping 2/(3x) as is, then cancel common factors.",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{9x}{24}",
+              "note": "Flip only this fraction to \\(\\frac{24}{9x}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the division as multiplication by the reciprocal \\(\\frac{24}{9x}\\).",
+              "work": "\\frac{6x}{4} \\times \\frac{24}{9x} \\times \\frac{2}{3x}"
+            },
+            {
+              "explain": "Simplify \\(\\frac{6x}{4} \\times \\frac{24}{9x}\\): cancel \\(x\\), \\(24 \\div 4 = 6\\), and \\(\\frac{6 \\times 6}{9} = 4\\).",
+              "work": "4 \\times \\frac{2}{3x}"
+            },
+            {
+              "explain": "Multiply the remaining factors.",
+              "work": "\\frac{8}{3x}"
+            },
+            {
+              "explain": "Confirm the fraction is fully simplified.",
+              "work": "\\frac{8}{3x}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q1d",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{6 - a}{2} + \\frac{2a + 5}{5}\\) fully.",
+          "options": [
+            "\\(\\frac{40 + a}{10}\\)",
+            "\\(\\frac{35 - a}{10}\\)",
+            "\\(\\frac{a + 11}{7}\\)",
+            "\\(\\frac{40 - a}{10}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the lowest common denominator 10: [5(6 − a) + 2(2a + 5)] / 10, expand both brackets, and collect like terms.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{6 - a}{2} + \\frac{2a + 5}{5}\\)",
+              "note": "LCD of 2 and 5 is 10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both fractions to the common denominator \\(10\\).",
+              "work": "\\frac{5(6 - a)}{10} + \\frac{2(2a + 5)}{10}"
+            },
+            {
+              "explain": "Combine over the single denominator \\(10\\).",
+              "work": "\\frac{5(6 - a) + 2(2a + 5)}{10}"
+            },
+            {
+              "explain": "Expand both brackets in the numerator.",
+              "work": "\\frac{30 - 5a + 4a + 10}{10}"
+            },
+            {
+              "explain": "Collect like terms (\\(30 + 10 = 40\\) and \\(-5a + 4a = -a\\)).",
+              "work": "\\frac{40 - a}{10}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q1e",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{1}{a + 2} - \\frac{3}{4 + a}\\) fully.",
+          "options": [
+            "\\(\\frac{-2(a + 1)}{(a + 2)(a + 4)}\\)",
+            "\\(\\frac{-2a + 2}{(a + 2)(a + 4)}\\)",
+            "\\(\\frac{4a + 10}{(a + 2)(a + 4)}\\)",
+            "\\(\\frac{-2}{(a + 2)(a + 4)}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use common denominator (a + 2)(a + 4): [(a + 4) − 3(a + 2)] / [(a + 2)(a + 4)]. Watch −3(a + 2) = −3a − 6!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{3}{4 + a}",
+              "note": "Distribute \\(-3\\) across \\((a + 2)\\) when combining over \\((a + 2)(a + 4)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both fractions with the common denominator \\((a + 2)(a + 4)\\).",
+              "work": "\\frac{a + 4}{(a + 2)(a + 4)} - \\frac{3(a + 2)}{(a + 2)(a + 4)}"
+            },
+            {
+              "explain": "Combine the numerators carefully.",
+              "work": "\\frac{(a + 4) - 3(a + 2)}{(a + 2)(a + 4)}"
+            },
+            {
+              "explain": "Expand \\(-3(a + 2) = -3a - 6\\) and collect like terms.",
+              "work": "\\frac{a + 4 - 3a - 6}{(a + 2)(a + 4)} = \\frac{-2a - 2}{(a + 2)(a + 4)}"
+            },
+            {
+              "explain": "Factor \\(-2\\) out of the numerator.",
+              "work": "\\frac{-2(a + 1)}{(a + 2)(a + 4)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q1f",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{9 - x^2}{x - 3} \\times \\frac{-3 - x}{x^2 + 6x + 9}\\) fully.",
+          "options": [
+            "\\(\\frac{x + 3}{x - 3}\\)",
+            "\\(1\\)",
+            "\\(-1\\)",
+            "\\(\\frac{x - 3}{x + 3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise every part: 9 − x² = −(x − 3)(x + 3), −3 − x = −(x + 3), and x² + 6x + 9 = (x + 3)². Watch the two minus signs multiply to +1!",
+          "keyPoints": [
+            {
+              "text": "9 - x^2",
+              "note": "Write as \\((3 - x)(3 + x) = -(x - 3)(x + 3)\\)."
+            },
+            {
+              "text": "-3 - x",
+              "note": "Factor out \\(-1\\): \\(-(x + 3)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator pieces: \\(9 - x^2 = -(x - 3)(x + 3)\\) and \\(-3 - x = -(x + 3)\\).",
+              "work": "\\frac{-(x - 3)(x + 3)}{x - 3} \\times \\frac{-(x + 3)}{x^2 + 6x + 9}"
+            },
+            {
+              "explain": "Factorise the perfect square denominator \\(x^2 + 6x + 9 = (x + 3)^2\\).",
+              "work": "\\frac{-(x - 3)(x + 3)}{x - 3} \\times \\frac{-(x + 3)}{(x + 3)^2}"
+            },
+            {
+              "explain": "Multiply the two negative signs together to get \\(+1\\) and combine the numerator.",
+              "work": "\\frac{+(x - 3)(x + 3)^2}{(x - 3)(x + 3)^2}"
+            },
+            {
+              "explain": "Cancel all matching factors.",
+              "work": "1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q1g",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 - 4x + 3}{(x - 3)^2} - \\frac{2x + 2}{2x^2 - 4x - 6}\\) fully.",
+          "options": [
+            "\\(\\frac{x - 2}{(x - 3)^2}\\)",
+            "\\(1\\)",
+            "\\(\\frac{x - 2}{x - 3}\\)",
+            "\\(\\frac{x}{x - 3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise and simplify EACH fraction separately first: the first reduces to (x − 1)/(x − 3) and the second reduces to 1/(x − 3), giving the exact same denominator!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 4x + 3",
+              "note": "Factorises to \\((x - 1)(x - 3)\\)."
+            },
+            {
+              "text": "2x^2 - 4x - 6",
+              "note": "Factor out 2 first: \\(2(x^2 - 2x - 3) = 2(x - 3)(x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise and cancel in the first fraction: \\(x^2 - 4x + 3 = (x - 1)(x - 3)\\).",
+              "work": "\\frac{(x - 1)(x - 3)}{(x - 3)^2} = \\frac{x - 1}{x - 3}"
+            },
+            {
+              "explain": "Factorise and cancel in the second fraction: \\(2x + 2 = 2(x + 1)\\) and \\(2x^2 - 4x - 6 = 2(x - 3)(x + 1)\\).",
+              "work": "\\frac{2(x + 1)}{2(x - 3)(x + 1)} = \\frac{1}{x - 3}"
+            },
+            {
+              "explain": "Subtract the two simplified fractions over their common denominator \\((x - 3)\\).",
+              "work": "\\frac{x - 1}{x - 3} - \\frac{1}{x - 3} = \\frac{(x - 1) - 1}{x - 3}"
+            },
+            {
+              "explain": "Simplify the numerator.",
+              "work": "\\frac{x - 2}{x - 3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -12968,6 +13210,55 @@
             {
               "explain": "Substitute \\(y = 4\\) back into \\(x + 2y = 8\\) to find \\(x\\).",
               "work": "x + 2(4) = 8 \\implies x = 0"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs19-y8-t3-q4b",
+          "type": "mc",
+          "stem": "The quadrilateral \\(ABCD\\) is created by connecting the centres of four touching circles as shown. The length of \\(AB\\) is \\(15\\text{ cm}\\), the length of \\(BC\\) is \\(11\\text{ cm}\\), and the perimeter of \\(ABCD\\) is \\(56\\text{ cm}\\). If the radius of circle \\(D\\) is \\(8\\text{ cm}\\), find the radius of the largest circle.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 230\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"230\" fill=\"#ffffff\"/><circle cx=\"90\" cy=\"75\" r=\"54\" fill=\"none\" opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"165\" r=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"165\" r=\"30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"189\" cy=\"96\" r=\"48\" fill=\"none\" opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"90,75 90,165 156,165 189,96\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"90\" cy=\"165\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"156\" cy=\"165\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"189\" cy=\"96\" r=\"3\" fill=\"#1e293b\"/><text x=\"86\" y=\"64\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"74\" y=\"176\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"163\" y=\"178\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"196\" y=\"92\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">D</text><rect x=\"187.7\" y=\"123.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"204\" y=\"134\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text></svg>"
+          },
+          "options": [
+            "\\(8\\text{ cm}\\)",
+            "\\(10\\text{ cm}\\)",
+            "\\(6\\text{ cm}\\)",
+            "\\(9\\text{ cm}\\)"
+          ],
+          "answer": 3,
+          "hint": "Let the unknown radii of circles C, B, and A be a, b, and c. Each side of ABCD is the sum of two radii, so perimeter = 2(a + b + c + 8) = 56 → a + b + c = 20. Since b + c = 15 and a + b = 11, find a, b, and c!",
+          "keyPoints": [
+            {
+              "text": "perimeter of \\(ABCD\\) is \\(56\\text{ cm}\\)",
+              "note": "Every circle's radius appears TWICE in the perimeter: \\(2(a + b + c + 8) = 56\\)."
+            },
+            {
+              "text": "largest circle",
+              "note": "Compare all four radii (\\(a, b, c\\), and \\(8\\text{ cm}\\)) to pick the largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the radii of circles \\(C, B, A\\) be \\(a, b, c\\) (shown in blue), and circle \\(D\\) has radius \\(8\\text{ cm}\\). Each side of quadrilateral \\(ABCD\\) (red) is the sum of two touching radii.",
+              "work": "b + c = 15, \\quad a + b = 11",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 230\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"230\" fill=\"#ffffff\"/><circle cx=\"90\" cy=\"75\" r=\"54\" fill=\"#dbeafe\" opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"165\" r=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"165\" r=\"30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"189\" cy=\"96\" r=\"48\" fill=\"#fef3c7\" opacity=\"0.6\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"90,75 90,165 156,165 189,96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><circle cx=\"90\" cy=\"75\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"90\" cy=\"165\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"156\" cy=\"165\" r=\"3\" fill=\"#1e293b\"/><circle cx=\"189\" cy=\"96\" r=\"3\" fill=\"#1e293b\"/><text x=\"86\" y=\"64\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">A</text><text x=\"74\" y=\"176\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">B</text><text x=\"163\" y=\"178\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">C</text><text x=\"196\" y=\"92\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">D</text><rect x=\"187.7\" y=\"123.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"204\" y=\"134\" font-family=\"KaTeX_Main, Georgia, serif\" font-style=\"normal\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">8 cm</text><rect x=\"66.0\" y=\"96.6\" width=\"16.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"74\" y=\"108\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">c</text><rect x=\"66.0\" y=\"134.6\" width=\"16.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"74\" y=\"146\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">b</text><rect x=\"102.0\" y=\"166.6\" width=\"16.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"110\" y=\"178\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">b</text><rect x=\"132.0\" y=\"166.6\" width=\"16.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"140\" y=\"178\" font-family=\"KaTeX_Math, Georgia, serif\" font-style=\"italic\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the perimeter of \\(ABCD\\) by summing all four sides: \\((c + b) + (b + a) + (a + 8) + (8 + c) = 56\\).",
+              "work": "2a + 2b + 2c + 16 = 56 \\implies 2(a + b + c) = 40 \\implies a + b + c = 20"
+            },
+            {
+              "explain": "Subtract \\(a + b = 11\\) from \\(a + b + c = 20\\) to find \\(c\\), and similarly find \\(a\\) and \\(b\\).",
+              "work": "c = 20 - 11 = 9, \\quad a = 20 - 15 = 5, \\quad b = 11 - 5 = 6"
+            },
+            {
+              "explain": "Compare all four radii (\\(5, 6, 8, 9\\text{ cm}\\)): the largest circle (circle \\(A\\)) has radius \\(9\\text{ cm}\\).",
+              "work": "9\\text{ cm}"
             }
           ],
           "timeLimit": 60,
