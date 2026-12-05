@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { FileUp, X, Loader2, FileText, BookOpen, ChevronLeft, ChevronRight, NotebookPen } from 'lucide-react';
 import { doc, getDoc } from 'firebase/firestore';
 import { db } from '../firebase/config';
@@ -359,7 +360,11 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
     </section>
   );
 
-  return (
+  // A page of its own over the whole app: rendered on <body>, because inside the page container (which animates with a
+  // transform) "fixed" only covers that container and the app shows around it. The display:contents wrapper keeps the
+  // app's theme styles, which are scoped to .app-shell__main.
+  return createPortal(
+    <div className="app-shell__main" style={{ display: 'contents' }}>
     <div style={{ position: 'fixed', inset: 0, zIndex: 1200, display: 'flex', flexDirection: 'column', background: '#fff' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '10px 14px', borderBottom: '1px solid #e2e8f0', flexWrap: 'wrap' }}>
         <div style={{ minWidth: 0 }}>
@@ -389,6 +394,8 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
       <SplitPanes layout={notesOpen ? layout : 'tabs'} split={split} onSplitChange={setSplit} first={pdfPane} second={notePane} activePane={notesOpen && tabs ? 'second' : 'first'} />
       {picking && <PdfPicker student={active} state={topicPdfs} covered={buildCovered()} currentTopicId={isDrive ? record.topicId : readLastTopic(active.id)} onPickTopic={pickTopic} onUpload={() => fileRef.current?.click()} onClose={() => setPicking(false)} />}
     </div>
+    </div>,
+    document.body,
   );
 };
 
