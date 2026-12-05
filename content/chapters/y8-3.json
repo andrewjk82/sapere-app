@@ -5508,6 +5508,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3a-i",
+          "type": "mc",
+          "stem": "Simplify \\((2m^{3})^{4} \\div 8m\\).",
+          "options": [
+            "\\(2m^{11}\\)",
+            "\\(m^{11}\\)",
+            "\\(2m^{6}\\)",
+            "\\(16m^{11}\\)"
+          ],
+          "answer": 0,
+          "hint": "First raise BOTH the coefficient 2 and m³ to the power 4: (2m³)⁴ = 2⁴m¹² = 16m¹². Then divide coefficients (16 ÷ 8) and subtract indices (12 − 1).",
+          "keyPoints": [
+            {
+              "text": "(2m^{3})^{4}",
+              "note": "Apply the power of a product rule: raise 2 to the 4th power and multiply indices 3 × 4."
+            },
+            {
+              "text": "\\div 8m",
+              "note": "Divide the numbers and subtract the index of m (which is 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((2m^{3})^{4}\\) by applying the power \\(4\\) to both the coefficient \\(2\\) and the variable term \\(m^{3}\\).",
+              "work": "(2m^3)^4 = 2^4 \\times (m^3)^4 = 16m^{3 \\times 4} = 16m^{12}"
+            },
+            {
+              "explain": "Rewrite the division as a fraction with \\(8m = 8m^{1}\\) in the denominator.",
+              "work": "\\frac{16m^{12}}{8m^1}"
+            },
+            {
+              "explain": "Divide the numerical coefficients: \\(16 \\div 8 = 2\\), and subtract the indices of \\(m\\): \\(12 - 1 = 11\\).",
+              "work": "\\frac{16}{8} m^{12 - 1} = 2m^{11}"
+            },
+            {
+              "explain": "The simplified expression is \\(2m^{11}\\).",
+              "work": "2m^{11}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

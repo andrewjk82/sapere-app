@@ -14801,6 +14801,127 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3a-ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{21}{2p} \\times \\frac{8p^{2}}{49}\\).",
+          "options": [
+            "\\(\\frac{12p^{2}}{7}\\)",
+            "\\(\\frac{12p}{7}\\)",
+            "\\(\\frac{12}{7p}\\)",
+            "\\(\\frac{6p}{7}\\)"
+          ],
+          "answer": 1,
+          "hint": "Cancel common factors across numerators and denominators before multiplying: divide 21 and 49 by 7, divide 8 and 2 by 2, and cancel one factor of p from p² and p.",
+          "keyPoints": [
+            {
+              "text": "\\frac{21}{2p} \\times \\frac{8p^{2}}{49}",
+              "note": "Cross-cancel numerical factors (7 and 2) and variable factor p."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Cancel the common factor of \\(7\\) between \\(21\\) and \\(49\\): \\(21 \\div 7 = 3\\) and \\(49 \\div 7 = 7\\).",
+              "work": "\\frac{21}{2p} \\times \\frac{8p^2}{49} = \\frac{3}{2p} \\times \\frac{8p^2}{7}"
+            },
+            {
+              "explain": "Cancel the common factor of \\(2p\\) between \\(8p^{2}\\) and \\(2p\\): \\(8p^{2} \\div 2p = 4p\\).",
+              "work": "\\frac{3}{1} \\times \\frac{4p}{7}"
+            },
+            {
+              "explain": "Multiply the remaining numerators and denominators together.",
+              "work": "\\frac{3 \\times 4p}{1 \\times 7} = \\frac{12p}{7}"
+            },
+            {
+              "explain": "Check that \\(12\\) and \\(7\\) share no common factors, so \\(\\frac{12p}{7}\\) is fully simplified.",
+              "work": "\\frac{12p}{7}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q5a",
+          "type": "mc",
+          "stem": "Express as a single fraction: \\(\\frac{3}{x - 1} + \\frac{2}{x}\\).",
+          "options": [
+            "\\(\\frac{5}{2x - 1}\\)",
+            "\\(\\frac{5x + 2}{x(x - 1)}\\)",
+            "\\(\\frac{5x - 1}{x(x - 1)}\\)",
+            "\\(\\frac{5x - 2}{x(x - 1)}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the common denominator x(x − 1). Multiply the first numerator by x and the second numerator by (x − 1), then expand and collect like terms.",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{x - 1} + \\frac{2}{x}",
+              "note": "Common denominator is x(x − 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the lowest common denominator (LCD) of \\(x - 1\\) and \\(x\\), which is their product \\(x(x - 1)\\).",
+              "work": "\\text{LCD} = x(x - 1)"
+            },
+            {
+              "explain": "Convert each fraction to the common denominator: multiply the first by \\(\\frac{x}{x}\\) and the second by \\(\\frac{x - 1}{x - 1}\\).",
+              "work": "\\frac{3x}{x(x - 1)} + \\frac{2(x - 1)}{x(x - 1)} = \\frac{3x + 2(x - 1)}{x(x - 1)}"
+            },
+            {
+              "explain": "Expand the bracket in the numerator: \\(2(x - 1) = 2x - 2\\).",
+              "work": "\\frac{3x + 2x - 2}{x(x - 1)}"
+            },
+            {
+              "explain": "Collect like terms in the numerator (\\(3x + 2x = 5x\\)).",
+              "work": "\\frac{5x - 2}{x(x - 1)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q5b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{y^{2} - 9}{3y + 9}\\).",
+          "options": [
+            "\\(\\frac{y - 3}{3}\\)",
+            "\\(\\frac{y + 3}{3}\\)",
+            "\\(y - 3\\)",
+            "\\(\\frac{y^{2} - 1}{3y + 1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Factorise the numerator as a difference of two squares (y − 3)(y + 3) and factorise 3 out of the denominator 3(y + 3), then cancel the common factor (y + 3).",
+          "keyPoints": [
+            {
+              "text": "y^{2} - 9",
+              "note": "Difference of two squares: (y − 3)(y + 3)."
+            },
+            {
+              "text": "3y + 9",
+              "note": "Factor out 3 to get 3(y + 3)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the numerator \\(y^{2} - 9\\) using the difference of two squares identity \\(a^{2} - b^{2} = (a - b)(a + b)\\).",
+              "work": "y^2 - 9 = (y - 3)(y + 3)"
+            },
+            {
+              "explain": "Factorise the denominator \\(3y + 9\\) by taking out the common factor \\(3\\).",
+              "work": "3y + 9 = 3(y + 3)"
+            },
+            {
+              "explain": "Rewrite the fraction in factorised form and cancel the common binomial factor \\((y + 3)\\) from numerator and denominator.",
+              "work": "\\frac{(y - 3)(y + 3)}{3(y + 3)}"
+            },
+            {
+              "explain": "Write the simplified fraction that remains.",
+              "work": "\\frac{y - 3}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

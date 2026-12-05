@@ -3452,6 +3452,61 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q5d",
+          "type": "mc",
+          "stem": "In the diagram shown, a semicircle of radius \\(2x\\) contains an unshaded inner circle of radius \\(x\\). Which algebraic calculation correctly proves that the shaded area equals the area of the inner circle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" fill=\"#ffffff\"/><path d=\"M 38 122 A 92 92 0 0 1 222 122 Z\" fill=\"rgba(148,163,184,0.28)\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"76\" r=\"46\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"76\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"130\" y1=\"76\" x2=\"130\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"131.0\" y=\"43.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"142.0\" y=\"57.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text><circle cx=\"130\" cy=\"122\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"38\" y1=\"138\" x2=\"130\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.3\"/><line x1=\"38\" y1=\"132\" x2=\"38\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"132\" x2=\"130\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"73.0\" y=\"128.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">2x</text></svg>"
+          },
+          "options": [
+            "Semicircle \\(= \\frac{1}{2}\\pi(2x)^{2} = \\pi x^{2}\\), inner circle \\(= \\frac{1}{2}\\pi x^{2}\\), so shaded area \\(= \\frac{1}{2}\\pi x^{2}\\)",
+            "Semicircle \\(= \\pi(2x)^{2} = 4\\pi x^{2}\\), inner circle \\(= 2\\pi x^{2}\\), so shaded area \\(= 2\\pi x^{2}\\)",
+            "Semicircle \\(= \\frac{1}{2}\\pi(2x) = \\pi x\\), inner circle \\(= \\pi x\\), so both areas equal \\(\\pi x\\)",
+            "Semicircle \\(= \\frac{1}{2}\\pi(2x)^{2} = 2\\pi x^{2}\\), inner circle \\(= \\pi x^{2}\\), so shaded area \\(= 2\\pi x^{2} - \\pi x^{2} = \\pi x^{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the area of the large semicircle using (1/2)πR² with R = 2x (remember (2x)² = 4x²!), then subtract the inner circle’s area πx².",
+          "keyPoints": [
+            {
+              "text": "semicircle of radius \\(2x\\)",
+              "note": "Area of semicircle is (1/2)π(2x)² = (1/2)π(4x²) = 2πx²."
+            },
+            {
+              "text": "inner circle of radius \\(x\\)",
+              "note": "Area of inner circle is πx²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the large semicircle (shaded in blue) with radius \\(R = 2x\\) using \\(A = \\frac{1}{2}\\pi R^{2}\\).",
+              "work": "A_1 = \\frac{1}{2}\\pi(2x)^2 = \\frac{1}{2}\\pi(4x^2) = 2\\pi x^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" fill=\"#ffffff\"/><path d=\"M 38 122 A 92 92 0 0 1 222 122 Z\" fill=\"rgba(37,99,235,0.2)\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"76\" r=\"46\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"76\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"130\" y1=\"76\" x2=\"130\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"131.0\" y=\"43.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"142.0\" y=\"57.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text><circle cx=\"130\" cy=\"122\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"38\" y1=\"138\" x2=\"130\" y2=\"138\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"38\" y1=\"132\" x2=\"38\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"132\" x2=\"130\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"73.0\" y=\"128.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">2x</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the inner circle (shaded in green) with radius \\(r = x\\) using \\(A = \\pi r^{2}\\).",
+              "work": "A_2 = \\pi x^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" fill=\"#ffffff\"/><path d=\"M 38 122 A 92 92 0 0 1 222 122 Z\" fill=\"rgba(148,163,184,0.28)\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"76\" r=\"46\" fill=\"rgba(5,150,105,0.25)\" stroke=\"#059669\" stroke-width=\"2.6\"/><circle cx=\"130\" cy=\"76\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"130\" y1=\"76\" x2=\"130\" y2=\"30\" stroke=\"#059669\" stroke-width=\"2.6\"/><rect x=\"131.0\" y=\"43.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"142.0\" y=\"57.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#059669\" style=\"font-style:italic;\">x</text><circle cx=\"130\" cy=\"122\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"38\" y1=\"138\" x2=\"130\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.3\"/><line x1=\"38\" y1=\"132\" x2=\"38\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"132\" x2=\"130\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"73.0\" y=\"128.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">2x</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the inner circle area from the semicircle area to obtain the shaded region (highlighted in red).",
+              "work": "A_3 = A_1 - A_2 = 2\\pi x^2 - \\pi x^2 = \\pi x^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 160\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" fill=\"#ffffff\"/><path d=\"M 38 122 A 92 92 0 0 1 222 122 Z\" fill=\"rgba(220,38,38,0.22)\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"76\" r=\"46\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"130\" cy=\"76\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"130\" y1=\"76\" x2=\"130\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"131.0\" y=\"43.5\" width=\"22.0\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"142.0\" y=\"57.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text><circle cx=\"130\" cy=\"122\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"38\" y1=\"138\" x2=\"130\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.3\"/><line x1=\"38\" y1=\"132\" x2=\"38\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"130\" y1=\"132\" x2=\"130\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1.2\"/><rect x=\"73.0\" y=\"128.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">2x</text></svg>"
+              }
+            },
+            {
+              "explain": "Compare \\(A_3 = \\pi x^{2}\\) with \\(A_2 = \\pi x^{2}\\): they are identical, proving the shaded area equals the inner circle’s area.",
+              "work": "A_3 = A_2 = \\pi x^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5058,6 +5113,61 @@
             {
               "explain": "Evaluate \\(\\frac{125\\pi}{4}\\) and round to \\(1\\) decimal place.",
               "work": "A \\approx 98.175 \\approx 98.2 \\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q2a-iii",
+          "type": "mc",
+          "stem": "Calculate the area of the quarter circle (quadrant) shown, expressing your answer correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 195 175\" width=\"65%\" height=\"auto\" style=\"max-width:254px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"195\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 42 142 L 152 142 A 110 110 0 0 0 42 32 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 53.0 142.0 L 53.0 131.0 L 42.0 131.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"94.0\" y1=\"137.0\" x2=\"94.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"137.0\" x2=\"100.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"90.0\" x2=\"47.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"84.0\" x2=\"47.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"76.2\" y=\"149.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"97.0\" y=\"162.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12 cm</text></svg>"
+          },
+          "options": [
+            "\\(18.8\\text{ cm}^{2}\\)",
+            "\\(113.1\\text{ cm}^{2}\\)",
+            "\\(452.4\\text{ cm}^{2}\\)",
+            "\\(226.2\\text{ cm}^{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "The right angle (90°) means this sector is 1/4 of a full circle with radius r = 12 cm. Compute A = (1/4) × πr² and round to 1 decimal place.",
+          "keyPoints": [
+            {
+              "text": "quarter circle (quadrant)",
+              "note": "A 90° sector is 1/4 of a full circle."
+            },
+            {
+              "text": "correct to \\(1\\) decimal place",
+              "note": "Evaluate 36π and round to 1 decimal place."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "The right-angle symbol (highlighted in red) shows the central angle is \\(90^{\\circ}\\), which is \\(\\frac{90}{360} = \\frac{1}{4}\\) of a full circle.",
+              "work": "\\frac{90^{\\circ}}{360^{\\circ}} = \\frac{1}{4}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 195 175\" width=\"65%\" height=\"auto\" style=\"max-width:254px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"195\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 42 142 L 152 142 A 110 110 0 0 0 42 32 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 53.0 142.0 L 53.0 131.0 L 42.0 131.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><line x1=\"94.0\" y1=\"137.0\" x2=\"94.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"137.0\" x2=\"100.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"90.0\" x2=\"47.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"84.0\" x2=\"47.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"76.2\" y=\"149.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"97.0\" y=\"162.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12 cm</text><rect x=\"44.3\" y=\"111.5\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"76.0\" y=\"123.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">90° = 1/4</text></svg>"
+              }
+            },
+            {
+              "explain": "The equal tick marks confirm both straight edges are radii of length \\(r = 12\\text{ cm}\\) (highlighted in blue).",
+              "work": "r = 12 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 195 175\" width=\"65%\" height=\"auto\" style=\"max-width:254px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"195\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 42 142 L 152 142 A 110 110 0 0 0 42 32 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 53.0 142.0 L 53.0 131.0 L 42.0 131.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"42\" y1=\"142\" x2=\"152\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"42\" y1=\"142\" x2=\"42\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"94.0\" y1=\"137.0\" x2=\"94.0\" y2=\"147.0\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"137.0\" x2=\"100.0\" y2=\"147.0\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"90.0\" x2=\"47.0\" y2=\"90.0\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"84.0\" x2=\"47.0\" y2=\"84.0\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"76.2\" y=\"149.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"97.0\" y=\"162.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">12 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 12\\) into the quadrant area formula \\(A = \\frac{1}{4}\\pi r^{2}\\).",
+              "work": "A = \\frac{1}{4} \\times \\pi \\times 12^2 = \\frac{144\\pi}{4} = 36\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 195 175\" width=\"65%\" height=\"auto\" style=\"max-width:254px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"195\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 42 142 L 152 142 A 110 110 0 0 0 42 32 Z\" fill=\"rgba(37,99,235,0.16)\" stroke=\"none\"/><path d=\"M 42 142 L 152 142 A 110 110 0 0 0 42 32 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 53.0 142.0 L 53.0 131.0 L 42.0 131.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"94.0\" y1=\"137.0\" x2=\"94.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"137.0\" x2=\"100.0\" y2=\"147.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"90.0\" x2=\"47.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"37.0\" y1=\"84.0\" x2=\"47.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"76.2\" y=\"149.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"97.0\" y=\"162.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate \\(36\\pi\\) and round to \\(1\\) decimal place.",
+              "work": "A \\approx 113.097 \\approx 113.1 \\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

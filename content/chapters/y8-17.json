@@ -6871,6 +6871,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3c-i",
+          "type": "mc",
+          "stem": "Factorise fully: \\(9xy - 24xy^{2}\\).",
+          "options": [
+            "\\(9xy(1 - 3y)\\)",
+            "\\(3xy(3 - 8y)\\)",
+            "\\(3x(3y - 8y^{2})\\)",
+            "\\(3xy(3 - 8y^{2})\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the highest common factor (HCF) of both terms: HCF(9, 24) = 3, and both terms contain x and y, so the full HCF is 3xy.",
+          "keyPoints": [
+            {
+              "text": "Factorise fully",
+              "note": "Take out the complete HCF of both numbers and variables (3xy)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common numerical factor of \\(9\\) and \\(24\\), which is \\(3\\).",
+              "work": "\\text{HCF}(9, 24) = 3"
+            },
+            {
+              "explain": "Identify the highest common variable factors in \\(xy\\) and \\(xy^{2}\\): both contain \\(x\\) and \\(y\\), so the full HCF is \\(3xy\\).",
+              "work": "\\text{HCF}(9xy, 24xy^2) = 3xy"
+            },
+            {
+              "explain": "Divide each original term by \\(3xy\\) to determine the terms inside the brackets.",
+              "work": "\\frac{9xy}{3xy} = 3, \\quad \\frac{-24xy^2}{3xy} = -8y"
+            },
+            {
+              "explain": "Write the fully factorised expression and check by expanding: \\(3xy(3 - 8y) = 9xy - 24xy^{2}\\).",
+              "work": "3xy(3 - 8y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3c-ii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(3pq - p^{2} + 3q - p\\).",
+          "options": [
+            "\\((3q - p)(p - 1)\\)",
+            "\\(p(3q - p) + 3q - p\\)",
+            "\\((3q - p)(p + 1)\\)",
+            "\\((3q + p)(p - 1)\\)"
+          ],
+          "answer": 2,
+          "hint": "Use factorisation by grouping in pairs: factor p out of the first two terms (3pq − p²), and 1 out of the last two terms (3q − p), then take out the common bracket (3q − p).",
+          "keyPoints": [
+            {
+              "text": "3pq - p^{2} + 3q - p",
+              "note": "Four terms: group into two pairs and extract the common binomial factor."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs: \\((3pq - p^{2}) + (3q - p)\\).",
+              "work": "(3pq - p^2) + (3q - p)"
+            },
+            {
+              "explain": "Factor out the common factor \\(p\\) from the first pair, and \\(1\\) from the second pair.",
+              "work": "p(3q - p) + 1(3q - p)"
+            },
+            {
+              "explain": "Notice that both groups share the common binomial factor \\((3q - p)\\). Factor it out.",
+              "work": "(3q - p)(p + 1)"
+            },
+            {
+              "explain": "Check by expanding: \\((3q - p)(p + 1) = 3pq + 3q - p^{2} - p\\), which matches the original expression.",
+              "work": "(3q - p)(p + 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3c-iii",
+          "type": "mc",
+          "stem": "Factorise fully: \\(t^{2} - 10t + 21\\).",
+          "options": [
+            "\\((t + 3)(t + 7)\\)",
+            "\\((t - 3)(t + 7)\\)",
+            "\\((t - 1)(t - 21)\\)",
+            "\\((t - 3)(t - 7)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to +21 and add to −10. Since the product is positive and the sum is negative, both numbers must be negative.",
+          "keyPoints": [
+            {
+              "text": "t^{2} - 10t + 21",
+              "note": "Seek two integers with product +21 and sum −10."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "We need two numbers \\(a\\) and \\(b\\) such that \\(a \\times b = +21\\) and \\(a + b = -10\\).",
+              "work": "ab = 21, \\quad a + b = -10"
+            },
+            {
+              "explain": "Since the product is positive and the sum is negative, both numbers are negative. Test negative factor pairs of \\(21\\): \\((-1, -21)\\) sums to \\(-22\\), while \\((-3, -7)\\) sums to \\(-10\\).",
+              "work": "(-3) \\times (-7) = 21, \\quad -3 + (-7) = -10"
+            },
+            {
+              "explain": "Write the factorised form using \\(-3\\) and \\(-7\\).",
+              "work": "t^2 - 10t + 21 = (t - 3)(t - 7)"
+            },
+            {
+              "explain": "Check by expanding: \\((t - 3)(t - 7) = t^{2} - 7t - 3t + 21 = t^{2} - 10t + 21\\).",
+              "work": "(t - 3)(t - 7)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

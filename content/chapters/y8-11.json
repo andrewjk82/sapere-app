@@ -4124,6 +4124,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3b-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4x - 3(x - 2)\\).",
+          "options": [
+            "\\(x - 2\\)",
+            "\\(7x + 6\\)",
+            "\\(x + 6\\)",
+            "\\(x - 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute −3 to BOTH terms inside the brackets. Remember that a negative times a negative gives a positive: (−3) × (−2) = +6.",
+          "keyPoints": [
+            {
+              "text": "- 3(x - 2)",
+              "note": "Multiply −3 by x and −3 by −2 carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket \\(-3(x - 2)\\) by multiplying \\(-3\\) by each term inside.",
+              "work": "-3(x - 2) = -3x + 6"
+            },
+            {
+              "explain": "Substitute the expanded terms back into the original expression.",
+              "work": "4x - 3x + 6"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms: \\(4x - 3x = x\\).",
+              "work": "(4 - 3)x + 6 = x + 6"
+            },
+            {
+              "explain": "The simplified result is \\(x + 6\\).",
+              "work": "x + 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3b-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2 - 3t)^{2}\\).",
+          "options": [
+            "\\(4 - 9t^{2}\\)",
+            "\\(4 + 9t^{2}\\)",
+            "\\(4 - 6t + 9t^{2}\\)",
+            "\\(4 - 12t + 9t^{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write (2 − 3t)² as (2 − 3t)(2 − 3t) or use the perfect square identity (a − b)² = a² − 2ab + b². Do not forget the middle term −2ab!",
+          "keyPoints": [
+            {
+              "text": "(2 - 3t)^{2}",
+              "note": "Use (a − b)² = a² − 2ab + b² with a = 2 and b = 3t."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical binomials: \\((2 - 3t)(2 - 3t)\\).",
+              "work": "(2 - 3t)^2 = (2 - 3t)(2 - 3t)"
+            },
+            {
+              "explain": "Apply the distributive law (FOIL): multiply each term in the first bracket by each term in the second bracket.",
+              "work": "2(2) + 2(-3t) + (-3t)(2) + (-3t)(-3t)"
+            },
+            {
+              "explain": "Evaluate each of the four products carefully.",
+              "work": "4 - 6t - 6t + 9t^2"
+            },
+            {
+              "explain": "Collect the two middle \\(t\\)-terms (\\(-6t - 6t = -12t\\)).",
+              "work": "4 - 12t + 9t^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3b-iii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2k + 3)(2k - 3)\\).",
+          "options": [
+            "\\(4k^{2} - 9\\)",
+            "\\(4k^{2} + 9\\)",
+            "\\(2k^{2} - 9\\)",
+            "\\(4k^{2} - 12k - 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise the difference of two squares pattern: (a + b)(a − b) = a² − b², with a = 2k and b = 3.",
+          "keyPoints": [
+            {
+              "text": "(2k + 3)(2k - 3)",
+              "note": "Difference of two squares: square 2k (getting 4k²) and subtract 3² (9)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the difference of two squares form \\((a + b)(a - b) = a^{2} - b^{2}\\) with \\(a = 2k\\) and \\(b = 3\\).",
+              "work": "a = 2k, \\quad b = 3"
+            },
+            {
+              "explain": "Verify by expanding all four products using FOIL.",
+              "work": "(2k)(2k) + (2k)(-3) + (3)(2k) + (3)(-3) = 4k^2 - 6k + 6k - 9"
+            },
+            {
+              "explain": "The middle terms \\(-6k\\) and \\(+6k\\) cancel out to \\(0\\).",
+              "work": "-6k + 6k = 0"
+            },
+            {
+              "explain": "This leaves \\(4k^{2} - 9\\).",
+              "work": "4k^2 - 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
