@@ -741,6 +741,141 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secC-q1-i",
+          "type": "mc",
+          "stem": "On the annotated circle below, four features are labelled \\(P\\), \\(Q\\), \\(R\\), and \\(S\\). Which label identifies a chord (that is not a diameter)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 58.0,86.2 A 68,68 0 0,1 113.2,31.0 Z\" fill=\"rgba(148,163,184,0.32)\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"125\" cy=\"98\" r=\"68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"86.0\" y1=\"153.7\" x2=\"183.9\" y2=\"132.0\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"153.2\" y1=\"19.7\" x2=\"208.2\" y2=\"98.3\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"180.7\" cy=\"59.0\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"57\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><circle cx=\"125\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"137.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"138.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">P</text><rect x=\"197.5\" y=\"55.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"205.0\" y=\"68.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">Q</text><rect x=\"72.5\" y=\"47.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">R</text><rect x=\"152.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">S</text></svg>"
+          },
+          "options": [
+            "Label \\(Q\\)",
+            "Label \\(R\\)",
+            "Label \\(S\\)",
+            "Label \\(P\\)"
+          ],
+          "answer": 3,
+          "hint": "A chord is a straight line segment whose two endpoints both lie on the circumference of the circle.",
+          "keyPoints": [
+            {
+              "text": "chord",
+              "note": "A line segment joining two points on the circumference."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the definitions: \\(Q\\) touches the outside at one point (tangent), \\(R\\) is a shaded region (minor segment), and \\(S\\) passes through the centre (diameter).",
+              "work": "Q = \\text{tangent}, \\quad R = \\text{minor segment}, \\quad S = \\text{diameter}"
+            },
+            {
+              "explain": "A chord is a straight line segment joining two points on the circumference (highlighted in blue).",
+              "work": "P = \\text{chord}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 58.0,86.2 A 68,68 0 0,1 113.2,31.0 Z\" fill=\"rgba(148,163,184,0.32)\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"125\" cy=\"98\" r=\"68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"86.0\" y1=\"153.7\" x2=\"183.9\" y2=\"132.0\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"153.2\" y1=\"19.7\" x2=\"208.2\" y2=\"98.3\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"180.7\" cy=\"59.0\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"57\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><circle cx=\"125\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"137.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"138.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">P</text><rect x=\"197.5\" y=\"55.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"205.0\" y=\"68.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">Q</text><rect x=\"72.5\" y=\"47.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">R</text><rect x=\"152.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Segment \\(P\\) joins two points on the lower circumference without passing through the centre.",
+              "work": "\\text{Chord} = \\text{Label } P"
+            },
+            {
+              "explain": "Therefore, Label \\(P\\) identifies the chord.",
+              "work": "\\text{Answer: Label } P"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secC-q1-ii",
+          "type": "mc",
+          "stem": "On the annotated circle below, four features are labelled \\(P\\), \\(Q\\), \\(R\\), and \\(S\\). Which label identifies a tangent?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 58.0,86.2 A 68,68 0 0,1 113.2,31.0 Z\" fill=\"rgba(148,163,184,0.32)\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"125\" cy=\"98\" r=\"68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"86.0\" y1=\"153.7\" x2=\"183.9\" y2=\"132.0\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"153.2\" y1=\"19.7\" x2=\"208.2\" y2=\"98.3\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"180.7\" cy=\"59.0\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"57\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><circle cx=\"125\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"137.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"138.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">P</text><rect x=\"197.5\" y=\"55.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"205.0\" y=\"68.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">Q</text><rect x=\"72.5\" y=\"47.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">R</text><rect x=\"152.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">S</text></svg>"
+          },
+          "options": [
+            "Label \\(Q\\)",
+            "Label \\(P\\)",
+            "Label \\(R\\)",
+            "Label \\(S\\)"
+          ],
+          "answer": 0,
+          "hint": "A tangent is a straight line outside the circle that touches the circumference at exactly one point.",
+          "keyPoints": [
+            {
+              "text": "tangent",
+              "note": "Touches the circle at a single point on the outside."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Check each feature: \\(P\\) is a chord inside the circle, \\(R\\) is a shaded minor segment, and \\(S\\) is a diameter.",
+              "work": "P = \\text{chord}, \\quad R = \\text{minor segment}, \\quad S = \\text{diameter}"
+            },
+            {
+              "explain": "Line \\(Q\\) (highlighted in red) touches the circle at exactly one point on the upper right without entering the interior.",
+              "work": "Q = \\text{tangent}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 58.0,86.2 A 68,68 0 0,1 113.2,31.0 Z\" fill=\"rgba(148,163,184,0.32)\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"125\" cy=\"98\" r=\"68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"86.0\" y1=\"153.7\" x2=\"183.9\" y2=\"132.0\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"153.2\" y1=\"19.7\" x2=\"208.2\" y2=\"98.3\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"180.7\" cy=\"59.0\" r=\"3.2\" fill=\"#dc2626\"/><line x1=\"57\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><circle cx=\"125\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"137.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"138.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">P</text><rect x=\"197.5\" y=\"55.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"205.0\" y=\"68.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">Q</text><rect x=\"72.5\" y=\"47.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">R</text><rect x=\"152.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "This matches the exact definition of a tangent line.",
+              "work": "\\text{Tangent} = \\text{Label } Q"
+            },
+            {
+              "explain": "Therefore, Label \\(Q\\) identifies the tangent.",
+              "work": "\\text{Answer: Label } Q"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secC-q1-iii",
+          "type": "mc",
+          "stem": "On the annotated circle below, four features are labelled \\(P\\), \\(Q\\), \\(R\\), and \\(S\\). Which label identifies a minor segment?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 58.0,86.2 A 68,68 0 0,1 113.2,31.0 Z\" fill=\"rgba(148,163,184,0.32)\" stroke=\"#334155\" stroke-width=\"1.4\"/><circle cx=\"125\" cy=\"98\" r=\"68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"86.0\" y1=\"153.7\" x2=\"183.9\" y2=\"132.0\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"153.2\" y1=\"19.7\" x2=\"208.2\" y2=\"98.3\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"180.7\" cy=\"59.0\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"57\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><circle cx=\"125\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"137.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"138.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">P</text><rect x=\"197.5\" y=\"55.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"205.0\" y=\"68.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">Q</text><rect x=\"72.5\" y=\"47.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">R</text><rect x=\"152.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">S</text></svg>"
+          },
+          "options": [
+            "Label \\(P\\)",
+            "Label \\(R\\)",
+            "Label \\(Q\\)",
+            "Label \\(S\\)"
+          ],
+          "answer": 1,
+          "hint": "A minor segment is the smaller region of a circle cut off by a chord and its minor arc (unlike a sector, it does NOT reach the centre!).",
+          "keyPoints": [
+            {
+              "text": "minor segment",
+              "note": "The smaller area bounded by a chord and an arc of the circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that a segment is an area bounded by a chord and an arc; the smaller of the two parts is the minor segment.",
+              "work": "\\text{Minor segment} = \\text{smaller region between chord and arc}"
+            },
+            {
+              "explain": "Locate the shaded region \\(R\\) (highlighted in green) on the upper left of the circle.",
+              "work": "R = \\text{minor segment}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 195\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 58.0,86.2 A 68,68 0 0,1 113.2,31.0 Z\" fill=\"rgba(22,163,74,0.34)\" stroke=\"#15803d\" stroke-width=\"2.4\"/><circle cx=\"125\" cy=\"98\" r=\"68\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"86.0\" y1=\"153.7\" x2=\"183.9\" y2=\"132.0\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"153.2\" y1=\"19.7\" x2=\"208.2\" y2=\"98.3\" stroke=\"#334155\" stroke-width=\"1.8\"/><circle cx=\"180.7\" cy=\"59.0\" r=\"3.2\" fill=\"#0f172a\"/><line x1=\"57\" y1=\"98\" x2=\"193\" y2=\"98\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-dasharray=\"5,3\"/><circle cx=\"125\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/><rect x=\"130.5\" y=\"137.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"138.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">P</text><rect x=\"197.5\" y=\"55.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"205.0\" y=\"68.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">Q</text><rect x=\"72.5\" y=\"47.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"80.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">R</text><rect x=\"152.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">S</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the other labels: \\(P\\), \\(Q\\), and \\(S\\) are all straight lines or line segments, not shaded regions.",
+              "work": "P, Q, S = \\text{lines/segments (not regions)}"
+            },
+            {
+              "explain": "Therefore, Label \\(R\\) identifies the minor segment.",
+              "work": "\\text{Answer: Label } R"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -1904,6 +2039,49 @@
             {
               "explain": "Add all four boundary parts of the shaded region (\\(AB + CD\\), diagonal \\(BC\\), and arc \\(AD\\)).",
               "work": "P = 9 + 13 + \\frac{13\\pi}{2} = 22 + \\frac{13\\pi}{2}\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secC-q2",
+          "type": "mc",
+          "stem": "A bicycle wheel has a radius of \\(30\\text{ cm}\\). What exact distance (in metres) will it travel in \\(1\\,000\\) revolutions of the wheel?",
+          "options": [
+            "\\(300\\pi\\text{ m}\\)",
+            "\\(60\\pi\\text{ m}\\)",
+            "\\(600\\pi\\text{ m}\\)",
+            "\\(6\\,000\\pi\\text{ m}\\)"
+          ],
+          "answer": 2,
+          "hint": "One revolution equals one circumference \\(C = 2\\pi r = 2\\pi(30) = 60\\pi\\text{ cm}\\). Multiply by \\(1\\,000\\) revolutions, then divide by \\(100\\) to convert centimetres to metres!",
+          "keyPoints": [
+            {
+              "text": "radius of \\(30\\text{ cm}\\)",
+              "note": "One revolution covers \\(C = 2\\pi(30) = 60\\pi\\text{ cm}\\)."
+            },
+            {
+              "text": "1\\,000\\) revolutions",
+              "note": "Multiply by \\(1\\,000\\), then convert \\(\\text{cm}\\) to \\(\\text{m}\\) by dividing by \\(100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the distance travelled in \\(1\\) revolution, which equals the circumference of the wheel with radius \\(r = 30\\text{ cm}\\).",
+              "work": "C = 2\\pi r = 2\\pi(30) = 60\\pi\\text{ cm}"
+            },
+            {
+              "explain": "Multiply by \\(1\\,000\\) revolutions to get the total distance in centimetres.",
+              "work": "d = 60\\pi \\times 1\\,000 = 60\\,000\\pi\\text{ cm}"
+            },
+            {
+              "explain": "Convert from centimetres to metres by dividing by \\(100\\) (since \\(1\\text{ m} = 100\\text{ cm}\\)).",
+              "work": "d = \\frac{60\\,000\\pi}{100} = 600\\pi\\text{ m}"
+            },
+            {
+              "explain": "Note that \\(600\\pi\\text{ m} \\approx 1\\,884.96\\text{ m} \\approx 1.88\\text{ km}\\).",
+              "work": "d = 600\\pi\\text{ m}"
             }
           ],
           "timeLimit": 60,
@@ -3967,6 +4145,62 @@
             {
               "explain": "Round to 1 decimal place.",
               "work": "A \\approx 9.4\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secC-q5",
+          "type": "mc",
+          "stem": "The shape below was made using three semicircles: a large semicircle of diameter \\(15\\text{ cm}\\) with two identical smaller semicircles cut out along its base. Find the exact value of the shaded area.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 46,118 A 84,84 0 0,1 214,118 A 42,42 0 0,0 130,118 A 42,42 0 0,0 46,118 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"118\" x2=\"214\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"108.5\" y=\"125.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"138.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">15 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\frac{225\\pi}{16}\\text{ cm}^2\\)",
+            "\\(\\frac{225\\pi}{8}\\text{ cm}^2\\)",
+            "\\(\\frac{225\\pi}{4}\\text{ cm}^2\\)",
+            "\\(\\frac{225\\pi}{32}\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Large semicircle has radius \\(R = \\frac{15}{2}\\text{ cm}\\). The two small semicircles (each diameter \\(\\frac{15}{2}\\), radius \\(r = \\frac{15}{4}\\text{ cm}\\)) combine to make ONE full circle of radius \\(\\frac{15}{4}\\text{ cm}\\). Subtract!",
+          "keyPoints": [
+            {
+              "text": "diameter \\(15\\text{ cm}\\)",
+              "note": "Large semicircle radius is \\(R = \\frac{15}{2}\\text{ cm}\\)."
+            },
+            {
+              "text": "two identical smaller semicircles",
+              "note": "Each has diameter \\(\\frac{15}{2}\\text{ cm}\\) and radius \\(r = \\frac{15}{4}\\text{ cm}\\); together they equal one full circle."
+            },
+            {
+              "text": "exact value",
+              "note": "Leave the answer as an exact simplified fraction in terms of \\(\\pi\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the large semicircle (highlighted in blue) with radius \\(R = \\frac{15}{2}\\text{ cm}\\).",
+              "work": "A_1 = \\frac{1}{2}\\pi\\left(\\frac{15}{2}\\right)^2 = \\frac{1}{2}\\pi\\left(\\frac{225}{4}\\right) = \\frac{225\\pi}{8}\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 46,118 A 84,84 0 0,1 214,118 A 42,42 0 0,0 130,118 A 42,42 0 0,0 46,118 Z\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"118\" x2=\"130\" y2=\"34\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><rect x=\"129.4\" y=\"68.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"158.0\" y=\"79.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">R = 15/2</text><line x1=\"46\" y1=\"118\" x2=\"214\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"108.5\" y=\"125.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"138.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Each small cut-out semicircle (highlighted in red) has diameter \\(\\frac{15}{2}\\text{ cm}\\), so radius \\(r = \\frac{15}{4}\\text{ cm}\\). Together, two semicircles equal one full circle.",
+              "work": "A_2 = 2 \\times \\frac{1}{2}\\pi\\left(\\frac{15}{4}\\right)^2 = \\pi\\left(\\frac{225}{16}\\right) = \\frac{225\\pi}{16}\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 46,118 A 84,84 0 0,1 214,118 A 42,42 0 0,0 130,118 A 42,42 0 0,0 46,118 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 46,118 A 42,42 0 0,1 130,118 Z\" fill=\"rgba(239,68,68,0.28)\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M 130,118 A 42,42 0 0,1 214,118 Z\" fill=\"rgba(239,68,68,0.28)\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"60.5\" y=\"94.8\" width=\"55.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"88.0\" y=\"105.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b91c1c\">r = 15/4</text><rect x=\"144.5\" y=\"94.8\" width=\"55.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"172.0\" y=\"105.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b91c1c\">r = 15/4</text><line x1=\"46\" y1=\"118\" x2=\"214\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"108.5\" y=\"125.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"130.0\" y=\"138.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the unshaded cut-outs from the large semicircle using common denominator \\(16\\).",
+              "work": "A = \\frac{225\\pi}{8} - \\frac{225\\pi}{16} = \\frac{450\\pi}{16} - \\frac{225\\pi}{16}"
+            },
+            {
+              "explain": "Simplify the numerator to get the exact shaded area.",
+              "work": "A = \\frac{225\\pi}{16}\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

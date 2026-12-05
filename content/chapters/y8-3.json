@@ -5118,6 +5118,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q2-i",
+          "type": "mc",
+          "stem": "Simplify \\((3x^3)^2\\), expressing all terms as positive powers.",
+          "options": [
+            "\\(6x^6\\)",
+            "\\(9x^5\\)",
+            "\\(9x^6\\)",
+            "\\(3x^6\\)"
+          ],
+          "answer": 2,
+          "hint": "Square BOTH the coefficient \\(3\\) (\\(3^2 = 9\\)) and the power \\(x^3\\) (multiply exponents: \\(3 \\times 2 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "(3x^3)^2",
+              "note": "Apply the power \\(2\\) to both \\(3\\) and \\(x^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the power-of-a-product law \\((ab)^n = a^n b^n\\) to square both \\(3\\) and \\(x^3\\).",
+              "work": "(3x^3)^2 = 3^2 \\times (x^3)^2"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 3 \\times 3 = 9\\).",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Use the power-of-a-power law \\((x^m)^n = x^{mn}\\) to multiply the indices.",
+              "work": "(x^3)^2 = x^{3 \\times 2} = x^6"
+            },
+            {
+              "explain": "Combine the coefficient and power of \\(x\\).",
+              "work": "= 9x^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q2-ii",
+          "type": "mc",
+          "stem": "Simplify \\(-4a^0\\) (for \\(a \\neq 0\\)), expressing all terms as positive powers.",
+          "options": [
+            "\\(1\\)",
+            "\\(-1\\)",
+            "\\(0\\)",
+            "\\(-4\\)"
+          ],
+          "answer": 3,
+          "hint": "There are NO brackets around \\(-4a\\), so the exponent \\(0\\) applies ONLY to \\(a\\): \\(a^0 = 1\\), giving \\(-4 \\times 1 = -4\\).",
+          "keyPoints": [
+            {
+              "text": "-4a^0",
+              "note": "Order of operations: evaluate \\(a^0 = 1\\) first, then multiply by \\(-4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify what the exponent \\(0\\) applies to: because there are no brackets, it applies only to \\(a\\).",
+              "work": "-4a^0 = -4 \\times (a^0)"
+            },
+            {
+              "explain": "Apply the zero index law \\(a^0 = 1\\) (for \\(a \\neq 0\\)).",
+              "work": "a^0 = 1"
+            },
+            {
+              "explain": "Multiply \\(-4\\) by \\(1\\).",
+              "work": "-4 \\times 1 = -4"
+            },
+            {
+              "explain": "State the final simplified value.",
+              "work": "= -4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9134,6 +9212,123 @@
             {
               "explain": "Combine the powers of \\(n\\) in the denominator (\\(\\frac{14}{3} + 5 = \\frac{14}{3} + \\frac{15}{3} = \\frac{29}{3}\\)) to finish.",
               "work": "= \\frac{1}{162m^{\\frac{11}{6}}n^{\\frac{29}{3}}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q2-iii",
+          "type": "mc",
+          "stem": "Simplify \\(9x^{-2}\\), expressing all terms as positive powers.",
+          "options": [
+            "\\(\\frac{9}{x^2}\\)",
+            "\\(\\frac{1}{9x^2}\\)",
+            "\\(\\frac{1}{81x^2}\\)",
+            "\\(-9x^2\\)"
+          ],
+          "answer": 0,
+          "hint": "The negative index \\(-2\\) applies ONLY to \\(x\\), not to \\(9\\), so keep \\(9\\) in the numerator and move \\(x^{-2}\\) to the denominator as \\(x^2\\).",
+          "keyPoints": [
+            {
+              "text": "9x^{-2}",
+              "note": "Only \\(x\\) has the negative index; \\(9\\) remains in the numerator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical coefficient \\(9\\) from the negative power \\(x^{-2}\\).",
+              "work": "9x^{-2} = 9 \\times x^{-2}"
+            },
+            {
+              "explain": "Apply the negative index law \\(x^{-2} = \\frac{1}{x^2}\\).",
+              "work": "= 9 \\times \\frac{1}{x^2}"
+            },
+            {
+              "explain": "Combine into a single fraction.",
+              "work": "= \\frac{9}{x^2}"
+            },
+            {
+              "explain": "Check that all powers are positive.",
+              "work": "= \\frac{9}{x^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q2-iv",
+          "type": "mc",
+          "stem": "Simplify \\((4x^6)^{\\frac{1}{2}}\\), expressing all terms as positive powers.",
+          "options": [
+            "\\(4x^3\\)",
+            "\\(2x^3\\)",
+            "\\(2x^4\\)",
+            "\\(16x^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Raising to the power \\(\\frac{1}{2}\\) takes the square root of \\(4\\) (\\(\\sqrt{4} = 2\\)) and halves the exponent \\(6\\) (\\(6 \\times \\frac{1}{2} = 3\\)).",
+          "keyPoints": [
+            {
+              "text": "(4x^6)^{\\frac{1}{2}}",
+              "note": "Apply the power \\(\\frac{1}{2}\\) to both \\(4\\) and \\(x^6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(4 = 2^2\\) so every factor inside the brackets is written as a power.",
+              "work": "(4x^6)^{\\frac{1}{2}} = (2^2 x^6)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Distribute the exponent \\(\\frac{1}{2}\\) to each factor.",
+              "work": "= (2^2)^{\\frac{1}{2}} \\times (x^6)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Multiply the exponents: \\(2 \\times \\frac{1}{2} = 1\\) and \\(6 \\times \\frac{1}{2} = 3\\).",
+              "work": "= 2^1 x^3"
+            },
+            {
+              "explain": "Write the simplified result.",
+              "work": "= 2x^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q2-v",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(\\frac{27a^3}{b^9}\\right)^{\\frac{2}{3}}\\), expressing all terms as positive powers.",
+          "options": [
+            "\\(\\frac{18a^2}{b^6}\\)",
+            "\\(\\frac{3a^2}{b^6}\\)",
+            "\\(\\frac{9a^2}{b^6}\\)",
+            "\\(\\frac{9a^2}{b^3}\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply \\(\\frac{2}{3}\\) in two easy steps: first take the cube root (power \\(\\frac{1}{3}\\)) to get \\(\\frac{3a}{b^3}\\), then square every factor.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{27a^3}{b^9}\\right)^{\\frac{2}{3}}",
+              "note": "Cube root first (\\(27^{\\frac{1}{3}} = 3\\)), then square (\\(3^2 = 9\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the fractional exponent \\(\\frac{2}{3} = \\frac{1}{3} \\times 2\\) so we take the cube root first.",
+              "work": "\\left(\\frac{27a^3}{b^9}\\right)^{\\frac{2}{3}} = \\left(\\left(\\frac{27a^3}{b^9}\\right)^{\\frac{1}{3}}\\right)^2"
+            },
+            {
+              "explain": "Take the cube root of every factor: \\(27^{\\frac{1}{3}} = 3\\), \\((a^3)^{\\frac{1}{3}} = a\\), and \\((b^9)^{\\frac{1}{3}} = b^3\\).",
+              "work": "= \\left(\\frac{3a}{b^3}\\right)^2"
+            },
+            {
+              "explain": "Square every factor in the numerator and denominator.",
+              "work": "= \\frac{3^2 a^2}{(b^3)^2}"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\) and \\((b^3)^2 = b^6\\).",
+              "work": "= \\frac{9a^2}{b^6}"
             }
           ],
           "timeLimit": 60,

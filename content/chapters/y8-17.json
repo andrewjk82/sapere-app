@@ -2772,6 +2772,59 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secD-q1",
+          "type": "mc",
+          "stem": "An Ancient Egyptian architect plans to cover the front face of a temple with gold. As shown in the labelled diagram below (measurements in royal cubits), the front face consists of two identical trapezoidal towers (parallel sides \\(a\\) and \\(b\\), height \\(h\\)) and a rectangular wall above the open doorway (width \\(w\\), height \\(d\\)). Each \"deben\" of gold beats into a sheet of area \\(3\\) square royal cubits. Which formula gives the number of gold deben \\(D\\) required?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"36,138 128,138 128,36 54,36\" fill=\"#e7d5b8\" stroke=\"#78350f\" stroke-width=\"1.8\"/><polygon points=\"192,138 284,138 266,36 192,36\" fill=\"#e7d5b8\" stroke=\"#78350f\" stroke-width=\"1.8\"/><rect x=\"128\" y=\"60\" width=\"64\" height=\"30\" fill=\"#d9c19c\" stroke=\"#78350f\" stroke-width=\"1.8\"/><rect x=\"128\" y=\"90\" width=\"64\" height=\"48\" fill=\"#ffffff\" stroke=\"#78350f\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"160\" y=\"118\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#64748b\">Doorway</text><line x1=\"54\" y1=\"36\" x2=\"54\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"83.5\" y=\"15.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"91.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">a</text><rect x=\"74.5\" y=\"142.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"82.0\" y=\"155.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">b</text><rect x=\"58.5\" y=\"77.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"66.0\" y=\"90.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">h</text><rect x=\"221.5\" y=\"15.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"229.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">a</text><rect x=\"230.5\" y=\"142.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"238.0\" y=\"155.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">b</text><rect x=\"152.5\" y=\"40.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"53.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">w</text><rect x=\"152.5\" y=\"66.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"79.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">d</text></svg>"
+          },
+          "options": [
+            "\\(D = \\frac{\\frac{1}{2}(a + b)h + wd}{3}\\)",
+            "\\(D = \\frac{(a + b)h + wd}{3}\\)",
+            "\\(D = 3\\big((a + b)h + wd\\big)\\)",
+            "\\(D = \\frac{2(a + b)h + wd}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the area of ONE trapezoidal tower (\\(\\frac{1}{2}(a + b)h\\)), double it for TWO towers (the \\(2\\) and \\(\\frac{1}{2}\\) cancel!), add the rectangular wall \\(wd\\), and divide the total area by \\(3\\).",
+          "keyPoints": [
+            {
+              "text": "two identical trapezoidal towers",
+              "note": "Combined area of two trapeziums is \\(2 \\times \\frac{1}{2}(a + b)h = (a + b)h\\)."
+            },
+            {
+              "text": "rectangular wall above the open doorway",
+              "note": "Its area is \\(w \\times d = wd\\) (the open doorway itself is not covered in gold)."
+            },
+            {
+              "text": "3\\) square royal cubits",
+              "note": "Divide the total area by \\(3\\) to find the number of gold deben."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the two identical trapezoidal towers (highlighted in amber): each has area \\(\\frac{1}{2}(a + b)h\\), so two together have area \\((a + b)h\\).",
+              "work": "A_1 = 2 \\times \\frac{1}{2}(a + b)h = (a + b)h",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\" width=\"65%\" height=\"auto\" style=\"max-width:416px;display:block;margin:0 auto;\"><polygon points=\"36,138 128,138 128,36 54,36\" fill=\"rgba(245,158,11,0.32)\" stroke=\"#78350f\" stroke-width=\"1.8\"/><polygon points=\"192,138 284,138 266,36 192,36\" fill=\"rgba(245,158,11,0.32)\" stroke=\"#78350f\" stroke-width=\"1.8\"/><rect x=\"128\" y=\"60\" width=\"64\" height=\"30\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#78350f\" stroke-width=\"1.8\"/><rect x=\"128\" y=\"90\" width=\"64\" height=\"48\" fill=\"#ffffff\" stroke=\"#78350f\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><text x=\"160\" y=\"118\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#64748b\">Doorway</text><line x1=\"54\" y1=\"36\" x2=\"54\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"83.5\" y=\"15.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"91.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">a</text><rect x=\"74.5\" y=\"142.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"82.0\" y=\"155.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">b</text><rect x=\"58.5\" y=\"77.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"66.0\" y=\"90.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">h</text><rect x=\"221.5\" y=\"15.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"229.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">a</text><rect x=\"230.5\" y=\"142.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"238.0\" y=\"155.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">b</text><rect x=\"152.5\" y=\"40.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"53.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">w</text><rect x=\"152.5\" y=\"66.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"79.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">d</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the rectangular wall above the doorway (highlighted in blue) with width \\(w\\) and height \\(d\\).",
+              "work": "A_2 = wd"
+            },
+            {
+              "explain": "Add the two regions to find the total surface area to be covered in gold (in square royal cubits).",
+              "work": "A = (a + b)h + wd"
+            },
+            {
+              "explain": "Since \\(1\\) deben covers \\(3\\) square royal cubits, divide the total area by \\(3\\) to find the number of deben \\(D\\).",
+              "work": "D = \\frac{(a + b)h + wd}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5761,6 +5814,279 @@
             {
               "explain": "State the simplified expression.",
               "work": "e^{2x} - 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q1-i",
+          "type": "mc",
+          "stem": "Factorise \\(3a^2 + 15a\\) completely.",
+          "options": [
+            "\\(3a(a + 5)\\)",
+            "\\(3(a^2 + 5a)\\)",
+            "\\(a(3a + 15)\\)",
+            "\\(3a(a + 15)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the highest common factor of BOTH the numbers (\\(3\\) and \\(15\\)) AND the variables (\\(a^2\\) and \\(a\\)), which is \\(3a\\).",
+          "keyPoints": [
+            {
+              "text": "3a^2 + 15a",
+              "note": "Highest common factor of \\(3a^2\\) and \\(15a\\) is \\(3a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(3\\) and \\(15\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3, 15) = 3"
+            },
+            {
+              "explain": "Find the highest common factor of \\(a^2\\) and \\(a\\), which is \\(a\\), giving overall HCF \\(3a\\).",
+              "work": "\\text{HCF}(3a^2, 15a) = 3a"
+            },
+            {
+              "explain": "Divide each term by \\(3a\\) to find the expression inside the brackets.",
+              "work": "\\frac{3a^2}{3a} = a, \\quad \\frac{15a}{3a} = 5"
+            },
+            {
+              "explain": "Write the completely factorised expression and check by expanding.",
+              "work": "3a^2 + 15a = 3a(a + 5)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q1-ii",
+          "type": "mc",
+          "stem": "Factorise \\(6xy - 2x + 3y - 1\\) completely.",
+          "options": [
+            "\\((2x - 1)(3y + 1)\\)",
+            "\\((2x + 1)(3y - 1)\\)",
+            "\\((2x + 1)(3y + 1)\\)",
+            "\\((3x + 1)(2y - 1)\\)"
+          ],
+          "answer": 1,
+          "hint": "Use factorisation by grouping in pairs: factor \\(2x\\) out of the first two terms (\\(6xy - 2x\\)) and \\(+1\\) out of the last two terms (\\(3y - 1\\)).",
+          "keyPoints": [
+            {
+              "text": "6xy - 2x + 3y - 1",
+              "note": "Four terms: group into pairs \\((6xy - 2x) + (3y - 1)\\) to reveal the common binomial \\((3y - 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs.",
+              "work": "(6xy - 2x) + (3y - 1)"
+            },
+            {
+              "explain": "Factor out the highest common factor \\(2x\\) from the first pair, and \\(+1\\) from the second pair.",
+              "work": "= 2x(3y - 1) + 1(3y - 1)"
+            },
+            {
+              "explain": "Notice that both groups share the common binomial factor \\((3y - 1)\\).",
+              "work": "\\text{Common factor} = (3y - 1)"
+            },
+            {
+              "explain": "Factor out \\((3y - 1)\\) to write the product of two binomials.",
+              "work": "= (2x + 1)(3y - 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q3-ii",
+          "type": "mc",
+          "stem": "Expand \\((4a + 5)^2\\) fully.",
+          "options": [
+            "\\(16a^2 + 40a + 25\\)",
+            "\\(16a^2 + 25\\)",
+            "\\(16a^2 + 20a + 25\\)",
+            "\\(8a^2 + 40a + 25\\)"
+          ],
+          "answer": 0,
+          "hint": "Do NOT forget the middle term! Use \\((A + B)^2 = A^2 + 2AB + B^2\\) with \\(A = 4a\\) and \\(B = 5\\).",
+          "keyPoints": [
+            {
+              "text": "(4a + 5)^2",
+              "note": "Perfect square identity: \\((A + B)^2 = A^2 + 2AB + B^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical binomials (or apply \\((A + B)^2 = A^2 + 2AB + B^2\\)).",
+              "work": "(4a + 5)^2 = (4a)^2 + 2(4a)(5) + 5^2"
+            },
+            {
+              "explain": "Evaluate the first term: \\((4a)^2 = 16a^2\\).",
+              "work": "(4a)^2 = 16a^2"
+            },
+            {
+              "explain": "Evaluate the middle term \\(2(4a)(5) = 40a\\) and the last term \\(5^2 = 25\\).",
+              "work": "2(4a)(5) = 40a, \\quad 5^2 = 25"
+            },
+            {
+              "explain": "Combine all three terms.",
+              "work": "= 16a^2 + 40a + 25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q3-iii",
+          "type": "mc",
+          "stem": "Expand \\((12x - 3y^2)(12x + 3y^2)\\) fully.",
+          "options": [
+            "\\(144x^2 - 9y^2\\)",
+            "\\(144x^2 - 9y^4\\)",
+            "\\(144x^2 + 9y^4\\)",
+            "\\(24x^2 - 6y^4\\)"
+          ],
+          "answer": 1,
+          "hint": "Recognise the difference of two squares pattern \\((A - B)(A + B) = A^2 - B^2\\) with \\(A = 12x\\) and \\(B = 3y^2\\).",
+          "keyPoints": [
+            {
+              "text": "(12x - 3y^2)(12x + 3y^2)",
+              "note": "Difference of two squares: \\((12x)^2 - (3y^2)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the difference of two squares identity \\((A - B)(A + B) = A^2 - B^2\\) with \\(A = 12x\\) and \\(B = 3y^2\\).",
+              "work": "(12x - 3y^2)(12x + 3y^2) = (12x)^2 - (3y^2)^2"
+            },
+            {
+              "explain": "Square the first term: \\((12x)^2 = 12^2 x^2 = 144x^2\\).",
+              "work": "(12x)^2 = 144x^2"
+            },
+            {
+              "explain": "Square the second term: \\((3y^2)^2 = 3^2 (y^2)^2 = 9y^4\\).",
+              "work": "(3y^2)^2 = 9y^4"
+            },
+            {
+              "explain": "Write the final expanded difference of squares.",
+              "work": "= 144x^2 - 9y^4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q4-i",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 + 13x + 30\\) completely.",
+          "options": [
+            "\\((x + 15)(x + 2)\\)",
+            "\\((x + 6)(x + 5)\\)",
+            "\\((x + 10)(x + 3)\\)",
+            "\\((x - 10)(x - 3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Look for two numbers that multiply to \\(+30\\) and add to \\(+13\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 13x + 30",
+              "note": "Product \\(= 30\\), sum \\(= 13\\): the numbers are \\(10\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For the monic quadratic \\(x^2 + 13x + 30\\), we need two integers \\(p\\) and \\(q\\) such that \\(pq = 30\\) and \\(p + q = 13\\).",
+              "work": "pq = 30, \\quad p + q = 13"
+            },
+            {
+              "explain": "List positive factor pairs of \\(30\\): \\((1, 30)\\), \\((2, 15)\\), \\((3, 10)\\), and \\((5, 6)\\).",
+              "work": "3 \\times 10 = 30, \\quad 3 + 10 = 13"
+            },
+            {
+              "explain": "Substitute \\(p = 10\\) and \\(q = 3\\) into \\((x + p)(x + q)\\).",
+              "work": "x^2 + 13x + 30 = (x + 10)(x + 3)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 3x + 10x + 30 = x^2 + 13x + 30\\).",
+              "work": "= (x + 10)(x + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q4-ii",
+          "type": "mc",
+          "stem": "Factorise \\(m^2 - m - 20\\) completely.",
+          "options": [
+            "\\((m + 5)(m - 4)\\)",
+            "\\((m - 10)(m + 2)\\)",
+            "\\((m - 5)(m - 4)\\)",
+            "\\((m - 5)(m + 4)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to \\(-20\\) and add to \\(-1\\) (the larger magnitude number must be negative!).",
+          "keyPoints": [
+            {
+              "text": "m^2 - m - 20",
+              "note": "Product \\(= -20\\), sum \\(= -1\\): the numbers are \\(-5\\) and \\(+4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For \\(m^2 - m - 20\\), we need two integers \\(p\\) and \\(q\\) such that \\(pq = -20\\) and \\(p + q = -1\\).",
+              "work": "pq = -20, \\quad p + q = -1"
+            },
+            {
+              "explain": "Since the product is negative and the sum is \\(-1\\), choose one negative and one positive factor differing by \\(1\\): \\(-5\\) and \\(4\\).",
+              "work": "(-5)(4) = -20, \\quad -5 + 4 = -1"
+            },
+            {
+              "explain": "Write the factorised form using \\(-5\\) and \\(+4\\).",
+              "work": "m^2 - m - 20 = (m - 5)(m + 4)"
+            },
+            {
+              "explain": "Verify by expanding: \\(m^2 + 4m - 5m - 20 = m^2 - m - 20\\).",
+              "work": "= (m - 5)(m + 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q4-iii",
+          "type": "mc",
+          "stem": "Factorise \\(-2x^2 - 10x + 48\\) completely.",
+          "options": [
+            "\\(-2(x + 8)(x - 3)\\)",
+            "\\(-2(x - 8)(x + 3)\\)",
+            "\\(2(x + 8)(x - 3)\\)",
+            "\\(-2(x + 6)(x - 4)\\)"
+          ],
+          "answer": 0,
+          "hint": "ALWAYS take out the common factor \\(-2\\) first (which flips every sign inside!), leaving \\(-2(x^2 + 5x - 24)\\), then factorise the monic quadratic.",
+          "keyPoints": [
+            {
+              "text": "-2x^2 - 10x + 48",
+              "note": "Factor out \\(-2\\) first to obtain \\(-2(x^2 + 5x - 24)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common factor \\(-2\\) from all three terms (carefully flipping each sign).",
+              "work": "-2x^2 - 10x + 48 = -2(x^2 + 5x - 24)"
+            },
+            {
+              "explain": "Factorise the monic quadratic \\(x^2 + 5x - 24\\): find two numbers multiplying to \\(-24\\) and adding to \\(+5\\).",
+              "work": "(8)(-3) = -24, \\quad 8 + (-3) = 5"
+            },
+            {
+              "explain": "Substitute the factorised quadratic back inside with the \\(-2\\) outside.",
+              "work": "= -2(x + 8)(x - 3)"
+            },
+            {
+              "explain": "Check by expanding: \\(-2(x^2 + 5x - 24) = -2x^2 - 10x + 48\\).",
+              "work": "= -2(x + 8)(x - 3)"
             }
           ],
           "timeLimit": 60,
