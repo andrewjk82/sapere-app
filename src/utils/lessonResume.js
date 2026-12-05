@@ -6,7 +6,7 @@ export const RESUME_MS = 3 * 60 * 60 * 1000;
 
 const pick = (s) => ({
   id: s?.id, studentId: s?.studentId, studentName: s?.studentName, studentEmail: s?.studentEmail,
-  date: s?.date, startTime: s?.startTime,
+  date: s?.date, startTime: s?.startTime, groupId: s?.groupId,
 });
 
 export const saveLessonResume = (session, activeId, notesOpen, now = Date.now()) => {
