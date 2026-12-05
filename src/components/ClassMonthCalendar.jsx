@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { collection, doc, getDocs, query, where, writeBatch } from 'firebase/firestore';
 import { db } from '../firebase/config';
-import { addMakeupFromSession } from '../services/makeupService';
+import { makeupAndNotify } from '../services/makeupService';
+import { useToast } from '../context/ToastContext';
 import { TIME_OPTIONS } from '../constants/timeOptions';
 
 // Small month calendar of ONE student's lessons (Class page). A dot marks a lesson day; picking a day lists its
@@ -36,7 +37,7 @@ export default function ClassMonthCalendar({ group = null, studentId, student, s
   const [confirmCancel, setConfirmCancel] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const [madeUp, setMadeUp] = useState({});
+  const { showToast } = useToast();
 
   const todayKey = key(new Date());
   const byDay = useMemo(() => {
@@ -174,14 +175,26 @@ export default function ClassMonthCalendar({ group = null, studentId, student, s
     } finally { setBusy(false); }
   };
 
-  const markMakeup = (s) => {
-    setError('');
-    setMadeUp((m) => ({ ...m, [s.id]: true }));
-    addMakeupFromSession({ ...s, studentId, studentName }).catch((err) => {
-      console.error(err);
-      setMadeUp((m) => ({ ...m, [s.id]: false }));
+  // Same as the Schedule page's Make-up: listed, lesson removed, student told.
+  const markMakeup = async (s) => {
+    setBusy(true); setError('');
+    try {
+      let others = [];
+      if (s.groupId && (s.groupStudentNames || []).length > 1) {
+        const snap = await getDocs(query(collection(db, 'sessions'), where('groupId', '==', s.groupId)));
+        others = snap.docs.map((d) => ({ id: d.id, ...d.data() })).filter((x) => x.date === s.date && x.id !== s.id);
+      }
+      makeupAndNotify({ ...s, studentId, studentName, studentEmail: s.studentEmail || student?.email || '' }, {
+        others,
+        showToast,
+        onRemoved: () => {
+          onChange((list) => list.filter((x) => x.id !== s.id));
+          if (dayLessons.length <= 1) closeModal();
+        },
+      });
+    } catch {
       setError('Could not add to Make-up. Try again.');
-    });
+    } finally { setBusy(false); }
   };
 
   const options = timeOptions(form.startTime, form.endTime);
@@ -256,7 +269,7 @@ export default function ClassMonthCalendar({ group = null, studentId, student, s
                       {' · '}
                       <button type="button" className="cls-link" onClick={() => { setError(''); setConfirmCancel(s.id); }}>Cancel lesson</button>
                       {!group && ' · '}
-                      {!group && <button type="button" className="cls-link" disabled={madeUp[s.id]} onClick={() => markMakeup(s)}>{madeUp[s.id] ? 'Added to Make-up ✓' : 'Make-up'}</button>}
+                      {!group && <button type="button" className="cls-link" disabled={busy} onClick={() => markMakeup(s)}>Make-up</button>}
                     </span>
                   )}
                 </div>

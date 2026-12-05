@@ -4,7 +4,7 @@ import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react'
 import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, RotateCcw, X, Save, Check, List, BookOpen, PenLine } from 'lucide-react';
 import { db } from '../firebase/config';
 import { collection, query, where, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
-import { makeupHoursLeft, moveLessonToMakeup } from '../services/makeupService';
+import { makeupAndNotify } from '../services/makeupService';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
@@ -716,39 +716,12 @@ const Schedule = ({ students = [] }) => {
   };
 
   // ── Make-up: the lesson goes to the Make-up list, leaves the schedule, and the student is told. ──
-  const handleMakeup = async (session) => {
+  const handleMakeup = (session) => {
     if (!isAdmin) return;
-    const studentId = session.studentId || session.groupStudents?.[0]?.studentId || '';
-    const name = session.studentName || session.groupStudentNames?.[0] || 'Student';
-    if (!window.confirm(`Move ${name}'s lesson on ${session.date} to Make-up? The lesson is removed and ${name} is notified.`)) return;
     const others = session.groupId
       ? sessions.filter((x) => x.groupId === session.groupId && x.date === session.date && x.id !== session.id)
       : [];
-    // Not awaited before closing: offline, the commit only resolves once the server has it.
-    const saved = moveLessonToMakeup(session, others);
-    setSelectedSession(null);
-    showToast(`${name} added to Make-up. Lesson removed.`, 'success');
-    try {
-      await saved;
-    } catch (e) {
-      console.error(e);
-      showToast('Could not add to Make-up. The lesson was not removed.', 'error');
-      return;
-    }
-    const left = studentId ? await makeupHoursLeft(studentId).catch((e) => { console.warn(e); return null; }) : null;
-    const subject = normalizeSubjectLabel(session.subject || 'lesson');
-    const text = [
-      `Your ${subject} lesson on ${session.date}${session.startTime ? ` at ${session.startTime}` : ''} has been cancelled and added to your make-up classes.`,
-      left == null ? '' : `Total make-up time remaining: ${left} ${left === 1 ? 'hour' : 'hours'}.`,
-    ].filter(Boolean).join('\n\n');
-    notifyHomework([{
-      name,
-      payload: {
-        studentId, email: session.studentEmail || session.groupStudents?.[0]?.email || '',
-        subject: 'Lesson cancelled – make-up class', text,
-        metadata: { type: 'schedule_update', sessionId: session.id, date: session.date },
-      },
-    }], showToast);
+    makeupAndNotify(session, { others, showToast, onRemoved: () => setSelectedSession(null) });
   };
 
   // ── Delete session ─────────────────────────────────────────────────────────
