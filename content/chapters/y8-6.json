@@ -14715,6 +14715,92 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t3-q5b-i",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^{2} + 5x + 6}{x^{2} - 9} \\times \\frac{x^{2} - 1}{x^{2} + 3x + 2}\\).",
+          "options": [
+            "\\(\\frac{x + 2}{x - 3}\\)",
+            "\\(\\frac{x - 1}{x - 3}\\)",
+            "\\(\\frac{x + 1}{x + 3}\\)",
+            "\\(\\frac{x - 1}{x + 3}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise all four quadratics first (including the two differences of two squares, x² − 9 and x² − 1), then cancel common factors from numerator and denominator.",
+          "keyPoints": [
+            {
+              "text": "x^{2} - 9",
+              "note": "Difference of two squares: (x − 3)(x + 3)."
+            },
+            {
+              "text": "x^{2} - 1",
+              "note": "Difference of two squares: (x − 1)(x + 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the first fraction: \\(x^{2} + 5x + 6 = (x + 2)(x + 3)\\) and \\(x^{2} - 9 = (x - 3)(x + 3)\\).",
+              "work": "\\frac{x^2 + 5x + 6}{x^2 - 9} = \\frac{(x + 2)(x + 3)}{(x - 3)(x + 3)}"
+            },
+            {
+              "explain": "Factorise the second fraction: \\(x^{2} - 1 = (x - 1)(x + 1)\\) and \\(x^{2} + 3x + 2 = (x + 2)(x + 1)\\).",
+              "work": "\\frac{x^2 - 1}{x^2 + 3x + 2} = \\frac{(x - 1)(x + 1)}{(x + 2)(x + 1)}"
+            },
+            {
+              "explain": "Combine as a single product and cancel the common factors \\((x + 3)\\), \\((x + 2)\\), and \\((x + 1)\\) appearing in both numerator and denominator.",
+              "work": "\\frac{(x + 2)(x + 3)(x - 1)(x + 1)}{(x - 3)(x + 3)(x + 2)(x + 1)}"
+            },
+            {
+              "explain": "Write the remaining uncancelled factors as the simplified fraction.",
+              "work": "\\frac{x - 1}{x - 3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t3-q5b-ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x}{x^{2} + 7x + 12} - \\frac{x + 2}{x^{2} + 2x - 3}\\).",
+          "options": [
+            "\\(\\frac{-7x + 8}{(x + 3)(x + 4)(x - 1)}\\)",
+            "\\(\\frac{2x^{2} + 5x + 8}{(x + 3)(x + 4)(x - 1)}\\)",
+            "\\(\\frac{-7x - 8}{(x + 3)(x + 4)(x - 1)}\\)",
+            "\\(\\frac{5x + 8}{(x + 3)(x + 4)(x - 1)}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factorise both denominators first: x² + 7x + 12 = (x + 3)(x + 4) and x² + 2x − 3 = (x + 3)(x − 1). Use the lowest common denominator (x + 3)(x + 4)(x − 1), and watch the negative sign when subtracting!",
+          "keyPoints": [
+            {
+              "text": "x^{2} + 7x + 12",
+              "note": "Factorises to (x + 3)(x + 4)."
+            },
+            {
+              "text": "x^{2} + 2x - 3",
+              "note": "Factorises to (x + 3)(x − 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both denominators so we can find the lowest common denominator (LCD).",
+              "work": "\\frac{x}{(x + 3)(x + 4)} - \\frac{x + 2}{(x + 3)(x - 1)}"
+            },
+            {
+              "explain": "The LCD is \\((x + 3)(x + 4)(x - 1)\\). Multiply the first fraction’s numerator by \\((x - 1)\\) and the second’s by \\((x + 4)\\).",
+              "work": "\\frac{x(x - 1) - (x + 2)(x + 4)}{(x + 3)(x + 4)(x - 1)}"
+            },
+            {
+              "explain": "Expand both products in the numerator carefully, keeping brackets around the subtracted quadratic: \\(x(x - 1) = x^{2} - x\\) and \\((x + 2)(x + 4) = x^{2} + 6x + 8\\).",
+              "work": "\\frac{x^2 - x - (x^2 + 6x + 8)}{(x + 3)(x + 4)(x - 1)}"
+            },
+            {
+              "explain": "Distribute the minus sign and collect like terms: \\(x^{2} - x^{2} = 0\\), \\(-x - 6x = -7x\\), and \\(-8\\).",
+              "work": "\\frac{x^2 - x - x^2 - 6x - 8}{(x + 3)(x + 4)(x - 1)} = \\frac{-7x - 8}{(x + 3)(x + 4)(x - 1)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -6793,6 +6793,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t3-q5a-i",
+          "type": "mc",
+          "stem": "Factorise \\(x^{2} + 6x + 8\\).",
+          "options": [
+            "\\((x + 1)(x + 8)\\)",
+            "\\((x - 2)(x - 4)\\)",
+            "\\((x + 2)(x + 6)\\)",
+            "\\((x + 2)(x + 4)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to give +8 and add to give +6.",
+          "keyPoints": [
+            {
+              "text": "\\(x^{2} + 6x + 8\\)",
+              "note": "Look for two integers with product 8 and sum 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For a monic quadratic \\(x^{2} + bx + c\\), we seek two numbers \\(p\\) and \\(q\\) such that \\(p \\times q = 8\\) and \\(p + q = 6\\).",
+              "work": "pq = 8, \\quad p + q = 6"
+            },
+            {
+              "explain": "List the positive factor pairs of \\(8\\): \\((1, 8)\\) gives sum \\(9\\), while \\((2, 4)\\) gives sum \\(6\\).",
+              "work": "2 \\times 4 = 8, \\quad 2 + 4 = 6"
+            },
+            {
+              "explain": "Write the factorised form as \\((x + p)(x + q)\\) using \\(2\\) and \\(4\\).",
+              "work": "x^2 + 6x + 8 = (x + 2)(x + 4)"
+            },
+            {
+              "explain": "Check by expanding: \\((x + 2)(x + 4) = x^{2} + 4x + 2x + 8 = x^{2} + 6x + 8\\).",
+              "work": "(x + 2)(x + 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-t3-q5a-ii",
+          "type": "mc",
+          "stem": "Factorise \\(x^{2} - x - 12\\).",
+          "options": [
+            "\\((x - 4)(x + 3)\\)",
+            "\\((x + 4)(x - 3)\\)",
+            "\\((x - 6)(x + 2)\\)",
+            "\\((x - 4)(x - 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers that multiply to give −12 and add to give −1. Because their product is negative, one is positive and one is negative; because their sum is negative, the larger magnitude is negative.",
+          "keyPoints": [
+            {
+              "text": "\\(x^{2} - x - 12\\)",
+              "note": "Find two integers with product −12 and sum −1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the coefficients: we need two numbers \\(p\\) and \\(q\\) whose product is \\(-12\\) and whose sum is \\(-1\\).",
+              "work": "pq = -12, \\quad p + q = -1"
+            },
+            {
+              "explain": "Test factor pairs of \\(-12\\) where the larger number is negative: \\(-4\\) and \\(3\\) multiply to \\(-12\\) and add to \\(-1\\).",
+              "work": "(-4) \\times 3 = -12, \\quad -4 + 3 = -1"
+            },
+            {
+              "explain": "Write the quadratic in factorised form using \\(-4\\) and \\(+3\\).",
+              "work": "x^2 - x - 12 = (x - 4)(x + 3)"
+            },
+            {
+              "explain": "Check by expanding: \\((x - 4)(x + 3) = x^{2} + 3x - 4x - 12 = x^{2} - x - 12\\).",
+              "work": "(x - 4)(x + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
