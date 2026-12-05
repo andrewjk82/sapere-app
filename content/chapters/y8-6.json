@@ -11073,6 +11073,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1c-i",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3x}{2} + \\frac{5x}{7}\\) fully.",
+          "options": [
+            "\\(\\frac{8x}{9}\\)",
+            "\\(\\frac{8x}{14}\\)",
+            "\\(\\frac{15x}{14}\\)",
+            "\\(\\frac{31x}{14}\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the common denominator \\(14\\): multiply the first fraction by \\(\\frac{7}{7}\\) and the second by \\(\\frac{2}{2}\\), then add.",
+          "keyPoints": [
+            {
+              "text": "\\frac{3x}{2} + \\frac{5x}{7}",
+              "note": "Lowest common denominator of \\(2\\) and \\(7\\) is \\(14\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(2\\) and \\(7\\), which is \\(14\\).",
+              "work": "\\text{LCD}(2, 7) = 14"
+            },
+            {
+              "explain": "Convert both fractions to denominator \\(14\\).",
+              "work": "\\frac{3x \\times 7}{14} + \\frac{5x \\times 2}{14} = \\frac{21x}{14} + \\frac{10x}{14}"
+            },
+            {
+              "explain": "Add the numerators over the common denominator.",
+              "work": "= \\frac{21x + 10x}{14}"
+            },
+            {
+              "explain": "Collect like terms.",
+              "work": "= \\frac{31x}{14}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1c-ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3x + 21}{3}\\) fully.",
+          "options": [
+            "\\(x + 7\\)",
+            "\\(x + 21\\)",
+            "\\(3x + 7\\)",
+            "\\(x + 18\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor out \\(3\\) from BOTH terms in the numerator (\\(3(x + 7)\\)) before cancelling with the \\(3\\) in the denominator.",
+          "keyPoints": [
+            {
+              "text": "\\frac{3x + 21}{3}",
+              "note": "Factorise top first: \\(3x + 21 = 3(x + 7)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(3\\) from the numerator \\(3x + 21\\).",
+              "work": "3x + 21 = 3(x + 7)"
+            },
+            {
+              "explain": "Write the fraction with the factorised numerator.",
+              "work": "\\frac{3x + 21}{3} = \\frac{3(x + 7)}{3}"
+            },
+            {
+              "explain": "Cancel the common factor \\(3\\).",
+              "work": "= x + 7"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "= x + 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1c-iii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{5a + 4b}{10a + 8b}\\) fully.",
+          "options": [
+            "\\(2\\)",
+            "\\(\\frac{1}{2}\\)",
+            "\\(\\frac{a + b}{2a + 2b}\\)",
+            "\\(\\frac{1}{2ab}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factor out \\(2\\) from the denominator: \\(10a + 8b = 2(5a + 4b)\\), then cancel the entire common factor \\((5a + 4b)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{5a + 4b}{10a + 8b}",
+              "note": "Denominator is double the numerator: \\(2(5a + 4b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(2\\) from the denominator \\(10a + 8b\\).",
+              "work": "10a + 8b = 2(5a + 4b)"
+            },
+            {
+              "explain": "Rewrite the fraction with the factorised denominator.",
+              "work": "\\frac{5a + 4b}{10a + 8b} = \\frac{1(5a + 4b)}{2(5a + 4b)}"
+            },
+            {
+              "explain": "Cancel the common binomial factor \\((5a + 4b)\\).",
+              "work": "= \\frac{1}{2}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "= \\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q5b-i",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 + 3x + 2}{x + 2}\\) fully.",
+          "options": [
+            "\\(x + 2\\)",
+            "\\(x + 1\\)",
+            "\\(x^2 + 3x\\)",
+            "\\(x - 1\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise the numerator \\(x^2 + 3x + 2 = (x + 2)(x + 1)\\), then cancel \\((x + 2)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 3x + 2",
+              "note": "Factorises to \\((x + 2)(x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the quadratic numerator: two numbers multiplying to \\(2\\) and adding to \\(3\\) are \\(2\\) and \\(1\\).",
+              "work": "x^2 + 3x + 2 = (x + 2)(x + 1)"
+            },
+            {
+              "explain": "Rewrite the fraction with the factorised numerator.",
+              "work": "\\frac{(x + 2)(x + 1)}{x + 2}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\) (for \\(x \\neq -2\\)).",
+              "work": "= x + 1"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "= x + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q5b-ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2}{x + 1} \\times \\frac{5x + 5}{4}\\) fully.",
+          "options": [
+            "\\(\\frac{5}{4}\\)",
+            "\\(\\frac{5(x + 1)}{2}\\)",
+            "\\(\\frac{5}{2}\\)",
+            "\\(\\frac{10}{4x + 4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out \\(5\\) from \\(5x + 5 = 5(x + 1)\\), cancel \\((x + 1)\\), and simplify \\(\\frac{2 \\times 5}{4}\\).",
+          "keyPoints": [
+            {
+              "text": "5x + 5",
+              "note": "Factor out \\(5\\) to get \\(5(x + 1)\\), which cancels with \\((x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the second numerator: \\(5x + 5 = 5(x + 1)\\).",
+              "work": "\\frac{2}{x + 1} \\times \\frac{5(x + 1)}{4}"
+            },
+            {
+              "explain": "Cancel the common binomial factor \\((x + 1)\\) diagonally.",
+              "work": "= \\frac{2}{1} \\times \\frac{5}{4}"
+            },
+            {
+              "explain": "Multiply and simplify \\(\\frac{10}{4}\\) by dividing top and bottom by \\(2\\).",
+              "work": "= \\frac{10}{4} = \\frac{5}{2}"
+            },
+            {
+              "explain": "State the simplified fraction.",
+              "work": "= \\frac{5}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q5b-iii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{2}{x^2y} - \\frac{3}{xy^2}\\) fully.",
+          "options": [
+            "\\(\\frac{2x - 3y}{x^2y^2}\\)",
+            "\\(\\frac{-1}{x^2y^2}\\)",
+            "\\(\\frac{2y - 3x}{x^3y^3}\\)",
+            "\\(\\frac{2y - 3x}{x^2y^2}\\)"
+          ],
+          "answer": 3,
+          "hint": "The lowest common denominator of \\(x^2y\\) and \\(xy^2\\) is \\(x^2y^2\\): multiply the first fraction by \\(\\frac{y}{y}\\) and the second by \\(\\frac{x}{x}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{2}{x^2y} - \\frac{3}{xy^2}",
+              "note": "Lowest common denominator is \\(x^2y^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the lowest common denominator of \\(x^2y\\) and \\(xy^2\\), which is \\(x^2y^2\\).",
+              "work": "\\text{LCD}(x^2y, xy^2) = x^2y^2"
+            },
+            {
+              "explain": "Convert \\(\\frac{2}{x^2y}\\) to denominator \\(x^2y^2\\) by multiplying top and bottom by \\(y\\).",
+              "work": "\\frac{2}{x^2y} = \\frac{2y}{x^2y^2}"
+            },
+            {
+              "explain": "Convert \\(\\frac{3}{xy^2}\\) to denominator \\(x^2y^2\\) by multiplying top and bottom by \\(x\\).",
+              "work": "\\frac{3}{xy^2} = \\frac{3x}{x^2y^2}"
+            },
+            {
+              "explain": "Subtract the numerators over the common denominator.",
+              "work": "= \\frac{2y - 3x}{x^2y^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -6559,6 +6559,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1a-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3b + 1)^2\\).",
+          "options": [
+            "\\(9b^2 + 1\\)",
+            "\\(9b^2 + 6b + 1\\)",
+            "\\(9b^2 + 3b + 1\\)",
+            "\\(6b^2 + 6b + 1\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\((A + B)^2 = A^2 + 2AB + B^2\\) with \\(A = 3b\\) and \\(B = 1\\) — do NOT forget the middle term \\(6b\\)!",
+          "keyPoints": [
+            {
+              "text": "(3b + 1)^2",
+              "note": "Perfect square: \\((3b)^2 + 2(3b)(1) + 1^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the perfect square identity \\((A + B)^2 = A^2 + 2AB + B^2\\).",
+              "work": "(3b + 1)^2 = (3b)^2 + 2(3b)(1) + 1^2"
+            },
+            {
+              "explain": "Evaluate \\((3b)^2 = 9b^2\\).",
+              "work": "(3b)^2 = 9b^2"
+            },
+            {
+              "explain": "Evaluate the middle term \\(2(3b)(1) = 6b\\) and constant \\(1^2 = 1\\).",
+              "work": "2(3b)(1) = 6b, \\quad 1^2 = 1"
+            },
+            {
+              "explain": "Combine all three terms.",
+              "work": "= 9b^2 + 6b + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1b-i",
+          "type": "mc",
+          "stem": "Factorise \\(3y^2 - 2y\\) fully.",
+          "options": [
+            "\\(y(3y - 2y)\\)",
+            "\\(3y(y - 2)\\)",
+            "\\(y(3y - 2)\\)",
+            "\\(y^2(3 - 2y)\\)"
+          ],
+          "answer": 2,
+          "hint": "Both terms contain \\(y\\), while \\(3\\) and \\(2\\) have no common factor other than \\(1\\). Factor out \\(y\\).",
+          "keyPoints": [
+            {
+              "text": "3y^2 - 2y",
+              "note": "Highest common factor is \\(y\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(3y^2\\) and \\(2y\\), which is \\(y\\).",
+              "work": "\\text{HCF}(3y^2, 2y) = y"
+            },
+            {
+              "explain": "Divide each term by \\(y\\).",
+              "work": "\\frac{3y^2}{y} = 3y, \\quad \\frac{-2y}{y} = -2"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "3y^2 - 2y = y(3y - 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(y(3y - 2) = 3y^2 - 2y\\).",
+              "work": "= y(3y - 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1b-ii",
+          "type": "mc",
+          "stem": "Factorise \\(x(a + b) + y(a + b)\\) fully.",
+          "options": [
+            "\\((a + b)(xy)\\)",
+            "\\((a + b)^2(x + y)\\)",
+            "\\((a + x)(b + y)\\)",
+            "\\((a + b)(x + y)\\)"
+          ],
+          "answer": 3,
+          "hint": "Both terms already share the common binomial factor \\((a + b)\\) — factor it out!",
+          "keyPoints": [
+            {
+              "text": "x(a + b) + y(a + b)",
+              "note": "Common binomial factor is \\((a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the common binomial factor \\((a + b)\\).",
+              "work": "\\text{Common factor} = (a + b)"
+            },
+            {
+              "explain": "Factor \\((a + b)\\) out to the front.",
+              "work": "x(a + b) + y(a + b) = (a + b)(x + y)"
+            },
+            {
+              "explain": "Check by expanding: \\(x(a + b) + y(a + b)\\).",
+              "work": "= (a + b)(x + y)"
+            },
+            {
+              "explain": "State the completely factorised form.",
+              "work": "= (a + b)(x + y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1b-iii",
+          "type": "mc",
+          "stem": "Factorise \\(d^2 - 81\\) fully.",
+          "options": [
+            "\\((d - 9)(d + 9)\\)",
+            "\\((d - 9)^2\\)",
+            "\\((d - 81)(d + 1)\\)",
+            "\\((d - 27)(d + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(81 = 9^2\\) and apply the difference of two squares \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "d^2 - 81",
+              "note": "Difference of two squares: \\(d^2 - 9^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(81\\) as \\(9^2\\).",
+              "work": "d^2 - 81 = d^2 - 9^2"
+            },
+            {
+              "explain": "Apply \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "= (d - 9)(d + 9)"
+            },
+            {
+              "explain": "Check by expanding: \\(d^2 + 9d - 9d - 81 = d^2 - 81\\).",
+              "work": "= (d - 9)(d + 9)"
+            },
+            {
+              "explain": "State the factorised result.",
+              "work": "= (d - 9)(d + 9)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1b-iv",
+          "type": "mc",
+          "stem": "Factorise \\(a^2 + 2a - 15\\) fully.",
+          "options": [
+            "\\((a - 5)(a + 3)\\)",
+            "\\((a + 5)(a - 3)\\)",
+            "\\((a + 15)(a - 1)\\)",
+            "\\((a + 5)(a + 3)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers that multiply to \\(-15\\) and add to \\(+2\\).",
+          "keyPoints": [
+            {
+              "text": "a^2 + 2a - 15",
+              "note": "Product \\(= -15\\), sum \\(= +2\\): the numbers are \\(+5\\) and \\(-3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find \\(p, q\\) such that \\(pq = -15\\) and \\(p + q = 2\\).",
+              "work": "pq = -15, \\quad p + q = 2"
+            },
+            {
+              "explain": "Choose \\(5\\) and \\(-3\\): \\(5(-3) = -15\\) and \\(5 + (-3) = 2\\).",
+              "work": "p = 5, \\quad q = -3"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "a^2 + 2a - 15 = (a + 5)(a - 3)"
+            },
+            {
+              "explain": "Check by expanding: \\(a^2 - 3a + 5a - 15 = a^2 + 2a - 15\\).",
+              "work": "= (a + 5)(a - 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1b-v",
+          "type": "mc",
+          "stem": "Factorise \\(x^4 - 1\\) fully.",
+          "options": [
+            "\\((x^2 + 1)(x^2 - 1)\\)",
+            "\\((x - 1)^2(x + 1)^2\\)",
+            "\\((x^2 + 1)(x + 1)(x - 1)\\)",
+            "\\((x^2 - 1)^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Apply the difference of two squares TWICE! First \\((x^2 + 1)(x^2 - 1)\\), then factorise \\(x^2 - 1\\) into \\((x + 1)(x - 1)\\).",
+          "keyPoints": [
+            {
+              "text": "x^4 - 1",
+              "note": "Factorise completely: do NOT stop at \\((x^2 + 1)(x^2 - 1)\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(x^4 - 1 = (x^2)^2 - 1^2\\) and apply the difference of two squares.",
+              "work": "x^4 - 1 = (x^2 + 1)(x^2 - 1)"
+            },
+            {
+              "explain": "Notice that \\(x^2 - 1\\) is ALSO a difference of two squares (\\(x^2 - 1^2\\)).",
+              "work": "x^2 - 1 = (x + 1)(x - 1)"
+            },
+            {
+              "explain": "Substitute this back in; \\(x^2 + 1\\) cannot be factorised over the real numbers.",
+              "work": "x^4 - 1 = (x^2 + 1)(x + 1)(x - 1)"
+            },
+            {
+              "explain": "State the completely factorised expression.",
+              "work": "= (x^2 + 1)(x + 1)(x - 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

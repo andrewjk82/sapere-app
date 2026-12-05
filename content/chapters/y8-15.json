@@ -4127,6 +4127,96 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q2a-i",
+          "type": "mc",
+          "stem": "Find the area of the trapezium shown below (parallel sides \\(7\\text{ cm}\\) and \\(15\\text{ cm}\\), perpendicular height \\(4\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 135\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"56,108 224,78 148,34 76,47\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"38\" y1=\"50\" x2=\"48\" y2=\"108\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"15.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"112.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">7 cm</text><rect x=\"122.5\" y=\"101.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"144.0\" y=\"114.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">15 cm</text><rect x=\"8.0\" y=\"71.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"26.0\" y=\"84.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 cm</text></svg>"
+          },
+          "options": [
+            "\\(88\\text{ cm}^2\\)",
+            "\\(22\\text{ cm}^2\\)",
+            "\\(44\\text{ cm}^2\\)",
+            "\\(60\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the trapezium area formula \\(A = \\frac{1}{2}(a + b)h\\) with \\(a = 7\\), \\(b = 15\\), and \\(h = 4\\).",
+          "keyPoints": [
+            {
+              "text": "parallel sides \\(7\\text{ cm}\\) and \\(15\\text{ cm}\\)",
+              "note": "Average of parallel sides is \\(\\frac{7 + 15}{2} = 11\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parallel sides \\(a = 7\\text{ cm}, b = 15\\text{ cm}\\) (blue) and perpendicular height \\(h = 4\\text{ cm}\\) (red).",
+              "work": "a = 7, \\quad b = 15, \\quad h = 4",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 135\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><polygon points=\"56,108 224,78 148,34 76,47\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"76\" y1=\"47\" x2=\"148\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"56\" y1=\"108\" x2=\"224\" y2=\"78\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"38\" y1=\"50\" x2=\"48\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><rect x=\"94.0\" y=\"15.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"112.0\" y=\"28.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">7 cm</text><rect x=\"122.5\" y=\"101.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"144.0\" y=\"114.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">15 cm</text><rect x=\"8.0\" y=\"71.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"26.0\" y=\"84.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">4 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(A = \\frac{1}{2}(a + b)h\\).",
+              "work": "A = \\frac{1}{2}(7 + 15) \\times 4"
+            },
+            {
+              "explain": "Add \\(7 + 15 = 22\\), then halve to get \\(11\\).",
+              "work": "A = 11 \\times 4"
+            },
+            {
+              "explain": "Multiply to get the area.",
+              "work": "A = 44\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q2a-ii",
+          "type": "mc",
+          "stem": "Find the area of the rhombus shown below, where the half-diagonals measure \\(5\\text{ cm}\\) and \\(9\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"44,146 94,34 196,26 146,138\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"63.8\" y1=\"89.4\" x2=\"72.9\" y2=\"93.5\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"86.5\" x2=\"74.2\" y2=\"90.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"143.0\" y1=\"25.1\" x2=\"143.8\" y2=\"35.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"146.2\" y1=\"24.9\" x2=\"147.0\" y2=\"34.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"176.2\" y1=\"82.6\" x2=\"167.1\" y2=\"78.5\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"174.9\" y1=\"85.5\" x2=\"165.8\" y2=\"81.4\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"146.9\" x2=\"96.2\" y2=\"136.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"93.8\" y1=\"147.1\" x2=\"93.0\" y2=\"137.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"146\" x2=\"196\" y2=\"26\" stroke=\"#475569\" stroke-width=\"1.3\"/><line x1=\"94\" y1=\"34\" x2=\"146\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.3\"/><circle cx=\"120\" cy=\"86\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"99.7\" y=\"46.5\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"57.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">5 cm</text><rect x=\"69.7\" y=\"106.5\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"86.0\" y=\"117.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">9 cm</text></svg>"
+          },
+          "options": [
+            "\\(45\\text{ cm}^2\\)",
+            "\\(22.5\\text{ cm}^2\\)",
+            "\\(180\\text{ cm}^2\\)",
+            "\\(90\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Double both half-diagonals first to get the full diagonals (\\(10\\text{ cm}\\) and \\(18\\text{ cm}\\)), then apply \\(A = \\frac{1}{2}xy\\).",
+          "keyPoints": [
+            {
+              "text": "half-diagonals measure \\(5\\text{ cm}\\) and \\(9\\text{ cm}\\)",
+              "note": "Full diagonals are \\(x = 10\\text{ cm}\\) and \\(y = 18\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Double each half-diagonal to find the full diagonals \\(x\\) (red) and \\(y\\) (blue).",
+              "work": "x = 2 \\times 5 = 10\\text{ cm}, \\quad y = 2 \\times 9 = 18\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 175\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"44,146 94,34 196,26 146,138\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"63.8\" y1=\"89.4\" x2=\"72.9\" y2=\"93.5\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"86.5\" x2=\"74.2\" y2=\"90.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"143.0\" y1=\"25.1\" x2=\"143.8\" y2=\"35.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"146.2\" y1=\"24.9\" x2=\"147.0\" y2=\"34.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"176.2\" y1=\"82.6\" x2=\"167.1\" y2=\"78.5\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"174.9\" y1=\"85.5\" x2=\"165.8\" y2=\"81.4\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"97.0\" y1=\"146.9\" x2=\"96.2\" y2=\"136.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"93.8\" y1=\"147.1\" x2=\"93.0\" y2=\"137.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"146\" x2=\"196\" y2=\"26\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"94\" y1=\"34\" x2=\"146\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><circle cx=\"120\" cy=\"86\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"72.0\" y=\"46.5\" width=\"88.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"116.0\" y=\"57.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">5 + 5 = 10 cm</text><rect x=\"42.0\" y=\"106.5\" width=\"88.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"86.0\" y=\"117.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">9 + 9 = 18 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the rhombus area formula \\(A = \\frac{1}{2}xy\\).",
+              "work": "A = \\frac{1}{2} \\times 10 \\times 18"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{1}{2} \\times 10 = 5\\), then multiply by \\(18\\).",
+              "work": "A = 5 \\times 18"
+            },
+            {
+              "explain": "State the area in square centimetres.",
+              "work": "A = 90\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7465,6 +7555,182 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q2e",
+          "type": "mc",
+          "stem": "Find the volume of the hollow cylinder shown below (height \\(8\\text{ cm}\\), outer radius \\(10.4\\text{ cm}\\), inner radius \\(3.7\\text{ cm}\\)), correct to 2 decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><path d=\"M 46,34 L 46,114 A 76,14 0 0,0 198,114 L 198,34 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"122\" cy=\"34\" rx=\"76\" ry=\"14\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><ellipse cx=\"122\" cy=\"34\" rx=\"28\" ry=\"5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><ellipse cx=\"122\" cy=\"114\" rx=\"28\" ry=\"5\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"94\" y1=\"142\" x2=\"122\" y2=\"142\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"122\" y1=\"142\" x2=\"198\" y2=\"142\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"81.5\" y=\"146.5\" width=\"45.0\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"157.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">3.7 cm</text><rect x=\"138.4\" y=\"146.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"164.0\" y=\"157.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">10.4 cm</text><line x1=\"216\" y1=\"34\" x2=\"216\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"220.0\" y=\"65.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"238.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8 cm</text></svg>"
+          },
+          "options": [
+            "\\(2\\,718.36\\text{ cm}^3\\)",
+            "\\(1\\,126.95\\text{ cm}^3\\)",
+            "\\(593.57\\text{ cm}^3\\)",
+            "\\(2\\,374.29\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the cross-sectional annulus area \\(\\pi(10.4^2 - 3.7^2)\\) and multiply by the height \\(8\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "outer radius \\(10.4\\text{ cm}\\), inner radius \\(3.7\\text{ cm}\\)",
+              "note": "Use \\(V = \\pi(R^2 - r^2)h\\) with \\(R = 10.4\\), \\(r = 3.7\\), \\(h = 8\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify outer radius \\(R = 10.4\\text{ cm}\\) (blue), inner radius \\(r = 3.7\\text{ cm}\\) (red), and height \\(h = 8\\text{ cm}\\).",
+              "work": "R = 10.4, \\quad r = 3.7, \\quad h = 8",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 165\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><path d=\"M 46,34 L 46,114 A 76,14 0 0,0 198,114 L 198,34 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"122\" cy=\"34\" rx=\"76\" ry=\"14\" fill=\"rgba(22,163,74,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><ellipse cx=\"122\" cy=\"34\" rx=\"28\" ry=\"5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><ellipse cx=\"122\" cy=\"114\" rx=\"28\" ry=\"5\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><line x1=\"94\" y1=\"142\" x2=\"122\" y2=\"142\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"122\" y1=\"142\" x2=\"198\" y2=\"142\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><rect x=\"81.5\" y=\"146.5\" width=\"45.0\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"157.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">3.7 cm</text><rect x=\"138.4\" y=\"146.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"164.0\" y=\"157.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">10.4 cm</text><line x1=\"216\" y1=\"34\" x2=\"216\" y2=\"114\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"220.0\" y=\"65.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"238.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the hollow cylinder volume formula \\(V = \\pi(R^2 - r^2)h\\) and substitute.",
+              "work": "V = \\pi(10.4^2 - 3.7^2) \\times 8"
+            },
+            {
+              "explain": "Evaluate \\(10.4^2 = 108.16\\) and \\(3.7^2 = 13.69\\), subtract, and multiply by \\(8\\).",
+              "work": "V = \\pi(108.16 - 13.69) \\times 8 = 755.76\\pi = 2\\,374.290\\ldots\\text{ cm}^3"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "V \\approx 2\\,374.29\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q4a",
+          "type": "mc",
+          "stem": "Find the exact volume of the truncated (slanted-top) cylinder shown below (base radius \\(5\\text{ cm}\\), shortest height \\(7\\text{ cm}\\), tallest height \\(13\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 65,74 L 65,128 A 50,12 0 0,0 165,128 L 165,30 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"115\" cy=\"128\" rx=\"50\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 65,74 C 73,40 137,20 165,30 C 157,62 93,84 65,74 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"128\" r=\"2.6\" fill=\"#0f172a\"/><line x1=\"115\" y1=\"150\" x2=\"165\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"123.1\" y=\"142.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"140.0\" y=\"153.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">5 cm</text><line x1=\"49\" y1=\"74\" x2=\"49\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"14.1\" y=\"93.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"31.0\" y=\"104.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">7 cm</text><line x1=\"181\" y1=\"30\" x2=\"181\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"180.9\" y=\"71.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"201.0\" y=\"82.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">13 cm</text></svg>"
+          },
+          "options": [
+            "\\(250\\pi\\text{ cm}^3\\)",
+            "\\(325\\pi\\text{ cm}^3\\)",
+            "\\(175\\pi\\text{ cm}^3\\)",
+            "\\(500\\pi\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Two identical copies of this slanted cylinder fit together to form a regular cylinder of height \\(7 + 13 = 20\\text{ cm}\\) — so its volume equals a cylinder with the AVERAGE height \\(\\frac{7 + 13}{2} = 10\\text{ cm}\\)!",
+          "keyPoints": [
+            {
+              "text": "base radius \\(5\\text{ cm}\\)",
+              "note": "Base area is \\(\\pi r^2 = 25\\pi\\text{ cm}^2\\)."
+            },
+            {
+              "text": "shortest height \\(7\\text{ cm}\\), tallest height \\(13\\text{ cm}\\)",
+              "note": "Average height is \\(\\frac{7 + 13}{2} = 10\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the average height of the slanted cylinder (shown by the red dashed level line).",
+              "work": "h = \\frac{7 + 13}{2} = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 165\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 65,74 L 65,128 A 50,12 0 0,0 165,128 L 165,30 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"115\" cy=\"128\" rx=\"50\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 65,74 C 73,40 137,20 165,30 C 157,62 93,84 65,74 Z\" fill=\"rgba(22,163,74,0.18)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"65\" y1=\"52\" x2=\"165\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"5,3\"/><rect x=\"72.8\" y=\"32.8\" width=\"84.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"115.0\" y=\"43.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b91c1c\">avg h = 10 cm</text><circle cx=\"115\" cy=\"128\" r=\"2.6\" fill=\"#0f172a\"/><line x1=\"115\" y1=\"150\" x2=\"165\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"123.1\" y=\"142.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"140.0\" y=\"153.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">5 cm</text><line x1=\"49\" y1=\"74\" x2=\"49\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"14.1\" y=\"93.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"31.0\" y=\"104.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">7 cm</text><line x1=\"181\" y1=\"30\" x2=\"181\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"180.9\" y=\"71.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"201.0\" y=\"82.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">13 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the circular base area with radius \\(r = 5\\text{ cm}\\).",
+              "work": "A = \\pi r^2 = \\pi(5^2) = 25\\pi\\text{ cm}^2"
+            },
+            {
+              "explain": "Multiply the base area by the average height.",
+              "work": "V = 25\\pi \\times 10"
+            },
+            {
+              "explain": "Write the exact volume in terms of \\(\\pi\\).",
+              "work": "V = 250\\pi\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q4b",
+          "type": "mc",
+          "stem": "Find the exact volume of a cylinder of radius \\(8\\text{ cm}\\) and perpendicular height \\(10\\text{ cm}\\).",
+          "options": [
+            "\\(160\\pi\\text{ cm}^3\\)",
+            "\\(640\\pi\\text{ cm}^3\\)",
+            "\\(80\\pi\\text{ cm}^3\\)",
+            "\\(320\\pi\\text{ cm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Substitute \\(r = 8\\) and \\(h = 10\\) directly into \\(V = \\pi r^2 h\\).",
+          "keyPoints": [
+            {
+              "text": "radius \\(8\\text{ cm}\\) and perpendicular height \\(10\\text{ cm}\\)",
+              "note": "\\(V = \\pi(8^2)(10) = 640\\pi\\text{ cm}^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the cylinder volume formula \\(V = \\pi r^2 h\\).",
+              "work": "V = \\pi r^2 h"
+            },
+            {
+              "explain": "Substitute \\(r = 8\\) and \\(h = 10\\).",
+              "work": "V = \\pi \\times 8^2 \\times 10"
+            },
+            {
+              "explain": "Evaluate \\(8^2 = 64\\) and multiply by \\(10\\).",
+              "work": "V = 64 \\times 10\\pi"
+            },
+            {
+              "explain": "State the exact volume.",
+              "work": "V = 640\\pi\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q4d",
+          "type": "mc",
+          "stem": "A gold ingot in the form of a rectangular prism with dimensions \\(8\\text{ cm}\\), \\(6\\text{ cm}\\), and \\(3\\text{ cm}\\) is melted down. How many whole cylindrical coins of diameter \\(1.5\\text{ cm}\\) and thickness \\(2\\text{ mm}\\) can be made from this gold?",
+          "options": [
+            "\\(408\\)",
+            "\\(101\\)",
+            "\\(40\\)",
+            "\\(407\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert everything to centimetres: ingot volume \\(= 8 \\times 6 \\times 3 = 144\\text{ cm}^3\\); each coin has radius \\(r = 0.75\\text{ cm}\\) and thickness \\(h = 0.2\\text{ cm}\\). Divide and round DOWN to whole coins!",
+          "keyPoints": [
+            {
+              "text": "diameter \\(1.5\\text{ cm}\\) and thickness \\(2\\text{ mm}\\)",
+              "note": "In cm: \\(r = 0.75\\text{ cm}\\) and \\(h = 0.2\\text{ cm}\\)."
+            },
+            {
+              "text": "whole cylindrical coins",
+              "note": "Always round DOWN because leftover gold cannot form a complete coin."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the total volume of gold in the rectangular ingot.",
+              "work": "V_1 = 8 \\times 6 \\times 3 = 144\\text{ cm}^3"
+            },
+            {
+              "explain": "Convert coin dimensions to centimetres: radius \\(r = \\frac{1.5}{2} = 0.75\\text{ cm}\\) and thickness \\(h = 2\\text{ mm} = 0.2\\text{ cm}\\).",
+              "work": "r = 0.75\\text{ cm}, \\quad h = 0.2\\text{ cm}"
+            },
+            {
+              "explain": "Calculate the volume of one cylindrical coin.",
+              "work": "V_2 = \\pi(0.75)^2(0.2) = 0.1125\\pi \\approx 0.353429\\text{ cm}^3"
+            },
+            {
+              "explain": "Divide the ingot volume by one coin's volume and round DOWN to whole coins.",
+              "work": "N = \\frac{144}{0.353429} = 407.43\\ldots \\implies 407\\text{ coins}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8411,6 +8677,49 @@
             {
               "explain": "Multiply by \\(2\\) to obtain the total surface area.",
               "work": "SA = 94\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q4c",
+          "type": "mc",
+          "stem": "A right prism has a square base and a height of \\(12\\text{ cm}\\). If its volume is \\(300\\text{ cm}^3\\), find the surface area of the prism.",
+          "options": [
+            "\\(240\\text{ cm}^2\\)",
+            "\\(265\\text{ cm}^2\\)",
+            "\\(290\\text{ cm}^2\\)",
+            "\\(310\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Let the square base side be \\(x\\). Solve \\(12x^2 = 300\\) to find \\(x = 5\\text{ cm}\\), then calculate \\(SA = 2x^2 + 4xh\\).",
+          "keyPoints": [
+            {
+              "text": "square base and a height of \\(12\\text{ cm}\\)",
+              "note": "Volume \\(= x^2 \\times 12 = 300 \\implies x^2 = 25 \\implies x = 5\\text{ cm}\\)."
+            },
+            {
+              "text": "surface area",
+              "note": "Two square ends (\\(2x^2\\)) plus four rectangular sides (\\(4xh\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the side length of the square base be \\(x\\text{ cm}\\). Substitute into \\(V = x^2 h\\).",
+              "work": "12x^2 = 300"
+            },
+            {
+              "explain": "Divide by \\(12\\) and take the positive square root to find \\(x\\).",
+              "work": "x^2 = \\frac{300}{12} = 25 \\implies x = 5\\text{ cm}"
+            },
+            {
+              "explain": "Calculate the surface area: \\(2\\) square bases (\\(2 \\times 5^2\\)) plus \\(4\\) rectangular sides (\\(4 \\times 5 \\times 12\\)).",
+              "work": "SA = 2(25) + 4(60) = 50 + 240"
+            },
+            {
+              "explain": "Add to find the total surface area.",
+              "work": "SA = 290\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

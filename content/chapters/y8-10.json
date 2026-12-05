@@ -5371,6 +5371,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q3a-iii",
+          "type": "mc",
+          "stem": "In the European Union table, Spain has a population of \\(39\\,190\\,000\\) and an area of \\(504\\,780\\text{ km}^2\\). To the nearest whole number, what is the population density of Spain in \\(\\text{people/km}^2\\)?",
+          "options": [
+            "\\(77\\text{ people/km}^2\\)",
+            "\\(82\\text{ people/km}^2\\)",
+            "\\(78\\text{ people/km}^2\\)",
+            "\\(64\\text{ people/km}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Population density \\(= \\frac{\\text{Population}}{\\text{Area}} = \\frac{39\\,190\\,000}{504\\,780}\\).",
+          "keyPoints": [
+            {
+              "text": "people/km",
+              "note": "The unit \\(\\text{people/km}^2\\) tells you to divide population by area."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the population density formula (population \\(P\\) divided by area \\(A\\)).",
+              "work": "D = \\frac{P}{A}"
+            },
+            {
+              "explain": "Substitute Spain's population (\\(39\\,190\\,000\\)) and area (\\(504\\,780\\text{ km}^2\\)).",
+              "work": "= \\frac{39\\,190\\,000}{504\\,780}"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "= 77.6377\\ldots\\text{ people/km}^2"
+            },
+            {
+              "explain": "Round to the nearest whole number.",
+              "work": "\\approx 78\\text{ people/km}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

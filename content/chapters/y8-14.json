@@ -3153,6 +3153,98 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q2b",
+          "type": "mc",
+          "stem": "The area of a circle is \\(3.0512\\text{ m}^2\\). Find the radius and circumference of the circle, giving both answers correct to 2 decimal places.",
+          "options": [
+            "Radius \\(= 0.99\\text{ m}\\), Circumference \\(= 6.19\\text{ m}\\)",
+            "Radius \\(= 0.97\\text{ m}\\), Circumference \\(= 6.10\\text{ m}\\)",
+            "Radius \\(= 1.97\\text{ m}\\), Circumference \\(= 12.38\\text{ m}\\)",
+            "Radius \\(= 0.99\\text{ m}\\), Circumference \\(= 3.10\\text{ m}\\)"
+          ],
+          "answer": 0,
+          "hint": "Solve \\(\\pi r^2 = 3.0512\\) for \\(r = \\sqrt{\\frac{3.0512}{\\pi}}\\), then substitute the UNROUNDED \\(r\\) into \\(C = 2\\pi r\\) before rounding to 2 decimal places!",
+          "keyPoints": [
+            {
+              "text": "3.0512\\text{ m}^2",
+              "note": "Divide by \\(\\pi\\) and take the square root to get \\(r \\approx 0.9855\\text{ m}\\)."
+            },
+            {
+              "text": "2 decimal places",
+              "note": "Keep full precision of \\(r\\) when computing \\(C = 2\\pi r\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Set \\(\\pi r^2 = 3.0512\\) and divide both sides by \\(\\pi\\).",
+              "work": "r^2 = \\frac{3.0512}{\\pi} \\approx 0.971227"
+            },
+            {
+              "explain": "Take the positive square root to find the radius \\(r\\) (keeping full digits, and rounding to 2 d.p.).",
+              "work": "r = \\sqrt{0.971227} = 0.985508\\ldots \\approx 0.99\\text{ m}"
+            },
+            {
+              "explain": "Substitute the unrounded radius into \\(C = 2\\pi r\\).",
+              "work": "C = 2\\pi(0.985508\\ldots) = 6.1921\\ldots\\text{ m}"
+            },
+            {
+              "explain": "Round the circumference to 2 decimal places.",
+              "work": "r \\approx 0.99\\text{ m}, \\quad C \\approx 6.19\\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q2c",
+          "type": "mc",
+          "stem": "Find the exact area of the shaded major sector shown below (radius \\(3\\text{ cm}\\), excluded angle \\(150^\\circ\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 120,112 L 44.7,132.2 A 78,78 0 1,1 195.3,132.2 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 139.3,117.2 A 20,20 0 0,1 100.7,117.2\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><rect x=\"102.0\" y=\"135.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"120.0\" y=\"148.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">150°</text><rect x=\"148.0\" y=\"131.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"166.0\" y=\"144.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\frac{15\\pi}{4}\\text{ cm}^2\\)",
+            "\\(\\frac{21\\pi}{4}\\text{ cm}^2\\)",
+            "\\(\\frac{7\\pi}{4}\\text{ cm}^2\\)",
+            "\\(\\frac{21\\pi}{2}\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "First subtract the excluded \\(150^\\circ\\) from \\(360^\\circ\\) to find the shaded angle (\\(210^\\circ\\)), then use \\(A = \\frac{210}{360} \\times \\pi r^2\\) with \\(r = 3\\).",
+          "keyPoints": [
+            {
+              "text": "excluded angle \\(150^\\circ\\)",
+              "note": "Shaded sector angle is \\(360^\\circ - 150^\\circ = 210^\\circ\\)."
+            },
+            {
+              "text": "exact area",
+              "note": "Keep the answer as a simplified fraction in terms of \\(\\pi\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the shaded central angle \\(\\theta\\) (highlighted in blue) by subtracting \\(150^\\circ\\) from \\(360^\\circ\\).",
+              "work": "\\theta = 360^\\circ - 150^\\circ = 210^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 165\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 120,112 L 44.7,132.2 A 78,78 0 1,1 195.3,132.2 Z\" fill=\"rgba(245,158,11,0.28)\" stroke=\"#d97706\" stroke-width=\"1.8\"/><path d=\"M 139.3,117.2 A 20,20 0 0,1 100.7,117.2\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><path d=\"M 120,112 L 96.8,118.2 A 24,24 0 1,1 143.2,118.2 Z\" fill=\"rgba(37,99,235,0.25)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"102.6\" y=\"68.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"120.0\" y=\"80.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12\" fill=\"#1d4ed8\">210°</text><rect x=\"102.0\" y=\"135.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"120.0\" y=\"148.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">150°</text><rect x=\"148.0\" y=\"131.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"166.0\" y=\"144.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b45309\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify the circle fraction \\(\\frac{210}{360}\\) by dividing top and bottom by \\(30\\).",
+              "work": "\\frac{210}{360} = \\frac{7}{12}"
+            },
+            {
+              "explain": "Substitute into \\(A = \\frac{7}{12} \\times \\pi r^2\\) with \\(r = 3\\).",
+              "work": "A = \\frac{7}{12} \\times \\pi \\times 3^2 = \\frac{7}{12} \\times 9\\pi"
+            },
+            {
+              "explain": "Cancel the common factor \\(3\\) from \\(9\\) and \\(12\\) to simplify.",
+              "work": "A = \\frac{21\\pi}{4}\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4655,6 +4747,55 @@
             {
               "explain": "Multiply \\(\\frac{1}{2} \\times 30 = 15\\) to get the exact shaded area.",
               "work": "A = 15\\pi\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q2d",
+          "type": "mc",
+          "stem": "Find the exact shaded area of the annulus shown below (outer diameter \\(10\\text{ m}\\), inner radius \\(2\\text{ m}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><circle cx=\"115\" cy=\"88\" r=\"70\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><circle cx=\"115\" cy=\"88\" r=\"28\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"88\" r=\"2.8\" fill=\"#0f172a\"/><line x1=\"115\" y1=\"88\" x2=\"143\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><rect x=\"115.3\" y=\"68.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"129.0\" y=\"79.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">2 m</text><line x1=\"45\" y1=\"88\" x2=\"45\" y2=\"174\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><line x1=\"185\" y1=\"88\" x2=\"185\" y2=\"174\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><line x1=\"45\" y1=\"170\" x2=\"185\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"97.0\" y=\"161.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">10 m</text></svg>"
+          },
+          "options": [
+            "\\(96\\pi\\text{ m}^2\\)",
+            "\\(24\\pi\\text{ m}^2\\)",
+            "\\(21\\pi\\text{ m}^2\\)",
+            "\\(25\\pi\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Watch the labels! \\(10\\text{ m}\\) is the outer DIAMETER (so \\(R = 5\\text{ m}\\)), while \\(2\\text{ m}\\) is already the inner RADIUS (\\(r = 2\\text{ m}\\)). Compute \\(\\pi(R^2 - r^2)\\).",
+          "keyPoints": [
+            {
+              "text": "outer diameter \\(10\\text{ m}\\)",
+              "note": "Halve it to get outer radius \\(R = 5\\text{ m}\\)."
+            },
+            {
+              "text": "inner radius \\(2\\text{ m}\\)",
+              "note": "Already a radius: \\(r = 2\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the outer diameter \\(10\\text{ m}\\) to find \\(R = 5\\text{ m}\\) (blue), and note the inner radius is already \\(r = 2\\text{ m}\\) (red).",
+              "work": "R = \\frac{10}{2} = 5\\text{ m}, \\quad r = 2\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><circle cx=\"115\" cy=\"88\" r=\"70\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><circle cx=\"115\" cy=\"88\" r=\"28\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"88\" r=\"2.8\" fill=\"#0f172a\"/><line x1=\"115\" y1=\"88\" x2=\"143\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><rect x=\"115.3\" y=\"68.3\" width=\"27.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"129.0\" y=\"79.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">2 m</text><line x1=\"115\" y1=\"88\" x2=\"45\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><rect x=\"51.4\" y=\"66.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"77.0\" y=\"77.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">R = 5 m</text><line x1=\"45\" y1=\"88\" x2=\"45\" y2=\"174\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><line x1=\"185\" y1=\"88\" x2=\"185\" y2=\"174\" stroke=\"#64748b\" stroke-width=\"1.1\" stroke-dasharray=\"3,2\"/><line x1=\"45\" y1=\"170\" x2=\"185\" y2=\"170\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"97.0\" y=\"161.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">10 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the annulus area formula \\(A = \\pi R^2 - \\pi r^2\\).",
+              "work": "A = \\pi(5^2) - \\pi(2^2)"
+            },
+            {
+              "explain": "Evaluate the squares: \\(5^2 = 25\\) and \\(2^2 = 4\\).",
+              "work": "A = 25\\pi - 4\\pi"
+            },
+            {
+              "explain": "Subtract to get the exact shaded area.",
+              "work": "A = 21\\pi\\text{ m}^2"
             }
           ],
           "timeLimit": 60,

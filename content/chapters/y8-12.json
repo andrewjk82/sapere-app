@@ -6038,6 +6038,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q5a",
+          "type": "mc",
+          "stem": "In \\(\\triangle KLN\\) and \\(\\triangle LNM\\) shown below, \\(KL = NM\\) and \\(\\angle KLN = \\angle LNM = 90^\\circ\\). Which congruence test proves that \\(\\triangle KLN \\equiv \\triangle LNM\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><polygon points=\"54,30 110,30 110,154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"110,30 110,154 166,154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"100\" y=\"30\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"110\" y=\"144\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"80.4\" y1=\"25.0\" x2=\"80.4\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"83.6\" y1=\"25.0\" x2=\"83.6\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"136.4\" y1=\"149.0\" x2=\"136.4\" y2=\"159.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"139.6\" y1=\"149.0\" x2=\"139.6\" y2=\"159.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"34.5\" y=\"21.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"42.0\" y=\"34.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">K</text><rect x=\"114.5\" y=\"21.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"122.0\" y=\"34.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">L</text><rect x=\"90.5\" y=\"145.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"98.0\" y=\"158.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">N</text><rect x=\"170.5\" y=\"145.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"178.0\" y=\"158.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">M</text></svg>"
+          },
+          "options": [
+            "\\(\\text{SAS}\\) (using \\(KL = NM\\), \\(\\angle KLN = \\angle LNM = 90^\\circ\\), and common side \\(LN\\))",
+            "\\(\\text{RHS}\\) (because both triangles contain a \\(90^\\circ\\) angle)",
+            "\\(\\text{SSS}\\) (using all three pairs of equal sides)",
+            "\\(\\text{AAS}\\) (using two pairs of angles and one side)"
+          ],
+          "answer": 0,
+          "hint": "Be careful! Even though there is a \\(90^\\circ\\) angle, we are NOT given that the hypotenuses \\(KN\\) and \\(LM\\) are equal — instead, the \\(90^\\circ\\) angle is INCLUDED between the two equal sides (\\(KL = NM\\) and common side \\(LN\\))!",
+          "keyPoints": [
+            {
+              "text": "KL = NM\\) and \\(\\angle KLN = \\angle LNM = 90^\\circ",
+              "note": "Together with common side \\(LN\\), the right angle sits BETWEEN the two pairs of equal sides (SAS, not RHS!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the first pair of equal sides given by the double-tick marks (highlighted in blue): \\(KL = NM\\).",
+              "work": "KL = NM \\text{ (given)}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><polygon points=\"54,30 110,30 110,154\" fill=\"rgba(37,99,235,0.14)\" stroke=\"none\"/><polygon points=\"110,30 110,154 166,154\" fill=\"rgba(22,163,74,0.14)\" stroke=\"none\"/><polygon points=\"54,30 110,30 110,154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"110,30 110,154 166,154\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"100\" y=\"30\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"110\" y=\"144\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"54\" y1=\"30\" x2=\"110\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"110\" y1=\"154\" x2=\"166\" y2=\"154\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"154\" stroke=\"#15803d\" stroke-width=\"3\"/><line x1=\"80.4\" y1=\"25.0\" x2=\"80.4\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"83.6\" y1=\"25.0\" x2=\"83.6\" y2=\"35.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"136.4\" y1=\"149.0\" x2=\"136.4\" y2=\"159.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"139.6\" y1=\"149.0\" x2=\"139.6\" y2=\"159.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"34.5\" y=\"21.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"42.0\" y=\"34.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">K</text><rect x=\"114.5\" y=\"21.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"122.0\" y=\"34.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">L</text><rect x=\"90.5\" y=\"145.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"98.0\" y=\"158.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">N</text><rect x=\"170.5\" y=\"145.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"178.0\" y=\"158.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">M</text></svg>"
+              }
+            },
+            {
+              "explain": "Identify the equal right angles (highlighted in red): \\(\\angle KLN = \\angle LNM = 90^\\circ\\).",
+              "work": "\\angle KLN = \\angle LNM = 90^\\circ \\text{ (given)}"
+            },
+            {
+              "explain": "Identify the shared side between both triangles (highlighted in green): \\(LN\\) is common.",
+              "work": "LN = NL \\text{ (common side)}"
+            },
+            {
+              "explain": "Since the equal \\(90^\\circ\\) angle is INCLUDED between the two pairs of equal sides (and the hypotenuses are NOT given equal), the congruence test is \\(\\text{SAS}\\).",
+              "work": "\\triangle KLN \\equiv \\triangle LNM \\text{ (SAS)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

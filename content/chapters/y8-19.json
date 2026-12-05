@@ -7124,6 +7124,129 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q3a-i",
+          "type": "mc",
+          "stem": "According to the European Union table (Germany: \\(81\\,338\\,000\\); UK: \\(58\\,784\\,000\\); France: \\(57\\,800\\,000\\); Italy: \\(56\\,930\\,000\\); Spain: \\(39\\,190\\,000\\)), which EU country has the largest population?",
+          "options": [
+            "Germany",
+            "United Kingdom",
+            "France",
+            "Italy"
+          ],
+          "answer": 0,
+          "hint": "Compare the population figures in millions to identify the largest value.",
+          "keyPoints": [
+            {
+              "text": "largest population",
+              "note": "Germany has \\(81\\,338\\,000\\) people — over \\(22\\) million more than the next largest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the top five EU populations from the table.",
+              "work": "\\text{Germany: } 81.3\\text{M}, \\; \\text{UK: } 58.8\\text{M}, \\; \\text{France: } 57.8\\text{M}, \\; \\text{Italy: } 56.9\\text{M}"
+            },
+            {
+              "explain": "Compare the numbers: \\(81\\,338\\,000\\) is the greatest population.",
+              "work": "81\\,338\\,000 > 58\\,784\\,000"
+            },
+            {
+              "explain": "Match \\(81\\,338\\,000\\) to its country name.",
+              "work": "\\text{Country} = \\text{Germany}"
+            },
+            {
+              "explain": "Therefore, Germany has the largest population.",
+              "work": "\\text{Answer: Germany}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q3a-ii",
+          "type": "mc",
+          "stem": "In the European Union table, the largest country by area is France (\\(551\\,500\\text{ km}^2\\)) and the smallest is Luxembourg (\\(2\\,590\\text{ km}^2\\)). To the nearest whole number, how many times larger is the largest EU country than the smallest?",
+          "options": [
+            "\\(212\\)",
+            "\\(213\\)",
+            "\\(195\\)",
+            "\\(250\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the area of France (\\(551\\,500\\)) by the area of Luxembourg (\\(2\\,590\\)) and round to the nearest whole number.",
+          "keyPoints": [
+            {
+              "text": "551\\,500\\text{ km}^2\\)) and the smallest is Luxembourg (\\(2\\,590\\text{ km}^2",
+              "note": "Compute \\(\\frac{551\\,500}{2\\,590}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the largest area (France: \\(551\\,500\\text{ km}^2\\)) and smallest area (Luxembourg: \\(2\\,590\\text{ km}^2\\)).",
+              "work": "\\max = 551\\,500, \\quad \\min = 2\\,590"
+            },
+            {
+              "explain": "Divide the largest area by the smallest area.",
+              "work": "\\frac{551\\,500}{2\\,590}"
+            },
+            {
+              "explain": "Evaluate on a calculator.",
+              "work": "= 212.934\\ldots"
+            },
+            {
+              "explain": "Round to the nearest whole number (since \\(.934 \\ge 0.5\\), round up to \\(213\\)).",
+              "work": "\\approx 213"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q3b",
+          "type": "mc",
+          "stem": "In a survey on favourite coffee brands, \\(32\\) preferred Nescafe, \\(80\\) Moccona, \\(64\\) Bushell, and \\(16\\) Maxwell House. What are the four sector angles (in that order) needed to draw the sector graph?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 185\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><path d=\"M 125,92 L 125.0,24.0 A 68,68 0 0,1 183.9,58.0 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 125,92 L 183.9,58.0 A 68,68 0 0,1 91.0,150.9 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 125,92 L 91.0,150.9 A 68,68 0 0,1 91.0,33.1 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 125,92 L 91.0,33.1 A 68,68 0 0,1 125.0,24.0 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></svg>"
+          },
+          "options": [
+            "\\(32^\\circ, 80^\\circ, 64^\\circ, 16^\\circ\\)",
+            "\\(60^\\circ, 140^\\circ, 130^\\circ, 30^\\circ\\)",
+            "\\(50^\\circ, 150^\\circ, 120^\\circ, 40^\\circ\\)",
+            "\\(60^\\circ, 150^\\circ, 120^\\circ, 30^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Add all responses to find the total (\\(32 + 80 + 64 + 16 = 192\\)), then multiply each count by \\(\\frac{360^\\circ}{192} = 1.875^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "32\\) preferred Nescafe, \\(80\\) Moccona, \\(64\\) Bushell, and \\(16\\) Maxwell House",
+              "note": "Total is \\(192\\) people; notice every count is a multiple of \\(16\\) (\\(16/192 = 1/12 \\to 30^\\circ\\)!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of people surveyed.",
+              "work": "\\text{Total} = 32 + 80 + 64 + 16 = 192"
+            },
+            {
+              "explain": "Calculate the angles for Nescafe (\\(32\\)) and Moccona (\\(80\\)).",
+              "work": "\\frac{32}{192} \\times 360^\\circ = 60^\\circ, \\quad \\frac{80}{192} \\times 360^\\circ = 150^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 185\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><path d=\"M 125,92 L 125.0,24.0 A 68,68 0 0,1 183.9,58.0 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"133.2\" y=\"48.4\" width=\"25.6\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"146.0\" y=\"59.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1e293b\">60°</text><path d=\"M 125,92 L 183.9,58.0 A 68,68 0 0,1 91.0,150.9 Z\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"138.9\" y=\"114.4\" width=\"31.5\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"154.7\" y=\"125.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1e293b\">150°</text><path d=\"M 125,92 L 91.0,150.9 A 68,68 0 0,1 91.0,33.1 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"67.2\" y=\"84.8\" width=\"31.5\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"83.0\" y=\"95.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1e293b\">120°</text><path d=\"M 125,92 L 91.0,33.1 A 68,68 0 0,1 125.0,24.0 Z\" fill=\"#fca5a5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"101.3\" y=\"44.2\" width=\"25.6\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"114.1\" y=\"55.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1e293b\">30°</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the angles for Bushell (\\(64\\)) and Maxwell House (\\(16\\)).",
+              "work": "\\frac{64}{192} \\times 360^\\circ = 120^\\circ, \\quad \\frac{16}{192} \\times 360^\\circ = 30^\\circ"
+            },
+            {
+              "explain": "Check the sum: \\(60^\\circ + 150^\\circ + 120^\\circ + 30^\\circ = 360^\\circ\\).",
+              "work": "60^\\circ, 150^\\circ, 120^\\circ, 30^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

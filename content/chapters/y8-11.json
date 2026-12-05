@@ -4085,6 +4085,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1a-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\((5y - 2)(2y + 3)\\).",
+          "options": [
+            "\\(10y^2 + 11y - 6\\)",
+            "\\(10y^2 - 11y - 6\\)",
+            "\\(10y^2 + 19y - 6\\)",
+            "\\(10y^2 + 11y + 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term in \\((5y - 2)\\) by every term in \\((2y + 3)\\), then collect \\(15y - 4y\\).",
+          "keyPoints": [
+            {
+              "text": "(5y - 2)(2y + 3)",
+              "note": "Expand all four products and collect like \\(y\\)-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(5y\\) and \\(-2\\) across \\((2y + 3)\\).",
+              "work": "(5y - 2)(2y + 3) = 5y(2y + 3) - 2(2y + 3)"
+            },
+            {
+              "explain": "Expand both single-bracket products.",
+              "work": "= 10y^2 + 15y - 4y - 6"
+            },
+            {
+              "explain": "Collect the like \\(y\\)-terms: \\(15y - 4y = 11y\\).",
+              "work": "15y - 4y = 11y"
+            },
+            {
+              "explain": "Write the simplified quadratic.",
+              "work": "= 10y^2 + 11y - 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
