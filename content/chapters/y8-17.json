@@ -6091,6 +6091,201 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1a-iii",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\((2c - 1)^2\\).",
+          "options": [
+            "\\(4c^2 - 1\\)",
+            "\\(4c^2 + 1\\)",
+            "\\(4c^2 - 4c + 1\\)",
+            "\\(4c^2 - 2c + 1\\)"
+          ],
+          "answer": 2,
+          "hint": "Write \\((2c - 1)(2c - 1)\\) or use \\((A - B)^2 = A^2 - 2AB + B^2\\) — do NOT forget the middle term \\(-4c\\)!",
+          "keyPoints": [
+            {
+              "text": "(2c - 1)^2",
+              "note": "Perfect square: \\((2c)^2 - 2(2c)(1) + 1^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical binomials.",
+              "work": "(2c - 1)^2 = (2c - 1)(2c - 1)"
+            },
+            {
+              "explain": "Multiply every term in the first bracket by every term in the second bracket.",
+              "work": "= 4c^2 - 2c - 2c + 1"
+            },
+            {
+              "explain": "Collect the like \\(c\\)-terms: \\(-2c - 2c = -4c\\).",
+              "work": "-2c - 2c = -4c"
+            },
+            {
+              "explain": "Write the expanded expression.",
+              "work": "= 4c^2 - 4c + 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1b-i",
+          "type": "mc",
+          "stem": "Fully factorise \\(100x + 5\\).",
+          "options": [
+            "\\(5(20x)\\)",
+            "\\(5(20x + 5)\\)",
+            "\\(10(10x + 5)\\)",
+            "\\(5(20x + 1)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out the highest common factor \\(5\\) — remember \\(5 \\div 5 = 1\\), so keep \\(+1\\) inside the bracket!",
+          "keyPoints": [
+            {
+              "text": "100x + 5",
+              "note": "HCF is \\(5\\); dividing \\(5\\) by \\(5\\) leaves \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(100x\\) and \\(5\\), which is \\(5\\).",
+              "work": "\\text{HCF}(100x, 5) = 5"
+            },
+            {
+              "explain": "Divide each term by \\(5\\).",
+              "work": "\\frac{100x}{5} = 20x, \\quad \\frac{5}{5} = 1"
+            },
+            {
+              "explain": "Write the factorised form with \\(5\\) outside the bracket.",
+              "work": "100x + 5 = 5(20x + 1)"
+            },
+            {
+              "explain": "Check by expanding: \\(5 \\times 20x + 5 \\times 1 = 100x + 5\\).",
+              "work": "= 5(20x + 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1b-ii",
+          "type": "mc",
+          "stem": "Fully factorise \\(14xy + 4x^2y\\).",
+          "options": [
+            "\\(2xy(7 + 2x)\\)",
+            "\\(2x(7y + 2xy)\\)",
+            "\\(xy(14 + 4x)\\)",
+            "\\(2xy(7 + 4x)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the HCF of BOTH the numbers (\\(14\\) and \\(4\\) give \\(2\\)) AND the variables (\\(xy\\) and \\(x^2y\\) give \\(xy\\)), so take out \\(2xy\\).",
+          "keyPoints": [
+            {
+              "text": "14xy + 4x^2y",
+              "note": "Highest common factor of both terms is \\(2xy\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of the numerical coefficients \\(14\\) and \\(4\\), which is \\(2\\).",
+              "work": "\\text{HCF}(14, 4) = 2"
+            },
+            {
+              "explain": "Find the highest common factor of the variable parts \\(xy\\) and \\(x^2y\\), which is \\(xy\\), giving total HCF \\(2xy\\).",
+              "work": "\\text{HCF}(14xy, 4x^2y) = 2xy"
+            },
+            {
+              "explain": "Divide each term by \\(2xy\\).",
+              "work": "\\frac{14xy}{2xy} = 7, \\quad \\frac{4x^2y}{2xy} = 2x"
+            },
+            {
+              "explain": "Write the completely factorised expression.",
+              "work": "= 2xy(7 + 2x)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1b-iii",
+          "type": "mc",
+          "stem": "Fully factorise \\(x^2 - 14x + 24\\).",
+          "options": [
+            "\\((x - 6)(x - 4)\\)",
+            "\\((x - 12)(x - 2)\\)",
+            "\\((x - 8)(x - 3)\\)",
+            "\\((x + 12)(x + 2)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two numbers that multiply to \\(+24\\) and add to \\(-14\\): both numbers must be negative!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 14x + 24",
+              "note": "Product \\(= +24\\) and sum \\(= -14\\), so both factors are negative: \\(-12\\) and \\(-2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "We need two integers \\(p\\) and \\(q\\) such that \\(pq = 24\\) and \\(p + q = -14\\).",
+              "work": "pq = 24, \\quad p + q = -14"
+            },
+            {
+              "explain": "Because the product is positive and the sum is negative, both integers must be negative. Test negative factor pairs of \\(24\\): \\((-1,-24), (-2,-12), (-3,-8), (-4,-6)\\).",
+              "work": "(-12)(-2) = 24, \\quad -12 + (-2) = -14"
+            },
+            {
+              "explain": "Write the factorised form using \\(-12\\) and \\(-2\\).",
+              "work": "x^2 - 14x + 24 = (x - 12)(x - 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 - 2x - 12x + 24 = x^2 - 14x + 24\\).",
+              "work": "= (x - 12)(x - 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1b-iv",
+          "type": "mc",
+          "stem": "Fully factorise \\(p^2 - 225\\).",
+          "options": [
+            "\\((p - 15)^2\\)",
+            "\\((p - 25)(p + 9)\\)",
+            "\\((p - 15)(p + 15)\\)",
+            "\\((p - 225)(p + 1)\\)"
+          ],
+          "answer": 2,
+          "hint": "Recognise \\(225 = 15^2\\) and apply the difference of two squares formula \\(a^2 - b^2 = (a - b)(a + b)\\).",
+          "keyPoints": [
+            {
+              "text": "p^2 - 225",
+              "note": "Difference of two squares: \\(p^2 - 15^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise \\(225\\) as a perfect square: \\(15^2 = 225\\).",
+              "work": "p^2 - 225 = p^2 - 15^2"
+            },
+            {
+              "explain": "Recall the difference of two squares identity \\(a^2 - b^2 = (a - b)(a + b)\\).",
+              "work": "a^2 - b^2 = (a - b)(a + b)"
+            },
+            {
+              "explain": "Substitute \\(a = p\\) and \\(b = 15\\).",
+              "work": "p^2 - 15^2 = (p - 15)(p + 15)"
+            },
+            {
+              "explain": "Check by expanding: \\(p^2 + 15p - 15p - 225 = p^2 - 225\\).",
+              "work": "= (p - 15)(p + 15)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

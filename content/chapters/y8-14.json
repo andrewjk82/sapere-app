@@ -2086,6 +2086,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2a",
+          "type": "mc",
+          "stem": "Find the exact perimeter of a semicircle with radius \\(6\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 135\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 41,104 A 74,74 0 0,1 189,104 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"115\" y1=\"104\" x2=\"189\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><rect x=\"134.0\" y=\"111.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"152.0\" y=\"124.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6 cm</text><circle cx=\"115\" cy=\"104\" r=\"3\" fill=\"#0f172a\"/></svg>"
+          },
+          "options": [
+            "\\(6\\pi\\text{ cm}\\)",
+            "\\(12 + 6\\pi\\text{ cm}\\)",
+            "\\(6 + 6\\pi\\text{ cm}\\)",
+            "\\(12 + 12\\pi\\text{ cm}\\)"
+          ],
+          "answer": 1,
+          "hint": "Perimeter of a semicircle = half circumference (\\(\\frac{1}{2} \\times 2\\pi r = \\pi r\\)) PLUS the straight diameter (\\(2r = 12\\text{ cm}\\))!",
+          "keyPoints": [
+            {
+              "text": "exact perimeter",
+              "note": "Keep \\(\\pi\\) exact and remember to add the straight diameter \\(2r = 12\\text{ cm}\\)."
+            },
+            {
+              "text": "radius \\(6\\text{ cm}\\)",
+              "note": "Curved arc is \\(\\pi r = 6\\pi\\text{ cm}\\) and diameter is \\(2(6) = 12\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the length of the curved semicircular arc (highlighted in blue) using \\(l = \\frac{1}{2} \\times 2\\pi r = \\pi r\\).",
+              "work": "l = \\pi \\times 6 = 6\\pi\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 135\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 41,104 A 74,74 0 0,1 189,104 Z\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 41,104 A 74,74 0 0,1 189,104\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"41\" y1=\"104\" x2=\"189\" y2=\"104\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"75.6\" y=\"10.3\" width=\"78.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"115.0\" y=\"21.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">Arc = 6π cm</text><rect x=\"59.5\" y=\"112.3\" width=\"111.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"115.0\" y=\"123.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">Diameter = 12 cm</text><circle cx=\"115\" cy=\"104\" r=\"3\" fill=\"#0f172a\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find the length of the straight bottom edge (diameter, highlighted in red): \\(d = 2r\\).",
+              "work": "d = 2 \\times 6 = 12\\text{ cm}"
+            },
+            {
+              "explain": "Add the straight diameter and curved arc length.",
+              "work": "P = 12 + 6\\pi\\text{ cm}"
+            },
+            {
+              "explain": "Leave the answer in exact form in terms of \\(\\pi\\).",
+              "work": "P = 12 + 6\\pi\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2838,6 +2887,55 @@
             {
               "explain": "Round to 2 decimal places (the third decimal digit is \\(9 \\ge 5\\), so round \\(2\\) up to \\(3\\)).",
               "work": "A \\approx 530.93\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2c-ii",
+          "type": "mc",
+          "stem": "Find the area of the circular sector shown below (radius \\(5\\text{ cm}\\), central angle \\(40^\\circ\\)), correct to 2 decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 42,74 L 166.0,28.9 A 132,132 0 0,1 166.0,119.1 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 66.4,65.1 A 26,26 0 0,1 66.4,82.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"100.8\" y1=\"47.3\" x2=\"104.2\" y2=\"56.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"103.8\" y1=\"46.2\" x2=\"107.2\" y2=\"55.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"91.3\" x2=\"100.8\" y2=\"100.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"107.2\" y1=\"92.4\" x2=\"103.8\" y2=\"101.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"73.5\" y=\"65.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"88.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">40°</text><rect x=\"86.0\" y=\"29.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(8.73\\text{ cm}^2\\)",
+            "\\(17.45\\text{ cm}^2\\)",
+            "\\(3.49\\text{ cm}^2\\)",
+            "\\(8.72\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the sector area formula \\(A = \\frac{\\theta}{360^\\circ} \\times \\pi r^2\\) with \\(\\theta = 40^\\circ\\) and \\(r = 5\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "radius \\(5\\text{ cm}\\)",
+              "note": "Square the radius: \\(r^2 = 25\\)."
+            },
+            {
+              "text": "central angle \\(40^\\circ\\)",
+              "note": "The sector is \\(\\frac{40}{360} = \\frac{1}{9}\\) of a full circle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the sector angle \\(\\theta = 40^\\circ\\) (blue) and radius \\(r = 5\\text{ cm}\\) (amber).",
+              "work": "\\theta = 40^\\circ, \\quad r = 5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 145\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 42,74 L 166.0,28.9 A 132,132 0 0,1 166.0,119.1 Z\" fill=\"rgba(245,158,11,0.25)\" stroke=\"#d97706\" stroke-width=\"1.8\"/><path d=\"M 66.4,65.1 A 26,26 0 0,1 66.4,82.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"100.8\" y1=\"47.3\" x2=\"104.2\" y2=\"56.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"103.8\" y1=\"46.2\" x2=\"107.2\" y2=\"55.6\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"104.2\" y1=\"91.3\" x2=\"100.8\" y2=\"100.7\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"107.2\" y1=\"92.4\" x2=\"103.8\" y2=\"101.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"73.5\" y=\"65.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"88.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">40°</text><rect x=\"86.0\" y=\"29.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"104.0\" y=\"42.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b45309\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the sector area formula and simplify \\(\\frac{40}{360} = \\frac{1}{9}\\).",
+              "work": "A = \\frac{40}{360} \\times \\pi r^2 = \\frac{1}{9} \\times \\pi \\times 5^2"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{25\\pi}{9}\\) on a calculator.",
+              "work": "A = \\frac{25\\pi}{9} = 8.7266\\ldots\\text{ cm}^2"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "A \\approx 8.73\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -4201,6 +4299,104 @@
             {
               "explain": "Simplify the numerator to get the exact shaded area.",
               "work": "A = \\frac{225\\pi}{16}\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2b",
+          "type": "mc",
+          "stem": "A DVD has outer diameter \\(11.8\\text{ cm}\\), and the circular hole in the centre has diameter \\(1.4\\text{ cm}\\). Find the area of one side of the DVD, correct to 2 decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><circle cx=\"115\" cy=\"92\" r=\"74\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"115\" cy=\"92\" r=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"92\" r=\"2.2\" fill=\"#0f172a\"/><rect x=\"58.6\" y=\"0.5\" width=\"112.7\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"11.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1e293b\">Outer d = 11.8 cm</text><rect x=\"61.7\" y=\"170.5\" width=\"106.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"181.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1e293b\">Inner d = 1.4 cm</text></svg>"
+          },
+          "options": [
+            "\\(431.28\\text{ cm}^2\\)",
+            "\\(109.36\\text{ cm}^2\\)",
+            "\\(107.82\\text{ cm}^2\\)",
+            "\\(110.90\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Halve both diameters first to get outer radius \\(R = 5.9\\text{ cm}\\) and inner radius \\(r = 0.7\\text{ cm}\\), then use the annulus area formula \\(A = \\pi(R^2 - r^2)\\).",
+          "keyPoints": [
+            {
+              "text": "outer diameter \\(11.8\\text{ cm}\\)",
+              "note": "Outer radius \\(R = \\frac{11.8}{2} = 5.9\\text{ cm}\\)."
+            },
+            {
+              "text": "diameter \\(1.4\\text{ cm}\\)",
+              "note": "Inner hole radius \\(r = \\frac{1.4}{2} = 0.7\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve both diameters to find the outer radius \\(R\\) (blue) and inner hole radius \\(r\\) (red).",
+              "work": "R = \\frac{11.8}{2} = 5.9\\text{ cm}, \\quad r = \\frac{1.4}{2} = 0.7\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><circle cx=\"115\" cy=\"92\" r=\"74\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"115\" cy=\"92\" r=\"14\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"92\" r=\"2.2\" fill=\"#0f172a\"/><line x1=\"115\" y1=\"92\" x2=\"189\" y2=\"92\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"115\" y1=\"92\" x2=\"101\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><rect x=\"122.2\" y=\"70.5\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"157.0\" y=\"81.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">R = 5.9 cm</text><rect x=\"38.2\" y=\"104.5\" width=\"69.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"73.0\" y=\"115.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">r = 0.7 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the annulus area formula \\(A = \\pi R^2 - \\pi r^2 = \\pi(R^2 - r^2)\\).",
+              "work": "A = \\pi(5.9^2 - 0.7^2)"
+            },
+            {
+              "explain": "Evaluate the squares and subtract: \\(5.9^2 = 34.81\\) and \\(0.7^2 = 0.49\\).",
+              "work": "A = \\pi(34.81 - 0.49) = 34.32\\pi = 107.8194\\ldots\\text{ cm}^2"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "A \\approx 107.82\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q4b",
+          "type": "mc",
+          "stem": "In the diagram below, \\(\\triangle ABC\\) is right-angled at \\(A\\), with \\(AC = 6\\text{ cm}\\), \\(AB = 8\\text{ cm}\\), and \\(BC = 10\\text{ cm}\\). Semicircles are drawn on all three sides as diameters. Find the exact area of the shaded region.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><path d=\"M 38,134 A 69.6,69.6 0 0,1 149.4,50.5 A 87,87 0 0,0 38,134 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 149.4,50.5 A 52.2,52.2 0 0,1 212,134 A 87,87 0 0,0 149.4,50.5 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M 38,134 A 87,87 0 0,1 212,134\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><polygon points=\"38,134 149.4,50.5 212,134\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polyline points=\"141.4,56.5 147.4,64.5 155.4,58.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"147.9\" y=\"30.2\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"155.4\" y=\"42.7\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">A</text><rect x=\"18.5\" y=\"129.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"26.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">B</text><rect x=\"216.5\" y=\"129.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"224.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">C</text><rect x=\"84.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"92.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8</text><rect x=\"166.5\" y=\"93.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"174.0\" y=\"106.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6</text><rect x=\"114.0\" y=\"140.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"153.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">10</text></svg>"
+          },
+          "options": [
+            "\\(24\\text{ cm}^2\\)",
+            "\\(24 + \\frac{25\\pi}{2}\\text{ cm}^2\\)",
+            "\\(12.5\\pi\\text{ cm}^2\\)",
+            "\\(48\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Total figure = (semicircle on \\(AB\\)) + (semicircle on \\(AC\\)) + (\\(\\triangle ABC\\)). Subtract the large semicircle on \\(BC\\) (radius \\(5\\)): watch ALL the \\(\\pi\\) terms cancel out completely!",
+          "keyPoints": [
+            {
+              "text": "right-angled at \\(A\\)",
+              "note": "Area of \\(\\triangle ABC = \\frac{1}{2} \\times 6 \\times 8 = 24\\text{ cm}^2\\)."
+            },
+            {
+              "text": "Semicircles are drawn on all three sides",
+              "note": "The two smaller semicircles have radii \\(4\\) and \\(3\\), and the large semicircle has radius \\(5\\) (note \\(3^2 + 4^2 = 5^2\\)!)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the two smaller semicircles (on \\(AB = 8\\), radius \\(4\\); and on \\(AC = 6\\), radius \\(3\\)) plus right-angled \\(\\triangle ABC\\) (green) — this equals the ENTIRE figure.",
+              "work": "A_1 = \\frac{1}{2}\\pi(4^2) + \\frac{1}{2}\\pi(3^2) + \\frac{1}{2}(6)(8)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><path d=\"M 38,134 A 87,87 0 0,1 212,134 Z\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><polygon points=\"38,134 149.4,50.5 212,134\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 38,134 A 69.6,69.6 0 0,1 149.4,50.5 A 87,87 0 0,0 38,134 Z\" fill=\"rgba(245,158,11,0.38)\" stroke=\"#b45309\" stroke-width=\"1.8\"/><path d=\"M 149.4,50.5 A 52.2,52.2 0 0,1 212,134 A 87,87 0 0,0 149.4,50.5 Z\" fill=\"rgba(245,158,11,0.38)\" stroke=\"#b45309\" stroke-width=\"1.8\"/><rect x=\"69.8\" y=\"48.5\" width=\"20.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b45309\">A1</text><rect x=\"189.8\" y=\"74.5\" width=\"20.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"200.0\" y=\"85.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b45309\">A2</text><rect x=\"108.4\" y=\"106.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"134.0\" y=\"117.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#15803d\">A5 = 24</text><polyline points=\"141.4,56.5 147.4,64.5 155.4,58.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"147.9\" y=\"30.2\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"155.4\" y=\"42.7\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">A</text><rect x=\"18.5\" y=\"129.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"26.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">B</text><rect x=\"216.5\" y=\"129.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"224.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">C</text><rect x=\"84.5\" y=\"83.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"92.0\" y=\"96.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8</text><rect x=\"166.5\" y=\"93.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"174.0\" y=\"106.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6</text><rect x=\"114.0\" y=\"140.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"153.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">10</text></svg>"
+              }
+            },
+            {
+              "explain": "Simplify the total area of the entire figure.",
+              "work": "A_1 = 8\\pi + \\frac{9\\pi}{2} + 24 = \\frac{25\\pi}{2} + 24\\text{ cm}^2"
+            },
+            {
+              "explain": "Find the area of the unshaded large semicircle on hypotenuse \\(BC = 10\\text{ cm}\\) (radius \\(5\\text{ cm}\\), outlined in blue).",
+              "work": "A_2 = \\frac{1}{2}\\pi(5^2) = \\frac{25\\pi}{2}\\text{ cm}^2"
+            },
+            {
+              "explain": "Subtract the large semicircle from the entire figure: the \\(\\frac{25\\pi}{2}\\) terms cancel completely, leaving the exact area of \\(\\triangle ABC\\)!",
+              "work": "A = \\left(\\frac{25\\pi}{2} + 24\\right) - \\frac{25\\pi}{2} = 24\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

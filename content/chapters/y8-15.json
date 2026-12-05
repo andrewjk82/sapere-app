@@ -3947,6 +3947,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2c-i",
+          "type": "mc",
+          "stem": "Find the area of the rhombus shown below, where the half-diagonals from the centre to the vertices measure \\(8\\text{ cm}\\) and \\(6\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"56,146 90,42 184,34 150,138\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"67.8\" y1=\"94.0\" x2=\"77.3\" y2=\"97.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"68.7\" y1=\"90.9\" x2=\"78.2\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"135.0\" y1=\"33.2\" x2=\"135.8\" y2=\"43.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"32.9\" x2=\"139.0\" y2=\"42.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.2\" y1=\"86.0\" x2=\"162.7\" y2=\"82.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"171.3\" y1=\"89.1\" x2=\"161.8\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"146.8\" x2=\"104.2\" y2=\"136.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"101.8\" y1=\"147.1\" x2=\"101.0\" y2=\"137.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"146\" x2=\"184\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/><line x1=\"90\" y1=\"42\" x2=\"150\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"5,3\"/><circle cx=\"120\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"131.7\" y=\"48.5\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"148.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">8 cm</text><rect x=\"121.7\" y=\"114.5\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"138.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#0f172a\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(48\\text{ cm}^2\\)",
+            "\\(24\\text{ cm}^2\\)",
+            "\\(192\\text{ cm}^2\\)",
+            "\\(96\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Look carefully at the dimension arrows! \\(8\\text{ cm}\\) and \\(6\\text{ cm}\\) are only HALF of each diagonal, so the full diagonals are \\(16\\text{ cm}\\) and \\(12\\text{ cm}\\). Then use \\(A = \\frac{1}{2}xy\\).",
+          "keyPoints": [
+            {
+              "text": "half-diagonals",
+              "note": "Double both lengths to get the full diagonals: \\(x = 16\\text{ cm}\\) and \\(y = 12\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because the diagonals of a rhombus bisect each other, double the half-diagonals to find the full diagonals \\(x\\) (blue) and \\(y\\) (red).",
+              "work": "x = 2 \\times 8 = 16\\text{ cm}, \\quad y = 2 \\times 6 = 12\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"56,146 90,42 184,34 150,138\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"67.8\" y1=\"94.0\" x2=\"77.3\" y2=\"97.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"68.7\" y1=\"90.9\" x2=\"78.2\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"135.0\" y1=\"33.2\" x2=\"135.8\" y2=\"43.1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"138.2\" y1=\"32.9\" x2=\"139.0\" y2=\"42.8\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"172.2\" y1=\"86.0\" x2=\"162.7\" y2=\"82.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"171.3\" y1=\"89.1\" x2=\"161.8\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"105.0\" y1=\"146.8\" x2=\"104.2\" y2=\"136.9\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"101.8\" y1=\"147.1\" x2=\"101.0\" y2=\"137.2\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"146\" x2=\"184\" y2=\"34\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><line x1=\"90\" y1=\"42\" x2=\"150\" y2=\"138\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><circle cx=\"120\" cy=\"90\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"104.0\" y=\"48.5\" width=\"88.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"148.0\" y=\"59.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">8 + 8 = 16 cm</text><rect x=\"94.0\" y=\"114.5\" width=\"88.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"138.0\" y=\"125.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">6 + 6 = 12 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the area formula for a rhombus using its full diagonals.",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute \\(x = 16\\) and \\(y = 12\\).",
+              "work": "A = \\frac{1}{2} \\times 16 \\times 12 = 8 \\times 12"
+            },
+            {
+              "explain": "Compute the area in square centimetres.",
+              "work": "A = 96\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5760,6 +5805,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2d",
+          "type": "mc",
+          "stem": "Find the volume of the trapezoidal prism shown below (parallel sides \\(3\\text{ m}\\) and \\(2\\text{ m}\\), perpendicular height \\(1.5\\text{ m}\\), prism length \\(4\\text{ m}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><polygon points=\"64,52 208,52 262,22 118,22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"208,52 262,22 220,92 166,122\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"64,52 208,52 166,122 88,122\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"42\" y1=\"52\" x2=\"42\" y2=\"122\" stroke=\"#334155\" stroke-width=\"1.5\"/><rect x=\"5.9\" y=\"79.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"26.0\" y=\"90.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#0f172a\">1.5 m</text><rect x=\"175.5\" y=\"3.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"190.0\" y=\"16.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 m</text><rect x=\"112.5\" y=\"129.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"127.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">2 m</text><rect x=\"201.5\" y=\"109.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 m</text></svg>"
+          },
+          "options": [
+            "\\(30\\text{ m}^3\\)",
+            "\\(15\\text{ m}^3\\)",
+            "\\(18\\text{ m}^3\\)",
+            "\\(12\\text{ m}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the area of the front trapezium \\(A = \\frac{1}{2}(3 + 2)(1.5)\\), then multiply by the prism length \\(4\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "parallel sides \\(3\\text{ m}\\) and \\(2\\text{ m}\\)",
+              "note": "Trapezium cross-section area is \\(\\frac{1}{2}(3 + 2)(1.5) = 3.75\\text{ m}^2\\)."
+            },
+            {
+              "text": "prism length \\(4\\text{ m}\\)",
+              "note": "Multiply cross-sectional area by \\(4\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area \\(A\\) of the trapezoidal cross-section (highlighted in green) with \\(a = 3\\text{ m}\\), \\(b = 2\\text{ m}\\), and \\(h = 1.5\\text{ m}\\).",
+              "work": "A = \\frac{1}{2}(3 + 2) \\times 1.5 = \\frac{1}{2}(5)(1.5) = 3.75\\text{ m}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 155\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><polygon points=\"64,52 208,52 262,22 118,22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"208,52 262,22 220,92 166,122\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"64,52 208,52 166,122 88,122\" fill=\"rgba(22,163,74,0.24)\" stroke=\"#15803d\" stroke-width=\"2.4\"/><line x1=\"42\" y1=\"52\" x2=\"42\" y2=\"122\" stroke=\"#15803d\" stroke-width=\"1.5\"/><rect x=\"5.9\" y=\"79.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"26.0\" y=\"90.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#15803d\">1.5 m</text><rect x=\"175.5\" y=\"3.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"190.0\" y=\"16.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">3 m</text><rect x=\"112.5\" y=\"129.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"127.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#15803d\">2 m</text><rect x=\"201.5\" y=\"109.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">4 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the prism volume formula \\(V = A \\times L\\) with length \\(L = 4\\text{ m}\\).",
+              "work": "V = A \\times L"
+            },
+            {
+              "explain": "Substitute \\(A = 3.75\\) and \\(L = 4\\).",
+              "work": "V = 3.75 \\times 4"
+            },
+            {
+              "explain": "Evaluate \\(3.75 \\times 4 = 15\\) with cubic metre units.",
+              "work": "V = 15\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7099,6 +7193,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2f-i",
+          "type": "mc",
+          "stem": "A closed cylindrical water tank has diameter \\(2.8\\text{ m}\\) and height \\(1.3\\text{ m}\\), as shown below. Find the volume of this tank, correct to the nearest cubic metre.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 44,36 L 44,98 A 64,16 0 0,0 172,98 L 172,36 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"108\" cy=\"36\" rx=\"64\" ry=\"16\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"44\" y1=\"36\" x2=\"172\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"86.5\" y=\"27.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"108.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2.8 m</text><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"190.5\" y=\"58.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"71.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">1.3 m</text></svg>"
+          },
+          "options": [
+            "\\(32\\text{ m}^3\\)",
+            "\\(11\\text{ m}^3\\)",
+            "\\(6\\text{ m}^3\\)",
+            "\\(8\\text{ m}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Halve the diameter \\(2.8\\text{ m}\\) to get radius \\(r = 1.4\\text{ m}\\), then substitute into \\(V = \\pi r^2 h\\) with \\(h = 1.3\\text{ m}\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(2.8\\text{ m}\\)",
+              "note": "Radius \\(r = \\frac{2.8}{2} = 1.4\\text{ m}\\)."
+            },
+            {
+              "text": "nearest cubic metre",
+              "note": "Round the final decimal volume to the nearest whole number."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the diameter \\(2.8\\text{ m}\\) to get the radius \\(r = 1.4\\text{ m}\\) (red), with height \\(h = 1.3\\text{ m}\\) (blue).",
+              "work": "r = \\frac{2.8}{2} = 1.4\\text{ m}, \\quad h = 1.3\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 44,36 L 44,98 A 64,16 0 0,0 172,98 L 172,36 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"108\" cy=\"36\" rx=\"64\" ry=\"16\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"108\" y1=\"36\" x2=\"172\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><rect x=\"105.0\" y=\"12.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"138.0\" y=\"23.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">r = 1.4 m</text><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"98\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><rect x=\"190.5\" y=\"58.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"71.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">1.3 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 1.4\\) and \\(h = 1.3\\) into the cylinder volume formula \\(V = \\pi r^2 h\\).",
+              "work": "V = \\pi \\times (1.4)^2 \\times 1.3"
+            },
+            {
+              "explain": "Evaluate \\(1.96 \\times 1.3 = 2.548\\) and multiply by \\(\\pi\\).",
+              "work": "V = 2.548\\pi = 8.0048\\ldots\\text{ m}^3"
+            },
+            {
+              "explain": "Round to the nearest cubic metre.",
+              "work": "V \\approx 8\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7869,6 +8012,58 @@
             {
               "explain": "Add the triangular faces and rectangular faces to get the total surface area.",
               "work": "SA = 16 + 170 = 186\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2e",
+          "type": "mc",
+          "stem": "Find the surface area of the parallelogram prism shown below (front parallelogram has base \\(6\\text{ cm}\\), perpendicular height \\(3\\text{ cm}\\), and horizontal overhang \\(4\\text{ cm}\\); prism depth is \\(8\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 160\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"90,60 178,60 264,26 176,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"178,60 264,26 214,92 128,126\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"40,126 128,126 178,60 90,60\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"128\" y1=\"126\" x2=\"178\" y2=\"126\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"178\" y1=\"60\" x2=\"178\" y2=\"126\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"169\" y=\"117\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"106.0\" y=\"25.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"124.0\" y=\"38.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">8 cm</text><rect x=\"66.0\" y=\"133.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"84.0\" y=\"146.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6 cm</text><rect x=\"136.0\" y=\"133.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"154.0\" y=\"146.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 cm</text><rect x=\"178.0\" y=\"85.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(196\\text{ cm}^2\\)",
+            "\\(106\\text{ cm}^2\\)",
+            "\\(212\\text{ cm}^2\\)",
+            "\\(180\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "First use Pythagoras' theorem on the right-angled triangle (legs \\(3\\text{ cm}\\) and \\(4\\text{ cm}\\)) to find the slanted edge \\(5\\text{ cm}\\), then sum all six faces: \\(2 \\times (\\text{front} + \\text{top} + \\text{side})\\).",
+          "keyPoints": [
+            {
+              "text": "perpendicular height \\(3\\text{ cm}\\), and horizontal overhang \\(4\\text{ cm}\\)",
+              "note": "Right triangle with legs \\(3\\) and \\(4\\) has slanted hypotenuse \\(5\\text{ cm}\\)."
+            },
+            {
+              "text": "surface area",
+              "note": "Sum the 2 parallelogram ends (\\(6 \\times 3\\)), 2 top/bottom rectangles (\\(6 \\times 8\\)), and 2 slanted side rectangles (\\(5 \\times 8\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use Pythagoras' theorem on the external right-angled triangle (highlighted in red) with legs \\(3\\text{ cm}\\) and \\(4\\text{ cm}\\) to find the slanted side \\(s\\) of the parallelogram.",
+              "work": "s = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 160\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"90,60 178,60 264,26 176,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"178,60 264,26 214,92 128,126\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"40,126 128,126 178,60 90,60\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><polygon points=\"128,126 178,60 178,126\" fill=\"rgba(239,68,68,0.2)\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"128\" y1=\"126\" x2=\"178\" y2=\"126\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"178\" y1=\"60\" x2=\"178\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"169\" y=\"117\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"106.0\" y=\"25.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"124.0\" y=\"38.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">8 cm</text><rect x=\"66.0\" y=\"133.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"84.0\" y=\"146.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6 cm</text><rect x=\"136.0\" y=\"133.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"154.0\" y=\"146.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">4 cm</text><rect x=\"178.0\" y=\"85.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">3 cm</text><rect x=\"127.1\" y=\"78.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"144.0\" y=\"89.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of one parallelogram end face (green): \\(\\text{base} \\times \\text{height} = 6 \\times 3\\).",
+              "work": "A_1 = 6 \\times 3 = 18\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 160\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"90,60 178,60 264,26 176,26\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"178,60 264,26 214,92 128,126\" fill=\"rgba(245,158,11,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><polygon points=\"40,126 128,126 178,60 90,60\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"128\" y1=\"126\" x2=\"178\" y2=\"126\" stroke=\"#334155\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"178\" y1=\"60\" x2=\"178\" y2=\"126\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"169\" y=\"117\" width=\"9\" height=\"9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"106.0\" y=\"25.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"124.0\" y=\"38.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">8 cm</text><rect x=\"66.0\" y=\"133.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"84.0\" y=\"146.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6 cm</text><rect x=\"136.0\" y=\"133.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"154.0\" y=\"146.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 cm</text><rect x=\"178.0\" y=\"85.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of one top/bottom rectangle (\\(6 \\times 8\\), blue) and one slanted side rectangle (\\(5 \\times 8\\), amber).",
+              "work": "A_2 = 6 \\times 8 = 48\\text{ cm}^2, \\quad A_3 = 5 \\times 8 = 40\\text{ cm}^2"
+            },
+            {
+              "explain": "Since the prism has \\(2\\) of each pair of opposite faces, add the three areas and double.",
+              "work": "SA = 2(18 + 48 + 40) = 2(106) = 212\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -9499,6 +9694,51 @@
             {
               "explain": "State the final converted volume.",
               "work": "= 5\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q2f-ii",
+          "type": "mc",
+          "stem": "Using the volume of \\(8\\text{ m}^3\\) (to the nearest cubic metre) for the cylindrical water tank shown below, find the capacity of the tank in litres.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 44,36 L 44,98 A 64,16 0 0,0 172,98 L 172,36 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"108\" cy=\"36\" rx=\"64\" ry=\"16\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"44\" y1=\"36\" x2=\"172\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"86.5\" y=\"27.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"108.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2.8 m</text><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"190.5\" y=\"58.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"71.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">1.3 m</text></svg>"
+          },
+          "options": [
+            "\\(8\\,000\\text{ L}\\)",
+            "\\(800\\text{ L}\\)",
+            "\\(80\\,000\\text{ L}\\)",
+            "\\(8\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall the key capacity conversion: \\(1\\text{ m}^3 = 1\\,000\\text{ L}\\). Multiply \\(8\\text{ m}^3\\) by \\(1\\,000\\).",
+          "keyPoints": [
+            {
+              "text": "8\\text{ m}^3",
+              "note": "Each cubic metre holds \\(1\\,000\\text{ L}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the conversion between cubic metres and litres.",
+              "work": "1\\text{ m}^3 = 1\\,000\\text{ L}"
+            },
+            {
+              "explain": "Take the tank volume \\(V = 8\\text{ m}^3\\) (highlighted in blue).",
+              "work": "V = 8\\text{ m}^3",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 44,36 L 44,98 A 64,16 0 0,0 172,98 L 172,36 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"108\" cy=\"36\" rx=\"64\" ry=\"16\" fill=\"rgba(22,163,74,0.2)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"108\" y1=\"36\" x2=\"172\" y2=\"36\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><rect x=\"105.0\" y=\"12.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"138.0\" y=\"23.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">r = 1.4 m</text><line x1=\"190\" y1=\"36\" x2=\"190\" y2=\"98\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/><rect x=\"190.5\" y=\"58.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"71.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">1.3 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Multiply by \\(1\\,000\\) to convert cubic metres to litres.",
+              "work": "C = 8 \\times 1\\,000\\text{ L}"
+            },
+            {
+              "explain": "State the capacity of the tank.",
+              "work": "C = 8\\,000\\text{ L}"
             }
           ],
           "timeLimit": 60,

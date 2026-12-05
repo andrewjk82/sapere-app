@@ -5196,6 +5196,201 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1c-i",
+          "type": "mc",
+          "stem": "Simplify \\(3a^4 \\times 5a^5\\) fully.",
+          "options": [
+            "\\(8a^9\\)",
+            "\\(15a^{20}\\)",
+            "\\(8a^{20}\\)",
+            "\\(15a^9\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply the coefficients (\\(3 \\times 5\\)) and ADD the indices of \\(a\\) (\\(4 + 5\\)).",
+          "keyPoints": [
+            {
+              "text": "3a^4 \\times 5a^5",
+              "note": "Multiply numbers and add indices on the common base \\(a\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the numerical coefficients and the powers of \\(a\\).",
+              "work": "3a^4 \\times 5a^5 = (3 \\times 5) \\times (a^4 \\times a^5)"
+            },
+            {
+              "explain": "Multiply the coefficients: \\(3 \\times 5 = 15\\).",
+              "work": "3 \\times 5 = 15"
+            },
+            {
+              "explain": "Add the exponents using \\(a^m \\times a^n = a^{m + n}\\).",
+              "work": "a^4 \\times a^5 = a^{4 + 5} = a^9"
+            },
+            {
+              "explain": "Combine to write the simplified expression.",
+              "work": "= 15a^9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1c-ii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{12b^7}{6b^2}\\) fully.",
+          "options": [
+            "\\(2b^5\\)",
+            "\\(6b^5\\)",
+            "\\(2b^9\\)",
+            "\\(2b^{3.5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the coefficients (\\(12 \\div 6\\)) and SUBTRACT the indices of \\(b\\) (\\(7 - 2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\frac{12b^7}{6b^2}",
+              "note": "Divide numbers and subtract exponents on the same base \\(b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split into the numerical fraction and the powers of \\(b\\).",
+              "work": "\\frac{12b^7}{6b^2} = \\frac{12}{6} \\times \\frac{b^7}{b^2}"
+            },
+            {
+              "explain": "Divide the coefficients: \\(\\frac{12}{6} = 2\\).",
+              "work": "\\frac{12}{6} = 2"
+            },
+            {
+              "explain": "Apply the division index law \\(\\frac{b^m}{b^n} = b^{m - n}\\).",
+              "work": "\\frac{b^7}{b^2} = b^{7 - 2} = b^5"
+            },
+            {
+              "explain": "Combine to write the simplified term.",
+              "work": "= 2b^5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1c-iii",
+          "type": "mc",
+          "stem": "Simplify \\((2a^7)^3\\) fully.",
+          "options": [
+            "\\(6a^{21}\\)",
+            "\\(8a^{21}\\)",
+            "\\(8a^{10}\\)",
+            "\\(2a^{21}\\)"
+          ],
+          "answer": 1,
+          "hint": "Cube BOTH \\(2\\) (\\(2^3 = 8\\)) and \\(a^7\\) (multiply exponents: \\(7 \\times 3 = 21\\)).",
+          "keyPoints": [
+            {
+              "text": "(2a^7)^3",
+              "note": "Apply the outer cube to both \\(2\\) and \\(a^7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-product law \\((xy)^n = x^n y^n\\).",
+              "work": "(2a^7)^3 = 2^3 \\times (a^7)^3"
+            },
+            {
+              "explain": "Evaluate \\(2^3 = 2 \\times 2 \\times 2 = 8\\).",
+              "work": "2^3 = 8"
+            },
+            {
+              "explain": "Multiply the exponents using \\((a^m)^n = a^{mn}\\).",
+              "work": "(a^7)^3 = a^{7 \\times 3} = a^{21}"
+            },
+            {
+              "explain": "Combine the coefficient and power.",
+              "work": "= 8a^{21}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1c-iv",
+          "type": "mc",
+          "stem": "Simplify \\(5u^0\\) (for \\(u \\neq 0\\)) fully.",
+          "options": [
+            "\\(1\\)",
+            "\\(0\\)",
+            "\\(5\\)",
+            "\\(5u\\)"
+          ],
+          "answer": 2,
+          "hint": "Because there are no brackets around \\(5u\\), the index \\(0\\) applies ONLY to \\(u\\): \\(u^0 = 1\\), so \\(5 \\times 1 = 5\\).",
+          "keyPoints": [
+            {
+              "text": "5u^0",
+              "note": "Evaluate \\(u^0 = 1\\) first, then multiply by \\(5\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the coefficient \\(5\\) from \\(u^0\\).",
+              "work": "5u^0 = 5 \\times (u^0)"
+            },
+            {
+              "explain": "Apply the zero index law \\(u^0 = 1\\) (for \\(u \\neq 0\\)).",
+              "work": "u^0 = 1"
+            },
+            {
+              "explain": "Multiply \\(5 \\times 1\\).",
+              "work": "5 \\times 1 = 5"
+            },
+            {
+              "explain": "State the simplified value.",
+              "work": "= 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1d-ii",
+          "type": "mc",
+          "stem": "Write \\(\\frac{2m^3n^4}{(5m)^2 n^3}\\) in simplest possible index form.",
+          "options": [
+            "\\(\\frac{2mn}{25}\\)",
+            "\\(\\frac{2mn}{5}\\)",
+            "\\(\\frac{2mn}{10}\\)",
+            "\\(\\frac{2m^5n^7}{25}\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand \\((5m)^2 = 25m^2\\) in the denominator first, then cancel powers of \\(m\\) and \\(n\\).",
+          "keyPoints": [
+            {
+              "text": "(5m)^2",
+              "note": "Remember to square \\(5\\) as well as \\(m\\): \\((5m)^2 = 25m^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the squared bracket in the denominator: \\((5m)^2 = 5^2 m^2 = 25m^2\\).",
+              "work": "\\frac{2m^3n^4}{(5m)^2 n^3} = \\frac{2m^3n^4}{25m^2n^3}"
+            },
+            {
+              "explain": "Separate the numerical fraction, \\(m\\)-powers, and \\(n\\)-powers.",
+              "work": "= \\frac{2}{25} \\times \\frac{m^3}{m^2} \\times \\frac{n^4}{n^3}"
+            },
+            {
+              "explain": "Subtract exponents for each base: \\(m^{3-2} = m\\) and \\(n^{4-3} = n\\).",
+              "work": "= \\frac{2}{25} \\times m \\times n"
+            },
+            {
+              "explain": "Combine into a single simplified fraction.",
+              "work": "= \\frac{2mn}{25}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9329,6 +9524,45 @@
             {
               "explain": "Evaluate \\(3^2 = 9\\) and \\((b^3)^2 = b^6\\).",
               "work": "= \\frac{9a^2}{b^6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1d-i",
+          "type": "mc",
+          "stem": "Write \\(\\left(4x^{\\frac{1}{3}}\\right)^4\\) in simplest possible index form.",
+          "options": [
+            "\\(16x^{\\frac{4}{3}}\\)",
+            "\\(256x^{\\frac{13}{3}}\\)",
+            "\\(4x^{\\frac{4}{3}}\\)",
+            "\\(256x^{\\frac{4}{3}}\\)"
+          ],
+          "answer": 3,
+          "hint": "Raise BOTH \\(4\\) and \\(x^{\\frac{1}{3}}\\) to the power of \\(4\\): \\(4^4 = 256\\) and \\(\\frac{1}{3} \\times 4 = \\frac{4}{3}\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(4x^{\\frac{1}{3}}\\right)^4",
+              "note": "Compute \\(4^4\\) and multiply \\(\\frac{1}{3}\\) by \\(4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute the outer power \\(4\\) to both \\(4\\) and \\(x^{\\frac{1}{3}}\\).",
+              "work": "\\left(4x^{\\frac{1}{3}}\\right)^4 = 4^4 \\times \\left(x^{\\frac{1}{3}}\\right)^4"
+            },
+            {
+              "explain": "Evaluate \\(4^4 = 4 \\times 4 \\times 4 \\times 4 = 16 \\times 16 = 256\\).",
+              "work": "4^4 = 256"
+            },
+            {
+              "explain": "Multiply the exponents on \\(x\\): \\(\\frac{1}{3} \\times 4 = \\frac{4}{3}\\).",
+              "work": "\\left(x^{\\frac{1}{3}}\\right)^4 = x^{\\frac{4}{3}}"
+            },
+            {
+              "explain": "Combine both parts into simplest index form.",
+              "work": "= 256x^{\\frac{4}{3}}"
             }
           ],
           "timeLimit": 60,

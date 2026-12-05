@@ -3968,6 +3968,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1a-i",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\(x(x + 15)\\).",
+          "options": [
+            "\\(x^2 + 15x\\)",
+            "\\(x^2 + 15\\)",
+            "\\(2x + 15\\)",
+            "\\(15x^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(x\\) by BOTH terms inside the bracket: \\(x \\times x\\) and \\(x \\times 15\\).",
+          "keyPoints": [
+            {
+              "text": "x(x + 15)",
+              "note": "Distribute \\(x\\) to both \\(x\\) and \\(15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law \\(a(b + c) = ab + ac\\) with \\(a = x\\).",
+              "work": "x(x + 15) = x \\times x + x \\times 15"
+            },
+            {
+              "explain": "Multiply \\(x \\times x = x^2\\).",
+              "work": "x \\times x = x^2"
+            },
+            {
+              "explain": "Multiply \\(x \\times 15 = 15x\\).",
+              "work": "x \\times 15 = 15x"
+            },
+            {
+              "explain": "Combine the two unlike terms to give the expanded form.",
+              "work": "= x^2 + 15x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1a-ii",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\((z + 6)(z - 4)\\).",
+          "options": [
+            "\\(z^2 - 2z - 24\\)",
+            "\\(z^2 + 2z - 24\\)",
+            "\\(z^2 + 10z - 24\\)",
+            "\\(z^2 + 2z + 24\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply each term in \\((z + 6)\\) by each term in \\((z - 4)\\), then combine \\(-4z + 6z\\).",
+          "keyPoints": [
+            {
+              "text": "(z + 6)(z - 4)",
+              "note": "Expand all four products and collect like \\(z\\)-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute each term of the first bracket across the second bracket.",
+              "work": "(z + 6)(z - 4) = z(z - 4) + 6(z - 4)"
+            },
+            {
+              "explain": "Expand both products carefully.",
+              "work": "= z^2 - 4z + 6z - 24"
+            },
+            {
+              "explain": "Collect the like \\(z\\)-terms: \\(-4z + 6z = +2z\\).",
+              "work": "-4z + 6z = 2z"
+            },
+            {
+              "explain": "Write the fully simplified quadratic.",
+              "work": "= z^2 + 2z - 24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q4a",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\((a - b)(a + b - 1)\\).",
+          "options": [
+            "\\(a^2 - a - b^2 - b\\)",
+            "\\(a^2 + 2ab - a - b^2 + b\\)",
+            "\\(a^2 + a - b^2 + b\\)",
+            "\\(a^2 - a - b^2 + b\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(a\\) by all three terms in \\((a + b - 1)\\), then multiply \\(-b\\) by all three terms (watch \\((-b)(-1) = +b\\)!), and notice \\(+ab - ab = 0\\).",
+          "keyPoints": [
+            {
+              "text": "(a - b)(a + b - 1)",
+              "note": "Multiply each of the \\(2\\) terms in the first bracket by all \\(3\\) terms in the second bracket (\\(6\\) products total)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(a\\) and \\(-b\\) across the trinomial \\((a + b - 1)\\).",
+              "work": "(a - b)(a + b - 1) = a(a + b - 1) - b(a + b - 1)"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting that \\(-b(-1) = +b\\).",
+              "work": "= a^2 + ab - a - ab - b^2 + b"
+            },
+            {
+              "explain": "Cancel the opposite like terms \\(+ab - ab = 0\\).",
+              "work": "ab - ab = 0"
+            },
+            {
+              "explain": "Write the remaining four simplified terms.",
+              "work": "= a^2 - a - b^2 + b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
