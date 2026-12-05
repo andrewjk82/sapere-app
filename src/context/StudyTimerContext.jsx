@@ -27,6 +27,7 @@ import { emptyItems, loadNotesDraft, saveNotesDraft, clearNotesDraft, saveSessio
  */
 
 const HEARTBEAT_MS = 5 * 60 * 1000; // flush a running session every 5 min
+const PAUSE_FLUSH_MIN_SEC = 60;
 const RESUME_CAP_SEC = 3 * 60 * 60; // ignore >3h of "stale" localStorage time (laptop was asleep)
 const SESSION_KEY_PREFIX = 'studytimer:session:';
 
@@ -82,7 +83,6 @@ const StudyTimerEngine = ({ uid, children }) => {
   const bankedSecRef = useRef(0);       // elapsed seconds banked from earlier legs (pause/heartbeat), this subject
   const flushedSecRef = useRef(0);      // how much of the total has already reached Firestore
   const metaRef = useRef(null);
-  const flushingRef = useRef(false);
   const myTotalSecRef = useRef(null);   // last known all-time total; avoids a re-read on every flush
   const deviceIdRef = useRef(getDeviceId());
   const lastLocalTransitionMsRef = useRef(0); // when THIS device last published a transition
@@ -117,6 +117,7 @@ const StudyTimerEngine = ({ uid, children }) => {
           window.localStorage.setItem(key, JSON.stringify({
             subject: nextSubject, phase: nextPhase, origin: originRef.current,
             runningSince: runningSinceRef.current, bankedSec: bankedSecRef.current,
+            flushedSec: flushedSecRef.current, // already saved: a reload must not credit it again
           }));
         }
       } catch { /* ignore */ }
@@ -132,8 +133,13 @@ const StudyTimerEngine = ({ uid, children }) => {
       const { uid: id, avatarUrl: avatar } = ctxRef.current;
       const total = currentTotalSec();
       const delta = total - flushedSecRef.current;
-      if (!id || delta <= 0 || flushingRef.current) return;
-      flushingRef.current = true;
+      if (!id || delta <= 0) return;
+      // Mark it as sent before awaiting: the write is queued immediately, so an overlapping flush, a Stop or a
+      // reload must neither skip the time after it nor send this chunk twice.
+      flushedSecRef.current = total;
+      if (phaseRef.current !== 'stopped') persistLocal(subjectRef.current, phaseRef.current);
+      const priorTotalSec = myTotalSecRef.current;
+      if (Number.isFinite(priorTotalSec)) myTotalSecRef.current = priorTotalSec + delta;
       // Approximate wall-clock window for this delta — good enough for the "what time of day" ring.
       const end = nowMs();
       const hourBreakdown = splitSecondsIntoHourBuckets(end - delta * 1000, end);
@@ -142,16 +148,13 @@ const StudyTimerEngine = ({ uid, children }) => {
       try {
         const { meta, totalSec } = await flushStudySession({
           uid: id, dateStr, subject: flushSubject, deltaSec: delta, avatarUrl: avatar, hero: heroPack(ctxRef.current.profile?.avatar), hourBreakdown,
-          priorTotalSec: myTotalSecRef.current, currentMeta: metaRef.current,
+          priorTotalSec, currentMeta: metaRef.current,
         });
         metaRef.current = meta;
-        myTotalSecRef.current = totalSec;
-        flushedSecRef.current = total;
+        if (Number.isFinite(totalSec)) myTotalSecRef.current = Math.max(totalSec, myTotalSecRef.current || 0);
         recordFlush({ totalSec, subject: flushSubject, dateStr, deltaSec: delta, hourBreakdown });
       } catch (e) {
         console.warn('[studytime] flush failed:', e?.code || e);
-      } finally {
-        flushingRef.current = false;
       }
     };
 
@@ -226,6 +229,9 @@ const StudyTimerEngine = ({ uid, children }) => {
       setElapsedSec(bankedSecRef.current);
       persistLocal(subjectRef.current, 'paused');
       publishTransition('paused', subjectRef.current);
+      // A paused app is often closed and never reopened here, so save now — but only a minute or more, to avoid a
+      // write every time the student glances at another app.
+      if (bankedSecRef.current - flushedSecRef.current >= PAUSE_FLUSH_MIN_SEC) flushDelta();
     };
 
     const stop = async () => {
@@ -351,12 +357,14 @@ const StudyTimerEngine = ({ uid, children }) => {
       let runningPortion = 0;
       const end = nowMs();
       if (saved?.phase === 'running' && saved?.runningSince) {
-        runningPortion = Math.min(RESUME_CAP_SEC, Math.max(0, Math.floor((end - saved.runningSince) / 1000)));
+        runningPortion = Math.max(0, Math.floor((end - saved.runningSince) / 1000));
       }
-      const staleTotalSec = bankedPortion + runningPortion;
+      const unsaved = Math.max(0, bankedPortion + runningPortion - (Math.floor(saved?.flushedSec) || 0));
+      const staleTotalSec = Math.min(RESUME_CAP_SEC, unsaved);
       if (staleTotalSec > 0) {
         // Only the still-running portion has a known wall-clock window; the banked part is not attributed.
-        const hourBreakdown = runningPortion > 0 ? splitSecondsIntoHourBuckets(end - runningPortion * 1000, end) : null;
+        const recentSec = Math.min(runningPortion, staleTotalSec);
+        const hourBreakdown = recentSec > 0 ? splitSecondsIntoHourBuckets(end - recentSec * 1000, end) : null;
         const resumeDateStr = todayStr();
         flushStudySession({
           uid, dateStr: resumeDateStr, subject: savedSubject, deltaSec: staleTotalSec,
