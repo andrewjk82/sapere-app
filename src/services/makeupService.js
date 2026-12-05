@@ -1,4 +1,4 @@
-import { addDoc, collection, deleteDoc, doc, serverTimestamp, setDoc, updateDoc } from 'firebase/firestore';
+import { addDoc, collection, deleteDoc, doc, getDocs, query, serverTimestamp, setDoc, updateDoc, where, writeBatch } from 'firebase/firestore';
 import { db } from '../firebase/config';
 
 // Make-up lessons the teacher still owes (admin-only by rules). An entry added from a lesson uses the session doc id,
@@ -17,7 +17,7 @@ export const lessonHours = ({ startTime, endTime } = {}) => {
   return a == null || b == null || b <= a ? 0 : Math.round((b - a) / 30) / 2;
 };
 
-export const addMakeupFromSession = (session) => setDoc(doc(db, MAKEUP_COL, session.id), {
+const entryFromSession = (session) => ({
   studentName: session.studentName || session.groupStudentNames?.[0] || 'Student',
   studentId: session.studentId || session.groupStudents?.[0]?.studentId || '',
   missedDate: session.date || '',
@@ -25,7 +25,33 @@ export const addMakeupFromSession = (session) => setDoc(doc(db, MAKEUP_COL, sess
   subject: session.subject || '',
   ...(lessonHours(session) ? { hours: lessonHours(session) } : {}),
   createdAt: serverTimestamp(),
-}, { merge: true });
+});
+
+export const addMakeupFromSession = (session) => setDoc(doc(db, MAKEUP_COL, session.id), entryFromSession(session), { merge: true });
+
+// Make-up pressed on the Schedule: list the hours and remove that lesson in one write. `others` are the other
+// students' docs of the same group lesson, whose name list loses this student.
+export const moveLessonToMakeup = (session, others = []) => {
+  const batch = writeBatch(db);
+  batch.set(doc(db, MAKEUP_COL, session.id), entryFromSession(session), { merge: true });
+  batch.delete(doc(db, 'sessions', session.id));
+  const names = others.map((o) => o.studentName).filter(Boolean);
+  others.forEach((o) => batch.update(doc(db, 'sessions', o.id), { groupStudentNames: names }));
+  return batch.commit();
+};
+
+// Make-up hours a student is owed that have no lesson booked yet. Reads only that student's entries and lessons.
+export const makeupHoursLeft = async (studentId) => {
+  const entries = (await getDocs(query(collection(db, MAKEUP_COL), where('studentId', '==', studentId)))).docs;
+  const booked = {};
+  for (let i = 0; i < entries.length; i += 30) {
+    const ids = entries.slice(i, i + 30).map((d) => d.id);
+    const snap = await getDocs(query(collection(db, 'sessions'), where('makeupId', 'in', ids)));
+    snap.docs.map((d) => d.data()).filter((s) => s.attendance !== 'cancelled')
+      .forEach((s) => { booked[s.makeupId] = (booked[s.makeupId] || 0) + lessonHours(s); });
+  }
+  return entries.reduce((sum, d) => sum + Math.max(0, (d.data().hours || DEFAULT_HOURS) - (booked[d.id] || 0)), 0);
+};
 
 export const addMakeup = (fields) => addDoc(collection(db, MAKEUP_COL), { ...fields, createdAt: serverTimestamp() });
 export const updateMakeup = (id, fields) => updateDoc(doc(db, MAKEUP_COL, id), fields);
