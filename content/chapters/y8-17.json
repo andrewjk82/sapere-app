@@ -6286,6 +6286,279 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1a",
+          "type": "mc",
+          "stem": "Factorise \\(3x - 9\\).",
+          "options": [
+            "\\(3(x - 9)\\)",
+            "\\(3(x + 3)\\)",
+            "\\(3(x - 3)\\)",
+            "\\(x(3 - 9)\\)"
+          ],
+          "answer": 2,
+          "hint": "Take out the highest common factor \\(3\\) from both \\(3x\\) and \\(-9\\).",
+          "keyPoints": [
+            {
+              "text": "3x - 9",
+              "note": "HCF is \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the highest common factor of \\(3x\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3x, 9) = 3"
+            },
+            {
+              "explain": "Divide each term by \\(3\\).",
+              "work": "\\frac{3x}{3} = x, \\quad \\frac{-9}{3} = -3"
+            },
+            {
+              "explain": "Write the factorised form.",
+              "work": "3x - 9 = 3(x - 3)"
+            },
+            {
+              "explain": "Check by expanding: \\(3(x - 3) = 3x - 9\\).",
+              "work": "= 3(x - 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1b",
+          "type": "mc",
+          "stem": "Factorise \\(3x^2y - 9x^3y^2 + 12xy\\).",
+          "options": [
+            "\\(3xy(x - 3x^2y + 4xy)\\)",
+            "\\(3x(xy - 3x^2y^2 + 4y)\\)",
+            "\\(3xy(x - 9x^2y + 12)\\)",
+            "\\(3xy(x - 3x^2y + 4)\\)"
+          ],
+          "answer": 3,
+          "hint": "Take out the highest common factor of all three terms: numbers \\(3, 9, 12 \\to 3\\) and variables \\(x^2y, x^3y^2, xy \\to xy\\), so factor out \\(3xy\\).",
+          "keyPoints": [
+            {
+              "text": "3x^2y - 9x^3y^2 + 12xy",
+              "note": "The HCF across all three terms is \\(3xy\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the numerical coefficients \\(3, 9, 12\\), which is \\(3\\).",
+              "work": "\\text{HCF}(3, 9, 12) = 3"
+            },
+            {
+              "explain": "Find the lowest power of each common variable: \\(x^1\\) and \\(y^1\\), giving overall HCF \\(3xy\\).",
+              "work": "\\text{HCF} = 3xy"
+            },
+            {
+              "explain": "Divide each term by \\(3xy\\).",
+              "work": "\\frac{3x^2y}{3xy} = x, \\quad \\frac{-9x^3y^2}{3xy} = -3x^2y, \\quad \\frac{12xy}{3xy} = 4"
+            },
+            {
+              "explain": "Write the completely factorised expression.",
+              "work": "= 3xy(x - 3x^2y + 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1c",
+          "type": "mc",
+          "stem": "Factorise \\(x(a + b) + 3(a + b)\\).",
+          "options": [
+            "\\((a + b)(x + 3)\\)",
+            "\\((a + b)(3x)\\)",
+            "\\((a + b)^2(x + 3)\\)",
+            "\\((a + x)(b + 3)\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms already share the common binomial factor \\((a + b)\\) — pull \\((a + b)\\) out to the front!",
+          "keyPoints": [
+            {
+              "text": "x(a + b) + 3(a + b)",
+              "note": "Common binomial factor is \\((a + b)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Spot the common binomial factor \\((a + b)\\) in both terms.",
+              "work": "\\text{Common factor} = (a + b)"
+            },
+            {
+              "explain": "Factor \\((a + b)\\) out of the expression.",
+              "work": "x(a + b) + 3(a + b) = (a + b)(x + 3)"
+            },
+            {
+              "explain": "Check by expanding \\((a + b)(x + 3) = x(a + b) + 3(a + b)\\).",
+              "work": "(a + b)(x + 3)"
+            },
+            {
+              "explain": "State the factorised expression.",
+              "work": "= (a + b)(x + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1d",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 - 4y^2\\).",
+          "options": [
+            "\\((x - 4y)(x + 4y)\\)",
+            "\\((x - 2y)(x + 2y)\\)",
+            "\\((x - 2y)^2\\)",
+            "\\((x - 2y)(x + y)\\)"
+          ],
+          "answer": 1,
+          "hint": "Write \\(4y^2 = (2y)^2\\) and apply the difference of two squares \\(A^2 - B^2 = (A - B)(A + B)\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 4y^2",
+              "note": "Difference of two squares: \\(x^2 - (2y)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(4y^2\\) as \\((2y)^2\\).",
+              "work": "x^2 - 4y^2 = x^2 - (2y)^2"
+            },
+            {
+              "explain": "Apply the difference of two squares formula \\(A^2 - B^2 = (A - B)(A + B)\\).",
+              "work": "= (x - 2y)(x + 2y)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 2xy - 2xy - 4y^2 = x^2 - 4y^2\\).",
+              "work": "= (x - 2y)(x + 2y)"
+            },
+            {
+              "explain": "State the factorised form.",
+              "work": "= (x - 2y)(x + 2y)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1e",
+          "type": "mc",
+          "stem": "Factorise \\(5 - 20x^2\\) completely.",
+          "options": [
+            "\\(5(1 - 4x^2)\\)",
+            "\\(5(1 - 4x)(1 + 4x)\\)",
+            "\\(5(1 - 2x)(1 + 2x)\\)",
+            "\\((5 - 2x)(1 + 10x)\\)"
+          ],
+          "answer": 2,
+          "hint": "First take out the common factor \\(5\\) to get \\(5(1 - 4x^2)\\), then factorise \\(1 - 4x^2\\) using the difference of two squares!",
+          "keyPoints": [
+            {
+              "text": "5 - 20x^2",
+              "note": "Two-step factorisation: HCF \\(5\\) first, then difference of two squares."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(5\\) from both terms.",
+              "work": "5 - 20x^2 = 5(1 - 4x^2)"
+            },
+            {
+              "explain": "Recognise \\(1 - 4x^2 = 1^2 - (2x)^2\\) as a difference of two squares.",
+              "work": "= 5(1^2 - (2x)^2)"
+            },
+            {
+              "explain": "Factorise \\(1^2 - (2x)^2 = (1 - 2x)(1 + 2x)\\).",
+              "work": "= 5(1 - 2x)(1 + 2x)"
+            },
+            {
+              "explain": "Verify by expanding: \\(5(1 - 4x^2) = 5 - 20x^2\\).",
+              "work": "= 5(1 - 2x)(1 + 2x)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1f",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 + 5x + 6\\).",
+          "options": [
+            "\\((x + 6)(x + 1)\\)",
+            "\\((x - 3)(x - 2)\\)",
+            "\\((x + 5)(x + 1)\\)",
+            "\\((x + 3)(x + 2)\\)"
+          ],
+          "answer": 3,
+          "hint": "Find two numbers that multiply to \\(6\\) and add to \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "x^2 + 5x + 6",
+              "note": "Product \\(= 6\\), sum \\(= 5\\): the numbers are \\(3\\) and \\(2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers \\(p\\) and \\(q\\) such that \\(pq = 6\\) and \\(p + q = 5\\).",
+              "work": "pq = 6, \\quad p + q = 5"
+            },
+            {
+              "explain": "Check factor pairs of \\(6\\): \\(3 \\times 2 = 6\\) and \\(3 + 2 = 5\\).",
+              "work": "p = 3, \\quad q = 2"
+            },
+            {
+              "explain": "Write the factorised form \\((x + p)(x + q)\\).",
+              "work": "x^2 + 5x + 6 = (x + 3)(x + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 2x + 3x + 6 = x^2 + 5x + 6\\).",
+              "work": "= (x + 3)(x + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q1g",
+          "type": "mc",
+          "stem": "Factorise \\(x^2 - 2x - 24\\).",
+          "options": [
+            "\\((x - 6)(x + 4)\\)",
+            "\\((x + 6)(x - 4)\\)",
+            "\\((x - 8)(x + 3)\\)",
+            "\\((x - 12)(x + 2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Find two numbers multiplying to \\(-24\\) and adding to \\(-2\\) (the larger magnitude number must be negative!).",
+          "keyPoints": [
+            {
+              "text": "x^2 - 2x - 24",
+              "note": "Product \\(= -24\\), sum \\(= -2\\): the numbers are \\(-6\\) and \\(+4\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers \\(p\\) and \\(q\\) such that \\(pq = -24\\) and \\(p + q = -2\\).",
+              "work": "pq = -24, \\quad p + q = -2"
+            },
+            {
+              "explain": "Since the product is negative and sum is \\(-2\\), test \\(-6\\) and \\(4\\).",
+              "work": "(-6)(4) = -24, \\quad -6 + 4 = -2"
+            },
+            {
+              "explain": "Write the factorised expression.",
+              "work": "x^2 - 2x - 24 = (x - 6)(x + 4)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^2 + 4x - 6x - 24 = x^2 - 2x - 24\\).",
+              "work": "= (x - 6)(x + 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

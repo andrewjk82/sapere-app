@@ -3992,6 +3992,141 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secE-q1a",
+          "type": "mc",
+          "stem": "Calculate the area of the parallelogram shown below (base \\(6.8\\text{ cm}\\), perpendicular height \\(3\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 120\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"38,92 152,92 202,26 88,26\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"138\" y1=\"26\" x2=\"138\" y2=\"92\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"138\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"70.0\" y=\"98.8\" width=\"50.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"95.0\" y=\"111.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6.8 cm</text><rect x=\"96.0\" y=\"50.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"114.0\" y=\"63.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(10.2\\text{ cm}^2\\)",
+            "\\(19.6\\text{ cm}^2\\)",
+            "\\(20.4\\text{ cm}^2\\)",
+            "\\(9.8\\text{ cm}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Use the parallelogram area formula \\(A = b \\times h\\) with base \\(6.8\\text{ cm}\\) and perpendicular height \\(3\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "parallelogram",
+              "note": "Area of a parallelogram is \\(A = \\text{base} \\times \\text{height}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the base \\(b = 6.8\\text{ cm}\\) (blue) and perpendicular height \\(h = 3\\text{ cm}\\) (red).",
+              "work": "b = 6.8\\text{ cm}, \\quad h = 3\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 120\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"38,92 152,92 202,26 88,26\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"138\" y1=\"26\" x2=\"138\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><rect x=\"138\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"38\" y1=\"92\" x2=\"152\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"70.0\" y=\"98.8\" width=\"50.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"95.0\" y=\"111.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">6.8 cm</text><rect x=\"96.0\" y=\"50.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"114.0\" y=\"63.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the parallelogram area formula.",
+              "work": "A = b \\times h"
+            },
+            {
+              "explain": "Substitute \\(b = 6.8\\) and \\(h = 3\\).",
+              "work": "A = 6.8 \\times 3"
+            },
+            {
+              "explain": "Evaluate \\(6 \\times 3 + 0.8 \\times 3 = 18 + 2.4 = 20.4\\text{ cm}^2\\).",
+              "work": "A = 20.4\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secE-q1b",
+          "type": "mc",
+          "stem": "Calculate the area of the trapezium shown below (parallel sides \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\), perpendicular height \\(3\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 120\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"34,92 196,92 196,28 78,28\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"28\" x2=\"158\" y2=\"92\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><rect x=\"158\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"119.0\" y=\"6.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"137.0\" y=\"19.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text><rect x=\"97.0\" y=\"98.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"111.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">8 cm</text><rect x=\"118.0\" y=\"51.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"136.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(42\\text{ cm}^2\\)",
+            "\\(24\\text{ cm}^2\\)",
+            "\\(18\\text{ cm}^2\\)",
+            "\\(21\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(A = \\frac{1}{2}(a + b)h\\) with \\(a = 6\\text{ cm}\\), \\(b = 8\\text{ cm}\\), and \\(h = 3\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "trapezium",
+              "note": "Trapezium area is \\(\\frac{1}{2}(a + b)h\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the parallel sides \\(a = 6\\text{ cm}, b = 8\\text{ cm}\\) (blue) and perpendicular height \\(h = 3\\text{ cm}\\) (red).",
+              "work": "a = 6\\text{ cm}, \\quad b = 8\\text{ cm}, \\quad h = 3\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 120\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"34,92 196,92 196,28 78,28\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"158\" y1=\"28\" x2=\"158\" y2=\"92\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"4,3\"/><rect x=\"158\" y=\"82\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"78\" y1=\"28\" x2=\"196\" y2=\"28\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"34\" y1=\"92\" x2=\"196\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"3\"/><rect x=\"119.0\" y=\"6.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"137.0\" y=\"19.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">6 cm</text><rect x=\"97.0\" y=\"98.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"115.0\" y=\"111.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">8 cm</text><rect x=\"118.0\" y=\"51.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"136.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the trapezium area formula and substitute.",
+              "work": "A = \\frac{1}{2}(6 + 8) \\times 3"
+            },
+            {
+              "explain": "Add the parallel sides: \\(6 + 8 = 14\\), then halve to get \\(7\\).",
+              "work": "A = \\frac{1}{2}(14) \\times 3 = 7 \\times 3"
+            },
+            {
+              "explain": "Multiply to get the area.",
+              "work": "A = 21\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secE-q1c",
+          "type": "mc",
+          "stem": "Calculate the area of the rhombus shown below whose perpendicular diagonals measure \\(7.5\\text{ cm}\\) and \\(15\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 155\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"120,22 202,74 120,126 38,74\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"38\" y1=\"140\" x2=\"202\" y2=\"140\" stroke=\"#334155\" stroke-width=\"1.4\"/><line x1=\"38\" y1=\"74\" x2=\"38\" y2=\"144\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"202\" y1=\"74\" x2=\"202\" y2=\"144\" stroke=\"#334155\" stroke-width=\"1.2\"/><rect x=\"69.0\" y=\"65.8\" width=\"50.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"94.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">7.5 cm</text><rect x=\"98.5\" y=\"131.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"120.0\" y=\"144.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">15 cm</text></svg>"
+          },
+          "options": [
+            "\\(56.25\\text{ cm}^2\\)",
+            "\\(112.5\\text{ cm}^2\\)",
+            "\\(22.5\\text{ cm}^2\\)",
+            "\\(45\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(A = \\frac{1}{2}xy\\) where \\(x = 7.5\\text{ cm}\\) and \\(y = 15\\text{ cm}\\) are the two diagonals.",
+          "keyPoints": [
+            {
+              "text": "diagonals measure \\(7.5\\text{ cm}\\) and \\(15\\text{ cm}\\)",
+              "note": "Area \\(= \\frac{1}{2} \\times 7.5 \\times 15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the two perpendicular diagonals \\(x = 7.5\\text{ cm}\\) (red) and \\(y = 15\\text{ cm}\\) (blue).",
+              "work": "x = 7.5\\text{ cm}, \\quad y = 15\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 155\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><polygon points=\"120,22 202,74 120,126 38,74\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"22\" x2=\"120\" y2=\"126\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><line x1=\"38\" y1=\"140\" x2=\"202\" y2=\"140\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"38\" y1=\"74\" x2=\"38\" y2=\"144\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"202\" y1=\"74\" x2=\"202\" y2=\"144\" stroke=\"#334155\" stroke-width=\"1.2\"/><rect x=\"69.0\" y=\"65.8\" width=\"50.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"94.0\" y=\"78.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">7.5 cm</text><rect x=\"98.5\" y=\"131.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"120.0\" y=\"144.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">15 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the rhombus area formula.",
+              "work": "A = \\frac{1}{2}xy"
+            },
+            {
+              "explain": "Substitute \\(x = 7.5\\) and \\(y = 15\\) and multiply: \\(7.5 \\times 15 = 112.5\\).",
+              "work": "A = \\frac{1}{2} \\times 112.5"
+            },
+            {
+              "explain": "Divide by \\(2\\) to obtain the area.",
+              "work": "A = 56.25\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4552,6 +4687,49 @@
             {
               "explain": "Multiply by the height \\(3\\): \\(448 \\times 3 = 1\\,344\\text{ mm}^3\\).",
               "work": "V = 448 \\times 3 = 1\\,344\\text{ mm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secE-q2",
+          "type": "mc",
+          "stem": "A rectangular garden plot has dimensions \\(20\\text{ m}\\) by \\(6\\text{ m}\\) and is to have \\(15\\text{ cm}\\) of soil added to it. How many cubic metres of soil are required?",
+          "options": [
+            "\\(1\\,800\\text{ m}^3\\)",
+            "\\(18\\text{ m}^3\\)",
+            "\\(1.8\\text{ m}^3\\)",
+            "\\(180\\text{ m}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert \\(15\\text{ cm}\\) to metres FIRST (\\(15\\text{ cm} = 0.15\\text{ m}\\)), then multiply \\(20 \\times 6 \\times 0.15\\)!",
+          "keyPoints": [
+            {
+              "text": "15\\text{ cm}",
+              "note": "Convert to metres before multiplying: \\(15\\text{ cm} = 0.15\\text{ m}\\)."
+            },
+            {
+              "text": "cubic metres",
+              "note": "All three dimensions must be in metres."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the soil depth from centimetres to metres by dividing by \\(100\\).",
+              "work": "h = \\frac{15}{100} = 0.15\\text{ m}"
+            },
+            {
+              "explain": "Write the rectangular prism volume formula \\(V = l \\times w \\times h\\).",
+              "work": "V = 20 \\times 6 \\times 0.15"
+            },
+            {
+              "explain": "Multiply the plot area first: \\(20 \\times 6 = 120\\text{ m}^2\\).",
+              "work": "V = 120 \\times 0.15"
+            },
+            {
+              "explain": "Evaluate \\(120 \\times 0.15 = 18\\text{ m}^3\\).",
+              "work": "V = 18\\text{ m}^3"
             }
           ],
           "timeLimit": 60,
@@ -7242,6 +7420,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q5",
+          "type": "mc",
+          "stem": "Find the volume of the cylinder shown below (diameter \\(6\\text{ m}\\), height \\(1.5\\text{ m}\\)), correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 46,34 L 46,92 A 62,14 0 0,0 170,92 L 170,34 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"108\" cy=\"92\" rx=\"62\" ry=\"14\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><ellipse cx=\"108\" cy=\"34\" rx=\"62\" ry=\"14\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"46\" y1=\"118\" x2=\"170\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"93.5\" y=\"109.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"108.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6 m</text><rect x=\"174.5\" y=\"54.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"67.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">1.5 m</text></svg>"
+          },
+          "options": [
+            "\\(169.6\\text{ m}^3\\)",
+            "\\(28.3\\text{ m}^3\\)",
+            "\\(42.4\\text{ m}^3\\)",
+            "\\(13.5\\text{ m}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Halve the diameter \\(6\\text{ m}\\) to get radius \\(r = 3\\text{ m}\\), then compute \\(V = \\pi r^2 h = \\pi(3^2)(1.5)\\).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(6\\text{ m}\\)",
+              "note": "Radius \\(r = \\frac{6}{2} = 3\\text{ m}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the diameter \\(6\\text{ m}\\) to find the radius \\(r = 3\\text{ m}\\) (red), with height \\(h = 1.5\\text{ m}\\) (blue).",
+              "work": "r = \\frac{6}{2} = 3\\text{ m}, \\quad h = 1.5\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 46,34 L 46,92 A 62,14 0 0,0 170,92 L 170,34 Z\" fill=\"rgba(37,99,235,0.14)\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><ellipse cx=\"108\" cy=\"92\" rx=\"62\" ry=\"14\" fill=\"rgba(22,163,74,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><ellipse cx=\"108\" cy=\"34\" rx=\"62\" ry=\"14\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"108\" y1=\"34\" x2=\"170\" y2=\"34\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><rect x=\"109.5\" y=\"12.3\" width=\"53.1\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"136.0\" y=\"23.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">r = 3 m</text><line x1=\"46\" y1=\"118\" x2=\"170\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><rect x=\"93.5\" y=\"109.8\" width=\"29.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"108.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">6 m</text><rect x=\"174.5\" y=\"54.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"196.0\" y=\"67.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">1.5 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the cylinder volume formula \\(V = \\pi r^2 h\\).",
+              "work": "V = \\pi \\times 3^2 \\times 1.5"
+            },
+            {
+              "explain": "Evaluate \\(9 \\times 1.5 = 13.5\\) and multiply by \\(\\pi\\).",
+              "work": "V = 13.5\\pi = 42.4115\\ldots\\text{ m}^3"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "V \\approx 42.4\\text{ m}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8067,6 +8290,127 @@
             {
               "explain": "Since the prism has \\(2\\) of each pair of opposite faces, add the three areas and double.",
               "work": "\\(SA = 2(18 + 48 + 40) = 2(106) = 212\\text{ cm}^2\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secC-q2",
+          "type": "mc",
+          "stem": "If a cube has double the number of \\(\\text{cm}^2\\) in its surface area as \\(\\text{cm}^3\\) in its volume, find the length of its side and the volume of the cube.",
+          "options": [
+            "Side \\(= 6\\text{ cm}\\), Volume \\(= 216\\text{ cm}^3\\)",
+            "Side \\(= 3\\text{ cm}\\), Volume \\(= 27\\text{ cm}^3\\)",
+            "Side \\(= 12\\text{ cm}\\), Volume \\(= 1\\,728\\text{ cm}^3\\)",
+            "Side \\(= 2\\text{ cm}\\), Volume \\(= 8\\text{ cm}^3\\)"
+          ],
+          "answer": 1,
+          "hint": "Let the side length be \\(x\\text{ cm}\\). Surface area is \\(6x^2\\) and volume is \\(x^3\\). Set \\(6x^2 = 2x^3\\) and divide both sides by \\(x^2\\) (since \\(x > 0\\))!",
+          "keyPoints": [
+            {
+              "text": "double the number of \\(\\text{cm}^2\\) in its surface area as \\(\\text{cm}^3\\) in its volume",
+              "note": "Translate into \\(SA = 2V \\implies 6x^2 = 2x^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the side length of the cube be \\(x\\text{ cm}\\). Write expressions for surface area and volume.",
+              "work": "A = 6x^2, \\quad V = x^3"
+            },
+            {
+              "explain": "Set the surface area equal to double the volume.",
+              "work": "6x^2 = 2x^3"
+            },
+            {
+              "explain": "Since \\(x > 0\\), divide both sides by \\(2x^2\\) to find \\(x\\).",
+              "work": "\\frac{6x^2}{2x^2} = \\frac{2x^3}{2x^2} \\implies x = 3\\text{ cm}"
+            },
+            {
+              "explain": "Substitute \\(x = 3\\) into \\(V = x^3\\) (and check: \\(SA = 6(9) = 54 = 2 \\times 27\\)).",
+              "work": "V = 3^3 = 27\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secE-q3",
+          "type": "mc",
+          "stem": "Find the cost of lining an open box (no lid) completely with a protective coating if the box is \\(45\\text{ cm}\\) high, \\(40\\text{ cm}\\) wide, and \\(30\\text{ cm}\\) long, and the coating costs \\(\\$13.20\\) per square metre.",
+          "options": [
+            "\\(\\$11.48\\)",
+            "\\(\\$99.00\\)",
+            "\\(\\$9.90\\)",
+            "\\(\\$13.20\\)"
+          ],
+          "answer": 2,
+          "hint": "An open box has \\(5\\) faces (\\(1\\) base + \\(4\\) vertical walls, NO top!). Find the area in \\(\\text{cm}^2\\), divide by \\(10\\,000\\) to convert to \\(\\text{m}^2\\), then multiply by \\(\\$13.20\\).",
+          "keyPoints": [
+            {
+              "text": "open box",
+              "note": "Count only ONE base (\\(30 \\times 40\\)), NOT two!"
+            },
+            {
+              "text": "per square metre",
+              "note": "Convert \\(\\text{cm}^2\\) to \\(\\text{m}^2\\) by dividing by \\(100^2 = 10\\,000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the surface area of the \\(5\\) faces in \\(\\text{cm}^2\\): base (\\(30 \\times 40\\)), two front/back walls (\\(2 \\times 30 \\times 45\\)), and two side walls (\\(2 \\times 40 \\times 45\\)).",
+              "work": "A = (30 \\times 40) + 2(30 \\times 45) + 2(40 \\times 45)"
+            },
+            {
+              "explain": "Evaluate each term and add them together.",
+              "work": "A = 1\\,200 + 2\\,700 + 3\\,600 = 7\\,500\\text{ cm}^2"
+            },
+            {
+              "explain": "Convert \\(7\\,500\\text{ cm}^2\\) to square metres by dividing by \\(10\\,000\\).",
+              "work": "A = \\frac{7\\,500}{10\\,000} = 0.75\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply by the cost rate of \\(\\$13.20\\) per square metre (\\(\\frac{3}{4} \\times 13.20\\)).",
+              "work": "C = 0.75 \\times 13.20 = 9.90"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secE-q4",
+          "type": "mc",
+          "stem": "Find the surface area of a rectangular prism with base dimensions \\(3\\text{ cm}\\) by \\(4\\text{ cm}\\) and height \\(5\\text{ cm}\\).",
+          "options": [
+            "\\(60\\text{ cm}^2\\)",
+            "\\(47\\text{ cm}^2\\)",
+            "\\(82\\text{ cm}^2\\)",
+            "\\(94\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(SA = 2(lw + lh + wh)\\) with \\(l = 3\\), \\(w = 4\\), and \\(h = 5\\).",
+          "keyPoints": [
+            {
+              "text": "surface area of a rectangular prism",
+              "note": "A closed rectangular prism has \\(6\\) faces: \\(2(lw + lh + wh)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the surface area formula for a closed rectangular prism.",
+              "work": "SA = 2(lw + lh + wh)"
+            },
+            {
+              "explain": "Substitute \\(l = 3\\), \\(w = 4\\), and \\(h = 5\\).",
+              "work": "SA = 2(3 \\times 4 + 3 \\times 5 + 4 \\times 5)"
+            },
+            {
+              "explain": "Evaluate the three products inside the brackets and sum them.",
+              "work": "SA = 2(12 + 15 + 20) = 2(47)"
+            },
+            {
+              "explain": "Multiply by \\(2\\) to obtain the total surface area.",
+              "work": "SA = 94\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -9742,6 +10086,201 @@
             {
               "explain": "State the capacity of the tank.",
               "work": "C = 8\\,000\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secC-q1a",
+          "type": "mc",
+          "stem": "Change \\(3\\text{ cm}^2\\) to square millimetres (\\(\\text{mm}^2\\)).",
+          "options": [
+            "\\(300\\text{ mm}^2\\)",
+            "\\(30\\text{ mm}^2\\)",
+            "\\(3\\,000\\text{ mm}^2\\)",
+            "\\(0.03\\text{ mm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), square the factor: \\(1\\text{ cm}^2 = 10^2 = 100\\text{ mm}^2\\).",
+          "keyPoints": [
+            {
+              "text": "3\\text{ cm}^2",
+              "note": "Multiply by \\(10^2 = 100\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Square both sides for area units.",
+              "work": "1\\text{ cm}^2 = 100\\text{ mm}^2"
+            },
+            {
+              "explain": "Multiply \\(3\\) by \\(100\\).",
+              "work": "3 \\times 100 = 300"
+            },
+            {
+              "explain": "State the answer with units.",
+              "work": "= 300\\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secC-q1b",
+          "type": "mc",
+          "stem": "Change \\(4\\text{ m}^2\\) to square centimetres (\\(\\text{cm}^2\\)).",
+          "options": [
+            "\\(400\\text{ cm}^2\\)",
+            "\\(40\\,000\\text{ cm}^2\\)",
+            "\\(4\\,000\\text{ cm}^2\\)",
+            "\\(400\\,000\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(1\\text{ m} = 100\\text{ cm}\\), square the factor: \\(1\\text{ m}^2 = 100^2 = 10\\,000\\text{ cm}^2\\).",
+          "keyPoints": [
+            {
+              "text": "4\\text{ m}^2",
+              "note": "Multiply by \\(100^2 = 10\\,000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "1\\text{ m} = 100\\text{ cm}"
+            },
+            {
+              "explain": "Square both sides for area conversion.",
+              "work": "1\\text{ m}^2 = 100^2\\text{ cm}^2 = 10\\,000\\text{ cm}^2"
+            },
+            {
+              "explain": "Multiply \\(4\\) by \\(10\\,000\\).",
+              "work": "4 \\times 10\\,000 = 40\\,000"
+            },
+            {
+              "explain": "Write the final answer.",
+              "work": "= 40\\,000\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secC-q1c",
+          "type": "mc",
+          "stem": "Change \\(2\\text{ ha}\\) to square metres (\\(\\text{m}^2\\)).",
+          "options": [
+            "\\(2\\,000\\text{ m}^2\\)",
+            "\\(200\\text{ m}^2\\)",
+            "\\(20\\,000\\text{ m}^2\\)",
+            "\\(200\\,000\\text{ m}^2\\)"
+          ],
+          "answer": 2,
+          "hint": "Recall that \\(1\\text{ hectare (ha)} = 10\\,000\\text{ m}^2\\).",
+          "keyPoints": [
+            {
+              "text": "2\\text{ ha}",
+              "note": "\\(1\\text{ ha} = 10\\,000\\text{ m}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that \\(1\\text{ ha}\\) is a \\(100\\text{ m} \\times 100\\text{ m}\\) square.",
+              "work": "1\\text{ ha} = 100 \\times 100 = 10\\,000\\text{ m}^2"
+            },
+            {
+              "explain": "Multiply \\(2\\) hectares by \\(10\\,000\\).",
+              "work": "2\\text{ ha} = 2 \\times 10\\,000\\text{ m}^2"
+            },
+            {
+              "explain": "Evaluate the product.",
+              "work": "= 20\\,000\\text{ m}^2"
+            },
+            {
+              "explain": "State the converted area.",
+              "work": "= 20\\,000\\text{ m}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secC-q1d",
+          "type": "mc",
+          "stem": "Change \\(5\\text{ m}^3\\) to cubic centimetres (\\(\\text{cm}^3\\)).",
+          "options": [
+            "\\(50\\,000\\text{ cm}^3\\)",
+            "\\(500\\,000\\text{ cm}^3\\)",
+            "\\(5\\,000\\text{ cm}^3\\)",
+            "\\(5\\,000\\,000\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Since \\(1\\text{ m} = 100\\text{ cm}\\), cube the factor: \\(1\\text{ m}^3 = 100^3 = 1\\,000\\,000\\text{ cm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "5\\text{ m}^3",
+              "note": "Multiply by \\(100^3 = 1\\,000\\,000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "1\\text{ m} = 100\\text{ cm}"
+            },
+            {
+              "explain": "Cube both sides for volume conversion.",
+              "work": "1\\text{ m}^3 = 100^3\\text{ cm}^3 = 1\\,000\\,000\\text{ cm}^3"
+            },
+            {
+              "explain": "Multiply \\(5\\) by \\(1\\,000\\,000\\).",
+              "work": "5 \\times 1\\,000\\,000 = 5\\,000\\,000"
+            },
+            {
+              "explain": "Write the final converted volume.",
+              "work": "= 5\\,000\\,000\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secC-q1e",
+          "type": "mc",
+          "stem": "Change \\(2\\text{ L}\\) to cubic centimetres (\\(\\text{cm}^3\\)).",
+          "options": [
+            "\\(2\\,000\\text{ cm}^3\\)",
+            "\\(200\\text{ cm}^3\\)",
+            "\\(20\\,000\\text{ cm}^3\\)",
+            "\\(2\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "Recall that \\(1\\text{ L} = 1\\,000\\text{ mL} = 1\\,000\\text{ cm}^3\\).",
+          "keyPoints": [
+            {
+              "text": "2\\text{ L}",
+              "note": "\\(1\\text{ L} = 1\\,000\\text{ cm}^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert litres to millilitres using \\(1\\text{ L} = 1\\,000\\text{ mL}\\).",
+              "work": "2\\text{ L} = 2\\,000\\text{ mL}"
+            },
+            {
+              "explain": "Recall that \\(1\\text{ mL} = 1\\text{ cm}^3\\).",
+              "work": "1\\text{ mL} = 1\\text{ cm}^3"
+            },
+            {
+              "explain": "Replace \\(\\text{mL}\\) with \\(\\text{cm}^3\\).",
+              "work": "2\\,000\\text{ mL} = 2\\,000\\text{ cm}^3"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "= 2\\,000\\text{ cm}^3"
             }
           ],
           "timeLimit": 60,

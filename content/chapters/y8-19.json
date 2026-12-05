@@ -6854,6 +6854,276 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secG-q1",
+          "type": "mc",
+          "stem": "Upon reaching Ayers Rock, \\(50\\) people climbed to the top, \\(30\\) people began the climb but turned back, and \\(20\\) people did not attempt the climb. What are the three sector angles for a sector graph displaying this data?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 120,90 L 120.0,22.0 A 68,68 0 0,1 120.0,158.0 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 120,90 L 120.0,158.0 A 68,68 0 0,1 55.3,111.0 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 120,90 L 55.3,111.0 A 68,68 0 0,1 120.0,22.0 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/></svg>"
+          },
+          "options": [
+            "\\(50^\\circ, 30^\\circ, 20^\\circ\\)",
+            "\\(180^\\circ, 120^\\circ, 60^\\circ\\)",
+            "\\(150^\\circ, 120^\\circ, 90^\\circ\\)",
+            "\\(180^\\circ, 108^\\circ, 72^\\circ\\)"
+          ],
+          "answer": 3,
+          "hint": "Total people \\(= 50 + 30 + 20 = 100\\). Multiply each fraction out of \\(100\\) by \\(360^\\circ\\)!",
+          "keyPoints": [
+            {
+              "text": "50\\) people climbed to the top, \\(30\\) people began the climb but turned back, and \\(20\\) people did not attempt",
+              "note": "Total is \\(100\\) people, so each person is \\(3.6^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of people.",
+              "work": "\\text{Total} = 50 + 30 + 20 = 100"
+            },
+            {
+              "explain": "Calculate the sector angle for climbing to the top (\\(50\\) out of \\(100\\)).",
+              "work": "\\frac{50}{100} \\times 360^\\circ = 180^\\circ"
+            },
+            {
+              "explain": "Calculate the sector angles for turning back (\\(30\\)) and not attempting (\\(20\\)) (shown on the coloured sector graph).",
+              "work": "\\frac{30}{100} \\times 360^\\circ = 108^\\circ, \\quad \\frac{20}{100} \\times 360^\\circ = 72^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 180\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><path d=\"M 120,90 L 120.0,22.0 A 68,68 0 0,1 120.0,158.0 Z\" fill=\"#86efac\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"141.7\" y=\"82.5\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"158.0\" y=\"93.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1e293b\">180°</text><path d=\"M 120,90 L 120.0,158.0 A 68,68 0 0,1 55.3,111.0 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"84.4\" y=\"113.2\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"97.7\" y=\"124.5\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1e293b\">72°</text><path d=\"M 120,90 L 55.3,111.0 A 68,68 0 0,1 120.0,22.0 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"72.9\" y=\"60.2\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"89.3\" y=\"71.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1e293b\">108°</text></svg>"
+              }
+            },
+            {
+              "explain": "Check that the three angles sum to \\(180^\\circ + 108^\\circ + 72^\\circ = 360^\\circ\\).",
+              "work": "180^\\circ, 108^\\circ, 72^\\circ"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secG-q3a",
+          "type": "mc",
+          "stem": "The column graph below shows the monthly profit or loss (in thousands of dollars) for Patty's Pastries from January to June. In which month was the greatest profit made, and what was the profit then?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+          },
+          "options": [
+            "April, \\(\\$12\\)",
+            "April, \\(\\$12\\,000\\)",
+            "May, \\(\\$8\\,000\\)",
+            "April, \\(\\$10\\,000\\)"
+          ],
+          "answer": 1,
+          "hint": "Find the tallest positive bar above \\(0\\) and remember the vertical axis is in THOUSANDS of dollars!",
+          "keyPoints": [
+            {
+              "text": "thousands of dollars",
+              "note": "Multiply the vertical axis reading by \\(1\\,000\\) to get dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Scan the positive bars above the \\(0\\) line to find the tallest column: it is April (highlighted in blue).",
+              "work": "\\text{Tallest positive bar} = \\text{April}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#2563eb\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"180.4\" y=\"24.6\" width=\"19.2\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"190.0\" y=\"35.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#1d4ed8\">12</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the height of April's bar on the vertical axis: \\(12\\).",
+              "work": "\\text{Reading} = 12"
+            },
+            {
+              "explain": "Convert to dollars using the vertical axis unit (\"thousands of dollars\").",
+              "work": "12 \\times 1\\,000 = 12\\,000"
+            },
+            {
+              "explain": "Therefore, the greatest profit was in April, with \\(\\$12\\,000\\).",
+              "work": "\\text{April, } 12\\,000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secG-q3b",
+          "type": "mc",
+          "stem": "Using the Patty's Pastries profit/loss graph below, in which month did the shop make a profit of \\(\\$6\\,000\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+          },
+          "options": [
+            "June",
+            "May",
+            "March",
+            "April"
+          ],
+          "answer": 2,
+          "hint": "A profit of \\(\\$6\\,000\\) corresponds to a bar height of \\(+6\\) on the vertical axis (one unit above \\(5\\)).",
+          "keyPoints": [
+            {
+              "text": "\\$6\\,000",
+              "note": "Look for the bar reaching \\(+6\\) (thousands of dollars)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\$6\\,000\\) into thousands of dollars: \\(+6\\).",
+              "work": "\\frac{6\\,000}{1\\,000} = 6"
+            },
+            {
+              "explain": "Check the positive bars: March reaches \\(6\\) (highlighted in blue), April is \\(12\\), May is \\(8\\), and June is \\(7\\).",
+              "work": "\\text{Mar} = 6, \\; \\text{Apr} = 12, \\; \\text{May} = 8, \\; \\text{June} = 7",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#2563eb\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"147.0\" y=\"55.8\" width=\"14.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"154.0\" y=\"66.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#1d4ed8\">6</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+              }
+            },
+            {
+              "explain": "Match the reading of \\(6\\) to March.",
+              "work": "\\text{Month} = \\text{March}"
+            },
+            {
+              "explain": "Therefore, the shop made a \\(\\$6\\,000\\) profit in March.",
+              "work": "\\text{Answer: March}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secG-q3c",
+          "type": "mc",
+          "stem": "Using the Patty's Pastries profit/loss graph below, what was the profit or loss for January?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+          },
+          "options": [
+            "A profit of \\(\\$11\\,000\\)",
+            "A loss of \\(\\$10\\,000\\)",
+            "A loss of \\(\\$12\\,000\\)",
+            "A loss of \\(\\$11\\,000\\)"
+          ],
+          "answer": 3,
+          "hint": "January's bar extends BELOW \\(0\\) to \\(-11\\) (a negative value means a LOSS, and multiply by \\(1\\,000\\) dollars).",
+          "keyPoints": [
+            {
+              "text": "January",
+              "note": "The January bar goes down to \\(-11\\) thousand dollars."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate January's bar (highlighted in red): it extends below the \\(0\\) line, indicating a loss.",
+              "work": "\\text{Below } 0 \\implies \\text{loss}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#ef4444\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"69.6\" y=\"164.2\" width=\"24.8\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"82.0\" y=\"174.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#b91c1c\">-11</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the vertical axis value at the bottom of January's bar: \\(-11\\).",
+              "work": "\\text{Reading} = -11"
+            },
+            {
+              "explain": "Multiply by \\(1\\,000\\) because the axis is in thousands of dollars.",
+              "work": "-11 \\times 1\\,000 = -11\\,000"
+            },
+            {
+              "explain": "Therefore, January had a loss of \\(\\$11\\,000\\).",
+              "work": "\\text{Loss of } 11\\,000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secG-q3d",
+          "type": "mc",
+          "stem": "Using the Patty's Pastries profit/loss graph below, in which month was the greatest improvement made on the previous month?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+          },
+          "options": [
+            "February (an improvement of \\(\\$9\\,000\\))",
+            "March (an improvement of \\(\\$8\\,000\\))",
+            "April (an improvement of \\(\\$6\\,000\\))",
+            "May (an improvement of \\(\\$4\\,000\\))"
+          ],
+          "answer": 0,
+          "hint": "Calculate the jump from each month to the next: Jan \\((-11) \\to\\) Feb \\((-2)\\) is \\(+9\\), Feb \\((-2) \\to\\) Mar \\((+6)\\) is \\(+8\\), Mar \\((+6) \\to\\) Apr \\((+12)\\) is \\(+6\\)!",
+          "keyPoints": [
+            {
+              "text": "greatest improvement made on the previous month",
+              "note": "Compare the difference \\(\\text{current month} - \\text{previous month}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the change from January (\\(-11\\)) to February (\\(-2\\)) (highlighted in red).",
+              "work": "(-2) - (-11) = -2 + 11 = +9\\text{ thousand}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#ef4444\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"69.6\" y=\"164.2\" width=\"24.8\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"82.0\" y=\"174.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#b91c1c\">-11</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#ef4444\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"108.4\" y=\"117.4\" width=\"19.2\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"127.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#b91c1c\">-2</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the change from February (\\(-2\\)) to March (\\(+6\\)).",
+              "work": "6 - (-2) = +8\\text{ thousand}"
+            },
+            {
+              "explain": "Calculate the change from March (\\(+6\\)) to April (\\(+12\\)).",
+              "work": "12 - 6 = +6\\text{ thousand}"
+            },
+            {
+              "explain": "Compare \\(+9, +8, +6\\): February had the greatest improvement (\\(+\\$9\\,000\\)).",
+              "work": "\\text{Greatest improvement: February } (+9\\,000)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secG-q3f",
+          "type": "mc",
+          "stem": "Using the Patty's Pastries profit/loss graph below, what was the total net profit made over the six months from January to June?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#64748b\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+          },
+          "options": [
+            "\\(\\$33\\,000\\)",
+            "\\(\\$20\\,000\\)",
+            "\\(\\$46\\,000\\)",
+            "\\(\\$22\\,000\\)"
+          ],
+          "answer": 1,
+          "hint": "Add all six monthly values (including the negative losses for January and February!): \\(-11 + (-2) + 6 + 12 + 8 + 7\\) thousand dollars.",
+          "keyPoints": [
+            {
+              "text": "six months from January to June",
+              "note": "Sum both losses (negative) and profits (positive): \\(-11 - 2 + 6 + 12 + 8 + 7\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read all six monthly values (in thousands of dollars, labelled on the graph): Jan \\(-11\\), Feb \\(-2\\), Mar \\(6\\), Apr \\(12\\), May \\(8\\), June \\(7\\).",
+              "work": "-11, -2, 6, 12, 8, 7",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"65%\" height=\"auto\" style=\"max-width:390px;display:block;margin:0 auto;\"><text x=\"160\" y=\"15\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">Patty's Pastries — Profit or Loss (Jan–June)</text><line x1=\"56\" y1=\"182\" x2=\"280\" y2=\"182\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"156\" x2=\"280\" y2=\"156\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"160\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-10</text><line x1=\"56\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"134\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">-5</text><line x1=\"56\" y1=\"104\" x2=\"280\" y2=\"104\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"49\" y=\"108\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"78\" x2=\"280\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"82\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">5</text><line x1=\"56\" y1=\"52\" x2=\"280\" y2=\"52\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">10</text><line x1=\"56\" y1=\"26\" x2=\"280\" y2=\"26\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"56\" y1=\"26\" x2=\"56\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"104.0\" width=\"24\" height=\"57.2\" fill=\"#ef4444\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Jan</text><rect x=\"69.6\" y=\"164.2\" width=\"24.8\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"82.0\" y=\"174.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#b91c1c\">-11</text><rect x=\"106\" y=\"104.0\" width=\"24\" height=\"10.4\" fill=\"#ef4444\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Feb</text><rect x=\"108.4\" y=\"117.4\" width=\"19.2\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"118.0\" y=\"127.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#b91c1c\">-2</text><rect x=\"142\" y=\"72.8\" width=\"24\" height=\"31.2\" fill=\"#2563eb\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mar</text><rect x=\"147.0\" y=\"55.8\" width=\"14.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"154.0\" y=\"66.2\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#1d4ed8\">6</text><rect x=\"178\" y=\"41.6\" width=\"24\" height=\"62.4\" fill=\"#2563eb\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Apr</text><rect x=\"180.4\" y=\"24.6\" width=\"19.2\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"190.0\" y=\"35.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#1d4ed8\">12</text><rect x=\"214\" y=\"62.4\" width=\"24\" height=\"41.6\" fill=\"#2563eb\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"226\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">May</text><rect x=\"219.0\" y=\"45.4\" width=\"14.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"226.0\" y=\"55.8\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#1d4ed8\">8</text><rect x=\"250\" y=\"67.6\" width=\"24\" height=\"36.4\" fill=\"#2563eb\" fill-opacity=\"0.82\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"262\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">June</text><rect x=\"255.0\" y=\"50.6\" width=\"14.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"262.0\" y=\"61.0\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10\" fill=\"#1d4ed8\">7</text><text x=\"15\" y=\"106\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 15 106)\">Profit / Loss ($ thousands)</text></svg>"
+              }
+            },
+            {
+              "explain": "Sum the total losses (Jan and Feb) and the total profits (Mar to June).",
+              "work": "\\text{Losses} = -11 - 2 = -13, \\quad \\text{Profits} = 6 + 12 + 8 + 7 = 33"
+            },
+            {
+              "explain": "Combine the profits and losses to find the net total in thousands of dollars.",
+              "work": "33 - 13 = 20\\text{ thousand}"
+            },
+            {
+              "explain": "Multiply by \\(1\\,000\\) to express the total net profit in dollars.",
+              "work": "20 \\times 1\\,000 = 20\\,000"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -876,6 +876,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q4a",
+          "type": "mc",
+          "stem": "Two semicircles, of radii \\(3\\text{ cm}\\) and \\(5\\text{ cm}\\), are cut from a larger semicircle as shown below. What is the radius of the largest semicircle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 50,118 A 80,80 0 0,1 210,118 A 50,50 0 0,0 110,118 A 30,30 0 0,0 50,118 Z\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"118\" x2=\"210\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"63.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">3 cm</text><rect x=\"143.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(8\\text{ cm}\\)",
+            "\\(16\\text{ cm}\\)",
+            "\\(4\\text{ cm}\\)",
+            "\\(15\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The two cut-out semicircles have diameters \\(6\\text{ cm}\\) and \\(10\\text{ cm}\\), so the total base diameter of the large semicircle is \\(6 + 10 = 16\\text{ cm}\\). Halve it to get the radius!",
+          "keyPoints": [
+            {
+              "text": "radii \\(3\\text{ cm}\\) and \\(5\\text{ cm}\\)",
+              "note": "Total diameter \\(= 2(3) + 2(5) = 16\\text{ cm}\\), so radius \\(= 8\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the diameter of each smaller semicircle: \\(2 \\times 3 = 6\\text{ cm}\\) and \\(2 \\times 5 = 10\\text{ cm}\\).",
+              "work": "d_1 = 6\\text{ cm}, \\quad d_2 = 10\\text{ cm}"
+            },
+            {
+              "explain": "Add the two diameters to get the full diameter of the largest semicircle.",
+              "work": "D = 6 + 10 = 16\\text{ cm}"
+            },
+            {
+              "explain": "Halve the diameter to find the radius \\(R\\) (highlighted in blue).",
+              "work": "R = \\frac{16}{2} = 8\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 50,118 A 80,80 0 0,1 210,118 A 50,50 0 0,0 110,118 A 30,30 0 0,0 50,118 Z\" fill=\"rgba(37,99,235,0.26)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"118\" x2=\"130\" y2=\"38\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><rect x=\"129.4\" y=\"68.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"158.0\" y=\"79.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">R = 8 cm</text><line x1=\"50\" y1=\"118\" x2=\"210\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"63.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">3 cm</text><rect x=\"143.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Notice that \\(R = r_1 + r_2 = 3 + 5 = 8\\text{ cm}\\).",
+              "work": "R = 8\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2135,6 +2180,90 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q1b-i",
+          "type": "mc",
+          "stem": "Taking \\(\\pi = \\frac{22}{7}\\), find the circumference of a circle with radius \\(3\\text{ cm}\\).",
+          "options": [
+            "\\(\\frac{132}{7}\\text{ cm}\\)",
+            "\\(\\frac{66}{7}\\text{ cm}\\)",
+            "\\(\\frac{198}{7}\\text{ cm}\\)",
+            "\\(\\frac{44}{7}\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use \\(C = 2\\pi r\\) with \\(\\pi = \\frac{22}{7}\\) and \\(r = 3\\): \\(2 \\times \\frac{22}{7} \\times 3\\).",
+          "keyPoints": [
+            {
+              "text": "\\pi = \\frac{22}{7}",
+              "note": "Substitute \\(\\frac{22}{7}\\) directly into \\(C = 2\\pi r\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the circumference formula \\(C = 2\\pi r\\).",
+              "work": "C = 2\\pi r"
+            },
+            {
+              "explain": "Substitute \\(\\pi = \\frac{22}{7}\\) and \\(r = 3\\).",
+              "work": "C = 2 \\times \\frac{22}{7} \\times 3"
+            },
+            {
+              "explain": "Multiply the numerators: \\(2 \\times 22 \\times 3 = 6 \\times 22 = 132\\).",
+              "work": "C = \\frac{132}{7}\\text{ cm}"
+            },
+            {
+              "explain": "Note \\(\\frac{132}{7} = 18\\frac{6}{7}\\text{ cm}\\) in mixed numeral form.",
+              "work": "C = \\frac{132}{7}\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q2",
+          "type": "mc",
+          "stem": "What is the exact perimeter of a semicircle with radius \\(35\\text{ cm}\\)? Leave your answer in terms of \\(\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 130\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 43,98 A 72,72 0 0,1 187,98 Z\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"129.5\" y=\"105.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"151.0\" y=\"118.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">35 cm</text><circle cx=\"115\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/></svg>"
+          },
+          "options": [
+            "\\(35\\pi\\text{ cm}\\)",
+            "\\(35\\pi + 35\\text{ cm}\\)",
+            "\\(35\\pi + 70\\text{ cm}\\)",
+            "\\(70\\pi + 70\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the curved semicircular arc (\\(\\pi r = 35\\pi\\text{ cm}\\)) AND the straight diameter (\\(2r = 70\\text{ cm}\\))!",
+          "keyPoints": [
+            {
+              "text": "radius \\(35\\text{ cm}\\)",
+              "note": "Arc is \\(35\\pi\\text{ cm}\\) and straight diameter is \\(2 \\times 35 = 70\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the curved arc length (blue): half of a full circumference \\(2\\pi r\\).",
+              "work": "l = \\frac{1}{2}(2\\pi \\times 35) = 35\\pi\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 130\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 43,98 A 72,72 0 0,1 187,98 Z\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 43,98 A 72,72 0 0,1 187,98\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"43\" y1=\"98\" x2=\"187\" y2=\"98\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"72.4\" y=\"6.3\" width=\"85.3\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"115.0\" y=\"17.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1d4ed8\">Arc = 35π cm</text><rect x=\"59.5\" y=\"106.3\" width=\"111.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"115.0\" y=\"117.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">Diameter = 70 cm</text><circle cx=\"115\" cy=\"98\" r=\"3\" fill=\"#0f172a\"/></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the straight diameter (red): \\(d = 2r\\).",
+              "work": "d = 2 \\times 35 = 70\\text{ cm}"
+            },
+            {
+              "explain": "Add the curved arc and straight diameter.",
+              "work": "P = 35\\pi + 70\\text{ cm}"
+            },
+            {
+              "explain": "Leave in exact form in terms of \\(\\pi\\).",
+              "work": "P = 35\\pi + 70\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2936,6 +3065,90 @@
             {
               "explain": "Round to 2 decimal places.",
               "work": "A \\approx 8.73\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q1b-ii",
+          "type": "mc",
+          "stem": "Taking \\(\\pi = \\frac{22}{7}\\), find the area of a circle with radius \\(3\\text{ cm}\\).",
+          "options": [
+            "\\(\\frac{132}{7}\\text{ cm}^2\\)",
+            "\\(\\frac{198}{7}\\text{ cm}^2\\)",
+            "\\(\\frac{66}{7}\\text{ cm}^2\\)",
+            "\\(\\frac{396}{7}\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(A = \\pi r^2\\) with \\(\\pi = \\frac{22}{7}\\) and \\(r^2 = 3^2 = 9\\).",
+          "keyPoints": [
+            {
+              "text": "area of a circle",
+              "note": "Substitute \\(\\pi = \\frac{22}{7}\\) and \\(r = 3\\) into \\(A = \\pi r^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the circle area formula \\(A = \\pi r^2\\).",
+              "work": "A = \\pi r^2"
+            },
+            {
+              "explain": "Substitute \\(\\pi = \\frac{22}{7}\\) and \\(r = 3\\).",
+              "work": "A = \\frac{22}{7} \\times 3^2 = \\frac{22}{7} \\times 9"
+            },
+            {
+              "explain": "Multiply \\(22 \\times 9 = 198\\).",
+              "work": "A = \\frac{198}{7}\\text{ cm}^2"
+            },
+            {
+              "explain": "Note \\(\\frac{198}{7} = 28\\frac{2}{7}\\text{ cm}^2\\) in mixed numeral form.",
+              "work": "A = \\frac{198}{7}\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q3",
+          "type": "mc",
+          "stem": "Find the exact area of the sector shown below (central angle \\(135^\\circ\\), radius \\(24\\text{ cm}\\)). Leave your answer in terms of \\(\\pi\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 155\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 115,122 L 57.0,64.0 A 82,82 0 0,1 197.0,122.0 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 99.4,106.4 A 22,22 0 0,1 137,122\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"115\" cy=\"122\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"97.5\" y=\"127.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"105.0\" y=\"140.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">O</text><rect x=\"109.0\" y=\"85.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"127.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">135°</text><rect x=\"134.5\" y=\"129.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"156.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">24 cm</text></svg>"
+          },
+          "options": [
+            "\\(108\\pi\\text{ cm}^2\\)",
+            "\\(432\\pi\\text{ cm}^2\\)",
+            "\\(18\\pi\\text{ cm}^2\\)",
+            "\\(216\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Simplify \\(\\frac{135}{360} = \\frac{3}{8}\\) first, then multiply by \\(\\pi \\times 24^2 = 576\\pi\\)!",
+          "keyPoints": [
+            {
+              "text": "central angle \\(135^\\circ\\), radius \\(24\\text{ cm}\\)",
+              "note": "\\(\\frac{135}{360} = \\frac{3}{8}\\) of a circle of radius \\(24\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(\\theta = 135^\\circ\\) (blue) and \\(r = 24\\text{ cm}\\) (amber), and simplify the circle fraction \\(\\frac{135}{360}\\).",
+              "work": "\\frac{135}{360} = \\frac{3}{8}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 155\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><path d=\"M 115,122 L 57.0,64.0 A 82,82 0 0,1 197.0,122.0 Z\" fill=\"rgba(245,158,11,0.24)\" stroke=\"#d97706\" stroke-width=\"1.8\"/><path d=\"M 99.4,106.4 A 22,22 0 0,1 137,122\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"115\" cy=\"122\" r=\"2.8\" fill=\"#0f172a\"/><rect x=\"97.5\" y=\"127.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"105.0\" y=\"140.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">O</text><rect x=\"109.0\" y=\"85.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"127.0\" y=\"98.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">135°</text><rect x=\"134.5\" y=\"129.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"156.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b45309\">24 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into the sector area formula \\(A = \\frac{\\theta}{360} \\times \\pi r^2\\).",
+              "work": "A = \\frac{3}{8} \\times \\pi \\times 24^2"
+            },
+            {
+              "explain": "Evaluate \\(24^2 = 576\\) and divide by \\(8\\): \\(576 \\div 8 = 72\\).",
+              "work": "A = 3 \\times 72\\pi"
+            },
+            {
+              "explain": "Multiply \\(3 \\times 72 = 216\\) to get the exact area.",
+              "work": "A = 216\\pi\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -4397,6 +4610,51 @@
             {
               "explain": "Subtract the large semicircle from the entire figure: the \\(\\frac{25\\pi}{2}\\) terms cancel completely, leaving the exact area of \\(\\triangle ABC\\)!",
               "work": "A = \\left(\\frac{25\\pi}{2} + 24\\right) - \\frac{25\\pi}{2} = 24\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secF-q4b",
+          "type": "mc",
+          "stem": "Two semicircles of radii \\(3\\text{ cm}\\) and \\(5\\text{ cm}\\) are cut from a larger semicircle of radius \\(8\\text{ cm}\\) as shown below. Find the exact remaining shaded area.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 50,118 A 80,80 0 0,1 210,118 A 50,50 0 0,0 110,118 A 30,30 0 0,0 50,118 Z\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"118\" x2=\"210\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"63.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">3 cm</text><rect x=\"143.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">5 cm</text></svg>"
+          },
+          "options": [
+            "\\(30\\pi\\text{ cm}^2\\)",
+            "\\(15\\pi\\text{ cm}^2\\)",
+            "\\(32\\pi\\text{ cm}^2\\)",
+            "\\(17\\pi\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Subtract the two smaller semicircle areas (\\(\\frac{1}{2}\\pi(3^2)\\) and \\(\\frac{1}{2}\\pi(5^2)\\)) from the large semicircle area (\\(\\frac{1}{2}\\pi(8^2)\\)).",
+          "keyPoints": [
+            {
+              "text": "exact remaining shaded area",
+              "note": "\\(\\frac{1}{2}\\pi(8^2 - 3^2 - 5^2) = 15\\pi\\text{ cm}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the area of the large semicircle (radius \\(8\\text{ cm}\\)) minus the two cut-out semicircles (radii \\(3\\text{ cm}\\) red, \\(5\\text{ cm}\\) amber).",
+              "work": "A = \\frac{1}{2}\\pi(8^2) - \\frac{1}{2}\\pi(3^2) - \\frac{1}{2}\\pi(5^2)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><path d=\"M 50,118 A 80,80 0 0,1 210,118 A 50,50 0 0,0 110,118 A 30,30 0 0,0 50,118 Z\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 50,118 A 30,30 0 0,1 110,118 Z\" fill=\"rgba(239,68,68,0.28)\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M 110,118 A 50,50 0 0,1 210,118 Z\" fill=\"rgba(245,158,11,0.28)\" stroke=\"#d97706\" stroke-width=\"2\"/><line x1=\"50\" y1=\"118\" x2=\"210\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"160\" cy=\"118\" r=\"2.6\" fill=\"#0f172a\"/><rect x=\"63.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"80.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">3 cm</text><rect x=\"143.1\" y=\"126.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"160.0\" y=\"137.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">5 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Factor out \\(\\frac{1}{2}\\pi\\) and evaluate the squares.",
+              "work": "A = \\frac{1}{2}\\pi(64 - 9 - 25)"
+            },
+            {
+              "explain": "Simplify inside the brackets: \\(64 - 34 = 30\\).",
+              "work": "A = \\frac{1}{2}\\pi(30)"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{2} \\times 30 = 15\\) to get the exact shaded area.",
+              "work": "A = 15\\pi\\text{ cm}^2"
             }
           ],
           "timeLimit": 60,

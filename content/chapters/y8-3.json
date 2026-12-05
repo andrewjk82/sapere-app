@@ -5391,6 +5391,123 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q1a",
+          "type": "mc",
+          "stem": "Simplify \\((3x^3)^2\\), expressing your answer without negative indices.",
+          "options": [
+            "\\(9x^6\\)",
+            "\\(6x^6\\)",
+            "\\(9x^5\\)",
+            "\\(3x^6\\)"
+          ],
+          "answer": 0,
+          "hint": "Square BOTH \\(3\\) (\\(3^2 = 9\\)) and \\(x^3\\) (multiply exponents: \\(3 \\times 2 = 6\\)).",
+          "keyPoints": [
+            {
+              "text": "(3x^3)^2",
+              "note": "Apply the power \\(2\\) to both \\(3\\) and \\(x^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute the exponent \\(2\\) to both factors inside the brackets.",
+              "work": "(3x^3)^2 = 3^2 \\times (x^3)^2"
+            },
+            {
+              "explain": "Evaluate \\(3^2 = 9\\).",
+              "work": "3^2 = 9"
+            },
+            {
+              "explain": "Multiply the exponents on \\(x\\): \\(3 \\times 2 = 6\\).",
+              "work": "(x^3)^2 = x^6"
+            },
+            {
+              "explain": "Combine the coefficient and power.",
+              "work": "= 9x^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{18x^3}{9x^4}\\), expressing your answer without negative indices.",
+          "options": [
+            "\\(2x\\)",
+            "\\(\\frac{2}{x}\\)",
+            "\\(2x^{-1}\\)",
+            "\\(\\frac{9}{x}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide \\(18 \\div 9 = 2\\), then cancel \\(x^3\\) from top and bottom leaving \\(x^1 = x\\) in the denominator.",
+          "keyPoints": [
+            {
+              "text": "\\frac{18x^3}{9x^4}",
+              "note": "Divide coefficients and leave the extra power of \\(x\\) in the denominator."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the numerical fraction and the powers of \\(x\\).",
+              "work": "\\frac{18x^3}{9x^4} = \\frac{18}{9} \\times \\frac{x^3}{x^4}"
+            },
+            {
+              "explain": "Divide \\(18\\) by \\(9\\) to get \\(2\\).",
+              "work": "\\frac{18}{9} = 2"
+            },
+            {
+              "explain": "Cancel \\(x^3\\) with \\(x^4\\) in the denominator: \\(\\frac{x^3}{x^4} = \\frac{1}{x^{4-3}} = \\frac{1}{x}\\).",
+              "work": "\\frac{x^3}{x^4} = \\frac{1}{x}"
+            },
+            {
+              "explain": "Combine without negative indices.",
+              "work": "= \\frac{2}{x}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q2a",
+          "type": "mc",
+          "stem": "Evaluate \\((2 \\times 3^4)^0\\).",
+          "options": [
+            "\\(0\\)",
+            "\\(2\\)",
+            "\\(1\\)",
+            "\\(162\\)"
+          ],
+          "answer": 2,
+          "hint": "The entire non-zero expression \\(2 \\times 3^4\\) is inside the brackets, so raising it to the power \\(0\\) gives \\(1\\) immediately!",
+          "keyPoints": [
+            {
+              "text": "(2 \\times 3^4)^0",
+              "note": "Any non-zero number raised to the power \\(0\\) equals \\(1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Observe that the entire product \\(2 \\times 3^4\\) is enclosed in brackets and raised to the power \\(0\\).",
+              "work": "\\text{Base} = 2 \\times 3^4 = 162 \\neq 0"
+            },
+            {
+              "explain": "Recall the zero index law: \\(a^0 = 1\\) for any \\(a \\neq 0\\).",
+              "work": "a^0 = 1"
+            },
+            {
+              "explain": "Apply the law directly without needing to expand.",
+              "work": "(2 \\times 3^4)^0 = 1"
+            },
+            {
+              "explain": "State the evaluated value.",
+              "work": "= 1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9563,6 +9680,201 @@
             {
               "explain": "Combine both parts into simplest index form.",
               "work": "= 256x^{\\frac{4}{3}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q2b",
+          "type": "mc",
+          "stem": "Evaluate \\(\\left(\\frac{4}{9}\\right)^{-\\frac{1}{2}}\\).",
+          "options": [
+            "\\(\\frac{2}{3}\\)",
+            "\\(-\\frac{2}{3}\\)",
+            "\\(\\frac{9}{4}\\)",
+            "\\(\\frac{3}{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Flip the fraction to remove the minus sign in the exponent (\\(\\left(\\frac{9}{4}\\right)^{\\frac{1}{2}}\\)), then take the square root of top and bottom.",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{4}{9}\\right)^{-\\frac{1}{2}}",
+              "note": "Invert the fraction for the negative index, then take the square root."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the fraction to turn the negative index \\(-\\frac{1}{2}\\) into \\(+\\frac{1}{2}\\).",
+              "work": "\\left(\\frac{4}{9}\\right)^{-\\frac{1}{2}} = \\left(\\frac{9}{4}\\right)^{\\frac{1}{2}}"
+            },
+            {
+              "explain": "Rewrite the power \\(\\frac{1}{2}\\) as a square root.",
+              "work": "= \\sqrt{\\frac{9}{4}} = \\frac{\\sqrt{9}}{\\sqrt{4}}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{9} = 3\\) and \\(\\sqrt{4} = 2\\).",
+              "work": "= \\frac{3}{2}"
+            },
+            {
+              "explain": "State the exact fraction.",
+              "work": "= \\frac{3}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q3",
+          "type": "mc",
+          "stem": "Write \\(\\left(\\frac{5}{7}\\right)^{-2}\\) as a fraction without indices.",
+          "options": [
+            "\\(\\frac{49}{25}\\)",
+            "\\(\\frac{25}{49}\\)",
+            "\\(-\\frac{25}{49}\\)",
+            "\\(\\frac{14}{10}\\)"
+          ],
+          "answer": 0,
+          "hint": "Flip \\(\\frac{5}{7}\\) to \\(\\frac{7}{5}\\) to make the exponent \\(+2\\), then square both \\(7\\) and \\(5\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(\\frac{5}{7}\\right)^{-2}",
+              "note": "Use \\(\\left(\\frac{a}{b}\\right)^{-2} = \\left(\\frac{b}{a}\\right)^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Invert the fraction to make the negative index positive.",
+              "work": "\\left(\\frac{5}{7}\\right)^{-2} = \\left(\\frac{7}{5}\\right)^2"
+            },
+            {
+              "explain": "Square the numerator and denominator separately.",
+              "work": "= \\frac{7^2}{5^2}"
+            },
+            {
+              "explain": "Evaluate \\(7^2 = 49\\) and \\(5^2 = 25\\).",
+              "work": "= \\frac{49}{25}"
+            },
+            {
+              "explain": "Confirm the fraction has no indices and is in simplest form.",
+              "work": "= \\frac{49}{25}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q4a",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(125^x = 5\\).",
+          "options": [
+            "\\(x = 3\\)",
+            "\\(x = \\frac{1}{3}\\)",
+            "\\(x = \\frac{1}{25}\\)",
+            "\\(x = -3\\)"
+          ],
+          "answer": 1,
+          "hint": "Write \\(125\\) as a power of \\(5\\) (\\(125 = 5^3\\)), then equate the exponents on both sides!",
+          "keyPoints": [
+            {
+              "text": "125^x = 5",
+              "note": "Since \\(125 = 5^3\\), rewrite as \\((5^3)^x = 5^1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(125\\) with base \\(5\\): \\(125 = 5^3\\).",
+              "work": "(5^3)^x = 5^1"
+            },
+            {
+              "explain": "Apply the power-of-a-power law on the left-hand side.",
+              "work": "5^{3x} = 5^1"
+            },
+            {
+              "explain": "Since the bases are equal, equate the exponents.",
+              "work": "3x = 1"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\).",
+              "work": "x = \\frac{1}{3}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q4b",
+          "type": "mc",
+          "stem": "Find the value of \\(x\\) if \\(169^x = 13\\).",
+          "options": [
+            "\\(x = 2\\)",
+            "\\(x = \\frac{1}{13}\\)",
+            "\\(x = \\frac{1}{2}\\)",
+            "\\(x = -2\\)"
+          ],
+          "answer": 2,
+          "hint": "Notice \\(169 = 13^2\\), so \\((13^2)^x = 13^1\\). Equate exponents to solve for \\(x\\).",
+          "keyPoints": [
+            {
+              "text": "169^x = 13",
+              "note": "Write \\(169 = 13^2\\) to match the base \\(13\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(169\\) as \\(13^2\\).",
+              "work": "(13^2)^x = 13^1"
+            },
+            {
+              "explain": "Multiply the exponents on the left-hand side.",
+              "work": "13^{2x} = 13^1"
+            },
+            {
+              "explain": "Equate the exponents on the equal bases.",
+              "work": "2x = 1"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "x = \\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secB-q4c",
+          "type": "mc",
+          "stem": "Solve for \\(x\\): \\(2^x = \\frac{1}{16}\\).",
+          "options": [
+            "\\(x = 4\\)",
+            "\\(x = -8\\)",
+            "\\(x = \\frac{1}{4}\\)",
+            "\\(x = -4\\)"
+          ],
+          "answer": 3,
+          "hint": "Write \\(16 = 2^4\\), so \\(\\frac{1}{16} = \\frac{1}{2^4} = 2^{-4}\\), then equate the exponents!",
+          "keyPoints": [
+            {
+              "text": "2^x = \\frac{1}{16}",
+              "note": "\\(\\frac{1}{16} = \\frac{1}{2^4} = 2^{-4}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(16\\) as a power of \\(2\\): \\(16 = 2^4\\).",
+              "work": "2^x = \\frac{1}{2^4}"
+            },
+            {
+              "explain": "Use the negative index law \\(\\frac{1}{a^n} = a^{-n}\\) on the right-hand side.",
+              "work": "2^x = 2^{-4}"
+            },
+            {
+              "explain": "Since both sides have the same base \\(2\\), equate the exponents.",
+              "work": "x = -4"
+            },
+            {
+              "explain": "Check: \\(2^{-4} = \\frac{1}{2^4} = \\frac{1}{16}\\).",
+              "work": "x = -4"
             }
           ],
           "timeLimit": 60,

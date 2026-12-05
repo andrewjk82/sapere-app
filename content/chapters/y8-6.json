@@ -10874,6 +10874,205 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q2a",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{3m - 15}{3}\\).",
+          "options": [
+            "\\(m - 15\\)",
+            "\\(m - 5\\)",
+            "\\(3m - 5\\)",
+            "\\(m + 5\\)"
+          ],
+          "answer": 1,
+          "hint": "Factor out \\(3\\) from BOTH terms in the numerator (\\(3(m - 5)\\)) before cancelling with the \\(3\\) in the denominator!",
+          "keyPoints": [
+            {
+              "text": "\\frac{3m - 15}{3}",
+              "note": "Factorise the numerator first: \\(3m - 15 = 3(m - 5)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(3\\) from the numerator \\(3m - 15\\).",
+              "work": "3m - 15 = 3(m - 5)"
+            },
+            {
+              "explain": "Rewrite the fraction with the factorised numerator.",
+              "work": "\\frac{3m - 15}{3} = \\frac{3(m - 5)}{3}"
+            },
+            {
+              "explain": "Cancel the common factor \\(3\\) from numerator and denominator.",
+              "work": "= m - 5"
+            },
+            {
+              "explain": "State the simplified expression.",
+              "work": "= m - 5"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q2b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{7x + 14}{8x + 16}\\).",
+          "options": [
+            "\\(\\frac{7x}{8x + 2}\\)",
+            "\\(\\frac{7 + 14}{8 + 16}\\)",
+            "\\(\\frac{7}{8}\\)",
+            "\\(\\frac{7}{8x}\\)"
+          ],
+          "answer": 2,
+          "hint": "Factor out \\(7\\) from the numerator and \\(8\\) from the denominator — both reveal the common factor \\((x + 2)\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{7x + 14}{8x + 16}",
+              "note": "Factorise top and bottom to reveal \\((x + 2)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out \\(7\\) from the numerator \\(7x + 14\\).",
+              "work": "7x + 14 = 7(x + 2)"
+            },
+            {
+              "explain": "Factor out \\(8\\) from the denominator \\(8x + 16\\).",
+              "work": "8x + 16 = 8(x + 2)"
+            },
+            {
+              "explain": "Write the fraction in factorised form.",
+              "work": "\\frac{7(x + 2)}{8(x + 2)}"
+            },
+            {
+              "explain": "Cancel the common factor \\((x + 2)\\) (for \\(x \\neq -2\\)).",
+              "work": "= \\frac{7}{8}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q2c",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^2 - 4}{x + 1} \\times \\frac{x^2 - x - 2}{x + 2}\\).",
+          "options": [
+            "\\(x - 2\\)",
+            "\\((x + 2)^2\\)",
+            "\\((x - 2)(x + 2)\\)",
+            "\\((x - 2)^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise both numerators: \\(x^2 - 4 = (x - 2)(x + 2)\\) and \\(x^2 - x - 2 = (x - 2)(x + 1)\\), then cancel \\((x + 1)\\) and \\((x + 2)\\)!",
+          "keyPoints": [
+            {
+              "text": "x^2 - 4",
+              "note": "Difference of two squares: \\((x - 2)(x + 2)\\)."
+            },
+            {
+              "text": "x^2 - x - 2",
+              "note": "Factorises to \\((x - 2)(x + 1)\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise both quadratic numerators.",
+              "work": "\\frac{(x - 2)(x + 2)}{x + 1} \\times \\frac{(x - 2)(x + 1)}{x + 2}"
+            },
+            {
+              "explain": "Combine into one product fraction.",
+              "work": "= \\frac{(x - 2)(x + 2)(x - 2)(x + 1)}{(x + 1)(x + 2)}"
+            },
+            {
+              "explain": "Cancel the common factors \\((x + 1)\\) and \\((x + 2)\\) from top and bottom.",
+              "work": "= (x - 2)(x - 2)"
+            },
+            {
+              "explain": "Write concisely as a square.",
+              "work": "= (x - 2)^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q2d",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{m}{n} + \\frac{n}{m}\\).",
+          "options": [
+            "\\(\\frac{m^2 + n^2}{mn}\\)",
+            "\\(\\frac{m + n}{mn}\\)",
+            "\\(\\frac{m + n}{n + m}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the common denominator \\(mn\\): multiply the first fraction by \\(\\frac{m}{m}\\) and the second by \\(\\frac{n}{n}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{m}{n} + \\frac{n}{m}",
+              "note": "Lowest common denominator is \\(mn\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the lowest common denominator of \\(n\\) and \\(m\\), which is \\(mn\\).",
+              "work": "\\text{LCD}(n, m) = mn"
+            },
+            {
+              "explain": "Convert \\(\\frac{m}{n}\\) to denominator \\(mn\\) by multiplying top and bottom by \\(m\\).",
+              "work": "\\frac{m}{n} = \\frac{m^2}{mn}"
+            },
+            {
+              "explain": "Convert \\(\\frac{n}{m}\\) to denominator \\(mn\\) by multiplying top and bottom by \\(n\\).",
+              "work": "\\frac{n}{m} = \\frac{n^2}{mn}"
+            },
+            {
+              "explain": "Add the numerators over the common denominator.",
+              "work": "= \\frac{m^2 + n^2}{mn}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs12-y8-t3-secD-q2e",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{1}{x - 1} - \\frac{1}{x + 1}\\).",
+          "options": [
+            "\\(\\frac{0}{(x - 1)(x + 1)}\\)",
+            "\\(\\frac{2}{(x - 1)(x + 1)}\\)",
+            "\\(\\frac{2x}{(x - 1)(x + 1)}\\)",
+            "\\(\\frac{-2}{(x - 1)(x + 1)}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the common denominator \\((x - 1)(x + 1)\\), and keep brackets around \\(-(x - 1)\\) so \\(-(-1) = +1\\)!",
+          "keyPoints": [
+            {
+              "text": "\\frac{1}{x - 1} - \\frac{1}{x + 1}",
+              "note": "Watch the double negative when subtracting \\((x - 1)\\): \\((x + 1) - (x - 1) = 2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write both fractions over the common denominator \\((x - 1)(x + 1)\\).",
+              "work": "\\frac{x + 1}{(x - 1)(x + 1)} - \\frac{x - 1}{(x - 1)(x + 1)}"
+            },
+            {
+              "explain": "Combine the numerators, keeping brackets around \\((x - 1)\\).",
+              "work": "= \\frac{(x + 1) - (x - 1)}{(x - 1)(x + 1)}"
+            },
+            {
+              "explain": "Expand the negative sign in the numerator: \\(x + 1 - x + 1\\).",
+              "work": "= \\frac{x + 1 - x + 1}{(x - 1)(x + 1)}"
+            },
+            {
+              "explain": "Collect like terms (\\(x - x = 0\\), \\(1 + 1 = 2\\)).",
+              "work": "= \\frac{2}{(x - 1)(x + 1)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
