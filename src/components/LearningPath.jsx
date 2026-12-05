@@ -798,14 +798,9 @@ const LearningPath = ({ profile }) => {
       </AnimatePresence>
 
       {pdfPreview && createPortal(
-        <div
-          onClick={() => { saveCurriculumNoteNow(); setPdfPreview(null); }}
-          style={{ position: 'fixed', inset: 0, zIndex: 10000, background: 'rgba(15,23,42,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }}
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            style={{ width: isTablet ? 'min(1500px, 100%)' : 'min(960px, 100%)', height: isTablet ? '94vh' : 'min(90vh, 1100px)', background: '#fff', borderRadius: 20, overflow: 'hidden', position: 'relative', display: 'flex', flexDirection: 'column', boxShadow: '0 24px 60px rgba(15,23,42,0.35)' }}
-          >
+        // A full page, like the teacher's lesson screen: nothing of the app shows behind it. Close with the × button.
+        <div style={{ position: 'fixed', inset: 0, zIndex: 10000, background: '#fff', display: 'flex' }}>
+          <div style={{ width: '100%', height: '100%', background: '#fff', overflow: 'hidden', position: 'relative', display: 'flex', flexDirection: 'column' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 16px', borderBottom: '1px solid #e2e8f0' }}>
               <FileText size={18} color="#7c3aed" />
               {worksheetIndex >= 0 && worksheetSequence.length > 1 && (
