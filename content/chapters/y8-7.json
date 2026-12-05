@@ -5691,6 +5691,88 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2d-i",
+          "type": "mc",
+          "stem": "A fridge was purchased for \\(\\$1\\,800\\) on a \\(20\\%\\) deposit. \\(6\\%\\) p.a. simple interest is charged on the remaining balance over \\(5\\) years with equal monthly repayments. What is the monthly repayment?",
+          "options": [
+            "\\(\\$31.20\\)",
+            "\\(\\$39.00\\)",
+            "\\(\\$24.00\\)",
+            "\\(\\$37.20\\)"
+          ],
+          "answer": 0,
+          "hint": "First subtract the 20% deposit (\\(\\$360\\)) from \\(\\$1\\,800\\) to get the balance owed (\\(\\$1\\,440\\)). Calculate simple interest I = 1440 × 0.06 × 5, add to \\(\\$1\\,440\\), then divide by 60 months.",
+          "keyPoints": [
+            {
+              "text": "\\(20\\%\\) deposit",
+              "note": "Deposit = \\(\\$360\\); interest is charged only on the balance \\(\\$1\\,440\\)."
+            },
+            {
+              "text": "over \\(5\\) years with equal monthly repayments",
+              "note": "5 years = 60 monthly repayments."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(20\\%\\) deposit and subtract it from \\(\\$1\\,800\\) to find the balance owed \\(P\\).",
+              "work": "\\text{Deposit} = 0.20 \\times 1800 = 360, \\quad P = 1800 - 360 = 1440"
+            },
+            {
+              "explain": "Calculate the simple interest on \\(P = 1\\,440\\) at \\(6\\%\\) p.a. for \\(5\\) years using \\(I = Prn\\).",
+              "work": "I = 1440 \\times 0.06 \\times 5 = 432"
+            },
+            {
+              "explain": "Add the interest to the balance owed to get the total amount to be repaid in instalments.",
+              "work": "A = 1440 + 432 = 1872"
+            },
+            {
+              "explain": "Divide by \\(5 \\times 12 = 60\\) months to find each monthly repayment.",
+              "work": "\\frac{1872}{60} = 31.20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2d-ii",
+          "type": "mc",
+          "stem": "A fridge with cash price \\(\\$1\\,800\\) is bought on a \\(20\\%\\) deposit (\\(\\$360\\)) plus \\(60\\) monthly repayments of \\(\\$31.20\\) (totalling \\(\\$1\\,872\\)). What is the total cost of the fridge?",
+          "options": [
+            "\\(\\$2\\,160\\)",
+            "\\(\\$2\\,232\\)",
+            "\\(\\$1\\,872\\)",
+            "\\(\\$2\\,340\\)"
+          ],
+          "answer": 1,
+          "hint": "Total cost = Deposit + Total of all monthly repayments (or Cash price + Total interest). Do not forget to include the \\(\\$360\\) deposit!",
+          "keyPoints": [
+            {
+              "text": "total cost of the fridge",
+              "note": "Add the deposit (\\(\\$360\\)) and all repayments (\\(\\$1\\,872\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the deposit paid upfront: \\(\\$360\\).",
+              "work": "\\text{Deposit} = 360"
+            },
+            {
+              "explain": "Recall the total paid across all \\(60\\) monthly repayments: \\(60 \\times 31.20 = 1\\,872\\).",
+              "work": "60 \\times 31.20 = 1872"
+            },
+            {
+              "explain": "Add the deposit and the total repayments to find the total cost.",
+              "work": "360 + 1872 = 2232"
+            },
+            {
+              "explain": "Check: cash price plus interest is \\(1\\,800 + 432 = 2\\,232\\). The total cost is \\(\\$2\\,232\\).",
+              "work": "2232"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7670,6 +7752,45 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2b",
+          "type": "mc",
+          "stem": "Quentin bought a bicycle for \\(\\$150\\) and sold it six months later, making a loss of \\(30\\%\\) on the purchase price. Find the selling price.",
+          "options": [
+            "\\(\\$120\\)",
+            "\\(\\$195\\)",
+            "\\(\\$105\\)",
+            "\\(\\$45\\)"
+          ],
+          "answer": 2,
+          "hint": "A 30% loss means Quentin sold the bicycle for 100% − 30% = 70% of the purchase price (0.7 × 150).",
+          "keyPoints": [
+            {
+              "text": "loss of \\(30\\%\\)",
+              "note": "Calculate 30% of \\(\\$150\\) (\\(\\$45\\)) and subtract from \\(\\$150\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar amount of the \\(30\\%\\) loss on \\(\\$150\\).",
+              "work": "0.30 \\times 150 = 45"
+            },
+            {
+              "explain": "Subtract the loss from the original purchase price.",
+              "work": "150 - 45 = 105"
+            },
+            {
+              "explain": "Alternatively, multiply directly by the remaining percentage \\(100\\% - 30\\% = 70\\% = 0.7\\).",
+              "work": "0.7 \\times 150 = 105"
+            },
+            {
+              "explain": "Therefore, the selling price of the bicycle was \\(\\$105\\).",
+              "work": "105"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8278,6 +8399,127 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2a",
+          "type": "mc",
+          "stem": "The final price at a café including \\(10\\%\\) GST was \\(\\$137.50\\). What was the pre-GST price of the meal?",
+          "options": [
+            "\\(\\$151.25\\)",
+            "\\(\\$125\\)",
+            "\\(\\$123.75\\)",
+            "\\(\\$127.50\\)"
+          ],
+          "answer": 1,
+          "hint": "Including 10% GST means the final price represents 110% (1.1) of the original price. Divide 137.50 by 1.1 — do NOT just subtract 10% of 137.50!",
+          "keyPoints": [
+            {
+              "text": "including \\(10\\%\\) GST",
+              "note": "110% of the pre-GST price equals \\(\\$137.50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the pre-GST price. Adding \\(10\\%\\) GST multiplies \\(x\\) by \\(1 + 0.10 = 1.1\\).",
+              "work": "1.1x = 137.50"
+            },
+            {
+              "explain": "Divide both sides by \\(1.1\\) to isolate \\(x\\).",
+              "work": "x = \\frac{137.50}{1.1}"
+            },
+            {
+              "explain": "Multiply numerator and denominator by \\(10\\) to clear decimals: \\(\\frac{1375}{11} = 125\\).",
+              "work": "x = \\frac{1375}{11} = 125"
+            },
+            {
+              "explain": "Check: \\(10\\%\\) of \\(\\$125\\) is \\(\\$12.50\\), and \\(\\$125 + \\$12.50 = \\$137.50\\). So the pre-GST price was \\(\\$125\\).",
+              "work": "x = 125"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2c",
+          "type": "mc",
+          "stem": "Eric is a successful bitcoin investor. He recently sold one bitcoin for \\(\\$18\\,000\\). He made a profit of \\(400\\%\\). At what price did Eric buy the bitcoin?",
+          "options": [
+            "\\(\\$4\\,500\\)",
+            "\\(\\$72\\,000\\)",
+            "\\(\\$3\\,000\\)",
+            "\\(\\$3\\,600\\)"
+          ],
+          "answer": 3,
+          "hint": "Careful! Making a 400% profit means the selling price is 100% + 400% = 500% (5 times!) of the purchase price, NOT 4 times! Divide 18 000 by 5.",
+          "keyPoints": [
+            {
+              "text": "profit of \\(400\\%\\)",
+              "note": "Selling price = 100% + 400% = 500% = 5 times the cost price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the purchase price. A \\(400\\%\\) profit adds \\(4x\\) to the original cost \\(x\\).",
+              "work": "x + 4x = 18000"
+            },
+            {
+              "explain": "Combine like terms: the selling price is \\(5\\) times the purchase price (\\(500\\%\\)).",
+              "work": "5x = 18000"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to find \\(x\\).",
+              "work": "x = \\frac{18000}{5} = 3600"
+            },
+            {
+              "explain": "Check: profit is \\(18\\,000 - 3\\,600 = 14\\,400\\), and \\(\\frac{14400}{3600} = 4 = 400\\%\\). Eric bought the bitcoin for \\(\\$3\\,600\\).",
+              "work": "x = 3600"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q4b",
+          "type": "mc",
+          "stem": "There is a \\(20\\text{ L}\\) solution which has \\(20\\%\\) bleach (and \\(80\\%\\) water). Extra pure bleach is added to make a \\(50\\%\\) bleach solution. How much water must then be added to bring it back to a \\(20\\%\\) bleach solution?",
+          "options": [
+            "\\(48\\text{ L}\\)",
+            "\\(32\\text{ L}\\)",
+            "\\(60\\text{ L}\\)",
+            "\\(12\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Track the amounts of water and bleach separately! Initially there is 4 L bleach and 16 L water. When bleach is added to reach 50%, bleach must equal the 16 L of water (total 32 L). Then 16 L of bleach must be 20% of the final total volume (80 L), so subtract 32 L from 80 L.",
+          "keyPoints": [
+            {
+              "text": "\\(20\\text{ L}\\) solution which has \\(20\\%\\) bleach",
+              "note": "Starts with 4 L bleach and 16 L water."
+            },
+            {
+              "text": "bring it back to a \\(20\\%\\) bleach solution",
+              "note": "16 L bleach = 20% of final volume → final volume is 80 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the initial amounts of bleach and water in the \\(20\\text{ L}\\) solution: \\(20\\%\\) of \\(20\\text{ L}\\) is \\(4\\text{ L}\\) bleach, leaving \\(16\\text{ L}\\) water.",
+              "work": "\\text{Bleach} = 4 \\text{ L}, \\quad \\text{Water} = 16 \\text{ L}"
+            },
+            {
+              "explain": "When pure bleach is added to reach \\(50\\%\\) bleach, the amount of water stays at \\(16\\text{ L}\\), so the bleach must also become \\(16\\text{ L}\\) (giving \\(32\\text{ L}\\) total solution).",
+              "work": "\\text{Bleach} = 16 \\text{ L}, \\quad \\text{Water} = 16 \\text{ L}, \\quad \\text{Total} = 32 \\text{ L}"
+            },
+            {
+              "explain": "Now water is added so the \\(16\\text{ L}\\) of bleach becomes \\(20\\%\\) (\\(\\frac{1}{5}\\)) of the new total volume \\(V\\).",
+              "work": "0.20V = 16 \\implies V = \\frac{16}{0.20} = 80 \\text{ L}"
+            },
+            {
+              "explain": "Subtract the current \\(32\\text{ L}\\) volume from \\(80\\text{ L}\\) to find how much water must be added.",
+              "work": "80 - 32 = 48 \\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8681,6 +8923,49 @@
             {
               "explain": "Round to the nearest cent (\\(2\\) decimal places).",
               "work": "1370.09\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q4a",
+          "type": "mc",
+          "stem": "James receives a large inheritance. He wants to invest part of it in an investment that gives a simple interest return of \\(5\\%\\) p.a. and \\(\\$10\\,000\\) more than this amount in an investment that gives \\(11\\%\\) p.a. To earn \\(\\$1\\,200\\) per year in total interest, how much will he need to invest at each rate?",
+          "options": [
+            "\\(\\$1\\,250\\) at \\(5\\%\\) and \\(\\$11\\,250\\) at \\(11\\%\\)",
+            "\\(\\$500\\) at \\(5\\%\\) and \\(\\$10\\,500\\) at \\(11\\%\\)",
+            "\\(\\$1\\,000\\) at \\(5\\%\\) and \\(\\$11\\,000\\) at \\(11\\%\\)",
+            "\\(\\$625\\) at \\(5\\%\\) and \\(\\$10\\,625\\) at \\(11\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Let x be the amount invested at 5%, so (x + 10 000) is invested at 11%. Set up the equation 0.05x + 0.11(x + 10 000) = 1 200 and solve for x.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$10\\,000\\) more than this amount",
+              "note": "If x is invested at 5%, then x + 10 000 is invested at 11%."
+            },
+            {
+              "text": "earn \\(\\$1\\,200\\) per year",
+              "note": "Sum of the two annual interests equals 1 200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the amount invested at \\(5\\%\\) p.a., so \\(x + 10\\,000\\) is invested at \\(11\\%\\) p.a. Write the total annual interest equation.",
+              "work": "0.05x + 0.11(x + 10000) = 1200"
+            },
+            {
+              "explain": "Expand the bracket: \\(0.11 \\times 10\\,000 = 1\\,100\\).",
+              "work": "0.05x + 0.11x + 1100 = 1200"
+            },
+            {
+              "explain": "Collect like terms and subtract \\(1\\,100\\) from both sides.",
+              "work": "0.16x = 100"
+            },
+            {
+              "explain": "Divide by \\(0.16\\) to find \\(x = 625\\), and add \\(10\\,000\\) for the second investment (\\(10\\,625\\)).",
+              "work": "x = \\frac{100}{0.16} = 625, \\quad x + 10000 = 10625"
             }
           ],
           "timeLimit": 60,
