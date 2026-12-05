@@ -975,6 +975,161 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-sb-q1",
+          "type": "mc",
+          "stem": "Give the correct names (in order) for these three parts of a circle: (a) an interval joining two points on the circumference, (b) the part of the circle between two radii and an arc, (c) a straight line which touches the circle at only one point.",
+          "options": [
+            "(a) tangent, (b) sector, (c) chord",
+            "(a) diameter, (b) sector, (c) secant",
+            "(a) chord, (b) sector, (c) tangent",
+            "(a) chord, (b) segment, (c) tangent"
+          ],
+          "answer": 2,
+          "hint": "Distinguish sector vs segment: a sector is bounded by two radii and an arc (like a slice of pizza), whereas a segment is cut off by a chord.",
+          "keyPoints": [
+            {
+              "text": "interval joining two points on the circumference",
+              "note": "Definition of a chord."
+            },
+            {
+              "text": "between two radii and an arc",
+              "note": "Definition of a sector."
+            },
+            {
+              "text": "touches the circle at only one point",
+              "note": "Definition of a tangent."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "For (a), any line segment (interval) whose two endpoints lie on the circumference is called a chord.",
+              "work": "\\text{(a) chord}"
+            },
+            {
+              "explain": "For (b), the pie-shaped region enclosed by two radii and the arc between them is called a sector.",
+              "work": "\\text{(b) sector}"
+            },
+            {
+              "explain": "For (c), a straight line outside the circle that touches the circumference at exactly one point is called a tangent.",
+              "work": "\\text{(c) tangent}"
+            },
+            {
+              "explain": "Combining all three in order gives: chord, sector, tangent.",
+              "work": "\\text{chord, sector, tangent}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sd-q1",
+          "type": "mc",
+          "stem": "In the circle with centre \\(O\\) shown, match the four labelled parts (i), (ii), (iii), and (iv) to the circle terms: tangent, chord, segment, and sector.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 132 105 L 157.3 35.5 A 74 74 0 0 1 199.1 73.7 Z\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 196.1 142.0 A 74 74 0 0 1 67.9 142.0 Z\" fill=\"rgba(16,185,129,0.22)\" stroke=\"none\"/><circle cx=\"132\" cy=\"105\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"142\" y=\"117\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text><line x1=\"196.1\" y1=\"142.0\" x2=\"67.9\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"24\" x2=\"58\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"58\" cy=\"105\" r=\"3\" fill=\"#1e293b\"/><rect x=\"23.9\" y=\"96.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"38.0\" y=\"109.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(i)</text><rect x=\"114.6\" y=\"121.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(ii)</text><rect x=\"111.2\" y=\"152.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"165.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iii)</text><rect x=\"148.6\" y=\"60.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"166.0\" y=\"73.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iv)</text></svg>"
+          },
+          "options": [
+            "(i) tangent, (ii) diameter, (iii) segment, (iv) sector",
+            "(i) tangent, (ii) chord, (iii) segment, (iv) sector",
+            "(i) chord, (ii) tangent, (iii) sector, (iv) segment",
+            "(i) tangent, (ii) chord, (iii) sector, (iv) segment"
+          ],
+          "answer": 1,
+          "hint": "A tangent touches the circle externally at one point; a chord joins two points on the circumference; a segment is cut off by a chord; a sector is bounded by two radii.",
+          "keyPoints": [
+            {
+              "text": "tangent, chord, segment, and sector",
+              "note": "Match each label on the circle diagram."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "(i) touches the circle at one point outside — a tangent.",
+              "work": "\\text{(i) tangent}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 132 105 L 157.3 35.5 A 74 74 0 0 1 199.1 73.7 Z\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 196.1 142.0 A 74 74 0 0 1 67.9 142.0 Z\" fill=\"rgba(16,185,129,0.22)\" stroke=\"none\"/><circle cx=\"132\" cy=\"105\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"142\" y=\"117\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text><line x1=\"196.1\" y1=\"142.0\" x2=\"67.9\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"24\" x2=\"58\" y2=\"186\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"58\" cy=\"105\" r=\"3\" fill=\"#dc2626\"/><rect x=\"23.9\" y=\"96.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"38.0\" y=\"109.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(i)</text><rect x=\"114.6\" y=\"121.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(ii)</text><rect x=\"111.2\" y=\"152.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"165.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iii)</text><rect x=\"148.6\" y=\"60.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"166.0\" y=\"73.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iv)</text></svg>"
+              }
+            },
+            {
+              "explain": "(ii) is a straight line segment joining two points on the circumference — a chord.",
+              "work": "\\text{(ii) chord}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 132 105 L 157.3 35.5 A 74 74 0 0 1 199.1 73.7 Z\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 196.1 142.0 A 74 74 0 0 1 67.9 142.0 Z\" fill=\"rgba(16,185,129,0.22)\" stroke=\"none\"/><circle cx=\"132\" cy=\"105\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"142\" y=\"117\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text><line x1=\"196.1\" y1=\"142.0\" x2=\"67.9\" y2=\"142.0\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"58\" y1=\"24\" x2=\"58\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"58\" cy=\"105\" r=\"3\" fill=\"#1e293b\"/><rect x=\"23.9\" y=\"96.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"38.0\" y=\"109.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(i)</text><rect x=\"114.6\" y=\"121.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"132.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(ii)</text><rect x=\"111.2\" y=\"152.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"165.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iii)</text><rect x=\"148.6\" y=\"60.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"166.0\" y=\"73.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iv)</text></svg>"
+              }
+            },
+            {
+              "explain": "(iii) is the region enclosed between the chord and its arc — a segment.",
+              "work": "\\text{(iii) segment}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 132 105 L 157.3 35.5 A 74 74 0 0 1 199.1 73.7 Z\" fill=\"rgba(59,130,246,0.18)\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 196.1 142.0 A 74 74 0 0 1 67.9 142.0 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"none\"/><circle cx=\"132\" cy=\"105\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"142\" y=\"117\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text><line x1=\"196.1\" y1=\"142.0\" x2=\"67.9\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"24\" x2=\"58\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"58\" cy=\"105\" r=\"3\" fill=\"#1e293b\"/><rect x=\"23.9\" y=\"96.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"38.0\" y=\"109.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(i)</text><rect x=\"114.6\" y=\"121.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(ii)</text><rect x=\"111.2\" y=\"152.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"132.0\" y=\"165.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(iii)</text><rect x=\"148.6\" y=\"60.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"166.0\" y=\"73.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iv)</text></svg>"
+              }
+            },
+            {
+              "explain": "(iv) is the wedge enclosed by two radii and an arc — a sector.",
+              "work": "\\text{(iv) sector}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 132 105 L 157.3 35.5 A 74 74 0 0 1 199.1 73.7 Z\" fill=\"rgba(220,38,38,0.28)\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><path d=\"M 196.1 142.0 A 74 74 0 0 1 67.9 142.0 Z\" fill=\"rgba(16,185,129,0.22)\" stroke=\"none\"/><circle cx=\"132\" cy=\"105\" r=\"74\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"105\" r=\"2.8\" fill=\"#1e293b\"/><text x=\"142\" y=\"117\" font-family=\"KaTeX_Math, serif\" font-style=\"italic\" font-size=\"13\" fill=\"#1e293b\">O</text><line x1=\"196.1\" y1=\"142.0\" x2=\"67.9\" y2=\"142.0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"24\" x2=\"58\" y2=\"186\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"58\" cy=\"105\" r=\"3\" fill=\"#1e293b\"/><rect x=\"23.9\" y=\"96.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"38.0\" y=\"109.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(i)</text><rect x=\"114.6\" y=\"121.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"134.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(ii)</text><rect x=\"111.2\" y=\"152.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"165.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(iii)</text><rect x=\"148.6\" y=\"60.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"166.0\" y=\"73.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(iv)</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q8",
+          "type": "mc",
+          "stem": "Write down the correct names (in order \\(A, B, C, D\\)) of the four circle structures marked with letters in the diagram shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 210\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 99.0 47.4 A 70 70 0 0 1 201.6 89.9 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"none\"/><circle cx=\"134\" cy=\"108\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"99.0\" y1=\"47.4\" x2=\"201.6\" y2=\"89.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 202.9 120.2 A 70 70 0 0 1 174.2 165.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"4.5\"/><line x1=\"36\" y1=\"68\" x2=\"108\" y2=\"196\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"42\" x2=\"146.3\" y2=\"72.6\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"212\" y1=\"26\" x2=\"156.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.1\"/><rect x=\"37.0\" y=\"26.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A</text><rect x=\"15.0\" y=\"66.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"80.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B</text><rect x=\"203.0\" y=\"138.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"152.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">C</text><rect x=\"211.0\" y=\"12.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"222.0\" y=\"26.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">D</text></svg>"
+          },
+          "options": [
+            "\\(A\\): chord, \\(B\\): tangent, \\(C\\): arc, \\(D\\): sector",
+            "\\(A\\): diameter, \\(B\\): secant, \\(C\\): arc, \\(D\\): segment",
+            "\\(A\\): tangent, \\(B\\): chord, \\(C\\): circumference, \\(D\\): segment",
+            "\\(A\\): chord, \\(B\\): tangent, \\(C\\): arc, \\(D\\): segment"
+          ],
+          "answer": 3,
+          "hint": "A points to the straight line joining two points on the circle; B touches the circle outside at one point; C is a curved portion of the boundary; D is the shaded region cut off by the chord.",
+          "keyPoints": [
+            {
+              "text": "four circle structures marked with letters",
+              "note": "Identify A (chord), B (tangent), C (arc), and D (segment)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "\\(A\\) (highlighted in red) is a straight line segment joining two points on the circumference — a chord.",
+              "work": "A = \\text{chord}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 210\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 99.0 47.4 A 70 70 0 0 1 201.6 89.9 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"none\"/><circle cx=\"134\" cy=\"108\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"99.0\" y1=\"47.4\" x2=\"201.6\" y2=\"89.9\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 202.9 120.2 A 70 70 0 0 1 174.2 165.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"4.5\"/><line x1=\"36\" y1=\"68\" x2=\"108\" y2=\"196\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"42\" x2=\"146.3\" y2=\"72.6\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"212\" y1=\"26\" x2=\"156.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.1\"/><rect x=\"37.0\" y=\"26.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"48.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">A</text><rect x=\"15.0\" y=\"66.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"80.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B</text><rect x=\"203.0\" y=\"138.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"152.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">C</text><rect x=\"211.0\" y=\"12.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"222.0\" y=\"26.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(B\\) (highlighted in red) is a straight line outside the circle touching it at exactly one point — a tangent.",
+              "work": "B = \\text{tangent}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 210\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 99.0 47.4 A 70 70 0 0 1 201.6 89.9 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"none\"/><circle cx=\"134\" cy=\"108\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"99.0\" y1=\"47.4\" x2=\"201.6\" y2=\"89.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 202.9 120.2 A 70 70 0 0 1 174.2 165.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"4.5\"/><line x1=\"36\" y1=\"68\" x2=\"108\" y2=\"196\" stroke=\"#dc2626\" stroke-width=\"3\"/><line x1=\"58\" y1=\"42\" x2=\"146.3\" y2=\"72.6\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"212\" y1=\"26\" x2=\"156.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.1\"/><rect x=\"37.0\" y=\"26.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A</text><rect x=\"15.0\" y=\"66.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"26.0\" y=\"80.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">B</text><rect x=\"203.0\" y=\"138.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"152.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">C</text><rect x=\"211.0\" y=\"12.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"222.0\" y=\"26.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(C\\) (highlighted in red) is a bold curved section of the circumference — an arc.",
+              "work": "C = \\text{arc}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 210\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 99.0 47.4 A 70 70 0 0 1 201.6 89.9 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"none\"/><circle cx=\"134\" cy=\"108\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"99.0\" y1=\"47.4\" x2=\"201.6\" y2=\"89.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 202.9 120.2 A 70 70 0 0 1 174.2 165.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"5\"/><line x1=\"36\" y1=\"68\" x2=\"108\" y2=\"196\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"42\" x2=\"146.3\" y2=\"72.6\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"212\" y1=\"26\" x2=\"156.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.1\"/><rect x=\"37.0\" y=\"26.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A</text><rect x=\"15.0\" y=\"66.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"80.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B</text><rect x=\"203.0\" y=\"138.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"214.0\" y=\"152.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">C</text><rect x=\"211.0\" y=\"12.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"222.0\" y=\"26.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(D\\) (highlighted in red) is the shaded region enclosed by chord \\(A\\) and its arc — a segment.",
+              "work": "D = \\text{segment}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 210\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"210\" fill=\"#ffffff\"/><path d=\"M 99.0 47.4 A 70 70 0 0 1 201.6 89.9 Z\" fill=\"rgba(220,38,38,0.38)\" stroke=\"none\"/><circle cx=\"134\" cy=\"108\" r=\"70\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"99.0\" y1=\"47.4\" x2=\"201.6\" y2=\"89.9\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 202.9 120.2 A 70 70 0 0 1 174.2 165.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"4.5\"/><line x1=\"36\" y1=\"68\" x2=\"108\" y2=\"196\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"58\" y1=\"42\" x2=\"146.3\" y2=\"72.6\" stroke=\"#475569\" stroke-width=\"1.1\"/><line x1=\"212\" y1=\"26\" x2=\"156.0\" y2=\"64.0\" stroke=\"#475569\" stroke-width=\"1.1\"/><rect x=\"37.0\" y=\"26.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"40.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">A</text><rect x=\"15.0\" y=\"66.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"80.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">B</text><rect x=\"203.0\" y=\"138.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"214.0\" y=\"152.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">C</text><rect x=\"211.0\" y=\"12.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"222.0\" y=\"26.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">D</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -2471,6 +2626,49 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-se-q1",
+          "type": "mc",
+          "stem": "A bicycle wheel has diameter \\(90\\text{ cm}\\). How many revolutions does it take to travel \\(3\\text{ km}\\), to the nearest whole revolution?",
+          "options": [
+            "\\(531\\)",
+            "\\(2\\,122\\)",
+            "\\(3\\,333\\)",
+            "\\(1\\,061\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert everything to the same unit (metres: d = 0.9 m, distance = 3 000 m). One revolution covers one circumference C = πd = 0.9π m, so divide 3 000 by 0.9π.",
+          "keyPoints": [
+            {
+              "text": "diameter \\(90\\text{ cm}\\)",
+              "note": "Convert to 0.9 m; one revolution = πd = 0.9π m."
+            },
+            {
+              "text": "travel \\(3\\text{ km}\\)",
+              "note": "Convert to 3 000 m."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both measurements to metres: \\(90\\text{ cm} = 0.9\\text{ m}\\) and \\(3\\text{ km} = 3\\,000\\text{ m}\\).",
+              "work": "d = 0.9 \\text{ m}, \\quad D = 3000 \\text{ m}"
+            },
+            {
+              "explain": "Calculate the distance travelled in one full revolution (the circumference \\(C = \\pi d\\)).",
+              "work": "C = \\pi \\times 0.9 = 0.9\\pi \\approx 2.8274 \\text{ m}"
+            },
+            {
+              "explain": "Divide the total distance by the circumference of one revolution.",
+              "work": "n = \\frac{3000}{0.9\\pi} \\approx 1061.033"
+            },
+            {
+              "explain": "Round to the nearest whole revolution.",
+              "work": "n \\approx 1061"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -3503,6 +3701,197 @@
             {
               "explain": "Compare \\(A_3 = \\pi x^{2}\\) with \\(A_2 = \\pi x^{2}\\): they are identical, proving the shaded area equals the inner circle’s area.",
               "work": "A_3 = A_2 = \\pi x^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-sb-q2a",
+          "type": "mc",
+          "stem": "Calculate the area of a circle with diameter \\(12\\text{ mm}\\), correct to \\(2\\) decimal places.",
+          "options": [
+            "\\(452.39\\text{ mm}^{2}\\)",
+            "\\(37.70\\text{ mm}^{2}\\)",
+            "\\(75.40\\text{ mm}^{2}\\)",
+            "\\(113.10\\text{ mm}^{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "First halve the diameter (12 mm) to get the radius r = 6 mm, then substitute into A = πr².",
+          "keyPoints": [
+            {
+              "text": "diameter \\(12\\text{ mm}\\)",
+              "note": "Radius is half the diameter: r = 6 mm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius \\(r\\) by dividing the diameter by \\(2\\).",
+              "work": "r = \\frac{12}{2} = 6 \\text{ mm}"
+            },
+            {
+              "explain": "Write the area formula for a circle and substitute \\(r = 6\\).",
+              "work": "A = \\pi r^2 = \\pi \\times 6^2"
+            },
+            {
+              "explain": "Simplify \\(6^{2} = 36\\) to get the exact area \\(36\\pi\\).",
+              "work": "A = 36\\pi"
+            },
+            {
+              "explain": "Evaluate and round to \\(2\\) decimal places.",
+              "work": "A \\approx 113.0973 \\approx 113.10 \\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-se-q3-i",
+          "type": "mc",
+          "stem": "A target consists of three concentric circles. The inner circle has radius \\(20\\text{ cm}\\) and the width of the middle ring is \\(10\\text{ cm}\\). Calculate the area of the middle ring, correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"210\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"105\" r=\"86\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"62\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"38\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"105\" x2=\"126\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"148\" y1=\"105\" x2=\"172\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"89.3\" y=\"80.8\" width=\"37.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"92.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">20 cm</text><rect x=\"142.0\" y=\"83.0\" width=\"36.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160.0\" y=\"94.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10 cm</text></svg>"
+          },
+          "options": [
+            "\\(1\\,256.64\\text{ cm}^{2}\\)",
+            "\\(1\\,570.80\\text{ cm}^{2}\\)",
+            "\\(314.16\\text{ cm}^{2}\\)",
+            "\\(2\\,827.43\\text{ cm}^{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "The middle ring is an annulus with inner radius 20 cm and outer radius 20 + 10 = 30 cm. Subtract the smaller circle area from the larger: π(30² − 20²).",
+          "keyPoints": [
+            {
+              "text": "inner circle has radius \\(20\\text{ cm}\\)",
+              "note": "Inner radius r = 20 cm."
+            },
+            {
+              "text": "width of the middle ring is \\(10\\text{ cm}\\)",
+              "note": "Outer radius of middle ring is R = 20 + 10 = 30 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the outer radius of the middle ring (highlighted in red) by adding the inner radius (\\(20\\text{ cm}\\)) and the ring width (\\(10\\text{ cm}\\)).",
+              "work": "R = 20 + 10 = 30 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"210\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"105\" r=\"86\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"62\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"38\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"105\" x2=\"126\" y2=\"71\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"148\" y1=\"105\" x2=\"172\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"89.3\" y=\"80.8\" width=\"37.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"92.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">20 cm</text><rect x=\"142.0\" y=\"83.0\" width=\"36.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160.0\" y=\"94.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the annulus area formula \\(A = \\pi R^{2} - \\pi r^{2} = \\pi(R^{2} - r^{2})\\) and substitute \\(R = 30\\) and \\(r = 20\\).",
+              "work": "A = \\pi(30^2 - 20^2)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"210\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"105\" r=\"86\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"62\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"38\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"105\" x2=\"126\" y2=\"71\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"148\" y1=\"105\" x2=\"172\" y2=\"105\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"89.3\" y=\"80.8\" width=\"37.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"92.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">20 cm</text><rect x=\"142.0\" y=\"83.0\" width=\"36.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160.0\" y=\"94.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate inside the brackets: \\(900 - 400 = 500\\), giving exact area \\(500\\pi\\).",
+              "work": "A = \\pi(900 - 400) = 500\\pi"
+            },
+            {
+              "explain": "Evaluate \\(500\\pi\\) and round to \\(2\\) decimal places.",
+              "work": "A \\approx 1570.796 \\approx 1570.80 \\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-se-q3-ii",
+          "type": "mc",
+          "stem": "In the concentric target shown (inner radius \\(20\\text{ cm}\\), middle ring width \\(10\\text{ cm}\\), middle ring area \\(500\\pi\\text{ cm}^{2}\\)), the outer ring has the same area as the middle ring. What is the width of the outer ring, correct to \\(2\\) decimal places?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"210\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"105\" r=\"86\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"62\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"38\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"105\" x2=\"126\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"148\" y1=\"105\" x2=\"172\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"89.3\" y=\"80.8\" width=\"37.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"92.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">20 cm</text><rect x=\"142.0\" y=\"83.0\" width=\"36.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160.0\" y=\"94.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10 cm</text></svg>"
+          },
+          "options": [
+            "\\(37.42\\text{ cm}\\)",
+            "\\(8.33\\text{ cm}\\)",
+            "\\(7.42\\text{ cm}\\)",
+            "\\(10.00\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Let R be the outer radius of the whole target. Since the outer ring has area 500π, set π(R² − 30²) = 500π, solve for R, and then subtract 30 cm to find the ring’s width!",
+          "keyPoints": [
+            {
+              "text": "outer ring has the same area as the middle ring",
+              "note": "Set π(R² − 30²) = 500π and solve for R."
+            },
+            {
+              "text": "width of the outer ring",
+              "note": "Subtract 30 cm from the outer radius R."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(R\\) be the radius of the outermost circle (highlighted in green). The outer ring’s area is \\(\\pi(R^{2} - 30^{2})\\), which equals \\(500\\pi\\).",
+              "work": "\\pi(R^2 - 30^2) = 500\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"210\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"105\" r=\"86\" fill=\"rgba(5,150,105,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"62\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"38\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"105\" x2=\"126\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"148\" y1=\"105\" x2=\"172\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"89.3\" y=\"80.8\" width=\"37.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"92.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">20 cm</text><rect x=\"142.0\" y=\"83.0\" width=\"36.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160.0\" y=\"94.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10 cm</text><line x1=\"110\" y1=\"105\" x2=\"196\" y2=\"105\" stroke=\"#059669\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><rect x=\"173.0\" y=\"112.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#059669\" stroke-width=\"1\"/><text x=\"184.0\" y=\"124.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#059669\" style=\"font-style:italic;\">w</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide both sides by \\(\\pi\\) and expand \\(30^{2} = 900\\).",
+              "work": "R^2 - 900 = 500 \\implies R^2 = 1400"
+            },
+            {
+              "explain": "Take the positive square root to find the outer radius \\(R\\).",
+              "work": "R = \\sqrt{1400} \\approx 37.4166 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 210\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"210\" fill=\"#ffffff\"/><circle cx=\"110\" cy=\"105\" r=\"86\" fill=\"rgba(5,150,105,0.2)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"62\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"38\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"105\" r=\"2.6\" fill=\"#1e293b\"/><line x1=\"110\" y1=\"105\" x2=\"126\" y2=\"71\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"148\" y1=\"105\" x2=\"172\" y2=\"105\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"89.3\" y=\"80.8\" width=\"37.4\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"108.0\" y=\"92.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">20 cm</text><rect x=\"142.0\" y=\"83.0\" width=\"36.0\" height=\"14.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160.0\" y=\"94.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">10 cm</text><line x1=\"110\" y1=\"105\" x2=\"196\" y2=\"105\" stroke=\"#059669\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><rect x=\"173.0\" y=\"112.3\" width=\"22.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#059669\" stroke-width=\"1\"/><text x=\"184.0\" y=\"124.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#059669\" style=\"font-style:italic;\">w</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the inner boundary of the outer ring (\\(30\\text{ cm}\\)) to find its width \\(w\\).",
+              "work": "w = 37.4166 - 30 \\approx 7.42 \\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q6c",
+          "type": "mc",
+          "stem": "Find the area of the circle shown (diameter \\(16\\text{ cm}\\)), correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 175\" width=\"65%\" height=\"auto\" style=\"max-width:260px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"175\" fill=\"#ffffff\"/><circle cx=\"100\" cy=\"102\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"44\" y1=\"26\" x2=\"156\" y2=\"26\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"79.2\" y=\"17.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"100.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">16 cm</text></svg>"
+          },
+          "options": [
+            "\\(50.27\\text{ cm}^{2}\\)",
+            "\\(100.53\\text{ cm}^{2}\\)",
+            "\\(201.06\\text{ cm}^{2}\\)",
+            "\\(804.25\\text{ cm}^{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Halve the diameter (16 cm) to get radius r = 8 cm, then use A = πr².",
+          "keyPoints": [
+            {
+              "text": "diameter \\(16\\text{ cm}\\)",
+              "note": "Radius is r = 8 cm."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Halve the diameter to find the radius (highlighted in red): \\(r = 8\\text{ cm}\\).",
+              "work": "r = \\frac{16}{2} = 8 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 175\" width=\"65%\" height=\"auto\" style=\"max-width:260px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"175\" fill=\"#ffffff\"/><circle cx=\"100\" cy=\"102\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"44\" y1=\"26\" x2=\"156\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"79.2\" y=\"17.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"100.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">16 cm</text><line x1=\"100\" y1=\"102\" x2=\"156\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"100\" cy=\"102\" r=\"2.8\" fill=\"#1e293b\"/><rect x=\"99.4\" y=\"79.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"128.0\" y=\"91.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">r = 8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute \\(r = 8\\) into \\(A = \\pi r^{2}\\).",
+              "work": "A = \\pi \\times 8^2 = 64\\pi",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 175\" width=\"65%\" height=\"auto\" style=\"max-width:260px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"200\" height=\"175\" fill=\"#ffffff\"/><circle cx=\"100\" cy=\"102\" r=\"56\" fill=\"rgba(37,99,235,0.16)\"/><circle cx=\"100\" cy=\"102\" r=\"56\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"44\" y1=\"26\" x2=\"156\" y2=\"26\" stroke=\"#475569\" stroke-width=\"1.5\"/><rect x=\"79.2\" y=\"17.0\" width=\"41.6\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"100.0\" y=\"30.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">16 cm</text><line x1=\"100\" y1=\"102\" x2=\"156\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"100\" cy=\"102\" r=\"2.8\" fill=\"#1e293b\"/><rect x=\"99.4\" y=\"79.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"128.0\" y=\"91.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">r = 8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(64\\pi\\) on a calculator.",
+              "work": "64\\pi \\approx 201.0619"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "A \\approx 201.06 \\text{ cm}^2"
             }
           ],
           "timeLimit": 60,
@@ -5168,6 +5557,211 @@
             {
               "explain": "Calculate \\(36\\pi\\) and round to \\(1\\) decimal place.",
               "work": "A \\approx 113.097 \\approx 113.1 \\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-sb-q2b",
+          "type": "mc",
+          "stem": "Calculate the perimeter of the semicircle shown (radius \\(8\\text{ cm}\\)), correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 130\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"130\" fill=\"#ffffff\"/><path d=\"M 36 104 A 74 74 0 0 1 184 104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"36\" y1=\"104\" x2=\"184\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"110\" y1=\"104\" x2=\"155.6\" y2=\"45.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"104\" r=\"2.8\" fill=\"#1e293b\"/><rect x=\"114.6\" y=\"65.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"78.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 cm</text></svg>"
+          },
+          "options": [
+            "\\(41.13\\text{ cm}\\)",
+            "\\(25.13\\text{ cm}\\)",
+            "\\(33.13\\text{ cm}\\)",
+            "\\(66.27\\text{ cm}\\)"
+          ],
+          "answer": 0,
+          "hint": "The perimeter of a semicircle consists of the curved semicircular arc (πr) PLUS the straight diameter (2r = 16 cm).",
+          "keyPoints": [
+            {
+              "text": "perimeter of the semicircle",
+              "note": "Include both the curved arc (πr) and the straight diameter (2r)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the length of the curved semicircular arc (highlighted in red) using half the full circumference: \\(\\frac{1}{2}(2\\pi r) = \\pi r\\).",
+              "work": "L = \\pi \\times 8 = 8\\pi \\approx 25.1327 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 130\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"130\" fill=\"#ffffff\"/><path d=\"M 36 104 A 74 74 0 0 1 184 104\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><line x1=\"36\" y1=\"104\" x2=\"184\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"110\" y1=\"104\" x2=\"155.6\" y2=\"45.7\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"104\" r=\"2.8\" fill=\"#1e293b\"/><rect x=\"114.6\" y=\"65.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"78.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">8 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the length of the straight bottom diameter (highlighted in blue): \\(d = 2r = 2 \\times 8 = 16\\text{ cm}\\).",
+              "work": "d = 2 \\times 8 = 16 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 130\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"130\" fill=\"#ffffff\"/><path d=\"M 36 104 A 74 74 0 0 1 184 104\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"36\" y1=\"104\" x2=\"184\" y2=\"104\" stroke=\"#2563eb\" stroke-width=\"3.2\"/><line x1=\"110\" y1=\"104\" x2=\"155.6\" y2=\"45.7\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"104\" r=\"2.8\" fill=\"#1e293b\"/><rect x=\"114.6\" y=\"65.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"132.0\" y=\"78.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8 cm</text><rect x=\"77.0\" y=\"111.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"110.0\" y=\"123.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">d = 16 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the curved arc length and the straight diameter to get the total perimeter.",
+              "work": "P = 8\\pi + 16 \\approx 25.1327 + 16 = 41.1327"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "P \\approx 41.13 \\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sd-q2a",
+          "type": "mc",
+          "stem": "Calculate the perimeter of the three-quarter circle shown (diameter \\(40\\text{ cm}\\)), giving your answer correct to \\(1\\) decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 169 92 A 64 64 0 1 0 105 156\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 105 156 L 105 92 L 169 92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 114.0 92.0 L 114.0 101.0 L 105.0 101.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"41\" y1=\"92\" x2=\"169\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><rect x=\"84.9\" y=\"71.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"83.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40 cm</text></svg>"
+          },
+          "options": [
+            "\\(114.2\\text{ cm}\\)",
+            "\\(268.5\\text{ cm}\\)",
+            "\\(134.2\\text{ cm}\\)",
+            "\\(94.2\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "The diameter is 40 cm, so the radius is r = 20 cm. Perimeter = (3/4) of the circumference PLUS the two straight radii (20 + 20 = 40 cm).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(40\\text{ cm}\\)",
+              "note": "Radius is r = 20 cm; add both straight radii to the 3/4 arc."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the radius by halving the \\(40\\text{ cm}\\) diameter: \\(r = 20\\text{ cm}\\).",
+              "work": "r = \\frac{40}{2} = 20 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 169 92 A 64 64 0 1 0 105 156\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 105 156 L 105 92 L 169 92\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><path d=\"M 114.0 92.0 L 114.0 101.0 L 105.0 101.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"41\" y1=\"92\" x2=\"169\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><rect x=\"84.9\" y=\"71.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"83.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">40 cm</text><rect x=\"108.5\" y=\"99.8\" width=\"60.9\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"139.0\" y=\"111.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">r = 20 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the curved arc length (highlighted in red), which is \\(\\frac{3}{4}\\) of the full circumference \\(2\\pi r\\).",
+              "work": "L = \\frac{3}{4} \\times 2\\pi \\times 20 = 30\\pi \\approx 94.248 \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 169 92 A 64 64 0 1 0 105 156\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3.2\"/><path d=\"M 105 156 L 105 92 L 169 92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 114.0 92.0 L 114.0 101.0 L 105.0 101.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"41\" y1=\"92\" x2=\"169\" y2=\"92\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><rect x=\"84.9\" y=\"71.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"83.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">40 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two straight radii (highlighted in blue: \\(20 + 20 = 40\\text{ cm}\\)) to the arc length.",
+              "work": "P = 30\\pi + 40 \\approx 94.248 + 40 = 134.248"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "P \\approx 134.2 \\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sd-q2b",
+          "type": "mc",
+          "stem": "Find the total area of the composite shape shown (a right-angled triangle with legs \\(2.5\\text{ cm}\\) and \\(3\\text{ cm}\\) joined to two semicircles along those legs), correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"185\" fill=\"#ffffff\"/><path d=\"M 94 132 A 35 35 0 0 1 94 62 A 42 42 0 0 1 178 62 L 94 132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"94\" y1=\"62\" x2=\"94\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"94\" y1=\"62\" x2=\"178\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><path d=\"M 102.0 62.0 L 102.0 70.0 L 94.0 70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"6.7\" y=\"88.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"30.0\" y=\"100.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">2.5 cm</text><rect x=\"119.1\" y=\"143.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"136.0\" y=\"155.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(15.73\\text{ cm}^{2}\\)",
+            "\\(5.99\\text{ cm}^{2}\\)",
+            "\\(11.49\\text{ cm}^{2}\\)",
+            "\\(9.74\\text{ cm}^{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Split the shape into 3 parts: right triangle (½ × 2.5 × 3), left semicircle (r = 1.25 cm), and top semicircle (r = 1.5 cm). Add all three areas!",
+          "keyPoints": [
+            {
+              "text": "total area of the composite shape",
+              "note": "Sum the triangle area and the two semicircle areas."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the area of the right-angled triangle (shaded in blue) with legs \\(2.5\\text{ cm}\\) and \\(3\\text{ cm}\\).",
+              "work": "A_1 = \\frac{1}{2} \\times 2.5 \\times 3 = 3.75 \\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,62 94,132 178,62\" fill=\"rgba(37,99,235,0.18)\"/><path d=\"M 94 132 A 35 35 0 0 1 94 62 A 42 42 0 0 1 178 62 L 94 132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"94\" y1=\"62\" x2=\"94\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"94\" y1=\"62\" x2=\"178\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><path d=\"M 102.0 62.0 L 102.0 70.0 L 94.0 70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"6.7\" y=\"88.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"30.0\" y=\"100.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">2.5 cm</text><rect x=\"119.1\" y=\"143.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"136.0\" y=\"155.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the left semicircle (red): diameter \\(2.5\\text{ cm}\\), so radius \\(r_1 = 1.25\\text{ cm}\\).",
+              "work": "A_2 = \\frac{1}{2}\\pi(1.25)^2 = 0.78125\\pi \\approx 2.4544 \\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"185\" fill=\"#ffffff\"/><path d=\"M 94 62 A 35 35 0 0 0 94 132 Z\" fill=\"rgba(220,38,38,0.18)\"/><path d=\"M 94 132 A 35 35 0 0 1 94 62 A 42 42 0 0 1 178 62 L 94 132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"94\" y1=\"62\" x2=\"94\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"94\" y1=\"62\" x2=\"178\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><path d=\"M 102.0 62.0 L 102.0 70.0 L 94.0 70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"6.7\" y=\"88.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"30.0\" y=\"100.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">2.5 cm</text><rect x=\"119.1\" y=\"143.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"136.0\" y=\"155.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the top semicircle (green): diameter \\(3\\text{ cm}\\), so radius \\(r_2 = 1.5\\text{ cm}\\).",
+              "work": "A_3 = \\frac{1}{2}\\pi(1.5)^2 = 1.125\\pi \\approx 3.5343 \\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"185\" fill=\"#ffffff\"/><path d=\"M 94 62 A 42 42 0 0 1 178 62 Z\" fill=\"rgba(5,150,105,0.18)\"/><path d=\"M 94 132 A 35 35 0 0 1 94 62 A 42 42 0 0 1 178 62 L 94 132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"94\" y1=\"62\" x2=\"94\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"94\" y1=\"62\" x2=\"178\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><path d=\"M 102.0 62.0 L 102.0 70.0 L 94.0 70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"6.7\" y=\"88.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"30.0\" y=\"100.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">2.5 cm</text><rect x=\"119.1\" y=\"143.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"136.0\" y=\"155.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#059669\" style=\"\">3 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Add all three areas and round to \\(2\\) decimal places.",
+              "work": "A = 3.75 + 2.4544 + 3.5343 = 9.7387 \\approx 9.74 \\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 185\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"230\" height=\"185\" fill=\"#ffffff\"/><polygon points=\"94,62 94,132 178,62\" fill=\"rgba(37,99,235,0.18)\"/><path d=\"M 94 62 A 35 35 0 0 0 94 132 Z\" fill=\"rgba(220,38,38,0.18)\"/><path d=\"M 94 62 A 42 42 0 0 1 178 62 Z\" fill=\"rgba(5,150,105,0.18)\"/><path d=\"M 94 132 A 35 35 0 0 1 94 62 A 42 42 0 0 1 178 62 L 94 132\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"94\" y1=\"62\" x2=\"94\" y2=\"132\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"94\" y1=\"62\" x2=\"178\" y2=\"62\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><path d=\"M 102.0 62.0 L 102.0 70.0 L 94.0 70.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"6.7\" y=\"88.3\" width=\"46.6\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"30.0\" y=\"100.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">2.5 cm</text><rect x=\"119.1\" y=\"143.3\" width=\"33.8\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"136.0\" y=\"155.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text></svg>"
+              }
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q11b",
+          "type": "mc",
+          "stem": "In the diagram shown, the curved line is a circular arc centred at \\(O\\), and the three straight segments all have equal length \\(6\\text{ cm}\\). Find the area of the shaded minor segment, correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 48.0 57.3 A 114 114 0 0 1 162.0 57.3 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"105,156 48.0,57.3 162.0,57.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"72.2\" y1=\"109.1\" x2=\"80.8\" y2=\"104.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"129.2\" y1=\"104.1\" x2=\"137.8\" y2=\"109.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"52.3\" x2=\"105.0\" y2=\"62.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"160.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">O</text><rect x=\"140.6\" y=\"105.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(6.52\\text{ cm}^{2}\\)",
+            "\\(3.26\\text{ cm}^{2}\\)",
+            "\\(18.85\\text{ cm}^{2}\\)",
+            "\\(15.59\\text{ cm}^{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "The three equal sides form an equilateral triangle, so the central angle at O is 60°! Subtract the equilateral triangle’s area (\\(9\\sqrt{3}\\)) from the 60° sector’s area (\\(6\\pi\\)).",
+          "keyPoints": [
+            {
+              "text": "three straight segments all have equal length \\(6\\text{ cm}\\)",
+              "note": "Equilateral triangle gives central angle 60° and side 6 cm."
+            },
+            {
+              "text": "area of the shaded minor segment",
+              "note": "Shaded area = Sector area − Triangle area."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Because all three sides of the triangle are equal (\\(6\\text{ cm}\\)), it is equilateral, so the central angle at \\(O\\) is \\(60^{\\circ}\\). Find the area of the \\(60^{\\circ}\\) sector (blue).",
+              "work": "A_1 = \\frac{60}{360} \\times \\pi \\times 6^2 = 6\\pi \\approx 18.8496 \\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 105 156 L 48.0 57.3 A 114 114 0 0 1 162.0 57.3 Z\" fill=\"rgba(37,99,235,0.18)\"/><path d=\"M 48.0 57.3 A 114 114 0 0 1 162.0 57.3 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"105,156 48.0,57.3 162.0,57.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"72.2\" y1=\"109.1\" x2=\"80.8\" y2=\"104.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"129.2\" y1=\"104.1\" x2=\"137.8\" y2=\"109.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"52.3\" x2=\"105.0\" y2=\"62.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"160.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">O</text><rect x=\"140.6\" y=\"105.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 cm</text><rect x=\"91.8\" y=\"119.5\" width=\"26.5\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"105.0\" y=\"131.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">60°</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the height of the equilateral triangle (green) using Pythagoras on half the base (\\(3\\text{ cm}\\)) and hypotenuse (\\(6\\text{ cm}\\)): \\(h = \\sqrt{6^{2} - 3^{2}} = \\sqrt{27} = 3\\sqrt{3}\\text{ cm}\\).",
+              "work": "h = \\sqrt{36 - 9} = 3\\sqrt{3} \\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><polygon points=\"105,156 48.0,57.3 162.0,57.3\" fill=\"rgba(5,150,105,0.2)\"/><path d=\"M 48.0 57.3 A 114 114 0 0 1 162.0 57.3 Z\" fill=\"rgba(51,65,85,0.45)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"105,156 48.0,57.3 162.0,57.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"72.2\" y1=\"109.1\" x2=\"80.8\" y2=\"104.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"129.2\" y1=\"104.1\" x2=\"137.8\" y2=\"109.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"52.3\" x2=\"105.0\" y2=\"62.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"160.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">O</text><rect x=\"140.6\" y=\"105.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the equilateral triangle.",
+              "work": "A_2 = \\frac{1}{2} \\times 6 \\times 3\\sqrt{3} = 9\\sqrt{3} \\approx 15.5885 \\text{ cm}^2"
+            },
+            {
+              "explain": "Subtract the triangle area from the sector area to find the shaded minor segment (red) and round to \\(2\\) decimal places.",
+              "work": "A = 6\\pi - 9\\sqrt{3} \\approx 18.8496 - 15.5885 = 3.26 \\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 180\" width=\"65%\" height=\"auto\" style=\"max-width:273px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"210\" height=\"180\" fill=\"#ffffff\"/><path d=\"M 48.0 57.3 A 114 114 0 0 1 162.0 57.3 Z\" fill=\"rgba(220,38,38,0.35)\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><polygon points=\"105,156 48.0,57.3 162.0,57.3\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"72.2\" y1=\"109.1\" x2=\"80.8\" y2=\"104.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"129.2\" y1=\"104.1\" x2=\"137.8\" y2=\"109.1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"52.3\" x2=\"105.0\" y2=\"62.3\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"160.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"105.0\" y=\"174.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">O</text><rect x=\"140.6\" y=\"105.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"158.0\" y=\"118.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+              }
             }
           ],
           "timeLimit": 60,

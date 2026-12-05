@@ -5551,6 +5551,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q1b",
+          "type": "mc",
+          "stem": "Simplify \\(4b^{\\frac{1}{2}} \\times b^{\\frac{2}{3}}\\).",
+          "options": [
+            "\\(4b^{\\frac{5}{6}}\\)",
+            "\\(4b^{\\frac{7}{6}}\\)",
+            "\\(4b^{\\frac{3}{5}}\\)",
+            "\\(4b^{\\frac{1}{3}}\\)"
+          ],
+          "answer": 1,
+          "hint": "When multiplying terms with the same base b, add the fractional indices: 1/2 + 2/3. Use common denominator 6.",
+          "keyPoints": [
+            {
+              "text": "b^{\\frac{1}{2}} \\times b^{\\frac{2}{3}}",
+              "note": "Add fractional indices using LCD = 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Keep the coefficient \\(4\\) and use the multiplication index law \\(b^{m} \\times b^{n} = b^{m+n}\\).",
+              "work": "4b^{\\frac{1}{2} + \\frac{2}{3}}"
+            },
+            {
+              "explain": "Convert \\(\\frac{1}{2}\\) and \\(\\frac{2}{3}\\) to equivalent fractions with common denominator \\(6\\).",
+              "work": "\\frac{1}{2} = \\frac{3}{6}, \\quad \\frac{2}{3} = \\frac{4}{6}"
+            },
+            {
+              "explain": "Add the two fractions: \\(\\frac{3}{6} + \\frac{4}{6} = \\frac{7}{6}\\).",
+              "work": "\\frac{3}{6} + \\frac{4}{6} = \\frac{7}{6}"
+            },
+            {
+              "explain": "Write the simplified result with index \\(\\frac{7}{6}\\).",
+              "work": "4b^{\\frac{7}{6}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(9a^{4} \\times 4a^{5}\\).",
+          "options": [
+            "\\(36a^{9}\\)",
+            "\\(36a^{20}\\)",
+            "\\(13a^{9}\\)",
+            "\\(36a^{1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients (9 × 4 = 36) and ADD the indices of a (4 + 5 = 9).",
+          "keyPoints": [
+            {
+              "text": "9a^{4} \\times 4a^{5}",
+              "note": "Multiply numbers and add indices."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients: \\(9 \\times 4 = 36\\).",
+              "work": "9 \\times 4 = 36"
+            },
+            {
+              "explain": "Apply the index multiplication law \\(a^{m} \\times a^{n} = a^{m+n}\\).",
+              "work": "a^4 \\times a^5 = a^{4 + 5}"
+            },
+            {
+              "explain": "Add the indices: \\(4 + 5 = 9\\).",
+              "work": "a^9"
+            },
+            {
+              "explain": "Combine coefficient and power to get \\(36a^{9}\\).",
+              "work": "36a^9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9918,6 +9996,45 @@
             {
               "explain": "Check: \\(2^{-4} = \\frac{1}{2^4} = \\frac{1}{16}\\).",
               "work": "x = -4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q1a",
+          "type": "mc",
+          "stem": "Simplify \\(6a^{-2} \\times 3a\\).",
+          "options": [
+            "\\(\\frac{18}{a}\\)",
+            "\\(18a\\)",
+            "\\(\\frac{9}{a}\\)",
+            "\\(\\frac{18}{a^{2}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply the coefficients (6 × 3 = 18) and add the indices of a: −2 + 1 = −1. Then write a⁻¹ as 1/a.",
+          "keyPoints": [
+            {
+              "text": "6a^{-2} \\times 3a",
+              "note": "Multiply coefficients and add indices (−2 + 1 = −1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the numerical coefficients: \\(6 \\times 3 = 18\\).",
+              "work": "6 \\times 3 = 18"
+            },
+            {
+              "explain": "Write \\(a\\) as \\(a^{1}\\) and add the indices when multiplying like bases.",
+              "work": "a^{-2} \\times a^1 = a^{-2 + 1} = a^{-1}"
+            },
+            {
+              "explain": "Combine the coefficient and power of \\(a\\).",
+              "work": "18a^{-1}"
+            },
+            {
+              "explain": "Express the negative index as a positive index in the denominator: \\(a^{-1} = \\frac{1}{a}\\).",
+              "work": "\\frac{18}{a}"
             }
           ],
           "timeLimit": 60,

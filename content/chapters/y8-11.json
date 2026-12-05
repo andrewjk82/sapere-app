@@ -4241,6 +4241,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q2",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3m - 2)(2m + 3)\\).",
+          "options": [
+            "\\(6m^{2} + 13m - 6\\)",
+            "\\(6m^{2} - 6\\)",
+            "\\(6m^{2} + 5m - 6\\)",
+            "\\(6m^{2} - 5m - 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Use FOIL: multiply 3m by 2m and 3, then −2 by 2m and 3, and collect the middle m-terms (+9m − 4m).",
+          "keyPoints": [
+            {
+              "text": "(3m - 2)(2m + 3)",
+              "note": "Expand all four products and collect like m-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "3m(2m) + 3m(3) + (-2)(2m) + (-2)(3)"
+            },
+            {
+              "explain": "Evaluate each of the four products.",
+              "work": "6m^2 + 9m - 4m - 6"
+            },
+            {
+              "explain": "Collect the like middle terms: \\(9m - 4m = 5m\\).",
+              "work": "6m^2 + 5m - 6"
+            },
+            {
+              "explain": "Confirm no further like terms remain.",
+              "work": "6m^2 + 5m - 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sf-q1",
+          "type": "mc",
+          "stem": "Expand and simplify \\((5x + 4)^{2} - (5x - 4)^{2}\\).",
+          "options": [
+            "\\(80x\\)",
+            "\\(40x\\)",
+            "\\(50x^{2} + 32\\)",
+            "\\(32\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both perfect squares keeping brackets around the second one: (25x² + 40x + 16) − (25x² − 40x + 16). Watch the double negative −(−40x) = +40x!",
+          "keyPoints": [
+            {
+              "text": "(5x + 4)^{2} - (5x - 4)^{2}",
+              "note": "Both 25x² and 16 cancel, leaving 40x − (−40x) = 80x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first square using \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\).",
+              "work": "(5x + 4)^2 = 25x^2 + 40x + 16"
+            },
+            {
+              "explain": "Expand the second square using \\((a - b)^{2} = a^{2} - 2ab + b^{2}\\).",
+              "work": "(5x - 4)^2 = 25x^2 - 40x + 16"
+            },
+            {
+              "explain": "Subtract the second expansion from the first, distributing the minus sign to all three terms.",
+              "work": "(25x^2 + 40x + 16) - (25x^2 - 40x + 16) = 25x^2 + 40x + 16 - 25x^2 + 40x - 16"
+            },
+            {
+              "explain": "Collect like terms: \\(25x^{2} - 25x^{2} = 0\\), \\(16 - 16 = 0\\), and \\(40x + 40x = 80x\\).",
+              "work": "80x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4(2m - 3) + 2\\).",
+          "options": [
+            "\\(6m - 10\\)",
+            "\\(8m - 10\\)",
+            "\\(8m - 1\\)",
+            "\\(8m - 14\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply 4 by BOTH 2m and −3 first, then add 2 to the constant term.",
+          "keyPoints": [
+            {
+              "text": "4(2m - 3) + 2",
+              "note": "Expand 4(2m − 3) = 8m − 12, then add 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(4\\) to each term inside the bracket: \\(4 \\times 2m = 8m\\) and \\(4 \\times (-3) = -12\\).",
+              "work": "4(2m - 3) = 8m - 12"
+            },
+            {
+              "explain": "Write the full expression with \\(+ 2\\).",
+              "work": "8m - 12 + 2"
+            },
+            {
+              "explain": "Combine the constant terms: \\(-12 + 2 = -10\\).",
+              "work": "8m - 10"
+            },
+            {
+              "explain": "The simplified expression is \\(8m - 10\\).",
+              "work": "8m - 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1c",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x + 7)(2x - 1)\\).",
+          "options": [
+            "\\(2x^{2} - 13x - 7\\)",
+            "\\(2x^{2} + 6x - 7\\)",
+            "\\(2x^{2} + 13x - 7\\)",
+            "\\(2x^{2} + 15x - 7\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply each term in (x + 7) by each term in (2x − 1), then collect −x + 14x = +13x.",
+          "keyPoints": [
+            {
+              "text": "(x + 7)(2x - 1)",
+              "note": "Use FOIL and combine the two x-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply FOIL to expand all four products.",
+              "work": "x(2x) + x(-1) + 7(2x) + 7(-1)"
+            },
+            {
+              "explain": "Evaluate each product carefully.",
+              "work": "2x^2 - x + 14x - 7"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms: \\(-x + 14x = 13x\\).",
+              "work": "2x^2 + 13x - 7"
+            },
+            {
+              "explain": "Confirm no further like terms remain.",
+              "work": "2x^2 + 13x - 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1d",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3p - 2)^{2}\\).",
+          "options": [
+            "\\(9p^{2} - 4\\)",
+            "\\(9p^{2} + 4\\)",
+            "\\(9p^{2} - 6p + 4\\)",
+            "\\(9p^{2} - 12p + 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Use (a − b)² = a² − 2ab + b² with a = 3p and b = 2. Do not forget the middle term −2(3p)(2) = −12p!",
+          "keyPoints": [
+            {
+              "text": "(3p - 2)^{2}",
+              "note": "Perfect square: (3p)² − 2(3p)(2) + 2²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite as \\((3p - 2)(3p - 2)\\) or apply \\((a - b)^{2} = a^{2} - 2ab + b^{2}\\).",
+              "work": "(3p)^2 - 2(3p)(2) + 2^2"
+            },
+            {
+              "explain": "Evaluate each term: \\((3p)^{2} = 9p^{2}\\), \\(-2(3p)(2) = -12p\\), and \\(2^{2} = 4\\).",
+              "work": "9p^2 - 12p + 4"
+            },
+            {
+              "explain": "Double check via FOIL: \\(9p^{2} - 6p - 6p + 4 = 9p^{2} - 12p + 4\\).",
+              "work": "9p^2 - 6p - 6p + 4"
+            },
+            {
+              "explain": "The expanded form is \\(9p^{2} - 12p + 4\\).",
+              "work": "9p^2 - 12p + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q11a",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x + 3)^{3}\\).",
+          "options": [
+            "\\(8x^{3} + 36x^{2} + 54x + 27\\)",
+            "\\(8x^{3} + 27\\)",
+            "\\(8x^{3} + 12x^{2} + 18x + 27\\)",
+            "\\(8x^{3} + 24x^{2} + 36x + 27\\)"
+          ],
+          "answer": 0,
+          "hint": "Write (2x + 3)³ as (2x + 3)(2x + 3)². First expand (2x + 3)² = 4x² + 12x + 9, then multiply every term by 2x and by 3 and collect like terms.",
+          "keyPoints": [
+            {
+              "text": "(2x + 3)^{3}",
+              "note": "Expand (2x + 3)(4x² + 12x + 9) carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the cube into \\((2x + 3)(2x + 3)^{2}\\) and expand the square first.",
+              "work": "(2x + 3)^2 = 4x^2 + 12x + 9"
+            },
+            {
+              "explain": "Multiply \\((2x + 3)\\) by \\((4x^{2} + 12x + 9)\\) using the distributive law.",
+              "work": "2x(4x^2 + 12x + 9) + 3(4x^2 + 12x + 9)"
+            },
+            {
+              "explain": "Expand both brackets completely.",
+              "work": "8x^3 + 24x^2 + 18x + 12x^2 + 36x + 27"
+            },
+            {
+              "explain": "Collect like terms: \\(24x^{2} + 12x^{2} = 36x^{2}\\) and \\(18x + 36x = 54x\\).",
+              "work": "8x^3 + 36x^2 + 54x + 27"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

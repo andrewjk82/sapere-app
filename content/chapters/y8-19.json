@@ -7693,6 +7693,127 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q9a",
+          "type": "mc",
+          "stem": "In a table of European Union countries, the largest populations listed are: France (\\(57\\,800\\,000\\)), Germany (\\(81\\,338\\,000\\)), Italy (\\(56\\,930\\,000\\)), Spain (\\(39\\,190\\,000\\)), and United Kingdom (\\(58\\,784\\,000\\)). Which European Union country has the largest population?",
+          "options": [
+            "Germany",
+            "United Kingdom",
+            "France",
+            "Italy"
+          ],
+          "answer": 0,
+          "hint": "Compare the populations in millions: Germany has over 81 million, while the next largest (United Kingdom) has about 58.8 million.",
+          "keyPoints": [
+            {
+              "text": "largest population",
+              "note": "Compare the population figures to find the maximum."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "List the five highest populations in millions for easy comparison.",
+              "work": "\\text{Germany } 81.3\\text{M}, \\; \\text{UK } 58.8\\text{M}, \\; \\text{France } 57.8\\text{M}, \\; \\text{Italy } 56.9\\text{M}"
+            },
+            {
+              "explain": "Compare the leading digits: \\(81\\,338\\,000\\) is clearly greater than \\(58\\,784\\,000\\).",
+              "work": "81338000 > 58784000"
+            },
+            {
+              "explain": "Confirm no other country exceeds \\(81\\,338\\,000\\).",
+              "work": "\\max = 81338000"
+            },
+            {
+              "explain": "Therefore, Germany has the largest population.",
+              "work": "\\text{Germany}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q9b",
+          "type": "mc",
+          "stem": "In the European Union table, the largest country by area is France (\\(551\\,500\\text{ km}^{2}\\)) and the smallest is Luxembourg (\\(2\\,590\\text{ km}^{2}\\)). To the nearest whole number, how many times larger is the largest European Union country than the smallest?",
+          "options": [
+            "\\(250\\)",
+            "\\(213\\)",
+            "\\(212\\)",
+            "\\(195\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide the largest area (551 500) by the smallest area (2 590) and round to the nearest whole number.",
+          "keyPoints": [
+            {
+              "text": "France (\\(551\\,500\\text{ km}^{2}\\))",
+              "note": "Largest EU area."
+            },
+            {
+              "text": "Luxembourg (\\(2\\,590\\text{ km}^{2}\\))",
+              "note": "Smallest EU area."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the largest area (France: \\(551\\,500\\text{ km}^{2}\\)) and smallest area (Luxembourg: \\(2\\,590\\text{ km}^{2}\\)).",
+              "work": "A_1 = 551500, \\quad A_2 = 2590"
+            },
+            {
+              "explain": "Divide the larger area by the smaller area to find the ratio.",
+              "work": "\\frac{551500}{2590}"
+            },
+            {
+              "explain": "Evaluate the division.",
+              "work": "\\frac{551500}{2590} \\approx 212.934"
+            },
+            {
+              "explain": "Round \\(212.934\\) to the nearest whole number.",
+              "work": "213"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q10",
+          "type": "mc",
+          "stem": "In a survey, people were asked for their favourite brand of coffee: \\(32\\) preferred Nescafe, \\(80\\) Moccona, \\(64\\) Bushells, and \\(16\\) Maxwell House. To draw a sector graph, what are the four central sector angles (in that order)?",
+          "options": [
+            "\\(32^{\\circ}, \\; 80^{\\circ}, \\; 64^{\\circ}, \\; 16^{\\circ}\\)",
+            "\\(45^{\\circ}, \\; 150^{\\circ}, \\; 135^{\\circ}, \\; 30^{\\circ}\\)",
+            "\\(60^{\\circ}, \\; 120^{\\circ}, \\; 150^{\\circ}, \\; 30^{\\circ}\\)",
+            "\\(60^{\\circ}, \\; 150^{\\circ}, \\; 120^{\\circ}, \\; 30^{\\circ}\\)"
+          ],
+          "answer": 3,
+          "hint": "First add all four frequencies to find the total (32 + 80 + 64 + 16 = 192). Then for each brand, compute (frequency ÷ 192) × 360°.",
+          "keyPoints": [
+            {
+              "text": "\\(32\\) preferred Nescafe, \\(80\\) Moccona, \\(64\\) Bushells, and \\(16\\) Maxwell House",
+              "note": "Total people surveyed = 192; multiply each fraction of 192 by 360°."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the total number of people surveyed by adding all four counts.",
+              "work": "32 + 80 + 64 + 16 = 192"
+            },
+            {
+              "explain": "Compute the sector angles for Nescafe (\\(32\\)) and Moccona (\\(80\\)) as fractions of \\(360^{\\circ}\\).",
+              "work": "\\frac{32}{192} \\times 360^{\\circ} = 60^{\\circ}, \\quad \\frac{80}{192} \\times 360^{\\circ} = 150^{\\circ}"
+            },
+            {
+              "explain": "Compute the sector angles for Bushells (\\(64\\)) and Maxwell House (\\(16\\)).",
+              "work": "\\frac{64}{192} \\times 360^{\\circ} = 120^{\\circ}, \\quad \\frac{16}{192} \\times 360^{\\circ} = 30^{\\circ}"
+            },
+            {
+              "explain": "Check that all four angles sum to \\(360^{\\circ}\\): \\(60 + 150 + 120 + 30 = 360^{\\circ}\\).",
+              "work": "60^{\\circ}, \\; 150^{\\circ}, \\; 120^{\\circ}, \\; 30^{\\circ}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

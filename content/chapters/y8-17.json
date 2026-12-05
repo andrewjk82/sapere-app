@@ -6988,6 +6988,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q3a",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^{2} - 9x\\).",
+          "options": [
+            "\\((x - 3)(x + 3)\\)",
+            "\\(x(x - 3)\\)",
+            "\\(x^{2}(1 - 9x)\\)",
+            "\\(x(x - 9)\\)"
+          ],
+          "answer": 3,
+          "hint": "Both terms share a common factor of x. Take x outside the brackets — this is NOT a difference of two squares because of the x in 9x!",
+          "keyPoints": [
+            {
+              "text": "x^{2} - 9x",
+              "note": "Take out the common factor x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(x^{2}\\) and \\(-9x\\), which is \\(x\\).",
+              "work": "\\text{HCF}(x^2, 9x) = x"
+            },
+            {
+              "explain": "Divide each term by \\(x\\): \\(x^{2} \\div x = x\\) and \\(-9x \\div x = -9\\).",
+              "work": "x(x - 9)"
+            },
+            {
+              "explain": "Check by expanding: \\(x(x - 9) = x^{2} - 9x\\).",
+              "work": "x^2 - 9x = x(x - 9)"
+            },
+            {
+              "explain": "The fully factorised form is \\(x(x - 9)\\).",
+              "work": "x(x - 9)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q3b",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^{2} - 16\\).",
+          "options": [
+            "\\((x - 4)(x + 4)\\)",
+            "\\((x - 4)^{2}\\)",
+            "\\((x - 8)(x + 2)\\)",
+            "\\((x - 16)(x + 1)\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise a difference of two squares: x² − 4² = (x − 4)(x + 4).",
+          "keyPoints": [
+            {
+              "text": "x^{2} - 16",
+              "note": "Difference of two squares: a² − b² = (a − b)(a + b)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(16\\) as \\(4^{2}\\) so the expression is clearly a difference of two squares.",
+              "work": "x^2 - 4^2"
+            },
+            {
+              "explain": "Apply the identity \\(a^{2} - b^{2} = (a - b)(a + b)\\) with \\(a = x\\) and \\(b = 4\\).",
+              "work": "(x - 4)(x + 4)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^{2} + 4x - 4x - 16 = x^{2} - 16\\).",
+              "work": "x^2 - 16 = (x - 4)(x + 4)"
+            },
+            {
+              "explain": "The fully factorised expression is \\((x - 4)(x + 4)\\).",
+              "work": "(x - 4)(x + 4)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q3c",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^{2} - 4x - 12\\).",
+          "options": [
+            "\\((x - 6)(x - 2)\\)",
+            "\\((x - 6)(x + 2)\\)",
+            "\\((x + 6)(x - 2)\\)",
+            "\\((x - 4)(x + 3)\\)"
+          ],
+          "answer": 1,
+          "hint": "Find two integers that multiply to −12 and add to −4. Try −6 and +2.",
+          "keyPoints": [
+            {
+              "text": "x^{2} - 4x - 12",
+              "note": "Product = −12, sum = −4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Seek two integers \\(p\\) and \\(q\\) such that \\(pq = -12\\) and \\(p + q = -4\\).",
+              "work": "pq = -12, \\quad p + q = -4"
+            },
+            {
+              "explain": "Test factor pairs of \\(-12\\): \\(-6\\) and \\(+2\\) multiply to \\(-12\\) and add to \\(-4\\).",
+              "work": "(-6)(2) = -12, \\quad -6 + 2 = -4"
+            },
+            {
+              "explain": "Write the factorised quadratic as \\((x - 6)(x + 2)\\).",
+              "work": "(x - 6)(x + 2)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^{2} + 2x - 6x - 12 = x^{2} - 4x - 12\\).",
+              "work": "(x - 6)(x + 2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q3d",
+          "type": "mc",
+          "stem": "Factorise fully: \\(2x^{2} + 2xy - x - y\\).",
+          "options": [
+            "\\((x + y)(2x + 1)\\)",
+            "\\(2x(x + y) - (x + y)\\)",
+            "\\((x + y)(2x - 1)\\)",
+            "\\((x - y)(2x + 1)\\)"
+          ],
+          "answer": 2,
+          "hint": "Group in pairs: factor 2x out of (2x² + 2xy) and −1 out of (−x − y) so both pairs have the common bracket (x + y).",
+          "keyPoints": [
+            {
+              "text": "2x^{2} + 2xy - x - y",
+              "note": "Group into two pairs and factor out −1 from the second pair."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs: \\((2x^{2} + 2xy) - (x + y)\\).",
+              "work": "(2x^2 + 2xy) - (x + y)"
+            },
+            {
+              "explain": "Factor \\(2x\\) out of the first pair and \\(-1\\) out of the second pair.",
+              "work": "2x(x + y) - 1(x + y)"
+            },
+            {
+              "explain": "Factor out the common binomial \\((x + y)\\).",
+              "work": "(x + y)(2x - 1)"
+            },
+            {
+              "explain": "Verify by expanding: \\(2x^{2} - x + 2xy - y = 2x^{2} + 2xy - x - y\\).",
+              "work": "(x + y)(2x - 1)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q2a",
+          "type": "mc",
+          "stem": "Factorise fully: \\(6x^{2}y - 9xy^{3}\\).",
+          "options": [
+            "\\(3xy(2x - 3y^{2})\\)",
+            "\\(3x(2xy - 3y^{3})\\)",
+            "\\(3xy(2x - 3y)\\)",
+            "\\(6xy(x - 3y^{2})\\)"
+          ],
+          "answer": 0,
+          "hint": "Find the full HCF: HCF(6, 9) = 3, lowest power of x is x, lowest power of y is y, so factor out 3xy.",
+          "keyPoints": [
+            {
+              "text": "6x^{2}y - 9xy^{3}",
+              "note": "Take out HCF = 3xy."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of the coefficients \\(6\\) and \\(9\\), which is \\(3\\).",
+              "work": "\\text{HCF}(6, 9) = 3"
+            },
+            {
+              "explain": "Find the common variable factors: both terms contain at least one \\(x\\) and one \\(y\\), so the full HCF is \\(3xy\\).",
+              "work": "\\text{HCF} = 3xy"
+            },
+            {
+              "explain": "Divide each term by \\(3xy\\): \\(6x^{2}y \\div 3xy = 2x\\) and \\(-9xy^{3} \\div 3xy = -3y^{2}\\).",
+              "work": "3xy(2x - 3y^2)"
+            },
+            {
+              "explain": "Check by expanding: \\(3xy(2x - 3y^{2}) = 6x^{2}y - 9xy^{3}\\).",
+              "work": "3xy(2x - 3y^2)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q2b",
+          "type": "mc",
+          "stem": "Factorise fully: \\(a^{2} - 16b^{2}\\).",
+          "options": [
+            "\\((a - 16b)(a + b)\\)",
+            "\\((a - 4b)(a + 4b)\\)",
+            "\\((a - 4b)^{2}\\)",
+            "\\((a - 8b)(a + 2b)\\)"
+          ],
+          "answer": 1,
+          "hint": "Recognise the difference of two squares: a² − (4b)² = (a − 4b)(a + 4b).",
+          "keyPoints": [
+            {
+              "text": "a^{2} - 16b^{2}",
+              "note": "Difference of two squares with a and 4b."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(16b^{2}\\) as \\((4b)^{2}\\).",
+              "work": "a^2 - (4b)^2"
+            },
+            {
+              "explain": "Apply the difference of two squares identity \\(u^{2} - v^{2} = (u - v)(u + v)\\).",
+              "work": "(a - 4b)(a + 4b)"
+            },
+            {
+              "explain": "Check by expanding: \\(a^{2} + 4ab - 4ab - 16b^{2} = a^{2} - 16b^{2}\\).",
+              "work": "a^2 - 16b^2"
+            },
+            {
+              "explain": "The fully factorised form is \\((a - 4b)(a + 4b)\\).",
+              "work": "(a - 4b)(a + 4b)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q2c",
+          "type": "mc",
+          "stem": "Factorise fully: \\(x^{2} - 5x - 24\\).",
+          "options": [
+            "\\((x - 6)(x + 4)\\)",
+            "\\((x - 8)(x - 3)\\)",
+            "\\((x - 8)(x + 3)\\)",
+            "\\((x + 8)(x - 3)\\)"
+          ],
+          "answer": 2,
+          "hint": "Find two integers that multiply to −24 and add to −5. Try −8 and +3.",
+          "keyPoints": [
+            {
+              "text": "x^{2} - 5x - 24",
+              "note": "Product = −24, sum = −5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find two integers \\(p\\) and \\(q\\) such that \\(pq = -24\\) and \\(p + q = -5\\).",
+              "work": "pq = -24, \\quad p + q = -5"
+            },
+            {
+              "explain": "Test factor pairs of \\(-24\\): \\(-8\\) and \\(+3\\) multiply to \\(-24\\) and add to \\(-5\\).",
+              "work": "(-8)(3) = -24, \\quad -8 + 3 = -5"
+            },
+            {
+              "explain": "Write the factorised form as \\((x - 8)(x + 3)\\).",
+              "work": "(x - 8)(x + 3)"
+            },
+            {
+              "explain": "Check by expanding: \\(x^{2} + 3x - 8x - 24 = x^{2} - 5x - 24\\).",
+              "work": "(x - 8)(x + 3)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q2d",
+          "type": "mc",
+          "stem": "Factorise fully: \\(2ax - ay - 6bx + 3by\\).",
+          "options": [
+            "\\((2x + y)(a - 3b)\\)",
+            "\\((2x - y)(a + 3b)\\)",
+            "\\((x - 2y)(a - 3b)\\)",
+            "\\((2x - y)(a - 3b)\\)"
+          ],
+          "answer": 3,
+          "hint": "Group in pairs: factor a out of (2ax − ay) and −3b out of (−6bx + 3by) so both pairs produce the common bracket (2x − y).",
+          "keyPoints": [
+            {
+              "text": "2ax - ay - 6bx + 3by",
+              "note": "Factor by grouping: a(2x − y) − 3b(2x − y)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Group the four terms into two pairs: \\((2ax - ay) + (-6bx + 3by)\\).",
+              "work": "(2ax - ay) - (6bx - 3by)"
+            },
+            {
+              "explain": "Factor \\(a\\) out of the first pair and \\(-3b\\) out of the second pair.",
+              "work": "a(2x - y) - 3b(2x - y)"
+            },
+            {
+              "explain": "Extract the common binomial factor \\((2x - y)\\).",
+              "work": "(2x - y)(a - 3b)"
+            },
+            {
+              "explain": "Check by expanding: \\(2ax - 6bx - ay + 3by\\), matching the original expression.",
+              "work": "(2x - y)(a - 3b)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

@@ -14922,6 +14922,248 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q4a",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{4a + 6}{12}\\).",
+          "options": [
+            "\\(\\frac{a + 6}{3}\\)",
+            "\\(\\frac{2a + 6}{6}\\)",
+            "\\(\\frac{a + 3}{3}\\)",
+            "\\(\\frac{2a + 3}{6}\\)"
+          ],
+          "answer": 3,
+          "hint": "Factorise the numerator first: 4a + 6 = 2(2a + 3), then cancel the common factor 2 with the denominator 12. Never cancel into just one term of a sum!",
+          "keyPoints": [
+            {
+              "text": "\\frac{4a + 6}{12}",
+              "note": "Factor out 2 from the entire numerator before cancelling."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the highest common factor \\(2\\) from the numerator \\(4a + 6\\).",
+              "work": "\\frac{2(2a + 3)}{12}"
+            },
+            {
+              "explain": "Cancel the common factor \\(2\\) from numerator and denominator (\\(12 \\div 2 = 6\\)).",
+              "work": "\\frac{2a + 3}{6}"
+            },
+            {
+              "explain": "Check whether \\(2a + 3\\) and \\(6\\) share any common factor: \\(2\\) and \\(3\\) have HCF \\(1\\), so no further cancellation is possible.",
+              "work": "\\text{HCF}(2, 3, 6) = 1"
+            },
+            {
+              "explain": "The simplified fraction is \\(\\frac{2a + 3}{6}\\).",
+              "work": "\\frac{2a + 3}{6}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q4b",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{5n - 1}{6} - \\frac{4n + 2}{5}\\).",
+          "options": [
+            "\\(\\frac{n - 17}{30}\\)",
+            "\\(\\frac{n + 7}{30}\\)",
+            "\\(\\frac{n - 7}{30}\\)",
+            "\\(\\frac{49n + 7}{30}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use common denominator 30: write [5(5n − 1) − 6(4n + 2)] / 30, and remember to distribute the negative sign to BOTH 4n and +2!",
+          "keyPoints": [
+            {
+              "text": "- \\frac{4n + 2}{5}",
+              "note": "Keep brackets around (4n + 2) when subtracting so −6 × 2 = −12."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the lowest common denominator of \\(6\\) and \\(5\\), which is \\(30\\).",
+              "work": "\\frac{5(5n - 1) - 6(4n + 2)}{30}"
+            },
+            {
+              "explain": "Expand both brackets in the numerator carefully: \\(5(5n - 1) = 25n - 5\\) and \\(-6(4n + 2) = -24n - 12\\).",
+              "work": "\\frac{25n - 5 - 24n - 12}{30}"
+            },
+            {
+              "explain": "Collect like terms: \\(25n - 24n = n\\) and \\(-5 - 12 = -17\\).",
+              "work": "\\frac{n - 17}{30}"
+            },
+            {
+              "explain": "The simplified single fraction is \\(\\frac{n - 17}{30}\\).",
+              "work": "\\frac{n - 17}{30}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sf-q2",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{11e + 33}{e^{2} - 12e + 36} \\div \\frac{5e + 15}{e^{2} - 8e + 12}\\).",
+          "options": [
+            "\\(\\frac{11}{5}\\)",
+            "\\(\\frac{11(e - 2)}{5(e - 6)}\\)",
+            "\\(\\frac{11(e - 6)}{5(e - 2)}\\)",
+            "\\(\\frac{11(e + 2)}{5(e - 6)}\\)"
+          ],
+          "answer": 1,
+          "hint": "Change division to multiplication by the reciprocal, then factorise all four expressions: 11(e+3), (e−6)², 5(e+3), and (e−6)(e−2). Cancel common factors!",
+          "keyPoints": [
+            {
+              "text": "e^{2} - 12e + 36",
+              "note": "Perfect square: (e − 6)²."
+            },
+            {
+              "text": "e^{2} - 8e + 12",
+              "note": "Factorises to (e − 6)(e − 2)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite division as multiplication by the reciprocal of the second fraction.",
+              "work": "\\frac{11e + 33}{e^2 - 12e + 36} \\times \\frac{e^2 - 8e + 12}{5e + 15}"
+            },
+            {
+              "explain": "Factorise all four numerators and denominators completely.",
+              "work": "\\frac{11(e + 3)}{(e - 6)^2} \\times \\frac{(e - 6)(e - 2)}{5(e + 3)}"
+            },
+            {
+              "explain": "Cancel the common factors \\((e + 3)\\) and one factor of \\((e - 6)\\).",
+              "work": "\\frac{11}{e - 6} \\times \\frac{e - 2}{5}"
+            },
+            {
+              "explain": "Multiply the remaining factors to write the simplified fraction.",
+              "work": "\\frac{11(e - 2)}{5(e - 6)}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q3a",
+          "type": "mc",
+          "stem": "Write \\(\\frac{3x + 6}{3}\\) in simplest form.",
+          "options": [
+            "\\(x + 2\\)",
+            "\\(x + 6\\)",
+            "\\(3x + 2\\)",
+            "\\(x + 3\\)"
+          ],
+          "answer": 0,
+          "hint": "Factor 3 out of the numerator first: 3(x + 2) / 3, then cancel 3.",
+          "keyPoints": [
+            {
+              "text": "\\frac{3x + 6}{3}",
+              "note": "Divide BOTH terms in the numerator by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factor out the common factor \\(3\\) from the numerator \\(3x + 6\\).",
+              "work": "\\frac{3(x + 2)}{3}"
+            },
+            {
+              "explain": "Cancel the common factor \\(3\\) in numerator and denominator.",
+              "work": "x + 2"
+            },
+            {
+              "explain": "Verify by splitting the fraction: \\(\\frac{3x}{3} + \\frac{6}{3} = x + 2\\).",
+              "work": "\\frac{3x}{3} + \\frac{6}{3} = x + 2"
+            },
+            {
+              "explain": "The simplest form is \\(x + 2\\).",
+              "work": "x + 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q3b",
+          "type": "mc",
+          "stem": "Write \\(\\frac{a^{2} - 3a + 2}{a^{2} - 1}\\) in simplest form.",
+          "options": [
+            "\\(-3a + 2\\)",
+            "\\(\\frac{a - 2}{a + 1}\\)",
+            "\\(\\frac{a - 2}{a - 1}\\)",
+            "\\(\\frac{a + 2}{a + 1}\\)"
+          ],
+          "answer": 1,
+          "hint": "Factorise the numerator as (a − 2)(a − 1) and the denominator as a difference of two squares (a − 1)(a + 1), then cancel (a − 1).",
+          "keyPoints": [
+            {
+              "text": "a^{2} - 3a + 2",
+              "note": "Factorises to (a − 2)(a − 1)."
+            },
+            {
+              "text": "a^{2} - 1",
+              "note": "Difference of two squares: (a − 1)(a + 1)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Factorise the quadratic numerator \\(a^{2} - 3a + 2\\): two numbers multiplying to \\(+2\\) and adding to \\(-3\\) are \\(-2\\) and \\(-1\\).",
+              "work": "a^2 - 3a + 2 = (a - 2)(a - 1)"
+            },
+            {
+              "explain": "Factorise the denominator as a difference of two squares.",
+              "work": "a^2 - 1 = (a - 1)(a + 1)"
+            },
+            {
+              "explain": "Write the fraction in factorised form and cancel the common factor \\((a - 1)\\).",
+              "work": "\\frac{(a - 2)(a - 1)}{(a - 1)(a + 1)}"
+            },
+            {
+              "explain": "The simplified fraction is \\(\\frac{a - 2}{a + 1}\\).",
+              "work": "\\frac{a - 2}{a + 1}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q3c",
+          "type": "mc",
+          "stem": "Write \\(\\frac{(x + 1)^{3}}{2} \\div \\frac{x + 1}{8}\\) in simplest form.",
+          "options": [
+            "\\(4(x + 1)^{4}\\)",
+            "\\(4(x + 1)^{3}\\)",
+            "\\(4(x + 1)^{2}\\)",
+            "\\(\\frac{(x + 1)^{2}}{4}\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply by the reciprocal: [(x + 1)³ / 2] × [8 / (x + 1)]. Cancel 8 ÷ 2 = 4 and subtract the powers of (x + 1): 3 − 1 = 2.",
+          "keyPoints": [
+            {
+              "text": "\\div \\frac{x + 1}{8}",
+              "note": "Flip the second fraction and multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Change division to multiplication by flipping the second fraction.",
+              "work": "\\frac{(x + 1)^3}{2} \\times \\frac{8}{x + 1}"
+            },
+            {
+              "explain": "Divide the numerical factors: \\(\\frac{8}{2} = 4\\).",
+              "work": "4 \\times \\frac{(x + 1)^3}{x + 1}"
+            },
+            {
+              "explain": "Cancel one factor of \\((x + 1)\\) using index laws: \\((x + 1)^{3 - 1} = (x + 1)^{2}\\).",
+              "work": "4(x + 1)^2"
+            },
+            {
+              "explain": "The simplest form is \\(4(x + 1)^{2}\\).",
+              "work": "4(x + 1)^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

@@ -3742,6 +3742,99 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-t3-sa-q2d",
+          "type": "mc",
+          "stem": "Calculate the area of the equilateral triangle shown (side length \\(6\\text{ cm}\\)), correct to \\(2\\) decimal places.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"105,24 42,130 168,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"77.8\" y1=\"79.6\" x2=\"69.2\" y2=\"74.4\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"140.8\" y1=\"74.4\" x2=\"132.2\" y2=\"79.6\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"125.0\" x2=\"105.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"146.6\" y=\"63.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"76.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(31.18\\text{ cm}^{2}\\)",
+            "\\(12.73\\text{ cm}^{2}\\)",
+            "\\(15.59\\text{ cm}^{2}\\)",
+            "\\(18.00\\text{ cm}^{2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Drop a perpendicular height from the top vertex to split the equilateral triangle into two right-angled triangles with base 3 cm and hypotenuse 6 cm. Find the height h using Pythagoras, then use A = (1/2) × 6 × h.",
+          "keyPoints": [
+            {
+              "text": "equilateral triangle",
+              "note": "All three sides equal 6 cm; the altitude bisects the base into 3 cm halves."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Drop an altitude \\(h\\) from the top vertex to the midpoint of the \\(6\\text{ cm}\\) base, forming a right-angled triangle (red) with base \\(3\\text{ cm}\\) and hypotenuse \\(6\\text{ cm}\\).",
+              "work": "3^2 + h^2 = 6^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"105,24 105,130 168,130\" fill=\"rgba(220,38,38,0.18)\"/><line x1=\"105\" y1=\"24\" x2=\"105\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4,3\"/><path d=\"M 114.0 130.0 L 114.0 121.0 L 105.0 121.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"119.7\" y=\"134.5\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"136.0\" y=\"146.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"11\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3 cm</text><rect x=\"81.0\" y=\"73.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"92.0\" y=\"86.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">h</text><polygon points=\"105,24 42,130 168,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"77.8\" y1=\"79.6\" x2=\"69.2\" y2=\"74.4\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"140.8\" y1=\"74.4\" x2=\"132.2\" y2=\"79.6\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"125.0\" x2=\"105.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"146.6\" y=\"63.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"76.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Solve for \\(h\\) using Pythagoras’ theorem.",
+              "work": "9 + h^2 = 36 \\implies h^2 = 27 \\implies h = \\sqrt{27} \\approx 5.196 \\text{ cm}"
+            },
+            {
+              "explain": "Substitute base \\(b = 6\\text{ cm}\\) and height \\(h = \\sqrt{27}\\text{ cm}\\) into \\(A = \\frac{1}{2}bh\\).",
+              "work": "A = \\frac{1}{2} \\times 6 \\times \\sqrt{27} = 3\\sqrt{27} = 9\\sqrt{3}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 155\" width=\"65%\" height=\"auto\" style=\"max-width:286px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"220\" height=\"155\" fill=\"#ffffff\"/><polygon points=\"105,24 42,130 168,130\" fill=\"rgba(37,99,235,0.14)\"/><polygon points=\"105,24 42,130 168,130\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"77.8\" y1=\"79.6\" x2=\"69.2\" y2=\"74.4\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"140.8\" y1=\"74.4\" x2=\"132.2\" y2=\"79.6\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"125.0\" x2=\"105.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"146.6\" y=\"63.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"164.0\" y=\"76.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(9\\sqrt{3}\\) and round to \\(2\\) decimal places.",
+              "work": "A \\approx 15.5885 \\approx 15.59 \\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sb-q3b-i",
+          "type": "mc",
+          "stem": "In the right triangular prism shown (legs \\(5\\text{ m}\\) and \\(12\\text{ m}\\)), which calculation correctly shows that the slanted edge \\(x = 13\\text{ m}\\)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 175\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"175\" fill=\"#ffffff\"/><line x1=\"44\" y1=\"136\" x2=\"142\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"44\" y1=\"36\" x2=\"142\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"142\" y1=\"120\" x2=\"226\" y2=\"132\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><polygon points=\"128,148 226,132 128,48\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 128 48 L 44 36 L 44 136 L 128 148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 138.0 146.4 L 138.0 136.4 L 128.0 138.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"4.6\" y=\"77.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"22.0\" y=\"90.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">12 m</text><rect x=\"64.6\" y=\"147.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"82.0\" y=\"160.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">20 m</text><rect x=\"171.9\" y=\"143.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"186.0\" y=\"156.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">5 m</text><rect x=\"177.0\" y=\"68.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"188.0\" y=\"82.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">x</text></svg>"
+          },
+          "options": [
+            "\\(x^{2} = 20^{2} - 12^{2} = 256 \\implies x = 13\\text{ m}\\)",
+            "\\(x^{2} = 5^{2} + 12^{2} = 25 + 144 = 169 \\implies x = \\sqrt{169} = 13\\text{ m}\\)",
+            "\\(x^{2} = 12^{2} - 5^{2} = 144 - 25 = 119 \\implies x = 13\\text{ m}\\)",
+            "\\(x = 12 + 5 - 4 = 13\\text{ m}\\)"
+          ],
+          "answer": 1,
+          "hint": "On the right-angled triangular cross-section, x is the hypotenuse opposite the 90° angle, with legs 5 m and 12 m. Apply Pythagoras’ theorem.",
+          "keyPoints": [
+            {
+              "text": "slanted edge \\(x = 13\\text{ m}\\)",
+              "note": "Apply Pythagoras’ theorem to the 5–12–x right-angled triangle."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the right-angled triangular cross-section (highlighted in red) with legs \\(5\\text{ m}\\) and \\(12\\text{ m}\\) and hypotenuse \\(x\\).",
+              "work": "a = 5, \\quad b = 12, \\quad c = x",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 175\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"175\" fill=\"#ffffff\"/><polygon points=\"128,148 226,132 128,48\" fill=\"rgba(220,38,38,0.18)\"/><line x1=\"44\" y1=\"136\" x2=\"142\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"44\" y1=\"36\" x2=\"142\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"142\" y1=\"120\" x2=\"226\" y2=\"132\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><polygon points=\"128,148 226,132 128,48\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M 128 48 L 44 36 L 44 136 L 128 148\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 138.0 146.4 L 138.0 136.4 L 128.0 138.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"4.6\" y=\"77.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"22.0\" y=\"90.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">12 m</text><rect x=\"64.6\" y=\"147.0\" width=\"34.9\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"82.0\" y=\"160.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">20 m</text><rect x=\"171.9\" y=\"143.0\" width=\"28.2\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"186.0\" y=\"156.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">5 m</text><rect x=\"177.0\" y=\"68.8\" width=\"22.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"188.0\" y=\"82.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"font-style:italic;\">x</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras’ theorem: \\(x^{2} = 5^{2} + 12^{2}\\).",
+              "work": "x^2 = 5^2 + 12^2"
+            },
+            {
+              "explain": "Compute the squares and add: \\(25 + 144 = 169\\).",
+              "work": "x^2 = 25 + 144 = 169"
+            },
+            {
+              "explain": "Take the positive square root to confirm \\(x = 13\\text{ m}\\).",
+              "work": "x = \\sqrt{169} = 13 \\text{ m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
