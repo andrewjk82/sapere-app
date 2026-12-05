@@ -3867,6 +3867,110 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2a-i",
+          "type": "mc",
+          "stem": "Calculate the shaded area of the shape shown below (\\(12\\text{ cm} \\times 6\\text{ cm}\\) rectangle with a quarter-circle of radius \\(4\\text{ cm}\\) cut out), correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><path d=\"M 52,34 L 180,34 A 64,64 0 0,0 244,98 L 244,130 L 52,130 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 180,34 L 244,34 L 244,98 A 64,64 0 0,1 180,34 Z\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><rect x=\"234\" y=\"34\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"212.0\" y1=\"29.0\" x2=\"212.0\" y2=\"39.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"249.0\" y1=\"66.0\" x2=\"239.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"98.0\" y=\"12.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"25.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8 cm</text><rect x=\"194.0\" y=\"12.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"25.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 cm</text><rect x=\"10.0\" y=\"73.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"28.0\" y=\"86.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text><rect x=\"126.5\" y=\"137.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"148.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">12 cm</text></svg>"
+          },
+          "options": [
+            "\\(84.6\\text{ cm}^2\\)",
+            "\\(46.9\\text{ cm}^2\\)",
+            "\\(65.7\\text{ cm}^2\\)",
+            "\\(59.4\\text{ cm}^2\\)"
+          ],
+          "answer": 3,
+          "hint": "Find the area of the full \\(12\\text{ cm} \\times 6\\text{ cm}\\) rectangle, then subtract the unshaded quarter-circle of radius \\(4\\text{ cm}\\) (\\(\\frac{1}{4}\\pi \\times 4^2\\)).",
+          "keyPoints": [
+            {
+              "text": "12\\text{ cm} \\times 6\\text{ cm}",
+              "note": "Full rectangle area is \\(12 \\times 6 = 72\\text{ cm}^2\\)."
+            },
+            {
+              "text": "quarter-circle of radius \\(4\\text{ cm}\\)",
+              "note": "Cut-out area is \\(\\frac{1}{4}\\pi (4^2) = 4\\pi\\text{ cm}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the full bounding rectangle (highlighted in blue) with length \\(12\\text{ cm}\\) and height \\(6\\text{ cm}\\).",
+              "work": "A_1 = 12 \\times 6 = 72\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><path d=\"M 52,34 L 180,34 A 64,64 0 0,0 244,98 L 244,130 L 52,130 Z\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 180,34 L 244,34 L 244,98 A 64,64 0 0,1 180,34 Z\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><rect x=\"234\" y=\"34\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"212.0\" y1=\"29.0\" x2=\"212.0\" y2=\"39.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"249.0\" y1=\"66.0\" x2=\"239.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"52\" y=\"34\" width=\"192\" height=\"96\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><rect x=\"98.0\" y=\"12.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"25.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8 cm</text><rect x=\"194.0\" y=\"12.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"25.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 cm</text><rect x=\"10.0\" y=\"73.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"28.0\" y=\"86.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">6 cm</text><rect x=\"126.5\" y=\"137.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"148.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">12 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the area of the unshaded quarter-circle cut-out (highlighted in red) with radius \\(r = 4\\text{ cm}\\).",
+              "work": "A_2 = \\frac{1}{4} \\times \\pi \\times 4^2 = 4\\pi \\approx 12.5664\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 165\" width=\"65%\" height=\"auto\" style=\"max-width:377px;display:block;margin:0 auto;\"><path d=\"M 52,34 L 180,34 A 64,64 0 0,0 244,98 L 244,130 L 52,130 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M 180,34 L 244,34 L 244,98 A 64,64 0 0,1 180,34 Z\" fill=\"rgba(239,68,68,0.25)\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"none\"/><rect x=\"234\" y=\"34\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><line x1=\"212.0\" y1=\"29.0\" x2=\"212.0\" y2=\"39.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"249.0\" y1=\"66.0\" x2=\"239.0\" y2=\"66.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"98.0\" y=\"12.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"116.0\" y=\"25.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">8 cm</text><rect x=\"194.0\" y=\"12.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"212.0\" y=\"25.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">4 cm</text><rect x=\"10.0\" y=\"73.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"28.0\" y=\"86.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text><rect x=\"126.5\" y=\"137.8\" width=\"43.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"148.0\" y=\"150.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">12 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract the quarter-circle area from the rectangle area.",
+              "work": "A = 72 - 12.5664 = 59.4336\\ldots\\text{ cm}^2"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "A \\approx 59.4\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2a-ii",
+          "type": "mc",
+          "stem": "Calculate the shaded area of the composite shape shown below (a bottom semicircle of diameter \\(4\\text{ cm}\\) joined to two top semicircles of diameter \\(2\\text{ cm}\\) each), correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><line x1=\"47\" y1=\"36\" x2=\"183\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"47\" y1=\"28\" x2=\"47\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"28\" x2=\"115\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"183\" y1=\"28\" x2=\"183\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"63.0\" y=\"10.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"81.0\" y=\"23.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"131.0\" y=\"10.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"149.0\" y=\"23.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><path d=\"M 47,102 A 68,68 0 0,0 183,102 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><path d=\"M 47,102 A 34,34 0 0,1 115,102 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><path d=\"M 115,102 A 34,34 0 0,1 183,102 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"47\" y1=\"102\" x2=\"183\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/></svg>"
+          },
+          "options": [
+            "\\(9.4\\text{ cm}^2\\)",
+            "\\(18.8\\text{ cm}^2\\)",
+            "\\(6.3\\text{ cm}^2\\)",
+            "\\(12.6\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the bottom semicircle (radius \\(R = 2\\text{ cm}\\)) and the two top semicircles (each radius \\(r = 1\\text{ cm}\\), which together make ONE full circle of radius \\(1\\text{ cm}\\)).",
+          "keyPoints": [
+            {
+              "text": "diameter \\(4\\text{ cm}\\)",
+              "note": "Bottom semicircle has radius \\(R = 2\\text{ cm}\\), area \\(\\frac{1}{2}\\pi(2^2) = 2\\pi\\)."
+            },
+            {
+              "text": "two top semicircles of diameter \\(2\\text{ cm}\\)",
+              "note": "Two semicircles of radius \\(1\\text{ cm}\\) equal one full circle of area \\(\\pi(1^2) = \\pi\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area of the large bottom semicircle (highlighted in blue): its diameter is \\(2 + 2 = 4\\text{ cm}\\), so its radius is \\(R = 2\\text{ cm}\\).",
+              "work": "A_1 = \\frac{1}{2} \\times \\pi \\times 2^2 = 2\\pi\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><line x1=\"47\" y1=\"36\" x2=\"183\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"47\" y1=\"28\" x2=\"47\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"28\" x2=\"115\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"183\" y1=\"28\" x2=\"183\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"63.0\" y=\"10.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"81.0\" y=\"23.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"131.0\" y=\"10.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"149.0\" y=\"23.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><path d=\"M 47,102 A 68,68 0 0,0 183,102 Z\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><path d=\"M 47,102 A 34,34 0 0,1 115,102 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><path d=\"M 115,102 A 34,34 0 0,1 183,102 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><line x1=\"47\" y1=\"102\" x2=\"183\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><line x1=\"115\" y1=\"102\" x2=\"115\" y2=\"170\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><rect x=\"112.4\" y=\"130.5\" width=\"57.3\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"141.0\" y=\"141.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#1d4ed8\">R = 2 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Find the combined area of the two top semicircles (highlighted in amber): each has diameter \\(2\\text{ cm}\\), so radius \\(r = 1\\text{ cm}\\), and two halves make one whole circle.",
+              "work": "A_2 = 2 \\times \\frac{1}{2}\\pi(1^2) = \\pi\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 195\" width=\"65%\" height=\"auto\" style=\"max-width:299px;display:block;margin:0 auto;\"><line x1=\"47\" y1=\"36\" x2=\"183\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"47\" y1=\"28\" x2=\"47\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"28\" x2=\"115\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"183\" y1=\"28\" x2=\"183\" y2=\"44\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"63.0\" y=\"10.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"81.0\" y=\"23.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"131.0\" y=\"10.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"149.0\" y=\"23.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><path d=\"M 47,102 A 68,68 0 0,0 183,102 Z\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><path d=\"M 47,102 A 34,34 0 0,1 115,102 Z\" fill=\"rgba(245,158,11,0.36)\" stroke=\"#d97706\" stroke-width=\"2.4\"/><path d=\"M 115,102 A 34,34 0 0,1 183,102 Z\" fill=\"rgba(245,158,11,0.36)\" stroke=\"#d97706\" stroke-width=\"2.4\"/><line x1=\"47\" y1=\"102\" x2=\"183\" y2=\"102\" stroke=\"#0f172a\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><rect x=\"61.6\" y=\"78.5\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#d97706\" stroke-width=\"1\"/><text x=\"81.0\" y=\"89.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b45309\">r = 1</text><rect x=\"129.6\" y=\"78.5\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#d97706\" stroke-width=\"1\"/><text x=\"149.0\" y=\"89.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b45309\">r = 1</text></svg>"
+              }
+            },
+            {
+              "explain": "Add the two areas together.",
+              "work": "A = 2\\pi + \\pi = 3\\pi = 9.4247\\ldots\\text{ cm}^2"
+            },
+            {
+              "explain": "Round to 1 decimal place.",
+              "work": "A \\approx 9.4\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

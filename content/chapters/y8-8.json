@@ -2400,6 +2400,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2b-i",
+          "type": "mc",
+          "stem": "In the right trapezoidal prism shown below (top \\(2\\text{ cm}\\), bottom \\(4\\text{ cm}\\), vertical height \\(3\\text{ cm}\\), length \\(6\\text{ cm}\\)), find the exact value of the slanted edge \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"52,82 104,82 212,26 160,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"104,82 212,26 256,98 148,154\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"52,82 104,82 148,154 52,154\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><rect x=\"52\" y=\"143\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"168.0\" y=\"5.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"186.0\" y=\"18.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"230.0\" y=\"47.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"248.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x cm</text><rect x=\"12.0\" y=\"109.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"30.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3 cm</text><rect x=\"82.0\" y=\"160.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"173.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">4 cm</text><rect x=\"198.0\" y=\"129.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(\\sqrt{5}\\text{ cm}\\)",
+            "\\(5\\text{ cm}\\)",
+            "\\(\\sqrt{13}\\text{ cm}\\)",
+            "\\(\\sqrt{25}\\text{ cm}\\)"
+          ],
+          "answer": 2,
+          "hint": "Drop a vertical line of length \\(3\\text{ cm}\\) from the top-right corner of the front trapezium to form a right-angled triangle with base \\(4 - 2 = 2\\text{ cm}\\) and height \\(3\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "top \\(2\\text{ cm}\\), bottom \\(4\\text{ cm}\\)",
+              "note": "The horizontal base of the right-angled triangle is \\(4 - 2 = 2\\text{ cm}\\)."
+            },
+            {
+              "text": "vertical height \\(3\\text{ cm}\\)",
+              "note": "The vertical leg of the right-angled triangle is \\(3\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Drop a perpendicular height of \\(3\\text{ cm}\\) inside the front trapezium to form a right-angled triangle (highlighted in red) with hypotenuse \\(x\\).",
+              "work": "\\text{Base} = 4 - 2 = 2\\text{ cm}, \\quad \\text{Height} = 3\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"52,82 104,82 212,26 160,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"104,82 212,26 256,98 148,154\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"52,82 104,82 148,154 52,154\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><rect x=\"52\" y=\"143\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><polygon points=\"104,82 148,154 104,154\" fill=\"rgba(239,68,68,0.22)\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"104\" y1=\"82\" x2=\"104\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><rect x=\"104\" y=\"144\" width=\"9\" height=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.3\"/><rect x=\"84.8\" y=\"110.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"92.0\" y=\"121.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">3</text><rect x=\"118.8\" y=\"160.3\" width=\"14.4\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"126.0\" y=\"171.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#b91c1c\">2</text><rect x=\"168.0\" y=\"5.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"186.0\" y=\"18.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"219.5\" y=\"47.8\" width=\"57.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"248.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">x = √13</text><rect x=\"12.0\" y=\"109.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"30.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3 cm</text><rect x=\"198.0\" y=\"129.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply Pythagoras' theorem to the right-angled triangle.",
+              "work": "x^2 = 3^2 + 2^2"
+            },
+            {
+              "explain": "Evaluate the squares and add them.",
+              "work": "x^2 = 9 + 4 = 13"
+            },
+            {
+              "explain": "Take the positive square root to get the exact length of \\(x\\).",
+              "work": "x = \\sqrt{13}\\text{ cm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

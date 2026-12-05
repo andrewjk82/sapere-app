@@ -8814,6 +8814,330 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1a-i",
+          "type": "mc",
+          "stem": "Simplify \\(a^{\\frac{1}{2}} \\times a^{\\frac{1}{2}}\\) fully and leave your answer in positive index form.",
+          "options": [
+            "\\(a\\)",
+            "\\(a^{\\frac{1}{4}}\\)",
+            "\\(2a^{\\frac{1}{2}}\\)",
+            "\\(a^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Both terms have the same base \\(a\\): add the exponents using \\(a^m \\times a^n = a^{m + n}\\).",
+          "keyPoints": [
+            {
+              "text": "a^{\\frac{1}{2}} \\times a^{\\frac{1}{2}}",
+              "note": "Multiply same bases by adding indices: \\(\\frac{1}{2} + \\frac{1}{2} = 1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the multiplication index law \\(a^m \\times a^n = a^{m + n}\\) to the common base \\(a\\).",
+              "work": "a^{\\frac{1}{2}} \\times a^{\\frac{1}{2}} = a^{\\frac{1}{2} + \\frac{1}{2}}"
+            },
+            {
+              "explain": "Add the fractional indices: \\(\\frac{1}{2} + \\frac{1}{2} = \\frac{2}{2} = 1\\).",
+              "work": "= a^1"
+            },
+            {
+              "explain": "Any quantity raised to the power of \\(1\\) is itself.",
+              "work": "a^1 = a"
+            },
+            {
+              "explain": "State the simplified expression in positive index form.",
+              "work": "= a"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1a-ii",
+          "type": "mc",
+          "stem": "Simplify \\(121^{-\\frac{1}{2}}\\) fully and leave your answer in positive index form.",
+          "options": [
+            "\\(-11\\)",
+            "\\(\\frac{1}{11}\\)",
+            "\\(11\\)",
+            "\\(\\frac{1}{121}\\)"
+          ],
+          "answer": 1,
+          "hint": "A negative index means take the reciprocal (\\(\\frac{1}{121^{\\frac{1}{2}}}\\)), and the power \\(\\frac{1}{2}\\) means take the square root of \\(121\\).",
+          "keyPoints": [
+            {
+              "text": "121^{-\\frac{1}{2}}",
+              "note": "Convert the negative index to a reciprocal first, then take the square root \\(\\sqrt{121} = 11\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Use the negative index law \\(a^{-n} = \\frac{1}{a^n}\\) to make the index positive.",
+              "work": "121^{-\\frac{1}{2}} = \\frac{1}{121^{\\frac{1}{2}}}"
+            },
+            {
+              "explain": "Recall that raising to the power \\(\\frac{1}{2}\\) is the same as taking the square root.",
+              "work": "= \\frac{1}{\\sqrt{121}}"
+            },
+            {
+              "explain": "Since \\(11^2 = 121\\), we have \\(\\sqrt{121} = 11\\).",
+              "work": "\\sqrt{121} = 11"
+            },
+            {
+              "explain": "Write the simplified fraction.",
+              "work": "= \\frac{1}{11}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1a-iii",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{x^{\\frac{3}{2}}}{x^{\\frac{1}{2}}}\\) fully and leave your answer in positive index form.",
+          "options": [
+            "\\(x^2\\)",
+            "\\(x^3\\)",
+            "\\(x\\)",
+            "\\(x^{\\frac{1}{2}}\\)"
+          ],
+          "answer": 2,
+          "hint": "When dividing powers with the same base \\(x\\), subtract the denominator exponent from the numerator exponent: \\(\\frac{3}{2} - \\frac{1}{2}\\).",
+          "keyPoints": [
+            {
+              "text": "\\frac{x^{\\frac{3}{2}}}{x^{\\frac{1}{2}}}",
+              "note": "Use \\(\\frac{x^m}{x^n} = x^{m - n}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the division index law \\(\\frac{x^m}{x^n} = x^{m - n}\\).",
+              "work": "\\frac{x^{\\frac{3}{2}}}{x^{\\frac{1}{2}}} = x^{\\frac{3}{2} - \\frac{1}{2}}"
+            },
+            {
+              "explain": "Subtract the fractional indices with common denominator \\(2\\).",
+              "work": "\\frac{3}{2} - \\frac{1}{2} = \\frac{2}{2} = 1"
+            },
+            {
+              "explain": "Substitute the simplified exponent back onto the base \\(x\\).",
+              "work": "= x^1"
+            },
+            {
+              "explain": "Write the final simplified expression.",
+              "work": "= x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1a-iv",
+          "type": "mc",
+          "stem": "Simplify \\(\\left(p^{\\frac{2}{3}}\\right)^9\\) fully and leave your answer in positive index form.",
+          "options": [
+            "\\(p^{18}\\)",
+            "\\(p^{\\frac{29}{3}}\\)",
+            "\\(p^3\\)",
+            "\\(p^6\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the power-of-a-power law \\((p^m)^n = p^{mn}\\): multiply \\(\\frac{2}{3} \\times 9\\).",
+          "keyPoints": [
+            {
+              "text": "\\left(p^{\\frac{2}{3}}\\right)^9",
+              "note": "Multiply the exponents: \\(\\frac{2}{3} \\times 9 = 6\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the power-of-a-power index law \\((p^m)^n = p^{m \\times n}\\).",
+              "work": "\\left(p^{\\frac{2}{3}}\\right)^9 = p^{\\frac{2}{3} \\times 9}"
+            },
+            {
+              "explain": "Multiply the fraction \\(\\frac{2}{3}\\) by \\(9\\): divide \\(9\\) by \\(3\\) first to get \\(3\\), then multiply by \\(2\\).",
+              "work": "\\frac{2}{3} \\times 9 = \\frac{18}{3} = 6"
+            },
+            {
+              "explain": "Write the result with the simplified positive exponent.",
+              "work": "= p^6"
+            },
+            {
+              "explain": "Confirm the answer is in positive index form.",
+              "work": "= p^6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1b-i",
+          "type": "mc",
+          "stem": "Express \\(3m^{-1}\\) using positive indices only.",
+          "options": [
+            "\\(\\frac{3}{m}\\)",
+            "\\(\\frac{1}{3m}\\)",
+            "\\(-3m\\)",
+            "\\(\\frac{m}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "There are NO brackets around \\(3m\\), so the exponent \\(-1\\) applies ONLY to \\(m\\): \\(3 \\times \\frac{1}{m} = \\frac{3}{m}\\).",
+          "keyPoints": [
+            {
+              "text": "3m^{-1}",
+              "note": "Only \\(m\\) has the negative index \\(-1\\); the coefficient \\(3\\) stays in the numerator!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Separate the coefficient \\(3\\) from the negative power \\(m^{-1}\\), because there are no brackets around \\(3m\\).",
+              "work": "3m^{-1} = 3 \\times m^{-1}"
+            },
+            {
+              "explain": "Apply the negative index law \\(m^{-1} = \\frac{1}{m}\\).",
+              "work": "= 3 \\times \\frac{1}{m}"
+            },
+            {
+              "explain": "Multiply \\(3\\) by \\(\\frac{1}{m}\\) to form a single fraction.",
+              "work": "= \\frac{3}{m}"
+            },
+            {
+              "explain": "Verify all indices are positive.",
+              "work": "= \\frac{3}{m}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1b-ii",
+          "type": "mc",
+          "stem": "Express \\(\\frac{4n^{-2}}{3^{-1}n^2}\\) using positive indices only.",
+          "options": [
+            "\\(\\frac{4}{3n^4}\\)",
+            "\\(\\frac{12}{n^4}\\)",
+            "\\(12\\)",
+            "\\(\\frac{12}{n^2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Move \\(3^{-1}\\) from the denominator up to the numerator as \\(3^1 = 3\\), and move \\(n^{-2}\\) from the numerator down to the denominator as \\(n^2\\).",
+          "keyPoints": [
+            {
+              "text": "4n^{-2}",
+              "note": "Move \\(n^{-2}\\) to the denominator as \\(n^2\\)."
+            },
+            {
+              "text": "3^{-1}n^2",
+              "note": "Move \\(3^{-1}\\) to the numerator as \\(3^1 = 3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move each factor with a negative index across the fraction bar to make its index positive: \\(n^{-2}\\) moves down to \\(n^2\\) and \\(3^{-1}\\) moves up to \\(3^1\\).",
+              "work": "\\frac{4n^{-2}}{3^{-1}n^2} = \\frac{4 \\times 3^1}{n^2 \\times n^2}"
+            },
+            {
+              "explain": "Multiply the numerical coefficients in the numerator: \\(4 \\times 3 = 12\\).",
+              "work": "4 \\times 3 = 12"
+            },
+            {
+              "explain": "Combine the powers of \\(n\\) in the denominator by adding their indices: \\(n^2 \\times n^2 = n^{2 + 2} = n^4\\).",
+              "work": "n^2 \\times n^2 = n^4"
+            },
+            {
+              "explain": "Write the final simplified fraction with positive indices only.",
+              "work": "= \\frac{12}{n^4}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q1b-iii",
+          "type": "mc",
+          "stem": "Express \\(\\left(\\frac{24p^3}{3q^6}\\right)^{-\\frac{2}{3}}\\) using positive indices only.",
+          "options": [
+            "\\(\\frac{4p^2}{q^4}\\)",
+            "\\(\\frac{q^4}{2p^2}\\)",
+            "\\(\\frac{q^4}{4p^2}\\)",
+            "\\(\\frac{q^9}{4p^2}\\)"
+          ],
+          "answer": 2,
+          "hint": "Simplify \\(\\frac{24}{3} = 8\\) inside the brackets first, flip the fraction to make the outer exponent \\(+\\frac{2}{3}\\), then take the cube root (\\(\\frac{1}{3}\\)) and square (\\(2\\)).",
+          "keyPoints": [
+            {
+              "text": "\\frac{24p^3}{3q^6}",
+              "note": "Divide \\(24 \\div 3 = 8\\) first to get \\(\\frac{8p^3}{q^6}\\)."
+            },
+            {
+              "text": "-\\frac{2}{3}",
+              "note": "Flip the fraction to change \\(-\\frac{2}{3}\\) to \\(+\\frac{2}{3}\\), then take cube root and square."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Simplify the numerical fraction inside the brackets: \\(\\frac{24}{3} = 8\\).",
+              "work": "\\left(\\frac{24p^3}{3q^6}\\right)^{-\\frac{2}{3}} = \\left(\\frac{8p^3}{q^6}\\right)^{-\\frac{2}{3}}"
+            },
+            {
+              "explain": "Invert the fraction to make the outer exponent positive.",
+              "work": "= \\left(\\frac{q^6}{8p^3}\\right)^{\\frac{2}{3}}"
+            },
+            {
+              "explain": "Take the cube root (power \\(\\frac{1}{3}\\)) of every factor first: \\((q^6)^{\\frac{1}{3}} = q^2\\), \\(8^{\\frac{1}{3}} = 2\\), and \\((p^3)^{\\frac{1}{3}} = p\\).",
+              "work": "= \\left(\\frac{q^2}{2p}\\right)^2"
+            },
+            {
+              "explain": "Square every factor in the numerator and denominator.",
+              "work": "= \\frac{(q^2)^2}{2^2 p^2} = \\frac{q^4}{4p^2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q5a",
+          "type": "mc",
+          "stem": "Simplify \\(\\frac{(3mn^2)^{-2}}{2m^{\\frac{1}{2}}n^{\\frac{2}{3}}} \\div \\frac{9m^{-\\frac{2}{3}}}{n^{-5}}\\) using positive indices only.",
+          "options": [
+            "\\(\\frac{1}{18m^{\\frac{11}{6}}n^{\\frac{29}{3}}}\\)",
+            "\\(\\frac{m^{\\frac{11}{6}}}{162n^{\\frac{29}{3}}}\\)",
+            "\\(\\frac{1}{162m^{\\frac{19}{6}}n^{\\frac{29}{3}}}\\)",
+            "\\(\\frac{1}{162m^{\\frac{11}{6}}n^{\\frac{29}{3}}}\\)"
+          ],
+          "answer": 3,
+          "hint": "Rewrite \\((3mn^2)^{-2} = \\frac{1}{9m^2n^4}\\), simplify the second fraction to \\(\\frac{9n^5}{m^{\\frac{2}{3}}}\\), flip it to multiply, and carefully combine the fractional indices of \\(m\\) and \\(n\\).",
+          "keyPoints": [
+            {
+              "text": "(3mn^2)^{-2}",
+              "note": "Moves to the denominator as \\((3mn^2)^2 = 9m^2n^4\\)."
+            },
+            {
+              "text": "\\div \\frac{9m^{-\\frac{2}{3}}}{n^{-5}}",
+              "note": "Rewrite as \\(\\div \\frac{9n^5}{m^{\\frac{2}{3}}} = \\times \\frac{m^{\\frac{2}{3}}}{9n^5}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Move \\((3mn^2)^{-2}\\) to the denominator of the first fraction as \\((3mn^2)^2 = 9m^2n^4\\), and simplify the first fraction.",
+              "work": "\\frac{1}{2m^{\\frac{1}{2}}n^{\\frac{2}{3}} \\cdot 9m^2n^4} = \\frac{1}{18m^{\\frac{5}{2}}n^{\\frac{14}{3}}}"
+            },
+            {
+              "explain": "Rewrite the second fraction with positive indices (\\(\\frac{9n^5}{m^{\\frac{2}{3}}}\\)) and multiply by its reciprocal.",
+              "work": "\\frac{1}{18m^{\\frac{5}{2}}n^{\\frac{14}{3}}} \\times \\frac{m^{\\frac{2}{3}}}{9n^5} = \\frac{m^{\\frac{2}{3}}}{162m^{\\frac{5}{2}}n^{\\frac{14}{3}}n^5}"
+            },
+            {
+              "explain": "Combine the powers of \\(m\\) (putting the larger exponent in the denominator: \\(\\frac{5}{2} - \\frac{2}{3} = \\frac{15 - 4}{6} = \\frac{11}{6}\\)).",
+              "work": "\\frac{m^{\\frac{2}{3}}}{m^{\\frac{5}{2}}} = \\frac{1}{m^{\\frac{15}{6} - \\frac{4}{6}}} = \\frac{1}{m^{\\frac{11}{6}}}"
+            },
+            {
+              "explain": "Combine the powers of \\(n\\) in the denominator (\\(\\frac{14}{3} + 5 = \\frac{14}{3} + \\frac{15}{3} = \\frac{29}{3}\\)) to finish.",
+              "work": "= \\frac{1}{162m^{\\frac{11}{6}}n^{\\frac{29}{3}}}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     }

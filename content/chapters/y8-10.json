@@ -4553,6 +4553,235 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q3a-i",
+          "type": "mc",
+          "stem": "An F-22 Raptor fighter jet has a climb rate of \\(350\\text{ m}\\) per second. How long would it take to climb to a height of \\(15\\,000\\text{ m}\\)?",
+          "options": [
+            "\\(\\frac{150}{7}\\text{ s}\\) (\\(21\\frac{3}{7}\\text{ s}\\))",
+            "\\(\\frac{300}{7}\\text{ s}\\) (\\(42\\frac{6}{7}\\text{ s}\\))",
+            "\\(45\\text{ s}\\)",
+            "\\(52.5\\text{ s}\\)"
+          ],
+          "answer": 1,
+          "hint": "Use \\(\\text{Time} = \\frac{\\text{Distance}}{\\text{Rate}} = \\frac{15\\,000}{350}\\) and simplify the fraction.",
+          "keyPoints": [
+            {
+              "text": "350\\text{ m}\\) per second",
+              "note": "Climb rate \\(r = 350\\text{ m/s}\\)."
+            },
+            {
+              "text": "15\\,000\\text{ m}",
+              "note": "Divide \\(15\\,000\\) by \\(350\\) to find the time in seconds."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the relationship between time, height (distance), and climb rate.",
+              "work": "t = \\frac{d}{r}"
+            },
+            {
+              "explain": "Substitute \\(d = 15\\,000\\text{ m}\\) and \\(r = 350\\text{ m/s}\\).",
+              "work": "t = \\frac{15\\,000}{350}"
+            },
+            {
+              "explain": "Cancel a factor of \\(10\\), then divide numerator and denominator by \\(5\\).",
+              "work": "t = \\frac{1\\,500}{35} = \\frac{300}{7}\\text{ s}"
+            },
+            {
+              "explain": "Express as a mixed numeral (\\(300 = 42 \\times 7 + 6\\)), approximately \\(42.86\\text{ s}\\).",
+              "work": "t = \\frac{300}{7}\\text{ s} = 42\\frac{6}{7}\\text{ s}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q3a-ii",
+          "type": "mc",
+          "stem": "An F-22 Raptor has a climb rate of \\(350\\text{ m/s}\\), while a Russian PAK-FA fighter jet can climb \\(105\\,000\\text{ m}\\) in \\(5\\) minutes. Which plane has the faster rate of climb?",
+          "options": [
+            "The F-22 Raptor is faster because \\(350 > 210\\)",
+            "The Russian PAK-FA is faster because its rate is \\(21\\,000\\text{ m/s}\\)",
+            "Neither — both planes have the exact same rate of climb (\\(350\\text{ m/s}\\))",
+            "The Russian PAK-FA is faster because its rate is \\(420\\text{ m/s}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert \\(5\\) minutes into seconds first (\\(5 \\times 60 = 300\\text{ s}\\)), then divide \\(105\\,000\\text{ m}\\) by \\(300\\text{ s}\\) to compare in the same units (\\(\\text{m/s}\\))!",
+          "keyPoints": [
+            {
+              "text": "5\\) minutes",
+              "note": "Convert to seconds: \\(5 \\times 60 = 300\\text{ s}\\)."
+            },
+            {
+              "text": "105\\,000\\text{ m}",
+              "note": "Divide \\(105\\,000 \\div 300\\) to find the PAK-FA climb rate in \\(\\text{m/s}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the PAK-FA time from minutes to seconds so both jets are compared in \\(\\text{m/s}\\).",
+              "work": "5\\text{ min} = 5 \\times 60 = 300\\text{ s}"
+            },
+            {
+              "explain": "Calculate the PAK-FA climb rate by dividing distance by time.",
+              "work": "r = \\frac{105\\,000}{300} = \\frac{1\\,050}{3}"
+            },
+            {
+              "explain": "Evaluate \\(1\\,050 \\div 3 = 350\\text{ m/s}\\).",
+              "work": "r = 350\\text{ m/s}"
+            },
+            {
+              "explain": "Compare with the F-22 Raptor (\\(350\\text{ m/s}\\)): both jets have the exact same climb rate.",
+              "work": "350\\text{ m/s} = 350\\text{ m/s} \\implies \\text{same rate}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q3b-i",
+          "type": "mc",
+          "stem": "The travel graph below shows the distance of Bus A and Bus B from Sydney between 9 am and 3 pm. How far was Bus A from Bus B at 10 am?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"172\" x2=\"308\" y2=\"172\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"176\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"152\" x2=\"308\" y2=\"152\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">50</text><line x1=\"56\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">100</text><line x1=\"56\" y1=\"112\" x2=\"308\" y2=\"112\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">150</text><line x1=\"56\" y1=\"92\" x2=\"308\" y2=\"92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">200</text><line x1=\"56\" y1=\"72\" x2=\"308\" y2=\"72\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">250</text><line x1=\"56\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">300</text><line x1=\"56\" y1=\"32\" x2=\"308\" y2=\"32\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">350</text><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">9 am</text><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"98\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">10 am</text><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">11 am</text><line x1=\"182\" y1=\"32\" x2=\"182\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">12 pm</text><line x1=\"224\" y1=\"32\" x2=\"224\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"224\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">1 pm</text><line x1=\"266\" y1=\"32\" x2=\"266\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"266\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">2 pm</text><line x1=\"308\" y1=\"32\" x2=\"308\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"308\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">3 pm</text><polyline points=\"56,172 98,152 140,92 182,92 224,72 308,172\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polyline points=\"56,172 98,112 140,112 224,52 308,172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\"/><line x1=\"108\" y1=\"206\" x2=\"132\" y2=\"206\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"137\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus A</text><line x1=\"186\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6,3\"/><text x=\"215\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus B</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Distance from Sydney (km)</text></svg>"
+          },
+          "options": [
+            "\\(50\\text{ km}\\)",
+            "\\(150\\text{ km}\\)",
+            "\\(200\\text{ km}\\)",
+            "\\(100\\text{ km}\\)"
+          ],
+          "answer": 3,
+          "hint": "Locate 10 am on the horizontal axis, read the distance of Bus B (dashed) and Bus A (solid blue), and subtract them.",
+          "keyPoints": [
+            {
+              "text": "10 am",
+              "note": "At 10 am, Bus B is at \\(150\\text{ km}\\) and Bus A is at \\(50\\text{ km}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate 10 am on the horizontal time axis and move straight up to both graphs (highlighted in red).",
+              "work": "t = 10\\text{ am}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"172\" x2=\"308\" y2=\"172\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"176\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"152\" x2=\"308\" y2=\"152\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">50</text><line x1=\"56\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">100</text><line x1=\"56\" y1=\"112\" x2=\"308\" y2=\"112\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">150</text><line x1=\"56\" y1=\"92\" x2=\"308\" y2=\"92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">200</text><line x1=\"56\" y1=\"72\" x2=\"308\" y2=\"72\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">250</text><line x1=\"56\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">300</text><line x1=\"56\" y1=\"32\" x2=\"308\" y2=\"32\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">350</text><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">9 am</text><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"98\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">10 am</text><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">11 am</text><line x1=\"182\" y1=\"32\" x2=\"182\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">12 pm</text><line x1=\"224\" y1=\"32\" x2=\"224\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"224\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">1 pm</text><line x1=\"266\" y1=\"32\" x2=\"266\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"266\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">2 pm</text><line x1=\"308\" y1=\"32\" x2=\"308\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"308\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">3 pm</text><polyline points=\"56,172 98,152 140,92 182,92 224,72 308,172\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polyline points=\"56,172 98,112 140,112 224,52 308,172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\"/><line x1=\"98\" y1=\"152\" x2=\"98\" y2=\"112\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"152\" r=\"4\" fill=\"#3b82f6\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><circle cx=\"98\" cy=\"112\" r=\"4\" fill=\"#0f172a\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><rect x=\"109.5\" y=\"124.5\" width=\"45.0\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"132.0\" y=\"135.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">100 km</text><line x1=\"108\" y1=\"206\" x2=\"132\" y2=\"206\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"137\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus A</text><line x1=\"186\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6,3\"/><text x=\"215\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus B</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Distance from Sydney (km)</text></svg>"
+              }
+            },
+            {
+              "explain": "Read the distance of Bus B (black dashed line) from Sydney at 10 am.",
+              "work": "d_B = 150\\text{ km}"
+            },
+            {
+              "explain": "Read the distance of Bus A (blue solid line) from Sydney at 10 am.",
+              "work": "d_A = 50\\text{ km}"
+            },
+            {
+              "explain": "Subtract the two distances to find how far apart the buses were.",
+              "work": "150 - 50 = 100\\text{ km}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q3b-ii",
+          "type": "mc",
+          "stem": "Using the travel graph below showing Bus A and Bus B from Sydney, at what time was Bus A \\(250\\text{ km}\\) from Sydney?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"172\" x2=\"308\" y2=\"172\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"176\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"152\" x2=\"308\" y2=\"152\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">50</text><line x1=\"56\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">100</text><line x1=\"56\" y1=\"112\" x2=\"308\" y2=\"112\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">150</text><line x1=\"56\" y1=\"92\" x2=\"308\" y2=\"92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">200</text><line x1=\"56\" y1=\"72\" x2=\"308\" y2=\"72\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">250</text><line x1=\"56\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">300</text><line x1=\"56\" y1=\"32\" x2=\"308\" y2=\"32\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">350</text><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">9 am</text><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"98\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">10 am</text><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">11 am</text><line x1=\"182\" y1=\"32\" x2=\"182\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">12 pm</text><line x1=\"224\" y1=\"32\" x2=\"224\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"224\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">1 pm</text><line x1=\"266\" y1=\"32\" x2=\"266\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"266\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">2 pm</text><line x1=\"308\" y1=\"32\" x2=\"308\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"308\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">3 pm</text><polyline points=\"56,172 98,152 140,92 182,92 224,72 308,172\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polyline points=\"56,172 98,112 140,112 224,52 308,172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\"/><line x1=\"108\" y1=\"206\" x2=\"132\" y2=\"206\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"137\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus A</text><line x1=\"186\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6,3\"/><text x=\"215\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus B</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Distance from Sydney (km)</text></svg>"
+          },
+          "options": [
+            "\\(1:00\\text{ pm}\\)",
+            "\\(12:00\\text{ pm}\\)",
+            "\\(11:00\\text{ am}\\)",
+            "\\(2:00\\text{ pm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Find \\(250\\text{ km}\\) on the vertical axis, trace horizontally until you hit the solid blue line (Bus A), then drop straight down to the time axis.",
+          "keyPoints": [
+            {
+              "text": "Bus A",
+              "note": "Follow the solid blue line (not the dashed black line for Bus B)."
+            },
+            {
+              "text": "250\\text{ km}",
+              "note": "Trace across from \\(250\\) on the vertical axis to the peak of Bus A."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Locate \\(250\\text{ km}\\) on the vertical \"Distance from Sydney\" axis.",
+              "work": "d = 250\\text{ km}"
+            },
+            {
+              "explain": "Move horizontally across to the solid blue graph representing Bus A (highlighted in red).",
+              "work": "\\text{Peak of Bus A is at } 250\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"172\" x2=\"308\" y2=\"172\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"176\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"152\" x2=\"308\" y2=\"152\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">50</text><line x1=\"56\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">100</text><line x1=\"56\" y1=\"112\" x2=\"308\" y2=\"112\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">150</text><line x1=\"56\" y1=\"92\" x2=\"308\" y2=\"92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">200</text><line x1=\"56\" y1=\"72\" x2=\"308\" y2=\"72\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">250</text><line x1=\"56\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">300</text><line x1=\"56\" y1=\"32\" x2=\"308\" y2=\"32\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">350</text><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">9 am</text><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"98\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">10 am</text><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">11 am</text><line x1=\"182\" y1=\"32\" x2=\"182\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">12 pm</text><line x1=\"224\" y1=\"32\" x2=\"224\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"224\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">1 pm</text><line x1=\"266\" y1=\"32\" x2=\"266\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"266\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">2 pm</text><line x1=\"308\" y1=\"32\" x2=\"308\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"308\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">3 pm</text><polyline points=\"56,172 98,152 140,92 182,92 224,72 308,172\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polyline points=\"56,172 98,112 140,112 224,52 308,172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\"/><line x1=\"56\" y1=\"72\" x2=\"224\" y2=\"72\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><line x1=\"224\" y1=\"72\" x2=\"224\" y2=\"172\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><circle cx=\"224\" cy=\"72\" r=\"5\" fill=\"#dc2626\"/><rect x=\"226.4\" y=\"52.5\" width=\"51.1\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"252.0\" y=\"63.7\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11\" fill=\"#b91c1c\">1:00 pm</text><line x1=\"108\" y1=\"206\" x2=\"132\" y2=\"206\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"137\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus A</text><line x1=\"186\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6,3\"/><text x=\"215\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus B</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Distance from Sydney (km)</text></svg>"
+              }
+            },
+            {
+              "explain": "Follow the vertical gridline straight down from that point to the time axis.",
+              "work": "t = 1:00\\text{ pm}"
+            },
+            {
+              "explain": "Therefore, Bus A was \\(250\\text{ km}\\) from Sydney at \\(1:00\\text{ pm}\\).",
+              "work": "\\text{Answer: } 1:00\\text{ pm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q3b-iii",
+          "type": "mc",
+          "stem": "Using the travel graph below, calculate the average speed of Bus B for the whole day (from 9 am to 3 pm), correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"172\" x2=\"308\" y2=\"172\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"176\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"152\" x2=\"308\" y2=\"152\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">50</text><line x1=\"56\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">100</text><line x1=\"56\" y1=\"112\" x2=\"308\" y2=\"112\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">150</text><line x1=\"56\" y1=\"92\" x2=\"308\" y2=\"92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">200</text><line x1=\"56\" y1=\"72\" x2=\"308\" y2=\"72\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">250</text><line x1=\"56\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">300</text><line x1=\"56\" y1=\"32\" x2=\"308\" y2=\"32\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">350</text><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">9 am</text><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"98\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">10 am</text><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">11 am</text><line x1=\"182\" y1=\"32\" x2=\"182\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">12 pm</text><line x1=\"224\" y1=\"32\" x2=\"224\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"224\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">1 pm</text><line x1=\"266\" y1=\"32\" x2=\"266\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"266\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">2 pm</text><line x1=\"308\" y1=\"32\" x2=\"308\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"308\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">3 pm</text><polyline points=\"56,172 98,152 140,92 182,92 224,72 308,172\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polyline points=\"56,172 98,112 140,112 224,52 308,172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\"/><line x1=\"108\" y1=\"206\" x2=\"132\" y2=\"206\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"137\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus A</text><line x1=\"186\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6,3\"/><text x=\"215\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus B</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Distance from Sydney (km)</text></svg>"
+          },
+          "options": [
+            "\\(50.0\\text{ km/h}\\)",
+            "\\(100.0\\text{ km/h}\\)",
+            "\\(120.0\\text{ km/h}\\)",
+            "\\(75.0\\text{ km/h}\\)"
+          ],
+          "answer": 1,
+          "hint": "Total distance travelled by Bus B includes BOTH the outward journey (\\(300\\text{ km}\\)) AND the return journey back to Sydney (\\(300\\text{ km}\\))! Divide total distance by total time (\\(6\\text{ h}\\)).",
+          "keyPoints": [
+            {
+              "text": "average speed of Bus B",
+              "note": "Average speed \\(= \\frac{\\text{total distance}}{\\text{total time}}\\)."
+            },
+            {
+              "text": "whole day",
+              "note": "From 9 am to 3 pm is \\(6\\) hours, including the 1-hour rest stop."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Trace Bus B (black dashed line) from 9 am to 1 pm: it travels out to a maximum distance of \\(300\\text{ km}\\) from Sydney (highlighted in green).",
+              "work": "d_1 = 300\\text{ km}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"65%\" height=\"auto\" style=\"max-width:442px;display:block;margin:0 auto;\"><line x1=\"56\" y1=\"172\" x2=\"308\" y2=\"172\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"176\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">0</text><line x1=\"56\" y1=\"152\" x2=\"308\" y2=\"152\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"156\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">50</text><line x1=\"56\" y1=\"132\" x2=\"308\" y2=\"132\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"136\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">100</text><line x1=\"56\" y1=\"112\" x2=\"308\" y2=\"112\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"116\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">150</text><line x1=\"56\" y1=\"92\" x2=\"308\" y2=\"92\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"96\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">200</text><line x1=\"56\" y1=\"72\" x2=\"308\" y2=\"72\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"76\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">250</text><line x1=\"56\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"56\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">300</text><line x1=\"56\" y1=\"32\" x2=\"308\" y2=\"32\" stroke=\"#93c5fd\" stroke-width=\"1\"/><text x=\"49\" y=\"36\" text-anchor=\"end\" font-family=\"KaTeX_Main, serif\" font-size=\"10.5\" fill=\"#334155\">350</text><line x1=\"56\" y1=\"32\" x2=\"56\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">9 am</text><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"98\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">10 am</text><line x1=\"140\" y1=\"32\" x2=\"140\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"140\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">11 am</text><line x1=\"182\" y1=\"32\" x2=\"182\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">12 pm</text><line x1=\"224\" y1=\"32\" x2=\"224\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"224\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">1 pm</text><line x1=\"266\" y1=\"32\" x2=\"266\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"266\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">2 pm</text><line x1=\"308\" y1=\"32\" x2=\"308\" y2=\"172\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"308\" y=\"186\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"10\" fill=\"#334155\">3 pm</text><polyline points=\"56,172 98,152 140,92 182,92 224,72 308,172\" fill=\"none\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><polyline points=\"56,172 98,112 140,112 224,52 308,172\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"7,4\"/><circle cx=\"224\" cy=\"52\" r=\"5\" fill=\"#15803d\"/><rect x=\"120.5\" y=\"58.8\" width=\"72.7\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"156.8\" y=\"69.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#15803d\">+300 km out</text><rect x=\"230.9\" y=\"80.8\" width=\"78.6\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#16a34a\" stroke-width=\"1\"/><text x=\"270.2\" y=\"91.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#15803d\">+300 km back</text><line x1=\"108\" y1=\"206\" x2=\"132\" y2=\"206\" stroke=\"#3b82f6\" stroke-width=\"2.4\"/><text x=\"137\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus A</text><line x1=\"186\" y1=\"206\" x2=\"210\" y2=\"206\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-dasharray=\"6,3\"/><text x=\"215\" y=\"210\" font-family=\"Arial, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Bus B</text><text x=\"16\" y=\"102\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f172a\" transform=\"rotate(-90 16 102)\">Distance from Sydney (km)</text></svg>"
+              }
+            },
+            {
+              "explain": "From 1 pm to 3 pm, Bus B returns all the way back to Sydney (\\(0\\text{ km}\\)), covering another \\(300\\text{ km}\\).",
+              "work": "d = 300 + 300 = 600\\text{ km}"
+            },
+            {
+              "explain": "Find the total elapsed time for the whole day from 9 am to 3 pm.",
+              "work": "t = 6\\text{ hours}"
+            },
+            {
+              "explain": "Divide total distance by total time to get the average speed.",
+              "work": "v = \\frac{600}{6} = 100.0\\text{ km/h}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8526,6 +8755,58 @@
             {
               "explain": "Evaluate the division.",
               "work": "20\\text{ times further}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q5b",
+          "type": "mc",
+          "stem": "Runner A and Runner B run towards each other on a \\(400\\text{ m}\\) circular track from opposite ends (\\(200\\text{ m}\\) apart). They start running at speeds in the ratio \\(2 : 3\\). After they cross each other, Runner A keeps the same speed while Runner B runs even faster so that they meet for the second time at the starting point of either A or B. Find the ratio of Runner B's starting speed to final speed.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 220\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><circle cx=\"125\" cy=\"112\" r=\"74\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"112\" r=\"60\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"112\" r=\"2.5\" fill=\"#0f172a\"/><line x1=\"125\" y1=\"38\" x2=\"125\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"172\" x2=\"125\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"92.0\" y=\"16.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"27.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">A (start)</text><rect x=\"92.0\" y=\"193.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"204.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">B (start)</text><rect x=\"15.9\" y=\"38.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">400 m</text></svg>"
+          },
+          "options": [
+            "\\(9 : 14\\)",
+            "\\(3 : 7\\)",
+            "\\(2 : 3\\)",
+            "\\(9 : 16\\)"
+          ],
+          "answer": 0,
+          "hint": "At the first crossing (\\(200\\text{ m}\\) total in ratio \\(2:3\\)), A has run \\(80\\text{ m}\\) and B has run \\(120\\text{ m}\\). Because B is even faster after crossing, they must meet at B's starting point (A runs \\(120\\text{ m}\\), B runs \\(280\\text{ m}\\))! Compare how far B WOULD have run at old speed (\\(180\\text{ m}\\)) vs new speed (\\(280\\text{ m}\\)).",
+          "keyPoints": [
+            {
+              "text": "ratio \\(2 : 3\\)",
+              "note": "They split the initial \\(200\\text{ m}\\) in ratio \\(2 : 3\\): A runs \\(80\\text{ m}\\), B runs \\(120\\text{ m}\\)."
+            },
+            {
+              "text": "starting point of either A or B",
+              "note": "Since B runs faster than A, they can only meet at B's start (A runs \\(120\\text{ m}\\), B runs \\(280\\text{ m}\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Initially A and B are \\(200\\text{ m}\\) apart and run toward each other in speed ratio \\(2 : 3\\). Divide \\(200\\text{ m}\\) into \\(2 + 3 = 5\\) parts (\\(40\\text{ m}\\) each): at the first meeting (green dot), A has run \\(80\\text{ m}\\) (blue) and B has run \\(120\\text{ m}\\) (red).",
+              "work": "d_A = \\frac{2}{5} \\times 200 = 80\\text{ m}, \\quad d_B = \\frac{3}{5} \\times 200 = 120\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 220\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><circle cx=\"125\" cy=\"112\" r=\"74\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"112\" r=\"60\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"112\" r=\"2.5\" fill=\"#0f172a\"/><line x1=\"125\" y1=\"38\" x2=\"125\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"172\" x2=\"125\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"92.0\" y=\"16.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"27.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">A (start)</text><rect x=\"92.0\" y=\"193.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"204.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">B (start)</text><rect x=\"15.9\" y=\"38.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">400 m</text><path d=\"M 125,45 A 67,67 0 0,1 188.7,91.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M 125,179 A 67,67 0 0,0 188.7,91.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\"/><circle cx=\"188.7\" cy=\"91.3\" r=\"5\" fill=\"#15803d\"/><rect x=\"169.4\" y=\"50.8\" width=\"49.2\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"194.0\" y=\"61.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">A: 80 m</text><rect x=\"172.5\" y=\"144.8\" width=\"55.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"200.0\" y=\"155.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b91c1c\">B: 120 m</text></svg>"
+              }
+            },
+            {
+              "explain": "After crossing, B runs even faster than A, so B must cover MORE distance than A before the second meeting. To meet at A's start, A would run \\(320\\text{ m}\\) vs B's \\(80\\text{ m}\\) (impossible); therefore they MUST meet at B's starting point, where A runs \\(120\\text{ m}\\) (blue) and B runs \\(280\\text{ m}\\) (amber).",
+              "work": "d_A = 120\\text{ m}, \\quad d_B = 400 - 120 = 280\\text{ m}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 220\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><circle cx=\"125\" cy=\"112\" r=\"74\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"112\" r=\"60\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"112\" r=\"2.5\" fill=\"#0f172a\"/><line x1=\"125\" y1=\"38\" x2=\"125\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"125\" y1=\"172\" x2=\"125\" y2=\"186\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"92.0\" y=\"16.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"27.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">A (start)</text><rect x=\"92.0\" y=\"193.3\" width=\"66.0\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"125.0\" y=\"204.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">B (start)</text><rect x=\"15.9\" y=\"38.3\" width=\"40.2\" height=\"15.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"36.0\" y=\"49.9\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"11.5\" fill=\"#1e293b\">400 m</text><path d=\"M 188.7,91.3 A 67,67 0 0,1 125,179\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M 188.7,91.3 A 67,67 0 1,0 125,179\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"4\"/><circle cx=\"125\" cy=\"179\" r=\"5\" fill=\"#15803d\"/><rect x=\"172.5\" y=\"144.8\" width=\"55.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"200.0\" y=\"155.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#1d4ed8\">A: 120 m</text><rect x=\"14.5\" y=\"126.8\" width=\"55.0\" height=\"14.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\" stroke=\"#d97706\" stroke-width=\"1\"/><text x=\"42.0\" y=\"137.6\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"10.5\" fill=\"#b45309\">B: 280 m</text></svg>"
+              }
+            },
+            {
+              "explain": "Find how far B WOULD have travelled in that same time at B's original speed (when A runs \\(120\\text{ m}\\) at ratio \\(2 : 3\\)).",
+              "work": "d_0 = 120 \\times \\frac{3}{2} = 180\\text{ m}"
+            },
+            {
+              "explain": "Over the same time interval, speed is directly proportional to distance, so simplify \\(180 : 280\\) by dividing by \\(20\\).",
+              "work": "180 : 280 = 9 : 14"
             }
           ],
           "timeLimit": 60,

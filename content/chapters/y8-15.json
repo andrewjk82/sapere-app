@@ -2440,6 +2440,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2a-iii",
+          "type": "mc",
+          "stem": "Calculate the shaded area of the square shown below whose diagonal has length \\(4\\text{ cm}\\), correct to 1 decimal place.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 175\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><rect x=\"42\" y=\"24\" width=\"106\" height=\"106\" fill=\"#8c8c8c\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"42\" y1=\"130\" x2=\"148\" y2=\"24\" stroke=\"#ffffff\" stroke-width=\"1.8\"/><rect x=\"42\" y=\"24\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"137\" y=\"119\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"95.0\" y1=\"19.0\" x2=\"95.0\" y2=\"29.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"153.0\" y1=\"77.0\" x2=\"143.0\" y2=\"77.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"125.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"47.0\" y1=\"77.0\" x2=\"37.0\" y2=\"77.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"89.0\" y=\"82.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"107.0\" y=\"95.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">4 cm</text></svg>"
+          },
+          "options": [
+            "\\(16.0\\text{ cm}^2\\)",
+            "\\(8.0\\text{ cm}^2\\)",
+            "\\(4.0\\text{ cm}^2\\)",
+            "\\(11.3\\text{ cm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Let the side of the square be \\(a\\). By Pythagoras' theorem on half the square, \\(a^2 + a^2 = 4^2\\), so \\(2a^2 = 16\\) — and the area of the square is simply \\(a^2\\)!",
+          "keyPoints": [
+            {
+              "text": "square",
+              "note": "All four sides have equal length \\(a\\) and meet at \\(90^\\circ\\), so the area is \\(A = a^2\\)."
+            },
+            {
+              "text": "diagonal has length \\(4\\text{ cm}\\)",
+              "note": "Pythagoras' theorem gives \\(a^2 + a^2 = 4^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the side length of the square be \\(a\\). Look at the upper-left right-angled triangle (highlighted in red) with legs \\(a, a\\) and hypotenuse \\(4\\text{ cm}\\).",
+              "work": "a^2 + a^2 = 4^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 175\" width=\"65%\" height=\"auto\" style=\"max-width:247px;display:block;margin:0 auto;\"><rect x=\"42\" y=\"24\" width=\"106\" height=\"106\" fill=\"rgba(37,99,235,0.12)\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"42,24 148,24 42,130\" fill=\"rgba(239,68,68,0.22)\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"42\" y1=\"130\" x2=\"148\" y2=\"24\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><rect x=\"42\" y=\"24\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"137\" y=\"119\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"95.0\" y1=\"19.0\" x2=\"95.0\" y2=\"29.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"153.0\" y1=\"77.0\" x2=\"143.0\" y2=\"77.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"95.0\" y1=\"125.0\" x2=\"95.0\" y2=\"135.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"47.0\" y1=\"77.0\" x2=\"37.0\" y2=\"77.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"89.0\" y=\"82.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"107.0\" y=\"95.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">4 cm</text><rect x=\"87.5\" y=\"4.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"95.0\" y=\"17.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">a</text><rect x=\"20.5\" y=\"68.8\" width=\"15.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"28.0\" y=\"81.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#b91c1c\">a</text></svg>"
+              }
+            },
+            {
+              "explain": "Combine like terms on the left and square \\(4\\) on the right.",
+              "work": "2a^2 = 16"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) to find \\(a^2\\).",
+              "work": "a^2 = \\frac{16}{2} = 8"
+            },
+            {
+              "explain": "Since the area of a square of side \\(a\\) is \\(A = a^2\\), the shaded area is exactly \\(8.0\\text{ cm}^2\\).",
+              "work": "A = a^2 = 8.0\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5519,6 +5568,55 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2b-ii",
+          "type": "mc",
+          "stem": "Find the volume of the trapezoidal prism shown below (trapezium parallel sides \\(2\\text{ cm}\\) and \\(4\\text{ cm}\\), perpendicular height \\(3\\text{ cm}\\), prism length \\(6\\text{ cm}\\)).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"52,82 104,82 212,26 160,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"104,82 212,26 256,98 148,154\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"52,82 104,82 148,154 52,154\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><rect x=\"52\" y=\"143\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"168.0\" y=\"5.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"186.0\" y=\"18.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"230.0\" y=\"47.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"248.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x cm</text><rect x=\"12.0\" y=\"109.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"30.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3 cm</text><rect x=\"82.0\" y=\"160.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"173.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">4 cm</text><rect x=\"198.0\" y=\"129.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(72\\text{ cm}^3\\)",
+            "\\(108\\text{ cm}^3\\)",
+            "\\(36\\text{ cm}^3\\)",
+            "\\(54\\text{ cm}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "First calculate the area of the front trapezoidal cross-section \\(A = \\frac{1}{2}(a + b)h\\), then multiply by the prism length \\(6\\text{ cm}\\).",
+          "keyPoints": [
+            {
+              "text": "parallel sides \\(2\\text{ cm}\\) and \\(4\\text{ cm}\\)",
+              "note": "Trapezium area is \\(\\frac{1}{2}(2 + 4) \\times 3 = 9\\text{ cm}^2\\)."
+            },
+            {
+              "text": "prism length \\(6\\text{ cm}\\)",
+              "note": "Multiply cross-sectional area by \\(6\\text{ cm}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the area \\(A\\) of the trapezoidal cross-section (highlighted in green) using \\(A = \\frac{1}{2}(a + b)h\\) with \\(a = 2\\), \\(b = 4\\), \\(h = 3\\).",
+              "work": "A = \\frac{1}{2}(2 + 4) \\times 3 = \\frac{1}{2}(6)(3) = 9\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"52,82 104,82 212,26 160,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"104,82 212,26 256,98 148,154\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"52,82 104,82 148,154 52,154\" fill=\"rgba(22,163,74,0.24)\" stroke=\"#15803d\" stroke-width=\"2.4\"/><rect x=\"52\" y=\"143\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"168.0\" y=\"5.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"186.0\" y=\"18.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"230.0\" y=\"47.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"248.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x cm</text><rect x=\"12.0\" y=\"109.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"30.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3 cm</text><rect x=\"82.0\" y=\"160.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"173.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">4 cm</text><rect x=\"198.0\" y=\"129.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write the prism volume formula \\(V = A \\times L\\), where \\(L = 6\\text{ cm}\\) is the length of the prism.",
+              "work": "V = A \\times L"
+            },
+            {
+              "explain": "Substitute \\(A = 9\\) and \\(L = 6\\).",
+              "work": "V = 9 \\times 6"
+            },
+            {
+              "explain": "Compute the volume with cubic centimetre units.",
+              "work": "V = 54\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7450,6 +7548,94 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2b-iii",
+          "type": "mc",
+          "stem": "Find the surface area of the trapezoidal prism shown below (trapezium sides \\(2\\text{ cm}, 3\\text{ cm}, 4\\text{ cm}, \\sqrt{13}\\text{ cm}\\), cross-sectional area \\(9\\text{ cm}^2\\), prism length \\(6\\text{ cm}\\)), to the nearest square centimetre.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"52,82 104,82 212,26 160,26\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"104,82 212,26 256,98 148,154\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"52,82 104,82 148,154 52,154\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><rect x=\"52\" y=\"143\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"168.0\" y=\"5.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"186.0\" y=\"18.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"230.0\" y=\"47.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"248.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x cm</text><rect x=\"12.0\" y=\"109.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"30.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3 cm</text><rect x=\"82.0\" y=\"160.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"173.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">4 cm</text><rect x=\"198.0\" y=\"129.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">6 cm</text></svg>"
+          },
+          "options": [
+            "\\(94\\text{ cm}^2\\)",
+            "\\(85\\text{ cm}^2\\)",
+            "\\(72\\text{ cm}^2\\)",
+            "\\(93\\text{ cm}^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Add the two trapezoidal ends (\\(2 \\times 9 = 18\\text{ cm}^2\\)) and all four rectangular side faces (each of length \\(6\\text{ cm}\\): widths \\(2, 3, 4,\\) and \\(\\sqrt{13}\\)).",
+          "keyPoints": [
+            {
+              "text": "surface area",
+              "note": "Sum \\(2\\) trapezoidal ends plus \\(4\\) rectangular faces."
+            },
+            {
+              "text": "nearest square centimetre",
+              "note": "Keep \\(\\sqrt{13} \\approx 3.6056\\) unrounded until the final step."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the combined area of the two identical trapezoidal end faces.",
+              "work": "A_1 = 2 \\times 9 = 18\\text{ cm}^2"
+            },
+            {
+              "explain": "Find the area of the three straight rectangular faces (top \\(2 \\times 6\\), back \\(3 \\times 6\\), bottom \\(4 \\times 6\\), highlighted in blue/amber).",
+              "work": "A_2 = (2 \\times 6) + (3 \\times 6) + (4 \\times 6) = 12 + 18 + 24 = 54\\text{ cm}^2",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 190\" width=\"65%\" height=\"auto\" style=\"max-width:403px;display:block;margin:0 auto;\"><polygon points=\"52,82 104,82 212,26 160,26\" fill=\"rgba(37,99,235,0.16)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"104,82 212,26 256,98 148,154\" fill=\"rgba(245,158,11,0.22)\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"52,82 104,82 148,154 52,154\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.7\"/><rect x=\"52\" y=\"143\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><rect x=\"168.0\" y=\"5.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"186.0\" y=\"18.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">2 cm</text><rect x=\"230.0\" y=\"47.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"248.0\" y=\"60.3\" text-anchor=\"middle\" font-family=\"KaTeX_Math, Times New Roman, serif\" font-style=\"italic\" font-weight=\"700\" font-size=\"12.5\" fill=\"#0f172a\">x cm</text><rect x=\"12.0\" y=\"109.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"30.0\" y=\"122.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">3 cm</text><rect x=\"82.0\" y=\"160.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"100.0\" y=\"173.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1e293b\">4 cm</text><rect x=\"198.0\" y=\"129.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.93\"/><text x=\"216.0\" y=\"142.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, Times New Roman, serif\" font-style=\"normal\" font-weight=\"700\" font-size=\"12.5\" fill=\"#1d4ed8\">6 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Calculate the area of the slanted rectangular face with width \\(\\sqrt{13}\\text{ cm}\\) and length \\(6\\text{ cm}\\).",
+              "work": "A_3 = 6\\sqrt{13} \\approx 21.6333\\text{ cm}^2"
+            },
+            {
+              "explain": "Sum all faces and round to the nearest square centimetre.",
+              "work": "SA = 18 + 54 + 21.6333 = 93.6333\\ldots \\approx 94\\text{ cm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2d",
+          "type": "mc",
+          "stem": "If the surface area of a cube is \\(216\\text{ cm}^2\\), what is its volume?",
+          "options": [
+            "\\(216\\text{ cm}^3\\)",
+            "\\(36\\text{ cm}^3\\)",
+            "\\(1\\,296\\text{ cm}^3\\)",
+            "\\(108\\text{ cm}^3\\)"
+          ],
+          "answer": 0,
+          "hint": "A cube has \\(6\\) identical square faces, so \\(6a^2 = 216\\). Divide by \\(6\\) to find \\(a^2\\), take the square root to get the side length \\(a\\), then compute \\(V = a^3\\).",
+          "keyPoints": [
+            {
+              "text": "surface area of a cube is \\(216\\text{ cm}^2\\)",
+              "note": "A cube has \\(6\\) equal square faces, so \\(6a^2 = 216\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "A cube has \\(6\\) identical square faces of area \\(a^2\\) each. Set \\(6a^2 = 216\\) and divide by \\(6\\).",
+              "work": "6a^2 = 216 \\implies a^2 = \\frac{216}{6} = 36\\text{ cm}^2"
+            },
+            {
+              "explain": "Take the positive square root to find the edge length \\(a\\) of the cube.",
+              "work": "a = \\sqrt{36} = 6\\text{ cm}"
+            },
+            {
+              "explain": "Use the cube volume formula \\(V = a^3\\) with \\(a = 6\\text{ cm}\\).",
+              "work": "V = 6^3 = 6 \\times 6 \\times 6"
+            },
+            {
+              "explain": "Evaluate \\(36 \\times 6 = 216\\) and write cubic centimetres.",
+              "work": "V = 216\\text{ cm}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8959,6 +9145,123 @@
             {
               "explain": "Round to the nearest whole litre.",
               "work": "C \\approx 230\\,907\\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2c-i",
+          "type": "mc",
+          "stem": "Convert \\(3\\text{ cm}^2\\) to square millimetres (\\(\\text{mm}^2\\)).",
+          "options": [
+            "\\(30\\text{ mm}^2\\)",
+            "\\(300\\text{ mm}^2\\)",
+            "\\(3\\,000\\text{ mm}^2\\)",
+            "\\(0.03\\text{ mm}^2\\)"
+          ],
+          "answer": 1,
+          "hint": "Since \\(1\\text{ cm} = 10\\text{ mm}\\), for area you SQUARE the factor: \\(1\\text{ cm}^2 = 10^2\\text{ mm}^2 = 100\\text{ mm}^2\\).",
+          "keyPoints": [
+            {
+              "text": "3\\text{ cm}^2",
+              "note": "Multiply by \\(10^2 = 100\\) to convert \\(\\text{cm}^2\\) to \\(\\text{mm}^2\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion \\(1\\text{ cm} = 10\\text{ mm}\\).",
+              "work": "1\\text{ cm} = 10\\text{ mm}"
+            },
+            {
+              "explain": "Square both sides to get the area conversion factor.",
+              "work": "1\\text{ cm}^2 = 10^2\\text{ mm}^2 = 100\\text{ mm}^2"
+            },
+            {
+              "explain": "Multiply \\(3\\) by \\(100\\).",
+              "work": "3\\text{ cm}^2 = 3 \\times 100\\text{ mm}^2"
+            },
+            {
+              "explain": "State the converted area.",
+              "work": "= 300\\text{ mm}^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2c-ii",
+          "type": "mc",
+          "stem": "Convert \\(30\\text{ m}^3\\) to cubic kilometres (\\(\\text{km}^3\\)).",
+          "options": [
+            "\\(3 \\times 10^{-2}\\text{ km}^3\\)",
+            "\\(3 \\times 10^{-5}\\text{ km}^3\\)",
+            "\\(3 \\times 10^{-8}\\text{ km}^3\\)",
+            "\\(3 \\times 10^{-9}\\text{ km}^3\\)"
+          ],
+          "answer": 2,
+          "hint": "Since \\(1\\text{ km} = 1\\,000\\text{ m} = 10^3\\text{ m}\\), cube the factor: \\(1\\text{ km}^3 = (10^3)^3 = 10^9\\text{ m}^3\\). Divide \\(30\\) by \\(10^9\\).",
+          "keyPoints": [
+            {
+              "text": "30\\text{ m}^3",
+              "note": "Divide by \\(1000^3 = 10^9\\): \\(30 \\div 10^9 = 3 \\times 10^{-8}\\text{ km}^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the linear conversion between metres and kilometres.",
+              "work": "1\\text{ km} = 1\\,000\\text{ m} = 10^3\\text{ m}"
+            },
+            {
+              "explain": "Cube both sides to find how many cubic metres make \\(1\\text{ km}^3\\).",
+              "work": "1\\text{ km}^3 = (10^3)^3\\text{ m}^3 = 10^9\\text{ m}^3"
+            },
+            {
+              "explain": "Divide \\(30\\text{ m}^3\\) by \\(10^9\\).",
+              "work": "30 \\div 10^9 = 30 \\times 10^{-9}"
+            },
+            {
+              "explain": "Write in scientific notation (\\(30 \\times 10^{-9} = 3 \\times 10^1 \\times 10^{-9} = 3 \\times 10^{-8}\\), or \\(0.00000003\\text{ km}^3\\)).",
+              "work": "= 3 \\times 10^{-8}\\text{ km}^3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs15-y8-t3-q2c-iii",
+          "type": "mc",
+          "stem": "Convert \\(5\\text{ kL}\\) to cubic metres (\\(\\text{m}^3\\)).",
+          "options": [
+            "\\(5\\,000\\text{ m}^3\\)",
+            "\\(0.005\\text{ m}^3\\)",
+            "\\(50\\text{ m}^3\\)",
+            "\\(5\\text{ m}^3\\)"
+          ],
+          "answer": 3,
+          "hint": "Remember that \\(1\\text{ kL} = 1\\,000\\text{ L} = 1\\text{ m}^3\\), so kilolitres and cubic metres are equal one-to-one!",
+          "keyPoints": [
+            {
+              "text": "5\\text{ kL}",
+              "note": "\\(1\\text{ kL} = 1\\,000\\text{ L} = 1\\text{ m}^3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(5\\text{ kL}\\) to litres using \\(1\\text{ kL} = 1\\,000\\text{ L}\\).",
+              "work": "5\\text{ kL} = 5\\,000\\text{ L}"
+            },
+            {
+              "explain": "Recall the capacity-to-volume identity \\(1\\,000\\text{ L} = 1\\text{ m}^3\\).",
+              "work": "1\\,000\\text{ L} = 1\\text{ m}^3"
+            },
+            {
+              "explain": "Divide \\(5\\,000\\text{ L}\\) by \\(1\\,000\\) to convert to cubic metres.",
+              "work": "\\frac{5\\,000}{1\\,000} = 5\\text{ m}^3"
+            },
+            {
+              "explain": "State the final converted volume.",
+              "work": "= 5\\text{ m}^3"
             }
           ],
           "timeLimit": 60,
