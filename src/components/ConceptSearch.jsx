@@ -18,9 +18,9 @@ export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
   useEffect(() => {
     const word = cleanQuery(q);
     if (!typed || hits.length || word.length < 3 || seen.current.has(word)) return undefined;
-    const t = setTimeout(() => { seen.current.add(word); queueMiss(word); }, 1500);
+    const t = setTimeout(() => { seen.current.add(word); queueMiss(user?.uid, word); }, 1500);
     return () => clearTimeout(t);
-  }, [q, typed, hits.length]);
+  }, [q, typed, hits.length, user?.uid]);
   useEffect(() => {
     const uid = user?.uid;
     const onHide = () => { if (document.visibilityState === 'hidden') flushMisses(uid, stored); };
