@@ -54,7 +54,7 @@ export function searchConcepts(query, yearLevel = '', limit = 5) {
 
 // ── Tap-a-word support (question text) ─────────────────────────────────────
 // Words that are ordinary English as often as maths — never underline these in a question.
-const STOP_TERMS = new Set(['term', 'base', 'power', 'range', 'mean', 'mode', 'series', 'limit', 'period', 'rate', 'index', 'origin', 'angle', 'scalar', 'integer', 'decimal', 'estimate', 'simplify', 'expand', 'substitute', 'maximum', 'minimum', 'function']);
+const STOP_TERMS = new Set(['term', 'base', 'power', 'range', 'mean', 'mode', 'series', 'limit', 'period', 'rate', 'index', 'origin', 'angle', 'scalar', 'integer', 'decimal', 'estimate', 'simplify', 'expand', 'substitute', 'maximum', 'minimum', 'function', 'rise', 'unit', 'data', 'pattern', 'element', 'union', 'deposit', 'salary', 'wage', 'commission', 'sample', 'population', 'sequence', 'bias', 'capacity', 'face', 'edge', 'segment', 'positive', 'negative', 'survey', 'overtime', 'evaluate', 'determine', 'hence', 'justify', 'principal', 'fixed cost', 'intersection', 'complement', 'surface', 'sphere']);
 let TAP_RE = null;
 function tapRegex() {
   if (TAP_RE) return TAP_RE;
