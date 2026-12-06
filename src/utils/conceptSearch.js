@@ -1,15 +1,18 @@
 import KEY_CONCEPTS from '../data/keyConceptsData';
+import GLOSSARY_EXTRA from '../data/glossaryExtra';
 
 // Glossary built from KEY_CONCEPTS ("Term — definition — example"). Client-only, zero Firebase.
 let INDEX = null;
 function build() {
   const seen = new Set();
   INDEX = [];
-  for (const [level, list] of Object.entries(KEY_CONCEPTS)) {
+  // Hand-written glossary first; it wins over generic key-concept entries with the same term + level.
+  const sources = [...Object.entries(GLOSSARY_EXTRA), ...Object.entries(KEY_CONCEPTS)];
+  for (const [level, list] of sources) {
     for (const raw of list) {
       const [term, def, ...ex] = String(raw).split(' — ');
       if (!term || !def) continue;
-      const key = `${term.toLowerCase()}|${def.toLowerCase()}`;
+      const key = `${level}|${term.toLowerCase().replace(/['’]/g, '')}`;
       if (seen.has(key)) continue;
       seen.add(key);
       INDEX.push({ term, def, example: ex.join(' — '), level, t: term.toLowerCase(), d: def.toLowerCase() });
