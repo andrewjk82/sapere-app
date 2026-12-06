@@ -1,5 +1,4 @@
 import Face from './hero/Face';
-import ConceptSearch from './ConceptSearch';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle } from 'lucide-react';
@@ -61,7 +60,6 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
   const { user, isAdmin } = useAuth();
   const { showToast } = useToast();
   const { profile } = useProfile();
-  const [askOpen, setAskOpen] = useState(false);
   const [studyRoomOn, setStudyRoomOn] = useState(false);
   const [showScheduleModal, setShowScheduleModal] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -517,20 +515,9 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       >
         {!isAdmin && (
           <header style={{ display: 'flex', alignItems: 'center', gap: isMobile ? '12px' : '24px', margin: isMobile ? '0 0 12px' : '0 0 24px' }}>
-            <div style={{ position: 'relative', flexShrink: 0 }}>
-              <button type="button" onClick={() => setAskOpen((v) => !v)} aria-label="Ask your hero a maths word" aria-expanded={askOpen} style={{ padding: 0, border: 0, background: 'none', cursor: 'pointer', display: 'block' }}>
-                <span aria-hidden="true" style={{ width: isMobile ? 56 : 128, height: isMobile ? 56 : 128, overflow: 'hidden', borderRadius: isMobile ? '18px' : '28px', boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
-                  <Face hero={profile?.avatar} />
-                </span>
-                {!askOpen && <span style={{ position: 'absolute', top: -6, right: -6, background: '#fff', border: '2px solid #e2e8f0', borderRadius: 999, padding: '2px 8px', fontWeight: 800, fontSize: '0.8rem', color: '#4f46e5', boxShadow: '0 4px 10px rgba(15,23,42,0.12)' }}>?</span>}
-              </button>
-              {askOpen && (
-                <div style={{ position: 'absolute', zIndex: 60, top: '100%', left: 0, marginTop: 10, width: isMobile ? 'min(88vw, 340px)' : 420, background: '#fff', border: '2px solid #c7d2fe', borderRadius: 20, padding: 12, boxShadow: '0 16px 40px rgba(15,23,42,0.2)' }}>
-                  <div style={{ fontWeight: 800, color: '#4338ca', fontSize: '0.85rem', marginBottom: 8 }}>Ask me a maths word!</div>
-                  <ConceptSearch yearLevel={profile?.year || ''} autoFocus />
-                </div>
-              )}
-            </div>
+            <span aria-hidden="true" style={{ width: isMobile ? 56 : 128, height: isMobile ? 56 : 128, overflow: 'hidden', borderRadius: isMobile ? '18px' : '28px', flexShrink: 0, boxShadow: '0 10px 30px rgba(15,23,42,0.15)', display: 'block' }}>
+              <Face hero={profile?.avatar} />
+            </span>
             <div style={{ minWidth: 0 }}>
               <div style={{ fontSize: isMobile ? '0.65rem' : '0.85rem', fontWeight: 700, letterSpacing: isMobile ? '0.08em' : '0.14em', textTransform: 'uppercase', color: '#475569', whiteSpace: 'nowrap' }}>{getGreeting()}</div>
               <h1 style={{ fontFamily: "'Poppins', sans-serif", fontSize: isMobile ? '1.5rem' : '2.6rem', fontWeight: 900, margin: '2px 0 0', lineHeight: 1.1, color: '#0f172a', letterSpacing: '-0.02em', overflowWrap: 'anywhere' }}>

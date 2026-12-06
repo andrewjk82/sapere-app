@@ -33,7 +33,7 @@ export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
           autoFocus={autoFocus}
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Ask a maths word, e.g. What is radius?"
+          placeholder="Ask me a maths word, e.g. radius"
           aria-label="Search maths words"
           style={{ flex: 1, border: 0, outline: 0, background: 'transparent', fontSize: '0.95rem', minWidth: 0 }}
         />

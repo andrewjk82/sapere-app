@@ -26,6 +26,7 @@ import {
   EXAM_PREP_NOTE_KIND,
 } from '../services/examPrepService';
 import { buildPageSpeech, PAGE_SPEECH_TABS } from '../utils/buddyPageSpeech';
+import ConceptSearch from './ConceptSearch';
 import './FlameBuddy.css';
 
 /**
@@ -1453,7 +1454,7 @@ function useTypewriter(msg, sub, active, msPerChar = 15) {
   return { msgOut, subOut, done, fullMsgLen: fullMsg.length, fullSubLen: fullSub.length };
 }
 
-function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mood = 'idle' }) {
+function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mood = 'idle', yearLevel = '' }) {
   const { msgOut, subOut, done, fullMsgLen, fullSubLen } = useTypewriter(msg, sub, true, 14);
   const typingMsg = !done && msgOut.length < fullMsgLen;
   const typingSub = !done && !typingMsg && Boolean(stripMdBold(sub));
@@ -1489,6 +1490,11 @@ function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mo
               Hide
             </button>
           )}
+        </div>
+      )}
+      {done && (
+        <div className="fb-bubble__ask" style={{ marginTop: 10 }}>
+          <ConceptSearch yearLevel={yearLevel} />
         </div>
       )}
     </div>
@@ -2217,6 +2223,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
             if (situation.key?.startsWith('result-')) setResultCoach(null);
           }}
           onHide={handleFlameHide}
+          yearLevel={profile?.year || ''}
         />
       )}
 
