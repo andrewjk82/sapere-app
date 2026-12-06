@@ -1,4 +1,5 @@
 import Face from './hero/Face';
+import ConceptSearch from './ConceptSearch';
 import React, { useEffect, useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Search, Users, Clock, CheckCircle2, GraduationCap, X, Calendar, Star, Bell, ChevronRight, PlayCircle, Target, AlertTriangle, TrendingUp, ArrowRight, PenLine, Zap, Calculator, Award, MessageCircle } from 'lucide-react';
@@ -543,6 +544,7 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
               </div>
             </div>
           </header>
+          <div style={{ margin: isMobile ? '0 0 12px' : '0 0 20px' }}><ConceptSearch yearLevel={profile?.year || ''} /></div>
         )}
         {!isAdmin && (
           <div className="student-hero-container dash-split" style={{ display: 'grid', gap: isMobile ? '16px' : '24px', padding: isMobile ? '0 0 16px 0' : '0 0 24px 0', alignItems: 'start' }}>
