@@ -27,15 +27,15 @@ export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
   }, [q, typed, hits.length, user?.uid, profile?.searchMisses?.length]);
   return (
     <div style={{ position: 'relative', width: '100%', maxWidth: 420 }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: '#fff', border: '2px solid #e2e8f0', borderRadius: 999, padding: '8px 14px' }}>
-        <Search size={16} color="#64748b" aria-hidden="true" />
+      <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: '#fff', border: '2px solid #e2e8f0', borderRadius: 999, padding: '3px 12px' }}>
+        <Search size={14} color="#64748b" aria-hidden="true" />
         <input
           autoFocus={autoFocus}
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Ask me a maths word, e.g. radius"
+          placeholder="Ask a maths word…"
           aria-label="Search maths words"
-          style={{ flex: 1, border: 0, outline: 0, background: 'transparent', fontSize: '0.95rem', minWidth: 0 }}
+          style={{ flex: 1, border: 0, outline: 0, boxShadow: 'none', borderRadius: 0, padding: '2px 0', margin: 0, height: 'auto', background: 'transparent', fontSize: '0.85rem', minWidth: 0 }}
         />
       </div>
       {typed && (
