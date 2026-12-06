@@ -7,7 +7,7 @@ import { Search } from 'lucide-react';
 import { searchConcepts, cleanQuery } from '../utils/conceptSearch';
 
 // "What is radius?" → glossary answer. Local only, no Firestore reads.
-export default function ConceptSearch({ yearLevel = '' }) {
+export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
   const [q, setQ] = useState('');
   const hits = useMemo(() => searchConcepts(q, yearLevel, 4), [q, yearLevel]);
   const typed = q.trim().length >= 2;
@@ -30,6 +30,7 @@ export default function ConceptSearch({ yearLevel = '' }) {
       <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: '#fff', border: '2px solid #e2e8f0', borderRadius: 999, padding: '8px 14px' }}>
         <Search size={16} color="#64748b" aria-hidden="true" />
         <input
+          autoFocus={autoFocus}
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Ask a maths word, e.g. What is radius?"
@@ -38,7 +39,7 @@ export default function ConceptSearch({ yearLevel = '' }) {
         />
       </div>
       {typed && (
-        <div style={{ position: 'absolute', zIndex: 50, top: 'calc(100% + 6px)', left: 0, right: 0, background: '#fff', border: '1px solid #e2e8f0', borderRadius: 16, boxShadow: '0 12px 30px rgba(15,23,42,0.15)', padding: 12, maxHeight: 360, overflowY: 'auto' }}>
+        <div style={{ marginTop: 8, padding: 4, maxHeight: 320, overflowY: 'auto' }}>
           {hits.length === 0 ? (
             <div style={{ color: '#64748b', fontSize: '0.9rem' }}>No match yet. Try a single word like “radius” or “fraction”.</div>
           ) : hits.map((h) => (
