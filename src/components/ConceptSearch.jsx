@@ -1,10 +1,9 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
-import { doc, updateDoc, arrayUnion } from 'firebase/firestore';
-import { db } from '../firebase/config';
 import { useAuth } from '../context/AuthContext';
 import { useProfile } from '../context/ProfileContext';
 import { Search } from 'lucide-react';
 import { searchConcepts, cleanQuery } from '../utils/conceptSearch';
+import { queueMiss, flushMisses } from '../utils/searchMissLog';
 
 // "What is radius?" → glossary answer. Local only, no Firestore reads.
 export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
@@ -13,18 +12,21 @@ export default function ConceptSearch({ yearLevel = '', autoFocus = false }) {
   const typed = q.trim().length >= 2;
   const { user } = useAuth();
   const { profile } = useProfile();
-  const sent = useRef(new Set());
-  // Misses only: after 1.5s idle, once per word, max 5 per session and 50 stored per student.
+  const seen = useRef(new Set());
+  const stored = profile?.searchMisses?.length || 0;
+  // Misses are only queued on the device here; flushMisses sends at most one write a day.
   useEffect(() => {
     const word = cleanQuery(q);
-    if (!user?.uid || !typed || hits.length || word.length < 3 || sent.current.has(word)) return undefined;
-    if (sent.current.size >= 5 || (profile?.searchMisses?.length || 0) >= 50) return undefined;
-    const t = setTimeout(() => {
-      sent.current.add(word);
-      updateDoc(doc(db, 'users', user.uid), { searchMisses: arrayUnion(word.slice(0, 60)) }).catch(() => {});
-    }, 1500);
+    if (!typed || hits.length || word.length < 3 || seen.current.has(word)) return undefined;
+    const t = setTimeout(() => { seen.current.add(word); queueMiss(word); }, 1500);
     return () => clearTimeout(t);
-  }, [q, typed, hits.length, user?.uid, profile?.searchMisses?.length]);
+  }, [q, typed, hits.length]);
+  useEffect(() => {
+    const uid = user?.uid;
+    const onHide = () => { if (document.visibilityState === 'hidden') flushMisses(uid, stored); };
+    document.addEventListener('visibilitychange', onHide);
+    return () => { document.removeEventListener('visibilitychange', onHide); flushMisses(uid, stored); };
+  }, [user?.uid, stored]);
   return (
     <div style={{ position: 'relative', width: '100%', maxWidth: 420 }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: '#fff', border: '2px solid #e2e8f0', borderRadius: 999, padding: '3px 12px' }}>
