@@ -288,7 +288,7 @@ const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, o
             throwOnError: false,
           });
           fitWideMath(target);
-          if (glossary) markGlossaryTerms(target);
+          if (glossary) markGlossaryTerms(target, glossaryYear || glProfile?.year || '');
         } catch (err) {
           console.warn('KaTeX render error:', err);
         }

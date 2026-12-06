@@ -3,6 +3,7 @@ import GLOSSARY_EXTRA from '../data/glossaryExtra';
 
 // Glossary built from KEY_CONCEPTS ("Term — definition — example"). Client-only, zero Firebase.
 let INDEX = null;
+const MIN_YEAR = new Map(); // normalised term -> lowest year level it appears at
 function build() {
   const seen = new Set();
   INDEX = [];
@@ -16,6 +17,9 @@ function build() {
       if (seen.has(key)) continue;
       seen.add(key);
       INDEX.push({ term, def, example: ex.join(' — '), level, t: term.toLowerCase(), d: def.toLowerCase() });
+      const yn = parseInt(String(level).replace(/\D+/g, ''), 10);
+      const tk = term.toLowerCase().replace(/[-\s]+/g, ' ');
+      if (yn && (!MIN_YEAR.has(tk) || yn < MIN_YEAR.get(tk))) MIN_YEAR.set(tk, yn);
     }
   }
   return INDEX;
@@ -54,7 +58,7 @@ export function searchConcepts(query, yearLevel = '', limit = 5) {
 
 // ── Tap-a-word support (question text) ─────────────────────────────────────
 // Words that are ordinary English as often as maths — never underline these in a question.
-const STOP_TERMS = new Set(['term', 'base', 'power', 'range', 'mean', 'mode', 'series', 'limit', 'period', 'rate', 'index', 'origin', 'angle', 'scalar', 'integer', 'decimal', 'estimate', 'simplify', 'expand', 'substitute', 'maximum', 'minimum', 'function', 'rise', 'unit', 'data', 'pattern', 'element', 'union', 'deposit', 'salary', 'wage', 'commission', 'sample', 'population', 'sequence', 'bias', 'capacity', 'face', 'edge', 'segment', 'positive', 'negative', 'survey', 'overtime', 'evaluate', 'determine', 'hence', 'justify', 'principal', 'fixed cost', 'intersection', 'complement', 'surface', 'sphere']);
+const STOP_TERMS = new Set(['term', 'base', 'power', 'range', 'mean', 'mode', 'series', 'limit', 'period', 'rate', 'index', 'origin', 'angle', 'scalar', 'integer', 'decimal', 'estimate', 'simplify', 'expand', 'substitute', 'maximum', 'minimum', 'function', 'rise', 'unit', 'data', 'pattern', 'element', 'union', 'deposit', 'salary', 'wage', 'commission', 'sample', 'population', 'sequence', 'bias', 'capacity', 'face', 'edge', 'segment', 'positive', 'negative', 'survey', 'overtime', 'evaluate', 'determine', 'hence', 'justify', 'principal', 'fixed cost', 'intersection', 'complement', 'surface', 'sphere', 'value', 'right', 'below', 'length', 'left', 'after', 'height', 'between', 'side', 'hour', 'difference', 'pair', 'grid', 'minutes', 'above', 'whole', 'array', 'rule', 'change', 'mass', 'before', 'measure', 'compare', 'full', 'position', 'certain', 'today', 'altogether', 'coin', 'clock', 'empty', 'note', 'core', 'fair', 'afternoon', 'likely', 'predict', 'chance', 'morning', 'behind', 'directions', 'tomorrow', 'yesterday', 'doubles', 'square', 'missing number', 'number sentence', 'number sentences', 'groups of', 'take away', 'count forward', 'count backward', 'in front of', 'half past', 'calendar', 'duration']);
 let TAP_RE = null;
 function tapRegex() {
   if (TAP_RE) return TAP_RE;
@@ -69,8 +73,10 @@ function tapRegex() {
 }
 
 /** Wrap the first occurrence of each glossary term in plain text under `root` with <span class="sapere-gl">. */
-export function markGlossaryTerms(root) {
+export function markGlossaryTerms(root, yearLevel = '') {
   if (!root) return;
+  tapRegex();
+  const studentYear = parseInt(String(yearLevel).replace(/\D+/g, ''), 10) || 0;
   const skip = 'svg, .katex, mark, script, style, .sapere-gl, button, input, textarea';
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: (n) => (n.parentElement?.closest(skip) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
@@ -88,6 +94,8 @@ export function markGlossaryTerms(root) {
     while ((m = re.exec(text))) {
       const key = m[1].toLowerCase().replace(/[-\s]+/g, ' ');
       if (done.has(key)) continue;
+      // A Year 9 student does not need Year 1-5 words underlined every time.
+      if (studentYear >= 7 && (MIN_YEAR.get(key) || 99) < studentYear - 3) continue;
       done.add(key);
       frag = frag || document.createDocumentFragment();
       frag.appendChild(document.createTextNode(text.slice(last, m.index)));

@@ -168,6 +168,10 @@ const GLOSSARY_EXTRA = {
     'Union — In sets, everything that is in either set — {1, 2} ∪ {2, 3} = {1, 2, 3}',
     'Complement — In sets, everything not in the set — if A = evens then not A = odds',
     'Element — One member of a set — 3 is an element of {1, 2, 3}',
+    'Interest — Money paid for borrowing, or earned for saving, over time — $1000 at 5% per year earns $50 a year',
+    'Income tax — Money taken from earnings by the government — a percentage of what you earn',
+    'Divisor — The number you divide by — in 12 ÷ 3, the divisor is 3',
+    'Hemisphere — Half of a sphere — the Earth\'s northern hemisphere',
   ],
   'Year 9': [
     'Surd — A root that cannot be simplified to a whole number or fraction, such as √2 — √2 ≈ 1.414…',
@@ -235,6 +239,8 @@ const GLOSSARY_EXTRA = {
     'Area scale factor — The area changes by the square of the length scale factor — lengths ×3 means area ×9',
     'Volume scale factor — The volume changes by the cube of the length scale factor — lengths ×2 means volume ×8',
     'Capacity — How much a container can hold, usually in litres — a 2 L bottle',
+    'Angle of depression and elevation — Angles measured from the horizontal, down or up — looking up at a flagpole top',
+    'Percentile — A value below which a given percentage of the data falls — the 90th percentile beats 90% of results',
   ],
   'Year 10': [
     'Function — A rule that gives exactly one output for each input — f(x) = 2x + 1',
@@ -364,6 +370,8 @@ const GLOSSARY_EXTRA = {
     'Break-even point — Where income equals costs, so profit is zero — selling 50 items to cover costs',
     'Marginal cost — The extra cost of making one more item — the rate of change of the cost function',
     'Relative frequency distribution — A table showing the fraction of data in each class — adds to 1',
+    'Continuity — A function is continuous if its graph has no breaks, jumps or holes — y = x² is continuous everywhere',
+    'Matrix — A rectangular array of numbers in rows and columns — a 2 × 2 matrix has 4 entries',
   ],
   'Year 12': [
     'Integration — The reverse of differentiation; finds areas and totals — the integral of 2x is x² + C',
@@ -433,6 +441,8 @@ const GLOSSARY_EXTRA = {
     'Trigonometric equation — An equation with sin, cos or tan to solve over a range — sin x = one half',
     'Auxiliary angle — Writing a sin x + b cos x as a single sine wave — 3 sin x + 4 cos x = 5 sin(x + α)',
     'Inverse trig function — Gives the angle from a ratio — sin⁻¹ of one half is 30°',
+    'Integral — The result of integrating; the area under a curve between limits — the integral of x from 0 to 2 is 2',
+    'Regression — Finding the best-fit line or curve through data to predict values — the line of best fit',
   ],
 };
 
