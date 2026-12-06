@@ -4277,6 +4277,240 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p2a",
+          "type": "mc",
+          "stem": "Write \\(61\\%\\) as a decimal.",
+          "options": [
+            "\\(6.1\\)",
+            "\\(0.061\\)",
+            "\\(0.601\\)",
+            "\\(0.61\\)"
+          ],
+          "answer": 3,
+          "hint": "To convert a percentage to a decimal, divide by 100 (move the decimal point 2 places to the left).",
+          "keyPoints": [
+            {
+              "text": "\\(61\\%\\)",
+              "note": "Divide 61 by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(61\\%\\) as a division by \\(100\\).",
+              "work": "61\\% = 61 \\div 100"
+            },
+            {
+              "explain": "Move the decimal point \\(2\\) places to the left.",
+              "work": "61.0 \\div 100 = 0.61"
+            },
+            {
+              "explain": "Check by multiplying back by \\(100\\%\\): \\(0.61 \\times 100\\% = 61\\%\\).",
+              "work": "0.61 \\times 100\\% = 61\\%"
+            },
+            {
+              "explain": "Therefore, \\(61\\% = 0.61\\).",
+              "work": "0.61"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p2b",
+          "type": "mc",
+          "stem": "Write \\(125\\%\\) as a decimal.",
+          "options": [
+            "\\(1.25\\)",
+            "\\(0.125\\)",
+            "\\(12.5\\)",
+            "\\(1.025\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide 125 by 100 by shifting the decimal point 2 places to the left.",
+          "keyPoints": [
+            {
+              "text": "\\(125\\%\\)",
+              "note": "125 ÷ 100 = 1.25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(125\\%\\) as \\(125 \\div 100\\).",
+              "work": "125\\% = \\frac{125}{100}"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the left.",
+              "work": "1.25"
+            },
+            {
+              "explain": "Check: since \\(125\\% > 100\\%\\), the decimal must be greater than \\(1\\).",
+              "work": "1.25 > 1"
+            },
+            {
+              "explain": "Therefore, \\(125\\% = 1.25\\).",
+              "work": "1.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p2c",
+          "type": "mc",
+          "stem": "Write \\(13\\frac{1}{2}\\%\\) as a decimal.",
+          "options": [
+            "\\(0.132\\)",
+            "\\(0.135\\)",
+            "\\(1.35\\)",
+            "\\(0.0135\\)"
+          ],
+          "answer": 1,
+          "hint": "First write 13½% as 13.5%, then divide by 100 (move the decimal point 2 places left).",
+          "keyPoints": [
+            {
+              "text": "\\(13\\frac{1}{2}\\%\\)",
+              "note": "Convert ½ to 0.5, giving 13.5%, then divide by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\frac{1}{2}\\) to a decimal: \\(13\\frac{1}{2}\\% = 13.5\\%\\).",
+              "work": "13\\frac{1}{2}\\% = 13.5\\%"
+            },
+            {
+              "explain": "Divide \\(13.5\\) by \\(100\\) to convert to a decimal.",
+              "work": "\\frac{13.5}{100}"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the left.",
+              "work": "0.135"
+            },
+            {
+              "explain": "Therefore, \\(13\\frac{1}{2}\\% = 0.135\\).",
+              "work": "0.135"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p3a",
+          "type": "mc",
+          "stem": "Write \\(0.63\\) as a percentage.",
+          "options": [
+            "\\(0.63\\%\\)",
+            "\\(630\\%\\)",
+            "\\(63\\%\\)",
+            "\\(6.3\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "To convert a decimal to a percentage, multiply by 100% (move the decimal point 2 places to the right).",
+          "keyPoints": [
+            {
+              "text": "\\(0.63\\)",
+              "note": "Multiply 0.63 by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the decimal by \\(100\\%\\).",
+              "work": "0.63 \\times 100\\%"
+            },
+            {
+              "explain": "Move the decimal point \\(2\\) places to the right.",
+              "work": "63\\%"
+            },
+            {
+              "explain": "Check: \\(63\\% = \\frac{63}{100} = 0.63\\).",
+              "work": "\\frac{63}{100} = 0.63"
+            },
+            {
+              "explain": "Therefore, \\(0.63 = 63\\%\\).",
+              "work": "63\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p5",
+          "type": "mc",
+          "stem": "Find \\(17\\%\\) of \\(\\$60\\).",
+          "options": [
+            "\\(\\$17.00\\)",
+            "\\(\\$49.80\\)",
+            "\\(\\$10.20\\)",
+            "\\(\\$1.02\\)"
+          ],
+          "answer": 2,
+          "hint": "Write 17% as 17/100 (or 0.17) and multiply by 60.",
+          "keyPoints": [
+            {
+              "text": "\\(17\\%\\) of \\(\\$60\\)",
+              "note": "Compute (17/100) × 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(17\\%\\) to a fraction \\(\\frac{17}{100}\\) (or decimal \\(0.17\\)).",
+              "work": "\\frac{17}{100} \\times 60"
+            },
+            {
+              "explain": "Multiply \\(17 \\times 60 = 1\\,020\\).",
+              "work": "\\frac{1020}{100}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to get \\(10.2\\).",
+              "work": "10.2"
+            },
+            {
+              "explain": "Write as currency to \\(2\\) decimal places: \\(\\$10.20\\).",
+              "work": "10.20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p6",
+          "type": "mc",
+          "stem": "Write \\(70\\text{ g}\\) as a percentage of \\(2.5\\text{ kg}\\).",
+          "options": [
+            "\\(28\\%\\)",
+            "\\(0.28\\%\\)",
+            "\\(3.57\\%\\)",
+            "\\(2.8\\%\\) (or \\(2\\frac{4}{5}\\%\\))"
+          ],
+          "answer": 3,
+          "hint": "First convert both masses to the SAME unit: 2.5 kg = 2 500 g. Then compute (70 / 2 500) × 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(70\\text{ g}\\) as a percentage of \\(2.5\\text{ kg}\\)",
+              "note": "Convert 2.5 kg = 2 500 g before forming the fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2.5\\text{ kg}\\) to grams using \\(1\\text{ kg} = 1\\,000\\text{ g}\\).",
+              "work": "2.5 \\times 1000 = 2500 \\text{ g}"
+            },
+            {
+              "explain": "Write \\(70\\text{ g}\\) as a fraction of \\(2\\,500\\text{ g}\\) and multiply by \\(100\\%\\).",
+              "work": "\\frac{70}{2500} \\times 100\\%"
+            },
+            {
+              "explain": "Cancel \\(100\\) from \\(2\\,500\\), leaving \\(\\frac{70}{25}\\% = \\frac{14}{5}\\%\\).",
+              "work": "\\frac{70}{25}\\% = \\frac{14}{5}\\%"
+            },
+            {
+              "explain": "Write as a decimal or mixed percentage: \\(2.8\\%\\) (or \\(2\\frac{4}{5}\\%\\)).",
+              "work": "2.8\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5150,6 +5384,240 @@
             {
               "explain": "State the percentage.",
               "work": "30\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p1a",
+          "type": "mc",
+          "stem": "Write \\(7\\%\\) as a simple fraction.",
+          "options": [
+            "\\(\\frac{7}{100}\\)",
+            "\\(\\frac{7}{10}\\)",
+            "\\(\\frac{7}{1000}\\)",
+            "\\(\\frac{1}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Percent means \"out of 100\", so write 7 over 100 and check whether it can be simplified.",
+          "keyPoints": [
+            {
+              "text": "\\(7\\%\\)",
+              "note": "Write over 100: 7/100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the percentage symbol \\(\\%\\) means \"per hundred\" (divided by \\(100\\)).",
+              "work": "7\\% = \\frac{7}{100}"
+            },
+            {
+              "explain": "Check if \\(7\\) and \\(100\\) share any common factors.",
+              "work": "\\text{HCF}(7, 100) = 1"
+            },
+            {
+              "explain": "Since \\(7\\) is prime and does not divide \\(100\\), the fraction is already in simplest form.",
+              "work": "\\frac{7}{100}"
+            },
+            {
+              "explain": "Therefore, \\(7\\% = \\frac{7}{100}\\).",
+              "work": "\\frac{7}{100}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p1b",
+          "type": "mc",
+          "stem": "Write \\(155\\%\\) as a simplified fraction.",
+          "options": [
+            "\\(1\\frac{5}{20}\\)",
+            "\\(1\\frac{11}{20}\\) (or \\(\\frac{31}{20}\\))",
+            "\\(1\\frac{11}{100}\\)",
+            "\\(\\frac{31}{100}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write 155% as 155/100, then divide numerator and denominator by their HCF (5) to simplify.",
+          "keyPoints": [
+            {
+              "text": "\\(155\\%\\)",
+              "note": "Write as 155/100 and divide top and bottom by 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(155\\%\\) as a fraction with denominator \\(100\\).",
+              "work": "155\\% = \\frac{155}{100}"
+            },
+            {
+              "explain": "Divide numerator and denominator by their HCF (\\(5\\)).",
+              "work": "\\frac{155 \\div 5}{100 \\div 5} = \\frac{31}{20}"
+            },
+            {
+              "explain": "Convert the improper fraction to a mixed numeral: \\(31 = 20 + 11\\).",
+              "work": "\\frac{31}{20} = 1\\frac{11}{20}"
+            },
+            {
+              "explain": "Therefore, \\(155\\% = 1\\frac{11}{20}\\) (or \\(\\frac{31}{20}\\)).",
+              "work": "1\\frac{11}{20}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p1c",
+          "type": "mc",
+          "stem": "Write \\(3\\frac{1}{4}\\%\\) as a simple fraction.",
+          "options": [
+            "\\(\\frac{13}{100}\\)",
+            "\\(\\frac{3}{400}\\)",
+            "\\(\\frac{13}{400}\\)",
+            "\\(\\frac{13}{40}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert 3¼ to the improper fraction 13/4, then divide by 100 (multiply by 1/100).",
+          "keyPoints": [
+            {
+              "text": "\\(3\\frac{1}{4}\\%\\)",
+              "note": "Convert 3¼ = 13/4, then divide by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(3\\frac{1}{4}\\) into an improper fraction: \\(3 \\times 4 + 1 = 13\\).",
+              "work": "3\\frac{1}{4} = \\frac{13}{4}"
+            },
+            {
+              "explain": "Divide by \\(100\\) (multiply by \\(\\frac{1}{100}\\)) to remove the percentage sign.",
+              "work": "\\frac{13}{4} \\div 100 = \\frac{13}{4} \\times \\frac{1}{100}"
+            },
+            {
+              "explain": "Multiply the numerators and denominators together.",
+              "work": "\\frac{13}{400}"
+            },
+            {
+              "explain": "Since \\(13\\) is prime and does not divide \\(400\\), \\(\\frac{13}{400}\\) is in simplest form.",
+              "work": "\\frac{13}{400}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p3b",
+          "type": "mc",
+          "stem": "Write \\(\\frac{31}{100}\\) as a percentage.",
+          "options": [
+            "\\(3.1\\%\\)",
+            "\\(0.31\\%\\)",
+            "\\(310\\%\\)",
+            "\\(31\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "A fraction with denominator 100 directly gives the percentage: 31 out of 100 is 31%.",
+          "keyPoints": [
+            {
+              "text": "\\frac{31}{100}",
+              "note": "31 out of 100 equals 31%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\).",
+              "work": "\\frac{31}{100} \\times 100\\%"
+            },
+            {
+              "explain": "Cancel the factor of \\(100\\) in numerator and denominator.",
+              "work": "31\\%"
+            },
+            {
+              "explain": "Confirm: \"percent\" literally means \"out of \\(100\\)\".",
+              "work": "\\frac{31}{100} = 31\\%"
+            },
+            {
+              "explain": "Therefore, \\(\\frac{31}{100} = 31\\%\\).",
+              "work": "31\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p3c",
+          "type": "mc",
+          "stem": "Write \\(1\\frac{4}{9}\\) as an exact percentage.",
+          "options": [
+            "\\(144\\frac{4}{9}\\%\\)",
+            "\\(144\\%\\)",
+            "\\(140\\frac{4}{9}\\%\\)",
+            "\\(44\\frac{4}{9}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert 1⁴/₉ to 13/9, multiply by 100% to get 1300/9 %, then divide 1300 by 9 leaving the exact remainder over 9!",
+          "keyPoints": [
+            {
+              "text": "exact percentage",
+              "note": "Leave the recurring part as an exact fraction 4/9 (not rounded)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\frac{4}{9}\\) to an improper fraction: \\(1 \\times 9 + 4 = 13\\).",
+              "work": "1\\frac{4}{9} = \\frac{13}{9}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\).",
+              "work": "\\frac{13}{9} \\times 100\\% = \\frac{1300}{9}\\%"
+            },
+            {
+              "explain": "Divide \\(1\\,300\\) by \\(9\\): \\(9 \\times 144 = 1\\,296\\) with remainder \\(4\\).",
+              "work": "\\frac{1300}{9} = 144\\frac{4}{9}"
+            },
+            {
+              "explain": "Therefore, the exact percentage is \\(144\\frac{4}{9}\\%\\) (or \\(144.\\dot{4}\\%\\)).",
+              "work": "144\\frac{4}{9}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p4",
+          "type": "mc",
+          "stem": "Arrange the following numbers in ascending order: \\(\\frac{3}{7}, \\; 45\\%, \\; \\frac{1}{2}, \\; 0.43\\).",
+          "options": [
+            "\\(\\frac{1}{2}, \\; 45\\%, \\; 0.43, \\; \\frac{3}{7}\\)",
+            "\\(\\frac{3}{7}, \\; 0.43, \\; 45\\%, \\; \\frac{1}{2}\\)",
+            "\\(0.43, \\; \\frac{3}{7}, \\; 45\\%, \\; \\frac{1}{2}\\)",
+            "\\(\\frac{3}{7}, \\; 45\\%, \\; 0.43, \\; \\frac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert all four numbers to decimals first! Check 3 ÷ 7 carefully: 3/7 = 0.42857..., which is slightly LESS than 0.43!",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Smallest to largest — convert all four to decimals to compare."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each number to a decimal to compare them on the same scale.",
+              "work": "\\frac{3}{7} \\approx 0.4286, \\quad 45\\% = 0.45, \\quad \\frac{1}{2} = 0.50, \\quad 0.43 = 0.43"
+            },
+            {
+              "explain": "Compare the hundredths and thousandths digits: \\(0.4286 < 0.43 < 0.45 < 0.50\\).",
+              "work": "0.4286 < 0.43 < 0.45 < 0.50"
+            },
+            {
+              "explain": "Notice that \\(\\frac{3}{7} \\approx 0.4286\\) is slightly smaller than \\(0.43\\).",
+              "work": "\\frac{3}{7} < 0.43"
+            },
+            {
+              "explain": "Write the numbers back in their original forms from smallest to largest.",
+              "work": "\\frac{3}{7}, \\; 0.43, \\; 45\\%, \\; \\frac{1}{2}"
             }
           ],
           "timeLimit": 60,
@@ -6332,6 +6800,84 @@
             {
               "explain": "Verify: \\(1260 - 10\\%(1260) = 1260 - 126 = \\$1134\\).",
               "work": "\\(\\$1260\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p9a",
+          "type": "mc",
+          "stem": "A television marked at \\(\\$380\\) was sold for \\(\\$344\\). What was the discount?",
+          "options": [
+            "\\(\\$44\\)",
+            "\\(\\$26\\)",
+            "\\(\\$46\\)",
+            "\\(\\$36\\)"
+          ],
+          "answer": 3,
+          "hint": "Discount = Marked price − Selling price.",
+          "keyPoints": [
+            {
+              "text": "marked at \\(\\$380\\) was sold for \\(\\$344\\)",
+              "note": "Subtract 344 from 380."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the dollar discount is the difference between the marked price and the selling price.",
+              "work": "\\text{Discount} = 380 - 344"
+            },
+            {
+              "explain": "Subtract \\(344\\) from \\(380\\): \\(380 - 340 = 40\\), then \\(40 - 4 = 36\\).",
+              "work": "380 - 344 = 36"
+            },
+            {
+              "explain": "Check: \\(344 + 36 = 380\\).",
+              "work": "344 + 36 = 380"
+            },
+            {
+              "explain": "Therefore, the discount was \\(\\$36\\).",
+              "work": "36"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p9b",
+          "type": "mc",
+          "stem": "A television marked at \\(\\$380\\) was sold for \\(\\$344\\) (a discount of \\(\\$36\\)). Write the discount as an exact percentage of the marked price.",
+          "options": [
+            "\\(9\\frac{9}{19}\\%\\)",
+            "\\(10\\frac{20}{43}\\%\\)",
+            "\\(9\\frac{1}{19}\\%\\)",
+            "\\(9\\frac{1}{2}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the discount (36) by the MARKED price (380), then multiply by 100% and simplify the fraction!",
+          "keyPoints": [
+            {
+              "text": "percentage of the marked price",
+              "note": "Use (36 / 380) × 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the discount (\\(36\\)) over the marked price (\\(380\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{36}{380} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\frac{36}{380}\\) by dividing top and bottom by \\(4\\): \\(\\frac{9}{95}\\).",
+              "work": "\\frac{9}{95} \\times 100\\%"
+            },
+            {
+              "explain": "Divide \\(100\\) and \\(95\\) by \\(5\\), giving \\(\\frac{9 \\times 20}{19}\\% = \\frac{180}{19}\\%\\).",
+              "work": "\\frac{180}{19}\\%"
+            },
+            {
+              "explain": "Convert to a mixed numeral: \\(19 \\times 9 = 171\\), remainder \\(9\\), giving \\(9\\frac{9}{19}\\%\\).",
+              "work": "9\\frac{9}{19}\\%"
             }
           ],
           "timeLimit": 60,
@@ -7791,6 +8337,84 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p8b",
+          "type": "mc",
+          "stem": "A car has a pre-GST cost price of \\(\\$13\\,636.36\\). If the GST is increased to \\(15\\%\\), what will the car be sold for (to the nearest cent)?",
+          "options": [
+            "\\(\\$17\\,250.00\\)",
+            "\\(\\$15\\,681.00\\)",
+            "\\(\\$15\\,681.82\\)",
+            "\\(\\$15\\,750.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Adding 15% GST multiplies the pre-GST price by 1.15.",
+          "keyPoints": [
+            {
+              "text": "GST is increased to \\(15\\%\\)",
+              "note": "Multiply pre-GST price by 1.15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Adding \\(15\\%\\) GST means the selling price is \\(100\\% + 15\\% = 115\\% = 1.15\\) times the pre-GST price.",
+              "work": "S = 1.15 \\times \\frac{150000}{11}"
+            },
+            {
+              "explain": "Compute \\(13\\,636.3636... \\times 1.15\\).",
+              "work": "S \\approx 15681.818..."
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "S \\approx 15681.82"
+            },
+            {
+              "explain": "Therefore, the car will be sold for \\(\\$15\\,681.82\\).",
+              "work": "15681.82"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p10",
+          "type": "mc",
+          "stem": "The price of a tablet of \\(\\$120\\) is increased by \\(10\\%\\). By what exact percentage must you decrease the new price for it to go back to \\(\\$120\\)?",
+          "options": [
+            "\\(9\\%\\)",
+            "\\(9\\frac{1}{11}\\%\\)",
+            "\\(10\\%\\)",
+            "\\(11\\frac{1}{9}\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the new price: 120 × 1.1 = 132. To return to 120, you decrease by 12 out of the NEW price 132, so compute (12 / 132) × 100% — it is NOT 10%!",
+          "keyPoints": [
+            {
+              "text": "decrease the new price",
+              "note": "Divide the \\(\\$12\\) decrease by the NEW price (\\(\\$132\\)), not \\(\\$120\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the increased price after adding \\(10\\%\\) to \\(\\$120\\).",
+              "work": "120 \\times 1.1 = 132"
+            },
+            {
+              "explain": "Find the dollar decrease required to go from \\(\\$132\\) back to \\(\\$120\\).",
+              "work": "132 - 120 = 12"
+            },
+            {
+              "explain": "Express this \\(\\$12\\) decrease as a percentage of the NEW price (\\(\\$132\\)).",
+              "work": "\\frac{12}{132} \\times 100\\% = \\frac{1}{11} \\times 100\\% = \\frac{100}{11}\\%"
+            },
+            {
+              "explain": "Convert \\(\\frac{100}{11}\\%\\) to a mixed numeral: \\(11 \\times 9 = 99\\), remainder \\(1\\), giving \\(9\\frac{1}{11}\\%\\).",
+              "work": "9\\frac{1}{11}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -8516,6 +9140,84 @@
             {
               "explain": "Subtract the current \\(32\\text{ L}\\) volume from \\(80\\text{ L}\\) to find how much water must be added.",
               "work": "80 - 32 = 48 \\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p7",
+          "type": "mc",
+          "stem": "In a company, \\(40\\%\\) of workers like to have an early lunch and \\(25\\%\\) prefer to work through lunch and leave early. The other \\(70\\) workers like to have a late lunch. How many workers were there in this company?",
+          "options": [
+            "\\(200\\)",
+            "\\(108\\)",
+            "\\(175\\)",
+            "\\(280\\)"
+          ],
+          "answer": 0,
+          "hint": "Find what percentage of workers take a late lunch: 100% − 40% − 25% = 35%. Since 35% equals 70 workers, divide 70 by 35 to find 1% (2 workers), then multiply by 100!",
+          "keyPoints": [
+            {
+              "text": "other \\(70\\) workers",
+              "note": "These 70 workers represent 100% − 40% − 25% = 35% of the company."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the two given percentages: \\(40\\% + 25\\% = 65\\%\\).",
+              "work": "40\\% + 25\\% = 65\\%"
+            },
+            {
+              "explain": "Subtract from \\(100\\%\\) to find the percentage of workers who take a late lunch.",
+              "work": "100\\% - 65\\% = 35\\%"
+            },
+            {
+              "explain": "Use the unitary method: since \\(35\\%\\) corresponds to \\(70\\) workers, divide by \\(35\\) to find \\(1\\%\\).",
+              "work": "1\\% = \\frac{70}{35} = 2 \\text{ workers}"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\) (all workers in the company).",
+              "work": "100\\% = 2 \\times 100 = 200"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p8a",
+          "type": "mc",
+          "stem": "A car was purchased for \\(\\$15\\,000\\), including GST of \\(10\\%\\). What was the cost price of the car before GST was added (to the nearest cent)?",
+          "options": [
+            "\\(\\$13\\,600.00\\)",
+            "\\(\\$13\\,636.36\\)",
+            "\\(\\$13\\,500.00\\)",
+            "\\(\\$16\\,500.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Including 10% GST means \\(\\$15\\,000\\) equals 110% (1.1) of the pre-GST price. Divide 15 000 by 1.1!",
+          "keyPoints": [
+            {
+              "text": "including GST of \\(10\\%\\)",
+              "note": "110% of the cost price equals \\(\\$15\\,000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(C\\) be the pre-GST cost price. Adding \\(10\\%\\) GST multiplies \\(C\\) by \\(1.1\\).",
+              "work": "1.1C = 15000"
+            },
+            {
+              "explain": "Divide both sides by \\(1.1\\).",
+              "work": "C = \\frac{15000}{1.1} = \\frac{150000}{11}"
+            },
+            {
+              "explain": "Evaluate the division on a calculator.",
+              "work": "C \\approx 13636.3636..."
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$13\\,636.36\\).",
+              "work": "13636.36"
             }
           ],
           "timeLimit": 60,

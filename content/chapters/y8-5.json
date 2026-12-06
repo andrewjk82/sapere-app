@@ -1263,6 +1263,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e13",
+          "type": "mc",
+          "stem": "Find the value of \\(r\\) in the diagram of two intersecting straight lines shown.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"130\" fill=\"#ffffff\"/><line x1=\"26\" y1=\"22\" x2=\"218\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"26\" y1=\"108\" x2=\"218\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"53.1\" y=\"55.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"68.0\" y=\"69.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">8r°</text><rect x=\"151.0\" y=\"55.8\" width=\"78.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"190.0\" y=\"69.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">(6r + 42)°</text></svg>"
+          },
+          "options": [
+            "\\(r = 12\\)",
+            "\\(r = 9.9\\)",
+            "\\(r = 24\\)",
+            "\\(r = 21\\)"
+          ],
+          "answer": 3,
+          "hint": "Vertically opposite angles formed by intersecting straight lines are EQUAL! Set 8r = 6r + 42 and solve for r.",
+          "keyPoints": [
+            {
+              "text": "two intersecting straight lines",
+              "note": "Vertically opposite angles are equal: 8r = 6r + 42."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "The two marked angles \\(8r^{\\circ}\\) and \\((6r + 42)^{\\circ}\\) (highlighted in red) are vertically opposite angles, so they are equal.",
+              "work": "8r = 6r + 42",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 130\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"130\" fill=\"#ffffff\"/><path d=\"M 122 65 L 99.1 81.1 A 28 28 0 0 1 99.1 48.9 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><path d=\"M 122 65 L 144.9 48.9 A 28 28 0 0 1 144.9 81.1 Z\" fill=\"rgba(220,38,38,0.2)\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><line x1=\"26\" y1=\"22\" x2=\"218\" y2=\"108\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"26\" y1=\"108\" x2=\"218\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"53.1\" y=\"55.5\" width=\"29.8\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"68.0\" y=\"69.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">8r°</text><rect x=\"151.0\" y=\"55.8\" width=\"78.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"190.0\" y=\"69.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">(6r + 42)°</text></svg>"
+              }
+            },
+            {
+              "explain": "Subtract \\(6r\\) from both sides to collect the \\(r\\)-terms.",
+              "work": "8r - 6r = 42 \\implies 2r = 42"
+            },
+            {
+              "explain": "Divide both sides by \\(2\\).",
+              "work": "r = \\frac{42}{2} = 21"
+            },
+            {
+              "explain": "Check: \\(8(21) = 168^{\\circ}\\) and \\(6(21) + 42 = 126 + 42 = 168^{\\circ}\\).",
+              "work": "r = 21"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

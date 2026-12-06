@@ -5428,6 +5428,318 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e1",
+          "type": "mc",
+          "stem": "Solve the equation \\(3x = 9\\).",
+          "options": [
+            "\\(x = 27\\)",
+            "\\(x = \\frac{1}{3}\\)",
+            "\\(x = 3\\)",
+            "\\(x = 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both sides of the equation by 3.",
+          "keyPoints": [
+            {
+              "text": "3x = 9",
+              "note": "Divide both sides by 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with \\(3x = 9\\).",
+              "work": "3x = 9"
+            },
+            {
+              "explain": "Divide both sides by \\(3\\) to isolate \\(x\\).",
+              "work": "x = \\frac{9}{3}"
+            },
+            {
+              "explain": "Evaluate \\(\\frac{9}{3} = 3\\).",
+              "work": "x = 3"
+            },
+            {
+              "explain": "Check: \\(3(3) = 9\\).",
+              "work": "x = 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e2",
+          "type": "mc",
+          "stem": "Solve the equation \\(g - 10 = 14\\).",
+          "options": [
+            "\\(g = 4\\)",
+            "\\(g = -4\\)",
+            "\\(g = 140\\)",
+            "\\(g = 24\\)"
+          ],
+          "answer": 3,
+          "hint": "Add 10 to both sides of the equation.",
+          "keyPoints": [
+            {
+              "text": "g - 10 = 14",
+              "note": "Add 10 to both sides."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Start with \\(g - 10 = 14\\).",
+              "work": "g - 10 = 14"
+            },
+            {
+              "explain": "Add \\(10\\) to both sides to undo subtracting \\(10\\).",
+              "work": "g = 14 + 10"
+            },
+            {
+              "explain": "Evaluate \\(14 + 10 = 24\\).",
+              "work": "g = 24"
+            },
+            {
+              "explain": "Check: \\(24 - 10 = 14\\).",
+              "work": "g = 24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e3",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{f + 7}{2} = 3\\).",
+          "options": [
+            "\\(f = -1\\)",
+            "\\(f = 1\\)",
+            "\\(f = 13\\)",
+            "\\(f = -4\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by 2 first to get f + 7 = 6, then subtract 7 from both sides.",
+          "keyPoints": [
+            {
+              "text": "\\frac{f + 7}{2} = 3",
+              "note": "Multiply by 2 first, then subtract 7."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both sides by \\(2\\) to clear the denominator.",
+              "work": "f + 7 = 3 \\times 2 = 6"
+            },
+            {
+              "explain": "Subtract \\(7\\) from both sides to isolate \\(f\\).",
+              "work": "f = 6 - 7"
+            },
+            {
+              "explain": "Evaluate \\(6 - 7 = -1\\).",
+              "work": "f = -1"
+            },
+            {
+              "explain": "Check: \\(\\frac{-1 + 7}{2} = \\frac{6}{2} = 3\\).",
+              "work": "f = -1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e4",
+          "type": "mc",
+          "stem": "Solve the equation \\(-d = 12\\).",
+          "options": [
+            "\\(d = -\\frac{1}{12}\\)",
+            "\\(d = -12\\)",
+            "\\(d = 12\\)",
+            "\\(d = \\frac{1}{12}\\)"
+          ],
+          "answer": 1,
+          "hint": "Divide (or multiply) both sides by −1 to isolate +d.",
+          "keyPoints": [
+            {
+              "text": "-d = 12",
+              "note": "Multiply both sides by −1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite \\(-d\\) as \\(-1 \\times d = 12\\).",
+              "work": "-1 \\times d = 12"
+            },
+            {
+              "explain": "Divide both sides by \\(-1\\).",
+              "work": "d = \\frac{12}{-1}"
+            },
+            {
+              "explain": "Simplify: \\(d = -12\\).",
+              "work": "d = -12"
+            },
+            {
+              "explain": "Check: \\(-(-12) = +12\\).",
+              "work": "d = -12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e6",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\frac{b}{4} + 5 = 17\\).",
+          "options": [
+            "\\(b = 88\\)",
+            "\\(b = 3\\)",
+            "\\(b = 63\\)",
+            "\\(b = 48\\)"
+          ],
+          "answer": 3,
+          "hint": "Subtract 5 from both sides first (getting b/4 = 12), then multiply both sides by 4.",
+          "keyPoints": [
+            {
+              "text": "\\frac{b}{4} + 5 = 17",
+              "note": "Subtract 5 first, then multiply by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(5\\) from both sides to isolate the fraction term.",
+              "work": "\\frac{b}{4} = 17 - 5 = 12"
+            },
+            {
+              "explain": "Multiply both sides by \\(4\\).",
+              "work": "b = 12 \\times 4"
+            },
+            {
+              "explain": "Evaluate \\(12 \\times 4 = 48\\).",
+              "work": "b = 48"
+            },
+            {
+              "explain": "Check: \\(\\frac{48}{4} + 5 = 12 + 5 = 17\\).",
+              "work": "b = 48"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e17a",
+          "type": "mc",
+          "stem": "Solve \\(x^{2} = 81\\).",
+          "options": [
+            "\\(x = 9\\) only",
+            "\\(x = 40.5\\) or \\(x = -40.5\\)",
+            "\\(x = 81\\) or \\(x = -81\\)",
+            "\\(x = 9\\) or \\(x = -9\\)"
+          ],
+          "answer": 3,
+          "hint": "Take the square root of 81 and include BOTH positive and negative solutions!",
+          "keyPoints": [
+            {
+              "text": "x^{2} = 81",
+              "note": "Include both +9 and −9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the positive and negative square roots of \\(81\\).",
+              "work": "x = \\pm\\sqrt{81}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{81} = 9\\).",
+              "work": "x = \\pm 9"
+            },
+            {
+              "explain": "Check: \\(9^{2} = 81\\) and \\((-9)^{2} = 81\\).",
+              "work": "9^2 = 81, \\quad (-9)^2 = 81"
+            },
+            {
+              "explain": "Therefore, \\(x = 9\\) or \\(x = -9\\).",
+              "work": "x = 9 \\text{ or } x = -9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e17b",
+          "type": "mc",
+          "stem": "Solve \\(x^{2} = 30\\), giving your answer(s) as exact surd(s).",
+          "options": [
+            "\\(x = \\sqrt{30}\\) or \\(x = -\\sqrt{30}\\)",
+            "\\(x = \\sqrt{30}\\) only",
+            "\\(x = 15\\) or \\(x = -15\\)",
+            "\\(x = 5.5\\) or \\(x = -5.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Since 30 is not a perfect square, leave the exact square root symbol and remember BOTH positive and negative roots!",
+          "keyPoints": [
+            {
+              "text": "exact surd(s)",
+              "note": "Keep the square root exact and include ±."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take the positive and negative square roots of \\(30\\).",
+              "work": "x = \\pm\\sqrt{30}"
+            },
+            {
+              "explain": "Check if \\(30\\) has any square factor greater than \\(1\\): \\(30 = 2 \\times 3 \\times 5\\) has none.",
+              "work": "30 = 2 \\times 3 \\times 5"
+            },
+            {
+              "explain": "Therefore \\(\\sqrt{30}\\) is already in simplest surd form.",
+              "work": "x = \\sqrt{30} \\text{ or } x = -\\sqrt{30}"
+            },
+            {
+              "explain": "State both exact surd solutions.",
+              "work": "x = \\pm\\sqrt{30}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e17c",
+          "type": "mc",
+          "stem": "Solve \\(x^{2} = 51\\), giving your answer(s) correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(x = 25.5\\) or \\(x = -25.5\\)",
+            "\\(x = 7.1\\) or \\(x = -7.1\\)",
+            "\\(x = 7.1\\) only",
+            "\\(x = 7.2\\) or \\(x = -7.2\\)"
+          ],
+          "answer": 1,
+          "hint": "Evaluate \\(\\pm\\sqrt{51}\\) on a calculator (7.1414...) and round to 1 decimal place, including both signs.",
+          "keyPoints": [
+            {
+              "text": "correct to \\(1\\) decimal place",
+              "note": "Round ±7.1414... to ±7.1."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Take both positive and negative square roots of \\(51\\).",
+              "work": "x = \\pm\\sqrt{51}"
+            },
+            {
+              "explain": "Evaluate \\(\\sqrt{51}\\) on a calculator.",
+              "work": "\\sqrt{51} \\approx 7.1414..."
+            },
+            {
+              "explain": "Since the hundredths digit is \\(4 < 5\\), round down to \\(7.1\\).",
+              "work": "x \\approx \\pm 7.1"
+            },
+            {
+              "explain": "Therefore, \\(x = 7.1\\) or \\(x = -7.1\\).",
+              "work": "x = 7.1 \\text{ or } x = -7.1"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -6739,6 +7051,84 @@
             {
               "explain": "Divide both sides by \\(3\\) to find \\(x = -6\\).",
               "work": "x = \\frac{-18}{3} = -6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e5",
+          "type": "mc",
+          "stem": "Solve the equation \\(7y - 3 = 2y + 13\\).",
+          "options": [
+            "\\(y = \\frac{10}{9}\\)",
+            "\\(y = 3.5\\)",
+            "\\(y = 3.2\\) (or \\(\\frac{16}{5}\\))",
+            "\\(y = 2\\)"
+          ],
+          "answer": 2,
+          "hint": "Subtract 2y from both sides and add 3 to both sides to get 5y = 16, then divide by 5.",
+          "keyPoints": [
+            {
+              "text": "7y - 3 = 2y + 13",
+              "note": "Collect y-terms on the left and constants on the right."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Subtract \\(2y\\) from both sides: \\(7y - 2y - 3 = 13\\).",
+              "work": "5y - 3 = 13"
+            },
+            {
+              "explain": "Add \\(3\\) to both sides to isolate \\(5y\\).",
+              "work": "5y = 13 + 3 = 16"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\).",
+              "work": "y = \\frac{16}{5}"
+            },
+            {
+              "explain": "Convert \\(\\frac{16}{5}\\) to a decimal or mixed number: \\(3.2\\) (or \\(3\\frac{1}{5}\\)).",
+              "work": "y = 3.2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e7",
+          "type": "mc",
+          "stem": "Solve the equation \\(3(2x - 4) = 10 - (4x + 8)\\).",
+          "options": [
+            "\\(x = 1.4\\) (or \\(\\frac{7}{5}\\))",
+            "\\(x = 3\\)",
+            "\\(x = 15\\)",
+            "\\(x = -1.4\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand BOTH sides carefully — remember the minus sign in front of (4x + 8) distributes to BOTH terms: −(4x + 8) = −4x − 8!",
+          "keyPoints": [
+            {
+              "text": "- (4x + 8)",
+              "note": "Distribute −1 to get −4x − 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the brackets on both sides: \\(3(2x - 4) = 6x - 12\\) and \\(-(4x + 8) = -4x - 8\\).",
+              "work": "6x - 12 = 10 - 4x - 8"
+            },
+            {
+              "explain": "Simplify the constants on the right-hand side: \\(10 - 8 = 2\\).",
+              "work": "6x - 12 = 2 - 4x"
+            },
+            {
+              "explain": "Add \\(4x\\) to both sides and add \\(12\\) to both sides.",
+              "work": "10x = 14"
+            },
+            {
+              "explain": "Divide both sides by \\(10\\): \\(x = \\frac{14}{10} = \\frac{7}{5} = 1.4\\).",
+              "work": "x = 1.4"
             }
           ],
           "timeLimit": 60,
@@ -8061,6 +8451,211 @@
             {
               "explain": "Calculate Lola’s age (\\(3x\\)): \\(3 \\times 9 = 27\\) years old.",
               "work": "3 \\times 9 = 27"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e11",
+          "type": "mc",
+          "stem": "The product of a number and \\(4\\) is \\(52\\). What is the number?",
+          "options": [
+            "\\(208\\)",
+            "\\(13\\)",
+            "\\(48\\)",
+            "\\(56\\)"
+          ],
+          "answer": 1,
+          "hint": "\"Product\" means multiplication, so form the equation 4x = 52 and divide by 4.",
+          "keyPoints": [
+            {
+              "text": "product of a number and \\(4\\) is \\(52\\)",
+              "note": "Write 4x = 52 and solve."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the unknown number be \\(x\\). \"Product of \\(x\\) and \\(4\\)\" means \\(4x\\).",
+              "work": "4x = 52"
+            },
+            {
+              "explain": "Divide both sides by \\(4\\).",
+              "work": "x = \\frac{52}{4}"
+            },
+            {
+              "explain": "Evaluate \\(52 \\div 4 = 13\\).",
+              "work": "x = 13"
+            },
+            {
+              "explain": "Check: \\(4 \\times 13 = 52\\).",
+              "work": "x = 13"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e12",
+          "type": "mc",
+          "stem": "The sum of a number and \\(10\\) is divided by \\(2\\) and the result is \\(9\\). Find the number.",
+          "options": [
+            "\\(4\\)",
+            "\\(13\\)",
+            "\\(8\\)",
+            "\\(28\\)"
+          ],
+          "answer": 2,
+          "hint": "Form the equation (x + 10)/2 = 9. Multiply both sides by 2 first, then subtract 10.",
+          "keyPoints": [
+            {
+              "text": "sum of a number and \\(10\\) is divided by \\(2\\)",
+              "note": "Write (x + 10)/2 = 9."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let the number be \\(x\\). The sum of \\(x\\) and \\(10\\) divided by \\(2\\) equals \\(9\\).",
+              "work": "\\frac{x + 10}{2} = 9"
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\).",
+              "work": "x + 10 = 18"
+            },
+            {
+              "explain": "Subtract \\(10\\) from both sides.",
+              "work": "x = 18 - 10 = 8"
+            },
+            {
+              "explain": "Check: \\((8 + 10) \\div 2 = 18 \\div 2 = 9\\).",
+              "work": "x = 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e14",
+          "type": "mc",
+          "stem": "Find the value of \\(a\\) if the perimeter of the rectangle shown (length \\(5a\\text{ cm}\\), width \\(3\\text{ cm}\\)) is \\(26\\text{ cm}\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"135\" fill=\"#ffffff\"/><rect x=\"36\" y=\"26\" width=\"140\" height=\"68\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M 45.0 26.0 L 45.0 35.0 L 36.0 35.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 167.0 26.0 L 167.0 35.0 L 176.0 35.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 45.0 94.0 L 45.0 85.0 L 36.0 85.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 167.0 94.0 L 167.0 85.0 L 176.0 85.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"94.7\" y=\"102.5\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"116.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" style=\"font-style:italic;\">5a</text><rect x=\"184.0\" y=\"50.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"202.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#1e293b\" style=\"\">3 cm</text></svg>"
+          },
+          "options": [
+            "\\(a = 2\\)",
+            "\\(a = 4.6\\)",
+            "\\(a = 4\\)",
+            "\\(a = 1\\)"
+          ],
+          "answer": 0,
+          "hint": "A rectangle has TWO sides of length 5a and TWO sides of width 3 cm! Set up 2(5a + 3) = 26 and solve for a.",
+          "keyPoints": [
+            {
+              "text": "perimeter of the rectangle shown",
+              "note": "Sum all four sides: 2(5a + 3) = 26."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add all four sides of the rectangle (highlighted in blue and red): two sides of \\(5a\\) and two sides of \\(3\\text{ cm}\\).",
+              "work": "2(5a + 3) = 26",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 135\" width=\"65%\" height=\"auto\" style=\"max-width:312px;display:block;margin:0 auto;\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"135\" fill=\"#ffffff\"/><rect x=\"36\" y=\"26\" width=\"140\" height=\"68\" fill=\"rgba(37,99,235,0.1)\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 45.0 26.0 L 45.0 35.0 L 36.0 35.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 167.0 26.0 L 167.0 35.0 L 176.0 35.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 45.0 94.0 L 45.0 85.0 L 36.0 85.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><path d=\"M 167.0 94.0 L 167.0 85.0 L 176.0 85.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"94.7\" y=\"102.5\" width=\"22.6\" height=\"17.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"116.4\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">5a</text><rect x=\"184.0\" y=\"50.8\" width=\"36.0\" height=\"16.5\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"none\" stroke-width=\"1\"/><text x=\"202.0\" y=\"64.3\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3 cm</text><rect x=\"95.0\" y=\"3.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"106.0\" y=\"16.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#2563eb\" style=\"font-style:italic;\">5a</text><rect x=\"5.0\" y=\"51.0\" width=\"22.0\" height=\"16.0\" rx=\"3\" fill=\"#ffffff\" fill-opacity=\"0.92\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"16.0\" y=\"64.1\" text-anchor=\"middle\" font-family=\"KaTeX_Main, serif\" font-size=\"12\" font-weight=\"normal\" fill=\"#dc2626\" style=\"\">3</text></svg>"
+              }
+            },
+            {
+              "explain": "Divide both sides by \\(2\\) (or expand to \\(10a + 6 = 26\\)).",
+              "work": "5a + 3 = 13"
+            },
+            {
+              "explain": "Subtract \\(3\\) from both sides.",
+              "work": "5a = 10"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to get \\(a = 2\\).",
+              "work": "a = 2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e15",
+          "type": "mc",
+          "stem": "Taia has \\(\\$15\\) less than Khyati, and together they have \\(\\$73\\). How much does Taia have?",
+          "options": [
+            "\\(\\$36.50\\)",
+            "\\(\\$29\\)",
+            "\\(\\$44\\)",
+            "\\(\\$58\\)"
+          ],
+          "answer": 1,
+          "hint": "Let Khyati’s amount be k, so Taia has (k − 15). Solve k + (k − 15) = 73 to find k = 44, then subtract 15 to get Taia’s amount!",
+          "keyPoints": [
+            {
+              "text": "How much does Taia have",
+              "note": "Remember to give Taia’s amount (k − 15), not Khyati’s!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let Khyati’s amount be \\(k\\). Then Taia has \\(k - 15\\), and their sum is \\(73\\).",
+              "work": "k + (k - 15) = 73"
+            },
+            {
+              "explain": "Collect like terms: \\(2k - 15 = 73\\).",
+              "work": "2k - 15 = 73"
+            },
+            {
+              "explain": "Add \\(15\\) to both sides and divide by \\(2\\) to find Khyati’s amount.",
+              "work": "2k = 88 \\implies k = 44"
+            },
+            {
+              "explain": "Subtract \\(15\\) from \\(44\\) to find Taia’s amount: \\(\\$29\\).",
+              "work": "44 - 15 = 29"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-e16",
+          "type": "mc",
+          "stem": "When Claire was \\(8\\) years old, her mother was five times her age. Now her mother is twice Claire’s age. How old are Claire and her mother now?",
+          "options": [
+            "Claire is \\(24\\), mother is \\(48\\)",
+            "Claire is \\(40\\), mother is \\(80\\)",
+            "Claire is \\(32\\), mother is \\(64\\)",
+            "Claire is \\(16\\), mother is \\(32\\)"
+          ],
+          "answer": 2,
+          "hint": "The age difference between Claire and her mother never changes! When Claire was 8, her mother was 5 × 8 = 40 (a 32-year gap). Now let Claire = x and mother = 2x, so 2x − x = 32.",
+          "keyPoints": [
+            {
+              "text": "five times her age",
+              "note": "When Claire was 8, her mother was 40 (32 years older)."
+            },
+            {
+              "text": "twice Claire’s age",
+              "note": "Age difference 2x − x = 32 gives x = 32."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "When Claire was \\(8\\), her mother was \\(5 \\times 8 = 40\\) years old, so their constant age difference is \\(40 - 8 = 32\\) years.",
+              "work": "40 - 8 = 32 \\text{ years}"
+            },
+            {
+              "explain": "Let Claire’s age now be \\(x\\). Since her mother is now twice her age, her mother is \\(2x\\).",
+              "work": "\\text{Claire} = x, \\quad \\text{Mother} = 2x"
+            },
+            {
+              "explain": "Equate the elapsed years (or age difference): \\(x - 8 = 2x - 40\\) (equivalently \\(2x - x = 32\\)).",
+              "work": "2x - x = 32 \\implies x = 32"
+            },
+            {
+              "explain": "Therefore, Claire is \\(32\\) years old and her mother is \\(2 \\times 32 = 64\\) years old.",
+              "work": "\\text{Claire } 32, \\quad \\text{Mother } 64"
             }
           ],
           "timeLimit": 60,

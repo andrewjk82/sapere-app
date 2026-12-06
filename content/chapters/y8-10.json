@@ -7992,6 +7992,357 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1a",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(16 : 24\\).",
+          "options": [
+            "\\(3 : 2\\)",
+            "\\(8 : 12\\)",
+            "\\(2 : 3\\)",
+            "\\(4 : 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide both numbers by their highest common factor (8).",
+          "keyPoints": [
+            {
+              "text": "16 : 24",
+              "note": "Divide both terms by HCF(16, 24) = 8."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the highest common factor of \\(16\\) and \\(24\\), which is \\(8\\).",
+              "work": "\\text{HCF}(16, 24) = 8"
+            },
+            {
+              "explain": "Divide both sides of the ratio by \\(8\\).",
+              "work": "\\frac{16}{8} : \\frac{24}{8}"
+            },
+            {
+              "explain": "Evaluate both quotients.",
+              "work": "2 : 3"
+            },
+            {
+              "explain": "Since \\(\\text{HCF}(2, 3) = 1\\), \\(2 : 3\\) is fully simplified.",
+              "work": "2 : 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1b",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(0.6 : 0.42\\).",
+          "options": [
+            "\\(1 : 7\\)",
+            "\\(60 : 42\\)",
+            "\\(7 : 10\\)",
+            "\\(10 : 7\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply both numbers by 100 first to clear all decimals (60 : 42), then divide both by their HCF (6).",
+          "keyPoints": [
+            {
+              "text": "0.6 : 0.42",
+              "note": "Multiply by 100 → 60 : 42, then divide by 6."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply both terms by \\(100\\) so both numbers become whole numbers.",
+              "work": "0.6 \\times 100 : 0.42 \\times 100 = 60 : 42"
+            },
+            {
+              "explain": "Find the HCF of \\(60\\) and \\(42\\), which is \\(6\\).",
+              "work": "\\text{HCF}(60, 42) = 6"
+            },
+            {
+              "explain": "Divide both terms by \\(6\\).",
+              "work": "\\frac{60}{6} : \\frac{42}{6} = 10 : 7"
+            },
+            {
+              "explain": "Therefore, \\(0.6 : 0.42 = 10 : 7\\).",
+              "work": "10 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1c",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(\\frac{3}{11} : \\frac{7}{11}\\).",
+          "options": [
+            "\\(3 : 7\\)",
+            "\\(7 : 3\\)",
+            "\\(33 : 77\\)",
+            "\\(3 : 77\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both fractions by their common denominator (11).",
+          "keyPoints": [
+            {
+              "text": "\\frac{3}{11} : \\frac{7}{11}",
+              "note": "Multiply both sides by 11."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Both fractions share the denominator \\(11\\), so multiply both sides of the ratio by \\(11\\).",
+              "work": "\\frac{3}{11} \\times 11 : \\frac{7}{11} \\times 11"
+            },
+            {
+              "explain": "Cancel the \\(11\\)s on both sides.",
+              "work": "3 : 7"
+            },
+            {
+              "explain": "Check that \\(3\\) and \\(7\\) share no common factor other than \\(1\\).",
+              "work": "\\text{HCF}(3, 7) = 1"
+            },
+            {
+              "explain": "The simplified ratio is \\(3 : 7\\).",
+              "work": "3 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1d",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(2\\frac{1}{4} : 1\\frac{3}{4}\\).",
+          "options": [
+            "\\(21 : 13\\)",
+            "\\(9 : 7\\)",
+            "\\(7 : 9\\)",
+            "\\(3 : 2\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert both mixed numbers to improper fractions over 4 (9/4 : 7/4), then multiply both sides by 4.",
+          "keyPoints": [
+            {
+              "text": "2\\frac{1}{4} : 1\\frac{3}{4}",
+              "note": "Convert to 9/4 : 7/4 and multiply by 4."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert both mixed numerals to improper fractions with denominator \\(4\\).",
+              "work": "2\\frac{1}{4} = \\frac{9}{4}, \\quad 1\\frac{3}{4} = \\frac{7}{4}"
+            },
+            {
+              "explain": "Write the ratio as \\(\\frac{9}{4} : \\frac{7}{4}\\).",
+              "work": "\\frac{9}{4} : \\frac{7}{4}"
+            },
+            {
+              "explain": "Multiply both sides by \\(4\\) to clear the denominators.",
+              "work": "9 : 7"
+            },
+            {
+              "explain": "Since \\(\\text{HCF}(9, 7) = 1\\), the simplified ratio is \\(9 : 7\\).",
+              "work": "9 : 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1e",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(10 : 12 : 28\\).",
+          "options": [
+            "\\(5 : 3 : 7\\)",
+            "\\(2 : 3 : 7\\)",
+            "\\(5 : 6 : 14\\)",
+            "\\(5 : 6 : 28\\)"
+          ],
+          "answer": 2,
+          "hint": "Divide all three terms by their highest common factor (2).",
+          "keyPoints": [
+            {
+              "text": "10 : 12 : 28",
+              "note": "Divide every term by 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the HCF of \\(10\\), \\(12\\), and \\(28\\), which is \\(2\\).",
+              "work": "\\text{HCF}(10, 12, 28) = 2"
+            },
+            {
+              "explain": "Divide all three terms by \\(2\\).",
+              "work": "\\frac{10}{2} : \\frac{12}{2} : \\frac{28}{2}"
+            },
+            {
+              "explain": "Evaluate each division.",
+              "work": "5 : 6 : 14"
+            },
+            {
+              "explain": "Check: \\(5\\) is prime and does not divide \\(6\\) or \\(14\\), so \\(5 : 6 : 14\\) is fully simplified.",
+              "work": "5 : 6 : 14"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1f",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(2.2\\text{ m} : 160\\text{ cm}\\).",
+          "options": [
+            "\\(11 : 80\\)",
+            "\\(22 : 16\\)",
+            "\\(8 : 11\\)",
+            "\\(11 : 8\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert both lengths to the SAME unit first: 2.2 m = 220 cm. Then simplify 220 : 160 by dividing by 20.",
+          "keyPoints": [
+            {
+              "text": "2.2\\text{ m} : 160\\text{ cm}",
+              "note": "Convert 2.2 m to 220 cm first."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2.2\\text{ m}\\) to centimetres using \\(1\\text{ m} = 100\\text{ cm}\\).",
+              "work": "2.2 \\times 100 = 220 \\text{ cm}"
+            },
+            {
+              "explain": "Write the ratio in the same unit (without units): \\(220 : 160\\).",
+              "work": "220 : 160"
+            },
+            {
+              "explain": "Divide both terms by their HCF (\\(20\\)).",
+              "work": "\\frac{220}{20} : \\frac{160}{20} = 11 : 8"
+            },
+            {
+              "explain": "Therefore, \\(2.2\\text{ m} : 160\\text{ cm} = 11 : 8\\).",
+              "work": "11 : 8"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r1g",
+          "type": "mc",
+          "stem": "Simplify the ratio \\(3c : (3c)^{2}\\) (assuming \\(c \\neq 0\\)).",
+          "options": [
+            "\\(1 : 3c\\)",
+            "\\(1 : c\\)",
+            "\\(1 : 9c\\)",
+            "\\(3 : 9c\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand (3c)² = 9c² first, then divide both sides of 3c : 9c² by the HCF (3c).",
+          "keyPoints": [
+            {
+              "text": "(3c)^{2}",
+              "note": "Expand (3c)² = 9c², then divide both terms by 3c."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand \\((3c)^{2} = 3^{2} c^{2} = 9c^{2}\\).",
+              "work": "3c : 9c^2"
+            },
+            {
+              "explain": "Identify the highest common factor of \\(3c\\) and \\(9c^{2}\\), which is \\(3c\\).",
+              "work": "\\text{HCF}(3c, 9c^2) = 3c"
+            },
+            {
+              "explain": "Divide both terms by \\(3c\\).",
+              "work": "\\frac{3c}{3c} : \\frac{9c^2}{3c} = 1 : 3c"
+            },
+            {
+              "explain": "Therefore, the simplified ratio is \\(1 : 3c\\).",
+              "work": "1 : 3c"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r2a",
+          "type": "mc",
+          "stem": "Find the missing number \\(n\\) in the equivalent ratio \\(5 : 8 = 15 : n\\).",
+          "options": [
+            "\\(16\\)",
+            "\\(24\\)",
+            "\\(18\\)",
+            "\\(32\\)"
+          ],
+          "answer": 1,
+          "hint": "To go from 5 to 15 you multiply by 3, so multiply 8 by 3 as well!",
+          "keyPoints": [
+            {
+              "text": "5 : 8 = 15 : n",
+              "note": "Scale factor is 15 ÷ 5 = 3."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the scale factor from the first term \\(5\\) to \\(15\\).",
+              "work": "\\frac{15}{5} = 3"
+            },
+            {
+              "explain": "Multiply the second term \\(8\\) by the same scale factor \\(3\\).",
+              "work": "n = 8 \\times 3"
+            },
+            {
+              "explain": "Evaluate \\(8 \\times 3 = 24\\).",
+              "work": "n = 24"
+            },
+            {
+              "explain": "Check: \\(15 : 24\\) divides by \\(3\\) to give \\(5 : 8\\).",
+              "work": "24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r2b",
+          "type": "mc",
+          "stem": "Find the missing number \\(n\\) in the equivalent ratio \\(45 : n = 9 : 11\\).",
+          "options": [
+            "\\(36\\)",
+            "\\(66\\)",
+            "\\(55\\)",
+            "\\(47\\)"
+          ],
+          "answer": 2,
+          "hint": "To go from 9 to 45 you multiply by 5, so multiply 11 by 5!",
+          "keyPoints": [
+            {
+              "text": "45 : n = 9 : 11",
+              "note": "Scale factor is 45 ÷ 9 = 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the scale factor comparing \\(9\\) to \\(45\\).",
+              "work": "\\frac{45}{9} = 5"
+            },
+            {
+              "explain": "Multiply \\(11\\) by the same scale factor \\(5\\) to find \\(n\\).",
+              "work": "n = 11 \\times 5"
+            },
+            {
+              "explain": "Evaluate \\(11 \\times 5 = 55\\).",
+              "work": "n = 55"
+            },
+            {
+              "explain": "Check: \\(45 : 55\\) divides by \\(5\\) to give \\(9 : 11\\).",
+              "work": "55"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -9923,6 +10274,84 @@
             {
               "explain": "Therefore, there are \\(26\\) animals on the farm altogether.",
               "work": "26"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r3a",
+          "type": "mc",
+          "stem": "A TV is for sale with a marked price of \\(\\$1\\,350\\), and is sold for a discount of \\(\\$90\\) off the marked price. What is the simplified ratio of discount to marked price?",
+          "options": [
+            "\\(15 : 1\\)",
+            "\\(1 : 14\\)",
+            "\\(3 : 45\\)",
+            "\\(1 : 15\\)"
+          ],
+          "answer": 3,
+          "hint": "Write discount : marked price = 90 : 1 350 and divide both terms by 90.",
+          "keyPoints": [
+            {
+              "text": "ratio of discount to marked price",
+              "note": "Put discount first (90) and marked price second (1 350)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the ratio in the requested order: discount to marked price.",
+              "work": "90 : 1350"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to simplify: \\(9 : 135\\).",
+              "work": "9 : 135"
+            },
+            {
+              "explain": "Divide both terms by \\(9\\) (since \\(9 \\times 15 = 135\\)).",
+              "work": "\\frac{9}{9} : \\frac{135}{9} = 1 : 15"
+            },
+            {
+              "explain": "Therefore, the simplified ratio is \\(1 : 15\\).",
+              "work": "1 : 15"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-r3b",
+          "type": "mc",
+          "stem": "A TV has a marked price of \\(\\$1\\,350\\) and is sold for a discount of \\(\\$90\\) off the marked price. What is the simplified ratio of selling price to marked price?",
+          "options": [
+            "\\(14 : 15\\)",
+            "\\(15 : 14\\)",
+            "\\(1 : 15\\)",
+            "\\(13 : 15\\)"
+          ],
+          "answer": 0,
+          "hint": "First subtract the \\(\\$90\\) discount from \\(\\$1\\,350\\) to find the selling price (\\(\\$1\\,260\\)), then simplify 1 260 : 1 350 by dividing by 90.",
+          "keyPoints": [
+            {
+              "text": "selling price to marked price",
+              "note": "Selling price = 1 350 − 90 = 1 260; simplify 1 260 : 1 350."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the selling price by subtracting the \\(\\$90\\) discount from \\(\\$1\\,350\\).",
+              "work": "1350 - 90 = 1260"
+            },
+            {
+              "explain": "Write the ratio of selling price to marked price.",
+              "work": "1260 : 1350"
+            },
+            {
+              "explain": "Divide both terms by \\(10\\) to get \\(126 : 135\\), then divide both by \\(9\\).",
+              "work": "\\frac{126}{9} : \\frac{135}{9} = 14 : 15"
+            },
+            {
+              "explain": "Therefore, the simplified ratio is \\(14 : 15\\).",
+              "work": "14 : 15"
             }
           ],
           "timeLimit": 60,
