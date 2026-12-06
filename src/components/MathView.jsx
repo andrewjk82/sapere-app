@@ -10,6 +10,7 @@ import { toDisplayText } from '../utils/mathPreprocess';
 import { insertKeyPointMarkers, keyPointMarkersToHtml } from '../utils/keyPoints';
 import { markGlossaryTerms, lookupTerm } from '../utils/conceptSearch';
 import GlossaryPopup from './GlossaryPopup';
+import { useProfile } from '../context/ProfileContext';
 import TrigonometricBoundaryAnglesTable from './TrigonometricBoundaryAnglesTable';
 
 // toDisplayText lives in a React-free module so the seed/seeder LaTeX
@@ -111,6 +112,7 @@ const fitWideMath = (target) => {
 const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, onKeyPointClick, glossary = false, glossaryYear = '' }) => {
   const containerRef = useRef(null);
   const [glPop, setGlPop] = useState(null); // { entry, rect }
+  const { profile: glProfile } = useProfile();
   const hasKeyPoints = typeof content === 'string' && Array.isArray(keyPoints) && keyPoints.length > 0;
   const keyPointsSig = hasKeyPoints ? JSON.stringify(keyPoints) : '';
 
@@ -371,8 +373,8 @@ const MathView = ({ content, graphData: rawGraphData, style, align, keyPoints, o
           onClick={(onKeyPointClick || glossary) ? (e) => {
             const gl = glossary ? e.target.closest?.('.sapere-gl') : null;
             if (gl) {
-              const entry = lookupTerm(gl.dataset.term, glossaryYear);
-              if (entry) setGlPop({ entry, rect: gl.getBoundingClientRect() });
+              const entry = lookupTerm(gl.dataset.term, glossaryYear || glProfile?.year || '');
+              if (entry) { setGlPop({ entry, rect: gl.getBoundingClientRect() }); e.stopPropagation(); }
               return;
             }
             if (!onKeyPointClick) return;
