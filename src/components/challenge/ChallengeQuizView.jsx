@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Clock, Lightbulb, CheckCircle2, XCircle, Check, ArrowRight, PenLine, Flag } from 'lucide-react';
 import MathView from '../MathView';
+import { useProfile } from '../../context/ProfileContext';
 import MathInput from '../MathInput';
 import NumberLine from '../NumberLine';
 import { parseNumberLineFromText } from '../../utils/numberLineParser';
@@ -201,6 +202,7 @@ const ChallengeQuizView = ({
   // Report a problem with the question on screen. Omitted (teacher preview) → no button.
   onReport = null,
 }) => {
+  const { profile } = useProfile();
   const currentQuestion = questions[currentIdx] || {};
   // Use pre-shuffled options if provided, else fall back to question's own options
   const displayOptions = shuffledOptions && shuffledOptions.length > 0 ? shuffledOptions : getOptions(currentQuestion);
@@ -446,6 +448,8 @@ const ChallengeQuizView = ({
                 submitting — do not lump them in with graph_sketch. */}
             <MathView
               content={currentQuestion?.question}
+              glossary={!timed}
+              glossaryYear={profile?.year || ''}
               keyPoints={stemKeyPoints || undefined}
               onKeyPointClick={stemKeyPoints ? openKpBubble(stemKeyPoints) : undefined}
               graphData={currentQuestion?.type === 'graph_sketch' ? (isFeedback ? currentQuestion?.graphData : null) : currentQuestion?.graphData}
