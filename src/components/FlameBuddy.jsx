@@ -27,6 +27,7 @@ import {
 } from '../services/examPrepService';
 import { buildPageSpeech, PAGE_SPEECH_TABS } from '../utils/buddyPageSpeech';
 import ConceptSearch from './ConceptSearch';
+import { useProfile } from '../context/ProfileContext';
 import './FlameBuddy.css';
 
 /**
@@ -1508,9 +1509,10 @@ function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mo
  * is hidden (or alone on screen) to avoid duplicate SVG id clashes.
  */
 export function FlameBuddyAvatar({ mood = 'cheer', className = '' }) {
+  const isFlame = useProfile().profile?.avatar?.species === 'flame';
   return (
     <div className={`fb-stage fb-avatar-embed ${className}`.trim()} aria-hidden>
-      <div className={`hero-buddy is-${mood}`}><MyHero mood={mood} walkPet /></div>
+      <div className={`hero-buddy is-${mood}${isFlame ? ' hero-buddy--flame' : ''}`}><MyHero mood={mood} walkPet /></div>
       <div className="fb-shadow" />
     </div>
   );
@@ -2270,7 +2272,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
             }
           }}
         >
-          <div className={`hero-buddy is-${mood}`}>
+          <div className={`hero-buddy is-${mood}${profile?.avatar?.species === 'flame' ? ' hero-buddy--flame' : ''}`}>
             <PixelHero config={profile?.avatar} mood={mood} blinking walkPet />
           </div>
         </div>

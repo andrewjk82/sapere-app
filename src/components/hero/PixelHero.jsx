@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { draw, heroConfig, HERO_MOODS } from '../../utils/pixelHero';
 import { useProfile } from '../../context/ProfileContext';
 import './hero.css';
+import FlameHero from './FlameHero';
 
 /** One drawing of a hero. `config` = the saved avatar; `mood` overrides the face. */
 export default function PixelHero({ config, mood, view = 'full', blinking = false, walkPet = false, className = '', label }) {
@@ -24,10 +25,16 @@ export default function PixelHero({ config, mood, view = 'full', blinking = fals
     return () => window.clearTimeout(timer);
   }, [blinking]);
 
+  const flame = look.species === 'flame';
   const walking = walkPet && view === 'full' && look.pet !== 'none';
-  useEffect(() => { if (ref.current) draw(ref.current, walking ? { ...look, pet: 'none' } : look, view, blink, 0); }, [look, view, blink, walking]);
-  useEffect(() => { if (walking && petRef.current) draw(petRef.current, look, 'pet', false, 0); }, [look, walking]);
-  const body = <canvas ref={ref} className={`hero-canvas ${className}`.trim()} role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : true} />;
+  useEffect(() => { if (ref.current) draw(ref.current, walking ? { ...look, pet: 'none' } : look, view, blink, 0); }, [look, view, blink, walking, flame]);
+  useEffect(() => { if (petRef.current) draw(petRef.current, look, 'pet', false, 0); }, [look, walking]);
+  const body = flame
+    ? <FlameHero look={look} mood={mood} view={view} animated={view === 'full' && (blinking || walkPet)} className={className} label={label} />
+    : <canvas ref={ref} className={`hero-canvas ${className}`.trim()} role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : true} />;
+  if (!walking && flame && view === 'full' && look.pet !== 'none') {
+    return <div className="hero-walk">{body}<span className="hero-pet hero-pet--still" aria-hidden="true"><canvas ref={petRef} className="hero-canvas" /></span></div>;
+  }
   if (!walking) return body;
   // The pet strolls back and forth in front of the hero.
   return (

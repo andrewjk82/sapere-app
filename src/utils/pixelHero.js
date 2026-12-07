@@ -23,10 +23,12 @@ var OPT={
   back:[['none','Nothing',0],['cape','Cape',90],['quiver','Quiver',65],['angel','Angel wings',250],['devil','Bat wings',225],['fairy','Fairy wings',250],['backpack','Backpack',75],['jetpack','Jetpack',225],['tail','Cat tail',100],['foxtail','Fox tail',150],['butterfly','Butterfly wings',250],['balloons','Balloon bunch',125]],
   face:[['none','Nothing',0],['glasses','Glasses',50],['round','Round glasses',50],['shades','Sunglasses',100],['starshades','Star glasses',125],['patch','Eye patch',75],['blush','Rosy cheeks',25],['freckles','Freckles',25],['bandaid','Plaster',25],['mustache','Moustache',50],['mask','Ninja mask',75],['monocle','Monocle',100],['clown','Clown nose',40],['heartshades','Heart glasses',100]],
   pet:[['none','No pet',0],['chick','Chick',150],['cat','Cat',250],['dog','Puppy',250],['bunny','Bunny',250],['slime','Slime',175],['frog','Frog',175],['penguin','Penguin',300],['fox','Fox',350],['ghost','Ghost',300],['dragon','Baby dragon',450],['turtle','Turtle',200],['owl','Owl',275],['panda','Panda',350],['unicorn','Unicorn',450]],
-  border:[['dark','Dark',0],['sticker','Sticker',0],['none','None',0]]
+  border:[['dark','Dark',0],['sticker','Sticker',0],['none','None',0]],
+  species:[['hero','Hero',0],['flame','Flame Buddy',0]],
+  flameColor:[['orange','Orange',0],['blue','Blue',0],['green','Green',0],['purple','Purple',0]]
 };
 var MOODS={Happy:{eyes:'color',brows:'soft',mouth:'smile'},Excited:{eyes:'wide',brows:'soft',mouth:'open'},Cool:{eyes:'sleepy',brows:'thick',mouth:'smirk'},Fierce:{eyes:'dot',brows:'angry',mouth:'grin'},Shy:{eyes:'color',brows:'sad',mouth:'flat'},Wow:{eyes:'wide',brows:'soft',mouth:'o'}};
-var DEFAULT={skin:SKIN[1],iris:IRIS[0],hairColor:HAIRC[1],cloth:CLOTH[1],accent:ACCENT[0],bg:BGS[0],eyes:'color',brows:'soft',mouth:'smile',hair:'short',ears:'human',head:'none',cls:'student',hand:'none',off:'none',back:'none',face:'none',pet:'none',border:'dark'};
+var DEFAULT={skin:SKIN[1],iris:IRIS[0],hairColor:HAIRC[1],cloth:CLOTH[1],accent:ACCENT[0],bg:BGS[0],eyes:'color',brows:'soft',mouth:'smile',hair:'short',ears:'human',head:'none',cls:'student',hand:'none',off:'none',back:'none',face:'none',pet:'none',border:'dark',species:'hero',flameColor:'orange'};
 var state=Object.assign({},DEFAULT),owned={},xp=150,tab='face',pending=null;
 Object.keys(OPT).forEach(function(k){OPT[k].forEach(function(o){if(o[2]===0)owned[k+':'+o[0]]=true;});});
 function save(){try{localStorage.setItem(KEY,JSON.stringify({state:state,owned:owned,xp:xp}));}catch(e){}}

@@ -8,18 +8,28 @@ import { ACCENT, CLOTH, DEFAULT, HAIRC, IRIS, OPT, SKIN, heroConfig } from '../.
 import { balanceOf, isOwned, priceOf } from '../../utils/heroShop';
 import { buyHeroItem } from '../../services/heroShopService';
 import PixelHero from './PixelHero';
+import { FLAME_ITEMS } from './FlameHero';
 
 // The My Hero page: Wardrobe (what the student owns, colours) and Shop (what coins can buy, tried on before buying).
 const GROUPS = {
   eyes: ['Eyes', 'head'], brows: ['Eyebrows', 'head'], mouth: ['Mouth', 'head'], ears: ['Ears', 'head'], hair: ['Hairstyle', 'head'],
   head: ['Headgear', 'head'], cls: ['Outfit', 'full'], hand: ['In hand', 'full'], off: ['Other hand', 'full'], back: ['On the back', 'full'],
-  face: ['Accessories', 'head'], pet: ['Pet', 'full'],
+  face: ['Accessories', 'head'], pet: ['Pet', 'full'], flameColor: ['Flame colour', 'full'],
 };
 const TABS = [
   ['face', 'Face', ['eyes', 'brows', 'mouth', 'face'], [['iris', 'Eye colour', IRIS], ['skin', 'Skin', SKIN]]],
   ['hair', 'Hair', ['hair'], [['hairColor', 'Hair colour', HAIRC]]],
   ['hat', 'Hat', ['head', 'ears'], []],
   ['outfit', 'Outfit', ['cls'], [['cloth', 'Main colour', CLOTH], ['accent', 'Trim colour', ACCENT]]],
+  ['gear', 'Gear', ['hand', 'off', 'back'], []],
+  ['pet', 'Pet', ['pet'], []],
+];
+
+// The flame has its own tabs: only items it can wear (shop ownership is shared with the pixel hero).
+const FLAME_TABS = [
+  ['colour', 'Colour', ['flameColor'], []],
+  ['hat', 'Hat', ['head'], []],
+  ['face', 'Face', ['face'], []],
   ['gear', 'Gear', ['hand', 'off', 'back'], []],
   ['pet', 'Pet', ['pet'], []],
 ];
@@ -39,7 +49,9 @@ export default function HeroPage({ onBack }) {
   const shown = trying ? { ...look, [trying.group]: trying.id } : look;
   const balance = balanceOf(profile);
   const price = trying ? priceOf(trying.group, trying.id) : 0;
-  const current = TABS.find((t) => t[0] === tab);
+  const flame = look.species === 'flame';
+  const tabs = flame ? FLAME_TABS : TABS;
+  const current = tabs.find((t) => t[0] === tab) || tabs[0];
   const set = (key, value) => setDraft({ ...look, [key]: value });
   const switchMode = (m) => { setMode(m); setTrying(null); };
 
@@ -72,6 +84,12 @@ export default function HeroPage({ onBack }) {
         ))}
       </div>
 
+      <div className="hero-modes" role="group" aria-label="Character">
+        {OPT.species.map(([id, label]) => (
+          <button key={id} type="button" aria-pressed={look.species === id} className={`hero-mode${look.species === id ? ' is-on' : ''}`} onClick={() => { set('species', id); setMode('wardrobe'); setTrying(null); }}>{label}</button>
+        ))}
+      </div>
+
       <div className="hero-maker">
         <div className="hero-side">
           <div className="hero-stage"><PixelHero config={shown} blinking walkPet label="Your hero" /></div>
@@ -85,18 +103,18 @@ export default function HeroPage({ onBack }) {
           ) : mode === 'wardrobe' && (
             <div className="hero-actions">
               <button type="button" className="hero-btn hero-btn--primary" disabled={!draft || busy} onClick={save}>{busy ? 'Saving…' : 'Save my hero'}</button>
-              <button type="button" className="hero-btn" onClick={() => setDraft({ ...DEFAULT })}>Start over</button>
+              <button type="button" className="hero-btn" onClick={() => setDraft({ ...DEFAULT, species: look.species })}>Start over</button>
             </div>
           )}
         </div>
 
         <div className="hero-panel">
           <div className="hero-tabs" role="tablist">
-            {TABS.map(([key, label]) => <button key={key} type="button" role="tab" aria-selected={tab === key} className={`hero-tab${tab === key ? ' is-on' : ''}`} onClick={() => { setTab(key); setTrying(null); }}>{label}</button>)}
+            {tabs.map(([key, label]) => <button key={key} type="button" role="tab" aria-selected={current[0] === key} className={`hero-tab${current[0] === key ? ' is-on' : ''}`} onClick={() => { setTab(key); setTrying(null); }}>{label}</button>)}
           </div>
           {current[2].map((group) => {
             const [label, view] = GROUPS[group];
-            const items = OPT[group].filter(([id]) => (mode === 'shop' ? !isOwned(profile, group, id) : isOwned(profile, group, id)));
+            const items = OPT[group].filter(([id]) => !flame || !FLAME_ITEMS[group] || FLAME_ITEMS[group].includes(id)).filter(([id]) => (mode === 'shop' ? !isOwned(profile, group, id) : isOwned(profile, group, id)));
             return (
               <div key={group}>
                 <div className="hero-label">{label}</div>

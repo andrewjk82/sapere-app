@@ -70,6 +70,11 @@ export const shortChapterLabel = (title) => {
 // Dashboard "Continue" chip caption: the topic code ("20D"), else the short chapter name.
 export const continueCaption = (record) => (record ? record.topicCode || shortChapterLabel(record.chapterTitle) : '');
 
+// True when a topic was opened on a later day than the lesson (YYYY-MM-DD, local time).
+export const openedSinceLesson = (record, lessonDate) => Boolean(
+  record?.topicId && record.at && lessonDate && new Date(record.at).toLocaleDateString('en-CA') > lessonDate,
+);
+
 // One-shot hand-off from the Dashboard to the Curriculum tab: "open where I left off".
 // sessionStorage, so it never outlives the tab and never fires on a later visit.
 const CONTINUE_FLAG = 'sapere:continueStudy:v1';
