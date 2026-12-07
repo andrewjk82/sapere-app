@@ -140,8 +140,12 @@ function Alive({ look, mood, u, p }) {
 }
 
 export default function FlameHero({ look, mood, view = 'full', animated = false, className = '', label }) {
-  const u = `fh${useId().replace(/[^a-z0-9]/gi, '')}`;
-  const p = PALETTES[MOOD_COLOUR[mood] || look.flameColor] || PALETTES.orange;
+  const id = useId().replace(/[^a-z0-9]/gi, '');
+  const wanted = MOOD_COLOUR[mood] || look.flameColor;
+  const colour = PALETTES[wanted] ? wanted : 'orange';
+  const p = PALETTES[colour];
+  // The colour is part of the gradient ids: browsers keep the old paint if only the stops change.
+  const u = `fh${id}${colour}`;
   if (animated) return <Alive look={look} mood={mood || 'idle'} u={u} p={p} />;
   // Still picture for thumbnails and boards.
   return (
