@@ -2646,6 +2646,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q14a",
+          "type": "mc",
+          "stem": "Forty two students study at least one of either Physics or Chemistry. Of these 42 students, 27 study Physics and 33 study Chemistry. How many students study both Physics and Chemistry?",
+          "difficulty": "easy",
+          "options": [
+            "\\(12\\)",
+            "\\(15\\)",
+            "\\(18\\)",
+            "\\(21\\)"
+          ],
+          "answer": 2,
+          "hint": "Add the two groups: students who do both are counted twice. Use \\(n(P\\cup C)=n(P)+n(C)-n(P\\cap C)\\).",
+          "steps": [
+            {
+              "explain": "Write the Venn-diagram counting rule for two overlapping sets.",
+              "work": "\\(\\begin{aligned}n(P\\cup C)&=n(P)+n(C)-n(P\\cap C)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute: <span style=\"color:#2563eb;font-weight:700\">\\(42\\)</span> students study at least one subject, \\(n(P)=27\\), \\(n(C)=33\\).",
+              "work": "\\(\\begin{aligned}42&=27+33-n(P\\cap C)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add 27 and 33 first: \\(27+33=60\\). That's more than 42 because the students who study BOTH are counted twice.",
+              "work": "\\(\\begin{aligned}42&=60-n(P\\cap C)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\begin{aligned}n(P\\cap C)&=60-42=18\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with a Venn diagram: only Physics \\(=27-18=9\\), both \\(=18\\), only Chemistry \\(=33-18=15\\); total \\(9+18+15=42\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A (12) and B (15) are one of the 'only' regions. D (21) has no meaning here.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "study both Physics and Chemistry",
+              "note": "\\(27+33-42\\): the overlap is counted twice."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3314,6 +3372,150 @@
             "source": "Merewether High School 2025 Year 12 Trial HSC Mathematics Advanced",
             "school": "Merewether High School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q32a",
+          "type": "review",
+          "stem": "In lockdown, Grant has invented a game for one person. He throws two ordinary coloured dice, one orange and one green. He notes the result. Grant wins if the number on the green die is greater than the number on the orange die. Grant loses if the number on the green die is smaller than the number on the orange die. If neither of these events occur, Grant continues to throw the dice until it does. Show that the probability that Grant wins on the first roll of the dice is \\(\\dfrac{5}{12}\\).",
+          "difficulty": "medium",
+          "answer": "There are \\(6\\times6=36\\) equally likely outcomes. Ties: 6 outcomes. The other 30 split equally between green>orange and green<orange (by symmetry), so 15 outcomes have green>orange. \\(P(\\text{win})=\\dfrac{15}{36}=\\dfrac{5}{12}\\). (Check by counting: green 2 beats 1 orange; green 3 beats 2; ... green 6 beats 5: \\(1+2+3+4+5=15\\).)",
+          "hint": "Count favourable outcomes out of 36: for each green value, how many orange values are smaller?",
+          "steps": [
+            {
+              "explain": "There are \\(6\\times6=36\\) equally likely outcomes (green, orange).",
+              "work": "\\(\\begin{aligned}n(S)&=36\\end{aligned}\\)"
+            },
+            {
+              "explain": "Count the outcomes where green \\(>\\) orange. If green \\(=2\\): orange \\(=1\\) (1 way). Green \\(=3\\): orange \\(=1,2\\) (2 ways), and so on.",
+              "work": "\\(\\begin{aligned}1+2+3+4+5&=15\\end{aligned}\\)"
+            },
+            {
+              "explain": "Probability \\(=\\dfrac{\\text{favourable}}{\\text{total}}\\).",
+              "work": "\\(\\begin{aligned}P(\\text{win})&=\\dfrac{15}{36}=\\dfrac{5}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: shown.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "wins on the first roll",
+              "note": "Count green \\(>\\) orange: \\(1+2+3+4+5=15\\) out of 36."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q32b",
+          "type": "mc",
+          "stem": "In lockdown, Grant has invented a game for one person. He throws two ordinary coloured dice, one orange and one green. He notes the result. Grant wins if the number on the green die is greater than the number on the orange die. Grant loses if the number on the green die is smaller than the number on the orange die. If neither of these events occur, Grant continues to throw the dice until it does. What is the probability that a second throw is needed?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{1}{36}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{1}{12}\\)"
+          ],
+          "answer": 0,
+          "hint": "A second throw is needed only if the first throw is a TIE (same number on both dice). Count the ties out of 36.",
+          "steps": [
+            {
+              "explain": "Neither win nor lose means <span style=\"color:#d97706;font-weight:700\">green \\(=\\) orange</span>: a tie. The tie outcomes are \\((1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\\): 6 of them.",
+              "work": "\\(\\begin{aligned}n(\\text{tie})&=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Probability of a tie.",
+              "work": "\\(\\begin{aligned}P(\\text{second throw})&=\\dfrac{6}{36}=\\dfrac{1}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(P(\\text{win})+P(\\text{lose})+P(\\text{tie})=\\dfrac{5}{12}+\\dfrac{5}{12}+\\dfrac{1}{6}=1\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(\\dfrac{1}{36}\\)) is one particular tie. C is \\(1-P(\\text{tie})\\). D is \\(\\dfrac{3}{36}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "second throw is needed",
+              "note": "Only a tie repeats: \\(\\dfrac{6}{36}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q32c",
+          "type": "mc",
+          "stem": "In lockdown, Grant has invented a game for one person. He throws two ordinary coloured dice, one orange and one green. He notes the result. Grant wins if the number on the green die is greater than the number on the orange die. Grant loses if the number on the green die is smaller than the number on the orange die. If neither of these events occur, Grant continues to throw the dice until it does. Calculate the probability that Grant wins on his first, second or third throw. Leave your answer in unsimplified form.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{5}{12}+\\dfrac{1}{6}\\times\\dfrac{5}{12}+\\left(\\dfrac{1}{6}\\right)^{2}\\times\\dfrac{5}{12}\\)",
+            "\\(\\dfrac{5}{12}+\\dfrac{5}{12}+\\dfrac{5}{12}\\)",
+            "\\(\\dfrac{5}{12}+\\dfrac{1}{6}+\\dfrac{1}{36}\\)",
+            "\\(\\left(\\dfrac{5}{12}\\right)^{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Win on throw 2: the first throw is a tie (\\(\\dfrac{1}{6}\\)) AND then he wins (\\(\\dfrac{5}{12}\\)). Win on throw 3: two ties, then a win. Add the three cases.",
+          "steps": [
+            {
+              "explain": "Win on the 1st throw: <span style=\"color:#047857;font-weight:700\">\\(\\dfrac{5}{12}\\)</span> (part (a)).",
+              "work": "\\(\\begin{aligned}P_{1}&=\\dfrac{5}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Win on the 2nd throw: tie on the first (\\(\\dfrac{1}{6}\\)), then win (\\(\\dfrac{5}{12}\\)). Multiply (independent throws).",
+              "work": "\\(\\begin{aligned}P_{2}&=\\dfrac{1}{6}\\times\\dfrac{5}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Win on the 3rd throw: tie, tie, then win.",
+              "work": "\\(\\begin{aligned}P_{3}&=\\left(\\dfrac{1}{6}\\right)^{2}\\times\\dfrac{5}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "These cases cannot happen together, so ADD them (a geometric pattern with ratio \\(\\dfrac{1}{6}\\)).",
+              "work": "\\(\\begin{aligned}P&=\\dfrac{5}{12}+\\dfrac{1}{6}\\times\\dfrac{5}{12}+\\left(\\dfrac{1}{6}\\right)^{2}\\times\\dfrac{5}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B adds \\(\\dfrac{5}{12}\\) three times (ignores the ties). C adds probabilities of different events. D multiplies three wins.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "first, second or third throw",
+              "note": "Add: win, tie then win, tie-tie then win."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
             "origin": "teacher"
           }
         }
@@ -7364,6 +7566,64 @@
           "meta": {
             "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q14c",
+          "type": "mc",
+          "stem": "Forty two students study at least one of either Physics or Chemistry. Of these 42 students, 27 study Physics and 33 study Chemistry. What is the probability that 2 randomly chosen students both study only Physics?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{12}{287}\\)",
+            "\\(\\dfrac{9}{49}\\)",
+            "\\(\\dfrac{81}{1764}\\)",
+            "\\(\\dfrac{27}{287}\\)"
+          ],
+          "answer": 0,
+          "hint": "Students who study ONLY Physics: \\(27-18=9\\). Choosing 2 students without replacement: multiply \\(\\dfrac{9}{42}\\times\\dfrac{8}{41}\\) (one fewer of each after the first is chosen).",
+          "steps": [
+            {
+              "explain": "Find the number who study ONLY Physics: all Physics students minus those who also study Chemistry.",
+              "work": "\\(\\begin{aligned}27-18&=9\\end{aligned}\\)"
+            },
+            {
+              "explain": "First student: 9 favourable out of 42.",
+              "work": "\\(\\begin{aligned}P(\\text{1st only Physics})&=\\dfrac{9}{42}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second student (no replacement): one favourable student and one student in total have gone, so <span style=\"color:#dc2626;font-weight:700\">8 of 41</span>.",
+              "work": "\\(\\begin{aligned}P(\\text{2nd only Physics}\\mid\\text{1st})&=\\dfrac{8}{41}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply the two probabilities (AND).",
+              "work": "\\(\\begin{aligned}P&=\\dfrac{9}{42}\\times\\dfrac{8}{41}=\\dfrac{72}{1722}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify by dividing top and bottom by 6.",
+              "work": "\\(\\begin{aligned}P&=\\dfrac{12}{287}\\approx0.042\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C use replacement (\\(\\dfrac{9}{42}\\times\\dfrac{9}{42}\\)). D uses \\(\\dfrac{27}{42}\\), all the Physics students.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "both study only Physics",
+              "note": "Only Physics \\(=9\\). No replacement: \\(\\dfrac{9}{42}\\times\\dfrac{8}{41}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }
@@ -11432,6 +11692,60 @@
           "meta": {
             "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q14b",
+          "type": "mc",
+          "stem": "Forty two students study at least one of either Physics or Chemistry. Of these 42 students, 27 study Physics and 33 study Chemistry. Find the probability that a student studies Physics given that they study Chemistry.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{6}{11}\\)",
+            "\\(\\dfrac{9}{14}\\)",
+            "\\(\\dfrac{3}{7}\\)",
+            "\\(\\dfrac{18}{42}\\)"
+          ],
+          "answer": 0,
+          "hint": "Conditional probability: the sample space shrinks to ONLY the Chemistry students. \\(P(P\\mid C)=\\dfrac{n(P\\cap C)}{n(C)}\\). Use the overlap from part (a).",
+          "steps": [
+            {
+              "explain": "'Given that they study Chemistry' means we only look at the <span style=\"color:#d97706;font-weight:700\">33 Chemistry students</span> (the new sample space).",
+              "work": ""
+            },
+            {
+              "explain": "From part (a), \\(18\\) of those 33 also study Physics.",
+              "work": "\\(\\begin{aligned}n(P\\cap C)&=18,\\qquad n(C)=33\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conditional probability formula \\(P(P\\mid C)=\\dfrac{P(P\\cap C)}{P(C)}\\). With counts the 42 cancels.",
+              "work": "\\(\\begin{aligned}P(P\\mid C)&=\\dfrac{\\dfrac{18}{42}}{\\dfrac{33}{42}}=\\dfrac{18}{33}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify by dividing both numbers by 3.",
+              "work": "\\(\\begin{aligned}P(P\\mid C)&=\\dfrac{6}{11}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(\\dfrac{9}{14}=\\dfrac{27}{42}\\)) is \\(P(P)\\) not given anything. C divides by 42 incorrectly. D is \\(P(P\\cap C)\\) over the whole group, not conditioned on Chemistry.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that they study Chemistry",
+              "note": "Divide by 33 (Chemistry only), not by 42."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }

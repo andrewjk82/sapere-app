@@ -13247,6 +13247,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q13",
+          "type": "mc",
+          "stem": "In an arithmetic series \\(T_{4}=32\\) and \\(T_{7}=17\\). Find \\(T_{11}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(-3\\)",
+            "\\(-8\\)",
+            "\\(2\\)",
+            "\\(-5\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(T_{n}=a+(n-1)d\\). The terms 4 and 7 are 3 steps apart, so the difference between them is \\(3d\\). Find \\(d\\), then \\(a\\), then \\(T_{11}\\).",
+          "steps": [
+            {
+              "explain": "Write the two given terms with \\(T_{n}=a+(n-1)d\\).",
+              "work": "\\(\\begin{aligned}T_{4}&=\\mathit{a}+3d=32\\\\ T_{7}&=\\mathit{a}+6d=17\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract the first equation from the second to eliminate \\(a\\).",
+              "work": "\\(\\begin{aligned}(\\mathit{a}+6d)-(\\mathit{a}+3d)&=17-32\\\\ 3d&=-15\\\\ d&=-5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(d=-5\\) into \\(a+3d=32\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}+3(-5)&=32\\\\ \\mathit{a}&=32+15=47\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find \\(T_{11}=a+10d\\).",
+              "work": "\\(\\begin{aligned}T_{11}&=47+10(-5)\\\\ &=47-50=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: from \\(T_{7}=17\\), four more steps of \\(-5\\): \\(17-20=-3\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B comes from \\(a=47\\) and counting 11 differences (\\(47-55\\)). C and D come from a sign error in \\(d\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(T_{4}=32\\) and \\(T_{7}=17\\)",
+              "note": "Subtract: \\(3d=17-32\\). Then \\(T_{11}=T_{7}+4d\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -18944,6 +19002,60 @@
           "meta": {
             "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q23a",
+          "type": "mc",
+          "stem": "A city is suffering through a drought and adopts a plan to import water from another city. The volume of water imported in the 1st year is \\(1.8\\times10^{7}\\ \\text{m}^{3}\\) and in subsequent years, the volume of water imported each year is 9% less than the volume of water imported in the previous year. Find how much water was imported in the 3rd year.",
+          "difficulty": "easy",
+          "options": [
+            "\\(1.49\\times10^{7}\\ \\text{m}^{3}\\)",
+            "\\(1.64\\times10^{7}\\ \\text{m}^{3}\\)",
+            "\\(1.36\\times10^{7}\\ \\text{m}^{3}\\)",
+            "\\(1.52\\times10^{7}\\ \\text{m}^{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "'9% less' means each year is \\(100\\%-9\\%=91\\%\\) of the year before, so this is a GEOMETRIC sequence with \\(r=0.91\\). Use \\(T_{n}=ar^{n-1}\\).",
+          "steps": [
+            {
+              "explain": "Each year is <span style=\"color:#d97706;font-weight:700\">91%</span> of the previous year (a 9% decrease). So the common ratio is \\(r=0.91\\), and the first term is \\(a=1.8\\times10^{7}\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=1.8\\times10^{7},\\qquad r=0.91\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(T_{n}=ar^{n-1}\\) with \\(n=3\\) (the exponent is \\(n-1=2\\)).",
+              "work": "\\(\\begin{aligned}T_{3}&=1.8\\times10^{7}\\times0.91^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Calculate \\(0.91^{2}=0.8281\\).",
+              "work": "\\(\\begin{aligned}T_{3}&=1.8\\times10^{7}\\times0.8281\\\\ &=1.49058\\times10^{7}\\end{aligned}\\)"
+            },
+            {
+              "explain": "In the 3rd year about \\(1.49\\times10^{7}\\ \\text{m}^{3}\\) was imported.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(0.91\\) used once) is the 2nd year. C uses the exponent 3 instead of 2. D uses \\(r=0.92\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "9% less",
+              "note": "Ratio \\(r=1-0.09=0.91\\); \\(T_{3}=ar^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }
@@ -40583,6 +40695,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q23b",
+          "type": "mc",
+          "stem": "A city is suffering through a drought and adopts a plan to import water from another city. The volume of water imported in the 1st year is \\(1.8\\times10^{7}\\ \\text{m}^{3}\\) and in subsequent years, the volume of water imported each year is 9% less than the volume of water imported in the previous year. Find the total volume of water imported in the first 8 years.",
+          "difficulty": "medium",
+          "options": [
+            "\\(1.06\\times10^{8}\\ \\text{m}^{3}\\)",
+            "\\(1.14\\times10^{8}\\ \\text{m}^{3}\\)",
+            "\\(9.7\\times10^{7}\\ \\text{m}^{3}\\)",
+            "\\(1.44\\times10^{8}\\ \\text{m}^{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "Sum of a geometric series with \\(r<1\\): \\(S_{n}=\\dfrac{a\\left(1-r^{n}\\right)}{1-r}\\), with \\(a=1.8\\times10^{7}\\), \\(r=0.91\\), \\(n=8\\).",
+          "steps": [
+            {
+              "explain": "The yearly amounts form a geometric series \\(a+ar+ar^{2}+\\cdots\\). Since \\(r=0.91<1\\), use the formula with \\(1-r\\) on the bottom.",
+              "work": "\\(\\begin{aligned}S_{n}&=\\dfrac{\\mathit{a}\\left(1-r^{n}\\right)}{1-r}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(a=1.8\\times10^{7}\\), \\(r=0.91\\), \\(n=8\\).",
+              "work": "\\(\\begin{aligned}S_{8}&=\\dfrac{1.8\\times10^{7}\\left(1-0.91^{8}\\right)}{1-0.91}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Calculate \\(0.91^{8}=0.4703\\) and \\(1-0.91=0.09\\).",
+              "work": "\\(\\begin{aligned}S_{8}&=\\dfrac{1.8\\times10^{7}\\times(1-0.4703)}{0.09}\\\\ &=\\dfrac{1.8\\times10^{7}\\times0.5297}{0.09}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since \\(\\dfrac{1.8}{0.09}=20\\), the sum is \\(20\\times10^{7}\\times0.5297\\).",
+              "work": "\\(\\begin{aligned}S_{8}&=2\\times10^{8}\\times0.5297\\approx1.06\\times10^{8}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Total imported in 8 years \\(\\approx1.06\\times10^{8}\\ \\text{m}^{3}\\) (\\(105\\,949\\,494\\ \\text{m}^{3}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(1.14\\times10^{8}\\)) is 9 terms. C (\\(9.7\\times10^{7}\\)) is 7 terms. D (\\(1.44\\times10^{8}\\)) uses 8 times the first year.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "total volume",
+              "note": "\\(S_{8}=\\dfrac{a(1-r^{8})}{1-r}\\), \\(r=0.91\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -46575,6 +46745,64 @@
           "meta": {
             "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q32d",
+          "type": "mc",
+          "stem": "In lockdown, Grant has invented a game for one person. He throws two ordinary coloured dice, one orange and one green. He notes the result. Grant wins if the number on the green die is greater than the number on the orange die. Grant loses if the number on the green die is smaller than the number on the orange die. If neither of these events occur, Grant continues to throw the dice until it does. What is the probability that Grant wins the game?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{5}{12}\\)",
+            "\\(\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{6}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Winning eventually is an INFINITE geometric series with \\(a=\\dfrac{5}{12}\\) and \\(r=\\dfrac{1}{6}\\). Use \\(S_{\\infty}=\\dfrac{a}{1-r}\\).",
+          "steps": [
+            {
+              "explain": "Grant can win on throw 1, 2, 3, \\(\\ldots\\) (any number of ties first). The probabilities form the series \\(\\dfrac{5}{12}+\\dfrac{5}{12}\\cdot\\dfrac{1}{6}+\\dfrac{5}{12}\\left(\\dfrac{1}{6}\\right)^{2}+\\cdots\\).",
+              "work": ""
+            },
+            {
+              "explain": "This is an infinite geometric series with <span style=\"color:#047857;font-weight:700\">\\(a=\\dfrac{5}{12}\\)</span> and <span style=\"color:#d97706;font-weight:700\">\\(r=\\dfrac{1}{6}\\)</span>. Since \\(|r|<1\\), it converges.",
+              "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{\\mathit{a}}{1-r}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{\\dfrac{5}{12}}{1-\\dfrac{1}{6}}=\\dfrac{\\dfrac{5}{12}}{\\dfrac{5}{6}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide fractions (flip and multiply).",
+              "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{5}{12}\\times\\dfrac{6}{5}=\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by symmetry: wins and losses are equally likely, so each is \\(\\dfrac{1}{2}\\) once the game ends.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is only the first throw. C (\\(\\dfrac{5}{6}\\)) is \\(2\\times\\dfrac{5}{12}\\). D (\\(\\dfrac{6}{7}\\)) uses \\(1+\\dfrac{1}{6}\\) in the denominator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "wins the game",
+              "note": "\\(S_{\\infty}=\\dfrac{a}{1-r}\\) with \\(a=\\dfrac{5}{12}\\), \\(r=\\dfrac{1}{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }

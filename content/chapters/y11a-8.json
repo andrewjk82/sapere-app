@@ -8335,6 +8335,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q19",
+          "type": "mc",
+          "stem": "Given that \\(0<x<4\\) and \\(\\log_{5}(4-x)-2\\log_{5}x=1\\), find the value of \\(x\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{4}{5}\\)",
+            "\\(-1\\)",
+            "\\(\\dfrac{5}{4}\\)",
+            "\\(1\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the logs into ONE log (\\(2\\log x=\\log x^{2}\\), then \\(\\log a-\\log b=\\log\\dfrac{a}{b}\\)). Rewrite \\(\\log_{5}M=1\\) as \\(M=5^{1}\\). Solve the quadratic, then check the domain.",
+          "steps": [
+            {
+              "explain": "Use the power law: \\(2\\log_{5}x=\\log_{5}x^{2}\\).",
+              "work": "\\(\\begin{aligned}\\log_{5}(4-x)-\\log_{5}x^{2}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the subtraction law \\(\\log a-\\log b=\\log\\dfrac{a}{b}\\).",
+              "work": "\\(\\begin{aligned}\\log_{5}\\dfrac{4-x}{x^{2}}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite in index form: \\(\\log_{5}M=1\\Rightarrow M=5^{1}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{4-x}{x^{2}}&=5\\\\ 4-x&=5x^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange into a quadratic equal to zero and factorise.",
+              "work": "\\(\\begin{aligned}5x^{2}+x-4&=0\\\\ (5x-4)(x+1)&=0\\\\ x&=\\dfrac{4}{5}\\ \\text{or}\\ x=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the condition \\(0<x<4\\). \\(x=-1\\) is outside (and \\(\\log_{5}(-1)\\) is undefined), so it is <span style=\"color:#dc2626;font-weight:700\">rejected</span>. \\(x=\\dfrac{4}{5}\\) is valid.",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{4}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the extraneous root. C and D do not satisfy the equation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(0<x<4\\)",
+              "note": "The domain restriction rejects the negative root."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

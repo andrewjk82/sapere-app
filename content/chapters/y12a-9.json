@@ -2470,6 +2470,46 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q36a",
+          "type": "review",
+          "stem": "Let \\(X\\) be a uniform discrete random variable with possible values \\(X=1,2,3,\\ldots,n\\). Explain why \\(P(X=x)=\\dfrac{1}{n}\\).",
+          "difficulty": "easy",
+          "answer": "A uniform discrete random variable means all \\(n\\) possible values \\(1,2,\\ldots,n\\) are equally likely. The probabilities must add to 1, so each is \\(\\dfrac{1}{n}\\).",
+          "hint": "'Uniform' means every outcome has the SAME probability. How many outcomes are there and what must the total probability be?",
+          "steps": [
+            {
+              "explain": "'Uniform' means all possible values are <span style=\"color:#d97706;font-weight:700\">equally likely</span>, so each has the same probability \\(p\\).",
+              "work": ""
+            },
+            {
+              "explain": "There are \\(n\\) possible values and the probabilities must add up to 1.",
+              "work": "\\(\\begin{aligned}n\\times p&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(p\\).",
+              "work": "\\(\\begin{aligned}p&=\\dfrac{1}{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore \\(P(X=x)=\\dfrac{1}{n}\\) for each \\(x=1,2,\\ldots,n\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why",
+              "note": "Equally likely + total probability 1 + \\(n\\) outcomes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6320,6 +6360,58 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q36b",
+          "type": "review",
+          "stem": "Let \\(X\\) be a uniform discrete random variable with possible values \\(X=1,2,3,\\ldots,n\\). Given \\(1^{2}+2^{2}+3^{2}+\\cdots+n^{2}=\\dfrac{n(n+1)(2n+1)}{6}\\). [DO NOT PROVE THIS], show that \\(\\operatorname{Var}(X)=\\dfrac{n^{2}-1}{12}\\).",
+          "difficulty": "hard",
+          "answer": "\\(E(X)=\\sum x\\cdot\\dfrac{1}{n}=\\dfrac{1}{n}\\cdot\\dfrac{n(n+1)}{2}=\\dfrac{n+1}{2}\\). \\(E(X^{2})=\\dfrac{1}{n}\\cdot\\dfrac{n(n+1)(2n+1)}{6}=\\dfrac{(n+1)(2n+1)}{6}\\). \\(\\operatorname{Var}(X)=E(X^{2})-[E(X)]^{2}=\\dfrac{(n+1)(2n+1)}{6}-\\dfrac{(n+1)^{2}}{4}=\\dfrac{(n+1)\\left[2(2n+1)-3(n+1)\\right]}{12}=\\dfrac{(n+1)(n-1)}{12}=\\dfrac{n^{2}-1}{12}\\).",
+          "hint": "Use \\(\\operatorname{Var}(X)=E(X^{2})-[E(X)]^{2}\\). \\(E(X)\\) uses \\(1+2+\\cdots+n=\\dfrac{n(n+1)}{2}\\); \\(E(X^{2})\\) uses the given sum of squares.",
+          "steps": [
+            {
+              "explain": "Formula: \\(\\operatorname{Var}(X)=E\\left(X^{2}\\right)-\\left[E(X)\\right]^{2}\\). Each \\(P(X=x)=\\dfrac{1}{n}\\) from part (a).",
+              "work": ""
+            },
+            {
+              "explain": "Mean: \\(E(X)=\\sum xP(x)=\\dfrac{1}{n}(1+2+\\cdots+n)\\). The sum of the first \\(n\\) integers is \\(\\dfrac{n(n+1)}{2}\\).",
+              "work": "\\(\\begin{aligned}E(X)&=\\dfrac{1}{n}\\times\\dfrac{n(n+1)}{2}=\\dfrac{n+1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(E(X^{2})=\\sum x^{2}P(x)=\\dfrac{1}{n}\\left(1^{2}+2^{2}+\\cdots+n^{2}\\right)\\); use the given sum.",
+              "work": "\\(\\begin{aligned}E\\left(X^{2}\\right)&=\\dfrac{1}{n}\\times\\dfrac{n(n+1)(2n+1)}{6}=\\dfrac{(n+1)(2n+1)}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the variance formula.",
+              "work": "\\(\\begin{aligned}\\operatorname{Var}(X)&=\\dfrac{(n+1)(2n+1)}{6}-\\left(\\dfrac{n+1}{2}\\right)^{2}\\\\ &=\\dfrac{(n+1)(2n+1)}{6}-\\dfrac{(n+1)^{2}}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator 12 and factor out \\((n+1)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2(n+1)(2n+1)-3(n+1)^{2}}{12}\\\\ &=\\dfrac{(n+1)\\left[2(2n+1)-3(n+1)\\right]}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the bracket: \\(4n+2-3n-3=n-1\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{(n+1)(n-1)}{12}=\\dfrac{n^{2}-1}{12}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: shown.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "\\(E(X)=\\dfrac{n+1}{2}\\), \\(E(X^{2})=\\dfrac{(n+1)(2n+1)}{6}\\), then \\(E(X^{2})-E(X)^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }

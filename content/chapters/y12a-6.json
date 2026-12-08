@@ -4636,6 +4636,164 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q1",
+          "type": "mc",
+          "stem": "What is the period of \\(y=2\\sin(2\\pi x)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(1\\)",
+            "\\(\\dfrac{\\pi}{2}\\)",
+            "\\(2\\)",
+            "\\(\\pi\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(y=a\\sin(bx)\\) the period is \\(\\dfrac{2\\pi}{b}\\). Find \\(b\\) (the number multiplying \\(x\\)) and divide \\(2\\pi\\) by it.",
+          "steps": [
+            {
+              "explain": "Compare \\(y=2\\sin(2\\pi x)\\) with \\(y=a\\sin(bx)\\). The number in front of \\(x\\) is <span style=\"color:#dc2626;font-weight:700\">\\(b=2\\pi\\)</span> (the 2 outside is the amplitude and does not change the period).",
+              "work": "\\(\\begin{aligned}\\mathit{a}=2,\\qquad b=2\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the period formula \\(T=\\dfrac{2\\pi}{b}\\).",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{2\\pi}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel the \\(2\\pi\\).",
+              "work": "\\(\\begin{aligned}T&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: at \\(x=1\\), \\(2\\pi x=2\\pi\\), exactly one full turn of the sine wave, so the pattern repeats every 1 unit.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(\\dfrac{\\pi}{2}\\)) and D (\\(\\pi\\)) come from dividing by the wrong number. C (2) is the amplitude, not the period.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(y=2\\sin(2\\pi x)\\)",
+              "note": "Period \\(=\\dfrac{2\\pi}{b}\\) with \\(b=2\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q31a",
+          "type": "mc",
+          "stem": "The rise and fall in sea level in a channel, due to tides, can be modelled by the cosine function \\(h=-3\\cos\\left(\\dfrac{\\pi t}{6}\\right)+13\\), where \\(h\\), in metres, is the water level in the channel at time \\(t\\), in hours. Considering how the graph of \\(h=\\cos t\\) has been transformed into the graph of \\(h=-3\\cos\\left(\\dfrac{\\pi t}{6}\\right)+13\\), how deep is the channel at high tide?",
+          "difficulty": "easy",
+          "options": [
+            "\\(16\\) m",
+            "\\(13\\) m",
+            "\\(10\\) m",
+            "\\(3\\) m"
+          ],
+          "answer": 0,
+          "hint": "Read the transformation: the 13 is the centre line, the 3 is the amplitude. High tide = the maximum of \\(h\\) = centre line + amplitude.",
+          "steps": [
+            {
+              "explain": "Compare \\(h=-3\\cos\\left(\\dfrac{\\pi t}{6}\\right)+13\\) with \\(h=a\\cos(bt)+d\\): the <span style=\"color:#d97706;font-weight:700\">\\(+13\\)</span> shifts the graph UP 13 (centre line \\(h=13\\)) and <span style=\"color:#dc2626;font-weight:700\">\\(|a|=3\\)</span> is the amplitude.",
+              "work": ""
+            },
+            {
+              "explain": "The cosine part \\(-3\\cos(\\ldots)\\) varies between \\(-3\\) and \\(+3\\). Maximum depth \\(=13+3\\).",
+              "work": "\\(\\begin{aligned}h_{\\max}&=13+3=16\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(t=0\\) the cos is \\(1\\) so \\(h=-3+13=10\\) (low tide), and half a period later it is high tide, \\(16\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (13) is the mean depth. C (10) is LOW tide. D (3) is the amplitude.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "how deep is the channel at high tide",
+              "note": "Max \\(=\\) centre \\(+\\) amplitude \\(=13+3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q31b",
+          "type": "mc",
+          "stem": "The rise and fall in sea level in a channel, due to tides, can be modelled by the cosine function \\(h=-3\\cos\\left(\\dfrac{\\pi t}{6}\\right)+13\\), where \\(h\\), in metres, is the water level in the channel at time \\(t\\), in hours. Considering how the graph of \\(h=\\cos t\\) has been transformed into the graph of \\(h=-3\\cos\\left(\\dfrac{\\pi t}{6}\\right)+13\\), how many hours is there between consecutive high tides?",
+          "difficulty": "medium",
+          "options": [
+            "\\(12\\)",
+            "\\(6\\)",
+            "\\(\\dfrac{\\pi}{6}\\)",
+            "\\(24\\)"
+          ],
+          "answer": 0,
+          "hint": "The time between consecutive high tides is exactly one period: \\(T=\\dfrac{2\\pi}{b}\\), where \\(b\\) is the coefficient of \\(t\\).",
+          "steps": [
+            {
+              "explain": "Consecutive high tides are one full cycle apart, which is the <span style=\"color:#2563eb;font-weight:700\">period</span>.",
+              "work": ""
+            },
+            {
+              "explain": "The coefficient of \\(t\\) is \\(b=\\dfrac{\\pi}{6}\\). Use \\(T=\\dfrac{2\\pi}{b}\\).",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{\\dfrac{\\pi}{6}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Dividing by a fraction means multiplying by its reciprocal.",
+              "work": "\\(\\begin{aligned}T&=2\\pi\\times\\dfrac{6}{\\pi}=12\\end{aligned}\\)"
+            },
+            {
+              "explain": "So there are 12 hours between high tides (the cos graph has been stretched horizontally by a factor of 6).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (6) is half a period (high tide to low tide). C is \\(b\\). D is two periods.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "consecutive high tides",
+              "note": "Period \\(=\\dfrac{2\\pi}{b}=\\dfrac{2\\pi}{\\dfrac{\\pi}{6}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

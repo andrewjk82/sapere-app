@@ -5950,6 +5950,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q28",
+          "type": "mc",
+          "stem": "Solve \\(2\\sin^{2}\\left(\\dfrac{x}{3}\\right)=1\\) for the domain \\([-\\pi,\\pi]\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=-\\dfrac{3\\pi}{4},\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=-\\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{4}\\)",
+            "\\(x=-\\dfrac{3\\pi}{4},\\ -\\dfrac{\\pi}{4},\\ \\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4}\\)",
+            "\\(x=-\\dfrac{3\\pi}{2},\\ \\dfrac{3\\pi}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\(u=\\dfrac{x}{3}\\). Solve \\(\\sin^{2}u=\\dfrac{1}{2}\\) for the NEW domain of \\(u\\) (divide the \\(x\\) domain by 3!), then multiply back by 3.",
+          "steps": [
+            {
+              "explain": "Isolate \\(\\sin^{2}\\) and take the square root (both signs).",
+              "work": "\\(\\begin{aligned}\\sin^{2}\\left(\\dfrac{x}{3}\\right)&=\\dfrac{1}{2}\\\\ \\sin\\left(\\dfrac{x}{3}\\right)&=\\pm\\dfrac{1}{\\sqrt{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Change the domain: if \\(-\\pi\\le x\\le\\pi\\), then <span style=\"color:#dc2626;font-weight:700\">\\(-\\dfrac{\\pi}{3}\\le\\dfrac{x}{3}\\le\\dfrac{\\pi}{3}\\)</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Solve for \\(u=\\dfrac{x}{3}\\) in \\(\\left[-\\dfrac{\\pi}{3},\\dfrac{\\pi}{3}\\right]\\) (\\(\\approx\\pm1.05\\)). \\(\\sin u=\\dfrac{1}{\\sqrt{2}}\\) gives \\(u=\\dfrac{\\pi}{4}\\) (\\(0.785\\), inside); \\(\\dfrac{3\\pi}{4}\\) is outside. \\(\\sin u=-\\dfrac{1}{\\sqrt{2}}\\) gives \\(u=-\\dfrac{\\pi}{4}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{x}{3}&=\\dfrac{\\pi}{4}\\ \\text{or}\\ -\\dfrac{\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by 3 to get \\(x\\).",
+              "work": "\\(\\begin{aligned}x&=\\dfrac{3\\pi}{4}\\ \\text{or}\\ -\\dfrac{3\\pi}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{3\\pi}{4}\\approx2.36\\) is inside \\([-\\pi,\\pi]\\ (\\pm3.14)\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and C forget to multiply by 3 or list extra solutions from the wider domain. D has \\(\\dfrac{3\\pi}{2}\\) outside \\([-\\pi,\\pi]\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "for the domain \\([-\\pi,\\pi]\\)",
+              "note": "Use \\(u=\\dfrac{x}{3}\\) and the domain \\(\\left[-\\dfrac{\\pi}{3},\\dfrac{\\pi}{3}\\right]\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

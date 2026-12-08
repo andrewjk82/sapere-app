@@ -18852,6 +18852,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q3",
+          "type": "mc",
+          "stem": "If \\(\\tan\\theta=-\\dfrac{2}{3}\\) and \\(\\dfrac{\\pi}{2}<\\theta<\\pi\\). What is the value of \\(\\sec\\theta\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{3}{\\sqrt{13}}\\)",
+            "\\(-\\dfrac{\\sqrt{13}}{3}\\)",
+            "\\(-\\dfrac{\\sqrt{13}}{2}\\)",
+            "\\(-\\dfrac{2}{\\sqrt{13}}\\)"
+          ],
+          "answer": 1,
+          "hint": "Draw a right-angled triangle with opposite 2 and adjacent 3, find the hypotenuse, then use \\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}=\\dfrac{\\text{hyp}}{\\text{adj}}\\). The quadrant decides the sign.",
+          "steps": [
+            {
+              "explain": "\\(\\theta\\) is between \\(\\dfrac{\\pi}{2}\\) and \\(\\pi\\): the <span style=\"color:#d97706;font-weight:700\">2nd quadrant</span>. There sine is positive, but cosine (and secant) and tangent are NEGATIVE.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\tan\\theta=\\dfrac{\\text{opp}}{\\text{adj}}=-\\dfrac{2}{3}\\). In the 2nd quadrant, opposite \\(=2\\) (up) and adjacent \\(=-3\\) (to the left). Find the hypotenuse by Pythagoras.",
+              "work": "\\(\\begin{aligned}\\text{hyp}^{2}&=2^{2}+(-3)^{2}=4+9=13\\\\ \\text{hyp}&=\\sqrt{13}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cosine \\(=\\dfrac{\\text{adj}}{\\text{hyp}}\\), with the adjacent side NEGATIVE.",
+              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{-3}{\\sqrt{13}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\sec\\theta\\) is the reciprocal of \\(\\cos\\theta\\): flip the fraction.",
+              "work": "\\(\\begin{aligned}\\sec\\theta&=\\dfrac{1}{\\cos\\theta}=\\dfrac{\\sqrt{13}}{-3}=-\\dfrac{\\sqrt{13}}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A is \\(\\cos\\theta\\) (not flipped). C uses the opposite side 2 instead of the adjacent 3. D is \\(\\sin\\theta\\) with the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\sec\\theta\\)",
+              "note": "Triangle 2, 3, \\(\\sqrt{13}\\); in Q2 cosine is negative; \\(\\sec=\\dfrac{\\text{hyp}}{\\text{adj}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -30132,6 +30186,116 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q15a",
+          "type": "review",
+          "stem": "In the following diagram, \\(A\\) and \\(B\\) represent the position of 2 campsites. Campsite \\(A\\) is due west of Campsite \\(B\\), at a distance of 4 kilometres. A third Campsite \\(C\\), bears \\(035^{\\circ}\\) from \\(A\\) and \\(330^{\\circ}\\) from \\(B\\). Show that \\(\\angle CBA=60^{\\circ}\\) and \\(\\angle BAC=55^{\\circ}\\)",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"30.0\" y=\"22.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"50.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"256.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"163.6\" y=\"44.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"228.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 km</text></svg>"
+          },
+          "answer": "Bearings are measured clockwise from North. \\(AB\\) is due East from \\(A\\) (bearing \\(090^{\\circ}\\)). \\(\\angle BAC=090^{\\circ}-035^{\\circ}=55^{\\circ}\\). From \\(B\\), due West is bearing \\(270^{\\circ}\\). \\(\\angle CBA=330^{\\circ}-270^{\\circ}=60^{\\circ}\\).",
+          "hint": "Draw a North line at \\(A\\) and at \\(B\\). Bearings are measured clockwise from North. \\(B\\) is due East of \\(A\\) (bearing \\(90^{\\circ}\\)); \\(A\\) is due West of \\(B\\) (bearing \\(270^{\\circ}\\)).",
+          "steps": [
+            {
+              "explain": "Draw a North line (dashed) through each of \\(A\\) and \\(B\\). \\(C\\) has bearing <span style=\"color:#d97706;font-weight:700\">\\(035^{\\circ}\\)</span> from \\(A\\) and <span style=\"color:#d97706;font-weight:700\">\\(330^{\\circ}\\)</span> from \\(B\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"30.0\" y=\"22.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"50.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"256.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"163.6\" y=\"44.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"228.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 km</text><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"250.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"58.0\" font-size=\"12\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"256.0\" y=\"58.0\" font-size=\"12\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><path d=\"M50,164 A46,46 0 0 1 76.4,172.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"58.0\" y=\"156.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">035°</text><path d=\"M116.0,210.0 A66,66 0 0 0 87.9,155.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"132.0\" y=\"196.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55°</text><path d=\"M250,164 A46,46 0 0 0 227.0,170.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"246.0\" y=\"156.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">330°</text><path d=\"M218.0,154.6 A64,64 0 0 0 186.0,210.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.8\"/><text x=\"180.0\" y=\"198.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"167.6\" y=\"93.5\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text></svg>"
+              }
+            },
+            {
+              "explain": "At \\(A\\): \\(B\\) is due EAST, bearing \\(090^{\\circ}\\). \\(AC\\) is \\(35^{\\circ}\\) clockwise from North. The angle between \\(AC\\) and \\(AB\\) is the difference of the bearings.",
+              "work": "\\(\\begin{aligned}\\angle BAC&=90^{\\circ}-35^{\\circ}=55^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "At \\(B\\): \\(A\\) is due WEST, bearing \\(270^{\\circ}\\). \\(BC\\) has bearing \\(330^{\\circ}\\), which is \\(60^{\\circ}\\) further round (clockwise) than West.",
+              "work": "\\(\\begin{aligned}\\angle CBA&=330^{\\circ}-270^{\\circ}=60^{\\circ}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the angle sum: \\(\\angle ACB=180^{\\circ}-55^{\\circ}-60^{\\circ}=65^{\\circ}\\), which will be used in part (b).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "bears \\(035^{\\circ}\\) from \\(A\\)",
+              "note": "Angle between bearings; North lines are parallel."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q15b",
+          "type": "mc",
+          "stem": "In the following diagram, \\(A\\) and \\(B\\) represent the position of 2 campsites. Campsite \\(A\\) is due west of Campsite \\(B\\), at a distance of 4 kilometres. A third Campsite \\(C\\), bears \\(035^{\\circ}\\) from \\(A\\) and \\(330^{\\circ}\\) from \\(B\\). Find the distance from Campsite \\(A\\) to Campsite \\(C\\). Give your answer correct to one decimal place.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"30.0\" y=\"22.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"50.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"256.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"163.6\" y=\"44.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"228.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 km</text></svg>"
+          },
+          "options": [
+            "\\(3.8\\) km",
+            "\\(3.5\\) km",
+            "\\(4.3\\) km",
+            "\\(2.9\\) km"
+          ],
+          "answer": 0,
+          "hint": "You know \\(\\angle B=60^{\\circ}\\), \\(\\angle A=55^{\\circ}\\) so \\(\\angle C=65^{\\circ}\\), and the side \\(AB=4\\) opposite \\(C\\). Use the sine rule to find \\(AC\\) (opposite \\(B\\)).",
+          "steps": [
+            {
+              "explain": "Use part (a): \\(\\angle CBA=60^{\\circ}\\), \\(\\angle BAC=55^{\\circ}\\). The angle sum of a triangle is \\(180^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}\\angle ACB&=180^{\\circ}-60^{\\circ}-55^{\\circ}=65^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><text x=\"30.0\" y=\"22.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><line x1=\"50.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"159.6\" y2=\"53.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"256.0\" y=\"226.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"163.6\" y=\"44.5\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"228.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 km</text><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"250.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"58.0\" font-size=\"12\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"256.0\" y=\"58.0\" font-size=\"12\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><path d=\"M50,164 A46,46 0 0 1 76.4,172.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"58.0\" y=\"156.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">035°</text><path d=\"M116.0,210.0 A66,66 0 0 0 87.9,155.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"132.0\" y=\"196.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55°</text><path d=\"M250,164 A46,46 0 0 0 227.0,170.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.6\"/><text x=\"246.0\" y=\"156.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">330°</text><path d=\"M218.0,154.6 A64,64 0 0 0 186.0,210.0\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.8\"/><text x=\"180.0\" y=\"198.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60°</text><text x=\"167.6\" y=\"93.5\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">65°</text></svg>"
+              }
+            },
+            {
+              "explain": "Label the sides opposite each angle: \\(AB=4\\) is opposite <span style=\"color:#2563eb;font-weight:700\">\\(\\angle C=65^{\\circ}\\)</span>; \\(AC\\) is opposite <span style=\"color:#047857;font-weight:700\">\\(\\angle B=60^{\\circ}\\)</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Sine rule: \\(\\dfrac{AC}{\\sin B}=\\dfrac{AB}{\\sin C}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{AC}{\\sin60^{\\circ}}&=\\dfrac{4}{\\sin65^{\\circ}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(\\sin60^{\\circ}\\).",
+              "work": "\\(\\begin{aligned}AC&=\\dfrac{4\\sin60^{\\circ}}{\\sin65^{\\circ}}\\\\ &=\\dfrac{4\\times0.8660}{0.9063}\\\\ &=3.822\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Round to 1 decimal place: \\(AC\\approx3.8\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (3.5) uses \\(\\sin55^{\\circ}\\) with the wrong pair. C (4.3) divides by \\(\\sin60^{\\circ}\\) incorrectly. D (2.9) uses \\(\\sin 45\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "distance from Campsite \\(A\\) to Campsite \\(C\\)",
+              "note": "Sine rule with \\(AB=4\\) opposite \\(65^{\\circ}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -33607,6 +33771,60 @@
           "meta": {
             "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q34a",
+          "type": "review",
+          "stem": "The triangle \\(WXY\\) has \\(WX=8\\), \\(YW=x\\), \\(XY=w\\) as shown below. The perimeter of the triangle \\(WXY\\) is 22. Show that \\(\\cos W=\\dfrac{7x-33}{4x}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"215.0\" x2=\"300.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"215.0\" x2=\"130.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"215.0\" x2=\"130.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"231.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"306.0\" y=\"231.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"130.0\" y=\"31.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"165.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"68.0\" y=\"125.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"238.0\" y=\"120.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text></svg>"
+          },
+          "answer": "Perimeter \\(8+x+w=22\\Rightarrow w=14-x\\). Cosine rule in \\(\\triangle WXY\\) for angle \\(W\\): \\(w^{2}=8^{2}+x^{2}-2(8)(x)\\cos W\\). So \\(\\cos W=\\dfrac{64+x^{2}-(14-x)^{2}}{16x}=\\dfrac{64+x^{2}-196+28x-x^{2}}{16x}=\\dfrac{28x-132}{16x}=\\dfrac{7x-33}{4x}\\).",
+          "hint": "Use the perimeter to write \\(w=14-x\\), then the cosine rule with \\(W\\) between the sides \\(8\\) and \\(x\\), and \\(w\\) opposite.",
+          "steps": [
+            {
+              "explain": "Perimeter: \\(8+x+w=22\\), so <span style=\"color:#2563eb;font-weight:700\">\\(w=14-x\\)</span>.",
+              "work": "\\(\\begin{aligned}w&=22-8-x=14-x\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"215.0\" x2=\"300.0\" y2=\"215.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"215.0\" x2=\"130.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"215.0\" x2=\"130.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M70.0,215.0 A40,40 0 0 0 49.8,180.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"24.0\" y=\"231.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"306.0\" y=\"231.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"130.0\" y=\"31.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"165.0\" y=\"233.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"68.0\" y=\"125.0\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"238.0\" y=\"120.0\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w = 14 − x</text><text x=\"76.0\" y=\"203.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"170.0\" y=\"12.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x + w + 8 = 22  ⇒  w = 14 − x</text></svg>"
+              }
+            },
+            {
+              "explain": "Cosine rule: angle \\(W\\) is between sides \\(8\\) and \\(x\\), and the side opposite \\(W\\) is \\(w\\).",
+              "work": "\\(\\begin{aligned}w^{2}&=8^{2}+x^{2}-2(8)(x)\\cos W\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(w=14-x\\) and expand \\((14-x)^{2}=196-28x+x^{2}\\).",
+              "work": "\\(\\begin{aligned}196-28x+x^{2}&=64+x^{2}-16x\\cos W\\end{aligned}\\)"
+            },
+            {
+              "explain": "The \\(x^{2}\\) terms cancel. Collect: \\(16x\\cos W=64+x^{2}-196+28x-x^{2}=28x-132\\).",
+              "work": "\\(\\begin{aligned}16x\\cos W&=28x-132\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(16x\\) and cancel the common factor 4.",
+              "work": "\\(\\begin{aligned}\\cos W&=\\dfrac{28x-132}{16x}=\\dfrac{7x-33}{4x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: shown.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\cos W=\\dfrac{7x-33}{4x}\\)",
+              "note": "\\(w=14-x\\), then the cosine rule for angle \\(W\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }
@@ -39430,6 +39648,57 @@
           "meta": {
             "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q34b",
+          "type": "review",
+          "stem": "The triangle \\(WXY\\) has \\(WX=8\\), \\(YW=x\\), \\(XY=w\\) as shown below. The perimeter of the triangle \\(WXY\\) is 22. Let the area of the triangle be \\(A\\). Show that \\(A^{2}=-33x^{2}+462x-1089\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"215.0\" x2=\"300.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"215.0\" x2=\"130.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"215.0\" x2=\"130.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"231.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">W</text><text x=\"306.0\" y=\"231.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"130.0\" y=\"31.0\" font-size=\"15\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"165.0\" y=\"233.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><text x=\"68.0\" y=\"125.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"238.0\" y=\"120.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">w</text></svg>"
+          },
+          "answer": "\\(A=\\dfrac{1}{2}(8)(x)\\sin W=4x\\sin W\\), so \\(A^{2}=16x^{2}\\sin^{2}W=16x^{2}\\left(1-\\cos^{2}W\\right)=16x^{2}-16x^{2}\\cdot\\dfrac{(7x-33)^{2}}{16x^{2}}=16x^{2}-(7x-33)^{2}=16x^{2}-49x^{2}+462x-1089=-33x^{2}+462x-1089\\).",
+          "hint": "Area \\(=\\dfrac{1}{2}ab\\sin C\\). Square it and use \\(\\sin^{2}W=1-\\cos^{2}W\\) with the \\(\\cos W\\) from part (a).",
+          "steps": [
+            {
+              "explain": "Area of a triangle using two sides and the included angle: sides \\(8\\) and \\(x\\) enclose \\(W\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=\\dfrac{1}{2}(8)(x)\\sin W=4x\\sin W\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(\\begin{aligned}\\mathit{A}^{2}&=16x^{2}\\sin^{2}W\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\sin^{2}W=1-\\cos^{2}W\\) (Pythagorean identity).",
+              "work": "\\(\\begin{aligned}\\mathit{A}^{2}&=16x^{2}\\left(1-\\cos^{2}W\\right)=16x^{2}-16x^{2}\\cos^{2}W\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\cos W=\\dfrac{7x-33}{4x}\\) from (a). Then \\(\\cos^{2}W=\\dfrac{(7x-33)^{2}}{16x^{2}}\\), and the \\(16x^{2}\\) cancels.",
+              "work": "\\(\\begin{aligned}\\mathit{A}^{2}&=16x^{2}-16x^{2}\\times\\dfrac{(7x-33)^{2}}{16x^{2}}\\\\ &=16x^{2}-(7x-33)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand \\((7x-33)^{2}=49x^{2}-462x+1089\\) and subtract (change all signs).",
+              "work": "\\(\\begin{aligned}\\mathit{A}^{2}&=16x^{2}-49x^{2}+462x-1089\\\\ &=-33x^{2}+462x-1089\\end{aligned}\\)"
+            },
+            {
+              "explain": "Conclusion: shown.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(A^{2}=-33x^{2}+462x-1089\\)",
+              "note": "\\(A=4x\\sin W\\); \\(\\sin^{2}=1-\\cos^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }

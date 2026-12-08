@@ -1124,6 +1124,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q22",
+          "type": "mc",
+          "stem": "The following table shows the distribution of the number of children of some families: number of children 0, 1, 2, 3, 4 with number of families \\(k\\), 2, 9, 6, 7 respectively. It is given that \\(k\\) is a positive integer. If the mode of the distribution is 2, write down the range of values of \\(k\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(1\\le k\\le8\\)",
+            "\\(1\\le k\\le9\\)",
+            "\\(k>9\\)",
+            "\\(0\\le k\\le8\\)"
+          ],
+          "answer": 0,
+          "hint": "The mode is the value with the HIGHEST frequency. For 2 children to be the mode (the only one), its frequency 9 must be strictly bigger than every other frequency, including \\(k\\).",
+          "steps": [
+            {
+              "explain": "List the frequencies: \\(0\\to k\\), \\(1\\to2\\), \\(2\\to9\\), \\(3\\to6\\), \\(4\\to7\\). Among the known ones, 9 (for 2 children) is the largest.",
+              "work": ""
+            },
+            {
+              "explain": "For 2 to be THE mode, the frequency \\(k\\) of '0 children' must be less than 9. If \\(k=9\\), both 0 and 2 would be modes (bimodal).",
+              "work": "\\(\\begin{aligned}k<9\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(k\\) is a positive integer, so the smallest value is 1.",
+              "work": "\\(\\begin{aligned}k&\\in\\{1,2,3,\\ldots,8\\}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the range: <span style=\"color:#047857;font-weight:700\">\\(1\\le k\\le8\\)</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B includes \\(k=9\\) (a tie, not a single mode). C makes 0 the mode. D includes \\(k=0\\), but \\(k\\) is positive.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "mode of the distribution is 2",
+              "note": "Frequency of 2 (which is 9) must be the strict maximum, so \\(k<9\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -2092,6 +2146,122 @@
           "meta": {
             "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q2",
+          "type": "mc",
+          "stem": "What is the best description of the correlation between \\(x\\) and \\(y\\) for the data shown on the scatterplot?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"22.0\" y1=\"234.1\" x2=\"321.8\" y2=\"234.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"326.0,234.1 319.6,236.8 319.6,231.4\" fill=\"#1e293b\"/><line x1=\"34.9\" y1=\"244.0\" x2=\"34.9\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"34.9,8.0 37.6,14.4 32.1,14.4\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"249.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"44.9\" y=\"10.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"22.0\" y1=\"234.1\" x2=\"321.8\" y2=\"234.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"326.0,234.1 319.6,236.8 319.6,231.4\" fill=\"#1e293b\"/><line x1=\"34.9\" y1=\"244.0\" x2=\"34.9\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"34.9,8.0 37.6,14.4 32.1,14.4\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"249.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"44.9\" y=\"10.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><circle cx=\"37.7\" cy=\"176.7\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"37.7\" cy=\"211.9\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"53.9\" cy=\"187.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"62.5\" cy=\"222.3\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"74.0\" cy=\"209.3\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"101.6\" cy=\"157.1\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"114.0\" cy=\"180.6\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"132.1\" cy=\"125.8\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"147.4\" cy=\"166.3\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"185.5\" cy=\"138.9\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"196.9\" cy=\"81.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"202.7\" cy=\"68.4\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"213.1\" cy=\"115.4\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"224.6\" cy=\"81.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"235.1\" cy=\"47.6\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"238.9\" cy=\"47.6\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"242.7\" cy=\"58.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"272.2\" cy=\"68.4\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"275.1\" cy=\"77.6\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"282.7\" cy=\"63.2\" r=\"4\" fill=\"#2563eb\"/></svg>"
+          },
+          "options": [
+            "Moderate positive",
+            "Moderate negative",
+            "No correlation",
+            "Weak positive"
+          ],
+          "answer": 0,
+          "hint": "Look at the direction (do the points rise or fall as you go right?) and the strength (how tightly do they hug a straight line?).",
+          "steps": [
+            {
+              "explain": "Direction: as \\(x\\) increases (moving right), the points generally go <span style=\"color:#047857;font-weight:700\">UP</span>. So the correlation is POSITIVE, which rules out B (negative) and C (none).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"22.0\" y1=\"234.1\" x2=\"321.8\" y2=\"234.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"326.0,234.1 319.6,236.8 319.6,231.4\" fill=\"#1e293b\"/><line x1=\"34.9\" y1=\"244.0\" x2=\"34.9\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"34.9,8.0 37.6,14.4 32.1,14.4\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"249.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"44.9\" y=\"10.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"22.0\" y1=\"234.1\" x2=\"321.8\" y2=\"234.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"326.0,234.1 319.6,236.8 319.6,231.4\" fill=\"#1e293b\"/><line x1=\"34.9\" y1=\"244.0\" x2=\"34.9\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"34.9,8.0 37.6,14.4 32.1,14.4\" fill=\"#1e293b\"/><text x=\"326.0\" y=\"249.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"44.9\" y=\"10.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"34.9\" y1=\"210.3\" x2=\"292.3\" y2=\"39.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"42.6\" y=\"35.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">points rise left → right</text><text x=\"42.6\" y=\"55.7\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">and cluster loosely around a line</text><circle cx=\"37.7\" cy=\"176.7\" r=\"4\" fill=\"#047857\"/><circle cx=\"37.7\" cy=\"211.9\" r=\"4\" fill=\"#047857\"/><circle cx=\"53.9\" cy=\"187.1\" r=\"4\" fill=\"#047857\"/><circle cx=\"62.5\" cy=\"222.3\" r=\"4\" fill=\"#047857\"/><circle cx=\"74.0\" cy=\"209.3\" r=\"4\" fill=\"#047857\"/><circle cx=\"101.6\" cy=\"157.1\" r=\"4\" fill=\"#047857\"/><circle cx=\"114.0\" cy=\"180.6\" r=\"4\" fill=\"#047857\"/><circle cx=\"132.1\" cy=\"125.8\" r=\"4\" fill=\"#047857\"/><circle cx=\"147.4\" cy=\"166.3\" r=\"4\" fill=\"#047857\"/><circle cx=\"185.5\" cy=\"138.9\" r=\"4\" fill=\"#047857\"/><circle cx=\"196.9\" cy=\"81.5\" r=\"4\" fill=\"#047857\"/><circle cx=\"202.7\" cy=\"68.4\" r=\"4\" fill=\"#047857\"/><circle cx=\"213.1\" cy=\"115.4\" r=\"4\" fill=\"#047857\"/><circle cx=\"224.6\" cy=\"81.5\" r=\"4\" fill=\"#047857\"/><circle cx=\"235.1\" cy=\"47.6\" r=\"4\" fill=\"#047857\"/><circle cx=\"238.9\" cy=\"47.6\" r=\"4\" fill=\"#047857\"/><circle cx=\"242.7\" cy=\"58.0\" r=\"4\" fill=\"#047857\"/><circle cx=\"272.2\" cy=\"68.4\" r=\"4\" fill=\"#047857\"/><circle cx=\"275.1\" cy=\"77.6\" r=\"4\" fill=\"#047857\"/><circle cx=\"282.7\" cy=\"63.2\" r=\"4\" fill=\"#047857\"/></svg>"
+              }
+            },
+            {
+              "explain": "Strength: the points follow a clear upward line but with visible scatter (they do not lie exactly on a line). A tight line would be 'strong'; a cloud with only a faint trend would be 'weak'.",
+              "work": ""
+            },
+            {
+              "explain": "The points are loosely but clearly clustered around a rising line, so the correlation is <span style=\"color:#047857;font-weight:700\">moderate positive</span> (an \\(r\\) value about \\(0.7\\) to \\(0.9\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong direction. C: there IS an obvious trend. D (weak) would mean a barely visible trend; here the trend is clear.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correlation",
+              "note": "Rises to the right = positive; clear but scattered line = moderate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q21a",
+          "type": "mc",
+          "stem": "Yuki and Jerry are watching China's Lin Dan play against Malaysia's Lee Chong Wei in the Final of the World Badminton Championships. It is a very exciting match. Yuki is worried that Jerry will faint with excitement. She takes his pulse at various intervals during the game. The information is recorded in the table and graphed on the scatterplot below. \\(t\\) = time since the match started (minutes): 2, 5, 8, 16, 20, 30, 42, 48, 53. \\(b\\) = heart rate (beats/minute): 72, 80, 68, 72, 80, 84, 77, 90, 99. Find the value of \\(r\\), the Pearson's correlation coefficient, correct to 2 decimal places.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"93.2\" y1=\"546.3\" x2=\"93.2\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"93.2\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"138.4\" y1=\"546.3\" x2=\"138.4\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.4\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"183.5\" y1=\"546.3\" x2=\"183.5\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.5\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"228.7\" y1=\"546.3\" x2=\"228.7\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"228.7\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"273.9\" y1=\"546.3\" x2=\"273.9\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.9\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"27.0\" y1=\"197.8\" x2=\"33.0\" y2=\"197.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"201.8\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70</text><line x1=\"27.0\" y1=\"147.6\" x2=\"33.0\" y2=\"147.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"151.6\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"27.0\" y1=\"97.3\" x2=\"33.0\" y2=\"97.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"101.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"27.0\" y1=\"47.1\" x2=\"33.0\" y2=\"47.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"51.1\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><circle cx=\"57.1\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"70.6\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"84.2\" cy=\"207.8\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"120.3\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"138.4\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"183.5\" cy=\"127.5\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"237.7\" cy=\"162.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"264.8\" cy=\"97.3\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"287.4\" cy=\"52.1\" r=\"4.2\" fill=\"#2563eb\"/></svg>"
+          },
+          "options": [
+            "\\(0.80\\)",
+            "\\(0.64\\)",
+            "\\(0.40\\)",
+            "\\(0.90\\)"
+          ],
+          "answer": 0,
+          "hint": "Enter the \\(t\\) values and the \\(b\\) values into the statistics mode of your calculator and read \\(r\\). It should be between \\(-1\\) and 1 and positive (the points rise).",
+          "steps": [
+            {
+              "explain": "Enter the 9 pairs \\((t,b)\\) in the two-variable statistics mode of the calculator: \\((2,72),(5,80),(8,68),(16,72),(20,80),(30,84),(42,77),(48,90),(53,99)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Read the Pearson correlation coefficient \\(r\\) from the calculator (it measures how close the points are to a straight line).",
+              "work": "\\(\\begin{aligned}r&=0.7967\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Round to 2 decimal places.",
+              "work": "\\(\\begin{aligned}r&\\approx0.80\\end{aligned}\\)"
+            },
+            {
+              "explain": "Meaning: \\(r=0.80\\) is a strong positive correlation: as time goes on, the pulse rate tends to go up (the red line shows the trend the points follow).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"93.2\" y1=\"546.3\" x2=\"93.2\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"93.2\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"138.4\" y1=\"546.3\" x2=\"138.4\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.4\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"183.5\" y1=\"546.3\" x2=\"183.5\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.5\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"228.7\" y1=\"546.3\" x2=\"228.7\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"228.7\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"273.9\" y1=\"546.3\" x2=\"273.9\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.9\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"27.0\" y1=\"197.8\" x2=\"33.0\" y2=\"197.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"201.8\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70</text><line x1=\"27.0\" y1=\"147.6\" x2=\"33.0\" y2=\"147.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"151.6\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"27.0\" y1=\"97.3\" x2=\"33.0\" y2=\"97.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"101.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"27.0\" y1=\"47.1\" x2=\"33.0\" y2=\"47.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"51.1\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"48.1\" y1=\"196.9\" x2=\"296.5\" y2=\"85.4\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"57.1\" y=\"47.1\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = 0.40t + 70.18</text><line x1=\"206.1\" y1=\"248.0\" x2=\"206.1\" y2=\"126.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"126.0\" x2=\"206.1\" y2=\"126.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"206.1\" cy=\"126.0\" r=\"5.5\" fill=\"#d97706\"/><text x=\"214.1\" y=\"144.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(35, 84.3)</text><circle cx=\"57.1\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"70.6\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"84.2\" cy=\"207.8\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"120.3\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"138.4\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"183.5\" cy=\"127.5\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"237.7\" cy=\"162.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"264.8\" cy=\"97.3\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"287.4\" cy=\"52.1\" r=\"4.2\" fill=\"#2563eb\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (0.64) is \\(r^{2}\\), the coefficient of determination. C and D are not what the calculator gives.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Pearson's correlation coefficient",
+              "note": "Calculator stats mode: read \\(r\\). Note \\(r^{2}=0.63\\) is not \\(r\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }
@@ -4023,6 +4193,127 @@
           "meta": {
             "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q21b",
+          "type": "mc",
+          "stem": "Yuki and Jerry are watching China's Lin Dan play against Malaysia's Lee Chong Wei in the Final of the World Badminton Championships. It is a very exciting match. Yuki is worried that Jerry will faint with excitement. She takes his pulse at various intervals during the game. The information is recorded in the table and graphed on the scatterplot below. \\(t\\) = time since the match started (minutes): 2, 5, 8, 16, 20, 30, 42, 48, 53. \\(b\\) = heart rate (beats/minute): 72, 80, 68, 72, 80, 84, 77, 90, 99. Find the equation of the least squares regression line, correct to 2 decimal places, using the variables given in the table.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"93.2\" y1=\"546.3\" x2=\"93.2\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"93.2\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"138.4\" y1=\"546.3\" x2=\"138.4\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.4\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"183.5\" y1=\"546.3\" x2=\"183.5\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.5\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"228.7\" y1=\"546.3\" x2=\"228.7\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"228.7\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"273.9\" y1=\"546.3\" x2=\"273.9\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.9\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"27.0\" y1=\"197.8\" x2=\"33.0\" y2=\"197.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"201.8\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70</text><line x1=\"27.0\" y1=\"147.6\" x2=\"33.0\" y2=\"147.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"151.6\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"27.0\" y1=\"97.3\" x2=\"33.0\" y2=\"97.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"101.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"27.0\" y1=\"47.1\" x2=\"33.0\" y2=\"47.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"51.1\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><circle cx=\"57.1\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"70.6\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"84.2\" cy=\"207.8\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"120.3\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"138.4\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"183.5\" cy=\"127.5\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"237.7\" cy=\"162.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"264.8\" cy=\"97.3\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"287.4\" cy=\"52.1\" r=\"4.2\" fill=\"#2563eb\"/></svg>"
+          },
+          "options": [
+            "\\(b=0.40t+70.18\\)",
+            "\\(b=70.18t+0.40\\)",
+            "\\(b=0.80t+70.18\\)",
+            "\\(b=0.40t+80.22\\)"
+          ],
+          "answer": 0,
+          "hint": "The least-squares line has the form \\(b=mt+c\\) with \\(b\\) as the response variable and \\(t\\) as the explanatory variable. The calculator gives the gradient and intercept.",
+          "steps": [
+            {
+              "explain": "The variable we want to predict is the heart rate \\(b\\) (vertical axis), and time \\(t\\) is horizontal, so write \\(b=mt+c\\).",
+              "work": ""
+            },
+            {
+              "explain": "Calculator, linear regression: <span style=\"color:#2563eb;font-weight:700\">gradient \\(m=0.4037\\ldots\\)</span> and <span style=\"color:#d97706;font-weight:700\">intercept \\(c=70.175\\ldots\\)</span>.",
+              "work": "\\(\\begin{aligned}m&=0.4037\\ldots,\\qquad c=70.175\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Round both to 2 decimal places.",
+              "work": "\\(\\begin{aligned}m&\\approx0.40\\\\ c&\\approx70.18\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the line: \\(b=0.40t+70.18\\). The gradient says: heart rate rises about \\(0.40\\) beats/min each minute; the intercept is the predicted heart rate at the start (\\(t=0\\)).",
+              "work": "\\(\\begin{aligned}b&=0.40t+70.18\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"93.2\" y1=\"546.3\" x2=\"93.2\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"93.2\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"138.4\" y1=\"546.3\" x2=\"138.4\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.4\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"183.5\" y1=\"546.3\" x2=\"183.5\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.5\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"228.7\" y1=\"546.3\" x2=\"228.7\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"228.7\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"273.9\" y1=\"546.3\" x2=\"273.9\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.9\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"27.0\" y1=\"197.8\" x2=\"33.0\" y2=\"197.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"201.8\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70</text><line x1=\"27.0\" y1=\"147.6\" x2=\"33.0\" y2=\"147.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"151.6\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"27.0\" y1=\"97.3\" x2=\"33.0\" y2=\"97.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"101.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"27.0\" y1=\"47.1\" x2=\"33.0\" y2=\"47.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"51.1\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"48.1\" y1=\"196.9\" x2=\"296.5\" y2=\"85.4\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"57.1\" y=\"47.1\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = 0.40t + 70.18</text><line x1=\"206.1\" y1=\"248.0\" x2=\"206.1\" y2=\"126.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"126.0\" x2=\"206.1\" y2=\"126.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"206.1\" cy=\"126.0\" r=\"5.5\" fill=\"#d97706\"/><text x=\"214.1\" y=\"144.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(35, 84.3)</text><circle cx=\"57.1\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"70.6\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"84.2\" cy=\"207.8\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"120.3\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"138.4\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"183.5\" cy=\"127.5\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"237.7\" cy=\"162.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"264.8\" cy=\"97.3\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"287.4\" cy=\"52.1\" r=\"4.2\" fill=\"#2563eb\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check: the line passes through the mean point \\((\\bar{t},\\bar{b})=(24.9,\\,80.2)\\): \\(0.4037\\times24.89+70.175=80.22\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps the gradient and intercept. C doubles the gradient. D uses the mean of \\(b\\) as the intercept.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "least squares regression line",
+              "note": "\\(b=mt+c\\): read \\(m\\) and \\(c\\) from the calculator."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q21c",
+          "type": "mc",
+          "stem": "Yuki and Jerry are watching China's Lin Dan play against Malaysia's Lee Chong Wei in the Final of the World Badminton Championships. It is a very exciting match. Yuki is worried that Jerry will faint with excitement. She takes his pulse at various intervals during the game. The information is recorded in the table and graphed on the scatterplot below. \\(t\\) = time since the match started (minutes): 2, 5, 8, 16, 20, 30, 42, 48, 53. \\(b\\) = heart rate (beats/minute): 72, 80, 68, 72, 80, 84, 77, 90, 99. Use the least squares regression line to estimate Jerry's pulse rate at the 35th minute.",
+          "difficulty": "easy",
+          "options": [
+            "\\(84.3\\) beats/min",
+            "\\(70.2\\) beats/min",
+            "\\(80.2\\) beats/min",
+            "\\(88.5\\) beats/min"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(t=35\\) into the regression line. (Use the unrounded gradient and intercept for the most accurate answer.)",
+          "steps": [
+            {
+              "explain": "Use the line from part (b): \\(b=0.4037t+70.175\\). The 35th minute means <span style=\"color:#d97706;font-weight:700\">\\(t=35\\)</span>.",
+              "work": "\\(\\begin{aligned}b&=0.4037\\times35+70.175\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply: \\(0.4037\\times35=14.13\\).",
+              "work": "\\(\\begin{aligned}b&=14.13+70.175\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\begin{aligned}b&\\approx84.3\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(t=35\\) is inside the range of the data (2 to 53), so this is interpolation, which is reliable. The point \\((35,84.3)\\) lies on the line.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"30.0\" y1=\"549.3\" x2=\"313.8\" y2=\"549.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"318.0,549.3 311.6,552.1 311.6,546.6\" fill=\"#1e293b\"/><line x1=\"48.1\" y1=\"248.0\" x2=\"48.1\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"48.1,14.0 50.8,20.4 45.3,20.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"564.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"58.1\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><line x1=\"93.2\" y1=\"546.3\" x2=\"93.2\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"93.2\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"138.4\" y1=\"546.3\" x2=\"138.4\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"138.4\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20</text><line x1=\"183.5\" y1=\"546.3\" x2=\"183.5\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"183.5\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30</text><line x1=\"228.7\" y1=\"546.3\" x2=\"228.7\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"228.7\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40</text><line x1=\"273.9\" y1=\"546.3\" x2=\"273.9\" y2=\"552.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.9\" y=\"564.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"27.0\" y1=\"197.8\" x2=\"33.0\" y2=\"197.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"201.8\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">70</text><line x1=\"27.0\" y1=\"147.6\" x2=\"33.0\" y2=\"147.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"151.6\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80</text><line x1=\"27.0\" y1=\"97.3\" x2=\"33.0\" y2=\"97.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"101.3\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90</text><line x1=\"27.0\" y1=\"47.1\" x2=\"33.0\" y2=\"47.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"51.1\" font-size=\"10.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">100</text><line x1=\"48.1\" y1=\"196.9\" x2=\"296.5\" y2=\"85.4\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"57.1\" y=\"47.1\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = 0.40t + 70.18</text><line x1=\"206.1\" y1=\"248.0\" x2=\"206.1\" y2=\"126.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"126.0\" x2=\"206.1\" y2=\"126.0\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"206.1\" cy=\"126.0\" r=\"5.5\" fill=\"#d97706\"/><text x=\"214.1\" y=\"144.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(35, 84.3)</text><circle cx=\"57.1\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"70.6\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"84.2\" cy=\"207.8\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"120.3\" cy=\"187.7\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"138.4\" cy=\"147.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"183.5\" cy=\"127.5\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"237.7\" cy=\"162.6\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"264.8\" cy=\"97.3\" r=\"4.2\" fill=\"#2563eb\"/><circle cx=\"287.4\" cy=\"52.1\" r=\"4.2\" fill=\"#2563eb\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (70.2) is the intercept (\\(t=0\\)). C (80.2) is the mean \\(b\\). D is too high for \\(t=35\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "35th minute",
+              "note": "Put \\(t=35\\) in \\(b=0.40t+70.18\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }

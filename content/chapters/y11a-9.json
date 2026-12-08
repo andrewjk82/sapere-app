@@ -6412,6 +6412,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q17",
+          "type": "mc",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(\\dfrac{\\cos2x}{e^{3x}}\\right)\\). Write your answer in simplified form.",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\dfrac{2\\sin2x+3\\cos2x}{e^{3x}}\\)",
+            "\\(-\\dfrac{2\\sin2x-3\\cos2x}{e^{3x}}\\)",
+            "\\(\\dfrac{-2\\sin2x}{3e^{3x}}\\)",
+            "\\(-\\dfrac{2\\sin2x+3\\cos2x}{e^{6x}}\\)"
+          ],
+          "answer": 0,
+          "hint": "Quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\) with \\(u=\\cos2x\\), \\(v=e^{3x}\\). Each derivative needs the chain rule. Then take out the common factor \\(e^{3x}\\).",
+          "steps": [
+            {
+              "explain": "Name the top and bottom and differentiate each (chain rule).",
+              "work": "\\(\\begin{aligned}u&=\\cos2x,\\quad u'=-2\\sin2x\\\\ v&=e^{3x},\\quad v'=3e^{3x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quotient rule: \\(\\dfrac{d}{dx}\\left(\\dfrac{u}{v}\\right)=\\dfrac{u'v-uv'}{v^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}&=\\dfrac{(-2\\sin2x)e^{3x}-(\\cos2x)(3e^{3x})}{\\left(e^{3x}\\right)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take out the common factor <span style=\"color:#dc2626;font-weight:700\">\\(e^{3x}\\)</span> from the top.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{e^{3x}\\left(-2\\sin2x-3\\cos2x\\right)}{e^{6x}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel \\(e^{3x}\\) with \\(e^{6x}=e^{3x}\\cdot e^{3x}\\), leaving one \\(e^{3x}\\) at the bottom.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{-2\\sin2x-3\\cos2x}{e^{3x}}\\\\ &=-\\dfrac{2\\sin2x+3\\cos2x}{e^{3x}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B has a sign error in the second term (\\(-uv'\\)). C forgets the cos term. D does not cancel (the \\(e^{3x}\\) factor on top is lost).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{\\cos2x}{e^{3x}}",
+              "note": "Quotient rule, then factor out \\(e^{3x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7969,6 +8023,56 @@
           "meta": {
             "source": "Loreto Kirribilli 2020 Year 11 Mathematics Advanced Assessment Task 3",
             "school": "Loreto Kirribilli",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "plc2021-adv-q11",
+          "type": "mc",
+          "stem": "Differentiate \\(\\left(5-2x^{2}\\right)^{7}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(-28x\\left(5-2x^{2}\\right)^{6}\\)",
+            "\\(7\\left(5-2x^{2}\\right)^{6}\\)",
+            "\\(-4x\\left(5-2x^{2}\\right)^{6}\\)",
+            "\\(28x\\left(5-2x^{2}\\right)^{6}\\)"
+          ],
+          "answer": 0,
+          "hint": "Chain rule: \\(\\dfrac{d}{dx}[u^{n}]=n\\,u^{n-1}\\times u'\\), with \\(u=5-2x^{2}\\).",
+          "steps": [
+            {
+              "explain": "Identify the 'inside' function <span style=\"color:#d97706;font-weight:700\">\\(u=5-2x^{2}\\)</span> and the 'outside' power 7. Differentiate the inside.",
+              "work": "\\(\\begin{aligned}u&=5-2x^{2}\\ \\Rightarrow\\ u'=-4x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply the chain rule: power down, power minus 1, times the derivative of the inside.",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(5-2x^{2}\\right)^{7}&=7\\left(5-2x^{2}\\right)^{6}\\times(-4x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply the numbers: \\(7\\times(-4x)=-28x\\).",
+              "work": "\\(\\begin{aligned}&=-28x\\left(5-2x^{2}\\right)^{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the inside derivative. C forgets the 7. D has the wrong sign (the derivative of \\(-2x^{2}\\) is \\(-4x\\), negative).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\left(5-2x^{2}\\right)^{7}\\)",
+              "note": "Chain rule: \\(7u^{6}\\times u'\\) with \\(u'=-4x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
             "grade": "12",
             "origin": "teacher"
           }

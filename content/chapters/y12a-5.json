@@ -15563,6 +15563,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "plc2021-adv-q18",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{2}^{3}\\dfrac{2x+1}{x^{2}+x}\\,dx\\), leaving your answer in simplified, exact form.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\ln12\\)",
+            "\\(\\ln6\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "Notice the top \\(2x+1\\) is the derivative of the bottom \\(x^{2}+x\\). So the integral has the form \\(\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|\\).",
+          "steps": [
+            {
+              "explain": "Check: \\(\\dfrac{d}{dx}\\left(x^{2}+x\\right)=2x+1\\), which is exactly the <span style=\"color:#dc2626;font-weight:700\">numerator</span>.",
+              "work": ""
+            },
+            {
+              "explain": "So use \\(\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|\\).",
+              "work": "\\(\\begin{aligned}\\int_{2}^{3}\\dfrac{2x+1}{x^{2}+x}dx&=\\left[\\ln\\left(x^{2}+x\\right)\\right]_{2}^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits: at \\(x=3\\), \\(x^{2}+x=12\\); at \\(x=2\\), \\(x^{2}+x=6\\).",
+              "work": "\\(\\begin{aligned}&=\\ln12-\\ln6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the log law \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\).",
+              "work": "\\(\\begin{aligned}&=\\ln\\dfrac{12}{6}=\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(\\ln12\\)) forgets to subtract the lower limit. C (\\(\\ln6\\)) uses only the lower limit. D treats \\(\\ln\\) as a number (\\(12-6\\)...).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\dfrac{2x+1}{x^{2}+x}",
+              "note": "Top is the derivative of the bottom: answer \\(\\ln\\) of the bottom."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
