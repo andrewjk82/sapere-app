@@ -9787,6 +9787,153 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q16a",
+          "type": "review",
+          "stem": "Let \\(X\\) be a random variable with probability density function \\(f(x)\\) given by \\(f(x)=\\begin{cases}\\dfrac{k}{\\sqrt{x}} & 1\\le x\\le9\\\\ 0 & \\text{otherwise}\\end{cases}\\) Show that \\(k=\\dfrac{1}{4}\\).",
+          "difficulty": "medium",
+          "answer": "Total area under a pdf is \\(1\\): \\(\\displaystyle\\int_{1}^{9}\\dfrac{k}{\\sqrt{x}}dx=1\\). \\(k\\left[2\\sqrt{x}\\right]_{1}^{9}=k(6-2)=4k=1\\), so \\(k=\\dfrac14\\).",
+          "hint": "The total probability must be \\(1\\): the AREA under the pdf over \\(1\\le x\\le9\\) equals \\(1\\). Integrate \\(kx^{-\\dfrac{1}{2}}\\) (write \\(\\dfrac{1}{\\sqrt{x}}\\) as a power) and solve for \\(k\\).",
+          "steps": [
+            {
+              "explain": "The total area under a probability density function is \\(1\\).",
+              "work": "\\(\\begin{aligned}\\int_{1}^{9}\\dfrac{k}{\\sqrt{x}}\\,dx&=1\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"202.0\" x2=\"357.8\" y2=\"202.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"362.0,202.0 355.6,204.7 355.6,199.3\" fill=\"#1e293b\"/><line x1=\"44.6\" y1=\"238.0\" x2=\"44.6\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.6,14.0 47.3,20.4 41.8,20.4\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"217.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.6\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"75.5\" y1=\"199.0\" x2=\"75.5\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"75.5\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"323.1\" y1=\"199.0\" x2=\"323.1\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"323.1\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><polygon points=\"75.5,202.0 75.5,52.0 78.6,59.0 81.7,65.1 84.8,70.4 87.9,75.2 91.0,79.5 94.1,83.4 97.2,87.0 100.3,90.2 103.4,93.2 106.5,95.9 109.5,98.5 112.6,100.9 115.7,103.1 118.8,105.2 121.9,107.1 125.0,109.0 128.1,110.7 131.2,112.4 134.3,113.9 137.4,115.4 140.5,116.8 143.6,118.1 146.7,119.4 149.8,120.7 152.9,121.8 156.0,122.9 159.1,124.0 162.2,125.1 165.2,126.0 168.3,127.0 171.4,127.9 174.5,128.8 177.6,129.7 180.7,130.5 183.8,131.3 186.9,132.1 190.0,132.8 193.1,133.5 196.2,134.2 199.3,134.9 202.4,135.6 205.5,136.2 208.6,136.8 211.7,137.5 214.8,138.0 217.8,138.6 220.9,139.2 224.0,139.7 227.1,140.2 230.2,140.8 233.3,141.3 236.4,141.8 239.5,142.2 242.6,142.7 245.7,143.2 248.8,143.6 251.9,144.0 255.0,144.5 258.1,144.9 261.2,145.3 264.3,145.7 267.4,146.1 270.5,146.5 273.5,146.9 276.6,147.2 279.7,147.6 282.8,147.9 285.9,148.3 289.0,148.6 292.1,149.0 295.2,149.3 298.3,149.6 301.4,149.9 304.5,150.2 307.6,150.6 310.7,150.9 313.8,151.1 316.9,151.4 320.0,151.7 323.1,152.0 323.1,202.0\" fill=\"#2563eb\" fill-opacity=\".2\"/><polyline points=\"75.5,52.0 77.1,55.6 78.6,59.0 80.2,62.1 81.7,65.1 83.2,67.8 84.8,70.4 86.3,72.9 87.9,75.2 89.4,77.4 91.0,79.5 92.5,81.5 94.1,83.4 95.6,85.2 97.2,87.0 98.7,88.6 100.3,90.2 101.8,91.7 103.4,93.2 104.9,94.6 106.5,95.9 108.0,97.2 109.5,98.5 111.1,99.7 112.6,100.9 114.2,102.0 115.7,103.1 117.3,104.2 118.8,105.2 120.4,106.2 121.9,107.1 123.5,108.1 125.0,109.0 126.6,109.9 128.1,110.7 129.7,111.5 131.2,112.4 132.8,113.1 134.3,113.9 135.8,114.7 137.4,115.4 138.9,116.1 140.5,116.8 142.0,117.5 143.6,118.1 145.1,118.8 146.7,119.4 148.2,120.0 149.8,120.7 151.3,121.2 152.9,121.8 154.4,122.4 156.0,122.9 157.5,123.5 159.1,124.0 160.6,124.5 162.2,125.1 163.7,125.6 165.2,126.0 166.8,126.5 168.3,127.0 169.9,127.5 171.4,127.9 173.0,128.4 174.5,128.8 176.1,129.2 177.6,129.7 179.2,130.1 180.7,130.5 182.3,130.9 183.8,131.3 185.4,131.7 186.9,132.1 188.5,132.4 190.0,132.8 191.5,133.2 193.1,133.5 194.6,133.9 196.2,134.2 197.7,134.6 199.3,134.9 200.8,135.3 202.4,135.6 203.9,135.9 205.5,136.2 207.0,136.5 208.6,136.8 210.1,137.1 211.7,137.5 213.2,137.7 214.8,138.0 216.3,138.3 217.8,138.6 219.4,138.9 220.9,139.2 222.5,139.4 224.0,139.7 225.6,140.0 227.1,140.2 228.7,140.5 230.2,140.8 231.8,141.0 233.3,141.3 234.9,141.5 236.4,141.8 238.0,142.0 239.5,142.2 241.1,142.5 242.6,142.7 244.2,142.9 245.7,143.2 247.2,143.4 248.8,143.6 250.3,143.8 251.9,144.0 253.4,144.3 255.0,144.5 256.5,144.7 258.1,144.9 259.6,145.1 261.2,145.3 262.7,145.5 264.3,145.7 265.8,145.9 267.4,146.1 268.9,146.3 270.5,146.5 272.0,146.7 273.5,146.9 275.1,147.0 276.6,147.2 278.2,147.4 279.7,147.6 281.3,147.8 282.8,147.9 284.4,148.1 285.9,148.3 287.5,148.5 289.0,148.6 290.6,148.8 292.1,149.0 293.7,149.1 295.2,149.3 296.8,149.5 298.3,149.6 299.8,149.8 301.4,149.9 302.9,150.1 304.5,150.2 306.0,150.4 307.6,150.6 309.1,150.7 310.7,150.9 312.2,151.0 313.8,151.1 315.3,151.3 316.9,151.4 318.4,151.6 320.0,151.7 321.5,151.9 323.1,152.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"75.5\" y1=\"202.0\" x2=\"75.5\" y2=\"52.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"323.1\" y1=\"202.0\" x2=\"323.1\" y2=\"152.0\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"174.5\" y=\"166.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 1</text><text x=\"199.3\" y=\"122.9\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text></svg>"
+              }
+            },
+            {
+              "explain": "Write \\(\\dfrac{1}{\\sqrt{x}}=x^{-\\dfrac{1}{2}}\\) and take \\(k\\) outside.",
+              "work": "\\(\\begin{aligned}k\\int_{1}^{9}x^{-\\dfrac{1}{2}}dx&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate: add \\(1\\) to the power, divide by the new power: \\(\\int x^{-\\dfrac12}dx=\\dfrac{x^{\\frac12}}{\\dfrac12}=2\\sqrt{x}\\).",
+              "work": "\\(\\begin{aligned}k\\left[2\\sqrt{x}\\right]_{1}^{9}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits: \\(2\\sqrt{9}=6\\) and \\(2\\sqrt{1}=2\\).",
+              "work": "\\(\\begin{aligned}k(6-2)&=1\\\\ 4k&=1\\\\ k&=\\dfrac{1}{4}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Total area under the pdf \\(=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q16b",
+          "type": "review",
+          "stem": "Let \\(X\\) be a random variable with probability density function \\(f(x)\\) given by \\(f(x)=\\begin{cases}\\dfrac{k}{\\sqrt{x}} & 1\\le x\\le9\\\\ 0 & \\text{otherwise}\\end{cases}\\) Show that the cumulative distribution function is \\(F(x)=\\dfrac{1}{2}\\left(\\sqrt{x}-1\\right)\\)",
+          "difficulty": "medium",
+          "answer": "With \\(k=\\dfrac14\\): \\(F(x)=\\displaystyle\\int_{1}^{x}\\dfrac{1}{4\\sqrt{t}}dt=\\dfrac14\\left[2\\sqrt{t}\\right]_{1}^{x}=\\dfrac14\\left(2\\sqrt{x}-2\\right)=\\dfrac12\\left(\\sqrt{x}-1\\right)\\).",
+          "hint": "The CDF is the area from the START of the pdf (\\(x=1\\)) up to \\(x\\): \\(F(x)=\\int_{1}^{x}f(t)\\,dt\\). Use \\(k=\\dfrac14\\) from part (a). Use a different letter (\\(t\\)) inside the integral.",
+          "steps": [
+            {
+              "explain": "\\(F(x)=P(X\\le x)\\) is the area under \\(f\\) from the lower end \\(1\\) to \\(x\\). Use \\(k=\\dfrac14\\) and the dummy variable \\(t\\).",
+              "work": "\\(\\begin{aligned}F(x)&=\\int_{1}^{x}\\dfrac{1}{4\\sqrt{t}}dt=\\dfrac14\\int_{1}^{x}t^{-\\dfrac12}dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate \\(t^{-\\dfrac12}\\) to get \\(2\\sqrt{t}\\).",
+              "work": "\\(\\begin{aligned}F(x)&=\\dfrac14\\left[2\\sqrt{t}\\right]_{1}^{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
+              "work": "\\(\\begin{aligned}F(x)&=\\dfrac14\\left(2\\sqrt{x}-2\\sqrt{1}\\right)=\\dfrac14\\left(2\\sqrt{x}-2\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out \\(2\\) from the bracket and simplify \\(\\dfrac{2}{4}=\\dfrac12\\).",
+              "work": "\\(\\begin{aligned}F(x)&=\\dfrac{1}{2}\\left(\\sqrt{x}-1\\right)\\ \\checkmark\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"216.8\" x2=\"357.8\" y2=\"216.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"362.0,216.8 355.6,219.6 355.6,214.1\" fill=\"#1e293b\"/><line x1=\"44.6\" y1=\"248.0\" x2=\"44.6\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.6,14.0 47.3,20.4 41.8,20.4\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"231.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.6\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F(x)</text><line x1=\"75.5\" y1=\"213.8\" x2=\"75.5\" y2=\"219.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"75.5\" y=\"232.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"168.3\" y1=\"213.8\" x2=\"168.3\" y2=\"219.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.3\" y=\"232.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"323.1\" y1=\"213.8\" x2=\"323.1\" y2=\"219.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"323.1\" y=\"232.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><polyline points=\"75.5,216.8 77.1,214.9 78.6,213.0 80.2,211.2 81.7,209.4 83.2,207.6 84.8,205.9 86.3,204.2 87.9,202.5 89.4,200.9 91.0,199.3 92.5,197.7 94.1,196.2 95.6,194.7 97.2,193.1 98.7,191.7 100.3,190.2 101.8,188.8 103.4,187.3 104.9,185.9 106.5,184.5 108.0,183.2 109.5,181.8 111.1,180.5 112.6,179.2 114.2,177.9 115.7,176.6 117.3,175.3 118.8,174.0 120.4,172.8 121.9,171.5 123.5,170.3 125.0,169.1 126.6,167.9 128.1,166.7 129.7,165.5 131.2,164.4 132.8,163.2 134.3,162.0 135.8,160.9 137.4,159.8 138.9,158.7 140.5,157.5 142.0,156.4 143.6,155.4 145.1,154.3 146.7,153.2 148.2,152.1 149.8,151.1 151.3,150.0 152.9,149.0 154.4,147.9 156.0,146.9 157.5,145.9 159.1,144.9 160.6,143.8 162.2,142.8 163.7,141.8 165.2,140.9 166.8,139.9 168.3,138.9 169.9,137.9 171.4,137.0 173.0,136.0 174.5,135.0 176.1,134.1 177.6,133.2 179.2,132.2 180.7,131.3 182.3,130.4 183.8,129.4 185.4,128.5 186.9,127.6 188.5,126.7 190.0,125.8 191.5,124.9 193.1,124.0 194.6,123.1 196.2,122.3 197.7,121.4 199.3,120.5 200.8,119.6 202.4,118.8 203.9,117.9 205.5,117.0 207.0,116.2 208.6,115.3 210.1,114.5 211.7,113.7 213.2,112.8 214.8,112.0 216.3,111.2 217.8,110.3 219.4,109.5 220.9,108.7 222.5,107.9 224.0,107.1 225.6,106.3 227.1,105.5 228.7,104.7 230.2,103.9 231.8,103.1 233.3,102.3 234.9,101.5 236.4,100.7 238.0,99.9 239.5,99.2 241.1,98.4 242.6,97.6 244.2,96.8 245.7,96.1 247.2,95.3 248.8,94.6 250.3,93.8 251.9,93.0 253.4,92.3 255.0,91.5 256.5,90.8 258.1,90.1 259.6,89.3 261.2,88.6 262.7,87.8 264.3,87.1 265.8,86.4 267.4,85.6 268.9,84.9 270.5,84.2 272.0,83.5 273.5,82.8 275.1,82.0 276.6,81.3 278.2,80.6 279.7,79.9 281.3,79.2 282.8,78.5 284.4,77.8 285.9,77.1 287.5,76.4 289.0,75.7 290.6,75.0 292.1,74.3 293.7,73.6 295.2,73.0 296.8,72.3 298.3,71.6 299.8,70.9 301.4,70.2 302.9,69.6 304.5,68.9 306.0,68.2 307.6,67.6 309.1,66.9 310.7,66.2 312.2,65.6 313.8,64.9 315.3,64.2 316.9,63.6 318.4,62.9 320.0,62.3 321.5,61.6 323.1,61.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"26.0\" y1=\"138.9\" x2=\"168.3\" y2=\"138.9\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"168.3\" y1=\"216.8\" x2=\"168.3\" y2=\"138.9\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"168.3\" cy=\"138.9\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"29.1\" y=\"130.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"178.3\" y=\"156.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">median x = 4</text><text x=\"29.1\" y=\"53.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"26.0\" y1=\"61.0\" x2=\"323.1\" y2=\"61.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(F(1)=\\dfrac12(1-1)=0\\) and \\(F(9)=\\dfrac12(3-1)=1\\): the CDF rises from \\(0\\) to \\(1\\) over the range of \\(X\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "cumulative distribution function",
+              "note": "\\(F(x)=\\int_{1}^{x}f(t)\\,dt\\), from the lower end."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q16c",
+          "type": "mc",
+          "stem": "Let \\(X\\) be a random variable with probability density function \\(f(x)\\) given by \\(f(x)=\\begin{cases}\\dfrac{k}{\\sqrt{x}} & 1\\le x\\le9\\\\ 0 & \\text{otherwise}\\end{cases}\\) Hence, or otherwise, find the median value of \\(X\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(4\\)",
+            "\\(5\\)",
+            "\\(\\dfrac{13}{3}\\)",
+            "\\(2\\)"
+          ],
+          "answer": 0,
+          "hint": "The MEDIAN \\(m\\) is the value that splits the area in half: \\(F(m)=\\dfrac12\\). Use \\(F(x)=\\dfrac12(\\sqrt{x}-1)\\) from part (b) and solve.",
+          "steps": [
+            {
+              "explain": "The median has \\(50\\%\\) of the probability below it, so \\(F(m)=\\dfrac12\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}\\left(\\sqrt{m}-1\\right)&=\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(2\\), then add \\(1\\).",
+              "work": "\\(\\begin{aligned}\\sqrt{m}-1&=1\\\\ \\sqrt{m}&=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(\\begin{aligned}m&=4\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"216.8\" x2=\"357.8\" y2=\"216.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"362.0,216.8 355.6,219.6 355.6,214.1\" fill=\"#1e293b\"/><line x1=\"44.6\" y1=\"248.0\" x2=\"44.6\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.6,14.0 47.3,20.4 41.8,20.4\" fill=\"#1e293b\"/><text x=\"362.0\" y=\"231.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"54.6\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F(x)</text><line x1=\"75.5\" y1=\"213.8\" x2=\"75.5\" y2=\"219.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"75.5\" y=\"232.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"168.3\" y1=\"213.8\" x2=\"168.3\" y2=\"219.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.3\" y=\"232.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"323.1\" y1=\"213.8\" x2=\"323.1\" y2=\"219.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"323.1\" y=\"232.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><polyline points=\"75.5,216.8 77.1,214.9 78.6,213.0 80.2,211.2 81.7,209.4 83.2,207.6 84.8,205.9 86.3,204.2 87.9,202.5 89.4,200.9 91.0,199.3 92.5,197.7 94.1,196.2 95.6,194.7 97.2,193.1 98.7,191.7 100.3,190.2 101.8,188.8 103.4,187.3 104.9,185.9 106.5,184.5 108.0,183.2 109.5,181.8 111.1,180.5 112.6,179.2 114.2,177.9 115.7,176.6 117.3,175.3 118.8,174.0 120.4,172.8 121.9,171.5 123.5,170.3 125.0,169.1 126.6,167.9 128.1,166.7 129.7,165.5 131.2,164.4 132.8,163.2 134.3,162.0 135.8,160.9 137.4,159.8 138.9,158.7 140.5,157.5 142.0,156.4 143.6,155.4 145.1,154.3 146.7,153.2 148.2,152.1 149.8,151.1 151.3,150.0 152.9,149.0 154.4,147.9 156.0,146.9 157.5,145.9 159.1,144.9 160.6,143.8 162.2,142.8 163.7,141.8 165.2,140.9 166.8,139.9 168.3,138.9 169.9,137.9 171.4,137.0 173.0,136.0 174.5,135.0 176.1,134.1 177.6,133.2 179.2,132.2 180.7,131.3 182.3,130.4 183.8,129.4 185.4,128.5 186.9,127.6 188.5,126.7 190.0,125.8 191.5,124.9 193.1,124.0 194.6,123.1 196.2,122.3 197.7,121.4 199.3,120.5 200.8,119.6 202.4,118.8 203.9,117.9 205.5,117.0 207.0,116.2 208.6,115.3 210.1,114.5 211.7,113.7 213.2,112.8 214.8,112.0 216.3,111.2 217.8,110.3 219.4,109.5 220.9,108.7 222.5,107.9 224.0,107.1 225.6,106.3 227.1,105.5 228.7,104.7 230.2,103.9 231.8,103.1 233.3,102.3 234.9,101.5 236.4,100.7 238.0,99.9 239.5,99.2 241.1,98.4 242.6,97.6 244.2,96.8 245.7,96.1 247.2,95.3 248.8,94.6 250.3,93.8 251.9,93.0 253.4,92.3 255.0,91.5 256.5,90.8 258.1,90.1 259.6,89.3 261.2,88.6 262.7,87.8 264.3,87.1 265.8,86.4 267.4,85.6 268.9,84.9 270.5,84.2 272.0,83.5 273.5,82.8 275.1,82.0 276.6,81.3 278.2,80.6 279.7,79.9 281.3,79.2 282.8,78.5 284.4,77.8 285.9,77.1 287.5,76.4 289.0,75.7 290.6,75.0 292.1,74.3 293.7,73.6 295.2,73.0 296.8,72.3 298.3,71.6 299.8,70.9 301.4,70.2 302.9,69.6 304.5,68.9 306.0,68.2 307.6,67.6 309.1,66.9 310.7,66.2 312.2,65.6 313.8,64.9 315.3,64.2 316.9,63.6 318.4,62.9 320.0,62.3 321.5,61.6 323.1,61.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"26.0\" y1=\"138.9\" x2=\"168.3\" y2=\"138.9\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"168.3\" y1=\"216.8\" x2=\"168.3\" y2=\"138.9\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"168.3\" cy=\"138.9\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"29.1\" y=\"130.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"178.3\" y=\"156.9\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">median x = 4</text><text x=\"29.1\" y=\"53.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"26.0\" y1=\"61.0\" x2=\"323.1\" y2=\"61.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(F(4)=\\dfrac12(2-1)=\\dfrac12\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(5\\)) is the midpoint of the interval \\([1,9]\\) (the pdf is not uniform). C (\\(\\dfrac{13}{3}\\)) is the MEAN \\(E(X)=\\displaystyle\\int_{1}^{9}x\\cdot\\dfrac{1}{4\\sqrt{x}}dx=\\dfrac{13}{3}\\). D (\\(2\\)) solves \\(\\sqrt{m}=\\) wrongly (\\(\\sqrt{m}-1=\\dfrac12\\) gives \\(2.25\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "median value",
+              "note": "Median \\(m\\): \\(F(m)=\\dfrac12\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14010,6 +14157,163 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q12",
+          "type": "mc",
+          "stem": "A farmer harvests peaches to supply to a local food manufacturer. Peaches that weigh under \\(155\\) grams are rejected and in this year \\(97.5\\%\\) of the harvested peaches are accepted. Peaches that are greater than \\(182\\) grams are sold as premium peaches and \\(16\\%\\) of this year's peaches are categorised as premium. If the weight of the peaches is normally distributed, find the mean and standard deviation of the weights of the peaches.",
+          "difficulty": "hard",
+          "options": [
+            "Mean \\(173\\) g, standard deviation \\(9\\) g",
+            "Mean \\(168.5\\) g, standard deviation \\(13.5\\) g",
+            "Mean \\(164\\) g, standard deviation \\(9\\) g",
+            "Mean \\(173\\) g, standard deviation \\(4.5\\) g"
+          ],
+          "answer": 0,
+          "hint": "Use the \\(68\\%-95\\%-99.7\\%\\) rule. \\(97.5\\%\\) accepted means only \\(2.5\\%\\) are below \\(155\\) g: that is \\(2\\) standard deviations below the mean. \\(16\\%\\) above \\(182\\) g means \\(182\\) is \\(1\\) standard deviation above the mean. Write two equations in \\(\\mu\\) and \\(\\sigma\\).",
+          "steps": [
+            {
+              "explain": "Sketch the normal curve. Under \\(155\\) g: only \\(100-97.5=2.5\\%\\), the far-left tail beyond \\(\\mu-2\\sigma\\) (since \\(95\\%\\) lies within \\(2\\sigma\\), leaving \\(2.5\\%\\) in each tail).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"283.8\" x2=\"399.8\" y2=\"283.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"404.0,283.8 397.6,286.6 397.6,281.1\" fill=\"#1e293b\"/><line x1=\"195.7\" y1=\"318.0\" x2=\"195.7\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"195.7,14.0 198.4,20.4 193.0,20.4\" fill=\"#1e293b\"/><text x=\"404.0\" y=\"298.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"205.7\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><polygon points=\"28.8,283.8 28.8,283.3 30.6,283.3 32.3,283.2 34.1,283.1 35.9,283.0 37.7,282.9 39.5,282.8 41.3,282.6 43.1,282.5 44.9,282.3 46.7,282.1 48.4,281.9 50.2,281.7 52.0,281.4 53.8,281.1 55.6,280.8 57.4,280.5 59.2,280.1 61.0,279.6 62.7,279.2 64.5,278.7 66.3,278.1 68.1,277.5 69.9,276.8 71.7,276.1 73.5,275.3 75.3,274.5 77.1,273.6 78.8,272.6 80.6,271.5 82.4,270.3 84.2,269.1 86.0,267.7 87.8,266.3 89.6,264.7 91.4,263.1 93.2,261.3 94.9,259.5 96.7,257.5 98.5,255.4 100.3,253.1 100.3,283.8\" fill=\"#d97706\" fill-opacity=\".35\"/><polygon points=\"243.4,283.8 243.4,146.1 247.2,157.1 251.0,168.0 254.8,178.6 258.6,188.8 262.5,198.6 266.3,207.9 270.1,216.6 273.9,224.7 277.7,232.1 281.5,238.9 285.4,245.1 289.2,250.6 293.0,255.5 296.8,259.8 300.6,263.7 304.4,267.0 308.2,269.8 312.1,272.3 315.9,274.4 319.7,276.1 323.5,277.6 327.3,278.8 331.1,279.8 335.0,280.6 338.8,281.3 342.6,281.9 346.4,282.3 350.2,282.7 354.0,282.9 357.8,283.1 361.7,283.3 365.5,283.4 369.3,283.5 373.1,283.6 376.9,283.7 380.7,283.7 384.6,283.8 388.4,283.8 392.2,283.8 396.0,283.8 396.0,283.8\" fill=\"#dc2626\" fill-opacity=\".3\"/><polyline points=\"28.8,283.3 30.0,283.3 31.2,283.3 32.4,283.2 33.6,283.1 34.8,283.1 36.0,283.0 37.2,282.9 38.4,282.9 39.6,282.8 40.9,282.7 42.1,282.6 43.3,282.5 44.5,282.4 45.7,282.2 46.9,282.1 48.1,282.0 49.3,281.8 50.5,281.6 51.7,281.5 52.9,281.3 54.1,281.1 55.3,280.9 56.6,280.6 57.8,280.4 59.0,280.1 60.2,279.8 61.4,279.5 62.6,279.2 63.8,278.9 65.0,278.5 66.2,278.1 67.4,277.7 68.6,277.3 69.8,276.9 71.1,276.4 72.3,275.9 73.5,275.3 74.7,274.8 75.9,274.2 77.1,273.5 78.3,272.9 79.5,272.2 80.7,271.4 81.9,270.6 83.1,269.8 84.3,269.0 85.6,268.1 86.8,267.1 88.0,266.1 89.2,265.1 90.4,264.0 91.6,262.9 92.8,261.7 94.0,260.4 95.2,259.2 96.4,257.8 97.6,256.4 98.8,255.0 100.1,253.4 101.3,251.9 102.5,250.2 103.7,248.5 104.9,246.8 106.1,245.0 107.3,243.1 108.5,241.1 109.7,239.1 110.9,237.0 112.1,234.9 113.3,232.7 114.6,230.4 115.8,228.1 117.0,225.7 118.2,223.2 119.4,220.7 120.6,218.1 121.8,215.5 123.0,212.7 124.2,210.0 125.4,207.1 126.6,204.2 127.8,201.3 129.1,198.3 130.3,195.2 131.5,192.1 132.7,189.0 133.9,185.8 135.1,182.5 136.3,179.3 137.5,176.0 138.7,172.6 139.9,169.2 141.1,165.8 142.3,162.4 143.5,158.9 144.8,155.5 146.0,152.0 147.2,148.5 148.4,145.0 149.6,141.5 150.8,138.0 152.0,134.6 153.2,131.1 154.4,127.7 155.6,124.3 156.8,120.9 158.0,117.5 159.3,114.2 160.5,111.0 161.7,107.8 162.9,104.6 164.1,101.5 165.3,98.5 166.5,95.5 167.7,92.7 168.9,89.9 170.1,87.1 171.3,84.5 172.5,82.0 173.8,79.6 175.0,77.2 176.2,75.0 177.4,72.9 178.6,70.9 179.8,69.0 181.0,67.3 182.2,65.6 183.4,64.2 184.6,62.8 185.8,61.6 187.0,60.5 188.3,59.5 189.5,58.7 190.7,58.0 191.9,57.5 193.1,57.1 194.3,56.9 195.5,56.8 196.7,56.8 197.9,57.0 199.1,57.3 200.3,57.8 201.5,58.5 202.8,59.2 204.0,60.1 205.2,61.2 206.4,62.4 207.6,63.7 208.8,65.2 210.0,66.7 211.2,68.5 212.4,70.3 213.6,72.3 214.8,74.3 216.0,76.5 217.2,78.8 218.5,81.2 219.7,83.7 220.9,86.3 222.1,89.0 223.3,91.8 224.5,94.6 225.7,97.6 226.9,100.6 228.1,103.6 229.3,106.8 230.5,110.0 231.7,113.2 233.0,116.5 234.2,119.8 235.4,123.2 236.6,126.6 237.8,130.0 239.0,133.5 240.2,136.9 241.4,140.4 242.6,143.9 243.8,147.4 245.0,150.9 246.2,154.4 247.5,157.8 248.7,161.3 249.9,164.7 251.1,168.1 252.3,171.5 253.5,174.9 254.7,178.2 255.9,181.5 257.1,184.8 258.3,188.0 259.5,191.1 260.7,194.3 262.0,197.3 263.2,200.4 264.4,203.3 265.6,206.2 266.8,209.1 268.0,211.9 269.2,214.6 270.4,217.3 271.6,219.9 272.8,222.4 274.0,224.9 275.2,227.3 276.5,229.7 277.7,232.0 278.9,234.2 280.1,236.4 281.3,238.5 282.5,240.5 283.7,242.5 284.9,244.4 286.1,246.2 287.3,248.0 288.5,249.7 289.7,251.4 290.9,252.9 292.2,254.5 293.4,256.0 294.6,257.4 295.8,258.7 297.0,260.0 298.2,261.3 299.4,262.5 300.6,263.7 301.8,264.8 303.0,265.8 304.2,266.8 305.4,267.8 306.7,268.7 307.9,269.6 309.1,270.4 310.3,271.2 311.5,271.9 312.7,272.6 313.9,273.3 315.1,274.0 316.3,274.6 317.5,275.2 318.7,275.7 319.9,276.2 321.2,276.7 322.4,277.2 323.6,277.6 324.8,278.0 326.0,278.4 327.2,278.8 328.4,279.1 329.6,279.4 330.8,279.7 332.0,280.0 333.2,280.3 334.4,280.5 335.7,280.8 336.9,281.0 338.1,281.2 339.3,281.4 340.5,281.6 341.7,281.8 342.9,281.9 344.1,282.1 345.3,282.2 346.5,282.3 347.7,282.4 348.9,282.5 350.2,282.6 351.4,282.7 352.6,282.8 353.8,282.9 355.0,283.0 356.2,283.1 357.4,283.1 358.6,283.2 359.8,283.2 361.0,283.3 362.2,283.3 363.4,283.4 364.7,283.4 365.9,283.5 367.1,283.5 368.3,283.5 369.5,283.5 370.7,283.6 371.9,283.6 373.1,283.6 374.3,283.6 375.5,283.7 376.7,283.7 377.9,283.7 379.1,283.7 380.4,283.7 381.6,283.7 382.8,283.7 384.0,283.8 385.2,283.8 386.4,283.8 387.6,283.8 388.8,283.8 390.0,283.8 391.2,283.8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"100.3\" y1=\"283.8\" x2=\"100.3\" y2=\"253.1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"195.7\" y1=\"283.8\" x2=\"195.7\" y2=\"56.8\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"243.4\" y1=\"283.8\" x2=\"243.4\" y2=\"146.1\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"100.3\" y=\"299.8\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">155</text><text x=\"195.7\" y=\"299.8\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μ</text><text x=\"243.4\" y=\"299.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">182</text><text x=\"100.3\" y=\"313.8\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μ − 2σ</text><text x=\"243.4\" y=\"313.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μ + σ</text><text x=\"30.8\" y=\"238.3\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2.5%</text><text x=\"334.0\" y=\"215.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">16%</text><line x1=\"100.3\" y1=\"331.8\" x2=\"396.0\" y2=\"331.8\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"248.2\" y=\"351.8\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">97.5% accepted (above 155)</text></svg>"
+              }
+            },
+            {
+              "explain": "Above \\(182\\) g: \\(16\\%\\) in the right tail. \\(68\\%\\) lies within \\(1\\sigma\\), so \\(32\\%\\) is outside, \\(16\\%\\) in each tail: \\(182=\\mu+\\sigma\\).",
+              "work": "\\(\\begin{aligned}\\mu+\\sigma&=182\\quad[1]\\\\ \\mu-2\\sigma&=155\\quad[2]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract equation [2] from [1] to eliminate \\(\\mu\\).",
+              "work": "\\(\\begin{aligned}3\\sigma&=27\\\\ \\sigma&=9\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\sigma=9\\) into [1].",
+              "work": "\\(\\begin{aligned}\\mu+9&=182\\\\ \\mu&=173\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\mu-2\\sigma=173-18=155\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\mu-\\sigma=155\\) and \\(\\mu+\\sigma=182\\) (treats \\(97.5\\%\\) as the \\(\\pm1\\sigma\\) region). C uses \\(\\mu-\\sigma=155\\) with \\(\\mu+2\\sigma=182\\) (the tails swapped). D halves the standard deviation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "normally distributed",
+              "note": "\\(97.5\\%\\Rightarrow\\mu-2\\sigma\\), \\(16\\%\\Rightarrow\\mu+\\sigma\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q30a",
+          "type": "mc",
+          "stem": "A student scored \\(71\\) in a Physics test and \\(88\\) in a Chemistry test. In the Physics test, the mean was \\(64\\) and the standard deviation was \\(4\\). In the Chemistry test, the mean was \\(78\\) and the standard deviation was \\(6\\). Find the \\(z\\)-scores for the student's Physics mark and Chemistry mark.",
+          "difficulty": "easy",
+          "options": [
+            "Physics \\(z=1.75\\), Chemistry \\(z=1.67\\)",
+            "Physics \\(z=1.67\\), Chemistry \\(z=1.75\\)",
+            "Physics \\(z=7\\), Chemistry \\(z=10\\)",
+            "Physics \\(z=0.57\\), Chemistry \\(z=0.6\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(z\\)-score \\(=\\dfrac{x-\\mu}{\\sigma}\\): how many standard deviations the mark is above the mean. Do each subject with ITS OWN mean and standard deviation.",
+          "steps": [
+            {
+              "explain": "Physics: \\(x=71\\), \\(\\mu=64\\), \\(\\sigma=4\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{71-64}{4}=\\dfrac{7}{4}=1.75\\end{aligned}\\)"
+            },
+            {
+              "explain": "Chemistry: \\(x=88\\), \\(\\mu=78\\), \\(\\sigma=6\\).",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{88-78}{6}=\\dfrac{10}{6}\\approx1.67\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B swaps the two scores. C (\\(7\\), \\(10\\)) forgets to divide by \\(\\sigma\\). D divides the other way (\\(\\dfrac{\\sigma}{x-\\mu}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(z\\)-scores",
+              "note": "\\(z=\\dfrac{x-\\mu}{\\sigma}\\) for each subject."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q30b",
+          "type": "mc",
+          "stem": "A student scored \\(71\\) in a Physics test and \\(88\\) in a Chemistry test. In the Physics test, the mean was \\(64\\) and the standard deviation was \\(4\\). In the Chemistry test, the mean was \\(78\\) and the standard deviation was \\(6\\). Hence determine in which test the student did better. Justify your answer.",
+          "difficulty": "medium",
+          "options": [
+            "Physics, because a higher positive \\(z\\)-score (\\(1.75>1.67\\)) means further above the mean",
+            "Chemistry, because \\(88>71\\)",
+            "Chemistry, because the mark is \\(10\\) above the mean, which is more than \\(7\\)",
+            "Neither, because both marks are above the mean"
+          ],
+          "answer": 0,
+          "hint": "Compare the two \\(z\\)-scores from part (a), NOT the raw marks. The larger \\(z\\)-score means the student is further above the mean, measured in standard deviations (this accounts for the different spreads).",
+          "steps": [
+            {
+              "explain": "From part (a): Physics \\(z=1.75\\), Chemistry \\(z=1.67\\).",
+              "work": ""
+            },
+            {
+              "explain": "A \\(z\\)-score measures how far a mark is from the mean in standard deviations, so it lets us compare different tests fairly. Higher positive \\(z\\) means better relative to the class.",
+              "work": "\\(\\begin{aligned}1.75&>1.67\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the student did better in Physics.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B compares raw marks (the tests have different means and spreads). C compares the distances \\(10\\) and \\(7\\) without dividing by \\(\\sigma\\). D is false: a higher \\(z\\)-score is still better.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "in which test the student did better",
+              "note": "Compare \\(z\\)-scores, not raw marks."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }

@@ -9550,6 +9550,46 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q23",
+          "type": "review",
+          "stem": "If \\(y=xe^{x}\\), show that \\(\\dfrac{d^{2}y}{dx^{2}}-2\\dfrac{dy}{dx}+y=0\\)",
+          "difficulty": "medium",
+          "answer": "Product rule: \\(y'=e^{x}+xe^{x}=e^{x}(1+x)\\). \\(y''=e^{x}(1+x)+e^{x}=e^{x}(2+x)\\). LHS \\(=e^{x}(2+x)-2e^{x}(1+x)+xe^{x}=e^{x}(2+x-2-2x+x)=0\\).",
+          "hint": "Differentiate TWICE with the product rule (\\(u=x\\), \\(v=e^{x}\\)), then substitute \\(y\\), \\(y'\\), \\(y''\\) into the left-hand side and simplify to \\(0\\). Factor out \\(e^{x}\\).",
+          "steps": [
+            {
+              "explain": "First derivative by the product rule \\((uv)'=u'v+uv'\\) with \\(u=x\\), \\(v=e^{x}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=1\\cdot e^{x}+x\\cdot e^{x}=e^{x}(1+x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second derivative: product rule again on \\(e^{x}(1+x)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d^{2}y}{dx^{2}}&=e^{x}(1+x)+e^{x}\\cdot1\\\\ &=e^{x}(2+x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the left side.",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=e^{x}(2+x)-2e^{x}(1+x)+xe^{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out \\(e^{x}\\) and expand the brackets.",
+              "work": "\\(\\begin{aligned}&=e^{x}\\left(2+x-2-2x+x\\right)\\\\ &=e^{x}(0)=0\\ =\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "Differentiate twice (product rule), substitute, factor \\(e^{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

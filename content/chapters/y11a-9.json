@@ -2491,6 +2491,100 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q15a",
+          "type": "review",
+          "stem": "Consider the function \\(f(x)=x^{2}-8x\\). Show that \\(\\dfrac{f(x+h)-f(x)}{h}=2x+h-8\\).",
+          "difficulty": "medium",
+          "answer": "\\(f(x+h)=(x+h)^{2}-8(x+h)=x^{2}+2hx+h^{2}-8x-8h\\). Then \\(f(x+h)-f(x)=2hx+h^{2}-8h\\). Divide by \\(h\\): \\(\\dfrac{2hx+h^{2}-8h}{h}=2x+h-8\\).",
+          "hint": "Substitute \\(x+h\\) in place of \\(x\\) in \\(f\\), expand the brackets carefully, subtract \\(f(x)\\) (watch the minus sign on the whole bracket) and divide every term by \\(h\\).",
+          "steps": [
+            {
+              "explain": "Write the left side. Find \\(f(x+h)\\) by replacing every \\(x\\) with \\((x+h)\\).",
+              "work": "\\(\\begin{aligned}f(x+h)&=(x+h)^{2}-8(x+h)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand \\((x+h)^{2}=x^{2}+2hx+h^{2}\\) and \\(-8(x+h)=-8x-8h\\).",
+              "work": "\\(\\begin{aligned}f(x+h)&=x^{2}+2hx+h^{2}-8x-8h\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract \\(f(x)=x^{2}-8x\\). Put it in brackets so BOTH terms change sign.",
+              "work": "\\(\\begin{aligned}f(x+h)-f(x)&=x^{2}+2hx+h^{2}-8x-8h-\\left(x^{2}-8x\\right)\\\\ &=2hx+h^{2}-8h\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide each term by \\(h\\) (factor \\(h\\) first).",
+              "work": "\\(\\begin{aligned}\\dfrac{f(x+h)-f(x)}{h}&=\\dfrac{h(2x+h-8)}{h}\\\\ &=2x+h-8\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Expand \\(f(x+h)\\), subtract \\(f(x)\\), divide by \\(h\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q15b",
+          "type": "mc",
+          "stem": "Consider the function \\(f(x)=x^{2}-8x\\). Hence differentiate \\(f(x)=x^{2}-8x\\) from First Principles.",
+          "difficulty": "easy",
+          "options": [
+            "\\(f'(x)=2x-8\\)",
+            "\\(f'(x)=2x+h-8\\)",
+            "\\(f'(x)=2x+8\\)",
+            "\\(f'(x)=x-8\\)"
+          ],
+          "answer": 0,
+          "hint": "First principles: \\(f'(x)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\). Use the result of part (a) for the fraction, then let \\(h\\to0\\).",
+          "steps": [
+            {
+              "explain": "Definition of the derivative from first principles.",
+              "work": "\\(\\begin{aligned}f'(x)&=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use part (a): the fraction equals \\(2x+h-8\\).",
+              "work": "\\(\\begin{aligned}f'(x)&=\\lim_{h\\to0}\\left(2x+h-8\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "As \\(h\\to0\\), the term \\(h\\) vanishes.",
+              "work": "\\(\\begin{aligned}f'(x)&=2x-8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the power rule: \\(\\dfrac{d}{dx}(x^{2}-8x)=2x-8\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B keeps \\(h\\) (the limit was not taken). C has the wrong sign on \\(-8\\). D differentiates \\(x^{2}\\) as \\(x\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "from First Principles",
+              "note": "\\(f'(x)=\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7369,6 +7463,102 @@
             "source": "Knox Grammar School 2020 Year 11 Mathematics Advanced Yearly Examination",
             "school": "Knox Grammar School",
             "grade": "11",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q1",
+          "type": "mc",
+          "stem": "The derivative of \\(\\tan\\left(e^{2x}\\right)\\) is:",
+          "difficulty": "easy",
+          "options": [
+            "\\(2e^{2x}\\tan\\left(e^{2x}\\right)\\)",
+            "\\(2e^{2x}\\sec^{2}\\left(e^{2x}\\right)\\)",
+            "\\(\\sec^{2}\\left(2e^{2x}\\right)\\)",
+            "\\(2\\sec^{2}\\left(e^{2x}\\right)\\)"
+          ],
+          "answer": 1,
+          "hint": "This is a function of a function: \\(\\tan(\\text{inside})\\) with inside \\(=e^{2x}\\). Use the CHAIN RULE: derivative of the outside (keeping the inside), TIMES derivative of the inside.",
+          "steps": [
+            {
+              "explain": "Identify the layers. Let \\(u=e^{2x}\\), so \\(y=\\tan u\\).",
+              "work": "\\(\\begin{aligned}y&=\\tan u\\\\ u&=e^{2x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate each layer separately: \\(\\dfrac{d}{du}\\tan u=\\sec^{2}u\\) and \\(\\dfrac{d}{dx}e^{2x}=2e^{2x}\\) (the \\(2\\) comes from the chain rule on the exponent).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{du}&=\\sec^{2}u\\\\ \\dfrac{du}{dx}&=2e^{2x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply (chain rule) and put \\(u=e^{2x}\\) back.",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{dy}{du}\\times\\dfrac{du}{dx}\\\\ &=\\sec^{2}\\left(e^{2x}\\right)\\times2e^{2x}\\\\ &=2e^{2x}\\sec^{2}\\left(e^{2x}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A has \\(\\tan\\) left unchanged (the derivative of \\(\\tan u\\) is \\(\\sec^{2}u\\), not \\(\\tan u\\)). C puts the \\(2\\) INSIDE the bracket, \\(\\sec^{2}(2e^{2x})\\), which is not what the chain rule gives. D uses \\(\\dfrac{d}{dx}e^{2x}=2\\) and forgets that the exponential reproduces itself (\\(2e^{2x}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "derivative",
+              "note": "Chain rule: outer derivative \\(\\times\\) inner derivative."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q22a",
+          "type": "mc",
+          "stem": "Find \\(\\dfrac{d}{dx}\\left(x^{2}-9\\right)^{5}\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(10x\\left(x^{2}-9\\right)^{4}\\)",
+            "\\(5\\left(x^{2}-9\\right)^{4}\\)",
+            "\\(5x\\left(x^{2}-9\\right)^{4}\\)",
+            "\\(2x\\left(x^{2}-9\\right)^{5}\\)"
+          ],
+          "answer": 0,
+          "hint": "Chain rule for a power: \\(\\dfrac{d}{dx}[f(x)]^{n}=n[f(x)]^{n-1}\\times f'(x)\\). Here \\(f(x)=x^{2}-9\\), so \\(f'(x)=2x\\).",
+          "steps": [
+            {
+              "explain": "Outer: power \\(5\\). Inner: \\(u=x^{2}-9\\), \\(u'=2x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}u^{5}&=5u^{4}\\cdot u'\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(u\\) and \\(u'\\).",
+              "work": "\\(\\begin{aligned}&=5\\left(x^{2}-9\\right)^{4}\\times2x\\\\ &=10x\\left(x^{2}-9\\right)^{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets to multiply by the inner derivative \\(2x\\). C uses \\(x\\) instead of \\(2x\\). D differentiates the wrong layer.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find",
+              "note": "Chain rule: \\(n\\,u^{n-1}u'\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
             "origin": "teacher"
           }
         }

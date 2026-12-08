@@ -4757,6 +4757,218 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q5",
+          "type": "mc",
+          "stem": "When the tap of a water tank is turned on, water flows out at a rate of \\(\\dfrac{dV}{dt}=24+10t-t^{2}\\) litres per minute, where \\(t\\) is the time in minutes. When does the water stop flowing out of the tank?",
+          "difficulty": "easy",
+          "options": [
+            "\\(5\\) minutes",
+            "\\(6\\) minutes",
+            "\\(12\\) minutes",
+            "\\(24\\) minutes"
+          ],
+          "answer": 2,
+          "hint": "The water STOPS flowing when the flow RATE is zero: set \\(\\dfrac{dV}{dt}=0\\) and solve the quadratic in \\(t\\) (time must be positive).",
+          "steps": [
+            {
+              "explain": "Flow stops when the rate is \\(0\\).",
+              "work": "\\(\\begin{aligned}24+10t-t^{2}&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange so the \\(t^{2}\\) term is positive.",
+              "work": "\\(\\begin{aligned}t^{2}-10t-24&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: two numbers that multiply to \\(-24\\) and add to \\(-10\\) are \\(-12\\) and \\(+2\\).",
+              "work": "\\(\\begin{aligned}(t-12)(t+2)&=0\\\\ t&=12\\ \\text{or}\\ t=-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Time cannot be negative, so reject \\(t=-2\\).",
+              "work": "\\(\\begin{aligned}t&=12\\ \\text{minutes}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (\\(5\\)) is the time of the MAXIMUM flow rate (vertex \\(t=-\\dfrac{10}{2(-1)}=5\\)), not zero flow. B and D do not satisfy \\(24+10t-t^{2}=0\\) (at \\(t=6\\) the rate is \\(48\\), at \\(t=24\\) it is \\(-312\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "stop flowing",
+              "note": "Stops flowing \\(\\Rightarrow\\dfrac{dV}{dt}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q24a",
+          "type": "review",
+          "stem": "The velocity of a particle moving along a straight line is given by \\(v=4-4t\\), where \\(t\\) is time in seconds. Initially the particle is \\(6\\) units to the right of the origin. Show that the particle is initially moving to the right?",
+          "difficulty": "easy",
+          "answer": "Initially \\(t=0\\): \\(v=4-4(0)=4>0\\). Positive velocity means moving to the right.",
+          "hint": "'Initially' means \\(t=0\\). Substitute \\(t=0\\) into \\(v=4-4t\\) and look at the SIGN of the velocity.",
+          "steps": [
+            {
+              "explain": "Initially means \\(t=0\\). Substitute into the velocity.",
+              "work": "\\(\\begin{aligned}v(0)&=4-4(0)=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Positive velocity means the particle moves in the positive direction, to the right.",
+              "work": "\\(v(0)=4>0\\ \\Rightarrow\\ \\text{moving to the right}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initially moving to the right",
+              "note": "At \\(t=0\\): is \\(v>0\\)?"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q24b",
+          "type": "review",
+          "stem": "The velocity of a particle moving along a straight line is given by \\(v=4-4t\\), where \\(t\\) is time in seconds. Initially the particle is \\(6\\) units to the right of the origin. Show that the displacement function is \\(x=6+4t-2t^{2}\\).",
+          "difficulty": "medium",
+          "answer": "\\(x=\\displaystyle\\int(4-4t)\\,dt=4t-2t^{2}+C\\). At \\(t=0\\), \\(x=6\\), so \\(C=6\\). Hence \\(x=6+4t-2t^{2}\\).",
+          "hint": "Displacement is the INTEGRAL of velocity. Add \\(+C\\) and use the starting position \\(x(0)=6\\) (6 units right of the origin) to find \\(C\\).",
+          "steps": [
+            {
+              "explain": "Integrate velocity to get displacement.",
+              "work": "\\(\\begin{aligned}x&=\\int(4-4t)\\,dt\\\\ &=4t-2t^{2}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition: at \\(t=0\\) the particle is \\(6\\) units to the right of the origin, so \\(x(0)=6\\).",
+              "work": "\\(\\begin{aligned}6&=4(0)-2(0)^{2}+C\\\\ C&=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(C=6\\).",
+              "work": "\\(\\begin{aligned}x&=6+4t-2t^{2}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the displacement function",
+              "note": "\\(x=\\int v\\,dt\\); use \\(x(0)=6\\) for \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q24c",
+          "type": "mc",
+          "stem": "The velocity of a particle moving along a straight line is given by \\(v=4-4t\\), where \\(t\\) is time in seconds. Initially the particle is \\(6\\) units to the right of the origin. When is the particle at the origin?",
+          "difficulty": "medium",
+          "options": [
+            "\\(t=3\\) seconds",
+            "\\(t=2\\) seconds",
+            "\\(t=1\\) second",
+            "\\(t=6\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "At the origin means displacement \\(x=0\\). Use \\(x=6+4t-2t^{2}\\) (from part (b)). Set \\(x=0\\) and solve the quadratic; time is positive.",
+          "steps": [
+            {
+              "explain": "At the origin \\(x=0\\).",
+              "work": "\\(\\begin{aligned}6+4t-2t^{2}&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange: divide by \\(-2\\) and write in standard form.",
+              "work": "\\(\\begin{aligned}t^{2}-2t-3&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: numbers multiplying to \\(-3\\), adding to \\(-2\\): \\(-3\\) and \\(+1\\).",
+              "work": "\\(\\begin{aligned}(t-3)(t+1)&=0\\\\ t&=3\\ \\text{or}\\ t=-1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Reject \\(t=-1\\) (time cannot be negative).",
+              "work": "\\(\\begin{aligned}t&=3\\ \\text{seconds}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C and D do not give \\(x=0\\) (for example \\(x(2)=6+8-8=6\\), \\(x(1)=8\\), \\(x(6)=6+24-72=-42\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at the origin",
+              "note": "At the origin \\(x=0\\): solve \\(6+4t-2t^{2}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q24d",
+          "type": "review",
+          "stem": "The velocity of a particle moving along a straight line is given by \\(v=4-4t\\), where \\(t\\) is time in seconds. Initially the particle is \\(6\\) units to the right of the origin. Explain why the particle continues to move to the left and never changes direction as \\(t\\to\\infty\\).",
+          "difficulty": "medium",
+          "answer": "The velocity \\(v=4-4t\\) is a decreasing straight line which is zero at \\(t=1\\). For \\(t>1\\) the velocity is negative and keeps getting more negative (\\(v\\to-\\infty\\)), so the particle always moves to the left and never turns again. (Also the acceleration \\(a=-4<0\\) is constant.)",
+          "hint": "The particle changes direction only when the velocity changes sign (\\(v=0\\)). Find when \\(v=0\\); then look at the sign of \\(v\\) for large \\(t\\).",
+          "steps": [
+            {
+              "explain": "A change of direction needs \\(v=0\\) with a sign change. \\(v=4-4t=0\\) only at \\(t=1\\) (one turning point).",
+              "work": ""
+            },
+            {
+              "explain": "For \\(t>1\\): \\(v<0\\). As \\(t\\to\\infty\\), \\(v=4-4t\\to-\\infty\\): always negative.",
+              "work": "\\(t\\to\\infty:\\ v\\to-\\infty<0\\)"
+            },
+            {
+              "explain": "Since \\(v\\) is a straight line with constant slope \\(a=-4\\) it can never cross zero again, so the particle moves left forever (and \\(x\\to-\\infty\\)).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "never changes direction",
+              "note": "Direction changes only when \\(v\\) changes sign."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

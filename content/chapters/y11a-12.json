@@ -11156,6 +11156,62 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q8",
+          "type": "mc",
+          "stem": "A group of university students were asked if they regularly drink green tea. The table below shows the results of the survey. What is the probability that a randomly chosen female student will be a regular drinker of green tea?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 524 108\" width=\"100%\" style=\"max-width:524px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"2\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\"></text><rect x=\"72\" y=\"2\" width=\"200\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Regularly drinks green tea</text><rect x=\"272\" y=\"2\" width=\"190\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Doesn't drink green tea</text><rect x=\"462\" y=\"2\" width=\"60\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Total</text><rect x=\"2\" y=\"28\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Male</text><rect x=\"72\" y=\"28\" width=\"200\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6</text><rect x=\"272\" y=\"28\" width=\"190\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">84</text><rect x=\"462\" y=\"28\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"2\" y=\"54\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Female</text><rect x=\"72\" y=\"54\" width=\"200\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">33</text><rect x=\"272\" y=\"54\" width=\"190\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">75</text><rect x=\"462\" y=\"54\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"2\" y=\"80\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Total</text><rect x=\"72\" y=\"80\" width=\"200\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"272\" y=\"80\" width=\"190\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"462\" y=\"80\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{25}{66}\\)",
+            "\\(\\dfrac{11}{36}\\)",
+            "\\(\\dfrac{1}{18}\\)"
+          ],
+          "answer": 2,
+          "hint": "The question is about FEMALE students only: restrict to the Female row. Probability \\(=\\dfrac{\\text{females who drink green tea}}{\\text{ALL females}}\\). Find the female total first.",
+          "steps": [
+            {
+              "explain": "Complete the Female row total: \\(33+75=108\\). (We only need this row.)",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 524 108\" width=\"100%\" style=\"max-width:524px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"2\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\"></text><rect x=\"72\" y=\"2\" width=\"200\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Regularly drinks green tea</text><rect x=\"272\" y=\"2\" width=\"190\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Doesn't drink green tea</text><rect x=\"462\" y=\"2\" width=\"60\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"19.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Total</text><rect x=\"2\" y=\"28\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Male</text><rect x=\"72\" y=\"28\" width=\"200\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">6</text><rect x=\"272\" y=\"28\" width=\"190\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">84</text><rect x=\"462\" y=\"28\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"45.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"2\" y=\"54\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Female</text><rect x=\"72\" y=\"54\" width=\"200\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">33</text><rect x=\"272\" y=\"54\" width=\"190\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">75</text><rect x=\"462\" y=\"54\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"71.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">108</text><rect x=\"2\" y=\"80\" width=\"70\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"37.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Total</text><rect x=\"72\" y=\"80\" width=\"200\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"172.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"272\" y=\"80\" width=\"190\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"367.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text><rect x=\"462\" y=\"80\" width=\"60\" height=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"492.0\" y=\"97.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\"></text></svg>"
+              }
+            },
+            {
+              "explain": "Restricted to females: favourable \\(=33\\), total \\(=108\\).",
+              "work": "\\(\\begin{aligned}P&=\\dfrac{33}{108}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify by dividing top and bottom by \\(3\\).",
+              "work": "\\(\\begin{aligned}P&=\\dfrac{11}{36}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (\\(\\dfrac{33}{198}=\\dfrac16\\)) divides by ALL \\(198\\) students. B (\\(\\dfrac{25}{66}=\\dfrac{75}{198}\\)) is the share of all students who are female non-drinkers. D (\\(\\dfrac{6}{108}=\\dfrac{1}{18}\\)) uses the male drinker count.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "randomly chosen female student",
+              "note": "Only the Female row counts: \\(\\dfrac{33}{108}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

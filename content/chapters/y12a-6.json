@@ -4494,6 +4494,148 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q18a",
+          "type": "mc",
+          "stem": "Tides at a location vary over time and can be modelled by a cosine function of the form \\(h(t)=k\\cos at+c\\), where \\(k\\), \\(a\\) and \\(c\\) are constants and \\(t\\) represents the number of hours after midnight. On a particular day, a low tide of \\(0.5\\) metres occurred at \\(6{:}00\\) am followed by a high tide of \\(3.5\\) metres at midday. Determine the value of \\(k\\), \\(a\\) and \\(c\\). Hence write the rule of \\(h(t)\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(h(t)=1.5\\cos\\left(\\dfrac{\\pi}{6}t\\right)+2\\)",
+            "\\(h(t)=-1.5\\cos\\left(\\dfrac{\\pi}{6}t\\right)+2\\)",
+            "\\(h(t)=1.5\\cos\\left(\\dfrac{\\pi}{12}t\\right)+2\\)",
+            "\\(h(t)=2\\cos\\left(\\dfrac{\\pi}{6}t\\right)+1.5\\)"
+          ],
+          "answer": 0,
+          "hint": "Amplitude \\(k=\\dfrac{\\max-\\min}{2}\\), centre \\(c=\\dfrac{\\max+\\min}{2}\\), and the period comes from the time between a low tide and the NEXT high tide (that is HALF a period). Use \\(\\text{period}=\\dfrac{2\\pi}{a}\\).",
+          "steps": [
+            {
+              "explain": "Maximum \\(=3.5\\) (high tide), minimum \\(=0.5\\) (low tide).",
+              "work": "\\(\\begin{aligned}k&=\\dfrac{3.5-0.5}{2}=1.5\\\\ c&=\\dfrac{3.5+0.5}{2}=2\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" width=\"100%\" style=\"max-width:400px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"222.4\" x2=\"369.8\" y2=\"222.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"374.0,222.4 367.6,225.1 367.6,219.7\" fill=\"#1e293b\"/><line x1=\"61.1\" y1=\"250.0\" x2=\"61.1\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"61.1,12.0 63.8,18.4 58.4,18.4\" fill=\"#1e293b\"/><text x=\"374.0\" y=\"237.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"71.1\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h(t)</text><line x1=\"61.1\" y1=\"61.4\" x2=\"332.1\" y2=\"61.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"61.1\" y1=\"130.4\" x2=\"332.1\" y2=\"130.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"61.1\" y1=\"199.4\" x2=\"196.6\" y2=\"199.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polyline points=\"61.1,61.4 62.5,61.4 63.8,61.5 65.2,61.7 66.5,61.9 67.9,62.2 69.2,62.6 70.6,63.1 71.9,63.6 73.3,64.1 74.7,64.8 76.0,65.5 77.4,66.2 78.7,67.1 80.1,68.0 81.4,68.9 82.8,69.9 84.1,71.0 85.5,72.1 86.8,73.3 88.2,74.6 89.6,75.9 90.9,77.2 92.3,78.6 93.6,80.1 95.0,81.6 96.3,83.2 97.7,84.8 99.0,86.4 100.4,88.1 101.8,89.8 103.1,91.6 104.5,93.4 105.8,95.3 107.2,97.2 108.5,99.1 109.9,101.0 111.2,103.0 112.6,105.0 114.0,107.0 115.3,109.1 116.7,111.1 118.0,113.2 119.4,115.3 120.7,117.5 122.1,119.6 123.4,121.8 124.8,123.9 126.1,126.1 127.5,128.2 128.9,130.4 130.2,132.6 131.6,134.7 132.9,136.9 134.3,139.0 135.6,141.2 137.0,143.3 138.3,145.5 139.7,147.6 141.1,149.7 142.4,151.7 143.8,153.8 145.1,155.8 146.5,157.8 147.8,159.8 149.2,161.7 150.5,163.6 151.9,165.5 153.2,167.4 154.6,169.2 156.0,171.0 157.3,172.7 158.7,174.4 160.0,176.0 161.4,177.6 162.7,179.2 164.1,180.7 165.4,182.2 166.8,183.6 168.2,184.9 169.5,186.2 170.9,187.5 172.2,188.7 173.6,189.8 174.9,190.9 176.3,191.9 177.6,192.8 179.0,193.7 180.4,194.6 181.7,195.3 183.1,196.0 184.4,196.7 185.8,197.2 187.1,197.7 188.5,198.2 189.8,198.6 191.2,198.9 192.5,199.1 193.9,199.3 195.3,199.4 196.6,199.4 198.0,199.4 199.3,199.3 200.7,199.1 202.0,198.9 203.4,198.6 204.7,198.2 206.1,197.7 207.5,197.2 208.8,196.7 210.2,196.0 211.5,195.3 212.9,194.6 214.2,193.7 215.6,192.8 216.9,191.9 218.3,190.9 219.6,189.8 221.0,188.7 222.4,187.5 223.7,186.2 225.1,184.9 226.4,183.6 227.8,182.2 229.1,180.7 230.5,179.2 231.8,177.6 233.2,176.0 234.6,174.4 235.9,172.7 237.3,171.0 238.6,169.2 240.0,167.4 241.3,165.5 242.7,163.6 244.0,161.7 245.4,159.8 246.8,157.8 248.1,155.8 249.5,153.8 250.8,151.7 252.2,149.7 253.5,147.6 254.9,145.5 256.2,143.3 257.6,141.2 258.9,139.0 260.3,136.9 261.7,134.7 263.0,132.6 264.4,130.4 265.7,128.2 267.1,126.1 268.4,123.9 269.8,121.8 271.1,119.6 272.5,117.5 273.9,115.3 275.2,113.2 276.6,111.1 277.9,109.1 279.3,107.0 280.6,105.0 282.0,103.0 283.3,101.0 284.7,99.1 286.0,97.2 287.4,95.3 288.8,93.4 290.1,91.6 291.5,89.8 292.8,88.1 294.2,86.4 295.5,84.8 296.9,83.2 298.2,81.6 299.6,80.1 301.0,78.6 302.3,77.2 303.7,75.9 305.0,74.6 306.4,73.3 307.7,72.1 309.1,71.0 310.4,69.9 311.8,68.9 313.2,68.0 314.5,67.1 315.9,66.2 317.2,65.5 318.6,64.8 319.9,64.1 321.3,63.6 322.6,63.1 324.0,62.6 325.3,62.2 326.7,61.9 328.1,61.7 329.4,61.5 330.8,61.4 332.1,61.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"61.1\" cy=\"61.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"196.6\" cy=\"199.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"332.1\" cy=\"61.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"128.9\" cy=\"130.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"264.4\" cy=\"130.4\" r=\"4.2\" fill=\"#dc2626\"/><line x1=\"128.9\" y1=\"219.4\" x2=\"128.9\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.9\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"196.6\" y1=\"219.4\" x2=\"196.6\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.6\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"264.4\" y1=\"219.4\" x2=\"264.4\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.4\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"332.1\" y1=\"219.4\" x2=\"332.1\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"332.1\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"55.1\" y=\"65.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><text x=\"55.1\" y=\"134.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"55.1\" y=\"203.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"196.6\" y=\"214.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">low tide (6 am)</text><text x=\"328.1\" y=\"51.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">high tide (midday)</text></svg>"
+              }
+            },
+            {
+              "explain": "Low tide at \\(6\\) am, high tide at midday: that is HALF a cycle (\\(6\\) hours). So a full period is \\(12\\) hours.",
+              "work": "\\(\\begin{aligned}\\dfrac{2\\pi}{\\mathit{a}}&=12\\\\ \\mathit{a}&=\\dfrac{2\\pi}{12}=\\dfrac{\\pi}{6}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the shape: \\(h(0)=1.5\\cos0+2=3.5\\) (a high tide at midnight), \\(h(6)=1.5\\cos\\pi+2=0.5\\) (low tide at 6 am), \\(h(12)=3.5\\) (high tide). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "The rule is",
+              "work": "\\(h(t)=1.5\\cos\\left(\\dfrac{\\pi}{6}t\\right)+2\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(-1.5\\cos\\)) gives a LOW tide at midnight. C has period \\(24\\) h. D swaps the amplitude and centre (\\(k=2\\), \\(c=1.5\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Determine the value of \\(k\\), \\(a\\) and \\(c\\)",
+              "note": "\\(k=\\dfrac{\\max-\\min}{2}\\), \\(c=\\dfrac{\\max+\\min}{2}\\), period \\(=2\\times\\) (low to high)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q18b",
+          "type": "review",
+          "stem": "Tides at a location vary over time and can be modelled by a cosine function of the form \\(h(t)=k\\cos at+c\\), where \\(k\\), \\(a\\) and \\(c\\) are constants and \\(t\\) represents the number of hours after midnight. On a particular day, a low tide of \\(0.5\\) metres occurred at \\(6{:}00\\) am followed by a high tide of \\(3.5\\) metres at midday. Sketch the graph of \\(h(t)\\) for the time span from midnight to midday on the day.",
+          "difficulty": "medium",
+          "answer": "\\(h(t)=1.5\\cos\\left(\\dfrac{\\pi}{6}t\\right)+2\\) on \\(0\\le t\\le12\\): starts at \\((0,3.5)\\), passes \\((3,2)\\), reaches the minimum \\((6,0.5)\\), passes \\((9,2)\\) and returns to \\((12,3.5)\\). One smooth cosine cycle.",
+          "hint": "Plot the five key points of one cosine cycle: max at \\(t=0\\), centre line at \\(t=3\\), min at \\(t=6\\), centre line at \\(t=9\\), max at \\(t=12\\). Join them with a smooth curve.",
+          "steps": [
+            {
+              "explain": "Use \\(h(t)=1.5\\cos\\left(\\dfrac{\\pi}{6}t\\right)+2\\). Evaluate at the quarter points of the cycle \\(t=0,3,6,9,12\\).",
+              "work": "\\(\\begin{aligned}h(0)&=1.5(1)+2=3.5\\\\ h(3)&=1.5(0)+2=2\\\\ h(6)&=1.5(-1)+2=0.5\\\\ h(9)&=1.5(0)+2=2\\\\ h(12)&=1.5(1)+2=3.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Plot the points (highlighted) and the centre line \\(h=2\\) (dashed). Join with a smooth curve: high at midnight, low at 6 am, high at midday.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" width=\"100%\" style=\"max-width:400px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"222.4\" x2=\"369.8\" y2=\"222.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"374.0,222.4 367.6,225.1 367.6,219.7\" fill=\"#1e293b\"/><line x1=\"61.1\" y1=\"250.0\" x2=\"61.1\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"61.1,12.0 63.8,18.4 58.4,18.4\" fill=\"#1e293b\"/><text x=\"374.0\" y=\"237.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"71.1\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h(t)</text><line x1=\"61.1\" y1=\"61.4\" x2=\"332.1\" y2=\"61.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"61.1\" y1=\"130.4\" x2=\"332.1\" y2=\"130.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"61.1\" y1=\"199.4\" x2=\"196.6\" y2=\"199.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polyline points=\"61.1,61.4 62.5,61.4 63.8,61.5 65.2,61.7 66.5,61.9 67.9,62.2 69.2,62.6 70.6,63.1 71.9,63.6 73.3,64.1 74.7,64.8 76.0,65.5 77.4,66.2 78.7,67.1 80.1,68.0 81.4,68.9 82.8,69.9 84.1,71.0 85.5,72.1 86.8,73.3 88.2,74.6 89.6,75.9 90.9,77.2 92.3,78.6 93.6,80.1 95.0,81.6 96.3,83.2 97.7,84.8 99.0,86.4 100.4,88.1 101.8,89.8 103.1,91.6 104.5,93.4 105.8,95.3 107.2,97.2 108.5,99.1 109.9,101.0 111.2,103.0 112.6,105.0 114.0,107.0 115.3,109.1 116.7,111.1 118.0,113.2 119.4,115.3 120.7,117.5 122.1,119.6 123.4,121.8 124.8,123.9 126.1,126.1 127.5,128.2 128.9,130.4 130.2,132.6 131.6,134.7 132.9,136.9 134.3,139.0 135.6,141.2 137.0,143.3 138.3,145.5 139.7,147.6 141.1,149.7 142.4,151.7 143.8,153.8 145.1,155.8 146.5,157.8 147.8,159.8 149.2,161.7 150.5,163.6 151.9,165.5 153.2,167.4 154.6,169.2 156.0,171.0 157.3,172.7 158.7,174.4 160.0,176.0 161.4,177.6 162.7,179.2 164.1,180.7 165.4,182.2 166.8,183.6 168.2,184.9 169.5,186.2 170.9,187.5 172.2,188.7 173.6,189.8 174.9,190.9 176.3,191.9 177.6,192.8 179.0,193.7 180.4,194.6 181.7,195.3 183.1,196.0 184.4,196.7 185.8,197.2 187.1,197.7 188.5,198.2 189.8,198.6 191.2,198.9 192.5,199.1 193.9,199.3 195.3,199.4 196.6,199.4 198.0,199.4 199.3,199.3 200.7,199.1 202.0,198.9 203.4,198.6 204.7,198.2 206.1,197.7 207.5,197.2 208.8,196.7 210.2,196.0 211.5,195.3 212.9,194.6 214.2,193.7 215.6,192.8 216.9,191.9 218.3,190.9 219.6,189.8 221.0,188.7 222.4,187.5 223.7,186.2 225.1,184.9 226.4,183.6 227.8,182.2 229.1,180.7 230.5,179.2 231.8,177.6 233.2,176.0 234.6,174.4 235.9,172.7 237.3,171.0 238.6,169.2 240.0,167.4 241.3,165.5 242.7,163.6 244.0,161.7 245.4,159.8 246.8,157.8 248.1,155.8 249.5,153.8 250.8,151.7 252.2,149.7 253.5,147.6 254.9,145.5 256.2,143.3 257.6,141.2 258.9,139.0 260.3,136.9 261.7,134.7 263.0,132.6 264.4,130.4 265.7,128.2 267.1,126.1 268.4,123.9 269.8,121.8 271.1,119.6 272.5,117.5 273.9,115.3 275.2,113.2 276.6,111.1 277.9,109.1 279.3,107.0 280.6,105.0 282.0,103.0 283.3,101.0 284.7,99.1 286.0,97.2 287.4,95.3 288.8,93.4 290.1,91.6 291.5,89.8 292.8,88.1 294.2,86.4 295.5,84.8 296.9,83.2 298.2,81.6 299.6,80.1 301.0,78.6 302.3,77.2 303.7,75.9 305.0,74.6 306.4,73.3 307.7,72.1 309.1,71.0 310.4,69.9 311.8,68.9 313.2,68.0 314.5,67.1 315.9,66.2 317.2,65.5 318.6,64.8 319.9,64.1 321.3,63.6 322.6,63.1 324.0,62.6 325.3,62.2 326.7,61.9 328.1,61.7 329.4,61.5 330.8,61.4 332.1,61.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"61.1\" cy=\"61.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"196.6\" cy=\"199.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"332.1\" cy=\"61.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"128.9\" cy=\"130.4\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"264.4\" cy=\"130.4\" r=\"4.2\" fill=\"#dc2626\"/><line x1=\"128.9\" y1=\"219.4\" x2=\"128.9\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.9\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"196.6\" y1=\"219.4\" x2=\"196.6\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.6\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"264.4\" y1=\"219.4\" x2=\"264.4\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"264.4\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9</text><line x1=\"332.1\" y1=\"219.4\" x2=\"332.1\" y2=\"225.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"332.1\" y=\"238.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12</text><text x=\"55.1\" y=\"65.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3.5</text><text x=\"55.1\" y=\"134.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"55.1\" y=\"203.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5</text><text x=\"196.6\" y=\"214.4\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">low tide (6 am)</text><text x=\"328.1\" y=\"51.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">high tide (midday)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Sketch the graph",
+              "note": "Five key points: max, centre, min, centre, max."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q18c",
+          "type": "mc",
+          "stem": "Tides at a location vary over time and can be modelled by a cosine function of the form \\(h(t)=k\\cos at+c\\), where \\(k\\), \\(a\\) and \\(c\\) are constants and \\(t\\) represents the number of hours after midnight. On a particular day, a low tide of \\(0.5\\) metres occurred at \\(6{:}00\\) am followed by a high tide of \\(3.5\\) metres at midday. At what time does the second low tide occur?",
+          "difficulty": "easy",
+          "options": [
+            "\\(6\\) pm",
+            "\\(12\\) midnight",
+            "\\(3\\) pm",
+            "\\(9\\) pm"
+          ],
+          "answer": 0,
+          "hint": "Low tides are one full PERIOD apart. The period is \\(12\\) hours (from part (a)). Add it to the first low tide at \\(6\\) am.",
+          "steps": [
+            {
+              "explain": "The first low tide is at \\(6\\) am (\\(t=6\\)). The tide repeats every period \\(=12\\) hours.",
+              "work": ""
+            },
+            {
+              "explain": "Second low tide: \\(t=6+12=18\\) hours after midnight.",
+              "work": "\\(\\begin{aligned}t&=18\\ \\text{hours}=6\\ \\text{pm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(h(18)=1.5\\cos\\left(\\dfrac{\\pi}{6}\\times18\\right)+2=1.5\\cos3\\pi+2=-1.5+2=0.5\\). \\(\\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(12\\) midnight, \\(t=24\\)) is the next HIGH tide cycle start. C and D are not whole periods from \\(6\\) am.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "second low tide",
+              "note": "Low tides are one period (\\(12\\) h) apart."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11456,6 +11598,64 @@
           "meta": {
             "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
             "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q33",
+          "type": "mc",
+          "stem": "Let \\(f(x)=P\\sin x+Q\\cos x\\), where \\(P\\) and \\(Q\\) are constants. If \\(f\\left(\\dfrac{\\pi}{6}\\right)=\\dfrac{4-3\\sqrt{3}}{2}\\) and \\(f'\\left(\\dfrac{\\pi}{6}\\right)=\\dfrac{4\\sqrt{3}+3}{2}\\), find the value of \\(P\\) and \\(Q\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(P=4,\\ Q=-3\\)",
+            "\\(P=-3,\\ Q=4\\)",
+            "\\(P=3,\\ Q=-4\\)",
+            "\\(P=4,\\ Q=3\\)"
+          ],
+          "answer": 0,
+          "hint": "Two unknowns, two equations. Evaluate \\(f\\left(\\dfrac{\\pi}{6}\\right)\\) with \\(\\sin\\dfrac{\\pi}{6}=\\dfrac12\\), \\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3}{2}\\). Differentiate \\(f\\) to get \\(f'(x)=P\\cos x-Q\\sin x\\) and evaluate that too. Then solve simultaneously.",
+          "steps": [
+            {
+              "explain": "Exact values: \\(\\sin\\dfrac{\\pi}{6}=\\dfrac12\\), \\(\\cos\\dfrac{\\pi}{6}=\\dfrac{\\sqrt{3}}{2}\\). First equation from \\(f\\left(\\dfrac{\\pi}{6}\\right)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{P}{2}+\\dfrac{\\sqrt{3}Q}{2}&=\\dfrac{4-3\\sqrt{3}}{2}\\\\ P+\\sqrt{3}\\,Q&=4-3\\sqrt{3}\\quad[1]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate: \\(f'(x)=P\\cos x-Q\\sin x\\). Second equation.",
+              "work": "\\(\\begin{aligned}\\dfrac{\\sqrt{3}P}{2}-\\dfrac{Q}{2}&=\\dfrac{4\\sqrt{3}+3}{2}\\\\ \\sqrt{3}\\,P-Q&=4\\sqrt{3}+3\\quad[2]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply [2] by \\(\\sqrt{3}\\) so the \\(Q\\) terms cancel when added to [1].",
+              "work": "\\(\\begin{aligned}3P-\\sqrt{3}\\,Q&=12+3\\sqrt{3}\\quad[3]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add [1] and [3].",
+              "work": "\\(\\begin{aligned}4P&=16\\\\ P&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(P=4\\) into [1].",
+              "work": "\\(\\begin{aligned}4+\\sqrt{3}\\,Q&=4-3\\sqrt{3}\\\\ \\sqrt{3}\\,Q&=-3\\sqrt{3}\\\\ Q&=-3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B swaps \\(P\\) and \\(Q\\). C and D have a wrong sign or size from algebra slips (they fail equation [1]).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of \\(P\\) and \\(Q\\)",
+              "note": "Use \\(f\\) and \\(f'\\) at \\(\\dfrac{\\pi}{6}\\): two simultaneous equations."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }

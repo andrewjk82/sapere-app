@@ -7534,6 +7534,50 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q19",
+          "type": "review",
+          "stem": "For \\(y=\\ln\\left(\\dfrac{1-\\cos x}{1+\\cos x}\\right)\\), show that \\(\\dfrac{dy}{dx}=2\\operatorname{cosec}x\\).",
+          "difficulty": "hard",
+          "answer": "\\(y=\\ln(1-\\cos x)-\\ln(1+\\cos x)\\). \\(\\dfrac{dy}{dx}=\\dfrac{\\sin x}{1-\\cos x}+\\dfrac{\\sin x}{1+\\cos x}=\\dfrac{\\sin x(1+\\cos x)+\\sin x(1-\\cos x)}{(1-\\cos x)(1+\\cos x)}=\\dfrac{2\\sin x}{1-\\cos^{2}x}=\\dfrac{2\\sin x}{\\sin^{2}x}=\\dfrac{2}{\\sin x}=2\\operatorname{cosec}x\\).",
+          "hint": "Use the log law \\(\\ln\\dfrac{A}{B}=\\ln A-\\ln B\\) BEFORE differentiating. Then \\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\). Combine fractions and use \\(\\sin^{2}x+\\cos^{2}x=1\\).",
+          "steps": [
+            {
+              "explain": "Split the logarithm of a quotient: \\(\\ln\\dfrac{A}{B}=\\ln A-\\ln B\\).",
+              "work": "\\(\\begin{aligned}y&=\\ln(1-\\cos x)-\\ln(1+\\cos x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate each log: \\(\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}\\). For \\(u=1-\\cos x\\), \\(u'=\\sin x\\). For \\(u=1+\\cos x\\), \\(u'=-\\sin x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=\\dfrac{\\sin x}{1-\\cos x}-\\dfrac{-\\sin x}{1+\\cos x}\\\\ &=\\dfrac{\\sin x}{1-\\cos x}+\\dfrac{\\sin x}{1+\\cos x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\((1-\\cos x)(1+\\cos x)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{\\sin x(1+\\cos x)+\\sin x(1-\\cos x)}{(1-\\cos x)(1+\\cos x)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the numerator: \\(\\sin x+\\sin x\\cos x+\\sin x-\\sin x\\cos x=2\\sin x\\). Denominator: difference of squares.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2\\sin x}{1-\\cos^{2}x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pythagorean identity: \\(1-\\cos^{2}x=\\sin^{2}x\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2\\sin x}{\\sin^{2}x}=\\dfrac{2}{\\sin x}=2\\operatorname{cosec}x\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "\\(\\ln\\dfrac{A}{B}=\\ln A-\\ln B\\), then \\(\\dfrac{u'}{u}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

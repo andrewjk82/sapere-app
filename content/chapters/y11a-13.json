@@ -1070,6 +1070,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2020-adv-q6",
+          "type": "mc",
+          "stem": "Which one of the following descriptions of a Pareto chart is incorrect?",
+          "difficulty": "easy",
+          "options": [
+            "A Pareto chart has two vertical axes. Frequencies on the left and cumulative percentage on the right.",
+            "A Pareto chart consists of three graphs drawn on the same chart.",
+            "A Pareto chart is useful for displaying categorical data from the most to the least important.",
+            "The columns of the frequency histogram in a Pareto chart are arranged in descending order."
+          ],
+          "answer": 1,
+          "hint": "Picture a Pareto chart: bars from tallest to shortest, plus a rising line for the running (cumulative) percentage. Count the graphs and axes, then test each statement against that picture. You want the FALSE statement.",
+          "steps": [
+            {
+              "explain": "What a Pareto chart contains: (1) a column (bar) graph of frequencies, arranged from the LARGEST to the SMALLEST; (2) a line graph of the cumulative percentage; (3) two vertical axes: frequency on the left, cumulative percentage (up to \\(100\\%\\)) on the right.",
+              "work": ""
+            },
+            {
+              "explain": "Check A: two vertical axes, frequency (left) and cumulative percentage (right). TRUE.",
+              "work": ""
+            },
+            {
+              "explain": "Check B: a Pareto chart has TWO graphs (the bars and the cumulative line), not three. FALSE. This is the incorrect description.",
+              "work": ""
+            },
+            {
+              "explain": "Check C: bars from most to least important category, for categorical data. TRUE. Check D: columns in descending order. TRUE.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A, C and D are all correct descriptions, so they cannot be the incorrect one.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "incorrect",
+              "note": "You are looking for the FALSE statement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -1985,6 +2039,59 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q26a",
+          "type": "mc",
+          "stem": "A group of young children were surveyed to find if there was a correlation between a child's age and height. The results are shown in the table. Find the correlation coefficient (\\(r\\)) using your calculator, correct to \\(2\\) decimal places.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 434 64\" width=\"100%\" style=\"max-width:434px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"2\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Age in years (x)</text><rect x=\"132\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">8</text><rect x=\"182\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">5</text><rect x=\"232\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">2</text><rect x=\"282\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">6</text><rect x=\"332\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">12</text><rect x=\"382\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">11</text><rect x=\"2\" y=\"32\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Height in cm (h)</text><rect x=\"132\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">124</text><rect x=\"182\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">113</text><rect x=\"232\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">85</text><rect x=\"282\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">121</text><rect x=\"332\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">153</text><rect x=\"382\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">144</text></svg>"
+          },
+          "options": [
+            "\\(0.98\\)",
+            "\\(0.96\\)",
+            "\\(0.89\\)",
+            "\\(-0.98\\)"
+          ],
+          "answer": 0,
+          "hint": "Enter the \\(x\\) list and the \\(h\\) list into the calculator's two-variable statistics (STAT mode) and read the correlation coefficient \\(r\\). Ages increase with height, so \\(r\\) must be POSITIVE and close to \\(1\\).",
+          "steps": [
+            {
+              "explain": "Enter the data pairs \\((x,h)\\): \\((8,124),(5,113),(2,85),(6,121),(12,153),(11,144)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Choose two-variable statistics (linear regression) on the calculator and read \\(r\\).",
+              "work": "\\(\\begin{aligned}r&=0.9831\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Round to \\(2\\) decimal places.",
+              "work": "\\(\\begin{aligned}r&\\approx0.98\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C are not the value the calculator gives. D has the wrong sign: older children are taller, so the correlation is positive.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correlation coefficient",
+              "note": "STAT mode: \\(r\\) positive and near \\(1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -3757,6 +3864,165 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q26b",
+          "type": "mc",
+          "stem": "A group of young children were surveyed to find if there was a correlation between a child's age and height. The results are shown in the table. Using your calculator, find the equation of the least-squares regression line in the form \\(h=Bx+A\\); where \\(A\\) and \\(B\\) are integers.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 434 64\" width=\"100%\" style=\"max-width:434px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"2\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Age in years (x)</text><rect x=\"132\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">8</text><rect x=\"182\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">5</text><rect x=\"232\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">2</text><rect x=\"282\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">6</text><rect x=\"332\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">12</text><rect x=\"382\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">11</text><rect x=\"2\" y=\"32\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Height in cm (h)</text><rect x=\"132\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">124</text><rect x=\"182\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">113</text><rect x=\"232\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">85</text><rect x=\"282\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">121</text><rect x=\"332\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">153</text><rect x=\"382\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">144</text></svg>"
+          },
+          "options": [
+            "\\(h=6x+77\\)",
+            "\\(h=77x+6\\)",
+            "\\(h=6x+121\\)",
+            "\\(h=x+6\\)"
+          ],
+          "answer": 0,
+          "hint": "From the calculator's linear regression read the slope \\(B\\) (height gained per year) and the intercept \\(A\\). Round each to a WHOLE number as requested.",
+          "steps": [
+            {
+              "explain": "Two-variable statistics, linear regression \\(h=Bx+A\\): the calculator gives the slope and intercept.",
+              "work": "\\(\\begin{aligned}B&=6.257\\ldots\\approx6\\\\ \\mathit{A}&=77.45\\ldots\\approx77\\end{aligned}\\)"
+            },
+            {
+              "explain": "Write the line with integers.",
+              "work": "\\(\\begin{aligned}h&=6x+77\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the meaning: slope \\(6\\) cm per year; at \\(x=0\\) the line gives \\(77\\) cm, a plausible height at birth.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps the slope and intercept. C uses \\(121\\) (the height of one child) as the intercept. D has slope \\(1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "least-squares regression line",
+              "note": "Calculator: slope \\(B\\) and intercept \\(A\\), rounded to integers."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q26c",
+          "type": "mc",
+          "stem": "A group of young children were surveyed to find if there was a correlation between a child's age and height. The results are shown in the table. Use your equation to estimate the height of a child who is \\(7\\) years old.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 434 64\" width=\"100%\" style=\"max-width:434px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"2\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Age in years (x)</text><rect x=\"132\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">8</text><rect x=\"182\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">5</text><rect x=\"232\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">2</text><rect x=\"282\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">6</text><rect x=\"332\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">12</text><rect x=\"382\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">11</text><rect x=\"2\" y=\"32\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Height in cm (h)</text><rect x=\"132\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">124</text><rect x=\"182\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">113</text><rect x=\"232\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">85</text><rect x=\"282\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">121</text><rect x=\"332\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">153</text><rect x=\"382\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">144</text></svg>"
+          },
+          "options": [
+            "\\(119\\) cm",
+            "\\(121\\) cm",
+            "\\(42\\) cm",
+            "\\(77\\) cm"
+          ],
+          "answer": 0,
+          "hint": "Use the regression line \\(h=6x+77\\) from part (b). Substitute \\(x=7\\) (the age).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=7\\) into \\(h=6x+77\\).",
+              "work": "\\(\\begin{aligned}h&=6(7)+77\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compute.",
+              "work": "\\(\\begin{aligned}h&=42+77=119\\ \\text{cm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(7\\) is between the ages in the data (\\(2\\) to \\(12\\)), so this is a reliable interpolation.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(121\\) cm) uses the unrounded line. C (\\(42\\)) forgets the intercept. D (\\(77\\)) forgets the \\(6x\\) term.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "estimate the height",
+              "note": "Substitute \\(x=7\\) into your equation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2020-adv-q26d",
+          "type": "mc",
+          "stem": "A group of young children were surveyed to find if there was a correlation between a child's age and height. The results are shown in the table. Is this equation a good model to use to make a valid estimate of a \\(50\\) year-old person's height? Justify your answer.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 434 64\" width=\"100%\" style=\"max-width:434px;height:auto\" font-family=\"system-ui,sans-serif\"><rect x=\"2\" y=\"2\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Age in years (x)</text><rect x=\"132\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">8</text><rect x=\"182\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">5</text><rect x=\"232\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">2</text><rect x=\"282\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">6</text><rect x=\"332\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">12</text><rect x=\"382\" y=\"2\" width=\"50\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"21.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">11</text><rect x=\"2\" y=\"32\" width=\"130\" height=\"30\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"67.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">Height in cm (h)</text><rect x=\"132\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"157.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">124</text><rect x=\"182\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"207.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">113</text><rect x=\"232\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"257.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">85</text><rect x=\"282\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"307.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">121</text><rect x=\"332\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"357.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">153</text><rect x=\"382\" y=\"32\" width=\"50\" height=\"30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"407.0\" y=\"51.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\">144</text></svg>"
+          },
+          "options": [
+            "No, because \\(50\\) is far outside the data (ages \\(2\\) to \\(12\\)) and growth slows and stops with age, so the straight line is not valid there",
+            "Yes, because \\(r\\) is close to \\(1\\) so the model is valid at every age",
+            "Yes, because the line of best fit works for all ages",
+            "No, because the correlation coefficient is negative"
+          ],
+          "answer": 0,
+          "hint": "Compare the age \\(50\\) with the range of the ages in the data (\\(2\\) to \\(12\\)). Estimating outside the data range is EXTRAPOLATION. Think about whether people keep growing at \\(6\\) cm per year.",
+          "steps": [
+            {
+              "explain": "The data only cover ages \\(2\\) to \\(12\\). Age \\(50\\) is far outside this range, so using the line is extrapolation.",
+              "work": ""
+            },
+            {
+              "explain": "Substitute \\(x=50\\): \\(h=6(50)+77=377\\) cm. That is over \\(3.7\\) m, impossible.",
+              "work": "\\(\\begin{aligned}h&=6(50)+77=377\\ \\text{cm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Reason: people stop growing as they get older, so the linear growth of \\(6\\) cm per year does not continue. The model is only valid for ages in (about) \\(2\\) to \\(12\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and C ignore that a strong correlation only supports estimates INSIDE the data range. D is false: \\(r=0.98\\) is positive.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "valid estimate",
+              "note": "Estimate outside the data range = extrapolation (unreliable)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
