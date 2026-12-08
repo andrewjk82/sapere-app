@@ -42317,6 +42317,1209 @@
             "test": "Test 8",
             "number": 35
           }
+        },
+        {
+          "id": "sch-sel-m9-q1",
+          "type": "mc",
+          "stem": "What number will complete the pattern?\n\n10, 17, 26, 37, 50, ?",
+          "options": [
+            "60",
+            "65",
+            "68",
+            "70",
+            "75"
+          ],
+          "answer": 1,
+          "hint": "Look for square numbers hiding in the pattern.",
+          "steps": [
+            {
+              "explain": "\\(10=3^{2}+1,\\ 17=4^{2}+1,\\ 26=5^{2}+1,\\ 37=6^{2}+1,\\ 50=7^{2}+1\\).",
+              "work": ""
+            },
+            {
+              "explain": "Next is \\(8^{2}+1=65\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-m9-q2",
+          "type": "mc",
+          "stem": "Which set of measurements cannot be the side lengths of a triangle?",
+          "options": [
+            "3 cm, 5 cm, 9 cm",
+            "4 cm, 4 cm, 7 cm",
+            "2 cm, 1 cm, 2 cm",
+            "5 cm, 2 cm, 6 cm",
+            "3 cm, 4 cm, 5 cm"
+          ],
+          "answer": 0,
+          "hint": "The two shorter sides added together must be longer than the longest side.",
+          "steps": [
+            {
+              "explain": "A: \\(3+5=8<9\\) ✗. B: \\(4+4=8>7\\) ✓. C: \\(2+1=3>2\\) ✓. D: \\(5+2=7>6\\) ✓. E: \\(3+4=7>5\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Only option A cannot make a triangle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-m9-q3",
+          "type": "mc",
+          "stem": "If four ninths of a number is 36, the number is",
+          "options": [
+            "99",
+            "108",
+            "81",
+            "90",
+            "120"
+          ],
+          "answer": 2,
+          "hint": "Find one ninth first.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{4}{9}=36\\), so \\(\\dfrac{1}{9}=9\\).",
+              "work": ""
+            },
+            {
+              "explain": "The whole number \\(=9\\times9=81\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-m9-q4",
+          "type": "mc",
+          "stem": "Describe the angle below. (A, D and B are on a straight line; C is below the line.)",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 110\" width=\"55%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"20.0\" y1=\"40.0\" x2=\"200.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"40.0\" x2=\"190.0\" y2=\"92.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"40.0\" r=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"14.0\" y=\"44.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"210.0\" y=\"44.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"110.0\" y=\"34.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"198.0\" y=\"100.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text></svg>"
+          },
+          "options": [
+            "greater than a full revolution",
+            "the addition of a straight angle and an obtuse angle",
+            "smaller than a reflex angle",
+            "the difference between a reflex angle and an obtuse angle",
+            "the difference between a straight angle and an obtuse angle"
+          ],
+          "answer": 1,
+          "hint": "Split the marked angle into two parts: one along the straight line, one past it.",
+          "steps": [
+            {
+              "explain": "The marked angle goes all the way along the straight line to B (a straight angle, \\(180^{\\circ}\\)) and then on round to C.",
+              "work": ""
+            },
+            {
+              "explain": "The extra part ADC is obtuse, so the angle is a straight angle plus an obtuse angle.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 110\" width=\"55%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"20.0\" y1=\"40.0\" x2=\"200.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"40.0\" x2=\"190.0\" y2=\"92.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"40.0\" r=\"9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"14.0\" y=\"44.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"210.0\" y=\"44.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"110.0\" y=\"34.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"198.0\" y=\"100.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><path d=\"M30,40 A80,80 0 0 1 187,34\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.5\"/><path d=\"M128,40 A18,18 0 0 1 124,52\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"200.0\" y2=\"40.0\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"22.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">ADB = straight angle (180°)</text><text x=\"176.0\" y=\"78.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#d97706\" text-anchor=\"middle\">ADC > 90°</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-m9-q5",
+          "type": "mc",
+          "stem": "A tank has a capacity of 120 L. When 20 L is poured into the tank, the water level rises by 50cm. If the width and breadth remains the same along the height of the tank, what is the height of the tank?",
+          "options": [
+            "100 cm",
+            "150 cm",
+            "200 cm",
+            "250 cm",
+            "300 cm"
+          ],
+          "answer": 4,
+          "hint": "20 L raises the water 50 cm. How many lots of 20 L make 120 L?",
+          "steps": [
+            {
+              "explain": "\\(120\\div20=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "Height \\(=6\\times50=300\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-m9-q6",
+          "type": "mc",
+          "stem": "Each square is half the area of the next largest square. The diagram shows nested squares and diamonds; the shaded square is the smallest.\n\nIf the total area of the large square is 64 cm\\(^{2}\\), what is the area of the shaded square?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 160\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"130.0\" height=\"130.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,10.0 140.0,75.0 75.0,140.0 10.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"29.0\" y=\"29.0\" width=\"92.0\" height=\"92.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,29.0 121.0,75.0 75.0,121.0 29.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"52.0\" y=\"52.0\" width=\"46.0\" height=\"46.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,52.0 98.0,75.0 75.0,98.0 52.0,75.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "1 cm\\(^{2}\\)",
+            "4 cm\\(^{2}\\)",
+            "16 cm\\(^{2}\\)",
+            "8 cm\\(^{2}\\)",
+            "2 cm\\(^{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Halve the area each step: 64, 32, 16, 8.",
+          "steps": [
+            {
+              "explain": "Largest \\(=64\\), next \\(=32\\), next \\(=16\\), next \\(=8\\). The shaded diamond is the 4th: \\(\\dfrac{1}{8}\\) of the large square.",
+              "work": ""
+            },
+            {
+              "explain": "\\(64\\div8=8\\) cm\\(^{2}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 160\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"130.0\" height=\"130.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,10.0 140.0,75.0 75.0,140.0 10.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"29.0\" y=\"29.0\" width=\"92.0\" height=\"92.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,29.0 121.0,75.0 75.0,121.0 29.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"52.0\" y=\"52.0\" width=\"46.0\" height=\"46.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,52.0 98.0,75.0 75.0,98.0 52.0,75.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"75.0\" y=\"8.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"158.0\" y=\"78.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">32</text><text x=\"75.0\" y=\"152.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">16, 8 …</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-m9-q7",
+          "type": "mc",
+          "stem": "Each square is half the area of the next largest square. The diagram shows nested squares and diamonds; the shaded square is the smallest.\n\n(The large square has area 64 cm\\(^{2}\\).) Therefore what is the perimeter of the second smallest square?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 160\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"130.0\" height=\"130.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,10.0 140.0,75.0 75.0,140.0 10.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"29.0\" y=\"29.0\" width=\"92.0\" height=\"92.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,29.0 121.0,75.0 75.0,121.0 29.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"52.0\" y=\"52.0\" width=\"46.0\" height=\"46.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,52.0 98.0,75.0 75.0,98.0 52.0,75.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "16 cm",
+            "8 cm",
+            "32 cm",
+            "4 cm",
+            "12 cm"
+          ],
+          "answer": 0,
+          "hint": "The second smallest square has area \\(8\\times2=16\\) cm².",
+          "steps": [
+            {
+              "explain": "Area \\(=16\\) cm\\(^{2}\\), so the side \\(=4\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "Perimeter \\(=4\\times4=16\\) cm.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 160\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"130.0\" height=\"130.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,10.0 140.0,75.0 75.0,140.0 10.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"29.0\" y=\"29.0\" width=\"92.0\" height=\"92.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,29.0 121.0,75.0 75.0,121.0 29.0,75.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"52.0\" y=\"52.0\" width=\"46.0\" height=\"46.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"75.0,52.0 98.0,75.0 75.0,98.0 52.0,75.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"75.0\" y=\"8.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"158.0\" y=\"78.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">32</text><text x=\"75.0\" y=\"152.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">16, 8 …</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-m9-q8",
+          "type": "mc",
+          "stem": "I multiplied a number by 7 instead of dividing by 7. Then I added 4 instead of multiplying by 2. The result was one-quarter of 212. What should have been my answer?",
+          "options": [
+            "8",
+            "7",
+            "6",
+            "4",
+            "2"
+          ],
+          "answer": 4,
+          "hint": "One quarter of 212 is 53. Work backwards from 53 to find the number.",
+          "steps": [
+            {
+              "explain": "\\(7x+4=53\\), so \\(7x=49\\) and \\(x=7\\).",
+              "work": ""
+            },
+            {
+              "explain": "What I should have done: \\(7\\div7\\times2=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-m9-q9",
+          "type": "mc",
+          "stem": "I wanted to organise my baths to be more efficient, so I drew up a flow chart. Each step takes 10 minutes to complete.\n\nWhat is the longest time required before my process is complete?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"85%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"40.0\" cy=\"16.0\" r=\"0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"0\"/><rect x=\"24.0\" y=\"2.0\" width=\"52.0\" height=\"20.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"16.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">START</text><line x1=\"50.0\" y1=\"22.0\" x2=\"50.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"8.0\" y=\"34.0\" width=\"84.0\" height=\"20.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"47.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TURN ON TAPS</text><line x1=\"50.0\" y1=\"54.0\" x2=\"50.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><ellipse cx=\"50\" cy=\"86\" rx=\"46\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">WRONG TEMP?</text><line x1=\"96.0\" y1=\"86.0\" x2=\"118.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"106.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><ellipse cx=\"170\" cy=\"86\" rx=\"50\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"170.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">STILL DRESSED?</text><line x1=\"50.0\" y1=\"104.0\" x2=\"50.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"2.0\" y=\"128.0\" width=\"96.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"143.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">ADJUST TEMPERATURE</text><line x1=\"98.0\" y1=\"140.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"170.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"86.0\" x2=\"246.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><rect x=\"244.0\" y=\"70.0\" width=\"54.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"271.0\" y=\"90.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TAKE BATH</text><line x1=\"296.0\" y1=\"87.0\" x2=\"312.0\" y2=\"87.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"312.0\" y=\"76.0\" width=\"40.0\" height=\"22.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"332.0\" y=\"91.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">END</text><line x1=\"190.0\" y1=\"104.0\" x2=\"190.0\" y2=\"136.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"146.0\" y=\"136.0\" width=\"82.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"187.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">REMOVE CLOTHES</text><line x1=\"228.0\" y1=\"148.0\" x2=\"244.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244.0\" y=\"136.0\" width=\"76.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"282.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">HANG CLOTHES</text><line x1=\"282.0\" y1=\"136.0\" x2=\"282.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "40 minutes",
+            "50 minutes",
+            "1 hour",
+            "1 hour 10 minutes",
+            "1 hour 20 minutes"
+          ],
+          "answer": 1,
+          "hint": "Follow the longest route through the flow chart (YES at each question) and count the boxes.",
+          "steps": [
+            {
+              "explain": "Longest route: turn on taps, adjust temperature, remove clothes, hang clothes, take bath.",
+              "work": ""
+            },
+            {
+              "explain": "5 steps \\(\\times10=50\\) minutes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"85%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"40.0\" cy=\"16.0\" r=\"0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"0\"/><rect x=\"24.0\" y=\"2.0\" width=\"52.0\" height=\"20.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"16.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">START</text><line x1=\"50.0\" y1=\"22.0\" x2=\"50.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"8.0\" y=\"34.0\" width=\"84.0\" height=\"20.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"47.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TURN ON TAPS</text><line x1=\"50.0\" y1=\"54.0\" x2=\"50.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><ellipse cx=\"50\" cy=\"86\" rx=\"46\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">WRONG TEMP?</text><line x1=\"96.0\" y1=\"86.0\" x2=\"118.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"106.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><ellipse cx=\"170\" cy=\"86\" rx=\"50\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"170.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">STILL DRESSED?</text><line x1=\"50.0\" y1=\"104.0\" x2=\"50.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"2.0\" y=\"128.0\" width=\"96.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"143.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">ADJUST TEMPERATURE</text><line x1=\"98.0\" y1=\"140.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"170.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"86.0\" x2=\"246.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><rect x=\"244.0\" y=\"70.0\" width=\"54.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"271.0\" y=\"90.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TAKE BATH</text><line x1=\"296.0\" y1=\"87.0\" x2=\"312.0\" y2=\"87.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"312.0\" y=\"76.0\" width=\"40.0\" height=\"22.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"332.0\" y=\"91.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">END</text><line x1=\"190.0\" y1=\"104.0\" x2=\"190.0\" y2=\"136.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"146.0\" y=\"136.0\" width=\"82.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"187.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">REMOVE CLOTHES</text><line x1=\"228.0\" y1=\"148.0\" x2=\"244.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244.0\" y=\"136.0\" width=\"76.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"282.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">HANG CLOTHES</text><line x1=\"282.0\" y1=\"136.0\" x2=\"282.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"178.0\" font-size=\"9\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">longest: taps → adjust → remove → hang → bath = 5 × 10 = 50</text><text x=\"180.0\" y=\"192.0\" font-size=\"9\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">shortest: taps → bath = 2 × 10 = 20</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-m9-q10",
+          "type": "mc",
+          "stem": "I wanted to organise my baths to be more efficient, so I drew up a flow chart. Each step takes 10 minutes to complete.\n\nWhat is the shortest time required before my process is complete?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"85%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"40.0\" cy=\"16.0\" r=\"0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"0\"/><rect x=\"24.0\" y=\"2.0\" width=\"52.0\" height=\"20.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"16.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">START</text><line x1=\"50.0\" y1=\"22.0\" x2=\"50.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"8.0\" y=\"34.0\" width=\"84.0\" height=\"20.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"47.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TURN ON TAPS</text><line x1=\"50.0\" y1=\"54.0\" x2=\"50.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><ellipse cx=\"50\" cy=\"86\" rx=\"46\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">WRONG TEMP?</text><line x1=\"96.0\" y1=\"86.0\" x2=\"118.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"106.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><ellipse cx=\"170\" cy=\"86\" rx=\"50\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"170.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">STILL DRESSED?</text><line x1=\"50.0\" y1=\"104.0\" x2=\"50.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"2.0\" y=\"128.0\" width=\"96.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"143.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">ADJUST TEMPERATURE</text><line x1=\"98.0\" y1=\"140.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"170.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"86.0\" x2=\"246.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><rect x=\"244.0\" y=\"70.0\" width=\"54.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"271.0\" y=\"90.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TAKE BATH</text><line x1=\"296.0\" y1=\"87.0\" x2=\"312.0\" y2=\"87.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"312.0\" y=\"76.0\" width=\"40.0\" height=\"22.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"332.0\" y=\"91.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">END</text><line x1=\"190.0\" y1=\"104.0\" x2=\"190.0\" y2=\"136.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"146.0\" y=\"136.0\" width=\"82.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"187.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">REMOVE CLOTHES</text><line x1=\"228.0\" y1=\"148.0\" x2=\"244.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244.0\" y=\"136.0\" width=\"76.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"282.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">HANG CLOTHES</text><line x1=\"282.0\" y1=\"136.0\" x2=\"282.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "10 minutes",
+            "20 minutes",
+            "30 minutes",
+            "40 minutes",
+            "50 minutes"
+          ],
+          "answer": 1,
+          "hint": "Follow the shortest route (NO at each question).",
+          "steps": [
+            {
+              "explain": "Shortest route: turn on taps, then take bath.",
+              "work": ""
+            },
+            {
+              "explain": "2 steps \\(\\times10=20\\) minutes.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"85%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"40.0\" cy=\"16.0\" r=\"0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"0\"/><rect x=\"24.0\" y=\"2.0\" width=\"52.0\" height=\"20.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"16.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">START</text><line x1=\"50.0\" y1=\"22.0\" x2=\"50.0\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"8.0\" y=\"34.0\" width=\"84.0\" height=\"20.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"47.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TURN ON TAPS</text><line x1=\"50.0\" y1=\"54.0\" x2=\"50.0\" y2=\"68.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><ellipse cx=\"50\" cy=\"86\" rx=\"46\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">WRONG TEMP?</text><line x1=\"96.0\" y1=\"86.0\" x2=\"118.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"106.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><ellipse cx=\"170\" cy=\"86\" rx=\"50\" ry=\"18\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"170.0\" y=\"89.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">STILL DRESSED?</text><line x1=\"50.0\" y1=\"104.0\" x2=\"50.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"2.0\" y=\"128.0\" width=\"96.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"143.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">ADJUST TEMPERATURE</text><line x1=\"98.0\" y1=\"140.0\" x2=\"170.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"140.0\" x2=\"170.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"86.0\" x2=\"246.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"80.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">NO</text><rect x=\"244.0\" y=\"70.0\" width=\"54.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"271.0\" y=\"90.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">TAKE BATH</text><line x1=\"296.0\" y1=\"87.0\" x2=\"312.0\" y2=\"87.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"312.0\" y=\"76.0\" width=\"40.0\" height=\"22.0\" rx=\"10\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"332.0\" y=\"91.0\" font-size=\"9\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">END</text><line x1=\"190.0\" y1=\"104.0\" x2=\"190.0\" y2=\"136.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"205.0\" y=\"116.0\" font-size=\"8\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">YES</text><rect x=\"146.0\" y=\"136.0\" width=\"82.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"187.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">REMOVE CLOTHES</text><line x1=\"228.0\" y1=\"148.0\" x2=\"244.0\" y2=\"148.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"244.0\" y=\"136.0\" width=\"76.0\" height=\"24.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"282.0\" y=\"151.0\" font-size=\"7.2\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">HANG CLOTHES</text><line x1=\"282.0\" y1=\"136.0\" x2=\"282.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"178.0\" font-size=\"9\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">longest: taps → adjust → remove → hang → bath = 5 × 10 = 50</text><text x=\"180.0\" y=\"192.0\" font-size=\"9\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">shortest: taps → bath = 2 × 10 = 20</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-m9-q11",
+          "type": "mc",
+          "stem": "How many prime numbers are there between 27 and 49?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "List the numbers from 28 to 48 and cross out those with other factors.",
+          "steps": [
+            {
+              "explain": "Primes: 29, 31, 37, 41, 43, 47.",
+              "work": ""
+            },
+            {
+              "explain": "That is 6 primes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-m9-q12",
+          "type": "mc",
+          "stem": "Carl has been saving up to buy his first car. The car he wants to buy costs $7500. If Carl’s father promises to put in a quarter of $200 for every $200 Carl saves, how much will Carl have to save?",
+          "options": [
+            "$7000",
+            "$5000",
+            "$6500",
+            "$6000",
+            "$5500"
+          ],
+          "answer": 3,
+          "hint": "For every 200 dollars Carl saves, dad adds \\(\\dfrac{1}{4}\\times200=50\\) dollars, so each lot is worth 250 dollars towards the car.",
+          "steps": [
+            {
+              "explain": "Each $200 saved becomes \\(200+50=250\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(7500\\div250=30\\) lots, so Carl saves \\(30\\times200=6000\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-m9-q13",
+          "type": "mc",
+          "stem": "A quad of trams run at regular intervals between 11:52 am and 12:36 pm from Rose Bay to the Hunter Valley.\nAt what time does the second tram leave Rose Bay?",
+          "options": [
+            "12:03 pm",
+            "12:15 pm",
+            "1:17 pm",
+            "12:56 pm",
+            "12:42 pm"
+          ],
+          "answer": 0,
+          "hint": "Four trams between 11:52 and 12:36 means three equal gaps.",
+          "steps": [
+            {
+              "explain": "From 11:52 am to 12:36 pm is 44 minutes, which is shared into 4 equal gaps for the quad of trams: \\(44\\div4=11\\) minutes apart.",
+              "work": ""
+            },
+            {
+              "explain": "The second tram leaves 11 minutes after the first: \\(11{:}52+11\\text{ min}=12{:}03\\) pm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-m9-q14",
+          "type": "mc",
+          "stem": "Which of the following solids have no vertices?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 104\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><ellipse cx=\"30\" cy=\"30\" rx=\"24\" ry=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M6,30 L6,70 A24,10 0 0 0 54,70 L54,30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.0\" y=\"88.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><g transform=\"translate(70,0)\"><path d=\"M6,28 L30,78 L54,28\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"30\" cy=\"28\" rx=\"24\" ry=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.0\" y=\"96.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text></g><g transform=\"translate(140,0)\"><ellipse cx=\"30\" cy=\"30\" rx=\"24\" ry=\"10\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><path d=\"M6,30 L6,70 A24,10 0 0 0 54,70 L54,30\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.0\" y=\"88.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text></g><g transform=\"translate(210,0)\"><path d=\"M4,46 A28,28 0 0 0 56,46\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><ellipse cx=\"30\" cy=\"46\" rx=\"26\" ry=\"8\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.0\" y=\"88.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></g></svg>"
+          },
+          "options": [
+            "A, C, D",
+            "A, B",
+            "B, C",
+            "C, D",
+            "D"
+          ],
+          "answer": 0,
+          "hint": "A vertex is a pointed corner. Curved solids can have none.",
+          "steps": [
+            {
+              "explain": "The cone (B) has a pointed top. The slanted cylinder (A), the cylinder (C) and the bowl (D) have only curved edges, so no vertices.",
+              "work": ""
+            },
+            {
+              "explain": "Answer: A, C, D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-m9-q15",
+          "type": "mc",
+          "stem": "The average of three numbers is 42. If one number is 15 less than the other two, what is its value?",
+          "options": [
+            "60",
+            "35",
+            "32",
+            "37",
+            "45"
+          ],
+          "answer": 2,
+          "hint": "The total is \\(3\\times42=126\\). The other two numbers are equal.",
+          "steps": [
+            {
+              "explain": "Let the two equal numbers be \\(a\\): \\(a+a+(a-15)=126\\), so \\(3a=141\\) and \\(a=47\\).",
+              "work": ""
+            },
+            {
+              "explain": "The smaller number \\(=47-15=32\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-m9-q16",
+          "type": "mc",
+          "stem": "If two cars travelling from the same point to a certain destination with speeds 45km/h, 75km/h, what is the differences of the time of arrival between the cars when they reach their destination, which is 315km away?",
+          "options": [
+            "2 hours 20 minutes",
+            "2 hours 48 minutes",
+            "2 hours 52 minutes",
+            "2 hours 59 minutes",
+            "3 hours 12 minutes"
+          ],
+          "answer": 1,
+          "hint": "Time = distance ÷ speed for each car, then subtract.",
+          "steps": [
+            {
+              "explain": "\\(315\\div45=7\\) hours; \\(315\\div75=4.2\\) hours.",
+              "work": ""
+            },
+            {
+              "explain": "\\(7-4.2=2.8\\) hours \\(=2\\) hours \\(48\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-m9-q17",
+          "type": "mc",
+          "stem": "Solve the following equation:\n\n8 + 98 + 998 + 9998 + 99998",
+          "options": [
+            "111100",
+            "111101",
+            "111111",
+            "111199",
+            "111200"
+          ],
+          "answer": 0,
+          "hint": "Each number is just under a power of 10: \\(10-2,\\ 100-2,\\ 1000-2\\), and so on.",
+          "steps": [
+            {
+              "explain": "\\(10+100+1000+10000+100000=111110\\).",
+              "work": ""
+            },
+            {
+              "explain": "Subtract \\(5\\times2=10\\): \\(111110-10=111100\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-m9-q18",
+          "type": "mc",
+          "stem": "Which number can be reduced to exactly 0 with repeated subtractions of 4?",
+          "options": [
+            "6 983",
+            "4 002",
+            "3 450",
+            "2 300",
+            "1 995"
+          ],
+          "answer": 3,
+          "hint": "It must be a multiple of 4. Use the divisibility rule: the last two digits must be divisible by 4.",
+          "steps": [
+            {
+              "explain": "6983 ends in 83, 4002 ends in 02, 3450 ends in 50, 1995 ends in 95 – none of these is divisible by 4.",
+              "work": ""
+            },
+            {
+              "explain": "2300 ends in 00 and \\(2300\\div4=575\\), so it works.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-m9-q19",
+          "type": "mc",
+          "stem": "Vivian wants to save money for her university fees, with one of two banks. She has the choice of ANZ which pays 3.5% p.a. for 12 months or with NAB which pays 5% p.a. for 6 months. What is the difference in interest between the two banks if she puts in $1500?",
+          "options": [
+            "$25",
+            "$22",
+            "$20",
+            "$18",
+            "$15"
+          ],
+          "answer": 4,
+          "hint": "Find the interest at each bank. Six months is half a year.",
+          "steps": [
+            {
+              "explain": "ANZ: \\(1500\\times0.035=52.50\\). NAB: \\(1500\\times0.05\\times\\dfrac{1}{2}=37.50\\).",
+              "work": ""
+            },
+            {
+              "explain": "Difference \\(=52.50-37.50=15\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-m9-q20",
+          "type": "mc",
+          "stem": "A 10 cent coin has a radius of 0.8 cm. If 32 coins were placed side by side, what would the distance be from one end to the other?",
+          "options": [
+            "51.2 cm",
+            "52.2 cm",
+            "61.2 cm",
+            "62.2 cm",
+            "63.2 cm"
+          ],
+          "answer": 0,
+          "hint": "Side by side means the diameters are in a line.",
+          "steps": [
+            {
+              "explain": "Diameter \\(=2\\times0.8=1.6\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "\\(32\\times1.6=51.2\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-m9-q21",
+          "type": "mc",
+          "stem": "Which of the following is true?",
+          "options": [
+            "\\(\\dfrac{4}{7}=\\dfrac{3}{7}+\\dfrac{1}{6}\\)",
+            "\\(\\dfrac{5}{11}>\\dfrac{5}{6}\\)",
+            "\\(\\dfrac{5}{8}-\\dfrac{2}{16}=\\dfrac{1}{2}\\)",
+            "\\(\\dfrac{6}{13}<\\dfrac{2}{5}\\)",
+            "\\(\\dfrac{1}{3}\\div3=3\\)"
+          ],
+          "answer": 2,
+          "hint": "Test each statement. Use a common denominator when adding or subtracting.",
+          "steps": [
+            {
+              "explain": "A: \\(\\dfrac{3}{7}+\\dfrac{1}{6}\\ne\\dfrac{4}{7}\\). B: a smaller denominator means a bigger fraction, so \\(\\dfrac{5}{11}<\\dfrac{5}{6}\\). D: \\(\\dfrac{6}{13}\\approx0.46>0.4\\). E: \\(\\dfrac{1}{3}\\div3=\\dfrac{1}{9}\\).",
+              "work": ""
+            },
+            {
+              "explain": "C: \\(\\dfrac{5}{8}-\\dfrac{2}{16}=\\dfrac{10}{16}-\\dfrac{2}{16}=\\dfrac{8}{16}=\\dfrac{1}{2}\\ \\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-m9-q22",
+          "type": "mc",
+          "stem": "Farmer Joe owns a number of chickens and horses.\n\nIf there are 48 legs altogether, what is the greatest number of horses possible?",
+          "options": [
+            "14",
+            "12",
+            "11",
+            "10",
+            "not enough information"
+          ],
+          "answer": 2,
+          "hint": "Horses have 4 legs. If every animal were a horse there would be 12, but chickens are there too.",
+          "steps": [
+            {
+              "explain": "\\(48\\div4=12\\) horses at most, but that leaves no chickens.",
+              "work": ""
+            },
+            {
+              "explain": "Farmer Joe also owns chickens, so not all 48 legs can belong to horses. With 11 horses (44 legs) the other 4 legs belong to 2 chickens, which is possible.",
+              "work": ""
+            },
+            {
+              "explain": "So the greatest possible number of horses is 11.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-m9-q23",
+          "type": "mc",
+          "stem": "Celine has \\(\\dfrac{3}{4}\\) the number of marbles that Ted has, but only a third as many as Alan. In total they have 320 marbles. How many marbles does Ted have?",
+          "options": [
+            "60",
+            "80",
+            "90",
+            "100",
+            "120"
+          ],
+          "answer": 1,
+          "hint": "Let Celine have \\(C\\) marbles and write Ted's and Alan's in terms of \\(C\\).",
+          "steps": [
+            {
+              "explain": "Ted \\(=\\dfrac{4}{3}C\\), Alan \\(=3C\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(C+\\dfrac{4}{3}C+3C=\\dfrac{16}{3}C=320\\), so \\(C=60\\). Ted \\(=\\dfrac{4}{3}\\times60=80\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-m9-q24",
+          "type": "mc",
+          "stem": "The volume of a cube is 216cm\\(^{3}\\).\n\nWhat is its surface area?",
+          "options": [
+            "178 cm\\(^{2}\\)",
+            "36 cm\\(^{2}\\)",
+            "216 cm\\(^{2}\\)",
+            "144 cm\\(^{2}\\)",
+            "not enough information"
+          ],
+          "answer": 2,
+          "hint": "Find the edge from the volume, then the area of the 6 faces.",
+          "steps": [
+            {
+              "explain": "Edge \\(=\\sqrt[3]{216}=6\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "Surface area \\(=6\\times6^{2}=216\\) cm\\(^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-m9-q25",
+          "type": "mc",
+          "stem": "For every dollar Jessica saves, her aunt gives her 10 cents. If Jessica saves $5 by herself, how much does she save altogether with the help of her aunt?",
+          "options": [
+            "$5.50",
+            "$5.00",
+            "$4.50",
+            "$2.50",
+            "$0.50"
+          ],
+          "answer": 0,
+          "hint": "Her aunt adds 10 cents for each of Jessica's 5 dollars.",
+          "steps": [
+            {
+              "explain": "Aunt gives \\(5\\times0.10=0.50\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=5+0.50=5.50\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-m9-q26",
+          "type": "mc",
+          "stem": "If \\(A=6\\) and \\(B=9\\), what is the value of \\(C\\) in this equation?\n\n\\(4(A+B)-A^{2}=C\\)",
+          "options": [
+            "60",
+            "44",
+            "37",
+            "28",
+            "24"
+          ],
+          "answer": 4,
+          "hint": "Put in the numbers and use order of operations.",
+          "steps": [
+            {
+              "explain": "\\(4(6+9)-6^{2}=4\\times15-36\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(60-36=24\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-m9-q27",
+          "type": "mc",
+          "stem": "Jessica rented a house from 27th of March to 4th of December inclusive.\n\nFor how many days did she rent the house?",
+          "options": [
+            "160 days",
+            "189 days",
+            "240 days",
+            "253 days",
+            "266 days"
+          ],
+          "answer": 3,
+          "hint": "Count the days in each month she had the house.",
+          "steps": [
+            {
+              "explain": "March 5 (27th–31st), April 30, May 31, June 30, July 31, August 31, September 30, October 31, November 30, December 4.",
+              "work": ""
+            },
+            {
+              "explain": "\\(5+30+31+30+31+31+30+31+30+4=253\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 27
+          }
+        },
+        {
+          "id": "sch-sel-m9-q28",
+          "type": "mc",
+          "stem": "Sarah sets out the even numbers in rows and columns (6 columns): row A has 2, 4, 6, 8, 10, 12; row B has 14 to 24; and so on.\n\nThe number 38 is in",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"75%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"150.0\" y=\"10.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Column</text><text x=\"60.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"100.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"140.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"180.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"220.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"260.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"24.0\" y=\"49.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"40.0\" y=\"34.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"100.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"140.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"180.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"220.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><text x=\"260.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><text x=\"24.0\" y=\"71.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"40.0\" y=\"56.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">14</text><text x=\"100.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">16</text><text x=\"140.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">18</text><text x=\"180.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">20</text><text x=\"220.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">22</text><text x=\"260.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">24</text><text x=\"24.0\" y=\"93.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"40.0\" y=\"78.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">26</text><text x=\"100.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"140.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"180.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"220.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">34</text><text x=\"260.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">36</text><text x=\"24.0\" y=\"115.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><rect x=\"40.0\" y=\"100.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">38</text><text x=\"100.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">40</text><text x=\"140.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">42</text><text x=\"180.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">44</text><text x=\"220.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">46</text><text x=\"260.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">48</text><text x=\"24.0\" y=\"137.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"40.0\" y=\"122.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">50</text><text x=\"100.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">52</text><text x=\"140.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">54</text><text x=\"180.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">56</text><text x=\"220.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">58</text><text x=\"260.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">60</text><text x=\"24.0\" y=\"159.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">F</text><rect x=\"40.0\" y=\"144.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">62</text><text x=\"100.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"140.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">66</text><text x=\"180.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">68</text><text x=\"220.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">70</text><text x=\"260.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">72</text></svg>"
+          },
+          "options": [
+            "Row D, Column 1",
+            "Row D, Column 4",
+            "Row E, Column 1",
+            "Row D, Column 2",
+            "Row C, Column 6"
+          ],
+          "answer": 0,
+          "hint": "Find which even number 38 is. Each row holds 6 numbers.",
+          "steps": [
+            {
+              "explain": "38 is the \\(38\\div2=19\\)th even number.",
+              "work": ""
+            },
+            {
+              "explain": "\\(19=6\\times3+1\\): three full rows (A, B, C), then the 1st in row D. So Row D, Column 1.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"75%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"150.0\" y=\"10.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Column</text><text x=\"60.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"100.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"140.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"180.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"220.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"260.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"24.0\" y=\"49.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"40.0\" y=\"34.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"100.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"140.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"180.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"220.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><text x=\"260.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><text x=\"24.0\" y=\"71.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"40.0\" y=\"56.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">14</text><text x=\"100.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">16</text><text x=\"140.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">18</text><text x=\"180.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">20</text><text x=\"220.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">22</text><text x=\"260.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">24</text><text x=\"24.0\" y=\"93.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"40.0\" y=\"78.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">26</text><text x=\"100.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"140.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"180.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"220.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">34</text><text x=\"260.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">36</text><text x=\"24.0\" y=\"115.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><rect x=\"40.0\" y=\"100.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"41.0\" y=\"101.0\" width=\"38.0\" height=\"20.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"115.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">38</text><text x=\"100.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">40</text><text x=\"140.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">42</text><text x=\"180.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">44</text><text x=\"220.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">46</text><text x=\"260.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">48</text><text x=\"24.0\" y=\"137.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"40.0\" y=\"122.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">50</text><text x=\"100.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">52</text><text x=\"140.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">54</text><text x=\"180.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">56</text><text x=\"220.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">58</text><text x=\"260.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">60</text><text x=\"24.0\" y=\"159.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">F</text><rect x=\"40.0\" y=\"144.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">62</text><text x=\"100.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"140.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">66</text><text x=\"180.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">68</text><rect x=\"201.0\" y=\"145.0\" width=\"38.0\" height=\"20.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"220.0\" y=\"159.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">70</text><text x=\"260.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">72</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-m9-q29",
+          "type": "mc",
+          "stem": "Sarah sets out the even numbers in rows and columns (6 columns): row A has 2, 4, 6, 8, 10, 12; row B has 14 to 24; and so on.\n\nWhat number is in Row F, Column 5?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"75%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"150.0\" y=\"10.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Column</text><text x=\"60.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"100.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"140.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"180.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"220.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"260.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"24.0\" y=\"49.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"40.0\" y=\"34.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"100.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"140.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"180.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"220.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><text x=\"260.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><text x=\"24.0\" y=\"71.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"40.0\" y=\"56.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">14</text><text x=\"100.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">16</text><text x=\"140.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">18</text><text x=\"180.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">20</text><text x=\"220.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">22</text><text x=\"260.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">24</text><text x=\"24.0\" y=\"93.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"40.0\" y=\"78.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">26</text><text x=\"100.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"140.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"180.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"220.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">34</text><text x=\"260.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">36</text><text x=\"24.0\" y=\"115.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><rect x=\"40.0\" y=\"100.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">38</text><text x=\"100.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">40</text><text x=\"140.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">42</text><text x=\"180.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">44</text><text x=\"220.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">46</text><text x=\"260.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">48</text><text x=\"24.0\" y=\"137.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"40.0\" y=\"122.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">50</text><text x=\"100.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">52</text><text x=\"140.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">54</text><text x=\"180.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">56</text><text x=\"220.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">58</text><text x=\"260.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">60</text><text x=\"24.0\" y=\"159.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">F</text><rect x=\"40.0\" y=\"144.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">62</text><text x=\"100.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"140.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">66</text><text x=\"180.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">68</text><text x=\"220.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">70</text><text x=\"260.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">72</text></svg>"
+          },
+          "options": [
+            "68",
+            "70",
+            "76",
+            "80",
+            "82"
+          ],
+          "answer": 1,
+          "hint": "Row F is the 6th row. Count how many even numbers come before Column 5.",
+          "steps": [
+            {
+              "explain": "Rows A to E hold \\(5\\times6=30\\) numbers. Column 5 of row F is the \\(30+5=35\\)th even number.",
+              "work": ""
+            },
+            {
+              "explain": "\\(35\\times2=70\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 170\" width=\"75%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><text x=\"150.0\" y=\"10.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">Column</text><text x=\"60.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"100.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"140.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"180.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"220.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"260.0\" y=\"26.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"24.0\" y=\"49.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><rect x=\"40.0\" y=\"34.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"100.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"140.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"180.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"220.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><text x=\"260.0\" y=\"49.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><text x=\"24.0\" y=\"71.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><rect x=\"40.0\" y=\"56.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">14</text><text x=\"100.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">16</text><text x=\"140.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">18</text><text x=\"180.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">20</text><text x=\"220.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">22</text><text x=\"260.0\" y=\"71.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">24</text><text x=\"24.0\" y=\"93.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><rect x=\"40.0\" y=\"78.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">26</text><text x=\"100.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">28</text><text x=\"140.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">30</text><text x=\"180.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">32</text><text x=\"220.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">34</text><text x=\"260.0\" y=\"93.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">36</text><text x=\"24.0\" y=\"115.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><rect x=\"40.0\" y=\"100.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"41.0\" y=\"101.0\" width=\"38.0\" height=\"20.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"115.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">38</text><text x=\"100.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">40</text><text x=\"140.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">42</text><text x=\"180.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">44</text><text x=\"220.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">46</text><text x=\"260.0\" y=\"115.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">48</text><text x=\"24.0\" y=\"137.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><rect x=\"40.0\" y=\"122.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">50</text><text x=\"100.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">52</text><text x=\"140.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">54</text><text x=\"180.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">56</text><text x=\"220.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">58</text><text x=\"260.0\" y=\"137.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">60</text><text x=\"24.0\" y=\"159.0\" font-size=\"10\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">F</text><rect x=\"40.0\" y=\"144.0\" width=\"240.0\" height=\"22.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">62</text><text x=\"100.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">64</text><text x=\"140.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">66</text><text x=\"180.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">68</text><rect x=\"201.0\" y=\"145.0\" width=\"38.0\" height=\"20.0\" rx=\"0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"220.0\" y=\"159.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">70</text><text x=\"260.0\" y=\"159.0\" font-size=\"10\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">72</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-m9-q30",
+          "type": "mc",
+          "stem": "90 lollies were produced in a factory in a given time period. A fifteenth were hard candies, a sixth were chocolates, a fifth were marshmallows and the rest were gummy worms. A ninth of all the candies except marshmallows were wrapped in foil.\n\nHow many of the 90 sweets were not covered in foil?",
+          "options": [
+            "64",
+            "8",
+            "12",
+            "72",
+            "24"
+          ],
+          "answer": 0,
+          "hint": "Find how many sweets are not marshmallows, then a ninth of those are wrapped in foil.",
+          "steps": [
+            {
+              "explain": "Marshmallows \\(=\\dfrac{1}{5}\\times90=18\\). Other sweets \\(=90-18=72\\).",
+              "work": ""
+            },
+            {
+              "explain": "Foil-wrapped \\(=72\\div9=8\\). Not covered in foil \\(=72-8=64\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 30
+          }
+        },
+        {
+          "id": "sch-sel-m9-q31",
+          "type": "mc",
+          "stem": "A basket with 20 oranges in it has a mass of 20.1 kg. The same basket with half that number of oranges is 11.1kg. What is the mass of the basket?",
+          "options": [
+            "1.9 kg",
+            "2.0 kg",
+            "2.1 kg",
+            "2.2 kg",
+            "2.3 kg"
+          ],
+          "answer": 2,
+          "hint": "Half the oranges means 10 fewer oranges. That is the difference in mass.",
+          "steps": [
+            {
+              "explain": "\\(20.1-11.1=9\\) kg is the mass of 10 oranges, so 20 oranges \\(=18\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "Basket \\(=20.1-18=2.1\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 31
+          }
+        },
+        {
+          "id": "sch-sel-m9-q32",
+          "type": "mc",
+          "stem": "Dennis is ordering tiles to cover the surface area of the walls of a bathroom excluding the ceiling. The bathroom is 2m high, with a floor of dimensions 5m × 6m. What is the total area of the tiled surface?",
+          "options": [
+            "60 m\\(^{2}\\)",
+            "96 m\\(^{2}\\)",
+            "88 m\\(^{2}\\)",
+            "84 m\\(^{2}\\)",
+            "74 m\\(^{2}\\)"
+          ],
+          "answer": 4,
+          "hint": "Tiles cover the floor and the four walls (no ceiling).",
+          "steps": [
+            {
+              "explain": "Floor \\(=5\\times6=30\\). Walls \\(=2\\times(6\\times2)+2\\times(5\\times2)=24+20=44\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=30+44=74\\) m\\(^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 32
+          }
+        },
+        {
+          "id": "sch-sel-m9-q33",
+          "type": "mc",
+          "stem": "Benjamin has a special savings account which increase his savings by 6% each year. If he puts in 5000 dollars, how much will he have in 2 years?",
+          "options": [
+            "$5600",
+            "$5618",
+            "$5660",
+            "$5715",
+            "$5812"
+          ],
+          "answer": 1,
+          "hint": "Each year the savings grow to 106%: multiply by 1.06 twice.",
+          "steps": [
+            {
+              "explain": "\\(5000\\times1.06=5300\\), then \\(5300\\times1.06=5618\\).",
+              "work": ""
+            },
+            {
+              "explain": "So he has $5618.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 33
+          }
+        },
+        {
+          "id": "sch-sel-m9-q34",
+          "type": "mc",
+          "stem": "If this net is folded into a cube, which view is correct?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 116\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"44.0\" y=\"6.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"61.0\" y=\"32.0\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">⚡</text><rect x=\"10.0\" y=\"40.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"27.0\" y=\"66.0\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">☀</text><rect x=\"44.0\" y=\"40.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"61.0\" y=\"66.0\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">★</text><rect x=\"78.0\" y=\"40.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"95.0\" y=\"66.0\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">○</text><rect x=\"112.0\" y=\"40.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"129.0\" y=\"66.0\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">☀</text><rect x=\"44.0\" y=\"74.0\" width=\"34.0\" height=\"34.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"61.0\" y=\"100.0\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">⚡</text></svg>"
+          },
+          "options": [
+            "View A",
+            "View B",
+            "View C",
+            "View D",
+            "View E"
+          ],
+          "answer": 2,
+          "hint": "Find the pairs of opposite faces in the net first.",
+          "steps": [
+            {
+              "explain": "In the row of four, faces 1 and 3 are opposite, and faces 2 and 4 are opposite (☀ opposite ○, ★ opposite ☀). The two lightning bolts above and below the star are opposite each other.",
+              "work": ""
+            },
+            {
+              "explain": "A view showing two opposite faces at once cannot be right, so only view C is correct.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 34
+          }
+        },
+        {
+          "id": "sch-sel-m9-q35",
+          "type": "mc",
+          "stem": "Alpha, Beta, Gamma and Delta are four cities in the west connected by roads. There are 2 roads from Alpha to Beta, 5 roads from Beta to Gamma and 11 ways of getting from Gamma to Delta. If I were to travel from Alpha to Delta, passing through each city in the order given, how many possible routes can I take?",
+          "options": [
+            "120",
+            "17",
+            "50",
+            "69",
+            "110"
+          ],
+          "answer": 4,
+          "hint": "Multiply the number of choices at each stage.",
+          "steps": [
+            {
+              "explain": "\\(2\\times5\\times11=110\\) routes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 9",
+            "number": 35
+          }
         }
       ]
     },
