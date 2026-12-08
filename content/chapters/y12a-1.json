@@ -19059,6 +19059,114 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q23a",
+          "type": "mc",
+          "stem": "A geometric series is such that the sum of the first 4 terms is 17 times the sum of the first 2 terms. It is given that the common ratio of this geometric series is positive and not equal to 1. Find the common ratio of this geometric series.",
+          "difficulty": "medium",
+          "options": [
+            "\\(r=4\\)",
+            "\\(r=16\\)",
+            "\\(r=\\dfrac{1}{4}\\)",
+            "\\(r=17\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(S_{4}=S_{2}+\\) (terms 3 and 4) \\(=S_{2}+r^{2}S_{2}\\). So \\(S_{4}=S_{2}\\left(1+r^{2}\\right)\\). Set it equal to \\(17S_{2}\\).",
+          "steps": [
+            {
+              "explain": "Terms 3 and 4 are terms 1 and 2 each multiplied by \\(r^{2}\\). So the sum of the first 4 terms is",
+              "work": "\\(\\begin{aligned}S_{4}&=S_{2}+r^{2}S_{2}=S_{2}\\left(1+r^{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "We are told \\(S_{4}=17S_{2}\\). Equate.",
+              "work": "\\(\\begin{aligned}S_{2}\\left(1+r^{2}\\right)&=17S_{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(S_{2}\\) (it is not 0 because \\(r>0\\)).",
+              "work": "\\(\\begin{aligned}1+r^{2}&=17\\\\ r^{2}&=16\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(r=\\pm4\\) but \\(r\\) is positive.",
+              "work": "\\(\\begin{aligned}r&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by formulas: \\(S_{4}=\\dfrac{a(4^{4}-1)}{3}=85a\\) and \\(S_{2}=\\dfrac{a(4^{2}-1)}{3}=5a\\); \\(85a=17\\times5a\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(r^{2}\\). C is the reciprocal (would give \\(S_{4}<2S_{2}\\)). D is the 17 itself.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "common ratio",
+              "note": "\\(S_{4}=S_{2}(1+r^{2})\\Rightarrow r^{2}=16\\); positive."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q23b",
+          "type": "mc",
+          "stem": "A geometric series is such that the sum of the first 4 terms is 17 times the sum of the first 2 terms. It is given that the common ratio of this geometric series is positive and not equal to 1. Given that the 6th term of the geometric series is 64, find the first term.",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{1}{16}\\)",
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(16\\)",
+            "\\(\\dfrac{1}{64}\\)"
+          ],
+          "answer": 0,
+          "hint": "The \\(n\\)th term is \\(T_{n}=ar^{n-1}\\). With \\(r=4\\) and \\(n=6\\), the power is \\(4^{5}\\).",
+          "steps": [
+            {
+              "explain": "Use \\(T_{n}=ar^{n-1}\\) with \\(r=4\\), \\(n=6\\) and \\(T_{6}=64\\).",
+              "work": "\\(\\begin{aligned}ar^{5}&=64\\\\ \\mathit{a}\\times4^{5}&=64\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(4^{5}=1024\\).",
+              "work": "\\(\\begin{aligned}1024\\mathit{a}&=64\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide.",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=\\dfrac{64}{1024}=\\dfrac{1}{16}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(4^{3}\\). C uses \\(r^{-1}\\). D uses \\(4^{6}\\) (the 7th term).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "6th term",
+              "note": "\\(T_{6}=ar^{5}\\), not \\(ar^{6}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -40753,6 +40861,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q26a",
+          "type": "mc",
+          "stem": "Kate and David are buying a house for \\(\\$1\\,700\\,000\\). They have a \\(\\$200\\,000\\) deposit and will need to borrow the remaining balance. An interest rate of 3.6% p.a. compounded monthly is charged on the outstanding balance. The loan is to be repaid in equal monthly payments (\\(M\\)) over a 30 year period. How much should Kate and David be paying each month to fully pay off the house in the 30 year period?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\$6819.68\\)",
+            "\\(\\$4722.22\\)",
+            "\\(\\$7243.24\\)",
+            "\\(\\$5000.00\\)"
+          ],
+          "answer": 0,
+          "hint": "Loan \\(P=1\\,700\\,000-200\\,000=1\\,500\\,000\\). Monthly rate \\(r=\\dfrac{0.036}{12}=0.003\\), \\(n=30\\times12=360\\). Use the repayment formula \\(M=\\dfrac{Pr(1+r)^{n}}{(1+r)^{n}-1}\\).",
+          "steps": [
+            {
+              "explain": "Amount borrowed: \\(P=1\\,700\\,000-200\\,000=1\\,500\\,000\\). Monthly rate \\(r=\\dfrac{3.6\\%}{12}=0.003\\). Number of payments \\(n=30\\times12=360\\).",
+              "work": "\\(\\begin{aligned}P&=1\\,500\\,000,\\ \\ r=0.003,\\ \\ n=360\\end{aligned}\\)"
+            },
+            {
+              "explain": "Repayment formula for a loan paid off exactly at the end: \\(M=\\dfrac{Pr(1+r)^{n}}{(1+r)^{n}-1}\\).",
+              "work": "\\(\\begin{aligned}M&=\\dfrac{1\\,500\\,000(0.003)(1.003)^{360}}{(1.003)^{360}-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Calculate \\((1.003)^{360}=2.9396\\ldots\\). Numerator: \\(4500\\times2.9396=13\\,228\\). Denominator: \\(1.9396\\).",
+              "work": "\\(\\begin{aligned}M&=\\dfrac{4500\\times2.9396}{1.9396}=6819.68\\end{aligned}\\)"
+            },
+            {
+              "explain": "Monthly payment \\(\\approx\\$6819.68\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(\\dfrac{1\\,700\\,000}{360}\\) (no interest). C uses the wrong rate/period. D is a round guess.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equal monthly payments",
+              "note": "\\(P=1.5\\text{M}\\), \\(r=0.003\\), \\(n=360\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q26b",
+          "type": "mc",
+          "stem": "Kate and David are buying a house for \\(\\$1\\,700\\,000\\). They have a \\(\\$200\\,000\\) deposit and will need to borrow the remaining balance. An interest rate of 3.6% p.a. compounded monthly is charged on the outstanding balance. The loan is to be repaid in equal monthly payments (\\(M\\)) over a 30 year period. The monthly repayment is \\(\\$6819.68\\). How much interest do they pay over the life of the loan?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\$955\\,084.89\\)",
+            "\\(\\$2\\,455\\,084.89\\)",
+            "\\(\\$1\\,500\\,000\\)",
+            "\\(\\$6819.68\\)"
+          ],
+          "answer": 0,
+          "hint": "Total repaid \\(=360\\times M\\). Interest \\(=\\) total repaid \\(-\\) amount borrowed.",
+          "steps": [
+            {
+              "explain": "They make \\(n=360\\) equal payments of \\(M=6819.68\\).",
+              "work": "\\(\\begin{aligned}\\text{Total repaid}&=360\\times6819.68=2\\,455\\,084.89\\end{aligned}\\)"
+            },
+            {
+              "explain": "Interest is what they paid beyond the \\(\\$1\\,500\\,000\\) they borrowed.",
+              "work": "\\(\\begin{aligned}\\text{Interest}&=2\\,455\\,084.89-1\\,500\\,000\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\begin{aligned}&=\\$955\\,084.89\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the total repaid, not the interest. C is the amount borrowed. D is a single payment.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "interest do they pay",
+              "note": "Interest \\(=360M-1\\,500\\,000\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -46803,6 +47015,56 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q23c",
+          "type": "mc",
+          "stem": "A geometric series is such that the sum of the first 4 terms is 17 times the sum of the first 2 terms. It is given that the common ratio of this geometric series is positive and not equal to 1. Explain mathematically why this geometric series does not have a sum to infinity.",
+          "difficulty": "easy",
+          "options": [
+            "\\(|r|=4>1\\), so the terms get larger and larger and the sum diverges.",
+            "\\(r=4>0\\), so the series always has a limiting sum.",
+            "The first term \\(\\dfrac{1}{16}\\) is too small.",
+            "The series has only 6 terms."
+          ],
+          "answer": 0,
+          "hint": "A limiting sum exists only when \\(-1<r<1\\). Compare \\(r\\) with that condition.",
+          "steps": [
+            {
+              "explain": "A geometric series has a sum to infinity only if \\(|r|<1\\) (the terms shrink to 0).",
+              "work": ""
+            },
+            {
+              "explain": "Here \\(r=4\\), so \\(|r|=4>1\\).",
+              "work": "\\(\\begin{aligned}|r|&=4>1\\end{aligned}\\)"
+            },
+            {
+              "explain": "The terms \\(\\dfrac{1}{16},\\ \\dfrac{1}{4},\\ 1,\\ 4,\\ 16,\\ 64,\\ldots\\) grow without bound, so the sum diverges (no limiting sum).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the opposite of the real rule. C and D have nothing to do with convergence.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "does not have a sum to infinity",
+              "note": "Limiting sum needs \\(|r|<1\\); here \\(r=4\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }

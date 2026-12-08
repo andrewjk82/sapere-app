@@ -2265,6 +2265,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q14a",
+          "type": "mc",
+          "stem": "Max did a survey of a group of people he knew about their age and how much they earn each week. The results are shown in the table below. Age (years) \\((x)\\): 18, 45, 28, 15, 32, 68. Wage per week in dollars \\((W)\\): 715, 2350, 1530, 438, 1690, 1320. Using your calculator, find the correlation coefficient (\\(r\\)) and explain what type and strength of correlation this data gives.",
+          "difficulty": "medium",
+          "options": [
+            "\\(r=0.53\\): moderate positive correlation",
+            "\\(r=0.53\\): strong positive correlation",
+            "\\(r=0.28\\): weak positive correlation",
+            "\\(r=-0.53\\): moderate negative correlation"
+          ],
+          "answer": 0,
+          "hint": "Enter the six pairs in the calculator's statistics mode and read \\(r\\). Then interpret: sign = direction; size \\(|r|\\) near 0 = weak, near 0.5 = moderate, near 1 = strong.",
+          "steps": [
+            {
+              "explain": "Enter the data \\((18,715),(45,2350),(28,1530),(15,438),(32,1690),(68,1320)\\) into 2-variable stats.",
+              "work": ""
+            },
+            {
+              "explain": "Read the Pearson correlation coefficient.",
+              "work": "\\(\\begin{aligned}r&=0.5263\\ldots\\approx0.53\\end{aligned}\\)"
+            },
+            {
+              "explain": "Direction: \\(r>0\\), so POSITIVE (older people in this sample tend to earn more).",
+              "work": ""
+            },
+            {
+              "explain": "Strength: \\(|r|=0.53\\) is between about 0.3 and 0.7, so MODERATE. (Note \\(0.28\\) in option C is \\(r^{2}\\).)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B overstates the strength (strong is above about 0.7). C uses \\(r^{2}=0.277\\). D has the wrong sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "correlation coefficient",
+              "note": "Calculator \\(r=0.53\\): positive, moderate."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4314,6 +4368,168 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q14b",
+          "type": "mc",
+          "stem": "Max did a survey of a group of people he knew about their age and how much they earn each week. The results are shown in the table below. Age (years) \\((x)\\): 18, 45, 28, 15, 32, 68. Wage per week in dollars \\((W)\\): 715, 2350, 1530, 438, 1690, 1320. Using your calculator write down the equation of the least-squares regression line in the form \\(W=Bx+A\\) where \\(A\\) and \\(B\\) are integers.",
+          "difficulty": "easy",
+          "options": [
+            "\\(W=18x+706\\)",
+            "\\(W=706x+18\\)",
+            "\\(W=19x+706\\)",
+            "\\(W=18x+700\\)"
+          ],
+          "answer": 0,
+          "hint": "The least-squares line is \\(W=Bx+A\\) with \\(B\\) the gradient and \\(A\\) the intercept. Read both from the calculator and round to the nearest integer.",
+          "steps": [
+            {
+              "explain": "Calculator linear regression: gradient and intercept.",
+              "work": "\\(\\begin{aligned}B&=18.479\\ldots,\\qquad \\mathit{A}=706.04\\ldots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Round each to the nearest integer as asked: \\(B\\approx18\\) and \\(A\\approx706\\).",
+              "work": "\\(\\begin{aligned}W&=18x+706\\end{aligned}\\)"
+            },
+            {
+              "explain": "Meaning: each extra year of age adds about \\(\\$18\\) to the weekly wage, and the line starts at \\(\\$706\\) at age 0 (not meaningful on its own).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps \\(A\\) and \\(B\\). C rounds 18.48 up to 19 (should round to 18). D rounds 706 to 700.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "least-squares regression line",
+              "note": "\\(W=Bx+A\\): read gradient \\(\\approx18\\), intercept \\(\\approx706\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q14c",
+          "type": "mc",
+          "stem": "Max did a survey of a group of people he knew about their age and how much they earn each week. The results are shown in the table below. Age (years) \\((x)\\): 18, 45, 28, 15, 32, 68. Wage per week in dollars \\((W)\\): 715, 2350, 1530, 438, 1690, 1320. Use your equation (the least-squares line \\(W=18x+706\\)) to estimate the earnings of a 50 year-old worker.",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\$1606\\) per week",
+            "\\(\\$900\\) per week",
+            "\\(\\$1256\\) per week",
+            "\\(\\$18\\,706\\) per week"
+          ],
+          "answer": 0,
+          "hint": "Substitute \\(x=50\\) into \\(W=18x+706\\).",
+          "steps": [
+            {
+              "explain": "\\(x\\) is the age, so put <span style=\"color:#d97706;font-weight:700\">\\(x=50\\)</span> in the line.",
+              "work": "\\(\\begin{aligned}W&=18(50)+706\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply first: \\(18\\times50=900\\).",
+              "work": "\\(\\begin{aligned}W&=900+706\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\begin{aligned}W&=1606\\end{aligned}\\)"
+            },
+            {
+              "explain": "Estimated wage: about \\(\\$1606\\) per week (age 50 is inside the data range 15–68, so this is interpolation).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the intercept. C uses \\(x=30\\). D writes \\(18\\times50\\) as \\(18\\,000\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "50 year-old worker",
+              "note": "Put \\(x=50\\): \\(18(50)+706\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q14d",
+          "type": "mc",
+          "stem": "Max did a survey of a group of people he knew about their age and how much they earn each week. The results are shown in the table below. Age (years) \\((x)\\): 18, 45, 28, 15, 32, 68. Wage per week in dollars \\((W)\\): 715, 2350, 1530, 438, 1690, 1320. Could your equation from part (b) be used to make valid estimates for ages greater than 68 and less than 15 years? Validate your response with calculations and or reasons.",
+          "difficulty": "hard",
+          "options": [
+            "No. Estimates outside the data range 15–68 are extrapolation and unreliable (e.g. a 5 year-old would be predicted to earn \\(\\$796\\) a week).",
+            "Yes. The line is valid for every age because \\(r\\) is positive.",
+            "Yes. Any value of \\(x\\) can be substituted, so the answer is always reliable.",
+            "No. The equation can only be used for ages 15 and 68 exactly."
+          ],
+          "answer": 0,
+          "hint": "Predictions are only trusted INSIDE the range of the data (interpolation). Outside the range (extrapolation) the pattern might change. Test a very small and a very large age and ask if the answer makes sense.",
+          "steps": [
+            {
+              "explain": "The data only contains ages from <span style=\"color:#d97706;font-weight:700\">15 to 68</span>. Using the line outside that range is <span style=\"color:#dc2626;font-weight:700\">extrapolation</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Test a very young age, \\(x=5\\): \\(W=18(5)+706=796\\). A 5 year-old earning about \\(\\$796\\) a week is clearly unrealistic.",
+              "work": "\\(\\begin{aligned}W(5)&=18(5)+706=796\\end{aligned}\\)"
+            },
+            {
+              "explain": "Test an older age, \\(x=90\\): \\(W=18(90)+706=2326\\). Most people have retired by then, and the data point at age 68 (\\(\\$1320\\)) is already BELOW the line's prediction (\\(18(68)+706=1930\\)), suggesting wages fall for older people.",
+              "work": "\\(\\begin{aligned}W(90)&=18(90)+706=2326\\\\ W(68)&=18(68)+706=1930\\ne1320\\end{aligned}\\)"
+            },
+            {
+              "explain": "Also \\(r=0.53\\) is only moderate and the sample is just 6 people, so the line is not very strong even inside the data.",
+              "work": ""
+            },
+            {
+              "explain": "Conclusion: NO, estimates outside 15–68 are not valid.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and C ignore that the line is only a model fitted to a limited range. D is wrong: the line is valid for all ages INSIDE 15–68.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "valid estimates",
+              "note": "Extrapolation outside the data range is unreliable; test \\(x=5\\) or \\(x=90\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }

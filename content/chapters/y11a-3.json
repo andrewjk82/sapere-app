@@ -16376,6 +16376,114 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q5",
+          "type": "mc",
+          "stem": "A function is defined by the rule \\(f(x)=1\\) for \\(x<1\\), and \\(f(x)=x+2\\) for \\(x\\ge1\\). Which statement is incorrect?",
+          "difficulty": "medium",
+          "options": [
+            "The value of \\(f(-2)\\) is \\(1\\).",
+            "The graph is not continuous at \\(x=1\\).",
+            "The domain is all real values of \\(x\\).",
+            "The range is \\(f(x)\\ge1\\)."
+          ],
+          "answer": 3,
+          "hint": "Check each statement against the rule. For the range, list the values of \\(f\\) from each piece separately: the first piece only gives 1, the second gives \\(x+2\\) for \\(x\\ge1\\).",
+          "steps": [
+            {
+              "explain": "A: \\(-2<1\\), so use the first piece: \\(f(-2)=1\\). TRUE.",
+              "work": ""
+            },
+            {
+              "explain": "B: at \\(x=1\\) the left piece gives \\(f=1\\) but the value at \\(x=1\\) is \\(1+2=3\\). There is a <span style=\"color:#dc2626;font-weight:700\">jump</span> from 1 to 3, so the graph is not continuous. TRUE.",
+              "work": ""
+            },
+            {
+              "explain": "C: the rule covers every \\(x<1\\) and every \\(x\\ge1\\), so the domain is all real \\(x\\). TRUE.",
+              "work": ""
+            },
+            {
+              "explain": "D: range. First piece: only the value \\(1\\). Second piece: \\(x+2\\ge1+2=3\\), so all values \\(\\ge3\\). The range is <span style=\"color:#d97706;font-weight:700\">\\(\\{1\\}\\cup[3,\\infty)\\)</span>, NOT all of \\(f(x)\\ge1\\) (the values between 1 and 3 are never reached). So D is FALSE.",
+              "work": ""
+            },
+            {
+              "explain": "The incorrect statement is D.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which statement is incorrect?",
+              "note": "Find the range piece by piece: \\(\\{1\\}\\) and \\([3,\\infty)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q11",
+          "type": "mc",
+          "stem": "What is the domain of the function \\(f(x)=\\dfrac{1}{\\sqrt{x^{2}-9}}\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(x<-3\\) or \\(x>3\\)",
+            "\\(-3<x<3\\)",
+            "\\(x\\le-3\\) or \\(x\\ge3\\)",
+            "\\(x\\ne3\\)"
+          ],
+          "answer": 0,
+          "hint": "Two rules: you cannot take the square root of a negative number, and you cannot divide by zero. Together the expression under the root must be STRICTLY positive.",
+          "steps": [
+            {
+              "explain": "The square root needs \\(x^{2}-9\\ge0\\), and the fraction needs the denominator \\(\\ne0\\), so <span style=\"color:#dc2626;font-weight:700\">\\(x^{2}-9>0\\)</span> (strictly bigger than 0).",
+              "work": "\\(\\begin{aligned}x^{2}-9&>0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: \\((x-3)(x+3)>0\\). The product is positive when BOTH factors have the same sign. The critical values are \\(x=-3\\) and \\(x=3\\).",
+              "work": "\\(\\begin{aligned}(x-3)(x+3)&>0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Test the three regions. \\(x=-4\\): \\((-7)(-1)=7>0\\) ✓. \\(x=0\\): \\((-3)(3)=-9<0\\) ✗. \\(x=4\\): \\((1)(7)=7>0\\) ✓.",
+              "work": "\\(\\begin{aligned}x<-3\\ \\ \\text{or}\\ \\ x>3\\end{aligned}\\)"
+            },
+            {
+              "explain": "The end-points \\(\\pm3\\) make the denominator 0, so they are NOT included.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is where \\(x^{2}-9<0\\). C includes \\(\\pm3\\) (division by zero). D only removes 3 and ignores the negative root problem.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "domain",
+              "note": "Need \\(x^{2}-9>0\\): so \\(x<-3\\) or \\(x>3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

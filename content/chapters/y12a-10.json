@@ -10150,6 +10150,304 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q2",
+          "type": "mc",
+          "stem": "A function is given by \\(f(x)=\\dfrac{3x^{2}}{125}\\) for \\(0\\le x\\le5\\), and \\(f(x)=0\\) elsewhere. If this function is a continuous probability distribution, what is the area under the curve?",
+          "difficulty": "easy",
+          "options": [
+            "\\(-1\\)",
+            "\\(0.5\\)",
+            "\\(1\\)",
+            "\\(2\\)"
+          ],
+          "answer": 2,
+          "hint": "The total area under any probability density function is always 1. You can confirm by integrating from 0 to 5.",
+          "steps": [
+            {
+              "explain": "For a continuous probability distribution the total area under the pdf must equal <span style=\"color:#dc2626;font-weight:700\">1</span> (the total probability).",
+              "work": ""
+            },
+            {
+              "explain": "Verify by integrating over \\(0\\le x\\le5\\) (the function is 0 elsewhere).",
+              "work": "\\(\\begin{aligned}\\int_{0}^{5}\\dfrac{3x^{2}}{125}\\,dx&=\\dfrac{3}{125}\\left[\\dfrac{x^{3}}{3}\\right]_{0}^{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits: \\(\\dfrac{5^{3}}{3}=\\dfrac{125}{3}\\), so \\(\\dfrac{3}{125}\\times\\dfrac{125}{3}=1\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{3}{125}\\times\\dfrac{125}{3}=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (\\(-1\\)): an area (a probability) is never negative. B and D: total probability is exactly 1, never 0.5 or 2.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area under the curve",
+              "note": "A pdf always has total area 1 (probabilities never exceed 1)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q17a",
+          "type": "mc",
+          "stem": "The diagram shows the graph of the probability density function, \\(f\\), of a random variable \\(X\\): \\(f\\) is a straight line from \\(\\left(0,\\dfrac{1}{2}k\\right)\\) down to \\((k,0)\\), and \\(f(x)=0\\) elsewhere. Find the value of the constant \\(k\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"68.2\" y1=\"62.6\" x2=\"245.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"68.2\" cy=\"62.6\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"68.2\" cy=\"201.3\" r=\"4.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65.2\" y1=\"62.6\" x2=\"71.2\" y2=\"62.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"66.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½k</text><text x=\"245.2\" y=\"217.3\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><line x1=\"24.0\" y1=\"201.3\" x2=\"68.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"245.2\" y1=\"201.3\" x2=\"316.0\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(k=2\\)",
+            "\\(k=1\\)",
+            "\\(k=4\\)",
+            "\\(k=\\dfrac{1}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The total area under a pdf is 1. The region is a triangle with base \\(k\\) and height \\(\\dfrac{1}{2}k\\).",
+          "steps": [
+            {
+              "explain": "Total probability \\(=1\\), so the area of the triangle must be 1.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polygon points=\"68.2,201.3 68.2,62.6 245.2,201.3\" fill=\"#047857\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"112.5\" y=\"159.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 1</text><line x1=\"68.2\" y1=\"62.6\" x2=\"245.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"68.2\" cy=\"62.6\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"68.2\" cy=\"201.3\" r=\"4.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65.2\" y1=\"62.6\" x2=\"71.2\" y2=\"62.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"66.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"245.2\" y=\"217.3\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"24.0\" y1=\"201.3\" x2=\"68.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"245.2\" y1=\"201.3\" x2=\"316.0\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"116.5\" y=\"85.1\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = 1 − x⁄2</text><text x=\"311.6\" y=\"193.3\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Triangle: base \\(=k\\) and height \\(=\\dfrac{1}{2}k\\).",
+              "work": "\\(\\begin{aligned}\\text{Area}&=\\dfrac{1}{2}\\times k\\times\\dfrac{1}{2}k=\\dfrac{k^{2}}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Set the area equal to 1.",
+              "work": "\\(\\begin{aligned}\\dfrac{k^{2}}{4}&=1\\\\ k^{2}&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(k\\) is a length (positive), so <span style=\"color:#047857;font-weight:700\">\\(k=2\\)</span>.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(k=1\\)) gives area \\(\\dfrac{1}{4}\\). C and D come from solving \\(\\dfrac{k^{2}}{4}=1\\) incorrectly.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "constant \\(k\\)",
+              "note": "Area of triangle \\(=\\dfrac{k^{2}}{4}=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q17b",
+          "type": "mc",
+          "stem": "The diagram shows the graph of the probability density function, \\(f\\), of a random variable \\(X\\): \\(f\\) is a straight line from \\(\\left(0,\\dfrac{1}{2}k\\right)\\) down to \\((k,0)\\), and \\(f(x)=0\\) elsewhere. Using this value of \\(k\\), find the equation of \\(f(x)\\) for \\(0\\le x\\le k\\).",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"68.2\" y1=\"62.6\" x2=\"245.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"68.2\" cy=\"62.6\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"68.2\" cy=\"201.3\" r=\"4.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65.2\" y1=\"62.6\" x2=\"71.2\" y2=\"62.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"66.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½k</text><text x=\"245.2\" y=\"217.3\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><line x1=\"24.0\" y1=\"201.3\" x2=\"68.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"245.2\" y1=\"201.3\" x2=\"316.0\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(f(x)=1-\\dfrac{x}{2}\\)",
+            "\\(f(x)=\\dfrac{1}{2}-x\\)",
+            "\\(f(x)=1+\\dfrac{x}{2}\\)",
+            "\\(f(x)=2-x\\)"
+          ],
+          "answer": 0,
+          "hint": "With \\(k=2\\) the line goes from \\((0,1)\\) to \\((2,0)\\). Find the gradient (rise over run) and use the \\(y\\)-intercept.",
+          "steps": [
+            {
+              "explain": "With \\(k=2\\): the line passes through \\(\\left(0,\\dfrac{k}{2}\\right)=(0,1)\\) and \\((k,0)=(2,0)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Gradient \\(=\\dfrac{\\text{rise}}{\\text{run}}=\\dfrac{0-1}{2-0}=-\\dfrac{1}{2}\\). The \\(y\\)-intercept is 1.",
+              "work": "\\(\\begin{aligned}m&=-\\dfrac{1}{2},\\qquad c=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equation: \\(y=mx+c\\).",
+              "work": "\\(\\begin{aligned}f(x)&=1-\\dfrac{x}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: the area is \\(\\int_{0}^{2}\\left(1-\\dfrac{x}{2}\\right)dx=\\left[x-\\dfrac{x^{2}}{4}\\right]_{0}^{2}=2-1=1\\ \\checkmark\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polygon points=\"68.2,201.3 68.2,62.6 245.2,201.3\" fill=\"#047857\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"112.5\" y=\"159.7\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 1</text><line x1=\"68.2\" y1=\"62.6\" x2=\"245.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"68.2\" cy=\"62.6\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"68.2\" cy=\"201.3\" r=\"4.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65.2\" y1=\"62.6\" x2=\"71.2\" y2=\"62.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"66.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"245.2\" y=\"217.3\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"24.0\" y1=\"201.3\" x2=\"68.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"245.2\" y1=\"201.3\" x2=\"316.0\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"116.5\" y=\"85.1\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = 1 − x⁄2</text><text x=\"311.6\" y=\"193.3\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B has \\(y\\)-intercept \\(\\dfrac{1}{2}\\). C has a positive gradient. D is \\(f(2)=0\\) but \\(f(0)=2\\), not 1.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "equation of \\(f(x)\\)",
+              "note": "Line through \\((0,1)\\) and \\((2,0)\\): \\(f=1-\\dfrac{x}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q17c",
+          "type": "mc",
+          "stem": "The diagram shows the graph of the probability density function, \\(f\\), of a random variable \\(X\\): \\(f\\) is a straight line from \\(\\left(0,\\dfrac{1}{2}k\\right)\\) down to \\((k,0)\\), and \\(f(x)=0\\) elsewhere. Using \\(k=2\\), \\(f(x)=1-\\dfrac{x}{2}\\). Find the value of \\(p\\) such that \\(P(p<X<1)=0.25\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"68.2\" y1=\"62.6\" x2=\"245.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"68.2\" cy=\"62.6\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"68.2\" cy=\"201.3\" r=\"4.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65.2\" y1=\"62.6\" x2=\"71.2\" y2=\"62.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"66.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½k</text><text x=\"245.2\" y=\"217.3\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><line x1=\"24.0\" y1=\"201.3\" x2=\"68.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"245.2\" y1=\"201.3\" x2=\"316.0\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(p=2-\\sqrt{2}\\)",
+            "\\(p=2+\\sqrt{2}\\)",
+            "\\(p=\\dfrac{1}{2}\\)",
+            "\\(p=0.25\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(P(p<X<1)=\\displaystyle\\int_{p}^{1}f(x)\\,dx\\). Set it equal to 0.25 and solve the quadratic for \\(p\\) (choose the root between 0 and 1).",
+          "steps": [
+            {
+              "explain": "Write the probability as an integral (the green area).",
+              "work": "\\(\\begin{aligned}\\int_{p}^{1}\\left(1-\\dfrac{x}{2}\\right)dx&=0.25\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><line x1=\"24.0\" y1=\"201.3\" x2=\"319.8\" y2=\"201.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,201.3 317.6,204.0 317.6,198.6\" fill=\"#1e293b\"/><line x1=\"68.2\" y1=\"236.0\" x2=\"68.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"68.2,6.0 71.0,12.4 65.5,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"216.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"78.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polygon points=\"120.1,201.3 120.1,103.2 156.7,131.9 156.7,201.3\" fill=\"#047857\" fill-opacity=\"0.45\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"120.1\" y1=\"201.3\" x2=\"120.1\" y2=\"103.2\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"156.7\" y1=\"201.3\" x2=\"156.7\" y2=\"131.9\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"120.1\" y=\"217.3\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">p</text><text x=\"156.7\" y=\"217.3\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"187.7\" y=\"159.7\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area 0.25</text><line x1=\"68.2\" y1=\"62.6\" x2=\"245.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"68.2\" cy=\"62.6\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"68.2\" cy=\"201.3\" r=\"4.4\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"65.2\" y1=\"62.6\" x2=\"71.2\" y2=\"62.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"66.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"245.2\" y=\"217.3\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"24.0\" y1=\"201.3\" x2=\"68.2\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"245.2\" y1=\"201.3\" x2=\"316.0\" y2=\"201.3\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"116.5\" y=\"85.1\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = 1 − x⁄2</text><text x=\"311.6\" y=\"193.3\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x) = 0</text></svg>"
+              }
+            },
+            {
+              "explain": "Integrate: \\(\\int\\left(1-\\dfrac{x}{2}\\right)dx=x-\\dfrac{x^{2}}{4}\\).",
+              "work": "\\(\\begin{aligned}\\left[x-\\dfrac{x^{2}}{4}\\right]_{p}^{1}&=0.25\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits (top minus bottom): at 1 it is \\(1-\\dfrac{1}{4}=\\dfrac{3}{4}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{3}{4}-\\left(p-\\dfrac{p^{2}}{4}\\right)&=\\dfrac{1}{4}\\\\ p-\\dfrac{p^{2}}{4}&=\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by 4 and rearrange into a quadratic.",
+              "work": "\\(\\begin{aligned}4p-p^{2}&=2\\\\ p^{2}-4p+2&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quadratic formula: \\(p=\\dfrac{4\\pm\\sqrt{16-8}}{2}=\\dfrac{4\\pm2\\sqrt{2}}{2}=2\\pm\\sqrt{2}\\).",
+              "work": "\\(\\begin{aligned}p&=2-\\sqrt{2}\\approx0.586\\ \\ \\text{or}\\ \\ 2+\\sqrt{2}\\approx3.41\\end{aligned}\\)"
+            },
+            {
+              "explain": "We need \\(0\\le p<1\\), so reject \\(2+\\sqrt{2}\\). Then \\(p=2-\\sqrt{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the rejected root (outside \\([0,2]\\)). C and D do not satisfy the equation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(P(p<X<1)=0.25\\)",
+              "note": "\\(\\int_{p}^{1}f=0.25\\Rightarrow p^{2}-4p+2=0\\); take the root in \\([0,1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q30a",
+          "type": "mc",
+          "stem": "Consider the probability density function \\(f\\) for a random variable \\(X\\) given by \\(f(x)=\\dfrac{a}{9+2x}\\) for \\(0\\le x\\le8\\), and \\(f(x)=0\\) otherwise, where \\(a\\) is a constant. Find the value of \\(a\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"190.7\" x2=\"317.8\" y2=\"190.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,190.7 315.6,193.4 315.6,187.9\" fill=\"#1e293b\"/><line x1=\"53.2\" y1=\"226.0\" x2=\"53.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"53.2,6.0 55.9,12.4 50.4,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"205.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"63.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polygon points=\"53.2,190.7 53.2,113.8 55.3,115.2 57.5,116.5 59.7,117.7 61.9,118.9 64.0,120.1 66.2,121.2 68.4,122.3 70.6,123.4 72.7,124.4 74.9,125.4 77.1,126.4 79.3,127.3 81.4,128.2 83.6,129.1 85.8,130.0 87.9,130.8 90.1,131.6 92.3,132.4 94.5,133.2 96.6,134.0 98.8,134.7 101.0,135.4 103.2,136.1 105.3,136.8 107.5,137.5 109.7,138.1 111.9,138.7 114.0,139.4 116.2,140.0 118.4,140.5 120.6,141.1 122.7,141.7 124.9,142.2 127.1,142.8 129.2,143.3 131.4,143.8 133.6,144.3 135.8,144.8 137.9,145.3 140.1,145.8 142.3,146.2 144.5,146.7 146.6,147.1 148.8,147.5 151.0,148.0 153.2,148.4 155.3,148.8 157.5,149.2 159.7,149.6 161.8,150.0 164.0,150.4 166.2,150.7 168.4,151.1 170.5,151.5 172.7,151.8 174.9,152.2 177.1,152.5 179.2,152.8 181.4,153.2 183.6,153.5 185.8,153.8 187.9,154.1 190.1,154.4 192.3,154.7 194.5,155.0 196.6,155.3 198.8,155.6 201.0,155.9 203.1,156.2 205.3,156.4 207.5,156.7 209.7,157.0 211.8,157.2 214.0,157.5 216.2,157.7 218.4,158.0 220.5,158.2 222.7,158.5 224.9,158.7 227.1,158.9 229.2,159.2 231.4,159.4 233.6,159.6 235.8,159.8 237.9,160.1 240.1,160.3 242.3,160.5 244.4,160.7 246.6,160.9 248.8,161.1 251.0,161.3 253.1,161.5 255.3,161.7 257.5,161.9 259.7,162.1 261.8,162.3 264.0,162.5 266.2,162.6 268.4,162.8 270.5,163.0 270.5,190.7\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"26.0\" y1=\"190.7\" x2=\"317.8\" y2=\"190.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,190.7 315.6,193.4 315.6,187.9\" fill=\"#1e293b\"/><line x1=\"53.2\" y1=\"226.0\" x2=\"53.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"53.2,6.0 55.9,12.4 50.4,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"205.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"63.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polyline points=\"53.2,113.8 54.3,114.5 55.3,115.2 56.4,115.8 57.5,116.5 58.6,117.1 59.7,117.7 60.8,118.3 61.9,118.9 63.0,119.5 64.0,120.1 65.1,120.7 66.2,121.2 67.3,121.8 68.4,122.3 69.5,122.9 70.6,123.4 71.6,123.9 72.7,124.4 73.8,124.9 74.9,125.4 76.0,125.9 77.1,126.4 78.2,126.9 79.3,127.3 80.3,127.8 81.4,128.2 82.5,128.7 83.6,129.1 84.7,129.6 85.8,130.0 86.9,130.4 87.9,130.8 89.0,131.2 90.1,131.6 91.2,132.0 92.3,132.4 93.4,132.8 94.5,133.2 95.6,133.6 96.6,134.0 97.7,134.3 98.8,134.7 99.9,135.1 101.0,135.4 102.1,135.8 103.2,136.1 104.2,136.5 105.3,136.8 106.4,137.1 107.5,137.5 108.6,137.8 109.7,138.1 110.8,138.4 111.9,138.7 112.9,139.0 114.0,139.4 115.1,139.7 116.2,140.0 117.3,140.3 118.4,140.5 119.5,140.8 120.6,141.1 121.6,141.4 122.7,141.7 123.8,142.0 124.9,142.2 126.0,142.5 127.1,142.8 128.2,143.0 129.2,143.3 130.3,143.5 131.4,143.8 132.5,144.1 133.6,144.3 134.7,144.6 135.8,144.8 136.9,145.0 137.9,145.3 139.0,145.5 140.1,145.8 141.2,146.0 142.3,146.2 143.4,146.4 144.5,146.7 145.5,146.9 146.6,147.1 147.7,147.3 148.8,147.5 149.9,147.8 151.0,148.0 152.1,148.2 153.2,148.4 154.2,148.6 155.3,148.8 156.4,149.0 157.5,149.2 158.6,149.4 159.7,149.6 160.8,149.8 161.8,150.0 162.9,150.2 164.0,150.4 165.1,150.5 166.2,150.7 167.3,150.9 168.4,151.1 169.5,151.3 170.5,151.5 171.6,151.6 172.7,151.8 173.8,152.0 174.9,152.2 176.0,152.3 177.1,152.5 178.2,152.7 179.2,152.8 180.3,153.0 181.4,153.2 182.5,153.3 183.6,153.5 184.7,153.6 185.8,153.8 186.8,154.0 187.9,154.1 189.0,154.3 190.1,154.4 191.2,154.6 192.3,154.7 193.4,154.9 194.5,155.0 195.5,155.2 196.6,155.3 197.7,155.4 198.8,155.6 199.9,155.7 201.0,155.9 202.1,156.0 203.1,156.2 204.2,156.3 205.3,156.4 206.4,156.6 207.5,156.7 208.6,156.8 209.7,157.0 210.8,157.1 211.8,157.2 212.9,157.3 214.0,157.5 215.1,157.6 216.2,157.7 217.3,157.9 218.4,158.0 219.4,158.1 220.5,158.2 221.6,158.3 222.7,158.5 223.8,158.6 224.9,158.7 226.0,158.8 227.1,158.9 228.1,159.1 229.2,159.2 230.3,159.3 231.4,159.4 232.5,159.5 233.6,159.6 234.7,159.7 235.8,159.8 236.8,160.0 237.9,160.1 239.0,160.2 240.1,160.3 241.2,160.4 242.3,160.5 243.4,160.6 244.4,160.7 245.5,160.8 246.6,160.9 247.7,161.0 248.8,161.1 249.9,161.2 251.0,161.3 252.1,161.4 253.1,161.5 254.2,161.6 255.3,161.7 256.4,161.8 257.5,161.9 258.6,162.0 259.7,162.1 260.7,162.2 261.8,162.3 262.9,162.4 264.0,162.5 265.1,162.5 266.2,162.6 267.3,162.7 268.4,162.8 269.4,162.9 270.5,163.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"161.8\" y=\"173.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = 1</text><line x1=\"270.5\" y1=\"187.7\" x2=\"270.5\" y2=\"193.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"270.5\" y=\"205.7\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+          },
+          "options": [
+            "\\(a=\\dfrac{1}{\\ln\\dfrac{5}{3}}\\approx1.958\\)",
+            "\\(a=\\dfrac{2}{\\ln\\dfrac{5}{3}}\\approx3.915\\)",
+            "\\(a=\\ln\\dfrac{5}{3}\\)",
+            "\\(a=1\\)"
+          ],
+          "answer": 0,
+          "hint": "Total area under the pdf is 1: \\(\\displaystyle\\int_{0}^{8}\\dfrac{a}{9+2x}dx=1\\). Integrate with \\(\\displaystyle\\int\\dfrac{1}{px+q}dx=\\dfrac{1}{p}\\ln(px+q)\\).",
+          "steps": [
+            {
+              "explain": "The total probability is 1.",
+              "work": "\\(\\begin{aligned}\\int_{0}^{8}\\dfrac{\\mathit{a}}{9+2x}\\,dx&=1\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"190.7\" x2=\"317.8\" y2=\"190.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,190.7 315.6,193.4 315.6,187.9\" fill=\"#1e293b\"/><line x1=\"53.2\" y1=\"226.0\" x2=\"53.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"53.2,6.0 55.9,12.4 50.4,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"205.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"63.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polygon points=\"53.2,190.7 53.2,113.8 55.3,115.2 57.5,116.5 59.7,117.7 61.9,118.9 64.0,120.1 66.2,121.2 68.4,122.3 70.6,123.4 72.7,124.4 74.9,125.4 77.1,126.4 79.3,127.3 81.4,128.2 83.6,129.1 85.8,130.0 87.9,130.8 90.1,131.6 92.3,132.4 94.5,133.2 96.6,134.0 98.8,134.7 101.0,135.4 103.2,136.1 105.3,136.8 107.5,137.5 109.7,138.1 111.9,138.7 114.0,139.4 116.2,140.0 118.4,140.5 120.6,141.1 122.7,141.7 124.9,142.2 127.1,142.8 129.2,143.3 131.4,143.8 133.6,144.3 135.8,144.8 137.9,145.3 140.1,145.8 142.3,146.2 144.5,146.7 146.6,147.1 148.8,147.5 151.0,148.0 153.2,148.4 155.3,148.8 157.5,149.2 159.7,149.6 161.8,150.0 164.0,150.4 166.2,150.7 168.4,151.1 170.5,151.5 172.7,151.8 174.9,152.2 177.1,152.5 179.2,152.8 181.4,153.2 183.6,153.5 185.8,153.8 187.9,154.1 190.1,154.4 192.3,154.7 194.5,155.0 196.6,155.3 198.8,155.6 201.0,155.9 203.1,156.2 205.3,156.4 207.5,156.7 209.7,157.0 211.8,157.2 214.0,157.5 216.2,157.7 218.4,158.0 220.5,158.2 222.7,158.5 224.9,158.7 227.1,158.9 229.2,159.2 231.4,159.4 233.6,159.6 235.8,159.8 237.9,160.1 240.1,160.3 242.3,160.5 244.4,160.7 246.6,160.9 248.8,161.1 251.0,161.3 253.1,161.5 255.3,161.7 257.5,161.9 259.7,162.1 261.8,162.3 264.0,162.5 266.2,162.6 268.4,162.8 270.5,163.0 270.5,190.7\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"26.0\" y1=\"190.7\" x2=\"317.8\" y2=\"190.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,190.7 315.6,193.4 315.6,187.9\" fill=\"#1e293b\"/><line x1=\"53.2\" y1=\"226.0\" x2=\"53.2\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"53.2,6.0 55.9,12.4 50.4,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"205.7\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"63.2\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(x)</text><polyline points=\"53.2,113.8 54.3,114.5 55.3,115.2 56.4,115.8 57.5,116.5 58.6,117.1 59.7,117.7 60.8,118.3 61.9,118.9 63.0,119.5 64.0,120.1 65.1,120.7 66.2,121.2 67.3,121.8 68.4,122.3 69.5,122.9 70.6,123.4 71.6,123.9 72.7,124.4 73.8,124.9 74.9,125.4 76.0,125.9 77.1,126.4 78.2,126.9 79.3,127.3 80.3,127.8 81.4,128.2 82.5,128.7 83.6,129.1 84.7,129.6 85.8,130.0 86.9,130.4 87.9,130.8 89.0,131.2 90.1,131.6 91.2,132.0 92.3,132.4 93.4,132.8 94.5,133.2 95.6,133.6 96.6,134.0 97.7,134.3 98.8,134.7 99.9,135.1 101.0,135.4 102.1,135.8 103.2,136.1 104.2,136.5 105.3,136.8 106.4,137.1 107.5,137.5 108.6,137.8 109.7,138.1 110.8,138.4 111.9,138.7 112.9,139.0 114.0,139.4 115.1,139.7 116.2,140.0 117.3,140.3 118.4,140.5 119.5,140.8 120.6,141.1 121.6,141.4 122.7,141.7 123.8,142.0 124.9,142.2 126.0,142.5 127.1,142.8 128.2,143.0 129.2,143.3 130.3,143.5 131.4,143.8 132.5,144.1 133.6,144.3 134.7,144.6 135.8,144.8 136.9,145.0 137.9,145.3 139.0,145.5 140.1,145.8 141.2,146.0 142.3,146.2 143.4,146.4 144.5,146.7 145.5,146.9 146.6,147.1 147.7,147.3 148.8,147.5 149.9,147.8 151.0,148.0 152.1,148.2 153.2,148.4 154.2,148.6 155.3,148.8 156.4,149.0 157.5,149.2 158.6,149.4 159.7,149.6 160.8,149.8 161.8,150.0 162.9,150.2 164.0,150.4 165.1,150.5 166.2,150.7 167.3,150.9 168.4,151.1 169.5,151.3 170.5,151.5 171.6,151.6 172.7,151.8 173.8,152.0 174.9,152.2 176.0,152.3 177.1,152.5 178.2,152.7 179.2,152.8 180.3,153.0 181.4,153.2 182.5,153.3 183.6,153.5 184.7,153.6 185.8,153.8 186.8,154.0 187.9,154.1 189.0,154.3 190.1,154.4 191.2,154.6 192.3,154.7 193.4,154.9 194.5,155.0 195.5,155.2 196.6,155.3 197.7,155.4 198.8,155.6 199.9,155.7 201.0,155.9 202.1,156.0 203.1,156.2 204.2,156.3 205.3,156.4 206.4,156.6 207.5,156.7 208.6,156.8 209.7,157.0 210.8,157.1 211.8,157.2 212.9,157.3 214.0,157.5 215.1,157.6 216.2,157.7 217.3,157.9 218.4,158.0 219.4,158.1 220.5,158.2 221.6,158.3 222.7,158.5 223.8,158.6 224.9,158.7 226.0,158.8 227.1,158.9 228.1,159.1 229.2,159.2 230.3,159.3 231.4,159.4 232.5,159.5 233.6,159.6 234.7,159.7 235.8,159.8 236.8,160.0 237.9,160.1 239.0,160.2 240.1,160.3 241.2,160.4 242.3,160.5 243.4,160.6 244.4,160.7 245.5,160.8 246.6,160.9 247.7,161.0 248.8,161.1 249.9,161.2 251.0,161.3 252.1,161.4 253.1,161.5 254.2,161.6 255.3,161.7 256.4,161.8 257.5,161.9 258.6,162.0 259.7,162.1 260.7,162.2 261.8,162.3 262.9,162.4 264.0,162.5 265.1,162.5 266.2,162.6 267.3,162.7 268.4,162.8 269.4,162.9 270.5,163.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"161.8\" y=\"173.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = a·ln(5⁄3) = 1</text><line x1=\"270.5\" y1=\"187.7\" x2=\"270.5\" y2=\"193.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"270.5\" y=\"205.7\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text></svg>"
+              }
+            },
+            {
+              "explain": "Integrate (divide by the coefficient of \\(x\\), which is 2).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{a}}{2}\\left[\\ln(9+2x)\\right]_{0}^{8}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute: \\(\\ln25-\\ln9=\\ln\\dfrac{25}{9}=2\\ln\\dfrac{5}{3}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{a}}{2}\\cdot2\\ln\\dfrac{5}{3}&=1\\\\ \\mathit{a}\\ln\\dfrac{5}{3}&=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=\\dfrac{1}{\\ln\\dfrac{5}{3}}\\approx1.958\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets that the factor \\(\\dfrac{1}{2}\\) from integrating cancels with the 2 from \\(\\ln\\dfrac{25}{9}=2\\ln\\dfrac{5}{3}\\); C is the reciprocal; D ignores the area condition.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(a\\)",
+              "note": "\\(\\int_{0}^{8}f=1\\Rightarrow a\\ln\\dfrac{5}{3}=1\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -12307,6 +12605,106 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q27a",
+          "type": "mc",
+          "stem": "Use the following standard z-table (the entry in row \\(a\\) and column \\(.b\\) is \\(P(z\\le a.b)\\)): \\(\\begin{array}{c|cccccccccc} z&.0&.1&.2&.3&.4&.5&.6&.7&.8&.9\\\\ \\hline 0&0.5000&0.5398&0.5793&0.6179&0.6554&0.6915&0.7257&0.7580&0.7881&0.8159\\\\ 1&0.8413&0.8643&0.8849&0.9032&0.9192&0.9332&0.9452&0.9554&0.9641&0.9713\\\\ 2&0.9772&0.9821&0.9861&0.9893&0.9918&0.9938&0.9953&0.9965&0.9974&0.9981\\\\ 3&0.9987&0.9990&0.9993&0.9995&0.9997&0.9998&0.9998&0.9999&0.9999&1.0000\\end{array}\\). What is \\(P(z\\ge1.8)\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(0.0359\\)",
+            "\\(0.9641\\)",
+            "\\(0.0179\\)",
+            "\\(0.1587\\)"
+          ],
+          "answer": 0,
+          "hint": "The table gives the LEFT area \\(P(z\\le a)\\). For a right tail use \\(P(z\\ge a)=1-P(z\\le a)\\).",
+          "steps": [
+            {
+              "explain": "Read the table: row 1, column .8 gives \\(P(z\\le1.8)=0.9641\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(P(z\\ge1.8)\\) is the area to the RIGHT, the complement.",
+              "work": "\\(\\begin{aligned}P(z\\ge1.8)&=1-P(z\\le1.8)=1-0.9641\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\begin{aligned}&=0.0359\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the left area (forgot to subtract). C halves the answer. D is \\(P(z\\ge1)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(P(z\\ge1.8)\\)",
+              "note": "Right tail \\(=1-\\) table value."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q27b",
+          "type": "mc",
+          "stem": "Use the following standard z-table (the entry in row \\(a\\) and column \\(.b\\) is \\(P(z\\le a.b)\\)): \\(\\begin{array}{c|cccccccccc} z&.0&.1&.2&.3&.4&.5&.6&.7&.8&.9\\\\ \\hline 0&0.5000&0.5398&0.5793&0.6179&0.6554&0.6915&0.7257&0.7580&0.7881&0.8159\\\\ 1&0.8413&0.8643&0.8849&0.9032&0.9192&0.9332&0.9452&0.9554&0.9641&0.9713\\\\ 2&0.9772&0.9821&0.9861&0.9893&0.9918&0.9938&0.9953&0.9965&0.9974&0.9981\\\\ 3&0.9987&0.9990&0.9993&0.9995&0.9997&0.9998&0.9998&0.9999&0.9999&1.0000\\end{array}\\). What is \\(P(-1.2\\le z\\le0.3)\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(0.5028\\)",
+            "\\(0.7328\\)",
+            "\\(0.6179\\)",
+            "\\(0.1151\\)"
+          ],
+          "answer": 0,
+          "hint": "The area between two values is the bigger left area minus the smaller left area. For a negative z use symmetry: \\(P(z\\le-1.2)=1-P(z\\le1.2)\\).",
+          "steps": [
+            {
+              "explain": "\\(P(-1.2\\le z\\le0.3)=P(z\\le0.3)-P(z\\le-1.2)\\).",
+              "work": "\\(\\begin{aligned}P(z\\le0.3)&=0.6179\\end{aligned}\\)"
+            },
+            {
+              "explain": "By symmetry \\(P(z\\le-1.2)=P(z\\ge1.2)=1-P(z\\le1.2)=1-0.8849\\).",
+              "work": "\\(\\begin{aligned}P(z\\le-1.2)&=1-0.8849=0.1151\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract.",
+              "work": "\\(\\begin{aligned}P&=0.6179-0.1151=0.5028\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B adds instead of subtracting. C is only \\(P(z\\le0.3)\\). D is only \\(P(z\\le-1.2)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(P(-1.2\\le z\\le0.3)\\)",
+              "note": "Between \\(=\\) right left-area \\(-\\) left left-area; negative z via symmetry."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -14848,6 +15246,113 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q6",
+          "type": "mc",
+          "stem": "The amount of water that Eleanor uses to wash her car is normally distributed with a mean of 50 litres and a standard deviation of 4 litres. On what percentage of occasions would Eleanor expect to use between 42 litres and 46 litres of water to wash her car?",
+          "difficulty": "medium",
+          "options": [
+            "\\(13.5\\%\\)",
+            "\\(27\\%\\)",
+            "\\(34\\%\\)",
+            "\\(68\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert 42 and 46 to the number of standard deviations from the mean (\\(\\mu=50\\), \\(\\sigma=4\\)), then use the 68–95–99.7 rule.",
+          "steps": [
+            {
+              "explain": "Find how many standard deviations each value is from the mean 50. \\(\\sigma=4\\).",
+              "work": "\\(\\begin{aligned}42&=50-2(4)=\\mu-2\\sigma\\\\ 46&=50-1(4)=\\mu-\\sigma\\end{aligned}\\)"
+            },
+            {
+              "explain": "So we want the area between \\(\\mu-2\\sigma\\) and \\(\\mu-\\sigma\\) (the orange region).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"199.8\" x2=\"323.8\" y2=\"199.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,199.8 321.6,202.6 321.6,197.1\" fill=\"#1e293b\"/><line x1=\"-298.8\" y1=\"216.0\" x2=\"-298.8\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"-298.8,6.0 -296.0,12.4 -301.5,12.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"214.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"-288.8\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><polygon points=\"95.0,199.8 95.0,178.0 95.9,176.9 96.9,175.8 97.8,174.6 98.7,173.3 99.7,172.1 100.6,170.7 101.6,169.4 102.5,167.9 103.4,166.5 104.4,165.0 105.3,163.4 106.3,161.8 107.2,160.2 108.1,158.5 109.1,156.8 110.0,155.0 110.9,153.2 111.9,151.4 112.8,149.5 113.8,147.5 114.7,145.5 115.6,143.5 116.6,141.4 117.5,139.4 118.4,137.2 119.4,135.0 120.3,132.8 121.2,130.6 122.2,128.3 123.1,126.0 124.1,123.7 125.0,121.4 125.9,119.0 126.9,116.6 127.8,114.2 128.8,111.8 129.7,109.4 130.6,107.0 131.6,104.5 132.5,102.1 132.5,199.8\" fill=\"#d97706\" fill-opacity=\"0.5\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"199.8\" x2=\"323.8\" y2=\"199.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"328.0,199.8 321.6,202.6 321.6,197.1\" fill=\"#1e293b\"/><line x1=\"-298.8\" y1=\"216.0\" x2=\"-298.8\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"-298.8,6.0 -296.0,12.4 -301.5,12.4\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"214.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"-288.8\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><polyline points=\"20.0,199.8 21.5,199.8 23.0,199.8 24.5,199.8 26.0,199.7 27.5,199.7 29.0,199.7 30.5,199.7 32.0,199.7 33.5,199.6 35.0,199.6 36.5,199.6 38.0,199.5 39.5,199.5 41.0,199.4 42.5,199.3 44.0,199.3 45.5,199.2 47.0,199.1 48.5,199.0 50.0,198.9 51.5,198.7 53.0,198.6 54.5,198.4 56.0,198.3 57.5,198.0 59.0,197.8 60.5,197.6 62.0,197.3 63.5,197.0 65.0,196.6 66.5,196.3 68.0,195.9 69.5,195.4 71.0,194.9 72.5,194.4 74.0,193.8 75.5,193.1 77.0,192.4 78.5,191.6 80.0,190.8 81.5,189.9 83.0,188.9 84.5,187.9 86.0,186.7 87.5,185.5 89.0,184.2 90.5,182.8 92.0,181.3 93.5,179.7 95.0,178.0 96.5,176.2 98.0,174.3 99.5,172.3 101.0,170.2 102.5,167.9 104.0,165.6 105.5,163.1 107.0,160.5 108.5,157.8 110.0,155.0 111.5,152.1 113.0,149.1 114.5,145.9 116.0,142.7 117.5,139.4 119.0,135.9 120.5,132.4 122.0,128.8 123.5,125.1 125.0,121.4 126.5,117.6 128.0,113.8 129.5,109.9 131.0,106.0 132.5,102.1 134.0,98.2 135.5,94.3 137.0,90.4 138.5,86.6 140.0,82.8 141.5,79.1 143.0,75.5 144.5,71.9 146.0,68.5 147.5,65.2 149.0,62.1 150.5,59.0 152.0,56.2 153.5,53.5 155.0,51.1 156.5,48.8 158.0,46.7 159.5,44.9 161.0,43.2 162.5,41.9 164.0,40.7 165.5,39.8 167.0,39.2 168.5,38.8 170.0,38.7 171.5,38.8 173.0,39.2 174.5,39.8 176.0,40.7 177.5,41.9 179.0,43.2 180.5,44.9 182.0,46.7 183.5,48.8 185.0,51.1 186.5,53.5 188.0,56.2 189.5,59.0 191.0,62.1 192.5,65.2 194.0,68.5 195.5,71.9 197.0,75.5 198.5,79.1 200.0,82.8 201.5,86.6 203.0,90.4 204.5,94.3 206.0,98.2 207.5,102.1 209.0,106.0 210.5,109.9 212.0,113.8 213.5,117.6 215.0,121.4 216.5,125.1 218.0,128.8 219.5,132.4 221.0,135.9 222.5,139.4 224.0,142.7 225.5,145.9 227.0,149.1 228.5,152.1 230.0,155.0 231.5,157.8 233.0,160.5 234.5,163.1 236.0,165.6 237.5,167.9 239.0,170.2 240.5,172.3 242.0,174.3 243.5,176.2 245.0,178.0 246.5,179.7 248.0,181.3 249.5,182.8 251.0,184.2 252.5,185.5 254.0,186.7 255.5,187.9 257.0,188.9 258.5,189.9 260.0,190.8 261.5,191.6 263.0,192.4 264.5,193.1 266.0,193.8 267.5,194.4 269.0,194.9 270.5,195.4 272.0,195.9 273.5,196.3 275.0,196.6 276.5,197.0 278.0,197.3 279.5,197.6 281.0,197.8 282.5,198.0 284.0,198.3 285.5,198.4 287.0,198.6 288.5,198.7 290.0,198.9 291.5,199.0 293.0,199.1 294.5,199.2 296.0,199.3 297.5,199.3 299.0,199.4 300.5,199.5 302.0,199.5 303.5,199.6 305.0,199.6 306.5,199.6 308.0,199.7 309.5,199.7 311.0,199.7 312.5,199.7 314.0,199.7 315.5,199.8 317.0,199.8 318.5,199.8 320.0,199.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"57.5\" y1=\"196.8\" x2=\"57.5\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"57.5\" y=\"215.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">38</text><line x1=\"95.0\" y1=\"196.8\" x2=\"95.0\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"215.8\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">42</text><line x1=\"132.5\" y1=\"196.8\" x2=\"132.5\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"132.5\" y=\"215.8\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">46</text><line x1=\"170.0\" y1=\"196.8\" x2=\"170.0\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"215.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">50</text><line x1=\"207.5\" y1=\"196.8\" x2=\"207.5\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"207.5\" y=\"215.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">54</text><line x1=\"245.0\" y1=\"196.8\" x2=\"245.0\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"245.0\" y=\"215.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">58</text><line x1=\"282.5\" y1=\"196.8\" x2=\"282.5\" y2=\"202.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"282.5\" y=\"215.8\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">62</text><text x=\"108.1\" y=\"73.8\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">13.5%</text><text x=\"245.0\" y=\"54.4\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μ = 50, σ = 4</text><text x=\"95.0\" y=\"168.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μ−2σ</text><text x=\"137.2\" y=\"174.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">μ−σ</text></svg>"
+              }
+            },
+            {
+              "explain": "68% lies within \\(1\\sigma\\) and 95% within \\(2\\sigma\\) of the mean. Each side of the mean gets half of each.",
+              "work": "\\(\\begin{aligned}\\text{mean to }\\mu-\\sigma&:\\ 34\\%\\\\ \\text{mean to }\\mu-2\\sigma&:\\ 47.5\\%\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract to get the slice between them.",
+              "work": "\\(\\begin{aligned}47.5\\%-34\\%&=13.5\\%\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (27%) doubles it (both sides). C (34%) is only mean to \\(\\mu-\\sigma\\). D (68%) is within one SD on both sides.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "between 42 litres and 46 litres",
+              "note": "42 \\(=\\mu-2\\sigma\\), 46 \\(=\\mu-\\sigma\\): \\(47.5\\%-34\\%\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q27c",
+          "type": "mc",
+          "stem": "Use the following standard z-table (the entry in row \\(a\\) and column \\(.b\\) is \\(P(z\\le a.b)\\)): \\(\\begin{array}{c|cccccccccc} z&.0&.1&.2&.3&.4&.5&.6&.7&.8&.9\\\\ \\hline 0&0.5000&0.5398&0.5793&0.6179&0.6554&0.6915&0.7257&0.7580&0.7881&0.8159\\\\ 1&0.8413&0.8643&0.8849&0.9032&0.9192&0.9332&0.9452&0.9554&0.9641&0.9713\\\\ 2&0.9772&0.9821&0.9861&0.9893&0.9918&0.9938&0.9953&0.9965&0.9974&0.9981\\\\ 3&0.9987&0.9990&0.9993&0.9995&0.9997&0.9998&0.9998&0.9999&0.9999&1.0000\\end{array}\\). The birth weight of babies is known to be normally distributed. According to data which covers Australian pregnancies between 1998 and 2007, the mean \\(\\mu\\) birthweight for boys was 3632 grams with a standard deviation \\(\\sigma\\) of 430 grams. Using the table above, what is the approximate probability that a randomly selected newborn boy will weigh less than 3890 grams?",
+          "difficulty": "medium",
+          "options": [
+            "\\(0.7257\\)",
+            "\\(0.2743\\)",
+            "\\(0.6\\)",
+            "\\(0.8159\\)"
+          ],
+          "answer": 0,
+          "hint": "Standardise: \\(z=\\dfrac{x-\\mu}{\\sigma}\\), then read the left area from the table.",
+          "steps": [
+            {
+              "explain": "Convert 3890 g to a z-score.",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{3890-3632}{430}=\\dfrac{258}{430}=0.6\\end{aligned}\\)"
+            },
+            {
+              "explain": "We want \\(P(X<3890)=P(z<0.6)\\). Row 0, column .6 of the table.",
+              "work": "\\(\\begin{aligned}P(z<0.6)&=0.7257\\end{aligned}\\)"
+            },
+            {
+              "explain": "About 72.6% of newborn boys weigh less than 3890 g.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(1-0.7257\\) (the area above). C is the z-score itself. D is \\(P(z\\le0.9)\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "weigh less than 3890 grams",
+              "note": "\\(z=\\dfrac{3890-3632}{430}=0.6\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }

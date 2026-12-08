@@ -4794,6 +4794,160 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q3",
+          "type": "mc",
+          "stem": "What is the period of the function \\(f(x)=\\sin\\left(3x-\\dfrac{\\pi}{3}\\right)\\), where \\(x\\) is real?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{\\pi}{9}\\)",
+            "\\(\\dfrac{2\\pi}{3}\\)",
+            "\\(2\\pi\\)",
+            "\\(\\dfrac{\\pi}{3}\\)"
+          ],
+          "answer": 1,
+          "hint": "For \\(y=\\sin(bx+c)\\) only the number \\(b\\) multiplying \\(x\\) matters: period \\(=\\dfrac{2\\pi}{b}\\). The shift \\(-\\dfrac{\\pi}{3}\\) does not change the period.",
+          "steps": [
+            {
+              "explain": "Write \\(\\sin\\left(3x-\\dfrac{\\pi}{3}\\right)\\) as \\(\\sin(bx+c)\\): <span style=\"color:#dc2626;font-weight:700\">\\(b=3\\)</span> and \\(c=-\\dfrac{\\pi}{3}\\) (a horizontal shift only).",
+              "work": ""
+            },
+            {
+              "explain": "The period of \\(\\sin(bx)\\) is \\(\\dfrac{2\\pi}{b}\\) (the normal \\(2\\pi\\) divided by how many times faster it runs).",
+              "work": "\\(\\begin{aligned}T&=\\dfrac{2\\pi}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(x\\) must increase by \\(\\dfrac{2\\pi}{3}\\) for the angle \\(3x-\\dfrac{\\pi}{3}\\) to increase by one full turn \\(2\\pi\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A uses \\(\\dfrac{\\pi}{3\\cdot3}\\). C (\\(2\\pi\\)) is the period of plain \\(\\sin x\\). D (\\(\\dfrac{\\pi}{3}\\)) is the phase shift, not the period.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(f(x)=\\sin\\left(3x-\\dfrac{\\pi}{3}\\right)\\)",
+              "note": "Period \\(=\\dfrac{2\\pi}{b}\\) with \\(b=3\\); ignore the phase shift."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q31a",
+          "type": "mc",
+          "stem": "A particle moves along a straight line so that its displacement \\(x\\) metres to the right of a fixed point \\(O\\) is given by \\(x=12\\ln(t+2)-2t+5\\), where the time \\(t\\) is measured in seconds. What is the initial position of the particle? Give your answer in exact form.",
+          "difficulty": "easy",
+          "options": [
+            "\\(12\\ln2+5\\)",
+            "\\(12\\ln2\\)",
+            "\\(5\\)",
+            "\\(\\ln24+5\\)"
+          ],
+          "answer": 0,
+          "hint": "'Initial' means \\(t=0\\). Substitute \\(t=0\\) and keep \\(\\ln2\\) in exact form.",
+          "steps": [
+            {
+              "explain": "Initially means <span style=\"color:#d97706;font-weight:700\">\\(t=0\\)</span>.",
+              "work": "\\(\\begin{aligned}x(0)&=12\\ln(0+2)-2(0)+5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\begin{aligned}x(0)&=12\\ln2+5\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is already exact (about 13.3 m).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the +5. C forgets the \\(12\\ln2\\). D wrongly turns \\(12\\ln2\\) into \\(\\ln24\\) (actually \\(12\\ln2=\\ln2^{12}=\\ln4096\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "initial position",
+              "note": "\\(t=0\\): \\(12\\ln2+5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q31c",
+          "type": "mc",
+          "stem": "A particle moves along a straight line so that its displacement \\(x\\) metres to the right of a fixed point \\(O\\) is given by \\(x=12\\ln(t+2)-2t+5\\), where the time \\(t\\) is measured in seconds. Find the time when the particle is at rest.",
+          "difficulty": "easy",
+          "options": [
+            "\\(t=4\\) seconds",
+            "\\(t=6\\) seconds",
+            "\\(t=2\\) seconds",
+            "\\(t=0\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "At rest means velocity \\(=0\\). Solve \\(\\dfrac{12}{t+2}-2=0\\).",
+          "steps": [
+            {
+              "explain": "At rest: \\(v=0\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{12}{t+2}-2&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add 2: \\(\\dfrac{12}{t+2}=2\\). Multiply by \\((t+2)\\): \\(12=2(t+2)\\).",
+              "work": "\\(\\begin{aligned}12&=2t+4\\\\ 2t&=8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve.",
+              "work": "\\(\\begin{aligned}t&=4\\ \\text{seconds}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(v(4)=\\dfrac{12}{6}-2=0\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B comes from \\(12=2t\\). C and D are other times where \\(v\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "at rest",
+              "note": "At rest \\(\\Rightarrow v=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11817,6 +11971,52 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q31b",
+          "type": "mc",
+          "stem": "A particle moves along a straight line so that its displacement \\(x\\) metres to the right of a fixed point \\(O\\) is given by \\(x=12\\ln(t+2)-2t+5\\), where the time \\(t\\) is measured in seconds. Find the expression for the velocity of the particle at time \\(t\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(v=\\dfrac{12}{t+2}-2\\)",
+            "\\(v=12\\ln(t+2)-2\\)",
+            "\\(v=\\dfrac{12}{t+2}\\)",
+            "\\(v=\\dfrac{1}{t+2}-2\\)"
+          ],
+          "answer": 0,
+          "hint": "Velocity is the derivative of displacement. \\(\\dfrac{d}{dt}\\ln(t+2)=\\dfrac{1}{t+2}\\).",
+          "steps": [
+            {
+              "explain": "\\(v=\\dfrac{dx}{dt}\\).",
+              "work": "\\(\\begin{aligned}v&=\\dfrac{d}{dt}\\left(12\\ln(t+2)-2t+5\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate term by term: \\(12\\times\\dfrac{1}{t+2}\\), then \\(-2\\), then the constant 5 gives 0.",
+              "work": "\\(\\begin{aligned}v&=\\dfrac{12}{t+2}-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B did not differentiate the log. C lost the \\(-2t\\) term. D lost the 12.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "velocity",
+              "note": "\\(v=\\dfrac{dx}{dt}\\); \\(\\dfrac{d}{dt}\\ln(t+2)=\\dfrac{1}{t+2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14723,6 +14923,56 @@
           "meta": {
             "source": "The King's School 2022 Year 12 Mathematics Advanced Trial Examination",
             "school": "The King's School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q31d",
+          "type": "mc",
+          "stem": "A particle moves along a straight line so that its displacement \\(x\\) metres to the right of a fixed point \\(O\\) is given by \\(x=12\\ln(t+2)-2t+5\\), where the time \\(t\\) is measured in seconds. What happens to the acceleration eventually (as \\(t\\to\\infty\\))?",
+          "difficulty": "medium",
+          "options": [
+            "It approaches 0 (from below).",
+            "It increases without bound.",
+            "It approaches \\(-2\\).",
+            "It stays constant at 12."
+          ],
+          "answer": 0,
+          "hint": "Differentiate the velocity to get acceleration, then see what happens as \\(t\\) gets very large.",
+          "steps": [
+            {
+              "explain": "Acceleration \\(a=\\dfrac{dv}{dt}\\). Write \\(v=12(t+2)^{-1}-2\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&=-12(t+2)^{-2}=-\\dfrac{12}{(t+2)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "As \\(t\\to\\infty\\), \\((t+2)^{2}\\to\\infty\\) so \\(\\dfrac{12}{(t+2)^{2}}\\to0\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}&\\to0^{-}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The acceleration is always negative but gets closer and closer to 0 (the velocity levels off at \\(-2\\) m/s).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and D are not what the formula gives. C confuses acceleration with the limiting velocity \\(-2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "acceleration eventually",
+              "note": "\\(a=-\\dfrac{12}{(t+2)^{2}}\\to0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }

@@ -8393,6 +8393,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q21",
+          "type": "mc",
+          "stem": "Solve the equation \\(\\ln\\left(x^{3}-3\\right)=3\\ln x-\\ln3\\). Give your answer correct to 3 significant figures.",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=1.65\\)",
+            "\\(x=4.50\\)",
+            "\\(x=1.50\\)",
+            "\\(x=0.65\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the right side as ONE log with the log laws: \\(3\\ln x=\\ln x^{3}\\) and \\(\\ln a-\\ln b=\\ln\\dfrac{a}{b}\\). Then equal logs have equal insides.",
+          "steps": [
+            {
+              "explain": "Power law: \\(3\\ln x=\\ln x^{3}\\). Quotient law: \\(\\ln x^{3}-\\ln3=\\ln\\dfrac{x^{3}}{3}\\).",
+              "work": "\\(\\begin{aligned}\\ln\\left(x^{3}-3\\right)&=\\ln\\left(\\dfrac{x^{3}}{3}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "If \\(\\ln A=\\ln B\\) then \\(A=B\\).",
+              "work": "\\(\\begin{aligned}x^{3}-3&=\\dfrac{x^{3}}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by 3 to clear the fraction and collect the \\(x^{3}\\) terms.",
+              "work": "\\(\\begin{aligned}3x^{3}-9&=x^{3}\\\\ 2x^{3}&=9\\\\ x^{3}&=4.5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cube root.",
+              "work": "\\(\\begin{aligned}x&=\\sqrt[3]{4.5}=1.651\\approx1.65\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(x^{3}-3=1.5>0\\) and \\(x>0\\), so the logs exist. \\(\\ln1.5=0.405\\) and \\(3\\ln1.651-\\ln3=1.504-1.099=0.405\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(x^{3}\\) not \\(x\\). C and D come from arithmetic slips.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "3 significant figures",
+              "note": "\\(\\ln\\left(x^{3}-3\\right)=\\ln\\dfrac{x^{3}}{3}\\Rightarrow x^{3}=4.5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

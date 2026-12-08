@@ -11621,6 +11621,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q4",
+          "type": "mc",
+          "stem": "Which of the following is the gradient of the normal to \\(y=\\log_{2}x\\) at the point \\((8,3)\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{1}{8\\ln2}\\)",
+            "\\(-8\\ln2\\)",
+            "\\(\\dfrac{1}{8\\ln2}\\)",
+            "\\(8\\ln2\\)"
+          ],
+          "answer": 1,
+          "hint": "Differentiate \\(\\log_{2}x\\) with \\(\\dfrac{d}{dx}\\log_{a}x=\\dfrac{1}{x\\ln a}\\), find the tangent gradient at \\(x=8\\), then the NORMAL gradient is the negative reciprocal.",
+          "steps": [
+            {
+              "explain": "Derivative of a log with base 2: \\(\\dfrac{d}{dx}\\log_{2}x=\\dfrac{1}{x\\ln2}\\).",
+              "work": "\\(\\begin{aligned}y'&=\\dfrac{1}{x\\ln2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Tangent gradient at \\(x=8\\).",
+              "work": "\\(\\begin{aligned}m_{T}&=\\dfrac{1}{8\\ln2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The normal is PERPENDICULAR to the tangent, so \\(m_{N}=-\\dfrac{1}{m_{T}}\\): flip the fraction and change the sign.",
+              "work": "\\(\\begin{aligned}m_{N}&=-\\dfrac{1}{\\;\\dfrac{1}{8\\ln2}\\;}=-8\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(m_{T}\\times m_{N}=\\dfrac{1}{8\\ln2}\\times(-8\\ln2)=-1\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is the negative of the tangent gradient (not flipped). C is the tangent gradient. D forgets the minus sign.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "gradient of the normal",
+              "note": "\\(m_{N}=-\\dfrac{1}{m_{T}}\\), with \\(m_{T}=\\dfrac{1}{x\\ln2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

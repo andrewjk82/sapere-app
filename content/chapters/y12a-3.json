@@ -1569,6 +1569,227 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q7",
+          "type": "mc",
+          "stem": "What is the exact value of \\(\\displaystyle\\int_{0}^{4}\\sqrt{16-x^{2}}\\,dx\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(4\\)",
+            "\\(16\\pi\\)",
+            "\\(2\\)",
+            "\\(4\\pi\\)"
+          ],
+          "answer": 3,
+          "hint": "You can't integrate \\(\\sqrt{16-x^{2}}\\) easily, but \\(y=\\sqrt{16-x^{2}}\\) is the top half of a circle \\(x^{2}+y^{2}=16\\). Use areas of shapes.",
+          "steps": [
+            {
+              "explain": "Let \\(y=\\sqrt{16-x^{2}}\\). Square both sides: \\(y^{2}=16-x^{2}\\), so \\(x^{2}+y^{2}=16\\): a circle with centre the origin and radius <span style=\"color:#dc2626;font-weight:700\">4</span>. Since \\(y\\ge0\\), it is the upper half.",
+              "work": ""
+            },
+            {
+              "explain": "For \\(0\\le x\\le4\\), the area under the curve is <span style=\"color:#d97706;font-weight:700\">one quarter of the circle</span> (the part in the first quadrant).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"24.0\" y1=\"215.1\" x2=\"319.8\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,215.1 317.6,217.8 317.6,212.3\" fill=\"#1e293b\"/><line x1=\"55.3\" y1=\"236.0\" x2=\"55.3\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"55.3,6.0 58.0,12.4 52.6,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"230.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"65.3\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"55.3,215.1 55.3,47.5 57.4,47.5 59.5,47.5 61.5,47.6 63.6,47.6 65.7,47.7 67.8,47.8 69.9,47.9 72.0,48.0 74.1,48.2 76.1,48.3 78.2,48.5 80.3,48.7 82.4,48.9 84.5,49.2 86.6,49.4 88.7,49.7 90.7,49.9 92.8,50.2 94.9,50.6 97.0,50.9 99.1,51.2 101.2,51.6 103.3,52.0 105.3,52.4 107.4,52.8 109.5,53.3 111.6,53.7 113.7,54.2 115.8,54.7 117.9,55.2 119.9,55.8 122.0,56.3 124.1,56.9 126.2,57.5 128.3,58.1 130.4,58.7 132.5,59.4 134.5,60.1 136.6,60.8 138.7,61.5 140.8,62.2 142.9,63.0 145.0,63.8 147.1,64.6 149.1,65.4 151.2,66.3 153.3,67.2 155.4,68.1 157.5,69.0 159.6,70.0 161.7,70.9 163.7,71.9 165.8,73.0 167.9,74.0 170.0,75.1 172.1,76.2 174.2,77.4 176.3,78.6 178.3,79.8 180.4,81.0 182.5,82.3 184.6,83.6 186.7,84.9 188.8,86.3 190.9,87.7 192.9,89.2 195.0,90.7 197.1,92.2 199.2,93.8 201.3,95.4 203.4,97.1 205.5,98.8 207.5,100.5 209.6,102.4 211.7,104.2 213.8,106.2 215.9,108.2 218.0,110.2 220.1,112.3 222.1,114.5 224.2,116.8 226.3,119.2 228.4,121.6 230.5,124.1 232.6,126.8 234.7,129.6 236.7,132.4 238.8,135.5 240.9,138.7 243.0,142.0 245.1,145.6 247.2,149.4 249.3,153.5 251.3,157.9 253.4,162.7 255.5,168.1 257.6,174.3 259.7,181.7 261.8,191.4 263.9,215.1 263.9,215.1\" fill=\"#d97706\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"24.0\" y1=\"215.1\" x2=\"319.8\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"324.0,215.1 317.6,217.8 317.6,212.3\" fill=\"#1e293b\"/><line x1=\"55.3\" y1=\"236.0\" x2=\"55.3\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"55.3,6.0 58.0,12.4 52.6,12.4\" fill=\"#1e293b\"/><text x=\"324.0\" y=\"230.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"65.3\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"55.3,47.5 56.3,47.5 57.4,47.5 58.4,47.5 59.5,47.5 60.5,47.6 61.5,47.6 62.6,47.6 63.6,47.6 64.7,47.7 65.7,47.7 66.8,47.8 67.8,47.8 68.8,47.9 69.9,47.9 70.9,48.0 72.0,48.0 73.0,48.1 74.1,48.2 75.1,48.3 76.1,48.3 77.2,48.4 78.2,48.5 79.3,48.6 80.3,48.7 81.4,48.8 82.4,48.9 83.4,49.0 84.5,49.2 85.5,49.3 86.6,49.4 87.6,49.5 88.7,49.7 89.7,49.8 90.7,49.9 91.8,50.1 92.8,50.2 93.9,50.4 94.9,50.6 96.0,50.7 97.0,50.9 98.0,51.1 99.1,51.2 100.1,51.4 101.2,51.6 102.2,51.8 103.3,52.0 104.3,52.2 105.3,52.4 106.4,52.6 107.4,52.8 108.5,53.0 109.5,53.3 110.6,53.5 111.6,53.7 112.6,54.0 113.7,54.2 114.7,54.5 115.8,54.7 116.8,55.0 117.9,55.2 118.9,55.5 119.9,55.8 121.0,56.0 122.0,56.3 123.1,56.6 124.1,56.9 125.2,57.2 126.2,57.5 127.2,57.8 128.3,58.1 129.3,58.4 130.4,58.7 131.4,59.1 132.5,59.4 133.5,59.7 134.5,60.1 135.6,60.4 136.6,60.8 137.7,61.1 138.7,61.5 139.8,61.9 140.8,62.2 141.8,62.6 142.9,63.0 143.9,63.4 145.0,63.8 146.0,64.2 147.1,64.6 148.1,65.0 149.1,65.4 150.2,65.9 151.2,66.3 152.3,66.7 153.3,67.2 154.4,67.6 155.4,68.1 156.4,68.5 157.5,69.0 158.5,69.5 159.6,70.0 160.6,70.4 161.7,70.9 162.7,71.4 163.7,71.9 164.8,72.5 165.8,73.0 166.9,73.5 167.9,74.0 169.0,74.6 170.0,75.1 171.0,75.7 172.1,76.2 173.1,76.8 174.2,77.4 175.2,78.0 176.3,78.6 177.3,79.2 178.3,79.8 179.4,80.4 180.4,81.0 181.5,81.7 182.5,82.3 183.6,82.9 184.6,83.6 185.6,84.3 186.7,84.9 187.7,85.6 188.8,86.3 189.8,87.0 190.9,87.7 191.9,88.5 192.9,89.2 194.0,89.9 195.0,90.7 196.1,91.4 197.1,92.2 198.2,93.0 199.2,93.8 200.2,94.6 201.3,95.4 202.3,96.2 203.4,97.1 204.4,97.9 205.5,98.8 206.5,99.7 207.5,100.5 208.6,101.4 209.6,102.4 210.7,103.3 211.7,104.2 212.8,105.2 213.8,106.2 214.8,107.2 215.9,108.2 216.9,109.2 218.0,110.2 219.0,111.3 220.1,112.3 221.1,113.4 222.1,114.5 223.2,115.7 224.2,116.8 225.3,118.0 226.3,119.2 227.4,120.4 228.4,121.6 229.4,122.9 230.5,124.1 231.5,125.5 232.6,126.8 233.6,128.2 234.7,129.6 235.7,131.0 236.7,132.4 237.8,133.9 238.8,135.5 239.9,137.0 240.9,138.7 242.0,140.3 243.0,142.0 244.0,143.8 245.1,145.6 246.1,147.5 247.2,149.4 248.2,151.4 249.3,153.5 250.3,155.6 251.3,157.9 252.4,160.3 253.4,162.7 254.5,165.4 255.5,168.1 256.6,171.1 257.6,174.3 258.6,177.8 259.7,181.7 260.7,186.1 261.8,191.4 262.8,198.3 263.9,215.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"55.3\" y1=\"215.1\" x2=\"263.9\" y2=\"215.1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"138.7\" y=\"148.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">quarter of a circle</text><text x=\"138.7\" y=\"164.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">radius 4: ¼πr² = 4π</text><line x1=\"263.9\" y1=\"212.1\" x2=\"263.9\" y2=\"218.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"263.9\" y=\"230.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"52.3\" y1=\"47.5\" x2=\"58.3\" y2=\"47.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"48.3\" y=\"51.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"310.8\" y=\"164.8\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = √(16 − x²)</text></svg>"
+              }
+            },
+            {
+              "explain": "Area of the whole circle: \\(\\pi r^{2}=16\\pi\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{\\text{circle}}&=\\pi(4)^{2}=16\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take one quarter.",
+              "work": "\\(\\begin{aligned}\\int_{0}^{4}\\sqrt{16-x^{2}}\\,dx&=\\dfrac{1}{4}\\times16\\pi=4\\pi\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(16\\pi\\)) is the whole circle. A and C are not areas of a circle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\sqrt{16-x^{2}}",
+              "note": "Semicircle radius 4; from 0 to 4 is a QUARTER circle: \\(\\dfrac{1}{4}\\pi r^{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q10",
+          "type": "mc",
+          "stem": "By using the graph above, which value of \\(k\\) satisfies \\(\\displaystyle\\int_{-6}^{k}f(x)\\,dx=0\\)? The graph of \\(y=f(x)\\) is a straight line from \\((-6,5)\\) to \\((2,0)\\), then a straight line to \\((4,-2)\\), then the horizontal line \\(y=-2\\) to \\((k,-2)\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"14.0\" y1=\"161.1\" x2=\"329.8\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,161.1 327.6,163.8 327.6,158.3\" fill=\"#1e293b\"/><line x1=\"122.5\" y1=\"248.0\" x2=\"122.5\" y2=\"8.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.5,4.0 125.2,10.4 119.8,10.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"176.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"132.5\" y=\"6.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"14.0\" y1=\"161.1\" x2=\"329.8\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,161.1 327.6,163.8 327.6,158.3\" fill=\"#1e293b\"/><line x1=\"122.5\" y1=\"248.0\" x2=\"122.5\" y2=\"8.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.5,4.0 125.2,10.4 119.8,10.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"176.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"132.5\" y=\"6.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"41.1,36.8 149.7,161.1 176.8,210.7 298.9,210.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"41.1\" y1=\"161.1\" x2=\"41.1\" y2=\"36.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"176.8\" y1=\"161.1\" x2=\"176.8\" y2=\"210.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"298.9\" y1=\"161.1\" x2=\"298.9\" y2=\"210.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"41.1\" cy=\"36.8\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"149.7\" cy=\"161.1\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"176.8\" cy=\"210.7\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"298.9\" cy=\"210.7\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"37.1\" y=\"32.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−6, 5)</text><text x=\"155.7\" y=\"152.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text><text x=\"173.8\" y=\"226.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −2)</text><text x=\"298.9\" y=\"226.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(k, −2)</text><line x1=\"41.1\" y1=\"158.1\" x2=\"41.1\" y2=\"164.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"41.1\" y=\"176.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><text x=\"302.9\" y=\"156.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text></svg>"
+          },
+          "options": [
+            "\\(6\\)",
+            "\\(13\\)",
+            "\\(11\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "A definite integral is the SIGNED area: area above the \\(x\\)-axis counts \\(+\\), below counts \\(-\\). Find the positive area first, then see how far the negative area must go to cancel it.",
+          "steps": [
+            {
+              "explain": "Area above the axis from \\(-6\\) to \\(2\\): a triangle with base \\(2-(-6)=8\\) and height 5.",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{1}&=\\dfrac{1}{2}(8)(5)=+20\\end{aligned}\\)"
+            },
+            {
+              "explain": "Area below the axis from \\(2\\) to \\(4\\): a triangle with base 2 and height 2, which counts NEGATIVE.",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{2}&=-\\dfrac{1}{2}(2)(2)=-2\\end{aligned}\\)"
+            },
+            {
+              "explain": "So far the signed area is \\(20-2=18\\). From \\(x=4\\) to \\(x=k\\) the graph is the rectangle at \\(y=-2\\) with width \\(k-4\\) and signed area \\(-2(k-4)\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"14.0\" y1=\"161.1\" x2=\"329.8\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,161.1 327.6,163.8 327.6,158.3\" fill=\"#1e293b\"/><line x1=\"122.5\" y1=\"248.0\" x2=\"122.5\" y2=\"8.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.5,4.0 125.2,10.4 119.8,10.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"176.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"132.5\" y=\"6.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"14.0\" y1=\"161.1\" x2=\"329.8\" y2=\"161.1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"334.0,161.1 327.6,163.8 327.6,158.3\" fill=\"#1e293b\"/><line x1=\"122.5\" y1=\"248.0\" x2=\"122.5\" y2=\"8.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"122.5,4.0 125.2,10.4 119.8,10.4\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"176.1\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"132.5\" y=\"6.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"41.1,161.1 41.1,36.8 149.7,161.1\" fill=\"#047857\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><polygon points=\"149.7,161.1 176.8,210.7 176.8,161.1\" fill=\"#dc2626\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><polygon points=\"176.8,161.1 176.8,210.7 298.9,210.7 298.9,161.1\" fill=\"#d97706\" fill-opacity=\"0.35\" stroke=\"none\" stroke-width=\"1.5\"/><polyline points=\"41.1,36.8 149.7,161.1 176.8,210.7 298.9,210.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"41.1\" y1=\"161.1\" x2=\"41.1\" y2=\"36.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"176.8\" y1=\"161.1\" x2=\"176.8\" y2=\"210.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"298.9\" y1=\"161.1\" x2=\"298.9\" y2=\"210.7\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"41.1\" cy=\"36.8\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"149.7\" cy=\"161.1\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"176.8\" cy=\"210.7\" r=\"3.8\" fill=\"#1e293b\"/><circle cx=\"298.9\" cy=\"210.7\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"37.1\" y=\"32.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−6, 5)</text><text x=\"155.7\" y=\"152.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text><text x=\"173.8\" y=\"226.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, −2)</text><text x=\"298.9\" y=\"226.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(k, −2)</text><line x1=\"41.1\" y1=\"158.1\" x2=\"41.1\" y2=\"164.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"41.1\" y=\"176.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><text x=\"302.9\" y=\"156.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"81.8\" y=\"131.2\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">+20</text><text x=\"168.6\" y=\"176.4\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"237.8\" y=\"185.9\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2(k − 4) = −18</text></svg>"
+              }
+            },
+            {
+              "explain": "We need the total to be 0, so the rectangle must cancel the 18.",
+              "work": "\\(\\begin{aligned}20-2-2(k-4)&=0\\\\ 18&=2(k-4)\\\\ k-4&=9\\ \\Rightarrow\\ k=13\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A, C and D come from forgetting the \\(-2\\) triangle or the width \\(k-4\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(\\displaystyle\\int_{-6}^{k}f(x)\\,dx=0\\)",
+              "note": "Signed areas: \\(+20-2-2(k-4)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q13",
+          "type": "mc",
+          "stem": "If \\(\\displaystyle\\int_{1}^{5}h(x)\\,dx=6\\), what is the value of \\(\\displaystyle\\int_{1}^{5}\\left(h(x)+2\\right)dx\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(8\\)",
+            "\\(14\\)",
+            "\\(16\\)",
+            "\\(12\\)"
+          ],
+          "answer": 1,
+          "hint": "Split the integral into \\(\\int h(x)\\,dx\\) plus \\(\\int2\\,dx\\). The integral of the constant 2 is \\(2\\times\\) (the width of the interval).",
+          "steps": [
+            {
+              "explain": "Split the integral of a sum into two integrals.",
+              "work": "\\(\\begin{aligned}\\int_{1}^{5}\\left(h(x)+2\\right)dx&=\\int_{1}^{5}h(x)\\,dx+\\int_{1}^{5}2\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "First integral: given as <span style=\"color:#2563eb;font-weight:700\">6</span>.",
+              "work": "\\(\\begin{aligned}\\int_{1}^{5}h(x)\\,dx&=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second integral: \\(\\displaystyle\\int_{1}^{5}2\\,dx=\\left[2x\\right]_{1}^{5}=10-2=8\\). The width of the interval is \\(5-1=4\\), and \\(2\\times4=8\\).",
+              "work": "\\(\\begin{aligned}\\int_{1}^{5}2\\,dx&=2(5)-2(1)=8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add.",
+              "work": "\\(\\begin{aligned}6+8&=14\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (8) is only the constant part. C (16) uses 2 × 5 + 6. D (12) adds only 2 × 3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "h(x)+2",
+              "note": "Add \\(2\\times\\) width: \\(6+2(5-1)=14\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q29b",
+          "type": "mc",
+          "stem": "Hence, evaluate \\(\\displaystyle\\int_{e}^{e^{2}}\\dfrac{2-\\ln x}{x^{2}}\\,dx\\). (Use \\(\\dfrac{d}{dx}\\left(\\dfrac{\\ln x}{x}\\right)=\\dfrac{1-\\ln x}{x^{2}}\\).)",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{e^{2}}\\)",
+            "\\(\\dfrac{1}{e}\\)",
+            "\\(\\dfrac{2}{e^{2}}\\)",
+            "\\(0\\)"
+          ],
+          "answer": 0,
+          "hint": "Split \\(2-\\ln x=(1-\\ln x)+1\\). The first part is exactly the derivative from (a); the second part is \\(\\dfrac{1}{x^{2}}\\).",
+          "steps": [
+            {
+              "explain": "Rewrite the numerator so the part from (a) appears.",
+              "work": "\\(\\begin{aligned}\\dfrac{2-\\ln x}{x^{2}}&=\\dfrac{1-\\ln x}{x^{2}}+\\dfrac{1}{x^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Antiderivatives: \\(\\displaystyle\\int\\dfrac{1-\\ln x}{x^{2}}dx=\\dfrac{\\ln x}{x}\\) (from (a)) and \\(\\displaystyle\\int x^{-2}dx=-\\dfrac{1}{x}\\).",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{2-\\ln x}{x^{2}}dx&=\\dfrac{\\ln x}{x}-\\dfrac{1}{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits: at \\(e^{2}\\): \\(\\dfrac{2}{e^{2}}-\\dfrac{1}{e^{2}}=\\dfrac{1}{e^{2}}\\). At \\(e\\): \\(\\dfrac{1}{e}-\\dfrac{1}{e}=0\\).",
+              "work": "\\(\\begin{aligned}\\left[\\dfrac{\\ln x-1}{x}\\right]_{e}^{e^{2}}&=\\dfrac{1}{e^{2}}-0=\\dfrac{1}{e^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C come from wrong limits; D forgets the second term.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence, evaluate",
+              "note": "\\(2-\\ln x=(1-\\ln x)+1\\); integrate each."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -8796,6 +9017,116 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q20a",
+          "type": "review",
+          "stem": "The diagram shows a sector \\(OXY\\) of a circle with centre \\(O\\) and radius 9.5 cm. The sector angle is \\(53^{\\circ}\\). \\(A\\) lies on \\(OX\\), \\(B\\) lies on \\(OY\\) and \\(OA=OB\\). Show that the area of the sector is 41.7 cm\\(^2\\), correct to 1 decimal place.",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 248\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"170.0\" y1=\"22.0\" x2=\"87.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"22.0\" x2=\"252.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M87.5,187.6 A185,185 0 0 0 252.5,187.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"118.7\" y1=\"124.8\" x2=\"221.3\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"15.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"79.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"260.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"110.7\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"229.3\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M187.0,-12.0 A38,38 0 0 0 153.0,-12.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"80.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><text x=\"266.5\" y=\"104.8\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.5 cm</text></svg>"
+          },
+          "answer": "\\(A=\\dfrac{1}{2}r^{2}\\theta=\\dfrac{1}{2}(9.5)^{2}\\left(53\\times\\dfrac{\\pi}{180}\\right)=\\dfrac{1}{2}(90.25)(0.9250)=41.7\\ \\text{cm}^{2}\\).",
+          "hint": "Sector area is \\(\\dfrac{1}{2}r^{2}\\theta\\) with \\(\\theta\\) in RADIANS. Convert 53° first.",
+          "steps": [
+            {
+              "explain": "Formula for the area of a sector (angle in radians): \\(A=\\dfrac{1}{2}r^{2}\\theta\\). Here \\(r=9.5\\) (orange).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 248\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M170,22 L87.5,187.6 A185,185 0 0 0 252.5,187.6 Z\" fill=\"#d97706\" fill-opacity=\"0.18\"/><polygon points=\"170.0,22.0 118.7,124.8 221.3,124.8\" fill=\"#047857\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"22.0\" x2=\"87.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"22.0\" x2=\"252.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M87.5,187.6 A185,185 0 0 0 252.5,187.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"118.7\" y1=\"124.8\" x2=\"221.3\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"15.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"79.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"260.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"110.7\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"229.3\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M187.0,-12.0 A38,38 0 0 0 153.0,-12.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"80.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><text x=\"266.5\" y=\"104.8\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.5 cm</text><text x=\"134.0\" y=\"85.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OA = OB = x</text><text x=\"170.0\" y=\"236.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area OAB = ⅓ × area OXY</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the angle: multiply degrees by \\(\\dfrac{\\pi}{180}\\).",
+              "work": "\\(\\begin{aligned}\\theta&=53\\times\\dfrac{\\pi}{180}=0.9250\\ \\text{rad}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=\\dfrac{1}{2}(9.5)^{2}(0.9250)\\\\ &=\\dfrac{1}{2}(90.25)(0.9250)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Calculate and round to 1 decimal place.",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=41.74\\ldots\\approx41.7\\ \\text{cm}^{2}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "area of the sector",
+              "note": "\\(\\dfrac{1}{2}r^{2}\\theta\\) with \\(\\theta=53\\times\\dfrac{\\pi}{180}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q20b",
+          "type": "mc",
+          "stem": "The diagram shows a sector \\(OXY\\) of a circle with centre \\(O\\) and radius 9.5 cm. The sector angle is \\(53^{\\circ}\\). \\(A\\) lies on \\(OX\\), \\(B\\) lies on \\(OY\\) and \\(OA=OB\\). The area of triangle \\(OAB\\) is \\(\\dfrac{1}{3}\\) of the area of sector \\(OXY\\). Calculate \\(OA\\), correct to 1 decimal place.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 248\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"170.0\" y1=\"22.0\" x2=\"87.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"22.0\" x2=\"252.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M87.5,187.6 A185,185 0 0 0 252.5,187.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"118.7\" y1=\"124.8\" x2=\"221.3\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"15.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"79.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"260.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"110.7\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"229.3\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M187.0,-12.0 A38,38 0 0 0 153.0,-12.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"80.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><text x=\"266.5\" y=\"104.8\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.5 cm</text></svg>"
+          },
+          "options": [
+            "\\(5.9\\) cm",
+            "\\(3.4\\) cm",
+            "\\(7.8\\) cm",
+            "\\(17.4\\) cm"
+          ],
+          "answer": 0,
+          "hint": "Area of triangle \\(OAB=\\dfrac{1}{2}(OA)(OB)\\sin53^{\\circ}=\\dfrac{1}{2}x^{2}\\sin53^{\\circ}\\) (since \\(OA=OB=x\\)). Set it equal to \\(\\dfrac{1}{3}\\times41.7\\).",
+          "steps": [
+            {
+              "explain": "Let \\(OA=OB=x\\). Triangle \\(OAB\\) has two sides \\(x\\) enclosed by the angle \\(53^{\\circ}\\), so use \\(A=\\dfrac{1}{2}ab\\sin C\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{OAB}&=\\dfrac{1}{2}x^{2}\\sin53^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 248\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M170,22 L87.5,187.6 A185,185 0 0 0 252.5,187.6 Z\" fill=\"#d97706\" fill-opacity=\"0.18\"/><polygon points=\"170.0,22.0 118.7,124.8 221.3,124.8\" fill=\"#047857\" fill-opacity=\"0.4\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"22.0\" x2=\"87.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"22.0\" x2=\"252.5\" y2=\"187.6\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M87.5,187.6 A185,185 0 0 0 252.5,187.6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"118.7\" y1=\"124.8\" x2=\"221.3\" y2=\"124.8\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"15.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"79.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">X</text><text x=\"260.5\" y=\"191.6\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Y</text><text x=\"110.7\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"229.3\" y=\"120.8\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><path d=\"M187.0,-12.0 A38,38 0 0 0 153.0,-12.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"80.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">53°</text><text x=\"266.5\" y=\"104.8\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">9.5 cm</text><text x=\"134.0\" y=\"85.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">OA = OB = x</text><text x=\"170.0\" y=\"236.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area OAB = ⅓ × area OXY</text></svg>"
+              }
+            },
+            {
+              "explain": "Area of the sector from (a) is 41.74. One third of that is the triangle.",
+              "work": "\\(\\begin{aligned}\\mathit{A}_{OAB}&=\\dfrac{1}{3}(41.74)=13.91\\end{aligned}\\)"
+            },
+            {
+              "explain": "Equate the two expressions for the triangle area.",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{2}x^{2}\\sin53^{\\circ}&=13.91\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange: \\(x^{2}=\\dfrac{2\\times13.91}{\\sin53^{\\circ}}=\\dfrac{27.83}{0.7986}=34.84\\).",
+              "work": "\\(\\begin{aligned}x^{2}&=34.84\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square root (length is positive).",
+              "work": "\\(\\begin{aligned}x&=\\sqrt{34.84}=5.90\\approx5.9\\ \\text{cm}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the area ÷ something wrong; C forgets the \\(\\dfrac{1}{2}\\); D uses the whole sector area.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Calculate \\(OA\\)",
+              "note": "\\(\\dfrac{1}{2}x^{2}\\sin53^{\\circ}=\\dfrac{1}{3}(41.7)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11116,6 +11447,56 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q18a",
+          "type": "review",
+          "stem": "A factory located next to a lake has recently been shut down due to concerns about chemical run off. A bird's eye view of the lake is given in the diagram below (depths across the lake 45 m, 80 m, 90 m, 60 m and 55 m, equally spaced 25 m apart). The concentration of chemicals is given by \\(C=1.5-0.4e^{kt}\\), where \\(C\\) is in kg/m\\(^3\\) and \\(t\\) is the number of years after the clean-up effort has started. The initial weight of chemical run off in the lake is 38500 kg, and the average depth of the lake is 5 m. Use the trapezoidal rule, with five function values, to show that the initial concentration of chemical run off can be estimated as 1.1 kg/m\\(^3\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M12.0,120.0 C16.3,115.7 24.3,101.8 38.0,94.1 C51.7,86.5 75.3,78.3 94.0,74.0 C112.7,69.7 131.3,66.3 150.0,68.2 C168.7,70.2 187.3,82.1 206.0,85.5 C224.7,88.9 242.7,83.6 262.0,88.4 C281.3,93.1 322.0,103.5 322.0,114.0 C322.0,124.5 281.3,144.9 262.0,151.6 C242.7,158.4 224.7,151.1 206.0,154.5 C187.3,157.9 168.7,169.8 150.0,171.8 C131.3,173.7 112.7,170.3 94.0,166.0 C75.3,161.7 51.7,153.5 38.0,145.9 C24.3,138.2 12.0,128.6 12.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"38.0\" y1=\"96.1\" x2=\"38.0\" y2=\"140.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"38.0,143.9 35.7,138.3 40.3,138.3\" fill=\"#1e293b\"/><line x1=\"38.0\" y1=\"143.9\" x2=\"38.0\" y2=\"99.7\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"38.0,96.1 40.3,101.7 35.7,101.7\" fill=\"#1e293b\"/><text x=\"41.0\" y=\"123.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45 m</text><line x1=\"94.0\" y1=\"76.0\" x2=\"94.0\" y2=\"160.4\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"94.0,164.0 91.7,158.5 96.3,158.5\" fill=\"#1e293b\"/><line x1=\"94.0\" y1=\"164.0\" x2=\"94.0\" y2=\"79.6\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"94.0,76.0 96.3,81.5 91.7,81.5\" fill=\"#1e293b\"/><text x=\"97.0\" y=\"123.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80 m</text><line x1=\"150.0\" y1=\"70.2\" x2=\"150.0\" y2=\"166.2\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"150.0,169.8 147.7,164.2 152.3,164.2\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"169.8\" x2=\"150.0\" y2=\"73.8\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"150.0,70.2 152.3,75.8 147.7,75.8\" fill=\"#1e293b\"/><text x=\"153.0\" y=\"123.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><line x1=\"206.0\" y1=\"87.5\" x2=\"206.0\" y2=\"148.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"206.0,152.5 203.7,147.0 208.3,147.0\" fill=\"#1e293b\"/><line x1=\"206.0\" y1=\"152.5\" x2=\"206.0\" y2=\"91.1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"206.0,87.5 208.3,93.0 203.7,93.0\" fill=\"#1e293b\"/><text x=\"209.0\" y=\"123.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 m</text><line x1=\"262.0\" y1=\"90.4\" x2=\"262.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"262.0,149.6 259.7,144.1 264.3,144.1\" fill=\"#1e293b\"/><line x1=\"262.0\" y1=\"149.6\" x2=\"262.0\" y2=\"94.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"262.0,90.4 264.3,95.9 259.7,95.9\" fill=\"#1e293b\"/><text x=\"258.0\" y=\"123.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55 m</text><line x1=\"41.0\" y1=\"200.0\" x2=\"87.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"91.0,200.0 85.5,202.3 85.5,197.7\" fill=\"#1e293b\"/><line x1=\"91.0\" y1=\"200.0\" x2=\"44.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"41.0,200.0 46.5,197.7 46.5,202.3\" fill=\"#1e293b\"/><text x=\"66.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><line x1=\"97.0\" y1=\"200.0\" x2=\"143.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"147.0,200.0 141.5,202.3 141.5,197.7\" fill=\"#1e293b\"/><line x1=\"147.0\" y1=\"200.0\" x2=\"100.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"97.0,200.0 102.5,197.7 102.5,202.3\" fill=\"#1e293b\"/><text x=\"122.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><line x1=\"153.0\" y1=\"200.0\" x2=\"199.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"203.0,200.0 197.5,202.3 197.5,197.7\" fill=\"#1e293b\"/><line x1=\"203.0\" y1=\"200.0\" x2=\"156.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"153.0,200.0 158.5,197.7 158.5,202.3\" fill=\"#1e293b\"/><text x=\"178.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><line x1=\"209.0\" y1=\"200.0\" x2=\"255.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"259.0,200.0 253.5,202.3 253.5,197.7\" fill=\"#1e293b\"/><line x1=\"259.0\" y1=\"200.0\" x2=\"212.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"209.0,200.0 214.5,197.7 214.5,202.3\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><text x=\"300.0\" y=\"40.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "answer": "Trapezoidal rule with \\(h=25\\): area \\(\\approx12.5\\times560=7000\\ \\text{m}^{2}\\); volume \\(=7000\\times5=35\\,000\\ \\text{m}^{3}\\); concentration \\(=\\dfrac{38\\,500}{35\\,000}=1.1\\ \\text{kg per m}^{3}\\).",
+          "hint": "Find the AREA of the lake with the trapezoidal rule (5 values, width \\(h=25\\)), then volume \\(=\\) area \\(\\times\\) depth, then concentration \\(=\\dfrac{\\text{mass}}{\\text{volume}}\\).",
+          "steps": [
+            {
+              "explain": "The five measurements across the lake are the function values: <span style=\"color:#dc2626;font-weight:700\">45, 80, 90, 60, 55</span> m, with strip width \\(h=25\\) m (4 strips).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"38.0,94.1 94.0,74.0 94.0,166.0 38.0,145.9\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"1.5\"/><polygon points=\"94.0,74.0 150.0,68.2 150.0,171.8 94.0,166.0\" fill=\"#047857\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"1.5\"/><polygon points=\"150.0,68.2 206.0,85.5 206.0,154.5 150.0,171.8\" fill=\"#2563eb\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"1.5\"/><polygon points=\"206.0,85.5 262.0,88.4 262.0,151.6 206.0,154.5\" fill=\"#047857\" fill-opacity=\"0.18\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M12.0,120.0 C16.3,115.7 24.3,101.8 38.0,94.1 C51.7,86.5 75.3,78.3 94.0,74.0 C112.7,69.7 131.3,66.3 150.0,68.2 C168.7,70.2 187.3,82.1 206.0,85.5 C224.7,88.9 242.7,83.6 262.0,88.4 C281.3,93.1 322.0,103.5 322.0,114.0 C322.0,124.5 281.3,144.9 262.0,151.6 C242.7,158.4 224.7,151.1 206.0,154.5 C187.3,157.9 168.7,169.8 150.0,171.8 C131.3,173.7 112.7,170.3 94.0,166.0 C75.3,161.7 51.7,153.5 38.0,145.9 C24.3,138.2 12.0,128.6 12.0,120.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"38.0\" y1=\"96.1\" x2=\"38.0\" y2=\"140.3\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"38.0,143.9 35.7,138.3 40.3,138.3\" fill=\"#dc2626\"/><line x1=\"38.0\" y1=\"143.9\" x2=\"38.0\" y2=\"99.7\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"38.0,96.1 40.3,101.7 35.7,101.7\" fill=\"#dc2626\"/><text x=\"41.0\" y=\"123.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">45 m</text><line x1=\"94.0\" y1=\"76.0\" x2=\"94.0\" y2=\"160.4\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"94.0,164.0 91.7,158.5 96.3,158.5\" fill=\"#dc2626\"/><line x1=\"94.0\" y1=\"164.0\" x2=\"94.0\" y2=\"79.6\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"94.0,76.0 96.3,81.5 91.7,81.5\" fill=\"#dc2626\"/><text x=\"97.0\" y=\"123.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">80 m</text><line x1=\"150.0\" y1=\"70.2\" x2=\"150.0\" y2=\"166.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"150.0,169.8 147.7,164.2 152.3,164.2\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"169.8\" x2=\"150.0\" y2=\"73.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"150.0,70.2 152.3,75.8 147.7,75.8\" fill=\"#dc2626\"/><text x=\"153.0\" y=\"123.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">90 m</text><line x1=\"206.0\" y1=\"87.5\" x2=\"206.0\" y2=\"148.9\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"206.0,152.5 203.7,147.0 208.3,147.0\" fill=\"#dc2626\"/><line x1=\"206.0\" y1=\"152.5\" x2=\"206.0\" y2=\"91.1\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"206.0,87.5 208.3,93.0 203.7,93.0\" fill=\"#dc2626\"/><text x=\"209.0\" y=\"123.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">60 m</text><line x1=\"262.0\" y1=\"90.4\" x2=\"262.0\" y2=\"146.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"262.0,149.6 259.7,144.1 264.3,144.1\" fill=\"#dc2626\"/><line x1=\"262.0\" y1=\"149.6\" x2=\"262.0\" y2=\"94.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"262.0,90.4 264.3,95.9 259.7,95.9\" fill=\"#dc2626\"/><text x=\"258.0\" y=\"123.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">55 m</text><line x1=\"41.0\" y1=\"200.0\" x2=\"87.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"91.0,200.0 85.5,202.3 85.5,197.7\" fill=\"#1e293b\"/><line x1=\"91.0\" y1=\"200.0\" x2=\"44.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"41.0,200.0 46.5,197.7 46.5,202.3\" fill=\"#1e293b\"/><text x=\"66.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><line x1=\"97.0\" y1=\"200.0\" x2=\"143.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"147.0,200.0 141.5,202.3 141.5,197.7\" fill=\"#1e293b\"/><line x1=\"147.0\" y1=\"200.0\" x2=\"100.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"97.0,200.0 102.5,197.7 102.5,202.3\" fill=\"#1e293b\"/><text x=\"122.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><line x1=\"153.0\" y1=\"200.0\" x2=\"199.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"203.0,200.0 197.5,202.3 197.5,197.7\" fill=\"#1e293b\"/><line x1=\"203.0\" y1=\"200.0\" x2=\"156.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"153.0,200.0 158.5,197.7 158.5,202.3\" fill=\"#1e293b\"/><text x=\"178.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><line x1=\"209.0\" y1=\"200.0\" x2=\"255.4\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"259.0,200.0 253.5,202.3 253.5,197.7\" fill=\"#1e293b\"/><line x1=\"259.0\" y1=\"200.0\" x2=\"212.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"209.0,200.0 214.5,197.7 214.5,202.3\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"218.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">25 m</text><text x=\"38.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y₀</text><text x=\"94.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y₁</text><text x=\"150.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y₂</text><text x=\"206.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y₃</text><text x=\"262.0\" y=\"16.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y₄</text></svg>"
+              }
+            },
+            {
+              "explain": "Trapezoidal rule: \\(A\\approx\\dfrac{h}{2}\\left[y_{0}+2\\left(y_{1}+y_{2}+y_{3}\\right)+y_{4}\\right]\\) (ends once, middle values twice).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&\\approx\\dfrac{25}{2}\\left[45+2(80+90+60)+55\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add: \\(80+90+60=230\\), doubled \\(460\\); \\(45+460+55=560\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&\\approx12.5\\times560=7000\\ \\text{m}^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Volume of the lake \\(=\\) area \\(\\times\\) average depth.",
+              "work": "\\(\\begin{aligned}V&=7000\\times5=35\\,000\\ \\text{m}^{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Concentration \\(=\\dfrac{\\text{mass}}{\\text{volume}}\\).",
+              "work": "\\(\\begin{aligned}C&=\\dfrac{38\\,500}{35\\,000}=1.1\\ \\text{kg per m}^{3}\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "trapezoidal rule, with five function values",
+              "note": "\\(\\dfrac{25}{2}[45+2(230)+55]=7000\\); volume \\(\\times5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }

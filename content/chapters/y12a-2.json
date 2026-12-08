@@ -3207,6 +3207,59 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q28c",
+          "type": "mc",
+          "stem": "Consider the curve \\(y=4x^{2}-2x^{3}\\). For what interval is the curve increasing?",
+          "difficulty": "easy",
+          "options": [
+            "\\(0<x<\\dfrac{4}{3}\\)",
+            "\\(x<0\\) or \\(x>\\dfrac{4}{3}\\)",
+            "\\(0<x<\\dfrac{2}{3}\\)",
+            "\\(x>0\\)"
+          ],
+          "answer": 0,
+          "hint": "The curve is increasing where \\(y'>0\\). Between the two stationary points, test a value.",
+          "steps": [
+            {
+              "explain": "\\(y'=2x(4-3x)\\) is a downward parabola with zeros at \\(0\\) and \\(\\dfrac{4}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Test \\(x=1\\): \\(y'=2(1)(1)=2>0\\). Test \\(x=-1\\): \\(y'=2(-1)(7)=-14<0\\). Test \\(x=2\\): \\(y'=4(-2)=-8<0\\).",
+              "work": "\\(\\begin{aligned}y'>0&\\iff 0<x<\\dfrac{4}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The curve is increasing for \\(0<x<\\dfrac{4}{3}\\) (from the minimum to the maximum).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"72.8,87.8 73.4,91.2 74.0,94.6 74.6,97.8 75.3,101.0 75.9,104.2 76.5,107.2 77.1,110.2 77.7,113.1 78.3,116.0 78.9,118.7 79.6,121.4 80.2,124.1 80.8,126.6 81.4,129.1 82.0,131.6 82.6,133.9 83.2,136.2 83.9,138.5 84.5,140.7 85.1,142.8 85.7,144.8 86.3,146.8 86.9,148.7 87.5,150.6 88.1,152.4 88.8,154.1 89.4,155.8 90.0,157.4 90.6,158.9 91.2,160.4 91.8,161.9 92.4,163.3 93.1,164.6 93.7,165.9 94.3,167.1 94.9,168.3 95.5,169.4 96.1,170.4 96.7,171.5 97.4,172.4 98.0,173.3 98.6,174.2 99.2,175.0 99.8,175.7 100.4,176.4 101.0,177.1 101.7,177.7 102.3,178.3 102.9,178.8 103.5,179.2 104.1,179.7 104.7,180.0 105.3,180.4 106.0,180.7 106.6,180.9 107.2,181.1 107.8,181.3 108.4,181.4 109.0,181.5 109.6,181.5 110.3,181.5 110.9,181.5 111.5,181.4 112.1,181.3 112.7,181.2 113.3,181.0 113.9,180.8 114.6,180.5 115.2,180.2 115.8,179.9 116.4,179.5 117.0,179.1 117.6,178.7 118.2,178.3 118.8,177.8 119.5,177.3 120.1,176.7 120.7,176.2 121.3,175.6 121.9,174.9 122.5,174.3 123.1,173.6 123.8,172.9 124.4,172.1 125.0,171.4 125.6,170.6 126.2,169.8 126.8,168.9 127.4,168.1 128.1,167.2 128.7,166.3 129.3,165.4 129.9,164.5 130.5,163.5 131.1,162.5 131.7,161.5 132.4,160.5 133.0,159.5 133.6,158.4 134.2,157.4 134.8,156.3 135.4,155.2 136.0,154.1 136.7,153.0 137.3,151.8 137.9,150.7 138.5,149.5 139.1,148.3 139.7,147.2 140.3,146.0 141.0,144.8 141.6,143.6 142.2,142.3 142.8,141.1 143.4,139.9 144.0,138.7 144.6,137.4 145.3,136.2 145.9,134.9 146.5,133.6 147.1,132.4 147.7,131.1 148.3,129.9 148.9,128.6 149.6,127.3 150.2,126.0 150.8,124.8 151.4,123.5 152.0,122.2 152.6,121.0 153.2,119.7 153.8,118.4 154.5,117.2 155.1,115.9 155.7,114.7 156.3,113.5 156.9,112.2 157.5,111.0 158.1,109.8 158.8,108.6 159.4,107.3 160.0,106.2 160.6,105.0 161.2,103.8 161.8,102.6 162.4,101.5 163.1,100.3 163.7,99.2 164.3,98.1 164.9,97.0 165.5,95.9 166.1,94.8 166.7,93.8 167.4,92.7 168.0,91.7 168.6,90.7 169.2,89.7 169.8,88.8 170.4,87.8 171.0,86.9 171.7,86.0 172.3,85.1 172.9,84.2 173.5,83.4 174.1,82.6 174.7,81.8 175.3,81.0 176.0,80.2 176.6,79.5 177.2,78.8 177.8,78.1 178.4,77.5 179.0,76.9 179.6,76.3 180.2,75.7 180.9,75.2 181.5,74.7 182.1,74.2 182.7,73.8 183.3,73.4 183.9,73.0 184.5,72.7 185.2,72.4 185.8,72.1 186.4,71.9 187.0,71.7 187.6,71.5 188.2,71.4 188.8,71.3 189.5,71.2 190.1,71.2 190.7,71.2 191.3,71.3 191.9,71.4 192.5,71.6 193.1,71.7 193.8,72.0 194.4,72.2 195.0,72.6 195.6,72.9 196.2,73.3 196.8,73.8 197.4,74.3 198.1,74.8 198.7,75.4 199.3,76.0 199.9,76.7 200.5,77.4 201.1,78.2 201.7,79.0 202.4,79.9 203.0,80.9 203.6,81.8 204.2,82.9 204.8,84.0 205.4,85.1 206.0,86.3 206.7,87.6 207.3,88.9 207.9,90.2 208.5,91.6 209.1,93.1 209.7,94.6 210.3,96.2 210.9,97.9 211.6,99.6 212.2,101.4 212.8,103.2 213.4,105.1 214.0,107.0 214.6,109.0 215.2,111.1 215.9,113.3 216.5,115.5 217.1,117.7 217.7,120.1 218.3,122.5 218.9,124.9 219.5,127.5 220.2,130.1 220.8,132.8 221.4,135.5 222.0,138.3 222.6,141.2 223.2,144.1 223.8,147.2 224.5,150.3 225.1,153.4 225.7,156.7 226.3,160.0 226.9,163.4 227.5,166.8 228.1,170.4 228.8,174.0 229.4,177.7 230.0,181.4 230.6,185.3 231.2,189.2 231.8,193.2 232.4,197.3 233.1,201.5 233.7,205.7 234.3,210.0 234.9,214.4 235.5,218.9 236.1,223.5 236.7,228.2 237.4,232.9 238.0,237.7 238.6,242.7 239.2,247.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"181.5\" r=\"5.5\" fill=\"#047857\"/><circle cx=\"190.0\" cy=\"71.2\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"126.4\" r=\"5.5\" fill=\"#d97706\"/><circle cx=\"230.0\" cy=\"181.5\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"102.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min (0, 0)</text><text x=\"198.0\" y=\"63.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max (4⁄3, 64⁄27)</text><text x=\"142.0\" y=\"140.4\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inflection (2⁄3, 32⁄27)</text><text x=\"236.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is where it is decreasing. C stops at the inflection point. D ignores the maximum.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "increasing",
+              "note": "\\(y'>0\\): between the stationary points."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6461,6 +6514,63 @@
           "meta": {
             "source": "Penrith Selective High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q28a",
+          "type": "mc",
+          "stem": "Consider the curve \\(y=4x^{2}-2x^{3}\\). Find the stationary points of the curve and determine their nature.",
+          "difficulty": "medium",
+          "options": [
+            "Minimum at \\((0,0)\\); maximum at \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\)",
+            "Maximum at \\((0,0)\\); minimum at \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\)",
+            "Minimum at \\((0,0)\\); maximum at \\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\)",
+            "Minimum at \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\) only"
+          ],
+          "answer": 0,
+          "hint": "Solve \\(\\dfrac{dy}{dx}=0\\), then use the second derivative: \\(y''>0\\) minimum, \\(y''<0\\) maximum.",
+          "steps": [
+            {
+              "explain": "Differentiate.",
+              "work": "\\(\\begin{aligned}y'&=8x-6x^{2}=2x(4-3x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Stationary points: \\(y'=0\\).",
+              "work": "\\(\\begin{aligned}2x(4-3x)&=0\\\\ x&=0\\ \\ \\text{or}\\ \\ x=\\dfrac{4}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find the \\(y\\)-values: \\(y(0)=0\\) and \\(y\\left(\\dfrac{4}{3}\\right)=4\\cdot\\dfrac{16}{9}-2\\cdot\\dfrac{64}{27}=\\dfrac{192}{27}-\\dfrac{128}{27}=\\dfrac{64}{27}\\).",
+              "work": "\\(\\begin{aligned}(0,0)\\ \\ \\text{and}\\ \\ \\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Second derivative \\(y''=8-12x\\).",
+              "work": "\\(\\begin{aligned}y''(0)&=8>0\\ \\Rightarrow\\ \\text{minimum}\\\\ y''\\left(\\dfrac{4}{3}\\right)&=8-16=-8<0\\ \\Rightarrow\\ \\text{maximum}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"72.8,87.8 73.4,91.2 74.0,94.6 74.6,97.8 75.3,101.0 75.9,104.2 76.5,107.2 77.1,110.2 77.7,113.1 78.3,116.0 78.9,118.7 79.6,121.4 80.2,124.1 80.8,126.6 81.4,129.1 82.0,131.6 82.6,133.9 83.2,136.2 83.9,138.5 84.5,140.7 85.1,142.8 85.7,144.8 86.3,146.8 86.9,148.7 87.5,150.6 88.1,152.4 88.8,154.1 89.4,155.8 90.0,157.4 90.6,158.9 91.2,160.4 91.8,161.9 92.4,163.3 93.1,164.6 93.7,165.9 94.3,167.1 94.9,168.3 95.5,169.4 96.1,170.4 96.7,171.5 97.4,172.4 98.0,173.3 98.6,174.2 99.2,175.0 99.8,175.7 100.4,176.4 101.0,177.1 101.7,177.7 102.3,178.3 102.9,178.8 103.5,179.2 104.1,179.7 104.7,180.0 105.3,180.4 106.0,180.7 106.6,180.9 107.2,181.1 107.8,181.3 108.4,181.4 109.0,181.5 109.6,181.5 110.3,181.5 110.9,181.5 111.5,181.4 112.1,181.3 112.7,181.2 113.3,181.0 113.9,180.8 114.6,180.5 115.2,180.2 115.8,179.9 116.4,179.5 117.0,179.1 117.6,178.7 118.2,178.3 118.8,177.8 119.5,177.3 120.1,176.7 120.7,176.2 121.3,175.6 121.9,174.9 122.5,174.3 123.1,173.6 123.8,172.9 124.4,172.1 125.0,171.4 125.6,170.6 126.2,169.8 126.8,168.9 127.4,168.1 128.1,167.2 128.7,166.3 129.3,165.4 129.9,164.5 130.5,163.5 131.1,162.5 131.7,161.5 132.4,160.5 133.0,159.5 133.6,158.4 134.2,157.4 134.8,156.3 135.4,155.2 136.0,154.1 136.7,153.0 137.3,151.8 137.9,150.7 138.5,149.5 139.1,148.3 139.7,147.2 140.3,146.0 141.0,144.8 141.6,143.6 142.2,142.3 142.8,141.1 143.4,139.9 144.0,138.7 144.6,137.4 145.3,136.2 145.9,134.9 146.5,133.6 147.1,132.4 147.7,131.1 148.3,129.9 148.9,128.6 149.6,127.3 150.2,126.0 150.8,124.8 151.4,123.5 152.0,122.2 152.6,121.0 153.2,119.7 153.8,118.4 154.5,117.2 155.1,115.9 155.7,114.7 156.3,113.5 156.9,112.2 157.5,111.0 158.1,109.8 158.8,108.6 159.4,107.3 160.0,106.2 160.6,105.0 161.2,103.8 161.8,102.6 162.4,101.5 163.1,100.3 163.7,99.2 164.3,98.1 164.9,97.0 165.5,95.9 166.1,94.8 166.7,93.8 167.4,92.7 168.0,91.7 168.6,90.7 169.2,89.7 169.8,88.8 170.4,87.8 171.0,86.9 171.7,86.0 172.3,85.1 172.9,84.2 173.5,83.4 174.1,82.6 174.7,81.8 175.3,81.0 176.0,80.2 176.6,79.5 177.2,78.8 177.8,78.1 178.4,77.5 179.0,76.9 179.6,76.3 180.2,75.7 180.9,75.2 181.5,74.7 182.1,74.2 182.7,73.8 183.3,73.4 183.9,73.0 184.5,72.7 185.2,72.4 185.8,72.1 186.4,71.9 187.0,71.7 187.6,71.5 188.2,71.4 188.8,71.3 189.5,71.2 190.1,71.2 190.7,71.2 191.3,71.3 191.9,71.4 192.5,71.6 193.1,71.7 193.8,72.0 194.4,72.2 195.0,72.6 195.6,72.9 196.2,73.3 196.8,73.8 197.4,74.3 198.1,74.8 198.7,75.4 199.3,76.0 199.9,76.7 200.5,77.4 201.1,78.2 201.7,79.0 202.4,79.9 203.0,80.9 203.6,81.8 204.2,82.9 204.8,84.0 205.4,85.1 206.0,86.3 206.7,87.6 207.3,88.9 207.9,90.2 208.5,91.6 209.1,93.1 209.7,94.6 210.3,96.2 210.9,97.9 211.6,99.6 212.2,101.4 212.8,103.2 213.4,105.1 214.0,107.0 214.6,109.0 215.2,111.1 215.9,113.3 216.5,115.5 217.1,117.7 217.7,120.1 218.3,122.5 218.9,124.9 219.5,127.5 220.2,130.1 220.8,132.8 221.4,135.5 222.0,138.3 222.6,141.2 223.2,144.1 223.8,147.2 224.5,150.3 225.1,153.4 225.7,156.7 226.3,160.0 226.9,163.4 227.5,166.8 228.1,170.4 228.8,174.0 229.4,177.7 230.0,181.4 230.6,185.3 231.2,189.2 231.8,193.2 232.4,197.3 233.1,201.5 233.7,205.7 234.3,210.0 234.9,214.4 235.5,218.9 236.1,223.5 236.7,228.2 237.4,232.9 238.0,237.7 238.6,242.7 239.2,247.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"181.5\" r=\"5.5\" fill=\"#047857\"/><circle cx=\"190.0\" cy=\"71.2\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"126.4\" r=\"5.5\" fill=\"#d97706\"/><circle cx=\"230.0\" cy=\"181.5\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"102.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min (0, 0)</text><text x=\"198.0\" y=\"63.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max (4⁄3, 64⁄27)</text><text x=\"142.0\" y=\"140.4\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inflection (2⁄3, 32⁄27)</text><text x=\"236.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B swaps min/max. C uses the inflection point \\(x=\\dfrac{2}{3}\\). D misses the minimum at the origin.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "stationary points",
+              "note": "\\(y'=2x(4-3x)\\); test with \\(y''=8-12x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -17265,6 +17375,59 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-adv-q28b",
+          "type": "mc",
+          "stem": "Consider the curve \\(y=4x^{2}-2x^{3}\\). Show that there is an inflection point on the curve, and find it.",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\) because \\(y''\\) changes sign there",
+            "\\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\) because \\(y'=0\\) there",
+            "\\((0,0)\\) because \\(y''>0\\) there",
+            "\\((2,0)\\) because \\(y=0\\) there"
+          ],
+          "answer": 0,
+          "hint": "An inflection point is where the CONCAVITY changes: \\(y''=0\\) AND \\(y''\\) changes sign. Check the sign on both sides.",
+          "steps": [
+            {
+              "explain": "Second derivative: \\(y''=8-12x\\). Set it to 0.",
+              "work": "\\(\\begin{aligned}8-12x&=0\\\\ x&=\\dfrac{2}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the sign changes: \\(x=0\\): \\(y''=8>0\\) (concave up). \\(x=1\\): \\(y''=-4<0\\) (concave down).",
+              "work": "\\(\\begin{aligned}y''(0)&=8>0,\\qquad y''(1)=-4<0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The concavity changes at \\(x=\\dfrac{2}{3}\\), so there is an inflection point. \\(y=4\\cdot\\dfrac{4}{9}-2\\cdot\\dfrac{8}{27}=\\dfrac{48}{27}-\\dfrac{16}{27}=\\dfrac{32}{27}\\).",
+              "work": "\\(\\begin{aligned}\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"72.8,87.8 73.4,91.2 74.0,94.6 74.6,97.8 75.3,101.0 75.9,104.2 76.5,107.2 77.1,110.2 77.7,113.1 78.3,116.0 78.9,118.7 79.6,121.4 80.2,124.1 80.8,126.6 81.4,129.1 82.0,131.6 82.6,133.9 83.2,136.2 83.9,138.5 84.5,140.7 85.1,142.8 85.7,144.8 86.3,146.8 86.9,148.7 87.5,150.6 88.1,152.4 88.8,154.1 89.4,155.8 90.0,157.4 90.6,158.9 91.2,160.4 91.8,161.9 92.4,163.3 93.1,164.6 93.7,165.9 94.3,167.1 94.9,168.3 95.5,169.4 96.1,170.4 96.7,171.5 97.4,172.4 98.0,173.3 98.6,174.2 99.2,175.0 99.8,175.7 100.4,176.4 101.0,177.1 101.7,177.7 102.3,178.3 102.9,178.8 103.5,179.2 104.1,179.7 104.7,180.0 105.3,180.4 106.0,180.7 106.6,180.9 107.2,181.1 107.8,181.3 108.4,181.4 109.0,181.5 109.6,181.5 110.3,181.5 110.9,181.5 111.5,181.4 112.1,181.3 112.7,181.2 113.3,181.0 113.9,180.8 114.6,180.5 115.2,180.2 115.8,179.9 116.4,179.5 117.0,179.1 117.6,178.7 118.2,178.3 118.8,177.8 119.5,177.3 120.1,176.7 120.7,176.2 121.3,175.6 121.9,174.9 122.5,174.3 123.1,173.6 123.8,172.9 124.4,172.1 125.0,171.4 125.6,170.6 126.2,169.8 126.8,168.9 127.4,168.1 128.1,167.2 128.7,166.3 129.3,165.4 129.9,164.5 130.5,163.5 131.1,162.5 131.7,161.5 132.4,160.5 133.0,159.5 133.6,158.4 134.2,157.4 134.8,156.3 135.4,155.2 136.0,154.1 136.7,153.0 137.3,151.8 137.9,150.7 138.5,149.5 139.1,148.3 139.7,147.2 140.3,146.0 141.0,144.8 141.6,143.6 142.2,142.3 142.8,141.1 143.4,139.9 144.0,138.7 144.6,137.4 145.3,136.2 145.9,134.9 146.5,133.6 147.1,132.4 147.7,131.1 148.3,129.9 148.9,128.6 149.6,127.3 150.2,126.0 150.8,124.8 151.4,123.5 152.0,122.2 152.6,121.0 153.2,119.7 153.8,118.4 154.5,117.2 155.1,115.9 155.7,114.7 156.3,113.5 156.9,112.2 157.5,111.0 158.1,109.8 158.8,108.6 159.4,107.3 160.0,106.2 160.6,105.0 161.2,103.8 161.8,102.6 162.4,101.5 163.1,100.3 163.7,99.2 164.3,98.1 164.9,97.0 165.5,95.9 166.1,94.8 166.7,93.8 167.4,92.7 168.0,91.7 168.6,90.7 169.2,89.7 169.8,88.8 170.4,87.8 171.0,86.9 171.7,86.0 172.3,85.1 172.9,84.2 173.5,83.4 174.1,82.6 174.7,81.8 175.3,81.0 176.0,80.2 176.6,79.5 177.2,78.8 177.8,78.1 178.4,77.5 179.0,76.9 179.6,76.3 180.2,75.7 180.9,75.2 181.5,74.7 182.1,74.2 182.7,73.8 183.3,73.4 183.9,73.0 184.5,72.7 185.2,72.4 185.8,72.1 186.4,71.9 187.0,71.7 187.6,71.5 188.2,71.4 188.8,71.3 189.5,71.2 190.1,71.2 190.7,71.2 191.3,71.3 191.9,71.4 192.5,71.6 193.1,71.7 193.8,72.0 194.4,72.2 195.0,72.6 195.6,72.9 196.2,73.3 196.8,73.8 197.4,74.3 198.1,74.8 198.7,75.4 199.3,76.0 199.9,76.7 200.5,77.4 201.1,78.2 201.7,79.0 202.4,79.9 203.0,80.9 203.6,81.8 204.2,82.9 204.8,84.0 205.4,85.1 206.0,86.3 206.7,87.6 207.3,88.9 207.9,90.2 208.5,91.6 209.1,93.1 209.7,94.6 210.3,96.2 210.9,97.9 211.6,99.6 212.2,101.4 212.8,103.2 213.4,105.1 214.0,107.0 214.6,109.0 215.2,111.1 215.9,113.3 216.5,115.5 217.1,117.7 217.7,120.1 218.3,122.5 218.9,124.9 219.5,127.5 220.2,130.1 220.8,132.8 221.4,135.5 222.0,138.3 222.6,141.2 223.2,144.1 223.8,147.2 224.5,150.3 225.1,153.4 225.7,156.7 226.3,160.0 226.9,163.4 227.5,166.8 228.1,170.4 228.8,174.0 229.4,177.7 230.0,181.4 230.6,185.3 231.2,189.2 231.8,193.2 232.4,197.3 233.1,201.5 233.7,205.7 234.3,210.0 234.9,214.4 235.5,218.9 236.1,223.5 236.7,228.2 237.4,232.9 238.0,237.7 238.6,242.7 239.2,247.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"181.5\" r=\"5.5\" fill=\"#047857\"/><circle cx=\"190.0\" cy=\"71.2\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"126.4\" r=\"5.5\" fill=\"#d97706\"/><circle cx=\"230.0\" cy=\"181.5\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"102.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min (0, 0)</text><text x=\"198.0\" y=\"63.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max (4⁄3, 64⁄27)</text><text x=\"142.0\" y=\"140.4\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inflection (2⁄3, 32⁄27)</text><text x=\"236.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is the maximum. C is the minimum. D is just an \\(x\\)-intercept.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "inflection point",
+              "note": "\\(y''=0\\) and sign change at \\(x=\\dfrac{2}{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -20165,6 +20328,49 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q28d",
+          "type": "review",
+          "stem": "Consider the curve \\(y=4x^{2}-2x^{3}\\). Hence, sketch the graph of the curve \\(y=4x^{2}-2x^{3}\\). Clearly label the stationary points, the point of inflection and any intercepts with the axes.",
+          "difficulty": "medium",
+          "answer": "Sketch: minimum \\((0,0)\\) (also the \\(y\\)-intercept); \\(x\\)-intercepts \\((0,0)\\) and \\((2,0)\\); maximum \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\); inflection \\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\); as \\(x\\to-\\infty,\\ y\\to+\\infty\\) and as \\(x\\to+\\infty,\\ y\\to-\\infty\\).",
+          "hint": "Collect all the features you found: stationary points, inflection, intercepts, and end behaviour (negative cubic: top-left to bottom-right).",
+          "steps": [
+            {
+              "explain": "Intercepts: \\(y\\)-intercept \\(x=0\\Rightarrow y=0\\). \\(x\\)-intercepts: \\(2x^{2}(2-x)=0\\Rightarrow x=0\\) (double root, touches) or \\(x=2\\).",
+              "work": "\\(\\begin{aligned}y&=2x^{2}(2-x)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Stationary points from (a): minimum \\((0,0)\\), maximum \\(\\left(\\dfrac{4}{3},\\dfrac{64}{27}\\right)\\). Inflection from (b): \\(\\left(\\dfrac{2}{3},\\dfrac{32}{27}\\right)\\).",
+              "work": ""
+            },
+            {
+              "explain": "End behaviour: leading term \\(-2x^{3}\\), so \\(y\\to+\\infty\\) as \\(x\\to-\\infty\\) and \\(y\\to-\\infty\\) as \\(x\\to+\\infty\\).",
+              "work": ""
+            },
+            {
+              "explain": "Join them: from the top left, down to the minimum at the origin, up through the inflection to the maximum, then down through \\((2,0)\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"26.0\" y1=\"181.5\" x2=\"317.8\" y2=\"181.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,181.5 315.6,184.3 315.6,178.8\" fill=\"#1e293b\"/><line x1=\"110.0\" y1=\"256.0\" x2=\"110.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.0,6.0 112.7,12.4 107.3,12.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"196.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"120.0\" y=\"8.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"72.8,87.8 73.4,91.2 74.0,94.6 74.6,97.8 75.3,101.0 75.9,104.2 76.5,107.2 77.1,110.2 77.7,113.1 78.3,116.0 78.9,118.7 79.6,121.4 80.2,124.1 80.8,126.6 81.4,129.1 82.0,131.6 82.6,133.9 83.2,136.2 83.9,138.5 84.5,140.7 85.1,142.8 85.7,144.8 86.3,146.8 86.9,148.7 87.5,150.6 88.1,152.4 88.8,154.1 89.4,155.8 90.0,157.4 90.6,158.9 91.2,160.4 91.8,161.9 92.4,163.3 93.1,164.6 93.7,165.9 94.3,167.1 94.9,168.3 95.5,169.4 96.1,170.4 96.7,171.5 97.4,172.4 98.0,173.3 98.6,174.2 99.2,175.0 99.8,175.7 100.4,176.4 101.0,177.1 101.7,177.7 102.3,178.3 102.9,178.8 103.5,179.2 104.1,179.7 104.7,180.0 105.3,180.4 106.0,180.7 106.6,180.9 107.2,181.1 107.8,181.3 108.4,181.4 109.0,181.5 109.6,181.5 110.3,181.5 110.9,181.5 111.5,181.4 112.1,181.3 112.7,181.2 113.3,181.0 113.9,180.8 114.6,180.5 115.2,180.2 115.8,179.9 116.4,179.5 117.0,179.1 117.6,178.7 118.2,178.3 118.8,177.8 119.5,177.3 120.1,176.7 120.7,176.2 121.3,175.6 121.9,174.9 122.5,174.3 123.1,173.6 123.8,172.9 124.4,172.1 125.0,171.4 125.6,170.6 126.2,169.8 126.8,168.9 127.4,168.1 128.1,167.2 128.7,166.3 129.3,165.4 129.9,164.5 130.5,163.5 131.1,162.5 131.7,161.5 132.4,160.5 133.0,159.5 133.6,158.4 134.2,157.4 134.8,156.3 135.4,155.2 136.0,154.1 136.7,153.0 137.3,151.8 137.9,150.7 138.5,149.5 139.1,148.3 139.7,147.2 140.3,146.0 141.0,144.8 141.6,143.6 142.2,142.3 142.8,141.1 143.4,139.9 144.0,138.7 144.6,137.4 145.3,136.2 145.9,134.9 146.5,133.6 147.1,132.4 147.7,131.1 148.3,129.9 148.9,128.6 149.6,127.3 150.2,126.0 150.8,124.8 151.4,123.5 152.0,122.2 152.6,121.0 153.2,119.7 153.8,118.4 154.5,117.2 155.1,115.9 155.7,114.7 156.3,113.5 156.9,112.2 157.5,111.0 158.1,109.8 158.8,108.6 159.4,107.3 160.0,106.2 160.6,105.0 161.2,103.8 161.8,102.6 162.4,101.5 163.1,100.3 163.7,99.2 164.3,98.1 164.9,97.0 165.5,95.9 166.1,94.8 166.7,93.8 167.4,92.7 168.0,91.7 168.6,90.7 169.2,89.7 169.8,88.8 170.4,87.8 171.0,86.9 171.7,86.0 172.3,85.1 172.9,84.2 173.5,83.4 174.1,82.6 174.7,81.8 175.3,81.0 176.0,80.2 176.6,79.5 177.2,78.8 177.8,78.1 178.4,77.5 179.0,76.9 179.6,76.3 180.2,75.7 180.9,75.2 181.5,74.7 182.1,74.2 182.7,73.8 183.3,73.4 183.9,73.0 184.5,72.7 185.2,72.4 185.8,72.1 186.4,71.9 187.0,71.7 187.6,71.5 188.2,71.4 188.8,71.3 189.5,71.2 190.1,71.2 190.7,71.2 191.3,71.3 191.9,71.4 192.5,71.6 193.1,71.7 193.8,72.0 194.4,72.2 195.0,72.6 195.6,72.9 196.2,73.3 196.8,73.8 197.4,74.3 198.1,74.8 198.7,75.4 199.3,76.0 199.9,76.7 200.5,77.4 201.1,78.2 201.7,79.0 202.4,79.9 203.0,80.9 203.6,81.8 204.2,82.9 204.8,84.0 205.4,85.1 206.0,86.3 206.7,87.6 207.3,88.9 207.9,90.2 208.5,91.6 209.1,93.1 209.7,94.6 210.3,96.2 210.9,97.9 211.6,99.6 212.2,101.4 212.8,103.2 213.4,105.1 214.0,107.0 214.6,109.0 215.2,111.1 215.9,113.3 216.5,115.5 217.1,117.7 217.7,120.1 218.3,122.5 218.9,124.9 219.5,127.5 220.2,130.1 220.8,132.8 221.4,135.5 222.0,138.3 222.6,141.2 223.2,144.1 223.8,147.2 224.5,150.3 225.1,153.4 225.7,156.7 226.3,160.0 226.9,163.4 227.5,166.8 228.1,170.4 228.8,174.0 229.4,177.7 230.0,181.4 230.6,185.3 231.2,189.2 231.8,193.2 232.4,197.3 233.1,201.5 233.7,205.7 234.3,210.0 234.9,214.4 235.5,218.9 236.1,223.5 236.7,228.2 237.4,232.9 238.0,237.7 238.6,242.7 239.2,247.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"181.5\" r=\"5.5\" fill=\"#047857\"/><circle cx=\"190.0\" cy=\"71.2\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"126.4\" r=\"5.5\" fill=\"#d97706\"/><circle cx=\"230.0\" cy=\"181.5\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"102.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min (0, 0)</text><text x=\"198.0\" y=\"63.2\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max (4⁄3, 64⁄27)</text><text x=\"142.0\" y=\"140.4\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inflection (2⁄3, 32⁄27)</text><text x=\"236.0\" y=\"197.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 0)</text></svg>"
+              }
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "sketch the graph",
+              "note": "Label min, max, inflection and both intercepts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -28597,6 +28803,120 @@
           "meta": {
             "source": "Presbyterian Ladies' College Sydney 2021 Year 12 Mathematics Advanced Trial HSC Examination",
             "school": "Presbyterian Ladies' College Sydney",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q33a",
+          "type": "review",
+          "stem": "A light is to be placed over the centre of a circle, radius \\(a\\) units. The intensity \\(I\\) of the light is proportional to the sine of the angle \\(\\alpha\\) at which the rays strike the circumference of the circle, divided by the square of the distance \\(d\\) from the light to the circumference of the circle, i.e. \\(I=\\dfrac{k\\sin\\alpha}{d^{2}}\\), where \\(k\\) is a positive constant. Let \\(y\\) be the height of the light above the centre. Show that \\(I=\\dfrac{ky}{\\left(y^{2}+a^{2}\\right)^{\\frac{3}{2}}}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 276\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"150\" cy=\"210\" rx=\"105\" ry=\"38\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M160.0,210.0 L160.0,200.0 L150.0,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"150.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"26.0\" r=\"7\" fill=\"#f59e0b\"/><text x=\"138.0\" y=\"30.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Light</text><text x=\"142.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"260.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"142.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"215.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"200.0\" y=\"202.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><path d=\"M232.8,178.4 A36,36 0 0 0 214.0,210.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><text x=\"206.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"300.0\" y=\"30.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "answer": "Pythagoras: \\(d^{2}=y^{2}+a^{2}\\), so \\(d=\\sqrt{y^{2}+a^{2}}\\). Also \\(\\sin\\alpha=\\dfrac{y}{d}=\\dfrac{y}{\\sqrt{y^{2}+a^{2}}}\\). Then \\(I=\\dfrac{k\\sin\\alpha}{d^{2}}=\\dfrac{k\\,y}{\\sqrt{y^{2}+a^{2}}\\left(y^{2}+a^{2}\\right)}=\\dfrac{ky}{\\left(y^{2}+a^{2}\\right)^{\\frac{3}{2}}}\\).",
+          "hint": "Draw the right-angled triangle: height \\(y\\), base \\(a\\), hypotenuse \\(d\\). Write \\(d\\) and \\(\\sin\\alpha\\) in terms of \\(y\\) and \\(a\\).",
+          "steps": [
+            {
+              "explain": "The light, the centre of the circle and a point on the circumference form a right-angled triangle: vertical side \\(y\\) (green), horizontal side \\(a\\) (orange) and hypotenuse \\(d\\) (red).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 276\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"150\" cy=\"210\" rx=\"105\" ry=\"38\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M160.0,210.0 L160.0,200.0 L150.0,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"150.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"26.0\" r=\"7\" fill=\"#f59e0b\"/><text x=\"138.0\" y=\"30.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Light</text><text x=\"142.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"260.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"142.0\" y=\"110.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"215.0\" y=\"110.0\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"200.0\" y=\"202.0\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><path d=\"M232.8,178.4 A36,36 0 0 0 214.0,210.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"206.0\" y=\"188.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"170.0\" y=\"266.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d² = y² + a²,   sin α = y/d</text></svg>"
+              }
+            },
+            {
+              "explain": "Pythagoras gives the distance.",
+              "work": "\\(\\begin{aligned}d^{2}&=y^{2}+\\mathit{a}^{2}\\\\ d&=\\sqrt{y^{2}+\\mathit{a}^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\alpha\\) is the angle at the circumference. Its OPPOSITE side is \\(y\\) and the hypotenuse is \\(d\\).",
+              "work": "\\(\\begin{aligned}\\sin\\alpha&=\\dfrac{y}{d}=\\dfrac{y}{\\sqrt{y^{2}+\\mathit{a}^{2}}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\(I=\\dfrac{k\\sin\\alpha}{d^{2}}\\).",
+              "work": "\\(\\begin{aligned}I&=\\dfrac{k\\cdot\\dfrac{y}{\\sqrt{y^{2}+\\mathit{a}^{2}}}}{y^{2}+\\mathit{a}^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine the powers of \\(\\left(y^{2}+a^{2}\\right)\\): \\(\\sqrt{\\ }\\) is the power \\(\\dfrac{1}{2}\\), times the power 1 gives \\(\\dfrac{3}{2}\\).",
+              "work": "\\(\\begin{aligned}I&=\\dfrac{ky}{\\left(y^{2}+\\mathit{a}^{2}\\right)^{\\frac{1}{2}}\\left(y^{2}+\\mathit{a}^{2}\\right)^{1}}=\\dfrac{ky}{\\left(y^{2}+\\mathit{a}^{2}\\right)^{\\frac{3}{2}}}\\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(d^{2}=y^{2}+a^{2}\\) and \\(\\sin\\alpha=\\dfrac{y}{d}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-adv-q33b",
+          "type": "mc",
+          "stem": "A light is to be placed over the centre of a circle, radius \\(a\\) units. The intensity \\(I\\) of the light is proportional to the sine of the angle \\(\\alpha\\) at which the rays strike the circumference of the circle, divided by the square of the distance \\(d\\) from the light to the circumference of the circle, i.e. \\(I=\\dfrac{k\\sin\\alpha}{d^{2}}\\), where \\(k\\) is a positive constant. Let \\(y\\) be the height of the light above the centre. Given \\(I=\\dfrac{ky}{\\left(y^{2}+a^{2}\\right)^{\\frac{3}{2}}}\\), find the best height for the light to be placed over the centre of the circle in order to provide maximum illumination to the circumference.",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 276\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"150\" cy=\"210\" rx=\"105\" ry=\"38\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M160.0,210.0 L160.0,200.0 L150.0,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"150.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"26.0\" r=\"7\" fill=\"#f59e0b\"/><text x=\"138.0\" y=\"30.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Light</text><text x=\"142.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"260.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"142.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"215.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"200.0\" y=\"202.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><path d=\"M232.8,178.4 A36,36 0 0 0 214.0,210.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.6\"/><text x=\"206.0\" y=\"188.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"300.0\" y=\"30.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text></svg>"
+          },
+          "options": [
+            "\\(y=\\dfrac{a}{\\sqrt{2}}\\)",
+            "\\(y=a\\)",
+            "\\(y=\\sqrt{2}\\,a\\)",
+            "\\(y=\\dfrac{a}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Maximise \\(I(y)\\): differentiate with the quotient rule (or product rule), set \\(\\dfrac{dI}{dy}=0\\), and check it is a maximum.",
+          "steps": [
+            {
+              "explain": "Quotient rule with \\(u=ky\\), \\(v=\\left(y^{2}+a^{2}\\right)^{\\frac{3}{2}}\\). \\(u'=k\\) and \\(v'=\\dfrac{3}{2}\\left(y^{2}+a^{2}\\right)^{\\frac{1}{2}}\\cdot2y=3y\\left(y^{2}+a^{2}\\right)^{\\frac{1}{2}}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dI}{dy}&=\\dfrac{k\\left(y^{2}+\\mathit{a}^{2}\\right)^{\\frac{3}{2}}-ky\\cdot3y\\left(y^{2}+\\mathit{a}^{2}\\right)^{\\frac{1}{2}}}{\\left(y^{2}+\\mathit{a}^{2}\\right)^{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor \\(k\\left(y^{2}+a^{2}\\right)^{\\frac{1}{2}}\\) from the top and cancel it with the bottom.",
+              "work": "\\(\\begin{aligned}\\dfrac{dI}{dy}&=\\dfrac{k\\left[\\left(y^{2}+\\mathit{a}^{2}\\right)-3y^{2}\\right]}{\\left(y^{2}+\\mathit{a}^{2}\\right)^{\\frac{5}{2}}}=\\dfrac{k\\left(\\mathit{a}^{2}-2y^{2}\\right)}{\\left(y^{2}+\\mathit{a}^{2}\\right)^{\\frac{5}{2}}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Set \\(\\dfrac{dI}{dy}=0\\). The bottom is never 0 and \\(k>0\\), so \\(a^{2}-2y^{2}=0\\).",
+              "work": "\\(\\begin{aligned}y^{2}&=\\dfrac{\\mathit{a}^{2}}{2}\\\\ y&=\\dfrac{\\mathit{a}}{\\sqrt{2}}\\ \\ (y>0)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Nature: for \\(y<\\dfrac{a}{\\sqrt{2}}\\), \\(a^{2}-2y^{2}>0\\) so \\(\\dfrac{dI}{dy}>0\\) (increasing). For \\(y>\\dfrac{a}{\\sqrt{2}}\\), \\(\\dfrac{dI}{dy}<0\\) (decreasing). So it is a MAXIMUM.",
+              "work": ""
+            },
+            {
+              "explain": "The best height is \\(y=\\dfrac{a}{\\sqrt{2}}\\approx0.71a\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 276\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"150\" cy=\"210\" rx=\"105\" ry=\"38\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"26.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M160.0,210.0 L160.0,200.0 L150.0,200.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><circle cx=\"150.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"250.0\" cy=\"210.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"150.0\" cy=\"26.0\" r=\"7\" fill=\"#f59e0b\"/><text x=\"138.0\" y=\"30.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Light</text><text x=\"142.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"260.0\" y=\"224.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"142.0\" y=\"110.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"215.0\" y=\"110.0\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><text x=\"200.0\" y=\"202.0\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><path d=\"M232.8,178.4 A36,36 0 0 0 214.0,210.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><text x=\"206.0\" y=\"188.0\" font-size=\"14\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"170.0\" y=\"266.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d² = y² + a²,   sin α = y/d</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B, C, D come from errors in the derivative (for example forgetting the chain-rule factor \\(2y\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "best height",
+              "note": "\\(\\dfrac{dI}{dy}=0\\Rightarrow a^{2}-2y^{2}=0\\); check increasing then decreasing."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies' College 2022 Year 12 Mathematics Advanced Trial HSC Examination",
+            "school": "Pymble Ladies' College",
             "grade": "12",
             "origin": "teacher"
           }
