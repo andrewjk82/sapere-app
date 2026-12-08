@@ -5680,96 +5680,112 @@
           }
         },
         {
-          "id": "penrith2022-e2-q13bi",
-          "type": "mc",
-          "stem": "If \\(\\dfrac{12}{x^{3}+8}=\\dfrac{1}{x+2}-\\dfrac{x-A}{x^{2}-2x+4}\\), find the value of \\(A\\).",
-          "difficulty": "medium",
-          "options": [
-            "\\(A=2\\)",
-            "\\(A=4\\)",
-            "\\(A=-4\\)",
-            "\\(A=1\\)"
-          ],
-          "answer": 1,
-          "hint": "The identity is true for EVERY \\(x\\), so substitute a convenient value (such as \\(x=0\\)) and solve for \\(A\\). Note \\(x^{3}+8=(x+2)(x^{2}-2x+4)\\).",
-          "steps": [
-            {
-              "explain": "Substitute \\(x=0\\) into both sides.",
-              "work": "\\(\\begin{aligned}\\dfrac{12}{0+8}&=\\dfrac{1}{0+2}-\\dfrac{0-\\mathit{A}}{0-0+4}\\\\ \\dfrac{3}{2}&=\\dfrac12+\\dfrac{\\mathit{A}}{4}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Solve for \\(A\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{A}}{4}&=\\dfrac32-\\dfrac12=1\\\\ \\mathit{A}&=4\\end{aligned}\\)"
-            },
-            {
-              "explain": "Check with another value, \\(x=1\\): left \\(\\dfrac{12}{9}=\\dfrac43\\). Right \\(\\dfrac13-\\dfrac{1-4}{1-2+4}=\\dfrac13+1=\\dfrac43\\) ✓.",
-              "work": ""
-            },
-            {
-              "explain": "Why not the others: A (\\(2\\)) comes from evaluating \\(x^{2}-2x+4\\) at \\(x=0\\) as \\(2\\) instead of \\(4\\) (giving \\(\\dfrac{A}{2}=1\\)). C (\\(-4\\)) has a sign error: \\(-\\left(0-A\\right)=+A\\), not \\(-A\\). D (\\(1\\)) forgets to multiply \\(\\dfrac{A}{4}=1\\) by \\(4\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
-              "work": ""
-            }
-          ],
-          "keyPoints": [
-            {
-              "text": "find the value of \\(A\\)",
-              "note": "An identity holds for all \\(x\\): substitute a convenient \\(x\\)."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
-          "meta": {
-            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
-            "school": "Penrith Selective High School",
-            "grade": "12",
-            "origin": "teacher"
-          }
-        },
-        {
-          "id": "penrith2022-e2-q13bii",
-          "type": "review",
-          "stem": "Hence show that \\(\\displaystyle\\int\\dfrac{12}{x^{3}+8}\\,dx=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\left(\\dfrac{x-1}{\\sqrt3}\\right)+C\\).",
+          "id": "penrith2022-e2-q13b",
+          "type": "multipart",
+          "stem": "It is given that \\(\\dfrac{12}{x^{3}+8}=\\dfrac{1}{x+2}-\\dfrac{x-A}{x^{2}-2x+4}\\).",
           "difficulty": "hard",
-          "answer": "By (i), \\(\\dfrac{12}{x^{3}+8}=\\dfrac{1}{x+2}-\\dfrac{x-4}{x^{2}-2x+4}\\). Write \\(x-4=(x-1)-3\\): \\(\\int=\\ln|x+2|-\\dfrac12\\int\\dfrac{2x-2}{x^{2}-2x+4}dx+3\\int\\dfrac{dx}{(x-1)^{2}+3}=\\ln|x+2|-\\dfrac12\\ln(x^{2}-2x+4)+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\).",
-          "hint": "Use \\(A=4\\) from part (i). Split \\(\\dfrac{x-4}{x^{2}-2x+4}\\) into a part that is \\(\\dfrac{f'}{f}\\) (derivative of the denominator \\(2x-2\\)) and a constant over a completed square.",
-          "steps": [
+          "parts": [
             {
-              "explain": "From part (i) with \\(A=4\\).",
-              "work": "\\(\\begin{aligned}\\int\\dfrac{12}{x^{3}+8}dx&=\\int\\left(\\dfrac{1}{x+2}-\\dfrac{x-4}{x^{2}-2x+4}\\right)dx\\end{aligned}\\)"
+              "id": "penrith2022-e2-q13bi",
+              "type": "mc",
+              "stem": "Find the value of \\(A\\).",
+              "difficulty": "medium",
+              "options": [
+                "\\(A=2\\)",
+                "\\(A=4\\)",
+                "\\(A=-4\\)",
+                "\\(A=1\\)"
+              ],
+              "answer": 1,
+              "hint": "The identity is true for EVERY \\(x\\), so substitute a convenient value (such as \\(x=0\\)) and solve for \\(A\\). Note \\(x^{3}+8=(x+2)(x^{2}-2x+4)\\).",
+              "steps": [
+                {
+                  "explain": "Substitute \\(x=0\\) into both sides.",
+                  "work": "\\(\\begin{aligned}\\dfrac{12}{0+8}&=\\dfrac{1}{0+2}-\\dfrac{0-\\mathit{A}}{0-0+4}\\\\ \\dfrac{3}{2}&=\\dfrac12+\\dfrac{\\mathit{A}}{4}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Solve for \\(A\\).",
+                  "work": "\\(\\begin{aligned}\\dfrac{\\mathit{A}}{4}&=\\dfrac32-\\dfrac12=1\\\\ \\mathit{A}&=4\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Check with another value, \\(x=1\\): left \\(\\dfrac{12}{9}=\\dfrac43\\). Right \\(\\dfrac13-\\dfrac{1-4}{1-2+4}=\\dfrac13+1=\\dfrac43\\) ✓.",
+                  "work": ""
+                },
+                {
+                  "explain": "Why not the others: A (\\(2\\)) comes from evaluating \\(x^{2}-2x+4\\) at \\(x=0\\) as \\(2\\) instead of \\(4\\) (giving \\(\\dfrac{A}{2}=1\\)). C (\\(-4\\)) has a sign error: \\(-\\left(0-A\\right)=+A\\), not \\(-A\\). D (\\(1\\)) forgets to multiply \\(\\dfrac{A}{4}=1\\) by \\(4\\).",
+                  "work": ""
+                },
+                {
+                  "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+                  "work": ""
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "value of \\(A\\)",
+                  "note": "An identity holds for all \\(x\\): substitute a convenient \\(x\\)."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "origin": "teacher"
+              }
             },
             {
-              "explain": "The derivative of \\(x^{2}-2x+4\\) is \\(2x-2\\), so write \\(x-4=(x-1)-3\\), then \\(x-1=\\dfrac12(2x-2)\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{x-4}{x^{2}-2x+4}&=\\dfrac{x-1}{x^{2}-2x+4}-\\dfrac{3}{x^{2}-2x+4}\\\\ &=\\dfrac{1}{2}\\cdot\\dfrac{2x-2}{x^{2}-2x+4}-\\dfrac{3}{x^{2}-2x+4}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Substitute back (the minus sign flips the two parts).",
-              "work": "\\(\\begin{aligned}\\int&=\\ln|x+2|-\\dfrac12\\int\\dfrac{2x-2}{x^{2}-2x+4}dx+3\\int\\dfrac{dx}{x^{2}-2x+4}\\end{aligned}\\)"
-            },
-            {
-              "explain": "Complete the square: \\(x^{2}-2x+4=(x-1)^{2}+3=(x-1)^{2}+\\left(\\sqrt3\\right)^{2}\\). Use \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
-              "work": "\\(\\begin{aligned}3\\int\\dfrac{dx}{(x-1)^{2}+(\\sqrt3)^{2}}&=3\\cdot\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x-1}{\\sqrt3}=\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}\\end{aligned}\\)"
-            },
-            {
-              "explain": "The middle integral is \\(\\ln\\) of the denominator (it is positive for all \\(x\\), so no modulus is needed).",
-              "work": "\\(\\begin{aligned}\\int&=\\ln|x+2|-\\dfrac12\\ln\\left(x^{2}-2x+4\\right)+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\end{aligned}\\)"
-            },
-            {
-              "explain": "Combine the logs: \\(\\dfrac12\\ln(\\ldots)=\\ln\\sqrt{\\ldots}\\) and \\(\\ln a-\\ln b=\\ln\\dfrac ab\\).",
-              "work": "\\(\\begin{aligned}&=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\ \\ \\checkmark\\end{aligned}\\)"
+              "id": "penrith2022-e2-q13bii",
+              "type": "review",
+              "stem": "Hence show that \\(\\displaystyle\\int\\dfrac{12}{x^{3}+8}\\,dx=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\left(\\dfrac{x-1}{\\sqrt3}\\right)+C\\).",
+              "difficulty": "hard",
+              "answer": "By (i), \\(\\dfrac{12}{x^{3}+8}=\\dfrac{1}{x+2}-\\dfrac{x-4}{x^{2}-2x+4}\\). Write \\(x-4=(x-1)-3\\): \\(\\int=\\ln|x+2|-\\dfrac12\\int\\dfrac{2x-2}{x^{2}-2x+4}dx+3\\int\\dfrac{dx}{(x-1)^{2}+3}=\\ln|x+2|-\\dfrac12\\ln(x^{2}-2x+4)+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\).",
+              "hint": "Use \\(A=4\\) from part (i). Split \\(\\dfrac{x-4}{x^{2}-2x+4}\\) into a part that is \\(\\dfrac{f'}{f}\\) (derivative of the denominator \\(2x-2\\)) and a constant over a completed square.",
+              "steps": [
+                {
+                  "explain": "From part (i) with \\(A=4\\).",
+                  "work": "\\(\\begin{aligned}\\int\\dfrac{12}{x^{3}+8}dx&=\\int\\left(\\dfrac{1}{x+2}-\\dfrac{x-4}{x^{2}-2x+4}\\right)dx\\end{aligned}\\)"
+                },
+                {
+                  "explain": "The derivative of \\(x^{2}-2x+4\\) is \\(2x-2\\), so write \\(x-4=(x-1)-3\\), then \\(x-1=\\dfrac12(2x-2)\\).",
+                  "work": "\\(\\begin{aligned}\\dfrac{x-4}{x^{2}-2x+4}&=\\dfrac{x-1}{x^{2}-2x+4}-\\dfrac{3}{x^{2}-2x+4}\\\\ &=\\dfrac{1}{2}\\cdot\\dfrac{2x-2}{x^{2}-2x+4}-\\dfrac{3}{x^{2}-2x+4}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Substitute back (the minus sign flips the two parts).",
+                  "work": "\\(\\begin{aligned}\\int&=\\ln|x+2|-\\dfrac12\\int\\dfrac{2x-2}{x^{2}-2x+4}dx+3\\int\\dfrac{dx}{x^{2}-2x+4}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Complete the square: \\(x^{2}-2x+4=(x-1)^{2}+3=(x-1)^{2}+\\left(\\sqrt3\\right)^{2}\\). Use \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+                  "work": "\\(\\begin{aligned}3\\int\\dfrac{dx}{(x-1)^{2}+(\\sqrt3)^{2}}&=3\\cdot\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x-1}{\\sqrt3}=\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}\\end{aligned}\\)"
+                },
+                {
+                  "explain": "The middle integral is \\(\\ln\\) of the denominator (it is positive for all \\(x\\), so no modulus is needed).",
+                  "work": "\\(\\begin{aligned}\\int&=\\ln|x+2|-\\dfrac12\\ln\\left(x^{2}-2x+4\\right)+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Combine the logs: \\(\\dfrac12\\ln(\\ldots)=\\ln\\sqrt{\\ldots}\\) and \\(\\ln a-\\ln b=\\ln\\dfrac ab\\).",
+                  "work": "\\(\\begin{aligned}&=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\ \\ \\checkmark\\end{aligned}\\)"
+                }
+              ],
+              "keyPoints": [
+                {
+                  "text": "Hence show that",
+                  "note": "Use \\(A=4\\); split into \\(\\dfrac{f'}{f}\\) and an arctan integral."
+                }
+              ],
+              "timeLimit": 60,
+              "xp": 1,
+              "meta": {
+                "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+                "school": "Penrith Selective High School",
+                "grade": "12",
+                "origin": "teacher"
+              }
             }
           ],
-          "keyPoints": [
-            {
-              "text": "Hence show that",
-              "note": "Use \\(A=4\\); split into \\(\\dfrac{f'}{f}\\) and an arctan integral."
-            }
-          ],
-          "timeLimit": 60,
-          "xp": 1,
+          "timeLimit": 120,
+          "xp": 2,
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
