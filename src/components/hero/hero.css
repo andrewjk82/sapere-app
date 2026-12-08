@@ -108,6 +108,7 @@ svg.hero-canvas.hero-avatar { border-radius: inherit; }
 .flame-hero .fb-mouth { top: 15px; }
 .flame-hero .fb-aura { width: 84px; height: 84px; }
 .flame-hero svg.flame-hero__item { will-change: auto; }
+.flame-hero__body { position: absolute; inset: 0; }
 .flame-hero__shadow { position: absolute; left: 30px; top: 107px; width: 36px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,.28), rgba(0,0,0,0) 75%); filter: blur(1.5px); }
 .hero-buddy.hero-buddy--flame, .hero-buddy.hero-buddy--flame[class*="is-"] { width: 96px; animation: none; }
 .fb-stage:has(.hero-buddy--flame) { height: 108px; }

@@ -157,6 +157,15 @@ function Front({ look, u }) {
   );
 }
 
+// A hat covers the top of the flame: nothing of the body shows above this line (viewBox y), or the tips stick out
+// around the hat and it looks like it floats behind the flame.
+const HAT_CUT = { crown: 50, wizard: 51, gradcap: 47, party: 51, beanie: 51, chef: 49, santa: 51, pirate: 48, cowboy: 56, tophat: 52, viking: 52 };
+// The part kept, as path data: a low dome under the hat. k and dx convert viewBox units to the live flame's pixels.
+const underHat = (y, k = 1, dx = 0) => {
+  const pt = (px, py) => `${(px * k + dx).toFixed(2)},${(py * k).toFixed(2)}`;
+  return `M${pt(-40, y + 6)} L${pt(18, y + 6)} Q${pt(50, y - 8)} ${pt(82, y + 6)} L${pt(140, y + 6)} L${pt(140, 200)} L${pt(-40, 200)}Z`;
+};
+
 const body = (u) => OUTER.map((d) => <path key={d} d={d} fill={`url(#${u}o)`} />);
 const sheen = (u) => <ellipse cx="38" cy="75" rx="8" ry="14" fill={`url(#${u}sheen)`} opacity=".6" />;
 
@@ -169,6 +178,7 @@ function Alive({ look, mood, u, p }) {
     watch.observe(ref.current);
     return () => watch.disconnect();
   }, []);
+  const cut = HAT_CUT[look.head];
   const box = { viewBox: '0 0 100 130', width: 62, height: 80, overflow: 'visible', 'aria-hidden': true };
   return (
     <div ref={ref} className="flame-hero" style={{ height: 114 * scale }}>
@@ -181,9 +191,12 @@ function Alive({ look, mood, u, p }) {
             <div className="fb-ember fb-ember2" />
             <div className="fb-ember fb-ember3" />
             <svg {...box} className="flame-hero__item"><Defs u={u} p={p} /><Back look={look} u={u} /></svg>
-            <svg {...box} className="fb-glow"><g style={{ filter: 'blur(3px)' }}>{body(u)}</g></svg>
-            <svg {...box} className="fb-outer">{body(u)}</svg>
-            <svg {...box} className="fb-inner"><path d={INNER} fill={`url(#${u}i)`} /></svg>
+            {/* Clipped on a still wrapper, so the flicker cannot push the flame out past the hat. */}
+            <div className="flame-hero__body" style={cut ? { clipPath: `path('${underHat(cut, 80 / 130, 0.23)}')` } : undefined}>
+              <svg {...box} className="fb-glow"><g style={{ filter: 'blur(3px)' }}>{body(u)}</g></svg>
+              <svg {...box} className="fb-outer">{body(u)}</svg>
+              <svg {...box} className="fb-inner"><path d={INNER} fill={`url(#${u}i)`} /></svg>
+            </div>
             <svg {...box} className="flame-hero__item">{sheen(u)}</svg>
             <div className="fb-sparkle fb-sparkle1" />
             <div className="fb-sparkle fb-sparkle2" />
@@ -214,8 +227,11 @@ export default function FlameHero({ look, mood, view = 'full', animated = false,
     <svg viewBox={view === 'head' ? '-24 -14 148 148' : '-18 -20 136 160'} className={`hero-canvas ${className}`.trim()} role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : true}>
       <Defs u={u} p={p} />
       <Back look={look} u={u} />
-      {body(u)}
-      <path d={INNER} fill={`url(#${u}i)`} />
+      {HAT_CUT[look.head] && <clipPath id={`${u}cut`}><path d={underHat(HAT_CUT[look.head])} /></clipPath>}
+      <g clipPath={HAT_CUT[look.head] ? `url(#${u}cut)` : undefined}>
+        {body(u)}
+        <path d={INNER} fill={`url(#${u}i)`} />
+      </g>
       {sheen(u)}
       {[35.5, 63].map((x) => <g key={x}><circle cx={x} cy="87" r="4.8" fill="#4a2a10" /><circle cx={x - 1.5} cy="85.2" r="1.7" fill="#fff8e8" /></g>)}
       <path d="M43,99 Q50,106 57,99" fill="none" stroke="rgba(60,20,0,.6)" strokeWidth="3.2" strokeLinecap="round" />
