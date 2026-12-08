@@ -38688,6 +38688,2425 @@
             "number": 40,
             "origin": "exam-import"
           }
+        },
+        {
+          "id": "sch-sel-m6-q1",
+          "type": "mc",
+          "stem": "Which of these does not equal 2 cubed?",
+          "options": [
+            "\\((2^{3}-2^{2})\\times2\\)",
+            "\\(4^{3}-14\\times(100\\div25)\\)",
+            "\\(6^{3}-8\\times(30-5)\\)",
+            "\\(240\\div10\\div3\\)",
+            "\\(3^{3}-4^{2}-3\\)"
+          ],
+          "answer": 2,
+          "hint": "Work out 2 cubed first, then evaluate each option (brackets first).",
+          "steps": [
+            {
+              "explain": "\\(2^{3}=2\\times2\\times2=8\\). Now check each option.",
+              "work": "<p>\\((2^{3}-2^{2})\\times2=(8-4)\\times2=8\\); \\(4^{3}-14\\times4=64-56=8\\); \\(240\\div10\\div3=24\\div3=8\\); \\(27-16-3=8\\).</p>"
+            },
+            {
+              "explain": "Option C: \\(6^{3}-8\\times(30-5)=216-8\\times25=216-200=16\\), which is not 8.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-m6-q2",
+          "type": "mc",
+          "stem": "The average weight of the 8 children on Bus 1 is 50 kg. The total weight of the children on Bus 2 is 500 kg. If the average weight of the children on Bus 1 and 2 is 60 kg, how many children are on Bus 2?",
+          "options": [
+            "7",
+            "6",
+            "5",
+            "9",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "Total weight = average × number of children. Find both buses' total, then divide by 60.",
+          "steps": [
+            {
+              "explain": "Bus 1 total \\(=8\\times50=400\\) kg. Together with Bus 2: \\(400+500=900\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "Everyone together: \\(900\\div60=15\\) children. Bus 2 has \\(15-8=7\\) children.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-m6-q3",
+          "type": "mc",
+          "stem": "Four towns, Westlake, Southlake, Northlake and Eastlake lie in order along a straight line on a map. The distance from Westlake to Northlake is the same as that from Southlake to Eastlake and double that from Southlake to Northlake.\n\nIf the distance from Westlake to Eastlake is 33 km, how far is it from Westlake to Southlake?",
+          "options": [
+            "11 km",
+            "12 km",
+            "28 km",
+            "29 km",
+            "30 km"
+          ],
+          "answer": 0,
+          "hint": "Let the Westlake–Northlake distance be \\(x\\). Use it to write every other gap in terms of \\(x\\).",
+          "steps": [
+            {
+              "explain": "W to N \\(=x\\), S to E \\(=x\\), and S to N \\(=\\dfrac{1}{2}x\\). So W to S \\(=x-\\dfrac{1}{2}x=\\dfrac{1}{2}x\\), and N to E \\(=x-\\dfrac{1}{2}x=\\dfrac{1}{2}x\\).",
+              "work": ""
+            },
+            {
+              "explain": "W to E \\(=x+\\dfrac{1}{2}x=1.5x=33\\), so \\(x=22\\) km. W to S \\(=\\dfrac{1}{2}\\times22=11\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-m6-q4",
+          "type": "mc",
+          "stem": "In a library there are tables with 2 chairs and tables with 5 chairs. If there are 122 chairs in total and 49 tables, how many tables with 5 chairs are there?",
+          "options": [
+            "41",
+            "7",
+            "10",
+            "50",
+            "8"
+          ],
+          "answer": 4,
+          "hint": "Guess and check: try each option for the number of 5-chair tables.",
+          "steps": [
+            {
+              "explain": "If all 49 tables had 2 chairs there would be \\(98\\) chairs. Each 5-chair table adds 3 more chairs.",
+              "work": ""
+            },
+            {
+              "explain": "Extra chairs \\(=122-98=24\\), so 5-chair tables \\(=24\\div3=8\\). Check: \\(41\\times2+8\\times5=82+40=122\\ \\checkmark\\)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-m6-q5",
+          "type": "mc",
+          "stem": "What is the perimeter of the shape made of the rectangles HCED and ABHG if we know that GH to HC is in the ratio 3 to 1, while BH to HD is in the ratio 3 to 2, and AIEF is a square?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 200\" width=\"55%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"170.0\" height=\"170.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"138.0\" y1=\"10.0\" x2=\"138.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"10.0\" y1=\"102.0\" x2=\"180.0\" y2=\"102.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"10.0\" y=\"6.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"138.0\" y=\"6.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"180.0\" y=\"6.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">I</text><text x=\"4.0\" y=\"106.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">G</text><text x=\"104.0\" y=\"98.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">H</text><text x=\"186.0\" y=\"106.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">C</text><text x=\"4.0\" y=\"190.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">F</text><text x=\"138.0\" y=\"194.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"186.0\" y=\"190.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">E</text><text x=\"72.0\" y=\"95.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">42 cm</text></svg>"
+          },
+          "options": [
+            "208",
+            "214",
+            "218",
+            "224",
+            "230"
+          ],
+          "answer": 3,
+          "hint": "GH is 42 cm. Use the ratios to find every side of the two rectangles.",
+          "steps": [
+            {
+              "explain": "GH : HC \\(=3:1\\) with GH \\(=42\\), so HC \\(=14\\). The square has side \\(GC=42+14=56\\), so BD \\(=56\\).",
+              "work": ""
+            },
+            {
+              "explain": "BH : HD \\(=3:2\\) of 56: BH \\(=33.6\\), HD \\(=22.4\\). Perimeter \\(=(42+33.6+22.4+14)\\times2=224\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 206\" width=\"55%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"128.0\" height=\"92.0\" rx=\"0\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><rect x=\"138.0\" y=\"102.0\" width=\"42.0\" height=\"78.0\" rx=\"0\" fill=\"#fef3c7\" fill-opacity=\"0.6\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"72.0\" y=\"60.0\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\" text-anchor=\"middle\">ABHG</text><text x=\"159.0\" y=\"142.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#d97706\" text-anchor=\"middle\">HCED</text><text x=\"72.0\" y=\"118.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#2563eb\" text-anchor=\"middle\">42 × 33.6</text><text x=\"159.0\" y=\"196.0\" font-size=\"10\" font-weight=\"800\" fill=\"#d97706\" text-anchor=\"middle\">14 × 22.4</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-m6-q6",
+          "type": "mc",
+          "stem": "A decimal number is incorrect in this sequence. What should the correct decimal number be?\n\n13.84, 11.39, 12.64, 10.19, 11.44, 9.19",
+          "options": [
+            "8.99",
+            "9.04",
+            "9.09",
+            "9.14",
+            "9.18"
+          ],
+          "answer": 0,
+          "hint": "Look at the changes between neighbouring numbers: they alternate.",
+          "steps": [
+            {
+              "explain": "\\(13.84\\to11.39\\) is \\(-2.45\\); \\(11.39\\to12.64\\) is \\(+1.25\\); \\(12.64\\to10.19\\) is \\(-2.45\\); \\(10.19\\to11.44\\) is \\(+1.25\\).",
+              "work": ""
+            },
+            {
+              "explain": "The pattern repeats \\(-2.45,+1.25\\). So the last number should be \\(11.44-2.45=8.99\\), not 9.19.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-m6-q7",
+          "type": "mc",
+          "stem": "A high school has 960 students. The pie graph shows what sport the children play.\n\nHow many students play tennis?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,100 L100.0,20.0 A80,80 0 0 1 140.0,30.7 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"124.4\" y=\"12.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Cricket</text><path d=\"M100,100 L140.0,30.7 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"157.5\" y=\"29.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hockey</text><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"149.6\" y=\"104.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Football</text><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 60.0,169.3 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"106.5\" y=\"153.2\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rugby</text><path d=\"M100,100 L60.0,169.3 A80,80 0 0 1 20.0,100.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"128.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Softball</text><path d=\"M100,100 L20.0,100.0 A80,80 0 0 1 100.0,20.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"64.9\" y=\"68.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tennis</text></svg>"
+          },
+          "options": [
+            "160",
+            "200",
+            "240",
+            "260",
+            "270"
+          ],
+          "answer": 2,
+          "hint": "Read the angle of the sector. 360° stands for all 960 students, so 15° stands for 40 students.",
+          "steps": [
+            {
+              "explain": "\\(960\\div360\\times15=40\\) students for every \\(15^{\\circ}\\).",
+              "work": ""
+            },
+            {
+              "explain": "The tennis sector is a right angle, \\(90^{\\circ}=6\\times15^{\\circ}\\), so \\(6\\times40=240\\) students.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,100 L100.0,20.0 A80,80 0 0 1 140.0,30.7 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"124.4\" y=\"12.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Cricket</text><path d=\"M100,100 L140.0,30.7 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"157.5\" y=\"29.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hockey</text><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"149.6\" y=\"104.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Football</text><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 60.0,169.3 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"106.5\" y=\"153.2\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rugby</text><path d=\"M100,100 L60.0,169.3 A80,80 0 0 1 20.0,100.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"128.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Softball</text><path d=\"M100,100 L20.0,100.0 A80,80 0 0 1 100.0,20.0 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"64.9\" y=\"68.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tennis</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-m6-q8",
+          "type": "mc",
+          "stem": "A high school has 960 students. The pie graph shows what sport the children play.\n\nHow many more students play Football than Rugby?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,100 L100.0,20.0 A80,80 0 0 1 140.0,30.7 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"124.4\" y=\"12.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Cricket</text><path d=\"M100,100 L140.0,30.7 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"157.5\" y=\"29.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hockey</text><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"149.6\" y=\"104.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Football</text><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 60.0,169.3 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"106.5\" y=\"153.2\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rugby</text><path d=\"M100,100 L60.0,169.3 A80,80 0 0 1 20.0,100.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"128.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Softball</text><path d=\"M100,100 L20.0,100.0 A80,80 0 0 1 100.0,20.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"64.9\" y=\"68.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tennis</text></svg>"
+          },
+          "options": [
+            "40",
+            "55",
+            "60",
+            "65",
+            "70"
+          ],
+          "answer": 0,
+          "hint": "Each 15° sector is 40 students. Count how many 15° units each sport has.",
+          "steps": [
+            {
+              "explain": "Football is \\(6\\times15^{\\circ}=90^{\\circ}\\): \\(6\\times40=240\\) students. Rugby is \\(5\\times15^{\\circ}=75^{\\circ}\\): \\(5\\times40=200\\) students.",
+              "work": ""
+            },
+            {
+              "explain": "\\(240-200=40\\) more students play Football.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,100 L100.0,20.0 A80,80 0 0 1 140.0,30.7 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"124.4\" y=\"12.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Cricket</text><path d=\"M100,100 L140.0,30.7 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"157.5\" y=\"29.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hockey</text><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"149.6\" y=\"104.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Football</text><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 60.0,169.3 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"106.5\" y=\"153.2\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rugby</text><path d=\"M100,100 L60.0,169.3 A80,80 0 0 1 20.0,100.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"128.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Softball</text><path d=\"M100,100 L20.0,100.0 A80,80 0 0 1 100.0,20.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"64.9\" y=\"68.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tennis</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-m6-q9",
+          "type": "mc",
+          "stem": "A high school has 960 students. The pie graph shows what sport the children play.\n\nWhat percentage of the total students play Softball?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,100 L100.0,20.0 A80,80 0 0 1 140.0,30.7 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"124.4\" y=\"12.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Cricket</text><path d=\"M100,100 L140.0,30.7 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"157.5\" y=\"29.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hockey</text><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"149.6\" y=\"104.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Football</text><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 60.0,169.3 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"106.5\" y=\"153.2\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rugby</text><path d=\"M100,100 L60.0,169.3 A80,80 0 0 1 20.0,100.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"128.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Softball</text><path d=\"M100,100 L20.0,100.0 A80,80 0 0 1 100.0,20.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"64.9\" y=\"68.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tennis</text></svg>"
+          },
+          "options": [
+            "8%",
+            "10%",
+            "16.67%",
+            "22.22%",
+            "25%"
+          ],
+          "answer": 2,
+          "hint": "Softball's angle divided by 360° gives its fraction of the circle.",
+          "steps": [
+            {
+              "explain": "Softball is \\(4\\times15^{\\circ}=60^{\\circ}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{60}{360}=\\dfrac{1}{6}=16.67\\%\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M100,100 L100.0,20.0 A80,80 0 0 1 140.0,30.7 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"124.4\" y=\"12.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Cricket</text><path d=\"M100,100 L140.0,30.7 A80,80 0 0 1 156.6,43.4 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"157.5\" y=\"29.1\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hockey</text><path d=\"M100,100 L156.6,43.4 A80,80 0 0 1 156.6,156.6 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"149.6\" y=\"104.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Football</text><path d=\"M100,100 L156.6,156.6 A80,80 0 0 1 60.0,169.3 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"106.5\" y=\"153.2\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Rugby</text><path d=\"M100,100 L60.0,169.3 A80,80 0 0 1 20.0,100.0 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"57.0\" y=\"128.8\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Softball</text><path d=\"M100,100 L20.0,100.0 A80,80 0 0 1 100.0,20.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"64.9\" y=\"68.9\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Tennis</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-m6-q10",
+          "type": "mc",
+          "stem": "If Dennis, Neil, Andrew and Jonathan equally shared a prize of 100 000 dollars, and each gave 60 percent of their share to charity, how much did Dennis keep for himself?",
+          "options": [
+            "25000 dollars",
+            "20000 dollars",
+            "40000 dollars",
+            "15000 dollars",
+            "10000 dollars"
+          ],
+          "answer": 4,
+          "hint": "Find one share. Then work out what is kept (100% − 60%).",
+          "steps": [
+            {
+              "explain": "Each share \\(=100\\,000\\div4=25\\,000\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "He gave away 60%, so he kept 40%: \\(25\\,000\\times0.4=10\\,000\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-m6-q11",
+          "type": "mc",
+          "stem": "If all the corners were cut off this pentagonal square pyramid, the number of faces would now be the same as",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 124\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"20.0,90.0 80.0,110.0 150.0,90.0 110.0,70.0 50.0,70.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"85.0\" y1=\"10.0\" x2=\"20.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"10.0\" x2=\"80.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"10.0\" x2=\"150.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"10.0\" x2=\"110.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"85.0\" y1=\"10.0\" x2=\"50.0\" y2=\"70.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"140.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "a cube.",
+            "a hexagonal prism.",
+            "a decagonal prism.",
+            "an octagonal prism.",
+            "a pentagonal prism."
+          ],
+          "answer": 2,
+          "hint": "Cutting off a corner adds one new face. Count the corners of the pyramid and the faces it already has.",
+          "steps": [
+            {
+              "explain": "A pentagonal pyramid has 6 faces (5 triangles + 1 pentagon) and 6 vertices (corners).",
+              "work": ""
+            },
+            {
+              "explain": "Cutting off all 6 corners adds 6 faces: \\(6+6=12\\) faces. A decagonal prism has \\(10+2=12\\) faces.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-m6-q12",
+          "type": "mc",
+          "stem": "Cassie is 5.6 feet tall. One foot is approximately 0.3 m. Approximately how tall is she in metric units?",
+          "options": [
+            "1.61 m",
+            "1.64 m",
+            "1.68 m",
+            "1.71 m",
+            "1.74 m"
+          ],
+          "answer": 2,
+          "hint": "Multiply the height in feet by the length of one foot in metres.",
+          "steps": [
+            {
+              "explain": "\\(5.6\\times0.3=1.68\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-m6-q13",
+          "type": "mc",
+          "stem": "An odd number is squared. Therefore, the result must be",
+          "options": [
+            "even",
+            "divisible by 3",
+            "odd",
+            "a multiple of 3, 5 and 9.",
+            "divisible by 5"
+          ],
+          "answer": 2,
+          "hint": "Test with small odd numbers like 3 and 5.",
+          "steps": [
+            {
+              "explain": "\\(3^{2}=9\\), \\(5^{2}=25\\), \\(7^{2}=49\\). All are odd; 25 and 49 are not divisible by 3, and 9 is not divisible by 5.",
+              "work": ""
+            },
+            {
+              "explain": "Odd \\(\\times\\) odd is always odd, so the result must be odd.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-m6-q14",
+          "type": "mc",
+          "stem": "For every 5 tiles, there is a 6th that has a certain pattern on it. If each tile is 2 cm by 2 cm, how many patterned tiles will be on a 2040 cm\\(^{2}\\) tiled surface?",
+          "options": [
+            "22",
+            "43",
+            "64",
+            "75",
+            "85"
+          ],
+          "answer": 4,
+          "hint": "Group the tiles in sixes (5 plain + 1 patterned). Find the area of one group.",
+          "steps": [
+            {
+              "explain": "One tile is \\(2\\times2=4\\) cm\\(^{2}\\). A group of 6 tiles is \\(6\\times4=24\\) cm\\(^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(2040\\div24=85\\) groups, so 85 patterned tiles.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-m6-q15",
+          "type": "mc",
+          "stem": "The smiley face is rotated 180 degrees clockwise and is flipped about the dotted line.\n\nWhat will be its new position?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 86\" width=\"40%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"60.0\" cy=\"34.0\" r=\"26\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"50.0\" cy=\"26.0\" r=\"3\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><circle cx=\"70.0\" cy=\"26.0\" r=\"3\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><path d=\"M46,42 Q60,52 74,42\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"10.0\" y1=\"78.0\" x2=\"110.0\" y2=\"78.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/></svg>"
+          },
+          "options": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D",
+            "Option E"
+          ],
+          "answer": 2,
+          "hint": "Do the two moves one after the other. A 180° turn flips the face upside down.",
+          "steps": [
+            {
+              "explain": "Rotating by \\(180^{\\circ}\\) puts the face upside down (eyes at the bottom, smile at the top).",
+              "work": ""
+            },
+            {
+              "explain": "Flipping about a horizontal dotted line then turns it upside down again, so it returns to its original position: eyes on top, smile below. That is option C.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 80\" width=\"70%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"30.0\" cy=\"26.0\" r=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"22.0\" cy=\"34.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"38.0\" cy=\"34.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M20,20 Q30,12 40,20\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"30.0\" y=\"70.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><circle cx=\"92.0\" cy=\"26.0\" r=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"78.0\" cy=\"18.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"78.0\" cy=\"34.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M98,16 Q106,26 98,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"92.0\" y=\"70.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><circle cx=\"154.0\" cy=\"26.0\" r=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"146.0\" cy=\"18.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"162.0\" cy=\"18.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M144,32 Q154,40 164,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"154.0\" y=\"70.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><circle cx=\"216.0\" cy=\"26.0\" r=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"230.0\" cy=\"18.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"230.0\" cy=\"34.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M210,16 Q202,26 210,36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"216.0\" y=\"70.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><circle cx=\"278.0\" cy=\"26.0\" r=\"22\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"270.0\" cy=\"18.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"286.0\" cy=\"18.0\" r=\"2.5\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M268,32 Q278,40 288,32\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"278.0\" y=\"70.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">E</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-m6-q16",
+          "type": "mc",
+          "stem": "A full stormwater tank was punctured by a crow and leaked \\(\\dfrac{1}{2}\\) of the total amount in 6 hours. Then, the hole grew bigger and leaked \\(\\dfrac{1}{3}\\) of the remainder in one hour. If the tank has a capacity of 180 L and starts leaking at midnight, what time will the tank be completely empty? Assuming that the hole does not get any larger.",
+          "options": [
+            "7:00am",
+            "8:00am",
+            "8:30am",
+            "9:00am",
+            "9:30am"
+          ],
+          "answer": 3,
+          "hint": "After 6 hours half is left. Find how much leaks each hour from then on.",
+          "steps": [
+            {
+              "explain": "At 6 am: \\(180\\times\\dfrac{1}{2}=90\\) L leaked, 90 L remain. In the next hour \\(\\dfrac{1}{3}\\) of 90 L \\(=30\\) L leaks.",
+              "work": ""
+            },
+            {
+              "explain": "The leak is 30 L per hour, so the remaining 90 L needs \\(90\\div30=3\\) more hours: \\(6+3=9\\) hours after midnight, which is 9:00 am.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-m6-q17",
+          "type": "mc",
+          "stem": "Out of 50 people, 42 caught a train, 11 took a bus and 17 people walked to work. How many people used two or more different forms of transport?",
+          "options": [
+            "16",
+            "18",
+            "24",
+            "22",
+            "20"
+          ],
+          "answer": 4,
+          "hint": "Add up all the trips. Anything over 50 means somebody was counted twice.",
+          "steps": [
+            {
+              "explain": "\\(42+11+17=70\\) trips.",
+              "work": ""
+            },
+            {
+              "explain": "There are only 50 people, so \\(70-50=20\\) extra trips were by people who used two or more forms of transport.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-m6-q18",
+          "type": "mc",
+          "stem": "How many right angled triangles are there in the diagram? Assume AEFB and BEDC are both squares.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 170\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"85.0,6.0 30.0,56.0 140.0,56.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"40.0\" y=\"56.0\" width=\"90.0\" height=\"90.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"56.0\" x2=\"130.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"56.0\" x2=\"40.0\" y2=\"146.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"10.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"24.0\" y=\"56.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><text x=\"150.0\" y=\"52.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"100.0\" y=\"102.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">F</text><text x=\"28.0\" y=\"160.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"142.0\" y=\"160.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text></svg>"
+          },
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 2,
+          "hint": "List the triangles in a tidy order: first those made by the diagonals, then the half-squares, then the roof.",
+          "steps": [
+            {
+              "explain": "In square BEDC with both diagonals: 4 small triangles EFB, BFC, CFD, DFE.",
+              "work": ""
+            },
+            {
+              "explain": "The 4 half-squares BEC, EDB, BDC, ECD, plus the triangle AEB at the top: \\(4+4+1=9\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 170\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"85.0,6.0 30.0,56.0 140.0,56.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"40.0\" y=\"56.0\" width=\"90.0\" height=\"90.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"85.0,101.0 40.0,56.0 130.0,56.0\" fill=\"#bbf7d0\" fill-opacity=\"0.8\" stroke=\"#047857\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"85.0,101.0 40.0,146.0 130.0,146.0\" fill=\"#bbf7d0\" fill-opacity=\"0.8\" stroke=\"#047857\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"85.0,101.0 40.0,56.0 40.0,146.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"85.0,101.0 130.0,56.0 130.0,146.0\" fill=\"#bfdbfe\" fill-opacity=\"0.8\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"85.0\" y=\"10.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"24.0\" y=\"56.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">E</text><text x=\"150.0\" y=\"52.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"100.0\" y=\"102.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">F</text><text x=\"28.0\" y=\"160.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text><text x=\"142.0\" y=\"160.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-m6-q19",
+          "type": "mc",
+          "stem": "If December 1st is a Sunday, which day of the week is January 31st the following year?",
+          "options": [
+            "Sunday",
+            "Tuesday",
+            "Friday",
+            "Saturday",
+            "Monday"
+          ],
+          "answer": 2,
+          "hint": "Count the days between the two dates, then use the remainder after dividing by 7.",
+          "steps": [
+            {
+              "explain": "From 1 December to 31 January is \\(30+31=61\\) days.",
+              "work": ""
+            },
+            {
+              "explain": "\\(61\\div7=8\\) remainder \\(5\\). Five days after Sunday is Friday.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-m6-q20",
+          "type": "mc",
+          "stem": "When Dennis was creating his build-a-bear, he had a choice of three different bears, two different types of stuffing and four different accessories.\n\nHow many different bears could he have created?",
+          "options": [
+            "18",
+            "15",
+            "20",
+            "24",
+            "26"
+          ],
+          "answer": 3,
+          "hint": "Multiply the number of choices at each step.",
+          "steps": [
+            {
+              "explain": "\\(3\\times2\\times4=24\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-m6-q21",
+          "type": "mc",
+          "stem": "A building 20 m tall is about to fall over but no one is sure in which direction, so a circular safe zone is established around it. What is the approximate area of this zone? (Use \\(\\pi=3.14\\))",
+          "options": [
+            "1256 m\\(^{2}\\)",
+            "251.2 m\\(^{2}\\)",
+            "685 m\\(^{2}\\)",
+            "1450 m\\(^{2}\\)",
+            "1650 m\\(^{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "The building could fall in any direction, so the safe circle has a radius equal to its height.",
+          "steps": [
+            {
+              "explain": "Radius \\(r=20\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "Area \\(=\\pi r^{2}=3.14\\times20^{2}=3.14\\times400=1256\\) m\\(^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-m6-q22",
+          "type": "mc",
+          "stem": "Michael invested $5000 in the bank at an interest rate of 10% p.a. How much money did he have in the bank after 2 years?",
+          "options": [
+            "$6050",
+            "$6000",
+            "$5500",
+            "$5200",
+            "$5250"
+          ],
+          "answer": 0,
+          "hint": "Assume compound interest: each year the money grows by 10%.",
+          "steps": [
+            {
+              "explain": "Each year multiplies the money by 1.1. After 2 years: \\(5000\\times1.1^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(5000\\times1.21=6050\\), so $6050.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-m6-q23",
+          "type": "mc",
+          "stem": "Vivian has a fish tank which weighs a total of 35.65kg. If there is 25.65 L of water, and 2.65 kg of pebbles, how much does each fish weigh if there is 10 fish?",
+          "options": [
+            "7.35 kg",
+            "73.5 kg",
+            "735 g",
+            "7.35 g",
+            "7350 g"
+          ],
+          "answer": 2,
+          "hint": "1 L of water weighs 1 kg. Subtract the water and pebbles, then share between the fish.",
+          "steps": [
+            {
+              "explain": "Fish total \\(=35.65-25.65-2.65=7.35\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "Each fish \\(=7.35\\div10=0.735\\) kg \\(=735\\) g.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-m6-q24",
+          "type": "mc",
+          "stem": "What is the difference in cost of the two, if I buy 60L of petrol from both?\n\n$1.20/L vs $1.25/L",
+          "options": [
+            "$5.50",
+            "$3",
+            "$4.55",
+            "$3.55",
+            "$4"
+          ],
+          "answer": 1,
+          "hint": "Find the price difference per litre, then multiply by 60.",
+          "steps": [
+            {
+              "explain": "\\(1.25-1.20=0.05\\) dollars per litre.",
+              "work": ""
+            },
+            {
+              "explain": "\\(60\\times0.05=3\\), so the difference is $3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-m6-q25",
+          "type": "mc",
+          "stem": "Which of the following below best represents how this drawing was graphed?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 272\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"30.0\" y1=\"10.0\" x2=\"30.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"10.0\" x2=\"270.0\" y2=\"10.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"22.0\" y=\"254.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"54.0\" y1=\"10.0\" x2=\"54.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"34.0\" x2=\"270.0\" y2=\"34.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"22.0\" y=\"230.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">1</text><line x1=\"78.0\" y1=\"10.0\" x2=\"78.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"58.0\" x2=\"270.0\" y2=\"58.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"22.0\" y=\"206.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">2</text><line x1=\"102.0\" y1=\"10.0\" x2=\"102.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"82.0\" x2=\"270.0\" y2=\"82.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"22.0\" y=\"182.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">3</text><line x1=\"126.0\" y1=\"10.0\" x2=\"126.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"106.0\" x2=\"270.0\" y2=\"106.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"126.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"22.0\" y=\"158.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">4</text><line x1=\"150.0\" y1=\"10.0\" x2=\"150.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"22.0\" y=\"134.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">5</text><line x1=\"174.0\" y1=\"10.0\" x2=\"174.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"154.0\" x2=\"270.0\" y2=\"154.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"174.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"22.0\" y=\"110.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">6</text><line x1=\"198.0\" y1=\"10.0\" x2=\"198.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"178.0\" x2=\"270.0\" y2=\"178.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"22.0\" y=\"86.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">7</text><line x1=\"222.0\" y1=\"10.0\" x2=\"222.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"202.0\" x2=\"270.0\" y2=\"202.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"22.0\" y=\"62.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">8</text><line x1=\"246.0\" y1=\"10.0\" x2=\"246.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"226.0\" x2=\"270.0\" y2=\"226.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"246.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"22.0\" y=\"38.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">9</text><line x1=\"270.0\" y1=\"10.0\" x2=\"270.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"250.0\" x2=\"270.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><text x=\"22.0\" y=\"14.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><polygon points=\"54.0,226.0 198.0,226.0 174.0,82.0 78.0,82.0\" fill=\"none\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "(7, 7) (6, 6) (2, 2) (1, 1)",
+            "(1, 1) (1, 7) (7, 6) (7, 2)",
+            "(1, 1) (7, 1) (6, 7) (2, 7)",
+            "(7, 1) (1, 1) (2, 6) (6, 7)",
+            "(7, 6) (6, 7) (1, 2) (2, 1)"
+          ],
+          "answer": 2,
+          "hint": "Read each corner as (across, up): the x-coordinate first, then the y-coordinate.",
+          "steps": [
+            {
+              "explain": "The bottom edge runs from \\(x=1\\) to \\(x=7\\) at \\(y=1\\); the top edge from \\(x=2\\) to \\(x=6\\) at \\(y=7\\).",
+              "work": ""
+            },
+            {
+              "explain": "Corners: (1, 1), (7, 1), (6, 7), (2, 7). That is option C.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 272\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"30.0\" y1=\"10.0\" x2=\"30.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"10.0\" x2=\"270.0\" y2=\"10.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"22.0\" y=\"254.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">0</text><line x1=\"54.0\" y1=\"10.0\" x2=\"54.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"34.0\" x2=\"270.0\" y2=\"34.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"54.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><text x=\"22.0\" y=\"230.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">1</text><line x1=\"78.0\" y1=\"10.0\" x2=\"78.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"58.0\" x2=\"270.0\" y2=\"58.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"78.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"22.0\" y=\"206.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">2</text><line x1=\"102.0\" y1=\"10.0\" x2=\"102.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"82.0\" x2=\"270.0\" y2=\"82.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"102.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"22.0\" y=\"182.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">3</text><line x1=\"126.0\" y1=\"10.0\" x2=\"126.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"106.0\" x2=\"270.0\" y2=\"106.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"126.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"22.0\" y=\"158.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">4</text><line x1=\"150.0\" y1=\"10.0\" x2=\"150.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"22.0\" y=\"134.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">5</text><line x1=\"174.0\" y1=\"10.0\" x2=\"174.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"154.0\" x2=\"270.0\" y2=\"154.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"174.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"22.0\" y=\"110.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">6</text><line x1=\"198.0\" y1=\"10.0\" x2=\"198.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"178.0\" x2=\"270.0\" y2=\"178.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"198.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"22.0\" y=\"86.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">7</text><line x1=\"222.0\" y1=\"10.0\" x2=\"222.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"202.0\" x2=\"270.0\" y2=\"202.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"22.0\" y=\"62.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">8</text><line x1=\"246.0\" y1=\"10.0\" x2=\"246.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"226.0\" x2=\"270.0\" y2=\"226.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"246.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"22.0\" y=\"38.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">9</text><line x1=\"270.0\" y1=\"10.0\" x2=\"270.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"250.0\" x2=\"270.0\" y2=\"250.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"266.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><text x=\"22.0\" y=\"14.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">10</text><polygon points=\"54.0,226.0 198.0,226.0 174.0,82.0 78.0,82.0\" fill=\"#fef3c7\" fill-opacity=\"0.7\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"54.0\" cy=\"226.0\" r=\"4\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"46.0\" y=\"242.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"end\">(1, 1)</text><circle cx=\"198.0\" cy=\"226.0\" r=\"4\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"206.0\" y=\"242.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">(7, 1)</text><circle cx=\"174.0\" cy=\"82.0\" r=\"4\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"182.0\" y=\"74.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">(6, 7)</text><circle cx=\"78.0\" cy=\"82.0\" r=\"4\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"70.0\" y=\"74.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"end\">(2, 7)</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-m6-q26",
+          "type": "mc",
+          "stem": "Container A, B, and C all have the same maximum capacity. Container A is \\(\\dfrac{1}{5}\\) full, Container B is \\(\\dfrac{1}{3}\\) full and Container C is \\(\\dfrac{1}{2}\\) full. If \\(\\dfrac{1}{3}\\) of the liquid in A, B and C is removed and placed in a Container D, how empty is container D?",
+          "options": [
+            "\\(\\dfrac{25}{33}\\)",
+            "\\(\\dfrac{25}{58}\\)",
+            "\\(\\dfrac{31}{90}\\)",
+            "\\(\\dfrac{59}{90}\\)",
+            "\\(\\dfrac{61}{90}\\)"
+          ],
+          "answer": 3,
+          "hint": "Find a third of each container's liquid, add them, then subtract from 1 for the empty part.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}\\times\\dfrac{1}{5}+\\dfrac{1}{3}\\times\\dfrac{1}{3}+\\dfrac{1}{3}\\times\\dfrac{1}{2}=\\dfrac{1}{15}+\\dfrac{1}{9}+\\dfrac{1}{6}=\\dfrac{6+10+15}{90}=\\dfrac{31}{90}\\) full.",
+              "work": ""
+            },
+            {
+              "explain": "D is empty by \\(1-\\dfrac{31}{90}=\\dfrac{59}{90}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-m6-q27",
+          "type": "mc",
+          "stem": "Calculate the value of D and V.\n\n\\(\\dfrac{4}{D}\\times12-\\dfrac{3}{V}\\times20=14\\)",
+          "options": [
+            "\\(D=6,\\ V=2\\)",
+            "\\(D=6,\\ V=10\\)",
+            "\\(D=10,\\ V=6\\)",
+            "\\(D=4,\\ V=5\\)",
+            "\\(D=2,\\ V=6\\)"
+          ],
+          "answer": 4,
+          "hint": "Guess and check: put each pair of values into the equation.",
+          "steps": [
+            {
+              "explain": "Try \\(D=2,\\ V=6\\): \\(\\dfrac{4}{2}\\times12=24\\) and \\(\\dfrac{3}{6}\\times20=10\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(24-10=14\\ \\checkmark\\). The other options do not give 14.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 27
+          }
+        },
+        {
+          "id": "sch-sel-m6-q28",
+          "type": "mc",
+          "stem": "The numbers in each group follow the same rule.\n\nWhat number completes the last group?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 90\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"10.0,16.0 90.0,46.0 10.0,76.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"10.0\" y1=\"46.0\" x2=\"70.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"36.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">14</text><text x=\"24.0\" y=\"66.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"66.0\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><polygon points=\"108.0,16.0 188.0,46.0 108.0,76.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"108.0\" y1=\"46.0\" x2=\"168.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"36.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">16</text><text x=\"122.0\" y=\"66.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"164.0\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><polygon points=\"206.0,16.0 286.0,46.0 206.0,76.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"206.0\" y1=\"46.0\" x2=\"266.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"36.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">128</text><text x=\"220.0\" y=\"66.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">56</text><text x=\"262.0\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">?</text></svg>"
+          },
+          "options": [
+            "36",
+            "38",
+            "40",
+            "42",
+            "45"
+          ],
+          "answer": 0,
+          "hint": "Compare the numbers in the first two groups: look at the top and bottom numbers together with the right one.",
+          "steps": [
+            {
+              "explain": "Group 1: top − bottom \\(=14-8=6=2\\times3\\). Group 2: \\(16-8=8=2\\times4\\).",
+              "work": ""
+            },
+            {
+              "explain": "Last group: \\(128-56=72=2\\times?\\), so \\(?=36\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 122\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"10.0,16.0 90.0,46.0 10.0,76.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"10.0\" y1=\"46.0\" x2=\"70.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"24.0\" y=\"36.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">14</text><text x=\"24.0\" y=\"66.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"66.0\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><polygon points=\"108.0,16.0 188.0,46.0 108.0,76.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"108.0\" y1=\"46.0\" x2=\"168.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"36.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">16</text><text x=\"122.0\" y=\"66.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"164.0\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><polygon points=\"206.0,16.0 286.0,46.0 206.0,76.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"206.0\" y1=\"46.0\" x2=\"266.0\" y2=\"46.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"36.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">128</text><text x=\"220.0\" y=\"66.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">56</text><text x=\"262.0\" y=\"50.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">?</text><text x=\"150.0\" y=\"100.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">top − bottom = 2 × right</text><text x=\"150.0\" y=\"114.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">14−8=6=2×3   16−8=8=2×4   128−56=72=2×36</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-m6-q29",
+          "type": "mc",
+          "stem": "If pens cost 45 cents, how many will George be able to buy if he has $5.30?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "answer": 1,
+          "hint": "Change dollars into cents, then divide.",
+          "steps": [
+            {
+              "explain": "$5.30 \\(=530\\) cents. \\(530\\div45=11\\) remainder \\(35\\).",
+              "work": ""
+            },
+            {
+              "explain": "George can buy 11 pens.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-m6-q30",
+          "type": "mc",
+          "stem": "What fraction of the square is the shaded area?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><circle cx=\"20.0\" cy=\"20.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"20.0\" cy=\"60.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"20.0\" cy=\"100.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"20.0\" cy=\"140.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"20.0\" cy=\"180.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"60.0\" cy=\"20.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"60.0\" cy=\"60.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"60.0\" cy=\"100.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"60.0\" cy=\"140.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"60.0\" cy=\"180.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"100.0\" cy=\"20.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"100.0\" cy=\"60.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"100.0\" cy=\"100.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"100.0\" cy=\"140.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"100.0\" cy=\"180.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"140.0\" cy=\"20.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"140.0\" cy=\"60.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"140.0\" cy=\"100.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"140.0\" cy=\"140.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"140.0\" cy=\"180.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"180.0\" cy=\"20.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"180.0\" cy=\"60.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"180.0\" cy=\"100.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"180.0\" cy=\"140.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"180.0\" cy=\"180.0\" r=\"2\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"20.0\" y=\"20.0\" width=\"160.0\" height=\"160.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"20.0\" y=\"20.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"60.0\" y=\"60.0\" width=\"40.0\" height=\"40.0\" rx=\"0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"60.0,140.0 140.0,140.0 100.0,180.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{1}{4}\\)",
+            "\\(\\dfrac{1}{8}\\)",
+            "\\(\\dfrac{5}{16}\\)",
+            "\\(\\dfrac{3}{8}\\)",
+            "\\(\\dfrac{3}{16}\\)"
+          ],
+          "answer": 4,
+          "hint": "The big square is 4 by 4 small squares. Join up the shaded pieces and count how many small squares they make.",
+          "steps": [
+            {
+              "explain": "The big square has \\(4\\times4=16\\) small squares.",
+              "work": ""
+            },
+            {
+              "explain": "The two shaded squares and the shaded triangle (two halves) join to make 3 small squares. Fraction \\(=\\dfrac{3}{16}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 30
+          }
+        },
+        {
+          "id": "sch-sel-m6-q31",
+          "type": "mc",
+          "stem": "The following is the net of a cube.\n\nWhen the net is folded into a cube, which shape will be opposite of the black circle?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 160\" width=\"40%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"20.0\" y=\"10.0\" width=\"36.0\" height=\"36.0\" rx=\"0\" fill=\"#000\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"38.0\" y=\"35.0\" font-size=\"18\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">●</text><rect x=\"20.0\" y=\"46.0\" width=\"36.0\" height=\"36.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"38.0\" y=\"71.0\" font-size=\"18\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">⚡</text><rect x=\"56.0\" y=\"46.0\" width=\"36.0\" height=\"36.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"74.0\" y=\"71.0\" font-size=\"18\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">☆</text><rect x=\"56.0\" y=\"82.0\" width=\"36.0\" height=\"36.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"74.0\" y=\"107.0\" font-size=\"18\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">✺</text><rect x=\"92.0\" y=\"82.0\" width=\"36.0\" height=\"36.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"110.0\" y=\"107.0\" font-size=\"18\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">⬡</text><rect x=\"56.0\" y=\"118.0\" width=\"36.0\" height=\"36.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"74.0\" y=\"143.0\" font-size=\"18\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">△</text></svg>"
+          },
+          "options": [
+            "star",
+            "sun",
+            "hexagon",
+            "triangle",
+            "lightning bolt"
+          ],
+          "answer": 1,
+          "hint": "Faces that are two squares apart in a straight row of the net end up opposite each other.",
+          "steps": [
+            {
+              "explain": "Fold with the sun as the front face. The star above it is the top, the triangle below it is the bottom, the hexagon on its right is the right side.",
+              "work": ""
+            },
+            {
+              "explain": "The lightning bolt (left of the star) folds to the left side, and the black circle above the bolt folds round to the back. The back is opposite the front, so the sun is opposite the black circle.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 31
+          }
+        },
+        {
+          "id": "sch-sel-m6-q32",
+          "type": "mc",
+          "stem": "It takes Jonathan 12 minutes to ride his bike from home to school at a speed of 35 km/hr. However, when crossing a particularly bumpy patch of poorly paved road, the speed must be reduced to 20 km/hr. Supposing that the entire road was poorly paved, how long would the ride from home to school be?",
+          "options": [
+            "15 minutes",
+            "18 minutes",
+            "19 minutes",
+            "21 minutes",
+            "23 minutes"
+          ],
+          "answer": 3,
+          "hint": "First find the distance to school, then divide by the slower speed.",
+          "steps": [
+            {
+              "explain": "12 minutes is \\(\\dfrac{1}{5}\\) hour. Distance \\(=35\\times\\dfrac{1}{5}=7\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "At 20 km/h: \\(7\\div20=0.35\\) h \\(=0.35\\times60=21\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 32
+          }
+        },
+        {
+          "id": "sch-sel-m6-q33",
+          "type": "mc",
+          "stem": "Ruth, Seth, Lilith and Keith shared a block of 20 chocolates. Ruth got five less than Seth, who ate two more than Lilith.\n\nIf Ruth ate 3 chocolates altogether, how many did Keith get?",
+          "options": [
+            "2",
+            "11",
+            "9",
+            "5",
+            "3"
+          ],
+          "answer": 4,
+          "hint": "Start from Ruth's 3 chocolates and work upwards through the clues.",
+          "steps": [
+            {
+              "explain": "Seth \\(=3+5=8\\). Lilith \\(=8-2=6\\).",
+              "work": ""
+            },
+            {
+              "explain": "Ruth + Seth + Lilith \\(=3+8+6=17\\), so Keith \\(=20-17=3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 33
+          }
+        },
+        {
+          "id": "sch-sel-m6-q34",
+          "type": "mc",
+          "stem": "The graph below shows a trip made by a bus.\n\nApproximately for how long was the bus stationary during the trip?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 194\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"40.0\" y1=\"10.0\" x2=\"40.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><line x1=\"68.0\" y1=\"10.0\" x2=\"68.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"96.0\" y1=\"10.0\" x2=\"96.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"124.0\" y1=\"10.0\" x2=\"124.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><line x1=\"152.0\" y1=\"10.0\" x2=\"152.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><line x1=\"180.0\" y1=\"10.0\" x2=\"180.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><line x1=\"208.0\" y1=\"10.0\" x2=\"208.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><line x1=\"236.0\" y1=\"10.0\" x2=\"236.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"236.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"264.0\" y1=\"10.0\" x2=\"264.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><line x1=\"40.0\" y1=\"150.0\" x2=\"268.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"154.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">100</text><line x1=\"40.0\" y1=\"130.0\" x2=\"268.0\" y2=\"130.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"134.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">200</text><line x1=\"40.0\" y1=\"110.0\" x2=\"268.0\" y2=\"110.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"114.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">300</text><line x1=\"40.0\" y1=\"90.0\" x2=\"268.0\" y2=\"90.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"94.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">400</text><line x1=\"40.0\" y1=\"70.0\" x2=\"268.0\" y2=\"70.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"74.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">500</text><line x1=\"40.0\" y1=\"50.0\" x2=\"268.0\" y2=\"50.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"54.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">600</text><line x1=\"40.0\" y1=\"30.0\" x2=\"268.0\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34.0\" y=\"34.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">700</text><polyline points=\"40,150 96,134 124,110 152,90 180,70 236,70 268,30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.8\"/><text x=\"150.0\" y=\"184.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hours</text><text x=\"14.0\" y=\"12.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Km</text></svg>"
+          },
+          "options": [
+            "1 hour",
+            "1.5 hours",
+            "2\\(\\dfrac{1}{2}\\) hours",
+            "2 hours",
+            "3 hours"
+          ],
+          "answer": 3,
+          "hint": "A stopped bus has a flat (horizontal) line on a distance–time graph.",
+          "steps": [
+            {
+              "explain": "The flat part of the graph runs from about hour 5 to hour 7.",
+              "work": ""
+            },
+            {
+              "explain": "\\(7-5=2\\) hours.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 194\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"40.0\" y1=\"10.0\" x2=\"40.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"40.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><line x1=\"68.0\" y1=\"10.0\" x2=\"68.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><line x1=\"96.0\" y1=\"10.0\" x2=\"96.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><line x1=\"124.0\" y1=\"10.0\" x2=\"124.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"124.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><line x1=\"152.0\" y1=\"10.0\" x2=\"152.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><line x1=\"180.0\" y1=\"10.0\" x2=\"180.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><line x1=\"208.0\" y1=\"10.0\" x2=\"208.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><line x1=\"236.0\" y1=\"10.0\" x2=\"236.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"236.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><line x1=\"264.0\" y1=\"10.0\" x2=\"264.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"264.0\" y=\"168.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><polyline points=\"40,150 96,134 124,110 152,90 180,70 236,70 268,30\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"180.0\" y1=\"70.0\" x2=\"236.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"150.0\" x2=\"180.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"236.0\" y1=\"150.0\" x2=\"236.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"194.0\" y=\"184.0\" font-size=\"9.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">flat part: hour 5 to hour 7</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 34
+          }
+        },
+        {
+          "id": "sch-sel-m6-q35",
+          "type": "mc",
+          "stem": "What is the smallest number you can add to 35 so that the sum is a five digit number?",
+          "options": [
+            "9975",
+            "965",
+            "9965",
+            "65",
+            "9665"
+          ],
+          "answer": 2,
+          "hint": "The smallest five-digit number is 10 000.",
+          "steps": [
+            {
+              "explain": "\\(10\\,000-35=9\\,965\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 6",
+            "number": 35
+          }
+        },
+        {
+          "id": "sch-sel-m7-q1",
+          "type": "mc",
+          "stem": "On my calculator I multiplied a number by 100 instead of dividing it by 1000. I could correct my error by.",
+          "options": [
+            "dividing by 100000.",
+            "dividing by 10000.",
+            "multiplying by 1000000.",
+            "multiplying by 100000.",
+            "multiplying by 10000."
+          ],
+          "answer": 0,
+          "hint": "Call the number \\(N\\). Compare what I did with what I should have done.",
+          "steps": [
+            {
+              "explain": "I did \\(N\\times100\\). I should have done \\(N\\div1000\\).",
+              "work": ""
+            },
+            {
+              "explain": "To go from \\(100N\\) to \\(\\dfrac{N}{1000}\\) divide by \\(100\\times1000=100\\,000\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 1
+          }
+        },
+        {
+          "id": "sch-sel-m7-q2",
+          "type": "mc",
+          "stem": "A mining company has to deliver 3 tonnes of dirt to fill up one of its mines. It has only one truck available for use, which can deliver 250 kg each load.\n\nHow many trips must be made to complete the delivery?",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "14",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Change tonnes to kilograms first (1 tonne = 1000 kg).",
+          "steps": [
+            {
+              "explain": "\\(3\\) tonnes \\(=3000\\) kg.",
+              "work": ""
+            },
+            {
+              "explain": "\\(3000\\div250=12\\) trips.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 2
+          }
+        },
+        {
+          "id": "sch-sel-m7-q3",
+          "type": "mc",
+          "stem": "On a 4-day weight loss program, Dennis ate the following amount of calories: 2000, 3000, 2100 and 1900.\nWhat is the average amount of calories he ate?",
+          "options": [
+            "2050 cal",
+            "2450 cal",
+            "1900 cal",
+            "2000 cal",
+            "2250 cal"
+          ],
+          "answer": 4,
+          "hint": "Average = total ÷ number of days.",
+          "steps": [
+            {
+              "explain": "\\(2000+3000+2100+1900=9000\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(9000\\div4=2250\\) cal.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 3
+          }
+        },
+        {
+          "id": "sch-sel-m7-q4",
+          "type": "mc",
+          "stem": "What do I need to add to the numerator of \\(\\dfrac{40}{72}\\) so that the entire fraction equals \\(\\dfrac{5}{8}\\)?",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "9",
+            "11"
+          ],
+          "answer": 1,
+          "hint": "Write \\(\\dfrac{5}{8}\\) with denominator 72.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{5}{8}=\\dfrac{45}{72}\\) (multiply top and bottom by 9).",
+              "work": ""
+            },
+            {
+              "explain": "\\(45-40=5\\), so add 5 to the numerator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 4
+          }
+        },
+        {
+          "id": "sch-sel-m7-q5",
+          "type": "mc",
+          "stem": "A cup is 12 centimetres tall. When another cup is placed inside the first cup, the height increases to 13.5 centimetres.\n\nHow many cups are needed for a stack to be just higher than 25 cm?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 112\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"60.0,20.0 140.0,20.0 130.0,100.0 70.0,100.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"66.0,14.0 134.0,14.0 138.0,26.0 62.0,26.0\" fill=\"#e0e7ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"48.0\" y1=\"8.0\" x2=\"48.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"60.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">13.5 cm</text><line x1=\"172.0\" y1=\"26.0\" x2=\"172.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"176.0\" y=\"66.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">12 cm</text></svg>"
+          },
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 3,
+          "hint": "Each extra cup adds \\(13.5-12=1.5\\) cm. Find how many cups reach over 25 cm.",
+          "steps": [
+            {
+              "explain": "Height of \\(n\\) cups \\(=12+1.5\\times(n-1)\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "For 10 cups: \\(12+1.5\\times9=25.5\\) cm, which is just over 25 cm. (9 cups give only 24 cm.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 5
+          }
+        },
+        {
+          "id": "sch-sel-m7-q6",
+          "type": "mc",
+          "stem": "A cup is 12 centimetres tall. When another cup is placed inside the first cup, the height increases to 13.5 centimetres.\n\nIf 250 cups were stacked in this arrangement into a box, which of the following is the most suitable height for the box?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 112\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"60.0,20.0 140.0,20.0 130.0,100.0 70.0,100.0\" fill=\"#f8fafc\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"66.0,14.0 134.0,14.0 138.0,26.0 62.0,26.0\" fill=\"#e0e7ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"48.0\" y1=\"8.0\" x2=\"48.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"44.0\" y=\"60.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">13.5 cm</text><line x1=\"172.0\" y1=\"26.0\" x2=\"172.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"176.0\" y=\"66.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">12 cm</text></svg>"
+          },
+          "options": [
+            "3.5 m",
+            "3.9 m",
+            "4.5 m",
+            "4.0 m",
+            "3.7 m"
+          ],
+          "answer": 1,
+          "hint": "Use the same height rule for 250 cups, then choose the first option that is bigger.",
+          "steps": [
+            {
+              "explain": "\\(12+1.5\\times249=385.5\\) cm \\(=3.855\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "The closest option that is larger than this is 3.9 m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 6
+          }
+        },
+        {
+          "id": "sch-sel-m7-q7",
+          "type": "mc",
+          "stem": "Multiply the sum of 2.12 and 3.27 by half of 1.2. What is the result?",
+          "options": [
+            "3.432",
+            "3.334",
+            "3.234",
+            "3.223",
+            "3.123"
+          ],
+          "answer": 2,
+          "hint": "Do the sum first (brackets), then multiply by 0.6.",
+          "steps": [
+            {
+              "explain": "\\((2.12+3.27)\\times0.6=5.39\\times0.6=3.234\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 7
+          }
+        },
+        {
+          "id": "sch-sel-m7-q8",
+          "type": "mc",
+          "stem": "Dennis’ garden is a rectangle with perimeter of 0.04 km. If the length of the garden is 4 m more than the width, what is the area of the garden?",
+          "options": [
+            "96 m\\(^{2}\\)",
+            "100 m\\(^{2}\\)",
+            "64 m\\(^{2}\\)",
+            "144 m\\(^{2}\\)",
+            "81 m\\(^{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "Change 0.04 km to metres. Let the width be \\(x\\).",
+          "steps": [
+            {
+              "explain": "\\(0.04\\) km \\(=40\\) m. Width \\(=x\\), length \\(=x+4\\): \\(4x+8=40\\), so \\(x=8\\).",
+              "work": ""
+            },
+            {
+              "explain": "Area \\(=8\\times12=96\\) m\\(^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 8
+          }
+        },
+        {
+          "id": "sch-sel-m7-q9",
+          "type": "mc",
+          "stem": "The diagram shows two balances (left: 3 triangles + 1 circle balance 3 circles; right: 2 triangles + 2 circles balance 100 g).\n\nWhat is the weight of the triangle object?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 50\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"14.0,25.0 21.7,25.0 17.9,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"34.0,25.0 41.7,25.0 37.9,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"54.0,25.0 61.7,25.0 57.9,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"104.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"124.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"144.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"8.0\" y1=\"28.0\" x2=\"92.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"28.0\" x2=\"152.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"46.0,40.0 60.0,40.0 53.0,34.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"184.0,25.0 191.7,25.0 187.8,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"204.0,25.0 211.7,25.0 207.8,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"224.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"240.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"256.0\" y=\"8.0\" width=\"36.0\" height=\"22.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"274.0\" y=\"23.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">100g</text><line x1=\"176.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"228.0,42.0 242.0,42.0 235.0,36.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "15 grams",
+            "20 grams",
+            "25 grams",
+            "30 grams",
+            "35 grams"
+          ],
+          "answer": 1,
+          "hint": "From the first balance work out how \\(\\triangle\\) and \\(\\circ\\) compare.",
+          "steps": [
+            {
+              "explain": "Left balance: \\(3\\triangle+1\\circ=3\\circ\\), so \\(3\\triangle=2\\circ\\).",
+              "work": ""
+            },
+            {
+              "explain": "Right: \\(2\\triangle+2\\circ=2\\triangle+3\\triangle=5\\triangle=100\\) g, so \\(\\triangle=20\\) g.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 96\" width=\"80%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"14.0,25.0 21.7,25.0 17.9,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"34.0,25.0 41.7,25.0 37.9,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"54.0,25.0 61.7,25.0 57.9,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"104.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"124.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"144.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"8.0\" y1=\"28.0\" x2=\"92.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"98.0\" y1=\"28.0\" x2=\"152.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"46.0,40.0 60.0,40.0 53.0,34.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"184.0,25.0 191.7,25.0 187.8,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"204.0,25.0 211.7,25.0 207.8,13.1\" fill=\"#1e293b\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"224.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><circle cx=\"240.0\" cy=\"19.0\" r=\"7\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><rect x=\"256.0\" y=\"8.0\" width=\"36.0\" height=\"22.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"274.0\" y=\"23.0\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">100g</text><line x1=\"176.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"228.0,42.0 242.0,42.0 235.0,36.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"150.0\" y=\"72.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">left: 3▲ + 1○ = 3○  →  3▲ = 2○</text><text x=\"150.0\" y=\"88.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">right: 2▲ + 2○ = 2▲ + 3▲ = 5▲ = 100 g</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 9
+          }
+        },
+        {
+          "id": "sch-sel-m7-q10",
+          "type": "mc",
+          "stem": "Julie gave a $20 note when paying for her meal, and got a note and 2 coins back. If the coins were different, what would be the most expensive amount she could have paid for her meal?",
+          "options": [
+            "$14.70",
+            "$14.45",
+            "$14.80",
+            "$14.75",
+            "$14.85"
+          ],
+          "answer": 4,
+          "hint": "The change is a note plus 2 different coins. The meal is most expensive when the change is smallest.",
+          "steps": [
+            {
+              "explain": "Smallest note is $5. Smallest two different coins are 5c and 10c, so smallest change \\(=5+0.05+0.10=5.15\\).",
+              "work": ""
+            },
+            {
+              "explain": "Most she could have paid \\(=20-5.15=14.85\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 10
+          }
+        },
+        {
+          "id": "sch-sel-m7-q11",
+          "type": "mc",
+          "stem": "Three children have different amounts of marbles. If no one has more than 25 marbles and the average amount is 22 marbles, what is the smallest possible amount one of them could have?",
+          "options": [
+            "21",
+            "19",
+            "18",
+            "17",
+            "16"
+          ],
+          "answer": 3,
+          "hint": "The total is \\(3\\times22=66\\). Give the other two children as many marbles as possible (different, at most 25).",
+          "steps": [
+            {
+              "explain": "Total \\(=66\\). The other two have at most \\(25\\) and \\(24\\) (different amounts), which is 49.",
+              "work": ""
+            },
+            {
+              "explain": "Smallest possible \\(=66-49=17\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 11
+          }
+        },
+        {
+          "id": "sch-sel-m7-q12",
+          "type": "mc",
+          "stem": "Riya and Neil shared $2000.00 in the ratio of 6:4.\nIf Riya spent $780 of her money on a new laptop, how much did she have left?",
+          "options": [
+            "$360",
+            "$1200",
+            "$210",
+            "$640",
+            "$420"
+          ],
+          "answer": 4,
+          "hint": "Share the money in 6 + 4 = 10 parts.",
+          "steps": [
+            {
+              "explain": "Riya's share \\(=\\dfrac{6}{10}\\times2000=1200\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(1200-780=420\\) dollars left.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 12
+          }
+        },
+        {
+          "id": "sch-sel-m7-q13",
+          "type": "mc",
+          "stem": "The following diagram shows four identical rectangles that have their sides parallel to the axes. X is at (1, 2), Y is at (10, 6). (Not drawn to scale.)\n\nWhat are the dimensions of the rectangles?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 172\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"270.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"164.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><text x=\"30.0\" y=\"12.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">y</text><rect x=\"64.0\" y=\"78.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"30.0\" width=\"24.0\" height=\"72.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"208.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"64.0\" cy=\"102.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"116.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">X(1, 2)</text><circle cx=\"280.0\" cy=\"6.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"0.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">Y(10, 6)</text><circle cx=\"160.0\" cy=\"30.0\" r=\"3.5\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"166.0\" y=\"44.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">Z</text></svg>"
+          },
+          "options": [
+            "length = 4, width = 2",
+            "width = 4, length = 1",
+            "length = 3, width = 1",
+            "width = 3, length = 1",
+            "length = 1, width = 3"
+          ],
+          "answer": 2,
+          "hint": "Two lengths side by side make the top bar. Use the x and y distances from X to Y.",
+          "steps": [
+            {
+              "explain": "Across: \\((10-1)\\div3=3\\), so each length is 3 (three lengths fit along the width of the whole shape).",
+              "work": ""
+            },
+            {
+              "explain": "Up: \\(l+w=6-2=4\\), so \\(w=1\\). Length 3, width 1.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 186\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"270.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"164.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><text x=\"30.0\" y=\"12.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">y</text><rect x=\"64.0\" y=\"78.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"30.0\" width=\"24.0\" height=\"72.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"208.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"64.0\" cy=\"102.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"116.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">X(1, 2)</text><circle cx=\"280.0\" cy=\"6.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"0.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">Y(10, 6)</text><circle cx=\"160.0\" cy=\"30.0\" r=\"3.5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"166.0\" y=\"44.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">Z</text><text x=\"150.0\" y=\"176.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">3 + 1 = 4 across, 3 + 1 up  →  Z (5, 5)</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 13
+          }
+        },
+        {
+          "id": "sch-sel-m7-q14",
+          "type": "mc",
+          "stem": "The following diagram shows four identical rectangles that have their sides parallel to the axes. X is at (1, 2), Y is at (10, 6). (Not drawn to scale.)\n\nFind the co-ordinates of point Z.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 172\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"270.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"164.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><text x=\"30.0\" y=\"12.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">y</text><rect x=\"64.0\" y=\"78.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"30.0\" width=\"24.0\" height=\"72.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"208.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"64.0\" cy=\"102.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"116.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">X(1, 2)</text><circle cx=\"280.0\" cy=\"6.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"0.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">Y(10, 6)</text><circle cx=\"160.0\" cy=\"30.0\" r=\"3.5\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"166.0\" y=\"44.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">Z</text></svg>"
+          },
+          "options": [
+            "(5, 5)",
+            "(5, 6)",
+            "(6, 5)",
+            "(6, 6)",
+            "(5, 4)"
+          ],
+          "answer": 0,
+          "hint": "Use the sizes 3 × 1 to move from X to Z.",
+          "steps": [
+            {
+              "explain": "x-coordinate \\(=1+3+1=5\\).",
+              "work": ""
+            },
+            {
+              "explain": "y-coordinate \\(=2+3=5\\). So Z is \\((5,5)\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 186\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"30.0\" y1=\"150.0\" x2=\"270.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"40.0\" y2=\"10.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"272.0\" y=\"164.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">x</text><text x=\"30.0\" y=\"12.0\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">y</text><rect x=\"64.0\" y=\"78.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"30.0\" width=\"24.0\" height=\"72.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"136.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"208.0\" y=\"6.0\" width=\"72.0\" height=\"24.0\" rx=\"0\" fill=\"#cbd5e1\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"64.0\" cy=\"102.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"60.0\" y=\"116.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">X(1, 2)</text><circle cx=\"280.0\" cy=\"6.0\" r=\"3\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"276.0\" y=\"0.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">Y(10, 6)</text><circle cx=\"160.0\" cy=\"30.0\" r=\"3.5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"1\"/><text x=\"166.0\" y=\"44.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"start\">Z</text><text x=\"150.0\" y=\"176.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">3 + 1 = 4 across, 3 + 1 up  →  Z (5, 5)</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 14
+          }
+        },
+        {
+          "id": "sch-sel-m7-q15",
+          "type": "mc",
+          "stem": "If I head west 80 km/h for 1 hour and then east for 1.5 hours at 45km/h, where am I from the origin?",
+          "options": [
+            "12.5km East",
+            "12.5km West",
+            "125km East",
+            "35km west",
+            "35km East"
+          ],
+          "answer": 1,
+          "hint": "Treat west as negative and east as positive.",
+          "steps": [
+            {
+              "explain": "West: \\(80\\times1=80\\) km. East: \\(45\\times1.5=67.5\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "\\(80-67.5=12.5\\) km, still on the west side: 12.5 km West.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 15
+          }
+        },
+        {
+          "id": "sch-sel-m7-q16",
+          "type": "mc",
+          "stem": "This is a magic star using numbers 1 to 12. The numbers in each row or straight line must add to 26.\n\nIf each number can only be used once, what number must go in the position of the ☆?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 162\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"18.0\" y1=\"46.0\" x2=\"142.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"114.0\" x2=\"142.0\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"12.0\" x2=\"18.0\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"12.0\" x2=\"142.0\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"46.0\" x2=\"80.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"46.0\" x2=\"80.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"12.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><circle cx=\"18.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"18.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><circle cx=\"50.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><circle cx=\"110.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"142.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"142.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><circle cx=\"34.0\" cy=\"80.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"34.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><circle cx=\"126.0\" cy=\"80.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"18.0\" cy=\"114.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"18.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><circle cx=\"50.0\" cy=\"114.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"110.0\" cy=\"114.0\" r=\"12\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"110.0\" y=\"119.0\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">★</text><circle cx=\"142.0\" cy=\"114.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"142.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><circle cx=\"80.0\" cy=\"148.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"152.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text></svg>"
+          },
+          "options": [
+            "4",
+            "6",
+            "9",
+            "7",
+            "11"
+          ],
+          "answer": 2,
+          "hint": "Fill the empty circles using lines that already have three numbers.",
+          "steps": [
+            {
+              "explain": "Top row \\(3+11+?+4=26\\) gives 8. Then \\(1+8+?+10=26\\) gives 7. Left line \\(3+12+?+6=26\\) gives 5.",
+              "work": ""
+            },
+            {
+              "explain": "Numbers left are 9 only, so the ☆ is 9. Check bottom row: \\(2+5+9+10=26\\ \\checkmark\\)",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 162\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"18.0\" y1=\"46.0\" x2=\"142.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"114.0\" x2=\"142.0\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"12.0\" x2=\"18.0\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"12.0\" x2=\"142.0\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"18.0\" y1=\"46.0\" x2=\"80.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"46.0\" x2=\"80.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"80.0\" cy=\"12.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"16.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">1</text><circle cx=\"18.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"18.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><circle cx=\"50.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">11</text><circle cx=\"110.0\" cy=\"46.0\" r=\"12\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"110.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">8</text><circle cx=\"142.0\" cy=\"46.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"142.0\" y=\"50.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><circle cx=\"34.0\" cy=\"80.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"34.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">12</text><circle cx=\"126.0\" cy=\"80.0\" r=\"12\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"126.0\" y=\"84.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">7</text><circle cx=\"18.0\" cy=\"114.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"18.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><circle cx=\"50.0\" cy=\"114.0\" r=\"12\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"50.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">5</text><circle cx=\"110.0\" cy=\"114.0\" r=\"12\" fill=\"#fef3c7\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"110.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">9</text><circle cx=\"142.0\" cy=\"114.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"142.0\" y=\"118.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">10</text><circle cx=\"80.0\" cy=\"148.0\" r=\"12\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"80.0\" y=\"152.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"middle\">6</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 16
+          }
+        },
+        {
+          "id": "sch-sel-m7-q17",
+          "type": "mc",
+          "stem": "A car travels at 90km/h for 30 minutes along a large road. One week later, one third of the road is under construction and the car can only travel 40km/h along that section. How long does this trip take?",
+          "options": [
+            "41.5 minutes",
+            "42.5 minutes",
+            "54.5 minutes",
+            "62.5 minutes",
+            "67.5 minutes"
+          ],
+          "answer": 1,
+          "hint": "Find the road length from the first trip, then time each part.",
+          "steps": [
+            {
+              "explain": "Road \\(=90\\times\\dfrac{1}{2}=45\\) km. Construction part \\(=15\\) km, normal part \\(=30\\) km.",
+              "work": ""
+            },
+            {
+              "explain": "Time \\(=\\dfrac{30}{90}+\\dfrac{15}{40}=\\dfrac{1}{3}+\\dfrac{3}{8}\\) h \\(=20+22.5=42.5\\) minutes.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 17
+          }
+        },
+        {
+          "id": "sch-sel-m7-q18",
+          "type": "mc",
+          "stem": "Calculate the perimeter of the house (not drawn to scale).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 124\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><g transform=\"translate(34,16)\"><polygon points=\"10.0,10.0 34.0,10.0 34.0,42.0 74.0,42.0 74.0,10.0 124.0,10.0 124.0,30.0 136.0,30.0 136.0,18.0 160.0,18.0 160.0,100.0 74.0,100.0 74.0,78.0 34.0,78.0 34.0,100.0 10.0,100.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"22.0\" y=\"6.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2m</text><text x=\"99.0\" y=\"6.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">5 m</text><text x=\"142.0\" y=\"12.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">2 m</text><text x=\"99.0\" y=\"40.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\"></text><text x=\"54.0\" y=\"40.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3m</text><text x=\"4.0\" y=\"56.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">9 m</text><text x=\"80.0\" y=\"36.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">4 m</text><text x=\"118.0\" y=\"24.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"end\">3 m</text><text x=\"130.0\" y=\"43.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">1 m</text><text x=\"145.0\" y=\"32.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">2 m</text><text x=\"54.0\" y=\"92.0\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">3m</text><text x=\"38.0\" y=\"70.0\" font-size=\"9\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\"></text></g></svg>"
+          },
+          "options": [
+            "49 m",
+            "52 m",
+            "56 m",
+            "60 m",
+            "62 m"
+          ],
+          "answer": 4,
+          "hint": "Each horizontal length must be counted once on top and once on the bottom.",
+          "steps": [
+            {
+              "explain": "Total width \\(=2+3+5+1+2=13\\), so horizontal sides add to \\(2\\times13=26\\).",
+              "work": ""
+            },
+            {
+              "explain": "Vertical sides: \\(9+4+4+3+2+8+3+3=36\\). Perimeter \\(=26+36=62\\) m.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 140\" width=\"70%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><g transform=\"translate(34,16)\"><polygon points=\"10.0,10.0 34.0,10.0 34.0,42.0 74.0,42.0 74.0,10.0 124.0,10.0 124.0,30.0 136.0,30.0 136.0,18.0 160.0,18.0 160.0,100.0 74.0,100.0 74.0,78.0 34.0,78.0 34.0,100.0 10.0,100.0\" fill=\"#fef3c7\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"86.0\" y=\"116.0\" font-size=\"8\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">horizontal 2×13 = 26; vertical 9+4+4+3+2+8+3+3 = 36</text></g></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 18
+          }
+        },
+        {
+          "id": "sch-sel-m7-q19",
+          "type": "mc",
+          "stem": "This is the net of a certain shape.\n\nIf folded back into its original shape how many edges will this shape have?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 106\" width=\"40%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><polygon points=\"60.0,10.0 110.0,96.0 10.0,96.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,96.0 35.0,53.0 85.0,53.0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+          },
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "The net is 4 triangles: what solid is that?",
+          "steps": [
+            {
+              "explain": "A big triangle made of 4 small triangles folds into a triangular pyramid (tetrahedron).",
+              "work": ""
+            },
+            {
+              "explain": "3 edges on the base plus 3 edges up to the top: 6 edges.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 19
+          }
+        },
+        {
+          "id": "sch-sel-m7-q20",
+          "type": "mc",
+          "stem": "Three items are put on sale with a 20% discount. If the prices are $200, $250, $350, what was the total of their original prices?",
+          "options": [
+            "$900",
+            "$1000",
+            "$1100",
+            "$1200",
+            "$800"
+          ],
+          "answer": 1,
+          "hint": "The sale prices are 80% of the original prices.",
+          "steps": [
+            {
+              "explain": "Sale total \\(=200+250+350=800\\).",
+              "work": ""
+            },
+            {
+              "explain": "Original total \\(=800\\div0.8=1000\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 20
+          }
+        },
+        {
+          "id": "sch-sel-m7-q21",
+          "type": "mc",
+          "stem": "Find the missing angle \\(x\\).",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 116\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"10.0\" y1=\"56.0\" x2=\"150.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"6.0\" x2=\"80.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"56.0\" x2=\"116.0\" y2=\"8.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"80.0\" y=\"50.0\" width=\"8.0\" height=\"8.0\" rx=\"0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"100.0\" y=\"40.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"start\">43°</text><text x=\"98.0\" y=\"76.0\" font-size=\"11\" font-weight=\"800\" fill=\"#1e293b\" text-anchor=\"start\">x°</text></svg>"
+          },
+          "options": [
+            "227°",
+            "300°",
+            "118°",
+            "160°",
+            "270°"
+          ],
+          "answer": 0,
+          "hint": "Angles around a point add to 360°. The right angle and 43° are given.",
+          "steps": [
+            {
+              "explain": "\\(90^{\\circ}+43^{\\circ}=133^{\\circ}\\).",
+              "work": ""
+            },
+            {
+              "explain": "\\(x=360^{\\circ}-133^{\\circ}=227^{\\circ}\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 116\" width=\"50%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><line x1=\"10.0\" y1=\"56.0\" x2=\"150.0\" y2=\"56.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"6.0\" x2=\"80.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"56.0\" x2=\"116.0\" y2=\"8.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M80,38 A18,18 0 0 1 90,42\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><text x=\"112.0\" y=\"40.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#d97706\" text-anchor=\"middle\">43°</text><text x=\"60.0\" y=\"34.0\" font-size=\"10.5\" font-weight=\"800\" fill=\"#047857\" text-anchor=\"middle\">90°</text><text x=\"112.0\" y=\"84.0\" font-size=\"10\" font-weight=\"800\" fill=\"#dc2626\" text-anchor=\"middle\">x = 360° − 133°</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 21
+          }
+        },
+        {
+          "id": "sch-sel-m7-q22",
+          "type": "mc",
+          "stem": "If it costs 45 dollars to fill up a 30L tank for a car, and this full tank allows the car to drive 300 kilometres, how much would driving 1000 kilometres cost?",
+          "options": [
+            "$170",
+            "$160",
+            "$165",
+            "$145",
+            "$150"
+          ],
+          "answer": 4,
+          "hint": "Find the cost of fuel per litre and the distance per litre.",
+          "steps": [
+            {
+              "explain": "$45 for 30 L \\(=1.5\\) dollars per litre. 300 km for 30 L \\(=10\\) km per litre.",
+              "work": ""
+            },
+            {
+              "explain": "1000 km needs \\(1000\\div10=100\\) L, costing \\(100\\times1.5=150\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 22
+          }
+        },
+        {
+          "id": "sch-sel-m7-q23",
+          "type": "mc",
+          "stem": "If Dennis is in a rush to go to the airport, which is 130km away, what speed does he have to drive at if he wants to arrive in 25 minutes exactly?",
+          "options": [
+            "3.5km/min",
+            "5.2km/min",
+            "4.2km/min",
+            "9.8km/min",
+            "8.6km/min"
+          ],
+          "answer": 1,
+          "hint": "Speed = distance ÷ time.",
+          "steps": [
+            {
+              "explain": "\\(130\\div25=5.2\\) km/min.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 23
+          }
+        },
+        {
+          "id": "sch-sel-m7-q24",
+          "type": "mc",
+          "stem": "The top of a bucket has a 35 cm radius and the bottom has a 70 cm radius.\nHow much longer is the circumference of the bottom of the bucket than that of the top? (Take \\(\\pi\\) to be 3.14.)",
+          "options": [
+            "35 cm",
+            "172.3 cm",
+            "219.8 cm",
+            "42.8 cm",
+            "184.8 cm"
+          ],
+          "answer": 2,
+          "hint": "Circumference \\(=2\\pi r\\).",
+          "steps": [
+            {
+              "explain": "Bottom \\(=2\\pi\\times70=140\\pi\\); top \\(=2\\pi\\times35=70\\pi\\).",
+              "work": ""
+            },
+            {
+              "explain": "Difference \\(=70\\pi=70\\times3.14=219.8\\) cm.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 24
+          }
+        },
+        {
+          "id": "sch-sel-m7-q25",
+          "type": "mc",
+          "stem": "Two hundred and sixteen pencils are put in pencil cases with 9 pencils and pencil cases with 6 pencils. What is a possible amount of pencil cases that contain 6 pencils?",
+          "options": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "20"
+          ],
+          "answer": 1,
+          "hint": "If the number of 6-pencil cases is \\(n\\), the rest \\((216-6n)\\) must divide exactly by 9.",
+          "steps": [
+            {
+              "explain": "Try 15 cases of 6: \\(15\\times6=90\\). Left \\(=216-90=126\\), and \\(126\\div9=14\\) cases of 9.",
+              "work": ""
+            },
+            {
+              "explain": "It works with whole cases, so 15 is possible. (14, 16 and 17 leave amounts not divisible by 9.)",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 25
+          }
+        },
+        {
+          "id": "sch-sel-m7-q26",
+          "type": "mc",
+          "stem": "Peanut butter contains 25% peanuts, 15% sugar, 40% carbohydrates and the rest is other proteins. If I put 17 g of peanut butter in my sandwich, how many grams of sugar are there?",
+          "options": [
+            "2.55 g",
+            "2.18 g",
+            "2.09 g",
+            "3 g",
+            "3.05 g"
+          ],
+          "answer": 0,
+          "hint": "Find 15% of 17 g.",
+          "steps": [
+            {
+              "explain": "\\(17\\times\\dfrac{15}{100}=2.55\\) g.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 26
+          }
+        },
+        {
+          "id": "sch-sel-m7-q27",
+          "type": "mc",
+          "stem": "Pharaoh Ramesses is building a great pyramid to house his body when he dies. It is currently 3 blocks high. (The levels have 1, 4 and 9 blocks.)\n\nThe pharaoh decides he wants a much bigger pyramid, about 7 blocks high. If each additional level follows the same trend shown, how many blocks will he need in total for a pyramid that big?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 106\" width=\"45%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"70.0\" y=\"20.0\" width=\"60.0\" height=\"24.0\" rx=\"0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"40.0\" y=\"46.0\" width=\"120.0\" height=\"24.0\" rx=\"0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"10.0\" y=\"72.0\" width=\"180.0\" height=\"24.0\" rx=\"0\" fill=\"#e2e8f0\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/></svg>"
+          },
+          "options": [
+            "100",
+            "204",
+            "144",
+            "121",
+            "140"
+          ],
+          "answer": 4,
+          "hint": "Count the blocks on each level from the top: look for the pattern.",
+          "steps": [
+            {
+              "explain": "The levels have 1, 4, 9, … blocks: the square numbers.",
+              "work": ""
+            },
+            {
+              "explain": "For 7 levels: \\(1+4+9+16+25+36+49=140\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 27
+          }
+        },
+        {
+          "id": "sch-sel-m7-q28",
+          "type": "mc",
+          "stem": "The first level of the pyramid is 20 m high. Every level afterwards is 10m higher than the previous level.\n\nHow high will the pyramid be after the 4th level is added?",
+          "options": [
+            "100 metres",
+            "120 metres",
+            "140 metres",
+            "150 metres",
+            "160 metres"
+          ],
+          "answer": 2,
+          "hint": "List each level's height and add them.",
+          "steps": [
+            {
+              "explain": "Level 1 \\(=20\\) m, level 2 \\(=30\\) m, level 3 \\(=40\\) m, level 4 \\(=50\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "Total height \\(=20+30+40+50=140\\) m.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 28
+          }
+        },
+        {
+          "id": "sch-sel-m7-q29",
+          "type": "mc",
+          "stem": "The blocks needed to create the pyramid are delivered to Egypt in shiploads of 20. To get a shipload of 20 blocks to Egypt, it costs Ramesses $2000. How much will the entire pyramid, 7 blocks high, cost him to construct?",
+          "options": [
+            "$140,000",
+            "$10,000",
+            "$14,000",
+            "$15,000",
+            "$12,000"
+          ],
+          "answer": 2,
+          "hint": "The 7-level pyramid has 140 blocks (Question 27). Count the shiploads.",
+          "steps": [
+            {
+              "explain": "\\(140\\div20=7\\) shiploads.",
+              "work": ""
+            },
+            {
+              "explain": "\\(7\\times2000=14\\,000\\) dollars.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 29
+          }
+        },
+        {
+          "id": "sch-sel-m7-q30",
+          "type": "mc",
+          "stem": "The 13th of February 2006 was a Friday, in which year will the next Friday the 13th appear in February?",
+          "options": [
+            "2009",
+            "2010",
+            "2011",
+            "2012",
+            "2013"
+          ],
+          "answer": 3,
+          "hint": "Each ordinary year moves the weekday on by 1; a leap year (after 29 Feb) moves it by 2.",
+          "steps": [
+            {
+              "explain": "2006 Fri, 2007 Sat, 2008 Sun, then 2009 Tue (leap year 2008 adds an extra day), 2010 Wed, 2011 Thu.",
+              "work": ""
+            },
+            {
+              "explain": "2012 is Friday (2012 is a leap year, but 29 February comes after the 13th).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 30
+          }
+        },
+        {
+          "id": "sch-sel-m7-q31",
+          "type": "mc",
+          "stem": "A, B, C and D are the midpoints of the sides of the square.\n\nWhat percentage of the square is shaded?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 130\" width=\"40%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"100.0\" height=\"100.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"60.0,10.0 110.0,60.0 60.0,110.0 10.0,60.0\" fill=\"#9ca3af\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"60.0\" y=\"8.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"60.0\" y=\"124.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"4.0\" y=\"64.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"118.0\" y=\"64.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+          },
+          "options": [
+            "50%",
+            "60%",
+            "75%",
+            "82.5%",
+            "25%"
+          ],
+          "answer": 0,
+          "hint": "Split the square by its two middle lines into 8 equal triangles.",
+          "steps": [
+            {
+              "explain": "There are 8 small triangles in the square and 4 are shaded.",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\dfrac{4}{8}=50\\%\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 130\" width=\"40%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><rect x=\"10.0\" y=\"10.0\" width=\"100.0\" height=\"100.0\" rx=\"0\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"60.0,10.0 110.0,60.0 60.0,110.0 10.0,60.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"10.0\" y1=\"60.0\" x2=\"110.0\" y2=\"60.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"10.0\" x2=\"60.0\" y2=\"110.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"8.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">A</text><text x=\"60.0\" y=\"124.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">C</text><text x=\"4.0\" y=\"64.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">B</text><text x=\"118.0\" y=\"64.0\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">D</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 31
+          }
+        },
+        {
+          "id": "sch-sel-m7-q32",
+          "type": "mc",
+          "stem": "Questions 32 – 35 use the following information. The graph shows the expenses of Neil on his trip to India. (Food $201 is the sector of 90°; Hotel and Plane fare are 90° each; Clothes is 30°; Entertainment and Souvenirs are each one twelfth of the circle.)\n\nWhat was the cost of staying at the hotel?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+          },
+          "options": [
+            "$402",
+            "$201",
+            "$134",
+            "$335",
+            "$180"
+          ],
+          "answer": 1,
+          "hint": "Food and hotel are both 90° sectors, so they cost the same.",
+          "steps": [
+            {
+              "explain": "Food is $201 and is a 90° sector. Hotel is also 90°, so it costs $201.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 32
+          }
+        },
+        {
+          "id": "sch-sel-m7-q33",
+          "type": "mc",
+          "stem": "Questions 32 – 35 use the following information. The graph shows the expenses of Neil on his trip to India. (Food $201 is the sector of 90°; Hotel and Plane fare are 90° each; Clothes is 30°; Entertainment and Souvenirs are each one twelfth of the circle.)\n\nHow much did Neil spend on souvenirs?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+          },
+          "options": [
+            "$67",
+            "$100.50",
+            "$201",
+            "$180",
+            "$12"
+          ],
+          "answer": 0,
+          "hint": "Compare the size of the Souvenirs sector with the Food sector.",
+          "steps": [
+            {
+              "explain": "Souvenirs is \\(\\dfrac{1}{12}\\) of the circle (30°); food is \\(\\dfrac{1}{4}\\) (90°). Souvenirs is one third of food.",
+              "work": ""
+            },
+            {
+              "explain": "\\(201\\div3=67\\) dollars.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 33
+          }
+        },
+        {
+          "id": "sch-sel-m7-q34",
+          "type": "mc",
+          "stem": "Questions 32 – 35 use the following information. The graph shows the expenses of Neil on his trip to India. (Food $201 is the sector of 90°; Hotel and Plane fare are 90° each; Clothes is 30°; Entertainment and Souvenirs are each one twelfth of the circle.)\n\nWhat was the total cost of the plane fare, clothes and hotel?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+          },
+          "options": [
+            "$440",
+            "$469",
+            "$489",
+            "$501",
+            "$511"
+          ],
+          "answer": 1,
+          "hint": "Plane fare and hotel are each 90° (\\(\\$201\\)). Clothes is 30°, a third of 90°.",
+          "steps": [
+            {
+              "explain": "Clothes \\(=201\\div3=67\\).",
+              "work": ""
+            },
+            {
+              "explain": "Total \\(=201+201+67=469\\) dollars.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 34
+          }
+        },
+        {
+          "id": "sch-sel-m7-q35",
+          "type": "mc",
+          "stem": "Questions 32 – 35 use the following information. The graph shows the expenses of Neil on his trip to India. (Food $201 is the sector of 90°; Hotel and Plane fare are 90° each; Clothes is 30°; Entertainment and Souvenirs are each one twelfth of the circle.)\n\nHow much did Neil spend on entertainment?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+          },
+          "options": [
+            "$120",
+            "$97",
+            "$84",
+            "$68.67",
+            "$67"
+          ],
+          "answer": 4,
+          "hint": "Entertainment is 30° (one twelfth of the circle), the same as souvenirs.",
+          "steps": [
+            {
+              "explain": "\\(\\dfrac{1}{3}\\times201=67\\) dollars.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"60%\" height=\"auto\" style=\"max-width:312px\" font-family=\"system-ui,-apple-system,'Segoe UI',Arial,sans-serif\"><path d=\"M110,100 L110.0,30.0 A70,70 0 0 1 145.0,39.4 Z\" fill=\"#fde047\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"22.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Entertainment</text><path d=\"M110,100 L145.0,39.4 A70,70 0 0 1 170.6,65.0 Z\" fill=\"#fbcfe8\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"169.4\" y=\"44.6\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Souvenirs</text><path d=\"M110,100 L170.6,65.0 A70,70 0 0 1 145.0,160.6 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"150.6\" y=\"114.9\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Plane 90°</text><path d=\"M110,100 L145.0,160.6 A70,70 0 0 1 110.0,170.0 Z\" fill=\"#ddd6fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"131.7\" y=\"185.1\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Clothes 30°</text><path d=\"M110,100 L110.0,170.0 A70,70 0 0 1 40.0,100.0 Z\" fill=\"#bbf7d0\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"133.7\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Hotel 90°</text><path d=\"M110,100 L40.0,100.0 A70,70 0 0 1 110.0,30.0 Z\" fill=\"#fed7aa\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"80.3\" y=\"74.3\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\" text-anchor=\"middle\">Food $201</text></svg>"
+              }
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">E</span>.",
+              "work": ""
+            }
+          ],
+          "meta": {
+            "source": "Selective Trial Test · Mathematical Reasoning",
+            "test": "Test 7",
+            "number": 35
+          }
         }
       ]
     },
