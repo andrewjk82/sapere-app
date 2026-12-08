@@ -8119,6 +8119,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2026-adv-q6",
+          "type": "mc",
+          "stem": "Solve \\(\\log_{2}(9-x)-\\log_{2}(6-x)=2\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=5\\)",
+            "\\(x=3\\)",
+            "\\(x=15\\)",
+            "\\(x=1\\)"
+          ],
+          "answer": 0,
+          "hint": "Combine the two logs into ONE using the quotient law \\(\\log a-\\log b=\\log\\dfrac{a}{b}\\), then change to index form \\(\\log_{2}N=2\\Leftrightarrow N=2^{2}\\). Finally CHECK the answer keeps \\(9-x>0\\) and \\(6-x>0\\).",
+          "steps": [
+            {
+              "explain": "Quotient law for logarithms.",
+              "work": "\\(\\log_{2}\\dfrac{9-x}{6-x}=2\\)"
+            },
+            {
+              "explain": "Convert to index form: \\(\\log_{2}N=2\\) means \\(N=2^{2}=4\\).",
+              "work": "\\(\\dfrac{9-x}{6-x}=2^{2}=4\\)"
+            },
+            {
+              "explain": "Multiply both sides by \\(6-x\\) and expand.",
+              "work": "\\(\\begin{aligned}9-x&=4(6-x)\\\\ 9-x&=24-4x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect \\(x\\) terms.",
+              "work": "\\(\\begin{aligned}3x&=15\\\\ x&=5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the domain: \\(9-5=4>0\\) and \\(6-5=1>0\\) ✓. Also \\(\\log_{2}4-\\log_{2}1=2-0=2\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(3\\)) gives \\(\\log_{2}6-\\log_{2}3=1\\). C (\\(15\\)) is \\(15\\) before dividing by \\(3\\). D (\\(1\\)) gives \\(\\log_{2}8-\\log_{2}5\\ne2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Solve",
+              "note": "Quotient law, then index form; always check \\(9-x>0,\\ 6-x>0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

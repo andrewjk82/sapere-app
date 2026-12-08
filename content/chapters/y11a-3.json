@@ -26581,6 +26581,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2026-adv-q7",
+          "type": "mc",
+          "stem": "Given the equation of the circle \\(x^{2}-4x+y^{2}+10y+14=0\\), find the co-ordinates of the centre and length of the radius.",
+          "difficulty": "medium",
+          "options": [
+            "Centre \\((2,-5)\\), radius \\(\\sqrt{15}\\)",
+            "Centre \\((-2,5)\\), radius \\(\\sqrt{15}\\)",
+            "Centre \\((2,-5)\\), radius \\(\\sqrt{43}\\)",
+            "Centre \\((4,-10)\\), radius \\(\\sqrt{15}\\)"
+          ],
+          "answer": 0,
+          "hint": "COMPLETE THE SQUARE in \\(x\\) and in \\(y\\) to reach \\((x-a)^{2}+(y-b)^{2}=r^{2}\\): centre \\((a,b)\\), radius \\(r\\). Add the same numbers to BOTH sides.",
+          "steps": [
+            {
+              "explain": "Group the \\(x\\) terms and the \\(y\\) terms and move the constant to the right.",
+              "work": "\\((x^{2}-4x)+(y^{2}+10y)=-14\\)"
+            },
+            {
+              "explain": "Complete the square: add \\(\\left(\\dfrac{-4}{2}\\right)^{2}=4\\) for \\(x\\) and \\(\\left(\\dfrac{10}{2}\\right)^{2}=25\\) for \\(y\\) to BOTH sides.",
+              "work": "\\(\\begin{aligned}(x^{2}-4x+4)+(y^{2}+10y+25)&=-14+4+25\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise the perfect squares and simplify the right side.",
+              "work": "\\(\\begin{aligned}(x-2)^{2}+(y+5)^{2}&=15\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare with \\((x-a)^{2}+(y-b)^{2}=r^{2}\\): \\(a=2\\), \\(b=-5\\) (note \\(y+5=y-(-5)\\)) and \\(r^{2}=15\\).",
+              "work": "\\(\\text{centre }(2,-5),\\quad r=\\sqrt{15}\\)"
+            },
+            {
+              "explain": "Why not the others: B has the signs of the centre reversed. C adds \\(14\\) instead of subtracting it (\\(r^{2}=-14\\) moved wrongly gives \\(43\\)). D uses the coefficients \\(-4\\) and \\(10\\) without halving.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the co-ordinates of the centre and length of the radius",
+              "note": "Complete the square; \\((y+5)^{2}\\) means \\(b=-5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },

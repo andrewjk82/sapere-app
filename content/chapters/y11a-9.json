@@ -8128,6 +8128,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2026-adv-q1",
+          "type": "mc",
+          "stem": "Find \\(\\dfrac{dy}{dx}\\) of \\(y=xe^{x}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(x+e^{x}\\)",
+            "\\(e^{x}\\)",
+            "\\(e^{x}+xe^{x}\\)",
+            "\\(x^{2}e^{x-1}\\)"
+          ],
+          "answer": 2,
+          "hint": "\\(y=xe^{x}\\) is a PRODUCT of two functions of \\(x\\): use the product rule \\(y'=u'v+uv'\\). Remember \\(\\dfrac{d}{dx}e^{x}=e^{x}\\).",
+          "steps": [
+            {
+              "explain": "Identify \\(u\\) and \\(v\\) and differentiate each.",
+              "work": "\\(\\begin{aligned}u&=x\\ \\Rightarrow\\ u'=1\\\\ v&=e^{x}\\ \\Rightarrow\\ v'=e^{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Product rule \\(\\dfrac{dy}{dx}=u'v+uv'\\) (substitute the four pieces).",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}&=(1)(e^{x})+(x)(e^{x})\\\\ &=e^{x}+xe^{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "This can also be written \\(e^{x}(1+x)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A adds \\(x\\) and \\(e^{x}\\) instead of using the product rule. B differentiates only \\(x\\) and drops \\(e^{x}\\). D treats \\(e^{x}\\) as a power \\(x^{n}\\) (the power rule does not apply to \\(e^{x}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find \\(\\dfrac{dy}{dx}\\)",
+              "note": "Product rule: \\((uv)'=u'v+uv'\\); \\((e^{x})'=e^{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     }

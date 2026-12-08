@@ -2877,6 +2877,110 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2026-adv-q10",
+          "type": "mc",
+          "stem": "Use the substitution \\(u=e^{x}\\) to solve the equation \\(e^{2x}-8e^{x}+7=0\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=0\\) and \\(x=\\ln7\\)",
+            "\\(x=1\\) and \\(x=7\\)",
+            "\\(x=0\\) and \\(x=7\\)",
+            "\\(x=\\ln7\\) only"
+          ],
+          "answer": 0,
+          "hint": "Since \\(e^{2x}=(e^{x})^{2}\\), the equation becomes a QUADRATIC in \\(u=e^{x}\\). Solve for \\(u\\), then go back to \\(x\\) with \\(e^{x}=u\\Leftrightarrow x=\\ln u\\). Remember \\(e^{x}>0\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(u=e^{x}\\), so \\(e^{2x}=u^{2}\\).",
+              "work": "\\(u^{2}-8u+7=0\\)"
+            },
+            {
+              "explain": "Factorise: two numbers with product \\(7\\) and sum \\(-8\\) are \\(-1\\) and \\(-7\\).",
+              "work": "\\(\\begin{aligned}(u-7)(u-1)&=0\\\\ u&=7\\ \\ \\text{or}\\ \\ u=1\\end{aligned}\\)"
+            },
+            {
+              "explain": "Return to \\(x\\): \\(e^{x}=u\\) means \\(x=\\ln u\\). Both \\(u\\) values are positive, so both are valid.",
+              "work": "\\(\\begin{aligned}e^{x}&=7\\ \\Rightarrow\\ x=\\ln7\\approx1.95\\\\ e^{x}&=1\\ \\Rightarrow\\ x=\\ln1=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B and C give the \\(u\\) values (\\(1,7\\)) as the answers for \\(x\\). D forgets the root \\(u=1\\) (\\(x=0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(u=e^{x}\\)",
+              "note": "\\(e^{2x}=u^{2}\\): solve the quadratic, then \\(x=\\ln u\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2026-adv-q11",
+          "type": "mc",
+          "stem": "The exponential function with equation \\(f(x)=2e^{3x-1}+4\\), undergoes a horizontal translation of \\(k\\) units to the right and a vertical translation of \\(k\\) units upward, where \\(k>1\\). The translated exponential curve passes through the point \\(\\left(1,\\,6+2e^{-4}\\right)\\). Find the value of \\(k\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(k=2\\)",
+            "\\(k=3\\)",
+            "\\(k=4\\)",
+            "\\(k=\\dfrac52\\)"
+          ],
+          "answer": 0,
+          "hint": "Write the NEW equation first: right \\(k\\) replaces \\(x\\) by \\(x-k\\); up \\(k\\) adds \\(k\\). Substitute the point \\((1,\\,6+2e^{-4})\\) and compare the exponential parts: the \\(e^{-4}\\) must match.",
+          "steps": [
+            {
+              "explain": "Translate right \\(k\\) (\\(x\\to x-k\\)) and up \\(k\\) (\\(+k\\)).",
+              "work": "\\(y=2e^{3(x-k)-1}+4+k\\)"
+            },
+            {
+              "explain": "Substitute \\(x=1,\\ y=6+2e^{-4}\\).",
+              "work": "\\(\\begin{aligned}2e^{3(1-k)-1}+4+k&=6+2e^{-4}\\\\ 2e^{2-3k}+k&=2+2e^{-4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Match the exponents: guess that \\(2-3k=-4\\Rightarrow k=2\\) and check that the non-exponential parts also match.",
+              "work": "\\(\\begin{aligned}k=2:\\ \\ 2e^{2-6}+2&=2e^{-4}+2\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(k=2\\) satisfies the equation and \\(k>1\\). (The function \\(k\\mapsto2e^{2-3k}+k\\) is strictly decreasing for \\(k>1\\), so \\(k=2\\) is the only solution there.)",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: \\(k=3\\) gives \\(2e^{-7}+3\\ne2+2e^{-4}\\); \\(k=4\\) gives \\(2e^{-10}+4\\); \\(k=\\dfrac52\\) gives \\(2e^{-5.5}+2.5\\). None satisfy the equation.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(k\\)",
+              "note": "Translations: \\(x\\to x-k\\) and \\(+k\\); substitute the point and match \\(e^{-4}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9385,6 +9489,64 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 Year 12 Assessment Task 3 Mathematics Advanced",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2026-adv-q16",
+          "type": "mc",
+          "stem": "Find the value of \\(k\\) if \\(y=e^{kx}\\sin x\\) and \\(\\dfrac{dy}{dx}-3y=e^{kx}\\cos x\\)",
+          "difficulty": "hard",
+          "options": [
+            "\\(k=3\\)",
+            "\\(k=-3\\)",
+            "\\(k=1\\)",
+            "\\(k=-1\\)"
+          ],
+          "answer": 0,
+          "hint": "Differentiate \\(y=e^{kx}\\sin x\\) with the PRODUCT rule (\\(\\dfrac{d}{dx}e^{kx}=ke^{kx}\\)), form \\(\\dfrac{dy}{dx}-3y\\), and compare it with \\(e^{kx}\\cos x\\): the \\(\\sin x\\) term must disappear.",
+          "steps": [
+            {
+              "explain": "Product rule pieces.",
+              "work": "\\(\\begin{aligned}u&=e^{kx}\\ \\Rightarrow\\ u'=ke^{kx}\\\\ v&=\\sin x\\ \\Rightarrow\\ v'=\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\dfrac{dy}{dx}=u'v+uv'\\).",
+              "work": "\\(\\dfrac{dy}{dx}=ke^{kx}\\sin x+e^{kx}\\cos x\\)"
+            },
+            {
+              "explain": "Form \\(\\dfrac{dy}{dx}-3y\\) (note \\(3y=3e^{kx}\\sin x\\)) and collect the \\(\\sin x\\) terms.",
+              "work": "\\(\\begin{aligned}\\dfrac{dy}{dx}-3y&=ke^{kx}\\sin x+e^{kx}\\cos x-3e^{kx}\\sin x\\\\ &=(k-3)e^{kx}\\sin x+e^{kx}\\cos x\\end{aligned}\\)"
+            },
+            {
+              "explain": "This must equal \\(e^{kx}\\cos x\\) for all \\(x\\), so the \\(\\sin x\\) coefficient is \\(0\\).",
+              "work": "\\(\\begin{aligned}k-3&=0\\\\ k&=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(k=3\\): \\(y'=3e^{3x}\\sin x+e^{3x}\\cos x\\) and \\(y'-3y=e^{3x}\\cos x\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(-3\\)) comes from adding \\(3y\\) instead of subtracting it. C and D come from slips when comparing coefficients.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(k\\)",
+              "note": "Product rule, then make the \\(\\sin x\\) coefficient \\((k-3)\\) equal \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -21561,6 +21723,52 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Advanced",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2026-adv-q9a",
+          "type": "mc",
+          "stem": "Differentiate the following with respect to \\(x\\): \\(y=5^{x}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(y'=(\\ln5)\\,5^{x}\\)",
+            "\\(y'=x\\cdot5^{x-1}\\)",
+            "\\(y'=5^{x}\\)",
+            "\\(y'=\\dfrac{5^{x}}{\\ln5}\\)"
+          ],
+          "answer": 0,
+          "hint": "This is an EXPONENTIAL with a constant base \\(a=5\\), not a power of \\(x\\). Use \\(\\dfrac{d}{dx}a^{x}=(\\ln a)\\,a^{x}\\) (from the reference sheet).",
+          "steps": [
+            {
+              "explain": "Recognise \\(y=a^{x}\\) with \\(a=5\\).",
+              "work": "\\(\\dfrac{d}{dx}a^{x}=(\\ln a)\\,a^{x}\\)"
+            },
+            {
+              "explain": "Substitute \\(a=5\\).",
+              "work": "\\(y'=(\\ln5)\\,5^{x}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses the power rule (\\(x\\) is the EXPONENT here, not the base). C forgets the factor \\(\\ln5\\) (only true for \\(e^{x}\\)). D divides by \\(\\ln5\\) (that is the INTEGRAL of \\(5^{x}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Differentiate the following with respect to \\(x\\)",
+              "note": "\\(\\dfrac{d}{dx}a^{x}=(\\ln a)a^{x}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
             "grade": "12",
             "origin": "teacher"
           }

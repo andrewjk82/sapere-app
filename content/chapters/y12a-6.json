@@ -11363,6 +11363,102 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "killara2026-adv-q3",
+          "type": "mc",
+          "stem": "Given the function: \\(f(x)=3\\sin(2x)+4\\cos(3x)\\). Determine the derivative of \\(f(x)\\) with respect to \\(x\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(f'(x)=12\\cos(2x)-6\\sin(3x)\\)",
+            "\\(f'(x)=3\\cos(2x)-4\\sin(3x)\\)",
+            "\\(f'(x)=6\\cos(2x)+12\\sin(3x)\\)",
+            "\\(f'(x)=6\\cos(2x)-12\\sin(3x)\\)"
+          ],
+          "answer": 3,
+          "hint": "Differentiate each term with the chain rule: \\(\\dfrac{d}{dx}\\sin f(x)=f'(x)\\cos f(x)\\) and \\(\\dfrac{d}{dx}\\cos f(x)=-f'(x)\\sin f(x)\\). Multiply by the derivative of the angle (the INSIDE: \\(2x\\) or \\(3x\\)).",
+          "steps": [
+            {
+              "explain": "First term: \\(\\dfrac{d}{dx}\\left[3\\sin(2x)\\right]=3\\times2\\cos(2x)\\) (inside derivative \\(2\\)).",
+              "work": "\\(3\\sin(2x)\\ \\to\\ 6\\cos(2x)\\)"
+            },
+            {
+              "explain": "Second term: \\(\\dfrac{d}{dx}\\left[4\\cos(3x)\\right]=4\\times\\left(-3\\sin(3x)\\right)\\) (inside derivative \\(3\\), and the derivative of cosine has a MINUS sign).",
+              "work": "\\(4\\cos(3x)\\ \\to\\ -12\\sin(3x)\\)"
+            },
+            {
+              "explain": "Add the two results.",
+              "work": "\\(f'(x)=6\\cos(2x)-12\\sin(3x)\\)"
+            },
+            {
+              "explain": "Why not the others: A multiplies the coefficients the wrong way round (\\(4\\times3=12\\) with the cosine). B forgets the chain rule (inside derivatives \\(2\\) and \\(3\\)). C forgets the minus sign when differentiating \\(\\cos\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Determine the derivative",
+              "note": "Chain rule: multiply by the derivative of the inside; \\((\\cos u)'=-u'\\sin u\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "killara2026-adv-q9b",
+          "type": "mc",
+          "stem": "Differentiate the following with respect to \\(x\\): \\(y=\\cos(2x^{2}-4)\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(y'=-4x\\sin(2x^{2}-4)\\)",
+            "\\(y'=-\\sin(2x^{2}-4)\\)",
+            "\\(y'=4x\\sin(2x^{2}-4)\\)",
+            "\\(y'=-4x\\cos(2x^{2}-4)\\)"
+          ],
+          "answer": 0,
+          "hint": "Chain rule for cosine of a function: \\(\\dfrac{d}{dx}\\cos f(x)=-f'(x)\\sin f(x)\\). Here \\(f(x)=2x^{2}-4\\), so find \\(f'(x)\\) first.",
+          "steps": [
+            {
+              "explain": "Inside function and its derivative.",
+              "work": "\\(\\begin{aligned}f(x)&=2x^{2}-4\\\\ f'(x)&=4x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\dfrac{d}{dx}\\cos f(x)=-f'(x)\\sin f(x)\\): keep the inside, multiply by its derivative, change \\(\\cos\\to-\\sin\\).",
+              "work": "\\(\\begin{aligned}y'&=-(4x)\\sin(2x^{2}-4)\\\\ &=-4x\\sin(2x^{2}-4)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the chain-rule factor \\(4x\\). C loses the minus sign of \\(\\dfrac{d}{dx}\\cos\\). D keeps \\(\\cos\\) (the derivative of cosine is \\(-\\sin\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\(y=\\cos(2x^{2}-4)\\)",
+              "note": "\\((\\cos f)'=-f'\\sin f\\) with \\(f'=4x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Killara High School 2026 Year 12 Mathematics Advanced Task 1",
+            "school": "Killara High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
