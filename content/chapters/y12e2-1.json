@@ -2155,6 +2155,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q13e",
+          "type": "mc",
+          "stem": "Find the two square roots of \\(21-20i\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(5-2i\\) and \\(-5+2i\\)",
+            "\\(5+2i\\) and \\(-5-2i\\)",
+            "\\(2-5i\\) and \\(-2+5i\\)",
+            "\\(\\sqrt{21}-i\\sqrt{20}\\) and \\(-\\sqrt{21}+i\\sqrt{20}\\)"
+          ],
+          "answer": 0,
+          "hint": "Let \\((a+bi)^{2}=21-20i\\) with \\(a,b\\) real and EQUATE REAL AND IMAGINARY parts. The two roots are negatives of each other. Check by squaring your answer.",
+          "steps": [
+            {
+              "explain": "Let \\(21-20i=(a+bi)^{2}=a^{2}-b^{2}+2abi\\). Equate real and imaginary parts.",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{2}-b^{2}&=21\\ \\ (1)\\\\ 2ab&=-20\\ \\Rightarrow\\ ab=-10\\ \\ (2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From (2), \\(a=-\\dfrac{10}{b}\\). Substitute in (1).",
+              "work": "\\(\\begin{aligned}\\dfrac{100}{b^{2}}-b^{2}&=21\\\\ 100-b^{4}&=21b^{2}\\\\ b^{4}+21b^{2}-100&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise \\(\\left(b^{2}-4\\right)\\left(b^{2}+25\\right)=0\\). Since \\(b\\) is real, \\(b^{2}=4\\).",
+              "work": "\\(\\begin{aligned}b&=\\pm2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Find \\(a\\) from \\(ab=-10\\): \\(b=2\\Rightarrow a=-5\\); \\(b=-2\\Rightarrow a=5\\). So the roots are \\(-5+2i\\) and \\(5-2i\\).",
+              "work": "\\(\\pm(5-2i)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"115.0\" x2=\"277.8\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"282.0,115.0 275.6,117.7 275.6,112.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"210.0\" x2=\"150.0\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"150.0,12.0 152.7,18.4 147.3,18.4\" fill=\"#1e293b\"/><text x=\"282.0\" y=\"130.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"160.0\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"46.7\" y1=\"112.0\" x2=\"46.7\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"46.7\" y=\"131.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"253.3\" y1=\"112.0\" x2=\"253.3\" y2=\"118.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"253.3\" y=\"131.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"147.0\" y1=\"167.8\" x2=\"153.0\" y2=\"167.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"171.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"147.0\" y1=\"62.2\" x2=\"153.0\" y2=\"62.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"142.0\" y=\"66.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><circle cx=\"253.3\" cy=\"167.8\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"46.7\" cy=\"62.2\" r=\"5\" fill=\"#dc2626\"/><line x1=\"253.3\" y1=\"167.8\" x2=\"46.7\" y2=\"62.2\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"253.3\" y=\"185.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 − 2i</text><text x=\"46.7\" y=\"52.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5 + 2i</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\((5-2i)^{2}=25-20i+4i^{2}=25-20i-4=21-20i\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign pairing (\\(ab=+10\\)): \\((5+2i)^{2}=21+20i\\). C squares to \\((2-5i)^{2}=4-20i-25=-21-20i\\). D: \\(\\left(\\sqrt{21}-i\\sqrt{20}\\right)^{2}=1-2\\sqrt{420}\\,i\\), not \\(21-20i\\) (square roots of the parts do not work).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the two square roots",
+              "note": "Square-root of a complex number: \\((a+bi)^{2}\\), equate real/imaginary parts."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6307,6 +6368,206 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q11ai",
+          "type": "mc",
+          "stem": "If \\(z=\\sqrt2+i\\sqrt2\\), express each of the following in modulus–argument form: \\(z^{5}\\)",
+          "difficulty": "medium",
+          "options": [
+            "\\(32\\,\\text{cis}\\left(-\\dfrac{3\\pi}{4}\\right)\\)",
+            "\\(10\\,\\text{cis}\\left(-\\dfrac{3\\pi}{4}\\right)\\)",
+            "\\(32\\,\\text{cis}\\left(\\dfrac{3\\pi}{4}\\right)\\)",
+            "\\(2\\,\\text{cis}\\left(\\dfrac{5\\pi}{4}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "First write \\(z\\) in mod–arg form \\(r\\,\\text{cis}\\,\\theta\\). Then use de Moivre: \\(z^{n}=r^{n}\\,\\text{cis}\\,n\\theta\\) — the modulus is raised to the power, the argument is MULTIPLIED. Finish by bringing the argument into the principal range \\(-\\pi<\\theta\\le\\pi\\).",
+          "steps": [
+            {
+              "explain": "Modulus of \\(z=\\sqrt2+i\\sqrt2\\) (triangle with both legs \\(\\sqrt2\\)).",
+              "work": "\\(\\begin{aligned}|z|&=\\sqrt{(\\sqrt2)^{2}+(\\sqrt2)^{2}}=\\sqrt{2+2}=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Argument: \\(\\tan\\theta=\\dfrac{\\sqrt2}{\\sqrt2}=1\\) and \\(z\\) is in the first quadrant, so \\(\\theta=\\dfrac{\\pi}{4}\\).",
+              "work": "\\(z=2\\,\\text{cis}\\dfrac{\\pi}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"8.0\" y1=\"190.0\" x2=\"317.8\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"322.0,190.0 315.6,192.7 315.6,187.3\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"234.0\" x2=\"70.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"70.0,8.0 72.7,14.4 67.3,14.4\" fill=\"#1e293b\"/><text x=\"320.0\" y=\"206.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"78.0\" y=\"18.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><polygon points=\"70,190 183.1,190 183.1,76.9\" fill=\"#d97706\" fill-opacity=\".15\" stroke=\"none\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"183.1\" y2=\"76.9\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"183.1\" y1=\"190.0\" x2=\"183.1\" y2=\"76.9\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"183.1\" y2=\"190.0\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"183.1\" cy=\"76.9\" r=\"5\" fill=\"#dc2626\"/><text x=\"193.1\" y=\"70.9\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z = √2 + i√2</text><text x=\"126.6\" y=\"207.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"192.1\" y=\"137.4\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"110.6\" y=\"123.4\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|z| = 2</text><path d=\"M104.0,190.0 A34,34 0 0 0 94.0,166.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"125.3\" y=\"176.3\" font-size=\"10.3\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"121.0\" y1=\"178.3\" x2=\"129.7\" y2=\"178.3\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"125.3\" y=\"187.3\" font-size=\"10.3\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply de Moivre's theorem with \\(n=5\\): \\(2^{5}=32\\) and \\(5\\times\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{4}\\).",
+              "work": "\\(z^{5}=32\\,\\text{cis}\\dfrac{5\\pi}{4}\\)"
+            },
+            {
+              "explain": "The principal argument must satisfy \\(-\\pi<\\theta\\le\\pi\\). Subtract a full turn \\(2\\pi=\\dfrac{8\\pi}{4}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{5\\pi}{4}-2\\pi&=\\dfrac{5\\pi}{4}-\\dfrac{8\\pi}{4}=-\\dfrac{3\\pi}{4}\\\\ z^{5}&=32\\,\\text{cis}\\left(-\\dfrac{3\\pi}{4}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(5\\times2=10\\) for the modulus (it must be \\(2^{5}\\)). C has the argument in the wrong quadrant (\\(+\\dfrac{3\\pi}{4}\\) instead of \\(-\\dfrac{3\\pi}{4}\\)). D has not raised the modulus to the power \\(5\\) (and \\(\\dfrac{5\\pi}{4}\\) is outside the principal range).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "modulus–argument form",
+              "note": "Principal argument: \\(-\\pi<\\theta\\le\\pi\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q11aii",
+          "type": "mc",
+          "stem": "If \\(z=\\sqrt2+i\\sqrt2\\), express each of the following in modulus–argument form: \\(\\dfrac{1}{z}\\)",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{1}{2}\\,\\text{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(2\\,\\text{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(\\dfrac{1}{2}\\,\\text{cis}\\left(\\dfrac{\\pi}{4}\\right)\\)",
+            "\\(\\dfrac{1}{2}\\,\\text{cis}\\left(\\dfrac{3\\pi}{4}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(z=r\\,\\text{cis}\\,\\theta\\): \\(\\dfrac{1}{z}=\\dfrac{1}{r}\\,\\text{cis}(-\\theta)\\). The modulus is inverted and the argument changes sign.",
+          "steps": [
+            {
+              "explain": "From part (i) the mod–arg form is \\(z=2\\,\\text{cis}\\dfrac{\\pi}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Divide: modulus \\(\\dfrac{1}{2}\\); argument \\(0-\\dfrac{\\pi}{4}\\) (dividing by \\(\\text{cis}\\theta\\) subtracts \\(\\theta\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{1}{z}&=\\dfrac{1\\,\\text{cis}\\,0}{2\\,\\text{cis}\\dfrac{\\pi}{4}}=\\dfrac{1}{2}\\,\\text{cis}\\left(0-\\dfrac{\\pi}{4}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Result.",
+              "work": "\\(\\dfrac{1}{z}=\\dfrac{1}{2}\\,\\text{cis}\\left(-\\dfrac{\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "Check: \\(\\dfrac{1}{z}=\\dfrac{\\bar z}{|z|^{2}}=\\dfrac{\\sqrt2-i\\sqrt2}{4}\\), which is in the fourth quadrant with modulus \\(\\dfrac12\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B keeps the modulus \\(2\\) (it must be inverted). C keeps the argument \\(+\\dfrac{\\pi}{4}\\) (it must change sign). D has an incorrect argument \\(\\dfrac{3\\pi}{4}\\) (second quadrant).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "express each of the following in modulus–argument form",
+              "note": "\\(\\dfrac{1}{r\\,\\text{cis}\\,\\theta}=\\dfrac{1}{r}\\text{cis}(-\\theta)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q12ai",
+          "type": "review",
+          "stem": "Let \\(\\ell\\) be the line in the complex plane that passes through the origin and makes an angle \\(\\alpha\\) with the positive real axis, where \\(0<\\alpha<\\dfrac{\\pi}{2}\\). The point \\(P\\) represents the complex number \\(z_{1}\\), where \\(0<\\arg(z_{1})<\\alpha\\). The point \\(P\\) is reflected in the line \\(\\ell\\) to produce the point \\(Q\\), which represents the complex number \\(z_{2}\\). Hence, \\(|z_{1}|=|z_{2}|\\). Explain why \\(\\arg(z_{1})+\\arg(z_{2})=2\\alpha\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"8.0\" y1=\"232.0\" x2=\"327.8\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,232.0 325.6,234.7 325.6,229.3\" fill=\"#1e293b\"/><line x1=\"34.0\" y1=\"264.0\" x2=\"34.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"34.0,8.0 36.7,14.4 31.3,14.4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"248.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"34.0\" y1=\"232.0\" x2=\"248.6\" y2=\"81.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"252.6\" y=\"77.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ</text><line x1=\"34.0\" y1=\"232.0\" x2=\"233.7\" y2=\"185.9\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"232.0\" x2=\"145.7\" y2=\"60.1\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"233.7\" cy=\"185.9\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"145.7\" cy=\"60.1\" r=\"4.6\" fill=\"#2563eb\"/><text x=\"245.7\" y=\"199.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"135.7\" y=\"52.1\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><path d=\"M112.0,232.0 A78,78 0 0 0 97.9,187.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"34.0\" y=\"232.0\" font-size=\"1\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"125.1\" y=\"198.7\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text></svg>"
+          },
+          "answer": "Let \\(\\angle POL=\\beta\\). Reflection in \\(\\ell\\) preserves angles to the line, so \\(\\angle LOQ=\\beta\\) as well. \\(\\arg z_{1}=\\alpha-\\beta\\) (it is below \\(\\ell\\)) and \\(\\arg z_{2}=\\alpha+\\beta\\) (above \\(\\ell\\)). Adding: \\(\\arg z_{1}+\\arg z_{2}=(\\alpha-\\beta)+(\\alpha+\\beta)=2\\alpha\\).",
+          "hint": "Let \\(\\beta\\) be the angle between \\(OP\\) and \\(\\ell\\). The reflection makes the angle between \\(OQ\\) and \\(\\ell\\) equal to \\(\\beta\\) too, on the other side. Write each argument in terms of \\(\\alpha\\) and \\(\\beta\\).",
+          "steps": [
+            {
+              "explain": "Let \\(\\beta=\\angle POL\\), the angle between \\(OP\\) and the line \\(\\ell\\).",
+              "work": ""
+            },
+            {
+              "explain": "Since \\(Q\\) is the reflection of \\(P\\) in \\(\\ell\\), the segment \\(OQ\\) makes the same angle with \\(\\ell\\) on the OTHER side: \\(\\angle LOQ=\\beta\\). Also \\(OP=OQ\\) (so \\(|z_{1}|=|z_{2}|\\)).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"8.0\" y1=\"232.0\" x2=\"327.8\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,232.0 325.6,234.7 325.6,229.3\" fill=\"#1e293b\"/><line x1=\"34.0\" y1=\"264.0\" x2=\"34.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"34.0,8.0 36.7,14.4 31.3,14.4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"248.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"34.0\" y1=\"232.0\" x2=\"248.6\" y2=\"81.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"252.6\" y=\"77.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ</text><line x1=\"34.0\" y1=\"232.0\" x2=\"233.7\" y2=\"185.9\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"232.0\" x2=\"145.7\" y2=\"60.1\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"233.7\" cy=\"185.9\" r=\"4.6\" fill=\"#047857\"/><circle cx=\"145.7\" cy=\"60.1\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"245.7\" y=\"199.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"135.7\" y=\"52.1\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><path d=\"M141.2,207.3 A110,110 0 0 0 124.1,168.9\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><path d=\"M124.1,168.9 A110,110 0 0 0 93.9,139.7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"150.9\" y=\"179.9\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"122.9\" y=\"139.9\" font-size=\"14\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><path d=\"M96.0,232.0 A62,62 0 0 0 94.4,218.1\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2.2\"/><text x=\"229.7\" y=\"217.9\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z₁ = α − β</text><text x=\"153.7\" y=\"48.1\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z₂ = α + β</text><text x=\"73.7\" y=\"227.5\" font-size=\"1\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><line x1=\"135.0\" y1=\"213.8\" x2=\"132.7\" y2=\"204.1\" stroke=\"#047857\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"94.0\" y1=\"148.8\" x2=\"85.6\" y2=\"143.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "\\(P\\) is below \\(\\ell\\), so its argument is \\(\\alpha\\) minus \\(\\beta\\). \\(Q\\) is above \\(\\ell\\), so its argument is \\(\\alpha\\) plus \\(\\beta\\).",
+              "work": "\\(\\begin{aligned}\\arg(z_{1})&=\\alpha-\\beta\\\\ \\arg(z_{2})&=\\alpha+\\beta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the two arguments: the \\(\\beta\\)'s cancel.",
+              "work": "\\(\\begin{aligned}\\arg(z_{1})+\\arg(z_{2})&=(\\alpha-\\beta)+(\\alpha+\\beta)=2\\alpha\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why",
+              "note": "Use the angle \\(\\beta\\) between \\(OP\\) and \\(\\ell\\); reflection gives the same \\(\\beta\\) on the other side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q12aii",
+          "type": "review",
+          "stem": "Let \\(\\ell\\) be the line in the complex plane that passes through the origin and makes an angle \\(\\alpha\\) with the positive real axis, where \\(0<\\alpha<\\dfrac{\\pi}{2}\\). The point \\(P\\) represents the complex number \\(z_{1}\\), where \\(0<\\arg(z_{1})<\\alpha\\). The point \\(P\\) is reflected in the line \\(\\ell\\) to produce the point \\(Q\\), which represents the complex number \\(z_{2}\\). Hence, \\(|z_{1}|=|z_{2}|\\). Deduce that \\(z_{1}z_{2}=|z_{1}|^{2}\\left(\\cos2\\alpha+i\\sin2\\alpha\\right)\\).",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"8.0\" y1=\"232.0\" x2=\"327.8\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,232.0 325.6,234.7 325.6,229.3\" fill=\"#1e293b\"/><line x1=\"34.0\" y1=\"264.0\" x2=\"34.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"34.0,8.0 36.7,14.4 31.3,14.4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"248.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"34.0\" y1=\"232.0\" x2=\"248.6\" y2=\"81.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"252.6\" y=\"77.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ</text><line x1=\"34.0\" y1=\"232.0\" x2=\"233.7\" y2=\"185.9\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"232.0\" x2=\"145.7\" y2=\"60.1\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"233.7\" cy=\"185.9\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"145.7\" cy=\"60.1\" r=\"4.6\" fill=\"#2563eb\"/><text x=\"245.7\" y=\"199.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"135.7\" y=\"52.1\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><path d=\"M112.0,232.0 A78,78 0 0 0 97.9,187.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"34.0\" y=\"232.0\" font-size=\"1\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"125.1\" y=\"198.7\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text></svg>"
+          },
+          "answer": "\\(|z_{1}|=|z_{2}|\\) so \\(|z_{1}z_{2}|=|z_{1}|^{2}\\). From (i), \\(\\arg(z_{1}z_{2})=\\arg z_{1}+\\arg z_{2}=2\\alpha\\). Therefore \\(z_{1}z_{2}=|z_{1}|^{2}\\,\\text{cis}\\,2\\alpha=|z_{1}|^{2}(\\cos2\\alpha+i\\sin2\\alpha)\\). (Or: \\(z_{1}=|z_{1}|\\text{cis}(\\alpha-\\beta)\\), \\(z_{2}=|z_{1}|\\text{cis}(\\alpha+\\beta)\\), multiply.)",
+          "hint": "For products: moduli MULTIPLY and arguments ADD. Use \\(|z_{2}|=|z_{1}|\\) and the result of part (i).",
+          "steps": [
+            {
+              "explain": "Modulus of the product: \\(|z_{1}z_{2}|=|z_{1}||z_{2}|\\), and \\(|z_{2}|=|z_{1}|\\) (given), so \\(|z_{1}z_{2}|=|z_{1}|^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Argument of the product: \\(\\arg(z_{1}z_{2})=\\arg z_{1}+\\arg z_{2}\\), and from part (i) this is \\(2\\alpha\\).",
+              "work": ""
+            },
+            {
+              "explain": "Write the product in mod–arg form.",
+              "work": "\\(\\begin{aligned}z_{1}z_{2}&=|z_{1}|^{2}\\,\\text{cis}\\,2\\alpha\\\\ &=|z_{1}|^{2}\\left(\\cos2\\alpha+i\\sin2\\alpha\\right)\\ \\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Alternative: with \\(z_{1}=|z_{1}|\\text{cis}(\\alpha-\\beta)\\) and \\(z_{2}=|z_{1}|\\text{cis}(\\alpha+\\beta)\\), multiply: \\(|z_{1}|^{2}\\text{cis}\\bigl((\\alpha-\\beta)+(\\alpha+\\beta)\\bigr)=|z_{1}|^{2}\\text{cis}\\,2\\alpha\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Deduce that",
+              "note": "Use part (i): moduli multiply and arguments add."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -11205,6 +11466,118 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q5",
+          "type": "mc",
+          "stem": "Consider the Argand Diagram shown below. Which of the following inequalities would define the shaded area?",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M196.0,205.0 L84.9,93.9 A92,92 0 0 1 229.7,205.0 Z\" fill=\"#64748b\" fill-opacity=\"0.45\"/><circle cx=\"150.0\" cy=\"159.0\" r=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"205.0\" x2=\"317.8\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"322.0,205.0 315.6,207.7 315.6,202.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"284.0\" x2=\"150.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.7,14.4 147.3,14.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"221.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"158.0\" y=\"18.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"196.0\" y1=\"205.0\" x2=\"82.5\" y2=\"91.5\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"78.7,87.7 87.0,91.1 82.1,96.0\" fill=\"#1e293b\"/><line x1=\"58.0\" y1=\"202.0\" x2=\"58.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"196.0\" y1=\"202.0\" x2=\"196.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"242.0\" y1=\"202.0\" x2=\"242.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"164.0\" y=\"267.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"142.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M220.0,205.0 A24,24 0 0 0 179.0,188.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"216.8\" y=\"160.5\" font-size=\"10.8\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"208.8\" y1=\"162.5\" x2=\"224.8\" y2=\"162.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"216.8\" y=\"171.8\" font-size=\"10.8\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text></svg>"
+          },
+          "options": [
+            "\\(|z-i|\\le2\\) and \\(0\\le\\arg(z-1)\\le\\dfrac{3\\pi}{4}\\)",
+            "\\(|z-i|\\le2\\) and \\(0\\le\\arg(z+1)\\le\\dfrac{3\\pi}{4}\\)",
+            "\\(|z-i|\\ge2\\) and \\(0\\le\\arg(z-1)\\le\\dfrac{3\\pi}{4}\\)",
+            "\\(|z+i|\\le2\\) and \\(0\\le\\arg(z+1)\\le\\dfrac{3\\pi}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "Do the two conditions separately. \\(|z-c|\\) is the distance from \\(z\\) to the point \\(c\\); \\(\\arg(z-w)\\) is the angle of the ray that starts at \\(w\\). The shaded region is the part of a DISC (inside) that lies in an angular wedge starting at a point on the real axis.",
+          "steps": [
+            {
+              "explain": "The circle has centre \\(i\\) (that is, the point \\(0+1i\\)) and radius \\(2\\): it reaches \\(-1\\) and \\(3\\) on the imaginary axis. The shaded part is INSIDE the circle, so the distance condition is \\(|z-i|\\le2\\).",
+              "work": "\\(|z-i|\\le2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 290\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><path d=\"M196.0,205.0 L84.9,93.9 A92,92 0 0 1 229.7,205.0 Z\" fill=\"#64748b\" fill-opacity=\"0.35\"/><circle cx=\"150.0\" cy=\"159.0\" r=\"92\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"8.0\" y1=\"205.0\" x2=\"317.8\" y2=\"205.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"322.0,205.0 315.6,207.7 315.6,202.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"284.0\" x2=\"150.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,8.0 152.7,14.4 147.3,14.4\" fill=\"#1e293b\"/><text x=\"318.0\" y=\"221.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"158.0\" y=\"18.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"196.0\" y1=\"205.0\" x2=\"82.5\" y2=\"91.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"78.7,87.7 87.0,91.1 82.1,96.0\" fill=\"#dc2626\"/><line x1=\"58.0\" y1=\"202.0\" x2=\"58.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"196.0\" y1=\"202.0\" x2=\"196.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"242.0\" y1=\"202.0\" x2=\"242.0\" y2=\"208.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"164.0\" y=\"267.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"142.0\" y=\"221.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><path d=\"M220.0,205.0 A24,24 0 0 0 179.0,188.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"216.8\" y=\"160.5\" font-size=\"10.8\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3π</text><line x1=\"208.8\" y1=\"162.5\" x2=\"224.8\" y2=\"162.5\" stroke=\"#d97706\" stroke-width=\"1.1\"/><text x=\"216.8\" y=\"171.8\" font-size=\"10.8\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><circle cx=\"150.0\" cy=\"159.0\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"142.0\" y=\"175.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">i</text><line x1=\"150.0\" y1=\"159.0\" x2=\"215.1\" y2=\"93.9\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"201.7\" y=\"130.5\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 2</text><circle cx=\"196.0\" cy=\"205.0\" r=\"3.8\" fill=\"#1e293b\"/><text x=\"83.3\" y=\"67.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">boundary ray</text></svg>"
+              }
+            },
+            {
+              "explain": "The boundary ray starts at \\(z=1\\), not at the origin. \\(\\arg(z-1)\\) measures the angle of the vector from \\(1\\) to \\(z\\).",
+              "work": ""
+            },
+            {
+              "explain": "The ray makes an angle \\(\\dfrac{3\\pi}{4}\\) with the positive real direction, and the shaded region lies between the positive real direction (\\(\\arg=0\\)) and that ray.",
+              "work": "\\(0\\le\\arg(z-1)\\le\\dfrac{3\\pi}{4}\\)"
+            },
+            {
+              "explain": "Why not the others: B has \\(\\arg(z+1)\\), a ray starting at \\(-1\\). C has \\(|z-i|\\ge2\\), the region OUTSIDE the circle. D has \\(|z+i|\\le2\\), a disc centred at \\(-i\\), and also uses the wrong ray start \\(-1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "shaded area",
+              "note": "Disc: \\(|z-c|\\le r\\); wedge: \\(\\alpha\\le\\arg(z-w)\\le\\beta\\) from the point \\(w\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q12aiii",
+          "type": "mc",
+          "stem": "Let \\(\\ell\\) be the line in the complex plane that passes through the origin and makes an angle \\(\\alpha\\) with the positive real axis, where \\(0<\\alpha<\\dfrac{\\pi}{2}\\). The point \\(P\\) represents the complex number \\(z_{1}\\), where \\(0<\\arg(z_{1})<\\alpha\\). The point \\(P\\) is reflected in the line \\(\\ell\\) to produce the point \\(Q\\), which represents the complex number \\(z_{2}\\). Hence, \\(|z_{1}|=|z_{2}|\\). Let \\(\\alpha=\\dfrac{\\pi}{4}\\) and let \\(R\\) be the point that represents the complex number \\(z_{1}z_{2}\\). Describe the locus of \\(R\\) as \\(z_{1}\\) varies.",
+          "difficulty": "medium",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 270\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"8.0\" y1=\"232.0\" x2=\"327.8\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,232.0 325.6,234.7 325.6,229.3\" fill=\"#1e293b\"/><line x1=\"34.0\" y1=\"264.0\" x2=\"34.0\" y2=\"12.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"34.0,8.0 36.7,14.4 31.3,14.4\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"248.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"34.0\" y1=\"232.0\" x2=\"248.6\" y2=\"81.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"252.6\" y=\"77.7\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ℓ</text><line x1=\"34.0\" y1=\"232.0\" x2=\"233.7\" y2=\"185.9\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"232.0\" x2=\"145.7\" y2=\"60.1\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"233.7\" cy=\"185.9\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"145.7\" cy=\"60.1\" r=\"4.6\" fill=\"#2563eb\"/><text x=\"245.7\" y=\"199.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><text x=\"135.7\" y=\"52.1\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><path d=\"M112.0,232.0 A78,78 0 0 0 97.9,187.3\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"34.0\" y=\"232.0\" font-size=\"1\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"125.1\" y=\"198.7\" font-size=\"13\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text></svg>"
+          },
+          "options": [
+            "The positive imaginary axis (the \\(y\\)-axis with \\(y>0\\))",
+            "The line \\(y=x\\) with \\(x>0\\)",
+            "The circle \\(|z|=1\\)",
+            "The whole imaginary axis, including the origin"
+          ],
+          "answer": 0,
+          "hint": "Use part (ii) with \\(\\alpha=\\dfrac{\\pi}{4}\\): \\(\\cos\\dfrac{\\pi}{2}+i\\sin\\dfrac{\\pi}{2}=i\\). Then ask what values \\(|z_{1}|^{2}\\) can take.",
+          "steps": [
+            {
+              "explain": "From part (ii), \\(z_{1}z_{2}=|z_{1}|^{2}\\left(\\cos2\\alpha+i\\sin2\\alpha\\right)\\). With \\(\\alpha=\\dfrac{\\pi}{4}\\), \\(2\\alpha=\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\begin{aligned}R&=|z_{1}|^{2}\\left(\\cos\\dfrac{\\pi}{2}+i\\sin\\dfrac{\\pi}{2}\\right)=|z_{1}|^{2}\\,i\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(R\\) is purely imaginary: it lies on the imaginary axis (\\(\\arg R=\\dfrac{\\pi}{2}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "\\(|z_{1}|^{2}>0\\) (\\(z_{1}\\neq0\\) since \\(P\\) is a point with \\(0<\\arg z_{1}\\)), and it can be any positive number as \\(z_{1}\\) varies, so \\(R\\) is above the origin but never at the origin.",
+              "work": "\\(\\text{locus of }R:\\ x=0,\\ y>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"8.0\" y1=\"215.0\" x2=\"287.8\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"292.0,215.0 285.6,217.7 285.6,212.3\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"244.0\" x2=\"150.0\" y2=\"10.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"150.0,6.0 152.7,12.4 147.3,12.4\" fill=\"#1e293b\"/><text x=\"290.0\" y=\"231.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"158.0\" y=\"16.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"142.0\" y=\"231.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"150.0\" y1=\"211.0\" x2=\"150.0\" y2=\"24.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"215\" r=\"4.5\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"145.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"90.0\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"150.0\" cy=\"40.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"162.0\" y=\"149.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = i|z₁|² (small |z₁|)</text><text x=\"162.0\" y=\"94.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">larger |z₁|</text><text x=\"162.0\" y=\"44.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">even larger</text><text x=\"138.0\" y=\"60.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">locus</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(y=x\\)) would need \\(\\arg R=\\dfrac{\\pi}{4}\\); here \\(\\arg R=\\dfrac{\\pi}{2}\\). C needs the modulus \\(|z_{1}|^{2}\\) to be fixed at \\(1\\), but it varies. D includes the origin, but \\(R=0\\) would need \\(z_{1}=0\\), which is not allowed.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Describe the locus of \\(R\\)",
+              "note": "Locus: \\(R=i|z_{1}|^{2}\\), positive imaginary axis."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }

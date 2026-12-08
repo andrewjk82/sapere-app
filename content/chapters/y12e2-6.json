@@ -3484,6 +3484,67 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q7",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{\\frac{\\pi}{6}}\\sec^{3}x\\tan x\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{8\\sqrt3-1}{3}\\)",
+            "\\(\\dfrac{8\\sqrt3}{27}\\)",
+            "\\(\\dfrac{8\\sqrt3-9}{27}\\)",
+            "\\(\\dfrac{8\\sqrt3-3}{27}\\)"
+          ],
+          "answer": 2,
+          "hint": "Split \\(\\sec^{3}x\\tan x=\\sec^{2}x\\,(\\sec x\\tan x)\\) and substitute \\(u=\\sec x\\), because \\(\\dfrac{d}{dx}\\sec x=\\sec x\\tan x\\). Do not forget to change the limits.",
+          "steps": [
+            {
+              "explain": "Split off \\(\\sec x\\tan x\\,dx\\), which is exactly \\(du\\) when \\(u=\\sec x\\).",
+              "work": "\\(\\begin{aligned}\\sec^{3}x\\tan x\\,dx&=\\sec^{2}x\\cdot\\sec x\\tan x\\,dx\\\\ u&=\\sec x\\ \\Rightarrow\\ du=\\sec x\\tan x\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(\\begin{aligned}x=0&:\\ u=\\sec0=1\\\\ x=\\dfrac{\\pi}{6}&:\\ u=\\sec\\dfrac{\\pi}{6}=\\dfrac{1}{\\cos\\dfrac{\\pi}{6}}=\\dfrac{2}{\\sqrt3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rewrite and integrate (the shaded area under \\(u^{2}\\) is the value of the integral).",
+              "work": "\\(\\begin{aligned}\\int_{0}^{\\frac{\\pi}{6}}\\sec^{3}x\\tan x\\,dx&=\\int_{1}^{\\frac{2}{\\sqrt3}}u^{2}\\,du\\\\ &=\\left[\\dfrac{u^{3}}{3}\\right]_{1}^{\\frac{2}{\\sqrt3}}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"189.2\" x2=\"299.8\" y2=\"189.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,189.2 297.6,191.9 297.6,186.4\" fill=\"#1e293b\"/><line x1=\"56.8\" y1=\"204.0\" x2=\"56.8\" y2=\"22.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"56.8,18.0 59.5,24.4 54.1,24.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"204.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">u</text><text x=\"66.8\" y=\"20.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"170.7\" y1=\"186.2\" x2=\"170.7\" y2=\"192.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"170.7\" y=\"205.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polygon points=\"170.7,189.2 170.7,115.0 171.1,114.4 171.6,113.8 172.0,113.3 172.5,112.7 172.9,112.1 173.3,111.5 173.8,110.9 174.2,110.3 174.7,109.7 175.1,109.2 175.5,108.6 176.0,108.0 176.4,107.4 176.9,106.8 177.3,106.1 177.7,105.5 178.2,104.9 178.6,104.3 179.1,103.7 179.5,103.1 179.9,102.5 180.4,101.8 180.8,101.2 181.3,100.6 181.7,100.0 182.2,99.3 182.6,98.7 183.0,98.1 183.5,97.4 183.9,96.8 184.4,96.1 184.8,95.5 185.2,94.9 185.7,94.2 186.1,93.6 186.6,92.9 187.0,92.3 187.4,91.6 187.9,90.9 188.3,90.3 188.3,189.2\" fill=\"#dc2626\" fill-opacity=\".25\" stroke=\"none\"/><polyline points=\"56.8,189.2 57.8,189.2 58.8,189.1 59.9,189.1 60.9,189.1 61.9,189.0 63.0,188.9 64.0,188.9 65.0,188.8 66.1,188.7 67.1,188.6 68.1,188.4 69.2,188.3 70.2,188.1 71.2,188.0 72.3,187.8 73.3,187.6 74.3,187.4 75.4,187.2 76.4,187.0 77.4,186.7 78.5,186.5 79.5,186.2 80.5,185.9 81.6,185.7 82.6,185.4 83.6,185.0 84.7,184.7 85.7,184.4 86.7,184.0 87.8,183.7 88.8,183.3 89.8,182.9 90.8,182.5 91.9,182.1 92.9,181.7 93.9,181.3 95.0,180.8 96.0,180.4 97.0,179.9 98.1,179.4 99.1,178.9 100.1,178.4 101.2,177.9 102.2,177.4 103.2,176.8 104.3,176.3 105.3,175.7 106.3,175.1 107.4,174.5 108.4,173.9 109.4,173.3 110.5,172.7 111.5,172.1 112.5,171.4 113.6,170.7 114.6,170.1 115.6,169.4 116.7,168.7 117.7,168.0 118.7,167.2 119.8,166.5 120.8,165.8 121.8,165.0 122.9,164.2 123.9,163.4 124.9,162.6 125.9,161.8 127.0,161.0 128.0,160.2 129.0,159.3 130.1,158.5 131.1,157.6 132.1,156.7 133.2,155.8 134.2,154.9 135.2,154.0 136.3,153.1 137.3,152.1 138.3,151.2 139.4,150.2 140.4,149.2 141.4,148.2 142.5,147.2 143.5,146.2 144.5,145.2 145.6,144.1 146.6,143.1 147.6,142.0 148.7,140.9 149.7,139.8 150.7,138.7 151.8,137.6 152.8,136.5 153.8,135.3 154.9,134.2 155.9,133.0 156.9,131.9 158.0,130.7 159.0,129.5 160.0,128.3 161.0,127.0 162.1,125.8 163.1,124.5 164.1,123.3 165.2,122.0 166.2,120.7 167.2,119.4 168.3,118.1 169.3,116.8 170.3,115.5 171.4,114.1 172.4,112.8 173.4,111.4 174.5,110.0 175.5,108.6 176.5,107.2 177.6,105.8 178.6,104.4 179.6,102.9 180.7,101.5 181.7,100.0 182.7,98.5 183.8,97.0 184.8,95.5 185.8,94.0 186.9,92.5 187.9,90.9 188.9,89.4 190.0,87.8 191.0,86.2 192.0,84.6 193.1,83.0 194.1,81.4 195.1,79.8 196.1,78.2 197.2,76.5 198.2,74.8 199.2,73.2 200.3,71.5 201.3,69.8 202.3,68.1 203.4,66.3 204.4,64.6 205.4,62.9 206.5,61.1 207.5,59.3 208.5,57.5 209.6,55.7 210.6,53.9 211.6,52.1 212.7,50.3 213.7,48.4 214.7,46.6 215.8,44.7 216.8,42.8 217.8,40.9 218.9,39.0 219.9,37.1 220.9,35.2 222.0,33.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"188.3\" y1=\"189.2\" x2=\"188.3\" y2=\"90.3\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"170.7\" y1=\"189.2\" x2=\"170.7\" y2=\"115.0\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"213.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"184.9\" y1=\"216.2\" x2=\"199.8\" y2=\"216.2\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"192.3\" y=\"227.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"208.3\" y=\"219.2\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(x = 30°)</text><text x=\"166.7\" y=\"219.2\" font-size=\"11\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(x = 0)</text><text x=\"210.6\" y=\"155.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area = ∫u² du</text><text x=\"108.0\" y=\"147.2\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = u²</text></svg>"
+              }
+            },
+            {
+              "explain": "Evaluate \\(\\left(\\dfrac{2}{\\sqrt3}\\right)^{3}=\\dfrac{8}{3\\sqrt3}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{1}{3}\\left(\\dfrac{8}{3\\sqrt3}-1\\right)=\\dfrac{8-3\\sqrt3}{9\\sqrt3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rationalise by multiplying top and bottom by \\(\\sqrt3\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{(8-3\\sqrt3)\\sqrt3}{9\\sqrt3\\cdot\\sqrt3}=\\dfrac{8\\sqrt3-9}{27}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: A (\\(\\dfrac{8\\sqrt3-1}{3}\\)) forgets the \\(\\dfrac{1}{3}\\) from the antiderivative and the \\(\\left(\\sqrt3\\right)^{3}\\) in the denominator. B (\\(\\dfrac{8\\sqrt3}{27}\\)) forgets to subtract the lower limit value \\(\\dfrac{1}{3}=\\dfrac{9}{27}\\). D subtracts \\(\\dfrac{3}{27}\\) instead of \\(\\dfrac{9}{27}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Use \\(u=\\sec x\\), and change the limits too."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -5617,6 +5678,104 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q13bi",
+          "type": "mc",
+          "stem": "If \\(\\dfrac{12}{x^{3}+8}=\\dfrac{1}{x+2}-\\dfrac{x-A}{x^{2}-2x+4}\\), find the value of \\(A\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(A=2\\)",
+            "\\(A=4\\)",
+            "\\(A=-4\\)",
+            "\\(A=1\\)"
+          ],
+          "answer": 1,
+          "hint": "The identity is true for EVERY \\(x\\), so substitute a convenient value (such as \\(x=0\\)) and solve for \\(A\\). Note \\(x^{3}+8=(x+2)(x^{2}-2x+4)\\).",
+          "steps": [
+            {
+              "explain": "Substitute \\(x=0\\) into both sides.",
+              "work": "\\(\\begin{aligned}\\dfrac{12}{0+8}&=\\dfrac{1}{0+2}-\\dfrac{0-\\mathit{A}}{0-0+4}\\\\ \\dfrac{3}{2}&=\\dfrac12+\\dfrac{\\mathit{A}}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve for \\(A\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{\\mathit{A}}{4}&=\\dfrac32-\\dfrac12=1\\\\ \\mathit{A}&=4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with another value, \\(x=1\\): left \\(\\dfrac{12}{9}=\\dfrac43\\). Right \\(\\dfrac13-\\dfrac{1-4}{1-2+4}=\\dfrac13+1=\\dfrac43\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A (\\(2\\)) comes from evaluating \\(x^{2}-2x+4\\) at \\(x=0\\) as \\(2\\) instead of \\(4\\) (giving \\(\\dfrac{A}{2}=1\\)). C (\\(-4\\)) has a sign error: \\(-\\left(0-A\\right)=+A\\), not \\(-A\\). D (\\(1\\)) forgets to multiply \\(\\dfrac{A}{4}=1\\) by \\(4\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the value of \\(A\\)",
+              "note": "An identity holds for all \\(x\\): substitute a convenient \\(x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q13bii",
+          "type": "review",
+          "stem": "Hence show that \\(\\displaystyle\\int\\dfrac{12}{x^{3}+8}\\,dx=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\left(\\dfrac{x-1}{\\sqrt3}\\right)+C\\).",
+          "difficulty": "hard",
+          "answer": "By (i), \\(\\dfrac{12}{x^{3}+8}=\\dfrac{1}{x+2}-\\dfrac{x-4}{x^{2}-2x+4}\\). Write \\(x-4=(x-1)-3\\): \\(\\int=\\ln|x+2|-\\dfrac12\\int\\dfrac{2x-2}{x^{2}-2x+4}dx+3\\int\\dfrac{dx}{(x-1)^{2}+3}=\\ln|x+2|-\\dfrac12\\ln(x^{2}-2x+4)+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\).",
+          "hint": "Use \\(A=4\\) from part (i). Split \\(\\dfrac{x-4}{x^{2}-2x+4}\\) into a part that is \\(\\dfrac{f'}{f}\\) (derivative of the denominator \\(2x-2\\)) and a constant over a completed square.",
+          "steps": [
+            {
+              "explain": "From part (i) with \\(A=4\\).",
+              "work": "\\(\\begin{aligned}\\int\\dfrac{12}{x^{3}+8}dx&=\\int\\left(\\dfrac{1}{x+2}-\\dfrac{x-4}{x^{2}-2x+4}\\right)dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "The derivative of \\(x^{2}-2x+4\\) is \\(2x-2\\), so write \\(x-4=(x-1)-3\\), then \\(x-1=\\dfrac12(2x-2)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{x-4}{x^{2}-2x+4}&=\\dfrac{x-1}{x^{2}-2x+4}-\\dfrac{3}{x^{2}-2x+4}\\\\ &=\\dfrac{1}{2}\\cdot\\dfrac{2x-2}{x^{2}-2x+4}-\\dfrac{3}{x^{2}-2x+4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute back (the minus sign flips the two parts).",
+              "work": "\\(\\begin{aligned}\\int&=\\ln|x+2|-\\dfrac12\\int\\dfrac{2x-2}{x^{2}-2x+4}dx+3\\int\\dfrac{dx}{x^{2}-2x+4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Complete the square: \\(x^{2}-2x+4=(x-1)^{2}+3=(x-1)^{2}+\\left(\\sqrt3\\right)^{2}\\). Use \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+              "work": "\\(\\begin{aligned}3\\int\\dfrac{dx}{(x-1)^{2}+(\\sqrt3)^{2}}&=3\\cdot\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{x-1}{\\sqrt3}=\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The middle integral is \\(\\ln\\) of the denominator (it is positive for all \\(x\\), so no modulus is needed).",
+              "work": "\\(\\begin{aligned}\\int&=\\ln|x+2|-\\dfrac12\\ln\\left(x^{2}-2x+4\\right)+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Combine the logs: \\(\\dfrac12\\ln(\\ldots)=\\ln\\sqrt{\\ldots}\\) and \\(\\ln a-\\ln b=\\ln\\dfrac ab\\).",
+              "work": "\\(\\begin{aligned}&=\\ln\\left|\\dfrac{x+2}{\\sqrt{x^{2}-2x+4}}\\right|+\\sqrt3\\tan^{-1}\\dfrac{x-1}{\\sqrt3}+C\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence show that",
+              "note": "Use \\(A=4\\); split into \\(\\dfrac{f'}{f}\\) and an arctan integral."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6992,6 +7151,60 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q9",
+          "type": "mc",
+          "stem": "Which expression is equal to \\(\\displaystyle\\int\\dfrac{1}{\\sqrt{12-4x-x^{2}}}\\,dx\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\sin^{-1}\\left(\\dfrac{x+2}{8}\\right)+c\\)",
+            "\\(\\dfrac{1}{4}\\sin^{-1}(x+2)+c\\)",
+            "\\(\\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{x+2}{2}\\right)+c\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{x+2}{4}\\right)+c\\)"
+          ],
+          "answer": 3,
+          "hint": "Complete the square under the root so it looks like \\(a^{2}-u^{2}\\); then use \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac{u}{a}+c\\).",
+          "steps": [
+            {
+              "explain": "Take out \\(-1\\) and complete the square on \\(x^{2}+4x\\): add and subtract \\(\\left(\\dfrac{4}{2}\\right)^{2}=4\\).",
+              "work": "\\(\\begin{aligned}12-4x-x^{2}&=12-(x^{2}+4x)\\\\ &=12-\\left(x^{2}+4x+4-4\\right)\\\\ &=12+4-(x+2)^{2}=16-(x+2)^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the integral has the form \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{a^{2}-u^{2}}}\\) with \\(a=4\\) and \\(u=x+2\\) (\\(du=dx\\)).",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{4^{2}-(x+2)^{2}}}\\)"
+            },
+            {
+              "explain": "Apply the standard result.",
+              "work": "\\(=\\sin^{-1}\\left(\\dfrac{x+2}{4}\\right)+c\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac{x+2}{4}=\\dfrac{1}{4\\sqrt{1-\\dfrac{(x+2)^{2}}{16}}}=\\dfrac{1}{\\sqrt{16-(x+2)^{2}}}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A divides by \\(8\\) (a mistake with \\(a^{2}=16\\); the correct \\(a\\) is \\(4\\)). B and C put extra constant factors \\(\\dfrac{1}{4}\\) or \\(\\dfrac{1}{2}\\) in front, but for \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{a^{2}-u^{2}}}\\) there is no such factor (the \\(\\dfrac{1}{a}\\) is already absorbed inside \\(\\sin^{-1}\\dfrac{u}{a}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which expression is equal to",
+              "note": "Complete the square, then \\(\\int\\dfrac{du}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac{u}{a}+c\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8782,6 +8995,68 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q12b",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{e}^{4}\\dfrac{\\ln x}{x^{2}}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{2}{e}-\\dfrac14-\\dfrac14\\ln4\\)",
+            "\\(\\dfrac{2}{e}-\\dfrac14+\\dfrac14\\ln4\\)",
+            "\\(\\dfrac14-\\dfrac{2}{e}+\\dfrac14\\ln4\\)",
+            "\\(\\dfrac{1}{e}-\\dfrac14-\\dfrac14\\ln4\\)"
+          ],
+          "answer": 0,
+          "hint": "A product \\(\\ln x\\cdot x^{-2}\\): integrate BY PARTS with \\(u=\\ln x\\) (it simplifies when differentiated) and \\(dv=x^{-2}dx\\). Substitute the limits \\(e\\) and \\(4\\) carefully (upper minus lower).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=\\ln x\\) and \\(dv=x^{-2}dx\\).",
+              "work": "\\(\\begin{aligned}u&=\\ln x\\ \\Rightarrow\\ du=\\dfrac{1}{x}dx\\\\ dv&=x^{-2}dx\\ \\Rightarrow\\ v=-\\dfrac{1}{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(\\begin{aligned}\\int_{e}^{4}\\dfrac{\\ln x}{x^{2}}dx&=\\left[-\\dfrac{\\ln x}{x}\\right]_{e}^{4}+\\int_{e}^{4}\\dfrac{1}{x}\\cdot\\dfrac{1}{x}\\,dx\\\\ &=\\left[-\\dfrac{\\ln x}{x}\\right]_{e}^{4}+\\int_{e}^{4}x^{-2}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate \\(x^{-2}\\): \\(\\displaystyle\\int x^{-2}dx=-\\dfrac{1}{x}\\).",
+              "work": "\\(\\begin{aligned}&=\\left[-\\dfrac{\\ln x}{x}-\\dfrac{1}{x}\\right]_{e}^{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=4\\): \\(-\\dfrac{\\ln4}{4}-\\dfrac14\\). Lower limit \\(x=e\\): \\(-\\dfrac{\\ln e}{e}-\\dfrac1e=-\\dfrac{1}{e}-\\dfrac{1}{e}=-\\dfrac{2}{e}\\) (since \\(\\ln e=1\\)).",
+              "work": "\\(\\begin{aligned}&=\\left(-\\dfrac{\\ln4}{4}-\\dfrac14\\right)-\\left(-\\dfrac{2}{e}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify (subtracting a negative gives a plus).",
+              "work": "\\(=\\dfrac{2}{e}-\\dfrac14-\\dfrac14\\ln4\\)"
+            },
+            {
+              "explain": "Numerical check: \\(\\dfrac{2}{e}\\approx0.7358\\), \\(\\dfrac14=0.25\\), \\(\\dfrac14\\ln4\\approx0.3466\\), total \\(\\approx0.139>0\\) ✓ (the integrand is positive on \\([e,4]\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has \\(+\\dfrac14\\ln4\\) (a sign error from \\(-\\dfrac{\\ln x}{x}\\) at the upper limit). C is the NEGATIVE of the correct value in the first two terms (the limits were subtracted in the wrong order, lower minus upper). D has \\(\\dfrac{1}{e}\\) instead of \\(\\dfrac{2}{e}\\), forgetting that the \\(\\ln e=1\\) term from the by-parts boundary contributes another \\(\\dfrac1e\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate",
+              "note": "Integration by parts with \\(u=\\ln x\\); then substitute limits."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9622,6 +9897,64 @@
           "meta": {
             "source": "Manly Selective Campus 2020 Trial HSC Examination Mathematics Extension 2",
             "school": "Manly Selective Campus",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q15biii",
+          "type": "mc",
+          "stem": "Let \\(z=e^{i\\theta}\\). Hence find \\(\\displaystyle\\int\\sin^{5}\\theta\\,d\\theta\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\dfrac{1}{80}\\cos5\\theta+\\dfrac{5}{48}\\cos3\\theta-\\dfrac{5}{8}\\cos\\theta+C\\)",
+            "\\(\\dfrac{1}{80}\\cos5\\theta-\\dfrac{5}{48}\\cos3\\theta+\\dfrac{5}{8}\\cos\\theta+C\\)",
+            "\\(-\\dfrac{1}{16}\\cos5\\theta+\\dfrac{5}{16}\\cos3\\theta-\\dfrac{5}{8}\\cos\\theta+C\\)",
+            "\\(\\dfrac{\\sin^{6}\\theta}{6}+C\\)"
+          ],
+          "answer": 0,
+          "hint": "Use parts (i) and (ii): replace each \\(z^{k}-\\dfrac{1}{z^{k}}\\) by \\(2i\\sin k\\theta\\) (so the left side is \\((2i\\sin\\theta)^{5}\\)). Solve for \\(\\sin^{5}\\theta\\) as a sum of single sines, then integrate term by term.",
+          "steps": [
+            {
+              "explain": "Apply part (i): \\(z-\\dfrac1z=2i\\sin\\theta\\), \\(z^{3}-\\dfrac{1}{z^{3}}=2i\\sin3\\theta\\), \\(z^{5}-\\dfrac{1}{z^{5}}=2i\\sin5\\theta\\). Substitute into the identity of part (ii).",
+              "work": "\\(\\begin{aligned}(2i\\sin\\theta)^{5}&=2i\\sin5\\theta-5\\left(2i\\sin3\\theta\\right)+10\\left(2i\\sin\\theta\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Left side: \\((2i)^{5}=32i^{5}=32i\\) (since \\(i^{5}=i\\)).",
+              "work": "\\(\\begin{aligned}32i\\sin^{5}\\theta&=2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(32i\\).",
+              "work": "\\(\\begin{aligned}\\sin^{5}\\theta&=\\dfrac{1}{16}\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate term by term: \\(\\displaystyle\\int\\sin k\\theta\\,d\\theta=-\\dfrac{1}{k}\\cos k\\theta\\).",
+              "work": "\\(\\begin{aligned}\\int\\sin^{5}\\theta\\,d\\theta&=\\dfrac{1}{16}\\left(-\\dfrac{1}{5}\\cos5\\theta+\\dfrac{5}{3}\\cos3\\theta-10\\cos\\theta\\right)+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distribute \\(\\dfrac{1}{16}\\).",
+              "work": "\\(=-\\dfrac{1}{80}\\cos5\\theta+\\dfrac{5}{48}\\cos3\\theta-\\dfrac{5}{8}\\cos\\theta+C\\)"
+            },
+            {
+              "explain": "Why not the others: B is the NEGATIVE (the signs of every term are wrong, as if \\(\\int\\sin k\\theta=+\\dfrac1k\\cos k\\theta\\)). C forgets to divide by the frequency in the \\(\\cos5\\theta\\) and \\(\\cos3\\theta\\) terms (\\(\\dfrac{1}{16}\\cdot\\dfrac15\\) and \\(\\dfrac{5}{16}\\cdot\\dfrac13\\)). D uses the power rule \\(\\int\\sin^{5}\\theta\\,d\\theta=\\dfrac{\\sin^{6}\\theta}{6}\\), which is not valid because the derivative of \\(\\sin\\theta\\) is not constant.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence find",
+              "note": "Substitute (i) into (ii) to write \\(\\sin^{5}\\theta\\) as a sum of single sines."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -12648,6 +12981,148 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q16ci",
+          "type": "review",
+          "stem": "Prove that \\(\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}=\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^{n}\\).",
+          "difficulty": "easy",
+          "answer": "RHS \\(=\\left(1-\\sqrt x\\right)^{n-1}\\left[1-\\left(1-\\sqrt x\\right)\\right]=\\left(1-\\sqrt x\\right)^{n-1}\\left[\\sqrt x\\right]=\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}=\\) LHS.",
+          "hint": "Start from the RIGHT side and FACTORISE out the common factor \\(\\left(1-\\sqrt x\\right)^{n-1}\\) (remember \\(\\left(1-\\sqrt x\\right)^{n}=\\left(1-\\sqrt x\\right)^{n-1}\\left(1-\\sqrt x\\right)\\)).",
+          "steps": [
+            {
+              "explain": "Take the right-hand side. Write \\(\\left(1-\\sqrt x\\right)^{n}=\\left(1-\\sqrt x\\right)^{n-1}\\left(1-\\sqrt x\\right)\\) and factor out \\(\\left(1-\\sqrt x\\right)^{n-1}\\).",
+              "work": "\\(\\begin{aligned}\\text{RHS}&=\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^{n}\\\\ &=\\left(1-\\sqrt x\\right)^{n-1}\\left[1-\\left(1-\\sqrt x\\right)\\right]\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the bracket: \\(1-1+\\sqrt x=\\sqrt x\\).",
+              "work": "\\(\\begin{aligned}&=\\left(1-\\sqrt x\\right)^{n-1}\\sqrt x=\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}=\\text{LHS}\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Factor \\(\\left(1-\\sqrt x\\right)^{n-1}\\) from the right side."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q16cii",
+          "type": "review",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\left(1-\\sqrt x\\right)^{n}dx\\), where \\(n=1,2,3,\\dots\\) show that \\(I_{n}=\\dfrac{n}{n+2}I_{n-1}\\).",
+          "difficulty": "hard",
+          "answer": "By parts with \\(u=\\left(1-\\sqrt x\\right)^{n}\\), \\(dv=dx\\): \\(du=n\\left(1-\\sqrt x\\right)^{n-1}\\cdot\\left(-\\dfrac{1}{2\\sqrt x}\\right)dx\\), \\(v=x\\). \\(I_{n}=\\left[x\\left(1-\\sqrt x\\right)^{n}\\right]_{0}^{1}+\\dfrac n2\\int_{0}^{1}\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}dx=0+\\dfrac n2\\int_{0}^{1}\\left[\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^{n}\\right]dx=\\dfrac n2\\left(I_{n-1}-I_{n}\\right)\\). So \\(I_{n}\\left(1+\\dfrac n2\\right)=\\dfrac n2I_{n-1}\\Rightarrow I_{n}=\\dfrac{n}{n+2}I_{n-1}\\).",
+          "hint": "Integrate BY PARTS with \\(u=\\left(1-\\sqrt x\\right)^{n}\\) and \\(dv=dx\\). The new integral contains \\(\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}\\): replace it using part (i) to get \\(I_{n-1}\\) and \\(I_{n}\\) again, then solve for \\(I_{n}\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u\\) and \\(dv\\). Differentiate \\(u\\) with the chain rule: \\(\\dfrac{d}{dx}\\left(1-\\sqrt x\\right)=-\\dfrac{1}{2\\sqrt x}\\).",
+              "work": "\\(\\begin{aligned}u&=\\left(1-\\sqrt x\\right)^{n}\\ \\Rightarrow\\ du=n\\left(1-\\sqrt x\\right)^{n-1}\\left(-\\dfrac{1}{2\\sqrt x}\\right)dx\\\\ dv&=dx\\ \\Rightarrow\\ v=x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\left[x\\left(1-\\sqrt x\\right)^{n}\\right]_{0}^{1}+\\int_{0}^{1}x\\cdot\\dfrac{n}{2\\sqrt x}\\left(1-\\sqrt x\\right)^{n-1}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Boundary term: at \\(x=1\\), \\(1-\\sqrt1=0\\); at \\(x=0\\) the factor \\(x=0\\). So the bracket is \\(0-0=0\\). Also \\(\\dfrac{x}{\\sqrt x}=\\sqrt x\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\dfrac n2\\int_{0}^{1}\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use part (i): \\(\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}=\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^{n}\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\dfrac n2\\int_{0}^{1}\\left[\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^{n}\\right]dx\\\\ &=\\dfrac n2I_{n-1}-\\dfrac n2I_{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Collect the \\(I_{n}\\) terms.",
+              "work": "\\(\\begin{aligned}I_{n}+\\dfrac n2I_{n}&=\\dfrac n2I_{n-1}\\\\ \\dfrac{n+2}{2}I_{n}&=\\dfrac n2I_{n-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by \\(\\dfrac{2}{n+2}\\).",
+              "work": "\\(\\begin{aligned}I_{n}&=\\dfrac{n}{n+2}I_{n-1}\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "show that",
+              "note": "By parts with \\(u=(1-\\sqrt x)^{n}\\), then use (i) to introduce \\(I_{n-1}\\) and \\(I_{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q16ciii",
+          "type": "mc",
+          "stem": "Let \\(I_{n}=\\displaystyle\\int_{0}^{1}\\left(1-\\sqrt x\\right)^{n}dx\\), where \\(n=1,2,3,\\dots\\) Hence evaluate \\(I_{2022}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{1}{2047276}\\)",
+            "\\(\\dfrac{1}{4094552}\\)",
+            "\\(\\dfrac{1}{2024}\\)",
+            "\\(\\dfrac{2022}{2024}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the reduction formula \\(I_{n}=\\dfrac{n}{n+2}I_{n-1}\\) repeatedly down to \\(I_{0}=\\displaystyle\\int_{0}^{1}1\\,dx=1\\). Most factors cancel in the product.",
+          "steps": [
+            {
+              "explain": "Start of the chain: \\(I_{0}=\\displaystyle\\int_{0}^{1}\\left(1-\\sqrt x\\right)^{0}dx=\\int_{0}^{1}1\\,dx=1\\). So \\(I_{1}=\\dfrac{1}{3}I_{0}=\\dfrac13\\).",
+              "work": ""
+            },
+            {
+              "explain": "Apply \\(I_{n}=\\dfrac{n}{n+2}I_{n-1}\\) repeatedly.",
+              "work": "\\(\\begin{aligned}I_{2022}&=\\dfrac{2022}{2024}I_{2021}=\\dfrac{2022}{2024}\\cdot\\dfrac{2021}{2023}I_{2020}=\\dfrac{2022}{2024}\\cdot\\dfrac{2021}{2023}\\cdot\\dfrac{2020}{2022}I_{2019}=\\dots\\end{aligned}\\)"
+            },
+            {
+              "explain": "Continue to \\(I_{1}\\): numerators \\(2022\\times2021\\times2020\\times\\dots\\times3\\times2\\) and denominators \\(2024\\times2023\\times2022\\times\\dots\\times4\\), then \\(I_{1}=\\dfrac13\\).",
+              "work": "\\(\\begin{aligned}I_{2022}&=\\dfrac{2022\\times2021\\times\\dots\\times3\\times2}{2024\\times2023\\times2022\\times\\dots\\times4}\\times I_{1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cancel: the numerator \\(2022\\times\\dots\\times3\\) cancels with the denominator \\(2022\\times\\dots\\times4\\) except a \\(3\\) in the numerator; the numerator also keeps the final \\(2\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{3\\times2}{2024\\times2023}\\times\\dfrac{1}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify: \\(\\dfrac{6}{3}=2\\).",
+              "work": "\\(\\begin{aligned}I_{2022}&=\\dfrac{2}{2024\\times2023}=\\dfrac{2}{4094552}=\\dfrac{1}{2047276}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with a small case: the same pattern gives \\(I_{n}=\\dfrac{2}{(n+1)(n+2)}\\) (e.g. \\(I_{1}=\\dfrac{2}{2\\cdot3}=\\dfrac13\\) ✓), so \\(I_{2022}=\\dfrac{2}{2023\\times2024}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the factor \\(2\\) in the numerator (\\(\\dfrac{1}{2024\\times2023}\\)). C and D are not the product of all the ratios (they use only the first ratio or only \\(\\dfrac{2022}{2024}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Hence evaluate",
+              "note": "Apply \\(I_{n}=\\dfrac{n}{n+2}I_{n-1}\\) repeatedly down to \\(I_{0}=1\\); product telescopes."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14104,6 +14579,54 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q11b",
+          "type": "review",
+          "stem": "Show that \\(\\displaystyle\\int\\sec x\\,dx=\\log_{e}\\left|\\tan\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{4}\\right)\\right|+C\\).",
+          "difficulty": "hard",
+          "answer": "Using \\(t=\\tan\\dfrac{x}{2}\\): \\(\\sec x\\,dx=\\dfrac{1+t^{2}}{1-t^{2}}\\cdot\\dfrac{2\\,dt}{1+t^{2}}=\\dfrac{2\\,dt}{1-t^{2}}=\\left(\\dfrac{1}{1+t}+\\dfrac{1}{1-t}\\right)dt\\). So \\(\\int\\sec x\\,dx=\\ln\\left|\\dfrac{1+t}{1-t}\\right|+C=\\ln\\left|\\dfrac{\\tan\\dfrac{\\pi}{4}+\\tan\\dfrac{x}{2}}{1-\\tan\\dfrac{\\pi}{4}\\tan\\dfrac{x}{2}}\\right|+C=\\ln\\left|\\tan\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{4}\\right)\\right|+C\\).",
+          "hint": "Use the \\(t\\)-formulae: \\(t=\\tan\\dfrac{x}{2}\\Rightarrow\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\). The final step recognises the addition formula \\(\\tan(A+B)\\) with \\(\\tan\\dfrac{\\pi}{4}=1\\).",
+          "steps": [
+            {
+              "explain": "Let \\(t=\\tan\\dfrac{x}{2}\\). Then \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\) so \\(\\sec x=\\dfrac{1+t^{2}}{1-t^{2}}\\), and \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\int\\sec x\\,dx&=\\int\\dfrac{1+t^{2}}{1-t^{2}}\\cdot\\dfrac{2}{1+t^{2}}\\,dt\\\\ &=\\int\\dfrac{2}{1-t^{2}}\\,dt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split into partial fractions: \\(\\dfrac{2}{1-t^{2}}=\\dfrac{2}{(1-t)(1+t)}=\\dfrac{1}{1+t}+\\dfrac{1}{1-t}\\).",
+              "work": "\\(\\begin{aligned}\\int\\left(\\dfrac{1}{1+t}+\\dfrac{1}{1-t}\\right)dt&=\\ln|1+t|-\\ln|1-t|+C\\\\ &=\\ln\\left|\\dfrac{1+t}{1-t}\\right|+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Replace \\(t\\) by \\(\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}&=\\ln\\left|\\dfrac{1+\\tan\\dfrac{x}{2}}{1-\\tan\\dfrac{x}{2}}\\right|+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since \\(\\tan\\dfrac{\\pi}{4}=1\\), write \\(1+\\tan\\dfrac{x}{2}=\\tan\\dfrac{\\pi}{4}+\\tan\\dfrac{x}{2}\\) and \\(1-\\tan\\dfrac{x}{2}=1-\\tan\\dfrac{\\pi}{4}\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}&=\\ln\\left|\\dfrac{\\tan\\dfrac{\\pi}{4}+\\tan\\dfrac{x}{2}}{1-\\tan\\dfrac{\\pi}{4}\\tan\\dfrac{x}{2}}\\right|+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\) with \\(A=\\dfrac{\\pi}{4},\\ B=\\dfrac{x}{2}\\).",
+              "work": "\\(\\begin{aligned}&=\\ln\\left|\\tan\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{4}\\right)\\right|+C\\ \\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Alternative start: \\(\\int\\sec x\\,dx=\\int\\dfrac{\\sec x(\\sec x+\\tan x)}{\\sec x+\\tan x}dx=\\ln|\\sec x+\\tan x|+C\\), and then show \\(\\sec x+\\tan x=\\dfrac{1+\\sin x}{\\cos x}=\\tan\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{4}\\right)\\).",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Prove the given result; do not just quote it."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }

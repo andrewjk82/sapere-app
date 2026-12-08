@@ -2195,6 +2195,60 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q6",
+          "type": "mc",
+          "stem": "Given the statement: “\\(\\forall n\\in\\mathbb{Z},\\ n=4m+3\\Rightarrow n\\) can be written as a sum of two square integers” Which of the following statements is its negation?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\forall n\\in\\mathbb{Z},\\ n\\neq4m+3\\) and \\(n\\) can be written as a sum of two square integers",
+            "\\(\\exists n\\in\\mathbb{Z},\\ n=4m+3\\) and \\(n\\) cannot be written as a sum of two square integers",
+            "\\(\\forall n\\in\\mathbb{Z},\\ n=4m+3\\) and \\(n\\) cannot be written as a sum of two square integers",
+            "\\(\\exists n\\in\\mathbb{Z},\\ n\\neq4m+3\\) and \\(n\\) can be written as a sum of two square integers"
+          ],
+          "answer": 1,
+          "hint": "Negating \\(\\forall n,\\ (P\\Rightarrow Q)\\): swap \\(\\forall\\) to \\(\\exists\\), and negate the implication using \\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\) (\\(P\\) is TRUE while \\(Q\\) is FALSE).",
+          "steps": [
+            {
+              "explain": "Write the statement in symbols: \\(P\\) is \\(n=4m+3\\), \\(Q\\) is \\(n\\) can be written as a sum of two squares.",
+              "work": "\\(\\forall n\\in\\mathbb{Z}:\\ (P\\Rightarrow Q)\\)"
+            },
+            {
+              "explain": "Negate the quantifier: \\(\\neg(\\forall n)\\) becomes \\(\\exists n\\) (there is at least one counterexample).",
+              "work": ""
+            },
+            {
+              "explain": "Negate the implication. \\(P\\Rightarrow Q\\) is only false when \\(P\\) is true and \\(Q\\) is false, so \\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\).",
+              "work": "\\(\\neg\\bigl(\\forall n,\\ P\\Rightarrow Q\\bigr)\\equiv\\exists n,\\ P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "Put it back into words: there exists an integer \\(n=4m+3\\) that CANNOT be written as a sum of two square integers.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A and C keep \\(\\forall\\), so they do not negate the quantifier (C also says every such \\(n\\) fails, which is stronger than needed). D chooses \\(n\\neq4m+3\\), i.e. it negates the hypothesis \\(P\\) instead of keeping it true, and keeps \\(Q\\) positive.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "negation",
+              "note": "\\(\\neg(\\forall n,\\ P\\Rightarrow Q)\\equiv\\exists n,\\ P\\wedge\\neg Q\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3629,6 +3683,94 @@
           "meta": {
             "source": "Normanhurst Boys’ High School 2020 Trial HSC Examination Mathematics Extension 2 (Assessment Task 4)",
             "school": "Normanhurst Boys’ High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q14ci",
+          "type": "review",
+          "stem": "A perfect number is a positive integer that is equal to the sum of its positive factors, excluding the number itself. Examples of perfect numbers are \\(6\\), \\(28\\) and \\(496\\). A conjecture (an opinion or conclusion formed on the basis of incomplete information) has been proposed that if \\(p\\) is a perfect number then any multiple of \\(p\\) is also a perfect number. Use a counterexample to disprove this conjecture.",
+          "difficulty": "easy",
+          "answer": "\\(6\\) is perfect (\\(1+2+3=6\\)). Its multiple \\(12\\) has factors \\(1,2,3,4,6\\) (excluding \\(12\\)) with sum \\(16\\neq12\\). So \\(12\\) is a multiple of a perfect number that is not perfect: the conjecture is false.",
+          "hint": "To disprove ‘ANY multiple’ you need ONE multiple that fails. Take the smallest perfect number \\(6\\) and test its multiples \\(12,18,\\dots\\)",
+          "steps": [
+            {
+              "explain": "Check \\(6\\) is a perfect number: \\(1+2+3=6\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Take the multiple \\(12=2\\times6\\). Its positive factors excluding \\(12\\) itself are \\(1,2,3,4,6\\).",
+              "work": "\\(\\begin{aligned}1+2+3+4+6&=16\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare: \\(16\\neq12\\) (in fact \\(16>12\\)), so \\(12\\) is NOT a perfect number.",
+              "work": ""
+            },
+            {
+              "explain": "So \\(12\\) is a multiple of the perfect number \\(6\\) but is not perfect. One counterexample is enough to disprove the conjecture. ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use a counterexample to disprove",
+              "note": "One failing example disproves a ‘for all’ statement."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q14cii",
+          "type": "review",
+          "stem": "A perfect number is a positive integer that is equal to the sum of its positive factors, excluding the number itself. Examples of perfect numbers are \\(6\\), \\(28\\) and \\(496\\). A conjecture (an opinion or conclusion formed on the basis of incomplete information) has been proposed that if \\(p\\) is a perfect number then any multiple of \\(p\\) is also a perfect number. Prove that if \\(p\\) is a perfect number then no multiple of \\(p\\) is a perfect number.",
+          "difficulty": "hard",
+          "answer": "Let \\(p\\) be perfect with proper factors \\(1=f_{1}<f_{2}<\\dots<f_{n}\\), so \\(p=f_{1}+\\dots+f_{n}\\). Let \\(k\\ge2\\) and suppose \\(kp\\) were perfect. Then \\(kp=kf_{1}+\\dots+kf_{n}\\) is the sum of the factors \\(kf_{i}\\) of \\(kp\\). But \\(1\\) is also a factor of \\(kp\\) and \\(1\\) is not among the \\(kf_{i}\\) (they are \\(\\ge k\\ge2\\)). So the sum of the factors of \\(kp\\) (excluding \\(kp\\)) is at least \\(1+kf_{1}+\\dots+kf_{n}=1+kp>kp\\). Contradiction, so \\(kp\\) is not perfect.",
+          "hint": "Use PROOF BY CONTRADICTION. Assume a multiple \\(kp\\) (\\(k\\ge2\\)) is perfect. Every factor of \\(p\\) times \\(k\\) is a factor of \\(kp\\), and so is \\(1\\). Add them up and compare with \\(kp\\).",
+          "steps": [
+            {
+              "explain": "Let \\(p\\) be perfect with proper factors \\(f_{1}=1,f_{2},\\dots,f_{n}\\). Perfect means \\(p=f_{1}+f_{2}+\\dots+f_{n}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Let \\(k\\ge2\\) be an integer and ASSUME \\(kp\\) is perfect (for contradiction). Multiply the sum by \\(k\\).",
+              "work": "\\(\\begin{aligned}kp&=kf_{1}+kf_{2}+\\dots+kf_{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Each \\(kf_{i}\\) is a factor of \\(kp\\) (smaller than \\(kp\\)). Also \\(1\\) is a factor of \\(kp\\), and \\(1\\) is NOT one of the \\(kf_{i}\\) because \\(kf_{i}\\ge k\\ge2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the sum of the factors of \\(kp\\) excluding \\(kp\\) is at least the \\(kf_{i}\\) PLUS the extra factor \\(1\\).",
+              "work": "\\(\\begin{aligned}1+kf_{1}+kf_{2}+\\dots+kf_{n}&=1+kp>kp\\end{aligned}\\)"
+            },
+            {
+              "explain": "But a perfect number equals the sum of its proper factors, so \\(kp\\) would equal a sum that is greater than \\(kp\\). This is a contradiction.",
+              "work": ""
+            },
+            {
+              "explain": "Hence no multiple \\(kp\\) (\\(k\\ge2\\)) of a perfect number is perfect. ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Proof by contradiction: \\(kp\\) has the extra factor \\(1\\) beyond \\(kf_{i}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5231,6 +5373,60 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q1",
+          "type": "mc",
+          "stem": "Given the statement: \\(x^{2}=16\\Rightarrow x=\\pm4\\) Which of the following statements is its contrapositive?",
+          "difficulty": "easy",
+          "options": [
+            "\\(x=\\pm4\\Rightarrow x^{2}=16\\)",
+            "\\(x^{2}\\neq16\\Rightarrow x\\neq\\pm4\\)",
+            "\\(x\\neq\\pm4\\Rightarrow x^{2}\\neq16\\)",
+            "\\(x\\neq\\pm4\\Leftrightarrow x^{2}\\neq16\\)"
+          ],
+          "answer": 2,
+          "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both. Here \\(P\\) is \\(x^{2}=16\\) and \\(Q\\) is \\(x=\\pm4\\).",
+          "steps": [
+            {
+              "explain": "Identify \\(P\\) and \\(Q\\) in \\(P\\Rightarrow Q\\).",
+              "work": "\\(\\begin{aligned}P&:\\ x^{2}=16\\\\ Q&:\\ x=\\pm4\\end{aligned}\\)"
+            },
+            {
+              "explain": "Negate each statement.",
+              "work": "\\(\\begin{aligned}\\neg P&:\\ x^{2}\\neq16\\\\ \\neg Q&:\\ x\\neq\\pm4\\end{aligned}\\)"
+            },
+            {
+              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): the negation of the conclusion comes FIRST.",
+              "work": "\\(x\\neq\\pm4\\ \\Rightarrow\\ x^{2}\\neq16\\)"
+            },
+            {
+              "explain": "A statement and its contrapositive are logically equivalent: both are true (if \\(x\\) is not \\(4\\) or \\(-4\\), then \\(x^{2}\\) cannot be \\(16\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is the CONVERSE (\\(Q\\Rightarrow P\\)). B negates the parts but does not swap them (the INVERSE, \\(\\neg P\\Rightarrow\\neg Q\\)). D is a two-way statement \\(\\Leftrightarrow\\), which is a different claim from an implication.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "contrapositive",
+              "note": "Contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8450,6 +8646,126 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q12ci",
+          "type": "review",
+          "stem": "Suppose that \\(a,b,c\\) are real numbers. Prove that \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\).",
+          "difficulty": "medium",
+          "answer": "For any reals \\(x,y\\): \\((x-y)^{2}\\ge0\\Rightarrow x^{2}+y^{2}\\ge2xy\\). With \\(x=a^{2},y=b^{2}\\): \\(a^{4}+b^{4}\\ge2a^{2}b^{2}\\). Similarly \\(b^{4}+c^{4}\\ge2b^{2}c^{2}\\) and \\(a^{4}+c^{4}\\ge2a^{2}c^{2}\\). Adding the three: \\(2(a^{4}+b^{4}+c^{4})\\ge2(a^{2}b^{2}+b^{2}c^{2}+a^{2}c^{2})\\); divide by \\(2\\).",
+          "hint": "Start from a square that is never negative: \\(\\left(a^{2}-b^{2}\\right)^{2}\\ge0\\). Do the same for each pair of letters, then ADD the three inequalities.",
+          "steps": [
+            {
+              "explain": "Squares are never negative, so for the pair \\(a,b\\):",
+              "work": "\\(\\begin{aligned}\\left(\\mathit{a}^{2}-b^{2}\\right)^{2}&\\ge0\\\\ \\mathit{a}^{4}-2\\mathit{a}^{2}b^{2}+b^{4}&\\ge0\\\\ \\mathit{a}^{4}+b^{4}&\\ge2\\mathit{a}^{2}b^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The same argument for the other two pairs.",
+              "work": "\\(\\begin{aligned}b^{4}+c^{4}&\\ge2b^{2}c^{2}\\\\ \\mathit{a}^{4}+c^{4}&\\ge2\\mathit{a}^{2}c^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the three inequalities: each fourth power appears twice on the left.",
+              "work": "\\(\\begin{aligned}2\\mathit{a}^{4}+2b^{4}+2c^{4}&\\ge2\\mathit{a}^{2}b^{2}+2b^{2}c^{2}+2\\mathit{a}^{2}c^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\).",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Use \\(x^{2}+y^{2}\\ge2xy\\) (from \\((x-y)^{2}\\ge0\\)) three times, then add."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q12cii",
+          "type": "review",
+          "stem": "Suppose that \\(a,b,c\\) are real numbers. Show that \\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\).",
+          "difficulty": "medium",
+          "answer": "Apply \\(x^{2}+y^{2}\\ge2xy\\) with \\(x=ab,\\ y=ac\\): \\(a^{2}b^{2}+a^{2}c^{2}\\ge2a^{2}bc\\). Likewise \\(a^{2}b^{2}+b^{2}c^{2}\\ge2ab^{2}c\\) and \\(a^{2}c^{2}+b^{2}c^{2}\\ge2abc^{2}\\). Adding: \\(2(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2})\\ge2(a^{2}bc+b^{2}ac+c^{2}ab)\\). Divide by \\(2\\).",
+          "hint": "Use \\(x^{2}+y^{2}\\ge2xy\\) again, but now with \\(x,y\\) equal to products such as \\(ab\\) and \\(ac\\), so that \\(xy=a^{2}bc\\).",
+          "steps": [
+            {
+              "explain": "Take \\(x=ab\\) and \\(y=ac\\) in \\(x^{2}+y^{2}\\ge2xy\\). Note \\(xy=ab\\cdot ac=a^{2}bc\\).",
+              "work": "\\(\\begin{aligned}(ab)^{2}+(ac)^{2}&\\ge2\\,(ab)(ac)\\\\ \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}&\\ge2\\mathit{a}^{2}bc\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take \\(x=ab\\) and \\(y=bc\\) (\\(xy=ab^{2}c\\)), then \\(x=ac\\) and \\(y=bc\\) (\\(xy=abc^{2}\\)).",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{2}b^{2}+b^{2}c^{2}&\\ge2ab^{2}c\\\\ \\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge2abc^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the three inequalities: each of \\(a^{2}b^{2},a^{2}c^{2},b^{2}c^{2}\\) appears twice on the left.",
+              "work": "\\(\\begin{aligned}2\\left(\\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\right)&\\ge2\\left(\\mathit{a}^{2}bc+ab^{2}c+abc^{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\). (Note \\(b^{2}ac=ab^{2}c\\) and \\(c^{2}ab=abc^{2}\\).)",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "Use \\(x^{2}+y^{2}\\ge2xy\\) with \\(x,y\\in\\{ab,ac,bc\\}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q12ciii",
+          "type": "review",
+          "stem": "Suppose that \\(a,b,c\\) are real numbers. Deduce that if \\(a+b+c=d\\), then \\(a^{4}+b^{4}+c^{4}\\ge abcd\\).",
+          "difficulty": "medium",
+          "answer": "By (i) and (ii): \\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\). Factor the right side: \\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)=abc\\cdot d\\). Hence \\(a^{4}+b^{4}+c^{4}\\ge abcd\\).",
+          "hint": "Chain the two earlier inequalities together (transitivity). Then FACTORISE the final expression to find \\(a+b+c\\) inside it.",
+          "steps": [
+            {
+              "explain": "Combine part (i) and part (ii): the middle expression is common to both.",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\ \\ \\text{(i)}\\\\ \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\ \\ \\text{(ii)}\\\\ \\Rightarrow\\ \\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor \\(abc\\) out of the right side.",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{2}bc+b^{2}ac+c^{2}ab&=abc\\,(\\mathit{a}+b+c)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(a+b+c=d\\).",
+              "work": "\\(\\begin{aligned}abc\\,(\\mathit{a}+b+c)&=abc\\cdot d=abcd\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore \\(a^{4}+b^{4}+c^{4}\\ge abcd\\). ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Deduce that",
+              "note": "Chain (i) and (ii), then factorise: \\(abc(a+b+c)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11116,6 +11432,62 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q14d",
+          "type": "review",
+          "stem": "Use the principle of mathematical induction to prove that \\(\\sin\\theta+\\sin3\\theta+\\sin5\\theta+\\dots+\\sin(2n-1)\\theta=\\dfrac{1-\\cos2n\\theta}{2\\sin\\theta}\\) for all \\(n\\in\\mathbb{Z}^{+}\\).",
+          "difficulty": "hard",
+          "answer": "n=1: LHS \\(=\\sin\\theta\\); RHS \\(=\\dfrac{1-\\cos2\\theta}{2\\sin\\theta}=\\dfrac{2\\sin^{2}\\theta}{2\\sin\\theta}=\\sin\\theta\\) ✓. Assume true for \\(n=k\\). For \\(n=k+1\\): LHS \\(=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}+\\sin(2k+1)\\theta=\\dfrac{1-\\cos2k\\theta+2\\sin\\theta\\sin(2k+1)\\theta}{2\\sin\\theta}\\). Use \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\): \\(2\\sin\\theta\\sin(2k+1)\\theta=\\cos2k\\theta-\\cos(2k+2)\\theta\\). So LHS \\(=\\dfrac{1-\\cos(2k+2)\\theta}{2\\sin\\theta}=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}\\) = RHS. Hence true for all \\(n\\ge1\\) by induction.",
+          "hint": "Three parts: BASIS (\\(n=1\\)), ASSUMPTION (\\(n=k\\)), INDUCTION STEP (show \\(n=k+1\\) using the assumption). In the step you will need the product-to-sum formula \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\).",
+          "steps": [
+            {
+              "explain": "BASIS: \\(n=1\\). The sum has one term, \\(\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac{1-\\cos2\\theta}{2\\sin\\theta}=\\dfrac{1-\\left(1-2\\sin^{2}\\theta\\right)}{2\\sin\\theta}=\\dfrac{2\\sin^{2}\\theta}{2\\sin\\theta}=\\sin\\theta=\\text{LHS}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the statement is true for \\(n=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "ASSUMPTION: suppose it is true for \\(n=k\\) (\\(k\\ge1\\)).",
+              "work": "\\(\\begin{aligned}\\sin\\theta+\\sin3\\theta+\\dots+\\sin(2k-1)\\theta&=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "INDUCTION STEP: we must prove it is true for \\(n=k+1\\); the new last term is \\(\\sin(2(k+1)-1)\\theta=\\sin(2k+1)\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{Aim: }\\ \\text{LHS}_{k+1}&=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the assumption for the first \\(k\\) terms and put everything over the common denominator \\(2\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}+\\sin(2k+1)\\theta\\\\ &=\\dfrac{1-\\cos2k\\theta+2\\sin\\theta\\sin(2k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Product-to-sum: \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\) with \\(A=\\theta\\) and \\(B=(2k+1)\\theta\\). Here \\(A-B=-2k\\theta\\) and \\(A+B=(2k+2)\\theta\\), and \\(\\cos(-2k\\theta)=\\cos2k\\theta\\) (cosine is even).",
+              "work": "\\(\\begin{aligned}2\\sin\\theta\\sin(2k+1)\\theta&=\\cos2k\\theta-\\cos(2k+2)\\theta\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute: the \\(\\cos2k\\theta\\) terms cancel.",
+              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&=\\dfrac{1-\\cos2k\\theta+\\cos2k\\theta-\\cos(2k+2)\\theta}{2\\sin\\theta}\\\\ &=\\dfrac{1-\\cos(2k+2)\\theta}{2\\sin\\theta}=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}=\\text{RHS}_{k+1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "CONCLUSION: the statement is true for \\(n=1\\), and if it is true for \\(n=k\\) then it is true for \\(n=k+1\\). By the principle of mathematical induction it is true for all \\(n\\in\\mathbb{Z}^{+}\\). ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the principle of mathematical induction to prove",
+              "note": "Basis, assumption, induction step, conclusion."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }

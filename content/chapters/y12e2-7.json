@@ -772,6 +772,64 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q14a",
+          "type": "review",
+          "stem": "Two masses, \\(2m\\) kg and \\(3m\\) kg, are connected by a light inextensible string passing over a frictionless pulley as shown. Initially, the two masses are at rest. After the lighter mass has travelled \\(x\\) metres in an upwards direction, it is travelling at \\(v\\) \\(\\text{ms}^{-1}\\). Prove that \\(v=\\sqrt{\\dfrac{2gx}{5}}\\).",
+          "difficulty": "hard",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"50\" r=\"28\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"50.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"122.0\" y1=\"50.0\" x2=\"122.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"50.0\" x2=\"178.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"100.0\" y=\"140\" width=\"44\" height=\"46\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"156.0\" y=\"185\" width=\"44\" height=\"56\" rx=\"3\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"122.0\" y=\"169.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">2m</text><text x=\"178.0\" y=\"219.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">3m</text></svg>"
+          },
+          "answer": "Lighter mass (up): \\(T-2mg=2m\\ddot x\\). Heavier mass (down): \\(3mg-T=3m\\ddot x\\). Adding: \\(mg=5m\\ddot x\\), so \\(\\ddot x=\\dfrac{g}{5}\\). Then \\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=\\dfrac{g}{5}\\Rightarrow\\dfrac12v^{2}=\\dfrac{gx}{5}+C\\); at \\(x=0,\\ v=0\\) gives \\(C=0\\), so \\(v^{2}=\\dfrac{2gx}{5}\\). Since the lighter mass is moving upward \\(v>0\\): \\(v=\\sqrt{\\dfrac{2gx}{5}}\\).",
+          "hint": "Write Newton's second law \\(F=ma\\) for EACH mass separately (same tension \\(T\\), same acceleration \\(\\ddot x\\) in magnitude). ADD the two equations to eliminate \\(T\\). Then use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) and integrate.",
+          "steps": [
+            {
+              "explain": "Draw the forces. The string is light and the pulley is frictionless, so the tension \\(T\\) is the same on both sides. Take UPWARD as positive for the lighter mass (it rises) and DOWNWARD as positive for the heavier mass (it falls); both have acceleration \\(\\ddot x\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 290\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"150\" cy=\"50\" r=\"28\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"150.0\" cy=\"50.0\" r=\"3\" fill=\"#1e293b\"/><line x1=\"122.0\" y1=\"50.0\" x2=\"122.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"178.0\" y1=\"50.0\" x2=\"178.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"100.0\" y=\"140\" width=\"44\" height=\"46\" rx=\"3\" fill=\"#dbeafe\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"156.0\" y=\"185\" width=\"44\" height=\"56\" rx=\"3\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"122.0\" y=\"169.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">2m</text><text x=\"178.0\" y=\"219.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\">3m</text><line x1=\"122.0\" y1=\"136.0\" x2=\"122.0\" y2=\"112.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"122.0,106.0 125.9,115.2 118.1,115.2\" fill=\"#047857\"/><text x=\"114.0\" y=\"126.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"178.0\" y1=\"181.0\" x2=\"178.0\" y2=\"157.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,151.0 181.9,160.2 174.1,160.2\" fill=\"#047857\"/><text x=\"186.0\" y=\"171.0\" font-size=\"14\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"122.0\" y1=\"186.0\" x2=\"122.0\" y2=\"220.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"122.0,226.0 118.1,216.8 125.9,216.8\" fill=\"#dc2626\"/><text x=\"115.0\" y=\"218.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2mg</text><line x1=\"178.0\" y1=\"241.0\" x2=\"178.0\" y2=\"275.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,281.0 174.1,271.8 181.9,271.8\" fill=\"#dc2626\"/><text x=\"185.0\" y=\"273.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3mg</text><line x1=\"74.0\" y1=\"180.0\" x2=\"74.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"74.0,144.0 77.9,153.2 70.1,153.2\" fill=\"#d97706\"/><text x=\"68.0\" y=\"166.0\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ẍ</text><line x1=\"226.0\" y1=\"195.0\" x2=\"226.0\" y2=\"225.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,231.0 222.1,221.8 229.9,221.8\" fill=\"#d97706\"/><text x=\"232.0\" y=\"219.0\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ẍ</text></svg>"
+              }
+            },
+            {
+              "explain": "Newton's second law on the \\(2m\\) mass (up): net force \\(=T-2mg\\).",
+              "work": "\\(\\begin{aligned}T-2mg&=2m\\ddot x\\ \\ (1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Newton's second law on the \\(3m\\) mass (down): net force \\(=3mg-T\\).",
+              "work": "\\(\\begin{aligned}3mg-T&=3m\\ddot x\\ \\ (2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add (1) and (2): \\(T\\) cancels.",
+              "work": "\\(\\begin{aligned}mg&=5m\\ddot x\\\\ \\ddot x&=\\dfrac{g}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) and integrate with respect to \\(x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)&=\\dfrac{g}{5}\\\\ \\dfrac12v^{2}&=\\dfrac{g}{5}x+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initially at rest, so \\(v=0\\) when \\(x=0\\): \\(C=0\\).",
+              "work": "\\(\\begin{aligned}v^{2}&=\\dfrac{2gx}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the square root. The lighter mass is moving UPWARD (the positive direction), so \\(v>0\\) and we choose the positive root.",
+              "work": "\\(\\begin{aligned}v&=\\sqrt{\\dfrac{2gx}{5}}\\ \\ \\checkmark\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Apply \\(F=ma\\) to each mass, add to eliminate \\(T\\), then use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3444,6 +3502,131 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q3",
+          "type": "mc",
+          "stem": "The displacement \\(x\\) of a particle in metres after \\(t\\) seconds is given by \\(x=2+4\\sin^{2}t\\). How far will the particle travel in the first \\(2\\pi\\) seconds?",
+          "difficulty": "medium",
+          "options": [
+            "\\(16\\) m",
+            "\\(8\\) m",
+            "\\(4\\) m",
+            "\\(2\\) m"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(\\sin^{2}t\\) using the double-angle formula \\(\\cos2t=1-2\\sin^{2}t\\), then look at the PERIOD and the range of \\(x\\). Distance travelled is not the same as displacement: add up every sweep.",
+          "steps": [
+            {
+              "explain": "Use \\(\\sin^{2}t=\\dfrac{1-\\cos2t}{2}\\).",
+              "work": "\\(\\begin{aligned}x&=2+4\\cdot\\dfrac{1-\\cos2t}{2}\\\\ &=2+2(1-\\cos2t)=4-2\\cos2t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Range of \\(x\\): \\(\\cos2t\\) varies from \\(-1\\) to \\(1\\), so \\(x\\) varies from \\(4-2=2\\) to \\(4+2=6\\) (centre \\(4\\), amplitude \\(2\\)).",
+              "work": ""
+            },
+            {
+              "explain": "Period: \\(\\dfrac{2\\pi}{2}=\\pi\\) seconds. In \\(2\\pi\\) seconds the particle completes \\(\\dfrac{2\\pi}{\\pi}=2\\) full oscillations.",
+              "work": ""
+            },
+            {
+              "explain": "One full oscillation covers \\(2\\) to \\(6\\) and back: \\(4+4=8\\) m. Two oscillations: \\(2\\times8=16\\) m. (The graph shows the two sweeps up and two sweeps down.)",
+              "work": "\\(\\text{distance}=2\\times(4+4)=16\\ \\text{m}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"204.0\" x2=\"299.8\" y2=\"204.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,204.0 297.6,206.7 297.6,201.3\" fill=\"#1e293b\"/><line x1=\"44.9\" y1=\"204.0\" x2=\"44.9\" y2=\"22.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.9,18.0 47.6,24.4 42.2,24.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"219.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"54.9\" y=\"20.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"159.2\" y1=\"201.0\" x2=\"159.2\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"159.2\" y=\"220.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"273.6\" y1=\"201.0\" x2=\"273.6\" y2=\"207.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"273.6\" y=\"220.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2π</text><line x1=\"41.9\" y1=\"153.1\" x2=\"47.9\" y2=\"153.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.9\" y=\"157.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"41.9\" y1=\"102.3\" x2=\"47.9\" y2=\"102.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.9\" y=\"106.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"41.9\" y1=\"51.4\" x2=\"47.9\" y2=\"51.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.9\" y=\"55.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"44.9\" y1=\"153.1\" x2=\"273.6\" y2=\"153.1\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><line x1=\"44.9\" y1=\"51.4\" x2=\"273.6\" y2=\"51.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polyline points=\"44.9,153.1 46.3,153.0 47.8,152.5 49.2,151.7 50.6,150.7 52.1,149.3 53.5,147.6 54.9,145.6 56.3,143.4 57.8,141.0 59.2,138.2 60.6,135.3 62.1,132.2 63.5,128.9 64.9,125.4 66.4,121.7 67.8,118.0 69.2,114.2 70.6,110.2 72.1,106.3 73.5,102.3 74.9,98.3 76.4,94.3 77.8,90.4 79.2,86.6 80.6,82.8 82.1,79.2 83.5,75.7 84.9,72.4 86.4,69.3 87.8,66.3 89.2,63.6 90.6,61.1 92.1,58.9 93.5,57.0 94.9,55.3 96.4,53.9 97.8,52.8 99.2,52.1 100.6,51.6 102.1,51.4 103.5,51.6 104.9,52.1 106.4,52.8 107.8,53.9 109.2,55.3 110.7,57.0 112.1,58.9 113.5,61.1 114.9,63.6 116.4,66.3 117.8,69.3 119.2,72.4 120.7,75.7 122.1,79.2 123.5,82.8 124.9,86.6 126.4,90.4 127.8,94.3 129.2,98.3 130.7,102.3 132.1,106.3 133.5,110.2 134.9,114.2 136.4,118.0 137.8,121.7 139.2,125.4 140.7,128.9 142.1,132.2 143.5,135.3 144.9,138.2 146.4,141.0 147.8,143.4 149.2,145.6 150.7,147.6 152.1,149.3 153.5,150.7 154.9,151.7 156.4,152.5 157.8,153.0 159.2,153.1 160.7,153.0 162.1,152.5 163.5,151.7 165.0,150.7 166.4,149.3 167.8,147.6 169.2,145.6 170.7,143.4 172.1,141.0 173.5,138.2 175.0,135.3 176.4,132.2 177.8,128.9 179.2,125.4 180.7,121.7 182.1,118.0 183.5,114.2 185.0,110.2 186.4,106.3 187.8,102.3 189.2,98.3 190.7,94.3 192.1,90.4 193.5,86.6 195.0,82.8 196.4,79.2 197.8,75.7 199.2,72.4 200.7,69.3 202.1,66.3 203.5,63.6 205.0,61.1 206.4,58.9 207.8,57.0 209.3,55.3 210.7,53.9 212.1,52.8 213.5,52.1 215.0,51.6 216.4,51.4 217.8,51.6 219.3,52.1 220.7,52.8 222.1,53.9 223.5,55.3 225.0,57.0 226.4,58.9 227.8,61.1 229.3,63.6 230.7,66.3 232.1,69.3 233.5,72.4 235.0,75.7 236.4,79.2 237.8,82.8 239.3,86.6 240.7,90.4 242.1,94.3 243.5,98.3 245.0,102.3 246.4,106.3 247.8,110.2 249.3,114.2 250.7,118.0 252.1,121.7 253.5,125.4 255.0,128.9 256.4,132.2 257.8,135.3 259.3,138.2 260.7,141.0 262.1,143.4 263.6,145.6 265.0,147.6 266.4,149.3 267.8,150.7 269.3,151.7 270.7,152.5 272.1,153.0 273.6,153.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"44.9\" cy=\"153.1\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"159.2\" cy=\"153.1\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"273.6\" cy=\"153.1\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"102.1\" cy=\"51.4\" r=\"4\" fill=\"#047857\"/><circle cx=\"216.4\" cy=\"51.4\" r=\"4\" fill=\"#047857\"/><text x=\"102.1\" y=\"42.4\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"216.4\" y=\"42.4\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"224.1\" y=\"183.1\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">min 2 (at t = 0, π, 2π)</text><text x=\"137.9\" y=\"88.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 4 − 2cos 2t</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(8\\) m) is only ONE oscillation (period \\(\\pi\\), not \\(2\\pi\\)). C (\\(4\\) m) is just the distance from the minimum to the maximum, one way. D (\\(2\\) m) is the amplitude.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "How far will the particle travel",
+              "note": "Distance = total path length, not displacement; use period and amplitude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q14bii",
+          "type": "mc",
+          "stem": "A particle is moving in a straight line according to the equation \\(x=6\\cos2t+8\\sin2t+5\\) where \\(x\\) is the displacement in metres and \\(t\\) is the time in seconds. When is the displacement of the particle zero for the first time?",
+          "difficulty": "hard",
+          "options": [
+            "\\(t\\approx1.5\\) seconds",
+            "\\(t\\approx0.6\\) seconds",
+            "\\(t\\approx2.6\\) seconds",
+            "\\(t\\approx1.0\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "Put \\(x=0\\) and rewrite \\(6\\cos2t+8\\sin2t\\) as a SINGLE cosine \\(R\\cos(2t-\\theta)\\) (auxiliary angle). Then solve the trig equation for the smallest POSITIVE \\(t\\).",
+          "steps": [
+            {
+              "explain": "Set \\(x=0\\): \\(6\\cos2t+8\\sin2t=-5\\).",
+              "work": ""
+            },
+            {
+              "explain": "Auxiliary angle: \\(R=\\sqrt{6^{2}+8^{2}}=10\\), \\(\\cos\\theta=\\dfrac{6}{10}\\), \\(\\sin\\theta=\\dfrac{8}{10}\\), so \\(\\theta=\\tan^{-1}\\dfrac{8}{6}\\approx0.9273\\) rad. (triangle: sides \\(6\\) (cos) and \\(8\\) (sin))",
+              "work": "\\(\\begin{aligned}6\\cos2t+8\\sin2t&=10\\cos(2t-\\theta)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"100%\" style=\"max-width:312px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"150.0\" x2=\"200.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"150.0\" x2=\"200.0\" y2=\"30.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"200.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><rect x=\"188\" y=\"138\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"170.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8  (coefficient of sin 2t)</text><text x=\"210.0\" y=\"90.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"210.0\" y=\"102.0\" font-size=\"11\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(cos 2t)</text><text x=\"108.0\" y=\"78.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R = 10</text><path d=\"M76.0,150.0 A36,36 0 0 0 68.8,128.4\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"94.0\" y=\"142.0\" font-size=\"14\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute: \\(10\\cos(2t-\\theta)=-5\\).",
+              "work": "\\(\\begin{aligned}\\cos(2t-\\theta)&=-\\dfrac12\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solutions of \\(\\cos u=-\\dfrac12\\): \\(u=\\dfrac{2\\pi}{3}+2\\pi k\\) or \\(u=-\\dfrac{2\\pi}{3}+2\\pi k\\) (second and third quadrants).",
+              "work": ""
+            },
+            {
+              "explain": "Take \\(u=2t-\\theta=\\dfrac{2\\pi}{3}\\): \\(2t=\\dfrac{2\\pi}{3}+0.9273=3.0217\\), so \\(t=1.5108\\).",
+              "work": "\\(\\begin{aligned}t&\\approx1.51\\ \\text{s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check that no smaller positive solution exists: \\(u=-\\dfrac{2\\pi}{3}\\) gives \\(2t=0.9273-2.0944<0\\), i.e. a negative \\(t\\). The graph shows \\(x(0)=11>0\\) and the first zero at \\(t\\approx1.51\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"166.6\" x2=\"309.8\" y2=\"166.6\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,166.6 307.6,169.4 307.6,163.9\" fill=\"#1e293b\"/><line x1=\"53.9\" y1=\"228.0\" x2=\"53.9\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"53.9,14.0 56.6,20.4 51.2,20.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"181.6\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"63.9\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"120.2\" y1=\"163.6\" x2=\"120.2\" y2=\"169.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"120.2\" y=\"182.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"186.6\" y1=\"163.6\" x2=\"186.6\" y2=\"169.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"186.6\" y=\"182.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"252.9\" y1=\"163.6\" x2=\"252.9\" y2=\"169.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"252.9\" y=\"182.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"50.9\" y1=\"210.5\" x2=\"56.9\" y2=\"210.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.9\" y=\"214.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"50.9\" y1=\"122.8\" x2=\"56.9\" y2=\"122.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.9\" y=\"126.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"50.9\" y1=\"79.0\" x2=\"56.9\" y2=\"79.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.9\" y=\"83.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"50.9\" y1=\"35.1\" x2=\"56.9\" y2=\"35.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"45.9\" y=\"39.1\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"53.9\" y1=\"122.8\" x2=\"299.4\" y2=\"122.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><polyline points=\"53.9,70.2 55.4,67.0 57.0,64.0 58.5,61.0 60.0,58.2 61.6,55.5 63.1,53.0 64.6,50.6 66.2,48.4 67.7,46.3 69.2,44.4 70.8,42.7 72.3,41.2 73.8,39.8 75.4,38.6 76.9,37.5 78.4,36.7 80.0,36.0 81.5,35.5 83.1,35.3 84.6,35.1 86.1,35.2 87.7,35.5 89.2,36.0 90.7,36.6 92.3,37.4 93.8,38.4 95.3,39.6 96.9,41.0 98.4,42.6 99.9,44.3 101.5,46.2 103.0,48.2 104.5,50.4 106.1,52.8 107.6,55.3 109.1,57.9 110.7,60.7 112.2,63.7 113.7,66.7 115.3,69.9 116.8,73.2 118.3,76.6 119.9,80.1 121.4,83.6 122.9,87.3 124.5,91.1 126.0,94.9 127.5,98.7 129.1,102.7 130.6,106.6 132.1,110.6 133.7,114.7 135.2,118.7 136.7,122.8 138.3,126.8 139.8,130.9 141.3,134.9 142.9,138.9 144.4,142.8 146.0,146.8 147.5,150.6 149.0,154.5 150.6,158.2 152.1,161.9 153.6,165.5 155.2,169.0 156.7,172.4 158.2,175.6 159.8,178.8 161.3,181.9 162.8,184.8 164.4,187.6 165.9,190.3 167.4,192.8 169.0,195.2 170.5,197.4 172.0,199.4 173.6,201.3 175.1,203.0 176.6,204.6 178.2,205.9 179.7,207.1 181.2,208.2 182.8,209.0 184.3,209.6 185.8,210.1 187.4,210.4 188.9,210.5 190.4,210.4 192.0,210.1 193.5,209.6 195.0,209.0 196.6,208.1 198.1,207.1 199.6,205.9 201.2,204.5 202.7,202.9 204.2,201.2 205.8,199.3 207.3,197.3 208.9,195.0 210.4,192.7 211.9,190.1 213.5,187.5 215.0,184.7 216.5,181.7 218.1,178.7 219.6,175.5 221.1,172.2 222.7,168.8 224.2,165.3 225.7,161.7 227.3,158.0 228.8,154.3 230.3,150.5 231.9,146.6 233.4,142.7 234.9,138.7 236.5,134.7 238.0,130.7 239.5,126.6 241.1,122.6 242.6,118.5 244.1,114.5 245.7,110.4 247.2,106.4 248.7,102.5 250.3,98.6 251.8,94.7 253.3,90.9 254.9,87.1 256.4,83.5 257.9,79.9 259.5,76.4 261.0,73.0 262.5,69.7 264.1,66.6 265.6,63.5 267.1,60.6 268.7,57.8 270.2,55.2 271.8,52.7 273.3,50.3 274.8,48.1 276.4,46.1 277.9,44.2 279.4,42.5 281.0,40.9 282.5,39.6 284.0,38.4 285.6,37.4 287.1,36.6 288.6,35.9 290.2,35.5 291.7,35.2 293.2,35.1 294.8,35.3 296.3,35.6 297.8,36.0 299.4,36.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"154.1\" cy=\"166.6\" r=\"5\" fill=\"#dc2626\"/><text x=\"144.1\" y=\"200.6\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 1.51</text><text x=\"61.9\" y=\"109.7\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x(0) = 11</text><text x=\"302.7\" y=\"116.8\" font-size=\"11.5\" fill=\"#94a3b8\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(0.6\\)) uses \\(2t+\\theta=\\dfrac{2\\pi}{3}\\), the wrong sign of \\(\\theta\\). C (\\(2.6\\)) uses \\(u=\\dfrac{4\\pi}{3}\\) (the SECOND zero). D (\\(1.0\\)) ignores \\(\\theta\\): \\(2t=\\dfrac{2\\pi}{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "for the first time",
+              "note": "Smallest positive \\(t\\): check other solutions are later (or negative)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -6256,6 +6439,197 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q11di",
+          "type": "review",
+          "stem": "Prove that a particle moving according to the equation \\(|v|=\\sqrt{-9x^{2}+12x+32}\\) is undergoing simple harmonic motion.",
+          "difficulty": "medium",
+          "answer": "\\(v^{2}=-9x^{2}+12x+32\\). Then \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=\\dfrac{d}{dx}\\left(-\\dfrac92x^{2}+6x+16\\right)=-9x+6=-9\\left(x-\\dfrac23\\right)\\), which has the form \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=3,\\ c=\\dfrac23\\). Hence the motion is SHM about \\(x=\\dfrac23\\).",
+          "hint": "SHM means \\(\\ddot x=-n^{2}(x-c)\\). You are given \\(v\\) in terms of \\(x\\), so use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+          "steps": [
+            {
+              "explain": "Square the given speed: \\(v^{2}=|v|^{2}\\).",
+              "work": "\\(\\begin{aligned}v^{2}&=-9x^{2}+12x+32\\end{aligned}\\)"
+            },
+            {
+              "explain": "Halve it, to match \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=-\\dfrac92x^{2}+6x+16\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate with respect to \\(x\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=\\dfrac{d}{dx}\\left(-\\dfrac92x^{2}+6x+16\\right)=-9x+6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise to the SHM form \\(-n^{2}(x-c)\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=-9\\left(x-\\dfrac23\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is \\(\\ddot x=-n^{2}(x-c)\\) with \\(n^{2}=9\\) and centre \\(c=\\dfrac23\\). Hence the particle is undergoing simple harmonic motion.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "Show \\(\\ddot x=-n^{2}(x-c)\\) for constants \\(n,c\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q11dii",
+          "type": "mc",
+          "stem": "A particle moving according to the equation \\(|v|=\\sqrt{-9x^{2}+12x+32}\\) is undergoing simple harmonic motion. State the period of motion.",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{2\\pi}{3}\\)",
+            "\\(\\dfrac{2\\pi}{9}\\)",
+            "\\(3\\pi\\)",
+            "\\(6\\pi\\)"
+          ],
+          "answer": 0,
+          "hint": "In SHM \\(\\ddot x=-n^{2}(x-c)\\) the period is \\(T=\\dfrac{2\\pi}{n}\\). Find \\(n\\) by writing \\(\\ddot x\\) in that form.",
+          "steps": [
+            {
+              "explain": "From \\(v^{2}=-9x^{2}+12x+32\\): \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-9x+6=-9\\left(x-\\dfrac23\\right)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Compare with \\(\\ddot x=-n^{2}(x-c)\\): \\(n^{2}=9\\), so \\(n=3\\) (positive).",
+              "work": ""
+            },
+            {
+              "explain": "Period.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(\\dfrac{2\\pi}{9}\\)) uses \\(n^{2}=9\\) instead of \\(n=3\\). C (\\(3\\pi\\)) and D (\\(6\\pi\\)) use \\(2\\pi\\times n\\) or \\(\\dfrac{2\\pi\\cdot 9}{3}\\) instead of dividing by \\(n\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "State the period of motion",
+              "note": "\\(T=\\dfrac{2\\pi}{n}\\) with \\(n^{2}\\) the coefficient in \\(\\ddot x=-n^{2}(x-c)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q11diii",
+          "type": "mc",
+          "stem": "A particle moving according to the equation \\(|v|=\\sqrt{-9x^{2}+12x+32}\\) is undergoing simple harmonic motion. Find the range of the motion.",
+          "difficulty": "medium",
+          "options": [
+            "\\(-\\dfrac{4}{3}\\le x\\le\\dfrac{8}{3}\\)",
+            "\\(-2\\le x\\le2\\)",
+            "\\(-\\dfrac{8}{3}\\le x\\le\\dfrac{4}{3}\\)",
+            "\\(-\\dfrac{10}{3}\\le x\\le\\dfrac{14}{3}\\)"
+          ],
+          "answer": 0,
+          "hint": "The particle is momentarily at rest at the ends of its path, where \\(v=0\\). Solve \\(-9x^{2}+12x+32=0\\), or find the centre \\(c\\) and the amplitude \\(a\\) and use \\(c\\pm a\\).",
+          "steps": [
+            {
+              "explain": "At the extremes \\(v=0\\).",
+              "work": "\\(\\begin{aligned}-9x^{2}+12x+32&=0\\\\ 9x^{2}-12x-32&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factorise: \\(9x^{2}-12x-32=(3x+4)(3x-8)\\) (check: \\(9x^{2}-24x+12x-32\\) ✓).",
+              "work": "\\(\\begin{aligned}(3x+4)(3x-8)&=0\\\\ x&=-\\dfrac{4}{3}\\ \\text{ or }\\ x=\\dfrac{8}{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Cross-check with the centre \\(c=\\dfrac23\\) and amplitude \\(a\\): from \\(v^{2}=9\\left(4-\\left(x-\\dfrac23\\right)^{2}\\right)\\) we get \\(a=2\\), so \\(x=\\dfrac23\\pm2\\).",
+              "work": "\\(-\\dfrac43\\le x\\le\\dfrac83\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 120\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"62.0\" x2=\"326.0\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"310.0\" y1=\"62.0\" x2=\"323.2\" y2=\"62.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"328.0,62.0 320.6,65.1 320.6,58.9\" fill=\"#1e293b\"/><text x=\"328.0\" y=\"80.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"50.0\" y1=\"58.0\" x2=\"175.0\" y2=\"58.0\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"62.0\" x2=\"300.0\" y2=\"62.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"62.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"50.0\" y=\"85.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"42.6\" y1=\"88.0\" x2=\"57.4\" y2=\"88.0\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"99.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"175.0\" cy=\"62.0\" r=\"5\" fill=\"#2563eb\"/><text x=\"175.0\" y=\"85.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"171.3\" y1=\"88.0\" x2=\"178.7\" y2=\"88.0\" stroke=\"#2563eb\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"99.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"300.0\" cy=\"62.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"300.0\" y=\"85.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"296.3\" y1=\"88.0\" x2=\"303.7\" y2=\"88.0\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"99.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"175.0\" y=\"30.0\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre</text><text x=\"112.5\" y=\"50.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 2</text><text x=\"237.5\" y=\"50.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = 2</text><line x1=\"175.0\" y1=\"58.0\" x2=\"300.0\" y2=\"58.0\" stroke=\"#047857\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B takes the centre as the origin (\\(\\pm a\\) about \\(0\\)). C swaps the signs, centre \\(-\\dfrac23\\). D uses amplitude \\(4\\) (\\(a^{2}=4\\) read as \\(a=4\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the range of the motion",
+              "note": "Range = interval between the two turning points (\\(v=0\\)); centre \\(\\pm\\) amplitude."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q14bi",
+          "type": "review",
+          "stem": "A particle is moving in a straight line according to the equation \\(x=6\\cos2t+8\\sin2t+5\\) where \\(x\\) is the displacement in metres and \\(t\\) is the time in seconds. Prove that the particle is moving in simple harmonic motion by showing that \\(x\\) satisfies an equation of the form \\(\\ddot x=-n^{2}(x-c)\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dot x=-12\\sin2t+16\\cos2t\\), \\(\\ddot x=-24\\cos2t-32\\sin2t=-4(6\\cos2t+8\\sin2t)=-4(x-5)=-2^{2}(x-5)\\). This has the form \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=2,\\ c=5\\), so the motion is SHM.",
+          "hint": "Differentiate twice. The \\(\\cos2t\\) and \\(\\sin2t\\) terms of \\(\\ddot x\\) are \\(-4\\) times the same terms in \\(x\\). Replace \\(6\\cos2t+8\\sin2t\\) by \\(x-5\\).",
+          "steps": [
+            {
+              "explain": "Differentiate \\(x\\) with respect to \\(t\\) (chain rule gives a factor \\(2\\)).",
+              "work": "\\(\\begin{aligned}x&=6\\cos2t+8\\sin2t+5\\\\ \\dot x&=-12\\sin2t+16\\cos2t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate again.",
+              "work": "\\(\\begin{aligned}\\ddot x&=-24\\cos2t-32\\sin2t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out \\(-4\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=-4\\left(6\\cos2t+8\\sin2t\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From the given equation, \\(6\\cos2t+8\\sin2t=x-5\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=-4(x-5)=-2^{2}(x-5)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This is the form \\(\\ddot x=-n^{2}(x-c)\\) with \\(n=2\\) and centre \\(c=5\\), so the particle is moving in simple harmonic motion. ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that",
+              "note": "SHM: \\(\\ddot x=-n^{2}(x-c)\\). Differentiate twice and substitute \\(x\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -11544,6 +11918,209 @@
           "meta": {
             "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
             "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q10",
+          "type": "mc",
+          "stem": "A particle of mass \\(m\\) is moving in a straight line under the action of an applied force \\(F=\\dfrac{m}{x^{3}}\\left(4+6x\\right)\\). What is the equation for its velocity at any position if the particle starts from rest at \\(x=1\\)?",
+          "difficulty": "hard",
+          "options": [
+            "\\(v=\\pm\\dfrac{1}{x}\\sqrt{8x^{2}-6x-2}\\)",
+            "\\(v=\\pm\\dfrac{2}{x}\\sqrt{4x^{2}-3x-1}\\)",
+            "\\(v=\\dfrac{-4}{x^{2}}-\\dfrac{12}{x}+16\\)",
+            "\\(v=\\sqrt{\\dfrac{-4}{x^{2}}-\\dfrac{12}{x}}\\)"
+          ],
+          "answer": 1,
+          "hint": "Newton's second law gives \\(\\ddot x=\\dfrac{F}{m}\\), a function of \\(x\\). Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\), integrate, find the constant from the starting condition, then take the square root.",
+          "steps": [
+            {
+              "explain": "Newton's second law \\(F=m\\ddot x\\).",
+              "work": "\\(\\begin{aligned}\\ddot x&=\\dfrac{1}{x^{3}}(4+6x)=4x^{-3}+6x^{-2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) and integrate with respect to \\(x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=\\int\\left(4x^{-3}+6x^{-2}\\right)dx\\\\ &=-2x^{-2}-6x^{-1}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Starts from rest at \\(x=1\\): \\(v=0\\) when \\(x=1\\).",
+              "work": "\\(\\begin{aligned}0&=-2-6+C\\\\ C&=8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Multiply by \\(2\\).",
+              "work": "\\(\\begin{aligned}v^{2}&=-\\dfrac{4}{x^{2}}-\\dfrac{12}{x}+16\\\\ &=\\dfrac{16x^{2}-12x-4}{x^{2}}=\\dfrac{4\\left(4x^{2}-3x-1\\right)}{x^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the square root: \\(\\sqrt{4}=2\\) comes out of the root, and the velocity can be positive or negative.",
+              "work": "\\(v=\\pm\\dfrac{2}{x}\\sqrt{4x^{2}-3x-1}\\)"
+            },
+            {
+              "explain": "Why not the others: C is \\(v^{2}\\), not \\(v\\) (the square root was never taken). D drops the constant \\(+16\\) (so \\(v=0\\) at \\(x=1\\) would fail: it gives \\(\\sqrt{-16}\\)). A has \\(\\dfrac{\\sqrt{8x^{2}-6x-2}}{x}\\), i.e. \\(v^{2}=\\dfrac{8x^{2}-6x-2}{x^{2}}\\), which is half the correct \\(v^{2}\\) (the factor \\(2\\) from \\(\\dfrac12v^{2}\\) was ignored).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "starts from rest at \\(x=1\\)",
+              "note": "\\(v=0\\) at \\(x=1\\) fixes the constant: \\(C=8\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q16bi",
+          "type": "review",
+          "stem": "A particle moves with acceleration function \\(\\ddot x=3x^{2}\\). Initially \\(x=1\\) and \\(v=-\\sqrt2\\). Show that \\(v^{2}=2x^{3}\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=3x^{2}\\Rightarrow\\dfrac12v^{2}=x^{3}+C\\Rightarrow v^{2}=2x^{3}+2C\\). At \\(x=1,\\ v^{2}=2\\): \\(2=2+2C\\Rightarrow C=0\\). So \\(v^{2}=2x^{3}\\).",
+          "hint": "The acceleration is given as a function of \\(x\\), so use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\). Integrate, then use the initial values \\(x=1\\), \\(v=-\\sqrt2\\) (so \\(v^{2}=2\\)) to find the constant.",
+          "steps": [
+            {
+              "explain": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)&=3x^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(x\\) (include the constant).",
+              "work": "\\(\\begin{aligned}\\dfrac12v^{2}&=x^{3}+C\\\\ v^{2}&=2x^{3}+2C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initially \\(x=1\\) and \\(v=-\\sqrt2\\), so \\(v^{2}=(-\\sqrt2)^{2}=2\\).",
+              "work": "\\(\\begin{aligned}2&=2(1)^{3}+2C\\\\ C&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Therefore \\(v^{2}=2x^{3}\\). ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that",
+              "note": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\); then use the initial conditions for \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q16bii",
+          "type": "review",
+          "stem": "A particle moves with acceleration function \\(\\ddot x=3x^{2}\\). Initially \\(x=1\\) and \\(v=-\\sqrt2\\). Explain why the velocity can never be positive.",
+          "difficulty": "hard",
+          "answer": "Initially \\(v=-\\sqrt2<0\\). Since \\(v^{2}=2x^{3}\\), \\(v=0\\) only when \\(x=0\\) (the origin). But at \\(x=0\\) the acceleration \\(\\ddot x=3(0)^{2}=0\\) as well, so if the particle ever reached the origin it would stay there permanently at rest. Hence \\(v\\) cannot change sign from negative to positive: it is always negative (or zero).",
+          "hint": "For \\(v\\) to change from negative to positive it would have to pass through \\(v=0\\) (velocity is continuous). Find where \\(v=0\\), and then think about what the acceleration is there.",
+          "steps": [
+            {
+              "explain": "Initially \\(v=-\\sqrt2<0\\) (the particle moves in the negative direction).",
+              "work": ""
+            },
+            {
+              "explain": "To become positive, the velocity would have to pass through \\(0\\). From \\(v^{2}=2x^{3}\\): \\(v=0\\) only when \\(x=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "At \\(x=0\\), the acceleration is \\(\\ddot x=3x^{2}=0\\). With zero velocity AND zero acceleration at the origin, the particle would stay at rest there forever: it cannot start to move in the positive direction.",
+              "work": ""
+            },
+            {
+              "explain": "So \\(v\\) can never change from negative to positive. Hence the velocity is never positive (always negative, or zero at the origin). ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Explain why",
+              "note": "Sign change needs \\(v=0\\); at \\(v=0\\) (\\(x=0\\)) the acceleration is also \\(0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q16biii",
+          "type": "mc",
+          "stem": "A particle moves with acceleration function \\(\\ddot x=3x^{2}\\). Initially \\(x=1\\) and \\(v=-\\sqrt2\\). Find the displacement-time function, and briefly describe the motion.",
+          "difficulty": "hard",
+          "options": [
+            "\\(x=\\dfrac{2}{\\left(t+\\sqrt2\\right)^{2}}\\); the particle starts at \\(x=1\\) and moves towards the origin, slowing down, with \\(x\\to0\\) as \\(t\\to\\infty\\)",
+            "\\(x=\\dfrac{2}{\\left(t-\\sqrt2\\right)^{2}}\\); the particle moves away from the origin, reaching infinity at \\(t=\\sqrt2\\)",
+            "\\(x=\\dfrac{4}{\\left(t+2\\right)^{2}}\\); the particle starts at \\(x=1\\) and moves towards the origin, with \\(x\\to0\\) as \\(t\\to\\infty\\)",
+            "\\(x=\\left(1-\\dfrac{t}{\\sqrt2}\\right)^{2}\\); the particle reaches the origin at \\(t=\\sqrt2\\) and stops"
+          ],
+          "answer": 0,
+          "hint": "From part (i) and (ii), \\(v=-\\sqrt{2x^{3}}=-\\sqrt2\\,x^{\\frac32}\\) (negative root). Write \\(\\dfrac{dx}{dt}=v\\), take reciprocals to get \\(\\dfrac{dt}{dx}\\), integrate with respect to \\(x\\), use \\(t=0,\\ x=1\\), then make \\(x\\) the subject.",
+          "steps": [
+            {
+              "explain": "Velocity is always negative, so \\(v=-\\sqrt{2x^{3}}=-\\sqrt2\\,x^{\\frac32}\\). Take the reciprocal: \\(\\dfrac{dt}{dx}=\\dfrac{1}{v}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dt}{dx}&=-\\dfrac{1}{\\sqrt2}x^{-\\dfrac32}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate with respect to \\(x\\): \\(\\displaystyle\\int x^{-\\dfrac32}dx=\\dfrac{x^{-\\dfrac12}}{-\\dfrac12}=-2x^{-\\dfrac12}\\).",
+              "work": "\\(\\begin{aligned}t&=-\\dfrac{1}{\\sqrt2}\\left(-2x^{-\\dfrac12}\\right)+D=\\sqrt2\\,x^{-\\dfrac12}+D\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initially \\(t=0\\) when \\(x=1\\): \\(0=\\sqrt2+D\\), so \\(D=-\\sqrt2\\).",
+              "work": "\\(\\begin{aligned}t&=\\sqrt2\\,x^{-\\dfrac12}-\\sqrt2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Make \\(x\\) the subject.",
+              "work": "\\(\\begin{aligned}x^{-\\dfrac12}&=\\dfrac{t+\\sqrt2}{\\sqrt2}\\\\ x^{\\frac12}&=\\dfrac{\\sqrt2}{t+\\sqrt2}\\\\ x&=\\dfrac{2}{\\left(t+\\sqrt2\\right)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: at \\(t=0\\), \\(x=\\dfrac{2}{2}=1\\) ✓; \\(v=\\dfrac{dx}{dt}=-\\dfrac{4}{(t+\\sqrt2)^{3}}=-\\sqrt2\\) at \\(t=0\\) ✓; \\(\\ddot x=\\dfrac{12}{(t+\\sqrt2)^{4}}=3x^{2}\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Description: the particle starts at \\(x=1\\) and moves in the negative direction towards the origin. Its speed keeps decreasing (\\(v=-\\dfrac{4}{(t+\\sqrt2)^{3}}\\to0\\)) and \\(x\\to0\\) as \\(t\\to\\infty\\): it approaches the origin but never reaches it.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"200.8\" x2=\"309.8\" y2=\"200.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,200.8 307.6,203.6 307.6,198.1\" fill=\"#1e293b\"/><line x1=\"46.4\" y1=\"218.0\" x2=\"46.4\" y2=\"18.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"46.4,14.0 49.1,20.4 43.6,20.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"215.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"56.4\" y=\"16.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"87.6\" y1=\"197.8\" x2=\"87.6\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"87.6\" y=\"216.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"128.8\" y1=\"197.8\" x2=\"128.8\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"128.8\" y=\"216.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"170.0\" y1=\"197.8\" x2=\"170.0\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"216.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"211.2\" y1=\"197.8\" x2=\"211.2\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"211.2\" y=\"216.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"252.4\" y1=\"197.8\" x2=\"252.4\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"252.4\" y=\"216.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"293.6\" y1=\"197.8\" x2=\"293.6\" y2=\"203.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"293.6\" y=\"216.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"43.4\" y1=\"57.8\" x2=\"49.4\" y2=\"57.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"38.4\" y=\"61.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><polyline points=\"46.4,57.8 48.0,65.3 49.6,72.2 51.2,78.7 52.8,84.6 54.3,90.2 55.9,95.3 57.5,100.1 59.1,104.6 60.7,108.8 62.3,112.7 63.9,116.4 65.5,119.8 67.1,123.0 68.7,126.1 70.3,129.0 71.9,131.7 73.5,134.2 75.1,136.7 76.7,139.0 78.3,141.1 79.9,143.2 81.5,145.1 83.1,147.0 84.7,148.8 86.3,150.4 87.9,152.0 89.5,153.6 91.1,155.0 92.7,156.4 94.3,157.7 95.9,159.0 97.5,160.2 99.1,161.4 100.7,162.5 102.3,163.6 103.9,164.6 105.5,165.6 107.0,166.5 108.6,167.4 110.2,168.3 111.8,169.1 113.4,169.9 115.0,170.7 116.6,171.4 118.2,172.1 119.8,172.8 121.4,173.5 123.0,174.1 124.6,174.8 126.2,175.4 127.8,175.9 129.4,176.5 131.0,177.0 132.6,177.6 134.2,178.1 135.8,178.6 137.4,179.0 139.0,179.5 140.6,179.9 142.2,180.4 143.8,180.8 145.4,181.2 147.0,181.6 148.6,182.0 150.2,182.3 151.8,182.7 153.4,183.0 155.0,183.4 156.6,183.7 158.2,184.0 159.7,184.3 161.3,184.6 162.9,184.9 164.5,185.2 166.1,185.5 167.7,185.8 169.3,186.0 170.9,186.3 172.5,186.5 174.1,186.8 175.7,187.0 177.3,187.3 178.9,187.5 180.5,187.7 182.1,187.9 183.7,188.1 185.3,188.3 186.9,188.5 188.5,188.7 190.1,188.9 191.7,189.1 193.3,189.3 194.9,189.5 196.5,189.6 198.1,189.8 199.7,190.0 201.3,190.1 202.9,190.3 204.5,190.5 206.1,190.6 207.7,190.8 209.3,190.9 210.9,191.0 212.4,191.2 214.0,191.3 215.6,191.4 217.2,191.6 218.8,191.7 220.4,191.8 222.0,192.0 223.6,192.1 225.2,192.2 226.8,192.3 228.4,192.4 230.0,192.5 231.6,192.6 233.2,192.7 234.8,192.8 236.4,193.0 238.0,193.1 239.6,193.1 241.2,193.2 242.8,193.3 244.4,193.4 246.0,193.5 247.6,193.6 249.2,193.7 250.8,193.8 252.4,193.9 254.0,194.0 255.6,194.0 257.2,194.1 258.8,194.2 260.4,194.3 262.0,194.4 263.6,194.4 265.1,194.5 266.7,194.6 268.3,194.6 269.9,194.7 271.5,194.8 273.1,194.9 274.7,194.9 276.3,195.0 277.9,195.0 279.5,195.1 281.1,195.2 282.7,195.2 284.3,195.3 285.9,195.4 287.5,195.4 289.1,195.5 290.7,195.5 292.3,195.6 293.9,195.6 295.5,195.7 297.1,195.7 298.7,195.8 300.3,195.8 301.9,195.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><circle cx=\"46.4\" cy=\"57.8\" r=\"5\" fill=\"#dc2626\"/><text x=\"56.4\" y=\"49.8\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">starts at x = 1 (t = 0)</text><text x=\"219.5\" y=\"176.5\" font-size=\"11.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x → 0 as t → ∞</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B has the right \\(x(0)=1\\) but \\(v(0)=+\\sqrt2\\) (positive), contradicting part (ii). C gives \\(v(0)=-1\\), not \\(-\\sqrt2\\) and it does not satisfy \\(\\ddot x=3x^{2}\\). D gives constant acceleration (\\(\\ddot x=1\\)), not \\(3x^{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the displacement-time function",
+              "note": "Use \\(\\dfrac{dt}{dx}=\\dfrac1v\\) (negative root), integrate, then solve for \\(x(t)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }

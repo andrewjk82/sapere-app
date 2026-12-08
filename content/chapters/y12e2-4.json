@@ -1934,6 +1934,276 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "penrith2022-e2-q15ai",
+          "type": "mc",
+          "stem": "The Tech Club in Penrith Selective High School is testing a new hybrid drone built from scratch in Room T.1.1. The drone travels in a straight line and is controlled by Anthony, using a remote ground control system. The drone's position at any given time is expressed using coordinates \\((x,y,z)\\) in kilometres, where \\(x\\) and \\(y\\) are the drone's displacement east and north of the hockey field, respectively, and \\(z\\) is the height of the drone above the ground. The drone's velocity is given by the vector \\(\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\) \\(\\text{kmh}^{-1}\\). Ignore air resistance. At 10:00 a.m. Anthony detects the drone at a position 32 km east and 96 km north of the hockey field, and at a height of 8 km. Let \\(t\\) be the length of time, in hours from 10:00 a.m. Write down a vector equation for the drone's displacement, \\(\\mathbf r\\), in terms of \\(t\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\mathbf r=\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}+t\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\)",
+            "\\(\\mathbf r=\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}+t\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}\\)",
+            "\\(\\mathbf r=\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}-t\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\)",
+            "\\(\\mathbf r=t\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}+\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "A line has the form \\(\\mathbf r=\\mathbf a+t\\mathbf d\\): \\(\\mathbf a\\) is a KNOWN POSITION (here at \\(t=0\\), i.e. 10:00 a.m.) and \\(\\mathbf d\\) is the DIRECTION/velocity vector.",
+          "steps": [
+            {
+              "explain": "Position at \\(t=0\\) (10:00 a.m.): 32 km east, 96 km north, height 8 km.",
+              "work": "\\(\\mathbf{a}=\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Velocity (km per hour) is the direction vector, multiplied by the time \\(t\\) in hours.",
+              "work": "\\(\\mathbf d=\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Write \\(\\mathbf r=\\mathbf a+t\\mathbf d\\).",
+              "work": "\\(\\mathbf r=\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}+t\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Check at \\(t=0\\): \\(\\mathbf r=(32,96,8)\\) ✓ (initial position).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps position and velocity. C subtracts \\(t\\mathbf d\\), which would move the drone backwards in time. D multiplies the POSITION by \\(t\\) and adds the velocity: at \\(t=0\\) it gives \\((-80,-240,-15)\\), not the starting point.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(t\\) be the length of time, in hours from 10:00 a.m.",
+              "note": "\\(t\\) is in HOURS: convert to minutes (\\(\\times60\\)) when asked for a clock time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q15aii",
+          "type": "mc",
+          "stem": "The Tech Club in Penrith Selective High School is testing a new hybrid drone built from scratch in Room T.1.1. The drone travels in a straight line and is controlled by Anthony, using a remote ground control system. The drone's position at any given time is expressed using coordinates \\((x,y,z)\\) in kilometres, where \\(x\\) and \\(y\\) are the drone's displacement east and north of the hockey field, respectively, and \\(z\\) is the height of the drone above the ground. The drone's velocity is given by the vector \\(\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\) \\(\\text{kmh}^{-1}\\). Ignore air resistance. At 10:00 a.m. Anthony detects the drone at a position 32 km east and 96 km north of the hockey field, and at a height of 8 km. Let \\(t\\) be the length of time, in hours from 10:00 a.m. Given that the drone continues to fly at the same velocity, when will it pass directly over the hockey field and what is its height at that time?",
+          "difficulty": "medium",
+          "options": [
+            "10:24 a.m., at a height of \\(2\\) km",
+            "10:40 a.m., at a height of \\(2\\) km",
+            "10:24 a.m., at a height of \\(6\\) km",
+            "10:12 a.m., at a height of \\(5\\) km"
+          ],
+          "answer": 0,
+          "hint": "Directly over the hockey field means the horizontal position is the origin: \\(x=0\\) AND \\(y=0\\) (at the same time). Solve for \\(t\\) (in hours), convert to a clock time, then substitute \\(t\\) into \\(z\\).",
+          "steps": [
+            {
+              "explain": "Parametric equations from part (i).",
+              "work": "\\(\\begin{aligned}x&=32-80t\\\\ y&=96-240t\\\\ z&=8-15t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Over the field: \\(x=0\\) gives \\(t=\\dfrac{32}{80}=0.4\\). Check \\(y=0\\): \\(96-240(0.4)=96-96=0\\) ✓ (both agree).",
+              "work": ""
+            },
+            {
+              "explain": "Convert \\(0.4\\) hours to minutes: \\(0.4\\times60=24\\) minutes after 10:00 a.m., which is 10:24 a.m.",
+              "work": ""
+            },
+            {
+              "explain": "Height: substitute \\(t=0.4\\) into \\(z=8-15t\\).",
+              "work": "\\(\\begin{aligned}z&=8-15(0.4)=8-6=2\\ \\text{km}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"180.0\" x2=\"327.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,180.0 325.6,182.7 325.6,177.3\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"186.0\" x2=\"50.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,16.0 52.7,22.4 47.3,22.4\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"216.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = hours after 10:00</text><text x=\"58.0\" y=\"18.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">height z (km)</text><line x1=\"50.0\" y1=\"177.0\" x2=\"50.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:00</text><line x1=\"146.0\" y1=\"177.0\" x2=\"146.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:12</text><line x1=\"242.0\" y1=\"177.0\" x2=\"242.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:24</text><line x1=\"47.0\" y1=\"150.0\" x2=\"53.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"154.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"47.0\" y1=\"105.0\" x2=\"53.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"109.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"60.0\" x2=\"53.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"64.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"50.0\" y1=\"60.0\" x2=\"242.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"60.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"242.0\" cy=\"150.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"251.0\" y=\"154.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z = 2 km</text><line x1=\"242.0\" y1=\"150.0\" x2=\"242.0\" y2=\"180.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B reads \\(0.4\\) hours as 40 minutes (it is \\(0.4\\times60=24\\) minutes). C subtracts \\(15\\) once instead of \\(15\\times0.4\\) (\\(8-2=6\\) is wrong). D is the time and height when \\(z=5\\) (10:12 a.m.), not when over the field.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(t\\) be the length of time, in hours from 10:00 a.m.",
+              "note": "\\(t\\) is in HOURS: convert to minutes (\\(\\times60\\)) when asked for a clock time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q15aiii",
+          "type": "mc",
+          "stem": "The Tech Club in Penrith Selective High School is testing a new hybrid drone built from scratch in Room T.1.1. The drone travels in a straight line and is controlled by Anthony, using a remote ground control system. The drone's position at any given time is expressed using coordinates \\((x,y,z)\\) in kilometres, where \\(x\\) and \\(y\\) are the drone's displacement east and north of the hockey field, respectively, and \\(z\\) is the height of the drone above the ground. The drone's velocity is given by the vector \\(\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\) \\(\\text{kmh}^{-1}\\). Ignore air resistance. At 10:00 a.m. Anthony detects the drone at a position 32 km east and 96 km north of the hockey field, and at a height of 8 km. Let \\(t\\) be the length of time, in hours from 10:00 a.m. The drone continues to fly at the same velocity and descends to a height of 5 km. At what time does this happen?",
+          "difficulty": "easy",
+          "options": [
+            "10:12 a.m.",
+            "10:20 a.m.",
+            "10:03 a.m.",
+            "10:15 a.m."
+          ],
+          "answer": 0,
+          "hint": "The height is the third coordinate: \\(z=8-15t\\). Set \\(z=5\\), solve for \\(t\\) in hours, then convert to minutes.",
+          "steps": [
+            {
+              "explain": "Set \\(z=5\\) in \\(z=8-15t\\).",
+              "work": "\\(\\begin{aligned}5&=8-15t\\\\ 15t&=3\\\\ t&=0.2\\ \\text{hours}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Convert to minutes: \\(0.2\\times60=12\\) minutes after 10:00 a.m.",
+              "work": "\\(\\text{time}=10{:}12\\ \\text{a.m.}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"180.0\" x2=\"327.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,180.0 325.6,182.7 325.6,177.3\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"186.0\" x2=\"50.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,16.0 52.7,22.4 47.3,22.4\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"216.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = hours after 10:00</text><text x=\"58.0\" y=\"18.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">height z (km)</text><line x1=\"50.0\" y1=\"177.0\" x2=\"50.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:00</text><line x1=\"146.0\" y1=\"177.0\" x2=\"146.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:12</text><line x1=\"242.0\" y1=\"177.0\" x2=\"242.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:24</text><line x1=\"47.0\" y1=\"150.0\" x2=\"53.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"154.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"47.0\" y1=\"105.0\" x2=\"53.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"109.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"60.0\" x2=\"53.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"64.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"50.0\" y1=\"60.0\" x2=\"242.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"60.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"146.0\" cy=\"105.0\" r=\"5\" fill=\"#047857\"/><text x=\"156.0\" y=\"97.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z = 5 at t = 0.2</text><line x1=\"146.0\" y1=\"105.0\" x2=\"146.0\" y2=\"180.0\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B treats \\(0.2\\) as \\(20\\) minutes. C uses \\(3\\) minutes (the \\(3\\) from \\(15t=3\\)). D takes \\(t=\\dfrac14\\) hour.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(t\\) be the length of time, in hours from 10:00 a.m.",
+              "note": "\\(t\\) is in HOURS: convert to minutes (\\(\\times60\\)) when asked for a clock time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q15aiv",
+          "type": "mc",
+          "stem": "The Tech Club in Penrith Selective High School is testing a new hybrid drone built from scratch in Room T.1.1. The drone travels in a straight line and is controlled by Anthony, using a remote ground control system. The drone's position at any given time is expressed using coordinates \\((x,y,z)\\) in kilometres, where \\(x\\) and \\(y\\) are the drone's displacement east and north of the hockey field, respectively, and \\(z\\) is the height of the drone above the ground. The drone's velocity is given by the vector \\(\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\) \\(\\text{kmh}^{-1}\\). Ignore air resistance. At 10:00 a.m. Anthony detects the drone at a position 32 km east and 96 km north of the hockey field, and at a height of 8 km. Let \\(t\\) be the length of time, in hours from 10:00 a.m. Calculate the direct distance, correct to one decimal place, of the drone from the hockey field at this point upon descending to a height of 5 km.",
+          "difficulty": "medium",
+          "options": [
+            "\\(50.8\\) km",
+            "\\(50.6\\) km",
+            "\\(69.0\\) km",
+            "\\(2585.0\\) km"
+          ],
+          "answer": 0,
+          "hint": "‘This point’ is the position at \\(t=0.2\\) (when \\(z=5\\)). Find its position vector, then the distance from the field \\((0,0,0)\\) is its magnitude \\(\\sqrt{x^{2}+y^{2}+z^{2}}\\). Include the height!",
+          "steps": [
+            {
+              "explain": "Position at \\(t=0.2\\): substitute into \\(\\mathbf r=\\begin{bmatrix}32\\\\ 96\\\\ 8\\end{bmatrix}+t\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\).",
+              "work": "\\(\\begin{aligned}\\mathbf r&=\\begin{bmatrix}32-16\\\\ 96-48\\\\ 8-3\\end{bmatrix}=\\begin{bmatrix}16\\\\ 48\\\\ 5\\end{bmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Direct distance from the hockey field (the origin): the magnitude of \\(\\mathbf r\\) (the hypotenuse of the 3D right triangle).",
+              "work": "\\(\\begin{aligned}|\\mathbf r|&=\\sqrt{16^{2}+48^{2}+5^{2}}\\\\ &=\\sqrt{256+2304+25}=\\sqrt{2585}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 190\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"36.0\" y1=\"128.0\" x2=\"286.0\" y2=\"128.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"128.0\" x2=\"286.0\" y2=\"88.0\" stroke=\"#047857\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"36.0\" y1=\"128.0\" x2=\"286.0\" y2=\"88.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"128.0\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"36.0\" y=\"145.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">hockey field</text><circle cx=\"286.0\" cy=\"88.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"282.0\" y=\"79.0\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">drone</text><text x=\"171.0\" y=\"166.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ground distance √(16² + 48²) ≈ 50.6 km</text><text x=\"278.0\" y=\"112.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5 km</text><text x=\"155.0\" y=\"98.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">distance ≈ 50.8 km</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(\\sqrt{2585}\\approx50.84\\), so to one decimal place:",
+              "work": "\\(|\\mathbf r|\\approx50.8\\ \\text{km}\\)"
+            },
+            {
+              "explain": "Why not the others: B (\\(\\sqrt{2560}\\approx50.6\\)) is only the DISTANCE ALONG THE GROUND (it leaves out the height \\(5\\)). C (\\(16+48+5=69\\)) adds the components instead of using Pythagoras. D (\\(2585\\)) forgets the square root.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(t\\) be the length of time, in hours from 10:00 a.m.",
+              "note": "\\(t\\) is in HOURS: convert to minutes (\\(\\times60\\)) when asked for a clock time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q15av",
+          "type": "mc",
+          "stem": "The Tech Club in Penrith Selective High School is testing a new hybrid drone built from scratch in Room T.1.1. The drone travels in a straight line and is controlled by Anthony, using a remote ground control system. The drone's position at any given time is expressed using coordinates \\((x,y,z)\\) in kilometres, where \\(x\\) and \\(y\\) are the drone's displacement east and north of the hockey field, respectively, and \\(z\\) is the height of the drone above the ground. The drone's velocity is given by the vector \\(\\begin{bmatrix}-80\\\\ -240\\\\ -15\\end{bmatrix}\\) \\(\\text{kmh}^{-1}\\). Ignore air resistance. At 10:00 a.m. Anthony detects the drone at a position 32 km east and 96 km north of the hockey field, and at a height of 8 km. Let \\(t\\) be the length of time, in hours from 10:00 a.m. After descending to a height of 5 km, the drone continues to fly on the same bearing but adjusts the angle of descent so that it will land at the point \\(Q(0,0,0)\\). The drone's velocity, after the adjustment of the angle of descent, is given by the vector \\(\\begin{bmatrix}-80\\\\ -240\\\\ q\\end{bmatrix}\\) \\(\\text{kmh}^{-1}\\). Solve for \\(q\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(q=-25\\)",
+            "\\(q=-15\\)",
+            "\\(q=-5\\)",
+            "\\(q=-12.5\\)"
+          ],
+          "answer": 0,
+          "hint": "The horizontal velocity \\((-80,-240)\\) is unchanged, so the drone still takes the SAME TIME to reach the field from the point at 10:12 a.m. In that time it must drop \\(5\\) km. Use \\(q=\\dfrac{\\text{change in height}}{\\text{time}}\\).",
+          "steps": [
+            {
+              "explain": "At 10:12 a.m. (\\(t=0.2\\)) the drone is at \\((16,48,5)\\). The horizontal velocity \\((-80,-240)\\) is unchanged, so it reaches \\((0,0)\\) at \\(t=0.4\\) (10:24 a.m.), i.e. \\(0.4-0.2=0.2\\) hours later.",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"40.0\" y1=\"180.0\" x2=\"327.8\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"332.0,180.0 325.6,182.7 325.6,177.3\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"186.0\" x2=\"50.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"50.0,16.0 52.7,22.4 47.3,22.4\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"216.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = hours after 10:00</text><text x=\"58.0\" y=\"18.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">height z (km)</text><line x1=\"50.0\" y1=\"177.0\" x2=\"50.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:00</text><line x1=\"146.0\" y1=\"177.0\" x2=\"146.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"146.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:12</text><line x1=\"242.0\" y1=\"177.0\" x2=\"242.0\" y2=\"183.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"242.0\" y=\"196.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10:24</text><line x1=\"47.0\" y1=\"150.0\" x2=\"53.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"154.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"47.0\" y1=\"105.0\" x2=\"53.0\" y2=\"105.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"109.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"47.0\" y1=\"60.0\" x2=\"53.0\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.0\" y=\"64.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">8</text><line x1=\"50.0\" y1=\"60.0\" x2=\"146.0\" y2=\"105.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"105.0\" x2=\"242.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"60.0\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"146.0\" cy=\"105.0\" r=\"5\" fill=\"#047857\"/><text x=\"156.0\" y=\"97.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z = 5 at t = 0.2</text><line x1=\"146.0\" y1=\"105.0\" x2=\"146.0\" y2=\"180.0\" stroke=\"#047857\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"105.0\" x2=\"242.0\" y2=\"180.0\" stroke=\"#047857\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"242.0\" cy=\"180.0\" r=\"5\" fill=\"#047857\"/><text x=\"251.0\" y=\"174.0\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">lands at Q</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(16-80(0.2)=0\\) and \\(48-240(0.2)=0\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "In these \\(0.2\\) hours the height must go from \\(5\\) km to \\(0\\): a change of \\(-5\\) km.",
+              "work": "\\(\\begin{aligned}q&=\\dfrac{\\text{change in height}}{\\text{time}}=\\dfrac{-5}{0.2}=-25\\end{aligned}\\)"
+            },
+            {
+              "explain": "As a vector equation: \\(z=5+0.2q=0\\Rightarrow q=-25\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B (\\(-15\\)) is the OLD vertical velocity (no adjustment). C (\\(-5\\)) divides by \\(1\\) hour instead of \\(0.2\\) hour. D (\\(-12.5\\)) uses time \\(0.4\\) hours (the time from 10:00, not from 10:12).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Let \\(t\\) be the length of time, in hours from 10:00 a.m.",
+              "note": "\\(t\\) is in HOURS: convert to minutes (\\(\\times60\\)) when asked for a clock time."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3217,6 +3487,50 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q13c",
+          "type": "review",
+          "stem": "Show that the lines \\(\\mathbf{r}_{1}=\\begin{bmatrix}1\\\\ 0\\\\ -1\\end{bmatrix}+\\lambda_{1}\\begin{bmatrix}2\\\\ -1\\\\ 1\\end{bmatrix}\\) and \\(\\mathbf{r}_{2}=\\begin{bmatrix}1\\\\ 1\\\\ 0\\end{bmatrix}+\\lambda_{2}\\begin{bmatrix}-4\\\\ 3\\\\ -3\\end{bmatrix}\\) are skew.",
+          "difficulty": "hard",
+          "answer": "Skew = not parallel and do not intersect. Directions \\((2,-1,1)\\) and \\((-4,3,-3)\\) are not multiples, so the lines are not parallel. Equate: \\(1+2\\lambda_{1}=1-4\\lambda_{2}\\), \\(-\\lambda_{1}=1+3\\lambda_{2}\\), \\(-1+\\lambda_{1}=-3\\lambda_{2}\\). From the first two: \\(\\lambda_{2}=-1,\\ \\lambda_{1}=2\\). Third equation: LHS \\(=-1+2=1\\), RHS \\(=-3(-1)=3\\); \\(1\\neq3\\), inconsistent, so no intersection. Not parallel and no intersection, hence skew.",
+          "hint": "Skew lines are neither parallel nor intersecting. Show (1) the directions are not multiples of each other, and (2) the three coordinate equations have no common solution (solve two, test the third).",
+          "steps": [
+            {
+              "explain": "Not parallel: is \\((2,-1,1)=k(-4,3,-3)\\)? From the first components \\(k=-\\dfrac12\\); the second gives \\(-1=3k=-\\dfrac32\\), false. So the direction vectors are not multiples: the lines are not parallel.",
+              "work": ""
+            },
+            {
+              "explain": "Intersection: equate \\(x,y,z\\) of \\(\\mathbf r_{1}\\) and \\(\\mathbf r_{2}\\).",
+              "work": "\\(\\begin{aligned}1+2\\lambda_{1}&=1-4\\lambda_{2}\\ \\ (1)\\\\ -\\lambda_{1}&=1+3\\lambda_{2}\\ \\ (2)\\\\ -1+\\lambda_{1}&=-3\\lambda_{2}\\ \\ (3)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From (2): \\(\\lambda_{1}=-1-3\\lambda_{2}\\). Substitute in (1): \\(2(-1-3\\lambda_{2})=-4\\lambda_{2}\\Rightarrow-2-6\\lambda_{2}=-4\\lambda_{2}\\Rightarrow\\lambda_{2}=-1\\), so \\(\\lambda_{1}=-1+3=2\\).",
+              "work": ""
+            },
+            {
+              "explain": "Test in (3): left side \\(-1+\\lambda_{1}=-1+2=1\\); right side \\(-3\\lambda_{2}=-3(-1)=3\\). \\(1\\neq3\\).",
+              "work": ""
+            },
+            {
+              "explain": "The three equations are inconsistent, so the lines do not intersect. Not parallel and not intersecting means the lines are skew. ✓",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "are skew",
+              "note": "Skew = not parallel AND no intersection."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5168,6 +5482,64 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q13d",
+          "type": "mc",
+          "stem": "Find the point(s) of intersection of the line with parametric equation \\(\\mathbf r=\\mathbf i+3\\mathbf j-4\\mathbf k+\\lambda(\\mathbf i+2\\mathbf j+2\\mathbf k)\\) and the sphere with Cartesian equation \\((x-1)^{2}+(y-3)^{2}+(z+4)^{2}=81\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\((4,9,2)\\) and \\((-2,-3,-10)\\)",
+            "\\((4,9,2)\\) only",
+            "\\((1,3,-4)\\) only",
+            "\\((4,9,2)\\) and \\((-2,-3,2)\\)"
+          ],
+          "answer": 0,
+          "hint": "Write \\(x,y,z\\) in terms of the parameter \\(\\lambda\\), substitute into the sphere's equation and solve for \\(\\lambda\\). Each value of \\(\\lambda\\) gives one point of intersection.",
+          "steps": [
+            {
+              "explain": "Parametric form of the line: \\(\\mathbf r=(1+\\lambda)\\mathbf i+(3+2\\lambda)\\mathbf j+(-4+2\\lambda)\\mathbf k\\).",
+              "work": "\\(\\begin{aligned}x&=1+\\lambda,\\quad y=3+2\\lambda,\\quad z=-4+2\\lambda\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into \\((x-1)^{2}+(y-3)^{2}+(z+4)^{2}=81\\).",
+              "work": "\\(\\begin{aligned}(\\lambda)^{2}+(2\\lambda)^{2}+(2\\lambda)^{2}&=81\\\\ 9\\lambda^{2}&=81\\end{aligned}\\)"
+            },
+            {
+              "explain": "Solve: \\(\\lambda^{2}=9\\), so \\(\\lambda=\\pm3\\) (two points, because the line passes through the centre \\((1,3,-4)\\)).",
+              "work": ""
+            },
+            {
+              "explain": "\\(\\lambda=3\\): \\(x=4,\\ y=9,\\ z=2\\). \\(\\lambda=-3\\): \\(x=-2,\\ y=-3,\\ z=-10\\).",
+              "work": "\\((4,\\,9,\\,2)\\ \\text{and}\\ (-2,\\,-3,\\,-10)\\)"
+            },
+            {
+              "explain": "Check one point: \\((4-1)^{2}+(9-3)^{2}+(2+4)^{2}=9+36+36=81\\) ✓.",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B misses the second root \\(\\lambda=-3\\). C is the centre of the sphere (\\(\\lambda=0\\)), not on the surface. D has \\(z=2\\) for \\(\\lambda=-3\\), but \\(z=-4+2(-3)=-10\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the point(s) of intersection",
+              "note": "Substitute the parametric line into the sphere: \\(\\lambda=\\pm3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
@@ -8832,6 +9204,180 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q2",
+          "type": "mc",
+          "stem": "What is the size of the angle between the vectors \\(3\\underset{\\sim}{i}+6\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\) and \\(2\\underset{\\sim}{i}-2\\underset{\\sim}{j}+\\underset{\\sim}{k}\\), correct to the nearest minute?",
+          "difficulty": "easy",
+          "options": [
+            "\\(67^{\\circ}36'\\)",
+            "\\(79^{\\circ}1'\\)",
+            "\\(100^{\\circ}59'\\)",
+            "\\(112^{\\circ}24'\\)"
+          ],
+          "answer": 3,
+          "hint": "Use \\(\\cos\\theta=\\dfrac{\\mathbf{a}\\cdot\\mathbf b}{|\\mathbf{a}||\\mathbf b|}\\). A NEGATIVE dot product means an OBTUSE angle (greater than \\(90^{\\circ}\\)).",
+          "steps": [
+            {
+              "explain": "Dot product of \\(\\mathbf{a}=(3,6,-2)\\) and \\(\\mathbf b=(2,-2,1)\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{\\mathit{a}}\\cdot\\mathbf b&=3(2)+6(-2)+(-2)(1)\\\\ &=6-12-2=-8\\end{aligned}\\)"
+            },
+            {
+              "explain": "Magnitudes.",
+              "work": "\\(\\begin{aligned}|\\mathbf{\\mathit{a}}|&=\\sqrt{9+36+4}=\\sqrt{49}=7\\\\ |\\mathbf b|&=\\sqrt{4+4+1}=\\sqrt9=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute into the angle formula.",
+              "work": "\\(\\begin{aligned}\\cos\\theta&=\\dfrac{-8}{7\\times3}=-\\dfrac{8}{21}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take the inverse cosine (calculator in degrees). A negative cosine gives an angle in the second quadrant.",
+              "work": "\\(\\begin{aligned}\\theta&=\\cos^{-1}\\left(-\\dfrac{8}{21}\\right)\\approx112.39^{\\circ}\\\\ &\\approx112^{\\circ}24'\\end{aligned}\\)"
+            },
+            {
+              "explain": "Convert the decimal part to minutes: \\(0.39\\times60\\approx24'\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A (\\(67^{\\circ}36'\\)) is \\(\\cos^{-1}\\left(\\dfrac{8}{21}\\right)\\), which forgets the minus sign. B and C do not match \\(\\cos\\theta=-\\dfrac{8}{21}\\) at all. Since the dot product is negative the angle must be obtuse, so only C or D is possible, and \\(100^{\\circ}59'\\) gives \\(\\cos=-0.19\\ne-0.38\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "angle between the vectors",
+              "note": "\\(\\cos\\theta=\\dfrac{\\mathbf{a}\\cdot\\mathbf b}{|\\mathbf{a}||\\mathbf b|}\\); sign of the dot product tells acute/obtuse."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q8",
+          "type": "mc",
+          "stem": "Which of the following represents the vector projection of \\(\\overrightarrow{OA}\\) onto \\(\\overrightarrow{OB}\\) given \\(A(3,-2,4)\\) and \\(B(1,1,-1)\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\begin{bmatrix}1\\\\ 1\\\\ -1\\end{bmatrix}\\)",
+            "\\(\\begin{bmatrix}-1\\\\ -1\\\\ 1\\end{bmatrix}\\)",
+            "\\(\\dfrac{3}{29}\\begin{bmatrix}3\\\\ -2\\\\ 4\\end{bmatrix}\\)",
+            "\\(\\dfrac{3}{29}\\begin{bmatrix}-3\\\\ 2\\\\ -4\\end{bmatrix}\\)"
+          ],
+          "answer": 1,
+          "hint": "The vector projection of \\(\\mathbf a\\) onto \\(\\mathbf b\\) is \\(\\dfrac{\\mathbf{a}\\cdot\\mathbf b}{\\mathbf b\\cdot\\mathbf b}\\,\\mathbf b\\): it points ALONG \\(\\mathbf b\\) (never along \\(\\mathbf a\\)), so the answer is a multiple of \\(\\overrightarrow{OB}\\).",
+          "steps": [
+            {
+              "explain": "Position vectors: \\(\\overrightarrow{OA}=(3,-2,4)\\) and \\(\\overrightarrow{OB}=(1,1,-1)\\).",
+              "work": ""
+            },
+            {
+              "explain": "Dot products.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OA}\\cdot\\overrightarrow{OB}&=3(1)+(-2)(1)+4(-1)=3-2-4=-3\\\\ \\overrightarrow{OB}\\cdot\\overrightarrow{OB}&=1+1+1=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply the projection formula.",
+              "work": "\\(\\begin{aligned}\\text{proj}_{\\overrightarrow{OB}}\\overrightarrow{OA}&=\\dfrac{-3}{3}\\begin{bmatrix}1\\\\ 1\\\\ -1\\end{bmatrix}=-1\\begin{bmatrix}1\\\\ 1\\\\ -1\\end{bmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distribute the \\(-1\\).",
+              "work": "\\(=\\begin{bmatrix}-1\\\\ -1\\\\ 1\\end{bmatrix}\\)"
+            },
+            {
+              "explain": "Why not the others: A has the right shape (a multiple of \\(\\overrightarrow{OB}\\)) but the wrong sign: the scalar is \\(\\dfrac{-3}{3}=-1\\), not \\(+1\\), because the dot product is negative (the projection points opposite to \\(\\overrightarrow{OB}\\)). C and D are multiples of \\(\\overrightarrow{OA}\\) (they use \\(\\dfrac{3}{29}\\) with \\(|\\overrightarrow{OA}|^{2}=29\\)), so they are projections ONTO \\(\\overrightarrow{OA}\\), not onto \\(\\overrightarrow{OB}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "vector projection",
+              "note": "Projection of \\(\\mathbf a\\) on \\(\\mathbf b\\): \\(\\dfrac{\\mathbf{a}\\cdot\\mathbf b}{\\mathbf b\\cdot\\mathbf b}\\mathbf b\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "penrith2022-e2-q12d",
+          "type": "mc",
+          "stem": "Find the possible values of \\(\\mu\\) if the angle between \\(\\mathbf{p}=\\begin{bmatrix}6\\\\ -2\\\\ 3\\end{bmatrix}\\) and \\(\\mathbf{q}=\\begin{bmatrix}-2\\\\ -4\\\\ \\mu\\end{bmatrix}\\) is \\(\\cos^{-1}\\left(\\dfrac{4}{21}\\right)\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\mu=4\\) only",
+            "\\(\\mu=4\\) or \\(\\mu=-\\dfrac{44}{65}\\)",
+            "\\(\\mu=-\\dfrac{44}{65}\\) only",
+            "\\(\\mu=-4\\) only"
+          ],
+          "answer": 0,
+          "hint": "Use \\(\\cos\\theta=\\dfrac{\\mathbf p\\cdot\\mathbf q}{|\\mathbf p||\\mathbf q|}=\\dfrac{4}{21}\\). The equation contains a square root, so after squaring you must CHECK each solution in the original equation (squaring can create extra roots).",
+          "steps": [
+            {
+              "explain": "Dot product and magnitudes.",
+              "work": "\\(\\begin{aligned}\\mathbf p\\cdot\\mathbf q&=6(-2)+(-2)(-4)+3\\mu=-12+8+3\\mu=3\\mu-4\\\\ |\\mathbf p|&=\\sqrt{36+4+9}=7\\\\ |\\mathbf q|&=\\sqrt{4+16+\\mu^{2}}=\\sqrt{20+\\mu^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Set \\(\\cos\\theta=\\dfrac{4}{21}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{3\\mu-4}{7\\sqrt{20+\\mu^{2}}}&=\\dfrac{4}{21}\\\\ \\dfrac{3\\mu-4}{\\sqrt{20+\\mu^{2}}}&=\\dfrac43\\\\ 9\\mu-12&=4\\sqrt{20+\\mu^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Square both sides.",
+              "work": "\\(\\begin{aligned}81\\mu^{2}-216\\mu+144&=16\\left(20+\\mu^{2}\\right)\\\\ 65\\mu^{2}-216\\mu-176&=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Quadratic formula: discriminant \\(216^{2}+4(65)(176)=46656+45760=92416=304^{2}\\).",
+              "work": "\\(\\begin{aligned}\\mu&=\\dfrac{216\\pm304}{130}\\\\ \\mu&=4\\ \\text{ or }\\ \\mu=-\\dfrac{88}{130}=-\\dfrac{44}{65}\\end{aligned}\\)"
+            },
+            {
+              "explain": "CHECK in \\(9\\mu-12=4\\sqrt{20+\\mu^{2}}\\). The right side is positive, so we need \\(9\\mu-12>0\\), i.e. \\(\\mu>\\dfrac43\\). \\(\\mu=4\\): \\(36-12=24\\) and \\(4\\sqrt{36}=24\\) ✓. \\(\\mu=-\\dfrac{44}{65}\\): left side is negative (\\(\\approx-18.1\\)), right side positive ✗.",
+              "work": ""
+            },
+            {
+              "explain": "So \\(\\mu=-\\dfrac{44}{65}\\) is an extraneous root created by squaring: for it \\(\\cos\\theta=-\\dfrac{4}{21}\\), not \\(+\\dfrac{4}{21}\\). The only value is \\(\\mu=4\\).",
+              "work": "\\(\\mu=4\\)"
+            },
+            {
+              "explain": "Why not the others: B includes the extraneous root. C is the extraneous root only. D has a sign error (\\(\\mu=-4\\) gives \\(3\\mu-4=-16<0\\), so \\(\\cos\\theta<0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the possible values of",
+              "note": "Squaring can create an extra root; check each in the original equation."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
+            "school": "Penrith Selective High School",
             "grade": "12",
             "origin": "teacher"
           }
