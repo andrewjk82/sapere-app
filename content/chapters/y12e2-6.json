@@ -3545,6 +3545,108 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q13ai",
+          "type": "review",
+          "stem": "Given \\(t=\\tan x\\), show that \\(\\dfrac{dx}{dt}=\\dfrac{1}{1+t^{2}}\\).",
+          "difficulty": "easy",
+          "answer": "\\(t=\\tan x\\Rightarrow x=\\tan^{-1}t\\), so \\(\\dfrac{dx}{dt}=\\dfrac{1}{1+t^{2}}\\). (Or: \\(\\dfrac{dt}{dx}=\\sec^{2}x=1+\\tan^{2}x=1+t^{2}\\), then take the reciprocal.)",
+          "hint": "Either write \\(x=\\tan^{-1}t\\) and differentiate, or find \\(\\dfrac{dt}{dx}\\) first and use \\(\\dfrac{dx}{dt}=1\\div\\dfrac{dt}{dx}\\) together with \\(\\sec^{2}x=1+\\tan^{2}x\\).",
+          "steps": [
+            {
+              "explain": "Method 1: Differentiate \\(t\\) with respect to \\(x\\): \\(\\dfrac{d}{dx}(\\tan x)=\\sec^{2}x\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dt}{dx}&=\\sec^{2}x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the identity \\(\\sec^{2}x=1+\\tan^{2}x\\), and replace \\(\\tan x\\) by \\(t\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dt}{dx}&=1+\\tan^{2}x=1+t^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take reciprocals: \\(\\dfrac{dx}{dt}=1\\div\\dfrac{dt}{dx}\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{dx}{dt}&=\\dfrac{1}{1+t^{2}}\\qquad\\blacksquare\\end{aligned}\\)"
+            },
+            {
+              "explain": "Method 2 (check): \\(x=\\tan^{-1}t\\), and the standard derivative \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\) gives the same result.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Given \\(t=\\tan x\\), show that \\(\\dfrac{dx}{dt}=\\dfrac{1}{1+t^{2}}\\)",
+              "note": "\\(\\dfrac{dt}{dx}=\\sec^{2}x=1+t^{2}\\), then invert; or \\(x=\\tan^{-1}t\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q13aii",
+          "type": "mc",
+          "stem": "Use the substitution \\(t=\\tan x\\) to find \\(\\displaystyle\\int\\dfrac{1}{1+\\sin 2x}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(-\\dfrac{1}{1+\\tan x}+c\\)",
+            "\\(\\dfrac{1}{1+\\tan x}+c\\)",
+            "\\(\\ln|1+\\tan x|+c\\)",
+            "\\(-\\dfrac{1}{(1+\\tan x)^{2}}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Express \\(\\sin 2x\\) in terms of \\(t=\\tan x\\): \\(\\sin 2x=\\dfrac{2t}{1+t^{2}}\\). Use \\(dx=\\dfrac{dt}{1+t^{2}}\\) from part (i). The integrand should collapse to a simple power of \\((1+t)\\).",
+          "steps": [
+            {
+              "explain": "Write \\(\\sin 2x=2\\sin x\\cos x\\) and divide top and bottom by \\(\\cos^{2}x\\): \\(\\sin 2x=\\dfrac{2\\tan x}{\\sec^{2}x}=\\dfrac{2t}{1+t^{2}}\\).",
+              "work": "\\(\\begin{aligned}\\sin 2x&=\\dfrac{2t}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "From part (i): \\(dx=\\dfrac{dt}{1+t^{2}}\\). Substitute both into the integral.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{1}{1+\\sin 2x}dx&=\\displaystyle\\int\\dfrac{1}{1+\\dfrac{2t}{1+t^{2}}}\\cdot\\dfrac{dt}{1+t^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify the big fraction: multiply the top and bottom of the first fraction by \\((1+t^{2})\\).",
+              "work": "\\(\\begin{aligned}&=\\displaystyle\\int\\dfrac{1+t^{2}}{(1+t^{2})+2t}\\cdot\\dfrac{1}{1+t^{2}}\\,dt\\\\ &=\\displaystyle\\int\\dfrac{dt}{t^{2}+2t+1}=\\displaystyle\\int\\dfrac{dt}{(1+t)^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate \\((1+t)^{-2}\\): the antiderivative is \\(-(1+t)^{-1}\\).",
+              "work": "\\(\\begin{aligned}&=-\\dfrac{1}{1+t}+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute back \\(t=\\tan x\\).",
+              "work": "\\(\\begin{aligned}&=-\\dfrac{1}{1+\\tan x}+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left[-(1+\\tan x)^{-1}\\right]=\\dfrac{\\sec^{2}x}{(1+\\tan x)^{2}}=\\dfrac{1}{(\\cos x+\\sin x)^{2}}=\\dfrac{1}{1+\\sin 2x}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign. C integrates \\(\\dfrac{1}{(1+t)^{2}}\\) as if it were \\(\\dfrac{1}{1+t}\\). D uses the wrong power (it is the antiderivative of \\(\\dfrac{2}{(1+t)^{3}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Use the substitution \\(t=\\tan x\\)",
+              "note": "\\(\\sin 2x=\\dfrac{2t}{1+t^{2}}\\) and \\(dx=\\dfrac{dt}{1+t^{2}}\\); the integrand becomes \\(\\dfrac{1}{(1+t)^{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -7224,6 +7326,126 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q2",
+          "type": "mc",
+          "stem": "What is \\(\\displaystyle\\int\\dfrac{dx}{x^{2}+4x+9}\\,\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{1}{\\sqrt{5}}\\tan^{-1}\\left(\\dfrac{x+2}{\\sqrt{5}}\\right)+c\\)",
+            "\\(\\dfrac{1}{5}\\tan^{-1}\\left(\\dfrac{x+2}{\\sqrt{5}}\\right)+c\\)",
+            "\\(\\dfrac{1}{\\sqrt{5}}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{5}}\\right)+c\\)",
+            "\\(\\dfrac{1}{5}\\tan^{-1}\\left(\\dfrac{x}{\\sqrt{5}}\\right)+c\\)"
+          ],
+          "answer": 0,
+          "hint": "The denominator does not factorise (it has no real roots), so COMPLETE THE SQUARE to get the form \\(u^{2}+a^{2}\\), then use \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+          "steps": [
+            {
+              "explain": "Complete the square: \\(x^{2}+4x=(x+2)^{2}-4\\), so the denominator is \\((x+2)^{2}+5\\).",
+              "work": "\\(\\begin{aligned}x^{2}+4x+9&=(x+2)^{2}-4+9\\\\ &=(x+2)^{2}+(\\sqrt{5})^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(u=x+2\\) (so \\(du=dx\\)) and identify \\(a=\\sqrt{5}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dx}{(x+2)^{2}+(\\sqrt{5})^{2}}&=\\displaystyle\\int\\dfrac{du}{u^{2}+(\\sqrt{5})^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use the standard integral \\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\left(\\dfrac{u}{a}\\right)\\) with \\(a=\\sqrt{5}\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{1}{\\sqrt{5}}\\tan^{-1}\\left(\\dfrac{u}{\\sqrt{5}}\\right)+c\\\\ &=\\dfrac{1}{\\sqrt{5}}\\tan^{-1}\\left(\\dfrac{x+2}{\\sqrt{5}}\\right)+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{1}{\\sqrt{5}}\\cdot\\dfrac{5}{5+(x+2)^{2}}\\cdot\\dfrac{1}{\\sqrt{5}}=\\dfrac{1}{5+(x+2)^{2}}=\\dfrac{1}{x^{2}+4x+9}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B and D use \\(\\dfrac{1}{a^{2}}=\\dfrac{1}{5}\\) instead of \\(\\dfrac{1}{a}\\). C and D forget the shift: they use \\(x\\) instead of \\(x+2\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\displaystyle\\int\\dfrac{dx}{x^{2}+4x+9}",
+              "note": "Complete the square \\((x+2)^{2}+5\\), then \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\) with \\(a=\\sqrt{5}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q11c",
+          "type": "mc",
+          "stem": "Express \\(\\dfrac{x}{(x+1)(x^{2}+1)}\\) in the form \\(\\dfrac{A}{x+1}+\\dfrac{Bx+C}{x^{2}+1}\\) and hence find \\(\\displaystyle\\int\\dfrac{x}{(x+1)(x^{2}+1)}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(A=-\\dfrac{1}{2},\\ B=\\dfrac{1}{2},\\ C=\\dfrac{1}{2}\\) and the integral is \\(-\\dfrac{1}{2}\\ln|x+1|+\\dfrac{1}{4}\\ln(x^{2}+1)+\\dfrac{1}{2}\\tan^{-1}x+c\\)",
+            "\\(A=-\\dfrac{1}{2},\\ B=\\dfrac{1}{2},\\ C=\\dfrac{1}{2}\\) and the integral is \\(-\\dfrac{1}{2}\\ln|x+1|+\\dfrac{1}{2}\\ln(x^{2}+1)+\\dfrac{1}{2}\\tan^{-1}x+c\\)",
+            "\\(A=\\dfrac{1}{2},\\ B=-\\dfrac{1}{2},\\ C=-\\dfrac{1}{2}\\) and the integral is \\(\\dfrac{1}{2}\\ln|x+1|-\\dfrac{1}{4}\\ln(x^{2}+1)-\\dfrac{1}{2}\\tan^{-1}x+c\\)",
+            "\\(A=-\\dfrac{1}{2},\\ B=\\dfrac{1}{2},\\ C=-\\dfrac{1}{2}\\) and the integral is \\(-\\dfrac{1}{2}\\ln|x+1|+\\dfrac{1}{4}\\ln(x^{2}+1)-\\dfrac{1}{2}\\tan^{-1}x+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply both sides by \\((x+1)(x^{2}+1)\\) to get \\(x=A(x^{2}+1)+(Bx+C)(x+1)\\). Find \\(A\\) by substituting \\(x=-1\\), then \\(B\\) and \\(C\\) by comparing coefficients. For the integral: \\(\\int\\dfrac{x}{x^{2}+1}dx=\\dfrac{1}{2}\\ln(x^{2}+1)\\) and \\(\\int\\dfrac{1}{x^{2}+1}dx=\\tan^{-1}x\\).",
+          "steps": [
+            {
+              "explain": "Clear the denominators: multiply both sides by \\((x+1)(x^{2}+1)\\).",
+              "work": "\\(\\begin{aligned}x&=\\mathit{A}(x^{2}+1)+(Bx+C)(x+1)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(x=-1\\) (this makes the \\((x+1)\\) term vanish).",
+              "work": "\\(\\begin{aligned}-1&=\\mathit{A}(1+1)+0\\\\ -1&=2\\mathit{A}\\ \\Rightarrow\\ \\mathit{A}=-\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the right side: \\(Ax^{2}+A+Bx^{2}+Bx+Cx+C\\). Compare coefficients.",
+              "work": "\\(\\begin{aligned}x^{2}:\\ 0&=\\mathit{A}+B\\ \\Rightarrow\\ B=\\dfrac{1}{2}\\\\ x^{0}:\\ 0&=\\mathit{A}+C\\ \\Rightarrow\\ C=\\dfrac{1}{2}\\\\ x^{1}:\\ 1&=B+C=\\dfrac{1}{2}+\\dfrac{1}{2}\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the partial fractions are:",
+              "work": "\\(\\begin{aligned}\\dfrac{x}{(x+1)(x^{2}+1)}&=-\\dfrac{1}{2(x+1)}+\\dfrac{x+1}{2(x^{2}+1)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split the second fraction into two integrable pieces: \\(\\dfrac{x+1}{2(x^{2}+1)}=\\dfrac{1}{2}\\cdot\\dfrac{x}{x^{2}+1}+\\dfrac{1}{2}\\cdot\\dfrac{1}{x^{2}+1}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int-\\dfrac{1}{2(x+1)}dx&=-\\dfrac{1}{2}\\ln|x+1|\\\\ \\displaystyle\\int\\dfrac{1}{2}\\cdot\\dfrac{x}{x^{2}+1}dx&=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}\\ln(x^{2}+1)=\\dfrac{1}{4}\\ln(x^{2}+1)\\\\ \\displaystyle\\int\\dfrac{1}{2}\\cdot\\dfrac{1}{x^{2}+1}dx&=\\dfrac{1}{2}\\tan^{-1}x\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the three results.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{x\\,dx}{(x+1)(x^{2}+1)}&=-\\dfrac{1}{2}\\ln|x+1|+\\dfrac{1}{4}\\ln(x^{2}+1)+\\dfrac{1}{2}\\tan^{-1}x+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the partial fractions at \\(x=1\\): left \\(\\dfrac{1}{2\\times2}=\\dfrac{1}{4}\\); right \\(-\\dfrac{1}{4}+\\dfrac{2}{4}=\\dfrac{1}{4}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B integrates \\(\\dfrac{x}{x^{2}+1}\\) as \\(\\ln(x^{2}+1)\\) (forgets the \\(\\dfrac{1}{2}\\) from \\(\\dfrac{d}{dx}(x^{2}+1)=2x\\)). C has the signs of \\(A,B,C\\) reversed. D has the wrong sign for \\(C\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Express \\(\\dfrac{x}{(x+1)(x^{2}+1)}\\) in the form \\(\\dfrac{A}{x+1}+\\dfrac{Bx+C}{x^{2}+1}\\)",
+              "note": "Sub \\(x=-1\\) for \\(A\\); compare \\(x^{2}\\) and constants for \\(B,C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -9070,6 +9292,64 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q11d",
+          "type": "mc",
+          "stem": "Evaluate \\(\\displaystyle\\int_{0}^{1}xe^{2x}\\,dx\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\dfrac{e^{2}+1}{4}\\)",
+            "\\(\\dfrac{e^{2}-1}{4}\\)",
+            "\\(\\dfrac{e^{2}}{2}\\)",
+            "\\(\\dfrac{3e^{2}-1}{4}\\)"
+          ],
+          "answer": 0,
+          "hint": "A product of \\(x\\) and an exponential: use INTEGRATION BY PARTS \\(\\int u\\,dv=uv-\\int v\\,du\\) with \\(u=x\\) (it gets simpler when differentiated) and \\(dv=e^{2x}dx\\).",
+          "steps": [
+            {
+              "explain": "Choose \\(u=x\\), \\(dv=e^{2x}dx\\). Then \\(du=dx\\) and \\(v=\\dfrac{1}{2}e^{2x}\\).",
+              "work": "\\(\\begin{aligned}u&=x,\\quad du=dx\\\\ dv&=e^{2x}dx,\\quad v=\\dfrac{1}{2}e^{2x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Apply \\(\\displaystyle\\int_{0}^{1}u\\,dv=\\left[uv\\right]_{0}^{1}-\\int_{0}^{1}v\\,du\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{1}xe^{2x}dx&=\\left[\\dfrac{xe^{2x}}{2}\\right]_{0}^{1}-\\dfrac{1}{2}\\displaystyle\\int_{0}^{1}e^{2x}dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "First bracket: \\(\\dfrac{1\\cdot e^{2}}{2}-\\dfrac{0}{2}=\\dfrac{e^{2}}{2}\\). Remaining integral: \\(\\dfrac{1}{2}\\left[\\dfrac{e^{2x}}{2}\\right]_{0}^{1}=\\dfrac{1}{4}\\left(e^{2}-1\\right)\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{e^{2}}{2}-\\dfrac{1}{4}\\left(e^{2}-1\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\(4\\) and simplify.",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2e^{2}-e^{2}+1}{4}=\\dfrac{e^{2}+1}{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(\\dfrac{e^{2}+1}{4}\\approx\\dfrac{8.389}{4}=2.097\\). The integrand rises from \\(0\\) to \\(e^{2}\\approx7.39\\), and \\(2.1\\) is a sensible average area over \\([0,1]\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B only has \\(\\dfrac{1}{4}\\left(e^{2}-1\\right)\\) (the second part). C only has the first part. D adds the second part instead of subtracting.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Evaluate \\(\\displaystyle\\int_{0}^{1}xe^{2x}\\,dx\\)",
+              "note": "By parts: \\(u=x\\), \\(dv=e^{2x}dx\\). Remember to subtract \\(\\int v\\,du\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -13139,6 +13419,162 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q16ai",
+          "type": "mc",
+          "stem": "Given \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}+x^{2}}}=\\log_{e}\\left|x+\\sqrt{x^{2}+a^{2}}\\right|+C\\) and \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{3}{2}}\\left(4+x^{2}\\right)^{-\\dfrac{1}{2}n}\\,dx\\). Find the exact value of \\(I_{1}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\(\\ln2\\)",
+            "\\(\\ln4\\)",
+            "\\(\\ln\\dfrac{3}{2}\\)",
+            "\\(\\ln\\dfrac{5}{2}\\)"
+          ],
+          "answer": 0,
+          "hint": "For \\(n=1\\): \\(I_{1}=\\displaystyle\\int_{0}^{\\frac{3}{2}}\\dfrac{dx}{\\sqrt{4+x^{2}}}\\), which is the GIVEN standard integral with \\(a=2\\). Substitute BOTH limits (upper minus lower).",
+          "steps": [
+            {
+              "explain": "With \\(n=1\\), \\(\\left(4+x^{2}\\right)^{-\\dfrac{1}{2}}=\\dfrac{1}{\\sqrt{x^{2}+2^{2}}}\\), so use the given result with \\(a=2\\).",
+              "work": "\\(\\begin{aligned}I_{1}&=\\left[\\ln\\left|x+\\sqrt{x^{2}+4}\\right|\\right]_{0}^{\\frac{3}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Upper limit \\(x=\\dfrac{3}{2}\\): \\(\\sqrt{\\dfrac{9}{4}+4}=\\sqrt{\\dfrac{25}{4}}=\\dfrac{5}{2}\\), so \\(\\dfrac{3}{2}+\\dfrac{5}{2}=4\\). Lower limit \\(x=0\\): \\(0+\\sqrt{4}=2\\).",
+              "work": "\\(\\begin{aligned}I_{1}&=\\ln4-\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract logarithms: \\(\\ln4-\\ln2=\\ln\\dfrac{4}{2}=\\ln2\\).",
+              "work": "\\(\\begin{aligned}I_{1}&=\\ln2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the lower limit (\\(\\ln4\\) only). C and D come from wrong square roots (e.g. using \\(\\sqrt{x^{2}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the exact value of \\(I_{1}\\)",
+              "note": "\\(n=1\\) gives the given integral with \\(a=2\\). Evaluate the bracket from \\(0\\) to \\(\\dfrac{3}{2}\\) carefully (both limits)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q16aii",
+          "type": "review",
+          "stem": "Given \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}+x^{2}}}=\\log_{e}\\left|x+\\sqrt{x^{2}+a^{2}}\\right|+C\\) and \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{3}{2}}\\left(4+x^{2}\\right)^{-\\dfrac{1}{2}n}\\,dx\\). Show that \\(4nI_{n+2}=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}+(n-1)I_{n}\\).",
+          "difficulty": "hard",
+          "answer": "Differentiate \\(x(4+x^{2})^{-\\dfrac{n}{2}}\\): \\(\\dfrac{d}{dx}\\left[x(4+x^{2})^{-\\dfrac{n}{2}}\\right]=(4+x^{2})^{-\\dfrac{n}{2}}-nx^{2}(4+x^{2})^{-\\dfrac{n}{2}-1}\\). Write \\(x^{2}=(4+x^{2})-4\\): \\(=(1-n)(4+x^{2})^{-\\dfrac{n}{2}}+4n(4+x^{2})^{-\\dfrac{n+2}{2}}\\). Integrate from \\(0\\) to \\(\\dfrac{3}{2}\\): \\(\\left[x(4+x^{2})^{-\\dfrac{n}{2}}\\right]_{0}^{\\frac{3}{2}}=(1-n)I_{n}+4nI_{n+2}\\). LHS \\(=\\dfrac{3}{2}\\left(\\dfrac{25}{4}\\right)^{-\\dfrac{n}{2}}=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}\\). Hence \\(4nI_{n+2}=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}+(n-1)I_{n}\\).",
+          "hint": "Reduction formula by a derivative trick (or by parts): differentiate \\(x\\left(4+x^{2}\\right)^{-\\dfrac{n}{2}}\\) using the product rule, rewrite \\(x^{2}=(4+x^{2})-4\\) so everything is in powers of \\((4+x^{2})\\), then integrate over \\([0,\\dfrac{3}{2}]\\).",
+          "steps": [
+            {
+              "explain": "Differentiate the boundary term \\(x\\left(4+x^{2}\\right)^{-\\dfrac{n}{2}}\\) with the product rule and chain rule (\\(\\dfrac{d}{dx}(4+x^{2})^{-\\dfrac{n}{2}}=-\\dfrac{n}{2}\\cdot2x\\,(4+x^{2})^{-\\dfrac{n}{2}-1}\\)).",
+              "work": "\\(\\begin{aligned}\\dfrac{d}{dx}\\left[x(4+x^{2})^{-\\dfrac{n}{2}}\\right]&=(4+x^{2})^{-\\dfrac{n}{2}}-nx^{2}(4+x^{2})^{-\\dfrac{n}{2}-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Replace \\(x^{2}\\) by \\((4+x^{2})-4\\) so that all terms have a power of \\((4+x^{2})\\).",
+              "work": "\\(\\begin{aligned}&=(4+x^{2})^{-\\dfrac{n}{2}}-n\\left[(4+x^{2})-4\\right](4+x^{2})^{-\\dfrac{n}{2}-1}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand the bracket: \\(n(4+x^{2})\\cdot(4+x^{2})^{-\\dfrac{n}{2}-1}=n(4+x^{2})^{-\\dfrac{n}{2}}\\), and \\(-n(-4)(4+x^{2})^{-\\dfrac{n}{2}-1}=4n(4+x^{2})^{-\\dfrac{n+2}{2}}\\).",
+              "work": "\\(\\begin{aligned}&=(1-n)(4+x^{2})^{-\\dfrac{n}{2}}+4n(4+x^{2})^{-\\dfrac{n+2}{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate both sides from \\(0\\) to \\(\\dfrac{3}{2}\\). The right side contains \\(I_{n}\\) and \\(I_{n+2}\\) by definition.",
+              "work": "\\(\\begin{aligned}\\left[x(4+x^{2})^{-\\dfrac{n}{2}}\\right]_{0}^{\\frac{3}{2}}&=(1-n)I_{n}+4nI_{n+2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate the left side: at \\(x=\\dfrac{3}{2}\\), \\(4+x^{2}=\\dfrac{25}{4}\\) and \\(\\left(\\dfrac{25}{4}\\right)^{-\\dfrac{n}{2}}=\\left(\\dfrac{2}{5}\\right)^{n}\\); at \\(x=0\\) the term is \\(0\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Rearrange for \\(4nI_{n+2}\\).",
+              "work": "\\(\\begin{aligned}4nI_{n+2}&=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}+(n-1)I_{n}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(4nI_{n+2}=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}+(n-1)I_{n}\\)",
+              "note": "Differentiate \\(x(4+x^{2})^{-\\dfrac{n}{2}}\\), use \\(x^{2}=(4+x^{2})-4\\), integrate \\(0\\) to \\(\\dfrac{3}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q16aiii",
+          "type": "mc",
+          "stem": "Given \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}+x^{2}}}=\\log_{e}\\left|x+\\sqrt{x^{2}+a^{2}}\\right|+C\\) and \\(I_{n}=\\displaystyle\\int_{0}^{\\frac{3}{2}}\\left(4+x^{2}\\right)^{-\\dfrac{1}{2}n}\\,dx\\). Find the value of \\(I_{5}\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\dfrac{33}{1000}\\)",
+            "\\(\\dfrac{99}{250}\\)",
+            "\\(\\dfrac{3}{20}\\)",
+            "\\(\\dfrac{12}{125}\\)"
+          ],
+          "answer": 0,
+          "hint": "Use the reduction formula from (ii) TWICE: first with \\(n=1\\) to get \\(I_{3}\\) (the \\((n-1)I_{n}\\) term vanishes because \\(n-1=0\\)), then with \\(n=3\\) to get \\(I_{5}\\).",
+          "steps": [
+            {
+              "explain": "Put \\(n=1\\) in \\(4nI_{n+2}=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{n}+(n-1)I_{n}\\). The term \\((n-1)I_{1}\\) is \\(0\\).",
+              "work": "\\(\\begin{aligned}4I_{3}&=\\dfrac{3}{2}\\cdot\\dfrac{2}{5}+0=\\dfrac{3}{5}\\\\ I_{3}&=\\dfrac{3}{20}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Put \\(n=3\\): \\(12I_{5}=\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{3}+2I_{3}\\). Here \\(\\left(\\dfrac{2}{5}\\right)^{3}=\\dfrac{8}{125}\\).",
+              "work": "\\(\\begin{aligned}12I_{5}&=\\dfrac{3}{2}\\cdot\\dfrac{8}{125}+2\\cdot\\dfrac{3}{20}\\\\ &=\\dfrac{12}{125}+\\dfrac{3}{10}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Common denominator \\(250\\): \\(\\dfrac{12}{125}=\\dfrac{24}{250}\\) and \\(\\dfrac{3}{10}=\\dfrac{75}{250}\\).",
+              "work": "\\(\\begin{aligned}12I_{5}&=\\dfrac{24+75}{250}=\\dfrac{99}{250}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(12\\): \\(\\dfrac{99}{250\\times12}=\\dfrac{99}{3000}=\\dfrac{33}{1000}\\).",
+              "work": "\\(\\begin{aligned}I_{5}&=\\dfrac{33}{1000}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check \\(I_{3}\\) directly: \\(\\displaystyle\\int_{0}^{\\frac{3}{2}}\\dfrac{dx}{(4+x^{2})^{\\frac{3}{2}}}=\\left[\\dfrac{x}{4\\sqrt{4+x^{2}}}\\right]_{0}^{\\frac{3}{2}}=\\dfrac{3}{2}\\div\\left(4\\times\\dfrac{5}{2}\\right)=\\dfrac{3}{2}\\div10=\\dfrac{3}{20}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is \\(12I_{5}\\) (forgot to divide by \\(12\\)). C is \\(I_{3}\\) (stopped one step early). D is only the first term \\(\\dfrac{3}{2}\\left(\\dfrac{2}{5}\\right)^{3}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the value of \\(I_{5}\\)",
+              "note": "Reduction formula twice: \\(n=1\\) gives \\(I_{3}\\); \\(n=3\\) gives \\(I_{5}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -14643,6 +15079,124 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q5",
+          "type": "mc",
+          "stem": "What is \\(\\displaystyle\\int_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}x\\cos x\\,dx\\,\\)?",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dfrac{\\pi}{2}-1\\)",
+            "\\(2\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}x\\cos x\\,dx\\)",
+            "\\(0\\)",
+            "\\(\\pi-2\\)"
+          ],
+          "answer": 2,
+          "hint": "The limits are SYMMETRIC about \\(0\\). Decide whether \\(x\\cos x\\) is EVEN or ODD: odd functions integrate to \\(0\\) over \\([-a,a]\\); even functions give \\(2\\int_{0}^{a}\\).",
+          "steps": [
+            {
+              "explain": "Test the symmetry: \\(f(-x)=(-x)\\cos(-x)=-x\\cos x=-f(x)\\). So \\(f(x)=x\\cos x\\) is an ODD function (rotational symmetry about the origin).",
+              "work": "\\(\\begin{aligned}f(-x)&=-f(x)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"107.5\" x2=\"309.8\" y2=\"107.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,107.5 307.6,110.2 307.6,104.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"191.0\" x2=\"170.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"170.0,16.0 172.7,22.4 167.3,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"122.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"180.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"271.7\" y1=\"104.5\" x2=\"271.7\" y2=\"110.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"271.7\" y=\"117.8\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"267.4\" y1=\"119.8\" x2=\"276.0\" y2=\"119.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"271.7\" y=\"128.8\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polygon points=\"170.0,107.5 170.0,107.5 171.3,105.9 172.5,104.2 173.8,102.6 175.1,101.0 176.4,99.3 177.6,97.7 178.9,96.1 180.2,94.5 181.4,93.0 182.7,91.4 184.0,89.9 185.3,88.4 186.5,86.9 187.8,85.4 189.1,84.0 190.3,82.6 191.6,81.2 192.9,79.8 194.2,78.5 195.4,77.2 196.7,76.0 198.0,74.7 199.2,73.6 200.5,72.4 201.8,71.4 203.1,70.3 204.3,69.3 205.6,68.4 206.9,67.5 208.1,66.6 209.4,65.8 210.7,65.1 212.0,64.4 213.2,63.7 214.5,63.1 215.8,62.6 217.0,62.2 218.3,61.8 219.6,61.4 220.9,61.1 222.1,60.9 223.4,60.8 224.7,60.7 226.0,60.6 227.2,60.7 228.5,60.8 229.8,61.0 231.0,61.2 232.3,61.6 233.6,62.0 234.9,62.4 236.1,63.0 237.4,63.6 238.7,64.2 239.9,65.0 241.2,65.8 242.5,66.7 243.8,67.7 245.0,68.7 246.3,69.9 247.6,71.0 248.8,72.3 250.1,73.7 251.4,75.1 252.7,76.6 253.9,78.1 255.2,79.8 256.5,81.5 257.7,83.3 259.0,85.1 260.3,87.0 261.6,89.0 262.8,91.1 264.1,93.2 265.4,95.4 266.6,97.7 267.9,100.1 269.2,102.5 270.5,105.0 271.7,107.5 271.7,107.5\" fill=\"#a7f3d0\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"170.0,107.5 170.0,107.5 168.7,109.1 167.5,110.8 166.2,112.4 164.9,114.0 163.6,115.7 162.4,117.3 161.1,118.9 159.8,120.5 158.6,122.0 157.3,123.6 156.0,125.1 154.7,126.6 153.5,128.1 152.2,129.6 150.9,131.0 149.7,132.4 148.4,133.8 147.1,135.2 145.8,136.5 144.6,137.8 143.3,139.0 142.0,140.3 140.8,141.4 139.5,142.6 138.2,143.6 136.9,144.7 135.7,145.7 134.4,146.6 133.1,147.5 131.9,148.4 130.6,149.2 129.3,149.9 128.0,150.6 126.8,151.3 125.5,151.9 124.2,152.4 123.0,152.8 121.7,153.2 120.4,153.6 119.1,153.9 117.9,154.1 116.6,154.2 115.3,154.3 114.0,154.4 112.8,154.3 111.5,154.2 110.2,154.0 109.0,153.8 107.7,153.4 106.4,153.0 105.1,152.6 103.9,152.0 102.6,151.4 101.3,150.8 100.1,150.0 98.8,149.2 97.5,148.3 96.2,147.3 95.0,146.3 93.7,145.1 92.4,144.0 91.2,142.7 89.9,141.3 88.6,139.9 87.3,138.4 86.1,136.9 84.8,135.2 83.5,133.5 82.3,131.7 81.0,129.9 79.7,128.0 78.4,126.0 77.2,123.9 75.9,121.8 74.6,119.6 73.4,117.3 72.1,114.9 70.8,112.5 69.5,110.0 68.3,107.5 68.3,107.5\" fill=\"#fecaca\" fill-opacity=\"0.8\" stroke=\"none\"/><polyline points=\"68.3,107.5 69.5,110.0 70.8,112.5 72.1,114.9 73.4,117.3 74.6,119.6 75.9,121.8 77.2,123.9 78.4,126.0 79.7,128.0 81.0,129.9 82.3,131.7 83.5,133.5 84.8,135.2 86.1,136.9 87.3,138.4 88.6,139.9 89.9,141.3 91.2,142.7 92.4,144.0 93.7,145.1 95.0,146.3 96.2,147.3 97.5,148.3 98.8,149.2 100.1,150.0 101.3,150.8 102.6,151.4 103.9,152.0 105.1,152.6 106.4,153.0 107.7,153.4 109.0,153.8 110.2,154.0 111.5,154.2 112.8,154.3 114.0,154.4 115.3,154.3 116.6,154.2 117.9,154.1 119.1,153.9 120.4,153.6 121.7,153.2 123.0,152.8 124.2,152.4 125.5,151.9 126.8,151.3 128.0,150.6 129.3,149.9 130.6,149.2 131.9,148.4 133.1,147.5 134.4,146.6 135.7,145.7 136.9,144.7 138.2,143.6 139.5,142.6 140.8,141.4 142.0,140.3 143.3,139.0 144.6,137.8 145.8,136.5 147.1,135.2 148.4,133.8 149.7,132.4 150.9,131.0 152.2,129.6 153.5,128.1 154.7,126.6 156.0,125.1 157.3,123.6 158.6,122.0 159.8,120.5 161.1,118.9 162.4,117.3 163.6,115.7 164.9,114.0 166.2,112.4 167.5,110.8 168.7,109.1 170.0,107.5 171.3,105.9 172.5,104.2 173.8,102.6 175.1,101.0 176.4,99.3 177.6,97.7 178.9,96.1 180.2,94.5 181.4,93.0 182.7,91.4 184.0,89.9 185.3,88.4 186.5,86.9 187.8,85.4 189.1,84.0 190.3,82.6 191.6,81.2 192.9,79.8 194.2,78.5 195.4,77.2 196.7,76.0 198.0,74.7 199.2,73.6 200.5,72.4 201.8,71.4 203.1,70.3 204.3,69.3 205.6,68.4 206.9,67.5 208.1,66.6 209.4,65.8 210.7,65.1 212.0,64.4 213.2,63.7 214.5,63.1 215.8,62.6 217.0,62.2 218.3,61.8 219.6,61.4 220.9,61.1 222.1,60.9 223.4,60.8 224.7,60.7 226.0,60.6 227.2,60.7 228.5,60.8 229.8,61.0 231.0,61.2 232.3,61.6 233.6,62.0 234.9,62.4 236.1,63.0 237.4,63.6 238.7,64.2 239.9,65.0 241.2,65.8 242.5,66.7 243.8,67.7 245.0,68.7 246.3,69.9 247.6,71.0 248.8,72.3 250.1,73.7 251.4,75.1 252.7,76.6 253.9,78.1 255.2,79.8 256.5,81.5 257.7,83.3 259.0,85.1 260.3,87.0 261.6,89.0 262.8,91.1 264.1,93.2 265.4,95.4 266.6,97.7 267.9,100.1 269.2,102.5 270.5,105.0 271.7,107.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><text x=\"68.3\" y=\"91.7\" font-size=\"10.8\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"60.3\" y1=\"93.7\" x2=\"76.3\" y2=\"93.7\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"68.3\" y=\"103.0\" font-size=\"10.8\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"68.3\" y1=\"104.5\" x2=\"68.3\" y2=\"110.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"231.5\" y=\"90.8\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area +</text><text x=\"108.5\" y=\"124.2\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area −</text></svg>"
+              }
+            },
+            {
+              "explain": "For an odd function the area on the left (negative, red) exactly cancels the area on the right (positive, green) over \\([-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}]\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{-\\mathit{a}}^{\\mathit{a}}f(x)\\,dx&=0\\quad(f\\text{ odd})\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"107.5\" x2=\"309.8\" y2=\"107.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,107.5 307.6,110.2 307.6,104.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"191.0\" x2=\"170.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"170.0,16.0 172.7,22.4 167.3,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"122.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"180.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"271.7\" y1=\"104.5\" x2=\"271.7\" y2=\"110.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"271.7\" y=\"117.8\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"267.4\" y1=\"119.8\" x2=\"276.0\" y2=\"119.8\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"271.7\" y=\"128.8\" font-size=\"10.3\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><polygon points=\"170.0,107.5 170.0,107.5 171.3,105.9 172.5,104.2 173.8,102.6 175.1,101.0 176.4,99.3 177.6,97.7 178.9,96.1 180.2,94.5 181.4,93.0 182.7,91.4 184.0,89.9 185.3,88.4 186.5,86.9 187.8,85.4 189.1,84.0 190.3,82.6 191.6,81.2 192.9,79.8 194.2,78.5 195.4,77.2 196.7,76.0 198.0,74.7 199.2,73.6 200.5,72.4 201.8,71.4 203.1,70.3 204.3,69.3 205.6,68.4 206.9,67.5 208.1,66.6 209.4,65.8 210.7,65.1 212.0,64.4 213.2,63.7 214.5,63.1 215.8,62.6 217.0,62.2 218.3,61.8 219.6,61.4 220.9,61.1 222.1,60.9 223.4,60.8 224.7,60.7 226.0,60.6 227.2,60.7 228.5,60.8 229.8,61.0 231.0,61.2 232.3,61.6 233.6,62.0 234.9,62.4 236.1,63.0 237.4,63.6 238.7,64.2 239.9,65.0 241.2,65.8 242.5,66.7 243.8,67.7 245.0,68.7 246.3,69.9 247.6,71.0 248.8,72.3 250.1,73.7 251.4,75.1 252.7,76.6 253.9,78.1 255.2,79.8 256.5,81.5 257.7,83.3 259.0,85.1 260.3,87.0 261.6,89.0 262.8,91.1 264.1,93.2 265.4,95.4 266.6,97.7 267.9,100.1 269.2,102.5 270.5,105.0 271.7,107.5 271.7,107.5\" fill=\"#a7f3d0\" fill-opacity=\"0.7\" stroke=\"none\"/><polygon points=\"170.0,107.5 170.0,107.5 168.7,109.1 167.5,110.8 166.2,112.4 164.9,114.0 163.6,115.7 162.4,117.3 161.1,118.9 159.8,120.5 158.6,122.0 157.3,123.6 156.0,125.1 154.7,126.6 153.5,128.1 152.2,129.6 150.9,131.0 149.7,132.4 148.4,133.8 147.1,135.2 145.8,136.5 144.6,137.8 143.3,139.0 142.0,140.3 140.8,141.4 139.5,142.6 138.2,143.6 136.9,144.7 135.7,145.7 134.4,146.6 133.1,147.5 131.9,148.4 130.6,149.2 129.3,149.9 128.0,150.6 126.8,151.3 125.5,151.9 124.2,152.4 123.0,152.8 121.7,153.2 120.4,153.6 119.1,153.9 117.9,154.1 116.6,154.2 115.3,154.3 114.0,154.4 112.8,154.3 111.5,154.2 110.2,154.0 109.0,153.8 107.7,153.4 106.4,153.0 105.1,152.6 103.9,152.0 102.6,151.4 101.3,150.8 100.1,150.0 98.8,149.2 97.5,148.3 96.2,147.3 95.0,146.3 93.7,145.1 92.4,144.0 91.2,142.7 89.9,141.3 88.6,139.9 87.3,138.4 86.1,136.9 84.8,135.2 83.5,133.5 82.3,131.7 81.0,129.9 79.7,128.0 78.4,126.0 77.2,123.9 75.9,121.8 74.6,119.6 73.4,117.3 72.1,114.9 70.8,112.5 69.5,110.0 68.3,107.5 68.3,107.5\" fill=\"#fecaca\" fill-opacity=\"0.8\" stroke=\"none\"/><polyline points=\"68.3,107.5 69.5,110.0 70.8,112.5 72.1,114.9 73.4,117.3 74.6,119.6 75.9,121.8 77.2,123.9 78.4,126.0 79.7,128.0 81.0,129.9 82.3,131.7 83.5,133.5 84.8,135.2 86.1,136.9 87.3,138.4 88.6,139.9 89.9,141.3 91.2,142.7 92.4,144.0 93.7,145.1 95.0,146.3 96.2,147.3 97.5,148.3 98.8,149.2 100.1,150.0 101.3,150.8 102.6,151.4 103.9,152.0 105.1,152.6 106.4,153.0 107.7,153.4 109.0,153.8 110.2,154.0 111.5,154.2 112.8,154.3 114.0,154.4 115.3,154.3 116.6,154.2 117.9,154.1 119.1,153.9 120.4,153.6 121.7,153.2 123.0,152.8 124.2,152.4 125.5,151.9 126.8,151.3 128.0,150.6 129.3,149.9 130.6,149.2 131.9,148.4 133.1,147.5 134.4,146.6 135.7,145.7 136.9,144.7 138.2,143.6 139.5,142.6 140.8,141.4 142.0,140.3 143.3,139.0 144.6,137.8 145.8,136.5 147.1,135.2 148.4,133.8 149.7,132.4 150.9,131.0 152.2,129.6 153.5,128.1 154.7,126.6 156.0,125.1 157.3,123.6 158.6,122.0 159.8,120.5 161.1,118.9 162.4,117.3 163.6,115.7 164.9,114.0 166.2,112.4 167.5,110.8 168.7,109.1 170.0,107.5 171.3,105.9 172.5,104.2 173.8,102.6 175.1,101.0 176.4,99.3 177.6,97.7 178.9,96.1 180.2,94.5 181.4,93.0 182.7,91.4 184.0,89.9 185.3,88.4 186.5,86.9 187.8,85.4 189.1,84.0 190.3,82.6 191.6,81.2 192.9,79.8 194.2,78.5 195.4,77.2 196.7,76.0 198.0,74.7 199.2,73.6 200.5,72.4 201.8,71.4 203.1,70.3 204.3,69.3 205.6,68.4 206.9,67.5 208.1,66.6 209.4,65.8 210.7,65.1 212.0,64.4 213.2,63.7 214.5,63.1 215.8,62.6 217.0,62.2 218.3,61.8 219.6,61.4 220.9,61.1 222.1,60.9 223.4,60.8 224.7,60.7 226.0,60.6 227.2,60.7 228.5,60.8 229.8,61.0 231.0,61.2 232.3,61.6 233.6,62.0 234.9,62.4 236.1,63.0 237.4,63.6 238.7,64.2 239.9,65.0 241.2,65.8 242.5,66.7 243.8,67.7 245.0,68.7 246.3,69.9 247.6,71.0 248.8,72.3 250.1,73.7 251.4,75.1 252.7,76.6 253.9,78.1 255.2,79.8 256.5,81.5 257.7,83.3 259.0,85.1 260.3,87.0 261.6,89.0 262.8,91.1 264.1,93.2 265.4,95.4 266.6,97.7 267.9,100.1 269.2,102.5 270.5,105.0 271.7,107.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><text x=\"68.3\" y=\"91.7\" font-size=\"10.8\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π</text><line x1=\"60.3\" y1=\"93.7\" x2=\"76.3\" y2=\"93.7\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"68.3\" y=\"103.0\" font-size=\"10.8\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"68.3\" y1=\"104.5\" x2=\"68.3\" y2=\"110.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"231.5\" y=\"90.8\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area +</text><text x=\"108.5\" y=\"124.2\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area −</text></svg>"
+              }
+            },
+            {
+              "explain": "Check by integration by parts: \\(\\int x\\cos x\\,dx=x\\sin x+\\cos x\\). At \\(\\dfrac{\\pi}{2}\\): \\(\\dfrac{\\pi}{2}(1)+0=\\dfrac{\\pi}{2}\\). At \\(-\\dfrac{\\pi}{2}\\): \\(\\left(-\\dfrac{\\pi}{2}\\right)(-1)+0=\\dfrac{\\pi}{2}\\). The difference is \\(0\\ \\checkmark\\).",
+              "work": "\\(\\begin{aligned}\\left[x\\sin x+\\cos x\\right]_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}&=\\dfrac{\\pi}{2}-\\dfrac{\\pi}{2}=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B is the rule for an EVEN function. A is only \\(\\int_{0}^{\\frac{\\pi}{2}}x\\cos x\\,dx\\), and D is twice that (\\(\\pi-2\\)), which wrongly treats the integrand as even.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\displaystyle\\int_{-\\dfrac{\\pi}{2}}^{\\frac{\\pi}{2}}x\\cos x\\,dx",
+              "note": "Symmetric limits: odd integrand gives \\(0\\), even integrand gives \\(2\\int_{0}^{a}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q14b",
+          "type": "mc",
+          "stem": "Find \\(\\displaystyle\\int\\sqrt{\\dfrac{4-x}{2+x}}\\,dx\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(3\\sin^{-1}\\left(\\dfrac{x-1}{3}\\right)+\\sqrt{(4-x)(2+x)}+c\\)",
+            "\\(3\\sin^{-1}\\left(\\dfrac{x-1}{3}\\right)-\\sqrt{(4-x)(2+x)}+c\\)",
+            "\\(\\sin^{-1}\\left(\\dfrac{x-1}{3}\\right)+\\sqrt{(4-x)(2+x)}+c\\)",
+            "\\(3\\cos^{-1}\\left(\\dfrac{x-1}{3}\\right)+\\sqrt{(4-x)(2+x)}+c\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply top and bottom of the fraction inside the root so that ONE square root remains: \\(\\sqrt{\\dfrac{4-x}{2+x}}=\\dfrac{4-x}{\\sqrt{(4-x)(2+x)}}\\). Complete the square under the root and split the numerator.",
+          "steps": [
+            {
+              "explain": "For \\(-2<x<4\\) multiply top and bottom by \\(\\sqrt{4-x}\\).",
+              "work": "\\(\\begin{aligned}\\sqrt{\\dfrac{4-x}{2+x}}&=\\dfrac{\\sqrt{4-x}\\cdot\\sqrt{4-x}}{\\sqrt{2+x}\\cdot\\sqrt{4-x}}=\\dfrac{4-x}{\\sqrt{(4-x)(2+x)}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Expand and complete the square under the root: \\((4-x)(2+x)=8+2x-x^{2}=9-(x-1)^{2}\\).",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{4-x}{\\sqrt{9-(x-1)^{2}}}\\,dx\\end{aligned}\\)"
+            },
+            {
+              "explain": "Split the numerator: \\(4-x=3-(x-1)\\), so the integral is the difference of two simpler integrals.",
+              "work": "\\(\\begin{aligned}=3\\displaystyle\\int\\dfrac{dx}{\\sqrt{9-(x-1)^{2}}}-\\displaystyle\\int\\dfrac{(x-1)\\,dx}{\\sqrt{9-(x-1)^{2}}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "First integral: standard form \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac{u}{a}\\) with \\(u=x-1,\\ a=3\\). Second: with \\(w=9-(x-1)^{2}\\), \\(dw=-2(x-1)dx\\), so \\(\\displaystyle\\int\\dfrac{(x-1)dx}{\\sqrt{w}}=-\\sqrt{w}\\).",
+              "work": "\\(\\begin{aligned}&=3\\sin^{-1}\\left(\\dfrac{x-1}{3}\\right)-\\left(-\\sqrt{9-(x-1)^{2}}\\right)+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Simplify (the two minus signs make a plus) and write the root in factored form.",
+              "work": "\\(\\begin{aligned}&=3\\sin^{-1}\\left(\\dfrac{x-1}{3}\\right)+\\sqrt{(4-x)(2+x)}+c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check by differentiating: \\(\\dfrac{3}{\\sqrt{9-(x-1)^{2}}}-\\dfrac{x-1}{\\sqrt{9-(x-1)^{2}}}=\\dfrac{4-x}{\\sqrt{(4-x)(2+x)}}=\\sqrt{\\dfrac{4-x}{2+x}}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign on the root. C is missing the factor \\(3\\). D uses \\(\\cos^{-1}\\), whose derivative is the NEGATIVE of \\(\\sin^{-1}\\)'s.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "\\displaystyle\\int\\sqrt{\\dfrac{4-x}{2+x}}\\,dx",
+              "note": "\\(\\sqrt{\\dfrac{4-x}{2+x}}=\\dfrac{4-x}{\\sqrt{9-(x-1)^{2}}}\\); split \\(4-x=3-(x-1)\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }

@@ -2204,6 +2204,56 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q12bi",
+          "type": "mc",
+          "stem": "Consider the vector equation \\(\\mathbf{r}=\\begin{pmatrix}1\\\\ 0\\\\ -2\\end{pmatrix}+\\lambda_1\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\), \\(\\lambda_1\\in\\mathbb{R}\\). Find the vector equation of the line \\(\\mathbf{q}\\) which is parallel to \\(\\mathbf{r}\\) and passes through the point \\(C(5,4,2)\\).",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\mathbf{q}=\\begin{pmatrix}5\\\\ 4\\\\ 2\\end{pmatrix}+\\mu\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\)",
+            "\\(\\mathbf{q}=\\begin{pmatrix}5\\\\ 4\\\\ 2\\end{pmatrix}+\\mu\\begin{pmatrix}1\\\\ 0\\\\ -2\\end{pmatrix}\\)",
+            "\\(\\mathbf{q}=\\begin{pmatrix}1\\\\ 0\\\\ -2\\end{pmatrix}+\\mu\\begin{pmatrix}5\\\\ 4\\\\ 2\\end{pmatrix}\\)",
+            "\\(\\mathbf{q}=\\begin{pmatrix}5\\\\ 4\\\\ 2\\end{pmatrix}+\\mu\\begin{pmatrix}-2\\\\ 1\\\\ 3\\end{pmatrix}\\)"
+          ],
+          "answer": 0,
+          "hint": "A line has the form (POINT it passes through) \\(+\\ \\mu\\)(DIRECTION). Parallel lines share the SAME direction vector, so keep the direction of \\(\\mathbf{r}\\) and change the point to \\(C\\).",
+          "steps": [
+            {
+              "explain": "Read the direction vector of \\(\\mathbf{r}\\): the vector multiplying \\(\\lambda_1\\) is \\(\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\). Parallel lines have the same (or a multiple of this) direction.",
+              "work": "\\(\\begin{aligned}\\mathbf{d}=\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "The new line must pass through \\(C(5,4,2)\\), so its position vector is \\(\\begin{pmatrix}5\\\\ 4\\\\ 2\\end{pmatrix}\\).",
+              "work": "\\(\\begin{aligned}\\mathbf{q}&=\\begin{pmatrix}5\\\\ 4\\\\ 2\\end{pmatrix}+\\mu\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix},\\quad\\mu\\in\\mathbb{R}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check: \\(\\mu=0\\) gives \\(C\\ \\checkmark\\) and the direction equals that of \\(\\mathbf{r}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses the POINT of \\(\\mathbf{r}\\) as the direction. C swaps the point and direction (and passes through \\((1,0,-2)\\), not \\(C\\)). D has the direction \\((-2,1,3)\\), not parallel to \\((2,-1,3)\\) (only two signs flipped).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "parallel to \\(\\mathbf{r}\\) and passes through the point \\(C(5,4,2)\\)",
+              "note": "Same DIRECTION as \\(\\mathbf{r}\\), new POINT \\(C\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -3534,6 +3584,122 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q4",
+          "type": "mc",
+          "stem": "Consider the 3 lines given below in parametric form: \\(\\begin{aligned}\\mathbf{r}_1&=\\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}+a\\begin{pmatrix}2\\\\ -2\\\\ 4\\end{pmatrix}\\\\ \\mathbf{r}_2&=\\begin{pmatrix}1\\\\ 0\\\\ 3\\end{pmatrix}+b\\begin{pmatrix}-1\\\\ 1\\\\ -2\\end{pmatrix}\\\\ \\mathbf{r}_3&=\\begin{pmatrix}1\\\\ -1\\\\ 4\\end{pmatrix}+c\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\end{aligned}\\) Which pair of lines are skew?",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\mathbf{r}_1\\) and \\(\\mathbf{r}_2\\)",
+            "\\(\\mathbf{r}_1\\) and \\(\\mathbf{r}_3\\)",
+            "\\(\\mathbf{r}_2\\) and \\(\\mathbf{r}_3\\)",
+            "There are no pairs of skew lines."
+          ],
+          "answer": 1,
+          "hint": "SKEW lines are NOT parallel and NEVER meet. For each pair: (1) compare direction vectors; (2) if not parallel, set the two lines equal and see whether all three coordinates can be satisfied.",
+          "steps": [
+            {
+              "explain": "Write the direction vectors: \\(\\mathbf{d}_1=(2,-2,4)=2(1,-1,2)\\), \\(\\mathbf{d}_2=(-1,1,-2)=-(1,-1,2)\\), \\(\\mathbf{d}_3=(2,-1,3)\\). So \\(\\mathbf{d}_1\\parallel\\mathbf{d}_2\\): lines \\(\\mathbf{r}_1\\) and \\(\\mathbf{r}_2\\) are PARALLEL, so they cannot be skew (A is out).",
+              "work": ""
+            },
+            {
+              "explain": "Pair \\(\\mathbf{r}_1,\\mathbf{r}_3\\): directions are not parallel. Equate coordinates: \\(x\\): \\(-1+2a=1+2c\\); \\(y\\): \\(1-2a=-1-c\\); \\(z\\): \\(1+4a=4+3c\\). Solve the first two equations.",
+              "work": "\\(\\begin{aligned}2\\mathit{a}-2c&=2\\ \\Rightarrow\\ \\mathit{a}-c=1\\\\ -2\\mathit{a}+c&=-2\\ \\Rightarrow\\ 2\\mathit{a}-c=2\\\\ \\text{subtract: } \\mathit{a}&=1,\\quad c=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "Test the third coordinate with \\(a=1,\\ c=0\\): the left side is \\(1+4(1)=5\\) but the right side is \\(4+3(0)=4\\). \\(5\\ne4\\), so the lines NEVER meet. Not parallel and no intersection: \\(\\mathbf{r}_1\\) and \\(\\mathbf{r}_3\\) are SKEW.",
+              "work": "\\(\\begin{aligned}1+4\\mathit{a}&=5\\ \\ne\\ 4=4+3c\\end{aligned}\\)"
+            },
+            {
+              "explain": "Pair \\(\\mathbf{r}_2,\\mathbf{r}_3\\): equate: \\(1-b=1+2c\\); \\(b=-1-c\\); \\(3-2b=4+3c\\). From the first, \\(b=-2c\\). Sub into the second: \\(-2c=-1-c\\), so \\(c=1,\\ b=-2\\).",
+              "work": "\\(\\begin{aligned}3-2b&=3+4=7\\\\ 4+3c&=4+3=7\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "All three coordinates agree, so \\(\\mathbf{r}_2\\) and \\(\\mathbf{r}_3\\) INTERSECT at \\((3,-2,7)\\). They are not skew (C is out).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: A is a parallel pair. C is an intersecting pair. D is false because \\(\\mathbf{r}_1,\\mathbf{r}_3\\) are skew.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which pair of lines are skew?",
+              "note": "Skew = not parallel AND no common point. Check direction vectors first, then solve for an intersection."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q12biii",
+          "type": "mc",
+          "stem": "Consider the vector equation \\(\\mathbf{r}=\\begin{pmatrix}1\\\\ 0\\\\ -2\\end{pmatrix}+\\lambda_1\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\), \\(\\lambda_1\\in\\mathbb{R}\\). Find the point of intersection between \\(\\mathbf{r}\\) and the line \\(\\mathbf{l}=\\begin{pmatrix}5\\\\ -3\\\\ -1\\end{pmatrix}+\\lambda_2\\mathbf{p},\\quad\\lambda_2\\in\\mathbb{R}\\), where \\(\\mathbf{p}=-\\mathbf{i}+\\mathbf{j}+\\mathbf{k}\\).",
+          "difficulty": "medium",
+          "options": [
+            "\\((3,-1,1)\\)",
+            "\\((1,0,-2)\\)",
+            "\\((5,-3,-1)\\)",
+            "\\((4,-2,0)\\)"
+          ],
+          "answer": 0,
+          "hint": "At an intersection both lines give the SAME point. Equate the \\(x\\), \\(y\\), \\(z\\) components (using DIFFERENT parameters \\(\\lambda_1,\\lambda_2\\)), solve two equations, then CHECK in the third. Substitute back to get the point.",
+          "steps": [
+            {
+              "explain": "Write \\(\\mathbf{l}\\) with \\(\\mathbf{p}=(-1,1,1)\\) and equate it with \\(\\mathbf{r}\\), component by component.",
+              "work": "\\(\\begin{aligned}1+2\\lambda_1&=5-\\lambda_2\\quad(x)\\\\ -\\lambda_1&=-3+\\lambda_2\\quad(y)\\\\ -2+3\\lambda_1&=-1+\\lambda_2\\quad(z)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From \\((y)\\): \\(\\lambda_2=3-\\lambda_1\\). Substitute into \\((x)\\).",
+              "work": "\\(\\begin{aligned}1+2\\lambda_1&=5-(3-\\lambda_1)=2+\\lambda_1\\\\ \\lambda_1&=1,\\qquad \\lambda_2=3-1=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check in the unused equation \\((z)\\): left \\(-2+3(1)=1\\); right \\(-1+2=1\\). They agree, so the lines really do intersect.",
+              "work": "\\(\\begin{aligned}-2+3(1)&=1=-1+2\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute \\(\\lambda_1=1\\) into \\(\\mathbf{r}\\) to find the point.",
+              "work": "\\(\\begin{aligned}\\begin{pmatrix}1+2\\\\ 0-1\\\\ -2+3\\end{pmatrix}&=\\begin{pmatrix}3\\\\ -1\\\\ 1\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Using \\(\\mathbf{l}\\) with \\(\\lambda_2=2\\) gives the same point: \\((5-2,-3+2,-1+2)=(3,-1,1)\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the starting point of \\(\\mathbf{r}\\) (\\(\\lambda_1=0\\)) and C is the starting point of \\(\\mathbf{l}\\) (\\(\\lambda_2=0\\)); each is on ONE line only. D lies on \\(\\mathbf{l}\\) (\\(\\lambda_2=1\\)) but not on \\(\\mathbf{r}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the point of intersection between \\(\\mathbf{r}\\) and the line",
+              "note": "Equate components, use two equations to find \\(\\lambda_1,\\lambda_2\\), check with the third."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -4165,6 +4331,102 @@
           "meta": {
             "source": "North Sydney Girls High School 2020 HSC Trial Examination Mathematics Extension 2",
             "school": "North Sydney Girls High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q12bii",
+          "type": "review",
+          "stem": "Consider the vector equation \\(\\mathbf{r}=\\begin{pmatrix}1\\\\ 0\\\\ -2\\end{pmatrix}+\\lambda_1\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\), \\(\\lambda_1\\in\\mathbb{R}\\). Show that the vector \\(\\mathbf{p}=-\\mathbf{i}+\\mathbf{j}+\\mathbf{k}\\) is perpendicular to \\(\\mathbf{r}\\).",
+          "difficulty": "easy",
+          "answer": "\\(\\mathbf{p}\\) is perpendicular to \\(\\mathbf{r}\\) if \\(\\mathbf{p}\\cdot\\mathbf{d}=0\\), where \\(\\mathbf{d}=(2,-1,3)\\). \\(\\mathbf{p}\\cdot\\mathbf{d}=(-1)(2)+(1)(-1)+(1)(3)=-2-1+3=0\\), so \\(\\mathbf{p}\\perp\\mathbf{r}\\).",
+          "hint": "A line is perpendicular to a vector when the DOT PRODUCT of that vector with the line's DIRECTION vector is zero.",
+          "steps": [
+            {
+              "explain": "The direction of \\(\\mathbf{r}\\) is \\(\\mathbf{d}=2\\mathbf{i}-\\mathbf{j}+3\\mathbf{k}=\\begin{pmatrix}2\\\\ -1\\\\ 3\\end{pmatrix}\\) and \\(\\mathbf{p}=\\begin{pmatrix}-1\\\\ 1\\\\ 1\\end{pmatrix}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Two vectors are perpendicular exactly when their dot product is zero. Multiply matching components and add.",
+              "work": "\\(\\begin{aligned}\\mathbf{p}\\cdot\\mathbf{d}&=(-1)(2)+(1)(-1)+(1)(3)\\\\ &=-2-1+3\\\\ &=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "The dot product is \\(0\\), therefore \\(\\mathbf{p}\\) is perpendicular to the line \\(\\mathbf{r}\\) (to its direction vector). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the vector \\(\\mathbf{p}=-\\mathbf{i}+\\mathbf{j}+\\mathbf{k}\\) is perpendicular to \\(\\mathbf{r}\\)",
+              "note": "\\(\\mathbf{a}\\perp\\mathbf{b}\\iff\\mathbf{a}\\cdot\\mathbf{b}=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15bii",
+          "type": "mc",
+          "stem": "The trapezium \\(PQRS\\) is formed by the following lines, \\(PQ\\), \\(SP\\), \\(RQ\\) and \\(RS\\) with vector equations given respectively. \\(\\begin{aligned}PQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}2\\\\ 19\\end{pmatrix}+\\lambda_{1}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\\\ SP:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}3\\\\ 7\\end{pmatrix}+\\lambda_{2}\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\\\ RQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}33\\\\ -5\\end{pmatrix}+\\lambda_{3}\\begin{pmatrix}-11\\\\ 16\\end{pmatrix}\\\\ RS:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}43\\\\ -9\\end{pmatrix}+\\lambda_{4}\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}\\end{aligned}\\) Which lines are perpendicular? Justify your answer.",
+          "difficulty": "medium",
+          "options": [
+            "\\(SP\\) is perpendicular to both \\(PQ\\) and \\(RS\\), because \\(\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\cdot\\begin{pmatrix}5\\\\ -2\\end{pmatrix}=0\\) and \\(\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\cdot\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}=0\\).",
+            "\\(PQ\\) and \\(RS\\), because \\(\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\cdot\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}=0\\).",
+            "\\(RQ\\) and \\(RS\\), because \\(\\begin{pmatrix}-11\\\\ 16\\end{pmatrix}\\cdot\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}=0\\).",
+            "\\(RQ\\) and \\(SP\\), because \\(\\begin{pmatrix}-11\\\\ 16\\end{pmatrix}\\cdot\\begin{pmatrix}4\\\\ 10\\end{pmatrix}=0\\)."
+          ],
+          "answer": 0,
+          "hint": "Two lines are PERPENDICULAR when the DOT PRODUCT of their direction vectors is \\(0\\). Test the pairs: SP with PQ, SP with RS, RQ with the others.",
+          "steps": [
+            {
+              "explain": "Direction vectors again: \\(PQ:(5,-2)\\), \\(SP:(4,10)\\), \\(RQ:(-11,16)\\), \\(RS:(-5,2)\\). Test \\(SP\\) with \\(PQ\\): multiply matching components and add.",
+              "work": "\\(\\begin{aligned}(4,10)\\cdot(5,-2)&=20-20=0\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(SP\\) with \\(RS\\):",
+              "work": "\\(\\begin{aligned}(4,10)\\cdot(-5,2)&=-20+20=0\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"120.4,59.7 114.8,73.7 100.9,68.1\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><polyline points=\"96.2,120.1 101.8,106.1 87.9,100.6\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#1e293b\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#1e293b\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text><text x=\"76.4\" y=\"86.3\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SP</text></svg>"
+              }
+            },
+            {
+              "explain": "So \\(SP\\) is perpendicular to both \\(PQ\\) and \\(RS\\) (right-angle marks at \\(P\\) and \\(S\\)). This is a right trapezium: the parallel sides \\(PQ\\) and \\(RS\\) are both perpendicular to \\(SP\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polyline points=\"120.4,59.7 114.8,73.7 100.9,68.1\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><polyline points=\"96.2,120.1 101.8,106.1 87.9,100.6\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#1e293b\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#1e293b\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text><text x=\"76.4\" y=\"86.3\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SP</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the others are NOT perpendicular: \\((-11,16)\\cdot(-5,2)=55+32=87\\ne0\\), \\((-11,16)\\cdot(4,10)=-44+160=116\\ne0\\), \\((5,-2)\\cdot(-5,2)=-29\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the parallel pair (dot product \\(-29\\), not \\(0\\)). C and D have non-zero dot products (\\(87\\) and \\(116\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which lines are perpendicular? Justify your answer.",
+              "note": "Perpendicular \\(\\iff\\) dot product of direction vectors \\(=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -5540,6 +5802,280 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q13ci",
+          "type": "mc",
+          "stem": "A solid is defined in three-dimensional space by the equation \\(\\left(x-2\\right)^{2}+\\left(y+1\\right)^{2}=9\\) where \\(-1\\le z\\le3\\). Describe the solid geometrically, including, but not limiting to, the significant points on the top and bottom surfaces.",
+          "difficulty": "medium",
+          "options": [
+            "A cylinder of radius \\(3\\) and height \\(4\\), with axis parallel to the \\(z\\)-axis. The top surface is a disc with centre \\((2,-1,3)\\) and the bottom surface is a disc with centre \\((2,-1,-1)\\).",
+            "A sphere of radius \\(3\\) with centre \\((2,-1,1)\\).",
+            "A cylinder of radius \\(9\\) and height \\(4\\), with axis parallel to the \\(z\\)-axis. The top disc has centre \\((2,-1,3)\\) and the bottom disc has centre \\((2,-1,-1)\\).",
+            "A cylinder of radius \\(3\\) and height \\(4\\), with axis parallel to the \\(z\\)-axis. The top disc has centre \\((-2,1,3)\\) and the bottom disc has centre \\((-2,1,-1)\\)."
+          ],
+          "answer": 0,
+          "hint": "The equation has NO \\(z\\) in it, so for every height \\(z\\) you get the same circle: a CYLINDER parallel to the \\(z\\)-axis. Read the circle's centre and radius from \\((x-h)^{2}+(y-k)^{2}=r^{2}\\), then use the \\(z\\)-limits for the top and bottom discs.",
+          "steps": [
+            {
+              "explain": "\\((x-2)^{2}+(y+1)^{2}=9\\) is a circle in the \\(xy\\)-plane with centre \\((2,-1)\\) and radius \\(\\sqrt{9}=3\\). Because there is no \\(z\\) in the equation, the same circle repeats at every height, giving a cylinder whose axis is the vertical line through \\((2,-1)\\) (parallel to the \\(z\\)-axis).",
+              "work": "\\(\\begin{aligned}\\text{centre }(2,-1),\\quad r^{2}=9\\Rightarrow r=3\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"170\" cy=\"182\" rx=\"108\" ry=\"32.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M62,182 A108,32.4 0 0 0 278,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"62.0\" y1=\"70.0\" x2=\"62.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"70.0\" x2=\"278.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"70\" rx=\"108\" ry=\"32.4\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"182.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"170.0\" cy=\"182.0\" r=\"4.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"278.0\" y2=\"70.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 3</text><text x=\"160.0\" y=\"74.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, 3)</text><text x=\"170.0\" y=\"204.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, −1)</text><line x1=\"300.0\" y1=\"70.0\" x2=\"300.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"70.0\" x2=\"306.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"182.0\" x2=\"306.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"130.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">height 4</text><text x=\"56.0\" y=\"27.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\">top: disc  z = 3</text><text x=\"56.0\" y=\"236.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\">bottom: disc  z = −1</text></svg>"
+              }
+            },
+            {
+              "explain": "Height: \\(z\\) goes from \\(-1\\) to \\(3\\), so the height is \\(3-(-1)=4\\).",
+              "work": "\\(\\begin{aligned}h=3-(-1)=4\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"170\" cy=\"182\" rx=\"108\" ry=\"32.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M62,182 A108,32.4 0 0 0 278,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"62.0\" y1=\"70.0\" x2=\"62.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"70.0\" x2=\"278.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"70\" rx=\"108\" ry=\"32.4\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"182.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"170.0\" cy=\"182.0\" r=\"4.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"278.0\" y2=\"70.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 3</text><text x=\"160.0\" y=\"74.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, 3)</text><text x=\"170.0\" y=\"204.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, −1)</text><line x1=\"300.0\" y1=\"70.0\" x2=\"300.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"70.0\" x2=\"306.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"182.0\" x2=\"306.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"130.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">height 4</text><text x=\"56.0\" y=\"27.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\">top: disc  z = 3</text><text x=\"56.0\" y=\"236.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\">bottom: disc  z = −1</text></svg>"
+              }
+            },
+            {
+              "explain": "Significant points: the CENTRE of the top disc is the point on the axis at \\(z=3\\), namely \\((2,-1,3)\\); the centre of the bottom disc is at \\(z=-1\\), namely \\((2,-1,-1)\\).",
+              "work": "\\(\\begin{aligned}\\text{top centre }(2,-1,3),\\qquad\\text{bottom centre }(2,-1,-1)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"170\" cy=\"182\" rx=\"108\" ry=\"32.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M62,182 A108,32.4 0 0 0 278,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"62.0\" y1=\"70.0\" x2=\"62.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"70.0\" x2=\"278.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"70\" rx=\"108\" ry=\"32.4\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"182.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"170.0\" cy=\"182.0\" r=\"4.2\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"278.0\" y2=\"70.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"224.0\" y=\"62.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 3</text><text x=\"160.0\" y=\"74.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, 3)</text><text x=\"170.0\" y=\"204.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, −1)</text><line x1=\"300.0\" y1=\"70.0\" x2=\"300.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"70.0\" x2=\"306.0\" y2=\"70.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"294.0\" y1=\"182.0\" x2=\"306.0\" y2=\"182.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"130.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">height 4</text><text x=\"56.0\" y=\"27.6\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\">top: disc  z = 3</text><text x=\"56.0\" y=\"236.4\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\">bottom: disc  z = −1</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is a sphere, but a sphere needs \\((z-z_{0})^{2}\\) in the equation. C uses the radius \\(9\\) (that is \\(r^{2}\\)). D takes the centre as \\((-2,1)\\) (sign error: \\(x-2\\) means centre \\(+2\\), \\(y+1\\) means centre \\(-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Describe the solid geometrically",
+              "note": "No \\(z\\) in the equation means a cylinder parallel to the \\(z\\)-axis; read the centre \\((2,-1)\\), radius \\(3\\) and the limits \\(-1\\le z\\le3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q13cii",
+          "type": "mc",
+          "stem": "A solid is defined in three-dimensional space by the equation \\(\\left(x-2\\right)^{2}+\\left(y+1\\right)^{2}=9\\) where \\(-1\\le z\\le3\\). Write down the equation of a plane that is tangential to the side of the solid.",
+          "difficulty": "medium",
+          "options": [
+            "\\(x=5\\)",
+            "\\(x=2\\)",
+            "\\(y=3\\)",
+            "\\(x+y=5\\)"
+          ],
+          "answer": 0,
+          "hint": "A plane tangent to the SIDE of a cylinder is a vertical plane that touches the circle (seen from above) at exactly one point. Look at the circle from above: the tangent lines to a circle with centre \\((2,-1)\\) and radius \\(3\\) can be \\(x=2\\pm3\\) or \\(y=-1\\pm3\\).",
+          "steps": [
+            {
+              "explain": "View the cylinder from above: it is a circle with centre \\((2,-1)\\) and radius \\(3\\) in the \\(xy\\)-plane.",
+              "work": "\\(\\begin{aligned}(x-2)^{2}+(y+1)^{2}=9\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 275\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"56.8\" y1=\"251.0\" x2=\"56.8\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"83.9\" y1=\"251.0\" x2=\"83.9\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.9\" y1=\"251.0\" x2=\"110.9\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"251.0\" x2=\"138.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"251.0\" x2=\"165.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"192.0\" y1=\"251.0\" x2=\"192.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"219.1\" y1=\"251.0\" x2=\"219.1\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"246.1\" y1=\"251.0\" x2=\"246.1\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"273.2\" y1=\"251.0\" x2=\"273.2\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"229.4\" x2=\"284.0\" y2=\"229.4\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"202.4\" x2=\"284.0\" y2=\"202.4\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"175.3\" x2=\"284.0\" y2=\"175.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"148.3\" x2=\"284.0\" y2=\"148.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"121.3\" x2=\"284.0\" y2=\"121.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"94.3\" x2=\"284.0\" y2=\"94.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"67.2\" x2=\"284.0\" y2=\"67.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"40.2\" x2=\"284.0\" y2=\"40.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"121.3\" x2=\"287.8\" y2=\"121.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,121.3 285.6,124.0 285.6,118.6\" fill=\"#1e293b\"/><line x1=\"110.9\" y1=\"251.0\" x2=\"110.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.9,16.0 113.6,22.4 108.2,22.4\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"136.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"120.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"83.9\" y1=\"118.3\" x2=\"83.9\" y2=\"124.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"83.9\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"165.0\" y1=\"118.3\" x2=\"165.0\" y2=\"124.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"246.1\" y1=\"118.3\" x2=\"246.1\" y2=\"124.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"246.1\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"107.9\" y1=\"229.4\" x2=\"113.9\" y2=\"229.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"233.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"107.9\" y1=\"148.3\" x2=\"113.9\" y2=\"148.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"152.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"107.9\" y1=\"67.2\" x2=\"113.9\" y2=\"67.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"71.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"298.0\" y=\"126.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><circle cx=\"165.0\" cy=\"148.3\" r=\"81.1\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"246.1\" y1=\"245.6\" x2=\"246.1\" y2=\"29.4\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"148.3\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"246.1\" cy=\"148.3\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"165.0\" y1=\"148.3\" x2=\"246.1\" y2=\"148.3\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"136.3\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><text x=\"205.6\" y=\"139.3\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 3</text><text x=\"236.1\" y=\"172.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches at (5, −1)</text><text x=\"254.1\" y=\"34.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">plane x = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "The vertical line \\(x=5\\) is tangent: it is exactly \\(3\\) units to the right of the centre \\(x=2\\), so it touches the circle only at \\((5,-1)\\). As a plane in 3D, \\(x=5\\) is a vertical plane touching the side along the line through \\((5,-1,z)\\). (Other correct answers: \\(x=-1,\\ y=2,\\ y=-4\\).)",
+              "work": "\\(\\begin{aligned}x=2+3=5\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 275\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"56.8\" y1=\"251.0\" x2=\"56.8\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"83.9\" y1=\"251.0\" x2=\"83.9\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.9\" y1=\"251.0\" x2=\"110.9\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"138.0\" y1=\"251.0\" x2=\"138.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"251.0\" x2=\"165.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"192.0\" y1=\"251.0\" x2=\"192.0\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"219.1\" y1=\"251.0\" x2=\"219.1\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"246.1\" y1=\"251.0\" x2=\"246.1\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"273.2\" y1=\"251.0\" x2=\"273.2\" y2=\"24.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"229.4\" x2=\"284.0\" y2=\"229.4\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"202.4\" x2=\"284.0\" y2=\"202.4\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"175.3\" x2=\"284.0\" y2=\"175.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"148.3\" x2=\"284.0\" y2=\"148.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"121.3\" x2=\"284.0\" y2=\"121.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"94.3\" x2=\"284.0\" y2=\"94.3\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"67.2\" x2=\"284.0\" y2=\"67.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"40.2\" x2=\"284.0\" y2=\"40.2\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"46.0\" y1=\"121.3\" x2=\"287.8\" y2=\"121.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"292.0,121.3 285.6,124.0 285.6,118.6\" fill=\"#1e293b\"/><line x1=\"110.9\" y1=\"251.0\" x2=\"110.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"110.9,16.0 113.6,22.4 108.2,22.4\" fill=\"#1e293b\"/><text x=\"292.0\" y=\"136.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text><text x=\"120.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"83.9\" y1=\"118.3\" x2=\"83.9\" y2=\"124.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"83.9\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"165.0\" y1=\"118.3\" x2=\"165.0\" y2=\"124.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"165.0\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"246.1\" y1=\"118.3\" x2=\"246.1\" y2=\"124.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"246.1\" y=\"137.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"107.9\" y1=\"229.4\" x2=\"113.9\" y2=\"229.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"233.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><line x1=\"107.9\" y1=\"148.3\" x2=\"113.9\" y2=\"148.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"152.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"107.9\" y1=\"67.2\" x2=\"113.9\" y2=\"67.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"102.9\" y=\"71.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"298.0\" y=\"126.3\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><circle cx=\"165.0\" cy=\"148.3\" r=\"81.1\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"246.1\" y1=\"245.6\" x2=\"246.1\" y2=\"29.4\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"165.0\" cy=\"148.3\" r=\"4.6\" fill=\"#1e293b\"/><circle cx=\"246.1\" cy=\"148.3\" r=\"5.5\" fill=\"#dc2626\"/><line x1=\"165.0\" y1=\"148.3\" x2=\"246.1\" y2=\"148.3\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"157.0\" y=\"136.3\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1)</text><text x=\"205.6\" y=\"139.3\" font-size=\"12\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 3</text><text x=\"236.1\" y=\"172.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">touches at (5, −1)</text><text x=\"254.1\" y=\"34.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">plane x = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Test the other options by the distance from the centre \\((2,-1)\\) to each line: \\(x=2\\) passes THROUGH the centre (distance \\(0<3\\)), so it cuts the solid. \\(y=3\\) is at distance \\(|3-(-1)|=4>3\\), so it misses the solid. \\(x+y=5\\) is at distance \\(\\dfrac{|2-1-5|}{\\sqrt{2}}\\approx2.83<3\\), so it cuts the circle in two points.",
+              "work": "\\(\\begin{aligned}d_{x=2}=0,\\qquad d_{y=3}=4,\\qquad d_{x+y=5}\\approx2.83\\end{aligned}\\)"
+            },
+            {
+              "explain": "Only \\(x=5\\) has distance exactly equal to the radius \\(3\\), so it is the tangent plane.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "tangential to the side of the solid",
+              "note": "Tangent means distance from the axis equals the radius: \\(x=2\\pm3\\) or \\(y=-1\\pm3\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q13ciii",
+          "type": "mc",
+          "stem": "A solid is defined in three-dimensional space by the equation \\(\\left(x-2\\right)^{2}+\\left(y+1\\right)^{2}=9\\) where \\(-1\\le z\\le3\\). Given that the line \\(\\mathbf{r}=\\begin{pmatrix}3\\\\ 2\\\\ -5\\end{pmatrix}+\\lambda\\begin{pmatrix}-1\\\\ -1\\\\ 4\\end{pmatrix}\\) intersects with the top and bottom surfaces of the solid, find the coordinates of the points of intersection.",
+          "difficulty": "medium",
+          "options": [
+            "\\((1,0,3)\\) and \\((2,1,-1)\\)",
+            "\\((2,1,3)\\) and \\((1,0,-1)\\)",
+            "\\((1,0,3)\\) and \\((4,3,-1)\\)",
+            "\\((3,2,3)\\) and \\((3,2,-1)\\)"
+          ],
+          "answer": 0,
+          "hint": "The top surface is the plane \\(z=3\\) and the bottom surface is \\(z=-1\\). Put the \\(z\\)-component of the line equal to \\(3\\) and \\(-1\\) to find \\(\\lambda\\) for each, then substitute \\(\\lambda\\) into \\(x\\) and \\(y\\). Finally check each point is inside the circle.",
+          "steps": [
+            {
+              "explain": "Components of the line: \\(x=3-\\lambda,\\ y=2-\\lambda,\\ z=-5+4\\lambda\\).",
+              "work": "\\(\\begin{aligned}x&=3-\\lambda,\\quad y=2-\\lambda,\\quad z=-5+4\\lambda\\end{aligned}\\)"
+            },
+            {
+              "explain": "TOP surface \\(z=3\\): solve \\(-5+4\\lambda=3\\), so \\(\\lambda=2\\). Then \\(x=3-2=1\\) and \\(y=2-2=0\\).",
+              "work": "\\(\\begin{aligned}-5+4\\lambda&=3\\ \\Rightarrow\\ \\lambda=2\\\\ (x,y,z)&=(1,0,3)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"170\" cy=\"182\" rx=\"108\" ry=\"32.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M62,182 A108,32.4 0 0 0 278,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"62.0\" y1=\"70.0\" x2=\"62.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"70.0\" x2=\"278.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"70\" rx=\"108\" ry=\"32.4\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"182.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"170.0\" cy=\"182.0\" r=\"4.2\" fill=\"#1e293b\"/><line x1=\"195.2\" y1=\"22.4\" x2=\"252.8\" y2=\"218.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"206.0\" cy=\"59.2\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"242.0\" cy=\"182.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"190.0\" y=\"51.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 0, 3)</text><text x=\"256.0\" y=\"188.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 1, −1)</text><text x=\"160.0\" y=\"86.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, 3)</text><text x=\"160.0\" y=\"186.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, −1)</text></svg>"
+              }
+            },
+            {
+              "explain": "BOTTOM surface \\(z=-1\\): solve \\(-5+4\\lambda=-1\\), so \\(\\lambda=1\\). Then \\(x=3-1=2\\) and \\(y=2-1=1\\).",
+              "work": "\\(\\begin{aligned}-5+4\\lambda&=-1\\ \\Rightarrow\\ \\lambda=1\\\\ (x,y,z)&=(2,1,-1)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 262\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"170\" cy=\"182\" rx=\"108\" ry=\"32.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M62,182 A108,32.4 0 0 0 278,182\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.4\"/><line x1=\"62.0\" y1=\"70.0\" x2=\"62.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"278.0\" y1=\"70.0\" x2=\"278.0\" y2=\"182.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"170\" cy=\"70\" rx=\"108\" ry=\"32.4\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"170.0\" y1=\"70.0\" x2=\"170.0\" y2=\"182.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"70.0\" r=\"4.6\" fill=\"#2563eb\"/><circle cx=\"170.0\" cy=\"182.0\" r=\"4.2\" fill=\"#1e293b\"/><line x1=\"195.2\" y1=\"22.4\" x2=\"252.8\" y2=\"218.8\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"206.0\" cy=\"59.2\" r=\"5.5\" fill=\"#dc2626\"/><circle cx=\"242.0\" cy=\"182.0\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"190.0\" y=\"51.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(1, 0, 3)</text><text x=\"256.0\" y=\"188.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, 1, −1)</text><text x=\"160.0\" y=\"86.0\" font-size=\"11\" fill=\"#2563eb\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, 3)</text><text x=\"160.0\" y=\"186.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(2, −1, −1)</text></svg>"
+              }
+            },
+            {
+              "explain": "Check each point lies on the disc (distance from the axis \\(\\le3\\)): top \\((1-2)^{2}+(0+1)^{2}=2\\le9\\ \\checkmark\\); bottom \\((2-2)^{2}+(1+1)^{2}=4\\le9\\ \\checkmark\\).",
+              "work": "\\(\\begin{aligned}2\\le9,\\qquad4\\le9\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B swaps the \\(\\lambda\\) values (they do not match their \\(z\\)). C uses \\(-\\lambda\\) in the \\(x,y\\) part for the second point. D keeps \\((x,y)=(3,2)\\) and only changes \\(z\\) (ignores the direction vector).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "find the coordinates of the points of intersection",
+              "note": "Top: \\(z=3\\); bottom: \\(z=-1\\). Solve for \\(\\lambda\\) first, then get \\(x,y\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q14ai",
+          "type": "review",
+          "stem": "Consider the two spheres \\(S_{1}\\) and \\(S_{2}\\) with equations given below. \\(\\begin{aligned}S_{1}&:(x-1)^{2}+(y+1)^{2}+(z-2)^{2}=16\\\\ S_{2}&:(x+1)^{2}+(y-3)^{2}+(z+2)^{2}=4\\end{aligned}\\) Show that \\(S_{1}\\) and \\(S_{2}\\) are tangential to each other.",
+          "difficulty": "medium",
+          "answer": "\\(S_{1}\\): centre \\(C_{1}(1,-1,2)\\), radius \\(4\\). \\(S_{2}\\): centre \\(C_{2}(-1,3,-2)\\), radius \\(2\\). \\(C_{1}C_{2}=\\sqrt{(-2)^{2}+4^{2}+(-4)^{2}}=\\sqrt{36}=6=4+2=r_{1}+r_{2}\\). The distance between the centres equals the sum of the radii, so the spheres touch externally (they are tangential).",
+          "hint": "Two spheres touch EXTERNALLY when (distance between centres) \\(=r_{1}+r_{2}\\), and INTERNALLY when it equals \\(|r_{1}-r_{2}|\\). Read the centres and radii from the equations, then compute the distance.",
+          "steps": [
+            {
+              "explain": "Read the centres and radii: \\((x-h)^{2}+(y-k)^{2}+(z-l)^{2}=r^{2}\\) has centre \\((h,k,l)\\) and radius \\(r\\).",
+              "work": "\\(\\begin{aligned}S_{1}:\\ C_{1}&=(1,-1,2),\\quad r_{1}=\\sqrt{16}=4\\\\ S_{2}:\\ C_{2}&=(-1,3,-2),\\quad r_{2}=\\sqrt{4}=2\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 248\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"106\" cy=\"106\" r=\"96\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"250\" cy=\"106\" r=\"48\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"106.0\" y1=\"106.0\" x2=\"202.0\" y2=\"106.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"106.0\" x2=\"250.0\" y2=\"106.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"106.0\" cy=\"106.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"250.0\" cy=\"106.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"202.0\" cy=\"106.0\" r=\"6.5\" fill=\"#047857\"/><text x=\"106.0\" y=\"92.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C₁(1, −1, 2)</text><line x1=\"250.0\" y1=\"101.0\" x2=\"250.0\" y2=\"44.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"38.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C₂(−1, 3, −2)</text><text x=\"154.0\" y=\"128.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₁ = 4</text><text x=\"236.0\" y=\"128.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₂ = 2</text><text x=\"212.0\" y=\"98.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"106.0\" y1=\"216.0\" x2=\"250.0\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"210.0\" x2=\"106.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"250.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"110.0\" x2=\"106.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"110.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"178.0\" y=\"236.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|C₁C₂| = 6 = 4 + 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Distance between the centres: subtract coordinates and use the 3D distance formula.",
+              "work": "\\(\\begin{aligned}\\overrightarrow{C_{1}C_{2}}&=(-1-1,\\ 3-(-1),\\ -2-2)=(-2,4,-4)\\\\ \\left|C_{1}C_{2}\\right|&=\\sqrt{4+16+16}=\\sqrt{36}=6\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare with the radii: \\(r_{1}+r_{2}=4+2=6\\) (blue + red segments on the diagram).",
+              "work": "\\(\\begin{aligned}\\left|C_{1}C_{2}\\right|&=6=r_{1}+r_{2}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 248\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"106\" cy=\"106\" r=\"96\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"250\" cy=\"106\" r=\"48\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"106.0\" y1=\"106.0\" x2=\"202.0\" y2=\"106.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"106.0\" x2=\"250.0\" y2=\"106.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"106.0\" cy=\"106.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"250.0\" cy=\"106.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"202.0\" cy=\"106.0\" r=\"6.5\" fill=\"#047857\"/><text x=\"106.0\" y=\"92.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C₁(1, −1, 2)</text><line x1=\"250.0\" y1=\"101.0\" x2=\"250.0\" y2=\"44.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"38.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C₂(−1, 3, −2)</text><text x=\"154.0\" y=\"128.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₁ = 4</text><text x=\"236.0\" y=\"128.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₂ = 2</text><text x=\"212.0\" y=\"98.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"106.0\" y1=\"216.0\" x2=\"250.0\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"210.0\" x2=\"106.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"250.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"110.0\" x2=\"106.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"110.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"178.0\" y=\"236.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|C₁C₂| = 6 = 4 + 2</text></svg>"
+              }
+            },
+            {
+              "explain": "The distance between the centres equals the sum of the radii, so the spheres touch at exactly one point. They are tangential (externally tangent). \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(S_{1}\\) and \\(S_{2}\\) are tangential to each other",
+              "note": "Tangent externally: \\(|C_{1}C_{2}|=r_{1}+r_{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q14aii",
+          "type": "mc",
+          "stem": "Consider the two spheres \\(S_{1}\\) and \\(S_{2}\\) with equations given below. \\(\\begin{aligned}S_{1}&:(x-1)^{2}+(y+1)^{2}+(z-2)^{2}=16\\\\ S_{2}&:(x+1)^{2}+(y-3)^{2}+(z+2)^{2}=4\\end{aligned}\\) Find the coordinates of the common point.",
+          "difficulty": "hard",
+          "options": [
+            "\\(\\left(-\\dfrac{1}{3},\\ \\dfrac{5}{3},\\ -\\dfrac{2}{3}\\right)\\)",
+            "\\((0,\\ 1,\\ 0)\\)",
+            "\\(\\left(\\dfrac{1}{3},\\ \\dfrac{1}{3},\\ \\dfrac{2}{3}\\right)\\)",
+            "\\(\\left(-\\dfrac{5}{3},\\ \\dfrac{13}{3},\\ -\\dfrac{10}{3}\\right)\\)"
+          ],
+          "answer": 0,
+          "hint": "The touching point \\(T\\) lies on the line joining the centres, at distance \\(r_{1}=4\\) from \\(C_{1}\\) (out of the total \\(6\\)). So \\(T=C_{1}+\\dfrac{4}{6}\\overrightarrow{C_{1}C_{2}}\\).",
+          "steps": [
+            {
+              "explain": "From part (i): \\(C_{1}=(1,-1,2)\\), \\(C_{2}=(-1,3,-2)\\), \\(\\overrightarrow{C_{1}C_{2}}=(-2,4,-4)\\) of length \\(6\\). The common point \\(T\\) is \\(4\\) of those \\(6\\) units from \\(C_{1}\\) (green point).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{C_{1}T}&=\\dfrac{4}{6}\\overrightarrow{C_{1}C_{2}}=\\dfrac{2}{3}(-2,4,-4)=\\left(-\\dfrac{4}{3},\\ \\dfrac{8}{3},\\ -\\dfrac{8}{3}\\right)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 248\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"106\" cy=\"106\" r=\"96\" fill=\"#dbeafe\" fill-opacity=\"0.5\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><circle cx=\"250\" cy=\"106\" r=\"48\" fill=\"#fecaca\" fill-opacity=\"0.5\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"106.0\" y1=\"106.0\" x2=\"202.0\" y2=\"106.0\" stroke=\"#2563eb\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"106.0\" x2=\"250.0\" y2=\"106.0\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"106.0\" cy=\"106.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"250.0\" cy=\"106.0\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"202.0\" cy=\"106.0\" r=\"6.5\" fill=\"#047857\"/><text x=\"106.0\" y=\"92.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C₁(1, −1, 2)</text><line x1=\"250.0\" y1=\"101.0\" x2=\"250.0\" y2=\"44.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"38.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C₂(−1, 3, −2)</text><text x=\"154.0\" y=\"128.0\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₁ = 4</text><text x=\"236.0\" y=\"128.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₂ = 2</text><text x=\"212.0\" y=\"98.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"106.0\" y1=\"216.0\" x2=\"250.0\" y2=\"216.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"210.0\" x2=\"106.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"210.0\" x2=\"250.0\" y2=\"222.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"106.0\" y1=\"110.0\" x2=\"106.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"110.0\" x2=\"250.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><text x=\"178.0\" y=\"236.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|C₁C₂| = 6 = 4 + 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Add to the position vector of \\(C_{1}\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OT}&=(1,-1,2)+\\left(-\\dfrac{4}{3},\\ \\dfrac{8}{3},\\ -\\dfrac{8}{3}\\right)\\\\ &=\\left(-\\dfrac{1}{3},\\ \\dfrac{5}{3},\\ -\\dfrac{2}{3}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check both distances: \\(T-C_{2}=\\left(\\dfrac{2}{3},-\\dfrac{4}{3},\\dfrac{4}{3}\\right)\\) has length \\(\\sqrt{\\dfrac{4+16+16}{9}}=2=r_{2}\\ \\checkmark\\); \\(T-C_{1}=\\left(-\\dfrac{4}{3},\\dfrac{8}{3},-\\dfrac{8}{3}\\right)\\) has length \\(\\sqrt{\\dfrac{16+64+64}{9}}=4=r_{1}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B is the midpoint of the centres (it ignores the different radii). C is the point \\(\\dfrac{2}{6}\\) of the way (it uses \\(r_{2}\\) from \\(C_{1}\\)). D is on the far side of \\(C_{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the coordinates of the common point",
+              "note": "Common point \\(=C_{1}+\\dfrac{r_{1}}{r_{1}+r_{2}}\\overrightarrow{C_{1}C_{2}}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -11680,6 +12216,190 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q15bi",
+          "type": "mc",
+          "stem": "The trapezium \\(PQRS\\) is formed by the following lines, \\(PQ\\), \\(SP\\), \\(RQ\\) and \\(RS\\) with vector equations given respectively. \\(\\begin{aligned}PQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}2\\\\ 19\\end{pmatrix}+\\lambda_{1}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\\\ SP:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}3\\\\ 7\\end{pmatrix}+\\lambda_{2}\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\\\ RQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}33\\\\ -5\\end{pmatrix}+\\lambda_{3}\\begin{pmatrix}-11\\\\ 16\\end{pmatrix}\\\\ RS:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}43\\\\ -9\\end{pmatrix}+\\lambda_{4}\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}\\end{aligned}\\) Which lines are parallel? Justify your answer.",
+          "difficulty": "easy",
+          "options": [
+            "\\(PQ\\) and \\(RS\\), because their direction vectors \\(\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\) and \\(\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}\\) are scalar multiples of each other (\\(-1\\) times).",
+            "\\(SP\\) and \\(RQ\\), because both direction vectors have positive second components.",
+            "\\(PQ\\) and \\(SP\\), because their direction vectors \\(\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\) and \\(\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\) have dot product \\(0\\).",
+            "\\(RQ\\) and \\(RS\\), because they both pass through the point \\(R\\)."
+          ],
+          "answer": 0,
+          "hint": "Two lines are PARALLEL when their DIRECTION vectors are scalar multiples of each other (the vector multiplying the parameter, NOT the point). Compare all four direction vectors.",
+          "steps": [
+            {
+              "explain": "List the direction vectors (the vectors multiplying \\(\\lambda\\)).",
+              "work": "\\(\\begin{aligned}PQ:\\ \\begin{pmatrix}5\\\\ -2\\end{pmatrix},\\quad SP:\\ \\begin{pmatrix}4\\\\ 10\\end{pmatrix},\\quad RQ:\\ \\begin{pmatrix}-11\\\\ 16\\end{pmatrix},\\quad RS:\\ \\begin{pmatrix}-5\\\\ 2\\end{pmatrix}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Compare \\(PQ\\) and \\(RS\\): \\(\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}=-1\\times\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\). They are scalar multiples, so \\(PQ\\parallel RS\\) (red sides on the diagram; they are the parallel sides of the trapezium).",
+              "work": "\\(\\begin{aligned}\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}&=-1\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"150.2\" y1=\"71.6\" x2=\"156.4\" y2=\"74.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"160.3,75.6 153.3,75.8 155.3,70.7\" fill=\"#dc2626\"/><line x1=\"171.3\" y1=\"150.0\" x2=\"177.5\" y2=\"152.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"181.4,154.1 174.5,154.2 176.5,149.1\" fill=\"#dc2626\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#1e293b\"/><text x=\"98.5\" y=\"48.2\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#1e293b\"/><text x=\"72.3\" y=\"130.5\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text><text x=\"143.9\" y=\"60.3\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">PQ</text><text x=\"171.0\" y=\"168.7\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SR</text></svg>"
+              }
+            },
+            {
+              "explain": "The other pairs are not multiples: \\(SP\\): \\(\\dfrac{4}{10}=\\dfrac{2}{5}\\) but \\(RQ\\): \\(\\dfrac{-11}{16}\\) (different ratios); \\(\\dfrac{5}{-2}\\ne\\dfrac{4}{10}\\); \\(\\dfrac{-11}{16}\\ne\\dfrac{-5}{2}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B compares only signs, not ratios. C describes perpendicular (not parallel) lines. D: two lines through the same point meet at \\(R\\), they are not parallel.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Which lines are parallel? Justify your answer.",
+              "note": "Parallel \\(\\iff\\) direction vectors are scalar multiples."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15biii",
+          "type": "mc",
+          "stem": "The trapezium \\(PQRS\\) is formed by the following lines, \\(PQ\\), \\(SP\\), \\(RQ\\) and \\(RS\\) with vector equations given respectively. \\(\\begin{aligned}PQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}2\\\\ 19\\end{pmatrix}+\\lambda_{1}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\\\ SP:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}3\\\\ 7\\end{pmatrix}+\\lambda_{2}\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\\\ RQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}33\\\\ -5\\end{pmatrix}+\\lambda_{3}\\begin{pmatrix}-11\\\\ 16\\end{pmatrix}\\\\ RS:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}43\\\\ -9\\end{pmatrix}+\\lambda_{4}\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}\\end{aligned}\\) Given \\(Q(22,11)\\) and \\(R(33,-5)\\), use vectors to find the coordinates of \\(P\\) and \\(S\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(P(7,17)\\) and \\(S(3,7)\\)",
+            "\\(P(2,19)\\) and \\(S(43,-9)\\)",
+            "\\(P(7,17)\\) and \\(S(43,-9)\\)",
+            "\\(P(3,7)\\) and \\(S(7,17)\\)"
+          ],
+          "answer": 0,
+          "hint": "\\(P\\) is where lines \\(PQ\\) and \\(SP\\) meet; \\(S\\) is where lines \\(SP\\) and \\(RS\\) meet. For each corner, equate the \\(x\\) and \\(y\\) components of the two line equations (using DIFFERENT parameters) and solve.",
+          "steps": [
+            {
+              "explain": "Corner \\(P\\) = intersection of \\(PQ\\) and \\(SP\\). Equate components (parameters \\(\\lambda_{1},\\lambda_{2}\\)).",
+              "work": "\\(\\begin{aligned}2+5\\lambda_{1}&=3+4\\lambda_{2}\\\\ 19-2\\lambda_{1}&=7+10\\lambda_{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "From the first: \\(\\lambda_{1}=\\dfrac{1+4\\lambda_{2}}{5}\\). Substitute into the second and multiply by \\(5\\): \\(95-2(1+4\\lambda_{2})=35+50\\lambda_{2}\\), so \\(93-8\\lambda_{2}=35+50\\lambda_{2}\\) and \\(\\lambda_{2}=1\\) (then \\(\\lambda_{1}=1\\)).",
+              "work": "\\(\\begin{aligned}P&=\\begin{pmatrix}2\\\\ 19\\end{pmatrix}+1\\begin{pmatrix}5\\\\ -2\\end{pmatrix}=\\begin{pmatrix}7\\\\ 17\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#dc2626\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text></svg>"
+              }
+            },
+            {
+              "explain": "Corner \\(S\\) = intersection of \\(SP\\) and \\(RS\\) (parameters \\(\\lambda_{2},\\lambda_{4}\\)).",
+              "work": "\\(\\begin{aligned}3+4\\lambda_{2}&=43-5\\lambda_{4}\\\\ 7+10\\lambda_{2}&=-9+2\\lambda_{4}\\end{aligned}\\)"
+            },
+            {
+              "explain": "From the first: \\(\\lambda_{2}=\\dfrac{40-5\\lambda_{4}}{4}\\). Substitute: \\(7+\\dfrac{10(40-5\\lambda_{4})}{4}=-9+2\\lambda_{4}\\). Multiply by \\(4\\): \\(28+400-50\\lambda_{4}=-36+8\\lambda_{4}\\), so \\(\\lambda_{4}=8\\) and \\(\\lambda_{2}=0\\).",
+              "work": "\\(\\begin{aligned}S&=\\begin{pmatrix}3\\\\ 7\\end{pmatrix}+0\\begin{pmatrix}4\\\\ 10\\end{pmatrix}=\\begin{pmatrix}3\\\\ 7\\end{pmatrix}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#dc2626\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#dc2626\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text></svg>"
+              }
+            },
+            {
+              "explain": "Check with the given points: \\(Q\\) is on \\(PQ\\) at \\(\\lambda_{1}=4\\): \\((2+20,\\ 19-8)=(22,11)\\ \\checkmark\\). \\(R\\) is on \\(RS\\) at \\(\\lambda_{4}=2\\): \\((43-10,\\ -9+4)=(33,-5)\\ \\checkmark\\). Also \\(\\overrightarrow{PQ}=(15,-6)\\) and \\(\\overrightarrow{SR}=(30,-12)=2\\overrightarrow{PQ}\\), parallel as in (i) \\(\\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B uses the position vectors in the equations (\\((2,19)\\) and \\((43,-9)\\)), which are points on the lines but not the corners. C finds \\(P\\) correctly but takes \\(S\\) as the base point of \\(RS\\). D swaps the corners.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "use vectors to find the coordinates of \\(P\\) and \\(S\\)",
+              "note": "Corners are intersections of lines: \\(P=PQ\\cap SP\\), \\(S=SP\\cap RS\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15biv",
+          "type": "mc",
+          "stem": "The trapezium \\(PQRS\\) is formed by the following lines, \\(PQ\\), \\(SP\\), \\(RQ\\) and \\(RS\\) with vector equations given respectively. \\(\\begin{aligned}PQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}2\\\\ 19\\end{pmatrix}+\\lambda_{1}\\begin{pmatrix}5\\\\ -2\\end{pmatrix}\\\\ SP:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}3\\\\ 7\\end{pmatrix}+\\lambda_{2}\\begin{pmatrix}4\\\\ 10\\end{pmatrix}\\\\ RQ:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}33\\\\ -5\\end{pmatrix}+\\lambda_{3}\\begin{pmatrix}-11\\\\ 16\\end{pmatrix}\\\\ RS:&\\ \\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}43\\\\ -9\\end{pmatrix}+\\lambda_{4}\\begin{pmatrix}-5\\\\ 2\\end{pmatrix}\\end{aligned}\\) Find the area of the trapezium \\(PQRS\\).",
+          "difficulty": "hard",
+          "options": [
+            "\\(261\\) square units",
+            "\\(522\\) square units",
+            "\\(174\\) square units",
+            "\\(348\\) square units"
+          ],
+          "answer": 0,
+          "hint": "Area of a trapezium \\(=\\dfrac{1}{2}(a+b)h\\) where \\(a,b\\) are the PARALLEL sides and \\(h\\) is the distance between them. Here \\(PQ\\parallel SR\\), and \\(SP\\) is perpendicular to both, so \\(h=|SP|\\). Use the corners \\(P(7,17)\\), \\(Q(22,11)\\), \\(R(33,-5)\\), \\(S(3,7)\\) from (iii).",
+          "steps": [
+            {
+              "explain": "Parallel sides: \\(PQ\\) and \\(SR\\) (red). Vector \\(\\overrightarrow{PQ}=(22-7,\\ 11-17)=(15,-6)\\), so \\(|PQ|=\\sqrt{225+36}=\\sqrt{261}\\).",
+              "work": "\\(\\begin{aligned}|PQ|&=\\sqrt{15^{2}+(-6)^{2}}=\\sqrt{261}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150.2\" y1=\"71.6\" x2=\"156.4\" y2=\"74.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"160.3,75.6 153.3,75.8 155.3,70.7\" fill=\"#dc2626\"/><line x1=\"171.3\" y1=\"150.0\" x2=\"177.5\" y2=\"152.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"181.4,154.1 174.5,154.2 176.5,149.1\" fill=\"#dc2626\"/><polyline points=\"120.4,59.7 114.8,73.7 100.9,68.1\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><polyline points=\"96.2,120.1 101.8,106.1 87.9,100.6\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#1e293b\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#1e293b\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text><text x=\"155.9\" y=\"58.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√261</text><text x=\"181.0\" y=\"172.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2√261</text><text x=\"80.4\" y=\"86.3\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = √116</text></svg>"
+              }
+            },
+            {
+              "explain": "\\(\\overrightarrow{SR}=(33-3,\\ -5-7)=(30,-12)=2(15,-6)\\), so \\(|SR|=2\\sqrt{261}\\).",
+              "work": "\\(\\begin{aligned}|SR|&=2\\sqrt{261}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150.2\" y1=\"71.6\" x2=\"156.4\" y2=\"74.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"160.3,75.6 153.3,75.8 155.3,70.7\" fill=\"#dc2626\"/><line x1=\"171.3\" y1=\"150.0\" x2=\"177.5\" y2=\"152.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"181.4,154.1 174.5,154.2 176.5,149.1\" fill=\"#dc2626\"/><polyline points=\"120.4,59.7 114.8,73.7 100.9,68.1\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><polyline points=\"96.2,120.1 101.8,106.1 87.9,100.6\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#1e293b\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#1e293b\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text><text x=\"155.9\" y=\"58.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√261</text><text x=\"181.0\" y=\"172.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2√261</text><text x=\"80.4\" y=\"86.3\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = √116</text></svg>"
+              }
+            },
+            {
+              "explain": "Height \\(=|SP|\\) (green, perpendicular to both parallel sides): \\(\\overrightarrow{SP}=(7-3,\\ 17-7)=(4,10)\\).",
+              "work": "\\(\\begin{aligned}h&=\\sqrt{4^{2}+10^{2}}=\\sqrt{116}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 229\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><polygon points=\"106.5,54.2 197.2,90.4 263.8,186.9 82.3,114.5\" fill=\"#e0e7ff\" fill-opacity=\"0.55\" stroke=\"none\"/><line x1=\"106.5\" y1=\"54.2\" x2=\"197.2\" y2=\"90.4\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"90.4\" x2=\"263.8\" y2=\"186.9\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"263.8\" y1=\"186.9\" x2=\"82.3\" y2=\"114.5\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"82.3\" y1=\"114.5\" x2=\"106.5\" y2=\"54.2\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150.2\" y1=\"71.6\" x2=\"156.4\" y2=\"74.1\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"160.3,75.6 153.3,75.8 155.3,70.7\" fill=\"#dc2626\"/><line x1=\"171.3\" y1=\"150.0\" x2=\"177.5\" y2=\"152.5\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"181.4,154.1 174.5,154.2 176.5,149.1\" fill=\"#dc2626\"/><polyline points=\"120.4,59.7 114.8,73.7 100.9,68.1\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><polyline points=\"96.2,120.1 101.8,106.1 87.9,100.6\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"106.5\" cy=\"54.2\" r=\"5\" fill=\"#1e293b\"/><text x=\"98.5\" y=\"48.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(7, 17)</text><circle cx=\"197.2\" cy=\"90.4\" r=\"5\" fill=\"#1e293b\"/><text x=\"207.2\" y=\"86.4\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(22, 11)</text><circle cx=\"263.8\" cy=\"186.9\" r=\"5\" fill=\"#1e293b\"/><text x=\"259.8\" y=\"204.9\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R(33, −5)</text><circle cx=\"82.3\" cy=\"114.5\" r=\"5\" fill=\"#1e293b\"/><text x=\"72.3\" y=\"130.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S(3, 7)</text><text x=\"155.9\" y=\"58.3\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√261</text><text x=\"181.0\" y=\"172.7\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2√261</text><text x=\"80.4\" y=\"86.3\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = √116</text></svg>"
+              }
+            },
+            {
+              "explain": "Apply \\(A=\\dfrac{1}{2}(a+b)h\\). Note \\(\\sqrt{261}\\times\\sqrt{116}=\\sqrt{9\\cdot29\\cdot4\\cdot29}=3\\cdot29\\cdot2=174\\).",
+              "work": "\\(\\begin{aligned}\\mathit{A}&=\\dfrac{1}{2}\\left(\\sqrt{261}+2\\sqrt{261}\\right)\\sqrt{116}\\\\ &=\\dfrac{3}{2}\\sqrt{261\\times116}=\\dfrac{3}{2}\\times174=261\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check with the shoelace formula on \\(P(7,17),Q(22,11),R(33,-5),S(3,7)\\): \\(\\dfrac{1}{2}|(-297)+(-473)+246+2|=\\dfrac{522}{2}=261\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\). C is \\(\\sqrt{261}\\times\\sqrt{116}\\) (one parallel side times the height). D is \\(2\\sqrt{261}\\times\\sqrt{116}\\) (the longer side times the height).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the area of the trapezium \\(PQRS\\)",
+              "note": "\\(A=\\dfrac{1}{2}(a+b)h\\); parallel sides \\(PQ,SR\\); height \\(=|SP|\\) since \\(SP\\perp\\) both."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -13022,6 +13742,75 @@
           "meta": {
             "source": "North Sydney Boys High School 2020 HSC Course Assessment Task 3 Mathematics Extension 2 Trial Examination",
             "school": "North Sydney Boys High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q9",
+          "type": "mc",
+          "stem": "Consider the points \\(P\\) and \\(Q\\) given on the diagram. If \\(M\\) is the midpoint of \\(PQ\\), what is the position vector \\(\\overrightarrow{OM}\\)?",
+          "difficulty": "easy",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 255\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"translate(-205,-100)\"><line x1=\"327.0\" y1=\"238.0\" x2=\"327.0\" y2=\"121.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"327.0,116.0 330.5,124.3 323.5,124.3\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"500.6\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"506.0,238.0 497.7,241.5 497.7,234.5\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"232.8\" y2=\"332.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"229.0,336.0 232.4,327.7 237.3,332.6\" fill=\"#1e293b\"/><text x=\"334.0\" y=\"118.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"510.0\" y=\"244.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"216.0\" y=\"340.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"321.0\" y1=\"158.0\" x2=\"333.0\" y2=\"158.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"314.0\" y=\"162.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"327.0\" y1=\"158.0\" x2=\"366.0\" y2=\"158.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"366.0\" y1=\"158.0\" x2=\"366.0\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"366.0\" y=\"253.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"445.0\" y1=\"232.0\" x2=\"445.0\" y2=\"244.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"445.0\" y=\"226.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"445.0\" y1=\"238.0\" x2=\"366.0\" y2=\"317.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"247.0\" y1=\"317.0\" x2=\"366.0\" y2=\"317.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"238.0\" y=\"311.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><circle cx=\"366.0\" cy=\"158.0\" r=\"3.6\" fill=\"#1e293b\"/><circle cx=\"366.0\" cy=\"317.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"378.0\" y=\"156.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"372.0\" y=\"332.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></g></svg>"
+          },
+          "options": [
+            "\\(\\dfrac{5}{2}\\mathbf{i}+\\dfrac{5}{2}\\mathbf{j}+\\dfrac{3}{2}\\mathbf{k}\\)",
+            "\\(\\dfrac{5}{2}\\mathbf{i}+2\\mathbf{j}+\\dfrac{3}{2}\\mathbf{k}\\)",
+            "\\(\\dfrac{5}{2}\\mathbf{i}+\\dfrac{3}{2}\\mathbf{j}+\\dfrac{3}{2}\\mathbf{k}\\)",
+            "\\(\\dfrac{5}{2}\\mathbf{i}+\\dfrac{3}{2}\\mathbf{j}+\\mathbf{k}\\)"
+          ],
+          "answer": 0,
+          "hint": "Read the coordinates of \\(P\\) and \\(Q\\) from the axes first. The midpoint has position vector \\(\\overrightarrow{OM}=\\dfrac{1}{2}\\left(\\overrightarrow{OP}+\\overrightarrow{OQ}\\right)\\): average each coordinate.",
+          "steps": [
+            {
+              "explain": "Read \\(P\\): it lies in the \\(xy\\)-plane (\\(z=0\\)), at \\(x=5\\) and \\(y=4\\) (the dashed lines meet the marks \\(5\\) and \\(4\\)). So \\(P=(5,4,0)\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OP}=5\\mathbf{i}+4\\mathbf{j}+0\\mathbf{k}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 275\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"translate(-185,-85)\"><line x1=\"327.0\" y1=\"238.0\" x2=\"327.0\" y2=\"111.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"327.0,106.0 330.5,114.3 323.5,114.3\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"486.8\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"492.2,238.0 483.9,241.5 483.9,234.5\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"209.5\" y2=\"314.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"205.0,317.3 210.0,309.8 213.9,315.7\" fill=\"#1e293b\"/><text x=\"335.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"498.2\" y=\"244.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"195.0\" y=\"325.3\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"227.0\" y1=\"303.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"439.0\" y1=\"238.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"327.0\" y1=\"148.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"355.0\" y1=\"238.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"307.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"439.0\" y=\"230.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"367.0\" y=\"254.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"319.0\" y=\"152.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"339.0\" y1=\"303.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"347.0\" y1=\"225.5\" x2=\"347.0\" y2=\"270.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"339.0\" cy=\"303.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"355.0\" cy=\"148.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"347.0\" cy=\"225.5\" r=\"6\" fill=\"#047857\"/><text x=\"348.0\" y=\"317.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(5, 4, 0)</text><text x=\"364.0\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(0, 1, 3)</text><text x=\"363.0\" y=\"203.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(5/2, 5/2, 3/2)</text><line x1=\"349.0\" y1=\"222.5\" x2=\"365.0\" y2=\"207.5\" stroke=\"#047857\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></g></svg>"
+              }
+            },
+            {
+              "explain": "Read \\(Q\\): it is at height \\(z=3\\), directly above the point \\(y=1\\) on the \\(y\\)-axis, with \\(x=0\\). So \\(Q=(0,1,3)\\).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OQ}=0\\mathbf{i}+1\\mathbf{j}+3\\mathbf{k}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 275\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"translate(-185,-85)\"><line x1=\"327.0\" y1=\"238.0\" x2=\"327.0\" y2=\"111.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"327.0,106.0 330.5,114.3 323.5,114.3\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"486.8\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"492.2,238.0 483.9,241.5 483.9,234.5\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"209.5\" y2=\"314.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"205.0,317.3 210.0,309.8 213.9,315.7\" fill=\"#1e293b\"/><text x=\"335.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"498.2\" y=\"244.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"195.0\" y=\"325.3\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"227.0\" y1=\"303.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"439.0\" y1=\"238.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"327.0\" y1=\"148.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"355.0\" y1=\"238.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"307.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"439.0\" y=\"230.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"367.0\" y=\"254.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"319.0\" y=\"152.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"339.0\" y1=\"303.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"347.0\" y1=\"225.5\" x2=\"347.0\" y2=\"270.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"339.0\" cy=\"303.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"355.0\" cy=\"148.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"347.0\" cy=\"225.5\" r=\"6\" fill=\"#047857\"/><text x=\"348.0\" y=\"317.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(5, 4, 0)</text><text x=\"364.0\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(0, 1, 3)</text><text x=\"363.0\" y=\"203.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(5/2, 5/2, 3/2)</text><line x1=\"349.0\" y1=\"222.5\" x2=\"365.0\" y2=\"207.5\" stroke=\"#047857\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></g></svg>"
+              }
+            },
+            {
+              "explain": "Midpoint: add the position vectors and halve (average each coordinate).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OM}&=\\dfrac{1}{2}\\left(\\overrightarrow{OP}+\\overrightarrow{OQ}\\right)\\\\ &=\\dfrac{1}{2}\\left(5+0,\\ 4+1,\\ 0+3\\right)\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 275\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"translate(-185,-85)\"><line x1=\"327.0\" y1=\"238.0\" x2=\"327.0\" y2=\"111.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"327.0,106.0 330.5,114.3 323.5,114.3\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"486.8\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"492.2,238.0 483.9,241.5 483.9,234.5\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"209.5\" y2=\"314.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"205.0,317.3 210.0,309.8 213.9,315.7\" fill=\"#1e293b\"/><text x=\"335.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"498.2\" y=\"244.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"195.0\" y=\"325.3\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"227.0\" y1=\"303.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"439.0\" y1=\"238.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"327.0\" y1=\"148.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"355.0\" y1=\"238.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"307.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"439.0\" y=\"230.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"367.0\" y=\"254.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"319.0\" y=\"152.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"339.0\" y1=\"303.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"347.0\" y1=\"225.5\" x2=\"347.0\" y2=\"270.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"339.0\" cy=\"303.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"355.0\" cy=\"148.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"347.0\" cy=\"225.5\" r=\"6\" fill=\"#047857\"/><text x=\"348.0\" y=\"317.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(5, 4, 0)</text><text x=\"364.0\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(0, 1, 3)</text><text x=\"363.0\" y=\"203.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(5/2, 5/2, 3/2)</text><line x1=\"349.0\" y1=\"222.5\" x2=\"365.0\" y2=\"207.5\" stroke=\"#047857\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></g></svg>"
+              }
+            },
+            {
+              "explain": "Simplify each coordinate (the green point \\(M\\) is halfway along the red segment \\(PQ\\)).",
+              "work": "\\(\\begin{aligned}\\overrightarrow{OM}&=\\dfrac{5}{2}\\mathbf{i}+\\dfrac{5}{2}\\mathbf{j}+\\dfrac{3}{2}\\mathbf{k}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 275\" width=\"100%\" style=\"max-width:420px;height:auto\" font-family=\"system-ui,sans-serif\"><g transform=\"translate(-185,-85)\"><line x1=\"327.0\" y1=\"238.0\" x2=\"327.0\" y2=\"111.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"327.0,106.0 330.5,114.3 323.5,114.3\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"486.8\" y2=\"238.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"492.2,238.0 483.9,241.5 483.9,234.5\" fill=\"#1e293b\"/><line x1=\"327.0\" y1=\"238.0\" x2=\"209.5\" y2=\"314.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"205.0,317.3 210.0,309.8 213.9,315.7\" fill=\"#1e293b\"/><text x=\"335.0\" y=\"110.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"498.2\" y=\"244.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"195.0\" y=\"325.3\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"227.0\" y1=\"303.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"439.0\" y1=\"238.0\" x2=\"339.0\" y2=\"303.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"327.0\" y1=\"148.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"355.0\" y1=\"238.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"307.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><text x=\"439.0\" y=\"230.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"367.0\" y=\"254.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"319.0\" y=\"152.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"339.0\" y1=\"303.0\" x2=\"355.0\" y2=\"148.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"347.0\" y1=\"225.5\" x2=\"347.0\" y2=\"270.5\" stroke=\"#047857\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"339.0\" cy=\"303.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"355.0\" cy=\"148.0\" r=\"4.5\" fill=\"#1e293b\"/><circle cx=\"347.0\" cy=\"225.5\" r=\"6\" fill=\"#047857\"/><text x=\"348.0\" y=\"317.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P(5, 4, 0)</text><text x=\"364.0\" y=\"142.0\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q(0, 1, 3)</text><text x=\"363.0\" y=\"203.5\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M(5/2, 5/2, 3/2)</text><line x1=\"349.0\" y1=\"222.5\" x2=\"365.0\" y2=\"207.5\" stroke=\"#047857\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></g></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B averages \\(y\\) as \\(\\dfrac{4+0}{2}\\) (forgets \\(Q\\) has \\(y=1\\)). C and D subtract (\\(4-1\\)) instead of adding for the midpoint, and D also gets \\(z\\) wrong.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "If \\(M\\) is the midpoint of \\(PQ\\)",
+              "note": "Midpoint = average of the position vectors: \\(\\overrightarrow{OM}=\\dfrac{\\overrightarrow{OP}+\\overrightarrow{OQ}}{2}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }

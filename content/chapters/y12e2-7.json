@@ -3630,6 +3630,127 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q6",
+          "type": "mc",
+          "stem": "Two particles oscillate horizontally. The displacement of the first particle is given by \\(x=-6\\sin 4t\\) and the displacement of the second one is given by \\(x=a\\cos nt\\). In one complete oscillation, the second particle covers half the distance of the first particle, but in double the time. What are the values of \\(a\\) and \\(n\\)?",
+          "difficulty": "medium",
+          "options": [
+            "\\(a=3\\) and \\(n=8\\)",
+            "\\(a=6\\) and \\(n=8\\)",
+            "\\(a=6\\) and \\(n=2\\)",
+            "\\(a=3\\) and \\(n=2\\)"
+          ],
+          "answer": 3,
+          "hint": "In ONE complete oscillation a particle travels \\(4\\times\\)amplitude (out, back, across, back). Its period is \\(T=\\dfrac{2\\pi}{n}\\). Find the amplitude and period of the first particle, then halve the distance and double the time.",
+          "steps": [
+            {
+              "explain": "First particle \\(x=-6\\sin 4t\\): amplitude \\(6\\), and \\(n_1=4\\) so period \\(T_1=\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\begin{aligned}\\text{amplitude }=6,\\qquad T_1=\\dfrac{\\pi}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Distance in one oscillation \\(=4\\times\\text{amplitude}\\) (centre to one end, back, to the other end, back). For the first particle: \\(4\\times6=24\\).",
+              "work": "\\(\\begin{aligned}d_1&=4\\times6=24\\end{aligned}\\)"
+            },
+            {
+              "explain": "The second particle covers HALF this distance: \\(d_2=12\\). So \\(4a=12\\), giving \\(a=3\\) (amplitude \\(3\\)).",
+              "work": "\\(\\begin{aligned}4\\mathit{\\mathit{a}}&=12\\\\ \\mathit{\\mathit{a}}&=3\\end{aligned}\\)"
+            },
+            {
+              "explain": "The second particle takes DOUBLE the time: \\(T_2=2T_1=\\pi\\). Since \\(T=\\dfrac{2\\pi}{n}\\), solve \\(\\dfrac{2\\pi}{n}=\\pi\\).",
+              "work": "\\(\\begin{aligned}\\dfrac{2\\pi}{n}&=\\pi\\\\ n&=2\\end{aligned}\\)"
+            },
+            {
+              "explain": "The graph confirms it: the green curve has half the height (\\(3\\) vs \\(6\\)) and twice the period (\\(\\pi\\) vs \\(\\dfrac{\\pi}{2}\\)).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 267\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"112.5\" x2=\"309.8\" y2=\"112.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,112.5 307.6,115.2 307.6,109.8\" fill=\"#1e293b\"/><line x1=\"51.7\" y1=\"201.0\" x2=\"51.7\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"51.7,16.0 54.4,22.4 48.9,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"127.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"61.7\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"48.7\" y1=\"40.7\" x2=\"54.7\" y2=\"40.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.7\" y=\"44.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"48.7\" y1=\"76.6\" x2=\"54.7\" y2=\"76.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.7\" y=\"80.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"48.7\" y1=\"148.4\" x2=\"54.7\" y2=\"148.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.7\" y=\"152.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"48.7\" y1=\"184.3\" x2=\"54.7\" y2=\"184.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"43.7\" y=\"188.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−6</text><polyline points=\"51.7,76.6 53.0,76.6 54.4,76.7 55.8,76.9 57.2,77.1 58.6,77.3 60.0,77.6 61.4,78.0 62.8,78.4 64.1,78.8 65.5,79.4 66.9,79.9 68.3,80.5 69.7,81.2 71.1,81.9 72.5,82.7 73.9,83.5 75.2,84.3 76.6,85.2 78.0,86.2 79.4,87.1 80.8,88.1 82.2,89.2 83.6,90.3 85.0,91.4 86.3,92.6 87.7,93.8 89.1,95.0 90.5,96.2 91.9,97.5 93.3,98.8 94.7,100.1 96.1,101.4 97.4,102.8 98.8,104.1 100.2,105.5 101.6,106.9 103.0,108.3 104.4,109.7 105.8,111.1 107.2,112.5 108.5,113.9 109.9,115.3 111.3,116.7 112.7,118.1 114.1,119.5 115.5,120.9 116.9,122.2 118.2,123.6 119.6,124.9 121.0,126.2 122.4,127.5 123.8,128.8 125.2,130.0 126.6,131.2 128.0,132.4 129.3,133.6 130.7,134.7 132.1,135.8 133.5,136.9 134.9,137.9 136.3,138.8 137.7,139.8 139.1,140.7 140.4,141.5 141.8,142.3 143.2,143.1 144.6,143.8 146.0,144.5 147.4,145.1 148.8,145.6 150.2,146.2 151.5,146.6 152.9,147.0 154.3,147.4 155.7,147.7 157.1,147.9 158.5,148.1 159.9,148.3 161.3,148.4 162.6,148.4 164.0,148.4 165.4,148.3 166.8,148.1 168.2,147.9 169.6,147.7 171.0,147.4 172.3,147.0 173.7,146.6 175.1,146.2 176.5,145.6 177.9,145.1 179.3,144.5 180.7,143.8 182.1,143.1 183.4,142.3 184.8,141.5 186.2,140.7 187.6,139.8 189.0,138.8 190.4,137.9 191.8,136.9 193.2,135.8 194.5,134.7 195.9,133.6 197.3,132.4 198.7,131.2 200.1,130.0 201.5,128.8 202.9,127.5 204.3,126.2 205.6,124.9 207.0,123.6 208.4,122.2 209.8,120.9 211.2,119.5 212.6,118.1 214.0,116.7 215.4,115.3 216.7,113.9 218.1,112.5 219.5,111.1 220.9,109.7 222.3,108.3 223.7,106.9 225.1,105.5 226.4,104.1 227.8,102.8 229.2,101.4 230.6,100.1 232.0,98.8 233.4,97.5 234.8,96.2 236.2,95.0 237.5,93.8 238.9,92.6 240.3,91.4 241.7,90.3 243.1,89.2 244.5,88.1 245.9,87.1 247.3,86.2 248.6,85.2 250.0,84.3 251.4,83.5 252.8,82.7 254.2,81.9 255.6,81.2 257.0,80.5 258.4,79.9 259.7,79.4 261.1,78.8 262.5,78.4 263.9,78.0 265.3,77.6 266.7,77.3 268.1,77.1 269.5,76.9 270.8,76.7 272.2,76.6 273.6,76.6\" fill=\"none\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><polyline points=\"51.7,112.5 52.4,115.5 53.1,118.5 53.9,121.5 54.6,124.5 55.4,127.4 56.1,130.3 56.8,133.2 57.6,136.1 58.3,138.9 59.1,141.7 59.8,144.4 60.5,147.1 61.3,149.7 62.0,152.2 62.8,154.7 63.5,157.1 64.2,159.4 65.0,161.6 65.7,163.8 66.5,165.8 67.2,167.8 67.9,169.7 68.7,171.4 69.4,173.1 70.2,174.6 70.9,176.1 71.6,177.4 72.4,178.6 73.1,179.8 73.9,180.7 74.6,181.6 75.3,182.4 76.1,183.0 76.8,183.5 77.6,183.9 78.3,184.1 79.0,184.2 79.8,184.2 80.5,184.1 81.3,183.9 82.0,183.5 82.7,183.0 83.5,182.4 84.2,181.6 85.0,180.7 85.7,179.8 86.4,178.6 87.2,177.4 87.9,176.1 88.7,174.6 89.4,173.1 90.1,171.4 90.9,169.7 91.6,167.8 92.4,165.8 93.1,163.8 93.8,161.6 94.6,159.4 95.3,157.1 96.1,154.7 96.8,152.2 97.5,149.7 98.3,147.1 99.0,144.4 99.8,141.7 100.5,138.9 101.2,136.1 102.0,133.2 102.7,130.3 103.5,127.4 104.2,124.5 104.9,121.5 105.7,118.5 106.4,115.5 107.2,112.5 107.9,109.5 108.6,106.5 109.4,103.5 110.1,100.5 110.8,97.6 111.6,94.7 112.3,91.8 113.1,88.9 113.8,86.1 114.5,83.3 115.3,80.6 116.0,77.9 116.8,75.3 117.5,72.8 118.2,70.3 119.0,67.9 119.7,65.6 120.5,63.4 121.2,61.2 121.9,59.2 122.7,57.2 123.4,55.3 124.2,53.6 124.9,51.9 125.6,50.4 126.4,48.9 127.1,47.6 127.9,46.4 128.6,45.2 129.3,44.3 130.1,43.4 130.8,42.6 131.6,42.0 132.3,41.5 133.0,41.1 133.8,40.9 134.5,40.8 135.3,40.8 136.0,40.9 136.7,41.1 137.5,41.5 138.2,42.0 139.0,42.6 139.7,43.4 140.4,44.3 141.2,45.2 141.9,46.4 142.7,47.6 143.4,48.9 144.1,50.4 144.9,51.9 145.6,53.6 146.4,55.3 147.1,57.2 147.8,59.2 148.6,61.2 149.3,63.4 150.1,65.6 150.8,67.9 151.5,70.3 152.3,72.8 153.0,75.3 153.8,77.9 154.5,80.6 155.2,83.3 156.0,86.1 156.7,88.9 157.5,91.8 158.2,94.7 158.9,97.6 159.7,100.5 160.4,103.5 161.2,106.5 161.9,109.5 162.6,112.5 163.4,115.5 164.1,118.5 164.9,121.5 165.6,124.5 166.3,127.4 167.1,130.3 167.8,133.2 168.6,136.1 169.3,138.9 170.0,141.7 170.8,144.4 171.5,147.1 172.3,149.7 173.0,152.2 173.7,154.7 174.5,157.1 175.2,159.4 176.0,161.6 176.7,163.8 177.4,165.8 178.2,167.8 178.9,169.7 179.7,171.4 180.4,173.1 181.1,174.6 181.9,176.1 182.6,177.4 183.4,178.6 184.1,179.8 184.8,180.7 185.6,181.6 186.3,182.4 187.1,183.0 187.8,183.5 188.5,183.9 189.3,184.1 190.0,184.2 190.8,184.2 191.5,184.1 192.2,183.9 193.0,183.5 193.7,183.0 194.5,182.4 195.2,181.6 195.9,180.7 196.7,179.8 197.4,178.6 198.2,177.4 198.9,176.1 199.6,174.6 200.4,173.1 201.1,171.4 201.8,169.7 202.6,167.8 203.3,165.8 204.1,163.8 204.8,161.6 205.5,159.4 206.3,157.1 207.0,154.7 207.8,152.2 208.5,149.7 209.2,147.1 210.0,144.4 210.7,141.7 211.5,138.9 212.2,136.1 212.9,133.2 213.7,130.3 214.4,127.4 215.2,124.5 215.9,121.5 216.6,118.5 217.4,115.5 218.1,112.5 218.9,109.5 219.6,106.5 220.3,103.5 221.1,100.5 221.8,97.6 222.6,94.7 223.3,91.8 224.0,88.9 224.8,86.1 225.5,83.3 226.3,80.6 227.0,77.9 227.7,75.3 228.5,72.8 229.2,70.3 230.0,67.9 230.7,65.6 231.4,63.4 232.2,61.2 232.9,59.2 233.7,57.2 234.4,55.3 235.1,53.6 235.9,51.9 236.6,50.4 237.4,48.9 238.1,47.6 238.8,46.4 239.6,45.2 240.3,44.3 241.1,43.4 241.8,42.6 242.5,42.0 243.3,41.5 244.0,41.1 244.8,40.9 245.5,40.8 246.2,40.8 247.0,40.9 247.7,41.1 248.5,41.5 249.2,42.0 249.9,42.6 250.7,43.4 251.4,44.3 252.2,45.2 252.9,46.4 253.6,47.6 254.4,48.9 255.1,50.4 255.9,51.9 256.6,53.6 257.3,55.3 258.1,57.2 258.8,59.2 259.6,61.2 260.3,63.4 261.0,65.6 261.8,67.9 262.5,70.3 263.3,72.8 264.0,75.3 264.7,77.9 265.5,80.6 266.2,83.3 267.0,86.1 267.7,88.9 268.4,91.8 269.2,94.7 269.9,97.6 270.7,100.5 271.4,103.5 272.1,106.5 272.9,109.5 273.6,112.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"162.6\" y1=\"196.2\" x2=\"162.6\" y2=\"28.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/><text x=\"162.6\" y=\"205.4\" font-size=\"10.8\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"158.1\" y1=\"207.4\" x2=\"167.1\" y2=\"207.4\" stroke=\"#1e293b\" stroke-width=\"1.1\"/><text x=\"162.6\" y=\"216.7\" font-size=\"10.8\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"273.6\" y1=\"196.2\" x2=\"273.6\" y2=\"28.8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/><text x=\"273.6\" y=\"211.2\" font-size=\"12\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"8.0\" y=\"241.0\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\">x = −6 sin 4t : amplitude 6, period ½π</text><text x=\"8.0\" y=\"259.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\">x = a cos nt : amplitude 3, period π</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A and B take \\(n=8\\) (doubling the speed instead of halving it). B and C take \\(a=6\\), which mixes up the amplitude with a different distance.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "covers half the distance of the first particle, but in double the time",
+              "note": "Distance per oscillation \\(=4a\\); period \\(=\\dfrac{2\\pi}{n}\\). Half distance: halve \\(a\\). Double time: halve \\(n\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q12aii",
+          "type": "mc",
+          "stem": "A particle is moving in a straight line according to the equation \\(x=5+6\\cos 2t+8\\sin 2t\\), where \\(x\\) is the displacement in metres and \\(t\\) is the time in seconds. When is the displacement of the particle zero for the first time?",
+          "difficulty": "hard",
+          "options": [
+            "\\(t\\approx1.51\\) seconds",
+            "\\(t\\approx1.25\\) seconds",
+            "\\(t\\approx0.46\\) seconds",
+            "\\(t\\approx2.03\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "Rewrite \\(6\\cos 2t+8\\sin 2t\\) as a single cosine \\(R\\cos(2t-\\alpha)\\) with \\(R=\\sqrt{6^{2}+8^{2}}\\). Then solve \\(x=0\\), i.e. \\(R\\cos(2t-\\alpha)=-5\\), and take the smallest POSITIVE \\(t\\).",
+          "steps": [
+            {
+              "explain": "Auxiliary angle: \\(R=\\sqrt{36+64}=10\\) and \\(\\tan\\alpha=\\dfrac{8}{6}\\), so \\(\\alpha=\\tan^{-1}\\dfrac{4}{3}\\approx0.9273\\). Then \\(x=5+10\\cos(2t-0.9273)\\): centre \\(5\\), amplitude \\(10\\), so \\(x\\) ranges from \\(-5\\) to \\(15\\).",
+              "work": "\\(\\begin{aligned}6\\cos 2t+8\\sin 2t&=10\\cos(2t-\\alpha),\\quad \\alpha\\approx0.9273\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 235\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"153.5\" x2=\"309.8\" y2=\"153.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,153.5 307.6,156.2 307.6,150.7\" fill=\"#1e293b\"/><line x1=\"47.9\" y1=\"211.0\" x2=\"47.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"47.9,16.0 50.7,22.4 45.2,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"168.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"57.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"117.7\" y1=\"150.5\" x2=\"117.7\" y2=\"156.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"117.7\" y=\"169.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"187.4\" y1=\"150.5\" x2=\"187.4\" y2=\"156.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"187.4\" y=\"169.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"257.2\" y1=\"150.5\" x2=\"257.2\" y2=\"156.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"257.2\" y=\"169.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"44.9\" y1=\"45.6\" x2=\"50.9\" y2=\"45.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"49.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"44.9\" y1=\"81.5\" x2=\"50.9\" y2=\"81.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"85.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"44.9\" y1=\"117.5\" x2=\"50.9\" y2=\"117.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"121.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"44.9\" y1=\"189.4\" x2=\"50.9\" y2=\"189.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"193.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"41.0\" y1=\"117.5\" x2=\"299.0\" y2=\"117.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><polyline points=\"47.9,74.3 49.5,71.8 51.1,69.3 52.7,67.0 54.2,64.7 55.8,62.6 57.4,60.6 58.9,58.6 60.5,56.8 62.1,55.2 63.6,53.6 65.2,52.2 66.8,50.9 68.3,49.7 69.9,48.7 71.5,47.9 73.1,47.1 74.6,46.5 76.2,46.1 77.8,45.8 79.3,45.6 80.9,45.6 82.5,45.7 84.0,46.0 85.6,46.4 87.2,47.0 88.7,47.7 90.3,48.5 91.9,49.5 93.5,50.6 95.0,51.9 96.6,53.3 98.2,54.8 99.7,56.5 101.3,58.2 102.9,60.1 104.4,62.2 106.0,64.3 107.6,66.5 109.1,68.8 110.7,71.3 112.3,73.8 113.9,76.4 115.4,79.1 117.0,81.9 118.6,84.7 120.1,87.6 121.7,90.6 123.3,93.6 124.8,96.7 126.4,99.8 128.0,103.0 129.5,106.2 131.1,109.4 132.7,112.6 134.3,115.8 135.8,119.1 137.4,122.3 139.0,125.5 140.5,128.7 142.1,131.9 143.7,135.1 145.2,138.2 146.8,141.3 148.4,144.3 149.9,147.3 151.5,150.2 153.1,153.0 154.7,155.8 156.2,158.5 157.8,161.1 159.4,163.7 160.9,166.1 162.5,168.4 164.1,170.7 165.6,172.8 167.2,174.8 168.8,176.7 170.3,178.5 171.9,180.1 173.5,181.7 175.1,183.1 176.6,184.3 178.2,185.5 179.8,186.4 181.3,187.3 182.9,188.0 184.5,188.6 186.0,189.0 187.6,189.3 189.2,189.4 190.7,189.4 192.3,189.2 193.9,188.9 195.5,188.5 197.0,187.9 198.6,187.2 200.2,186.3 201.7,185.3 203.3,184.1 204.9,182.8 206.4,181.4 208.0,179.9 209.6,178.2 211.1,176.4 212.7,174.5 214.3,172.5 215.9,170.3 217.4,168.1 219.0,165.7 220.6,163.3 222.1,160.7 223.7,158.1 225.3,155.4 226.8,152.6 228.4,149.7 230.0,146.8 231.5,143.8 233.1,140.8 234.7,137.7 236.3,134.6 237.8,131.4 239.4,128.2 241.0,125.0 242.5,121.8 244.1,118.6 245.7,115.3 247.2,112.1 248.8,108.9 250.4,105.7 251.9,102.5 253.5,99.3 255.1,96.2 256.7,93.2 258.2,90.1 259.8,87.2 261.4,84.3 262.9,81.4 264.5,78.7 266.1,76.0 267.6,73.4 269.2,70.9 270.8,68.5 272.3,66.1 273.9,63.9 275.5,61.8 277.1,59.8 278.6,58.0 280.2,56.2 281.8,54.6 283.3,53.1 284.9,51.7 286.5,50.5 288.0,49.4 289.6,48.4 291.2,47.6 292.7,46.9 294.3,46.3 295.9,45.9 297.5,45.7 299.0,45.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"153.3\" y1=\"153.5\" x2=\"153.3\" y2=\"199.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"153.3\" cy=\"153.5\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"153.3\" y=\"206.7\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 1.51 s</text><circle cx=\"47.9\" cy=\"74.3\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"55.9\" y=\"92.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 11)</text><circle cx=\"80.3\" cy=\"45.6\" r=\"4.8\" fill=\"#047857\"/><text x=\"88.3\" y=\"37.6\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max 15</text><text x=\"54.9\" y=\"111.5\" font-size=\"11.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre x = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Set \\(x=0\\) (the red dot on the graph).",
+              "work": "\\(\\begin{aligned}5+10\\cos(2t-\\alpha)&=0\\\\ \\cos(2t-\\alpha)&=-\\dfrac{1}{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "\\(\\cos\\theta=-\\dfrac{1}{2}\\) has solutions \\(\\theta=\\pm\\dfrac{2\\pi}{3}+2k\\pi\\). With \\(\\theta=2t-\\alpha\\), take the one that gives the smallest positive \\(t\\).",
+              "work": "\\(\\begin{aligned}2t-\\alpha&=\\dfrac{2\\pi}{3}\\ \\Rightarrow\\ t=\\dfrac{1}{2}\\left(0.9273+2.0944\\right)=1.511\\\\ 2t-\\alpha&=-\\dfrac{2\\pi}{3}\\ \\Rightarrow\\ t=\\dfrac{1}{2}\\left(0.9273-2.0944\\right)<0\\ \\text{(rejected)}\\end{aligned}\\)"
+            },
+            {
+              "explain": "So the first time the displacement is zero is \\(t\\approx1.51\\) s. Check: \\(x(1.51)=5+6\\cos3.02+8\\sin3.02\\approx5-5.95+0.95=0\\ \\checkmark\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 235\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"153.5\" x2=\"309.8\" y2=\"153.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,153.5 307.6,156.2 307.6,150.7\" fill=\"#1e293b\"/><line x1=\"47.9\" y1=\"211.0\" x2=\"47.9\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"47.9,16.0 50.7,22.4 45.2,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"168.5\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"57.9\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"117.7\" y1=\"150.5\" x2=\"117.7\" y2=\"156.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"117.7\" y=\"169.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"187.4\" y1=\"150.5\" x2=\"187.4\" y2=\"156.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"187.4\" y=\"169.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"257.2\" y1=\"150.5\" x2=\"257.2\" y2=\"156.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"257.2\" y=\"169.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"44.9\" y1=\"45.6\" x2=\"50.9\" y2=\"45.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"49.6\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">15</text><line x1=\"44.9\" y1=\"81.5\" x2=\"50.9\" y2=\"81.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"85.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10</text><line x1=\"44.9\" y1=\"117.5\" x2=\"50.9\" y2=\"117.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"121.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"44.9\" y1=\"189.4\" x2=\"50.9\" y2=\"189.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"39.9\" y=\"193.4\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−5</text><line x1=\"41.0\" y1=\"117.5\" x2=\"299.0\" y2=\"117.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><polyline points=\"47.9,74.3 49.5,71.8 51.1,69.3 52.7,67.0 54.2,64.7 55.8,62.6 57.4,60.6 58.9,58.6 60.5,56.8 62.1,55.2 63.6,53.6 65.2,52.2 66.8,50.9 68.3,49.7 69.9,48.7 71.5,47.9 73.1,47.1 74.6,46.5 76.2,46.1 77.8,45.8 79.3,45.6 80.9,45.6 82.5,45.7 84.0,46.0 85.6,46.4 87.2,47.0 88.7,47.7 90.3,48.5 91.9,49.5 93.5,50.6 95.0,51.9 96.6,53.3 98.2,54.8 99.7,56.5 101.3,58.2 102.9,60.1 104.4,62.2 106.0,64.3 107.6,66.5 109.1,68.8 110.7,71.3 112.3,73.8 113.9,76.4 115.4,79.1 117.0,81.9 118.6,84.7 120.1,87.6 121.7,90.6 123.3,93.6 124.8,96.7 126.4,99.8 128.0,103.0 129.5,106.2 131.1,109.4 132.7,112.6 134.3,115.8 135.8,119.1 137.4,122.3 139.0,125.5 140.5,128.7 142.1,131.9 143.7,135.1 145.2,138.2 146.8,141.3 148.4,144.3 149.9,147.3 151.5,150.2 153.1,153.0 154.7,155.8 156.2,158.5 157.8,161.1 159.4,163.7 160.9,166.1 162.5,168.4 164.1,170.7 165.6,172.8 167.2,174.8 168.8,176.7 170.3,178.5 171.9,180.1 173.5,181.7 175.1,183.1 176.6,184.3 178.2,185.5 179.8,186.4 181.3,187.3 182.9,188.0 184.5,188.6 186.0,189.0 187.6,189.3 189.2,189.4 190.7,189.4 192.3,189.2 193.9,188.9 195.5,188.5 197.0,187.9 198.6,187.2 200.2,186.3 201.7,185.3 203.3,184.1 204.9,182.8 206.4,181.4 208.0,179.9 209.6,178.2 211.1,176.4 212.7,174.5 214.3,172.5 215.9,170.3 217.4,168.1 219.0,165.7 220.6,163.3 222.1,160.7 223.7,158.1 225.3,155.4 226.8,152.6 228.4,149.7 230.0,146.8 231.5,143.8 233.1,140.8 234.7,137.7 236.3,134.6 237.8,131.4 239.4,128.2 241.0,125.0 242.5,121.8 244.1,118.6 245.7,115.3 247.2,112.1 248.8,108.9 250.4,105.7 251.9,102.5 253.5,99.3 255.1,96.2 256.7,93.2 258.2,90.1 259.8,87.2 261.4,84.3 262.9,81.4 264.5,78.7 266.1,76.0 267.6,73.4 269.2,70.9 270.8,68.5 272.3,66.1 273.9,63.9 275.5,61.8 277.1,59.8 278.6,58.0 280.2,56.2 281.8,54.6 283.3,53.1 284.9,51.7 286.5,50.5 288.0,49.4 289.6,48.4 291.2,47.6 292.7,46.9 294.3,46.3 295.9,45.9 297.5,45.7 299.0,45.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"153.3\" y1=\"153.5\" x2=\"153.3\" y2=\"199.5\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"153.3\" cy=\"153.5\" r=\"5.5\" fill=\"#dc2626\"/><text x=\"153.3\" y=\"206.7\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t ≈ 1.51 s</text><circle cx=\"47.9\" cy=\"74.3\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"55.9\" y=\"92.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(0, 11)</text><circle cx=\"80.3\" cy=\"45.6\" r=\"4.8\" fill=\"#047857\"/><text x=\"88.3\" y=\"37.6\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max 15</text><text x=\"54.9\" y=\"111.5\" font-size=\"11.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre x = 5</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(1.25\\) s) solves \\(6\\cos2t+8\\sin2t=0\\) (the particle passes the CENTRE \\(x=5\\), not \\(x=0\\)). C (\\(0.46\\) s) is when the particle is at its maximum \\(x=15\\). D (\\(2.03\\) s) is when it is at its minimum \\(x=-5\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "When is the displacement of the particle zero for the first time?",
+              "note": "\\(x=5+10\\cos(2t-\\alpha)\\). Solve \\(\\cos(2t-\\alpha)=-\\dfrac{1}{2}\\) and keep the smallest \\(t>0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -6630,6 +6751,104 @@
           "meta": {
             "source": "Penrith Selective High School 2022 HSC Trial Examination Mathematics Extension 2",
             "school": "Penrith Selective High School",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q12ai",
+          "type": "review",
+          "stem": "A particle is moving in a straight line according to the equation \\(x=5+6\\cos 2t+8\\sin 2t\\), where \\(x\\) is the displacement in metres and \\(t\\) is the time in seconds. Prove that the particle is moving in simple harmonic motion.",
+          "difficulty": "medium",
+          "answer": "\\(\\dot{x}=-12\\sin 2t+16\\cos 2t\\), \\(\\ddot{x}=-24\\cos 2t-32\\sin 2t=-4\\left(6\\cos 2t+8\\sin 2t\\right)=-4(x-5)\\). This has the form \\(\\ddot{x}=-n^{2}(x-c)\\) with \\(n=2\\) and centre \\(c=5\\), so the motion is SHM about \\(x=5\\).",
+          "hint": "SHM means \\(\\ddot{x}=-n^{2}(x-c)\\). Differentiate \\(x\\) twice and try to rewrite the result in terms of \\(x-5\\).",
+          "steps": [
+            {
+              "explain": "Differentiate once (chain rule: \\(\\dfrac{d}{dt}\\cos 2t=-2\\sin 2t\\) and \\(\\dfrac{d}{dt}\\sin 2t=2\\cos 2t\\)). The constant \\(5\\) disappears.",
+              "work": "\\(\\begin{aligned}\\dot{x}&=-12\\sin 2t+16\\cos 2t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Differentiate again.",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=-24\\cos 2t-32\\sin 2t\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor out \\(-4\\) so that the bracket is the \\(t\\)-part of \\(x\\) (that is \\(6\\cos 2t+8\\sin 2t\\)).",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=-4\\left(6\\cos 2t+8\\sin 2t\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "From the original equation, \\(6\\cos 2t+8\\sin 2t=x-5\\). Substitute.",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=-4(x-5)\\end{aligned}\\)"
+            },
+            {
+              "explain": "This matches the SHM form \\(\\ddot{x}=-n^{2}(x-c)\\) with \\(n^{2}=4\\) (so \\(n=2\\), period \\(\\pi\\)) and centre of motion \\(c=5\\). Hence the particle moves in simple harmonic motion. \\(\\blacksquare\\)",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Prove that the particle is moving in simple harmonic motion",
+              "note": "Show \\(\\ddot{x}=-n^{2}(x-c)\\): differentiate twice, then replace the trig part by \\(x-5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q13b",
+          "type": "mc",
+          "stem": "A particle is moving along the \\(x\\)-axis in simple harmonic motion centred at the origin. When \\(x=4\\) m the velocity of the particle is \\(8\\) m/s, and when \\(x=10\\) m the velocity of the particle is \\(6\\) m/s. Find the period of motion.",
+          "difficulty": "hard",
+          "options": [
+            "\\(2\\sqrt{3}\\,\\pi\\) seconds",
+            "\\(\\dfrac{2\\pi}{\\sqrt{3}}\\) seconds",
+            "\\(4\\pi\\) seconds",
+            "\\(\\dfrac{2\\pi}{3}\\) seconds"
+          ],
+          "answer": 0,
+          "hint": "SHM centred at the origin: \\(v^{2}=n^{2}\\left(a^{2}-x^{2}\\right)\\). Substitute the two data points to get TWO equations in \\(n^{2}\\) and \\(a^{2}\\), subtract to eliminate \\(a^{2}\\), then \\(T=\\dfrac{2\\pi}{n}\\).",
+          "steps": [
+            {
+              "explain": "Write the SHM velocity formula for each data point: \\(x=4,\\ v=8\\) and \\(x=10,\\ v=6\\).",
+              "work": "\\(\\begin{aligned}64&=n^{2}\\left(\\mathit{a}^{2}-16\\right)\\quad(1)\\\\ 36&=n^{2}\\left(\\mathit{a}^{2}-100\\right)\\quad(2)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Subtract \\((2)\\) from \\((1)\\): the \\(a^{2}\\) terms cancel (\\(-16-(-100)=84\\)).",
+              "work": "\\(\\begin{aligned}64-36&=n^{2}\\left[\\left(\\mathit{a}^{2}-16\\right)-\\left(\\mathit{a}^{2}-100\\right)\\right]\\\\ 28&=84n^{2}\\\\ n^{2}&=\\dfrac{1}{3}\\ \\Rightarrow\\ n=\\dfrac{1}{\\sqrt{3}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Check the amplitude is consistent: from \\((1)\\), \\(a^{2}-16=\\dfrac{64}{n^{2}}=192\\), so \\(a^{2}=208\\) and \\(a\\approx14.4\\). The particle reaches \\(x=10<a\\), as required.",
+              "work": "\\(\\begin{aligned}\\mathit{a}^{2}&=208>100\\ \\checkmark\\end{aligned}\\)"
+            },
+            {
+              "explain": "Period: \\(T=\\dfrac{2\\pi}{n}\\).",
+              "work": "\\(\\begin{aligned}T&=2\\pi\\div\\dfrac{1}{\\sqrt{3}}=2\\sqrt{3}\\,\\pi\\approx10.9\\text{ s}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(n=\\sqrt{3}\\) (\\(n^{2}\\) inverted). D uses \\(n=3\\). C uses \\(n^{2}=\\dfrac{1}{4}\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the period of motion",
+              "note": "\\(v^{2}=n^{2}(a^{2}-x^{2})\\) twice; subtract to find \\(n^{2}\\); \\(T=\\dfrac{2\\pi}{n}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }
@@ -9880,6 +10099,151 @@
             "grade": "12",
             "origin": "teacher"
           }
+        },
+        {
+          "id": "pymble2022-ext2-q7",
+          "type": "mc",
+          "stem": "A rock of unit mass falls vertically from rest from the top of a cliff, in a medium whose air resistance is proportional to the velocity of the rock. If the rock falls to ground level under the influence of \\(g\\), the acceleration due to gravity, which of the following is the correct expression for the velocity of the rock, given that downwards is taken to be the positive direction?",
+          "difficulty": "medium",
+          "options": [
+            "\\(v=\\dfrac{g}{k}\\left(1+e^{-kt}\\right)\\)",
+            "\\(v=\\dfrac{g}{k}\\left(1-e^{-kt}\\right)\\)",
+            "\\(v=\\dfrac{-g}{k}\\left(e^{-kt}+1\\right)\\)",
+            "\\(v=\\dfrac{g}{k}\\left(e^{-kt}-1\\right)\\)"
+          ],
+          "answer": 1,
+          "hint": "Draw the forces with DOWN positive: gravity \\(+g\\) (down) and resistance \\(-kv\\) (up, opposes the motion). Write \\(\\dfrac{dv}{dt}=g-kv\\), separate variables, integrate, and use \\(v=0\\) when \\(t=0\\).",
+          "steps": [
+            {
+              "explain": "Unit mass, downwards positive. Gravity acts down (\\(+g\\)); resistance \\(kv\\) acts up (\\(-kv\\)). So the acceleration is",
+              "work": "\\(\\begin{aligned}\\dfrac{dv}{dt}&=g-kv\\end{aligned}\\)"
+            },
+            {
+              "explain": "Separate the variables and integrate.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{dv}{g-kv}&=\\displaystyle\\int dt\\\\ -\\dfrac{1}{k}\\ln(g-kv)&=t+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Use \\(v=0\\) at \\(t=0\\): \\(-\\dfrac{1}{k}\\ln g=C\\). Substitute and multiply by \\(-k\\).",
+              "work": "\\(\\begin{aligned}\\ln(g-kv)-\\ln g&=-kt\\\\ \\ln\\left(\\dfrac{g-kv}{g}\\right)&=-kt\\end{aligned}\\)"
+            },
+            {
+              "explain": "Remove the logarithm (exponentiate both sides) and make \\(v\\) the subject.",
+              "work": "\\(\\begin{aligned}g-kv&=ge^{-kt}\\\\ kv&=g\\left(1-e^{-kt}\\right)\\\\ v&=\\dfrac{g}{k}\\left(1-e^{-kt}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sense check (graph): \\(v(0)=0\\), \\(v\\) increases, and \\(v\\to\\dfrac{g}{k}\\) (terminal velocity) as \\(t\\to\\infty\\).",
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"187.8\" x2=\"299.8\" y2=\"187.8\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"304.0,187.8 297.6,190.5 297.6,185.1\" fill=\"#1e293b\"/><line x1=\"51.5\" y1=\"206.0\" x2=\"51.5\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"51.5,16.0 54.2,22.4 48.7,22.4\" fill=\"#1e293b\"/><text x=\"304.0\" y=\"202.8\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t</text><text x=\"61.5\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v</text><line x1=\"51.5\" y1=\"66.5\" x2=\"287.3\" y2=\"66.5\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"287.3\" y=\"58.5\" font-size=\"11.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">terminal velocity g/k</text><polyline points=\"51.5,187.8 52.9,184.2 54.4,180.6 55.9,177.2 57.4,173.9 58.8,170.7 60.3,167.6 61.8,164.6 63.3,161.6 64.7,158.8 66.2,156.0 67.7,153.3 69.2,150.7 70.6,148.2 72.1,145.8 73.6,143.4 75.0,141.1 76.5,138.9 78.0,136.7 79.5,134.6 80.9,132.6 82.4,130.6 83.9,128.7 85.4,126.8 86.8,125.0 88.3,123.2 89.8,121.5 91.3,119.9 92.7,118.3 94.2,116.7 95.7,115.2 97.2,113.8 98.6,112.4 100.1,111.0 101.6,109.7 103.0,108.4 104.5,107.1 106.0,105.9 107.5,104.7 108.9,103.6 110.4,102.5 111.9,101.4 113.4,100.3 114.8,99.3 116.3,98.3 117.8,97.4 119.3,96.5 120.7,95.6 122.2,94.7 123.7,93.9 125.2,93.0 126.6,92.2 128.1,91.5 129.6,90.7 131.0,90.0 132.5,89.3 134.0,88.6 135.5,87.9 136.9,87.3 138.4,86.7 139.9,86.1 141.4,85.5 142.8,84.9 144.3,84.4 145.8,83.8 147.3,83.3 148.7,82.8 150.2,82.3 151.7,81.8 153.2,81.4 154.6,80.9 156.1,80.5 157.6,80.1 159.1,79.7 160.5,79.3 162.0,78.9 163.5,78.5 164.9,78.2 166.4,77.8 167.9,77.5 169.4,77.1 170.8,76.8 172.3,76.5 173.8,76.2 175.3,75.9 176.7,75.6 178.2,75.4 179.7,75.1 181.2,74.8 182.6,74.6 184.1,74.4 185.6,74.1 187.1,73.9 188.5,73.7 190.0,73.4 191.5,73.2 192.9,73.0 194.4,72.8 195.9,72.6 197.4,72.5 198.8,72.3 200.3,72.1 201.8,71.9 203.3,71.8 204.7,71.6 206.2,71.5 207.7,71.3 209.2,71.2 210.6,71.0 212.1,70.9 213.6,70.8 215.1,70.6 216.5,70.5 218.0,70.4 219.5,70.3 220.9,70.2 222.4,70.0 223.9,69.9 225.4,69.8 226.8,69.7 228.3,69.6 229.8,69.5 231.3,69.4 232.7,69.4 234.2,69.3 235.7,69.2 237.2,69.1 238.6,69.0 240.1,69.0 241.6,68.9 243.1,68.8 244.5,68.7 246.0,68.7 247.5,68.6 248.9,68.5 250.4,68.5 251.9,68.4 253.4,68.4 254.8,68.3 256.3,68.2 257.8,68.2 259.3,68.1 260.7,68.1 262.2,68.0 263.7,68.0 265.2,67.9 266.6,67.9 268.1,67.9 269.6,67.8 271.1,67.8 272.5,67.7 274.0,67.7 275.5,67.7 277.0,67.6 278.4,67.6 279.9,67.6 281.4,67.5 282.8,67.5 284.3,67.5 285.8,67.4 287.3,67.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"51.5\" cy=\"187.8\" r=\"4.2\" fill=\"#1e293b\"/><text x=\"61.5\" y=\"203.8\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 0, v = 0</text><text x=\"147.5\" y=\"136.8\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v = (g/k)(1 − e<tspan dy=\"-5\" font-size=\"9\">−kt</tspan>)</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: A gives \\(v(0)=\\dfrac{2g}{k}\\ne0\\). C and D are negative for \\(t>0\\), meaning the rock moves UP, but downwards is positive.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "given that downwards is taken to be the positive direction",
+              "note": "Down positive: \\(\\dfrac{dv}{dt}=g-kv\\). The answer must start at \\(0\\) and approach \\(\\dfrac{g}{k}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q14ei",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) is projected vertically upwards under gravity. The air resistance to the motion being \\(\\dfrac{mgv^{2}}{k^{2}}\\) when the speed is \\(v\\), where \\(k\\) is a constant. Let the acceleration due to gravity be \\(g\\). Show that during the upward motion of the particle: \\(v\\dfrac{dv}{dx}=-\\dfrac{g}{k^{2}}\\left(k^{2}+v^{2}\\right)\\).",
+          "difficulty": "medium",
+          "answer": "Taking upwards as positive, both gravity and the resistance act DOWNWARDS: \\(m\\ddot{x}=-mg-\\dfrac{mgv^{2}}{k^{2}}\\). Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\) and divide by \\(m\\): \\(v\\dfrac{dv}{dx}=-g-\\dfrac{gv^{2}}{k^{2}}=-\\dfrac{g}{k^{2}}\\left(k^{2}+v^{2}\\right)\\).",
+          "hint": "Draw the forces: going UP, both weight \\(mg\\) and air resistance oppose the motion (point down). Use Newton's second law with \\(\\ddot{x}=v\\dfrac{dv}{dx}\\).",
+          "steps": [
+            {
+              "explain": "Take UPWARDS as positive. The weight \\(mg\\) acts down and the air resistance \\(\\dfrac{mgv^{2}}{k^{2}}\\) also acts down (it opposes the upward motion). Newton's second law \\(m\\ddot{x}=\\text{net force}\\):",
+              "work": "\\(\\begin{aligned}m\\ddot{x}&=-mg-\\dfrac{mgv^{2}}{k^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(m\\) and take out \\(-g\\).",
+              "work": "\\(\\begin{aligned}\\ddot{x}&=-g\\left(1+\\dfrac{v^{2}}{k^{2}}\\right)=-\\dfrac{g}{k^{2}}\\left(k^{2}+v^{2}\\right)\\end{aligned}\\)"
+            },
+            {
+              "explain": "Since the acceleration is written in terms of position, \\(\\ddot{x}=\\dfrac{dv}{dt}=v\\dfrac{dv}{dx}\\) (chain rule, \\(\\dfrac{dv}{dt}=\\dfrac{dv}{dx}\\cdot\\dfrac{dx}{dt}\\)).",
+              "work": "\\(\\begin{aligned}v\\dfrac{dv}{dx}&=-\\dfrac{g}{k^{2}}\\left(k^{2}+v^{2}\\right)\\qquad\\blacksquare\\end{aligned}\\)"
+            },
+            {
+              "explain": "Sense check: the right side is NEGATIVE, so \\(v\\) decreases as the height \\(x\\) increases, as it must on the way up.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that during the upward motion of the particle",
+              "note": "Up positive: both forces are downward. Use \\(\\ddot{x}=v\\dfrac{dv}{dx}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q14eii",
+          "type": "review",
+          "stem": "A particle of mass \\(m\\) is projected vertically upwards under gravity. The air resistance to the motion being \\(\\dfrac{mgv^{2}}{k^{2}}\\) when the speed is \\(v\\), where \\(k\\) is a constant. Let the acceleration due to gravity be \\(g\\). Show that the greatest height reached, given the speed of the projection \\(u\\), is \\(\\dfrac{k^{2}}{2g}\\ln\\left(1+\\dfrac{u^{2}}{k^{2}}\\right)\\).",
+          "difficulty": "hard",
+          "answer": "From (i): \\(v\\dfrac{dv}{dx}=-\\dfrac{g}{k^{2}}\\left(k^{2}+v^{2}\\right)\\), so \\(\\dfrac{dx}{dv}=-\\dfrac{k^{2}}{g}\\cdot\\dfrac{v}{k^{2}+v^{2}}\\). At the greatest height \\(H\\), \\(v=0\\); at \\(x=0\\), \\(v=u\\). \\(H=-\\dfrac{k^{2}}{g}\\displaystyle\\int_{u}^{0}\\dfrac{v}{k^{2}+v^{2}}\\,dv=\\dfrac{k^{2}}{g}\\displaystyle\\int_{0}^{u}\\dfrac{v}{k^{2}+v^{2}}\\,dv=\\dfrac{k^{2}}{2g}\\left[\\ln\\left(k^{2}+v^{2}\\right)\\right]_{0}^{u}=\\dfrac{k^{2}}{2g}\\ln\\dfrac{k^{2}+u^{2}}{k^{2}}=\\dfrac{k^{2}}{2g}\\ln\\left(1+\\dfrac{u^{2}}{k^{2}}\\right)\\).",
+          "hint": "Use part (i) in the form \\(\\dfrac{dx}{dv}=\\dots\\), then integrate from \\(v=u\\) (at \\(x=0\\)) to \\(v=0\\) (at the top, \\(x=H\\)). Remember \\(\\int\\dfrac{v}{k^{2}+v^{2}}dv=\\dfrac{1}{2}\\ln(k^{2}+v^{2})\\).",
+          "steps": [
+            {
+              "explain": "Invert part (i) to get \\(\\dfrac{dx}{dv}\\).",
+              "work": "\\(\\begin{aligned}v\\dfrac{dv}{dx}&=-\\dfrac{g}{k^{2}}\\left(k^{2}+v^{2}\\right)\\\\ \\dfrac{dx}{dv}&=-\\dfrac{k^{2}}{g}\\cdot\\dfrac{v}{k^{2}+v^{2}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Limits: at the ground (\\(x=0\\)) the speed is \\(u\\); at the greatest height \\(x=H\\) the speed is \\(0\\). Integrate both sides.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int_{0}^{H}dx&=-\\dfrac{k^{2}}{g}\\displaystyle\\int_{u}^{0}\\dfrac{v}{k^{2}+v^{2}}\\,dv\\end{aligned}\\)"
+            },
+            {
+              "explain": "Swap the limits of the \\(v\\)-integral to remove the minus sign.",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{k^{2}}{g}\\displaystyle\\int_{0}^{u}\\dfrac{v}{k^{2}+v^{2}}\\,dv\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate: \\(\\dfrac{d}{dv}\\ln(k^{2}+v^{2})=\\dfrac{2v}{k^{2}+v^{2}}\\), so \\(\\displaystyle\\int\\dfrac{v}{k^{2}+v^{2}}dv=\\dfrac{1}{2}\\ln(k^{2}+v^{2})\\).",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{k^{2}}{2g}\\left[\\ln\\left(k^{2}+v^{2}\\right)\\right]_{0}^{u}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Substitute the limits and combine logarithms \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\).",
+              "work": "\\(\\begin{aligned}H&=\\dfrac{k^{2}}{2g}\\left[\\ln\\left(k^{2}+u^{2}\\right)-\\ln k^{2}\\right]\\\\ &=\\dfrac{k^{2}}{2g}\\ln\\left(\\dfrac{k^{2}+u^{2}}{k^{2}}\\right)\\\\ &=\\dfrac{k^{2}}{2g}\\ln\\left(1+\\dfrac{u^{2}}{k^{2}}\\right)\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that the greatest height reached, given the speed of the projection \\(u\\)",
+              "note": "\\(\\dfrac{dx}{dv}=-\\dfrac{k^{2}v}{g\\,(k^{2}+v^{2})}\\), integrate \\(v:u\\to0\\); \\(\\int\\dfrac{v\\,dv}{k^{2}+v^{2}}=\\dfrac{1}{2}\\ln(k^{2}+v^{2})\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
         }
       ]
     },
@@ -11018,6 +11382,299 @@
           "meta": {
             "source": "Newington College 2025 Trial Examination Mathematics Extension 2",
             "school": "Newington College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15ai",
+          "type": "review",
+          "stem": "A \\(2\\) kg particle is projected upwards at a speed of \\(400\\ \\text{ms}^{-1}\\) at an angle \\(30^{\\circ}\\) to the horizontal. It experiences air resistance opposite to the direction of its motion of \\(\\dfrac{2}{5}v\\) Newtons, where \\(v\\) is the velocity of the particle. Let the acceleration \\(g\\) due to gravity be \\(10\\ \\text{ms}^{-2}\\). Show that \\(\\ddot{x}=-\\dfrac{1}{5}\\dot{x}\\) and \\(\\ddot{y}=-10-\\dfrac{1}{5}\\dot{y}\\) where \\(x\\) is the horizontal displacement and \\(y\\) is the vertical displacement.",
+          "difficulty": "medium",
+          "answer": "Resistance \\(=\\dfrac{2}{5}v\\) acts opposite to the velocity, so its components are \\(-\\dfrac{2}{5}\\dot{x}\\) (horizontal) and \\(-\\dfrac{2}{5}\\dot{y}\\) (vertical). Horizontal: \\(2\\ddot{x}=-\\dfrac{2}{5}\\dot{x}\\Rightarrow\\ddot{x}=-\\dfrac{1}{5}\\dot{x}\\). Vertical (up positive): \\(2\\ddot{y}=-2(10)-\\dfrac{2}{5}\\dot{y}\\Rightarrow\\ddot{y}=-10-\\dfrac{1}{5}\\dot{y}\\).",
+          "hint": "Resolve the resistance \\(\\dfrac{2}{5}v\\) into horizontal and vertical components using the velocity components. Apply \\(F=ma\\) separately in each direction. Weight \\(mg\\) acts only vertically downwards.",
+          "steps": [
+            {
+              "explain": "The resistance \\(\\dfrac{2}{5}v\\) is opposite to the motion, so each component is proportional to the matching velocity component: horizontal \\(-\\dfrac{2}{5}\\dot{x}\\), vertical \\(-\\dfrac{2}{5}\\dot{y}\\).",
+              "work": ""
+            },
+            {
+              "explain": "Horizontal direction (only resistance acts), mass \\(2\\) kg.",
+              "work": "\\(\\begin{aligned}2\\ddot{x}&=-\\dfrac{2}{5}\\dot{x}\\\\ \\ddot{x}&=-\\dfrac{1}{5}\\dot{x}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Vertical direction, up positive: weight \\(mg=2\\times10=20\\) N downwards, and the resistance component \\(\\dfrac{2}{5}\\dot{y}\\) also opposes the upward velocity.",
+              "work": "\\(\\begin{aligned}2\\ddot{y}&=-2(10)-\\dfrac{2}{5}\\dot{y}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Divide by \\(2\\).",
+              "work": "\\(\\begin{aligned}\\ddot{y}&=-10-\\dfrac{1}{5}\\dot{y}\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\ddot{x}=-\\dfrac{1}{5}\\dot{x}\\) and \\(\\ddot{y}=-10-\\dfrac{1}{5}\\dot{y}\\)",
+              "note": "Resolve forces separately: horizontal only resistance; vertical weight AND resistance. Divide by \\(m=2\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15aii",
+          "type": "mc",
+          "stem": "A \\(2\\) kg particle is projected upwards at a speed of \\(400\\ \\text{ms}^{-1}\\) at an angle \\(30^{\\circ}\\) to the horizontal. It experiences air resistance opposite to the direction of its motion of \\(\\dfrac{2}{5}v\\) Newtons, where \\(v\\) is the velocity of the particle. Let the acceleration \\(g\\) due to gravity be \\(10\\ \\text{ms}^{-2}\\). Find the initial velocities in the horizontal and vertical directions.",
+          "difficulty": "easy",
+          "options": [
+            "\\(\\dot{x}_{0}=200\\sqrt{3}\\ \\text{ms}^{-1}\\) and \\(\\dot{y}_{0}=200\\ \\text{ms}^{-1}\\)",
+            "\\(\\dot{x}_{0}=200\\ \\text{ms}^{-1}\\) and \\(\\dot{y}_{0}=200\\sqrt{3}\\ \\text{ms}^{-1}\\)",
+            "\\(\\dot{x}_{0}=200\\sqrt{2}\\ \\text{ms}^{-1}\\) and \\(\\dot{y}_{0}=200\\sqrt{2}\\ \\text{ms}^{-1}\\)",
+            "\\(\\dot{x}_{0}=400\\ \\text{ms}^{-1}\\) and \\(\\dot{y}_{0}=200\\ \\text{ms}^{-1}\\)"
+          ],
+          "answer": 0,
+          "hint": "Resolve the initial velocity vector (\\(400\\), at \\(30^{\\circ}\\) ABOVE the horizontal) into components: horizontal \\(=400\\cos30^{\\circ}\\) (adjacent), vertical \\(=400\\sin30^{\\circ}\\) (opposite).",
+          "steps": [
+            {
+              "explain": "Draw the initial velocity as the hypotenuse (red, length \\(400\\)) of a right triangle with angle \\(30^{\\circ}\\) at the launch point. The horizontal component (green) is ADJACENT to \\(30^{\\circ}\\); the vertical component (orange) is OPPOSITE.",
+              "work": "\\(\\begin{aligned}\\dot{x}_{0}&=400\\cos30^{\\circ}\\\\ \\dot{y}_{0}&=400\\sin30^{\\circ}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 200\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"166.0\" x2=\"246.5\" y2=\"166.0\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"246.5\" y1=\"166.0\" x2=\"246.5\" y2=\"41.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"166.0\" x2=\"240.3\" y2=\"44.6\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"246.5,41.0 239.3,50.6 234.6,42.5\" fill=\"#dc2626\"/><path d=\"M86.0,166.0 A56,56 0 0 0 78.5,138.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"158.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"138.3\" y=\"188.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ẋ₀ = 400 cos 30° = 200√3</text><text x=\"256.5\" y=\"107.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ẏ₀ = 400 sin 30° = 200</text><text x=\"128.3\" y=\"89.5\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">400</text></svg>"
+              }
+            },
+            {
+              "explain": "Use \\(\\cos30^{\\circ}=\\dfrac{\\sqrt{3}}{2}\\) and \\(\\sin30^{\\circ}=\\dfrac{1}{2}\\).",
+              "work": "\\(\\begin{aligned}\\dot{x}_{0}&=400\\times\\dfrac{\\sqrt{3}}{2}=200\\sqrt{3}\\\\ \\dot{y}_{0}&=400\\times\\dfrac{1}{2}=200\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 200\" width=\"100%\" style=\"max-width:430px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"166.0\" x2=\"246.5\" y2=\"166.0\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"246.5\" y1=\"166.0\" x2=\"246.5\" y2=\"41.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"166.0\" x2=\"240.3\" y2=\"44.6\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"246.5,41.0 239.3,50.6 234.6,42.5\" fill=\"#dc2626\"/><path d=\"M86.0,166.0 A56,56 0 0 0 78.5,138.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"158.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"138.3\" y=\"188.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ẋ₀ = 400 cos 30° = 200√3</text><text x=\"256.5\" y=\"107.5\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ẏ₀ = 400 sin 30° = 200</text><text x=\"128.3\" y=\"89.5\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">400</text></svg>"
+              }
+            },
+            {
+              "explain": "Check: \\(\\left(200\\sqrt{3}\\right)^{2}+200^{2}=120000+40000=160000=400^{2}\\ \\checkmark\\).",
+              "work": ""
+            },
+            {
+              "explain": "Why not the others: B swaps sin and cos. C uses \\(45^{\\circ}\\). D takes the horizontal component to be the full speed \\(400\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the initial velocities in the horizontal and vertical directions",
+              "note": "Horizontal \\(=v\\cos\\theta\\) (adjacent), vertical \\(=v\\sin\\theta\\) (opposite)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15aiii",
+          "type": "review",
+          "stem": "A \\(2\\) kg particle is projected upwards at a speed of \\(400\\ \\text{ms}^{-1}\\) at an angle \\(30^{\\circ}\\) to the horizontal. It experiences air resistance opposite to the direction of its motion of \\(\\dfrac{2}{5}v\\) Newtons, where \\(v\\) is the velocity of the particle. Let the acceleration \\(g\\) due to gravity be \\(10\\ \\text{ms}^{-2}\\). Show that \\(\\dot{x}=200\\sqrt{3}e^{-\\dfrac{t}{5}}\\) and \\(x=1000\\sqrt{3}\\left(1-e^{-\\dfrac{t}{5}}\\right)\\).",
+          "difficulty": "medium",
+          "answer": "\\(\\dfrac{d\\dot{x}}{dt}=-\\dfrac{1}{5}\\dot{x}\\Rightarrow\\displaystyle\\int\\dfrac{d\\dot{x}}{\\dot{x}}=-\\dfrac{1}{5}\\int dt\\Rightarrow\\ln\\dot{x}=-\\dfrac{t}{5}+C\\Rightarrow\\dot{x}=Ae^{-\\dfrac{t}{5}}\\). At \\(t=0\\), \\(\\dot{x}=200\\sqrt{3}\\Rightarrow A=200\\sqrt{3}\\). So \\(\\dot{x}=200\\sqrt{3}e^{-\\dfrac{t}{5}}\\). Integrate: \\(x=-1000\\sqrt{3}e^{-\\dfrac{t}{5}}+D\\); \\(x(0)=0\\Rightarrow D=1000\\sqrt{3}\\). So \\(x=1000\\sqrt{3}\\left(1-e^{-\\dfrac{t}{5}}\\right)\\).",
+          "hint": "Part (i) gives \\(\\dfrac{d\\dot{x}}{dt}=-\\dfrac{1}{5}\\dot{x}\\). Separate variables (or recognise exponential decay), use \\(\\dot{x}(0)=200\\sqrt{3}\\) from (ii), then integrate once more with \\(x(0)=0\\).",
+          "steps": [
+            {
+              "explain": "From part (i), \\(\\ddot{x}=\\dfrac{d\\dot{x}}{dt}=-\\dfrac{1}{5}\\dot{x}\\). Separate the variables and integrate.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{1}{\\dot{x}}\\,d\\dot{x}&=-\\dfrac{1}{5}\\displaystyle\\int dt\\\\ \\ln\\dot{x}&=-\\dfrac{t}{5}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Exponentiate: \\(\\dot{x}=Ae^{-\\dfrac{t}{5}}\\) with \\(A=e^{C}\\). Use the initial condition \\(\\dot{x}(0)=200\\sqrt{3}\\) (from part (ii)).",
+              "work": "\\(\\begin{aligned}\\dot{x}(0)&=\\mathit{A}=200\\sqrt{3}\\\\ \\dot{x}&=200\\sqrt{3}\\,e^{-\\dfrac{t}{5}}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate again with respect to \\(t\\): \\(\\displaystyle\\int e^{-\\dfrac{t}{5}}dt=-5e^{-\\dfrac{t}{5}}\\).",
+              "work": "\\(\\begin{aligned}x&=200\\sqrt{3}\\times(-5)e^{-\\dfrac{t}{5}}+D=-1000\\sqrt{3}\\,e^{-\\dfrac{t}{5}}+D\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition: the particle starts at the origin, \\(x(0)=0\\).",
+              "work": "\\(\\begin{aligned}0&=-1000\\sqrt{3}+D\\ \\Rightarrow\\ D=1000\\sqrt{3}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Factor to match the required form.",
+              "work": "\\(\\begin{aligned}x&=1000\\sqrt{3}\\left(1-e^{-\\dfrac{t}{5}}\\right)\\qquad\\blacksquare\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\dot{x}=200\\sqrt{3}e^{-\\dfrac{t}{5}}\\)",
+              "note": "Solve \\(\\dot{x}'=-\\dfrac{1}{5}\\dot{x}\\) with \\(\\dot{x}(0)=200\\sqrt{3}\\); integrate with \\(x(0)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15aiv",
+          "type": "mc",
+          "stem": "A \\(2\\) kg particle is projected upwards at a speed of \\(400\\ \\text{ms}^{-1}\\) at an angle \\(30^{\\circ}\\) to the horizontal. It experiences air resistance opposite to the direction of its motion of \\(\\dfrac{2}{5}v\\) Newtons, where \\(v\\) is the velocity of the particle. Let the acceleration \\(g\\) due to gravity be \\(10\\ \\text{ms}^{-2}\\). Determine the maximum possible horizontal range of the projectile in theory (the range it can never reach).",
+          "difficulty": "easy",
+          "options": [
+            "\\(1000\\sqrt{3}\\) m",
+            "\\(200\\sqrt{3}\\) m",
+            "\\(5000\\sqrt{3}\\) m",
+            "\\(1000\\) m"
+          ],
+          "answer": 0,
+          "hint": "The horizontal position is \\(x=1000\\sqrt{3}\\left(1-e^{-\\dfrac{t}{5}}\\right)\\) (part iii). Ask what happens to \\(x\\) as \\(t\\to\\infty\\): the exponential term dies away, so \\(x\\) approaches (but never reaches) a limit.",
+          "steps": [
+            {
+              "explain": "Use \\(x=1000\\sqrt{3}\\left(1-e^{-\\dfrac{t}{5}}\\right)\\). As \\(t\\) gets very large, \\(e^{-\\dfrac{t}{5}}\\to0\\).",
+              "work": "\\(\\begin{aligned}e^{-\\dfrac{t}{5}}&\\to0\\quad(t\\to\\infty)\\end{aligned}\\)"
+            },
+            {
+              "explain": "So \\(x\\) approaches the horizontal asymptote (red dashed line) and never reaches it.",
+              "work": "\\(\\begin{aligned}x&\\to1000\\sqrt{3}\\approx1732\\text{ m}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"178.2\" x2=\"309.8\" y2=\"178.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,178.2 307.6,180.9 307.6,175.4\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"191.0\" x2=\"44.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,16.0 46.7,22.4 41.3,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"193.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x (m)</text><text x=\"54.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y (m)</text><line x1=\"106.4\" y1=\"175.2\" x2=\"106.4\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.4\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">500</text><line x1=\"168.8\" y1=\"175.2\" x2=\"168.8\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.8\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text><line x1=\"231.1\" y1=\"175.2\" x2=\"231.1\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"231.1\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1500</text><line x1=\"41.0\" y1=\"135.3\" x2=\"47.0\" y2=\"135.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"139.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><line x1=\"41.0\" y1=\"92.5\" x2=\"47.0\" y2=\"92.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"96.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">400</text><line x1=\"41.0\" y1=\"49.7\" x2=\"47.0\" y2=\"49.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"53.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">600</text><polyline points=\"44.0,178.2 47.5,174.6 51.0,171.2 54.5,167.8 57.9,164.5 61.2,161.3 64.5,158.1 67.7,155.0 70.9,152.0 74.0,149.0 77.0,146.1 80.0,143.3 83.0,140.5 85.9,137.8 88.8,135.1 91.6,132.5 94.4,129.9 97.1,127.5 99.8,125.0 102.4,122.6 105.0,120.3 107.6,118.0 110.1,115.8 112.6,113.7 115.0,111.5 117.4,109.5 119.7,107.4 122.0,105.5 124.3,103.5 126.6,101.7 128.8,99.8 130.9,98.0 133.0,96.3 135.1,94.6 137.2,92.9 139.2,91.3 141.2,89.7 143.2,88.2 145.1,86.7 147.0,85.3 148.8,83.8 150.7,82.5 152.5,81.1 154.2,79.8 156.0,78.5 157.7,77.3 159.4,76.1 161.0,74.9 162.7,73.8 164.3,72.7 165.9,71.7 167.4,70.6 168.9,69.6 170.4,68.6 171.9,67.7 173.4,66.8 174.8,65.9 176.2,65.1 177.6,64.2 178.9,63.5 180.3,62.7 181.6,61.9 182.9,61.2 184.1,60.6 185.4,59.9 186.6,59.3 187.8,58.6 189.0,58.1 190.2,57.5 191.3,57.0 192.5,56.5 193.6,56.0 194.7,55.5 195.8,55.1 196.8,54.6 197.9,54.2 198.9,53.8 199.9,53.5 200.9,53.1 201.9,52.8 202.8,52.5 203.8,52.3 204.7,52.0 205.6,51.8 206.5,51.5 207.4,51.3 208.2,51.1 209.1,51.0 209.9,50.8 210.8,50.7 211.6,50.6 212.4,50.5 213.2,50.4 213.9,50.3 214.7,50.3 215.4,50.2 216.2,50.2 216.9,50.2 217.6,50.2 218.3,50.2 219.0,50.3 219.7,50.3 220.3,50.4 221.0,50.5 221.6,50.5 222.3,50.7 222.9,50.8 223.5,50.9 224.1,51.0 224.7,51.2 225.3,51.4 225.9,51.5 226.4,51.7 227.0,51.9 227.5,52.2 228.1,52.4 228.6,52.6 229.1,52.9 229.6,53.1 230.1,53.4 230.6,53.7 231.1,53.9 231.6,54.2 232.0,54.6 232.5,54.9 233.0,55.2 233.4,55.5 233.8,55.9 234.3,56.2 234.7,56.6 235.1,57.0 235.5,57.3 235.9,57.7 236.3,58.1 236.7,58.5 237.1,58.9 237.5,59.4 237.9,59.8 238.2,60.2 238.6,60.7 238.9,61.1 239.3,61.6 239.6,62.0 240.0,62.5 240.3,63.0 240.6,63.5 240.9,64.0 241.3,64.5 241.6,65.0 241.9,65.5 242.2,66.0 242.5,66.5 242.8,67.0 243.0,67.6 243.3,68.1 243.6,68.7 243.9,69.2 244.1,69.8 244.4,70.3 244.7,70.9 244.9,71.5 245.2,72.1 245.4,72.6 245.7,73.2 245.9,73.8 246.1,74.4 246.4,75.0 246.6,75.6 246.8,76.3 247.0,76.9 247.2,77.5 247.4,78.1 247.7,78.8 247.9,79.4 248.1,80.0 248.3,80.7 248.5,81.3 248.6,82.0 248.8,82.6 249.0,83.3 249.2,83.9 249.4,84.6 249.6,85.3 249.7,86.0 249.9,86.6 250.1,87.3 250.2,88.0 250.4,88.7 250.6,89.4 250.7,90.1 250.9,90.8 251.0,91.5 251.2,92.2 251.3,92.9 251.5,93.6 251.6,94.3 251.7,95.0 251.9,95.7 252.0,96.5 252.1,97.2 252.3,97.9 252.4,98.6 252.5,99.4 252.7,100.1 252.8,100.8 252.9,101.6 253.0,102.3 253.1,103.1 253.2,103.8 253.4,104.6 253.5,105.3 253.6,106.1 253.7,106.8 253.8,107.6 253.9,108.3 254.0,109.1 254.1,109.9 254.2,110.6 254.3,111.4 254.4,112.2 254.5,112.9 254.6,113.7 254.7,114.5 254.8,115.3 254.8,116.1 254.9,116.8 255.0,117.6 255.1,118.4 255.2,119.2 255.3,120.0 255.3,120.8 255.4,121.6 255.5,122.4 255.6,123.1 255.6,123.9 255.7,124.7 255.8,125.5 255.9,126.3 255.9,127.1 256.0,127.9 256.1,128.8 256.1,129.6 256.2,130.4 256.3,131.2 256.3,132.0 256.4,132.8 256.5,133.6 256.5,134.4 256.6,135.2 256.6,136.1 256.7,136.9 256.7,137.7 256.8,138.5 256.8,139.3 256.9,140.2 257.0,141.0 257.0,141.8 257.1,142.6 257.1,143.5 257.2,144.3 257.2,145.1 257.3,145.9 257.3,146.8 257.3,147.6 257.4,148.4 257.4,149.3 257.5,150.1 257.5,150.9 257.6,151.8 257.6,152.6 257.6,153.5 257.7,154.3 257.7,155.1 257.8,156.0 257.8,156.8 257.8,157.7 257.9,158.5 257.9,159.3 258.0,160.2 258.0,161.0 258.0,161.9 258.1,162.7 258.1,163.6 258.1,164.4 258.2,165.3 258.2,166.1 258.2,167.0 258.2,167.8 258.3,168.7 258.3,169.5 258.3,170.4 258.4,171.2 258.4,172.1 258.4,172.9 258.4,173.8 258.5,174.6 258.5,175.5 258.5,176.4 258.6,177.2 258.6,178.1 258.6,178.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"260.1\" y1=\"186.7\" x2=\"260.1\" y2=\"28.3\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><text x=\"254.1\" y=\"35.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x → 1000√3 ≈ 1732</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B is the initial horizontal speed \\(200\\sqrt{3}\\) (a speed, not a distance). C multiplies by \\(5\\) once too often. D has no \\(\\sqrt{3}\\) (forgets \\(\\cos30^{\\circ}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "the maximum possible horizontal range of the projectile in theory",
+              "note": "Limit as \\(t\\to\\infty\\): \\(e^{-\\dfrac{t}{5}}\\to0\\), so \\(x\\to1000\\sqrt{3}\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15av",
+          "type": "review",
+          "stem": "A \\(2\\) kg particle is projected upwards at a speed of \\(400\\ \\text{ms}^{-1}\\) at an angle \\(30^{\\circ}\\) to the horizontal. It experiences air resistance opposite to the direction of its motion of \\(\\dfrac{2}{5}v\\) Newtons, where \\(v\\) is the velocity of the particle. Let the acceleration \\(g\\) due to gravity be \\(10\\ \\text{ms}^{-2}\\). Show that \\(\\dot{y}=250e^{-\\dfrac{t}{5}}-50\\) and \\(y=1250e^{-\\dfrac{t}{5}}-50t+1250\\).",
+          "difficulty": "hard",
+          "answer": "From (i): \\(\\dfrac{d\\dot{y}}{dt}=-10-\\dfrac{1}{5}\\dot{y}=-\\dfrac{1}{5}(\\dot{y}+50)\\). Separate: \\(\\displaystyle\\int\\dfrac{d\\dot{y}}{\\dot{y}+50}=-\\dfrac{1}{5}\\int dt\\Rightarrow\\ln(\\dot{y}+50)=-\\dfrac{t}{5}+C\\Rightarrow\\dot{y}+50=Ae^{-\\dfrac{t}{5}}\\). At \\(t=0\\): \\(200+50=A=250\\), so \\(\\dot{y}=250e^{-\\dfrac{t}{5}}-50\\). Integrate: \\(y=-1250e^{-\\dfrac{t}{5}}-50t+D\\); \\(y(0)=0\\Rightarrow D=1250\\). So \\(y=-1250e^{-\\dfrac{t}{5}}-50t+1250=1250\\left(1-e^{-\\dfrac{t}{5}}\\right)-50t\\). (Note: with \\(y(0)=0\\) the exponential term must carry a MINUS sign, \\(-1250e^{-\\dfrac{t}{5}}\\); the printed expression leaves out that sign. Part (vi) uses the correct form.)",
+          "hint": "Write \\(\\ddot{y}=-10-\\dfrac{1}{5}\\dot{y}=-\\dfrac{1}{5}\\left(\\dot{y}+50\\right)\\) so the variables separate. Use \\(\\dot{y}(0)=200\\) from (ii). Integrate again with \\(y(0)=0\\) (starts at the ground).",
+          "steps": [
+            {
+              "explain": "Factor part (i): \\(\\ddot{y}=-10-\\dfrac{1}{5}\\dot{y}=-\\dfrac{1}{5}\\left(\\dot{y}+50\\right)\\). Separate variables and integrate.",
+              "work": "\\(\\begin{aligned}\\displaystyle\\int\\dfrac{d\\dot{y}}{\\dot{y}+50}&=-\\dfrac{1}{5}\\displaystyle\\int dt\\\\ \\ln\\left(\\dot{y}+50\\right)&=-\\dfrac{t}{5}+C\\end{aligned}\\)"
+            },
+            {
+              "explain": "Exponentiate and use \\(\\dot{y}(0)=200\\) (part ii): \\(200+50=A\\).",
+              "work": "\\(\\begin{aligned}\\dot{y}+50&=Ae^{-\\dfrac{t}{5}},\\quad \\mathit{A}=250\\\\ \\dot{y}&=250e^{-\\dfrac{t}{5}}-50\\end{aligned}\\)"
+            },
+            {
+              "explain": "Integrate again: \\(\\displaystyle\\int250e^{-\\dfrac{t}{5}}dt=250\\times(-5)e^{-\\dfrac{t}{5}}=-1250e^{-\\dfrac{t}{5}}\\).",
+              "work": "\\(\\begin{aligned}y&=-1250e^{-\\dfrac{t}{5}}-50t+D\\end{aligned}\\)"
+            },
+            {
+              "explain": "Initial condition: the particle starts from the ground, \\(y(0)=0\\).",
+              "work": "\\(\\begin{aligned}0&=-1250-0+D\\ \\Rightarrow\\ D=1250\\end{aligned}\\)"
+            },
+            {
+              "explain": "Result (the \\(1250e^{-\\dfrac{t}{5}}\\) term must be NEGATIVE so that \\(y(0)=0\\); the printed expression drops that minus sign).",
+              "work": "\\(\\begin{aligned}y&=-1250e^{-\\dfrac{t}{5}}-50t+1250=1250\\left(1-e^{-\\dfrac{t}{5}}\\right)-50t\\end{aligned}\\)"
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Show that \\(\\dot{y}=250e^{-\\dfrac{t}{5}}-50\\)",
+              "note": "\\(\\ddot{y}=-\\dfrac{1}{5}(\\dot{y}+50)\\); \\(\\dot{y}(0)=200\\Rightarrow A=250\\). Then integrate with \\(y(0)=0\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
+            "grade": "12",
+            "origin": "teacher"
+          }
+        },
+        {
+          "id": "pymble2022-ext2-q15avi",
+          "type": "mc",
+          "stem": "A \\(2\\) kg particle is projected upwards at a speed of \\(400\\ \\text{ms}^{-1}\\) at an angle \\(30^{\\circ}\\) to the horizontal. It experiences air resistance opposite to the direction of its motion of \\(\\dfrac{2}{5}v\\) Newtons, where \\(v\\) is the velocity of the particle. Let the acceleration \\(g\\) due to gravity be \\(10\\ \\text{ms}^{-2}\\). Find the maximum height of the projectile, correct to the nearest metre.",
+          "difficulty": "hard",
+          "options": [
+            "\\(598\\) m",
+            "\\(402\\) m",
+            "\\(750\\) m",
+            "\\(1098\\) m"
+          ],
+          "answer": 0,
+          "hint": "The maximum height occurs when the VERTICAL velocity is zero: solve \\(\\dot{y}=0\\) for \\(t\\), then substitute that \\(t\\) into \\(y=1250\\left(1-e^{-\\dfrac{t}{5}}\\right)-50t\\) (that is \\(y=-1250e^{-\\dfrac{t}{5}}-50t+1250\\)).",
+          "steps": [
+            {
+              "explain": "At the top the particle is momentarily not rising: \\(\\dot{y}=0\\).",
+              "work": "\\(\\begin{aligned}250e^{-\\dfrac{t}{5}}-50&=0\\\\ e^{-\\dfrac{t}{5}}&=\\dfrac{1}{5}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Take natural logs: \\(-\\dfrac{t}{5}=\\ln\\dfrac{1}{5}=-\\ln5\\), so \\(t=5\\ln5\\approx8.05\\) s.",
+              "work": "\\(\\begin{aligned}t&=5\\ln5\\approx8.05\\text{ s}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"178.2\" x2=\"309.8\" y2=\"178.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,178.2 307.6,180.9 307.6,175.4\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"191.0\" x2=\"44.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,16.0 46.7,22.4 41.3,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"193.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x (m)</text><text x=\"54.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y (m)</text><line x1=\"106.4\" y1=\"175.2\" x2=\"106.4\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.4\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">500</text><line x1=\"168.8\" y1=\"175.2\" x2=\"168.8\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.8\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text><line x1=\"231.1\" y1=\"175.2\" x2=\"231.1\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"231.1\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1500</text><line x1=\"41.0\" y1=\"135.3\" x2=\"47.0\" y2=\"135.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"139.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><line x1=\"41.0\" y1=\"92.5\" x2=\"47.0\" y2=\"92.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"96.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">400</text><line x1=\"41.0\" y1=\"49.7\" x2=\"47.0\" y2=\"49.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"53.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">600</text><polyline points=\"44.0,178.2 47.5,174.6 51.0,171.2 54.5,167.8 57.9,164.5 61.2,161.3 64.5,158.1 67.7,155.0 70.9,152.0 74.0,149.0 77.0,146.1 80.0,143.3 83.0,140.5 85.9,137.8 88.8,135.1 91.6,132.5 94.4,129.9 97.1,127.5 99.8,125.0 102.4,122.6 105.0,120.3 107.6,118.0 110.1,115.8 112.6,113.7 115.0,111.5 117.4,109.5 119.7,107.4 122.0,105.5 124.3,103.5 126.6,101.7 128.8,99.8 130.9,98.0 133.0,96.3 135.1,94.6 137.2,92.9 139.2,91.3 141.2,89.7 143.2,88.2 145.1,86.7 147.0,85.3 148.8,83.8 150.7,82.5 152.5,81.1 154.2,79.8 156.0,78.5 157.7,77.3 159.4,76.1 161.0,74.9 162.7,73.8 164.3,72.7 165.9,71.7 167.4,70.6 168.9,69.6 170.4,68.6 171.9,67.7 173.4,66.8 174.8,65.9 176.2,65.1 177.6,64.2 178.9,63.5 180.3,62.7 181.6,61.9 182.9,61.2 184.1,60.6 185.4,59.9 186.6,59.3 187.8,58.6 189.0,58.1 190.2,57.5 191.3,57.0 192.5,56.5 193.6,56.0 194.7,55.5 195.8,55.1 196.8,54.6 197.9,54.2 198.9,53.8 199.9,53.5 200.9,53.1 201.9,52.8 202.8,52.5 203.8,52.3 204.7,52.0 205.6,51.8 206.5,51.5 207.4,51.3 208.2,51.1 209.1,51.0 209.9,50.8 210.8,50.7 211.6,50.6 212.4,50.5 213.2,50.4 213.9,50.3 214.7,50.3 215.4,50.2 216.2,50.2 216.9,50.2 217.6,50.2 218.3,50.2 219.0,50.3 219.7,50.3 220.3,50.4 221.0,50.5 221.6,50.5 222.3,50.7 222.9,50.8 223.5,50.9 224.1,51.0 224.7,51.2 225.3,51.4 225.9,51.5 226.4,51.7 227.0,51.9 227.5,52.2 228.1,52.4 228.6,52.6 229.1,52.9 229.6,53.1 230.1,53.4 230.6,53.7 231.1,53.9 231.6,54.2 232.0,54.6 232.5,54.9 233.0,55.2 233.4,55.5 233.8,55.9 234.3,56.2 234.7,56.6 235.1,57.0 235.5,57.3 235.9,57.7 236.3,58.1 236.7,58.5 237.1,58.9 237.5,59.4 237.9,59.8 238.2,60.2 238.6,60.7 238.9,61.1 239.3,61.6 239.6,62.0 240.0,62.5 240.3,63.0 240.6,63.5 240.9,64.0 241.3,64.5 241.6,65.0 241.9,65.5 242.2,66.0 242.5,66.5 242.8,67.0 243.0,67.6 243.3,68.1 243.6,68.7 243.9,69.2 244.1,69.8 244.4,70.3 244.7,70.9 244.9,71.5 245.2,72.1 245.4,72.6 245.7,73.2 245.9,73.8 246.1,74.4 246.4,75.0 246.6,75.6 246.8,76.3 247.0,76.9 247.2,77.5 247.4,78.1 247.7,78.8 247.9,79.4 248.1,80.0 248.3,80.7 248.5,81.3 248.6,82.0 248.8,82.6 249.0,83.3 249.2,83.9 249.4,84.6 249.6,85.3 249.7,86.0 249.9,86.6 250.1,87.3 250.2,88.0 250.4,88.7 250.6,89.4 250.7,90.1 250.9,90.8 251.0,91.5 251.2,92.2 251.3,92.9 251.5,93.6 251.6,94.3 251.7,95.0 251.9,95.7 252.0,96.5 252.1,97.2 252.3,97.9 252.4,98.6 252.5,99.4 252.7,100.1 252.8,100.8 252.9,101.6 253.0,102.3 253.1,103.1 253.2,103.8 253.4,104.6 253.5,105.3 253.6,106.1 253.7,106.8 253.8,107.6 253.9,108.3 254.0,109.1 254.1,109.9 254.2,110.6 254.3,111.4 254.4,112.2 254.5,112.9 254.6,113.7 254.7,114.5 254.8,115.3 254.8,116.1 254.9,116.8 255.0,117.6 255.1,118.4 255.2,119.2 255.3,120.0 255.3,120.8 255.4,121.6 255.5,122.4 255.6,123.1 255.6,123.9 255.7,124.7 255.8,125.5 255.9,126.3 255.9,127.1 256.0,127.9 256.1,128.8 256.1,129.6 256.2,130.4 256.3,131.2 256.3,132.0 256.4,132.8 256.5,133.6 256.5,134.4 256.6,135.2 256.6,136.1 256.7,136.9 256.7,137.7 256.8,138.5 256.8,139.3 256.9,140.2 257.0,141.0 257.0,141.8 257.1,142.6 257.1,143.5 257.2,144.3 257.2,145.1 257.3,145.9 257.3,146.8 257.3,147.6 257.4,148.4 257.4,149.3 257.5,150.1 257.5,150.9 257.6,151.8 257.6,152.6 257.6,153.5 257.7,154.3 257.7,155.1 257.8,156.0 257.8,156.8 257.8,157.7 257.9,158.5 257.9,159.3 258.0,160.2 258.0,161.0 258.0,161.9 258.1,162.7 258.1,163.6 258.1,164.4 258.2,165.3 258.2,166.1 258.2,167.0 258.2,167.8 258.3,168.7 258.3,169.5 258.3,170.4 258.4,171.2 258.4,172.1 258.4,172.9 258.4,173.8 258.5,174.6 258.5,175.5 258.5,176.4 258.6,177.2 258.6,178.1 258.6,178.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"216.9\" y1=\"178.2\" x2=\"216.9\" y2=\"50.2\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"50.2\" x2=\"216.9\" y2=\"50.2\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"216.9\" cy=\"50.2\" r=\"6\" fill=\"#047857\"/><text x=\"206.9\" y=\"41.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max height ≈ 598 m</text><text x=\"216.9\" y=\"209.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 5 ln 5 ≈ 8.05 s</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into \\(y=-1250e^{-\\dfrac{t}{5}}-50t+1250\\) with \\(e^{-\\dfrac{t}{5}}=\\dfrac{1}{5}\\).",
+              "work": "\\(\\begin{aligned}y&=-1250\\left(\\dfrac{1}{5}\\right)-50(5\\ln5)+1250\\\\ &=-250-250\\ln5+1250\\\\ &=1000-250\\ln5\\end{aligned}\\)"
+            },
+            {
+              "explain": "Evaluate: \\(\\ln5\\approx1.6094\\), so \\(250\\ln5\\approx402.36\\).",
+              "work": "\\(\\begin{aligned}y&\\approx1000-402.36=597.6\\approx598\\text{ m}\\end{aligned}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 215\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"34.0\" y1=\"178.2\" x2=\"309.8\" y2=\"178.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"314.0,178.2 307.6,180.9 307.6,175.4\" fill=\"#1e293b\"/><line x1=\"44.0\" y1=\"191.0\" x2=\"44.0\" y2=\"20.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44.0,16.0 46.7,22.4 41.3,22.4\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"193.2\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x (m)</text><text x=\"54.0\" y=\"18.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y (m)</text><line x1=\"106.4\" y1=\"175.2\" x2=\"106.4\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"106.4\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">500</text><line x1=\"168.8\" y1=\"175.2\" x2=\"168.8\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"168.8\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1000</text><line x1=\"231.1\" y1=\"175.2\" x2=\"231.1\" y2=\"181.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"231.1\" y=\"194.2\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1500</text><line x1=\"41.0\" y1=\"135.3\" x2=\"47.0\" y2=\"135.3\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"139.3\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">200</text><line x1=\"41.0\" y1=\"92.5\" x2=\"47.0\" y2=\"92.5\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"96.5\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">400</text><line x1=\"41.0\" y1=\"49.7\" x2=\"47.0\" y2=\"49.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"36.0\" y=\"53.7\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">600</text><polyline points=\"44.0,178.2 47.5,174.6 51.0,171.2 54.5,167.8 57.9,164.5 61.2,161.3 64.5,158.1 67.7,155.0 70.9,152.0 74.0,149.0 77.0,146.1 80.0,143.3 83.0,140.5 85.9,137.8 88.8,135.1 91.6,132.5 94.4,129.9 97.1,127.5 99.8,125.0 102.4,122.6 105.0,120.3 107.6,118.0 110.1,115.8 112.6,113.7 115.0,111.5 117.4,109.5 119.7,107.4 122.0,105.5 124.3,103.5 126.6,101.7 128.8,99.8 130.9,98.0 133.0,96.3 135.1,94.6 137.2,92.9 139.2,91.3 141.2,89.7 143.2,88.2 145.1,86.7 147.0,85.3 148.8,83.8 150.7,82.5 152.5,81.1 154.2,79.8 156.0,78.5 157.7,77.3 159.4,76.1 161.0,74.9 162.7,73.8 164.3,72.7 165.9,71.7 167.4,70.6 168.9,69.6 170.4,68.6 171.9,67.7 173.4,66.8 174.8,65.9 176.2,65.1 177.6,64.2 178.9,63.5 180.3,62.7 181.6,61.9 182.9,61.2 184.1,60.6 185.4,59.9 186.6,59.3 187.8,58.6 189.0,58.1 190.2,57.5 191.3,57.0 192.5,56.5 193.6,56.0 194.7,55.5 195.8,55.1 196.8,54.6 197.9,54.2 198.9,53.8 199.9,53.5 200.9,53.1 201.9,52.8 202.8,52.5 203.8,52.3 204.7,52.0 205.6,51.8 206.5,51.5 207.4,51.3 208.2,51.1 209.1,51.0 209.9,50.8 210.8,50.7 211.6,50.6 212.4,50.5 213.2,50.4 213.9,50.3 214.7,50.3 215.4,50.2 216.2,50.2 216.9,50.2 217.6,50.2 218.3,50.2 219.0,50.3 219.7,50.3 220.3,50.4 221.0,50.5 221.6,50.5 222.3,50.7 222.9,50.8 223.5,50.9 224.1,51.0 224.7,51.2 225.3,51.4 225.9,51.5 226.4,51.7 227.0,51.9 227.5,52.2 228.1,52.4 228.6,52.6 229.1,52.9 229.6,53.1 230.1,53.4 230.6,53.7 231.1,53.9 231.6,54.2 232.0,54.6 232.5,54.9 233.0,55.2 233.4,55.5 233.8,55.9 234.3,56.2 234.7,56.6 235.1,57.0 235.5,57.3 235.9,57.7 236.3,58.1 236.7,58.5 237.1,58.9 237.5,59.4 237.9,59.8 238.2,60.2 238.6,60.7 238.9,61.1 239.3,61.6 239.6,62.0 240.0,62.5 240.3,63.0 240.6,63.5 240.9,64.0 241.3,64.5 241.6,65.0 241.9,65.5 242.2,66.0 242.5,66.5 242.8,67.0 243.0,67.6 243.3,68.1 243.6,68.7 243.9,69.2 244.1,69.8 244.4,70.3 244.7,70.9 244.9,71.5 245.2,72.1 245.4,72.6 245.7,73.2 245.9,73.8 246.1,74.4 246.4,75.0 246.6,75.6 246.8,76.3 247.0,76.9 247.2,77.5 247.4,78.1 247.7,78.8 247.9,79.4 248.1,80.0 248.3,80.7 248.5,81.3 248.6,82.0 248.8,82.6 249.0,83.3 249.2,83.9 249.4,84.6 249.6,85.3 249.7,86.0 249.9,86.6 250.1,87.3 250.2,88.0 250.4,88.7 250.6,89.4 250.7,90.1 250.9,90.8 251.0,91.5 251.2,92.2 251.3,92.9 251.5,93.6 251.6,94.3 251.7,95.0 251.9,95.7 252.0,96.5 252.1,97.2 252.3,97.9 252.4,98.6 252.5,99.4 252.7,100.1 252.8,100.8 252.9,101.6 253.0,102.3 253.1,103.1 253.2,103.8 253.4,104.6 253.5,105.3 253.6,106.1 253.7,106.8 253.8,107.6 253.9,108.3 254.0,109.1 254.1,109.9 254.2,110.6 254.3,111.4 254.4,112.2 254.5,112.9 254.6,113.7 254.7,114.5 254.8,115.3 254.8,116.1 254.9,116.8 255.0,117.6 255.1,118.4 255.2,119.2 255.3,120.0 255.3,120.8 255.4,121.6 255.5,122.4 255.6,123.1 255.6,123.9 255.7,124.7 255.8,125.5 255.9,126.3 255.9,127.1 256.0,127.9 256.1,128.8 256.1,129.6 256.2,130.4 256.3,131.2 256.3,132.0 256.4,132.8 256.5,133.6 256.5,134.4 256.6,135.2 256.6,136.1 256.7,136.9 256.7,137.7 256.8,138.5 256.8,139.3 256.9,140.2 257.0,141.0 257.0,141.8 257.1,142.6 257.1,143.5 257.2,144.3 257.2,145.1 257.3,145.9 257.3,146.8 257.3,147.6 257.4,148.4 257.4,149.3 257.5,150.1 257.5,150.9 257.6,151.8 257.6,152.6 257.6,153.5 257.7,154.3 257.7,155.1 257.8,156.0 257.8,156.8 257.8,157.7 257.9,158.5 257.9,159.3 258.0,160.2 258.0,161.0 258.0,161.9 258.1,162.7 258.1,163.6 258.1,164.4 258.2,165.3 258.2,166.1 258.2,167.0 258.2,167.8 258.3,168.7 258.3,169.5 258.3,170.4 258.4,171.2 258.4,172.1 258.4,172.9 258.4,173.8 258.5,174.6 258.5,175.5 258.5,176.4 258.6,177.2 258.6,178.1 258.6,178.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"216.9\" y1=\"178.2\" x2=\"216.9\" y2=\"50.2\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"50.2\" x2=\"216.9\" y2=\"50.2\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"/><circle cx=\"216.9\" cy=\"50.2\" r=\"6\" fill=\"#047857\"/><text x=\"206.9\" y=\"41.2\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max height ≈ 598 m</text><text x=\"216.9\" y=\"209.2\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">t = 5 ln 5 ≈ 8.05 s</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B (\\(402\\)) is just \\(250\\ln5\\) (forgets \\(1000\\)). C (\\(750\\)) treats \\(\\ln5\\) as \\(1\\). D (\\(1098\\)) uses the printed expression with \\(+1250e^{-\\dfrac{t}{5}}\\), which does not satisfy \\(y(0)=0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
+            }
+          ],
+          "keyPoints": [
+            {
+              "text": "Find the maximum height of the projectile, correct to the nearest metre",
+              "note": "Max height when \\(\\dot{y}=0\\): \\(e^{-\\dfrac{t}{5}}=\\dfrac{1}{5}\\), \\(t=5\\ln5\\); then \\(y=1000-250\\ln5\\)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1,
+          "meta": {
+            "source": "Pymble Ladies College 2022 Mathematics Extension 2 HSC Trial Examination",
+            "school": "Pymble Ladies College",
             "grade": "12",
             "origin": "teacher"
           }
