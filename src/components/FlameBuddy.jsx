@@ -26,6 +26,8 @@ import {
   EXAM_PREP_NOTE_KIND,
 } from '../services/examPrepService';
 import { buildPageSpeech, PAGE_SPEECH_TABS } from '../utils/buddyPageSpeech';
+import ConceptSearch from './ConceptSearch';
+import { useProfile } from '../context/ProfileContext';
 import './FlameBuddy.css';
 
 /**
@@ -1453,7 +1455,7 @@ function useTypewriter(msg, sub, active, msPerChar = 15) {
   return { msgOut, subOut, done, fullMsgLen: fullMsg.length, fullSubLen: fullSub.length };
 }
 
-function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mood = 'idle' }) {
+function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mood = 'idle', yearLevel = '' }) {
   const { msgOut, subOut, done, fullMsgLen, fullSubLen } = useTypewriter(msg, sub, true, 14);
   const typingMsg = !done && msgOut.length < fullMsgLen;
   const typingSub = !done && !typingMsg && Boolean(stripMdBold(sub));
@@ -1491,6 +1493,11 @@ function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mo
           )}
         </div>
       )}
+      {done && (
+        <div className="fb-bubble__ask" style={{ marginTop: 10 }}>
+          <ConceptSearch yearLevel={yearLevel} />
+        </div>
+      )}
     </div>
   );
 }
@@ -1502,9 +1509,10 @@ function BubbleTypewriter({ eyebrow, msg, sub, cta, onCta, onDismiss, onHide, mo
  * is hidden (or alone on screen) to avoid duplicate SVG id clashes.
  */
 export function FlameBuddyAvatar({ mood = 'cheer', className = '' }) {
+  const isFlame = useProfile().profile?.avatar?.species === 'flame';
   return (
     <div className={`fb-stage fb-avatar-embed ${className}`.trim()} aria-hidden>
-      <div className={`hero-buddy is-${mood}`}><MyHero mood={mood} walkPet /></div>
+      <div className={`hero-buddy is-${mood}${isFlame ? ' hero-buddy--flame' : ''}`}><MyHero mood={mood} walkPet /></div>
       <div className="fb-shadow" />
     </div>
   );
@@ -2217,6 +2225,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
             if (situation.key?.startsWith('result-')) setResultCoach(null);
           }}
           onHide={handleFlameHide}
+          yearLevel={profile?.year || ''}
         />
       )}
 
@@ -2263,7 +2272,7 @@ export default function FlameBuddy({ uid, profile, activeTab, setActiveTab, hidd
             }
           }}
         >
-          <div className={`hero-buddy is-${mood}`}>
+          <div className={`hero-buddy is-${mood}${profile?.avatar?.species === 'flame' ? ' hero-buddy--flame' : ''}`}>
             <PixelHero config={profile?.avatar} mood={mood} blinking walkPet />
           </div>
         </div>

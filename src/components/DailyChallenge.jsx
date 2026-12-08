@@ -2,6 +2,7 @@ import { packReport } from '../utils/packReport';
 import { syncSpecialWeekly } from '../services/specialWeeklyService';
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { playAnswerResult } from '../utils/answerSound';
+import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   X, Flag, ChevronLeft, ChevronRight,
@@ -167,6 +168,10 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   const [calcSessionMeta, setCalcSessionMeta] = useState(null);
   const [isFinishing, setIsFinishing] = useState(false);
   const isFinishingRef = useRef(false);
+  // Briefly blocks taps after moving on, so a second tap on Next can't act on the new question.
+  const [tapShield, setTapShield] = useState(false);
+  const tapShieldTimerRef = useRef(null);
+  useEffect(() => () => clearTimeout(tapShieldTimerRef.current), []);
   const [loading, setLoading] = useState(false);
   const [loadStage, setLoadStage] = useState('');
   const [challengeMode, setChallengeMode] = useState('normal');
@@ -1566,6 +1571,14 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
   }, [autoTransitionTimer]);
 
   const nextQuestion = async () => {
+    if (tapShieldTimerRef.current) return;
+    setTapShield(true);
+    tapShieldTimerRef.current = setTimeout(() => {
+      tapShieldTimerRef.current = null;
+      setTapShield(false);
+    }, 700);
+    // A focused button would otherwise take a second Enter / Space press.
+    document.activeElement?.blur?.();
     if (autoTransitionTimer) {
       clearTimeout(autoTransitionTimer.timer);
       clearInterval(autoTransitionTimer.interval);
@@ -2702,6 +2715,11 @@ const DailyChallenge = ({ onBack, setIsLocked, onOpenFeedback }) => {
                   onOpenSecretNote={(k) => { setSecretNoteKind(k); setStep('secretNote'); }}
                   user={user}
                 />
+              )}
+
+              {tapShield && createPortal(
+                <div key="tap-shield" aria-hidden="true" style={{ position: 'fixed', inset: 0, zIndex: 2147483647 }} />,
+                document.body
               )}
 
               {(step === 'quiz' || step === 'feedback') && (

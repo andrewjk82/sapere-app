@@ -4050,6 +4050,467 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2b",
+          "type": "mc",
+          "stem": "Find \\(310\\%\\) of \\(3\\).",
+          "options": [
+            "\\(0.93\\)",
+            "\\(9.3\\)",
+            "\\(93\\)",
+            "\\(930\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 310% to a decimal by dividing by 100 (310% = 3.1), then multiply by 3.",
+          "keyPoints": [
+            {
+              "text": "\\(310\\%\\)",
+              "note": "Percent means out of 100: \\(310\\% = \\frac{310}{100} = 3.1\\)."
+            },
+            {
+              "text": "of \\(3\\)",
+              "note": "The word \"of\" means multiply."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(310\\%\\) as a fraction out of \\(100\\).",
+              "work": "310\\% = \\frac{310}{100}"
+            },
+            {
+              "explain": "Convert the fraction to a decimal.",
+              "work": "\\frac{310}{100} = 3.1"
+            },
+            {
+              "explain": "Multiply \\(3.1\\) by \\(3\\).",
+              "work": "3.1 \\times 3 = 9.3"
+            },
+            {
+              "explain": "Check reasonableness: \\(300\\%\\) of \\(3\\) is \\(9\\), so \\(310\\%\\) of \\(3\\) is slightly more than \\(9\\), namely \\(9.3\\).",
+              "work": "9.3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q2",
+          "type": "mc",
+          "stem": "\\(0.75\\%\\) of \\(6\\text{ tonnes}\\) is:",
+          "options": [
+            "\\(4500\\text{ kg}\\)",
+            "\\(450\\text{ kg}\\)",
+            "\\(45\\text{ kg}\\)",
+            "\\(4.5\\text{ kg}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert 6 tonnes to kilograms first (6000 kg), then multiply by 0.75 / 100 = 0.0075.",
+          "keyPoints": [
+            {
+              "text": "\\(0.75\\%\\)",
+              "note": "Divide by 100 to convert a percentage to a decimal: \\(0.0075\\)."
+            },
+            {
+              "text": "\\(6\\text{ tonnes}\\)",
+              "note": "Since \\(1\\text{ tonne} = 1000\\text{ kg}\\), \\(6\\text{ tonnes} = 6000\\text{ kg}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(6\\text{ tonnes}\\) into kilograms using \\(1\\text{ tonne} = 1000\\text{ kg}\\).",
+              "work": "6\\text{ tonnes} = 6 \\times 1000 = 6000\\text{ kg}"
+            },
+            {
+              "explain": "Convert \\(0.75\\%\\) to a fraction out of \\(100\\).",
+              "work": "0.75\\% = \\frac{0.75}{100} = 0.0075"
+            },
+            {
+              "explain": "Multiply \\(0.0075\\) by \\(6000\\text{ kg}\\).",
+              "work": "0.0075 \\times 6000 = 45"
+            },
+            {
+              "explain": "Check: \\(1\\%\\) of \\(6000\\text{ kg}\\) is \\(60\\text{ kg}\\), and three-quarters of \\(60\\text{ kg}\\) is \\(45\\text{ kg}\\).",
+              "work": "45\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pc-q2c",
+          "type": "mc",
+          "stem": "Using the sector graph of cultures in a suburb, if there are \\(5500\\) people in this suburb, how many are Japanese (to the nearest whole person)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+          },
+          "options": [
+            "\\(535\\)",
+            "\\(534\\)",
+            "\\(1925\\)",
+            "\\(764\\)"
+          ],
+          "answer": 0,
+          "hint": "The Japanese sector angle is 35° out of 360°. Calculate (35 / 360) × 5500 and round to the nearest whole person.",
+          "keyPoints": [
+            {
+              "text": "\\(5500\\) people",
+              "note": "The full \\(360^\\circ\\) circle represents \\(5500\\) people."
+            },
+            {
+              "text": "Japanese",
+              "note": "Sector angle is \\(35^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the angle of the Japanese sector (shaded red): \\(35^\\circ\\).",
+              "work": "\\text{Japanese angle} = 35^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#fecaca\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+              }
+            },
+            {
+              "explain": "Express this sector as a fraction of the full circle (\\(360^\\circ\\)).",
+              "work": "\\frac{35}{360}"
+            },
+            {
+              "explain": "Multiply by the total population of \\(5500\\) people.",
+              "work": "\\frac{35}{360} \\times 5500 = \\frac{192\\,500}{360} \\approx 534.72"
+            },
+            {
+              "explain": "Round to the nearest whole person (since you cannot have \\(0.72\\) of a person).",
+              "work": "535\\text{ people}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q2-i",
+          "type": "mc",
+          "stem": "Find \\(7.2\\%\\) of \\(\\$92\\) (correct to the nearest cent).",
+          "options": [
+            "\\(\\$6.63\\)",
+            "\\(\\$66.24\\)",
+            "\\(\\$0.66\\)",
+            "\\(\\$6.62\\)"
+          ],
+          "answer": 3,
+          "hint": "Convert 7.2% to a decimal (0.072), multiply by 92, and round to 2 decimal places.",
+          "keyPoints": [
+            {
+              "text": "\\(7.2\\%\\)",
+              "note": "Divide by 100: \\(7.2\\% = 0.072\\)."
+            },
+            {
+              "text": "nearest cent",
+              "note": "Round to 2 decimal places."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(7.2\\%\\) into a decimal by dividing by \\(100\\).",
+              "work": "7.2\\% = \\frac{7.2}{100} = 0.072"
+            },
+            {
+              "explain": "Multiply \\(0.072\\) by \\(92\\).",
+              "work": "0.072 \\times 92 = 6.624"
+            },
+            {
+              "explain": "Round \\(6.624\\) to \\(2\\) decimal places (since the third decimal digit is \\(4 < 5\\), round down).",
+              "work": "6.62"
+            },
+            {
+              "explain": "State the answer in dollars and cents.",
+              "work": "6.62\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sd-q3b",
+          "type": "mc",
+          "stem": "The 2-tiered birthday cake weighs \\(2\\text{ kg}\\) in total. If the birthday boy cuts a \\(45^\\circ\\) wedge slice straight down through the cake from the centre, what weight of cake is he eating?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 48 95 L 48 140 A 72 16 0 0 0 192 140 L 192 95 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"95\" rx=\"72\" ry=\"16\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 72 48 L 72 92 A 48 12 0 0 0 168 92 L 168 48 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"48\" rx=\"48\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"35.9\" y=\"13.4\" width=\"168.2\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Top: d = 20 cm (r = 10 cm)</text><rect x=\"26.7\" y=\"155.4\" width=\"186.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"166\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Bottom: d = 30 cm (r = 15 cm)</text><rect x=\"194.6\" y=\"61.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><rect x=\"194.6\" y=\"109.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"120\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text></svg>"
+          },
+          "options": [
+            "\\(125\\text{ g}\\)",
+            "\\(250\\text{ g}\\)",
+            "\\(500\\text{ g}\\)",
+            "\\(400\\text{ g}\\)"
+          ],
+          "answer": 1,
+          "hint": "A 45° slice is 45°/360° = 1/8 of the whole circular cake! Find 1/8 of 2 kg (2000 g).",
+          "keyPoints": [
+            {
+              "text": "\\(2\\text{ kg}\\)",
+              "note": "Convert to grams: \\(2\\text{ kg} = 2000\\text{ g}\\)."
+            },
+            {
+              "text": "\\(45^\\circ\\) wedge slice",
+              "note": "Fraction of the full cake is \\(\\frac{45}{360} = \\frac{1}{8}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express the \\(45^\\circ\\) slice (shaded red) as a fraction of a full \\(360^\\circ\\) circle.",
+              "work": "\\frac{45^\\circ}{360^\\circ} = \\frac{1}{8}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 175\" width=\"65%\" height=\"auto\" style=\"max-width:325px;display:block;margin:0 auto;\"><rect width=\"250\" height=\"175\" fill=\"#ffffff\"/><path d=\"M 48 95 L 48 140 A 72 16 0 0 0 192 140 L 192 95 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"95\" rx=\"72\" ry=\"16\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 72 48 L 72 92 A 48 12 0 0 0 168 92 L 168 48 Z\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"48\" rx=\"48\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 120.0 48.0 L 151.1 16.9 A 44 44 0 0 1 164.0 48.0 Z\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"1.6\"/><rect x=\"146.3\" y=\"27.4\" width=\"63.4\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"38\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#dc2626\" text-anchor=\"middle\">45° = 1/8</text><rect x=\"35.9\" y=\"13.4\" width=\"168.2\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"24\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Top: d = 20 cm (r = 10 cm)</text><rect x=\"26.7\" y=\"155.4\" width=\"186.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"120\" y=\"166\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Bottom: d = 30 cm (r = 15 cm)</text><rect x=\"194.6\" y=\"61.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"72\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text><rect x=\"194.6\" y=\"109.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"214\" y=\"120\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Convert the total weight of the cake from kilograms to grams.",
+              "work": "2\\text{ kg} = 2000\\text{ g}"
+            },
+            {
+              "explain": "Multiply \\(\\frac{1}{8}\\) by \\(2000\\text{ g}\\).",
+              "work": "\\frac{1}{8} \\times 2000 = 250\\text{ g}"
+            },
+            {
+              "explain": "State the weight of the slice.",
+              "work": "250\\text{ g}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p2a",
+          "type": "mc",
+          "stem": "Write \\(61\\%\\) as a decimal.",
+          "options": [
+            "\\(6.1\\)",
+            "\\(0.061\\)",
+            "\\(0.601\\)",
+            "\\(0.61\\)"
+          ],
+          "answer": 3,
+          "hint": "To convert a percentage to a decimal, divide by 100 (move the decimal point 2 places to the left).",
+          "keyPoints": [
+            {
+              "text": "\\(61\\%\\)",
+              "note": "Divide 61 by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(61\\%\\) as a division by \\(100\\).",
+              "work": "61\\% = 61 \\div 100"
+            },
+            {
+              "explain": "Move the decimal point \\(2\\) places to the left.",
+              "work": "61.0 \\div 100 = 0.61"
+            },
+            {
+              "explain": "Check by multiplying back by \\(100\\%\\): \\(0.61 \\times 100\\% = 61\\%\\).",
+              "work": "0.61 \\times 100\\% = 61\\%"
+            },
+            {
+              "explain": "Therefore, \\(61\\% = 0.61\\).",
+              "work": "0.61"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p2b",
+          "type": "mc",
+          "stem": "Write \\(125\\%\\) as a decimal.",
+          "options": [
+            "\\(1.25\\)",
+            "\\(0.125\\)",
+            "\\(12.5\\)",
+            "\\(1.025\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide 125 by 100 by shifting the decimal point 2 places to the left.",
+          "keyPoints": [
+            {
+              "text": "\\(125\\%\\)",
+              "note": "125 ÷ 100 = 1.25."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(125\\%\\) as \\(125 \\div 100\\).",
+              "work": "125\\% = \\frac{125}{100}"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the left.",
+              "work": "1.25"
+            },
+            {
+              "explain": "Check: since \\(125\\% > 100\\%\\), the decimal must be greater than \\(1\\).",
+              "work": "1.25 > 1"
+            },
+            {
+              "explain": "Therefore, \\(125\\% = 1.25\\).",
+              "work": "1.25"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p2c",
+          "type": "mc",
+          "stem": "Write \\(13\\frac{1}{2}\\%\\) as a decimal.",
+          "options": [
+            "\\(0.132\\)",
+            "\\(0.135\\)",
+            "\\(1.35\\)",
+            "\\(0.0135\\)"
+          ],
+          "answer": 1,
+          "hint": "First write 13½% as 13.5%, then divide by 100 (move the decimal point 2 places left).",
+          "keyPoints": [
+            {
+              "text": "\\(13\\frac{1}{2}\\%\\)",
+              "note": "Convert ½ to 0.5, giving 13.5%, then divide by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(\\frac{1}{2}\\) to a decimal: \\(13\\frac{1}{2}\\% = 13.5\\%\\).",
+              "work": "13\\frac{1}{2}\\% = 13.5\\%"
+            },
+            {
+              "explain": "Divide \\(13.5\\) by \\(100\\) to convert to a decimal.",
+              "work": "\\frac{13.5}{100}"
+            },
+            {
+              "explain": "Shift the decimal point \\(2\\) places to the left.",
+              "work": "0.135"
+            },
+            {
+              "explain": "Therefore, \\(13\\frac{1}{2}\\% = 0.135\\).",
+              "work": "0.135"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p3a",
+          "type": "mc",
+          "stem": "Write \\(0.63\\) as a percentage.",
+          "options": [
+            "\\(0.63\\%\\)",
+            "\\(630\\%\\)",
+            "\\(63\\%\\)",
+            "\\(6.3\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "To convert a decimal to a percentage, multiply by 100% (move the decimal point 2 places to the right).",
+          "keyPoints": [
+            {
+              "text": "\\(0.63\\)",
+              "note": "Multiply 0.63 by 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the decimal by \\(100\\%\\).",
+              "work": "0.63 \\times 100\\%"
+            },
+            {
+              "explain": "Move the decimal point \\(2\\) places to the right.",
+              "work": "63\\%"
+            },
+            {
+              "explain": "Check: \\(63\\% = \\frac{63}{100} = 0.63\\).",
+              "work": "\\frac{63}{100} = 0.63"
+            },
+            {
+              "explain": "Therefore, \\(0.63 = 63\\%\\).",
+              "work": "63\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p5",
+          "type": "mc",
+          "stem": "Find \\(17\\%\\) of \\(\\$60\\).",
+          "options": [
+            "\\(\\$17.00\\)",
+            "\\(\\$49.80\\)",
+            "\\(\\$10.20\\)",
+            "\\(\\$1.02\\)"
+          ],
+          "answer": 2,
+          "hint": "Write 17% as 17/100 (or 0.17) and multiply by 60.",
+          "keyPoints": [
+            {
+              "text": "\\(17\\%\\) of \\(\\$60\\)",
+              "note": "Compute (17/100) × 60."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(17\\%\\) to a fraction \\(\\frac{17}{100}\\) (or decimal \\(0.17\\)).",
+              "work": "\\frac{17}{100} \\times 60"
+            },
+            {
+              "explain": "Multiply \\(17 \\times 60 = 1\\,020\\).",
+              "work": "\\frac{1020}{100}"
+            },
+            {
+              "explain": "Divide by \\(100\\) to get \\(10.2\\).",
+              "work": "10.2"
+            },
+            {
+              "explain": "Write as currency to \\(2\\) decimal places: \\(\\$10.20\\).",
+              "work": "10.20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p6",
+          "type": "mc",
+          "stem": "Write \\(70\\text{ g}\\) as a percentage of \\(2.5\\text{ kg}\\).",
+          "options": [
+            "\\(28\\%\\)",
+            "\\(0.28\\%\\)",
+            "\\(3.57\\%\\)",
+            "\\(2.8\\%\\) (or \\(2\\frac{4}{5}\\%\\))"
+          ],
+          "answer": 3,
+          "hint": "First convert both masses to the SAME unit: 2.5 kg = 2 500 g. Then compute (70 / 2 500) × 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(70\\text{ g}\\) as a percentage of \\(2.5\\text{ kg}\\)",
+              "note": "Convert 2.5 kg = 2 500 g before forming the fraction."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(2.5\\text{ kg}\\) to grams using \\(1\\text{ kg} = 1\\,000\\text{ g}\\).",
+              "work": "2.5 \\times 1000 = 2500 \\text{ g}"
+            },
+            {
+              "explain": "Write \\(70\\text{ g}\\) as a fraction of \\(2\\,500\\text{ g}\\) and multiply by \\(100\\%\\).",
+              "work": "\\frac{70}{2500} \\times 100\\%"
+            },
+            {
+              "explain": "Cancel \\(100\\) from \\(2\\,500\\), leaving \\(\\frac{70}{25}\\% = \\frac{14}{5}\\%\\).",
+              "work": "\\frac{70}{25}\\% = \\frac{14}{5}\\%"
+            },
+            {
+              "explain": "Write as a decimal or mixed percentage: \\(2.8\\%\\) (or \\(2\\frac{4}{5}\\%\\)).",
+              "work": "2.8\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -4677,6 +5138,490 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pc-q2a",
+          "type": "mc",
+          "stem": "The sector graph illustrates the different cultures present in a particular suburb. What percentage of the suburb are Australians?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+          },
+          "options": [
+            "\\(33\\frac{1}{3}\\%\\)",
+            "\\(12\\%\\)",
+            "\\(30\\%\\)",
+            "\\(40\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "A full circle is 360°. Divide the Australian sector angle (120°) by 360° and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "percentage",
+              "note": "Compute \\(\\frac{\\text{sector angle}}{360^\\circ} \\times 100\\%\\)."
+            },
+            {
+              "text": "Australians",
+              "note": "Read the Australian sector angle: \\(120^\\circ\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Read the angle of the Australian sector from the sector graph (shaded blue): \\(120^\\circ\\).",
+              "work": "\\text{Australian angle} = 120^\\circ",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 235\" width=\"65%\" height=\"auto\" style=\"max-width:351px;display:block;margin:0 auto;\"><rect width=\"270\" height=\"235\" fill=\"#ffffff\"/><path d=\"M 135.0 112.0 L 111.2 23.1 A 92 92 0 0 1 223.9 135.8 Z\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"175\" y=\"86\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Australian</text><text x=\"151\" y=\"102\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">120°</text><path d=\"M 135.0 112.0 L 223.9 135.8 A 92 92 0 0 1 173.9 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"182\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Italians</text><text x=\"152\" y=\"127\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">50°</text><path d=\"M 135.0 112.0 L 173.9 195.4 A 92 92 0 0 1 96.1 195.4 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"132\" y=\"174\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">French</text><path d=\"M 135.0 112.0 L 96.1 195.4 A 92 92 0 0 1 43.0 112.0 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"84\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Greek</text><path d=\"M 135.0 112.0 L 43.0 112.0 A 92 92 0 0 1 64.5 52.9 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"78\" y=\"96\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Chinese</text><path d=\"M 135.0 112.0 L 64.5 52.9 A 92 92 0 0 1 111.2 23.1 Z\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"104\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">Japanese</text><text x=\"120\" y=\"82\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\" text-anchor=\"middle\">35°</text><text x=\"135\" y=\"224\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">[Figure Not To Scale]</text></svg>"
+              }
+            },
+            {
+              "explain": "Express \\(120^\\circ\\) as a fraction of a full circle (\\(360^\\circ\\)).",
+              "work": "\\frac{120}{360} = \\frac{1}{3}"
+            },
+            {
+              "explain": "Convert the fraction \\(\\frac{1}{3}\\) to a percentage by multiplying by \\(100\\%\\).",
+              "work": "\\frac{1}{3} \\times 100\\% = 33\\frac{1}{3}\\%"
+            },
+            {
+              "explain": "State the percentage of Australians in the suburb.",
+              "work": "33\\frac{1}{3}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pf-q3d",
+          "type": "mc",
+          "stem": "Using the stem-and-leaf plot showing the heights of \\(21\\) students in a class, what percentage of students have a height greater than \\(180\\text{ centimetres}\\) (to the nearest whole percent)?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"155\" fill=\"#ffffff\"/><text x=\"150\" y=\"22\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Height (cm)</text><line x1=\"25\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"10\" x2=\"72\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"60\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">15</text><text x=\"88\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">□</text><text x=\"106\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"124\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">16</text><text x=\"88\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"106\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"124\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"142\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"160\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"178\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"196\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"214\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">17</text><text x=\"88\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"106\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"160\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"60\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">18</text><text x=\"88\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"106\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"130\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">Key: 16 | 2 = 162 cm</text></svg>"
+          },
+          "options": [
+            "\\(19\\%\\)",
+            "\\(24\\%\\)",
+            "\\(14\\%\\)",
+            "\\(4\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Count how many students are taller than 180 cm (all 4 leaves in stem 18: 182, 184, 187, 188), then calculate (4 / 21) × 100%.",
+          "keyPoints": [
+            {
+              "text": "greater than \\(180\\text{ centimetres}\\)",
+              "note": "Count every leaf in stem 18 (\\(182, 184, 187, 188\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify all heights greater than \\(180\\text{ cm}\\) from the stem-and-leaf plot (stem \\(18\\), highlighted in blue): \\(182, 184, 187, 188\\).",
+              "work": "\\text{Count} = 4 \\text{ students}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 155\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><rect width=\"260\" height=\"155\" fill=\"#ffffff\"/><text x=\"150\" y=\"22\" font-family=\"KaTeX_Main, Georgia, serif\" font-weight=\"bold\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\">Height (cm)</text><line x1=\"25\" y1=\"30\" x2=\"240\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"72\" y1=\"10\" x2=\"72\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"60\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">15</text><text x=\"88\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">□</text><text x=\"106\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">6</text><text x=\"124\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">16</text><text x=\"88\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">2</text><text x=\"106\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">3</text><text x=\"124\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"142\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"160\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"178\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"196\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">8</text><text x=\"214\" y=\"76\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">9</text><text x=\"60\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">17</text><text x=\"88\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">0</text><text x=\"106\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">4</text><text x=\"124\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"142\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"160\" y=\"100\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"normal\" fill=\"#1e293b\" text-anchor=\"middle\">7</text><text x=\"60\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" fill=\"#1e293b\" text-anchor=\"end\">18</text><rect x=\"81\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"88\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">2</text><rect x=\"99\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"106\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">4</text><rect x=\"117\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"124\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">7</text><rect x=\"135\" y=\"111\" width=\"15\" height=\"17\" rx=\"3\" fill=\"#bfdbfe\"/><text x=\"142\" y=\"124\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\" text-anchor=\"middle\">8</text><text x=\"130\" y=\"148\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#475569\" text-anchor=\"middle\">Key: 16 | 2 = 162 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Write this as a fraction of the total \\(21\\) students.",
+              "work": "\\frac{4}{21}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert the fraction to a percentage.",
+              "work": "\\frac{4}{21} \\times 100\\% \\approx 19.05\\%"
+            },
+            {
+              "explain": "Round to the nearest whole percent.",
+              "work": "19\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q4a",
+          "type": "mc",
+          "stem": "Convert \\(28\\%\\) to a fraction in simplest form and to a decimal.",
+          "options": [
+            "\\(\\frac{7}{25}\\) and \\(2.8\\)",
+            "\\(\\frac{7}{20}\\) and \\(0.28\\)",
+            "\\(\\frac{7}{25}\\) and \\(0.28\\)",
+            "\\(\\frac{14}{50}\\) and \\(0.28\\)"
+          ],
+          "answer": 2,
+          "hint": "Write 28% as 28/100, simplify by dividing numerator and denominator by 4 to get 7/25, and divide 28 by 100 to get 0.28.",
+          "keyPoints": [
+            {
+              "text": "\\(28\\%\\)",
+              "note": "Percent means out of 100: \\(\\frac{28}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(28\\%\\) as a fraction out of \\(100\\).",
+              "work": "28\\% = \\frac{28}{100}"
+            },
+            {
+              "explain": "Simplify the fraction by dividing numerator and denominator by \\(\\text{HCF}(28, 100) = 4\\).",
+              "work": "\\frac{28 \\div 4}{100 \\div 4} = \\frac{7}{25}"
+            },
+            {
+              "explain": "Convert \\(\\frac{28}{100}\\) to a decimal by moving the decimal point two places left.",
+              "work": "28 \\div 100 = 0.28"
+            },
+            {
+              "explain": "State both the simplest fraction and decimal.",
+              "work": "\\frac{7}{25} \\text{ and } 0.28"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q4b",
+          "type": "mc",
+          "stem": "Convert the fraction \\(\\frac{1}{8}\\) to a decimal and to a percentage.",
+          "options": [
+            "\\(0.18\\) and \\(18\\%\\)",
+            "\\(0.125\\) and \\(1.25\\%\\)",
+            "\\(0.25\\) and \\(25\\%\\)",
+            "\\(0.125\\) and \\(12.5\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Divide 1 by 8 to get 0.125, then multiply by 100% to get 12.5%.",
+          "keyPoints": [
+            {
+              "text": "\\(\\frac{1}{8}\\)",
+              "note": "Half of \\(\\frac{1}{4} = 0.25\\) is \\(0.125\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Divide \\(1\\) by \\(8\\) (or halve \\(\\frac{1}{4} = 0.25\\)).",
+              "work": "1 \\div 8 = 0.125"
+            },
+            {
+              "explain": "Multiply the decimal by \\(100\\%\\) to convert to a percentage.",
+              "work": "0.125 \\times 100\\% = 12.5\\%"
+            },
+            {
+              "explain": "Check: \\(12.5\\% \\times 8 = 100\\%\\).",
+              "work": "12.5 \\times 8 = 100"
+            },
+            {
+              "explain": "State both the decimal and percentage.",
+              "work": "0.125 \\text{ and } 12.5\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q4c",
+          "type": "mc",
+          "stem": "Convert the decimal \\(1.05\\) to a fraction in simplest form and to a percentage.",
+          "options": [
+            "\\(\\frac{21}{20}\\) and \\(105\\%\\)",
+            "\\(\\frac{21}{20}\\) and \\(10.5\\%\\)",
+            "\\(\\frac{105}{100}\\) and \\(105\\%\\)",
+            "\\(\\frac{21}{10}\\) and \\(105\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Write 1.05 as 105/100, simplify by dividing by 5 to get 21/20, and multiply 1.05 by 100% to get 105%.",
+          "keyPoints": [
+            {
+              "text": "\\(1.05\\)",
+              "note": "Two decimal places means hundredths: \\(\\frac{105}{100}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write \\(1.05\\) as a fraction over \\(100\\).",
+              "work": "1.05 = \\frac{105}{100}"
+            },
+            {
+              "explain": "Simplify by dividing numerator and denominator by \\(5\\).",
+              "work": "\\frac{105 \\div 5}{100 \\div 5} = \\frac{21}{20}"
+            },
+            {
+              "explain": "Multiply \\(1.05\\) by \\(100\\%\\) to convert to a percentage.",
+              "work": "1.05 \\times 100\\% = 105\\%"
+            },
+            {
+              "explain": "State both the simplest fraction and percentage.",
+              "work": "\\frac{21}{20} \\text{ and } 105\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q5",
+          "type": "mc",
+          "stem": "What percentage is \\(18\\text{ min}\\) of \\(1\\text{ hour}\\)?",
+          "options": [
+            "\\(25\\%\\)",
+            "\\(30\\%\\)",
+            "\\(18\\%\\)",
+            "\\(33.3\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert 1 hour to 60 minutes so both quantities have the same unit, then calculate (18 / 60) × 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(18\\text{ min}\\) of \\(1\\text{ hour}\\)",
+              "note": "Use \\(1\\text{ hour} = 60\\text{ min}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\text{ hour}\\) into minutes so both quantities share the same unit.",
+              "work": "1\\text{ hour} = 60\\text{ min}"
+            },
+            {
+              "explain": "Write \\(18\\text{ min}\\) as a fraction of \\(60\\text{ min}\\) and simplify.",
+              "work": "\\frac{18}{60} = \\frac{3}{10}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\) to convert to a percentage.",
+              "work": "\\frac{3}{10} \\times 100\\% = 30\\%"
+            },
+            {
+              "explain": "State the percentage.",
+              "work": "30\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p1a",
+          "type": "mc",
+          "stem": "Write \\(7\\%\\) as a simple fraction.",
+          "options": [
+            "\\(\\frac{7}{100}\\)",
+            "\\(\\frac{7}{10}\\)",
+            "\\(\\frac{7}{1000}\\)",
+            "\\(\\frac{1}{7}\\)"
+          ],
+          "answer": 0,
+          "hint": "Percent means \"out of 100\", so write 7 over 100 and check whether it can be simplified.",
+          "keyPoints": [
+            {
+              "text": "\\(7\\%\\)",
+              "note": "Write over 100: 7/100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the percentage symbol \\(\\%\\) means \"per hundred\" (divided by \\(100\\)).",
+              "work": "7\\% = \\frac{7}{100}"
+            },
+            {
+              "explain": "Check if \\(7\\) and \\(100\\) share any common factors.",
+              "work": "\\text{HCF}(7, 100) = 1"
+            },
+            {
+              "explain": "Since \\(7\\) is prime and does not divide \\(100\\), the fraction is already in simplest form.",
+              "work": "\\frac{7}{100}"
+            },
+            {
+              "explain": "Therefore, \\(7\\% = \\frac{7}{100}\\).",
+              "work": "\\frac{7}{100}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p1b",
+          "type": "mc",
+          "stem": "Write \\(155\\%\\) as a simplified fraction.",
+          "options": [
+            "\\(1\\frac{5}{20}\\)",
+            "\\(1\\frac{11}{20}\\) (or \\(\\frac{31}{20}\\))",
+            "\\(1\\frac{11}{100}\\)",
+            "\\(\\frac{31}{100}\\)"
+          ],
+          "answer": 1,
+          "hint": "Write 155% as 155/100, then divide numerator and denominator by their HCF (5) to simplify.",
+          "keyPoints": [
+            {
+              "text": "\\(155\\%\\)",
+              "note": "Write as 155/100 and divide top and bottom by 5."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Express \\(155\\%\\) as a fraction with denominator \\(100\\).",
+              "work": "155\\% = \\frac{155}{100}"
+            },
+            {
+              "explain": "Divide numerator and denominator by their HCF (\\(5\\)).",
+              "work": "\\frac{155 \\div 5}{100 \\div 5} = \\frac{31}{20}"
+            },
+            {
+              "explain": "Convert the improper fraction to a mixed numeral: \\(31 = 20 + 11\\).",
+              "work": "\\frac{31}{20} = 1\\frac{11}{20}"
+            },
+            {
+              "explain": "Therefore, \\(155\\% = 1\\frac{11}{20}\\) (or \\(\\frac{31}{20}\\)).",
+              "work": "1\\frac{11}{20}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p1c",
+          "type": "mc",
+          "stem": "Write \\(3\\frac{1}{4}\\%\\) as a simple fraction.",
+          "options": [
+            "\\(\\frac{13}{100}\\)",
+            "\\(\\frac{3}{400}\\)",
+            "\\(\\frac{13}{400}\\)",
+            "\\(\\frac{13}{40}\\)"
+          ],
+          "answer": 2,
+          "hint": "Convert 3¼ to the improper fraction 13/4, then divide by 100 (multiply by 1/100).",
+          "keyPoints": [
+            {
+              "text": "\\(3\\frac{1}{4}\\%\\)",
+              "note": "Convert 3¼ = 13/4, then divide by 100."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed numeral \\(3\\frac{1}{4}\\) into an improper fraction: \\(3 \\times 4 + 1 = 13\\).",
+              "work": "3\\frac{1}{4} = \\frac{13}{4}"
+            },
+            {
+              "explain": "Divide by \\(100\\) (multiply by \\(\\frac{1}{100}\\)) to remove the percentage sign.",
+              "work": "\\frac{13}{4} \\div 100 = \\frac{13}{4} \\times \\frac{1}{100}"
+            },
+            {
+              "explain": "Multiply the numerators and denominators together.",
+              "work": "\\frac{13}{400}"
+            },
+            {
+              "explain": "Since \\(13\\) is prime and does not divide \\(400\\), \\(\\frac{13}{400}\\) is in simplest form.",
+              "work": "\\frac{13}{400}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p3b",
+          "type": "mc",
+          "stem": "Write \\(\\frac{31}{100}\\) as a percentage.",
+          "options": [
+            "\\(3.1\\%\\)",
+            "\\(0.31\\%\\)",
+            "\\(310\\%\\)",
+            "\\(31\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "A fraction with denominator 100 directly gives the percentage: 31 out of 100 is 31%.",
+          "keyPoints": [
+            {
+              "text": "\\frac{31}{100}",
+              "note": "31 out of 100 equals 31%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply the fraction by \\(100\\%\\).",
+              "work": "\\frac{31}{100} \\times 100\\%"
+            },
+            {
+              "explain": "Cancel the factor of \\(100\\) in numerator and denominator.",
+              "work": "31\\%"
+            },
+            {
+              "explain": "Confirm: \"percent\" literally means \"out of \\(100\\)\".",
+              "work": "\\frac{31}{100} = 31\\%"
+            },
+            {
+              "explain": "Therefore, \\(\\frac{31}{100} = 31\\%\\).",
+              "work": "31\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p3c",
+          "type": "mc",
+          "stem": "Write \\(1\\frac{4}{9}\\) as an exact percentage.",
+          "options": [
+            "\\(144\\frac{4}{9}\\%\\)",
+            "\\(144\\%\\)",
+            "\\(140\\frac{4}{9}\\%\\)",
+            "\\(44\\frac{4}{9}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert 1⁴/₉ to 13/9, multiply by 100% to get 1300/9 %, then divide 1300 by 9 leaving the exact remainder over 9!",
+          "keyPoints": [
+            {
+              "text": "exact percentage",
+              "note": "Leave the recurring part as an exact fraction 4/9 (not rounded)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert \\(1\\frac{4}{9}\\) to an improper fraction: \\(1 \\times 9 + 4 = 13\\).",
+              "work": "1\\frac{4}{9} = \\frac{13}{9}"
+            },
+            {
+              "explain": "Multiply by \\(100\\%\\).",
+              "work": "\\frac{13}{9} \\times 100\\% = \\frac{1300}{9}\\%"
+            },
+            {
+              "explain": "Divide \\(1\\,300\\) by \\(9\\): \\(9 \\times 144 = 1\\,296\\) with remainder \\(4\\).",
+              "work": "\\frac{1300}{9} = 144\\frac{4}{9}"
+            },
+            {
+              "explain": "Therefore, the exact percentage is \\(144\\frac{4}{9}\\%\\) (or \\(144.\\dot{4}\\%\\)).",
+              "work": "144\\frac{4}{9}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p4",
+          "type": "mc",
+          "stem": "Arrange the following numbers in ascending order: \\(\\frac{3}{7}, \\; 45\\%, \\; \\frac{1}{2}, \\; 0.43\\).",
+          "options": [
+            "\\(\\frac{1}{2}, \\; 45\\%, \\; 0.43, \\; \\frac{3}{7}\\)",
+            "\\(\\frac{3}{7}, \\; 0.43, \\; 45\\%, \\; \\frac{1}{2}\\)",
+            "\\(0.43, \\; \\frac{3}{7}, \\; 45\\%, \\; \\frac{1}{2}\\)",
+            "\\(\\frac{3}{7}, \\; 45\\%, \\; 0.43, \\; \\frac{1}{2}\\)"
+          ],
+          "answer": 1,
+          "hint": "Convert all four numbers to decimals first! Check 3 ÷ 7 carefully: 3/7 = 0.42857..., which is slightly LESS than 0.43!",
+          "keyPoints": [
+            {
+              "text": "ascending order",
+              "note": "Smallest to largest — convert all four to decimals to compare."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert each number to a decimal to compare them on the same scale.",
+              "work": "\\frac{3}{7} \\approx 0.4286, \\quad 45\\% = 0.45, \\quad \\frac{1}{2} = 0.50, \\quad 0.43 = 0.43"
+            },
+            {
+              "explain": "Compare the hundredths and thousandths digits: \\(0.4286 < 0.43 < 0.45 < 0.50\\).",
+              "work": "0.4286 < 0.43 < 0.45 < 0.50"
+            },
+            {
+              "explain": "Notice that \\(\\frac{3}{7} \\approx 0.4286\\) is slightly smaller than \\(0.43\\).",
+              "work": "\\frac{3}{7} < 0.43"
+            },
+            {
+              "explain": "Write the numbers back in their original forms from smallest to largest.",
+              "work": "\\frac{3}{7}, \\; 0.43, \\; 45\\%, \\; \\frac{1}{2}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -5128,6 +6073,170 @@
             {
               "explain": "Express \\(\\$1\\,500\\) as a percentage of the \\(\\$12\\,000\\) principal.",
               "work": "\\(\\frac{1\\,500}{12\\,000} \\times 100\\% = 12.5\\%\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2d",
+          "type": "mc",
+          "stem": "Find the simple interest earned on \\(\\$3000\\) at \\(3\\%\\text{ p.a.}\\) for \\(4\\text{ months}\\).",
+          "options": [
+            "\\(\\$30\\)",
+            "\\(\\$90\\)",
+            "\\(\\$360\\)",
+            "\\(\\$120\\)"
+          ],
+          "answer": 0,
+          "hint": "Use I = P × r × t, making sure to convert 4 months into years: t = 4/12 = 1/3 of a year.",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "Formula: \\(I = P \\times r \\times t\\)."
+            },
+            {
+              "text": "\\(4\\text{ months}\\)",
+              "note": "Since rate is per annum (p.a.), convert months to years: \\(t = \\frac{4}{12}\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the principal \\(P\\), annual interest rate \\(r\\), and time \\(t\\) in years.",
+              "work": "P = 3000, \\quad r = 3\\% = 0.03, \\quad t = \\frac{4}{12} = \\frac{1}{3}\\text{ year}"
+            },
+            {
+              "explain": "Write the simple interest formula.",
+              "work": "I = P \\times r \\times t"
+            },
+            {
+              "explain": "Substitute \\(P = 3000\\), \\(r = 0.03\\), and \\(t = \\frac{1}{3}\\).",
+              "work": "I = 3000 \\times 0.03 \\times \\frac{1}{3} = 90 \\times \\frac{1}{3}"
+            },
+            {
+              "explain": "Evaluate to find the simple interest earned.",
+              "work": "I = \\$30"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q2-iii",
+          "type": "mc",
+          "stem": "Find the simple interest when \\(\\$280\\) is invested at \\(8\\%\\text{ p.a.}\\) for \\(4\\text{ years}\\).",
+          "options": [
+            "\\(\\$100.94\\)",
+            "\\(\\$89.60\\)",
+            "\\(\\$369.60\\)",
+            "\\(\\$22.40\\)"
+          ],
+          "answer": 1,
+          "hint": "Use the simple interest formula I = P × r × t with P = 280, r = 0.08, and t = 4.",
+          "keyPoints": [
+            {
+              "text": "simple interest",
+              "note": "Formula: \\(I = P \\times r \\times t\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify the principal \\(P = 280\\), annual rate \\(r = 8\\% = 0.08\\), and time \\(t = 4\\text{ years}\\).",
+              "work": "P = 280, \\quad r = 0.08, \\quad t = 4"
+            },
+            {
+              "explain": "Write the simple interest formula.",
+              "work": "I = P \\times r \\times t"
+            },
+            {
+              "explain": "Substitute the values and multiply.",
+              "work": "I = 280 \\times 0.08 \\times 4 = 280 \\times 0.32"
+            },
+            {
+              "explain": "Evaluate to find the simple interest earned.",
+              "work": "I = 89.60\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2d-i",
+          "type": "mc",
+          "stem": "A fridge was purchased for \\(\\$1\\,800\\) on a \\(20\\%\\) deposit. \\(6\\%\\) p.a. simple interest is charged on the remaining balance over \\(5\\) years with equal monthly repayments. What is the monthly repayment?",
+          "options": [
+            "\\(\\$31.20\\)",
+            "\\(\\$39.00\\)",
+            "\\(\\$24.00\\)",
+            "\\(\\$37.20\\)"
+          ],
+          "answer": 0,
+          "hint": "First subtract the 20% deposit (\\(\\$360\\)) from \\(\\$1\\,800\\) to get the balance owed (\\(\\$1\\,440\\)). Calculate simple interest I = 1440 × 0.06 × 5, add to \\(\\$1\\,440\\), then divide by 60 months.",
+          "keyPoints": [
+            {
+              "text": "\\(20\\%\\) deposit",
+              "note": "Deposit = \\(\\$360\\); interest is charged only on the balance \\(\\$1\\,440\\)."
+            },
+            {
+              "text": "over \\(5\\) years with equal monthly repayments",
+              "note": "5 years = 60 monthly repayments."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the \\(20\\%\\) deposit and subtract it from \\(\\$1\\,800\\) to find the balance owed \\(P\\).",
+              "work": "\\text{Deposit} = 0.20 \\times 1800 = 360, \\quad P = 1800 - 360 = 1440"
+            },
+            {
+              "explain": "Calculate the simple interest on \\(P = 1\\,440\\) at \\(6\\%\\) p.a. for \\(5\\) years using \\(I = Prn\\).",
+              "work": "I = 1440 \\times 0.06 \\times 5 = 432"
+            },
+            {
+              "explain": "Add the interest to the balance owed to get the total amount to be repaid in instalments.",
+              "work": "A = 1440 + 432 = 1872"
+            },
+            {
+              "explain": "Divide by \\(5 \\times 12 = 60\\) months to find each monthly repayment.",
+              "work": "\\frac{1872}{60} = 31.20"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2d-ii",
+          "type": "mc",
+          "stem": "A fridge with cash price \\(\\$1\\,800\\) is bought on a \\(20\\%\\) deposit (\\(\\$360\\)) plus \\(60\\) monthly repayments of \\(\\$31.20\\) (totalling \\(\\$1\\,872\\)). What is the total cost of the fridge?",
+          "options": [
+            "\\(\\$2\\,160\\)",
+            "\\(\\$2\\,232\\)",
+            "\\(\\$1\\,872\\)",
+            "\\(\\$2\\,340\\)"
+          ],
+          "answer": 1,
+          "hint": "Total cost = Deposit + Total of all monthly repayments (or Cash price + Total interest). Do not forget to include the \\(\\$360\\) deposit!",
+          "keyPoints": [
+            {
+              "text": "total cost of the fridge",
+              "note": "Add the deposit (\\(\\$360\\)) and all repayments (\\(\\$1\\,872\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall the deposit paid upfront: \\(\\$360\\).",
+              "work": "\\text{Deposit} = 360"
+            },
+            {
+              "explain": "Recall the total paid across all \\(60\\) monthly repayments: \\(60 \\times 31.20 = 1\\,872\\).",
+              "work": "60 \\times 31.20 = 1872"
+            },
+            {
+              "explain": "Add the deposit and the total repayments to find the total cost.",
+              "work": "360 + 1872 = 2232"
+            },
+            {
+              "explain": "Check: cash price plus interest is \\(1\\,800 + 432 = 2\\,232\\). The total cost is \\(\\$2\\,232\\).",
+              "work": "2232"
             }
           ],
           "timeLimit": 60,
@@ -5691,6 +6800,84 @@
             {
               "explain": "Verify: \\(1260 - 10\\%(1260) = 1260 - 126 = \\$1134\\).",
               "work": "\\(\\$1260\\)"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p9a",
+          "type": "mc",
+          "stem": "A television marked at \\(\\$380\\) was sold for \\(\\$344\\). What was the discount?",
+          "options": [
+            "\\(\\$44\\)",
+            "\\(\\$26\\)",
+            "\\(\\$46\\)",
+            "\\(\\$36\\)"
+          ],
+          "answer": 3,
+          "hint": "Discount = Marked price − Selling price.",
+          "keyPoints": [
+            {
+              "text": "marked at \\(\\$380\\) was sold for \\(\\$344\\)",
+              "note": "Subtract 344 from 380."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recall that the dollar discount is the difference between the marked price and the selling price.",
+              "work": "\\text{Discount} = 380 - 344"
+            },
+            {
+              "explain": "Subtract \\(344\\) from \\(380\\): \\(380 - 340 = 40\\), then \\(40 - 4 = 36\\).",
+              "work": "380 - 344 = 36"
+            },
+            {
+              "explain": "Check: \\(344 + 36 = 380\\).",
+              "work": "344 + 36 = 380"
+            },
+            {
+              "explain": "Therefore, the discount was \\(\\$36\\).",
+              "work": "36"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p9b",
+          "type": "mc",
+          "stem": "A television marked at \\(\\$380\\) was sold for \\(\\$344\\) (a discount of \\(\\$36\\)). Write the discount as an exact percentage of the marked price.",
+          "options": [
+            "\\(9\\frac{9}{19}\\%\\)",
+            "\\(10\\frac{20}{43}\\%\\)",
+            "\\(9\\frac{1}{19}\\%\\)",
+            "\\(9\\frac{1}{2}\\%\\)"
+          ],
+          "answer": 0,
+          "hint": "Divide the discount (36) by the MARKED price (380), then multiply by 100% and simplify the fraction!",
+          "keyPoints": [
+            {
+              "text": "percentage of the marked price",
+              "note": "Use (36 / 380) × 100%."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the discount (\\(36\\)) over the marked price (\\(380\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{36}{380} \\times 100\\%"
+            },
+            {
+              "explain": "Simplify \\(\\frac{36}{380}\\) by dividing top and bottom by \\(4\\): \\(\\frac{9}{95}\\).",
+              "work": "\\frac{9}{95} \\times 100\\%"
+            },
+            {
+              "explain": "Divide \\(100\\) and \\(95\\) by \\(5\\), giving \\(\\frac{9 \\times 20}{19}\\% = \\frac{180}{19}\\%\\).",
+              "work": "\\frac{180}{19}\\%"
+            },
+            {
+              "explain": "Convert to a mixed numeral: \\(19 \\times 9 = 171\\), remainder \\(9\\), giving \\(9\\frac{9}{19}\\%\\).",
+              "work": "9\\frac{9}{19}\\%"
             }
           ],
           "timeLimit": 60,
@@ -6947,6 +8134,287 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2a",
+          "type": "mc",
+          "stem": "Increase \\(400\\text{ mm}\\) by \\(5\\frac{4}{5}\\%\\).",
+          "options": [
+            "\\(423.2\\text{ mm}\\)",
+            "\\(420.8\\text{ mm}\\)",
+            "\\(405.8\\text{ mm}\\)",
+            "\\(424\\text{ mm}\\)"
+          ],
+          "answer": 0,
+          "hint": "Convert 5 4/5% to a decimal percentage (5.8%), find 5.8% of 400 mm, and add it to 400 mm (or multiply 400 by 1.058).",
+          "keyPoints": [
+            {
+              "text": "Increase \\(400\\text{ mm}\\)",
+              "note": "Add the percentage amount to the original 400 mm."
+            },
+            {
+              "text": "\\(5\\frac{4}{5}\\%\\)",
+              "note": "Since \\(\\frac{4}{5} = 0.8\\), this percentage is \\(5.8\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Convert the mixed fraction percentage \\(5\\frac{4}{5}\\%\\) to a decimal percentage.",
+              "work": "5\\frac{4}{5}\\% = 5.8\\%"
+            },
+            {
+              "explain": "Find the percentage multiplier for an increase of \\(5.8\\%\\).",
+              "work": "100\\% + 5.8\\% = 105.8\\% = 1.058"
+            },
+            {
+              "explain": "Multiply \\(400\\text{ mm}\\) by \\(1.058\\).",
+              "work": "400 \\times 1.058 = 423.2"
+            },
+            {
+              "explain": "State the increased length with units.",
+              "work": "423.2\\text{ mm}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2c",
+          "type": "mc",
+          "stem": "A block of land is purchased by Phuong and Kevin for \\(\\$1\\,330\\,000\\). Seven years later, they sell it for \\(\\$1\\,640\\,000\\). Calculate their percentage profit, correct to \\(1\\) decimal place.",
+          "options": [
+            "\\(18.9\\%\\)",
+            "\\(23.3\\%\\)",
+            "\\(31.0\\%\\)",
+            "\\(123.3\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the dollar profit (selling price − cost price), then divide by the original cost price ($1 330 000) and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$1\\,330\\,000\\)",
+              "note": "This is the original cost price (denominator for percentage profit)."
+            },
+            {
+              "text": "percentage profit",
+              "note": "Use \\(\\frac{\\text{Profit}}{\\text{Cost Price}} \\times 100\\%\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar profit by subtracting the purchase price from the selling price.",
+              "work": "1\\,640\\,000 - 1\\,330\\,000 = 310\\,000"
+            },
+            {
+              "explain": "Write the percentage profit formula using the original purchase price as the base.",
+              "work": "\\text{Percentage profit} = (\\text{Profit} \\div \\text{Cost price}) \\times 100\\%"
+            },
+            {
+              "explain": "Substitute the values and simplify the fraction.",
+              "work": "\\frac{310\\,000}{1\\,330\\,000} \\times 100\\% = \\frac{31}{133} \\times 100\\% \\approx 23.308\\%"
+            },
+            {
+              "explain": "Round the answer to \\(1\\) decimal place.",
+              "work": "23.3\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q2-ii",
+          "type": "mc",
+          "stem": "Decrease \\(162\\text{ kg}\\) by \\(12\\%\\).",
+          "options": [
+            "\\(142.56\\text{ kg}\\)",
+            "\\(181.44\\text{ kg}\\)",
+            "\\(150\\text{ kg}\\)",
+            "\\(19.44\\text{ kg}\\)"
+          ],
+          "answer": 0,
+          "hint": "A 12% decrease leaves 100% − 12% = 88% of the original mass. Multiply 162 kg by 0.88.",
+          "keyPoints": [
+            {
+              "text": "Decrease \\(162\\text{ kg}\\) by \\(12\\%\\)",
+              "note": "Multiplier is \\(100\\% - 12\\% = 88\\% = 0.88\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the remaining percentage after a \\(12\\%\\) decrease.",
+              "work": "100\\% - 12\\% = 88\\%"
+            },
+            {
+              "explain": "Convert \\(88\\%\\) to a decimal multiplier.",
+              "work": "88\\% = 0.88"
+            },
+            {
+              "explain": "Multiply \\(162\\text{ kg}\\) by \\(0.88\\).",
+              "work": "162 \\times 0.88 = 142.56"
+            },
+            {
+              "explain": "Check: \\(12\\%\\) of \\(162\\) is \\(19.44\\), and \\(162 - 19.44 = 142.56\\text{ kg}\\).",
+              "work": "142.56\\text{ kg}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q6",
+          "type": "mc",
+          "stem": "Due to an economic crisis, a house which was bought for \\(\\$620\\,000\\) is sold for \\(\\$560\\,000\\). Calculate the loss as a percentage of the original cost (correct to \\(1\\) d.p.).",
+          "options": [
+            "\\(9.6\\%\\)",
+            "\\(6.0\\%\\)",
+            "\\(9.7\\%\\)",
+            "\\(10.7\\%\\)"
+          ],
+          "answer": 2,
+          "hint": "Find the dollar loss ($620 000 − $560 000 = $60 000), divide by the ORIGINAL cost ($620 000), and multiply by 100%.",
+          "keyPoints": [
+            {
+              "text": "original cost",
+              "note": "Divide the loss by \\(\\$620\\,000\\) (not \\(\\$560\\,000\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar loss by subtracting the selling price from the original cost.",
+              "work": "620\\,000 - 560\\,000 = 60\\,000"
+            },
+            {
+              "explain": "Divide the loss by the original cost (\\(620\\,000\\)) and multiply by \\(100\\%\\).",
+              "work": "\\frac{60\\,000}{620\\,000} \\times 100\\% = \\frac{3}{31} \\times 100\\%"
+            },
+            {
+              "explain": "Evaluate the percentage.",
+              "work": "\\frac{300}{31}\\% \\approx 9.677\\%"
+            },
+            {
+              "explain": "Round to \\(1\\) decimal place.",
+              "work": "9.7\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2b",
+          "type": "mc",
+          "stem": "Quentin bought a bicycle for \\(\\$150\\) and sold it six months later, making a loss of \\(30\\%\\) on the purchase price. Find the selling price.",
+          "options": [
+            "\\(\\$120\\)",
+            "\\(\\$195\\)",
+            "\\(\\$105\\)",
+            "\\(\\$45\\)"
+          ],
+          "answer": 2,
+          "hint": "A 30% loss means Quentin sold the bicycle for 100% − 30% = 70% of the purchase price (0.7 × 150).",
+          "keyPoints": [
+            {
+              "text": "loss of \\(30\\%\\)",
+              "note": "Calculate 30% of \\(\\$150\\) (\\(\\$45\\)) and subtract from \\(\\$150\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Calculate the dollar amount of the \\(30\\%\\) loss on \\(\\$150\\).",
+              "work": "0.30 \\times 150 = 45"
+            },
+            {
+              "explain": "Subtract the loss from the original purchase price.",
+              "work": "150 - 45 = 105"
+            },
+            {
+              "explain": "Alternatively, multiply directly by the remaining percentage \\(100\\% - 30\\% = 70\\% = 0.7\\).",
+              "work": "0.7 \\times 150 = 105"
+            },
+            {
+              "explain": "Therefore, the selling price of the bicycle was \\(\\$105\\).",
+              "work": "105"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p8b",
+          "type": "mc",
+          "stem": "A car has a pre-GST cost price of \\(\\$13\\,636.36\\). If the GST is increased to \\(15\\%\\), what will the car be sold for (to the nearest cent)?",
+          "options": [
+            "\\(\\$17\\,250.00\\)",
+            "\\(\\$15\\,681.00\\)",
+            "\\(\\$15\\,681.82\\)",
+            "\\(\\$15\\,750.00\\)"
+          ],
+          "answer": 2,
+          "hint": "Adding 15% GST multiplies the pre-GST price by 1.15.",
+          "keyPoints": [
+            {
+              "text": "GST is increased to \\(15\\%\\)",
+              "note": "Multiply pre-GST price by 1.15."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Adding \\(15\\%\\) GST means the selling price is \\(100\\% + 15\\% = 115\\% = 1.15\\) times the pre-GST price.",
+              "work": "S = 1.15 \\times \\frac{150000}{11}"
+            },
+            {
+              "explain": "Compute \\(13\\,636.3636... \\times 1.15\\).",
+              "work": "S \\approx 15681.818..."
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "S \\approx 15681.82"
+            },
+            {
+              "explain": "Therefore, the car will be sold for \\(\\$15\\,681.82\\).",
+              "work": "15681.82"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p10",
+          "type": "mc",
+          "stem": "The price of a tablet of \\(\\$120\\) is increased by \\(10\\%\\). By what exact percentage must you decrease the new price for it to go back to \\(\\$120\\)?",
+          "options": [
+            "\\(9\\%\\)",
+            "\\(9\\frac{1}{11}\\%\\)",
+            "\\(10\\%\\)",
+            "\\(11\\frac{1}{9}\\%\\)"
+          ],
+          "answer": 1,
+          "hint": "First find the new price: 120 × 1.1 = 132. To return to 120, you decrease by 12 out of the NEW price 132, so compute (12 / 132) × 100% — it is NOT 10%!",
+          "keyPoints": [
+            {
+              "text": "decrease the new price",
+              "note": "Divide the \\(\\$12\\) decrease by the NEW price (\\(\\$132\\)), not \\(\\$120\\)!"
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the increased price after adding \\(10\\%\\) to \\(\\$120\\).",
+              "work": "120 \\times 1.1 = 132"
+            },
+            {
+              "explain": "Find the dollar decrease required to go from \\(\\$132\\) back to \\(\\$120\\).",
+              "work": "132 - 120 = 12"
+            },
+            {
+              "explain": "Express this \\(\\$12\\) decrease as a percentage of the NEW price (\\(\\$132\\)).",
+              "work": "\\frac{12}{132} \\times 100\\% = \\frac{1}{11} \\times 100\\% = \\frac{100}{11}\\%"
+            },
+            {
+              "explain": "Convert \\(\\frac{100}{11}\\%\\) to a mixed numeral: \\(11 \\times 9 = 99\\), remainder \\(1\\), giving \\(9\\frac{1}{11}\\%\\).",
+              "work": "9\\frac{1}{11}\\%"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7377,6 +8845,383 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q2e",
+          "type": "mc",
+          "stem": "Eric bought a car DVD system for \\(\\$475\\). If he received a \\(35\\%\\) discount, what was the original cost of the DVD system, correct to the nearest cent?",
+          "options": [
+            "\\(\\$641.25\\)",
+            "\\(\\$730.77\\)",
+            "\\(\\$308.75\\)",
+            "\\(\\$1357.14\\)"
+          ],
+          "answer": 1,
+          "hint": "A 35% discount means Eric paid 65% of the original price. Use the unitary method: divide $475 by 65 to find 1%, then multiply by 100.",
+          "keyPoints": [
+            {
+              "text": "\\(35\\%\\) discount",
+              "note": "Sale price is \\(100\\% - 35\\% = 65\\%\\) of the original cost."
+            },
+            {
+              "text": "original cost",
+              "note": "Never add 35% of $475; divide $475 by 0.65 instead."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original cost that Eric actually paid.",
+              "work": "100\\% - 35\\% = 65\\%"
+            },
+            {
+              "explain": "Set up the equation relating \\(65\\%\\) of the original cost to \\(\\$475\\).",
+              "work": "65\\% \\text{ of original cost} = 475"
+            },
+            {
+              "explain": "Use the unitary method: divide by \\(65\\) to find \\(1\\%\\), then multiply by \\(100\\) to find \\(100\\%\\).",
+              "work": "\\frac{475}{65} \\times 100 = 730.7692\\ldots"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "730.77\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q3",
+          "type": "mc",
+          "stem": "A sign at a store reads: \"SALE: \\(40\\%\\) OFF ALL ITEMS\". A woman buys a dress at the sale and pays \\(\\$75\\) for it. The original price of the dress before the sale was:",
+          "options": [
+            "\\(\\$105\\)",
+            "\\(\\$120\\)",
+            "\\(\\$125\\)",
+            "\\(\\$187.50\\)"
+          ],
+          "answer": 2,
+          "hint": "A 40% discount means she paid 60% of the original price. Divide $75 by 60 to find 1%, then multiply by 100.",
+          "keyPoints": [
+            {
+              "text": "\\(40\\%\\) OFF",
+              "note": "Sale price is \\(100\\% - 40\\% = 60\\%\\) of the original price."
+            },
+            {
+              "text": "pays \\(\\$75\\)",
+              "note": "This equals \\(60\\%\\) of the original price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price that she paid after the \\(40\\%\\) discount.",
+              "work": "100\\% - 40\\% = 60\\%"
+            },
+            {
+              "explain": "Equate \\(60\\%\\) of the original price to \\(\\$75\\).",
+              "work": "60\\% \\text{ of original price} = 75"
+            },
+            {
+              "explain": "Use the unitary method: divide by \\(60\\) to find \\(1\\%\\), then multiply by \\(100\\).",
+              "work": "\\frac{75}{60} \\times 100 = 1.25 \\times 100 = 125"
+            },
+            {
+              "explain": "Check: \\(40\\%\\) of \\(\\$125\\) is \\(\\$50\\), and \\(\\$125 - \\$50 = \\$75\\).",
+              "work": "125\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pj-q1",
+          "type": "mc",
+          "stem": "On a flight, \\(15\\%\\) of passengers flew Business Class, \\(5\\%\\) flew First Class, and the rest flew Economy Class as shown. If \\(240\\) people flew Economy Class, how many people flew Business Class?",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect width=\"360\" height=\"115\" fill=\"#ffffff\"/><path d=\"M 35 44 L 270 44 Q 325 44 335 54 Q 325 62 270 62 L 50 62 L 24 46 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"48,44 26,18 44,18 68,44\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"45\" y=\"72\" width=\"180\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"225\" y=\"72\" width=\"60\" height=\"22\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"285\" y=\"72\" width=\"40\" height=\"22\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"135\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">Economy Class</text><text x=\"255\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">15%</text><text x=\"305\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5%</text><text x=\"255\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Business</text><text x=\"305\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">First</text></svg>"
+          },
+          "options": [
+            "\\(45\\)",
+            "\\(36\\)",
+            "\\(60\\)",
+            "\\(300\\)"
+          ],
+          "answer": 0,
+          "hint": "First find the Economy percentage: 100% − 15% − 5% = 80%. Since 80% = 240 passengers, divide by 80 to find 1% (= 3 passengers), then multiply by 15 for Business Class.",
+          "keyPoints": [
+            {
+              "text": "\\(240\\) people flew Economy Class",
+              "note": "Economy is \\(100\\% - 15\\% - 5\\% = 80\\%\\) of all passengers."
+            },
+            {
+              "text": "Business Class",
+              "note": "Business Class is \\(15\\%\\) of all passengers."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of passengers who flew Economy Class (shaded blue) by subtracting Business (\\(15\\%\\)) and First Class (\\(5\\%\\)) from \\(100\\%\\).",
+              "work": "100\\% - 15\\% - 5\\% = 80\\%",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 115\" width=\"65%\" height=\"auto\" style=\"max-width:468px;display:block;margin:0 auto;\"><rect width=\"360\" height=\"115\" fill=\"#ffffff\"/><path d=\"M 35 44 L 270 44 Q 325 44 335 54 Q 325 62 270 62 L 50 62 L 24 46 Z\" fill=\"#e2e8f0\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"48,44 26,18 44,18 68,44\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><rect x=\"45\" y=\"72\" width=\"180\" height=\"22\" fill=\"#bfdbfe\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"225\" y=\"72\" width=\"60\" height=\"22\" fill=\"#fde68a\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><rect x=\"285\" y=\"72\" width=\"40\" height=\"22\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"135\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1d4ed8\" text-anchor=\"middle\">Economy (80% = 240)</text><text x=\"255\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#b45309\" text-anchor=\"middle\">15%</text><text x=\"305\" y=\"87\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"middle\">5%</text><text x=\"255\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">Business</text><text x=\"305\" y=\"109\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"10\" fill=\"#475569\" text-anchor=\"middle\">First</text></svg>"
+              }
+            },
+            {
+              "explain": "Equate \\(80\\%\\) of the passengers to \\(240\\) people and find \\(1\\%\\) by dividing by \\(80\\).",
+              "work": "1\\% = \\frac{240}{80} = 3\\text{ passengers}"
+            },
+            {
+              "explain": "Multiply \\(1\\%\\) by \\(15\\) to find the number of Business Class passengers (shaded yellow).",
+              "work": "15\\% = 15 \\times 3 = 45"
+            },
+            {
+              "explain": "Check: total passengers \\(= 300\\), and \\(15\\% \\times 300 = 45\\).",
+              "work": "45\\text{ people}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q2-v",
+          "type": "mc",
+          "stem": "After a \\(6\\%\\) discount, the price of an item is \\(\\$329\\). Find the original price of the item.",
+          "options": [
+            "\\(\\$348.74\\)",
+            "\\(\\$309.26\\)",
+            "\\(\\$335\\)",
+            "\\(\\$350\\)"
+          ],
+          "answer": 3,
+          "hint": "After a 6% discount, $329 represents 100% − 6% = 94% of the original price. Divide $329 by 0.94.",
+          "keyPoints": [
+            {
+              "text": "\\(6\\%\\) discount",
+              "note": "Sale price is \\(100\\% - 6\\% = 94\\%\\) of the original price."
+            },
+            {
+              "text": "original price",
+              "note": "Divide \\(329\\) by \\(0.94\\) (do not add \\(6\\%\\) of \\(329\\))."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the percentage of the original price paid after a \\(6\\%\\) discount.",
+              "work": "100\\% - 6\\% = 94\\% = 0.94"
+            },
+            {
+              "explain": "Let \\(x\\) be the original price and set up the equation.",
+              "work": "0.94x = 329"
+            },
+            {
+              "explain": "Divide both sides by \\(0.94\\).",
+              "work": "x = \\frac{329}{0.94} = 350"
+            },
+            {
+              "explain": "Check: \\(6\\%\\) of \\(\\$350\\) is \\(\\$21\\), and \\(\\$350 - \\$21 = \\$329\\).",
+              "work": "350\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2a",
+          "type": "mc",
+          "stem": "The final price at a café including \\(10\\%\\) GST was \\(\\$137.50\\). What was the pre-GST price of the meal?",
+          "options": [
+            "\\(\\$151.25\\)",
+            "\\(\\$125\\)",
+            "\\(\\$123.75\\)",
+            "\\(\\$127.50\\)"
+          ],
+          "answer": 1,
+          "hint": "Including 10% GST means the final price represents 110% (1.1) of the original price. Divide 137.50 by 1.1 — do NOT just subtract 10% of 137.50!",
+          "keyPoints": [
+            {
+              "text": "including \\(10\\%\\) GST",
+              "note": "110% of the pre-GST price equals \\(\\$137.50\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the pre-GST price. Adding \\(10\\%\\) GST multiplies \\(x\\) by \\(1 + 0.10 = 1.1\\).",
+              "work": "1.1x = 137.50"
+            },
+            {
+              "explain": "Divide both sides by \\(1.1\\) to isolate \\(x\\).",
+              "work": "x = \\frac{137.50}{1.1}"
+            },
+            {
+              "explain": "Multiply numerator and denominator by \\(10\\) to clear decimals: \\(\\frac{1375}{11} = 125\\).",
+              "work": "x = \\frac{1375}{11} = 125"
+            },
+            {
+              "explain": "Check: \\(10\\%\\) of \\(\\$125\\) is \\(\\$12.50\\), and \\(\\$125 + \\$12.50 = \\$137.50\\). So the pre-GST price was \\(\\$125\\).",
+              "work": "x = 125"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q2c",
+          "type": "mc",
+          "stem": "Eric is a successful bitcoin investor. He recently sold one bitcoin for \\(\\$18\\,000\\). He made a profit of \\(400\\%\\). At what price did Eric buy the bitcoin?",
+          "options": [
+            "\\(\\$4\\,500\\)",
+            "\\(\\$72\\,000\\)",
+            "\\(\\$3\\,000\\)",
+            "\\(\\$3\\,600\\)"
+          ],
+          "answer": 3,
+          "hint": "Careful! Making a 400% profit means the selling price is 100% + 400% = 500% (5 times!) of the purchase price, NOT 4 times! Divide 18 000 by 5.",
+          "keyPoints": [
+            {
+              "text": "profit of \\(400\\%\\)",
+              "note": "Selling price = 100% + 400% = 500% = 5 times the cost price."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the purchase price. A \\(400\\%\\) profit adds \\(4x\\) to the original cost \\(x\\).",
+              "work": "x + 4x = 18000"
+            },
+            {
+              "explain": "Combine like terms: the selling price is \\(5\\) times the purchase price (\\(500\\%\\)).",
+              "work": "5x = 18000"
+            },
+            {
+              "explain": "Divide both sides by \\(5\\) to find \\(x\\).",
+              "work": "x = \\frac{18000}{5} = 3600"
+            },
+            {
+              "explain": "Check: profit is \\(18\\,000 - 3\\,600 = 14\\,400\\), and \\(\\frac{14400}{3600} = 4 = 400\\%\\). Eric bought the bitcoin for \\(\\$3\\,600\\).",
+              "work": "x = 3600"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q4b",
+          "type": "mc",
+          "stem": "There is a \\(20\\text{ L}\\) solution which has \\(20\\%\\) bleach (and \\(80\\%\\) water). Extra pure bleach is added to make a \\(50\\%\\) bleach solution. How much water must then be added to bring it back to a \\(20\\%\\) bleach solution?",
+          "options": [
+            "\\(48\\text{ L}\\)",
+            "\\(32\\text{ L}\\)",
+            "\\(60\\text{ L}\\)",
+            "\\(12\\text{ L}\\)"
+          ],
+          "answer": 0,
+          "hint": "Track the amounts of water and bleach separately! Initially there is 4 L bleach and 16 L water. When bleach is added to reach 50%, bleach must equal the 16 L of water (total 32 L). Then 16 L of bleach must be 20% of the final total volume (80 L), so subtract 32 L from 80 L.",
+          "keyPoints": [
+            {
+              "text": "\\(20\\text{ L}\\) solution which has \\(20\\%\\) bleach",
+              "note": "Starts with 4 L bleach and 16 L water."
+            },
+            {
+              "text": "bring it back to a \\(20\\%\\) bleach solution",
+              "note": "16 L bleach = 20% of final volume → final volume is 80 L."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the initial amounts of bleach and water in the \\(20\\text{ L}\\) solution: \\(20\\%\\) of \\(20\\text{ L}\\) is \\(4\\text{ L}\\) bleach, leaving \\(16\\text{ L}\\) water.",
+              "work": "\\text{Bleach} = 4 \\text{ L}, \\quad \\text{Water} = 16 \\text{ L}"
+            },
+            {
+              "explain": "When pure bleach is added to reach \\(50\\%\\) bleach, the amount of water stays at \\(16\\text{ L}\\), so the bleach must also become \\(16\\text{ L}\\) (giving \\(32\\text{ L}\\) total solution).",
+              "work": "\\text{Bleach} = 16 \\text{ L}, \\quad \\text{Water} = 16 \\text{ L}, \\quad \\text{Total} = 32 \\text{ L}"
+            },
+            {
+              "explain": "Now water is added so the \\(16\\text{ L}\\) of bleach becomes \\(20\\%\\) (\\(\\frac{1}{5}\\)) of the new total volume \\(V\\).",
+              "work": "0.20V = 16 \\implies V = \\frac{16}{0.20} = 80 \\text{ L}"
+            },
+            {
+              "explain": "Subtract the current \\(32\\text{ L}\\) volume from \\(80\\text{ L}\\) to find how much water must be added.",
+              "work": "80 - 32 = 48 \\text{ L}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p7",
+          "type": "mc",
+          "stem": "In a company, \\(40\\%\\) of workers like to have an early lunch and \\(25\\%\\) prefer to work through lunch and leave early. The other \\(70\\) workers like to have a late lunch. How many workers were there in this company?",
+          "options": [
+            "\\(200\\)",
+            "\\(108\\)",
+            "\\(175\\)",
+            "\\(280\\)"
+          ],
+          "answer": 0,
+          "hint": "Find what percentage of workers take a late lunch: 100% − 40% − 25% = 35%. Since 35% equals 70 workers, divide 70 by 35 to find 1% (2 workers), then multiply by 100!",
+          "keyPoints": [
+            {
+              "text": "other \\(70\\) workers",
+              "note": "These 70 workers represent 100% − 40% − 25% = 35% of the company."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Add the two given percentages: \\(40\\% + 25\\% = 65\\%\\).",
+              "work": "40\\% + 25\\% = 65\\%"
+            },
+            {
+              "explain": "Subtract from \\(100\\%\\) to find the percentage of workers who take a late lunch.",
+              "work": "100\\% - 65\\% = 35\\%"
+            },
+            {
+              "explain": "Use the unitary method: since \\(35\\%\\) corresponds to \\(70\\) workers, divide by \\(35\\) to find \\(1\\%\\).",
+              "work": "1\\% = \\frac{70}{35} = 2 \\text{ workers}"
+            },
+            {
+              "explain": "Multiply by \\(100\\) to find \\(100\\%\\) (all workers in the company).",
+              "work": "100\\% = 2 \\times 100 = 200"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "wghs15-y8-t3-p8a",
+          "type": "mc",
+          "stem": "A car was purchased for \\(\\$15\\,000\\), including GST of \\(10\\%\\). What was the cost price of the car before GST was added (to the nearest cent)?",
+          "options": [
+            "\\(\\$13\\,600.00\\)",
+            "\\(\\$13\\,636.36\\)",
+            "\\(\\$13\\,500.00\\)",
+            "\\(\\$16\\,500.00\\)"
+          ],
+          "answer": 1,
+          "hint": "Including 10% GST means \\(\\$15\\,000\\) equals 110% (1.1) of the pre-GST price. Divide 15 000 by 1.1!",
+          "keyPoints": [
+            {
+              "text": "including GST of \\(10\\%\\)",
+              "note": "110% of the cost price equals \\(\\$15\\,000\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(C\\) be the pre-GST cost price. Adding \\(10\\%\\) GST multiplies \\(C\\) by \\(1.1\\).",
+              "work": "1.1C = 15000"
+            },
+            {
+              "explain": "Divide both sides by \\(1.1\\).",
+              "work": "C = \\frac{15000}{1.1} = \\frac{150000}{11}"
+            },
+            {
+              "explain": "Evaluate the division on a calculator.",
+              "work": "C \\approx 13636.3636..."
+            },
+            {
+              "explain": "Round to the nearest cent: \\(\\$13\\,636.36\\).",
+              "work": "13636.36"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },
@@ -7659,6 +9504,170 @@
             {
               "explain": "Solve for \\(r\\) as a percentage",
               "work": "\\(r = \\frac{57}{270} = \\frac{19}{90} \\approx 0.2111\\ldots = 21.1\\%\\text{ p.a.} \\approx 21\\%\\text{ p.a.}\\) (to the nearest whole percentage)."
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pa-q7",
+          "type": "mc",
+          "stem": "\\(\\$1200\\) is invested for two years at \\(10\\%\\) per annum compounded annually. The amount of money after \\(2\\) years is:",
+          "options": [
+            "\\(\\$1452\\)",
+            "\\(\\$1332\\)",
+            "\\(\\$1440\\)",
+            "\\(\\$1320\\)"
+          ],
+          "answer": 0,
+          "hint": "For compound interest, add 10% after Year 1 ($1200 × 1.1 = $1320), then add 10% of the NEW amount for Year 2 ($1320 × 1.1 = $1452).",
+          "keyPoints": [
+            {
+              "text": "compounded annually",
+              "note": "Year 2 interest is earned on the Year 1 total, not just the original \\(\\$1200\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Find the amount at the end of Year 1 by increasing \\(\\$1200\\) by \\(10\\%\\).",
+              "work": "1200 \\times 1.10 = 1320"
+            },
+            {
+              "explain": "Find the Year 2 interest on the new balance of \\(\\$1320\\).",
+              "work": "10\\% \\times 1320 = 132"
+            },
+            {
+              "explain": "Add the Year 2 interest to \\(\\$1320\\) (equivalently, \\(1200 \\times 1.10^2\\)).",
+              "work": "1320 + 132 = 1452"
+            },
+            {
+              "explain": "State the total amount after \\(2\\) years.",
+              "work": "1452\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q2-iv",
+          "type": "mc",
+          "stem": "Find the compound interest earned when \\(\\$280\\) is invested at \\(8\\%\\text{ p.a.}\\) for \\(4\\text{ years}\\), compounded annually (correct to the nearest cent).",
+          "options": [
+            "\\(\\$380.94\\)",
+            "\\(\\$96.40\\)",
+            "\\(\\$89.60\\)",
+            "\\(\\$100.94\\)"
+          ],
+          "answer": 3,
+          "hint": "First find the final amount A = 280 × (1.08)⁴, then SUBTRACT the original principal ($280) to find the interest earned!",
+          "keyPoints": [
+            {
+              "text": "compound interest earned",
+              "note": "Interest = Final Amount − Principal: \\(I = P(1 + r)^n - P\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Write the compound amount formula \\(A = P(1 + r)^n\\) with \\(P = 280\\), \\(r = 0.08\\), and \\(n = 4\\).",
+              "work": "A = 280 \\times (1.08)^4"
+            },
+            {
+              "explain": "Evaluate \\(280 \\times 1.08^4\\).",
+              "work": "A = 280 \\times 1.36048896 \\approx 380.9369"
+            },
+            {
+              "explain": "Subtract the original principal (\\(\\$280\\)) to find only the compound interest earned.",
+              "work": "I = 380.9369 - 280 = 100.9369"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "I \\approx 100.94\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-rr-q7",
+          "type": "mc",
+          "stem": "A \\(\\$1000\\) deposit is earning interest at a compounded rate of \\(6.5\\%\\text{ p.a.}\\) At the end of a \\(5\\)-year investment period, what would her money grow to (to the nearest cent)?",
+          "options": [
+            "\\(\\$1325.00\\)",
+            "\\(\\$1370.08\\)",
+            "\\(\\$370.09\\)",
+            "\\(\\$1370.09\\)"
+          ],
+          "answer": 3,
+          "hint": "Use the compound amount formula A = P(1 + r)^n with P = 1000, r = 0.065, and n = 5.",
+          "keyPoints": [
+            {
+              "text": "compounded rate of \\(6.5\\%\\text{ p.a.}\\)",
+              "note": "Use \\(A = P(1 + r)^n = 1000(1.065)^5\\)."
+            },
+            {
+              "text": "grow to",
+              "note": "This asks for the final total amount \\(A\\), not just the interest."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Identify \\(P = 1000\\), \\(r = 6.5\\% = 0.065\\), and \\(n = 5\\) years.",
+              "work": "P = 1000, \\quad r = 0.065, \\quad n = 5"
+            },
+            {
+              "explain": "Write the compound interest total amount formula.",
+              "work": "A = P(1 + r)^n = 1000(1.065)^5"
+            },
+            {
+              "explain": "Evaluate \\(1000 \\times 1.065^5\\).",
+              "work": "A = 1000 \\times 1.37008666 \\approx 1370.0867"
+            },
+            {
+              "explain": "Round to the nearest cent (\\(2\\) decimal places).",
+              "work": "1370.09\\text{ dollars}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t2-q4a",
+          "type": "mc",
+          "stem": "James receives a large inheritance. He wants to invest part of it in an investment that gives a simple interest return of \\(5\\%\\) p.a. and \\(\\$10\\,000\\) more than this amount in an investment that gives \\(11\\%\\) p.a. To earn \\(\\$1\\,200\\) per year in total interest, how much will he need to invest at each rate?",
+          "options": [
+            "\\(\\$1\\,250\\) at \\(5\\%\\) and \\(\\$11\\,250\\) at \\(11\\%\\)",
+            "\\(\\$500\\) at \\(5\\%\\) and \\(\\$10\\,500\\) at \\(11\\%\\)",
+            "\\(\\$1\\,000\\) at \\(5\\%\\) and \\(\\$11\\,000\\) at \\(11\\%\\)",
+            "\\(\\$625\\) at \\(5\\%\\) and \\(\\$10\\,625\\) at \\(11\\%\\)"
+          ],
+          "answer": 3,
+          "hint": "Let x be the amount invested at 5%, so (x + 10 000) is invested at 11%. Set up the equation 0.05x + 0.11(x + 10 000) = 1 200 and solve for x.",
+          "keyPoints": [
+            {
+              "text": "\\(\\$10\\,000\\) more than this amount",
+              "note": "If x is invested at 5%, then x + 10 000 is invested at 11%."
+            },
+            {
+              "text": "earn \\(\\$1\\,200\\) per year",
+              "note": "Sum of the two annual interests equals 1 200."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Let \\(x\\) be the amount invested at \\(5\\%\\) p.a., so \\(x + 10\\,000\\) is invested at \\(11\\%\\) p.a. Write the total annual interest equation.",
+              "work": "0.05x + 0.11(x + 10000) = 1200"
+            },
+            {
+              "explain": "Expand the bracket: \\(0.11 \\times 10\\,000 = 1\\,100\\).",
+              "work": "0.05x + 0.11x + 1100 = 1200"
+            },
+            {
+              "explain": "Collect like terms and subtract \\(1\\,100\\) from both sides.",
+              "work": "0.16x = 100"
+            },
+            {
+              "explain": "Divide by \\(0.16\\) to find \\(x = 625\\), and add \\(10\\,000\\) for the second investment (\\(10\\,625\\)).",
+              "work": "x = \\frac{100}{0.16} = 625, \\quad x + 10000 = 10625"
             }
           ],
           "timeLimit": 60,

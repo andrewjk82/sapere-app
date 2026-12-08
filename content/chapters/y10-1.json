@@ -5377,23 +5377,22 @@
           "id": "y10-1a-q3f",
           "type": "mc",
           "difficulty": "easy",
-          "stem": "Express \\(\\frac{4}{3}\\) as a percentage.",
+          "stem": "Express \\(\\dfrac{4}{3}\\) as a percentage.",
           "options": [
-            "120%",
-            "146%",
-            "140%",
-            "133%"
+            "\\(120\\%\\)",
+            "\\(75\\%\\)",
+            "\\(133\\dfrac{1}{3}\\%\\)",
+            "\\(1\\dfrac{1}{3}\\%\\)"
           ],
-          "answer": 0,
-          "solution": "0",
+          "answer": 2,
           "steps": [
             {
-              "explain": "To convert any quantity to a percentage, multiply the value by 100%.",
-              "work": "\\(\\frac{4}{3} \\times 100\\%\\)"
+              "explain": "To write a fraction as a percentage, multiply it by \\(100\\%\\).",
+              "work": "\\(\\dfrac{4}{3} \\times 100\\% = \\dfrac{400}{3}\\%\\)"
             },
             {
-              "explain": "Perform the multiplication and simplify the final percentage.",
-              "work": "\\(\\text{Answer} = 133\\frac{1}{3}\\%\\)"
+              "explain": "Divide 400 by 3. It goes 133 times with remainder 1. The fraction is greater than 1, so the percentage is more than \\(100\\%\\).",
+              "work": "\\(\\dfrac{400}{3}\\% = 133\\dfrac{1}{3}\\%\\)"
             }
           ],
           "timeLimit": 60,
@@ -5407,7 +5406,8 @@
               "text": "4",
               "note": "Use this given amount as the relevant base or value in the method identified by the other hint."
             }
-          ]
+          ],
+          "hint": "Multiply the fraction by \\(100\\%\\)."
         },
         {
           "id": "y10-1a-q3g",

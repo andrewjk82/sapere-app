@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { FileUp, X, Loader2, FileText, BookOpen, ChevronLeft, ChevronRight, NotebookPen } from 'lucide-react';
 import { doc, getDoc } from 'firebase/firestore';
 import { db } from '../firebase/config';
@@ -18,10 +19,6 @@ import { localCache } from '../services/localCacheService';
 const CURRICULUM_CACHE_KEY = 'curriculum-records:v1';
 import { loadLessonPdf, saveLessonPdf, saveLessonDrivePdf, lessonNoteKey } from '../utils/lessonPdfStore';
 
-const chip = (on) => ({
-  border: `1px solid ${on ? '#a5b4fc' : '#e2e8f0'}`, background: on ? '#e0e7ff' : '#fff', color: on ? '#4338ca' : '#475569',
-  borderRadius: 999, padding: '6px 14px', fontWeight: 800, fontSize: '0.82rem', cursor: 'pointer', whiteSpace: 'nowrap',
-});
 const headBtn = { display: 'inline-flex', alignItems: 'center', gap: 6, border: '1px solid #e2e8f0', background: '#fff', color: '#334155', borderRadius: 10, padding: '7px 12px', fontWeight: 800, fontSize: '0.8rem', cursor: 'pointer' };
 const primaryBtn = { ...headBtn, background: '#4f46e5', color: '#fff', border: 0, padding: '10px 18px' };
 
@@ -200,28 +197,33 @@ const PdfPicker = ({ student, state, currentTopicId, covered, onPickTopic, onUpl
 /**
  * The teacher's lesson screen: the student's PDF on one side, a notepad on the other. The PDF is a worksheet from
  * the student's curriculum (kept on the device after its first download) or an uploaded file; the notes are per
- * student and lesson date. All of it stays on this device. A group class has one tab per student.
+ * student and lesson date. All of it stays on this device. A group class shares one of each.
  */
 const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onClose }) => {
   const students = (session.isGroupedClass ? session.groupStudents : [session])
     .map((s) => ({ id: s.studentId, name: s.studentName, email: s.studentEmail }))
     .filter((s) => s.id);
-  // Reopened after a reload: the same student tab and notepad as before.
+  // A group learns together: one PDF, one set of marks and one notepad for everyone, kept under the group's own key.
+  const isGroup = students.length > 1;
+  const memberIds = students.map((s) => s.id).sort();
+  const membersKey = memberIds.join('|');
+  const active = isGroup
+    ? { id: `group:${session.groupId || session.groupStudents?.[0]?.groupId || memberIds.join('+')}`, name: students.map((s) => s.name).join(' & ') }
+    : students[0];
+  const activeStudentId = active?.id || '';
+  const profile = profiles.find((p) => memberIds.includes(p.id)) || null;
+  // Reopened after a reload: the same notepad state as before.
   const [resumed] = useState(() => {
     const saved = readLessonResume();
     return saved && saved.session.id === session.id && saved.session.date === session.date ? saved : null;
   });
-  const [activeId, setActiveId] = useState(resumed?.activeId || students[0]?.id || '');
-  const active = students.find((s) => s.id === activeId) || students[0];
-  const activeStudentId = active?.id || '';
-  const profile = profiles.find((p) => p.id === activeStudentId) || null;
   const [pdf, setPdf] = useState({ status: 'loading', record: null, url: '' });   // loading | none | ready | error
   const topicPdfs = useTopicPdfs(profile);
   const [picking, setPicking] = useState(false);
   // The lesson opens with the worksheet filling the screen; the Notes button brings the notepad in beside it and
   // a second tap hides it again. The notepad stays mounted while hidden (tab-style, full size), so its ink is kept.
   const [notesOpen, setNotesOpen] = useState(Boolean(resumed?.notesOpen));
-  useEffect(() => { saveLessonResume(session, activeId, notesOpen); }, [session, activeId, notesOpen]);
+  useEffect(() => { saveLessonResume(session, activeStudentId, notesOpen); }, [session, activeStudentId, notesOpen]);
   const fileRef = useRef(null);
   const canvasRef = useRef(null);
   const { layout, setLayoutChoice, split, setSplit } = useSplitLayout();
@@ -231,7 +233,7 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   const buildCovered = () => {
     const map = new Map();
     (Array.isArray(sessions) ? sessions : []).forEach((s) => {
-      const mine = s?.studentId === activeStudentId || (Array.isArray(s?.groupStudents) && s.groupStudents.some((g) => g.studentId === activeStudentId));
+      const mine = memberIds.includes(s?.studentId) || (Array.isArray(s?.groupStudents) && s.groupStudents.some((g) => memberIds.includes(g.studentId)));
       if (!mine || !Array.isArray(s.learnedTopics) || (s.date || '') > (lessonDate || '9999')) return;
       s.learnedTopics.forEach((t) => {
         if (t?.id && (s.date || '') >= (map.get(t.id) || '')) map.set(t.id, s.date || '');
@@ -253,14 +255,21 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
     if (!activeStudentId) return undefined;
     let cancelled = false;
     let url = '';
-    loadLessonPdf(activeStudentId).then((record) => {
+    // A group with no PDF of its own yet starts from the newest one any member had.
+    const load = async () => {
+      const own = await loadLessonPdf(activeStudentId);
+      if (own || !activeStudentId.startsWith('group:')) return own;
+      const theirs = await Promise.all(membersKey.split('|').map((id) => loadLessonPdf(id)));
+      return theirs.filter(Boolean).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0))[0] || null;
+    };
+    load().then((record) => {
       if (cancelled) return;
       if (!record) { setPdf({ status: 'none', record: null, url: '' }); return; }
       if (record.blob) url = URL.createObjectURL(record.blob);
       setPdf({ status: 'ready', record, url });
     }).catch(() => { if (!cancelled) setPdf({ status: 'error', record: null, url: '' }); });
     return () => { cancelled = true; if (url) URL.revokeObjectURL(url); };
-  }, [activeStudentId]);
+  }, [activeStudentId, membersKey]);
 
   const pickTopic = async (topic) => {
     setPicking(false);
@@ -293,12 +302,6 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
   // Close / tab tap that waits on it forever looked like a frozen lesson that only a page refresh fixed.
   const saveQuietly = () => withTimeout(Promise.resolve().then(saveNow), 2500).catch(() => false);
   const close = async () => { await saveQuietly(); clearLessonResume(); onClose(); };
-  const switchStudent = async (id) => {
-    if (id === activeId) return;
-    await saveQuietly();
-    setPdf({ status: 'loading', record: null, url: '' });
-    setActiveId(id);
-  };
 
   if (!active) return null;
   const tabs = layout === 'tabs';
@@ -357,22 +360,19 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
     </section>
   );
 
-  return (
+  // A page of its own over the whole app: rendered on <body>, because inside the page container (which animates with a
+  // transform) "fixed" only covers that container and the app shows around it. The display:contents wrapper keeps the
+  // app's theme styles, which are scoped to .app-shell__main.
+  return createPortal(
+    <div className="app-shell__main" style={{ display: 'contents' }}>
     <div style={{ position: 'fixed', inset: 0, zIndex: 1200, display: 'flex', flexDirection: 'column', background: '#fff' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '10px 14px', borderBottom: '1px solid #e2e8f0', flexWrap: 'wrap' }}>
         <div style={{ minWidth: 0 }}>
-          <div style={{ fontWeight: 900, fontSize: '1rem', color: '#1e1b4b' }}>{students.length > 1 ? 'Group lesson' : active.name}</div>
+          <div style={{ fontWeight: 900, fontSize: '1rem', color: '#1e1b4b' }}>{isGroup ? `Group lesson · ${active.name}` : active.name}</div>
           <div style={{ fontSize: '0.74rem', fontWeight: 700, color: '#64748b', maxWidth: 320, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
             {session.date}{session.startTime ? ` · ${session.startTime}` : ''}{status === 'ready' ? ` · ${isDrive ? record.label : record.name}` : ''}
           </div>
         </div>
-        {students.length > 1 && (
-          <div role="tablist" style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-            {students.map((s) => (
-              <button key={s.id} type="button" role="tab" aria-selected={s.id === active.id} onClick={() => switchStudent(s.id)} style={chip(s.id === active.id)}>{s.name}</button>
-            ))}
-          </div>
-        )}
         <div style={{ flex: 1 }} />
         {isDrive && sequence.length > 1 && seqIndex >= 0 && (
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
@@ -394,6 +394,8 @@ const LessonWorkspace = ({ session, students: profiles = [], sessions = [], onCl
       <SplitPanes layout={notesOpen ? layout : 'tabs'} split={split} onSplitChange={setSplit} first={pdfPane} second={notePane} activePane={notesOpen && tabs ? 'second' : 'first'} />
       {picking && <PdfPicker student={active} state={topicPdfs} covered={buildCovered()} currentTopicId={isDrive ? record.topicId : readLastTopic(active.id)} onPickTopic={pickTopic} onUpload={() => fileRef.current?.click()} onClose={() => setPicking(false)} />}
     </div>
+    </div>,
+    document.body,
   );
 };
 

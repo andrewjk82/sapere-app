@@ -768,3 +768,10 @@ math-field::part(virtual-keyboard-toggle) {
 @keyframes splitFadeA { from { opacity: 0.35; transform: scale(0.992); } to { opacity: 1; transform: none; } }
 @keyframes splitFadeB { from { opacity: 0.35; transform: scale(0.992); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { @keyframes splitFadeA { from { opacity: 1; } to { opacity: 1; } } @keyframes splitFadeB { from { opacity: 1; } to { opacity: 1; } } }
+
+/* Tap-a-word glossary terms inside question text */
+.sapere-gl {
+  border-bottom: 2px dotted #818cf8;
+  cursor: help;
+  -webkit-touch-callout: none;
+}

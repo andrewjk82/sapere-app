@@ -31,7 +31,7 @@ import { getHomeworkItems, curriculumDocIdsForProfile } from '../utils/homework'
 import { findTopicAfter } from '../utils/lessonTopics';
 import { loadTopicWriting, mergeNoteDates, pickLastLessonTopics } from '../utils/lessonWriting';
 import { listTopicNoteDates } from '../utils/curriculumLocalNotes';
-import { requestContinueStudy, requestOpenTopic } from '../utils/lastStudy';
+import { requestContinueStudy, requestOpenTopic, loadLastStudy, continueCaption, openedSinceLesson } from '../utils/lastStudy';
 import { OPEN_DAILY_SET_KEY, dailySetDoneToday, dailySetFor, dailySetExamsFor } from '../utils/examHub';
 import { requestPlanStart } from '../utils/planStart';
 import DailyBingoCard from './DailyBingoCard';
@@ -463,8 +463,8 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
     listTopicNoteDates().then((dates) => { if (!cancelled) setNoteDates(dates); });
     return () => { cancelled = true; };
   }, [isAdmin, user?.uid]);
-  const lastLessonTopicIds = useMemo(() => {
-    if (isAdmin || !user?.uid) return [];
+  const lastLesson = useMemo(() => {
+    if (isAdmin || !user?.uid) return { topicIds: [], date: '' };
     // The teacher's "Today covered" on the latest past lesson wins; the topics the student happened to write notes on
     // (any year, any day) are only the fallback. Otherwise notes on an older-year topic send "This lesson" backwards.
     const today = new Date().toLocaleDateString('en-CA');
@@ -472,31 +472,39 @@ const Dashboard = ({ students, onAddStudent, onRefreshStudents, onSelectStudent,
       .filter((s) => s.date && s.date <= today && s.id !== nextLesson?.id && Array.isArray(s.learnedTopics) && s.learnedTopics.length > 0)
       .sort((a, b) => b.date.localeCompare(a.date))[0];
     const coveredIds = (covered?.learnedTopics || []).map((t) => t?.id).filter(Boolean);
-    if (coveredIds.length) return coveredIds;
+    if (coveredIds.length) return { topicIds: coveredIds, date: covered.date };
     const picked = pickLastLessonTopics(mergeNoteDates(loadTopicWriting(user.uid), noteDates), lessonDates);
-    return picked ? picked.topicIds : [];
+    return picked ? { topicIds: picked.topicIds, date: picked.date } : { topicIds: [], date: '' };
   }, [isAdmin, user?.uid, noteDates, lessonDates, studentSessions, nextLesson?.id]);
+  const lastLessonTopicIds = lastLesson.topicIds;
+  // A topic the student opened themselves after that lesson day beats "the next topic" (e.g. revision
+  // homework recorded 5A–5F while the class is really up to 7G).
+  const openedTopic = useMemo(() => {
+    const record = isAdmin ? null : loadLastStudy(user?.uid);
+    return openedSinceLesson(record, lastLesson.date) ? record : null;
+  }, [isAdmin, user?.uid, lastLesson.date]);
   // Captions only — from the curriculum Curriculum already saved on this device (no reads).
   const cachedChapters = useMemo(() => curriculumDocIdsForProfile(profile || {})
     .map((docId) => localCache.get(`curriculum-doc:v1:${docId}`)?.chapters)
     .filter(Array.isArray), [profile]);
   const thisLessonCaption = useMemo(() => {
+    if (openedTopic) return continueCaption(openedTopic);
     if (lastLessonTopicIds.length === 0) return '';
     for (const chapters of cachedChapters) {
       const hit = findTopicAfter(chapters, lastLessonTopicIds);
       if (hit) return hit.topic.code || hit.topic.title || '';
     }
     return 'Next topic';
-  }, [lastLessonTopicIds, cachedChapters]);
+  }, [openedTopic, lastLessonTopicIds, cachedChapters]);
   const openLessonTopic = (mode) => (e) => {
     e.stopPropagation();
     requestOpenTopic(lastLessonTopicIds, mode);
     setActiveTab?.('Curriculum');
   };
 
-  // The whole Next Lesson card opens "this lesson": the topic after the last one covered, else the curriculum.
+  // The whole Next Lesson card opens "this lesson": the topic opened since the last lesson, else the one after the last covered.
   const studentLessonLink = !isAdmin && Boolean(setActiveTab);
-  const goThisLesson = (e) => (lastLessonTopicIds.length ? openLessonTopic('next')(e) : goContinueStudying(e));
+  const goThisLesson = (e) => (!openedTopic && lastLessonTopicIds.length ? openLessonTopic('next')(e) : goContinueStudying(e));
 
   const getGreeting = () => {
     const hour = new Date().getHours();

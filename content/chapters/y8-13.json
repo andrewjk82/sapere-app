@@ -5982,6 +5982,51 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs20-y8-t3-sc-q5a",
+          "type": "mc",
+          "stem": "For the quadrilateral shown, all four sides are \\(10\\text{ cm}\\) long, and its half-diagonals are \\(6\\text{ cm}\\) and \\(8\\text{ cm}\\). Name the type of quadrilateral.",
+          "figure": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"arrC5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#2563eb\"/></marker></defs><rect width=\"260\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"130,22 230,75 130,128 30,75\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.7\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"73\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><line x1=\"132\" y1=\"75\" x2=\"228\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><rect x=\"95.7\" y=\"41.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"112\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">6 cm</text><rect x=\"161.7\" y=\"81.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text></svg>"
+          },
+          "options": [
+            "Kite",
+            "Trapezium",
+            "Rhombus",
+            "Square"
+          ],
+          "answer": 2,
+          "hint": "A quadrilateral with all four sides equal in length (10 cm) and unequal diagonals (12 cm and 16 cm, so angles are not 90°) is a rhombus.",
+          "keyPoints": [
+            {
+              "text": "all four sides are \\(10\\text{ cm}\\) long",
+              "note": "Four equal sides with unequal diagonals defines a rhombus."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "All four outer sides have equal length \\(10\\text{ cm}\\) (highlighted in blue).",
+              "work": "\\text{All 4 sides} = 10\\text{ cm}",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 150\" width=\"65%\" height=\"auto\" style=\"max-width:338px;display:block;margin:0 auto;\"><defs><marker id=\"arrC5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1.5 L 9 5 L 0 8.5 z\" fill=\"#2563eb\"/></marker></defs><rect width=\"260\" height=\"150\" fill=\"#ffffff\"/><polygon points=\"130,22 230,75 130,128 30,75\" fill=\"#f8fafc\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"73\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><line x1=\"132\" y1=\"75\" x2=\"228\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"1.5\" marker-start=\"url(#arrC5)\" marker-end=\"url(#arrC5)\"/><rect x=\"95.7\" y=\"41.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"112\" y=\"52\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">6 cm</text><rect x=\"161.7\" y=\"81.4\" width=\"32.6\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"178\" y=\"92\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">8 cm</text><rect x=\"52.6\" y=\"31.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"72\" y=\"42\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">10 cm</text><rect x=\"168.6\" y=\"31.4\" width=\"38.8\" height=\"15.0\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.92\"/><text x=\"188\" y=\"42\" font-family=\"KaTeX_Main, Georgia, serif\" font-size=\"11\" fill=\"#2563eb\" text-anchor=\"middle\">10 cm</text></svg>"
+              }
+            },
+            {
+              "explain": "Check the diagonals: the vertical diagonal is \\(2 \\times 6 = 12\\text{ cm}\\) and the horizontal diagonal is \\(2 \\times 8 = 16\\text{ cm}\\).",
+              "work": "12\\text{ cm} \\neq 16\\text{ cm}"
+            },
+            {
+              "explain": "Because the diagonals are unequal, the corner angles are not \\(90^\\circ\\) (so it is not a square).",
+              "work": "\\text{Not a square}"
+            },
+            {
+              "explain": "A quadrilateral with four equal sides is a rhombus.",
+              "work": "\\text{Rhombus}"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

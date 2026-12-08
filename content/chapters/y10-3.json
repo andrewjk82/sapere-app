@@ -4940,41 +4940,41 @@
           "id": "y10-3b-44",
           "type": "mc",
           "difficulty": "hard",
-          "stem": "Solve: \\(\\frac{2x - 5}{3} - \\frac{x + 1}{6} = 2\\)",
+          "stem": "Solve: \\(\\dfrac{2x - 5}{3} - \\dfrac{x + 1}{6} = 2\\)",
           "options": [
-            "\\(x = 4\\)",
+            "\\(x = 6\\)",
             "\\(x = 7\\)",
-            "\\(x = 5\\)",
-            "\\(x = \\frac{19}{3}\\)"
+            "\\(x = \\dfrac{23}{3}\\)",
+            "\\(x = \\dfrac{13}{3}\\)"
           ],
           "answer": 2,
-          "hint": "Multiply through by 6 (LCM of 3 and 6) to eliminate fractions.",
+          "hint": "Multiply every term, including the right-hand side, by \\(6\\), the lowest common denominator.",
           "steps": [
             {
-              "explain": "Multiply every term by 6.",
-              "work": "\\(6 \\cdot \\frac{2x-5}{3} - 6 \\cdot \\frac{x+1}{6} = 12\\)"
+              "explain": "The lowest common denominator of 3 and 6 is 6. Multiply every term by 6, including the 2 on the right.",
+              "work": "\\(6 \\times \\dfrac{2x - 5}{3} - 6 \\times \\dfrac{x + 1}{6} = 6 \\times 2\\)"
             },
             {
-              "explain": "Simplify each term.",
+              "explain": "Cancel the denominators. Keep brackets around each numerator.",
               "work": "\\(2(2x - 5) - (x + 1) = 12\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand. The minus sign applies to both terms in the second bracket.",
               "work": "\\(4x - 10 - x - 1 = 12\\)"
             },
             {
-              "explain": "Collect terms and solve.",
-              "work": "\\(3x - 11 = 12 \\Rightarrow 3x = 23\\)"
+              "explain": "Collect like terms, then add 11 to both sides.",
+              "work": "\\(3x - 11 = 12 \\implies 3x = 23\\)"
             },
             {
-              "explain": "Hmm, let us recheck: \\(3x = 15 \\Rightarrow x = 5\\).",
-              "work": "\\(x = 5\\)"
+              "explain": "Divide both sides by 3.",
+              "work": "\\(x = \\dfrac{23}{3}\\)"
             }
           ],
           "xp": 2,
           "keyPoints": [
             {
-              "text": "Solve: \\(\\frac{2x - 5}{3} - \\frac{x + 1}{6} = 2\\)",
+              "text": "Solve: \\(\\dfrac{2x - 5}{3} - \\dfrac{x + 1}{6} = 2\\)",
               "note": "Multiply every term by the lowest common multiple of the numerical denominators, then solve the resulting linear equation."
             }
           ]

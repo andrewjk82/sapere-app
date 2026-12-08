@@ -3773,6 +3773,708 @@
           ],
           "timeLimit": 60,
           "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-yr-q3b-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(5 + p - (2p - 1)\\).",
+          "options": [
+            "\\(4 - p\\)",
+            "\\(6 - p\\)",
+            "\\(6 + 3p\\)",
+            "\\(4 + p\\)"
+          ],
+          "answer": 1,
+          "hint": "Distribute the negative sign (−1) to BOTH terms inside the brackets: −(2p − 1) = −2p + 1, then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "- (2p - 1)",
+              "note": "Multiplying \\(-1\\) by \\(-1\\) gives \\(+1\\), not \\(-1\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Treat the minus sign in front of the brackets as multiplying by \\(-1\\).",
+              "work": "5 + p - 1(2p - 1)"
+            },
+            {
+              "explain": "Expand the brackets carefully: \\(-1 \\times 2p = -2p\\) and \\(-1 \\times (-1) = +1\\).",
+              "work": "5 + p - 2p + 1"
+            },
+            {
+              "explain": "Group the constant terms together and the \\(p\\) terms together.",
+              "work": "(5 + 1) + (p - 2p)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "6 - p"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs10-y8-yr-pe-q2a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(2(a + b) - 3(a - b)\\).",
+          "options": [
+            "\\(-a + 5b\\)",
+            "\\(-a - b\\)",
+            "\\(5a - b\\)",
+            "\\(-a + b\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both brackets carefully—watch the double negative in −3 × (−b) = +3b! Then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "- 3(a - b)",
+              "note": "Multiplying \\(-3\\) by \\(-b\\) gives \\(+3b\\), not \\(-3b\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first bracket \\(2(a + b)\\).",
+              "work": "2(a + b) = 2a + 2b"
+            },
+            {
+              "explain": "Expand the second bracket \\(-3(a - b)\\), noting that \\(-3 \\times (-b) = +3b\\).",
+              "work": "-3(a - b) = -3a + 3b"
+            },
+            {
+              "explain": "Combine the two expanded expressions and group like terms.",
+              "work": "(2a - 3a) + (2b + 3b)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "-a + 5b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-yr-q5a-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(17 - 3(1 - 2x) - x\\).",
+          "options": [
+            "\\(14 + 7x\\)",
+            "\\(20 + 5x\\)",
+            "\\(14 + 5x\\)",
+            "\\(14 - 7x\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute −3 to BOTH terms inside the brackets: −3(1 − 2x) = −3 + 6x, then collect like terms.",
+          "keyPoints": [
+            {
+              "text": "- 3(1 - 2x)",
+              "note": "Watch the double negative: \\(-3 \\times (-2x) = +6x\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket by multiplying both \\(1\\) and \\(-2x\\) by \\(-3\\).",
+              "work": "17 - 3 + 6x - x"
+            },
+            {
+              "explain": "Group the constant terms together and the \\(x\\) terms together.",
+              "work": "(17 - 3) + (6x - x)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "14 + 5x"
+            },
+            {
+              "explain": "Write the simplified expression.",
+              "work": "14 + 5x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs08-y8-yr-alg-q1a",
+          "type": "mc",
+          "stem": "Expand and simplify \\(3p - 3 + 5(p + 3)\\).",
+          "options": [
+            "\\(8p + 12\\)",
+            "\\(8p + 18\\)",
+            "\\(8p\\)",
+            "\\(8p + 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand 5(p + 3) = 5p + 15 first, then collect like p terms (3p + 5p) and constants (−3 + 15).",
+          "keyPoints": [
+            {
+              "text": "5(p + 3)",
+              "note": "Multiply 5 by BOTH \\(p\\) and \\(3\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket \\(5(p + 3)\\).",
+              "work": "3p - 3 + 5p + 15"
+            },
+            {
+              "explain": "Group the \\(p\\) terms and the constant terms.",
+              "work": "(3p + 5p) + (-3 + 15)"
+            },
+            {
+              "explain": "Simplify each group.",
+              "work": "8p + 12"
+            },
+            {
+              "explain": "State the final simplified expression.",
+              "work": "8p + 12"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs14-y8-t3-secA-q3-i",
+          "type": "mc",
+          "stem": "Expand \\((2x + 3)(x - 1)\\) fully.",
+          "options": [
+            "\\(2x^2 - x - 3\\)",
+            "\\(2x^2 + 5x - 3\\)",
+            "\\(2x^2 + x + 3\\)",
+            "\\(2x^2 + x - 3\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply every term in the first bracket by every term in the second bracket (FOIL), then collect the two \\(x\\)-terms: \\(-2x + 3x\\).",
+          "keyPoints": [
+            {
+              "text": "(2x + 3)(x - 1)",
+              "note": "Expand all four products and collect like \\(x\\)-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute each term of \\((2x + 3)\\) across \\((x - 1)\\).",
+              "work": "(2x + 3)(x - 1) = 2x(x - 1) + 3(x - 1)"
+            },
+            {
+              "explain": "Expand both single-bracket products carefully.",
+              "work": "= 2x^2 - 2x + 3x - 3"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms: \\(-2x + 3x = +x\\).",
+              "work": "-2x + 3x = x"
+            },
+            {
+              "explain": "Write the fully expanded quadratic expression.",
+              "work": "= 2x^2 + x - 3"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1a-i",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\(x(x + 15)\\).",
+          "options": [
+            "\\(x^2 + 15x\\)",
+            "\\(x^2 + 15\\)",
+            "\\(2x + 15\\)",
+            "\\(15x^2\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply \\(x\\) by BOTH terms inside the bracket: \\(x \\times x\\) and \\(x \\times 15\\).",
+          "keyPoints": [
+            {
+              "text": "x(x + 15)",
+              "note": "Distribute \\(x\\) to both \\(x\\) and \\(15\\)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply the distributive law \\(a(b + c) = ab + ac\\) with \\(a = x\\).",
+              "work": "x(x + 15) = x \\times x + x \\times 15"
+            },
+            {
+              "explain": "Multiply \\(x \\times x = x^2\\).",
+              "work": "x \\times x = x^2"
+            },
+            {
+              "explain": "Multiply \\(x \\times 15 = 15x\\).",
+              "work": "x \\times 15 = 15x"
+            },
+            {
+              "explain": "Combine the two unlike terms to give the expanded form.",
+              "work": "= x^2 + 15x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q1a-ii",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\((z + 6)(z - 4)\\).",
+          "options": [
+            "\\(z^2 - 2z - 24\\)",
+            "\\(z^2 + 2z - 24\\)",
+            "\\(z^2 + 10z - 24\\)",
+            "\\(z^2 + 2z + 24\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply each term in \\((z + 6)\\) by each term in \\((z - 4)\\), then combine \\(-4z + 6z\\).",
+          "keyPoints": [
+            {
+              "text": "(z + 6)(z - 4)",
+              "note": "Expand all four products and collect like \\(z\\)-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute each term of the first bracket across the second bracket.",
+              "work": "(z + 6)(z - 4) = z(z - 4) + 6(z - 4)"
+            },
+            {
+              "explain": "Expand both products carefully.",
+              "work": "= z^2 - 4z + 6z - 24"
+            },
+            {
+              "explain": "Collect the like \\(z\\)-terms: \\(-4z + 6z = +2z\\).",
+              "work": "-4z + 6z = 2z"
+            },
+            {
+              "explain": "Write the fully simplified quadratic.",
+              "work": "= z^2 + 2z - 24"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs13-y8-t3-q4a",
+          "type": "mc",
+          "stem": "Expand and fully simplify \\((a - b)(a + b - 1)\\).",
+          "options": [
+            "\\(a^2 - a - b^2 - b\\)",
+            "\\(a^2 + 2ab - a - b^2 + b\\)",
+            "\\(a^2 + a - b^2 + b\\)",
+            "\\(a^2 - a - b^2 + b\\)"
+          ],
+          "answer": 3,
+          "hint": "Multiply \\(a\\) by all three terms in \\((a + b - 1)\\), then multiply \\(-b\\) by all three terms (watch \\((-b)(-1) = +b\\)!), and notice \\(+ab - ab = 0\\).",
+          "keyPoints": [
+            {
+              "text": "(a - b)(a + b - 1)",
+              "note": "Multiply each of the \\(2\\) terms in the first bracket by all \\(3\\) terms in the second bracket (\\(6\\) products total)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(a\\) and \\(-b\\) across the trinomial \\((a + b - 1)\\).",
+              "work": "(a - b)(a + b - 1) = a(a + b - 1) - b(a + b - 1)"
+            },
+            {
+              "explain": "Expand both brackets carefully, noting that \\(-b(-1) = +b\\).",
+              "work": "= a^2 + ab - a - ab - b^2 + b"
+            },
+            {
+              "explain": "Cancel the opposite like terms \\(+ab - ab = 0\\).",
+              "work": "ab - ab = 0"
+            },
+            {
+              "explain": "Write the remaining four simplified terms.",
+              "work": "= a^2 - a - b^2 + b"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs11-y8-t3-q1a-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\((5y - 2)(2y + 3)\\).",
+          "options": [
+            "\\(10y^2 + 11y - 6\\)",
+            "\\(10y^2 - 11y - 6\\)",
+            "\\(10y^2 + 19y - 6\\)",
+            "\\(10y^2 + 11y + 6\\)"
+          ],
+          "answer": 0,
+          "hint": "Multiply every term in \\((5y - 2)\\) by every term in \\((2y + 3)\\), then collect \\(15y - 4y\\).",
+          "keyPoints": [
+            {
+              "text": "(5y - 2)(2y + 3)",
+              "note": "Expand all four products and collect like \\(y\\)-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(5y\\) and \\(-2\\) across \\((2y + 3)\\).",
+              "work": "(5y - 2)(2y + 3) = 5y(2y + 3) - 2(2y + 3)"
+            },
+            {
+              "explain": "Expand both single-bracket products.",
+              "work": "= 10y^2 + 15y - 4y - 6"
+            },
+            {
+              "explain": "Collect the like \\(y\\)-terms: \\(15y - 4y = 11y\\).",
+              "work": "15y - 4y = 11y"
+            },
+            {
+              "explain": "Write the simplified quadratic.",
+              "work": "= 10y^2 + 11y - 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3b-i",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4x - 3(x - 2)\\).",
+          "options": [
+            "\\(x - 2\\)",
+            "\\(7x + 6\\)",
+            "\\(x + 6\\)",
+            "\\(x - 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Distribute −3 to BOTH terms inside the brackets. Remember that a negative times a negative gives a positive: (−3) × (−2) = +6.",
+          "keyPoints": [
+            {
+              "text": "- 3(x - 2)",
+              "note": "Multiply −3 by x and −3 by −2 carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the bracket \\(-3(x - 2)\\) by multiplying \\(-3\\) by each term inside.",
+              "work": "-3(x - 2) = -3x + 6"
+            },
+            {
+              "explain": "Substitute the expanded terms back into the original expression.",
+              "work": "4x - 3x + 6"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms: \\(4x - 3x = x\\).",
+              "work": "(4 - 3)x + 6 = x + 6"
+            },
+            {
+              "explain": "The simplified result is \\(x + 6\\).",
+              "work": "x + 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3b-ii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2 - 3t)^{2}\\).",
+          "options": [
+            "\\(4 - 9t^{2}\\)",
+            "\\(4 + 9t^{2}\\)",
+            "\\(4 - 6t + 9t^{2}\\)",
+            "\\(4 - 12t + 9t^{2}\\)"
+          ],
+          "answer": 3,
+          "hint": "Write (2 − 3t)² as (2 − 3t)(2 − 3t) or use the perfect square identity (a − b)² = a² − 2ab + b². Do not forget the middle term −2ab!",
+          "keyPoints": [
+            {
+              "text": "(2 - 3t)^{2}",
+              "note": "Use (a − b)² = a² − 2ab + b² with a = 2 and b = 3t."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite the square as the product of two identical binomials: \\((2 - 3t)(2 - 3t)\\).",
+              "work": "(2 - 3t)^2 = (2 - 3t)(2 - 3t)"
+            },
+            {
+              "explain": "Apply the distributive law (FOIL): multiply each term in the first bracket by each term in the second bracket.",
+              "work": "2(2) + 2(-3t) + (-3t)(2) + (-3t)(-3t)"
+            },
+            {
+              "explain": "Evaluate each of the four products carefully.",
+              "work": "4 - 6t - 6t + 9t^2"
+            },
+            {
+              "explain": "Collect the two middle \\(t\\)-terms (\\(-6t - 6t = -12t\\)).",
+              "work": "4 - 12t + 9t^2"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs09-y8-t3-q3b-iii",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2k + 3)(2k - 3)\\).",
+          "options": [
+            "\\(4k^{2} - 9\\)",
+            "\\(4k^{2} + 9\\)",
+            "\\(2k^{2} - 9\\)",
+            "\\(4k^{2} - 12k - 9\\)"
+          ],
+          "answer": 0,
+          "hint": "Recognise the difference of two squares pattern: (a + b)(a − b) = a² − b², with a = 2k and b = 3.",
+          "keyPoints": [
+            {
+              "text": "(2k + 3)(2k - 3)",
+              "note": "Difference of two squares: square 2k (getting 4k²) and subtract 3² (9)."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Recognise the difference of two squares form \\((a + b)(a - b) = a^{2} - b^{2}\\) with \\(a = 2k\\) and \\(b = 3\\).",
+              "work": "a = 2k, \\quad b = 3"
+            },
+            {
+              "explain": "Verify by expanding all four products using FOIL.",
+              "work": "(2k)(2k) + (2k)(-3) + (3)(2k) + (3)(-3) = 4k^2 - 6k + 6k - 9"
+            },
+            {
+              "explain": "The middle terms \\(-6k\\) and \\(+6k\\) cancel out to \\(0\\).",
+              "work": "-6k + 6k = 0"
+            },
+            {
+              "explain": "This leaves \\(4k^{2} - 9\\).",
+              "work": "4k^2 - 9"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sa-q2",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3m - 2)(2m + 3)\\).",
+          "options": [
+            "\\(6m^{2} + 13m - 6\\)",
+            "\\(6m^{2} - 6\\)",
+            "\\(6m^{2} + 5m - 6\\)",
+            "\\(6m^{2} - 5m - 6\\)"
+          ],
+          "answer": 2,
+          "hint": "Use FOIL: multiply 3m by 2m and 3, then −2 by 2m and 3, and collect the middle m-terms (+9m − 4m).",
+          "keyPoints": [
+            {
+              "text": "(3m - 2)(2m + 3)",
+              "note": "Expand all four products and collect like m-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Multiply each term in the first bracket by each term in the second bracket.",
+              "work": "3m(2m) + 3m(3) + (-2)(2m) + (-2)(3)"
+            },
+            {
+              "explain": "Evaluate each of the four products.",
+              "work": "6m^2 + 9m - 4m - 6"
+            },
+            {
+              "explain": "Collect the like middle terms: \\(9m - 4m = 5m\\).",
+              "work": "6m^2 + 5m - 6"
+            },
+            {
+              "explain": "Confirm no further like terms remain.",
+              "work": "6m^2 + 5m - 6"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs07-y8-t3-sf-q1",
+          "type": "mc",
+          "stem": "Expand and simplify \\((5x + 4)^{2} - (5x - 4)^{2}\\).",
+          "options": [
+            "\\(80x\\)",
+            "\\(40x\\)",
+            "\\(50x^{2} + 32\\)",
+            "\\(32\\)"
+          ],
+          "answer": 0,
+          "hint": "Expand both perfect squares keeping brackets around the second one: (25x² + 40x + 16) − (25x² − 40x + 16). Watch the double negative −(−40x) = +40x!",
+          "keyPoints": [
+            {
+              "text": "(5x + 4)^{2} - (5x - 4)^{2}",
+              "note": "Both 25x² and 16 cancel, leaving 40x − (−40x) = 80x."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Expand the first square using \\((a + b)^{2} = a^{2} + 2ab + b^{2}\\).",
+              "work": "(5x + 4)^2 = 25x^2 + 40x + 16"
+            },
+            {
+              "explain": "Expand the second square using \\((a - b)^{2} = a^{2} - 2ab + b^{2}\\).",
+              "work": "(5x - 4)^2 = 25x^2 - 40x + 16"
+            },
+            {
+              "explain": "Subtract the second expansion from the first, distributing the minus sign to all three terms.",
+              "work": "(25x^2 + 40x + 16) - (25x^2 - 40x + 16) = 25x^2 + 40x + 16 - 25x^2 + 40x - 16"
+            },
+            {
+              "explain": "Collect like terms: \\(25x^{2} - 25x^{2} = 0\\), \\(16 - 16 = 0\\), and \\(40x + 40x = 80x\\).",
+              "work": "80x"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1b",
+          "type": "mc",
+          "stem": "Expand and simplify \\(4(2m - 3) + 2\\).",
+          "options": [
+            "\\(6m - 10\\)",
+            "\\(8m - 10\\)",
+            "\\(8m - 1\\)",
+            "\\(8m - 14\\)"
+          ],
+          "answer": 1,
+          "hint": "Multiply 4 by BOTH 2m and −3 first, then add 2 to the constant term.",
+          "keyPoints": [
+            {
+              "text": "4(2m - 3) + 2",
+              "note": "Expand 4(2m − 3) = 8m − 12, then add 2."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Distribute \\(4\\) to each term inside the bracket: \\(4 \\times 2m = 8m\\) and \\(4 \\times (-3) = -12\\).",
+              "work": "4(2m - 3) = 8m - 12"
+            },
+            {
+              "explain": "Write the full expression with \\(+ 2\\).",
+              "work": "8m - 12 + 2"
+            },
+            {
+              "explain": "Combine the constant terms: \\(-12 + 2 = -10\\).",
+              "work": "8m - 10"
+            },
+            {
+              "explain": "The simplified expression is \\(8m - 10\\).",
+              "work": "8m - 10"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1c",
+          "type": "mc",
+          "stem": "Expand and simplify \\((x + 7)(2x - 1)\\).",
+          "options": [
+            "\\(2x^{2} - 13x - 7\\)",
+            "\\(2x^{2} + 6x - 7\\)",
+            "\\(2x^{2} + 13x - 7\\)",
+            "\\(2x^{2} + 15x - 7\\)"
+          ],
+          "answer": 2,
+          "hint": "Multiply each term in (x + 7) by each term in (2x − 1), then collect −x + 14x = +13x.",
+          "keyPoints": [
+            {
+              "text": "(x + 7)(2x - 1)",
+              "note": "Use FOIL and combine the two x-terms."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Apply FOIL to expand all four products.",
+              "work": "x(2x) + x(-1) + 7(2x) + 7(-1)"
+            },
+            {
+              "explain": "Evaluate each product carefully.",
+              "work": "2x^2 - x + 14x - 7"
+            },
+            {
+              "explain": "Collect the like \\(x\\)-terms: \\(-x + 14x = 13x\\).",
+              "work": "2x^2 + 13x - 7"
+            },
+            {
+              "explain": "Confirm no further like terms remain.",
+              "work": "2x^2 + 13x - 7"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q1d",
+          "type": "mc",
+          "stem": "Expand and simplify \\((3p - 2)^{2}\\).",
+          "options": [
+            "\\(9p^{2} - 4\\)",
+            "\\(9p^{2} + 4\\)",
+            "\\(9p^{2} - 6p + 4\\)",
+            "\\(9p^{2} - 12p + 4\\)"
+          ],
+          "answer": 3,
+          "hint": "Use (a − b)² = a² − 2ab + b² with a = 3p and b = 2. Do not forget the middle term −2(3p)(2) = −12p!",
+          "keyPoints": [
+            {
+              "text": "(3p - 2)^{2}",
+              "note": "Perfect square: (3p)² − 2(3p)(2) + 2²."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Rewrite as \\((3p - 2)(3p - 2)\\) or apply \\((a - b)^{2} = a^{2} - 2ab + b^{2}\\).",
+              "work": "(3p)^2 - 2(3p)(2) + 2^2"
+            },
+            {
+              "explain": "Evaluate each term: \\((3p)^{2} = 9p^{2}\\), \\(-2(3p)(2) = -12p\\), and \\(2^{2} = 4\\).",
+              "work": "9p^2 - 12p + 4"
+            },
+            {
+              "explain": "Double check via FOIL: \\(9p^{2} - 6p - 6p + 4 = 9p^{2} - 12p + 4\\).",
+              "work": "9p^2 - 6p - 6p + 4"
+            },
+            {
+              "explain": "The expanded form is \\(9p^{2} - 12p + 4\\).",
+              "work": "9p^2 - 12p + 4"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
+        },
+        {
+          "id": "nsbhs06-y8-t3-q11a",
+          "type": "mc",
+          "stem": "Expand and simplify \\((2x + 3)^{3}\\).",
+          "options": [
+            "\\(8x^{3} + 36x^{2} + 54x + 27\\)",
+            "\\(8x^{3} + 27\\)",
+            "\\(8x^{3} + 12x^{2} + 18x + 27\\)",
+            "\\(8x^{3} + 24x^{2} + 36x + 27\\)"
+          ],
+          "answer": 0,
+          "hint": "Write (2x + 3)³ as (2x + 3)(2x + 3)². First expand (2x + 3)² = 4x² + 12x + 9, then multiply every term by 2x and by 3 and collect like terms.",
+          "keyPoints": [
+            {
+              "text": "(2x + 3)^{3}",
+              "note": "Expand (2x + 3)(4x² + 12x + 9) carefully."
+            }
+          ],
+          "steps": [
+            {
+              "explain": "Split the cube into \\((2x + 3)(2x + 3)^{2}\\) and expand the square first.",
+              "work": "(2x + 3)^2 = 4x^2 + 12x + 9"
+            },
+            {
+              "explain": "Multiply \\((2x + 3)\\) by \\((4x^{2} + 12x + 9)\\) using the distributive law.",
+              "work": "2x(4x^2 + 12x + 9) + 3(4x^2 + 12x + 9)"
+            },
+            {
+              "explain": "Expand both brackets completely.",
+              "work": "8x^3 + 24x^2 + 18x + 12x^2 + 36x + 27"
+            },
+            {
+              "explain": "Collect like terms: \\(24x^{2} + 12x^{2} = 36x^{2}\\) and \\(18x + 36x = 54x\\).",
+              "work": "8x^3 + 36x^2 + 54x + 27"
+            }
+          ],
+          "timeLimit": 60,
+          "xp": 1
         }
       ]
     },

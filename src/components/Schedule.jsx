@@ -4,7 +4,7 @@ import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react'
 import { Calendar, Clock, ChevronLeft, ChevronRight, CheckCircle2, Trash2, RotateCcw, X, Save, Check, List, BookOpen, PenLine } from 'lucide-react';
 import { db } from '../firebase/config';
 import { collection, query, where, doc, updateDoc, deleteDoc, getDoc, getDocs, writeBatch } from 'firebase/firestore';
-import { addMakeupFromSession } from '../services/makeupService';
+import { makeupAndNotify } from '../services/makeupService';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { useProfile } from '../context/ProfileContext';
@@ -715,11 +715,13 @@ const Schedule = ({ students = [] }) => {
     } finally { setAddBusy(false); }
   };
 
-  // ── Add to the Make-up list (Class page). The lesson itself is left as it is. ──
+  // ── Make-up: the lesson goes to the Make-up list, leaves the schedule, and the student is told. ──
   const handleMakeup = (session) => {
     if (!isAdmin) return;
-    showToast(`${session.studentName || session.groupStudentNames?.[0] || 'Student'} added to Make-up.`, 'success');
-    addMakeupFromSession(session).catch((e) => { console.error(e); showToast('Could not add to Make-up.', 'error'); });
+    const others = session.groupId
+      ? sessions.filter((x) => x.groupId === session.groupId && x.date === session.date && x.id !== session.id)
+      : [];
+    makeupAndNotify(session, { others, showToast, onRemoved: () => setSelectedSession(null) });
   };
 
   // ── Delete session ─────────────────────────────────────────────────────────

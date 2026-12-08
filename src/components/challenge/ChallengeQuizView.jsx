@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Clock, Lightbulb, CheckCircle2, XCircle, Check, ArrowRight, PenLine, Flag } from 'lucide-react';
 import MathView from '../MathView';
+import { useProfile } from '../../context/ProfileContext';
 import MathInput from '../MathInput';
 import NumberLine from '../NumberLine';
 import { parseNumberLineFromText } from '../../utils/numberLineParser';
@@ -128,7 +129,7 @@ const StepwiseHint = ({ hint, questionKey }) => {
                 fontSize: '0.7rem', fontWeight: 900,
               }}>{i + 1}</div>
             )}
-            <MathView content={step} style={{ fontSize: '0.9rem', color: '#92400e', fontWeight: 600, lineHeight: 1.6, flex: 1 }} />
+            <MathView glossary content={step} style={{ fontSize: '0.9rem', color: '#92400e', fontWeight: 600, lineHeight: 1.6, flex: 1 }} />
           </motion.div>
         ))}
       </AnimatePresence>
@@ -201,6 +202,7 @@ const ChallengeQuizView = ({
   // Report a problem with the question on screen. Omitted (teacher preview) → no button.
   onReport = null,
 }) => {
+  const { profile } = useProfile();
   const currentQuestion = questions[currentIdx] || {};
   // Use pre-shuffled options if provided, else fall back to question's own options
   const displayOptions = shuffledOptions && shuffledOptions.length > 0 ? shuffledOptions : getOptions(currentQuestion);
@@ -446,6 +448,8 @@ const ChallengeQuizView = ({
                 submitting — do not lump them in with graph_sketch. */}
             <MathView
               content={currentQuestion?.question}
+              glossary={!timed}
+              glossaryYear={profile?.year || ''}
               keyPoints={stemKeyPoints || undefined}
               onKeyPointClick={stemKeyPoints ? openKpBubble(stemKeyPoints) : undefined}
               graphData={currentQuestion?.type === 'graph_sketch' ? (isFeedback ? currentQuestion?.graphData : null) : currentQuestion?.graphData}
@@ -484,7 +488,7 @@ const ChallengeQuizView = ({
                     <div style={{ width: '28px', height: '28px', borderRadius: '8px', background: '#6366f1', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.85rem', fontWeight: 900, flexShrink: 0 }}>
                       {String.fromCharCode(97 + sIdx)}
                     </div>
-                    <MathView content={sq.question} keyPoints={partKp || undefined} onKeyPointClick={partKp ? openKpBubble(partKp) : undefined} graphData={sq.type === 'graph_sketch' ? (isFeedback ? sq.graphData : null) : sq.graphData} style={{ fontWeight: 700, color: '#1e293b', fontSize: '1rem' }} />
+                    <MathView glossary={!timed} content={sq.question} keyPoints={partKp || undefined} onKeyPointClick={partKp ? openKpBubble(partKp) : undefined} graphData={sq.type === 'graph_sketch' ? (isFeedback ? sq.graphData : null) : sq.graphData} style={{ fontWeight: 700, color: '#1e293b', fontSize: '1rem' }} />
                   </div>
 
                   {sqTeacher ? (
@@ -529,7 +533,7 @@ const ChallengeQuizView = ({
                             <div style={{ width: '32px', height: '32px', borderRadius: '50%', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: '0.85rem', background: isCorrectAnswer ? '#10b981' : isWrong ? '#ef4444' : isSelected ? '#6366f1' : '#f1f5f9', color: isCorrectAnswer || isWrong || isSelected ? '#fff' : '#64748b' }}>
                               {String.fromCharCode(65 + oIdx)}
                             </div>
-                            <MathView align="left" content={typeof opt === 'string' ? opt : opt.text} style={{ flex: 1, fontSize: '1rem', color: isCorrectAnswer ? '#166534' : isWrong ? '#991b1b' : isSelected ? '#4f46e5' : '#1e1b4b', fontWeight: 500 }} />
+                            <MathView glossary={!timed} align="left" content={typeof opt === 'string' ? opt : opt.text} style={{ flex: 1, fontSize: '1rem', color: isCorrectAnswer ? '#166534' : isWrong ? '#991b1b' : isSelected ? '#4f46e5' : '#1e1b4b', fontWeight: 500 }} />
                             {isCorrectAnswer && <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#10b981', textTransform: 'uppercase', letterSpacing: '0.08em', flexShrink: 0 }}>Correct</span>}
                             {isWrong && <span style={{ fontSize: '0.7rem', fontWeight: 800, color: '#ef4444', textTransform: 'uppercase', letterSpacing: '0.08em', flexShrink: 0 }}>Wrong</span>}
                           </button>
@@ -850,7 +854,7 @@ const ChallengeQuizView = ({
                             // Only show the number line graph, no text
                             return <NumberLine {...nlData} />;
                           }
-                          return <MathView align="left" content={optText} graphData={optGraphData} style={{ fontWeight: 500, fontSize: '0.98rem', color: '#1e1b4b' }} />;
+                          return <MathView glossary={!timed} align="left" content={optText} graphData={optGraphData} style={{ fontWeight: 500, fontSize: '0.98rem', color: '#1e1b4b' }} />;
                         })()}
                         {!!optImage && (
                           <img

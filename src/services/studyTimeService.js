@@ -28,10 +28,14 @@ import { db } from '../firebase/config';
 import { localCache } from './localCacheService';
 
 export const TOTALS_COLLECTION = 'study_time_totals';
-export const META_DOC_PATH = ['study_time_leaderboard', 'top10'];
+export const META_DOC_PATH = ['study_time_leaderboard', 'top10_v2'];
+// All-time seconds. A new field (2026-12-05 restart): the old `totalSec` was corrupted by an overwrite bug, and
+// an outdated cached app may still write it, so nothing here reads it any more.
+export const TOTAL_FIELD = 'studySec';
+const ACK_WAIT_MS = 8000;
 export const TOP_N = 10;
 
-const CACHE_KEY = 'studytimer:leaderboard';
+const CACHE_KEY = 'studytimer:leaderboard:v2';
 
 // ── Leaderboard meta (cached + realtime) ────────────────────────────────────
 
@@ -95,7 +99,7 @@ export const refreshTop10 = async () => {
 
   const snap = await getDocs(query(
     collection(db, TOTALS_COLLECTION),
-    orderBy('totalSec', 'desc'),
+    orderBy(TOTAL_FIELD, 'desc'),
     limit(TOP_N),
   ));
 
@@ -105,7 +109,7 @@ export const refreshTop10 = async () => {
       uid: data.uid || d.id,
       avatarUrl: data.avatarUrl || '',
       hero: data.hero || null,
-      totalSec: Number(data.totalSec) || 0,
+      totalSec: Number(data[TOTAL_FIELD]) || 0,
     };
   });
   const signature = signatureOf(top10);
@@ -144,7 +148,7 @@ export const fetchOwnRank = async (totalSec) => {
   try {
     const agg = await getCountFromServer(query(
       collection(db, TOTALS_COLLECTION),
-      where('totalSec', '>', totalSec),
+      where(TOTAL_FIELD, '>', totalSec),
     ));
     return (agg.data().count || 0) + 1;
   } catch (err) {
@@ -158,7 +162,7 @@ export const fetchMyTotal = async (uid) => {
   if (!uid) return null;
   try {
     const snap = await getDoc(doc(db, TOTALS_COLLECTION, uid));
-    return snap.exists() ? snap.data() : null;
+    return snap.exists() ? { ...snap.data(), totalSec: Number(snap.data()[TOTAL_FIELD]) || 0 } : null;
   } catch (err) {
     console.warn('[studytime] own total fetch failed:', err?.code || err);
     return null;
@@ -212,12 +216,21 @@ export const flushStudySession = async ({ uid, dateStr, subject, deltaSec, avata
   batch.set(totalsRef, {
     uid,
     avatarUrl: avatarUrl || '',
-    totalSec: increment(deltaSec),
+    [TOTAL_FIELD]: increment(deltaSec),
     updatedAt: serverTimestamp(),
   }, { merge: true });
   // The hero map is replaced whole (a deep merge would keep items the student took off).
   if (hero) batch.update(totalsRef, { hero });
-  await batch.commit();
+  // The write is queued on the device (persistent cache) the moment commit() is called, but its promise only
+  // resolves once the server has it — never while offline. So don't let a bad connection hold the timer up.
+  let acked = false;
+  const committed = batch.commit()
+    .then(() => { acked = true; })
+    .catch((err) => console.warn('[studytime] write rejected:', err?.code || err));
+  await Promise.race([committed, new Promise((resolve) => { setTimeout(resolve, ACK_WAIT_MS); })]);
+  if (!acked) {
+    return { totalSec: Number.isFinite(priorTotalSec) ? priorTotalSec + deltaSec : null, meta: currentMeta };
+  }
 
   let totalSec;
   if (Number.isFinite(priorTotalSec)) {
